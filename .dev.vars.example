@@ -42,3 +42,10 @@ SENTRY_DSN=
 # CI bearer token for /api/reindex (see .github/workflows/ai-index.yml).
 # Blank = reindex endpoint disabled.
 REINDEX_TOKEN=
+
+# CMS content editing (/admin/content): GitHub PAT with repo scope.
+# Blank = content editing disabled (API returns 503, page shows a hint).
+GITHUB_TOKEN=
+# Content repo location — defaults to supsfactory/web when blank.
+GITHUB_OWNER=
+GITHUB_REPO=

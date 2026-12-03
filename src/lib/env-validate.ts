@@ -40,6 +40,10 @@ const envSchema = z
     CF_ANALYTICS_TOKEN: optional,
     GA4_MEASUREMENT_ID: optional,
     SENTRY_DSN: optional,
+    // CMS content editing (/admin/content) — blank disables the feature.
+    GITHUB_TOKEN: optional,
+    GITHUB_OWNER: optional,
+    GITHUB_REPO: optional,
   })
   .superRefine((env, ctx) => {
     // OAuth: half a pair is always a misconfiguration.

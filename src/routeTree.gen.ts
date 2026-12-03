@@ -122,6 +122,7 @@ import { Route as Char123LocaleChar125AdminWaitlistRouteImport } from './routes/
 import { Route as Char123LocaleChar125AdminUsersRouteImport } from './routes/{-$locale}/admin/users'
 import { Route as Char123LocaleChar125AdminInquiriesRouteImport } from './routes/{-$locale}/admin/inquiries'
 import { Route as Char123LocaleChar125AdminFeedbackRouteImport } from './routes/{-$locale}/admin/feedback'
+import { Route as Char123LocaleChar125AdminContentRouteImport } from './routes/{-$locale}/admin/content'
 import { Route as Char123LocaleChar125AboutIsupfactoryEntityRouteImport } from './routes/{-$locale}/about/isupfactory-entity'
 import { Route as Char123LocaleChar125authVerifyEmailRouteImport } from './routes/{-$locale}/(auth)/verify-email'
 import { Route as Char123LocaleChar125authResetPasswordRouteImport } from './routes/{-$locale}/(auth)/reset-password'
@@ -131,6 +132,9 @@ import { Route as Char123LocaleChar125authForgotPasswordRouteImport } from './ro
 import { Route as ApiInquiryLogoSplatRouteImport } from './routes/api/inquiry-logo/$'
 import { Route as ApiAvatarsSplatRouteImport } from './routes/api/avatars/$'
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
+import { Route as ApiAdminContentWriteRouteImport } from './routes/api/admin-content/write'
+import { Route as ApiAdminContentReadRouteImport } from './routes/api/admin-content/read'
+import { Route as ApiAdminContentListRouteImport } from './routes/api/admin-content/list'
 
 const WhatIsSupRoute = WhatIsSupRouteImport.update({
   id: '/what-is-sup',
@@ -787,6 +791,12 @@ const Char123LocaleChar125AdminFeedbackRoute =
     path: '/feedback',
     getParentRoute: () => Char123LocaleChar125AdminRouteRoute,
   } as any)
+const Char123LocaleChar125AdminContentRoute =
+  Char123LocaleChar125AdminContentRouteImport.update({
+    id: '/content',
+    path: '/content',
+    getParentRoute: () => Char123LocaleChar125AdminRouteRoute,
+  } as any)
 const Char123LocaleChar125AboutIsupfactoryEntityRoute =
   Char123LocaleChar125AboutIsupfactoryEntityRouteImport.update({
     id: '/about/isupfactory-entity',
@@ -836,6 +846,21 @@ const ApiAvatarsSplatRoute = ApiAvatarsSplatRouteImport.update({
 const ApiAuthSplatRoute = ApiAuthSplatRouteImport.update({
   id: '/api/auth/$',
   path: '/api/auth/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminContentWriteRoute = ApiAdminContentWriteRouteImport.update({
+  id: '/api/admin-content/write',
+  path: '/api/admin-content/write',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminContentReadRoute = ApiAdminContentReadRouteImport.update({
+  id: '/api/admin-content/read',
+  path: '/api/admin-content/read',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAdminContentListRoute = ApiAdminContentListRouteImport.update({
+  id: '/api/admin-content/list',
+  path: '/api/admin-content/list',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -932,6 +957,9 @@ export interface FileRoutesByFullPath {
   '/{-$locale}/waitlist': typeof Char123LocaleChar125WaitlistRoute
   '/{-$locale}/who-we-serve': typeof Char123LocaleChar125WhoWeServeRoute
   '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
+  '/api/admin-content/list': typeof ApiAdminContentListRoute
+  '/api/admin-content/read': typeof ApiAdminContentReadRoute
+  '/api/admin-content/write': typeof ApiAdminContentWriteRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/avatars/$': typeof ApiAvatarsSplatRoute
   '/api/inquiry-logo/$': typeof ApiInquiryLogoSplatRoute
@@ -941,6 +969,7 @@ export interface FileRoutesByFullPath {
   '/{-$locale}/reset-password': typeof Char123LocaleChar125authResetPasswordRoute
   '/{-$locale}/verify-email': typeof Char123LocaleChar125authVerifyEmailRoute
   '/{-$locale}/about/isupfactory-entity': typeof Char123LocaleChar125AboutIsupfactoryEntityRoute
+  '/{-$locale}/admin/content': typeof Char123LocaleChar125AdminContentRoute
   '/{-$locale}/admin/feedback': typeof Char123LocaleChar125AdminFeedbackRoute
   '/{-$locale}/admin/inquiries': typeof Char123LocaleChar125AdminInquiriesRoute
   '/{-$locale}/admin/users': typeof Char123LocaleChar125AdminUsersRoute
@@ -1053,6 +1082,9 @@ export interface FileRoutesByTo {
   '/{-$locale}/waitlist': typeof Char123LocaleChar125WaitlistRoute
   '/{-$locale}/who-we-serve': typeof Char123LocaleChar125WhoWeServeRoute
   '/{-$locale}': typeof Char123LocaleChar125IndexRoute
+  '/api/admin-content/list': typeof ApiAdminContentListRoute
+  '/api/admin-content/read': typeof ApiAdminContentReadRoute
+  '/api/admin-content/write': typeof ApiAdminContentWriteRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/avatars/$': typeof ApiAvatarsSplatRoute
   '/api/inquiry-logo/$': typeof ApiInquiryLogoSplatRoute
@@ -1062,6 +1094,7 @@ export interface FileRoutesByTo {
   '/{-$locale}/reset-password': typeof Char123LocaleChar125authResetPasswordRoute
   '/{-$locale}/verify-email': typeof Char123LocaleChar125authVerifyEmailRoute
   '/{-$locale}/about/isupfactory-entity': typeof Char123LocaleChar125AboutIsupfactoryEntityRoute
+  '/{-$locale}/admin/content': typeof Char123LocaleChar125AdminContentRoute
   '/{-$locale}/admin/feedback': typeof Char123LocaleChar125AdminFeedbackRoute
   '/{-$locale}/admin/inquiries': typeof Char123LocaleChar125AdminInquiriesRoute
   '/{-$locale}/admin/users': typeof Char123LocaleChar125AdminUsersRoute
@@ -1178,6 +1211,9 @@ export interface FileRoutesById {
   '/{-$locale}/waitlist': typeof Char123LocaleChar125WaitlistRoute
   '/{-$locale}/who-we-serve': typeof Char123LocaleChar125WhoWeServeRoute
   '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
+  '/api/admin-content/list': typeof ApiAdminContentListRoute
+  '/api/admin-content/read': typeof ApiAdminContentReadRoute
+  '/api/admin-content/write': typeof ApiAdminContentWriteRoute
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/avatars/$': typeof ApiAvatarsSplatRoute
   '/api/inquiry-logo/$': typeof ApiInquiryLogoSplatRoute
@@ -1187,6 +1223,7 @@ export interface FileRoutesById {
   '/{-$locale}/(auth)/reset-password': typeof Char123LocaleChar125authResetPasswordRoute
   '/{-$locale}/(auth)/verify-email': typeof Char123LocaleChar125authVerifyEmailRoute
   '/{-$locale}/about/isupfactory-entity': typeof Char123LocaleChar125AboutIsupfactoryEntityRoute
+  '/{-$locale}/admin/content': typeof Char123LocaleChar125AdminContentRoute
   '/{-$locale}/admin/feedback': typeof Char123LocaleChar125AdminFeedbackRoute
   '/{-$locale}/admin/inquiries': typeof Char123LocaleChar125AdminInquiriesRoute
   '/{-$locale}/admin/users': typeof Char123LocaleChar125AdminUsersRoute
@@ -1304,6 +1341,9 @@ export interface FileRouteTypes {
     | '/{-$locale}/waitlist'
     | '/{-$locale}/who-we-serve'
     | '/{-$locale}/'
+    | '/api/admin-content/list'
+    | '/api/admin-content/read'
+    | '/api/admin-content/write'
     | '/api/auth/$'
     | '/api/avatars/$'
     | '/api/inquiry-logo/$'
@@ -1313,6 +1353,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/reset-password'
     | '/{-$locale}/verify-email'
     | '/{-$locale}/about/isupfactory-entity'
+    | '/{-$locale}/admin/content'
     | '/{-$locale}/admin/feedback'
     | '/{-$locale}/admin/inquiries'
     | '/{-$locale}/admin/users'
@@ -1425,6 +1466,9 @@ export interface FileRouteTypes {
     | '/{-$locale}/waitlist'
     | '/{-$locale}/who-we-serve'
     | '/{-$locale}'
+    | '/api/admin-content/list'
+    | '/api/admin-content/read'
+    | '/api/admin-content/write'
     | '/api/auth/$'
     | '/api/avatars/$'
     | '/api/inquiry-logo/$'
@@ -1434,6 +1478,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/reset-password'
     | '/{-$locale}/verify-email'
     | '/{-$locale}/about/isupfactory-entity'
+    | '/{-$locale}/admin/content'
     | '/{-$locale}/admin/feedback'
     | '/{-$locale}/admin/inquiries'
     | '/{-$locale}/admin/users'
@@ -1549,6 +1594,9 @@ export interface FileRouteTypes {
     | '/{-$locale}/waitlist'
     | '/{-$locale}/who-we-serve'
     | '/{-$locale}/'
+    | '/api/admin-content/list'
+    | '/api/admin-content/read'
+    | '/api/admin-content/write'
     | '/api/auth/$'
     | '/api/avatars/$'
     | '/api/inquiry-logo/$'
@@ -1558,6 +1606,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/(auth)/reset-password'
     | '/{-$locale}/(auth)/verify-email'
     | '/{-$locale}/about/isupfactory-entity'
+    | '/{-$locale}/admin/content'
     | '/{-$locale}/admin/feedback'
     | '/{-$locale}/admin/inquiries'
     | '/{-$locale}/admin/users'
@@ -1654,6 +1703,9 @@ export interface RootRouteChildren {
   ApiSeoReportRoute: typeof ApiSeoReportRoute
   DocsMdSplatRoute: typeof DocsMdSplatRoute
   DocsSplatRoute: typeof DocsSplatRoute
+  ApiAdminContentListRoute: typeof ApiAdminContentListRoute
+  ApiAdminContentReadRoute: typeof ApiAdminContentReadRoute
+  ApiAdminContentWriteRoute: typeof ApiAdminContentWriteRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiAvatarsSplatRoute: typeof ApiAvatarsSplatRoute
   ApiInquiryLogoSplatRoute: typeof ApiInquiryLogoSplatRoute
@@ -2452,6 +2504,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char123LocaleChar125AdminFeedbackRouteImport
       parentRoute: typeof Char123LocaleChar125AdminRouteRoute
     }
+    '/{-$locale}/admin/content': {
+      id: '/{-$locale}/admin/content'
+      path: '/content'
+      fullPath: '/{-$locale}/admin/content'
+      preLoaderRoute: typeof Char123LocaleChar125AdminContentRouteImport
+      parentRoute: typeof Char123LocaleChar125AdminRouteRoute
+    }
     '/{-$locale}/about/isupfactory-entity': {
       id: '/{-$locale}/about/isupfactory-entity'
       path: '/about/isupfactory-entity'
@@ -2515,10 +2574,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAuthSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/admin-content/write': {
+      id: '/api/admin-content/write'
+      path: '/api/admin-content/write'
+      fullPath: '/api/admin-content/write'
+      preLoaderRoute: typeof ApiAdminContentWriteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin-content/read': {
+      id: '/api/admin-content/read'
+      path: '/api/admin-content/read'
+      fullPath: '/api/admin-content/read'
+      preLoaderRoute: typeof ApiAdminContentReadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/admin-content/list': {
+      id: '/api/admin-content/list'
+      path: '/api/admin-content/list'
+      fullPath: '/api/admin-content/list'
+      preLoaderRoute: typeof ApiAdminContentListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 interface Char123LocaleChar125AdminRouteRouteChildren {
+  Char123LocaleChar125AdminContentRoute: typeof Char123LocaleChar125AdminContentRoute
   Char123LocaleChar125AdminFeedbackRoute: typeof Char123LocaleChar125AdminFeedbackRoute
   Char123LocaleChar125AdminInquiriesRoute: typeof Char123LocaleChar125AdminInquiriesRoute
   Char123LocaleChar125AdminUsersRoute: typeof Char123LocaleChar125AdminUsersRoute
@@ -2528,6 +2609,8 @@ interface Char123LocaleChar125AdminRouteRouteChildren {
 
 const Char123LocaleChar125AdminRouteRouteChildren: Char123LocaleChar125AdminRouteRouteChildren =
   {
+    Char123LocaleChar125AdminContentRoute:
+      Char123LocaleChar125AdminContentRoute,
     Char123LocaleChar125AdminFeedbackRoute:
       Char123LocaleChar125AdminFeedbackRoute,
     Char123LocaleChar125AdminInquiriesRoute:
@@ -2749,6 +2832,9 @@ const rootRouteChildren: RootRouteChildren = {
   ApiSeoReportRoute: ApiSeoReportRoute,
   DocsMdSplatRoute: DocsMdSplatRoute,
   DocsSplatRoute: DocsSplatRoute,
+  ApiAdminContentListRoute: ApiAdminContentListRoute,
+  ApiAdminContentReadRoute: ApiAdminContentReadRoute,
+  ApiAdminContentWriteRoute: ApiAdminContentWriteRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiAvatarsSplatRoute: ApiAvatarsSplatRoute,
   ApiInquiryLogoSplatRoute: ApiInquiryLogoSplatRoute,

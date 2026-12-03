@@ -1,6 +1,6 @@
 ﻿import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { getRouteApi } from '@tanstack/react-router'
-import { Home, Settings, Gauge, Users, Menu, ClipboardList, PanelLeftClose, PanelLeftOpen, MessageSquare, Inbox } from 'lucide-react'
+import { Home, Settings, Gauge, Users, Menu, ClipboardList, PanelLeftClose, PanelLeftOpen, MessageSquare, Inbox, FilePen } from 'lucide-react'
 import { Logo } from '@/components/brand/logo'
 import { ThemeToggle } from '@/features/theme/theme-toggle'
 import { LangSwitch } from '@/features/i18n/lang-switch'
@@ -102,6 +102,10 @@ export function AppShell({
             <a href={fl('/admin/feedback')} className={item(active === 'admin-feedback')} title={t('admin.feedbackAdmin')}>
               <MessageSquare size={18} className="shrink-0" />
               {label(t('admin.feedbackAdmin'))}
+            </a>
+            <a href={fl('/admin/content')} className={item(active === 'admin-content')} title={t('admin.content')}>
+              <FilePen size={18} className="shrink-0" />
+              {label(t('admin.content'))}
             </a>
           </>
         )}

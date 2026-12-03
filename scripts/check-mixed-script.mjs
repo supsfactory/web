@@ -47,6 +47,9 @@ const ALLOWED = new Set([
   // ("all-around", "touring", "race"), so transliterating them would hurt the
   // page, not just the checker. Used bare with و separators, never glued.
   'all', 'around', 'touring', 'race', 'co', 'branding',
+  // CMS editor copy: GitHub is a brand name and GITHUB_TOKEN an env var name
+  // admins must copy exactly — both stay in Latin inside Arabic sentences.
+  'github', 'token',
 ])
 
 // Multi-word proper nouns kept in Latin by design. Matched as whole units and
