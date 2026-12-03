@@ -5,6 +5,8 @@ import { Button } from '@/components/ui/button'
 import { useTurnstile } from '@/features/auth/components/turnstile'
 import { useTranslation } from '@/features/i18n/provider'
 import { joinWaitlist } from '@/features/waitlist/waitlist.actions'
+import { Honeypot } from '@/features/waitlist/components/honeypot'
+import { HONEYPOT_FIELD } from '@/features/waitlist/antispam'
 import type { WaitlistSource } from '@/features/waitlist/source'
 
 export function WaitlistForm({
@@ -20,12 +22,22 @@ export function WaitlistForm({
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null)
 
-  async function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
+    // currentTarget 只在同步阶段有效（React 派发后即置空），先捕获再进异步。
+    const fd = new FormData(e.currentTarget)
     setBusy(true)
     setMsg(null)
     try {
-      const { status } = await joinWaitlist({ data: { email, locale, turnstileToken: token ?? '', source } })
+      const { status } = await joinWaitlist({
+        data: {
+          email,
+          locale,
+          turnstileToken: token ?? '',
+          source,
+          emailConfirm: String(fd.get(HONEYPOT_FIELD) ?? ''),
+        },
+      })
       if (status === 'added') setMsg({ kind: 'ok', text: t('waitlist.added') })
       else if (status === 'already') setMsg({ kind: 'ok', text: t('waitlist.already') })
       else if (status === 'invalid-email') setMsg({ kind: 'err', text: t('waitlist.invalidEmail') })
@@ -55,6 +67,7 @@ export function WaitlistForm({
         required
         placeholder="you@example.com"
       />
+      <Honeypot />
       {widget}
       {msg && (
         <p className={msg.kind === 'ok' ? 'text-sm text-success' : 'text-sm text-destructive'}>{msg.text}</p>

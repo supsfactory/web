@@ -7,6 +7,8 @@ import { useTranslation } from '@/features/i18n/provider'
 import { pick, catalogDownload } from '@/product/content'
 import { trackLead } from '@/features/analytics/events'
 import { joinWaitlist } from '@/features/waitlist/waitlist.actions'
+import { Honeypot } from '@/features/waitlist/components/honeypot'
+import { HONEYPOT_FIELD } from '@/features/waitlist/antispam'
 
 /**
  * Catalog download — email capture for the full product catalog + MOQ sheet.
@@ -21,12 +23,22 @@ export function CatalogDownload({ turnstileSiteKey }: { turnstileSiteKey: string
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null)
 
-  async function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
+    // currentTarget 只在同步阶段有效（React 派发后即置空），先捕获再进异步。
+    const fd = new FormData(e.currentTarget)
     setBusy(true)
     setMsg(null)
     try {
-      const { status } = await joinWaitlist({ data: { email, locale, turnstileToken: token ?? '', source: 'catalog' } })
+      const { status } = await joinWaitlist({
+        data: {
+          email,
+          locale,
+          turnstileToken: token ?? '',
+          source: 'catalog',
+          emailConfirm: String(fd.get(HONEYPOT_FIELD) ?? ''),
+        },
+      })
       if (status === 'added' || status === 'already') {
         setMsg({ kind: 'ok', text: `${c.successTitle}. ${c.successBody.replace('{email}', email)}` })
         trackLead('catalog')
@@ -68,6 +80,7 @@ export function CatalogDownload({ turnstileSiteKey }: { turnstileSiteKey: string
             required
             placeholder={c.emailPlaceholder}
           />
+          <Honeypot />
           {widget}
           {msg && (
             <p className={msg.kind === 'ok' ? 'text-sm leading-relaxed text-success' : 'text-sm text-destructive'}>{msg.text}</p>
