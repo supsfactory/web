@@ -11,6 +11,7 @@ import { useTurnstile } from '@/features/auth/components/turnstile'
 import { trackLead } from '@/features/analytics/events'
 import { submitInquiry, type SubmitResult } from '../actions'
 import { INQUIRY_LIMITS, PROJECT_FILE_ACCEPT, PROJECT_FILE_EXTENSIONS } from '../inquiry.shared'
+import { Honeypot } from '@/features/waitlist/components/honeypot'
 
 export interface InquiryPrefill {
   /** Product platform name (shown in the notice + board-platform field). */
@@ -510,6 +511,7 @@ export function InquiryForm({
           </Button>
         </div>
         <p className="text-center text-[12px] text-fg-3">{t('inquiry.noObligation')}</p>
+        <Honeypot />
       </fieldset>
     </form>
 

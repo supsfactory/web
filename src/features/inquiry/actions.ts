@@ -26,10 +26,14 @@ export const submitInquiry = createServerFn({ method: 'POST' })
     const { getRequestHeader } = await import('@tanstack/react-start/server')
     const { fixedWindowLimit } = await import('@/features/waitlist/rate-limit')
     const { verifyTurnstile } = await import('@/features/waitlist/turnstile')
+    const { isHoneypotFilled, isDisposableEmail, isSpamText } = await import('@/features/waitlist/antispam')
     const { clampInquiryInput, isValidInquiry, checkProjectFile, fileExtension, sniffProjectFile, scoreInquiry } = await import('./inquiry.shared')
     const { putInquiryFile } = await import('./inquiry.server')
     const { inquiry } = await import('./inquiry.schema')
     const { sendInquiryNotification } = await import('./notify')
+
+    // 蜜罐：盲填所有字段的垃圾机器人落在这里——回假成功让它停止重试。
+    if (isHoneypotFilled(data.get('email_confirm'))) return { ok: true, tier: 'C' }
 
     // 每 IP 5 次 / 10 分钟：容得下真人修改重试，挡得住脚本刷库。KV 故障时放行（fail-open）。
     try {
@@ -72,6 +76,12 @@ export const submitInquiry = createServerFn({ method: 'POST' })
 
     // 字段校验先于 Turnstile：token 一经 siteverify 即作废（见 waitlist 注释）。
     if (!isValidInquiry(input)) return { ok: false, reason: 'invalid' }
+
+    // 反垃圾：一次性邮箱域名黑名单 + 免费文本字段（requirements）的垃圾
+    // 内容判定（关键词 / 链接堆砌 / BBCode）。均映射到 invalid——不给机器
+    // 人可探测的独立状态面，也不入库。
+    if (isDisposableEmail(input.email)) return { ok: false, reason: 'invalid' }
+    if (isSpamText(input.requirements)) return { ok: false, reason: 'invalid' }
 
     const ok = await verifyTurnstile(
       typeof data.get('turnstileToken') === 'string' ? (data.get('turnstileToken') as string) : '',
