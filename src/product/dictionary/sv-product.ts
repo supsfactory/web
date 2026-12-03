@@ -128,6 +128,7 @@ export const svProduct = {
     scoreTitle: 'Varför den här tier:n',
     inquiryNotifyTitle: "Adminavisering", inquiryNotifySent: "Levererad", inquiryNotifyFailed: "Misslyckades", inquiryNotifyPending: "Väntar",
     inquiryNotifyResend: "Skicka e-post igen", inquiryNotifyResendFailed: "Kunde inte skicka igen — försök senare",
+    seo: "SEO-rapport", seoSub: "Senaste GEO/SEO-automatiseringsrapport — granskningen körs dagligen kl. 03:00 UTC.", seoScore: "GEO/SEO-poäng", seoGeneratedAt: "Genererad", seoChecks: "Kontroller", seoTasks: "Åtgärdspunkter", seoAllOk: "Frisk", seoNoTasks: "Inga åtgärdspunkter — alla kontroller godkända.", seoEmpty: "Ingen rapport ännu. Automatiseringen körs dagligen kl. 03:00 UTC.",
     score: {
       corporateMail: 'Företagsmejl', freeMail: 'Gratis-mejladress', companySet: 'Företagsnamn',
       businessType: 'Affärstyp med hög avsikt', quantity: 'Orderkvantitet', annualVolume: 'Årsvolym angiven',

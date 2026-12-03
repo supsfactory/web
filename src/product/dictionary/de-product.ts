@@ -128,6 +128,7 @@ export const deProduct = {
     scoreTitle: 'Warum diese Bewertungsstufe',
     inquiryNotifyTitle: "Admin-Benachrichtigung", inquiryNotifySent: "Zugestellt", inquiryNotifyFailed: "Fehlgeschlagen", inquiryNotifyPending: "Ausstehend",
     inquiryNotifyResend: "E-Mail erneut senden", inquiryNotifyResendFailed: "Erneutes Senden fehlgeschlagen — später erneut versuchen",
+    seo: "SEO-Bericht", seoSub: "Neuester GEO/SEO-Automatisierungsbericht — das Audit läuft täglich um 03:00 UTC.", seoScore: "GEO/SEO-Score", seoGeneratedAt: "Erstellt", seoChecks: "Prüfungen", seoTasks: "Aufgaben", seoAllOk: "Gesund", seoNoTasks: "Keine Aufgaben — alle Prüfungen bestanden.", seoEmpty: "Noch kein Bericht. Die Automatisierung läuft täglich um 03:00 UTC.",
     score: {
       corporateMail: 'Geschäftliche E-Mail-Adresse', freeMail: 'Kostenlose E-Mail-Adresse', companySet: 'Unternehmensname',
       businessType: 'Geschäftstyp mit hoher Absicht', quantity: 'Bestellmenge', annualVolume: 'Jahresvolumen angegeben',

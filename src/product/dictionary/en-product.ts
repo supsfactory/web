@@ -128,6 +128,7 @@ export const enProduct = {
     scoreTitle: 'Why this tier',
     inquiryNotifyTitle: "Admin notification", inquiryNotifySent: "Delivered", inquiryNotifyFailed: "Failed", inquiryNotifyPending: "Pending",
     inquiryNotifyResend: "Resend email", inquiryNotifyResendFailed: "Resend failed — try again later",
+    seo: "SEO report", seoSub: "Latest GEO/SEO automation report — the audit re-runs daily at 03:00 UTC.", seoScore: "GEO/SEO score", seoGeneratedAt: "Generated", seoChecks: "Checks", seoTasks: "Action items", seoAllOk: "Healthy", seoNoTasks: "No action items — all checks passed.", seoEmpty: "No report yet. The automation runs daily at 03:00 UTC.",
     score: {
       corporateMail: 'Corporate email', freeMail: 'Free-mail address', companySet: 'Company name',
       businessType: 'High-intent business type', quantity: 'Order quantity', annualVolume: 'Annual volume stated',

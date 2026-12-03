@@ -1,6 +1,6 @@
 ﻿import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { getRouteApi } from '@tanstack/react-router'
-import { Home, Settings, Gauge, Users, Menu, ClipboardList, PanelLeftClose, PanelLeftOpen, MessageSquare, Inbox, FilePen } from 'lucide-react'
+import { Home, Settings, Gauge, Users, Menu, ClipboardList, PanelLeftClose, PanelLeftOpen, MessageSquare, Inbox, FilePen, TrendingUp } from 'lucide-react'
 import { Logo } from '@/components/brand/logo'
 import { ThemeToggle } from '@/features/theme/theme-toggle'
 import { LangSwitch } from '@/features/i18n/lang-switch'
@@ -106,6 +106,10 @@ export function AppShell({
             <a href={fl('/admin/content')} className={item(active === 'admin-content')} title={t('admin.content')}>
               <FilePen size={18} className="shrink-0" />
               {label(t('admin.content'))}
+            </a>
+            <a href={fl('/admin/seo')} className={item(active === 'admin-seo')} title={t('admin.seo')}>
+              <TrendingUp size={18} className="shrink-0" />
+              {label(t('admin.seo'))}
             </a>
           </>
         )}

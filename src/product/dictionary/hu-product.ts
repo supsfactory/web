@@ -128,6 +128,7 @@ export const huProduct = {
     scoreTitle: 'Ennek a szintnek az oka',
     inquiryNotifyTitle: "Admin értesítés", inquiryNotifySent: "Kézbesítve", inquiryNotifyFailed: "Sikertelen", inquiryNotifyPending: "Függőben",
     inquiryNotifyResend: "E-mail újraküldése", inquiryNotifyResendFailed: "Az újraküldés sikertelen — próbáld újra később",
+    seo: "SEO-jelentés", seoSub: "Legutóbbi GEO/SEO-automatizálási jelentés — az audit naponta 03:00 UTC-kor újra fut.", seoScore: "GEO/SEO-pontszám", seoGeneratedAt: "Készült", seoChecks: "Ellenőrzések", seoTasks: "Teendők", seoAllOk: "Egészséges", seoNoTasks: "Nincs teendő — minden ellenőrzés sikeres.", seoEmpty: "Még nincs jelentés. Az automatizálás naponta 03:00 UTC-kor fut.",
     score: {
       corporateMail: 'Vállalati e-mail', freeMail: 'Ingyenes e-mail cím', companySet: 'Cégnév feltüntetve',
       businessType: 'Magas szándékú üzlettípus', quantity: 'Rendelési mennyiség', annualVolume: 'Megadott éves volumen',

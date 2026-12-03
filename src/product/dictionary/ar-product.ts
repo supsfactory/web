@@ -128,6 +128,7 @@ export const arProduct = {
     scoreTitle: 'سبب هذه الفئة',
     inquiryNotifyTitle: "إشعار المشرف", inquiryNotifySent: "تم التسليم", inquiryNotifyFailed: "فشل", inquiryNotifyPending: "قيد الانتظار",
     inquiryNotifyResend: "إعادة إرسال البريد", inquiryNotifyResendFailed: "فشلت إعادة الإرسال — حاول لاحقًا",
+    seo: "تقرير SEO", seoSub: "أحدث تقرير لأتمتة GEO/SEO — يتكرر التدقيق يوميًا في الساعة 03:00 UTC.", seoScore: "نتيجة GEO/SEO", seoGeneratedAt: "أُنشئ", seoChecks: "الفحوصات", seoTasks: "المهام", seoAllOk: "سليم", seoNoTasks: "لا مهام — نجحت جميع الفحوصات.", seoEmpty: "لا يوجد تقرير بعد. تعمل الأتمتة يوميًا في الساعة 03:00 UTC.",
     score: {
       corporateMail: 'بريد مؤسسي', freeMail: 'بريد مجاني', companySet: 'اسم الشركة',
       businessType: 'نوع نشاط عالي النية', quantity: 'كمية الطلب', annualVolume: 'الحجم السنوي المذكور',

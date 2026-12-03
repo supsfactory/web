@@ -128,6 +128,7 @@ export const fiProduct = {
     scoreTitle: 'Miksi tämä taso',
     inquiryNotifyTitle: "Ylläpitäjän ilmoitus", inquiryNotifySent: "Toimitettu", inquiryNotifyFailed: "Epäonnistui", inquiryNotifyPending: "Odottaa",
     inquiryNotifyResend: "Lähetä sähköposti uudelleen", inquiryNotifyResendFailed: "Uudelleenlähetys epäonnistui — yritä myöhemmin uudelleen",
+    seo: "SEO-raportti", seoSub: "Viimeisin GEO/SEO-automaatioraportti — tarkastus toistuu päivittäin kello 03:00 UTC.", seoScore: "GEO/SEO-pisteet", seoGeneratedAt: "Luotu", seoChecks: "Tarkistukset", seoTasks: "Toimenpiteet", seoAllOk: "Terve", seoNoTasks: "Ei toimenpiteitä — kaikki tarkistukset läpäisty.", seoEmpty: "Raporttia ei vielä ole. Automaatio toimii päivittäin kello 03:00 UTC.",
     score: {
       corporateMail: 'Yrityssähköposti', freeMail: 'Vapaa sähköpostiosoite', companySet: 'Yrityksen nimi',
       businessType: 'Korkean ostohalun liiketoimintatyyppi', quantity: 'Tilausmäärä', annualVolume: 'Ilmoitettu vuosimäärä',

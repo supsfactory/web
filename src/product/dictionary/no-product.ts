@@ -128,6 +128,7 @@ export const noProduct = {
     scoreTitle: 'Hvorfor dette nivået',
     inquiryNotifyTitle: "Adminvarsel", inquiryNotifySent: "Levert", inquiryNotifyFailed: "Mislyktes", inquiryNotifyPending: "Venter",
     inquiryNotifyResend: "Send e-post på nytt", inquiryNotifyResendFailed: "Kunne ikke sende på nytt — prøv igjen senere",
+    seo: "SEO-rapport", seoSub: "Siste GEO/SEO-automatiseringsrapport — revisjonen kjøres daglig kl. 03:00 UTC.", seoScore: "GEO/SEO-poengsum", seoGeneratedAt: "Generert", seoChecks: "Sjekker", seoTasks: "Tiltakspunkter", seoAllOk: "Sunt", seoNoTasks: "Ingen tiltakspunkter — alle sjekker bestått.", seoEmpty: "Ingen rapport ennå. Automatiseringen kjører daglig kl. 03:00 UTC.",
     score: {
       corporateMail: 'Bedrifts-e-post', freeMail: 'Gratis e-postadresse', companySet: 'Firmanavn',
       businessType: 'Forretningstype med høy intensjon', quantity: 'Ordremengde', annualVolume: 'Årsvolum oppgitt',

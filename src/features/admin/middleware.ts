@@ -12,12 +12,14 @@ import { listFeedbackForAdmin, setFeedbackStatus, type AdminFeedbackRow } from '
 import type { FeedbackStatus } from '@/features/feedback/feedback.shared'
 import { listInquiries, setInquiryStatus, type InquiryRow } from '@/features/inquiry/inquiry.server'
 import { STATUSES, TIERS, type InquiryStatus, type InquiryTier } from '@/features/inquiry/inquiry.shared'
+import { readSeoAutomationReport, type SeoAutomationReport } from '@/features/seo/automation/seo-automation.server'
 
 export type { AdminStats }
 export type { AdminUserRow }
 export type { WaitlistRow }
 export type { AdminFeedbackRow }
 export type { InquiryRow }
+export type { SeoAutomationReport }
 
 /** 仅管理员可过；非管理员 → 404（不泄露 admin 存在）。返回 admin user。 */
 export const requireAdmin = createServerFn({ method: 'GET' }).handler(() => assertAdmin())
@@ -26,6 +28,12 @@ export const requireAdmin = createServerFn({ method: 'GET' }).handler(() => asse
 export const getAdminStatsFn = createServerFn({ method: 'GET' }).handler(async (): Promise<AdminStats> => {
   await assertAdmin()
   return getAdminStats(createDb(env.DB), Date.now())
+})
+
+/** server fn: assertAdmin → latest daily GEO/SEO automation report (or null). */
+export const getSeoReportFn = createServerFn({ method: 'GET' }).handler(async (): Promise<SeoAutomationReport | null> => {
+  await assertAdmin()
+  return readSeoAutomationReport(env.CACHE)
 })
 
 /** server fn: assertAdmin → list waitlist entries paginated. */

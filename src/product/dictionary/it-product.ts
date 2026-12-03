@@ -128,6 +128,7 @@ export const itProduct = {
     scoreTitle: 'Perché questo livello',
     inquiryNotifyTitle: "Notifica admin", inquiryNotifySent: "Inviata", inquiryNotifyFailed: "Non riuscito", inquiryNotifyPending: "In attesa",
     inquiryNotifyResend: "Reinvia l’e-mail", inquiryNotifyResendFailed: "Reinvio non riuscito — riprova più tardi",
+    seo: "Rapporto SEO", seoSub: "Ultimo rapporto di automazione GEO/SEO — l’audit si ripete ogni giorno alle 03:00 UTC.", seoScore: "Punteggio GEO/SEO", seoGeneratedAt: "Generato", seoChecks: "Controlli", seoTasks: "Azioni da fare", seoAllOk: "In salute", seoNoTasks: "Nessuna azione — tutti i controlli superati.", seoEmpty: "Ancora nessun rapporto. L’automazione gira ogni giorno alle 03:00 UTC.",
     score: {
       corporateMail: 'Email aziendale', freeMail: 'Indirizzo email gratuito', companySet: 'Nome azienda',
       businessType: 'Tipo di business ad alto intento', quantity: 'Quantità d’ordine', annualVolume: 'Volume annuo indicato',

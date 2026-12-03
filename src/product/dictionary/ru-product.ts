@@ -128,6 +128,7 @@ export const ruProduct = {
     scoreTitle: 'Почему этот уровень',
     inquiryNotifyTitle: "Уведомление администратору", inquiryNotifySent: "Доставлено", inquiryNotifyFailed: "Ошибка", inquiryNotifyPending: "В ожидании",
     inquiryNotifyResend: "Отправить письмо повторно", inquiryNotifyResendFailed: "Не удалось отправить повторно — попробуйте позже",
+    seo: "Отчёт SEO", seoSub: "Последний отчёт GEO/SEO-автоматизации — аудит повторяется ежедневно в 03:00 UTC.", seoScore: "Оценка GEO/SEO", seoGeneratedAt: "Создан", seoChecks: "Проверки", seoTasks: "Задачи", seoAllOk: "Здоров", seoNoTasks: "Задач нет — все проверки пройдены.", seoEmpty: "Отчёта пока нет. Автоматизация запускается ежедневно в 03:00 UTC.",
     score: {
       corporateMail: 'Корпоративная почта', freeMail: 'Бесплатная почта', companySet: 'Название компании',
       businessType: 'Тип бизнеса с высоким потенциалом закупок', quantity: 'Объём заказа', annualVolume: 'Заявленный годовой объём',

@@ -128,6 +128,7 @@ export const csProduct = {
     scoreTitle: 'Proč toto skóre',
     inquiryNotifyTitle: "Oznámení administrátorovi", inquiryNotifySent: "Doručeno", inquiryNotifyFailed: "Neúspěšné", inquiryNotifyPending: "Čeká",
     inquiryNotifyResend: "Odeslat e-mail znovu", inquiryNotifyResendFailed: "Opětovné odeslání se nezdařilo — zkuste to později",
+    seo: "SEO report", seoSub: "Nejnovější report GEO/SEO automatizace — audit se opakuje každý den ve 03:00 UTC.", seoScore: "Skóre GEO/SEO", seoGeneratedAt: "Vygenerováno", seoChecks: "Kontroly", seoTasks: "Úkoly", seoAllOk: "Zdravé", seoNoTasks: "Žádné úkoly — všechny kontroly úspěšné.", seoEmpty: "Zatím žádný report. Automatizace běží každý den ve 03:00 UTC.",
     score: {
       corporateMail: 'Firemní e-mail', freeMail: 'Běžná e-mailová schránka', companySet: 'Název společnosti',
       businessType: 'Typ podnikání s vysokým nákupním potenciálem', quantity: 'Objem objednávky', annualVolume: 'Uvedený roční objem',

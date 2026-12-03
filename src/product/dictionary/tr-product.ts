@@ -128,6 +128,7 @@ export const trProduct = {
     scoreTitle: 'Bu seviyenin nedeni',
     inquiryNotifyTitle: "Yönetici bildirimi", inquiryNotifySent: "İletildi", inquiryNotifyFailed: "Başarısız", inquiryNotifyPending: "Beklemede",
     inquiryNotifyResend: "E-postayı yeniden gönder", inquiryNotifyResendFailed: "Yeniden gönderme başarısız — daha sonra tekrar deneyin",
+    seo: "SEO raporu", seoSub: "En son GEO/SEO otomasyon raporu — denetim her gün 03:00 UTC’de tekrarlanır.", seoScore: "GEO/SEO puanı", seoGeneratedAt: "Oluşturuldu", seoChecks: "Kontroller", seoTasks: "Yapılacaklar", seoAllOk: "Sağlıklı", seoNoTasks: "Yapılacak bir şey yok — tüm kontroller geçti.", seoEmpty: "Henüz rapor yok. Otomasyon her gün 03:00 UTC’de çalışır.",
     score: {
       corporateMail: 'Kurumsal e-posta', freeMail: 'Ücretsiz e-posta adresi', companySet: 'Şirket adı',
       businessType: 'Yüksek niyetli işletme türü', quantity: 'Sipariş miktarı', annualVolume: 'Yıllık hacim belirtildi',

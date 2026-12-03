@@ -128,6 +128,7 @@ export const roProduct = {
     scoreTitle: 'Motivul acestui nivel',
     inquiryNotifyTitle: "Notificare admin", inquiryNotifySent: "Trimis", inquiryNotifyFailed: "Eșuat", inquiryNotifyPending: "În așteptare",
     inquiryNotifyResend: "Retrimite e-mailul", inquiryNotifyResendFailed: "Retrimiterea a eșuat — încearcă mai târziu",
+    seo: "Raport SEO", seoSub: "Ultimul raport de automatizare GEO/SEO — auditul se repetă zilnic la 03:00 UTC.", seoScore: "Scor GEO/SEO", seoGeneratedAt: "Generat", seoChecks: "Verificări", seoTasks: "Acțiuni", seoAllOk: "Sănătos", seoNoTasks: "Nicio acțiune — toate verificările au trecut.", seoEmpty: "Nu există încă raport. Automatizarea rulează zilnic la 03:00 UTC.",
     score: {
       corporateMail: 'E-mail corporativ', freeMail: 'Adresă de e-mail gratuită', companySet: 'Denumirea companiei',
       businessType: 'Tip de activitate cu intenție ridicată', quantity: 'Cantitatea comandată', annualVolume: 'Volum anual declarat',

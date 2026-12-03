@@ -128,6 +128,7 @@ export const nlProduct = {
     scoreTitle: 'Waarom deze tier',
     inquiryNotifyTitle: "Adminmelding", inquiryNotifySent: "Afgeleverd", inquiryNotifyFailed: "Mislukt", inquiryNotifyPending: "In behandeling",
     inquiryNotifyResend: "E-mail opnieuw verzenden", inquiryNotifyResendFailed: "Opnieuw verzenden mislukt — probeer het later opnieuw",
+    seo: "SEO-rapport", seoSub: "Laatste GEO/SEO-automatiseringsrapport — de audit herhaalt zich dagelijks om 03:00 UTC.", seoScore: "GEO/SEO-score", seoGeneratedAt: "Gegenereerd", seoChecks: "Controles", seoTasks: "Actiepunten", seoAllOk: "Gezond", seoNoTasks: "Geen actiepunten — alle controles geslaagd.", seoEmpty: "Nog geen rapport. De automatisering draait dagelijks om 03:00 UTC.",
     score: {
       corporateMail: 'Bedrijfs-e-mail', freeMail: 'Gratis e-mailadres', companySet: 'Bedrijfsnaam',
       businessType: 'Bedrijfstype met hoge intentie', quantity: 'Bestelhoeveelheid', annualVolume: 'Jaarvolume vermeld',
