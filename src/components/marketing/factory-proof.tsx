@@ -1,14 +1,14 @@
 import { ArrowRight } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, factoryProof } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
 /** Home factory proof band: real plant numbers immediately below the hero, each linked to its evidence page. */
 export function FactoryProof() {
   const { locale } = useTranslation()
-  const c = pick(factoryProof, locale)
+  const c = getContentProjection(locale).factoryProof
   const fl = useLocalizePath()
 
   return (

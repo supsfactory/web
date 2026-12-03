@@ -5,7 +5,7 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
 import { knowledge, knowledgeMeta } from '@/product/knowledge'
-import { pick, manufacturingGuides } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { GUIDE_CARDS } from '@/features/content/guide-content'
 import { PageHero } from '@/components/marketing/section-head'
 import { JsonLd, itemListLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
@@ -34,7 +34,7 @@ function KnowledgeIndex() {
   const articles = knowledge[locale] ?? knowledge.en
   const meta = knowledgeMeta[locale] ?? knowledgeMeta.en
   const guides = GUIDE_CARDS[locale] ?? GUIDE_CARDS.en
-  const mfg = pick(manufacturingGuides, locale)
+  const mfg = getContentProjection(locale).manufacturingGuides
   const fl = useLocalizePath()
 
   return (

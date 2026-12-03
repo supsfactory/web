@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Loader2, MessageCircle, Send, X } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
-import { dictionaries } from '@/features/i18n/locale'
+import { getDictionary } from '@/features/i18n/locale'
 import { useFocusTrap } from '@/lib/use-focus-trap'
 
 interface ChatSource {
@@ -105,7 +105,7 @@ export function AiChat() {
           <div ref={listRef} className="flex-1 overflow-y-auto px-4 py-3" aria-live="polite" aria-atomic="false">
             {messages.length === 0 && (
               <div className="flex flex-col gap-2 pt-1">
-                {(dictionaries[locale].sup.aiChat.chips as readonly string[]).map((chip) => (
+                {(getDictionary(locale).sup.aiChat.chips as readonly string[]).map((chip) => (
                   <button
                     key={chip}
                     type="button"

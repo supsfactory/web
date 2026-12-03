@@ -1,10 +1,10 @@
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, trustBar } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 
 /** Home: proof bar right under the hero — verifiable ordering facts (MOQ, samples, lead time, capacity, plant, certs), all sourced from FACTS. */
 export function TrustBar() {
   const { locale } = useTranslation()
-  const c = pick(trustBar, locale)
+  const c = getContentProjection(locale).trustBar
 
   return (
     <section className="border-b border-border bg-bg-alt">

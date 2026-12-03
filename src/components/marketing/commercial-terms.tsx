@@ -1,12 +1,12 @@
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, commercial } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
 /** Home: "Commercial Terms, Stated Upfront" — MOQ / lead time / sampling / trade terms + certifications line. */
 export function CommercialTerms() {
   const { locale, t } = useTranslation()
-  const c = pick(commercial, locale)
+  const c = getContentProjection(locale).commercial
 
   return (
     <section className="mx-auto max-w-7xl px-5 py-20 md:px-8 lg:px-10 md:py-24">

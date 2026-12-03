@@ -4,7 +4,7 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, servePage } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
 import { WhoWeServe } from '@/components/marketing/who-we-serve'
@@ -32,7 +32,7 @@ export const Route = createFileRoute('/{-$locale}/who-we-serve')({
 
 function ServePage() {
   const { locale, t } = useTranslation()
-  const c = pick(servePage, locale)
+  const c = getContentProjection(locale).servePage
 
   return (
     <MarketingShell>

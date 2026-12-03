@@ -7,7 +7,7 @@ import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
 import { localizePath } from '@/features/i18n/locale'
-import { pick, solutions } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { PageHero, SectionHead } from '@/components/marketing/section-head'
 import { SolutionsSection } from '@/components/marketing/solutions-section'
 import { CtaBand } from '@/components/marketing/cta'
@@ -73,7 +73,7 @@ export const Route = createFileRoute('/{-$locale}/solutions/')({
 function SolutionsIndex() {
   const { locale, t } = useTranslation()
   const { solutionCards, programPages } = Route.useLoaderData()
-  const c = pick(solutions, locale)
+  const c = getContentProjection(locale).solutions
   const programCards = programPages.map((p) => ({
     ...p,
     kicker: t('content.kickers.program'),

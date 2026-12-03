@@ -1,6 +1,6 @@
 import { Sparkles, Layers, DraftingCompass, Factory, BadgeCheck, Globe } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, valueProp } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
@@ -9,7 +9,7 @@ const ICONS = [Sparkles, Layers, DraftingCompass, Factory, BadgeCheck, Globe]
 /** Core value proposition: "More Than a SUP Factory" — product development & manufacturing partner positioning. */
 export function ValueProp() {
   const { locale } = useTranslation()
-  const c = pick(valueProp, locale)
+  const c = getContentProjection(locale).valueProp
 
   return (
     <section className="bg-background">

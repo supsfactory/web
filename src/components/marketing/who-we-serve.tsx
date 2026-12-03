@@ -1,7 +1,7 @@
 import { ArrowRight, Package, BadgeCheck, Hotel, Users } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
 import { localizePath } from '@/features/i18n/locale'
-import { pick, serve } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
@@ -10,7 +10,7 @@ const ICONS = [Package, BadgeCheck, Hotel, Users]
 /** Customer needs: four numbered entrance cards, each routing into its own solution page. */
 export function WhoWeServe() {
   const { locale } = useTranslation()
-  const c = pick(serve, locale)
+  const c = getContentProjection(locale).serve
 
   return (
     <section className="border-y border-border bg-bg-alt">

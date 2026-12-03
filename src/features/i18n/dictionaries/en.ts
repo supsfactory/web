@@ -1,6 +1,6 @@
-import { enUi } from '@/product/dictionary'
-import { enProduct } from '@/product/dictionary'
-import { mergeDict } from '@/product/dictionary'
+import { enUi } from '@/product/dictionary/en-ui'
+import { enProduct } from '@/product/dictionary/en-product'
+import { mergeDict } from '@/product/dictionary/merge'
 
 const _en = mergeDict(enUi as Record<string, unknown>, enProduct as Record<string, unknown>)
 

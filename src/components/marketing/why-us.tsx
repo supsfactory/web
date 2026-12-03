@@ -1,5 +1,5 @@
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, why } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { Reveal } from './reveal'
 import { Settings2, Factory, Layers, Globe } from 'lucide-react'
 
@@ -8,7 +8,7 @@ const ICONS = [Settings2, Factory, Layers, Globe]
 /** Home: "Powered by brand" — factory photo with four capability bullets. */
 export function WhyUs() {
   const { locale } = useTranslation()
-  const c = pick(why, locale)
+  const c = getContentProjection(locale).why
 
   return (
     <section className="mx-auto max-w-7xl px-5 py-20 md:px-8 lg:px-10 md:py-24">

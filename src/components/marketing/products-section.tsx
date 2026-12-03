@@ -1,7 +1,8 @@
 import React, { startTransition, useState, useMemo } from 'react'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, products, productFilters, type Product } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
+import type { Product } from '@/product/content'
 import { Reveal } from './reveal'
 
 /** Single catalog card: real product photo with sku/price chips, then brand-book details. */
@@ -74,8 +75,8 @@ export function ProductsSection({
   onActiveChange?: (key: string) => void
 }) {
   const { locale, t } = useTranslation()
-  const c = pick(products, locale)
-  const filters = pick(productFilters, locale)
+  const c = getContentProjection(locale).products
+  const filters = getContentProjection(locale).productFilters
   const [internalActive, setInternalActive] = useState('all')
   const current = onActiveChange
     ? active !== undefined && filters.groups.some((g) => g.key === active)

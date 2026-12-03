@@ -1,6 +1,6 @@
-import { svUi } from '@/product/dictionary'
-import { svProduct } from '@/product/dictionary'
-import { mergeDict } from '@/product/dictionary'
+import { svUi } from '@/product/dictionary/sv-ui'
+import { svProduct } from '@/product/dictionary/sv-product'
+import { mergeDict } from '@/product/dictionary/merge'
 import { type Dict } from './en'
 
 const _sv = mergeDict(svUi as Record<string, unknown>, svProduct as Record<string, unknown>)

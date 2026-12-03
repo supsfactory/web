@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, cta } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 
 const DECO_AQUA: React.CSSProperties = { background: 'radial-gradient(circle, rgba(53,194,201,0.6) 0%, transparent 70%)' }
 const DECO_SUN: React.CSSProperties = { background: 'radial-gradient(circle, rgba(255,138,61,0.6) 0%, transparent 70%)' }
@@ -9,7 +9,7 @@ const DECO_SUN: React.CSSProperties = { background: 'radial-gradient(circle, rgb
 /** Shared conversion band (ocean gradient, drifting waves + sunset CTA). */
 export function CtaBand({ productSlug }: { productSlug?: string }) {
   const { locale } = useTranslation()
-  const c = pick(cta, locale)
+  const c = getContentProjection(locale).cta
   const fl = useLocalizePath()
 
   return (

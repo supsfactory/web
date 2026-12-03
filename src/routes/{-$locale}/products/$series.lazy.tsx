@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { ArrowRight, CheckCircle2, Package } from 'lucide-react'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, products, productsPage } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { seriesPages } from '@/product/series-pages'
 import { procurementProfiles, commercialRows } from '@/product/procurement'
 import { getFacts } from '@/product/facts'
@@ -33,8 +33,8 @@ function SeriesPage() {
 
   if (!page) return null
   const fl = useLocalizePath()
-  const items = pick(products, locale).items.filter((p) => p.series === page.slug)
-  const c = pick(productsPage, locale)
+  const items = getContentProjection(locale).products.items.filter((p) => p.series === page.slug)
+  const c = getContentProjection(locale).productsPage
   const others = (seriesPages[locale] ?? seriesPages.en).filter((s) => s.slug !== page.slug)
   const profile = (procurementProfiles[locale] ?? procurementProfiles.en)[page.slug]
   const snap = profile

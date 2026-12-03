@@ -5,7 +5,7 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, worksPage, videoShowcase } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
 import { HowItWorks } from '@/components/marketing/how-it-works'
@@ -34,7 +34,7 @@ export const Route = createFileRoute('/{-$locale}/how-it-works')({
 
 function WorksPage() {
   const { locale, t } = useTranslation()
-  const c = pick(worksPage, locale)
+  const c = getContentProjection(locale).worksPage
 
   return (
     <MarketingShell>
@@ -43,7 +43,7 @@ function WorksPage() {
         video={`${BRAND_ASSETS_CDN}/site/videos/2026/sup-manufacturing.mp4`}
         poster={`${BRAND_ASSETS_CDN}/site/videos/2026/sup-manufacturing.jpg`}
         flip
-        {...pick(videoShowcase, locale).process}
+        {...getContentProjection(locale).videoShowcase.process}
       />
       <HowItWorks />
 

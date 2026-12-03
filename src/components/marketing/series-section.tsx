@@ -1,13 +1,13 @@
 import { MoveRight } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, series } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
 /** Signature themed editions: two product cards linking to their detail pages. */
 export function SeriesSection() {
   const { locale, t } = useTranslation()
-  const c = pick(series, locale)
+  const c = getContentProjection(locale).series
 
   return (
     <section className="mx-auto max-w-7xl px-5 py-20 md:px-8 lg:px-10 md:py-24">

@@ -1,13 +1,14 @@
 import { Plus } from 'lucide-react'
 import { useState, useCallback } from 'react'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, faq, type FaqContent, type Localized } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
+import type { FaqContent } from '@/product/content'
 import { SectionHead } from './section-head'
 import { faqSlug } from '@/features/ai/rag'
 
-export function FaqSection({ heading, data }: { heading?: React.ReactNode; data?: Localized<FaqContent> }) {
+export function FaqSection({ heading, data }: { heading?: React.ReactNode; data?: FaqContent }) {
   const { locale } = useTranslation()
-  const c = pick(data ?? faq, locale)
+  const c = data ?? getContentProjection(locale).faq
   const [openItems, setOpenItems] = useState<Set<string>>(new Set())
   const toggle = useCallback((q: string) => {
     setOpenItems((prev) => { const next = new Set(prev); if (next.has(q)) next.delete(q); else next.add(q); return next })

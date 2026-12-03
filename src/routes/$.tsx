@@ -4,6 +4,7 @@ import { isLocale, defaultLocale, localizePath, type Locale } from '@/features/i
 import { OG_LOCALE, ACTIVE_LOCALES } from '@/config/locales'
 import { SITE_NAME } from '@/config/site'
 import { ContentCatchAll } from '@/features/content/catchall'
+import { ensureContentProjection } from '@/features/content/content-projection'
 
 /**
  * Catch-all route for the content site.
@@ -37,8 +38,15 @@ export const Route = createFileRoute('/$')({
     if (localized && locale === defaultLocale) {
       throw redirect({ href: path, statusCode: 301 })
     }
+    // 客户端导航（含跨语言）时保证当前语言的 marketing content 投影可用；
+    // SSR 时 root loader 已加载，此处命中 cache 零开销。
+    const contentReady = ensureContentProjection(locale).catch(() => null)
     const { contentServerLoader } = await import('@/features/content/catchall')
-    return { ...(await contentServerLoader({ data: { path, locale } })), localized }
+    const [data] = await Promise.all([
+      contentServerLoader({ data: { path, locale } }),
+      contentReady,
+    ])
+    return { ...data, localized }
   },
   head: ({ loaderData }) => {
     if (!loaderData) return {}

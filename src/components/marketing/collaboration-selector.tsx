@@ -1,7 +1,7 @@
 import { ArrowRight, FileCode, Lightbulb, Tag, Ship } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, solve } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
@@ -17,7 +17,7 @@ const MODE_ENTRIES = [
 
 export function CollaborationSelector() {
   const { locale } = useTranslation()
-  const c = pick(solve, locale)
+  const c = getContentProjection(locale).solve
   const fl = useLocalizePath()
 
   return (

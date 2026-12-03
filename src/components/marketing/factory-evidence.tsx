@@ -1,7 +1,7 @@
 import { ArrowRight, BadgeCheck, ClipboardCheck, ShieldCheck } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, factoryEvidence } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
@@ -10,7 +10,7 @@ const ICONS = [ShieldCheck, ClipboardCheck, BadgeCheck]
 /** Home factory evidence band: independent proof links before the FAQ. */
 export function FactoryEvidence() {
   const { locale } = useTranslation()
-  const c = pick(factoryEvidence, locale)
+  const c = getContentProjection(locale).factoryEvidence
   const fl = useLocalizePath()
 
   return (

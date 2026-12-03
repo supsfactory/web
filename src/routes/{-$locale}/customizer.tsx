@@ -7,7 +7,7 @@ import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, customizer } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
 import { BoardArt } from '@/components/marketing/board-art'
@@ -38,7 +38,7 @@ export const Route = createFileRoute('/{-$locale}/customizer')({
 function CustomizerPage() {
   const { locale, t } = useTranslation()
   const fl = useLocalizePath()
-  const c = pick(customizer, locale)
+  const c = getContentProjection(locale).customizer
   const [hue, setHue] = React.useState(195)
 
   return (

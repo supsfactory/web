@@ -4,7 +4,7 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, galleryPage } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
 import { GallerySection } from '@/components/marketing/gallery-section'
@@ -32,7 +32,7 @@ export const Route = createFileRoute('/{-$locale}/gallery')({
 
 function GalleryPage() {
   const { locale, t } = useTranslation()
-  const c = pick(galleryPage, locale)
+  const c = getContentProjection(locale).galleryPage
 
   return (
     <MarketingShell>

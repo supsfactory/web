@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, hero } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { HERO_IMAGE, HERO_IMAGE_480, HERO_IMAGE_768, HERO_IMAGE_WEBP } from '@/features/seo/seo'
 import { PictureImg } from '@/components/ui/picture-img'
 
@@ -15,7 +15,7 @@ const HERO_SWATCHES = [195, 28, 260, 210, 330]
 /** Home hero: 100svh ocean scene — headline left, brand mockup card on a water stage right, drifting waves below. */
 export function Hero() {
   const { locale } = useTranslation()
-  const c = pick(hero, locale)
+  const c = getContentProjection(locale).hero
   const fl = useLocalizePath()
 
   return (

@@ -17,10 +17,14 @@ vi.mock('@tanstack/react-router', async (importOriginal) => {
 
 import { ProjectPage } from '@/components/marketing/project-page'
 import { I18nProvider } from '@/features/i18n/provider'
+import { loadDictionary } from '@/features/i18n/dictionary-loader'
 
-const html = (slug: string, locale: 'en' | 'es' = 'en'): string => {
+// 字典现在按语言懒加载（见 dictionary-loader.ts）：真实应用里 root/layout
+// loader 总是先于渲染填充 cache，本测试 mock 掉了路由，因此先显式加载。
+const html = async (slug: string, locale: 'en' | 'es' = 'en'): Promise<string> => {
   const page = projects[locale].find((p) => p.slug === slug)
   expect(page, `${slug} (${locale}) not found`).toBeTruthy()
+  await loadDictionary(locale)
   return renderToString(
     React.createElement(I18nProvider, { locale, children: React.createElement(ProjectPage, { page: page!, related: relatedProjects(page!, locale) }) }),
   )
@@ -42,31 +46,31 @@ test('en/es project sets stay structurally symmetric and complete', () => {
   }
 })
 
-test('every project page renders without error (en + es)', () => {
+test('every project page renders without error (en + es)', async () => {
   for (const locale of ['en', 'es'] as const) {
     for (const p of projects[locale]) {
-      expect(() => html(p.slug, locale), `${p.slug} (${locale}) throws during render`).not.toThrow()
+      await expect(html(p.slug, locale), `${p.slug} (${locale}) throws during render`).resolves.toBeTypeOf('string')
     }
   }
 }, 60000)
 
-test('flagship case renders metrics strip, takeaways, scenario CTA and related cases', () => {
-  const out = html('coastal-rental-fleet')
+test('flagship case renders metrics strip, takeaways, scenario CTA and related cases', async () => {
+  const out = await html('coastal-rental-fleet')
   for (const s of ['320', '120', '−20–25%', 'Key Takeaways', 'What This Project Shows', 'Your Project Could Follow the Same Path', 'Similar Projects We Delivered', 'Facing a similar challenge?']) {
     expect(out, `coastal-rental-fleet missing "${s}"`).toContain(s)
   }
   expect(out).toContain('Standardizing a 200-Board Rental Fleet') // related case card
 })
 
-test('es flagship case renders metrics and takeaways in Spanish', () => {
-  const out = html('eu-distributor-private-label', 'es')
+test('es flagship case renders metrics and takeaways in Spanish', async () => {
+  const out = await html('eu-distributor-private-label', 'es')
   for (const s of ['1.200', '90', 'Conclusiones clave', 'Lo que muestra este proyecto', 'Tu proyecto puede seguir el mismo camino', 'Proyectos similares que hemos entregado', '¿Te enfrentas a un reto similar?']) {
     expect(out, `eu-distributor-private-label (es) missing "${s}"`).toContain(s)
   }
 })
 
-test('legacy case without metrics renders no takeaways block', () => {
-  const out = html('fishing-sup-program')
+test('legacy case without metrics renders no takeaways block', async () => {
+  const out = await html('fishing-sup-program')
   expect(out).not.toContain('Key Takeaways')
   expect(out).not.toContain('midCtaText') // untranslated key must never leak
 })

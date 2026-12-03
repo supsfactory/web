@@ -5,7 +5,7 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate, localizePath } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, about } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
 import { JsonLd, aboutPageLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
@@ -33,7 +33,7 @@ export const Route = createFileRoute('/{-$locale}/about/')({
 
 function AboutPage() {
   const { locale, t } = useTranslation()
-  const c = pick(about, locale)
+  const c = getContentProjection(locale).about
 
   return (
     <MarketingShell>

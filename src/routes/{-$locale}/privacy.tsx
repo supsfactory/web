@@ -4,7 +4,6 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
-import { dictionaries } from '@/features/i18n/locale'
 import { LegalPage } from '@/components/marketing/legal-page'
 import { SITE_NAME, BRAND_COMPANY_NAME } from '@/config'
 
@@ -31,7 +30,7 @@ function Privacy() {
   return (
     <LegalPage
       title={t('legal.privacyTitle')}
-      sections={dictionaries[locale].legal.privacySections}
+      sections={getDictionary(locale).legal.privacySections}
     />
   )
 }

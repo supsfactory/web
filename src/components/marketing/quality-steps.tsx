@@ -1,12 +1,12 @@
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, quality } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
 /** Home: "How Every Board Is Verified" — the six-step documented QC flow. */
 export function QualitySteps() {
   const { locale } = useTranslation()
-  const c = pick(quality, locale)
+  const c = getContentProjection(locale).quality
 
   return (
     <section className="border-t border-border bg-bg-alt">

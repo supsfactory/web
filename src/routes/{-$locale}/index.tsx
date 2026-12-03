@@ -5,7 +5,7 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, homeFaq } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { JsonLd, faqLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
 import { SITE_NAME } from '@/config'
 import { MarketingShell } from '@/components/marketing/shell'
@@ -61,10 +61,10 @@ function Home() {
       <Suspense fallback={null}><WhoWeServe /></Suspense>
       <Suspense fallback={null}><ProjectsShowcase /></Suspense>
       <Suspense fallback={null}><FactoryEvidence /></Suspense>
-      <Suspense fallback={null}><FaqSection data={homeFaq} /></Suspense>
+      <Suspense fallback={null}><FaqSection data={getContentProjection(locale).homeFaq} /></Suspense>
       <Suspense fallback={null}><CtaBand /></Suspense>
       <JsonLd data={siteBreadcrumbLd([{ name: t('content.nav.home'), path: '/' }])} />
-      <JsonLd data={faqLd(pick(homeFaq, locale).items, locale)} />
+      <JsonLd data={faqLd(getContentProjection(locale).homeFaq.items, locale)} />
     </MarketingShell>
   )
 }

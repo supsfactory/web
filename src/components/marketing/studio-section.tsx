@@ -1,6 +1,6 @@
 import { MoveRight, Ruler, Palette, Layers, Wrench, Package } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, studio } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 
 const ICONS = [Ruler, Palette, Layers, Wrench, Package]
@@ -8,7 +8,7 @@ const ICONS = [Ruler, Palette, Layers, Wrench, Package]
 /** Custom SUP Studio: horizontal snap-scroll strip of the five build layers. */
 export function StudioSection() {
   const { locale } = useTranslation()
-  const c = pick(studio, locale)
+  const c = getContentProjection(locale).studio
 
   return (
     <section className="overflow-hidden border-y border-border bg-bg-alt">

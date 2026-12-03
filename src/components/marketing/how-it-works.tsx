@@ -1,7 +1,7 @@
 import { ArrowRight, PenTool, FileText } from 'lucide-react'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, works } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { BRAND_ASSETS_CDN } from '@/config/branding'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
@@ -9,7 +9,7 @@ import { Reveal } from './reveal'
 /** How It Works: numbered timeline (01–05) with a design-support note. Shared by home and /how-it-works. */
 export function HowItWorks() {
   const { t, locale } = useTranslation()
-  const c = pick(works, locale)
+  const c = getContentProjection(locale).works
   const fl = useLocalizePath()
 
   const deepLinks = [

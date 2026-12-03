@@ -1,12 +1,12 @@
 import { useTranslation } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, boardCategories } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
 export function BoardCategories() {
   const { locale } = useTranslation()
-  const c = pick(boardCategories, locale)
+  const c = getContentProjection(locale).boardCategories
   const fl = useLocalizePath()
 
   return (

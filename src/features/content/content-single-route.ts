@@ -2,6 +2,7 @@ import { ErrorComponent } from '@tanstack/react-router'
 import { OG_IMAGE } from '@/features/seo/seo'
 import { SITE_NAME } from '@/config/site'
 import { OG_LOCALE } from '@/config/locales'
+import { ensureContentProjection } from './content-projection'
 import type { CatchAllData } from './catchall'
 
 export function contentSingleRoute(path: string) {
@@ -9,7 +10,13 @@ export function contentSingleRoute(path: string) {
     errorComponent: ErrorComponent,
     loader: async (): Promise<CatchAllData> => {
       const { contentServerLoader } = await import('./catchall')
-      return contentServerLoader({ data: { path, locale: 'en' } })
+      // 客户端导航进入本路由时保证 EN content 投影可用（SSR 已由 root loader
+      // 加载，命中 cache 零开销）。
+      const [data] = await Promise.all([
+        contentServerLoader({ data: { path, locale: 'en' } }),
+        ensureContentProjection('en').catch(() => null),
+      ])
+      return data
     },
     head: ({ loaderData }: { loaderData?: CatchAllData }) => {
       if (!loaderData) return {}

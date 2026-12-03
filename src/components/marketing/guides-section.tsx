@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, guides } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
@@ -9,7 +9,7 @@ import { Reveal } from './reveal'
  *  sourcing questions every SUP brand asks before ordering. */
 export function GuidesSection() {
   const { locale, t } = useTranslation()
-  const c = pick(guides, locale)
+  const c = getContentProjection(locale).guides
   const fl = useLocalizePath()
 
   return (

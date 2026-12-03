@@ -4,7 +4,7 @@ import { localeHead } from '@/features/seo/seo'
 import { getOrigin } from '@/features/seo/seo.fns'
 import { getOptionalUser } from '@/features/auth/middleware'
 import { selectChangelog, type ChangelogRaw } from '@/features/changelog/select'
-import { dictionaries } from '@/features/i18n/locale'
+import { getDictionary } from '@/features/i18n/locale'
 import type { Locale } from '@/features/i18n/locale'
 import { SITE_NAME } from '@/config'
 
@@ -33,7 +33,7 @@ export const Route = createFileRoute('/{-$locale}/changelog')({
   head: ({ loaderData, params }) => {
     const origin = loaderData?.origin ?? ''
     const locale = ((params as { locale?: string }).locale ?? 'en') as Locale
-    const dict = dictionaries[locale]
+    const dict = getDictionary(locale)
     const { meta, links } = localeHead({
       origin,
       locale,

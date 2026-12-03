@@ -1,4 +1,5 @@
-import { dictionaries, type Locale } from '@/features/i18n/locale'
+import type { Locale } from '@/features/i18n/locale'
+import { loadDictionary } from '@/features/i18n/dictionary-loader'
 import { SITE_NAME, BRAND_CONTACT } from '@/config'
 
 interface RenderInput {
@@ -12,7 +13,9 @@ function esc(s: string): string {
 }
 
 export async function renderEmail(input: RenderInput): Promise<{ subject: string; html: string; text: string }> {
-  const dict = dictionaries[input.locale]
+  // 邮件可能在 cron/服务端上下文渲染（无页面 loader 预载），按需加载确切
+  // 语言的字典 chunk；module cache 跨请求复用，同一 isolate 内只加载一次。
+  const dict = await loadDictionary(input.locale)
   const url = input.data.url ?? ''
   if (input.template === 'inquiry-ack') {
     const k = input.data.tier ? dict.email[`ack${input.data.tier}` as 'ackA' | 'ackB' | 'ackC'] : dict.email.ack

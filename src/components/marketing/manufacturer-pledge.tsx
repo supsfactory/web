@@ -1,14 +1,14 @@
 import { ArrowUpRight } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { pick, manufacturerPledge } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
 /** Home manufacturer pledge band: factory operator, not a trading company. */
 export function ManufacturerPledge() {
   const { locale } = useTranslation()
-  const c = pick(manufacturerPledge, locale)
+  const c = getContentProjection(locale).manufacturerPledge
   const fl = useLocalizePath()
 
   return (

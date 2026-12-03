@@ -7,7 +7,7 @@ import type { Locale } from '@/features/i18n/locale'
 import { getDictionary, translate, localizePath } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
 import { SECONDARY_PILL } from '@/components/marketing/cta-styles'
-import { pick, products, productsPage } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { JsonLd, itemListLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
@@ -44,7 +44,7 @@ export const Route = createFileRoute('/{-$locale}/products/')({
 
 function ProductsPage() {
   const { locale, t } = useTranslation()
-  const c = pick(productsPage, locale)
+  const c = getContentProjection(locale).productsPage
   const { turnstileSiteKey, series } = Route.useLoaderData()
   const { platform } = Route.useSearch()
   const navigate = Route.useNavigate()
@@ -83,7 +83,7 @@ function ProductsPage() {
       />
       <JsonLd data={siteBreadcrumbLd([{ name: t('content.nav.home'), path: '/' }, { name: t('sup.nav.products'), path: '/products' }])} />
       <JsonLd
-        data={itemListLd(pick(products, locale).items.map((p) => ({ name: p.name, path: `/products/${p.slug}` })))}
+        data={itemListLd(getContentProjection(locale).products.items.map((p) => ({ name: p.name, path: `/products/${p.slug}` })))}
       />
 
       {/* everything is customizable */}

@@ -1,5 +1,5 @@
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, boundary } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 
@@ -10,7 +10,7 @@ import { Reveal } from './reveal'
  */
 export function RoleBoundary() {
   const { locale } = useTranslation()
-  const c = pick(boundary, locale)
+  const c = getContentProjection(locale).boundary
 
   return (
     <section className="border-y border-border bg-bg-alt">

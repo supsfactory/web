@@ -4,7 +4,7 @@ import { Field } from '@/features/auth/components/auth-card'
 import { Button } from '@/components/ui/button'
 import { useTurnstile } from '@/features/auth/components/turnstile'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, catalogDownload } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { trackLead } from '@/features/analytics/events'
 import { joinWaitlist } from '@/features/waitlist/waitlist.actions'
 import { Honeypot } from '@/features/waitlist/components/honeypot'
@@ -17,7 +17,7 @@ import { HONEYPOT_FIELD } from '@/features/waitlist/antispam'
  */
 export function CatalogDownload({ turnstileSiteKey }: { turnstileSiteKey: string | null }) {
   const { locale, t } = useTranslation()
-  const c = pick(catalogDownload, locale)
+  const c = getContentProjection(locale).catalogDownload
   const { token, widget, reset } = useTurnstile(turnstileSiteKey)
   const [email, setEmail] = useState('')
   const [busy, setBusy] = useState(false)

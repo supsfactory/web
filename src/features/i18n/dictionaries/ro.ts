@@ -1,6 +1,6 @@
-import { roUi } from '@/product/dictionary'
-import { roProduct } from '@/product/dictionary'
-import { mergeDict } from '@/product/dictionary'
+import { roUi } from '@/product/dictionary/ro-ui'
+import { roProduct } from '@/product/dictionary/ro-product'
+import { mergeDict } from '@/product/dictionary/merge'
 import { type Dict } from './en'
 
 const _ro = mergeDict(roUi as Record<string, unknown>, roProduct as Record<string, unknown>)

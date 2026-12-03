@@ -1,34 +1,23 @@
 import { en, type Dict } from './dictionaries/en'
-import { es } from './dictionaries/es'
-import { fr } from './dictionaries/fr'
-import { de } from './dictionaries/de'
-import { it } from './dictionaries/it'
-import { pt } from './dictionaries/pt'
-import { nl } from './dictionaries/nl'
-import { sv } from './dictionaries/sv'
-import { no } from './dictionaries/no'
-import { pl } from './dictionaries/pl'
-import { da } from './dictionaries/da'
-import { fi } from './dictionaries/fi'
-import { ru } from './dictionaries/ru'
-import { cs } from './dictionaries/cs'
-import { tr } from './dictionaries/tr'
-import { ro } from './dictionaries/ro'
-import { hu } from './dictionaries/hu'
-import { ar } from './dictionaries/ar'
+import { getCachedDictionary, getWindowDictionary } from './dictionary-loader'
 import { ACTIVE_LOCALES, DEFAULT_LOCALE as CONFIG_DEFAULT_LOCALE, isLocale as configIsLocale, localizePath as configLocalizePath, stripDefaultLocalePrefix as configStripDefaultLocalePrefix, negotiateLocale as configNegotiateLocale, type Locale as ConfigLocale } from '@/config/locales'
 
 export const locales = ACTIVE_LOCALES
 export type Locale = ConfigLocale
 export const defaultLocale: Locale = CONFIG_DEFAULT_LOCALE
 
-const allDictionaries: Record<string, Dict> = { en, es, fr, de, it, pt, nl, sv, no, pl, da, fi, ru, cs, tr, ro, hu, ar }
-
+/**
+ * Sync dictionary access with a three-tier fallback, so every consumer
+ * (route head(), 404/error components, provider) keeps working without
+ * touching the 18-dictionary static import graph:
+ *  1. module cache — populated by the root/layout loaders (SSR + client nav)
+ *  2. window.__I18N__ — planted by the SSR inline hydration script
+ *  3. the statically bundled `en` dictionary (last-resort fallback; keeps
+ *     exotic paths like failed chunk loads rendering English, never keys)
+ */
 export function getDictionary(locale: Locale): Dict {
-  return allDictionaries[locale] ?? allDictionaries[defaultLocale] ?? en
+  return getCachedDictionary(locale) ?? getWindowDictionary(locale) ?? en
 }
-
-export const dictionaries: Record<string, Dict> = allDictionaries
 
 export function isLocale(value: unknown): value is Locale {
   return configIsLocale(value)

@@ -10,8 +10,7 @@ import { useTranslation } from '@/features/i18n/provider'
 import { MarketingShell } from '@/components/marketing/shell'
 import { PageHero } from '@/components/marketing/section-head'
 import { InquiryForm } from '@/features/inquiry/components/inquiry-form'
-import { pick, products } from '@/product/content'
-import { dictionaries } from '@/features/i18n/locale'
+import { getContentProjection } from '@/features/content/content-projection'
 import { JsonLd, contactPageLd, faqLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
 import { SITE_NAME, BRAND_CONTACT, BRAND_ASSETS_CDN, SITE_URL } from '@/config'
 
@@ -45,14 +44,15 @@ const INTENT_ANCHORS = ['custom-oem', 'cobranding', 'distributor', 'moq-guide', 
 
 function ContactPage() {
   const { t, locale } = useTranslation()
+  const d = getDictionary(locale)
   const { turnstileSiteKey } = Route.useLoaderData()
   const { product, category } = Route.useSearch()
-  const matched = product ? pick(products, locale).items.find((p) => p.slug === product) : undefined
+  const matched = product ? getContentProjection(locale).products.items.find((p) => p.slug === product) : undefined
   const [intent, setIntent] = useState<string | null>(null)
 
   useEffect(() => {
     const raw = window.location.hash.replace(/^#/, '')
-    const labels = (dictionaries[locale].sup.contact.intentLabels ?? {}) as Record<string, string>
+    const labels = (getDictionary(locale).sup.contact.intentLabels ?? {}) as Record<string, string>
     const anchor = INTENT_ANCHORS.find((a) => a === raw)
     if (anchor && labels[anchor]) {
       setIntent(labels[anchor])
@@ -106,7 +106,7 @@ function ContactPage() {
           <div className="mt-4 rounded-xl border border-border bg-card p-5">
             <p className="text-[13px] font-bold uppercase tracking-wide text-fg-3">{t('sup.contact.afterSubmit')}</p>
             <ul className="mt-3 space-y-2">
-              {dictionaries[locale].sup.contact.afterSubmitLines.map((line) => (
+              {d.sup.contact.afterSubmitLines.map((line) => (
                 <li key={line} className="flex items-start gap-2.5 text-[13.5px] leading-relaxed text-fg-2">
                   <span className="mt-0.5">✓</span> {line}
                 </li>
@@ -155,7 +155,7 @@ function ContactPage() {
           <div>
             <h3 className="font-display text-xl font-extrabold tracking-tight">{t('sup.contact.trustFaqTitle')}</h3>
             <div className="mt-6 flex flex-col gap-3">
-              {dictionaries[locale].sup.contact.trustFaqs.map((item) => (
+              {d.sup.contact.trustFaqs.map((item) => (
                 <ContactFaqItem key={item.q} q={item.q} a={item.a} />
               ))}
             </div>
@@ -165,7 +165,7 @@ function ContactPage() {
 
       <JsonLd data={siteBreadcrumbLd([{ name: t('content.nav.home'), path: '/' }, { name: t('sup.nav.contact'), path: '/contact' }])} />
       <JsonLd data={contactPageLd(SITE_URL, localizePath(locale, '/contact'))} />
-      <JsonLd data={faqLd([...dictionaries[locale].sup.contact.trustFaqs], locale)} />
+      <JsonLd data={faqLd([...d.sup.contact.trustFaqs], locale)} />
 
     </MarketingShell>
   )

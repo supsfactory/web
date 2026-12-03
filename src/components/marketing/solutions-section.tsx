@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react'
 import { useTranslation } from '@/features/i18n/provider'
-import { pick, solutions } from '@/product/content'
+import { getContentProjection } from '@/features/content/content-projection'
 import { SectionHead } from './section-head'
 import { Reveal } from './reveal'
 import { SlidersHorizontal, Palette, Package, Settings2 } from 'lucide-react'
@@ -10,7 +10,7 @@ const ICONS = [SlidersHorizontal, Palette, Package, Settings2]
 /** Customization Capability: four modules. Shared by home and /solutions. */
 export function SolutionsSection({ heading }: { heading?: React.ReactNode }) {
   const { locale } = useTranslation()
-  const c = pick(solutions, locale)
+  const c = getContentProjection(locale).solutions
 
   return (
     <section className="mx-auto max-w-7xl px-5 py-20 md:px-8 lg:px-10 md:py-24">
