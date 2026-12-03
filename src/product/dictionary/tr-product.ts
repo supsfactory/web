@@ -126,6 +126,8 @@ export const trProduct = {
     inquiryStatus: 'Durum', inquirySubmitted: 'Gönderildi', searchInquiries: 'Şirket, e-posta veya gereksinimlerde arayın',
     inquiryContact: 'İletişim', inquiryBudget: 'Bütçe', inquiryTargetMarket: 'Hedef pazar', inquiryConsent: 'Gizlilik onayı',
     scoreTitle: 'Bu seviyenin nedeni',
+    inquiryNotifyTitle: "Yönetici bildirimi", inquiryNotifySent: "İletildi", inquiryNotifyFailed: "Başarısız", inquiryNotifyPending: "Beklemede",
+    inquiryNotifyResend: "E-postayı yeniden gönder", inquiryNotifyResendFailed: "Yeniden gönderme başarısız — daha sonra tekrar deneyin",
     score: {
       corporateMail: 'Kurumsal e-posta', freeMail: 'Ücretsiz e-posta adresi', companySet: 'Şirket adı',
       businessType: 'Yüksek niyetli işletme türü', quantity: 'Sipariş miktarı', annualVolume: 'Yıllık hacim belirtildi',

@@ -176,6 +176,13 @@
       "when": 1790141013427,
       "tag": "0024_watery_pretty_boy",
       "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1796302816311,
+      "tag": "0025_ordinary_cobalt_man",
+      "breakpoints": true
     }
   ]
 }

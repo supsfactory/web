@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { useTranslation } from '@/features/i18n/provider'
 import { fmtDateTime } from '@/lib/format-date'
-import { getInquiriesFn, setInquiryStatusFn } from '@/features/admin/middleware'
+import { getInquiriesFn, setInquiryStatusFn, resendInquiryNotificationFn } from '@/features/admin/middleware'
 import { STATUSES, TIERS, type InquiryStatus, type InquiryTier } from '@/features/inquiry/inquiry.shared'
 import { InquiryDetailDrawer } from '@/features/inquiry/components/inquiry-detail-drawer'
 import { useAdminUser } from '@/features/admin/use-admin-user'
@@ -69,6 +69,14 @@ function InquiriesAdmin() {
     } finally {
       setSaving(null)
     }
+  }
+
+  // Manual notification resend (afarer resend-script parity, operator-triggered).
+  // On success the loader refresh feeds the drawer the updated notify status.
+  async function resendNotification(id: string): Promise<boolean> {
+    const res = await resendInquiryNotificationFn({ data: { id } })
+    if (res.ok) await router.invalidate()
+    return res.ok
   }
 
   const statusLabel = (s: string) => t(`inquiry.statuses.${s}` as `inquiry.statuses.${InquiryStatus}`)
@@ -208,7 +216,14 @@ function InquiriesAdmin() {
           <ChevronRight size={15} />
         </Button>
       </div>
-      <InquiryDetailDrawer row={selected} open={drawerOpen} onOpenChange={setDrawerOpen} />
+      <InquiryDetailDrawer
+        // Re-resolve the selected row against the (possibly refreshed) loader
+        // data so the drawer reflects status/notify updates after invalidate().
+        row={selected ? (rows.find((r) => r.id === selected.id) ?? selected) : null}
+        open={drawerOpen}
+        onOpenChange={setDrawerOpen}
+        onResend={resendNotification}
+      />
     </AppShell>
   )
 }

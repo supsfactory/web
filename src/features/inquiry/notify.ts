@@ -13,18 +13,40 @@ export interface InquiryNotifyData {
   origin: string
 }
 
-export async function sendInquiryNotification(apiKey: string | null, from: string, to: string[], data: InquiryNotifyData): Promise<void> {
-  if (to.length === 0) return
-  const transport: { send(email: SentEmail): Promise<void> } = apiKey
+export interface InquiryNotifyOptions {
+  /** Stable key (e.g. `inquiry-notify:<id>`) sent as the Resend Idempotency-Key
+   *  header — a cron retry that races the original send dedupes server-side
+   *  instead of double-notifying the admin list. */
+  idempotencyKey?: string
+}
+
+/** Sends the admin notification. Returns the Resend email id when the provider
+ *  reports one (null for the dev transport / empty recipient list). */
+export async function sendInquiryNotification(apiKey: string | null, from: string, to: string[], data: InquiryNotifyData, opts?: InquiryNotifyOptions): Promise<string | null> {
+  if (to.length === 0) return null
+  const transport: { send(email: SentEmail): Promise<string | null> } = apiKey
     ? {
         async send(email) {
           const { Resend } = await import('resend')
           const resend = new Resend(apiKey)
-          const { error } = await resend.emails.send({ from, to, subject: email.subject, html: email.html, text: email.text })
+          const { data: sent, error } = await resend.emails.send({
+            from,
+            to,
+            subject: email.subject,
+            html: email.html,
+            text: email.text,
+            ...(opts?.idempotencyKey ? { headers: { 'Idempotency-Key': opts.idempotencyKey } } : {}),
+          })
           if (error) throw new Error(`Resend send failed: ${error.name}: ${error.message}`)
+          return sent?.id ?? null
         },
       }
-    : createDevTransport({ redactBody: import.meta.env.PROD })
+    : {
+        async send(email) {
+          await createDevTransport({ redactBody: import.meta.env.PROD }).send(email)
+          return null
+        },
+      }
 
   const i = data.inquiry
   // Attachment type for the admin mail — derived from the R2 object key.
@@ -79,7 +101,7 @@ export async function sendInquiryNotification(apiKey: string | null, from: strin
     `<p style="color:#7c8b9c;font-size:12px">Submitted at ${i.createdAt.toISOString()} · locale ${e(i.locale)}</p>`,
     '</div>',
   ].join('')
-  await transport.send({ to: to[0], subject, html, text })
+  return transport.send({ to: to[0], subject, html, text })
 }
 
 function esc(s: string): string {

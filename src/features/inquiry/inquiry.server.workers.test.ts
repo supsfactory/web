@@ -31,14 +31,19 @@ beforeAll(async () => {
       "score" INTEGER NOT NULL DEFAULT 0, "tier" TEXT NOT NULL DEFAULT 'C',
       "requirements" TEXT NOT NULL DEFAULT '', "logo_key" TEXT,
       "status" TEXT NOT NULL DEFAULT 'new', "locale" TEXT NOT NULL,
+      "notify_status" TEXT NOT NULL DEFAULT 'pending', "notify_email_id" TEXT,
+      "notify_attempts" INTEGER NOT NULL DEFAULT 0, "notify_error" TEXT, "notify_last_attempt" INTEGER,
       "created_at" INTEGER NOT NULL)`,
   ).run()
   const db = createDb(env.DB)
-  await db.insert(inquiry).values([
+  // One insert per row: 3 rows × 39 columns would exceed D1's 100-variable limit.
+  for (const row of [
     { id: 'i1', name: 'x', company: 'Acme Boards', email: 'a@acme.com', locale: 'en', tier: 'A', score: 80, requirements: 'Need 500 race boards', createdAt: new Date('2026-08-01T00:00:00Z') },
     { id: 'i2', name: 'x', company: 'BlueWave', email: 'b@bluewave.com', locale: 'en', tier: 'B', score: 55, requirements: 'Cotton tote bags', createdAt: new Date('2026-08-02T00:00:00Z') },
     { id: 'i3', name: 'x', company: 'Acme Retail GmbH', email: 'c@gmail.com', locale: 'de', tier: 'C', score: 20, requirements: 'price?', createdAt: new Date('2026-08-03T00:00:00Z') },
-  ])
+  ]) {
+    await db.insert(inquiry).values(row)
+  }
 })
 
 test('paginates newest first', async () => {

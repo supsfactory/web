@@ -126,6 +126,8 @@ export const ptProduct = {
     inquiryStatus: 'Estado', inquirySubmitted: 'Submetido', searchInquiries: 'Pesquisar empresa, email ou requisitos',
     inquiryContact: 'Contacto', inquiryBudget: 'Orçamento', inquiryTargetMarket: 'Mercado-alvo', inquiryConsent: 'Consentimento de privacidade',
     scoreTitle: 'Porque é que este nível',
+    inquiryNotifyTitle: "Notificação ao administrador", inquiryNotifySent: "Entregue", inquiryNotifyFailed: "Falhou", inquiryNotifyPending: "Pendente",
+    inquiryNotifyResend: "Reenviar e-mail", inquiryNotifyResendFailed: "Falha ao reenviar — tenta novamente mais tarde",
     score: {
       corporateMail: 'Email corporativo', freeMail: 'Endereço de email gratuito', companySet: 'Nome da empresa',
       businessType: 'Tipo de negócio com alta intenção', quantity: 'Quantidade de encomenda', annualVolume: 'Volume anual indicado',

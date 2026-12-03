@@ -1,6 +1,8 @@
 import { createServerFn } from '@tanstack/react-start'
 import { env } from '@/lib/env'
 import { createDb } from '@/db/client'
+import { SITE_NAME } from '@/config/site'
+import { BRAND_CONTACT } from '@/config/branding'
 import { assertAdmin } from './assert-admin.server'
 import { clampPage, clampPageSize, clampSortDir } from './params'
 import { getAdminStats, type AdminStats } from './admin.server'
@@ -81,6 +83,30 @@ export const setInquiryStatusFn = createServerFn({ method: 'POST' })
   .handler(async ({ data }): Promise<void> => {
     await assertAdmin()
     await setInquiryStatus(createDb(env.DB), data.id, data.status)
+  })
+
+export type ResendNotificationResponse =
+  | { ok: true }
+  | { ok: false; reason: 'not-found' | 'send-failed' | 'no-recipients' | 'no-api-key' }
+
+/** server fn：assertAdmin → 手动重发询盘通知（绕过退避/次数上限；幂等键防重复）。 */
+export const resendInquiryNotificationFn = createServerFn({ method: 'POST' })
+  .validator((d: { id: string }) => ({ id: typeof d?.id === 'string' ? d.id : '' }))
+  .handler(async ({ data }): Promise<ResendNotificationResponse> => {
+    await assertAdmin()
+    // 生产缺 RESEND_API_KEY 时 dev transport 只会“假装成功”——显式报错更诚实。
+    if (!env.RESEND_API_KEY && import.meta.env.PROD) return { ok: false, reason: 'no-api-key' }
+    const admins = (env.ADMIN_EMAILS || '').split(',').map((e) => e.trim()).filter(Boolean)
+    if (admins.length === 0) return { ok: false, reason: 'no-recipients' }
+    const { resendInquiryNotificationById } = await import('@/features/inquiry/notify-retry')
+    const result = await resendInquiryNotificationById(createDb(env.DB), data.id, {
+      apiKey: env.RESEND_API_KEY || null,
+      from: env.EMAIL_FROM || `${SITE_NAME} <${BRAND_CONTACT.email}>`,
+      admins,
+      origin: new URL(env.BETTER_AUTH_URL).origin,
+      now: Date.now(),
+    })
+    return result.ok ? { ok: true } : { ok: false, reason: result.reason }
   })
 
 /** server fn: assertAdmin → 状态流转 + 可选一句话回复。 */

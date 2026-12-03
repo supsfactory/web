@@ -126,6 +126,8 @@ export const huProduct = {
     inquiryStatus: 'Állapot', inquirySubmitted: 'Beküldve', searchInquiries: 'Keresés cég, e-mail vagy követelmények alapján',
     inquiryContact: 'Kapcsolat', inquiryBudget: 'Költségkeret', inquiryTargetMarket: 'Célpiac', inquiryConsent: 'Adatvédelmi hozzájárulás',
     scoreTitle: 'Ennek a szintnek az oka',
+    inquiryNotifyTitle: "Admin értesítés", inquiryNotifySent: "Kézbesítve", inquiryNotifyFailed: "Sikertelen", inquiryNotifyPending: "Függőben",
+    inquiryNotifyResend: "E-mail újraküldése", inquiryNotifyResendFailed: "Az újraküldés sikertelen — próbáld újra később",
     score: {
       corporateMail: 'Vállalati e-mail', freeMail: 'Ingyenes e-mail cím', companySet: 'Cégnév feltüntetve',
       businessType: 'Magas szándékú üzlettípus', quantity: 'Rendelési mennyiség', annualVolume: 'Megadott éves volumen',

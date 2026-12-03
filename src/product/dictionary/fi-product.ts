@@ -126,6 +126,8 @@ export const fiProduct = {
     inquiryStatus: 'Tila', inquirySubmitted: 'Lähetetty', searchInquiries: 'Hae yrityksen, sähköpostin tai vaatimusten perusteella',
     inquiryContact: 'Yhteystiedot', inquiryBudget: 'Budjetti', inquiryTargetMarket: 'Kohdemarkkina', inquiryConsent: 'Suostumus tietosuojakäytäntöön',
     scoreTitle: 'Miksi tämä taso',
+    inquiryNotifyTitle: "Ylläpitäjän ilmoitus", inquiryNotifySent: "Toimitettu", inquiryNotifyFailed: "Epäonnistui", inquiryNotifyPending: "Odottaa",
+    inquiryNotifyResend: "Lähetä sähköposti uudelleen", inquiryNotifyResendFailed: "Uudelleenlähetys epäonnistui — yritä myöhemmin uudelleen",
     score: {
       corporateMail: 'Yrityssähköposti', freeMail: 'Vapaa sähköpostiosoite', companySet: 'Yrityksen nimi',
       businessType: 'Korkean ostohalun liiketoimintatyyppi', quantity: 'Tilausmäärä', annualVolume: 'Ilmoitettu vuosimäärä',

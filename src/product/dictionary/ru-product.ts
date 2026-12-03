@@ -126,6 +126,8 @@ export const ruProduct = {
     inquiryStatus: 'Статус', inquirySubmitted: 'Отправлен', searchInquiries: 'Поиск по компании, почте или требованиям',
     inquiryContact: 'Контакты', inquiryBudget: 'Бюджет', inquiryTargetMarket: 'Целевой рынок', inquiryConsent: 'Согласие с политикой конфиденциальности',
     scoreTitle: 'Почему этот уровень',
+    inquiryNotifyTitle: "Уведомление администратору", inquiryNotifySent: "Доставлено", inquiryNotifyFailed: "Ошибка", inquiryNotifyPending: "В ожидании",
+    inquiryNotifyResend: "Отправить письмо повторно", inquiryNotifyResendFailed: "Не удалось отправить повторно — попробуйте позже",
     score: {
       corporateMail: 'Корпоративная почта', freeMail: 'Бесплатная почта', companySet: 'Название компании',
       businessType: 'Тип бизнеса с высоким потенциалом закупок', quantity: 'Объём заказа', annualVolume: 'Заявленный годовой объём',

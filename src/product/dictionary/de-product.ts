@@ -126,6 +126,8 @@ export const deProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Eingereicht', searchInquiries: 'Unternehmen, E-Mail oder Anforderungen durchsuchen',
     inquiryContact: 'Kontakt', inquiryBudget: 'Budget', inquiryTargetMarket: 'Zielmarkt', inquiryConsent: 'Datenschutzeinwilligung',
     scoreTitle: 'Warum diese Bewertungsstufe',
+    inquiryNotifyTitle: "Admin-Benachrichtigung", inquiryNotifySent: "Zugestellt", inquiryNotifyFailed: "Fehlgeschlagen", inquiryNotifyPending: "Ausstehend",
+    inquiryNotifyResend: "E-Mail erneut senden", inquiryNotifyResendFailed: "Erneutes Senden fehlgeschlagen — später erneut versuchen",
     score: {
       corporateMail: 'Geschäftliche E-Mail-Adresse', freeMail: 'Kostenlose E-Mail-Adresse', companySet: 'Unternehmensname',
       businessType: 'Geschäftstyp mit hoher Absicht', quantity: 'Bestellmenge', annualVolume: 'Jahresvolumen angegeben',

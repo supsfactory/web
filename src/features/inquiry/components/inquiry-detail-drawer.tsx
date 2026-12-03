@@ -3,12 +3,13 @@
  * Localized option labels reuse the public form's i18n keys, so enum values
  * stay developer-ish in the table but read naturally in the drawer.
  */
-import { Calendar, ExternalLink, Mail } from 'lucide-react'
-import { useMemo } from 'react'
+import { Calendar, ExternalLink, Mail, Send } from 'lucide-react'
+import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from '@/features/i18n/provider'
 import { LOCALE_LABELS } from '@/config/locales'
 import { Drawer, DrawerContent, DrawerHeader, DrawerTitle, DrawerClose } from '@/components/ui/drawer'
 import { Badge } from '@/components/ui/badge'
+import { Button } from '@/components/ui/button'
 import { fmtDateTime } from '@/lib/format-date'
 import { inquiryScoreSignals, PROJECT_IMAGE_EXTENSIONS } from '@/features/inquiry/inquiry.shared'
 import type { InquiryRow } from '@/features/inquiry/inquiry.server'
@@ -17,10 +18,20 @@ interface Props {
   row: InquiryRow | null
   open: boolean
   onOpenChange: (o: boolean) => void
+  /** Manual admin resend of the notification (wired in the inquiries page).
+   *  Absent in non-admin contexts — the section hides itself. */
+  onResend?: (id: string) => Promise<boolean>
 }
 
-export function InquiryDetailDrawer({ row, open, onOpenChange }: Props) {
+export function InquiryDetailDrawer({ row, open, onOpenChange, onResend }: Props) {
   const { t } = useTranslation()
+  const [resending, setResending] = useState(false)
+  const [resendFailed, setResendFailed] = useState(false)
+  // Reset the transient resend state when the drawer switches inquiries.
+  useEffect(() => {
+    setResending(false)
+    setResendFailed(false)
+  }, [row?.id])
   if (!row) return null
 
   const opt = (group: string, key: string) => (key ? t(`inquiry.${group}.${key}`) : '—')
@@ -143,6 +154,38 @@ export function InquiryDetailDrawer({ row, open, onOpenChange }: Props) {
                 </div>
               )
             })()}
+
+          {onResend && (
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-wide text-fg-3">{t('admin.inquiryNotifyTitle')}</p>
+              <div className="mt-1.5 flex flex-wrap items-center gap-2 text-sm">
+                <Badge variant={row.notifyStatus === 'sent' ? 'ok' : row.notifyStatus === 'failed' ? 'warn' : 'free'}>
+                  {row.notifyStatus === 'sent' ? t('admin.inquiryNotifySent') : row.notifyStatus === 'failed' ? t('admin.inquiryNotifyFailed') : t('admin.inquiryNotifyPending')}
+                </Badge>
+                {row.notifyAttempts > 0 && (
+                  <span className="text-xs text-fg-3">{row.notifyAttempts}×</span>
+                )}
+                <Button
+                  variant="outline"
+                  size="sm"
+                  disabled={resending}
+                  onClick={() => {
+                    setResending(true)
+                    setResendFailed(false)
+                    onResend(row.id)
+                      .then((ok) => {
+                        if (!ok) setResendFailed(true)
+                      })
+                      .finally(() => setResending(false))
+                  }}
+                >
+                  <Send size={13} /> {t('admin.inquiryNotifyResend')}
+                </Button>
+              </div>
+              {row.notifyError && <p className="mt-1.5 break-all text-xs text-fg-3">{row.notifyError}</p>}
+              {resendFailed && <p className="mt-1.5 text-xs text-destructive">{t('admin.inquiryNotifyResendFailed')}</p>}
+            </div>
+          )}
         </div>
       </DrawerContent>
     </Drawer>

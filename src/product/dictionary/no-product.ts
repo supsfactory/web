@@ -126,6 +126,8 @@ export const noProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Innsendt', searchInquiries: 'Søk etter virksomhet, e-post eller krav',
     inquiryContact: 'Kontakt', inquiryBudget: 'Budsjett', inquiryTargetMarket: 'Målmarked', inquiryConsent: 'Samtykke til personvern',
     scoreTitle: 'Hvorfor dette nivået',
+    inquiryNotifyTitle: "Adminvarsel", inquiryNotifySent: "Levert", inquiryNotifyFailed: "Mislyktes", inquiryNotifyPending: "Venter",
+    inquiryNotifyResend: "Send e-post på nytt", inquiryNotifyResendFailed: "Kunne ikke sende på nytt — prøv igjen senere",
     score: {
       corporateMail: 'Bedrifts-e-post', freeMail: 'Gratis e-postadresse', companySet: 'Firmanavn',
       businessType: 'Forretningstype med høy intensjon', quantity: 'Ordremengde', annualVolume: 'Årsvolum oppgitt',

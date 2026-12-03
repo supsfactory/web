@@ -126,6 +126,8 @@ export const enProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Submitted', searchInquiries: 'Search company, email or requirements',
     inquiryContact: 'Contact', inquiryBudget: 'Budget', inquiryTargetMarket: 'Target market', inquiryConsent: 'Privacy consent',
     scoreTitle: 'Why this tier',
+    inquiryNotifyTitle: "Admin notification", inquiryNotifySent: "Delivered", inquiryNotifyFailed: "Failed", inquiryNotifyPending: "Pending",
+    inquiryNotifyResend: "Resend email", inquiryNotifyResendFailed: "Resend failed — try again later",
     score: {
       corporateMail: 'Corporate email', freeMail: 'Free-mail address', companySet: 'Company name',
       businessType: 'High-intent business type', quantity: 'Order quantity', annualVolume: 'Annual volume stated',

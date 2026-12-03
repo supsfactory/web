@@ -126,6 +126,8 @@ export const nlProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Ingediend', searchInquiries: 'Zoek op bedrijf, e-mail of wensen',
     inquiryContact: 'Contact', inquiryBudget: 'Budget', inquiryTargetMarket: 'Doelmarkt', inquiryConsent: 'Privacytoestemming',
     scoreTitle: 'Waarom deze tier',
+    inquiryNotifyTitle: "Adminmelding", inquiryNotifySent: "Afgeleverd", inquiryNotifyFailed: "Mislukt", inquiryNotifyPending: "In behandeling",
+    inquiryNotifyResend: "E-mail opnieuw verzenden", inquiryNotifyResendFailed: "Opnieuw verzenden mislukt — probeer het later opnieuw",
     score: {
       corporateMail: 'Bedrijfs-e-mail', freeMail: 'Gratis e-mailadres', companySet: 'Bedrijfsnaam',
       businessType: 'Bedrijfstype met hoge intentie', quantity: 'Bestelhoeveelheid', annualVolume: 'Jaarvolume vermeld',

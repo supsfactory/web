@@ -126,6 +126,8 @@ export const arProduct = {
     inquiryStatus: 'الحالة', inquirySubmitted: 'تاريخ الإرسال', searchInquiries: 'ابحث بالشركة أو البريد الإلكتروني أو المتطلبات',
     inquiryContact: 'جهة الاتصال', inquiryBudget: 'الميزانية', inquiryTargetMarket: 'السوق المستهدف', inquiryConsent: 'الموافقة على الخصوصية',
     scoreTitle: 'سبب هذه الفئة',
+    inquiryNotifyTitle: "إشعار المشرف", inquiryNotifySent: "تم التسليم", inquiryNotifyFailed: "فشل", inquiryNotifyPending: "قيد الانتظار",
+    inquiryNotifyResend: "إعادة إرسال البريد", inquiryNotifyResendFailed: "فشلت إعادة الإرسال — حاول لاحقًا",
     score: {
       corporateMail: 'بريد مؤسسي', freeMail: 'بريد مجاني', companySet: 'اسم الشركة',
       businessType: 'نوع نشاط عالي النية', quantity: 'كمية الطلب', annualVolume: 'الحجم السنوي المذكور',

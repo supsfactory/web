@@ -1,4 +1,5 @@
 import { createServerFn } from '@tanstack/react-start'
+import { eq } from 'drizzle-orm'
 import type { Inquiry } from './inquiry.schema'
 import type { InquiryTier, ProjectFileExtension } from './inquiry.shared'
 import { SITE_NAME } from '@/config/site'
@@ -125,26 +126,44 @@ export const submitInquiry = createServerFn({ method: 'POST' })
       score,
       tier,
       status: 'new',
+      // Admin-notification tracking (see notify-retry.ts) — DB defaults restated
+      // so the literal satisfies the full select type.
+      notifyStatus: 'pending',
+      notifyEmailId: null,
+      notifyAttempts: 0,
+      notifyError: null,
+      notifyLastAttempt: null,
       locale,
       createdAt: now,
     }
+    const db = createDb(env.DB)
     try {
-      await createDb(env.DB).insert(inquiry).values(row)
+      await db.insert(inquiry).values(row)
     } catch (err) {
       console.error('[inquiry] insert failed', err)
       return { ok: false, reason: 'failed' }
     }
 
-    // Notification is best-effort — a mail outage must not block the submission.
-    try {
-      const admins = (env.ADMIN_EMAILS || '').split(',').map((e) => e.trim()).filter(Boolean)
-      await sendInquiryNotification(env.RESEND_API_KEY || null, env.EMAIL_FROM || `${SITE_NAME} <${BRAND_CONTACT.email}>`, admins, {
-        inquiry: row,
-        fileUrl: logoKey ? `${new URL(env.BETTER_AUTH_URL).origin}/api/inquiry-logo/${id}` : null,
-        origin: new URL(env.BETTER_AUTH_URL).origin,
-      })
-    } catch (err) {
-      console.error('[inquiry] admin notification failed', err)
+    // Admin notification: best-effort for the submitter (a mail outage must not
+    // block the submission), but the outcome is tracked in D1 so the notify
+    // retry cron re-sends failures (see notify-retry.ts).
+    const admins = (env.ADMIN_EMAILS || '').split(',').map((e) => e.trim()).filter(Boolean)
+    const nowMs = Date.now()
+    if (admins.length === 0) {
+      // 无收件人也是可诊断状态，不能留 pending 让 cron 空转。
+      await db.update(inquiry).set({ notifyStatus: 'failed', notifyError: 'no admin recipients', notifyAttempts: 1, notifyLastAttempt: nowMs }).where(eq(inquiry.id, id))
+    } else {
+      try {
+        const emailId = await sendInquiryNotification(env.RESEND_API_KEY || null, env.EMAIL_FROM || `${SITE_NAME} <${BRAND_CONTACT.email}>`, admins, {
+          inquiry: row,
+          fileUrl: logoKey ? `${new URL(env.BETTER_AUTH_URL).origin}/api/inquiry-logo/${id}` : null,
+          origin: new URL(env.BETTER_AUTH_URL).origin,
+        }, { idempotencyKey: `inquiry-notify:${id}` })
+        await db.update(inquiry).set({ notifyStatus: 'sent', notifyEmailId: emailId, notifyAttempts: 1, notifyLastAttempt: nowMs }).where(eq(inquiry.id, id))
+      } catch (err) {
+        console.error('[inquiry] admin notification failed', err)
+        await db.update(inquiry).set({ notifyStatus: 'failed', notifyError: err instanceof Error ? err.message.slice(0, 500) : String(err).slice(0, 500), notifyAttempts: 1, notifyLastAttempt: nowMs }).where(eq(inquiry.id, id))
+      }
     }
 
     // Best-effort ack to the submitter — reassurance cuts lead drop-off; a mail

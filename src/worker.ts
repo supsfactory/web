@@ -18,7 +18,7 @@ import { assertEnvOnce } from '@/lib/env-validate'
 import { withMarketingCache, withStaticCache, isEdgeCacheable } from '@/lib/cache-headers'
 import { gatePath } from '@/features/seo/edge-gate'
 import { geoLocaleRedirect } from '@/features/i18n/geo-locale'
-import { SITE_URL } from '@/config/site'
+import { SITE_URL, SITE_NAME } from '@/config/site'
 import { createDb } from '@/db/client'
 import { runCleanup } from '@/features/maintenance/cleanup'
 
@@ -141,6 +141,26 @@ const handler = {
       } catch (err) {
         console.error('[cron] seo automation failed', err instanceof Error ? err.message : err)
       }
+    }
+    // Inquiry notification retry (afarer resend-failed-inquiries parity): D1-
+    // tracked delivery status + exponential backoff, so a Resend outage never
+    // silently drops a lead notification. Cheap no-op on every cron tick.
+    try {
+      const admins = (env.ADMIN_EMAILS || '').split(',').map((e) => e.trim()).filter(Boolean)
+      if (env.RESEND_API_KEY && admins.length > 0) {
+        const { retryFailedInquiryNotifications } = await import('@/features/inquiry/notify-retry')
+        const { BRAND_CONTACT } = await import('@/config/branding')
+        const result = await retryFailedInquiryNotifications(createDb(env.DB), {
+          apiKey: env.RESEND_API_KEY,
+          from: env.EMAIL_FROM || `${SITE_NAME} <${BRAND_CONTACT.email}>`,
+          admins,
+          origin: new URL(env.BETTER_AUTH_URL).origin,
+          now,
+        })
+        if (result.attempted > 0) console.log('[cron] inquiry notify retry', result)
+      }
+    } catch (err) {
+      console.error('[cron] inquiry notify retry failed', err instanceof Error ? err.message : err)
     }
     await warmEdgeCache(env, _ctx)
   },

@@ -126,6 +126,8 @@ export const roProduct = {
     inquiryStatus: 'Stare', inquirySubmitted: 'Trimis', searchInquiries: 'Căutați companie, e-mail sau cerințe',
     inquiryContact: 'Contact', inquiryBudget: 'Buget', inquiryTargetMarket: 'Piață țintă', inquiryConsent: 'Consimțământ privind confidențialitatea',
     scoreTitle: 'Motivul acestui nivel',
+    inquiryNotifyTitle: "Notificare admin", inquiryNotifySent: "Trimis", inquiryNotifyFailed: "Eșuat", inquiryNotifyPending: "În așteptare",
+    inquiryNotifyResend: "Retrimite e-mailul", inquiryNotifyResendFailed: "Retrimiterea a eșuat — încearcă mai târziu",
     score: {
       corporateMail: 'E-mail corporativ', freeMail: 'Adresă de e-mail gratuită', companySet: 'Denumirea companiei',
       businessType: 'Tip de activitate cu intenție ridicată', quantity: 'Cantitatea comandată', annualVolume: 'Volum anual declarat',

@@ -34,8 +34,17 @@ export const inquiry = sqliteTable('inquiry', {
   requirements: text('requirements').notNull().default(''),
   logoKey: text('logo_key'),                                       // R2 object key (inquiry-files/... or legacy inquiry-logos/...)
   status: text('status').notNull().default('new'),                 // InquiryStatus
+  // Admin-notification delivery tracking (afarer resend-failed-inquiries parity):
+  // status/attempts/last_error columns + a cron retry with backoff, so a Resend
+  // outage never silently drops a lead notification.
+  notifyStatus: text('notify_status').notNull().default('pending'), // 'pending' | 'sent' | 'failed'
+  notifyEmailId: text('notify_email_id'),                           // Resend email id of the last accepted send
+  notifyAttempts: integer('notify_attempts').notNull().default(0),
+  notifyError: text('notify_error'),                                // last failure reason (truncated)
+  notifyLastAttempt: integer('notify_last_attempt'),                // ms epoch of the last send attempt
   locale: text('locale').notNull(),
   createdAt: integer('created_at', { mode: 'timestamp_ms' }).notNull(),
 })
 
 export type Inquiry = typeof inquiry.$inferSelect
+export type InquiryInsert = typeof inquiry.$inferInsert

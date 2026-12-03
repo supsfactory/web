@@ -126,6 +126,8 @@ export const plProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Wysłano', searchInquiries: 'Szukaj firmy, adresu e-mail lub wymagań',
     inquiryContact: 'Kontakt', inquiryBudget: 'Budżet', inquiryTargetMarket: 'Rynek docelowy', inquiryConsent: 'Zgoda na prywatność',
     scoreTitle: 'Dlaczego ta punktacja',
+    inquiryNotifyTitle: "Powiadomienie administratora", inquiryNotifySent: "Dostarczono", inquiryNotifyFailed: "Nie udało się", inquiryNotifyPending: "Oczekuje",
+    inquiryNotifyResend: "Wyślij e-mail ponownie", inquiryNotifyResendFailed: "Ponowne wysłanie nie powiodło się — spróbuj później",
     score: {
       corporateMail: 'E-mail firmowy', freeMail: 'Bezpłatny adres e-mail', companySet: 'Nazwa firmy',
       businessType: 'Rodzaj działalności o wysokim zaangażowaniu', quantity: 'Ilość zamówienia', annualVolume: 'Podany wolumen roczny',

@@ -126,6 +126,8 @@ export const frProduct = {
     inquiryStatus: 'Statut', inquirySubmitted: 'Soumis', searchInquiries: 'Rechercher entreprise, e-mail ou exigences',
     inquiryContact: 'Contact', inquiryBudget: 'Budget', inquiryTargetMarket: 'Marché cible', inquiryConsent: 'Consentement RGPD',
     scoreTitle: 'Pourquoi ce niveau',
+    inquiryNotifyTitle: "Notification admin", inquiryNotifySent: "Envoyé", inquiryNotifyFailed: "Échec", inquiryNotifyPending: "En attente",
+    inquiryNotifyResend: "Renvoyer l’e-mail", inquiryNotifyResendFailed: "Échec du renvoi — réessayez plus tard",
     score: {
       corporateMail: 'E-mail professionnel', freeMail: 'Adresse e-mail grand public', companySet: 'Nom d\'entreprise',
       businessType: 'Type d\'activité à forte intention', quantity: 'Quantité commandée', annualVolume: 'Volume annuel déclaré',

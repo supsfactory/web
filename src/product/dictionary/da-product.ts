@@ -126,6 +126,8 @@ export const daProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Indsendt', searchInquiries: 'Søg virksomhed, e-mail eller krav',
     inquiryContact: 'Kontakt', inquiryBudget: 'Budget', inquiryTargetMarket: 'Målmarked', inquiryConsent: 'Samtykke til privatliv',
     scoreTitle: 'Hvorfor dette niveau',
+    inquiryNotifyTitle: "Adminnotifikation", inquiryNotifySent: "Leveret", inquiryNotifyFailed: "Mislykkedes", inquiryNotifyPending: "Afventer",
+    inquiryNotifyResend: "Send e-mail igen", inquiryNotifyResendFailed: "Kunne ikke sende igen — prøv senere",
     score: {
       corporateMail: 'Virksomhedsmail', freeMail: 'Gratis-mailadresse', companySet: 'Virksomhedsnavn',
       businessType: 'Erhvervstype med høj købsintention', quantity: 'Ordreantal', annualVolume: 'Årsvolumen angivet',

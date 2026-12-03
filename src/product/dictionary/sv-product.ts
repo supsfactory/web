@@ -126,6 +126,8 @@ export const svProduct = {
     inquiryStatus: 'Status', inquirySubmitted: 'Inskickad', searchInquiries: 'Sök företag, e-post eller krav',
     inquiryContact: 'Kontakt', inquiryBudget: 'Budget', inquiryTargetMarket: 'Målmarknad', inquiryConsent: 'Sekretessamtycke',
     scoreTitle: 'Varför den här tier:n',
+    inquiryNotifyTitle: "Adminavisering", inquiryNotifySent: "Levererad", inquiryNotifyFailed: "Misslyckades", inquiryNotifyPending: "Väntar",
+    inquiryNotifyResend: "Skicka e-post igen", inquiryNotifyResendFailed: "Kunde inte skicka igen — försök senare",
     score: {
       corporateMail: 'Företagsmejl', freeMail: 'Gratis-mejladress', companySet: 'Företagsnamn',
       businessType: 'Affärstyp med hög avsikt', quantity: 'Orderkvantitet', annualVolume: 'Årsvolym angiven',

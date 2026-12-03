@@ -126,6 +126,8 @@ export const csProduct = {
     inquiryStatus: 'Stav', inquirySubmitted: 'Odesláno', searchInquiries: 'Hledat podle společnosti, e-mailu nebo požadavků',
     inquiryContact: 'Kontakt', inquiryBudget: 'Rozpočet', inquiryTargetMarket: 'Cílový trh', inquiryConsent: 'Souhlas se zásadami ochrany soukromí',
     scoreTitle: 'Proč toto skóre',
+    inquiryNotifyTitle: "Oznámení administrátorovi", inquiryNotifySent: "Doručeno", inquiryNotifyFailed: "Neúspěšné", inquiryNotifyPending: "Čeká",
+    inquiryNotifyResend: "Odeslat e-mail znovu", inquiryNotifyResendFailed: "Opětovné odeslání se nezdařilo — zkuste to později",
     score: {
       corporateMail: 'Firemní e-mail', freeMail: 'Běžná e-mailová schránka', companySet: 'Název společnosti',
       businessType: 'Typ podnikání s vysokým nákupním potenciálem', quantity: 'Objem objednávky', annualVolume: 'Uvedený roční objem',
