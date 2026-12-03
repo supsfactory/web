@@ -17,6 +17,7 @@ import { runWithNonce, getNonce } from '@/lib/csp'
 import { assertEnvOnce } from '@/lib/env-validate'
 import { withMarketingCache, withStaticCache, isEdgeCacheable } from '@/lib/cache-headers'
 import { gatePath } from '@/features/seo/edge-gate'
+import { geoLocaleRedirect } from '@/features/i18n/geo-locale'
 import { SITE_URL } from '@/config/site'
 import { createDb } from '@/db/client'
 import { runCleanup } from '@/features/maintenance/cleanup'
@@ -25,29 +26,74 @@ const fetchHandler = (
   entry as { fetch: (request: Request, env: Cloudflare.Env, ctx: ExecutionContext) => Promise<Response> }
 ).fetch
 
+/** Visitor-specific locale redirect — 302 (re-negotiable), never cached:
+ *  the Cache API keys on URL only, so a per-geo response must not enter it. */
+function geoResponse(location: string): Response {
+  return new Response(null, { status: 302, headers: { location, 'cache-control': 'private, no-store' } })
+}
+
+/** Cloudflare geo country of the request (ISO 3166-1 alpha-2), or null for
+ *  internal/constructed requests that carry no `cf` object. */
+function geoCountry(request: Request): string | null {
+  const cf = (request as { cf?: { country?: unknown } }).cf
+  return typeof cf?.country === 'string' && cf.country ? cf.country : null
+}
+
 const handler = {
   async fetch(request: Request, env: Cloudflare.Env, ctx: ExecutionContext): Promise<Response> {
     await assertEnvOnce()
+    const url = new URL(request.url)
+
+    // www → apex 301 (single hop, before anything else): the canonical origin
+    // is SITE_URL; the www hostname only exists as a DNS/redirect shard, so it
+    // must never hit the app (cache keys, cookies and canonicals are per-host).
+    if (url.hostname === `www.${new URL(SITE_URL).hostname}`) {
+      return new Response(null, {
+        status: 301,
+        headers: { location: `${SITE_URL}${url.pathname}${url.search}`, 'cache-control': 'public, max-age=86400' },
+      })
+    }
+
     // Edge cache first: Cloudflare does not cache Worker responses by itself,
     // so every request would otherwise hit the worker (cold TTFB 2-6s). The
     // Cache API keyed on URL absorbs repeat marketing content and static
     // assets; TTL follows the Cache-Control max-age set below.
+    //
+    // The cache lookup sits AFTER the URL gate and geo negotiation below —
+    // both are pure/cheap, and the Cache API keys on URL only, so a cached
+    // English page must not shadow the visitor-specific locale redirect.
+
+    // Edge URL policy: 301 merges, 410 for removed template pages, and
+    // trailing-slash normalisation — before any route/API handler runs.
+    // Cache-Control: max-age=3600 (not longer) so redirects stay easy to amend.
+    const gate = gatePath(url.pathname)
+    if (gate.action === 'gone') {
+      return new Response('Gone', { status: 410, headers: { 'cache-control': 'max-age=3600' } })
+    }
+    if (gate.action === 'redirect') {
+      return new Response(null, { status: 301, headers: { location: gate.to, 'cache-control': 'max-age=3600' } })
+    }
+    if (gate.action === 'slash') {
+      // Trailing-slash normalisation and the geo negotiation compose into a
+      // single hop when both apply (/about/ + German visitor → /de/about).
+      const geoSlash = geoLocaleRedirect(gate.to, geoCountry(request), request.method)
+      if (geoSlash) return geoResponse(geoSlash + url.search)
+      return new Response(null, { status: 301, headers: { location: gate.to, 'cache-control': 'max-age=3600' } })
+    }
+
+    // Geo-IP locale negotiation (afarer-parity): bare bilingual marketing
+    // paths 302 to the visitor's locale when their geo country maps to an
+    // active one. 302 + private/no-store: visitor-specific and never cached
+    // (the Cache API keys on URL only and would poison other visitors).
+    const geo = geoLocaleRedirect(url.pathname, geoCountry(request), request.method)
+    if (geo) return geoResponse(geo + url.search)
+
     const cache = (caches as unknown as { default: Cache }).default
     const cached = await cache.match(request)
     // Cached responses already carry their own security headers (incl. the
     // CSP nonce used by their inline scripts) — return them verbatim.
     if (cached) return cached
 
-    // Edge URL policy first: 301 merges, 410 for removed template pages, and
-    // trailing-slash normalisation — before any route/API handler runs.
-    // Cache-Control: max-age=3600 (not longer) so redirects stay easy to amend.
-    const gate = gatePath(new URL(request.url).pathname)
-    if (gate.action === 'redirect' || gate.action === 'slash') {
-      return new Response(null, { status: 301, headers: { location: gate.to, 'cache-control': 'max-age=3600' } })
-    }
-    if (gate.action === 'gone') {
-      return new Response('Gone', { status: 410, headers: { 'cache-control': 'max-age=3600' } })
-    }
     // The nonce scope must wrap BOTH the SSR render (script tags read it) and
     // header construction (CSP references it) — ALS makes that request-scoped.
     return runWithNonce(async () => {
@@ -83,6 +129,17 @@ const handler = {
         }
       } else {
         console.log('[cron] ai index rebuild skipped (no AI/Vectorize bindings)')
+      }
+      // SEO/GEO automation (afarer automation-worker parity): re-audit the
+      // live machine surfaces (llms.txt / entity.json / sitemaps / robots AI
+      // policy / RSS / search index), score GEO readiness and persist the
+      // report for /api/seo-report. Never fatal to the maintenance window.
+      try {
+        const { runSeoAutomation } = await import('@/features/seo/automation/seo-automation.server')
+        const report = await runSeoAutomation(env.CACHE, new URL(env.BETTER_AUTH_URL).origin)
+        console.log('[cron] seo automation', report.score, `${report.checks.filter((c) => c.ok).length}/${report.checks.length} checks`)
+      } catch (err) {
+        console.error('[cron] seo automation failed', err instanceof Error ? err.message : err)
       }
     }
     await warmEdgeCache(env, _ctx)
