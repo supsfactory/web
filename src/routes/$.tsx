@@ -1,7 +1,7 @@
 import { createFileRoute, redirect, ErrorComponent } from '@tanstack/react-router'
 import { OG_IMAGE, localeHead } from '@/features/seo/seo'
 import { isLocale, defaultLocale, localizePath, type Locale } from '@/features/i18n/locale'
-import { OG_LOCALE, ACTIVE_LOCALES } from '@/config/locales'
+import { OG_LOCALE, ACTIVE_LOCALES, HREFLANG } from '@/config/locales'
 import { SITE_NAME } from '@/config/site'
 import { ContentCatchAll } from '@/features/content/catchall'
 import { ensureContentProjection } from '@/features/content/content-projection'
@@ -61,7 +61,7 @@ export const Route = createFileRoute('/$')({
     // Translated /es/* pages get a real Spanish head (canonical �?/es, es_ES
     // OG locale, hreflang alternates) and are indexable.
     if (loaderData.localized && translated) {
-      return localeHead({ origin, locale, path, title, description, image: absImage })
+      return localeHead({ origin, locale, path, title, description, image: absImage, alternateLocales: ['en', ...loaderData.translatedLocales] })
     }
     const meta: Record<string, string>[] = [
       { title },
@@ -93,28 +93,18 @@ export const Route = createFileRoute('/$')({
     if (loaderData.localized) {
       meta.push({ name: 'robots', content: 'noindex, follow' })
     }
-// en twin of a page with a real /es or /fr translation: emit the sibling
-    // alternates so hreflang is bidirectional (sitemap cross-links them, and
-    // the page head must mirror it — Google requires the return tag on both
-    // sides).
-    const hasLocTwin = !loaderData.localized && (loaderData.esTranslated || loaderData.frTranslated || loaderData.deTranslated || loaderData.itTranslated)
+// en twin of a page with real translations: emit the sibling alternates so
+    // hreflang is bidirectional (sitemap cross-links them, and the page head
+    // must mirror it — Google requires the return tag on both sides).
+    const hasLocTwin = !loaderData.localized && loaderData.translatedLocales.length > 0
     const links: Record<string, string>[] = [{ rel: 'canonical', href: canonical }]
     if (hasLocTwin) {
       // `hrefLang`, not `hreflang`: TanStack spreads these onto a React <link>,
       // and React only accepts the camelCase prop for a known DOM attribute.
       links.push({ rel: 'alternate', hrefLang: 'en-US', href: canonical })
       links.push({ rel: 'alternate', hrefLang: 'x-default', href: canonical })
-      if (loaderData.esTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'es-ES', href: `${origin}${localizePath('es', loaderData.path)}` })
-      }
-      if (loaderData.frTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'fr-FR', href: `${origin}${localizePath('fr', loaderData.path)}` })
-      }
-      if (loaderData.deTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'de-DE', href: `${origin}${localizePath('de', loaderData.path)}` })
-      }
-      if (loaderData.itTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'it-IT', href: `${origin}${localizePath('it', loaderData.path)}` })
+      for (const l of loaderData.translatedLocales) {
+        links.push({ rel: 'alternate', hrefLang: HREFLANG[l], href: `${origin}${localizePath(l, loaderData.path)}` })
       }
     }
     return { meta, links }

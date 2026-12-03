@@ -1,6 +1,6 @@
 import { test, expect } from 'vitest'
 import { buildRobots, buildSitemap, buildLocaleSitemap, buildSitemapIndex, localeHead } from '@/features/seo/seo'
-import { localizePath } from '@/features/i18n/locale'
+import { localizePath, type Locale } from '@/features/i18n/locale'
 
 const origin = 'https://app.example.com'
 
@@ -114,4 +114,16 @@ test('localeHead: canonical + hreflang alternates + og', () => {
   expect(head.links.some((l) => l.hrefLang === 'x-default')).toBe(true)
   expect(head.meta.some((m) => m.title === 'T')).toBe(true)
   expect(head.meta.some((m) => m.property === 'og:url' && m.content === `${origin}/es/products`)).toBe(true)
+})
+
+test('localeHead: alternateLocales restricts the hreflang set (content pages never over-claim)', () => {
+  // Content pages ship 17 locales (no ar); translated twins must mirror the
+  // real translation set instead of the full 18-locale template grid.
+  const alternateLocales: Locale[] = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'tr', 'ro', 'hu']
+  const head = localeHead({ origin, locale: 'es', path: '/fishing', title: 'T', description: 'D', alternateLocales })
+  const alternates = head.links.filter((l) => l.rel === 'alternate' && l.hrefLang !== 'x-default')
+  expect(alternates).toHaveLength(alternateLocales.length)
+  expect(head.links.some((l) => l.hrefLang === 'ar-SA')).toBe(false)
+  expect(head.links.some((l) => l.hrefLang === 'hu-HU' && l.href === `${origin}/hu/fishing`)).toBe(true)
+  expect(head.links.some((l) => l.hrefLang === 'x-default' && l.href === `${origin}/fishing`)).toBe(true)
 })

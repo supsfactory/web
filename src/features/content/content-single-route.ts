@@ -1,7 +1,7 @@
 import { ErrorComponent } from '@tanstack/react-router'
 import { OG_IMAGE } from '@/features/seo/seo'
 import { SITE_NAME } from '@/config/site'
-import { OG_LOCALE } from '@/config/locales'
+import { OG_LOCALE, HREFLANG, localizePath } from '@/config/locales'
 import { ensureContentProjection } from './content-projection'
 import type { CatchAllData } from './catchall'
 
@@ -30,17 +30,8 @@ export function contentSingleRoute(path: string) {
       const links: { rel: string; href: string; hrefLang?: string }[] = [{ rel: 'canonical', href: canonical }]
       links.push({ rel: 'alternate', hrefLang: 'en-US', href: canonical })
       links.push({ rel: 'alternate', hrefLang: 'x-default', href: canonical })
-      if (loaderData.esTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'es-ES', href: `${origin}/es${path}` })
-      }
-      if (loaderData.frTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'fr-FR', href: `${origin}/fr${path}` })
-      }
-      if (loaderData.deTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'de-DE', href: `${origin}/de${path}` })
-      }
-      if (loaderData.itTranslated) {
-        links.push({ rel: 'alternate', hrefLang: 'it-IT', href: `${origin}/it${path}` })
+      for (const l of loaderData.translatedLocales) {
+        links.push({ rel: 'alternate', hrefLang: HREFLANG[l], href: `${origin}${localizePath(l, path)}` })
       }
       return {
         meta: [
@@ -51,10 +42,7 @@ export function contentSingleRoute(path: string) {
           { property: 'og:description', content: description },
           { property: 'og:url', content: canonical },
           { property: 'og:locale', content: OG_LOCALE.en },
-          { property: 'og:locale:alternate', content: OG_LOCALE.es },
-          ...(loaderData.frTranslated ? [{ property: 'og:locale:alternate', content: OG_LOCALE.fr }] : []),
-          ...(loaderData.deTranslated ? [{ property: 'og:locale:alternate', content: OG_LOCALE.de }] : []),
-          ...(loaderData.itTranslated ? [{ property: 'og:locale:alternate', content: OG_LOCALE.it }] : []),
+          ...loaderData.translatedLocales.map((l) => ({ property: 'og:locale:alternate', content: OG_LOCALE[l] })),
           { property: 'og:type', content: loaderData.kind === 'post' || loaderData.kind === 'article' ? 'article' : 'website' },
           { property: 'og:image', content: absImage },
           { property: 'og:image:width', content: '1200' },

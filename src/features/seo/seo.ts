@@ -265,12 +265,17 @@ export function localeHead(input: {
   ogTitle?: string
   ogType?: string
   image?: string
+  /** Restrict the hreflang alternate set to these locales (en included).
+   *  Defaults to all active locales — pass the page's real translation set
+   *  for content pages so we never over-claim nonexistent variants. */
+  alternateLocales?: readonly Locale[]
 }): { meta: HeadMeta[]; links: HeadLink[] } {
   const { origin, locale, path, title, description, ogTitle } = input
   const image = input.image ?? OG_IMAGE
   const canonical = `${origin}${localizePath(locale, path)}`
+  const hreflangLocales = input.alternateLocales ?? locales
   const links: HeadLink[] = [{ rel: 'canonical', href: canonical }]
-  for (const l of locales) {
+  for (const l of hreflangLocales) {
     links.push({ rel: 'alternate', hrefLang: HREFLANG[l], href: `${origin}${localizePath(l, path)}` })
   }
   links.push({

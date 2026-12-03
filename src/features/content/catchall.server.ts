@@ -10,7 +10,7 @@
 
 import { OG_IMAGE } from '@/features/seo/seo'
 import { SITE_NAME } from '@/config/site'
-import { defaultLocale, getDictionary, translate, type Locale } from '@/features/i18n/locale'
+import { defaultLocale, getDictionary, locales, translate, type Locale } from '@/features/i18n/locale'
 import {
   getContentPage,
   getContentProduct,
@@ -139,10 +139,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
     path === '/research' ||
     path === '/evidence/case-studies'
   const translated = locale !== 'en' && hasContent(locale)
-  const esTranslated = hasContent('es')
-  const frTranslated = hasContent('fr')
-  const deTranslated = hasContent('de')
-  const itTranslated = hasContent('it')
+  const translatedLocales = locales.filter((l) => l !== 'en' && hasContent(l))
   const page = getContentPage(path, locale)
   if (page) {
     return {
@@ -150,10 +147,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
       path: page.path,
       locale,
       translated,
-      esTranslated,
-      frTranslated,
-      deTranslated,
-      itTranslated,
+      translatedLocales,
       slug: page.slug,
       title: brandify(page.meta?.title ?? `${page.label} — ${SITE_NAME}`),
       description: brandify(page.meta?.description ?? ''),
@@ -170,10 +164,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
         path,
         locale,
         translated,
-        esTranslated,
-        frTranslated,
-        deTranslated,
-        itTranslated,
+        translatedLocales,
         product,
         title: brandify(product.metadata?.title ?? `${product.title} — ${SITE_NAME}`),
         description: brandify(product.metadata?.description ?? product.description ?? product.summary ?? ''),
@@ -192,10 +183,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
         path,
         locale,
         translated,
-        esTranslated,
-        frTranslated,
-        deTranslated,
-        itTranslated,
+        translatedLocales,
         post,
         title: brandify(post.metadata?.title ?? `${post.title} — ${SITE_NAME}`),
         description: brandify(post.metadata?.description ?? post.excerpt ?? ''),
@@ -214,10 +202,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
         path,
         locale,
         translated,
-        esTranslated,
-        frTranslated,
-        deTranslated,
-        itTranslated,
+        translatedLocales,
         slug: article.slug,
         title: brandify(`${article.title} — ${SITE_NAME}`),
         description: brandify(article.description ?? article.summary ?? ''),
@@ -235,10 +220,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
         path,
         locale,
         translated,
-        esTranslated,
-        frTranslated,
-        deTranslated,
-        itTranslated,
+        translatedLocales,
         slug: c.slug,
         title: brandify(`${c.title} — ${SITE_NAME}`),
         description: brandify(c.description ?? c.summary ?? ''),
@@ -255,10 +237,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
       path,
       locale,
       translated,
-      esTranslated,
-      frTranslated,
-      deTranslated,
-      itTranslated,
+      translatedLocales,
       origin: '',
       title: translate(d, 'content.seo.casesTitle', { siteName: SITE_NAME }),
       description: translate(d, 'content.seo.casesDesc'),
@@ -272,10 +251,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
       path,
       locale,
       translated,
-      esTranslated,
-      frTranslated,
-      deTranslated,
-      itTranslated,
+      translatedLocales,
       origin: '',
       title: translate(d, 'content.seo.researchTitle', { siteName: SITE_NAME }),
       description: translate(d, 'content.seo.researchDesc'),
@@ -290,10 +266,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
         path,
         locale,
         translated,
-        esTranslated,
-        frTranslated,
-        deTranslated,
-        itTranslated,
+        translatedLocales,
         slug: guide.slug,
         title: brandify(`${guide.title} — ${SITE_NAME}`),
         description: brandify(guide.intro[0] ?? ''),
@@ -310,10 +283,7 @@ export function resolveCatchAll(path: string, locale: Locale = defaultLocale): C
         path,
         locale,
         translated,
-        esTranslated,
-        frTranslated,
-        deTranslated,
-        itTranslated,
+        translatedLocales,
         origin: '',
         title: translate(d, 'content.seo.faqTitle', { siteName: SITE_NAME }),
         description: translate(d, 'content.seo.faqDesc'),

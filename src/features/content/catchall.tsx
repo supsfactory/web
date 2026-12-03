@@ -112,14 +112,9 @@ export type CatchAllData = {
   locale: Locale
   /** True when a real locale variant is rendered (vs an English duplicate). */
   translated: boolean
-  /** True when a real Spanish variant exists for this path. */
-  esTranslated: boolean
-  /** True when a real French variant exists for this path. */
-  frTranslated: boolean
-  /** True when a real German variant exists for this path. */
-  deTranslated: boolean
-  /** True when a real Italian variant exists for this path. */
-  itTranslated: boolean
+  /** Every locale with a real translation of this path (en excluded) —
+   *  hreflang alternate sets are built from this list. */
+  translatedLocales: Locale[]
   /** Server-resolved widget index payloads for the page's sections. */
   index: AferIndexData
 } & (
