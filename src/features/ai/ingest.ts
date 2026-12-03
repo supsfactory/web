@@ -64,13 +64,22 @@ export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; 
   const { buildChunks } = await import('./corpus')
   try {
   const stats: { locale: Locale; chunks: number }[] = []
-  let embeddedTokens = 0
   for (const locale of locales) {
     const chunks = buildChunks(locale)
     for (let i = 0; i < chunks.length; i += EMBED_BATCH) {
       const batch = chunks.slice(i, i + EMBED_BATCH)
       const vectors = await embedBatch(env, batch)
-      embeddedTokens += batch.reduce((sum, c) => sum + estimateTokens(c.text), 0)
+      // Record each batch's embed spend in the shared daily ledger as it
+      // happens: when the run is aborted mid-flight (e.g. the CI reindex
+      // HTTP request times out and cancels the worker), the neurons already
+      // burned still count, so a retry's budget guard skips instead of
+      // re-spending the same budget.
+      if (env.CACHE) {
+        await recordNeuronUsage(
+          env.CACHE,
+          estimateNeurons(EMBED_MODEL, batch.reduce((sum, c) => sum + estimateTokens(c.text), 0)),
+        )
+      }
       const payload = batch.map((c, j) => ({
         id: c.id,
         values: vectors[j],
@@ -93,11 +102,6 @@ export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; 
       }
     }
     stats.push({ locale, chunks: chunks.length })
-  }
-  // Record the actual embed spend in the shared daily ledger so mid-day
-  // queries (and any later reindex guard check) see the true remaining budget.
-  if (env.CACHE && embeddedTokens > 0) {
-    await recordNeuronUsage(env.CACHE, estimateNeurons(EMBED_MODEL, embeddedTokens))
   }
   return stats
   } catch (err) {
