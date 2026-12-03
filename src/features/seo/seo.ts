@@ -86,6 +86,7 @@ export const PUBLIC_PATHS: PublicPathEntry[] = [
   { path: '/warranty', lastmod: '2026-08-20' },
   { path: '/what-is-sup', lastmod: '2026-08-20' },
   { path: '/new-brand-trial-order', lastmod: '2026-08-20' },
+  { path: '/knowledge-graph', lastmod: '2026-12-03' },
   { path: ENTITY_PAGE_PATH, lastmod: '2026-06-30' },
 ]
 

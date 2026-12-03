@@ -70,7 +70,6 @@ export const LEGACY_REDIRECTS: Record<string, string> = {
   '/design-powerhouse': '/technology',
   '/engineering-perfection': '/randdcenter',
   '/engineering-team': '/randdcenter',
-  '/knowledge-graph': '/knowledge',
   '/ai-answer-center': '/faq',
   '/learn/inflatable-boat': '/knowledge',
   '/learn/materials': '/knowledge',

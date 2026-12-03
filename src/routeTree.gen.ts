@@ -83,6 +83,7 @@ import { Route as Char123LocaleChar125SolutionsRouteImport } from './routes/{-$l
 import { Route as Char123LocaleChar125SearchRouteImport } from './routes/{-$locale}/search'
 import { Route as Char123LocaleChar125PrivateLabelSupRouteImport } from './routes/{-$locale}/private-label-sup'
 import { Route as Char123LocaleChar125PrivacyRouteImport } from './routes/{-$locale}/privacy'
+import { Route as Char123LocaleChar125KnowledgeGraphRouteImport } from './routes/{-$locale}/knowledge-graph'
 import { Route as Char123LocaleChar125HowItWorksRouteImport } from './routes/{-$locale}/how-it-works'
 import { Route as Char123LocaleChar125GalleryRouteImport } from './routes/{-$locale}/gallery'
 import { Route as Char123LocaleChar125CustomizerRouteImport } from './routes/{-$locale}/customizer'
@@ -555,6 +556,12 @@ const Char123LocaleChar125PrivacyRoute =
     path: '/privacy',
     getParentRoute: () => Char123LocaleChar125RouteRoute,
   } as any)
+const Char123LocaleChar125KnowledgeGraphRoute =
+  Char123LocaleChar125KnowledgeGraphRouteImport.update({
+    id: '/knowledge-graph',
+    path: '/knowledge-graph',
+    getParentRoute: () => Char123LocaleChar125RouteRoute,
+  } as any)
 const Char123LocaleChar125HowItWorksRoute =
   Char123LocaleChar125HowItWorksRouteImport.update({
     id: '/how-it-works',
@@ -913,6 +920,7 @@ export interface FileRoutesByFullPath {
   '/{-$locale}/customizer': typeof Char123LocaleChar125CustomizerRoute
   '/{-$locale}/gallery': typeof Char123LocaleChar125GalleryRoute
   '/{-$locale}/how-it-works': typeof Char123LocaleChar125HowItWorksRoute
+  '/{-$locale}/knowledge-graph': typeof Char123LocaleChar125KnowledgeGraphRoute
   '/{-$locale}/privacy': typeof Char123LocaleChar125PrivacyRoute
   '/{-$locale}/private-label-sup': typeof Char123LocaleChar125PrivateLabelSupRoute
   '/{-$locale}/search': typeof Char123LocaleChar125SearchRoute
@@ -1034,6 +1042,7 @@ export interface FileRoutesByTo {
   '/{-$locale}/customizer': typeof Char123LocaleChar125CustomizerRoute
   '/{-$locale}/gallery': typeof Char123LocaleChar125GalleryRoute
   '/{-$locale}/how-it-works': typeof Char123LocaleChar125HowItWorksRoute
+  '/{-$locale}/knowledge-graph': typeof Char123LocaleChar125KnowledgeGraphRoute
   '/{-$locale}/privacy': typeof Char123LocaleChar125PrivacyRoute
   '/{-$locale}/private-label-sup': typeof Char123LocaleChar125PrivateLabelSupRoute
   '/{-$locale}/search': typeof Char123LocaleChar125SearchRoute
@@ -1157,6 +1166,7 @@ export interface FileRoutesById {
   '/{-$locale}/customizer': typeof Char123LocaleChar125CustomizerRoute
   '/{-$locale}/gallery': typeof Char123LocaleChar125GalleryRoute
   '/{-$locale}/how-it-works': typeof Char123LocaleChar125HowItWorksRoute
+  '/{-$locale}/knowledge-graph': typeof Char123LocaleChar125KnowledgeGraphRoute
   '/{-$locale}/privacy': typeof Char123LocaleChar125PrivacyRoute
   '/{-$locale}/private-label-sup': typeof Char123LocaleChar125PrivateLabelSupRoute
   '/{-$locale}/search': typeof Char123LocaleChar125SearchRoute
@@ -1282,6 +1292,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/customizer'
     | '/{-$locale}/gallery'
     | '/{-$locale}/how-it-works'
+    | '/{-$locale}/knowledge-graph'
     | '/{-$locale}/privacy'
     | '/{-$locale}/private-label-sup'
     | '/{-$locale}/search'
@@ -1403,6 +1414,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/customizer'
     | '/{-$locale}/gallery'
     | '/{-$locale}/how-it-works'
+    | '/{-$locale}/knowledge-graph'
     | '/{-$locale}/privacy'
     | '/{-$locale}/private-label-sup'
     | '/{-$locale}/search'
@@ -1525,6 +1537,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/customizer'
     | '/{-$locale}/gallery'
     | '/{-$locale}/how-it-works'
+    | '/{-$locale}/knowledge-graph'
     | '/{-$locale}/privacy'
     | '/{-$locale}/private-label-sup'
     | '/{-$locale}/search'
@@ -2166,6 +2179,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char123LocaleChar125PrivacyRouteImport
       parentRoute: typeof Char123LocaleChar125RouteRoute
     }
+    '/{-$locale}/knowledge-graph': {
+      id: '/{-$locale}/knowledge-graph'
+      path: '/knowledge-graph'
+      fullPath: '/{-$locale}/knowledge-graph'
+      preLoaderRoute: typeof Char123LocaleChar125KnowledgeGraphRouteImport
+      parentRoute: typeof Char123LocaleChar125RouteRoute
+    }
     '/{-$locale}/how-it-works': {
       id: '/{-$locale}/how-it-works'
       path: '/how-it-works'
@@ -2562,6 +2582,7 @@ interface Char123LocaleChar125RouteRouteChildren {
   Char123LocaleChar125CustomizerRoute: typeof Char123LocaleChar125CustomizerRoute
   Char123LocaleChar125GalleryRoute: typeof Char123LocaleChar125GalleryRoute
   Char123LocaleChar125HowItWorksRoute: typeof Char123LocaleChar125HowItWorksRoute
+  Char123LocaleChar125KnowledgeGraphRoute: typeof Char123LocaleChar125KnowledgeGraphRoute
   Char123LocaleChar125PrivacyRoute: typeof Char123LocaleChar125PrivacyRoute
   Char123LocaleChar125PrivateLabelSupRoute: typeof Char123LocaleChar125PrivateLabelSupRoute
   Char123LocaleChar125SearchRoute: typeof Char123LocaleChar125SearchRoute
@@ -2604,6 +2625,8 @@ const Char123LocaleChar125RouteRouteChildren: Char123LocaleChar125RouteRouteChil
     Char123LocaleChar125CustomizerRoute: Char123LocaleChar125CustomizerRoute,
     Char123LocaleChar125GalleryRoute: Char123LocaleChar125GalleryRoute,
     Char123LocaleChar125HowItWorksRoute: Char123LocaleChar125HowItWorksRoute,
+    Char123LocaleChar125KnowledgeGraphRoute:
+      Char123LocaleChar125KnowledgeGraphRoute,
     Char123LocaleChar125PrivacyRoute: Char123LocaleChar125PrivacyRoute,
     Char123LocaleChar125PrivateLabelSupRoute:
       Char123LocaleChar125PrivateLabelSupRoute,

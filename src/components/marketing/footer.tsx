@@ -108,6 +108,7 @@ export function Footer() {
           <a className="foot-link" href={fl('/what-is-sup')}>{t('sup.footer.whatIsSup')}</a>
           <a className="foot-link" href={fl('/size-guide')}>{t('sup.nav.resourcesDropdown.sizeGuide')}</a>
           <a className="foot-link" href={fl('/news')}>{t('sup.footer.news')}</a>
+          <a className="foot-link" href={fl('/knowledge-graph')}>{t('kg.kicker')}</a>
         </FooterCol>
 
         {/* Company */}
