@@ -147,6 +147,18 @@ export const submitInquiry = createServerFn({ method: 'POST' })
     // Admin notification: best-effort for the submitter (a mail outage must not
     // block the submission), but the outcome is tracked in D1 so the notify
     // retry cron re-sends failures (see notify-retry.ts).
+    // The submitter ack runs concurrently — both are Resend round-trips, and
+    // serializing them doubles the form-submit latency for no benefit (the ack
+    // is fire-and-log; the worker must await it since un-awaited fetches are
+    // cancelled when the response is returned).
+    const ackPromise = (async () => {
+      try {
+        const { sendEmail } = await import('@/features/email/email.server')
+        await sendEmail({ to: input.email, locale: (row.locale ?? 'en') as Locale, template: 'inquiry-ack', data: { tier } })
+      } catch (err) {
+        console.error('[inquiry] ack email failed', err)
+      }
+    })()
     const admins = (env.ADMIN_EMAILS || '').split(',').map((e) => e.trim()).filter(Boolean)
     const nowMs = Date.now()
     if (admins.length === 0) {
@@ -165,15 +177,7 @@ export const submitInquiry = createServerFn({ method: 'POST' })
         await db.update(inquiry).set({ notifyStatus: 'failed', notifyError: err instanceof Error ? err.message.slice(0, 500) : String(err).slice(0, 500), notifyAttempts: 1, notifyLastAttempt: nowMs }).where(eq(inquiry.id, id))
       }
     }
-
-    // Best-effort ack to the submitter — reassurance cuts lead drop-off; a mail
-    // outage must not block the submission (dev transport captures locally).
-    try {
-      const { sendEmail } = await import('@/features/email/email.server')
-      await sendEmail({ to: input.email, locale: (row.locale ?? 'en') as Locale, template: 'inquiry-ack', data: { tier } })
-    } catch (err) {
-      console.error('[inquiry] ack email failed', err)
-    }
+    await ackPromise
 
     return { ok: true, tier }
   })

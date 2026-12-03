@@ -9,7 +9,6 @@ export type InquiryRow = Inquiry
 const FILE_PREFIX = 'inquiry-files/'
 // Legacy key namespace of the former logo upload (kept readable for admins)
 const LEGACY_LOGO_PREFIX = 'inquiry-logos/'
-const KNOWN_EXTS: readonly string[] = ['png', 'jpg', 'jpeg', 'svg', 'webp', 'pdf', 'ai', 'psd', 'dwg', 'dxf', 'zip']
 
 export function fileObjectKey(id: string, ext: ProjectFileExtension): string {
   return `${FILE_PREFIX}${id}.${ext}`
@@ -75,17 +74,22 @@ export async function getInquiryFile(
   bucket: R2Bucket,
   id: string,
 ): Promise<R2ObjectBody | null> {
-  // New keys live under inquiry-files/, legacy logo uploads under inquiry-logos/
-  for (const prefix of [FILE_PREFIX, LEGACY_LOGO_PREFIX]) {
-    const base = `${prefix}${id}`
-    const direct = await bucket.get(base)
-    if (direct) return direct
-    for (const ext of KNOWN_EXTS) {
-      const obj = await bucket.get(`${base}.${ext}`)
-      if (obj) return obj
-    }
-  }
-  return null
+  // New keys live under inquiry-files/, legacy logo uploads under inquiry-logos/.
+  // Probing every extension with serial GETs cost up to 24 round-trips on a
+  // miss; a parallel list per namespace pinpoints the exact key first, then a
+  // single GET fetches the body.
+  const candidates = await Promise.all(
+    [FILE_PREFIX, LEGACY_LOGO_PREFIX].map(async (prefix) => {
+      const base = `${prefix}${id}`
+      const listed = await bucket.list({ prefix: base })
+      for (const o of listed.objects) {
+        if (o.key === base || o.key.startsWith(`${base}.`)) return o.key
+      }
+      return null
+    }),
+  )
+  const key = candidates.find((k): k is string => k !== null)
+  return key ? bucket.get(key) : null
 }
 
 /** Paginated admin list, newest first. Optional tier filter + free-text search. */
