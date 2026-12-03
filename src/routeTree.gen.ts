@@ -92,6 +92,7 @@ import { Route as Char123LocaleChar125ContactRouteImport } from './routes/{-$loc
 import { Route as Char123LocaleChar125ChangelogRouteImport } from './routes/{-$locale}/changelog'
 import { Route as DocsSplatRouteImport } from './routes/docs/$'
 import { Route as DocsMdSplatRouteImport } from './routes/docs-md/$'
+import { Route as ApiSeoReportRouteImport } from './routes/api/seo-report'
 import { Route as ApiSearchRouteImport } from './routes/api/search'
 import { Route as ApiReindexRouteImport } from './routes/api/reindex'
 import { Route as ApiAskRouteImport } from './routes/api/ask'
@@ -608,6 +609,11 @@ const DocsMdSplatRoute = DocsMdSplatRouteImport.update({
   path: '/docs-md/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiSeoReportRoute = ApiSeoReportRouteImport.update({
+  id: '/api/seo-report',
+  path: '/api/seo-report',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiSearchRoute = ApiSearchRouteImport.update({
   id: '/api/search',
   path: '/api/search',
@@ -897,6 +903,7 @@ export interface FileRoutesByFullPath {
   '/api/ask': typeof ApiAskRoute
   '/api/reindex': typeof ApiReindexRoute
   '/api/search': typeof ApiSearchRoute
+  '/api/seo-report': typeof ApiSeoReportRoute
   '/docs-md/$': typeof DocsMdSplatRoute
   '/docs/$': typeof DocsSplatRoute
   '/{-$locale}/changelog': typeof Char123LocaleChar125ChangelogRoute
@@ -1017,6 +1024,7 @@ export interface FileRoutesByTo {
   '/api/ask': typeof ApiAskRoute
   '/api/reindex': typeof ApiReindexRoute
   '/api/search': typeof ApiSearchRoute
+  '/api/seo-report': typeof ApiSeoReportRoute
   '/docs-md/$': typeof DocsMdSplatRoute
   '/docs/$': typeof DocsSplatRoute
   '/{-$locale}/changelog': typeof Char123LocaleChar125ChangelogRoute
@@ -1139,6 +1147,7 @@ export interface FileRoutesById {
   '/api/ask': typeof ApiAskRoute
   '/api/reindex': typeof ApiReindexRoute
   '/api/search': typeof ApiSearchRoute
+  '/api/seo-report': typeof ApiSeoReportRoute
   '/docs-md/$': typeof DocsMdSplatRoute
   '/docs/$': typeof DocsSplatRoute
   '/{-$locale}/changelog': typeof Char123LocaleChar125ChangelogRoute
@@ -1263,6 +1272,7 @@ export interface FileRouteTypes {
     | '/api/ask'
     | '/api/reindex'
     | '/api/search'
+    | '/api/seo-report'
     | '/docs-md/$'
     | '/docs/$'
     | '/{-$locale}/changelog'
@@ -1383,6 +1393,7 @@ export interface FileRouteTypes {
     | '/api/ask'
     | '/api/reindex'
     | '/api/search'
+    | '/api/seo-report'
     | '/docs-md/$'
     | '/docs/$'
     | '/{-$locale}/changelog'
@@ -1504,6 +1515,7 @@ export interface FileRouteTypes {
     | '/api/ask'
     | '/api/reindex'
     | '/api/search'
+    | '/api/seo-report'
     | '/docs-md/$'
     | '/docs/$'
     | '/{-$locale}/changelog'
@@ -1626,6 +1638,7 @@ export interface RootRouteChildren {
   ApiAskRoute: typeof ApiAskRoute
   ApiReindexRoute: typeof ApiReindexRoute
   ApiSearchRoute: typeof ApiSearchRoute
+  ApiSeoReportRoute: typeof ApiSeoReportRoute
   DocsMdSplatRoute: typeof DocsMdSplatRoute
   DocsSplatRoute: typeof DocsSplatRoute
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
@@ -2216,6 +2229,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DocsMdSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/seo-report': {
+      id: '/api/seo-report'
+      path: '/api/seo-report'
+      fullPath: '/api/seo-report'
+      preLoaderRoute: typeof ApiSeoReportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/search': {
       id: '/api/search'
       path: '/api/search'
@@ -2703,6 +2723,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAskRoute: ApiAskRoute,
   ApiReindexRoute: ApiReindexRoute,
   ApiSearchRoute: ApiSearchRoute,
+  ApiSeoReportRoute: ApiSeoReportRoute,
   DocsMdSplatRoute: DocsMdSplatRoute,
   DocsSplatRoute: DocsSplatRoute,
   ApiAuthSplatRoute: ApiAuthSplatRoute,
