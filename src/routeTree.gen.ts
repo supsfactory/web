@@ -62,7 +62,6 @@ import { Route as NewBrandTrialOrderRouteImport } from './routes/new-brand-trial
 import { Route as ManufacturingCapabilitiesRouteImport } from './routes/manufacturing-capabilities'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
-import { Route as KnowledgeRouteImport } from './routes/knowledge'
 import { Route as InflatableVsHardboardRouteImport } from './routes/inflatable-vs-hardboard'
 import { Route as InflatableSupCertificationRouteImport } from './routes/inflatable-sup-certification'
 import { Route as FishingRouteImport } from './routes/fishing'
@@ -429,11 +428,6 @@ const LlmsFullDottxtRoute = LlmsFullDottxtRouteImport.update({
   path: '/llms-full.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
-const KnowledgeRoute = KnowledgeRouteImport.update({
-  id: '/knowledge',
-  path: '/knowledge',
-  getParentRoute: () => rootRouteImport,
-} as any).lazy(() => import('./routes/knowledge.lazy').then((d) => d.Route))
 const InflatableVsHardboardRoute = InflatableVsHardboardRouteImport.update({
   id: '/inflatable-vs-hardboard',
   path: '/inflatable-vs-hardboard',
@@ -843,7 +837,6 @@ export interface FileRoutesByFullPath {
   '/fishing': typeof FishingRoute
   '/inflatable-sup-certification': typeof InflatableSupCertificationRoute
   '/inflatable-vs-hardboard': typeof InflatableVsHardboardRoute
-  '/knowledge': typeof KnowledgeRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/manufacturing-capabilities': typeof ManufacturingCapabilitiesRoute
@@ -965,7 +958,6 @@ export interface FileRoutesByTo {
   '/fishing': typeof FishingRoute
   '/inflatable-sup-certification': typeof InflatableSupCertificationRoute
   '/inflatable-vs-hardboard': typeof InflatableVsHardboardRoute
-  '/knowledge': typeof KnowledgeRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/manufacturing-capabilities': typeof ManufacturingCapabilitiesRoute
@@ -1087,7 +1079,6 @@ export interface FileRoutesById {
   '/fishing': typeof FishingRoute
   '/inflatable-sup-certification': typeof InflatableSupCertificationRoute
   '/inflatable-vs-hardboard': typeof InflatableVsHardboardRoute
-  '/knowledge': typeof KnowledgeRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/manufacturing-capabilities': typeof ManufacturingCapabilitiesRoute
@@ -1212,7 +1203,6 @@ export interface FileRouteTypes {
     | '/fishing'
     | '/inflatable-sup-certification'
     | '/inflatable-vs-hardboard'
-    | '/knowledge'
     | '/llms-full.txt'
     | '/llms.txt'
     | '/manufacturing-capabilities'
@@ -1334,7 +1324,6 @@ export interface FileRouteTypes {
     | '/fishing'
     | '/inflatable-sup-certification'
     | '/inflatable-vs-hardboard'
-    | '/knowledge'
     | '/llms-full.txt'
     | '/llms.txt'
     | '/manufacturing-capabilities'
@@ -1455,7 +1444,6 @@ export interface FileRouteTypes {
     | '/fishing'
     | '/inflatable-sup-certification'
     | '/inflatable-vs-hardboard'
-    | '/knowledge'
     | '/llms-full.txt'
     | '/llms.txt'
     | '/manufacturing-capabilities'
@@ -1579,7 +1567,6 @@ export interface RootRouteChildren {
   FishingRoute: typeof FishingRoute
   InflatableSupCertificationRoute: typeof InflatableSupCertificationRoute
   InflatableVsHardboardRoute: typeof InflatableVsHardboardRoute
-  KnowledgeRoute: typeof KnowledgeRoute
   LlmsFullDottxtRoute: typeof LlmsFullDottxtRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
   ManufacturingCapabilitiesRoute: typeof ManufacturingCapabilitiesRoute
@@ -2017,13 +2004,6 @@ declare module '@tanstack/react-router' {
       path: '/llms-full.txt'
       fullPath: '/llms-full.txt'
       preLoaderRoute: typeof LlmsFullDottxtRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/knowledge': {
-      id: '/knowledge'
-      path: '/knowledge'
-      fullPath: '/knowledge'
-      preLoaderRoute: typeof KnowledgeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/inflatable-vs-hardboard': {
@@ -2664,7 +2644,6 @@ const rootRouteChildren: RootRouteChildren = {
   FishingRoute: FishingRoute,
   InflatableSupCertificationRoute: InflatableSupCertificationRoute,
   InflatableVsHardboardRoute: InflatableVsHardboardRoute,
-  KnowledgeRoute: KnowledgeRoute,
   LlmsFullDottxtRoute: LlmsFullDottxtRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
   ManufacturingCapabilitiesRoute: ManufacturingCapabilitiesRoute,

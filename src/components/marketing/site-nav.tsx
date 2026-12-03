@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react'
+import { Fragment, useCallback, useMemo, useState } from 'react'
 import { Menu, X, ChevronDown, Search as SearchIcon } from 'lucide-react'
 import { getRouteApi } from '@tanstack/react-router'
 import { Logo } from '@/components/brand/logo'
@@ -273,8 +273,14 @@ export function SiteNav() {
           </a>
           <div className="flex-1" />
 
-          {/* desktop nav with mega-menus */}
-          <div className="hidden items-center gap-0.5 lg:flex">{navItems.map(renderDesktopItem)}</div>
+          {/* desktop nav with mega-menus. renderDesktopItem returns either a
+              plain link or a dropdown wrapper, so the key belongs to the list
+              slot (a keyed fragment) rather than to either returned element. */}
+          <div className="hidden items-center gap-0.5 lg:flex">
+            {navItems.map((item) => (
+              <Fragment key={item.label}>{renderDesktopItem(item)}</Fragment>
+            ))}
+          </div>
 
           {/* theme · search · language */}
           <div className="flex items-center gap-1">

@@ -237,7 +237,12 @@ export function buildSitemapIndex(origin: string, files: string[]): string {
 export interface HeadLink {
   rel: string
   href: string
-  hreflang?: string // lowercase HTML attr — TanStack serializes head attrs verbatim
+  /** React prop name for the HTML `hreflang` attribute. TanStack spreads these
+   *  objects straight onto a `<link>`, and because `hreflang` is a known DOM
+   *  attribute React only accepts the camelCase spelling — the lowercase one
+   *  renders as an unknown prop and warns. React emits the same `hreflang`
+   *  attribute either way. */
+  hrefLang?: string
   as?: string
   type?: string
   fetchpriority?: string
@@ -265,11 +270,11 @@ export function localeHead(input: {
   const canonical = `${origin}${localizePath(locale, path)}`
   const links: HeadLink[] = [{ rel: 'canonical', href: canonical }]
   for (const l of locales) {
-    links.push({ rel: 'alternate', hreflang: HREFLANG[l], href: `${origin}${localizePath(l, path)}` })
+    links.push({ rel: 'alternate', hrefLang: HREFLANG[l], href: `${origin}${localizePath(l, path)}` })
   }
   links.push({
     rel: 'alternate',
-    hreflang: 'x-default',
+    hrefLang: 'x-default',
     href: `${origin}${localizePath(defaultLocale, path)}`,
   })
   const meta: HeadMeta[] = [

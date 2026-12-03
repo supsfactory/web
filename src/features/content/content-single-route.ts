@@ -17,20 +17,23 @@ export function contentSingleRoute(path: string) {
       const canonical = `${origin}${path}`
       const image = loaderData.kind === 'page' ? OG_IMAGE : ((loaderData as { image?: string }).image ?? OG_IMAGE)
       const absImage = (image.startsWith('http') ? image : `${origin}${image}`).replace(/\.avif$/, '.jpg')
-      const links: { rel: string; href: string; hreflang?: string }[] = [{ rel: 'canonical', href: canonical }]
-      links.push({ rel: 'alternate', hreflang: 'en-US', href: canonical })
-      links.push({ rel: 'alternate', hreflang: 'x-default', href: canonical })
+      // `hrefLang` (not `hreflang`): TanStack spreads these objects onto a React
+      // `<link>`, and hreflang is a known DOM attribute, so React only accepts
+      // the camelCase prop and warns on the lowercase spelling.
+      const links: { rel: string; href: string; hrefLang?: string }[] = [{ rel: 'canonical', href: canonical }]
+      links.push({ rel: 'alternate', hrefLang: 'en-US', href: canonical })
+      links.push({ rel: 'alternate', hrefLang: 'x-default', href: canonical })
       if (loaderData.esTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'es-ES', href: `${origin}/es${path}` })
+        links.push({ rel: 'alternate', hrefLang: 'es-ES', href: `${origin}/es${path}` })
       }
       if (loaderData.frTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'fr-FR', href: `${origin}/fr${path}` })
+        links.push({ rel: 'alternate', hrefLang: 'fr-FR', href: `${origin}/fr${path}` })
       }
       if (loaderData.deTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'de-DE', href: `${origin}/de${path}` })
+        links.push({ rel: 'alternate', hrefLang: 'de-DE', href: `${origin}/de${path}` })
       }
       if (loaderData.itTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'it-IT', href: `${origin}/it${path}` })
+        links.push({ rel: 'alternate', hrefLang: 'it-IT', href: `${origin}/it${path}` })
       }
       return {
         meta: [

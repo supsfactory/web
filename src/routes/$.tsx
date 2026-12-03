@@ -92,19 +92,21 @@ export const Route = createFileRoute('/$')({
     const hasLocTwin = !loaderData.localized && (loaderData.esTranslated || loaderData.frTranslated || loaderData.deTranslated || loaderData.itTranslated)
     const links: Record<string, string>[] = [{ rel: 'canonical', href: canonical }]
     if (hasLocTwin) {
-      links.push({ rel: 'alternate', hreflang: 'en-US', href: canonical })
-      links.push({ rel: 'alternate', hreflang: 'x-default', href: canonical })
+      // `hrefLang`, not `hreflang`: TanStack spreads these onto a React <link>,
+      // and React only accepts the camelCase prop for a known DOM attribute.
+      links.push({ rel: 'alternate', hrefLang: 'en-US', href: canonical })
+      links.push({ rel: 'alternate', hrefLang: 'x-default', href: canonical })
       if (loaderData.esTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'es-ES', href: `${origin}${localizePath('es', loaderData.path)}` })
+        links.push({ rel: 'alternate', hrefLang: 'es-ES', href: `${origin}${localizePath('es', loaderData.path)}` })
       }
       if (loaderData.frTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'fr-FR', href: `${origin}${localizePath('fr', loaderData.path)}` })
+        links.push({ rel: 'alternate', hrefLang: 'fr-FR', href: `${origin}${localizePath('fr', loaderData.path)}` })
       }
       if (loaderData.deTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'de-DE', href: `${origin}${localizePath('de', loaderData.path)}` })
+        links.push({ rel: 'alternate', hrefLang: 'de-DE', href: `${origin}${localizePath('de', loaderData.path)}` })
       }
       if (loaderData.itTranslated) {
-        links.push({ rel: 'alternate', hreflang: 'it-IT', href: `${origin}${localizePath('it', loaderData.path)}` })
+        links.push({ rel: 'alternate', hrefLang: 'it-IT', href: `${origin}${localizePath('it', loaderData.path)}` })
       }
     }
     return { meta, links }
