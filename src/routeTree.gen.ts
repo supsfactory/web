@@ -120,6 +120,7 @@ import { Route as Char123LocaleChar125AppFeedbackRouteImport } from './routes/{-
 import { Route as Char123LocaleChar125AppAccountRouteImport } from './routes/{-$locale}/app/account'
 import { Route as Char123LocaleChar125AdminWaitlistRouteImport } from './routes/{-$locale}/admin/waitlist'
 import { Route as Char123LocaleChar125AdminUsersRouteImport } from './routes/{-$locale}/admin/users'
+import { Route as Char123LocaleChar125AdminSeoRouteImport } from './routes/{-$locale}/admin/seo'
 import { Route as Char123LocaleChar125AdminInquiriesRouteImport } from './routes/{-$locale}/admin/inquiries'
 import { Route as Char123LocaleChar125AdminFeedbackRouteImport } from './routes/{-$locale}/admin/feedback'
 import { Route as Char123LocaleChar125AdminContentRouteImport } from './routes/{-$locale}/admin/content'
@@ -779,6 +780,12 @@ const Char123LocaleChar125AdminUsersRoute =
     path: '/users',
     getParentRoute: () => Char123LocaleChar125AdminRouteRoute,
   } as any)
+const Char123LocaleChar125AdminSeoRoute =
+  Char123LocaleChar125AdminSeoRouteImport.update({
+    id: '/seo',
+    path: '/seo',
+    getParentRoute: () => Char123LocaleChar125AdminRouteRoute,
+  } as any)
 const Char123LocaleChar125AdminInquiriesRoute =
   Char123LocaleChar125AdminInquiriesRouteImport.update({
     id: '/inquiries',
@@ -972,6 +979,7 @@ export interface FileRoutesByFullPath {
   '/{-$locale}/admin/content': typeof Char123LocaleChar125AdminContentRoute
   '/{-$locale}/admin/feedback': typeof Char123LocaleChar125AdminFeedbackRoute
   '/{-$locale}/admin/inquiries': typeof Char123LocaleChar125AdminInquiriesRoute
+  '/{-$locale}/admin/seo': typeof Char123LocaleChar125AdminSeoRoute
   '/{-$locale}/admin/users': typeof Char123LocaleChar125AdminUsersRoute
   '/{-$locale}/admin/waitlist': typeof Char123LocaleChar125AdminWaitlistRoute
   '/{-$locale}/app/account': typeof Char123LocaleChar125AppAccountRoute
@@ -1097,6 +1105,7 @@ export interface FileRoutesByTo {
   '/{-$locale}/admin/content': typeof Char123LocaleChar125AdminContentRoute
   '/{-$locale}/admin/feedback': typeof Char123LocaleChar125AdminFeedbackRoute
   '/{-$locale}/admin/inquiries': typeof Char123LocaleChar125AdminInquiriesRoute
+  '/{-$locale}/admin/seo': typeof Char123LocaleChar125AdminSeoRoute
   '/{-$locale}/admin/users': typeof Char123LocaleChar125AdminUsersRoute
   '/{-$locale}/admin/waitlist': typeof Char123LocaleChar125AdminWaitlistRoute
   '/{-$locale}/app/account': typeof Char123LocaleChar125AppAccountRoute
@@ -1226,6 +1235,7 @@ export interface FileRoutesById {
   '/{-$locale}/admin/content': typeof Char123LocaleChar125AdminContentRoute
   '/{-$locale}/admin/feedback': typeof Char123LocaleChar125AdminFeedbackRoute
   '/{-$locale}/admin/inquiries': typeof Char123LocaleChar125AdminInquiriesRoute
+  '/{-$locale}/admin/seo': typeof Char123LocaleChar125AdminSeoRoute
   '/{-$locale}/admin/users': typeof Char123LocaleChar125AdminUsersRoute
   '/{-$locale}/admin/waitlist': typeof Char123LocaleChar125AdminWaitlistRoute
   '/{-$locale}/app/account': typeof Char123LocaleChar125AppAccountRoute
@@ -1356,6 +1366,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/admin/content'
     | '/{-$locale}/admin/feedback'
     | '/{-$locale}/admin/inquiries'
+    | '/{-$locale}/admin/seo'
     | '/{-$locale}/admin/users'
     | '/{-$locale}/admin/waitlist'
     | '/{-$locale}/app/account'
@@ -1481,6 +1492,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/admin/content'
     | '/{-$locale}/admin/feedback'
     | '/{-$locale}/admin/inquiries'
+    | '/{-$locale}/admin/seo'
     | '/{-$locale}/admin/users'
     | '/{-$locale}/admin/waitlist'
     | '/{-$locale}/app/account'
@@ -1609,6 +1621,7 @@ export interface FileRouteTypes {
     | '/{-$locale}/admin/content'
     | '/{-$locale}/admin/feedback'
     | '/{-$locale}/admin/inquiries'
+    | '/{-$locale}/admin/seo'
     | '/{-$locale}/admin/users'
     | '/{-$locale}/admin/waitlist'
     | '/{-$locale}/app/account'
@@ -2490,6 +2503,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char123LocaleChar125AdminUsersRouteImport
       parentRoute: typeof Char123LocaleChar125AdminRouteRoute
     }
+    '/{-$locale}/admin/seo': {
+      id: '/{-$locale}/admin/seo'
+      path: '/seo'
+      fullPath: '/{-$locale}/admin/seo'
+      preLoaderRoute: typeof Char123LocaleChar125AdminSeoRouteImport
+      parentRoute: typeof Char123LocaleChar125AdminRouteRoute
+    }
     '/{-$locale}/admin/inquiries': {
       id: '/{-$locale}/admin/inquiries'
       path: '/inquiries'
@@ -2602,6 +2622,7 @@ interface Char123LocaleChar125AdminRouteRouteChildren {
   Char123LocaleChar125AdminContentRoute: typeof Char123LocaleChar125AdminContentRoute
   Char123LocaleChar125AdminFeedbackRoute: typeof Char123LocaleChar125AdminFeedbackRoute
   Char123LocaleChar125AdminInquiriesRoute: typeof Char123LocaleChar125AdminInquiriesRoute
+  Char123LocaleChar125AdminSeoRoute: typeof Char123LocaleChar125AdminSeoRoute
   Char123LocaleChar125AdminUsersRoute: typeof Char123LocaleChar125AdminUsersRoute
   Char123LocaleChar125AdminWaitlistRoute: typeof Char123LocaleChar125AdminWaitlistRoute
   Char123LocaleChar125AdminIndexRoute: typeof Char123LocaleChar125AdminIndexRoute
@@ -2615,6 +2636,7 @@ const Char123LocaleChar125AdminRouteRouteChildren: Char123LocaleChar125AdminRout
       Char123LocaleChar125AdminFeedbackRoute,
     Char123LocaleChar125AdminInquiriesRoute:
       Char123LocaleChar125AdminInquiriesRoute,
+    Char123LocaleChar125AdminSeoRoute: Char123LocaleChar125AdminSeoRoute,
     Char123LocaleChar125AdminUsersRoute: Char123LocaleChar125AdminUsersRoute,
     Char123LocaleChar125AdminWaitlistRoute:
       Char123LocaleChar125AdminWaitlistRoute,
