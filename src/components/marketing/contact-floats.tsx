@@ -3,6 +3,7 @@ import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
 import { useFocusTrap } from '@/lib/use-focus-trap'
 import { BRAND_CONTACT } from '@/config/branding'
+import { trackContactClick } from '@/features/analytics/events'
 
 const SCROLL_DELTA_THRESHOLD = 4
 const MIN_SCROLL_Y = 140
@@ -121,6 +122,7 @@ export function ContactFloats() {
             rel="noopener noreferrer"
             aria-label={t('sup.contactWhatsApp')}
             title={t('sup.contactWhatsApp')}
+            onClick={() => trackContactClick('whatsapp', 'float-desktop')}
             className="flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-md transition-transform hover:scale-105"
           >
             <WhatsAppIcon />
@@ -155,6 +157,7 @@ export function ContactFloats() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={t('sup.contactWhatsApp')}
+            onClick={() => trackContactClick('whatsapp', 'float-mobile')}
             className="flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#25D366] text-[14px] font-bold text-white"
           >
             <WhatsAppIcon />
@@ -170,6 +173,7 @@ export function ContactFloats() {
           </button>
           <a
             href={fl('/contact')}
+            onClick={() => trackContactClick('contact-form', 'float-mobile')}
             className="sun-grad flex h-11 flex-1 items-center justify-center rounded-full text-[14px] font-bold text-white"
           >
             {t('sup.contactQuote')}

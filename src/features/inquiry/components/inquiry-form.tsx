@@ -8,7 +8,7 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { Button } from '@/components/ui/button'
 import { useTurnstile } from '@/features/auth/components/turnstile'
-import { trackLead } from '@/features/analytics/events'
+import { trackFormStart, trackInquiryStep2, trackLead } from '@/features/analytics/events'
 import { submitInquiry, type SubmitResult } from '../actions'
 import { INQUIRY_LIMITS, PROJECT_FILE_ACCEPT, PROJECT_FILE_EXTENSIONS } from '../inquiry.shared'
 import { Honeypot } from '@/features/waitlist/components/honeypot'
@@ -54,6 +54,13 @@ export function InquiryForm({
   const [docs, setDocs] = useState<Record<string, boolean>>({})
   const [consent, setConsent] = useState(false)
   const submittedRef = useRef(false)
+  // GA4 funnel open: fire form_start once, on the first field focus.
+  const formStartRef = useRef(false)
+  const onFormFocus = useCallback(() => {
+    if (formStartRef.current) return
+    formStartRef.current = true
+    trackFormStart('inquiry')
+  }, [])
 
   const toggleKey = useCallback((set: Record<string, boolean>, setter: (v: Record<string, boolean>) => void, value: string) => {
     setter({ ...set, [value]: !set[value] })
@@ -92,6 +99,7 @@ export function InquiryForm({
         return
       }
       setStep(2)
+      trackInquiryStep2()
       return
     }
     if (submittedRef.current || busy) return
@@ -152,7 +160,7 @@ export function InquiryForm({
 
   return (
     <>
-    <form onSubmit={submit} className="flex flex-col gap-4">
+    <form onSubmit={submit} onFocus={onFormFocus} className="flex flex-col gap-4">
       {prefill?.intent && (
         <p className="flex items-center gap-2 rounded-lg border border-primary/25 bg-soft/60 px-3 py-2 text-[12.5px] font-medium text-primary">
           <ArrowRight size={14} className="shrink-0" />

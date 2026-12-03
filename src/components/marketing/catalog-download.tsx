@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useState, useCallback, useRef } from 'react'
 import { Download, Mail, ShieldCheck } from 'lucide-react'
 import { Field } from '@/features/auth/components/auth-card'
 import { Button } from '@/components/ui/button'
 import { useTurnstile } from '@/features/auth/components/turnstile'
 import { useTranslation } from '@/features/i18n/provider'
 import { getContentProjection } from '@/features/content/content-projection'
-import { trackLead } from '@/features/analytics/events'
+import { trackFormStart, trackLead } from '@/features/analytics/events'
 import { joinWaitlist } from '@/features/waitlist/waitlist.actions'
 import { Honeypot } from '@/features/waitlist/components/honeypot'
 import { HONEYPOT_FIELD } from '@/features/waitlist/antispam'
@@ -22,6 +22,13 @@ export function CatalogDownload({ turnstileSiteKey }: { turnstileSiteKey: string
   const [email, setEmail] = useState('')
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null)
+  // GA4 funnel open: fire form_start once, on the first field focus.
+  const formStartRef = useRef(false)
+  const onFormFocus = useCallback(() => {
+    if (formStartRef.current) return
+    formStartRef.current = true
+    trackFormStart('catalog')
+  }, [])
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
@@ -69,7 +76,7 @@ export function CatalogDownload({ turnstileSiteKey }: { turnstileSiteKey: string
             <ShieldCheck className="h-4 w-4 text-primary" /> {c.secure}
           </p>
         </div>
-        <form onSubmit={submit} className="marine-card flex flex-col gap-4 p-6 md:p-8">
+        <form onSubmit={submit} onFocus={onFormFocus} className="marine-card flex flex-col gap-4 p-6 md:p-8">
           <Field
             id="catalog-email"
             label={c.emailLabel}

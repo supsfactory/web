@@ -22,6 +22,25 @@ export function trackLead(source: string) {
   window.gtag('event', 'generate_lead', { currency: 'USD', value: 0, lead_source: source, event_category: 'lead' })
 }
 
+/** `form_start` — first field interaction on a lead form (funnel open).
+ *  form_start → generate_lead counts yield submit-funnel conversion/abandon. */
+export function trackFormStart(formId: string) {
+  if (!window.gtag) return
+  window.gtag('event', 'form_start', { form_id: formId, event_category: 'engagement' })
+}
+
+/** `inquiry_step2` — RFQ form advanced from project fit to product brief. */
+export function trackInquiryStep2() {
+  if (!window.gtag) return
+  window.gtag('event', 'inquiry_step2', { event_category: 'lead' })
+}
+
+/** `contact_click` — WhatsApp / contact-form CTA clicks (lead channels). */
+export function trackContactClick(channel: string, location: string) {
+  if (!window.gtag) return
+  window.gtag('event', 'contact_click', { channel, location, event_category: 'engagement' })
+}
+
 /** SPA page_view — called on route changes; gtag('config') already fired the first view. */
 export function trackPageView(pagePath: string) {
   if (!window.gtag) return

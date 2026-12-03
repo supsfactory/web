@@ -9,6 +9,7 @@ import { Logo } from '@/components/brand/logo'
 import { ThemeToggle } from '@/features/theme/theme-toggle'
 import { LangSwitch } from '@/features/i18n/lang-switch'
 import { ContactFloats } from '@/components/marketing/contact-floats'
+import { trackContactClick } from '@/features/analytics/events'
 
 const AiChat = lazy(() => import('@/features/ai/ai-chat').then(m => ({ default: m.AiChat })))
 
@@ -32,7 +33,7 @@ export function Footer() {
             <a href={`mailto:${BRAND_CONTACT.email}`} className="inline-flex items-center gap-2 transition-colors hover:text-foreground">
               <Mail size={15} className="text-primary" /> {BRAND_CONTACT.email}
             </a>
-            <a href={FACTS.contact.whatsappLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-foreground">
+            <a href={FACTS.contact.whatsappLink} target="_blank" rel="noopener noreferrer" onClick={() => trackContactClick('whatsapp', 'footer')} className="inline-flex items-center gap-2 transition-colors hover:text-foreground">
               <Phone size={15} className="text-primary" /> {FACTS.contact.whatsapp}
             </a>
             <p className="inline-flex items-start gap-2">
