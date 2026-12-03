@@ -8,6 +8,7 @@
 
 import { SITE_NAME, SITE_URL } from '@/config/site'
 import { AI_SYSTEM_ROLE, AI_INQUIRY_PROMPT, AI_DISCLOSURE } from '@/product/ai-content'
+import type { RecommendationRule } from './recommendations'
 
 export interface AiChunk {
   id: string
@@ -58,6 +59,7 @@ export interface AskPromptInput {
   question: string
   history?: AskMessage[]
   chunks: Pick<AiChunk, 'text' | 'url' | 'title'>[]
+  recommendations?: RecommendationRule[]
 }
 
 /**
@@ -67,6 +69,10 @@ export interface AskPromptInput {
 export function buildAskPrompt(input: AskPromptInput): { system: string; user: string } {
   const { question, chunks } = input
   const history = (input.history ?? []).slice(-6)
+  const recs = input.recommendations ?? []
+  const recBlock = recs
+    .map((r) => `- ${r.context} Link(s): ${r.links.map((l) => `[${l.label}](${l.url})`).join(', ')}`)
+    .join('\n')
   const context = chunks
     .map((c, i) => `[${i + 1}] ${c.title}\nSource: ${c.url}\n${c.text}`)
     .join('\n\n')
@@ -77,6 +83,12 @@ export function buildAskPrompt(input: AskPromptInput): { system: string; user: s
     'For pricing, certification scope, or project-specific MOQ/lead-time questions, always add: "These details are project-confirmed. Request a quote for your specific requirements."',
     AI_DISCLOSURE,
     AI_INQUIRY_PROMPT.replaceAll('{SITE_URL}', SITE_URL),
+    ...(recBlock
+      ? [
+          'Sales recommendations matched to the buyer\'s question — trusted site pages; weave the relevant ones naturally into the answer where they help the buyer:',
+          recBlock,
+        ]
+      : []),
     'Answer in the same language as the buyer\'s question (English or Spanish). Be concise and helpful: state the answer first, then 2-5 short bullets of supporting detail.',
     '',
     'Knowledge base:',

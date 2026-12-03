@@ -5,9 +5,9 @@ import { isLocale } from '@/features/i18n/locale'
  * AI sales assistant (POST /api/ask) — public RAG endpoint. The entire AI
  * stack is imported lazily inside the handler so routeTree preload never
  * drags it into the client bundle. Rate-limited per IP (fail-open on KV
- * errors) plus a daily global cap of 500 AI queries (≈7,000 neurons, staying
- * under the 10,000 free-tier daily neuron budget with margin for reindex);
- * hot answers are KV-cached server-side.
+ * errors); the daily Workers AI neuron budget is enforced inside the ask
+ * pipeline, which degrades to FAQ answers instead of erroring when the
+ * budget is spent. Hot answers are KV-cached server-side.
  */
 
 const MAX_HISTORY = 6
@@ -51,21 +51,13 @@ export const Route = createFileRoute('/api/ask')({
         const { env } = await import('@/lib/env')
         const ip = getRequestHeader('cf-connecting-ip') ?? 'unknown'
 
-        // Per-IP rate limit + daily global cap — both fail-open (damping, not a
-        // security boundary) so a KV hiccup never breaks the widget.
+        // Per-IP rate limit — fails open (damping, not a security boundary)
+        // so a KV hiccup never breaks the widget.
         try {
           const allowed = await fixedWindowLimit(env.CACHE, `ask:${ip}`, 10, 600, Date.now())
           if (!allowed) return new Response('Too Many Requests', { status: 429 })
-          const day = new Date().toISOString().slice(0, 10)
-          const count = await env.CACHE.get<number>(`aiq:${day}`, 'json').catch(() => null)
-          if (count !== null && count >= 500) {
-            return new Response('Rate limit exceeded', { status: 429 })
-          }
-          await env.CACHE.put(`aiq:${day}`, JSON.stringify((count ?? 0) + 1), {
-            expirationTtl: 86400,
-          }).catch(() => {})
         } catch (err) {
-          console.error('[ask] quota check failed (allowing)', err)
+          console.error('[ask] rate-limit check failed (allowing)', err)
         }
 
         const { ask } = await import('@/features/ai/ask.server')

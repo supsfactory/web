@@ -10,11 +10,16 @@
 
 import { locales, type Locale } from '@/features/i18n/locale'
 import type { AiChunk } from './rag'
+import { estimateNeurons, estimateTokens, getDailyNeuronUsage, recordNeuronUsage } from './quota'
 
-const NEURON_BUDGET_DAILY = 10_000
-const NEURON_RESERVE_FOR_QUERIES = 7_000
+/**
+ * Mid-day manual/CI reindexes must not eat the query budget: proceed only
+ * when the daily neuron ledger (UTC) still has this much headroom. The
+ * scheduled 03:00 UTC cron runs on a fresh ledger, so it is unaffected.
+ */
+const REINDEX_NEURON_CEILING = 3_000
+/** Rough embed cost of one full two-locale corpus rebuild (bge-m3). */
 const REINDEX_NEURON_ESTIMATE = 1_000
-const NEURON_KEY_PREFIX = 'aiq:'
 
 export interface IngestEnv {
   AI: Ai
@@ -50,21 +55,22 @@ export function isQuotaError(err: unknown): boolean {
 
 export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; chunks: number }[]> {
   if (env.CACHE) {
-    const day = new Date().toISOString().slice(0, 10)
-    const used = await env.CACHE.get<number>(`${NEURON_KEY_PREFIX}${day}`, 'json').catch(() => null)
-    if (used !== null && used * 14 + REINDEX_NEURON_ESTIMATE > NEURON_BUDGET_DAILY - NEURON_RESERVE_FOR_QUERIES) {
-      console.log(`[ingest] skipping reindex — daily neuron budget near limit (queries≈${used}, budget=${NEURON_BUDGET_DAILY})`)
+    const used = await getDailyNeuronUsage(env.CACHE)
+    if (used + REINDEX_NEURON_ESTIMATE > REINDEX_NEURON_CEILING) {
+      console.log(`[ingest] skipping reindex — daily neuron ledger at ${used}, ceiling ${REINDEX_NEURON_CEILING} (reserving budget for queries)`)
       return []
     }
   }
   const { buildChunks } = await import('./corpus')
   try {
   const stats: { locale: Locale; chunks: number }[] = []
+  let embeddedTokens = 0
   for (const locale of locales) {
     const chunks = buildChunks(locale)
     for (let i = 0; i < chunks.length; i += EMBED_BATCH) {
       const batch = chunks.slice(i, i + EMBED_BATCH)
       const vectors = await embedBatch(env, batch)
+      embeddedTokens += batch.reduce((sum, c) => sum + estimateTokens(c.text), 0)
       const payload = batch.map((c, j) => ({
         id: c.id,
         values: vectors[j],
@@ -87,6 +93,11 @@ export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; 
       }
     }
     stats.push({ locale, chunks: chunks.length })
+  }
+  // Record the actual embed spend in the shared daily ledger so mid-day
+  // queries (and any later reindex guard check) see the true remaining budget.
+  if (env.CACHE && embeddedTokens > 0) {
+    await recordNeuronUsage(env.CACHE, estimateNeurons(EMBED_MODEL, embeddedTokens))
   }
   return stats
   } catch (err) {

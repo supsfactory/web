@@ -10,6 +10,8 @@
 
 import { defaultLocale, localizePath, type Locale } from '@/features/i18n/locale'
 import { buildAskPrompt, faqSlug, matchFaq, matchCorpus, stableHash, type AiChunk, type AskMessage, type AskSource } from './rag'
+import { matchRecommendations } from './recommendations'
+import { consumeNeurons, estimateNeurons, estimateTokens } from './quota'
 
 const EMBED_MODEL = '@cf/baai/bge-m3'
 const LLM_MODEL = '@cf/meta/llama-3.2-3b-instruct'
@@ -70,6 +72,12 @@ export async function ask(env: AskEnv, input: AskInput): Promise<AskResponse> {
 
 async function askWithRag(env: AskEnv, question: string, locale: Locale, history?: AskMessage[]): Promise<AskResponse> {
   try {
+    // Neuron ledger: reserve the embed cost first; a denial means the daily
+    // Workers AI budget is spent — degrade to the FAQ path (not an error).
+    const embedCost = estimateNeurons(EMBED_MODEL, estimateTokens(question))
+    if (!(await consumeNeurons(env.CACHE, embedCost)).allowed) {
+      return await askFromFaq(question, locale)
+    }
     // The generated bge-m3 output type is a union across input variants — the
     // embedding variant is what we requested with `{ text: [...] }`.
     const embedded = (await env.AI!.run(EMBED_MODEL, { text: [question] })) as unknown as {
@@ -97,7 +105,17 @@ async function askWithRag(env: AskEnv, question: string, locale: Locale, history
       .sort((a, b) => Number(b.url === faqPath) - Number(a.url === faqPath))
     if (chunks.length === 0) return await askFromFaq(question, locale)
 
-    const { system, user } = buildAskPrompt({ question, history, chunks })
+    const { system, user } = buildAskPrompt({
+      question,
+      history,
+      chunks,
+      recommendations: matchRecommendations(question),
+    })
+    // Reserve the LLM cost (prompt tokens + 400-token answer cap) before the call.
+    const llmCost = estimateNeurons(LLM_MODEL, estimateTokens(system + user), 400)
+    if (!(await consumeNeurons(env.CACHE, llmCost)).allowed) {
+      return await askFromFaq(question, locale)
+    }
     const out = await env.AI!.run(LLM_MODEL, {
       messages: [
         { role: 'system', content: system },
