@@ -103,7 +103,9 @@ jobs:
       # 已有值）；要"删除"某个密钥请先在 GitHub 清空它，再手动清理 Cloudflare 侧。
       # 部署后清除 CDN 缓存：marketing HTML 在边缘缓存 1 小时(max-age=3600)，
       # 不清理的话部署后窗口期内旧 HTML 会引用已被替换的旧 hash assets(404)。
-      # token 需 Zone › Cache Purge 权限；缺 zone/权限时跳过，不留红叉。
+      # token 需 Zone › Cache Purge 权限；缺 zone/权限时不红叉（fork/未配置场景），
+      # 但必须显眼——2026-12-04 曾静默跳过数周，线上 sitemap 一直是最老的边缘缓存，
+      # 绿勾掩盖了真实故障。所以：跳过/失败一律 ::warning:: 注解 + Step Summary。
       - name: Purge CDN cache
         if: steps.guard.outputs.enabled == 'true'
         env:
@@ -113,15 +115,18 @@ jobs:
           CDN_ZONE="${CF_PROD_DOMAIN:-isupfactory.com}"
           API="https://api.cloudflare.com/client/v4"
           AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          note() { printf '%s\n' "$1" >> "$GITHUB_STEP_SUMMARY"; }
           ZHTTP=$(curl -sS -o /tmp/zones.json -w '%{http_code}' \
             "$API/zones?name=$CDN_ZONE&per_page=1" -H "$AUTH")
           if [ "$ZHTTP" != "200" ]; then
-            echo "::notice::Zone lookup failed (HTTP $ZHTTP) — skip cache purge"
+            echo "::warning::Zone lookup failed (HTTP $ZHTTP) — CDN cache NOT purged; stale HTML/sitemaps will keep being served until a manual purge."
+            note "- WARNING: CDN cache purge SKIPPED (zone lookup HTTP $ZHTTP). Stale HTML/sitemaps will be served until purged manually in the Cloudflare dashboard."
             exit 0
           fi
           ZID=$(jq -r '.result[0].id // ""' /tmp/zones.json)
           if [ -z "$ZID" ]; then
-            echo "::notice::Zone $CDN_ZONE not in this account — skip cache purge"
+            echo "::warning::Zone $CDN_ZONE not in this account — CDN cache NOT purged; stale HTML/sitemaps will keep being served until a manual purge."
+            note "- WARNING: CDN cache purge SKIPPED (zone $CDN_ZONE not found in this account). Stale HTML/sitemaps will be served until purged manually."
             exit 0
           fi
           PHTTP=$(curl -sS -o /tmp/purge.json -w '%{http_code}' -X POST \
@@ -130,8 +135,10 @@ jobs:
             -d '{"purge_everything":true}')
           if [ "$PHTTP" = "200" ] && jq -e '.success == true' /tmp/purge.json >/dev/null 2>&1; then
             echo "::notice::CDN cache purged — visitors hit the freshly deployed version"
+            note "- OK: CDN cache purged (zone $CDN_ZONE, purge_everything)."
           else
-            echo "::notice::Cache purge skipped (HTTP $PHTTP) — token needs Zone › Cache Purge permission"
+            echo "::warning::Cache purge failed (HTTP $PHTTP) — CDN cache NOT purged; stale HTML/sitemaps will keep being served until a manual purge. Token needs Zone › Cache Purge permission."
+            note "- WARNING: CDN cache purge FAILED (HTTP $PHTTP). Purge manually in the Cloudflare dashboard; the API token likely lacks Zone:Cache Purge permission."
           fi
       # purge 后缓存为空，而 cron 每小时才 warm 一次 → 冷窗口期用户直击
       # 冷 worker（TTFB 2-6s）。这里部署完立刻回源一次，把首页/es 写入
