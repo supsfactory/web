@@ -81,9 +81,12 @@ if (CF_PROD_VECTORIZE_INDEX) {
 }
 
 if (CF_PROD_DOMAIN) {
+  // Two custom domains: the apex serves the app; www is a redirect shard —
+  // worker.ts 301s www→apex before anything else, but the worker must be
+  // attached to the hostname or www traffic 522s (no route, no origin).
   prod = prod.replace(
     new RegExp(`"name": "${SITE_ID}-production",`),
-    `"name": "${SITE_ID}-production",\n\t\t\t"routes": [{ "pattern": "${CF_PROD_DOMAIN}", "custom_domain": true }],`,
+    `"name": "${SITE_ID}-production",\n\t\t\t"routes": [{ "pattern": "${CF_PROD_DOMAIN}", "custom_domain": true }, { "pattern": "www.${CF_PROD_DOMAIN}", "custom_domain": true }],`,
   )
 }
 
