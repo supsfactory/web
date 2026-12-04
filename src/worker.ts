@@ -3,7 +3,8 @@
  * server entry so every deployed response goes through cross-cutting steps:
  *   1. validate required env once per isolate (fail fast on misconfig),
  *   2. serve repeat marketing content / static assets from the edge cache
- *      (Cloudflare does not cache Worker responses on its own),
+ *      (deploy-scoped via x-build-id — Cloudflare does not cache Worker
+ *      responses on its own, and zone purges never reach Cache API entries),
  *   3. add baseline security headers, and
  *   4. report unhandled exceptions to Sentry (when SENTRY_DSN is set).
  *
@@ -89,17 +90,35 @@ const handler = {
     if (geo) return geoResponse(geo + url.search)
 
     const cache = (caches as unknown as { default: Cache }).default
+    // Deploy-scoped edge cache: every entry is stamped with the deploying
+    // commit (x-build-id, from the BUILD_ID var gen-wrangler.mjs injects) and
+    // only served while the stamp matches. Zone cache purges do NOT
+    // invalidate Cache API entries — without this gate the worker kept
+    // serving weeks-old sitemaps/HTML long after the code changed (found
+    // 2026-12-04: a pre-refactor hreflang order live in prod weeks later).
+    // No BUILD_ID (local dev / unconfigured) → gate off, TTL-only freshness.
+    const buildId = env.BUILD_ID ?? ''
     const cached = await cache.match(request)
-    // Cached responses already carry their own security headers (incl. the
-    // CSP nonce used by their inline scripts) — return them verbatim.
-    if (cached) return cached
+    if (cached && (!buildId || cached.headers.get('x-build-id') === buildId)) {
+      // Cached responses already carry their own security headers (incl. the
+      // CSP nonce used by their inline scripts) — return them verbatim.
+      return cached
+    }
 
     // The nonce scope must wrap BOTH the SSR render (script tags read it) and
     // header construction (CSP references it) — ALS makes that request-scoped.
     return runWithNonce(async () => {
       const response = await fetchHandler(request, env, ctx)
-      const final = withSecurityHeaders(withStaticCache(request, withMarketingCache(request, response)), getNonce())
+      let final = withSecurityHeaders(withStaticCache(request, withMarketingCache(request, response)), getNonce())
       if (isEdgeCacheable(request, final)) {
+        if (buildId && final.headers.get('x-build-id') !== buildId) {
+          // Re-wrap instead of mutating: the framework response may carry
+          // immutable headers. The stamp rides into the Cache API copy and
+          // the served response alike (curl -I shows the live build).
+          const headers = new Headers(final.headers)
+          headers.set('x-build-id', buildId)
+          final = new Response(final.body, { status: final.status, statusText: final.statusText, headers })
+        }
         ctx.waitUntil(cache.put(request, final.clone()))
       }
       return final

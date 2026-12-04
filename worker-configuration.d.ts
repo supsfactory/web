@@ -26,6 +26,7 @@ interface __BaseEnv_Env {
 	GITHUB_REPO: string;
 	GA4_MEASUREMENT_ID?: "";
 	REINDEX_TOKEN?: "";
+	BUILD_ID?: string;
 }
 declare namespace Cloudflare {
 	interface GlobalProps {

@@ -140,6 +140,14 @@
 		},
 		"production": {
 			"name": "isupfactory-production",
+			// Deploy-scoped edge cache stamp (read in src/worker.ts): named
+			// environments do NOT inherit top-level vars, so production needs
+			// its own BUILD_ID. gen-wrangler.mjs replaces it with GITHUB_SHA —
+			// every deploy gets a fresh stamp and the worker's Cache API
+			// entries self-invalidate (zone cache purges never reach them).
+			"vars": {
+				"BUILD_ID": ""
+			},
 			"triggers": {
 				"crons": [
 					"0 3 * * *",

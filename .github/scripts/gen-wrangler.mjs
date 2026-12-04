@@ -41,6 +41,15 @@ if (!CF_PROD_D1_ID || !CF_PROD_KV_ID) {
 
 let text = readFileSync('wrangler.example.jsonc', 'utf8')
 
+// Deploy-scoped edge cache stamp (src/worker.ts): bake the deploying commit
+// into the worker as BUILD_ID. The worker stamps its Cache API entries with
+// it and ignores entries whose stamp mismatches — zone cache purges do NOT
+// invalidate Cache API entries, so without this the worker served weeks-old
+// sitemaps/HTML across deploys (see worker.ts).
+if (process.env.GITHUB_SHA) {
+  text = text.replaceAll('"BUILD_ID": ""', `"BUILD_ID": "${process.env.GITHUB_SHA}"`)
+}
+
 if (SITE_ID !== DEFAULT_SITE_ID) {
   text = text.replaceAll(DEFAULT_SITE_ID, SITE_ID)
 }
