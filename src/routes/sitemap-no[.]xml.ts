@@ -7,7 +7,7 @@ import { createFileRoute } from '@tanstack/react-router'
 // Content loader, product pages and sitemap builders are server-only — loaded
 // dynamically so they stay out of the client bundle.
 const handler = async () => {
-  const [{ env }, { buildLocaleSitemap, PUBLIC_PATHS }, { EDGE_REDIRECTS }, { LEGACY_REDIRECTS }, loader, { GUIDES_NO }, { projects }, { knowledge }, { seriesPages }] =
+  const [{ env }, { buildLocaleSitemap, PUBLIC_PATHS, CONTENT_SITEMAP_LOCALES }, { EDGE_REDIRECTS }, { LEGACY_REDIRECTS }, loader, { GUIDES_NO }, { projects }, { knowledge }, { seriesPages }] =
     await Promise.all([
       import('@/lib/env'),
       import('@/features/seo/seo'),
@@ -23,16 +23,16 @@ const handler = async () => {
   const brandPaths = loader
     .getLocalePaths('no')
     .filter((p: string) => !(p in EDGE_REDIRECTS) && !(p in LEGACY_REDIRECTS))
-    .map((path: string) => ({ path }))
+    .map((path: string) => ({ path, alternateLocales: CONTENT_SITEMAP_LOCALES }))
   const detailNo = [
     { path: '/evidence/case-studies' },
     { path: '/terms' },
     { path: '/privacy' },
-    ...loader.getLocaleContentPaths('no').map((p: string) => ({ path: p })),
-    ...GUIDES_NO.map((g: { slug: string }) => ({ path: `/guides/${g.slug}` })),
+    ...loader.getLocaleContentPaths('no').map((p: string) => ({ path: p, alternateLocales: CONTENT_SITEMAP_LOCALES })),
+    ...GUIDES_NO.map((g: { slug: string }) => ({ path: `/guides/${g.slug}`, alternateLocales: CONTENT_SITEMAP_LOCALES })),
     ...projects.no.map((p: { slug: string }) => ({ path: `/projects/${p.slug}` })),
     ...knowledge.no.map((a: { slug: string }) => ({ path: `/knowledge/${a.slug}` })),
-    ...seriesPages.no.map((s: { slug: string }) => ({ path: `/products/${s.slug}` })),
+    ...seriesPages.no.map((s: { slug: string }) => ({ path: `/products/${s.slug}`, alternateLocales: CONTENT_SITEMAP_LOCALES })),
   ]
   return new Response(buildLocaleSitemap(origin, 'no', [...PUBLIC_PATHS, ...detailNo, ...brandPaths]), {
     headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' },

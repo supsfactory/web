@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest'
-import { buildRobots, buildSitemap, buildLocaleSitemap, buildSitemapIndex, localeHead } from '@/features/seo/seo'
+import { buildRobots, buildSitemap, buildLocaleSitemap, buildSitemapIndex, localeHead, CONTENT_SITEMAP_LOCALES } from '@/features/seo/seo'
 import { localizePath, type Locale } from '@/features/i18n/locale'
 
 const origin = 'https://app.example.com'
@@ -126,4 +126,28 @@ test('localeHead: alternateLocales restricts the hreflang set (content pages nev
   expect(head.links.some((l) => l.hrefLang === 'ar-SA')).toBe(false)
   expect(head.links.some((l) => l.hrefLang === 'hu-HU' && l.href === `${origin}/hu/fishing`)).toBe(true)
   expect(head.links.some((l) => l.hrefLang === 'x-default' && l.href === `${origin}/fishing`)).toBe(true)
+})
+
+test('buildSitemap: entry.alternateLocales replaces the per-locale flags', () => {
+  const xml = buildSitemap(origin, [
+    { loc: '/fishing', lastmod: '2026-06-01', es: true, alternateLocales: CONTENT_SITEMAP_LOCALES },
+  ], { locale: 'none' })
+  // exactly the content set + x-default; no ar alternate, legacy es flag ignored
+  const altCount = (xml.match(/<xhtml:link /g) ?? []).length
+  expect(altCount).toBe(CONTENT_SITEMAP_LOCALES.length + 1)
+  expect(xml).not.toContain('ar-SA')
+  expect(xml).toContain(`hreflang="hu-HU" href="${origin}/hu/fishing"`)
+  expect(xml).toContain(`hreflang="x-default" href="${origin}/fishing"`)
+})
+
+test('buildLocaleSitemap: entry.alternateLocales restricts the grid', () => {
+  const xml = buildLocaleSitemap(origin, 'es', [
+    { path: '/fishing', alternateLocales: CONTENT_SITEMAP_LOCALES },
+  ])
+  expect(xml).toContain(`<loc>${origin}/es/fishing</loc>`)
+  expect(xml).not.toContain('ar-SA')
+  expect(xml).toContain(`hreflang="en-US" href="${origin}/fishing"`)
+  expect(xml).toContain(`hreflang="x-default" href="${origin}/fishing"`)
+  const altCount = (xml.match(/<xhtml:link /g) ?? []).length
+  expect(altCount).toBe(CONTENT_SITEMAP_LOCALES.length + 1)
 })

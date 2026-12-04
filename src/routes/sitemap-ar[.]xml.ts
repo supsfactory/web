@@ -7,7 +7,7 @@ import { createFileRoute } from '@tanstack/react-router'
 // Content loader, product pages and sitemap builders are server-only — loaded
 // dynamically so they stay out of the client bundle.
 const handler = async () => {
-  const [{ env }, { buildLocaleSitemap, PUBLIC_PATHS }, { EDGE_REDIRECTS }, { LEGACY_REDIRECTS }, loader, { projects }, { knowledge }] =
+  const [{ env }, { buildLocaleSitemap, PUBLIC_PATHS, CONTENT_SITEMAP_LOCALES }, { EDGE_REDIRECTS }, { LEGACY_REDIRECTS }, loader, { projects }, { knowledge }] =
     await Promise.all([
       import('@/lib/env'),
       import('@/features/seo/seo'),
@@ -21,12 +21,12 @@ const handler = async () => {
   const brandPaths = loader
     .getLocalePaths('ar')
     .filter((p: string) => !(p in EDGE_REDIRECTS) && !(p in LEGACY_REDIRECTS))
-    .map((path: string) => ({ path }))
+    .map((path: string) => ({ path, alternateLocales: CONTENT_SITEMAP_LOCALES }))
   const detailAr = [
     { path: '/evidence/case-studies' },
     { path: '/terms' },
     { path: '/privacy' },
-    ...loader.getLocaleContentPaths('ar').map((p: string) => ({ path: p })),
+    ...loader.getLocaleContentPaths('ar').map((p: string) => ({ path: p, alternateLocales: CONTENT_SITEMAP_LOCALES })),
     ...projects.ar.map((p: { slug: string }) => ({ path: `/projects/${p.slug}` })),
     ...knowledge.ar.map((a: { slug: string }) => ({ path: `/knowledge/${a.slug}` })),
   ]

@@ -166,6 +166,25 @@ function alternates(origin: string, path: string): string {
   return links.join('')
 }
 
+/** hreflang alternates for exactly `set` (+ x-default) — the restricted-grid
+ *  counterpart of alternates(). */
+function alternatesFor(origin: string, path: string, set: readonly Locale[]): string {
+  const links = set.map(
+    (l) => `<xhtml:link rel="alternate" hreflang="${HREFLANG[l]}" href="${origin}${localizePath(l, path)}"/>`,
+  )
+  links.push(
+    `<xhtml:link rel="alternate" hreflang="x-default" href="${origin}${localizePath(defaultLocale, path)}"/>`,
+  )
+  return links.join('')
+}
+
+/** Content-source locales (YAML registry pages, sidecars, guides, series,
+ *  faq) — 17 locales: every content source ships all of them and none ships
+ *  ar. ar renders template pages only; its content URLs are noindexed EN
+ *  duplicates, so sitemap hreflang must not claim them. Template pages,
+ *  projects and knowledge DO ship ar and keep the full 18-locale grid. */
+export const CONTENT_SITEMAP_LOCALES: readonly Locale[] = locales.filter((l) => l !== 'ar')
+
 export interface SitemapEntry {
   loc: string
   lastmod?: string
@@ -177,6 +196,11 @@ export interface SitemapEntry {
   de?: boolean
   /** Emit the Italian sibling as an hreflang alternate (must have a real it variant). */
   it?: boolean
+  /** Full alternate set (en included). When present it replaces the per-locale
+   *  flags above: emit exactly these hreflang alternates + x-default. Use it
+   *  where the real translation set is known (content sources: 17 locales,
+   *  template pages / projects / knowledge: all 18). */
+  alternateLocales?: readonly Locale[]
 }
 
 type SingleLocalePath = string | SitemapEntry
@@ -204,14 +228,16 @@ export function buildSitemap(
   const single = singleLocalePaths.map((p) => {
     const entry = typeof p === 'string' ? { loc: p } : p
     const lastmod = entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''
-    const links = [
-      ...(entry.es ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.en}" href="${origin}${entry.loc}"/><xhtml:link rel="alternate" hreflang="${HREFLANG.es}" href="${origin}${localizePath('es', entry.loc)}"/>`] : []),
-      ...(entry.fr ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.fr}" href="${origin}${localizePath('fr', entry.loc)}"/>`] : []),
-      ...(entry.de ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.de}" href="${origin}${localizePath('de', entry.loc)}"/>`] : []),
-      ...(entry.it ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.it}" href="${origin}${localizePath('it', entry.loc)}"/>`] : []),
-      ...(entry.es || entry.fr || entry.de || entry.it ? [`<xhtml:link rel="alternate" hreflang="x-default" href="${origin}${entry.loc}"/>`] : []),
-    ]
-    return `<url><loc>${origin}${entry.loc}</loc>${lastmod}${links.join('')}</url>`
+    const links = entry.alternateLocales
+      ? alternatesFor(origin, entry.loc, entry.alternateLocales)
+      : [
+          ...(entry.es ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.en}" href="${origin}${entry.loc}"/><xhtml:link rel="alternate" hreflang="${HREFLANG.es}" href="${origin}${localizePath('es', entry.loc)}"/>`] : []),
+          ...(entry.fr ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.fr}" href="${origin}${localizePath('fr', entry.loc)}"/>`] : []),
+          ...(entry.de ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.de}" href="${origin}${localizePath('de', entry.loc)}"/>`] : []),
+          ...(entry.it ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.it}" href="${origin}${localizePath('it', entry.loc)}"/>`] : []),
+          ...(entry.es || entry.fr || entry.de || entry.it ? [`<xhtml:link rel="alternate" hreflang="x-default" href="${origin}${entry.loc}"/>`] : []),
+        ].join('')
+    return `<url><loc>${origin}${entry.loc}</loc>${lastmod}${links}</url>`
   })
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${[...bilingual, ...single].join('')}</urlset>`
 }
@@ -220,12 +246,12 @@ export function buildSitemap(
 export function buildLocaleSitemap(
   origin: string,
   locale: Locale,
-  entries: { path: string; lastmod?: string }[],
+  entries: { path: string; lastmod?: string; alternateLocales?: readonly Locale[] }[],
 ): string {
-  const urls = entries.map(
-    (e) =>
-      `<url><loc>${origin}${localizePath(locale, e.path)}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}${alternates(origin, e.path)}</url>`,
-  )
+  const urls = entries.map((e) => {
+    const links = e.alternateLocales ? alternatesFor(origin, e.path, e.alternateLocales) : alternates(origin, e.path)
+    return `<url><loc>${origin}${localizePath(locale, e.path)}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}${links}</url>`
+  })
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls.join('')}</urlset>`
 }
 
