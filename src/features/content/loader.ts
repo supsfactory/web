@@ -2,6 +2,7 @@ import { parse } from 'yaml'
 import { assetUrl } from './assets'
 import { brandify as configBrandify } from './brand'
 import { defaultLocale, type Locale } from '@/features/i18n/locale'
+import { PUBLIC_PATHS } from '@/features/seo/seo'
 import { SHADOWED_PATHS, EXTRA_PATHS } from '@/product/route-registry'
 import type {
   ContentArticle,
@@ -254,9 +255,23 @@ const EXTRA_PAGES: ContentPage[] = Object.entries(EXTRA_PATHS).map(([path, slug]
   }
 })
 
-const ALL_PAGES = [...REGISTERED_PAGES, ...EXTRA_PAGES]
+// EXTRA_PATHS used to double-ship paths that are also in the pages.yaml
+// registry (e.g. /about/identity) — the registry entry wins; the EXTRA copy
+// only covers dedicated routes with no registry entry.
+const ALL_PAGES = [
+  ...REGISTERED_PAGES,
+  ...EXTRA_PAGES.filter((p) => !REGISTERED_PAGES.some((r) => r.path === p.path)),
+]
 
 const PAGE_BY_PATH = new Map(ALL_PAGES.map((p) => [p.path, p]))
+
+/** PUBLIC_PATHS minus the content-registry paths, for the sitemap handlers'
+ *  bilingual/locale emission. Registry pages ship separately from
+ *  getContentPages()/getLocalePaths() with the 17-locale content grid —
+ *  content ships no ar, so if they also stayed in PUBLIC_PATHS every sitemap
+ *  would list them twice, the full-grid copy claiming /ar hreflang targets
+ *  that are noindexed EN duplicates. */
+export const TEMPLATE_SITEMAP_PATHS = PUBLIC_PATHS.filter((e) => !PAGE_BY_PATH.has(e.path))
 
 /* ───────────────────────── articles (MDX) ───────────────────────── */
 

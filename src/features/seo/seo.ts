@@ -207,51 +207,75 @@ type SingleLocalePath = string | SitemapEntry
 
 /** Which locale variants of PUBLIC_PATHS a sitemap file should carry: every
  *  bilingual pair (default), only the given locale, or none (detail-only files
- *  like products/news — they must not repeat the template URLs). */
+ *  like products/news — they must not repeat the template URLs).
+ *
+ *  bilingualPaths overrides the bilingual list (default PUBLIC_PATHS) so the
+ *  pages file can pass the content-free subset — registry pages must come
+ *  only from the content entries, with the restricted hreflang grid.
+ *  Single entries whose loc collides with an already-emitted URL are dropped
+ *  (bilingual first, then single in order) so the file never lists the same
+ *  URL twice with conflicting hreflang claims. */
 export function buildSitemap(
   origin: string,
   singleLocalePaths: SingleLocalePath[] = [],
-  opts: { locale?: Locale | 'all' | 'none' } = {},
+  opts: { locale?: Locale | 'all' | 'none'; bilingualPaths?: typeof PUBLIC_PATHS } = {},
 ): string {
   const include = opts.locale ?? 'all'
+  const bilingualPaths = opts.bilingualPaths ?? PUBLIC_PATHS
+  const emitted = new Set<string>()
   const bilingual =
     include === 'none'
       ? []
       : locales
           .filter((l) => include === 'all' || l === include)
           .flatMap((l) =>
-            PUBLIC_PATHS.map(
-              (e) =>
-                `<url><loc>${origin}${localizePath(l, e.path)}</loc><lastmod>${e.lastmod}</lastmod>${alternates(origin, e.path)}</url>`,
-            ),
+            bilingualPaths.map((e) => {
+              emitted.add(`${origin}${localizePath(l, e.path)}`)
+              return `<url><loc>${origin}${localizePath(l, e.path)}</loc><lastmod>${e.lastmod}</lastmod>${alternates(origin, e.path)}</url>`
+            }),
           )
-  const single = singleLocalePaths.map((p) => {
-    const entry = typeof p === 'string' ? { loc: p } : p
-    const lastmod = entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''
-    const links = entry.alternateLocales
-      ? alternatesFor(origin, entry.loc, entry.alternateLocales)
-      : [
-          ...(entry.es ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.en}" href="${origin}${entry.loc}"/><xhtml:link rel="alternate" hreflang="${HREFLANG.es}" href="${origin}${localizePath('es', entry.loc)}"/>`] : []),
-          ...(entry.fr ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.fr}" href="${origin}${localizePath('fr', entry.loc)}"/>`] : []),
-          ...(entry.de ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.de}" href="${origin}${localizePath('de', entry.loc)}"/>`] : []),
-          ...(entry.it ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.it}" href="${origin}${localizePath('it', entry.loc)}"/>`] : []),
-          ...(entry.es || entry.fr || entry.de || entry.it ? [`<xhtml:link rel="alternate" hreflang="x-default" href="${origin}${entry.loc}"/>`] : []),
-        ].join('')
-    return `<url><loc>${origin}${entry.loc}</loc>${lastmod}${links}</url>`
-  })
+  const single = singleLocalePaths
+    .map((p) => (typeof p === 'string' ? { loc: p } : p))
+    .filter((entry) => {
+      if (emitted.has(`${origin}${entry.loc}`)) return false
+      emitted.add(`${origin}${entry.loc}`)
+      return true
+    })
+    .map((entry) => {
+      const lastmod = entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''
+      const links = entry.alternateLocales
+        ? alternatesFor(origin, entry.loc, entry.alternateLocales)
+        : [
+            ...(entry.es ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.en}" href="${origin}${entry.loc}"/><xhtml:link rel="alternate" hreflang="${HREFLANG.es}" href="${origin}${localizePath('es', entry.loc)}"/>`] : []),
+            ...(entry.fr ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.fr}" href="${origin}${localizePath('fr', entry.loc)}"/>`] : []),
+            ...(entry.de ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.de}" href="${origin}${localizePath('de', entry.loc)}"/>`] : []),
+            ...(entry.it ? [`<xhtml:link rel="alternate" hreflang="${HREFLANG.it}" href="${origin}${localizePath('it', entry.loc)}"/>`] : []),
+            ...(entry.es || entry.fr || entry.de || entry.it ? [`<xhtml:link rel="alternate" hreflang="x-default" href="${origin}${entry.loc}"/>`] : []),
+          ].join('')
+      return `<url><loc>${origin}${entry.loc}</loc>${lastmod}${links}</url>`
+    })
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${[...bilingual, ...single].join('')}</urlset>`
 }
 
-/** One locale's marketing pages (hreflang alternates to the sibling locale files). */
+/** One locale's marketing pages (hreflang alternates to the sibling locale files).
+ *  Duplicate paths are emitted once (first occurrence wins) so overlapping
+ *  entry lists can never ship the same localized URL twice. */
 export function buildLocaleSitemap(
   origin: string,
   locale: Locale,
   entries: { path: string; lastmod?: string; alternateLocales?: readonly Locale[] }[],
 ): string {
-  const urls = entries.map((e) => {
-    const links = e.alternateLocales ? alternatesFor(origin, e.path, e.alternateLocales) : alternates(origin, e.path)
-    return `<url><loc>${origin}${localizePath(locale, e.path)}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}${links}</url>`
-  })
+  const seen = new Set<string>()
+  const urls = entries
+    .filter((e) => {
+      if (seen.has(e.path)) return false
+      seen.add(e.path)
+      return true
+    })
+    .map((e) => {
+      const links = e.alternateLocales ? alternatesFor(origin, e.path, e.alternateLocales) : alternates(origin, e.path)
+      return `<url><loc>${origin}${localizePath(locale, e.path)}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}${links}</url>`
+    })
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls.join('')}</urlset>`
 }
 

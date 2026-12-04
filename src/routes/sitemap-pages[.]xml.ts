@@ -1,11 +1,12 @@
 import { createFileRoute } from '@tanstack/react-router'
 
 // English marketing pages (hreflang-linked to the locale mirrors in
-// sitemap-<locale>) plus static pages. Content-source entries (registry
-// pages, guides, series, faq) carry the real 17-locale translation set —
-// content ships no ar, so its /ar URLs are noindexed EN duplicates the
-// hreflang grid must not claim. Template pages, projects and knowledge DO
-// ship ar and keep the full 18-locale grid.
+// sitemap-<locale>) plus static pages. The bilingual grid emits ONLY
+// template pages (TEMPLATE_SITEMAP_PATHS); content-source entries (registry
+// pages, guides, series, faq) come from the lists below with the real
+// 17-locale translation set — content ships no ar, so its /ar URLs are
+// noindexed EN duplicates the hreflang grid must not claim. Template pages,
+// projects and knowledge DO ship ar and keep the full 18-locale grid.
 //
 // The content loader (YAML corpus), product pages and sitemap builders are
 // server-only — loaded dynamically so they stay out of the client bundle.
@@ -40,7 +41,7 @@ const handler = async () => {
     { loc: '/terms', lastmod: '2026-08-15', alternateLocales: locales },
     { loc: '/privacy', lastmod: '2026-08-15', alternateLocales: locales },
   ]
-  return new Response(buildSitemap(origin, [...livePages, ...staticPages], { locale: 'en' }), {
+  return new Response(buildSitemap(origin, [...livePages, ...staticPages], { locale: 'en', bilingualPaths: loader.TEMPLATE_SITEMAP_PATHS }), {
     headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' },
   })
 }

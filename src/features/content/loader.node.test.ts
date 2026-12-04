@@ -3,6 +3,7 @@ import {
   getContentProducts,
   getContentProduct,
   getContentPage,
+  getContentPages,
   getNewsPosts,
   getNewsPost,
   getTechArticles,
@@ -14,6 +15,7 @@ import {
   getLocaleContentPaths,
   getPublicPaths,
   getLocalePaths,
+  TEMPLATE_SITEMAP_PATHS,
 } from '@/features/content/loader'
 import { getGuide } from '@/features/content/guide-content'
 import { buildExtendedIndex, buildFullIndex } from '@/features/site/search-index.server'
@@ -97,6 +99,30 @@ test('hasLocaleVariant covers registry, faq and sidecar content', () => {
   expect(hasLocaleVariant('/technology/military-grade-pvc', 'es')).toBe(true)
   expect(hasLocaleVariant('/evidence/case-studies/beginner-sup-training', 'es')).toBe(true)
   expect(hasLocaleVariant('/products/does-not-exist', 'es')).toBe(false)
+})
+
+test('content pages: registry and EXTRA_PATHS never double-ship a path', () => {
+  // pages.yaml and route-registry EXTRA_PATHS overlap (e.g. /about/identity);
+  // the merged list must still carry each path exactly once or every sitemap
+  // lists it twice with conflicting hreflang claims.
+  const paths = getPublicPaths()
+  expect(new Set(paths).size).toBe(paths.length)
+  const pages = getContentPages()
+  expect(new Set(pages.map((p) => p.path)).size).toBe(pages.length)
+})
+
+test('TEMPLATE_SITEMAP_PATHS excludes every content-registry path but keeps template pages', () => {
+  const contentPaths = new Set(getPublicPaths())
+  for (const e of TEMPLATE_SITEMAP_PATHS) {
+    expect(contentPaths.has(e.path), e.path).toBe(false)
+  }
+  // shadowed registry paths (template pages) survive
+  expect(TEMPLATE_SITEMAP_PATHS.some((e) => e.path === '/solutions')).toBe(true)
+  expect(TEMPLATE_SITEMAP_PATHS.some((e) => e.path === '/gallery')).toBe(true)
+  // registry/EXTRA content paths are excluded
+  expect(TEMPLATE_SITEMAP_PATHS.some((e) => e.path === '/fishing')).toBe(false)
+  expect(TEMPLATE_SITEMAP_PATHS.some((e) => e.path === '/about/identity')).toBe(false)
+  expect(TEMPLATE_SITEMAP_PATHS.some((e) => e.path === '/oem-sup-moq')).toBe(false)
 })
 
 test('product-development page: registered EN+ES with structured sections', () => {

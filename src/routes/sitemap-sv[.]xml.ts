@@ -7,7 +7,7 @@ import { createFileRoute } from '@tanstack/react-router'
 // Content loader, product pages and sitemap builders are server-only — loaded
 // dynamically so they stay out of the client bundle.
 const handler = async () => {
-  const [{ env }, { buildLocaleSitemap, PUBLIC_PATHS, CONTENT_SITEMAP_LOCALES }, { EDGE_REDIRECTS }, { LEGACY_REDIRECTS }, loader, { GUIDES_SV }, { projects }, { knowledge }, { seriesPages }] =
+  const [{ env }, { buildLocaleSitemap, CONTENT_SITEMAP_LOCALES }, { EDGE_REDIRECTS }, { LEGACY_REDIRECTS }, loader, { GUIDES_SV }, { projects }, { knowledge }, { seriesPages }] =
     await Promise.all([
       import('@/lib/env'),
       import('@/features/seo/seo'),
@@ -34,7 +34,7 @@ const handler = async () => {
     ...knowledge.sv.map((a: { slug: string }) => ({ path: `/knowledge/${a.slug}` })),
     ...seriesPages.sv.map((s: { slug: string }) => ({ path: `/products/${s.slug}`, alternateLocales: CONTENT_SITEMAP_LOCALES })),
   ]
-  return new Response(buildLocaleSitemap(origin, 'sv', [...PUBLIC_PATHS, ...detailSv, ...brandPaths]), {
+  return new Response(buildLocaleSitemap(origin, 'sv', [...loader.TEMPLATE_SITEMAP_PATHS, ...detailSv, ...brandPaths]), {
     headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' },
   })
 }

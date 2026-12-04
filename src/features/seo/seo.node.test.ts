@@ -151,3 +151,40 @@ test('buildLocaleSitemap: entry.alternateLocales restricts the grid', () => {
   const altCount = (xml.match(/<xhtml:link /g) ?? []).length
   expect(altCount).toBe(CONTENT_SITEMAP_LOCALES.length + 1)
 })
+
+test('buildSitemap: bilingualPaths replaces the default bilingual grid', () => {
+  const xml = buildSitemap(origin, [{ loc: '/fishing', alternateLocales: CONTENT_SITEMAP_LOCALES }], {
+    locale: 'en',
+    bilingualPaths: [{ path: '/solutions', lastmod: '2026-06-20' }],
+  })
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
+  expect(locs).toEqual([`${origin}/solutions`, `${origin}/fishing`])
+  // default PUBLIC_PATHS entries must not leak in
+  expect(xml).not.toContain(`<loc>${origin}/gallery</loc>`)
+})
+
+test('buildSitemap: single entries colliding with the bilingual grid are dropped', () => {
+  const xml = buildSitemap(origin, [{ loc: '/solutions' }, { loc: '/docs' }], {
+    locale: 'en',
+    bilingualPaths: [{ path: '/solutions', lastmod: '2026-06-20' }],
+  })
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
+  expect(locs).toEqual([`${origin}/solutions`, `${origin}/docs`])
+})
+
+test('buildSitemap: duplicate single-locale locs are emitted once', () => {
+  const xml = buildSitemap(origin, [{ loc: '/fishing' }, { loc: '/fishing' }], { locale: 'none' })
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
+  expect(locs).toEqual([`${origin}/fishing`])
+})
+
+test('buildLocaleSitemap: duplicate entry paths are emitted once (first wins)', () => {
+  const xml = buildLocaleSitemap(origin, 'es', [
+    { path: '/fishing', alternateLocales: CONTENT_SITEMAP_LOCALES },
+    { path: '/fishing' },
+  ])
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
+  expect(locs).toEqual([`${origin}/es/fishing`])
+  // the restricted-grid copy won — no full-grid ar claim
+  expect(xml).not.toContain('ar-SA')
+})
