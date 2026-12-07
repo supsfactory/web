@@ -1,0 +1,81 @@
+meta:
+  title: 'PVC vs Hypalon — インフレータブルSUPボードの生地 | {SITE}'
+  description: 'インフレータブルSUPボード構造におけるPVCとHypalonの比較: 耐UV性、耐久性、補修性、重量、コスト、そしてSUPボードに実際使われている生地。'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'リサーチに戻る'
+
+hero:
+  tagline: '材料'
+  title: 'PVC vs Hypalon — インフレータブルSUPボードのための材料ガイド'
+  subtitle: '約10分'
+
+answer:
+  label: '率直な回答'
+  text: 'SUPボードにおいて、PVCはコスト、重量、印刷適性、RF溶着による自動化の点で勝ります — UV安定剤入り1,680 DTEX三層コーティングのマリンPVCが業界標準です。Hypalon/CSMは日光や化学物質への耐性がより長持ちしますが、コストは約3&ndash;5&times;高く、より重く、手作業による接着が必要なため、今日のSUPでは稀です。'
+  verified: '2026年9月'
+
+content_html: |
+  <h2>材料の概要</h2>
+
+  <h3>PVC（ポリ塩化ビニル）</h3>
+  <p>PVCはインフレータブルSUPボードの標準的な生地です。ボード構造では、通常ポリエステルスクラム（1,100 – 1,680 DTEX）で補強し両面コーティングされたものが用いられ、ドロップステッチコアの周囲に融合溶着されます。現代のマリンPVC配合には柔軟性と耐候性を高めるUV安定剤と可塑剤が含まれ、この方式で作られたボードは12 – 15 PSIの使用圧力に耐えます。</p>
+
+  <h3>Hypalon（CSM – クロロスルホン化ポリエチレン）</h3>
+  <p>Hypalonは合成ゴム化合物です（DuPontがHypalonの商標を廃止した後、現在はCSMとして総称的に生産されています）。卓越した耐UV性・耐オゾン性で知られ、直射日光下に長時間置かれるプロフェッショナル・業務用インフレータブルボートのチューブに好んで使用される生地です。SUPボードにHypalonが使われることはほとんどありません — ボードには高圧で寸法安定性の高いデッキが求められ、それはPVCとドロップステッチ構造がわずか一部の重量で実現するためです。</p>
+
+  <h2>並べて比較</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">特性</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">PVC</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hypalon (CSM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">耐UV性</td><td class="p-3 border">良好（安定剤入り）</td><td class="p-3 border">優秀（素材本来の性能）</td></tr>
+      <tr><td class="p-3 border font-medium">耐摩耗性</td><td class="p-3 border">良好</td><td class="p-3 border">非常に良好</td></tr>
+      <tr><td class="p-3 border font-medium">引張強度</td><td class="p-3 border">3,000 – 5,000 N/5cm</td><td class="p-3 border">2,500 – 4,000 N/5cm</td></tr>
+      <tr><td class="p-3 border font-medium">重量（m&sup2;あたり）</td><td class="p-3 border">850 – 1,200 g</td><td class="p-3 border">1,100 – 1,500 g</td></tr>
+      <tr><td class="p-3 border font-medium">低温屈曲性</td><td class="p-3 border">-30&deg;C</td><td class="p-3 border">-20&deg;C</td></tr>
+      <tr><td class="p-3 border font-medium">補修性</td><td class="p-3 border">容易（熱溶着または接着剤）</td><td class="p-3 border">専用CSM接着剤が必要</td></tr>
+      <tr><td class="p-3 border font-medium">接合方法</td><td class="p-3 border">RF溶着、熱風溶着</td><td class="p-3 border">手作業による接着（ゴム系接着剤）</td></tr>
+      <tr><td class="p-3 border font-medium">コスト（材料）</td><td class="p-3 border">$8 – $15 / m&sup2;</td><td class="p-3 border">$20 – $40 / m&sup2;</td></tr>
+      <tr><td class="p-3 border font-medium">寿命（熱帯の日光下）</td><td class="p-3 border">5 – 8年</td><td class="p-3 border">10 – 15年</td></tr>
+    </tbody>
+  </table>
+
+  <h2>どちらを選ぶべきか？</h2>
+
+  <h3>PVCを選ぶケース:</h3>
+  <ul>
+    <li>インフレータブルSUPボードを製造する場合（PVC＋ドロップステッチが業界標準）</li>
+    <li>ボードの重量が重要な場合 — PVCは15 – 25%軽い</li>
+    <li>-20&deg;C以下の寒冷時の柔軟性が必要な場合</li>
+    <li>より幅広い色や仕上げの選択肢が必要な場合</li>
+    <li>剛性があり安定したデッキのために高い使用圧力（12 – 15 PSI）が必要な場合</li>
+  </ul>
+
+  <h3>Hypalonを選ぶケース:</h3>
+  <ul>
+    <li>製品が長年にわたり直射日光下に係留・保管される場合</li>
+    <li>保管場所のない熱帯や高UV環境で使用される場合</li>
+    <li>最大限の耐久性と寿命が重量やコストより優先される場合</li>
+    <li>ボートチューブなどのプロフェッショナル・業務用艇を製造する場合</li>
+    <li>砂、コンクリート、ドックによる摩耗が主要な懸念である場合</li>
+  </ul>
+
+  <h2>製造上の違い</h2>
+  <p>PVCボードはRF（高周波）溶着または熱風溶着で製造され、コーティングされた生地層の間に分子レベルの結合が形成されます。これにより高スループットの自動化された一貫した生産が可能になり、高圧ボードで正確なシーム強度が得られます。Hypalonはゴム系接着剤による手作業の接着で組み立てられ、各シームを手でローラーがけ・圧着するため、Hypalonの生産はより労働集約的で低圧チューブ構造に適しています。</p>
+
+  <h2>Vatradのご推奨</h2>
+  <p>インフレータブルSUPボードについては、UV安定剤入りの現代の高品質PVCが、コスト、重量、性能、耐久性の最良のバランスを提供します。VatradはすべてのSUPを1,680 DTEXマリンPVC、三層コーティング、定格15 PSIのドロップステッチコアで製造し — 各生地ロットは生産前に当社のPVC生地ラボで独立に試験します。Hypalonは業務用艇や特殊用途のご要望に応じて引き続き利用可能で、当社の商業マリンラインを通じて別途生産します。</p>
+  <p>材料の選択は、製品ラインのコスト、重量、耐久性を左右します - 対象市場をお知らせいただければ、<a href="/oem-manufacturing">OEMプロジェクトに適した生地を特定</a>し、当社の<a href="/randdcenter/quality-inspection-lab">材料試験ラボ</a>で試験いたします。</p>
+
+cta:
+  title: '材料選びにお困りですか？'
+  subtitle: '貴社の用途に合わせて、PVCとHypalonのどちらが適しているかご提案します。'
+  button_text: '専門家に相談する'
+  button_link: /contact

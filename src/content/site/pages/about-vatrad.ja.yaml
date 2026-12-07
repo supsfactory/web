@@ -1,0 +1,100 @@
+meta:
+  title: 'Vatradについて — マリン製造部門'
+  description: 'VatradはQingdao Vatrad Groupのマリン製造部門です。2012年に中国・青島で創業 — すべてのiSupfactoryカスタムプロジェクトを支える工場です。'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Vatradについて
+  title: 'Vatrad — {SITE}を支えるマリン製造部門'
+  subtitle: '2012年に中国・青島で創業したVatradは、iSupfactoryのカスタムプロジェクトを支えるインフレータブル水上艇およびSUPボードを製造しています — 12,500 m²の工場、350+名の従業員、年間120,000+台の生産能力を擁します。'
+  actions:
+    - text: 'カスタムプロジェクトを開始'
+      href: /contact
+      variant: primary
+    - text: '工場を見る'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong>は<strong>Qingdao Vatrad Group Co., Ltd.</strong>のマリン製造部門で、中国山東省青島市萊西経済開発区に拠点を置いています。2012年に創業し、マリンクラフトマンシップに特化した水上艇ワークショップとして始まった同社は、現在では50か国以上のOEM・ODM顧客にサービスを提供する認証取得済みの工場へと成長しました。</p>
+  <p>iSupfactoryはVatrad工場のB2Bカスタム開発部門です。iSupfactoryのすべてのプロジェクト — 最初のサンプルや小ロットのコーブランディングから、本格的なプライベートラベル製品ラインまで — は、ここで述べる同じ施設、同じチーム、同じ品質システムのもとで製造されます。</p>
+  <p>工場は12,500 m²の面積を有し、PVC裁断、ドロップステッチコア組立、高周波溶着、ボード組立に特化したワークショップのほか、気密性・耐圧・シーム強度チェックのための試験エリアを備えています。生産能力は年間120,000台超のインフレータブル製品に達し、施設はISO 9001品質マネジメントのもとで運営され、輸出製品にはCE、BSCI、REACHおよびUSCG承認のコンプライアンスを適用しています。</p>
+  <p>350名超の熟練した作業者と14名以上のR&Dエンジニアが、SUPブランドにとって重要な2つの業務 — エンジニアリング（ハルデザイン、材料選定、試作）と生産（グラフィック適用、組立、検査、輸出包装） — を支えています。PVCファブリックラボと試験水槽を備えた社内R&Dセンターが、量産開始前にカスタム金型と構造検証を担当します。</p>
+stats:
+  title: 数字で見るVatrad
+  stats:
+    - title: 創業
+      amount: 2012
+    - title: 施設面積
+      amount: '12,500 m²'
+    - title: 対応国
+      amount: '50+'
+    - title: 年間生産能力
+      amount: '120,000+ units'
+    - title: 従業員数
+      amount: '350+'
+    - title: R&Dエンジニア
+      amount: '14+'
+values_section:
+  title: ブランドとの協業のあり方
+  subtitle: 'Vatrad工場が手がけるすべてのプロジェクトを形作る3つの原則。'
+  columns: 3
+  items:
+    - title: 生産の前にエンジニアリング
+      description: 'すべてのプロジェクトは、要件、図面、実物サンプルから始まります — ハルシェイプ、ドロップステッチグレード、グラフィック配置、包装は、生産開始前に検証済みであり、生産ラインで初めて判明することはありません。'
+      icon: 'tabler:settings'
+    - title: 一つのチーム、一つの施設
+      description: 'デザイン、裁断、溶着、組立、試験が12,500 m²の一つの施設内で行われます。商社的な引き継ぎはありません: ご質問に回答する人物が、お客様のボードを製造する人物です。'
+      icon: 'tabler:building-factory-2'
+    - title: まず小ロットから
+      description: '小ロットのコーブランディングは5〜10台から、標準的な量産はバッチあたり90〜100+台（150 mドロップステッチロール1本分）で実施します。ブランドはスケールの前に市場を検証できます — 金型とアートワークは再注文のために保持されます。'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: 工場が提供するもの
+  subtitle: 'iSupfactoryの顧客が利用できる製造サービス。'
+  columns: 2
+  items:
+    - title: カスタムSUP開発
+      description: 'カスタムインフレータブルSUP製品に向けた、要件評価、仕様策定、材料選定、グラフィック、試作、サンプル承認、生産。'
+      icon: 'tabler:bulb'
+    - title: プライベートラベル生産
+      description: '実績ある業務用グレードのプラットフォームに、お客様のロゴ、カラー、包装を適用 — ボード、デッキパッド、アクセサリー、カートンすべてにお客様のアイデンティティが入り、工場のブランドは入りません。'
+      icon: 'tabler:tag'
+    - title: OEM / ODM製造
+      description: 'お客様の図面または共同開発デザインに基づくOEM・ODMインフレータブルSUP製造の全面サポート。新しいボードシェイプ用のカスタム金型も対応します。'
+      icon: 'tabler:package'
+    - title: フリート供給
+      description: 'リゾート、クラブ、スクール、レンタル事業者向けのブランド入りボードフリート。マッチングアクセサリーとフリートに適した生産ロットでご提供します。'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: 認証とコンプライアンス
+  subtitle: '工場は、文書化されたコンプライアンスシステムのもと、EU、米国、アジア太平洋地域へ出荷しています。'
+  columns: 2
+  items:
+    - title: CE認証
+      description: 'インフレータブルSUPおよび水上艇の製品ラインはEU安全指令に適合しており、各市場向けのドキュメントをご提供します。'
+      icon: 'tabler:certificate'
+    - title: ISO 9001品質システム
+      description: '製造施設は、受入材料、工程内、最終検査をカバーするISO 9001品質マネジメントシステムのもとで運営されています。'
+      icon: 'tabler:badge-check'
+    - title: BSCI社会的コンプライアンス
+      description: 'BSCIに基づく社会的責任の監査を受けており、労働環境と工場のコンプライアンスをカバーしています。'
+      icon: 'tabler:shield-check'
+    - title: REACH材料コンプライアンス
+      description: '材料は、化学物質安全性に関するEU REACH規制に適合しています。'
+      icon: 'tabler:flask'
+    - title: USCG承認
+      description: 'インフレータブル水上艇製品ラインについては、米国沿岸警備隊（USCG）の承認を取得した製造を行っています。'
+      icon: 'tabler:anchor'
+    - title: 製品試験
+      description: 'すべての生産ラインで、浮力、積載容量、シーム強度、耐UV性、耐摩耗性、耐圧保持試験を実施しています。'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Vatrad工場でSUPプロジェクトを構築しませんか'
+  subtitle: 'ご要望 — ボードタイプ、サイズ、数量、グラフィック — をお送りください。1営業日以内に詳細なお見積りをお送りします。'
+  actions:
+    - text: ブランドアイデンティティ
+      href: /about/identity

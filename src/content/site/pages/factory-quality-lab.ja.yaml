@@ -1,0 +1,129 @@
+meta:
+  title: '品質ラボ — 試験・品質保証 | {SITE}'
+  description: 'VatradのISO 9001プロセスに基づく独立品質ラボ: 出荷前にすべてのユニットを試験し、インフレータブルSUPボードの品質を保証します。'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: 品質管理ラボラトリー
+  title: 試験ラボラトリー・品質保証
+  subtitle: ISO 9001プロセスに基づく独立品質ラボ — 出荷前にすべてのユニットを試験
+
+answer:
+  label: '率直な回答'
+  text: 'すべてのユニットの100%が18.0 PSIで24時間圧力試験され、0.50 PSIを超える圧力低下で自動的に不合格となります。原材料の生地バッチはASTM D751およびISO 4674に基づいて検証され、溶着ピール試験は50ユニットごとに、最終サンプリングはISO 2859に基づくAQL 2.5で実施されます。'
+  verified: '2026年9月'
+
+intro: Vatradは、生産から独立して運営される専用の品質管理ラボラトリーを運営しています。原材料の各バッチと完成した各SUPボードは、リリース前に文書化された検査プロトコルを通過します。当社のQCチームは経営陣に直接報告し、公正な品質判断を確保しています。
+
+highlights:
+  - value: 100%
+    label: 圧力試験済みユニット
+    detail: すべてのチャンバー、すべてのボード
+  - value: 24 h
+    label: 気密保持試験時間
+    detail: 定格圧力18.0 PSIで
+  - value: '&lt;5%'
+    label: 許容最大圧力低下
+    detail: 24時間保持期間において
+  - value: AQL 2.5
+    label: 主要欠陥しきい値
+    detail: ISO 2859サンプリングに基づく
+
+test_procedures:
+  - title: 材料検査
+    description: 入荷するPVC、Hypalon、ドロップステッチ生地、金具のすべてのバッチが、受け入れ前に試験されます。引張強度（ASTM D751）、引き裂き強度（ISO 4674）、耐UV性が検証されます。不適合材料は隔離され、返品されます。
+    standards:
+      - ASTM D751（引張）
+      - ISO 4674（引き裂き）
+      - ISO 4892（UV）
+  - title: 工程内QCチェックポイント
+    description: 生産オペレーターが各段階で自主検査を実施します。QC監査員がシフトを通じてランダムサンプリングを行います。溶着ピール試験は50ユニットごとに実施されます。寸法チェックは20パネルごとに行われます。
+    standards:
+      - ASTM D751（ピール）
+      - 社内100項目チェックリスト
+      - ISO 2859サンプリング
+  - title: 48時間気密保持試験
+    description: すべてのチューブチャンバーが18.0 PSIまで加圧され、24時間保持されます。圧力センサーが温度補正のもと連続的に記録します。0.50 PSIを超える圧力低下があったチャンバーは、バッチの自動再検査をトリガーします。
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: 荷重・バランス試験
+    description: 完成ボードは、最大定格積載量で安定性、フリーボード、操縦性が試験されます。各ボードは、最終検査承認の前に水上試験を受けます。
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: 万能試験機（引張）
+    spec: 5 kN、ASTM D751準拠
+  - name: 圧力低下試験機
+    spec: マルチチャンネル、0–50 psi、データロギング
+  - name: UV耐候性試験チャンバー
+    spec: ISO 4892、1,000時間サイクル
+  - name: 厚みゲージ（デジタル）
+    spec: 0.01 mm分解能
+  - name: ピール試験機（溶着部）
+    spec: 電動、50 N容量
+  - name: 温度チャンバー
+    spec: -40 °C〜+100 °C
+  - name: リーク検出タンク
+    spec: 6 m × 2 m、照明付き
+
+lab_evidence:
+  tagline: 試験レポート一式
+  title: '実際のラボラトリ試験レポートをダウンロード'
+  subtitle: '当社品質チームがクローズに使用するのと同じバイリンガル管理記録 — 構造、方法、基準、結果（機密フィールドは除去済み）。各一式は7つの検査ゲートのいずれかに対応しています。'
+  items:
+    - title: 'IQC — 受入材料レポート'
+      description: '生地、PVCロール、バルブ、部品の承認済み仕様に対する検証。'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'IQCレポートをダウンロード（PDF）'
+    - title: 'IPQC — 工程内・初品レポート'
+      description: '確定済みリビジョンに対する初品および工程内検査記録。'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'IPQCレポートをダウンロード（PDF）'
+    - title: '気密 — 圧力・リーク記録'
+      description: 'シームリーク検出100%、バルブ完全性、24時間圧力保持検証。'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: '気密試験レポートをダウンロード（PDF）'
+    - title: 'FQC — 最終ボード試験レポート'
+      description: '承認済みサンプルに対する最終検査 — 寸法、外観、フィンボックス。'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'FQCレポートをダウンロード（PDF）'
+    - title: 'PSI — 包装・出荷前レポート'
+      description: 'キット完全性、バーコードグレード、カートン表示、落下安全記録。'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'PSIレポートをダウンロード（PDF）'
+    - title: '出荷リリース・トレーサビリティ記録'
+      description: '仕様、アートワーク、BOMに紐づくリリース承認とバッチトレーサビリティ。'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'リリースレポートをダウンロード（PDF）'
+    - title: '完全品質記録一式'
+      description: 'ドキュメントシステム全体をカバーする1つのパック — QIP、ゲート記録、トレーサビリティ、NCR管理。'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'ドキュメントパックをダウンロード（PDF）'
+
+cta:
+  title: 'ご注文を支えるラボを監査する'
+  subtitle: 'ラボは生産から独立して運営され、経営陣に直接報告しています。試験レポートをご確認いただき、検査基準をご覧いただくか、生産計画中のライブラボ見学をご請求ください。'
+  actions:
+    - variant: primary
+      text: プロジェクト品質レビューを依頼
+      href: /contact#quality-inquiry
+    - text: 7段階の検査システム
+      href: /quality
+    - text: 検査基準・QMSダウンロード
+      href: /factory/quality-inspection
+    - text: R&D材料試験ラボを見る
+      href: /randdcenter/quality-inspection-lab

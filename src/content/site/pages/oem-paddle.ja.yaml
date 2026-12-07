@@ -1,0 +1,105 @@
+meta:
+  title: 'OEMインフレータブルパドル・プライベートラベル | {SITE}'
+  description: 'OEM/ODMインフレータブルパドルメーカー: カスタムパドル生産、プライベートラベル、卸売りに対応。中国のCE認証取得工場。'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · プライベートラベル'
+  title: '貴社ブランドによるOEMインフレータブルパドル製造'
+  subtitle: 'アイデアから完成品まで: 貴社のカスタムインフレータブルパドルを製造します。ロゴ、カラー、包装、カスタム金型 — 中国でのOEM/ODM生産、貴社の市場に合わせてご用意します。'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: ブランドロゴ入りカスタムOEMインフレータブルパドル
+  actions:
+    - text: 'OEMプロジェクトを開始'
+      href: /contact
+
+answer:
+  label: '率直な回答'
+  text: '最小注文数はプロジェクト構成によって確定されます: サンプル（1〜2台）、パイロット（20〜50台）、標準量産（150 mドロップステッチロールから1ロット90〜100+台）、小ロットコーブランディングは5〜10台から。サンプルは7〜12日で出荷、量産はPO・デポジット後25〜35日です。EU市場向けモデルのCE認証と完全なコンプライアンス文書がすべてのご注文に付属します。'
+  verified: '2026年9月'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: ブランドロゴ入りカスタムOEMインフレータブルパドル
+  actions:
+    - text: 'OEMプロジェクトを開始'
+      href: /contact
+      variant: primary
+    - text: 'OEMパッケージを見る'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: '日 — 生産リードタイム'
+    detail: '確定PO・デポジット後'
+  - value: '50'
+    label: '最小MOQ（台）'
+  - value: '200+'
+    label: '納入済みカスタムモデル'
+  - value: '100%'
+    label: 'CE認証込み'
+features:
+  title: '完全なOEMサービス'
+  subtitle: 'デザイン、試作、製造、品質管理、ロジスティクスまで、すべてを一つ屋根の下で。'
+  columns: 3
+  items:
+    - title: 'デザイン・エンジニアリング'
+      description: '3Dモデリング、PVC/VS2材料選定、カスタムグラフィックデザイン。'
+      icon: 'tabler:palette'
+    - title: '試作・検証'
+      description: '量産前の品質試験付きCE認証サンプル。'
+      icon: 'tabler:flask'
+    - title: '量産'
+      description: 'インラインQCと工場監査サポートを備えた本格的な製造。'
+      icon: 'tabler:building-factory'
+    - title: 'プライベートラベル'
+      description: '貴社のブランドイメージに合わせたロゴ、ラベル、包装、ディスプレイボックス。'
+      icon: 'tabler:shield-check'
+    - title: '認証済みの品質'
+      description: 'CE / ISO / BSCI / REACH — グローバル市場向けのプロフェッショナルなインフレータブルパドル。'
+      icon: 'tabler:certificate'
+    - title: 'グローバル出荷'
+      description: 'FOB青島、主要港向けCIF、50+カ国への宅配便納品。'
+      icon: 'tabler:world'
+faqs:
+  title: 'OEMパドル生産FAQ'
+  subtitle: '自社パドルブランドを立ち上げるブランドから寄せられる、最も一般的な質問への回答。'
+  items:
+    - title: '自社パドルブランドはどのように作ればよいですか？'
+      description: 'ブランドを立ち上げましょう: ブリーフ、デザイン、CE認証試作、量産、納品。サンプルは7〜12日、生産はPO・デポジットから25〜35日です。当社のOEMパッケージをご覧ください。'
+    - title: '生産リードタイムはどれくらいですか？'
+      description: 'サンプルは7〜12日で完成、量産はPO・デポジット後、数量に応じて25〜35日です。'
+    - title: 'パドルに当社のロゴは入りますか？'
+      description: 'はい — 完全なプライベートラベル: ロゴ印刷、カスタムカラー、包装、ラベルを貴社ブランドでご用意します。'
+    - title: '初日からまとめて購入できますか？'
+      description: 'MOQはプロジェクト構成によって確定されます — サンプル（1〜2台）、パイロット（20〜50台）、標準量産（1ロット90〜100+台）。数量の増加に応じた卸価格階層もご用意しています。'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>続きを読む:</strong> パドルとボードの生産は同じ<a href="/oem-manufacturing">OEM/ODMプログラム</a>と同じ<a href="/factory">12,500 m&sup2;の工場フロア</a>を共有しています — 1つのお見積りで両方をカバーできます。</p>
+  </div>
+
+geo:
+  tagline: 'B2Bポジショニング'
+  sentence: 'Vatradは、インフレータブルSUPおよびパドルボード（OEM/ODM）のプロフェッショナルメーカーであり、ブランド、ディストリビューター、クラブ、企業向けのデザイン、カスタム生産、ウォータースポーツソリューションを専門としています。'
+  audiences:
+    - 'プライベートラベル'
+    - '卸売業者'
+    - 'ディストリビューター'
+    - 'マリンセンター'
+cta:
+  title: 'パドルブランドを実現しましょう'
+  subtitle: '1営業日以内に詳細なOEMお見積りをお送りします。'
+  actions:
+    - text: 'OEMお見積りを請求'
+      href: /contact
+      variant: primary
+    - text: 'OEMガイドをダウンロード'
+      href: /research/oem-buyer-guide
+      variant: secondary

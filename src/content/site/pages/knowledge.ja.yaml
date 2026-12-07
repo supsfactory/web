@@ -1,0 +1,111 @@
+meta:
+  title: 'ナレッジ — インフレータブルSUP・OEMガイド | {SITE}'
+  description: 'Vatradナレッジベース: インフレータブルSUP、パドルボードの材料、ボード選定に関するガイド、そしてブランドとプロフェッショナル向けの業界インサイト。'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'ナレッジセンター'
+  title: 'SUPナレッジセンター'
+  subtitle: |
+    インフレータブルSUP技術、ウォーターセーフティ、
+    ボードエンジニアリング、アドベンチャー計画を網羅した体系化されたナレッジベース。
+  taglineSection: '探索する。学ぶ。自信を持って漕ぎ出す。'
+
+clusters:
+  tagline: 'ナレッジクラスター'
+  title: 'トピックから探す'
+  subtitle: 'すべてのVatrad製品の背景にある技術、安全性、スキルを深く掘り下げます。'
+  items:
+    - title: 'SUP購入ガイド'
+      description: '初めてのボード選びから高度なツーリングテクニックまで —スタンドアップパドルボーディングのすべて。'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - '初めてのインフレータブルSUPの選び方'
+        - 'SUPサイズと積載重量ガイド'
+        - '初心者・ツーリング・ヨガ・レース別のおすすめSUP'
+        - '避けたいSUP購入のよくある失敗'
+        - 'インフレータブルとハードボードの比較'
+    - title: 'SUPエンジニアリングと技術'
+      description: 'インフレータブルSUPボードの技術ガイド —材料、構造方法、製造工程。'
+      icon: 'tabler:microscope'
+      topics:
+        - 'ドロップステッチ技術の深掘り'
+        - 'ミリタリーグレードPVCの仕様'
+        - 'フュージョンラミネーションと接着剤接着の比較'
+        - 'EVAフォーム技術とアートワーク方法'
+        - 'SUPバルブの種類とフィンシステム'
+    - title: 'SUP安全とメンテナンス'
+      description: 'すべてのパドラーに必須の安全知識 —PFDの選定から天候の読み方、ボードのケアと修理まで。'
+      icon: 'tabler:shield'
+      topics:
+        - 'SUP安全チェックリストとPFD要件'
+        - '遠隔水域向けマルチチャンバー安全性'
+        - 'SUP空気圧PSIガイド'
+        - 'ボードの保管と冬場のケア'
+        - 'インフレータブルの修理技術'
+    - title: 'SUPスキルとテクニック'
+      description: 'あらゆるレベルに向けたパドリングテクニック、ツーリングスキル、フィットネストレーニング。'
+      icon: 'tabler:sailboat'
+      topics:
+        - '初心者向けパドリングテクニック'
+        - '中級者向けストロークの習熟'
+        - 'ツーリングとエクスペディションの計画'
+        - 'SUPフィットネスとレーストレーニング'
+        - 'ホワイトウォーターとリバーランのスキル'
+    - title: 'SUPライフスタイルと特別な用途'
+      description: '専門的なSUPアクティビティ —ヨガ、フィッシング、犬とのパドリング、家族での楽しみ方、旅のヒント。'
+      icon: 'tabler:heart'
+      topics:
+        - '水上でのSUPヨガと瞑想'
+        - 'インフレータブルSUPからのフィッシング'
+        - '犬や子どもとのパドルボーディング'
+        - '飛行機と車でのSUPの持ち運び'
+        - 'SUPアクセサリーと必須ギア'
+    - title: 'SUP比較とリファレンス'
+      description: '情報に基づいた意思決定を支援する並べて比較したガイド。'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP vs カヤック — どちらが自分に合っている？'
+        - 'PVCとHypalonの材料比較'
+        - 'シングルチャンバーとマルチチャンバーの安全性'
+        - 'SUPボード材料の解説'
+        - 'UV印刷とEVAブロックアートワークの比較'
+
+featured_guides:
+  tagline: '注目ガイド'
+  title: '人気のナレッジリソース'
+  items:
+    - title: 'SUPの基礎'
+      href: '/knowledge'
+    - title: 'インフレータブル vs ハードボード'
+      href: '/inflatable-vs-hardboard'
+    - title: 'ウォーターセーフティガイド'
+      href: '/guides/safety-tips'
+    - title: '材料リファレンス'
+      href: '/knowledge'
+    - title: 'SUP購入ガイド'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'SUPサイズガイド'
+      href: '/size-guide'
+    - title: 'SUPテクニカルセンター'
+      href: '/technology'
+    - title: 'SUPメンテナンス'
+      href: '/knowledge'
+    - title: 'ツーリングガイド'
+      href: '/products/touring'
+    - title: 'パドルテクニック'
+      href: '/knowledge'
+
+cta:
+  title: '探索を始めましょう'
+  subtitle: 'ナレッジベースに飛び込んで、次のウォーターアドベンチャーに必要な情報を手に入れましょう。'
+  actions:
+    - variant: primary
+      text: 'すべてのガイドを見る'
+      href: '/knowledge'
+    - text: 'ナレッジグラフを探索'
+      href: '/knowledge'

@@ -1,0 +1,113 @@
+meta:
+  title: 'OEM製造保証と製品品質保証 | {SITE}'
+  description: 'iSupfactoryが製造するインフレータブルSUPおよびマリン製品のOEM製造保証条項: 対象欠陥、期間、文書化されたロット記録、クレームの処理方法。'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'OEM保証'
+headline: 'OEM製造保証と製品品質保証'
+subtitle: '当社が製造するすべてのボードは、承認済みサンプルと文書化されたロット記録に基づいて作られています。本保証は、貴社ブランドで製造する製品について当社が保証する内容と、それらの記録に照らしてクレームがどのように判定されるかを定めるものです。'
+seo:
+  headline: 'OEM製造保証と製品品質保証 | iSupfactory'
+  description: 'iSupfactoryが製造するインフレータブルSUPボードおよびその他のマリン製品の製造保証: 主要チューブ生地、シーム、ドロップステッチコアの構造完全性に5年間の保証、加えて空気弁および工場取り付けアクセサリー。'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    本製造保証は、iSupfactory — Qingdao Vatrad Group Co., Ltd.のマリン製造部門 — がOEM、ODM、プライベートラベルプログラムのもとで製造するインフレータブルSUPボード、カヤック、マリンインフレータブル製品に適用されます。発効日は、発注書で合意された検証可能なロット生産日または出荷日です。バイヤー（ブランドオーナー）は自社市場のエンドユーザー保証ポリシーを定め、本保証は製造された商品に対する工場の保証です。
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">製造保証の範囲と期間</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5年間</h3>
+        <p class="text-sm text-gray-600 mt-1">主要チューブ生地の完全性（CSM/PVC）</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5年間</h3>
+        <p class="text-sm text-gray-600 mt-1">ファイバーグラスハルの構造完全性（該当する場合）</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5年間</h3>
+        <p class="text-sm text-gray-600 mt-1">インフレータブルチューブシームの気密保持能力</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5年間</h3>
+        <p class="text-sm text-gray-600 mt-1">空気弁の機能</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1年間</h3>
+        <p class="text-sm text-gray-600 mt-1">工場取り付けアクセサリーおよび補助取付具</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1年間*</h3>
+        <p class="text-sm text-gray-600 mt-1">商用・レンタル・フリート用途 — すべてのコンポーネント</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*商用、官公庁、チャーター、レンタル、講習での使用は、保証が1年間に短縮されます。レース・競技での使用は、購買契約書にレース専用構成が明示的に含まれている場合を除き、保証を完全に無効にします。</p>
+  </div>
+
+  <h2>保証の対象</h2>
+  <h3>主要チューブ生地（5年間）</h3>
+  <p>工場は、製品の使用圧力維持能力を実質的に損なう多孔化劣化について、主要チューブ生地を保証します。これはCSM（Hypalon）コーティング生地および製造に使用される他のすべてのチューブ生地材料に適用されます。</p>
+
+  <h3>ファイバーグラスハルの構造完全性（5年間）</h3>
+  <p>ファイバーグラス強化プラスチック（FRP）ハルを備えた製品については、材料または工作上の欠陥による構造破壊に対して基本的な複合構造を保証します。</p>
+
+  <h3>インフレータブルチューブシームの気密保持能力（5年間）</h3>
+  <p>製造時に接合されたインフレータブルチューブのシームは、シームからの著しい空気漏れを引き起こす製造上の欠陥に対して保証されます。定期的な点検と適切な空気圧の維持は、保証適用の条件です。</p>
+
+  <h3>空気弁の機能（5年間）</h3>
+  <p>生産時に当初取り付けられた空気弁は、設計どおりに空気を保持できない原因となる材料・工作上の製造欠陥に対して保証されます。</p>
+
+  <h3>工場取り付けアクセサリー（1年間）</h3>
+  <p>工場で取り付けられたコンポーネントおよび取付具は、材料・工作上の欠陥に対して1年間保証されます。第三者製品は除外され、それぞれのメーカー保証のみが適用されます。</p>
+
+  <h2>保証の対象外</h2>
+  <ul>
+    <li>変色、汚れ、褪色、チョーキング、その他外観の変化を含む外観上の欠点</li>
+    <li>穿孔、切傷、裂傷、破れ、その他の物理的損傷</li>
+    <li>クレイジング（微細亀裂）、ひび割れ、摩耗、擦り傷、摩擦や接触による劣化</li>
+    <li>紫外線への暴露、風化、大気条件による劣化</li>
+    <li>燃料、溶剤、酸、アルカリ、化学物質との接触による損傷</li>
+    <li>過失、不適切な使用、乱用、事故、または通常の摩耗による損傷</li>
+    <li>ゲルコートまたは塗料表面の問題（ブリスタリング、クレイジング、変色、褪色）</li>
+    <li>衝撃、応力、不適切な支持、トレーラー輸送による損傷</li>
+    <li>不適切な空気の注入・排出、または承認されていない注入機器の使用による損傷</li>
+    <li>第三者の設備、コンポーネント、システム（それぞれのメーカーが保証）</li>
+  </ul>
+
+  <h2>メーカーの義務と救済</h2>
+  <p>工場の唯一かつ排他的な義務は、材料または工作上の欠陥があると判断され、本保証の対象となるコンポーネントの修理または交換（工場の選択による）です。修理または交換は工場またはその指定の正規サービス拠点で行われます。修理または交換されたコンポーネントの保証は、元の保証期間の残存期間のみに適用されます。</p>
+
+  <h2>保証の条件</h2>
+  <ul>
+    <li><strong>ロット参照:</strong> クレームには発注書、ロット番号、またはシリアル範囲を参照していただく必要があります。これにより工場が対応する検査記録を取り出せます。</li>
+    <li><strong>仕様ベースライン:</strong> クレームは、そのロットのために確定（フリーズ）された承認済みサンプル、技術仕様書、アートワーク、BOM — 生産で使用されたのと同じベースライン — に照らして評価されます。</li>
+    <li><strong>メンテナンス:</strong> 製品は、定期的な点検と適切な空気圧の維持を含む公表されたお手入れガイドラインに従って維持されなければなりません。</li>
+    <li><strong>協力:</strong> クレーム申請者は、影響を受けたユニットの検査を含め、保証クレームに関するすべての事項について工場に完全かつ迅速に協力しなければなりません。</li>
+    <li><strong>バイヤー保証ポリシー:</strong> ブランドオーナーであるバイヤーは、自社市場のエンドユーザー保証プログラムを定義します。本製造保証は、製造された商品に対して工場が負う保証です。</li>
+  </ul>
+
+  <h2>商用利用</h2>
+  <p>製品が商用、官公庁、非営利、チャーター、レンタル、講習、または私的レクリエーション以外の目的で使用される場合、すべてのコンポーネントの保証期間は発効日から1年間に短縮されます。レース、スピード競技、耐久競技での使用は、購買契約書にレース専用構成が明示的に含まれている場合を除き、保証を完全に無効にします。</p>
+
+  <h2>保証クレームの申し立て方法</h2>
+  <p>発注書またはロット参照情報と、問題の詳細な説明（可能な場合はボードのシリアル番号を含む）を添えてiSupfactoryにご連絡ください。工場はロット記録に照らしてクレームをレビューし、検査とサービスの手順をご案内します。</p>
+  <p>保証サービスに関するお問い合わせは、<a href="/contact" class="text-sky-600 underline">お問い合わせページ</a>よりご注文番号と製品詳細をお知らせください。</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">文書化された品質システムに裏付けられています</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">すべてのボードは梱包前に試験されます — <a href="/factory/quality-inspection" class="text-sky-600 underline">7段階の検査ゲート</a>がシリアル番号ごとに結果を記録し、ロットは10年間のERPトレーサビリティを維持します。保証クレームは、推測ではなくこれらのロット記録に基づいて判定されます。<a href="/quality" class="text-sky-600 underline">品質システムの全容</a>をご覧いただき、実際の<a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">最終検査レポート</a>をダウンロードしてください。</p>
+  </div>
+
+  <h2>第三者製品</h2>
+  <p>第三者が製造した設備、コンポーネント、システム（工場で取り付けられたものを含む）は、それぞれのメーカーが提供する保証のみが適用されます。工場は、このような第三者製品について一切の保証責任を明示的に否認します。</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    本保証ステートメントは、OEM、ODM、プライベートラベルプログラムに関する工場の製造保証条項の要約です。すべての保証条件は正式な購買契約書が規定します。仕様は予告なく変更される場合があります。iSupfactoryはQingdao Vatrad Groupの製造部門です。
+  </p>

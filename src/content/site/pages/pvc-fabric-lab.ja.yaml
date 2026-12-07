@@ -1,0 +1,111 @@
+meta:
+  title: 'PVCファブリックラボ — SUPボードのための材料試験'
+  description: '繊維から完成ボードまでの材料試験: SUP用PVCファブリックの引張強度、UV耐候性、低温たわみ性、耐摩耗性。'
+  back_text: 'R&Dセンターに戻る'
+  home_label: 'ホーム'
+
+hero:
+  tagline: 'ラボ 01'
+  title: 'PVCファブリックラボ'
+  subtitle: '繊維から完成ボードまで — 科学的な材料試験'
+  image: 'https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp'
+  image_alt: 'Vatrad PVCファブリック材料試験ラボ'
+
+answer:
+  label: '率直な回答'
+  text: 'ボードは1,680 DTEXのマリンPVC（3層コーティング）と12–15 PSI定格のドロップステッチコアで製作されます。納入されるすべてのファブリックロットについて、引張強度（ISO 1421）、2,000時間のキセノンアーク曝露後のUV保持率（ISO 4892）、耐摩耗性、低温たわみ性を社内で独立に試験します — サプライヤーのデータシートのみを根拠に生産に入るロットはありません。'
+  verified: '2026年9月'
+
+intro: 'ボードファブリックは、インフレータブルSUPにおける最も重要な単一材料です。絶え間ないUV曝露、繰り返しの加圧サイクル、ドックや砂浜との摩擦、極端な温度変化に耐え、しかも長年にわたって構造的完全性を維持しなければなりません。{SITE.name}では、PVCファブリックラボが、当社が製作するすべてのボードに使用するファブリックの特性評価、検証、継続的な改善に専念しています。'
+
+content_html: |
+  <h2>すべてのインフレータブルSUPの基盤</h2>
+  <p>当社はサプライヤーのデータシートのみに依存しません。ワークショップに入るすべてのPVCおよびドロップステッチコアファブリックのロットを社内で独立に試験しています。これにより、当社が公表する材料仕様が、お客様が受け取る材料性能であることが保証されます — ロットごとに、年ごとに。</p>
+
+  <h2>標準化された試験設備</h2>
+  <p>当社のファブリックラボには、ISO、ASTM、ENの試験方法に適合した産業グレードの計測器を備えています:</p>
+  <table>
+    <thead><tr><th>設備</th><th>測定パラメーター</th><th>規格</th></tr></thead>
+    <tbody>
+      <tr><td>汎用引張試験機（50 kN）</td><td>破断力、破断時伸び、引き裂き伝播</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>キセノンアーク促進耐候性試験機</td><td>耐UV性（変色、2000 h後の強度保持率）</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>低温たわみ試験機</td><td>-30 °C〜-50 °Cでのクラックポイント</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>テーバー式摩耗試験機</td><td>1000サイクル後の重量減（CS-10ホイール）</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>厚さゲージ（デジタル、0.001 mm分解能）</td><td>ロール幅方向の均一性</td><td>ISO 2286-3</td></tr>
+      <tr><td>耐水圧試験機</td><td>耐水透過性</td><td>ISO 811</td></tr>
+    </tbody>
+  </table>
+  <p class="text-sm text-gray-500">* すべての設備は第三者認定試験所により年1回校正されています。</p>
+
+  <h2>データから意思決定へ: 標準的な試験ワークフロー</h2>
+  <p>新しいファブリック候補が到着すると、標準化された7ステップの認定プロセスを経ます:</p>
+  <ol>
+    <li><strong>受入検査</strong> — 表面欠陥、ピンホール、寸法適合の外観チェック。</li>
+    <li><strong>厚さマッピング</strong> — ロール全体で20点測定。合格にはCV &lt; 3%が必要です。</li>
+    <li><strong>引張試験</strong> — 縦方向・横方向で各5点の試験片。1100 dtex PVCでは最低3500 N/50 mm。</li>
+    <li><strong>UVコンディショニング</strong> — キセノンアークチャンバーで1000 h曝露。最低80 %の強度保持率が必要です。</li>
+    <li><strong>コールドクラック</strong> — -35 °Cで4時間、その後25 mmマンドレルで180°曲げ。目視クラックなし。</li>
+    <li><strong>耐摩耗性</strong> — 1000サイクル、重量減 ≤ 0.05 g。</li>
+    <li><strong>承認サインオフ</strong> — 7つのゲートすべてに合格した後でのみ、ファブリックは生産用としてリリースされます。</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">標準的なPVC 1100 dtex — UV曝露後の引張保持率</p>
+    <div class="flex items-end gap-3 h-40">
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
+        <span class="text-xs mt-1">0 h 100%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
+        <span class="text-xs mt-1">500 h 95%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
+        <span class="text-xs mt-1">1000 h 88%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
+        <span class="text-xs mt-1">2000 h 82%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
+        <span class="text-xs mt-1">競合 ~65%</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">当社のPVC 1100 dtexファブリックは、2000 hのキセノンアーク曝露後も80 %を超える引張強度を保持します — 70 %を下回る典型的な業界グレードとは対照的です。</p>
+  </div>
+
+  <h2>当社のプロフェッショナルチーム</h2>
+  <p>ラボには2名の専任材料エンジニアが在籍し、各員は高分子科学または繊維工学の学位に加え、最低6年の業界経験を持っています。日常的な試験とデータ記録を行う3名のテクニシャンが彼らを支えています。チームは、当社の試験方法の精度を検証するため、国際標準化機構（ISO）が主催するインターラボラトリーラウンドロビン試験に定期的に参加しています。</p>
+
+  <h2>最も困難な材料課題の解決</h2>
+  <p>パドリング環境はそれぞれ異なります。熱帯で使用されるボードは、北欧の湖や砂漠の貯水池のボードとは全く異なるUV・温度条件に直面します。当社のファブリックラボは、お客様の運用プロファイルに最適化されたファブリック仕様の選定 — または開発 — をサポートします。</p>
+  <p>最近のカスタムソリューションの例:</p>
+  <ul>
+    <li>砂浜やコンクリートスロープに日常的に接するレンタルフリート向けの高耐摩耗性PVCブレンド（耐摩耗寿命+40 %）。</li>
+    <li>カナダの冬期保管ディーラープログラム向けの低温配合 — -50 °Cまで試験済みで脆化なし。</li>
+    <li>捜索救助訓練フリート向けの色安定化オレンジデッキ — 熱帯の日光に3年間曝露されても視認性を維持。</li>
+  </ul>
+  <p>当社は「既製品」のファブリックを販売してうまくいくことを祈るようなことはしません。試験し、検証し、お客様固有のミッションプロファイルに合わせたテーラードソリューションを推奨 — または創出 — します。これが{SITE.name}の違いです。</p>
+
+  <h2>お客様へのご提供方法</h2>
+  <p>材料課題をお持ち込みいただいた際には、次の流れでご対応します:</p>
+  <ol>
+    <li><strong>ご相談</strong> — 運用環境、性能ターゲット、予算について伺います。</li>
+    <li><strong>ご提案</strong> — 明確な合格/不合格基準とタイムラインを含む試験計画を作成します。</li>
+    <li><strong>実施</strong> — 当社ラボが試験を実施し、生データと比較分析を含む詳細レポートを作成します。</li>
+    <li><strong>推奨</strong> — ファブリック仕様をご提示します。複数の材料がご要件を満たす場合は、代替オプションも併せてご提案します。</li>
+    <li><strong>フォローアップ</strong> — 納品後も、使用中の材料に関するご質問へのサポートを継続します。</li>
+  </ol>
+  <p>当社の目標は、単にボードを販売することではありません。お客様が受け取るボードが、運用される環境の条件下で確実に性能を発揮することを確実にすることです — そしてそれはファブリックから始まります。</p>
+
+cta:
+  title: 'カスタムファブリック仕様が必要ですか？'
+  subtitle: '材料エンジニアリングチームにご要件をご相談ください。'
+  actions:
+    - variant: primary
+      text: ラボチームに相談する
+      href: /contact#project-brief
+    - text: R&Dセンターに戻る
+      href: /randdcenter

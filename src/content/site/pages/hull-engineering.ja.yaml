@@ -1,0 +1,94 @@
+meta:
+  title: 'SUP船体エンジニアリング — CAD・FEAボード設計'
+  description: 'SUPボードエンジニアリングスタジオ: CADボード設計、ドロップステッチ構造の有限要素解析（FEA）、OEMプロジェクト向けカスタム船体形状。'
+  back_text: 'R&Dセンターに戻る'
+  home_label: 'ホーム'
+
+hero:
+  tagline: 'ラボ02'
+  title: 'ボードエンジニアリングスタジオ'
+  subtitle: 'デジタルシミュレーション、構造インテリジェンス、カスタムボードデザイン'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatrad SUPボードエンジニアリングCADデザインワークステーション'
+
+answer:
+  label: '率直な回答'
+  text: 'カスタムSUPボードは社内でSolidWorks 3Dサーフェス、ANSYS FEA、CFDを用いて設計されます — すべてのボードは、試作前に応力分布とデッキ剛性がシミュレーションされ、安全率≥ 2.5が必須となります。カスタム形状の試作には7–12日かかります。完全なカスタム金型は25–35日の生産リードタイムに15–20日を追加し、MOQはプロジェクト構成によって確定されます（当社のMOQガイドをご参照ください）。'
+  verified: '2026年9月'
+
+intro: 'SUPボードの形状 — ロッカー、レールプロファイル、ノーズとテールの体積 — が、パドリング、ターン、直進性を決定します。{SITE.name}のボードエンジニアリングスタジオは、CADサーフェス、ドロップステッチ構造の有限要素解析（FEA）、生産経験を組み合わせ、想定用途に最適化されたボードを提供します: オールラウンドの安定性、ツーリングのグライド、またはサーフパフォーマンス。すべてのカスタムボードは貴社の仕様から始まり、カタログの汎用形状から始まるのではありません。'
+
+content_html: |
+  <h2>強度と流体力学の融合</h2>
+  <p>インフレータブルSUPボードはドロップステッチ構造です: 数千本のポリエステル糸が上下のPVCスキンを接続し、デッキを12–15 PSIで平坦に保つ一方、レールとノーズの形状がボードと水の相互作用を制御します。当社は3D形状を設計し、加圧時の構造をシミュレーションし、一枚のサンプルを裁断する前に社内で結果を検証します。</p>
+
+  <h2>設計ツールと標準</h2>
+  <p>当社のデジタルエンジニアリング環境には以下が含まれます:</p>
+  <table>
+    <thead><tr><th>能力</th><th>ソフトウェア/ツール</th><th>適用分野</th></tr></thead>
+    <tbody>
+      <tr><td>3Dパラメトリックモデリング</td><td>SolidWorks Professional</td><td>ボードサーフェス、ロッカーライン、レールプロファイル、ハンドル・フィン一体化</td></tr>
+      <tr><td>有限要素解析</td><td>ANSYS Mechanical</td><td>ドロップステッチコアの応力マッピング、荷重下のデッキ剛性、ハンドル部補強</td></tr>
+      <tr><td>計算流体力学</td><td>Ansys Fluent</td><td>流体抵抗予測、プレーニングトリム最適化</td></tr>
+      <tr><td>ラミネーションエンジニアリング</td><td>ESAComp</td><td>PVC層構成、生地重量選定、重量見積もり</td></tr>
+      <tr><td>金型サーフェスレビュー</td><td>Moldex3D</td><td>RF溶着用の溶着ツール形状レビュー</td></tr>
+    </tbody>
+  </table>
+
+  <h2>当社のエンジニアリングワークフロー</h2>
+  <p>標準モデルでも完全なカスタムプロジェクトでも、すべてのボードデザインは厳格な5段階のプロセスに従います:</p>
+  <ol>
+    <li><strong>コンセプト・要件の収集</strong> — ライダー体重範囲、想定用途（オールラウンド、ツーリング、サーフ、ヨガ、レンタルフリート）、長さ・幅・厚みの目標、特別な機能（カーゴシステム、デッキパッド、タイダウンポイント）を定義します。</li>
+    <li><strong>3Dサーフェス・体積計算</strong> — ボード形状をSolidWorksでモデリングし、目標ライダー体重に対して体積分布、排水量、安定性をチェックします。</li>
+    <li><strong>構造FEA</strong> — 加圧されたボードを、静止荷重（中央のライダー、100 kg）および動的荷重（レールへの波の衝撃）の下で解析します。応力分布をレビューし、安全率≥ 2.5を必須とします。</li>
+    <li><strong>CFD抵抗最適化</strong> — 船体を3つの積載条件と5つの速度でシミュレーションします。濡れ面積、トリム角、残存抵抗を反復的に低減します。</li>
+    <li><strong>設計レビュー・リリース</strong> — 完全なエンジニアリングパッケージ（3Dモデル、FEAレポート、CFDレポート、重量見積もり、パネルレイプラン）を、試作ワークショップへのリリース前にシニアエンジニアがレビューします。</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">FEA結果 — 11''0オールラウンドボード（32''幅、6''厚）</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2.8 : 1</span>
+        <span class="text-gray-500">120 kg立位荷重時の安全率</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">15 PSI時のデッキたわみ、無負荷</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3.2 mm</span>
+        <span class="text-gray-500">120 kgライダー下の最大デッキたわみ</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">解析圧力 — プラットフォームの常用定格</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>カスタマイズ: 貴社のボード、貴社のルール</h2>
+  <p>同一の要件を持つブランドは二つとありません。レンタルフリートには、補強レールを備えた幅広で安定したオールラウンドボードが必要です。ツーリングブランドには、カーゴタイダウン付きの長い排水型ノーズが必要です。サーフ特化ラインには、絞り込まれたテールとロッカープロファイルが必要です。当社は貴社のレンジを既存の形状に当てはめることはしません — 貴社の仕様から設計を始めます。</p>
+  <p>最近のカスタムボードエンジニアリングプロジェクトの例:</p>
+  <ul>
+    <li>持久力パドリングブランド向けの14''ツーリングSUP — 排水型ノーズと一段下がったカーゴデッキを備える（グライドのために+15%のウォーターライン長）。</li>
+    <li>リゾートフリート向けの10'6''幅広オールラウンドボード — 二層サイドレールと220 lbの定格積載量を備える。</li>
+    <li>サーフスクール専用ラインのために開発された、絞り込まれたテールとプログレッシブなロッカーを備えた9''サーフSUP。</li>
+  </ul>
+
+  <h2>当社のエンジニア</h2>
+  <p>スタジオは、インフレータブル製品設計に14年の経験を持つシニアプロダクトエンジニアが率い、FEAとCFDを専門とする2名の機械エンジニアがサポートします。3名とも国際的に認められた大学の工学分野の上級学位を保有しており、チームは当社の生産現場と直接連携し、すべての設計がコンテナ規模で製造可能であることを確保しています。</p>
+
+  <h2>次のボードを当社とともに</h2>
+  <p>最初のコンセプトスケッチから最終的な応力レポートまで、当社のボードエンジニアリングスタジオは、ただ作られただけでなく、エンジニアリングされたボードを創り出す貴社のパートナーです。当社はシミュレーションの時間を前もって投資することで、すべての溶着、すべてのラミネート層、レールのすべてのカーブに意味があることを確保しています。</p>
+  <p>既存モデルへの小さな変更でも、完全にゼロから設計する場合でも、貴社のご要望についてご相談する準備ができています。</p>
+
+cta:
+  title: 'ボードデザインの相談を始める'
+  subtitle: 'ターゲットライダーと用途についてお聞かせください。エンジニアリングの道筋をご提案します。'
+  actions:
+    - variant: primary
+      text: エンジニアリングチームに連絡
+      href: /contact#project-brief
+    - text: R&Dセンターに戻る
+      href: /randdcenter

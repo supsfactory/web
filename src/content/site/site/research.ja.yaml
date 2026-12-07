@@ -1,0 +1,49 @@
+badge: 最新リサーチ
+heading: ナレッジセンター
+description: SUPおよびインフレータブル艇の材料、構造、安全基準、製造に関する深掘りの技術研究
+topics:
+  - slug: drop-stitch-technology
+    category: テクノロジー
+    readTime: 約8分
+  - slug: pvc-vs-hypalon
+    category: 材料
+    readTime: 約10分
+  - slug: ce-certification-guide
+    category: コンプライアンス
+    readTime: 約7分
+  - slug: sup-thickness-guide
+    category: エンジニアリング
+    readTime: 約6分
+  - slug: oem-buyer-guide
+    category: 調達
+    readTime: 約12分
+  - slug: sup-manufacturing-process
+    category: 製造
+    readTime: 約10分
+  - slug: eva-foam-technology
+    category: 材料
+    readTime: 約7分
+  - slug: uv-printing-vs-eva-block
+    category: テクノロジー
+    readTime: 約6分
+  - slug: fusion-lamination-vs-glue
+    category: 製造
+    readTime: 約8分
+  - slug: sup-valve-types
+    category: エンジニアリング
+    readTime: 約6分
+  - slug: fin-systems-guide
+    category: エンジニアリング
+    readTime: 約7分
+  - slug: board-hull-design
+    category: エンジニアリング
+    readTime: 約9分
+  - slug: quality-testing-standards
+    category: コンプライアンス
+    readTime: 約8分
+  - slug: sup-paddle-technology
+    category: 機材
+    readTime: 約7分
+  - slug: military-grade-pvc-specs
+    category: 材料
+    readTime: 約8分

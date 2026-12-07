@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -311,6 +311,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Hogyan ellenőrzik a minőséget szállítás előtt?',
       a: 'Minden tábla átmegy egy 100 pontos összeállítási ellenőrzőlistán, és a csomagolás előtt egy 18.0 PSI · 24 órás nyomáspróbán; a 0,50 PSI/24 h-nél nagyobb nyomáseséssel járó termékeket automatikusan kizárjuk.',
+    },
+  ],
+  ja: [
+    {
+      q: 'このボードをカスタマイズする際の最小注文数はいくつですか？',
+      a: 'MOQは承認済み構成あたり90–100+台で、材料ロールおよび包装要件により異なります。標準的な量産は1本の150 mロールで行われ、パイロット生産は20–50台から、カスタム金型では90–100+台です。',
+    },
+    {
+      q: 'サンプルと生産にはどのくらいかかりますか？',
+      a: 'サンプルは7–12日で完成します。バッチ生産は確定POおよびデポジット後25–35日で完了します。',
+    },
+    {
+      q: 'カラー、アートワーク、ロゴは変更できますか？',
+      a: 'はい — グラフィック、カラー、EVAトラクション、ロゴ、包装、アクセサリーは、すべてのプラットフォームでカスタマイズ可能です。ロゴをお送りいただければ、生産前にビジュアルプルーフを作成します。',
+    },
+    {
+      q: '出荷前の品質管理はどのように行われますか？',
+      a: 'すべてのボードは、梱包前に100点の組立チェックリストと18.0 PSI · 24時間保持の耐圧試験を通過します。0.50 PSI/24hを超える圧力低下があった個体は自動的に不合格となります。',
     },
   ],
 }

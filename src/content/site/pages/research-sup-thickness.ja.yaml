@@ -1,0 +1,82 @@
+meta:
+  title: 'SUPの厚みの選び方 — エンジニアリング分析'
+  description: '4"、5"、6"のインフレータブルSUPボードの剛性、重量、安定性、直進性の違いと、厚み選びのアドバイス。'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'リサーチに戻る'
+
+hero:
+  tagline: 'エンジニアリング'
+  title: 'SUPの厚みの選び方 — エンジニアリング分析'
+  subtitle: '約6分'
+
+answer:
+  label: '率直な回答'
+  text: '厚みは剛性と安定性のトレードオフです: 4\"（10 cm）は最も剛性が高く、最も軽く、最も速い — ツーリングやレースに最適。5\"（12.7 cm）はほとんどのパドラーに合うオールラウンドな選択。6\"（15.2 cm）はヨガや重量級パドラー（100+ kg）の初動安定性を最大化します。薄い断面は構造的に剛性が高いため、15 PSIの4\"ボードは25 PSIの6\"ボードよりたわみが小さくなります。'
+  verified: '2026年9月'
+
+content_html: |
+  <h2>3つの標準厚</h2>
+
+  <h3>4"（10 cm）– ツーリング&amp;パフォーマンス</h3>
+  <ul>
+    <li>最高の剛性 — 荷重下のたわみが少ない</li>
+    <li>最軽量 — 材料と空気容積が少ない</li>
+    <li>優れた直進性 — 左右の揺れが軽減</li>
+    <li>最速 — 抗力が減り、グライドが楽</li>
+    <li>おすすめ: ツーリング、レース、フィットネスパドリング、経験豊富なパドラー</li>
+  </ul>
+
+  <h3>5"（12.7 cm）– オールラウンド</h3>
+  <ul>
+    <li>良好な剛性 — たわみと剛性のバランスが取れた比率</li>
+    <li>中程度の重量 — 標準的な材料使用量</li>
+    <li>初動安定性＋二次安定性の両方に優れる</li>
+    <li>おすすめ: レクリエーションパドリング、初心者、カジュアルな湖・川での使用</li>
+  </ul>
+
+  <h3>6"（15.2 cm）– 安定性&amp;ヨガ</h3>
+  <ul>
+    <li>最高の初動安定性 — 大きな浮力</li>
+    <li>最重量 — PVC材料が多く、空気容積が大きい</li>
+    <li>最遅 — 抗力が大きく、グライドの維持が難しい</li>
+    <li>おすすめ: ヨガ/フィットネス、重量級パドラー（100+ kg）、荒れた水面</li>
+  </ul>
+
+  <h2>エンジニアリング分析</h2>
+  <p>インフレータブルSUPの剛性は、内部の空気圧とボード断面の断面二次モーメントによって決まります。20 PSIでは、4"ボードは同幅・同長の6"ボードに比べ、荷重下のたわみが約30%小さくなります。初動安定性は喫水線幅と浮力から生まれ、二次安定性はレール形状とボード幅の影響を受けます。</p>
+
+  <h2>パドラー体重別の厚み</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">パドラー体重</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">推奨厚み</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">65 kg未満（143 lbs）</td><td class="p-3 border">4"</td></tr>
+      <tr><td class="p-3 border">65 – 90 kg（143 – 198 lbs）</td><td class="p-3 border">5"</td></tr>
+      <tr><td class="p-3 border">90 – 115 kg（198 – 253 lbs）</td><td class="p-3 border">5"または6"</td></tr>
+      <tr><td class="p-3 border">115 kg超（253 lbs超）</td><td class="p-3 border">6"</td></tr>
+    </tbody>
+  </table>
+
+  <h2>厚みとPSIのトレードオフ</h2>
+  <p>よくある誤解は、高いPSIが過剰な厚みを補えるというものです。25 PSIの6"ボードは、15 PSIの4"ボードよりもたわみが大きくなります。断面二次モーメントが剛性の式を支配するためです。パフォーマンス志向のパドラーにとって、低い圧力の薄いボードは、高い圧力の厚いボードを上回ります。</p>
+
+  <h2>Vatradのラインナップ</h2>
+  <ul>
+    <li><strong>4"ボード:</strong> Cheetah Touringシリーズ – フィットネスや長距離パドリング向けの12' x 30" x 4"ツーリングSUP</li>
+    <li><strong>5"ボード:</strong> Cheetah All-Roundシリーズ – レクリエーション用の10'6" x 32" x 5"</li>
+    <li><strong>6"ボード:</strong> Cheetah Ultra-Stableシリーズ – ヨガ、大型パドラー、撮影プラットフォーム向けの10' x 34" x 6"</li>
+  </ul>
+  <p>すべてのボードは、定格15 PSI・1.2 mm PVCラミネートの1,680 DTEXドロップステッチコアを採用しています。</p>
+  <p>厚み、PSI、生地仕様はすべてカスタムライン向けに構成可能です — <a href="/oem-manufacturing">OEM・プライベートラベルブランド向けのボード設計</a>の様子と、<a href="/factory">工場フロア</a>でのボード構造をご覧ください。</p>
+
+cta:
+  title: 'どの厚みが適しているか迷っていますか？'
+  subtitle: 'SUPラインナップをご覧いただくか、サイジングチームにご相談ください。'
+  button_text: 'SUPボードを見る'
+  button_link: /products

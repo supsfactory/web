@@ -1,0 +1,347 @@
+meta:
+  title: '工場と製造 — インフレータブルSUP OEM'
+  description: 'Vatradの工場を見学ください: 12,500 m²の工場で、裁断、RF溶着、印刷、組立、品質ラボを備え、インフレータブルSUPのOEM/ODM製造を行います。'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: 工場
+  title: 工場と製造
+  subtitle: 中国・青島の12,500 m2 SUP工場 — 原材料のPVCから完成したインフレータブルパドルボードまで、カスタムSUPを製造します
+
+answer:
+  label: '率直な回答'
+  text: '中国・青島の認証取得済みインフレータブルSUP工場です: ISO 9001、ISO 25649、BSCI、CE、REACH、RoHS。12,500 m²の工場に4つの専門ワークショップ、350名以上の従業員、年間120,000+台の生産実績（4つの自動化ラインで月産10,000台）。すべてのボードは18.0 PSIで24時間の耐圧試験を受け、100点組立チェックリストに合格し、10年間の材料トレーサビリティを備えています。'
+  verified: '2026年9月'
+
+intro:
+  - '**Qingdao Vatrad Group Co., Ltd.**の製造部門として、VatradはインフレータブルSUP製造のすべての段階を管理しています — 原材料PVCの入荷から、完成したパドルボードの最終出荷前検査まで。青島経済開発区にある当社の製造施設は12,500 m²の面積を有し、PVC裁断、ドロップステッチコアのラミネート、SUPデジタル印刷、最終組立、品質試験のための専門ワークショップを備えています。'
+  - 設計、エンジニアリング、試作、製造、試験を一つの屋根の下に統合することで、委託製造の非効率を排除し、製造品質、材料選定、納期スケジュールを直接管理しています。当社のワークショップから出荷されるすべてのSUPは、当社の人材が、当社の設備で、当社の基準に従って製造されています。
+
+stats:
+  - value: 12,500 m2
+    label: 製造フロア面積
+  - value: 350+
+    label: 熟練従業員
+  - value: 120,000+
+    label: 年間SUP生産台数
+  - value: ISO 9001
+    label: 品質認証取得済み
+
+intelligence_tagline: 工場インテリジェンス
+intelligence_title: 当社の製造能力を探索
+
+intelligence_cards:
+  - title: 生産能力
+    icon: C
+    icon_bg: blue
+    desc: '12,500 m²の施設で、SUPボードおよび安全機材ラインにおいて年間120,000+台のSUPを生産。350名以上の従業員、2シフト体制。'
+    metrics:
+      - label: MOQ
+        value: 'SUP: サンプル1〜2 / パイロット20〜50 / 量産90〜100+'
+      - label: リードタイム
+        value: '25〜35日'
+    link: /factory/capacity
+    link_label: 生産能力の詳細を見る →
+  - title: 品質ラボ・試験
+    icon: Q
+    icon_bg: green
+    desc: '独立したQCラボによる4段階の試験: 原材料検査（引張、引き裂き、UV）、18.0 PSIで24時間の圧力保持、シーム剥離試験、およびすべてのボードに対する曲げ剛性検証。'
+    metrics:
+      - label: ラボ設備
+        value: '引張試験機、温度チャンバー、漏れ検査タンク'
+      - label: 規格
+        value: 'QMS: ISO 9001; 市場: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'ラボ手順・設備を見る →'
+  - title: OEM/ODM能力
+    icon: O
+    icon_bg: purple
+    desc: 'エンドツーエンドのOEM/ODMサービス: カスタム金型設計、プライベートラベル包装、カスタムボードカラー、デッキグラフィック（デジタル・スクリーン印刷）、輸出対応梱包。'
+    metrics:
+      - label: 認証
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: 輸出市場
+        value: '50+カ国'
+    link: /factory/oem-capability
+    link_label: 'OEMサービスの全容を見る →'
+  - title: 品質検査規格
+    icon: I
+    icon_bg: orange
+    desc: 'IQC、IPQC、FQC、OQCにわたるプロジェクト固有の品質検査基準: 気密検証、外観・寸法チェック、アクセサリー確認、ロットトレーサビリティ、出荷前リリース承認 — さらに管理された気密不適合および手直しガバナンス。'
+    metrics:
+      - label: 範囲
+        value: '材料 → 最終梱包'
+      - label: ダウンロード
+        value: 'QCプロトコル、PSIレポート・手直し文書（PDF）'
+    link: /factory/quality-inspection
+    link_label: '検査規格・ダウンロードを見る →'
+  - title: 手直し変更管理規格
+    icon: C
+    icon_bg: blue
+    desc: '手直しパラメーターに対する正式なISO 9001変更管理: ECR、リスク分類、部門横断の承認マトリクス、9ステップのクローズドループ、定量的なエンジニアリング検証（18.0 PSI、24時間保持、ΔP ≤ 0.2 PSI）、ポカヨケ対策 — バイリンガルSOP QMS-SOP-QC-CC-001 Rev 2.0付き。'
+    metrics:
+      - label: 文書
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: ダウンロード
+        value: '変更管理SOP・実行別添（PDF）'
+    link: /factory/quality-change-control
+    link_label: '変更管理規格・ダウンロードを見る →'
+  - title: 不適合製品の管理
+    icon: N
+    icon_bg: purple
+    desc: 'ISO 9001:2015項8.7に基づく不適合品の管理: NCR登録、隔離・保留、重大度別の処置（ライン承認 / QCマネージャー＋技術エンジニア / MRB）、SRI指示の下での管理された手直し、独立した100%再検査、立会廃棄 — 廃棄動画はSHA-256で保管。'
+    metrics:
+      - label: 規格
+        value: 'ISO 9001:2015 項8.7'
+      - label: 廃棄証明書
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: '不適合管理・ダウンロードを見る →'
+  - title: 7段階品質管理フロー
+    icon: Q
+    icon_bg: green
+    desc: 'ゲートごとの完全なプロジェクト品質管理フロー: 品質計画（PPM）→ 受入材料検査 → 工程内管理・初物検査 → 加圧・気密試験 → 最終検査 → 包装・PSI → 出荷リリース・トレーサビリティ。各ゲートで、何をチェックし、どう判定し、どのバイリンガルレポートが作成されるかが示されます。'
+    metrics:
+      - label: ゲート
+        value: '01 → 07'
+      - label: ダウンロード
+        value: 'ゲートごとのレポート書類（PDF）'
+    link: /quality
+    link_label: '7段階フローを確認する →'
+
+workshops_section:
+  tagline: ワークショップ
+  title: 製造ワークショップ
+  workshops:
+    - title: PVC裁断・材料準備
+      description: 自動CNC裁断機が、PVC、Hypalon、ドロップステッチ生地をサブミリメートル精度で加工します。コンピューターによる最適ネスティングが材料ロスを最小限に抑え、溶着前にすべてのパネルが寸法仕様を満たすことを保証します。
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: 青島の工場でインフレータブルSUP用生地パネルを加工するCNC PVC裁断機
+    - title: チューブ溶着・ヒートシール
+      description: ヒートシール機とRF誘電プレスを備えた専用溶着ワークショップ。ホットエアーヒートシーラーがPVCチューブチャンバーを接合・溶融し、RF溶着が高強度の気密シームを形成します。
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: 青島の工場でインフレータブルボートのチューブチャンバーを溶着するRF溶着機
+    - title: ドロップステッチコアのラミネート
+      description: SUPボードのドロップステッチコアは、熱ラミネートによって外側のPVCラミネートに接合されます。数千本の内部ポリエステル糸が上下の層を連結し、12-15 PSIで剛性のある構造を作ります。レールバンドはエッジ強度のために3層溶着されます。
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: 青島の工場にあるドロップステッチコア接合設備を備えたインフレータブルSUP製造ライン
+    - title: SUP印刷・装飾
+      description: SUPボードは、フルカラーグラフィックにデジタル印刷、ロゴや反復パターンにスクリーン印刷を用いて装飾されます。デジタルプリンターはフォト品質のデッキデザインを、スクリーン印刷は耐久性のある鮮やかなブランドマークを提供します。
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: 青島のインフレータブルSUP工場の生産部門内部
+    - title: 最終組立・取付
+      description: バルブ、Dリング、ハンドル、フィンボックス、デッキパッドを各SUPボードに取り付ける組立ラインです。各ボードは、チーム長が承認する100点組立チェックリストに従って組み立てられます。
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: 青島の工場にある組立ワークステーションを備えた生産部門
+    - title: 品質試験・検査
+      description: 完成したすべてのボードは、出荷前に必須の気密保持試験、シーム剥離検証、全体システムチェックを受けます。当社の品質ラボは生産から独立して運用され、経営層に直接報告します。
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: 青島の工場で出荷前の気密保持を確認するインフレータブルSUPの耐圧試験
+
+equipment_section:
+  tagline: 設備
+  title: 主要製造設備
+  view_full: 設備リストをすべて見る →
+  view_full_link: /factory/equipment
+  items:
+    - name: 自動PVC裁断機
+      spec: CNC制御、精度0.1 mm
+    - name: ヒートシール機
+      spec: ホットエアー、200°C–300 °C、チューブ接合用
+    - name: RF誘電溶着プレス
+      spec: 15 kW、気密シーム溶着
+    - name: ドロップステッチコアラミネートプレス
+      spec: 最大14 ftのSUPコア
+    - name: デジタルプリンター
+      spec: フルカラーSUPデッキグラフィック
+    - name: スクリーン印刷機
+      spec: 多色ロゴ印刷
+
+qc_section:
+  tagline: 品質管理
+  title: 試験・品質保証プロセス
+  subtitle: すべてのボードは出荷前に必須の試験を受けます。当社の品質ラボは生産から独立して運用され、経営層に直接報告します。
+  steps:
+    - step: '1'
+      title: 原材料検査
+      desc: PVC、Hypalon、ドロップステッチ生地は、ロットが生産に入る前に、引張試験（）、引き裂き伝播、耐UV性の検証を受けます。
+    - step: '2'
+      title: 24時間気密保持試験
+      desc: すべてのチューブチャンバーを18.0 PSIまで加圧し、24時間保持します。0.50 PSIを超える圧力低下は自動不合格となり、シームの再検査が行われます。
+    - step: '3'
+      title: 積載・バランス試験
+      desc: 完成ボードを定格圧力まで加圧し、対称な膨らみ、15 PSIでの剛性、積載時の安定性をチェックします。各ボードは最終検査前に当社の試験プールで水上試験を受けます。
+
+oem_section:
+  tagline: OEMプロジェクト
+  title: ブランド・OEMパートナーシップの導入事例
+  subtitle: コンセプトから生産まで — グローバルブランドがインフレータブルSUPラインを立ち上げ、拡大するのを当社がどのように支援しているか。
+  cases:
+    - challenge: ヨーロッパのアウトドアリテーラーが、独自のデッキグラフィック、環境配慮型PVC、小売対応包装を備えたプライベートラベルSUPラインを必要としていました — 納期はすべて60日以内。
+      solution: カスタムデジタル印刷ファイルを開発し、REACH適合のPVCを調達し、デザインチームを青島の当社工場に常駐させることで、サンプル回数を3回から1回に短縮しました。
+      result: 署名済みPOから25〜35日で生産し、60日の上市ウィンドウ内に初回納品を完了。4 SKUで2,400台。初回ロットの納品が完了する前にリピート注文を受けました。
+      disclaimer: '匿名化されたプロジェクト概要 — プロジェクトの種類と範囲は代表的なものです。個別の結果は独立に検証できるものではありません。'
+    - challenge: 米国のウォータースポーツスタートアップが、カスタムシェイプ、コーブランド包装、小売導入のためのBSCI認証を備えた高性能ドロップステッチSUPを必要としていました。
+      solution: 既存のSUP金型をアウトライン変更で適合させ、コーブランド包装のアートワークを開発し、完全なBSCI監査ドキュメントを提供しました。
+      result: 米国の主要アウトドアリテーラーへの導入に成功し、初年度に5,000台以上を販売、98%のsell-through率で強い勢いを獲得しました。
+      disclaimer: '匿名化されたプロジェクト概要 — プロジェクトの種類と範囲は代表的なものです。個別の結果は独立に検証できるものではありません。'
+    - challenge: オーストラリアのディストリビューターが、カスタムカラーとオーストラリア規格への適合を備えたCE認証SUPレンジを必要としていました。
+      solution: 4色のカラーバリエーションで生産前サンプルを作成し、第三者コンプライアンス試験を調整しました。
+      result: 3モデルのSUPレンジをAU/NZ市場で発売。その後、12台のパトロールSUPに関する政府調達を獲得しました。
+      disclaimer: '匿名化されたプロジェクト概要 — プロジェクトの種類と範囲は代表的なものです。個別の結果は独立に検証できるものではありません。'
+
+faq_section:
+  tagline: FAQ
+  title: B2B・OEMよくある質問
+  questions:
+    - q: OEMインフレータブルSUPボードの最小注文数（MOQ）はいくつですか？
+      a: 'MOQは固定数ではなく、プロジェクト構成によって確定します — 船体・金型、カラー・PVC、アートワーク、包装・アクセサリー。標準的な量産ロットは、150 mのドロップステッチロール1巻から90〜100+台/バッチ。小ロットコーブランディングは5〜10台から。すべてのプロジェクトはサンプル（1〜2台）およびパイロット（20〜50台）段階を経ます。計算ロジックの詳細はMOQ・柔軟なブランディングガイドをご覧ください。'
+    - q: VatradはBSCI認証を取得していますか？
+      a: はい。当社工場は有効なBSCI社会的コンプライアンス認証を維持しています（監査レポートはご要望に応じてご提供）。また、品質管理についてISO 9001を取得しています。CE認証はEU市場向けモデルに適用され、範囲はプロジェクトごとに確認されます。REACHおよびRoHSコンプライアンス文書は、すべてのOEM注文に付属します。
+    - q: OEM注文の標準的なリードタイムはどのくらいですか？
+      a: OEM量産の標準リードタイムは、確定PO・デポジット後25〜35日です。カスタム金型の開発には金型分として15〜20日追加されます。緊急注文やシーズン繁忙期向けの特急生産にも対応します。試作サンプルは通常7〜12日で完成します。
+    - q: 輸出書類の対応はしてもらえますか？
+      a: はい。当社チームが輸出書類と通関手続きを社内で管理し、EU、米国、豪州、アジアの市場を含む50+カ国に供給しています。
+
+b2b_moq: 'MOQはプロジェクト構成により確定: サンプル1〜2台、パイロット20〜50台、量産90〜100+台（150 mロールあたり）。小ロットコーブランディングは5〜10台から。'
+
+production_flow:
+  tagline: 生産フロー
+  title: 材料から完成ボードまで
+  subtitle: すべてのボードは、各ステップにQCチェックポイントを備えた6つの生産段階を通過します。近道も検査の省略もありません。
+  stages:
+    - stage: '01'
+      title: 材料受入・受入検査
+      description: '入荷するすべての材料は、バッチ/ロット番号で当社のERPシステムに記録されます。PVC生地ロール、ドロップステッチコア、バルブ、接着剤、金具は、QC承認まで隔離されます。'
+      qc_check: '引張強度（ASTM D751）、引き裂き強度（ISO 4674）、厚みゲージ、接着剤粘度、外観欠陥スキャン'
+      qc_threshold: '全ロットを試験。引張強度が仕様の90%未満、引き裂き強度が仕様最低値未満、または外観欠陥がある場合は不合格'
+      responsibility: 受入QCチーム（検査員3名）
+    - stage: '02'
+      title: CNC裁断・材料準備
+      description: 'コンピューターによる最適ネスティングが、PVC在材上にパネルをレイアウトしてロスを最小化します。自動CNC裁断機は0.1 mmの位置精度を維持します。'
+      qc_check: 'CAD DXFファイルとの寸法チェック、エッジ品質検査、パネル枚数検証'
+      qc_threshold: '20パネルごとに測定。公差±0.5 mm。公差外が2%超でバッチ不合格'
+      responsibility: 裁断ワークショップ長
+    - stage: '03'
+      title: 溶着・ドロップステッチ接合
+      description: 'ドロップステッチコアは熱ラミネートで外側のPVCラミネートに接合されます。チューブチャンバーはRF溶着またはホットエアー溶着。レールバンドは3層溶着されます。'
+      qc_check: '50台ごとの剥離試験（ASTM D751）、溶着幅測定、ホットエアー温度ログレビュー、バックライト下でのシーム外観検査'
+      qc_threshold: '剥離強度最低8 N/cm。溶着幅公差±1 mm。目視チャネリングはすべて不合格'
+      responsibility: 溶着QC（シフトあたり検査員2名）
+    - stage: '04'
+      title: 組立・リギング
+      description: 'ボードは最終組立に移され、すべての部品が組み合わされます: デッキとハルパネルの溶融、バルブ取付、Dリング、ハンドル、フィンボックス、キャリーバッグの取付。各台は100点組立チェックリストに従います。'
+      qc_check: '台ごとの100点チェックリスト承認、バルブ機能試験（10回開閉サイクル）、金具締付け検証、外観検査'
+      qc_threshold: '安全重要項目（バルブ、Dリング、ハンドル）はゼロディフェクト方針。軽微な外観: AQL 2.5（ISO 2859）'
+      responsibility: 組立チーム長＋ラインQC
+    - stage: '05'
+      title: 耐圧試験・品質ホールド
+      description: 'すべてのチャンバーを18.0 PSI（定格12〜15 PSIのSUPの場合）まで加圧し、24時間保持します。圧力センサーが連続記録します。0.50 PSIを超える圧力低下のチャンバーは不合格となり、シーム再検査に回されます。'
+      qc_check: '24時間圧力保持ログ、センサー校正の毎日確認、温度補正済み圧力読み取り、修理後のシーム再試験'
+      qc_threshold: '安定温度で24時間あたり最大0.50 PSIの圧力低下。超過したチャンバーは生産バッチ全体の100%再試験'
+      responsibility: 品質ラボ（生産から独立、経営層に直接報告）
+    - stage: '06'
+      title: 最終検査・梱包
+      description: '最終の外観・機能検査。表面欠陥、色の一貫性、ラベル/BIN検証、包装の完全性、アクセサリーの完全性を確認します。各台は真空梱包され、箱詰めされ、コンテナ積み込み用にパレタイズされます。'
+      qc_check: '全数外観検査、SKUごとのアクセサリーチェックリスト、包装落下試験（1 m、ランダムサンプル）、ラベル/バーコードスキャン検証'
+      qc_threshold: '重大欠陥はAQL 2.5、軽微欠陥はAQL 4.0。安全欠陥はゼロトレランス。全数を外観検査'
+      responsibility: 最終QCチーム（検査員4名）＋梱包チーム長
+
+workforce:
+  tagline: 私たちのヒト
+  title: 人材と専門性
+  engineers: 25+
+  engineers_detail: 'R&D、金型設計、材料ラボ、生産エンジニアリングに従事するエンジニア。インフレータブル製造の平均経験年数は7年以上。'
+  shift_pattern: '1日2シフト（07:00–15:30、15:30–00:00）。緊急注文には任意の夜間シフトも対応。'
+  training: '毎月のQCトレーニング、四半期ごとの安全訓練、年次スキル評価。新入社員は生産ラインに就く前に40時間の導入研修を修了します。'
+  departments:
+    - name: R&D・エンジニアリング
+      count: 25+
+      role: 製品設計、金型エンジニアリング、材料ラボ
+    - name: 裁断・材料準備
+      count: 15
+      role: CNC裁断、パネル準備、材料ハンドリング
+    - name: 溶着・ラミネート
+      count: 40
+      role: RF溶着、ホットエアー溶着、ドロップステッチ接合
+    - name: SUPコア接合
+      count: 30
+      role: ドロップステッチラミネート、熱接合、レールバンド溶着
+    - name: 組立・リギング
+      count: 35
+      role: 最終組立、金具取付、システムチェック
+    - name: 品質管理
+      count: 12
+      role: 受入QC、工程内QC、最終検査、ラボ試験
+    - name: 物流・梱包
+      count: 20
+      role: 包装、コンテナ積み込み、輸出書類
+    - name: 管理・事務
+      count: 15
+      role: 営業、調達、人事、財務、コンプライアンス
+
+material_traceability:
+  tagline: トレーサビリティ
+  title: 材料追跡・ロット管理
+  description: 原材料の各ロットには、当社のERPシステムで一意のロット番号が割り当てられます。入荷から生産、完成品まで、各ボードの部品表（BOM）は元のサプライヤーロットに遡って紐付いています。これにより、品質・コンプライアンスに関する照会に対して完全な上流トレーサビリティが可能になります。
+  system: カスタムERP（Qingdao Vatrad Group社内システム）＋各作業指示書への物理的ロットタグ
+  coverage: 生産材料の100% —PVC、Hypalon、ドロップステッチ生地、接着剤、バルブ、金具、包装
+  records_retained: 10年（CE 2013/53/EU要件に基づく）
+  suppliers:
+    - material: マリングレードPVC
+      source: 中国および韓国のサプライヤー
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon（CSM）
+      source: 日本のサプライヤー
+      certified: ISO 9001, REACH
+    - material: ドロップステッチ生地
+      source: 社内織造＋外部パートナー
+      certified: 社内QC＋サプライヤーISO 9001
+    - material: バルブ・金具
+      source: 中国のOEMサプライヤー
+      certified: ISO 9001、ロットごとの材料証明書
+
+qc_dashboard:
+  tagline: 数字で見るQC
+  title: 品質管理指標
+  subtitle: 生産ラインからの実際の合格/不合格データ。当社の品質ラボは生産から独立して運用され、経営層に直接報告します。
+  stats:
+    - value: 100%
+      label: 耐圧試験実施率
+      detail: すべてのボード、すべてのチャンバー、すべてのロット
+    - value: '<5%'
+      label: 許容最大圧力低下
+      detail: 18.0 PSIで24時間
+    - value: AQL 2.5
+      label: 重大欠陥の基準値
+      detail: ISO 2859サンプリング規格に基づく
+    - value: 24h
+      label: 圧力保持時間
+      detail: すべてのボード、すべてのチャンバー
+    - value: 18 PSI
+      label: 定格に対する試験圧力
+      detail: すべてのチャンバーに安全マージン
+    - value: 0%
+      label: 安全欠陥の許容率
+      detail: バルブ、Dリング、シーム、浮力
+
+process_cta:
+  title: 当社の製造工程を見る
+  desc: SUPが原材料から海で使えるボードになるまで、生産のすべての段階を追います。
+  label: 生産工程を見る →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'エビデンスと検証'
+  title: '工場エビデンス — 検証済み'
+  body: '本ページのすべての製造に関する主張は、青島・萊西の工場において当社の製造エンジニアリングチームによって検証されています。認証書、QC検査記録、耐圧・構造試験レポート、ロットトレーサビリティ記録はご要望に応じてご提供します。仕様の最終確認: 2026年9月。'
+
+cta:
+  title: '当社工場を探索する'
+  actions:
+    - text: 工場監査チェックリスト
+      href: /factory-audit-checklist

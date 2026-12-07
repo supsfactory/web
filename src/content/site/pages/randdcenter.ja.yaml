@@ -1,0 +1,131 @@
+meta:
+  title: 'R&Dセンター — インフレータブルSUPエンジニアリング | {SITE}'
+  description: '研究開発 — PVCファブリック試験、ハルエンジニアリング、RF溶着、流体力学試験、品質管理。カスタムR&Dサービスもご利用いただけます。'
+  dateModified: '2026-08'
+
+hero:
+  tagline: R&Dセンター
+  title: R & Dセンター
+  subtitle: 進歩を追求する
+
+intro:
+  - Vatradの研究開発（R&D）センターは、ウォータースポーツ機器に革命を起こすという当社のミッションを推進する原動力です。インフレータブルスタンドアップパドルボード（SUP）とボートにおける絶え間ないイノベーションを通じて、世界中のウォータースポーツ愛好家に、より安全で、より快適で、より楽しい製品をお届けします。エンジニア、デザイナー、そしてウォータースポーツに情熱を持つ専門家からなる専任チームが業界の未来を形作り、品質、性能、サステナビリティの水準を絶えず引き上げています。
+  - 当社のR&D施設には、材料科学者、造船技術者、生産エンジニアが一つ屋根の下に集っています。ファブリック配合からハルシミュレーション、溶着工程開発、実規模の洋上試験まで、製品開発のすべての段階がデータによって推進され、試験によって検証されます。
+
+mission:
+  tagline: 当社のミッション
+  title: ウォータースポーツの未来を革新する
+  pillars:
+    - icon: lightning
+      title: 技術の進歩
+      desc: 優れた製品性能と長寿命のために、新しい材料、デザイン、製造技術を開拓します。
+    - icon: design
+      title: ユーザー中心のデザイン
+      desc: 人間工学に基づく直感的な製品デザインを通じて、ユーザーのニーズを深く理解し、それを超えます。
+    - icon: globe
+      title: 持続可能な実践
+      desc: 環境に配慮した材料とプロセスを活用し、環境フットプリントを最小化します。
+    - icon: shield
+      title: 妥協なき安全性
+      desc: 厳格な試験と認証を通じて、最高の安全基準を確保します。
+
+pillars:
+  - title: 技術の進歩
+    desc: 優れた製品性能と長寿命のために、新しい材料、デザイン、製造プロセスを開拓します。
+    icon: tech
+  - title: 先進材料
+    desc: 製品特性の向上のため、最先端のPVC、Hypalon、コンポジット、持続可能な代替材料を研究しています。
+    icon: materials
+  - title: サステナビリティ
+    desc: 'コアコミットメント: 持続可能な製造とリサイクル可能な材料を通じて、環境保全に取り組んでいます。'
+    icon: sustainability
+
+capabilities:
+  tagline: ケイパビリティ
+  title: R&Dケイパビリティ
+  subtitle: 原材料研究から最終認証まで、製品開発をエンドツーエンドでコントロールできる4つのコア分野。
+  groups:
+    - title: 材料科学・ファブリック技術
+      items:
+        - PVCおよびHypalonの配合分析と最適化
+        - UV安定化、難燃性、抗菌添加剤の開発
+        - 多層ファブリックラミネートと接着エンジニアリング
+        - 促進エイジング試験（UV、熱、湿度、塩水噴霧）
+    - title: ハルエンジニアリング・流体力学
+      items:
+        - パラメトリック3DハルデザインとCFD最適化
+        - 構造荷重・衝撃荷重の有限要素解析
+        - 縮尺模型の曳航水槽試験と性能検証
+        - 特殊ミッションプロファイル向けカスタムハル開発
+    - title: 溶着・接合技術
+      items:
+        - RF誘電溶着工程の開発と最適化
+        - ホットエア、ホットウェッジ、超音波溶着方法
+        - 接着剤による接合とシームテープの認定
+        - 溶着強度のモデリングと寿命予測
+    - title: 試験・認証・コンプライアンス
+      items:
+        - 品質管理およびCE適合試験
+        - 独立した第三者試験と認証サポート
+        - 調達認定のためのカスタム試験プロトコル開発
+        - 使用中の故障分析と根本原因調査
+
+rd_numbers:
+  tagline: イノベーション
+  title: 数字で見るR&D
+  stats:
+    - value: '14'
+      label: R&Dエンジニア・科学者
+    - value: '8'
+      label: 活用中の特許・出願
+    - value: '6'
+      label: 専門ラボ
+    - value: 12年
+      label: チームの平均経験年数
+
+rd_services:
+  tagline: カスタムR&D
+  title: パートナー向けR&Dサービス
+  services:
+    - title: カスタム材料開発
+      desc: お客様の運用環境と性能ターゲットに合わせて、カスタムファブリック配合、ラミネートスタック、接着剤システムを開発します。
+    - title: OEM / ODM製品エンジニアリング
+      desc: お客様の運用環境と性能ターゲットに合わせて、カスタムファブリック配合、ラミネートスタック、接着剤システムを開発します。
+    - title: 第三者試験・認証
+      desc: ISO準拠の当社試験設備を、独立した材料試験、製品検証、認証サポートにご利用いただけます。
+  cta: R&Dのご要件について相談 →
+  cta_link: /contact
+
+vision:
+  tagline: 当社のビジョン
+  title: ウォータースポーツの未来を形作る
+  body: Vatradは、継続的なイノベーション、揺るぎない品質、そして安全性とサステナビリティへの確固たるコミットメントを通じて、インフレータブルボート・SUP業界をリードすることを目指しています — それは究極的に、世界中のウォータースポーツ愛好家の体験を豊かにすることです。Vatrad R&Dセンターは、情熱とイノベーションが出会う場所であり、ウォータースポーツ業界に新たな標準を打ち立てています。
+
+labs_section:
+  tagline: ラボ
+  title: 当社のラボ
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: PVCファブリックラボ
+      description: PVCおよびHypalonチューブファブリックの継続的な研究と試験 — 引張強度、耐UV性、耐摩耗性、低温たわみ性を検証し、海洋環境での長期的な信頼性を確保します。
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: ハルエンジニアリングスタジオ
+      description: HDPE、アルミニウム、ファイバーグラスハルのCAD駆動デザインと有限要素解析。すべてのハルは、最初の試作前に応力分布と耐衝撃性をデジタルシミュレーションします。
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: RF溶着センター
+      description: 高精度の温度・圧力制御を備えた専用の高周波溶着設備。マリン業界のインフレータブル艇基準を満たす、高強度で気密性の高いシームを生み出します。
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: 流体力学試験水槽
+      description: 社内試験水槽での縮尺模型試験により、さまざまな荷重・海況条件のもとでハル形状、滑走性能、安定性、燃費を最適化します。
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: プロトタイプワークショップ
+      description: 新モデルを製作、組付、洋上試験する実規模の試作・艤装設備。すべてのプロトタイプは、生産承認前に最低20時間の水上試験プログラムを受けています。
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: 品質・検査ラボ
+      description: 引張試験、気密サイクル試験、シームピール試験、材料認証を実施する専任の品質保証ラボ。ワークショップを出るすべてのボートが公表済みの仕様を満たすことを確実にします。
+      href: /randdcenter/quality-inspection-lab

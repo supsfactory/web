@@ -77,7 +77,7 @@ const DIR = 'src/product'
 const SOURCE = 'en'
 
 /** The locales a live page is served in; src/config/locales.ts ACTIVE_LOCALES. */
-const ACTIVE_LOCALES = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'ar', 'tr', 'ro', 'hu']
+const ACTIVE_LOCALES = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'ar', 'tr', 'ro', 'hu', 'el', 'th', 'hr', 'tl', 'sk', 'bg', 'sl', 'sr', 'ja', 'ko', 'id', 'he', 'ms', 'lt', 'lv', 'et']
 
 // index.ts only re-exports, and dictionary/ holds one file per locale rather
 // than one table keyed by locale (it has its own parity test).

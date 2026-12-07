@@ -1,0 +1,115 @@
+meta:
+  title: '流体力学試験水槽 — SUPボード性能試験'
+  description: '当社の流体力学試験水槽でSUPボードの船体性能を検証。縮尺模型による曳航試験、滑走解析、船型ごとの抵抗測定に対応します。'
+  dateModified: '2026-08'
+back_text: 'R&Dセンターに戻る'
+home_label: 'ホーム'
+
+answer:
+  label: '率直な回答'
+  text: '当社は1:3〜1:5の縮尺模型でSUPの船体形状 — ノーズプロファイル、レール半径、ロッカー、濡れ面積 — を水槽試験し、実物大の試作に着手する前に抵抗、グライド効率、安定性を測定します。水槽での1週間は、実物での試行錯誤に数ヶ月かかるパフォーマンスデータをもたらします。'
+  verified: '2026年9月'
+
+hero:
+  tagline: 'ラボ04'
+  title: '流体力学試験水槽'
+  subtitle: '初の実物大試作の前に性能を検証'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Vatrad流体力学試験水槽での性能試験'
+
+intro: '流体力学試験は船舶やレース艇のためだけのものだというのは、よくある誤解です。実際には、10〜14フィートの滑走船体であるSUPボードの性能は、他のいかなる艇と同様に水中の形状に大きく依存します。ノーズプロファイル、レール半径、ロッカー、濡れ面積はいずれも、抵抗、グライド効率、安定性に大きな影響を与えます。{SITE.name}では専用の流体力学試験水槽を運営しており、生地と金型を実物大の試作に投入する前に、縮尺模型でこれらの影響を定量化できます。'
+
+content_html: |
+  <h2>なぜSUPボードを水槽試験するのか？</h2>
+  <p>縮尺模型（通常1:3〜1:5）での試験により、ボード形状を迅速かつ低コストで反復改良できます。水槽での1週間は、実物での試行錯誤に数ヶ月を要するのと同等の性能データを、はるかに低いコストで生み出せます。</p>
+
+  <h2>設備仕様</h2>
+  <table>
+    <thead><tr><th>パラメーター</th><th>仕様</th></tr></thead>
+    <tbody>
+      <tr><td>水槽寸法</td><td>35 m (L) × 3.5 m (W) × 1.8 m (D)</td></tr>
+      <tr><td>曳航台車</td><td>電動サーボ駆動、最大速度 12 m/s (23 kn)、速度精度 ± 0.5 %</td></tr>
+      <tr><td>造波装置</td><td>フラップ式、プログラム可能な規則・不規則海象、縮尺模型で最大 Hs 0.3 m</td></tr>
+      <tr><td>計測機器</td><td>6分力計（抵抗、横力、ヨーモーメント）、加速度計、傾斜計、波高プローブ</td></tr>
+      <tr><td>データ収集</td><td>チャンネルあたり1000 Hzのサンプリング、リアルタイム表示＋ポストプロセッシングスイート</td></tr>
+      <tr><td>模型製作</td><td>全長1.8 m LOAまでの模型船体に対応する社内CNC加工および3Dプリンティング</td></tr>
+    </tbody>
+  </table>
+
+  <h2>当社の試験プログラム</h2>
+  <p>当水槽における標準的なボード開発プログラムは、次の順序で実施します:</p>
+  <ol>
+    <li><strong>模型の製作</strong> — 高密度発泡材をCNC加工し、剛性を高めるためにグラス加工した1:4縮尺模型を製作します。重量と重心は、フルード則に基づく満載状態に合わせて調整します。</li>
+    <li><strong>抵抗試験</strong> — パドリング速度域（実船換算で2–6 kn）を網羅する6〜10の速度で模型を曳航します。全抵抗を測定し、ITTC-1957法を用いて摩擦成分と残存成分に分解します。</li>
+    <li><strong>トリム・沈下の測定</strong> — 各速度での走行トリムと沈下を記録します。目標は、ノーズをバウ波から逃しつつ濡れ面積を最小にするトリム角です。</li>
+    <li><strong>航跡測定</strong> — 2つの速度で横方向の波形切断測定を行い、造波抵抗を評価するとともに、ボードの走行速度を低下させるノーズ形状の干渉を特定します。</li>
+    <li><strong>耐波性能（任意）</strong> — 規則波中での向波走行により、チョップ状態での追加抵抗と垂直加速度を測定します — ツーリングボードのノーズ設計を支えるデータです。</li>
+    <li><strong>データ分析と推奨事項</strong> — 比較チャート、抵抗/速度曲線、実物大ボードに対する具体的な設計推奨事項を含む完全なレポートを納品します。</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">水槽試験の典型的な結果 — 抵抗 vs 速度（11''0 オールラウンドボード、1:4縮尺）</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">フルード則に基づく速度での縮尺模型の抵抗（N）。実物大の推進力予測はITTC-1978性能予測法に従います。</p>
+  </div>
+
+  <h2>専門チーム</h2>
+  <p>当水槽は、造船工学の博士号を持ち、欧州の主要な海事研究機関で8年の曳航水槽経験を有する流体力学の専門家が運営しています。すべての模型と計測機器を準備するテクニシャンがこれを支援します。チームはITTC（International Towing Tank Conference）推奨手順に従い、すべての試験が再現可能で、トレーサブルで、国際的に説明可能であることを保証します。</p>
+
+  <h2>カスタムボード開発のための水槽試験</h2>
+  <p>当水槽は自社設計ボードのためだけのものではありません。カスタムボード形状の検証や性能課題の調査を希望されるお客様のために、試験プログラムを定期的に実施しています:</p>
+  <ul>
+    <li><strong>形状比較</strong> — 2つ以上の候補ボード形状を同一条件で試験し、設計の意思決定に役立つ客観的な抵抗/速度/安定性の比較をご提供します。</li>
+    <li><strong>レールとノーズの最適化</strong> — ノーズプロファイルとレール半径のバリエーションをさまざまな構成で試験し、抵抗低減への寄与を定量化できます。</li>
+    <li><strong>ライダー負荷の検討</strong> — 定格ライダー重量レンジにわたって抵抗データをマッピングし、対象パドラーに適した長さと幅の仕様を決定できます。</li>
+  </ul>
+
+  <h2>なぜ当社で試験するのか？</h2>
+  <p>当社がお渡しするのは単なる生の数値ではありません。レポートは水槽データを実行可能なエンジニアリング推奨事項に変換します: 「巡航速度でのバウ波抵抗を減らすためノーズロッカーを10 mm上げる」「濡れ面積を減らすため船体中央部のレールを丸める」「トリム改善のためスタンディングエリアを50 mm前へ移動」など。何を、なぜ変更すべきかを明確に理解した状態でお帰りいただけます。</p>
+  <p>当水槽は、有償サービスベースで独立した第三者試験にもご利用いただけます。ボードを開発中で、偏りなく専門的に実施される流体力学評価をご希望の場合は、お気軽にお問い合わせください。</p>
+
+cta:
+  title: '水槽試験セッションを予約'
+  subtitle: '完全な開発プログラムから単発の比較試験まで、ご都合に合わせて対応します。'
+  actions:
+    - variant: primary
+      text: 流体力学チームに問い合わせる
+      href: /contact#project-brief
+    - text: R&Dセンターに戻る
+      href: /randdcenter

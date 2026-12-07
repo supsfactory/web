@@ -1,0 +1,69 @@
+meta:
+  title: 'インフレータブルSUPボードのCE認証の仕組み'
+  description: 'インフレータブルSUP、ボート、カヤックのCE認証の仕組み: 指令（2013/53/EU RCD、PPE 2016/425）、試験、通知機関、技術ファイル。'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+  back_text: 'リサーチに戻る'
+
+hero:
+  tagline: 'コンプライアンス'
+  title: 'インフレータブルSUP・カヤックのCE認証の仕組み'
+  subtitle: '約7分'
+
+answer:
+  label: '率直な回答'
+  text: 'インフレータブルSUPは、ハル長が2.5 mを超える場合はEUレジャー艇指令2013/53/EUの適用対象となり、それ未満の場合は一般製品安全指令の対象となります。初回製品の認証には約13,000–31,000 EURと8–14週間を要します: 技術ファイルの作成、通知機関による型式試験、工場監査、そして適合宣言書です。'
+  verified: '2026年9月'
+
+content_html: |
+  <h2>CE認証とは？</h2>
+  <p>CEマーキング（Conformité Européenne）は、製品がEUの健康・安全・環境に関する要求事項を満たしていることを示します。インフレータブル水上艇の場合、適用される規制の枠組みは製品カテゴリーによって異なります。</p>
+
+  <h2>適用される指令</h2>
+
+  <h3>レジャー艇指令（2013/53/EU）</h3>
+  <p>ほとんどのインフレータブルボート、SUP、カヤックに適用される主要な指令です。ハル長2.5 m〜24 mのレジャー艇、部分完成艇（OEM供給用）、およびパーソナルウォータークラフトに適用されます。</p>
+
+  <h3>個人用保護具規則（2016/425）</h3>
+  <p>ライフジャケット、浮力補助具、および水上艇に付属する安全装備は、通知機関による型式試験（モジュールB）および生産品質保証（モジュールDまたはE）を含むPPE規則の要求事項を満たす必要があります。</p>
+
+  <h2>認証プロセス</h2>
+  <ol>
+    <li>製品分類: 艇の設計カテゴリーを判定（ISO 8666に基づくA〜D）</li>
+    <li>適用規格: EN ISO 6185（第1〜4部）、EN ISO 10087（HIN）、EN ISO 14945（ビルダーズプレート）</li>
+    <li>技術ファイルの準備: 設計図面、部品表、材料証明書、リスクアセスメント</li>
+    <li>型式試験: 浮力、安定性、積載能力、材料試験、シーム強度、気密性</li>
+    <li>工場生産管理: 製造工程に対する通知機関の監査</li>
+    <li>適合宣言書: 製造者がDoCに署名し、CEマーキングを付します</li>
+  </ol>
+
+  <h2>インフレータブル水上艇の通知機関</h2>
+  <p>代表的な通知機関には、Bureau Veritas（フランス）、DNV GL（ドイツ）、RINA（イタリア）、TÜV Rheinland / TÜV SÜD（ドイツ）があります。</p>
+
+  <h2>タイムラインとコスト</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">フェーズ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">所要期間</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">標準的なコスト（EUR）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">技術ファイルの準備</td><td class="p-3 border">2〜4週間</td><td class="p-3 border">2,000 – 5,000</td></tr>
+      <tr><td class="p-3 border">型式試験</td><td class="p-3 border">4〜8週間</td><td class="p-3 border">8,000 – 20,000</td></tr>
+      <tr><td class="p-3 border">工場監査</td><td class="p-3 border">1〜2日（現地）</td><td class="p-3 border">3,000 – 6,000</td></tr>
+      <tr><td class="p-3 border">合計（初回製品）</td><td class="p-3 border">8〜14週間</td><td class="p-3 border">13,000 – 31,000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>バイヤーにとっての意味</h2>
+  <p>CE認証済みのインフレータブルボードを購入する際は、必ずビルダーズプレートにCEマーキングがあること、有効なDoCが存在すること、通知機関番号が記載されていること、取扱説明書に現地語の安全指示が含まれていることを確認してください。すべてのVatrad製品は、通知機関の監査レポートまで完全にトレーサブルなCE認証を取得しています。</p>
+  <p>認証は、青島の当社工場におけるすべての生産ロットの一部です — <a href="/factory">工場の品質・試験ワークフロー</a>と、<a href="/oem-manufacturing">OEM・プライベートラベルパートナー向けCEコンプライアンスサポート</a>をご覧ください。</p>
+
+cta:
+  title: 'CE認証のサポートが必要ですか？'
+  subtitle: '世界中のOEMパートナーの認証を担当いたします。'
+  button_text: '認証プロセスを開始'
+  button_link: /contact

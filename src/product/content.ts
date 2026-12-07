@@ -486,6 +486,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 db', label: 'Minta és jóváhagyás (a mennyiségi vállalás előtt)' },
     float2: { value: FACTS_LOCALE.hu.leadTime, label: 'Gyártási határidő (a megrendelés után)' },
   },
+  ja: {
+    kicker: 'カスタムSUP OEM / ODMメーカー — 中国・青島',
+    titlePre: 'インフレータブルSUPメーカー・',
+    titleAccent: 'OEM/ODM工場',
+    titlePost: '',
+    sub: 'カスタムインフレータブルパドルボードの設計・試作・製造を、中国・青島の自社工場で一貫して行います。',
+    ctaPrimary: 'OEMお見積りを依頼',
+    ctaSecondary: 'SUP製品を開発',
+    ctaTertiary: '工場を見る',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · プライベートラベル · 製品開発 · 試作 · 量産',
+    stats: [
+      { value: '12,500 m²', label: '自社工場 — 中国・青島' },
+      { value: '120,000+', label: '年間生産ボード数' },
+      { value: '50+', label: '輸出対応国' },
+      { value: FACTS_LOCALE.ja.ndaWindow, label: 'NDA回答時間' },
+    ],
+    mockupLabel: 'シグネチャープラットフォーム',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'お客様のグラフィック · お客様のカラー · お客様の包装',
+    heroNote: '工場直営の製造 · 試作開発 · 品質管理された生産 · 輸出サポート',
+    float1: { value: '1–2 台', label: 'サンプルと承認（数量コミットの前）' },
+    float2: { value: FACTS_LOCALE.ja.leadTime, label: '生産リードタイム（PO後）' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -719,6 +743,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'Az Ön márkája, soha nem a miénk', body: 'Kizárólag ügyfeleink márkáira gyártunk, és egyetlen piacon sem versenyzünk velük.' },
     ],
     verifyLabel: 'Ellenőrizze, kik vagyunk',
+    verifyHref: '/about/identity',
+  },
+  ja: {
+    kicker: 'メーカーであり、商社ではありません',
+    title: 'お客様の注文を支える工場は自社のものです',
+    sub: '商社は他の工場の生産品を再販します。当社は自ら工場を運営しています。お客様の注文と生産現場の間に、仲介マージンも、第三者の倉庫も、中間業者も存在しません。',
+    items: [
+      { title: '登記された法人', body: 'Qingdao Vatrad Group Co., Ltd. が、すべての注文およびすべての輸出書類における契約当事者です。' },
+      { title: '一つの工場、一つのチーム', body: 'エンジニアリング、QC、生産スケジューリング、輸出書類は、すべて青島市萊西の工場内で社内管理されています。' },
+      { title: 'お客様のブランドを、決して当社のものにはしません', body: '当社はお客様のブランドのもとでのみ製造し、いかなる市場でもお客様と競合することはありません。' },
+    ],
+    verifyLabel: '当社の身元を確認する',
     verifyHref: '/about/identity',
   },
 }
@@ -1066,6 +1102,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'A MOQ, a kialakítás, a tábla méretei, a PVC szerkezete, a grafikák, a csomagolások és a tartozékok befolyásolják a nyersanyagigényt, ezért ezeket a műszaki specifikáció értékelése után állapítjuk meg.',
   },
+  ja: {
+    kicker: '工場の証拠',
+    title: '実在する工場を、記録で示す',
+    sub: '中国・青島の工場から検証可能な数字 — 各数値は、その根拠が記録されているページへリンクしています。',
+    cta: 'この数値を検証する',
+    stats: [
+      { value: FACTS.warehouseM2, label: '社内製造施設', href: '/factory' },
+      { value: FACTS.workers, label: '工場の自社スタッフ', href: '/manufacturing-capabilities' },
+      { value: '120,000+', label: '年間生産ボード数', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: '輸出対応国', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQとリードタイム', href: '/sup-oem-moq-lead-time' },
+      { label: '品質管理', href: '/quality' },
+      { label: '工場監査チェックリスト', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQは仕様レビュー後に確定します。構造、ボードサイズ、PVCの構成、アートワーク、包装、アクセサリーが材料使用量に影響するためです。',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -1281,6 +1335,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'Bizonyítékközpont', body: 'Tanúsítványok, független felülvizsgálati jelentések, auditnyilvántartások és a teljesített projektek dokumentációi egyetlen helyen.', href: '/proof-center' },
       { title: 'Ellenőrizze a gyárat', body: 'Vesse össze nyilvános cégnyilvántartásainkat, tanúsítványainkat és ellenőrzési útmutatónkat, mielőtt kötelezettséget vállal.', href: '/verify-factory' },
       { title: 'Gyáraudit ellenőrzőlista', body: 'Töltse le azt a vásárlói ellenőrzőlistát, amelyet felfújható SUP-táblák gyárának auditálásakor használnak — üzem, berendezés és folyamatok.', href: '/factory-audit-checklist' },
+    ],
+  },
+  ja: {
+    kicker: 'ご発注前に当社を検証ください',
+    title: '工場のエビデンスと検証',
+    sub: '当社の施設、設備、品質システム、輸出記録が実在することを示す独立した証拠 — いかなるコミットの前にもご確認・ご検証いただけます。',
+    cta: 'エビデンスを見る',
+    items: [
+      { title: 'プルーフセンター', body: '認証書、第三者検査レポート、監査記録、納入済みプロジェクトのエビデンスを一か所に集約しています。', href: '/proof-center' },
+      { title: '工場検証', body: 'ご契約前に、当社の公開されている登記情報、認証、検証ガイダンスを照合してご確認ください。', href: '/verify-factory' },
+      { title: '工場監査チェックリスト', body: 'インフレータブルSUP工場の監査時にバイヤーが使用するチェックリストをダウンロード — 施設、設備、工程。', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -1752,6 +1817,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '製造ブランド',
+    title: 'Vatrad が支える',
+    sub: 'iSupfactory は Qingdao Vatrad Group Co., Ltd. のSUP製品開発・製造部門です。青島市萊西にある12,500 m²の工場は2012年からインフレータブル製品を生産しており、R&D、金型設計、材料ラボ、生産技術の各領域で25名以上のエンジニアが稼働。インフレータブル製造における平均経験は7年以上で、毎日2交代の生産体制を敷いています。',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Vatrad製造施設、中国・青島',
+    bullets: [
+      {
+        title: '12,500 m²の工場',
+        body: '青島市萊西にて、原材料のPVCから完成ボードまで社内で一貫生産。',
+      },
+      {
+        title: '2012年から生産',
+        body: 'SUPおよびインフレータブル製品を、毎日2交代体制で生産。',
+      },
+      {
+        title: '25名以上のエンジニア',
+        body: 'R&D、金型設計、材料ラボ、生産技術の各領域に配属。',
+      },
+      {
+        title: '平均7年以上',
+        body: 'エンジニア1名あたりのインフレータブル製造経験。',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -1775,6 +1865,7 @@ export const strip: Localized<string[]> = {
   ro: ['OEM & ODM', 'Marcă privată', 'Serviciu de mostre', 'Design și grafică', 'Controlul calității la fiecare lot', 'Export în toată lumea'],
   hu: ['OEM & ODM', 'Saját márka', 'Mintaszolgáltatás', 'Formatervezés és grafika', 'Minden gyártási sor minőségellenőrzése', 'Világméretű export'],
   ar: ['OEM & ODM', 'علامة خاصة', 'خدمة العينات', 'التصميم والرسومات', 'فحص جودة في كل دفعة', 'تصدير عالمي'],
+  ja: ['OEM & ODM', 'プライベートラベル', 'サンプルサービス', 'デザイン・アートワーク', '全ロットでQC検査', '世界各国への輸出'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -2039,6 +2130,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'exportpiacok az EU-ban, az USA-ban, Ausztráliában és Ázsiában' },
       { value: '18 PSI / 24 h', label: '100%-os nyomás- és tömörségi ellenőrzés minden tábla becsomagolása előtt' },
       { value: 'MSL Fusion', label: 'többrétegű nagyfrekvenciás hegesztés drop-stitch szövettel' },
+    ],
+  },
+  ja: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.ja.moq.standardRun}`, label: '量産用。パイロット生産は20–50台から' },
+      { value: FACTS_LOCALE.ja.sampleTime, label: 'アートワーク承認後、サンプルをお手元へお届け' },
+      { value: FACTS_LOCALE.ja.leadTime, label: '確定PO・デポジット後のロット生産' },
+      { value: FACTS_LOCALE.ja.annualCapacity, label: '青島工場における年間社内生産能力' },
+      { value: FACTS.warehouseM2, label: '自社工場 — 原材料PVCから完成ボードまで' },
+      { value: FACTS.workers, label: '現場に常駐する工場作業者とエンジニア' },
+      { value: 'ISO 9001 · CE · BSCI', label: '認証取得。REACH/RoHS適合材料' },
+      { value: FACTS.exportCountries, label: 'EU・米国・豪州・アジアに広がる輸出市場' },
+      { value: '18 PSI / 24 h', label: '梱包前の全ボードに100%の加圧・気密試験を実施' },
+      { value: 'MSL Fusion', label: '織製drop-stitch構造による多層フュージョン溶着' },
     ],
   },
 }
@@ -2713,6 +2818,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  ja: {
+    kicker: 'OEM・ODM製造',
+    title: 'SUP製品を作る2つの方法',
+    sub: '仕様書をお持ちであればOEM、アイデアをお持ちであればODM。加えて、実績あるプラットフォームを求めるブランド向けに、プライベートラベルとボリューム供給もご用意しています。',
+    cta: 'OEMお見積りを依頼',
+    items: [
+      {
+        title: 'OEM — ご指定仕様に基づく製造',
+        body: 'OEM (Original Equipment Manufacturing): お客様の承認済み仕様に基づいて製造します — 図面、寸法、材料、構造、包装はすべてお客様のご指定どおりです。デザイン、金型、知的財産はお客様のものです。',
+        short: '承認済み仕様に基づいて製造',
+        buyerState: '図面・仕様書・参考ボードをすでにお持ち',
+        ctaLabel: 'ご指定仕様で製造',
+      },
+      {
+        title: 'ODM — 当社エンジニアリングチームとともにボードを開発',
+        body: 'ODM (Original Design Manufacturing): 当社のエンジニアリングチームが、お客様のブリーフをもとにボードの構造、製法、グラフィック、包装を開発します — 市場コンセプト、パフォーマンス目標、実績あるプラットフォームの適応のいずれにも対応します。工場がデザインを提案し、生産前にバイヤーが承認します。',
+        short: '当社エンジニアリングチームとボードを開発',
+        buyerState: '製品アイデアや市場ポジショニングをお持ち',
+        ctaLabel: 'ブリーフからボードを開発',
+      },
+      {
+        title: 'プライベートラベル — 実績あるプラットフォームにあなたのブランドを',
+        body: 'プライベートラベル: 既存の検証済みプラットフォームに、お客様のブランド、グラフィック、包装を組み込みます — 金型開発も構造変更も不要です。コンセプトから納品までの最短ルートです。',
+        short: '実績あるSUPプラットフォームにお客様のグラフィックでブランディング',
+        buyerState: '実績ある製品を自社ブランドで素早く発売したい',
+        ctaLabel: '実績あるプラットフォームで発売',
+      },
+      {
+        title: 'ボリューム供給 — リピート注文とフリート注文',
+        body: 'ディストリビューター、レンタル事業者、リゾートグループ向けの大量生産。固定仕様、ロット単位のトレーサビリティ、再注文をまたぐ一貫した構造をご提供します。',
+        short: '耐久性の高いフリートパッケージを構成',
+        buyerState: 'レンタル・スクール・リゾート用の備品を調達中',
+        ctaLabel: '商用SUPフリートを構築',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -3288,6 +3429,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '製造能力',
+    title: '社内で完結する6つの製造能力',
+    sub: '以下の工程はすべて社内で実施しています。重要な工程は一切外注していません。',
+    items: [
+      {
+        name: 'CNC切断',
+        body: '自動CNC機械がPVC、Hypalon、drop-stitch生地を0.1 mmの位置精度で切断します。コンピューターで最適化されたネスティングにより、材料の無駄を抑えます。',
+      },
+      {
+        name: 'RF誘電溶着',
+        body: '15 kWの溶着プレスが気密性の高いシームを形成します。レールバンドは3層フュージョン溶着により、エッジ強度と耐衝撃性を実現しています。',
+      },
+      {
+        name: 'drop-stitchコアラミネーション',
+        body: '数千本の内部ポリエステル糸が上下のラミネート層を平行に保ち、12–15 PSIで剛性の高いプラットフォームを実現します。コアは最大14 ftまでラミネート可能です。',
+      },
+      {
+        name: 'デッキグラフィック',
+        body: 'お客様のブランドファイルから、フルカラーのデジタル印刷および多色スクリーン印刷を製作します。EVAデッキパッドはお客様の色で、カスタムロゴ、切り欠き、テクスチャーに対応します。',
+      },
+      {
+        name: '組立とリギング',
+        body: '各ボードは、ライン責任者の署名による100点の組立チェックリストに従います — 金具、Dリング、バルブ、リーシュ取付点、アクセサリー装備。',
+      },
+      {
+        name: '輸出包装',
+        body: '真空包装のうえ箱詰めし、輸出グレードの梱包でお届けします。印刷済み小売カートンのご用意も可能です。',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -3860,6 +4032,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'Lotok nyomonkövethetősége',
         body: 'Minden nyersanyaglot egyedi számot kap az ERP-ben. Az egyes táblák specifikációja (BOM) az alapanyagot beszállító kezdeti lothoz tartozik. A nyilvántartásokat 10 évig őrizzük, a CE 2013/53/EU előírásainak megfelelően.',
+      },
+    ],
+  },
+  ja: {
+    kicker: '品質管理',
+    title: 'すべてのボードが検証されるプロセス',
+    sub: '品質とは約束ではなく、文書化されたプロセスです。ご注文品が出荷される前に行われる内容をご紹介します。',
+    steps: [
+      {
+        title: '納入材料のQC',
+        body: 'PVCロール、drop-stitchコア、バルブ、接着剤、金具類は、QCの承認があるまで隔離されます。生地は、ロットがラインに入る前に引張試験・引裂伝播試験・耐UV試験を受けます。',
+      },
+      {
+        title: '工程内チェックポイント',
+        body: '生産の各段階にQCチェックポイントを設け、溶着サンプルを抜き取り、ロット基準と対比してピール試験を実施します。',
+      },
+      {
+        title: '圧力保持試験',
+        body: 'すべてのチャンバーを18.0 PSIまで加圧し、連続センサー記録のもと24時間保持します。24時間で0.50 PSIを超える圧力低下があったチャンバーは不合格となり、シームの再検査に回されます。',
+      },
+      {
+        title: '構造検証',
+        body: '定格荷重下のたわみ、Dリングの引張強度（Dリングあたり≥150 kgf）、デッキパッドの接着ピール強度（≥3.5 N/cm）、バルブのシート性は、最終検査前に仕様書と対比して検証されます。',
+      },
+      {
+        title: '最終検査',
+        body: 'ボードごとに100点チェックリストを実施し、加えて承認済みサンプルと対比した寸法・重量の検証を行います。',
+      },
+      {
+        title: 'ロットトレーサビリティ',
+        body: 'すべての材料ロットに一意のERP番号を付与します。各ボードのBOMは、元のサプライヤーロットまで遡って紐づけられます。記録はCE 2013/53/EUに従い10年間保管します。',
       },
     ],
   },
@@ -5044,6 +5247,70 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '商務条件',
+    title: '商務条件はあらかじめ明示します',
+    sub: '標準的なMOQ、サンプリング、生産・納品の条件は以下のとおりです。新しい金型、特殊材料、コンプライアンス試験、カスタム包装が含まれるプロジェクトは、別途お見積りします。',
+    cells: [
+      {
+        label: '最小注文数',
+        lines: [
+          'コーブランディング: 選定された既存プラットフォームで5–10台から',
+          'パイロットバッチ: 既存プラットフォームで20–50台',
+          '標準量産: 承認済み構成あたり90–100+台（材料ロールおよび包装要件による）',
+        ],
+      },
+      {
+        label: 'リードタイム',
+        lines: [
+          '確定PO・デポジット後25–35日',
+          'カスタム金型の開発: 金型制作で+15–20日',
+          '繁忙期には特急生産にも対応します',
+        ],
+      },
+      {
+        label: 'サンプリング',
+        lines: [
+          '試作サンプルは7–12日で出荷します',
+          'サンプル費用は量産注文の代金に充当されます',
+        ],
+      },
+      {
+        label: '輸出・書類',
+        lines: [
+          '輸出書類は社内で対応します',
+          '輸出グレードの梱包。印刷済み小売カートンにも対応します',
+        ],
+      },
+    ],
+    certs: 'ISO 9001品質マネジメント · EU市場向けモデルに対するCE認証（適用範囲はプロジェクトごとに確認） · BSCI社会的コンプライアンス（監査レポートはご要望に応じて提供） · すべてのご注文にREACHおよびRoHSの文書を付帯します。',
+    moqTiers: [
+      {
+        stage: 'サンプル・承認',
+        quantity: '承認用に1–2台',
+        purpose: '量産に入る前に形状、色、印刷、包装を確定します',
+        note: '7–12日。レンダリングではなく実物のボードです',
+      },
+      {
+        stage: '少量コーブランディング',
+        quantity: '選定された既存プラットフォームで5–10台から',
+        purpose: '実績あるプラットフォームでロゴオーバープリントによりデザインを検証します',
+        note: '新しいグラフィックを検証する最速の方法です',
+      },
+      {
+        stage: 'パイロットバッチ / 初期在庫',
+        quantity: '既存プラットフォームで20–50台',
+        purpose: '市場を検証する、または実際の在庫でストアを開設します',
+        note: '既存プラットフォームでの最少数量です',
+      },
+      {
+        stage: '標準的な量産',
+        quantity: '承認済み構成あたり90–100+台（材料ロールおよび包装要件による）',
+        purpose: '最良の単価で定期的な生産を行います',
+        note: '90–100+台。新しい形状には専用金型が必要です（+15–20日の金型制作）',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -5767,6 +6034,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '利用企業の皆様',
+    title: '自社ブランドのSUP製品を生み出す企業のための仕組み',
+    sub: '新しいパドルボードブランドを立ち上げる場合も、既存のアウトドア製品ラインを拡充する場合も、当社の製造ソリューションはお客様のビジネスに合わせて柔軟に適用できます。',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'SUPブランド',
+        body: 'ブランドのポジショニング、対象市場、製品戦略に合ったカスタムパドルボードを開発します。',
+        points: ['カスタムデザイン', 'ブランドグラフィック', '製品開発', 'プライベートラベル'],
+        cta: 'カスタムSUPを見る',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'アウトドア・ウォータースポーツ企業',
+        body: 'お客様の市場向けに設計されたカスタムSUP製品で、製品ポートフォリオを拡充します。',
+        points: ['製品カスタマイズ', '複数モデル対応', 'OEM生産'],
+        cta: 'カスタムSUPを見る',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'ディストリビューター・小売業者',
+        body: '同じ標準製品で競合するのではなく、差別化されたパドルボードコレクションを構築できます。',
+        points: ['プライベートラベル', 'カスタム包装', 'リテール対応製品'],
+        cta: '詳しく見る',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'リゾート、クラブ・団体',
+        body: '運用環境と利用者に合わせたSUP製品・装備を開発します。',
+        points: ['カスタム仕様', 'ブランディング', '大量生産'],
+        cta: 'ソリューションを見る',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -6268,6 +6574,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'Gyártási követelmények',
         body: 'Határozza meg, hogyan készüljön el a projektje.',
         points: ['Mennyiség', 'Specifikációk', 'Felhasználás'],
+      },
+    ],
+  },
+  ja: {
+    kicker: 'カスタマイズ能力',
+    title: 'お客様のビジネスのためのカスタムSUP製品ソリューション',
+    sub: 'ブランド向けのOEM/ODMプログラムから、ディストリビューター・調達チーム向けのプライベートラベルラインまで — すべてのご要望を製造可能な製品に変えます。',
+    pillars: [
+      {
+        title: 'ボードデザイン',
+        body: '製品の要件に合わせてボードを定義します。',
+        points: ['シェイプ', 'サイズ', '厚み', '構造'],
+      },
+      {
+        title: 'グラフィック・ブランディング',
+        body: 'すべてのボードに貴社のアイデンティティを表現します。',
+        points: ['ロゴ', 'カラー', 'アートワーク', '印刷'],
+      },
+      {
+        title: 'アクセサリー',
+        body: 'マッチするパーツで製品を完成させます。',
+        points: ['パドル', 'バッグ', 'フィン', '包装'],
+      },
+      {
+        title: '生産要件',
+        body: 'プロジェクトの生産方法を調整します。',
+        points: ['数量', '仕様', '用途'],
       },
     ],
   },
@@ -6793,6 +7126,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  ja: {
+    kicker: 'コンフィギュレーター',
+    title: 'スペックビルダー',
+    sub: 'ビルドの流れをスクロールしてご確認ください — ボードのシェイプから出荷用カートンまで、すべてのレイヤーをお客様が指定します。',
+    scrollHint: 'スクロールして見る',
+    steps: [
+      {
+        title: 'シェイプとサイズ',
+        body: '実績あるプラットフォームの選択、またはカスタムアウトラインの指定 — 長さ、幅、厚み、レールプロファイル、ロッカー。',
+      },
+      {
+        title: '構造',
+        body: 'シングルレイヤー、デュアルレイヤー、またはフュージョン積層。レールバンドの本数と補強ゾーンは用途ごとに指定します。',
+      },
+      {
+        title: 'デッキグラフィック',
+        body: '貴社のカラーによるフルデッキアートワークを、ブランドファイルから印刷します。当社のプリプレスチームがラフコンセプトを生産可能なデータに変換します。',
+      },
+      {
+        title: 'デッキパッド',
+        body: 'ブランドカラーのEVAに、カスタムロゴ、溝パターン、切り欠き、テクスチャーを施します。',
+      },
+      {
+        title: 'アクセサリーと包装',
+        body: 'パドル、ポンプ、バッグ、フィン、リーシュ — カスタマイズのうえセット化。印刷カートンとリテールスリーブもご指定どおりに。',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -7075,6 +7436,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'Horgászat' },
       { key: 'kids', label: 'Gyermek' },
       { key: 'multi', label: 'Többszemélyes' },
+    ],
+  },
+  ja: {
+    all: 'すべてのプラットフォーム',
+    groups: [
+      { key: 'all-around', label: 'オールラウンド' },
+      { key: 'race', label: 'レース' },
+      { key: 'surf', label: 'サーフ' },
+      { key: 'touring', label: 'ツーリング' },
+      { key: 'yoga', label: 'ヨガ' },
+      { key: 'whitewater', label: 'ホワイトウォーター' },
+      { key: 'fishing', label: 'フィッシング' },
+      { key: 'kids', label: 'キッズ' },
+      { key: 'multi', label: '複数人乗り' },
     ],
   },
 }
@@ -10986,6 +11361,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '製品プラットフォーム',
+    title: 'カスタマイズ可能なSUPプラットフォーム',
+    sub: '各シリーズは製造プラットフォームです — 出発点を選択いただければ、シェイプ、グラフィック、仕様をお客様の製品に合わせて調整します。',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'オールラウンドの定番',
+        desc: '最も人気の高いオールラウンドボード — 初心者にはワイドボディの安定性、中級者には機動性、そしてあらゆるアドベンチャーへの携帯性を提供します。多くの新規ブランドの標準的な出発点です。',
+        uses: ['初心者', 'オールラウンド', 'ファミリー'],
+        for: ['スタートアップ', 'レンタルフリート'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'ミリタリーグレードのdrop-stitchコア · 補強レール · 2+1フィン · フルパッケージ',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulseシリーズ',
+        tagline: '地形図ウェーブのデザイナーエディション',
+        desc: '海の波をTiffany Blueの等高線模様へと変え、高精度の機械式エンボス加工と統一感のある色合わせのアクセサリーキットを組み合わせています。',
+        uses: ['ライフスタイル', 'フラットウォーター', 'デザイナー'],
+        for: ['ライフスタイルブランド', 'ブティックトラベル'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UVデジタル印刷 + 機械式加熱エンボス加工 · 色の統一されたアクセサリー',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surgeエディション',
+        tagline: '野生からインスピレーションを得たプレミアムエディション',
+        desc: '野性の力強さと芸術的な優雅さの出会い — パステルピンク、ティール、コーラルで描かれたチーターモチーフを、退色しないマルチカラーEVAブロックの組み合わせで仕上げています。',
+        uses: ['ライフスタイル', 'フラットウォーター', 'デザイナー'],
+        for: ['ライフスタイルブランド', 'SNS起点のブランド'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'マルチカラーEVAブロックの組み合わせ + UV印刷 · 剥離防止構造',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glowシリーズ',
+        tagline: 'クラゲエディション',
+        desc: '水中の夢のような世界 — 鮮やかなクラゲ、ヒトデ、サンゴ礁を爽やかなミントグリーンで表現。退色しないEVAアートワークと、ヨガに最適な優れた横方向の安定性を備えています。',
+        uses: ['ヨガ', 'トロピカル', 'ライフスタイル'],
+        for: ['ヨガスタジオ', 'トロピカルブランド'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'マルチカラーEVAブロックの組み合わせ + UV印刷 · PVC船体に固定されたハンドル',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Waveシリーズ',
+        tagline: 'マリン360°エディション',
+        desc: '跳ねるイルカと重なり合う中世風ブルーの波 — CNCパズルカットによるEVA接合と、デッキを360°包むシルクスクリーン印刷の連続レールアート。',
+        uses: ['マリン', 'フラットウォーター', 'デザイナー'],
+        for: ['マリンブランド', 'リゾート'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNCカットによるEVAカラーブロック接合 + シルクスクリーン印刷レール · PANTONE TPGカラーマッチング',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotusシリーズ',
+        tagline: '東洋アート・ウェルネスエディション',
+        desc: '蓮、鯉、トンボのモチーフによる伝統的な東洋の筆致 — トラクションパッドにレーザー彫刻しているため、摩耗することも退色することもありません。静かなパドリングとヨガのために設計されています。',
+        uses: ['ヨガ', '瞑想', 'フラットウォーター'],
+        for: ['ヨガスタジオ', 'ウェルネスブランド'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '2層レーザー彫刻EVA + グラデーションUV印刷 · ダイナミックなカラーブロックフィン',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandalaシリーズ',
+        tagline: 'トロピカルな聖なる幾何学',
+        desc: 'トロピカルな生命力と聖なる幾何学の出会い — ハイビスカス、ハチドリ、曼荼羅トーテムをTiffany Blueとコーラルオレンジで表現。満圧時も完全な対称性を保つよう設計されています。',
+        uses: ['トロピカル', '海岸', 'デザイナー'],
+        for: ['トロピカルブランド', 'トラベル'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '2層レーザー彫刻EVA + UV印刷 + シルクスクリーン印刷レール · 変形防止ジオメトリ',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wakeシリーズ',
+        tagline: 'クジラエディション',
+        desc: '幾何学的トライバルパターンとミニマルな白黒のうねりラインと組み合わせた、雄大なブルー鯨のトーテム — 海とつながるパドラーのために。',
+        uses: ['オーシャン', 'オールラウンド', 'デザイナー'],
+        for: ['オーシャンブランド', 'アウトドアブランド'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UVデジタル印刷 + 機械式エンボス加工 · 底面ロゴに伸縮性PVCインク',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyagerシリーズ',
+        tagline: 'ウミガメエディション',
+        desc: '海の究極の旅人へのオマージュ — ディープティール、ターコイズ、コーラルオレンジによる幾何学的なウミガメアートワークと、色まで統一されたアクセサリーキット。',
+        uses: ['ツーリング', 'オーシャン', 'オールラウンド'],
+        for: ['ツーリングブランド', 'アウトドアブランド'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'マルチカラーEVAブロックの組み合わせ + UV印刷 · 色合わせのバックパック・ポンプ・リーシュ',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breezeシリーズ',
+        tagline: 'アイランドエスケープエディション',
+        desc: '島のバカンスをキャンバス全体に表現 — 細密イラストのノーズから、テールに向かう抽象的なEVAカラーブロッキングへと、陽光、椰子の林、ビーチの情景が流れていきます。',
+        uses: ['バケーション', 'ライフスタイル', '海岸'],
+        for: ['トラベルブランド', 'リゾート'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UVデジタル印刷 + ダイカットEVAパッチワーク · イラスト入りノーズランドスケープ',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Raceシリーズ',
+        tagline: 'カーボンハイブリッドレースエディション',
+        desc: 'カーボンハイブリッド構造とアグレッシブなグライドロッカーを備えたエリート級のインフレータブルレースボード — 剛性とスピードが結果を左右する競技レース、スプリントトレーニング、テクニカルコースのために設計されています。',
+        uses: ['レース', 'スピード', 'トレーニング'],
+        for: ['レースチーム', 'コーチング'],
+        specs: 'カーボンハイブリッドマトリクス · グライドロッカー · 流線形の高速プロファイル',
+        artwork: 'カーボンハイブリッドインフレータブル構造 · パフォーマンスグライドロッカー',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'フィッシングSUPシリーズ',
+        tagline: 'カタマラン級安定性のフィッシングエディション',
+        desc: 'フィッシング専用のインフレータブルSUP — 優れた二次安定性を実現する両側エアチャンバー（カタマラン方式）、ロッドホルダーマウント、デッキ上の魚尺、補強されたユーティリティ船体を備えています。',
+        uses: ['フィッシング', '安定性', 'ユーティリティ'],
+        for: ['フィッシングブランド', 'ガイド'],
+        specs: '両側エアチャンバー · 10–80 cm魚尺 · ロッドホルダーマウント',
+        artwork: '補強ユーティリティ船体 · 多点メタルDリング',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUPシリーズ',
+        tagline: '3in1 キッズ / サーフ / ボディボード',
+        desc: 'キッズSUP、インフレータブルサーフボード、ボディボードに切り替えられる超携帯性のハイブリッドボード — 短くワイドな高安定性プロファイルと、耐パンク性のデッキを備えています。',
+        uses: ['キッズ', 'サーフ', 'トラベル'],
+        for: ['キッズブランド', 'リゾート'],
+        specs: 'ハイブリッドSUP / サーフ / ボディボードジオメトリ · 短くワイドな船体 · 耐パンクデッキ',
+        artwork: '多目的ハイブリッドジオメトリ · 高耐久デッキ素材',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — 複数人乗りチームボード',
+        tagline: '6〜8人乗りのチームプラットフォーム',
+        desc: '6〜8人乗りの大型複数人乗りSUP: 16.4–17 ftの船体、59–60インチの幅、8インチの厚み、デュアルバルブ給気、8–12個のグラブハンドル、4+1フィンシステムを装備。',
+        uses: ['グループ', 'チーム', 'レジャー'],
+        for: ['リゾート', 'レンタルフリート'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'デュアルバルブ給気 · 8–12個のネオプレーングラブハンドル · 4+1フィンシステム',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: '超ワイド120 cmのルアーフィッシング',
+        desc: '中央カットアウトコンパートメントと水中覗き窓を備えた超ワイド120 cmのルアーフィッシングボード — 400 kgの積載能力とポンツーン型船体により、安定したキャスティングと着座での釣行を実現します。',
+        uses: ['フィッシング', 'ユーティリティ', '安定性'],
+        for: ['フィッシングブランド', 'アングラー'],
+        specs: '350 × 120 × 15 cm · 400 kg積載 · 3フィン · 覗き窓',
+        artwork: '中央カットアウトコンパートメント · 透明な水中覗き窓 · ポンツーン型船体',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -11453,6 +12045,31 @@ export const videoShowcase: Localized<{
         { t: 'Csúszásgátló platformbevonat' },
         { t: 'Tartozékok és rugalmas kötőzsinór' },
         { t: 'Légmentesítés, hajtogatás és csomagolás' },
+      ],
+    },
+  },
+  ja: {
+    launch: {
+      badge: 'ブランドローンチ',
+      title: '自社SUPブランドの立ち上げを夢見ていますか？',
+      sub: 'SUPブランドを立ち上げるのに自社工場は必要ありません。私たちはお客様のラインを支える製造パートナーです: 仕様策定、エンジニアリング、サンプリング、QC、包装、輸出可能な生産 — すべてを1つの契約と1つの責任体制のチームでご提供します。',
+      points: [
+        { t: 'コンセプトから生産までのフルOEM/ODM', d: 'カスタムボードグラフィック、ロゴの組み込み、デッキパッド、カスタム包装。' },
+        { t: '低MOQで柔軟なローンチ', d: '小ロット対応により、大きな資金を拘束せずに市場をテストできます。' },
+        { t: 'アクセサリーの完全バンドル', d: '高性能パドル、ポンプ、リーシュ、トラベルバッグをすぐにご用意できます。' },
+        { t: 'エンタープライズ級の品質と認証', d: '厳格なQA/QCプロトコル、耐圧試験、グローバル輸出コンプライアンス。' },
+      ],
+    },
+    process: {
+      badge: '工場の内側',
+      title: 'インフレータブルSUPが生まれるまで',
+      sub: '柔らかいボードがどうやって岩石のように硬くなるのか、疑問に思ったことはありませんか？当社工場内での5つのステップ。',
+      points: [
+        { t: '高精度カットとUV印刷' },
+        { t: '100%気密ヒート溶着' },
+        { t: '滑り止めデッキパッド' },
+        { t: '金具とバンジーコード' },
+        { t: '空気抜き・折りたたみ・梱包' },
       ],
     },
   },
@@ -12122,6 +12739,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'A jóváhagyott minta a szerződés. A lot minden tábláját hozzá hasonlítjuk.',
   },
+  ja: {
+    kicker: 'SUP製品開発',
+    title: 'ブリーフから量産ロットまで — 当社工場内での製品開発',
+    sub: '要件のヒアリングから完成品まで — すべてのステップを当社自社工場内で行います。',
+    steps: [
+      {
+        title: '要件のヒアリング',
+        body: 'お客様の仕様、対象市場、コンプライアンス要件、数量予測を収集します。ファイルのやり取りの前にNDAを締結します。',
+      },
+      {
+        title: 'エンジニアリングレビュー',
+        body: 'ボードタイプ、寸法、積層構成、材料、金具を製造可能性の観点から評価します。コスト要因を特定した書面レポートをお受け取りいただけます。',
+      },
+      {
+        title: 'アートワークプリプレス',
+        body: 'お客様のブランドファイルを生産可能な印刷データに変換します。色は印刷前にマッチングとプルーフを行います。',
+      },
+      {
+        title: '試作',
+        body: '実物の試作体でシェイプ、剛性、重量、仕上がりを確認します。7〜12日でお届けします。',
+      },
+      {
+        title: 'サンプル承認',
+        body: '実物サンプルにご承認いただきます。ゴールデンサンプルが承認され、ロットの基準としてアーカイブされるまで、何ひとつ生産に入りません。',
+      },
+      {
+        title: 'ロット生産',
+        body: '上記のQC工程に従って当社自社工場で製造し、材料ロットレベルまでのロットトレーサビリティを確保します。',
+      },
+      {
+        title: '輸出可能な状態での納品',
+        body: '真空梱包、箱詰め、書類整備を経て、輸出可能な状態でお引き渡します。',
+      },
+    ],
+    note: '承認済みサンプルが契約です。ロット内のすべてのボードはそれと照合して検査されます。',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -12447,6 +13100,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'Horgászat', desc: 'Stabil platformok fin-tartókkal és munkatérrel.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'Gyermek SUP', desc: 'Kisebb és könnyebb táblák, amelyeket gyermekeknek fejlesztettünk.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'Többszemélyes', desc: 'XXL méretű csapattáblák 6–8 fő részére.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  ja: {
+    kicker: '私たちのボード',
+    title: '製品コンセプトから量産可能なSUPへ',
+    sub: 'すべてのボードカテゴリーは製造プラットフォームです — 出発点を選んでいただければ、シェイプ、グラフィック、仕様をお客様の製品に合わせてカスタマイズします。',
+    viewLabel: '見る',
+    items: [
+      { id: 'all-around', label: 'オールラウンド', desc: 'あらゆるスキルレベルのパドラーに対応する多用途のSUPボード。', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'ツーリングSUP', desc: '探検・アドベンチャー向けの長距離ボード。', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'レース', desc: 'レースやスポーツパドリング向けの高性能ボード。', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'ホワイトウォーター', desc: '川の急流やライフスタイル用途に設計された頑丈なボード。', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'ヨガ', desc: 'ヨガやフィットネスのために設計された広々としたデッキ。', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'サーフ', desc: '波を捉えサーフィンするための機動性に優れたボード。', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'フィッシング', desc: 'ロッドホルダーとユーティリティハルを備えた安定したプラットフォーム。', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'キッズSUP', desc: '子供向けに設計された、より小さく軽量なボード。', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: '複数人乗り', desc: '6〜8人乗りの大型チームボード。', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -13099,6 +13769,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '製品プラットフォーム',
+    title: 'ベースプラットフォーム',
+    sub: 'カタログ製品ではなく、ベースプラットフォームです。すべての寸法、積層構造、グラフィックはプロジェクトごとに仕様が確定されます。',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'リテールライン、レンタルフリート、アウトドアプログラム向けの定番レジャープラットフォーム。',
+        uses: ['リテールライン', 'レンタルフリート', 'アウトドアプログラム'],
+        cta: 'このプラットフォームをリクエスト',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: '長距離、直進性、探検用途のために設計された、より長いウォーターライン。',
+        uses: ['長距離', '直進性', '探検'],
+        cta: 'このプラットフォームをリクエスト',
+        href: '/contact',
+      },
+      {
+        title: 'Race',
+        body: 'クラブ、イベント、競技チーム向けの高性能シェイプ。',
+        uses: ['クラブ', 'イベント', '競技チーム'],
+        cta: 'このプラットフォームをリクエスト',
+        href: '/contact',
+      },
+      {
+        title: 'Multi-Purpose',
+        body: 'スクール、レンタル事業者、法人購入者向けの耐久性・高サイクル対応ボード。',
+        uses: ['スクール', 'レンタル事業', '法人購入者'],
+        cta: 'このプラットフォームをリクエスト',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -13623,6 +14328,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '生産プロジェクト',
+    title: '最近の生産実績',
+    sub: '当社工場から納品された製造プロジェクト — バイヤーが実際に尋ねる数字とともにご紹介します。',
+    projects: [
+      {
+        tag: 'ロットトレーサビリティ',
+        title: '出荷リリースとトレーサビリティ引き渡し',
+        body: 'すべてのロットは品質引き渡し書類とともに出荷されます — 検査記録、ボードごとのシリアル番号、署名済みリリース記録が含まれ、10年間のERPトレーサビリティの下で保管されます。写真は工場での実際のリリース・トレーサビリティ引き渡し記録です。',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'クラブチーム',
+        title: 'クラブチームボード — レースプラットフォーム',
+        body: 'サンプル段階で仕様調整とクラブグラフィックを確定したレースプラットフォーム。金型は2シーズンにわたり再利用され、拡張分の再注文は元のフリートと完全に一致しました。',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'ブランドライン拡張',
+        title: 'ブランドライン拡張 — インフレータブルSUP',
+        body: '実績のあるウォータースポーツブランドがインフレータブルSUPラインを追加: エンジニアリングレビュー、カスタム金型、3サイズ、そしてスケールアップ前の初回50台生産におけるアートワーク照合と気密検証 — デザインと金型はブランドが所有します。',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -14033,6 +14766,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'CE tanúsítvány felfújható SUP táblákhoz',
         body: 'Mit fed le valójában a CE tanúsítvány, melyik öt dokumentumot kell bekérnie, és hogyan ellenőrizheti, hogy a tanúsítvány az Ön modelljét nevesíti.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  ja: {
+    kicker: 'バイヤーズガイド',
+    title: '製造ガイド',
+    sub: 'すべてのSUPブランドが発注前に尋ねる質問 — わかりやすい言葉で、当社の実際の条件とともに回答します。',
+    guides: [
+      {
+        title: 'プライベートラベル: 完全ステップバイステップガイド',
+        body: '工場選びから生産まで — 新規ブランドのための完全な6ステップの道のり。',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEMのMOQと価格',
+        body: '1〜2台のサンプルから90〜100+台の量産ロットまでのMOQ階層、6つのコストドライバー、品質を落とさずコストを削減する5つの方法。',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'インフレータブルSUPのCE認証',
+        body: 'CEが実際にカバーする範囲、要求すべき5つの文書、そして認証書にお客様のモデル名が記載されているかを確認する方法。',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -14704,6 +15459,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'CE tanúsítvány felfújható SUP táblákhoz',
         body: 'Mit fed le valójában a CE tanúsítvány, melyik öt dokumentumot kell bekérnie, és hogyan ellenőrizheti, hogy a tanúsítvány az Ön modelljét nevesíti.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  ja: {
+    kicker: '製造ガイド',
+    title: '工場から完成品まで',
+    sub: '完全な調達ライブラリ — カスタムSUPプロジェクトのすべての段階を、当社の実際のリードタイム、条件、文書とともにご案内します。',
+    guides: [
+      {
+        title: 'SUP OEMメーカーの選び方',
+        body: '本物の工場と商社を見分ける監査の質問: 認証、QC、サンプル、所有権。',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'SUP製品開発タイムライン',
+        body: 'サンプルは7〜12日、生産は25〜35日、金型はさらに15〜20日 — ステージごとの完全なカレンダー。',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: '発注前に準備する情報',
+        body: '工場が初回で正確にお見積りできる5つの詳細 — 仕様の手直しを避けるために。',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'プライベートラベル: 完全ステップバイステップガイド',
+        body: '工場選びから生産まで — 新規ブランドのための完全な6ステップの道のり。',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEMのMOQと価格',
+        body: '1〜2台のサンプルから90〜100+台の量産ロットまでのMOQ階層、6つのコストドライバー、品質を落とさずコストを削減する5つの方法。',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'インフレータブルSUPのCE認証',
+        body: 'CEが実際にカバーする範囲、要求すべき5つの文書、そして認証書にお客様のモデル名が記載されているかを確認する方法。',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -15931,6 +16723,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  ja: {
+    kicker: 'FAQ',
+    title: '製造FAQ',
+    sub: 'バイヤーが発注前に尋ねる質問 — 当社の実際の条件をもとに回答します。',
+    items: [
+      {
+        q: 'iSupfactoryは何を製造していますか？',
+        a: 'iSupfactoryは、世界中のブランド・企業向けにカスタマイズされたインフレータブルSUPボードおよび関連ウォータースポーツ製品を専門とするプロフェッショナルなSUP製造工場です — 中国・青島の自社工場（12,500 m²）でエンジニアリング、サンプリング、生産までを一貫して行っています。',
+      },
+      {
+        q: 'OEMとODMの違いは何ですか？',
+        a: `OEM: 承認済みの仕様に基づいて製造します — お客様の図面、寸法、材料、包装を使用し、デザインと知的財産はお客様のものです。ODM: 当社のエンジニアリングチームがブリーフからボードを開発します — 市場コンセプト、性能目標、実績あるプラットフォームの適応のいずれでも対応 — し、製造前にお客様にご承認いただきます。プライベートラベルは、構造変更なしに検証済みの実績あるプラットフォームにお客様のブランドを載せるものです。OEM・ODMどちらのルートも同じ工場、品質管理システム、輸出チームを通ります。ブランド入りボードへの最短ルートはODMで、${FACTS_LOCALE.ja.moq.standardRun}から開始、サンプルは${FACTS_LOCALE.ja.sampleTime}でご用意します。`,
+      },
+      {
+        q: '最小注文数（MOQ）はいくつですか？',
+        a: `コーブランディングの小口ロットは5〜10台から、パイロットバッチは20〜50台から始まります。標準的な量産は${FACTS_LOCALE.ja.moq.standardRun}から開始です。カスタム金型のシェイプは、複雑さに応じて量産階層で生産されます。`,
+      },
+      {
+        q: '生産にはどれくらいかかりますか？',
+        a: '確定POとデポジット後25〜35日です。カスタム金型は金型開発で15〜20日追加されます。季節性の急ぎ注文には短納期生産も対応します。',
+      },
+      {
+        q: 'サンプルはどのくらいで受け取れますか？',
+        a: '試作サンプルは通常、アートワークと仕様の承認後7〜12日以内に出荷されます。',
+      },
+      {
+        q: 'どのような認証を取得していますか？',
+        a: '品質マネジメントのISO 9001、EU市場向けモデルのCE認証（範囲はプロジェクトごとに確認）、有効なBSCI社会的コンプライアンス認証（監査レポートはご要望に応じて開示）。REACH・RoHS文書はすべてのご注文に添付します。',
+      },
+      {
+        q: '輸出書類には対応してもらえますか？',
+        a: 'はい。輸出書類と輸出等級の包装は社内で対応し、EU・米国・豪州・アジアの50か国以上のブランドに供給しています。',
+      },
+      {
+        q: '私のデザインは他の顧客に見られますか？',
+        a: 'いいえ。アートワーク、金型、仕様ファイルはお客様の財産のままです。ファイル交換の前にNDAを締結し、顧客の金型やデザインを再利用・転売することは決してありません。',
+      },
+      {
+        q: '自社のSUPブランドを販売していますか？',
+        a: 'いいえ。当社は顧客のブランド専属で製造しています。エンドコンシューマーへの販売は行わず、いかなる市場でも顧客と競合しません。',
+      },
+      {
+        q: 'すでに販売しているボードと同じものを製造できますか？',
+        a: 'はい。実物サンプルまたは完全な仕様をお送りいただければ、エンジニアリングチームが材料、積層構造、公差、コストドライバーを記載した製造可能性レポートをご返却します。',
+      },
+      {
+        q: '当社のロゴ入りのSUPボードを製造できますか？',
+        a: 'はい。カスタムブランディング — ロゴ、カラー、グラフィック、表面アートワーク — は、合意された仕様に従って製品デザインと生産に組み込まれます。ブランドファイルとアートワークファイルはすべてお客様のものです。',
+      },
+      {
+        q: 'まったく新しいSUP製品を開発できますか？',
+        a: 'はい。カスタム製品開発は、お客様のコンセプト、スケッチ、仕様、市場要件から始まります。仕様レビュー、構造エンジニアリング、試作サンプリング、承認を経てから量産に入ります。',
+      },
+      {
+        q: 'インフレータブルSUPボードにはどんな材料を使っていますか？',
+        a: `インフレータブルSUPはドロップステッチ構造で製造され、重量・剛性・価格目標に合わせてPVCの層数と密度を選定できます。材料はREACH/RoHS適合、品質認証（ISO 9001、CE、BSCI）を取得しています。`,
+      },
+      {
+        q: '新しい・創業間もないSUPブランドとも取引できますか？',
+        a: `はい。OEM/ODMプロジェクトは、お客様の製品要件、対象市場、数量に応じて進めます — パイロットロットは20〜50台から、標準的な量産は${FACTS_LOCALE.ja.moq.standardRun}から開始です。`,
+      },
+      {
+        q: 'SUP OEMのお問い合わせではどのような情報を伝えればよいですか？',
+        a: '最も有用な情報: 製品タイプ、対象市場、ボードサイズまたは仕様、ご希望の構造、ブランディング要件、想定数量、包装要件、発売目標スケジュール。当社チームは1営業日以内にエンジニアリング評価とお見積りをご返信します。',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -16348,6 +17207,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  ja: {
+    kicker: faq.ja.kicker,
+    title: faq.ja.title,
+    sub: faq.ja.sub,
+    items: [
+      {
+        q: 'iSupfactoryとはどのような会社ですか？',
+        a: 'iSupfactoryは中国・青島のSUP OEM・ODMメーカーです。ブランド、ディストリビューター、アウトドア企業向けに、製品開発、試作、製造、品質管理、輸出用生産を提供しています。',
+      },
+      {
+        q: 'iSupfactoryはOEMメーカーですか？',
+        a: 'はい。iSupfactoryは、お客様が承認した仕様 — 寸法、材料、構造、アートワーク、アクセサリー、包装 — に基づいてインフレータブルSUPを製造しています。ブリーフからSUPを開発したいブランド向けに、ODM製品開発もご利用いただけます。',
+      },
+      faq.ja.items[1],
+      faq.ja.items[2],
+      faq.ja.items[3],
+      faq.ja.items[5],
+      {
+        q: 'バイヤーは工場監査や第三者検査を利用できますか？',
+        a: 'はい。バイヤー監査を歓迎しており、SGS、TÜV、BV、Intertekと定期的に協業しています。第三者検査は生産のどの段階でも手配可能です — 材料受入検査、工程中検査、最終検査 — で、検査レポートはご要望に応じてご提供します。',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -16467,6 +17349,12 @@ export const cta: Localized<CtaContent> = {
     body: 'Akár már rendelkezik teljes termékspecifikációval, akár még az ötletét fejleszti, csapatunk segíthet a következő lépés felmérésében. Mondja el, mit szeretne kialakítani — átnézzük a követelményeit, és együtt megbeszéljük a legpraktikusabb utat az ötlettől a gyártásig.',
     button: 'Indítsa el a SUP projektjét',
     note: 'Válasz 1 munkanapon belül · NDA kérésre a fájlcserét megelőzően · info@isupfactory.com · +86-13305324192',
+  },
+  ja: {
+    title: 'SUP製品の開発をお考えですか？',
+    body: '完成した製品仕様をお持ちの場合も、まだコンセプトの検討段階の場合も、当社チームが次のステップの評価をサポートします。作りたいものをお聞かせください — ご要望をレビューし、コンセプトから生産までの最も実践的な道筋をご提案します。',
+    button: 'SUPプロジェクトを開始',
+    note: '1営業日以内にご回答 · ファイル交換前はご要望に応じてNDA · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -17043,6 +17931,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  ja: {
+    kicker: '当社の役割',
+    title: 'SUP工場にとどまらないパートナー',
+    sub: '標準的なパドルボードの生産は多くのメーカーにできることです。当社の役割はそれとは異なります。iSupfactoryはカスタムSUP製品の開発・製造パートナーとして、初期アイデアから量産可能な製品への移行をサポートします。',
+    cards: [
+      {
+        title: '製品開発',
+        body: 'お客様のコンセプト、スケッチ、仕様、市場要件を製造可能なSUP製品に変えます。',
+      },
+      {
+        title: 'カスタム製造',
+        body: '構造、寸法、グラフィック、カラー、アクセサリー、包装をお客様のご要望に合わせてカスタマイズします。',
+      },
+      {
+        title: '試作開発',
+        body: 'サンプル開発と試験を通じて、量産コミット前の製品評価をご提供します。',
+      },
+      {
+        title: '生産サポート',
+        body: 'デザイン承認後、試作から再現性のある量産への移行を当社が管理します。',
+      },
+      {
+        title: '品質管理',
+        body: '生産工程全体の品質チェックが、完成品の合意された仕様への適合を支えます。',
+      },
+      {
+        title: 'グローバル供給',
+        body: '包装と輸出書類のサポートで、調達プロセスを簡素化します。',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -17355,6 +18274,22 @@ export const boundary: Localized<BoundaryContent> = {
       { ours: 'A tanúsítványi dokumentáció és az exportra alkalmas csomagolás', theirs: 'Az ügyfelekkel kialakított végső kapcsolatok és az értékesítés utáni támogatás' },
     ],
     footer: 'Az Ön grafikafájljai, formái és specifikációs fájljai az Ön tulajdonában maradnak; soha nem használjuk fel újra, nem értékesítjük tovább, és nem mutatjuk be más ügyfélnek.',
+  },
+  ja: {
+    kicker: '私たちについて',
+    title: 'トレーディングプラットフォームではなく、SUP工場がつくる',
+    sub: '当社はマーケットプレイスではなく、製造パートナーです。お客様のアイデア、デザイン、製品要件を製造可能なSUP製品に変えることをお手伝いします。ブランドはお客様のもの。市場はお客様がコントロールします。当社は生産の実行を支えます。',
+    oursTitle: '当社が担当',
+    theirsTitle: 'お客様が維持',
+    rows: [
+      { ours: '仕様レビューと製造可能性の評価', theirs: 'ブランド名、アイデンティティ、ポジショニング' },
+      { ours: '構造エンジニアリング、材料選定、金型開発', theirs: '価格、チャネル、販売' },
+      { ours: 'お客様のブランドファイルによるデッキアートワークの前処理と印刷生産', theirs: 'すべてのブランドファイル・アートワークファイルの所有権' },
+      { ours: '試作、サンプリング、サンプル承認書類', theirs: 'すべてのサンプルに対する最終承認' },
+      { ours: 'ロット生産、工程中QC、最終検査', theirs: 'お客様の市場、顧客、データ' },
+      { ours: '認証書類と輸出等級の包装', theirs: 'エンドユーザーとの関係とアフターセールス' },
+    ],
+    footer: 'お客様のアートワーク、金型、仕様ファイルはお客様の財産であり、再利用・転売・他の顧客への開示は一切行いません。',
   },
 }
 
@@ -18129,6 +19064,42 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  ja: {
+    kicker: '会社情報',
+    title: 'iSupfactoryについて',
+    sub: 'カスタムSUP製造パートナー',
+    story: [
+      '当社は、世界中のブランド、ディストリビューター、調達チーム向けにボードづくりを長年続けてきたインフレータブルSUPのOEM/ODM工場です。その過程で、同じタイプのお客様に繰り返し出会ってきました — 明確な製品ビジョンを持ちながら、それを実現する自社工場を持たないブランドやバイヤーです。',
+      'そこで当社は、そのようなお客様のためにiSupfactoryをつくりました。5〜10台のコーブランディングロットから始まる段階的な最小注文数、完全なエンジニアリング・デザインサポート、そして初回のご注文も100回目と同じように真剣に対応する製造チーム。ブランドはお客様が、工場は当社が運営します。',
+    ],
+    values: [
+      { title: '品質第一', body: 'すべてのボードは多ポイントQCを通過します — 材料、溶着、印刷、組立、包装は生産の各段階でチェックされます。' },
+      { title: '仲介業者ではないメーカー', body: 'デザイン、金型エンジニアリング、試作、生産、試験はすべて同一施設内で行われます — お客様と工場の間に商社の壁はありません。' },
+      { title: '柔軟な設計思想', body: '段階的なMOQ、モジュール式のオプション、正直なリードタイムにより、ブランドはトライアル注文から量産ロットへと成長できます。' },
+    ],
+    capabilities: ['OEM / ODM / プライベートラベル', 'カスタム金型', 'サンプルサービス', 'デザイン・アートワーク', '多ポイントQC', '輸出書類'],
+    stats: [
+      { value: '90–100+ 台', label: '標準量産MOQ（承認済み構成あたり）' },
+      { value: '7〜12日', label: 'サンプルリードタイム' },
+      { value: '25〜35日', label: '生産リードタイム' },
+      { value: '20–50 台', label: 'パイロット注文MOQ' },
+    ],
+    strength: [
+      { title: '製品開発', body: 'コンセプトスケッチから生産図面まで — エンジニアがシェイプ、ロッカー、厚み、ドロップステッチ構造を調整し、目標の性能と価格を実現します。' },
+      { title: 'OEM製造', body: 'お客様の正確な仕様で製造: 材料、カラー、ロゴ配置、アクセサリー、包装を、承認済み構成あたり90〜100+台の標準量産ロットでご提供します。' },
+      { title: 'ODMソリューション', body: '実績ある社内プラットフォーム — オールラウンド、ツーリング、レース、ヨガなど — から始めて、ブランディング、グラフィック、トリムをカスタマイズし、迅速かつ低リスクで発売できます。' },
+      { title: 'エンジニアリングサポート', body: '金型エンジニアリング、試作、サンプルの反復改善を一施設で提供。量産前に各マイルストーンでビジュアルプルーフとアートワーク承認を行います。' },
+      { title: '品質管理', body: '材料、溶着、印刷、組立、包装にわたる多ポイントQCに加え、第三者として手配できるサンプル時・出荷前検査もご利用いただけます。' },
+      { title: 'グローバル納品', body: '輸出書類、輸出等級の包装、社内での書類サポートを50以上の市場のブランドに提供します。' },
+    ],
+    partnering: {
+      title: '世界の企業とのパートナーシップ',
+      body: [
+        'iSupfactoryは、信頼できるインフレータブルパドルボード工場を必要とするSUPブランド、ディストリビューター、リゾート、スクール、アウトドア企業と協業しています — 初回のトライアル注文からコンテナ規模のプログラムまで。',
+        '対象市場と目標価格をお知らせいただければ、お客様のビジネスモデルに合わせた仕様書、MOQ、リードタイムをご回答します。',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -18472,6 +19443,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'AZ ÖN MÁRKÁJA',
     cta: 'Hozza létre a kialakítását',
   },
+  ja: {
+    kicker: 'SUPをデザイン',
+    title: '生産前にSUPコンセプトを可視化',
+    sub: '実際のボードに貴社ブランドがどう見えるかをプレビュー — 色を選んでモックアップのリアルタイム更新を確認し、その後ロゴをお送りいただければ完全なデザインを作成します。',
+    status: 'インタラクティブプレビュー',
+    statusBody: 'まずパレットをお試しください。その後アイデアをお送りいただければ、当社チームが完全なデザインのモックアップを無料で作成します。',
+    steps: [
+      { title: 'ボードモデルを選択', body: 'オールラウンドプラットフォームからツーリング・ヨガシェイプまで — いずれもリアルな比率で。' },
+      { title: 'カラーを選択', body: 'ブランドパレットを選ぶと、ボードが即座に変わります。' },
+      { title: 'ロゴをアップロード', body: 'デッキにロゴとアートワークを配置 — サイズと位置を調整できます。' },
+      { title: 'モックアップを生成', body: 'カスタムSUPのプレビューを書き出して、チームと共有できます。' },
+    ],
+    mockupLabel: 'ライブモックアッププレビュー',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'ステップ',
+    boardLabel: '貴社ブランド',
+    cta: 'デザインを作成',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -18629,6 +19618,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'Minden termék személyre szabható',
     customBody: 'Semmi sem kerül raktáron készletből kiszállításra. Minden táblát Önnek gyártunk, rétegről rétegre, az Ön preferenciái szerint.',
     customPoints: ['Forma és a méretek', 'Színek és grafika a teljes táblán', 'A logó és az EVA tartók kialakítása', 'Tartozékok és csomagolás'],
+  },
+  ja: {
+    kicker: '製品プラットフォーム',
+    title: 'カスタマイズ可能なSUPプラットフォーム',
+    sub: '以下の各モデルは製造プラットフォームです。ひとつを出発点としてお選びいただければ、シェイプ・グラフィック・カラー・仕様を貴社製品に合わせて調整します。',
+    customTitle: 'すべての製品をカスタマイズ可能',
+    customBody: '既製品を出荷することはありません。すべてのボードを、各レイヤーにおける貴社の選択に沿って製造します。',
+    customPoints: ['シェイプとサイズ', 'カラーとボード全体のグラフィック', 'ロゴとEVAパッドのデザイン', 'アクセサリーとパッケージング'],
   },
 }
 
@@ -18845,6 +19842,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'A kérést rögzítettük',
     successBody: 'Értékesítési csapatunk egy munkanapon belül elküldi a teljes termékkatalógust és a MOQ-táblázatot a(z) {email} címre.',
   },
+  ja: {
+    kicker: '製品カタログ',
+    title: '完全カタログとMOQ一覧表を入手',
+    body: '10のプラットフォームすべてに仕様、アートワークオプション、MOQ階層、サンプル時期、パッケージングを記載 — 営業チームが1営業日以内に貴社のメールボックスへお送りします。',
+    emailLabel: '勤務先メールアドレス',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'カタログを請求',
+    secure: 'スパムはお送りしません。カタログとプロジェクトへのお答えのみです。',
+    successTitle: 'リクエストを受け付けました',
+    successBody: '営業チームが完全な製品カタログとMOQ一覧表を1営業日以内に{email}へお送りします。',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -18965,6 +19973,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'Íme, hogyan keletkeznek a SUP termékek — az ügyfélkövetelményektől a kész táblákig.',
     note: 'Szeretné, ha a projektje itt szerepelne? Indítson beszélgetést, és készítsük el együtt.',
   },
+  ja: {
+    kicker: 'カスタムSUPプロジェクト',
+    title: 'カスタムSUPプロジェクト',
+    sub: 'SUP製品がどのように生まれるかをご紹介 — お客様の要件から完成ボードまで。',
+    note: '貴社のプロジェクトをここに掲載しませんか？まずはご相談いただき、一緒にデザインしましょう。',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -19065,6 +20079,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'Ügyféligények',
     title: 'Egyedi SUP megoldások a cége számára',
     sub: 'Akár márkás táblákra van szüksége a szervezetének, akár egyedi SUP termékekre a vállalkozásának, segítünk a követelményeket késztermékké alakítani.',
+  },
+  ja: {
+    kicker: 'お客様のニーズ',
+    title: '貴社のビジネスのためのカスタムSUPソリューション',
+    sub: '組織向けのブランドボードでも、ビジネス向けのカスタムSUP製品でも、要件を完成品に変えるお手伝いをします。',
   },
 }
 
@@ -19204,7 +20223,14 @@ export const worksPage: Localized<WorksPageContent> = {
     title: 'A specifikációtól a késztermékig',
     sub: 'Követelményfelvétel, mérnöki értékelés, mintavétel, gyártás és export — minden lépés a saját üzemünkben.',
     consultTitle: 'Kezdje a specifikáció felülvizsgálatával',
-    consultBody: 'Küldje el nekünk a specifikációt, a referenciatáblát vagy a műszaki rajzokat. Gyárhatósági értékeléssel és ajánlattal jelentkezünk — semmilyen kötelezettség nélkül.',
+    consultBody: 'Küldje el nekünk a specifikációt, a referenciatáblát vagy a műszaki rajzokat. Gyárthatósági értékeléssel és ajánlattal jelentkezünk — semmilyen kötelezettség nélkül.',
+  },
+  ja: {
+    kicker: '開発プロセス',
+    title: '仕様書から完成品まで',
+    sub: '要件ヒアリング、エンジニアリングレビュー、サンプル製作、生産、輸出 — すべての工程を当社工場内で完結します。',
+    consultTitle: '仕様レビューから始めましょう',
+    consultBody: '仕様書・リファレンスボード・図面をお送りください。製造可能性の評価と見積りをご返送します — 義務は一切発生しません。',
   },
 }
 
@@ -19600,6 +20626,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Medusa Glow sorozat (Medúza kiadás)',
         sku: 'SUP-MG11',
         body: 'Élénk színű medúzák, tengeri csillagok és korallzátonok, fakulásálló EVA blokkokból kialakítva, hűsítő zöldes árnyalatban. 11 ft all-around törzs trópusi és parti kalandokhoz.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  ja: {
+    kicker: 'シグネチャーシリーズ',
+    title: 'テーマエディションボード',
+    sub: '海をインスピレーションにしたテーマエディションをプライベートラベル向けにご用意 — UVデジタル印刷と機械式エンボス加工による、すぐに使えるデザインです。',
+    items: [
+      {
+        title: 'Leviathan Wakeシリーズ（ホエールエディション）',
+        sku: 'SUP-LW11',
+        body: '幾何学模様とトライバルパターンで仕上げた荘厳なシロナガスクジラのトーテムを、ミニマルな白黒のさざ波ラインと組み合わせました。高いデザイン性を持つエディションで、11 ftのオールラウンド船体は湖・川・沿岸水域に対応します。',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Medusa Glowシリーズ（クラゲエディション）',
+        sku: 'SUP-MG11',
+        body: '鮮やかなクラゲ・ヒトデ・サンゴ礁を、色あせしないEVAブロックの組み合わせで清涼感のあるミントグリーンに表現。11 ftのオールラウンド船体で、トロピカルや沿岸のアドベンチャーに最適です。',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

@@ -1,0 +1,134 @@
+meta:
+  title: 'B2B顧客ソリューションマトリクス | {SITE}'
+  description: 'アウトドアスタートアップから海洋保全機関まで、24の顧客タイプを網羅するVatradのB2B顧客ソリューションマトリクス。'
+  dateModified: '2026-08'
+
+hero:
+  tagline: B2B顧客ソリューション
+  title: '貴社のビジネスに合わせた24のB2Bソリューション'
+  subtitle: 'スタートアップ創業者からグローバルディストリビューターまで — 貴社のビジネスモデル、業種、目標のために設計されたVatradのソリューションが見つかります。'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Vatradの工場と製造施設
+
+answer:
+  label: '率直な回答'
+  text: '一つの工場がすべてのB2Bルートに対応します: プロジェクトごとに確定するMOQによるOEM/ODM製造（サンプル1〜2台、パイロット20〜50台、標準ロットは150 mロールあたり90〜100+台、コーブランディングは5〜10台から）、実績あるプラットフォームへのプライベートラベル、リゾート・クラブ・スクール向けの卸流通およびフリートプログラム。すべての顧客タイプが特定のソリューションセットに対応します — サンプルは7〜12日、生産はPO・デポジット後25〜35日です。'
+  verified: '2026年9月'
+
+solutions:
+  title: 顧客ソリューションマトリクス
+  subtitle: 'すべての顧客タイプ、そのコアニーズ、そして各顧客向けに設計されたVatradのソリューションページ。'
+  items:
+    - clientType: アウトドアスタートアップ創業者
+      need: ブランド創造
+      solutionPage: SUPブランドを構築
+      link: /solutions/private-label-sup
+    - clientType: アウトドアブランドマネージャー
+      need: アウトドアブランドのウォータースポーツ展開
+      solutionPage: アウトドアブランドをウォータースポーツへ展開
+      link: /solutions/private-label-sup
+    - clientType: サーフショップオーナー
+      need: サーフビジネスのアップグレード
+      solutionPage: インフレータブルテクノロジーをサーフビジネスに導入
+      link: /products/surf
+    - clientType: Amazonセラー
+      need: Eコマースの成長
+      solutionPage: 製品の差別化と迅速な供給
+      link: /solutions/private-label-sup
+    - clientType: フィッシングギアブランド
+      need: フィッシングSUP
+      solutionPage: フィッシングSUPブランドを作る
+      link: /products/fishing
+    - clientType: ヨガ・ウェルネスブランド
+      need: ウェルネス水上製品
+      solutionPage: SUPヨガ機材ソリューション
+      link: /products/yoga
+    - clientType: クリエイターブランド
+      need: インフルエンサーブランド
+      solutionPage: クリエイターエディションSUPの立ち上げ
+      link: /solutions/private-label-sup
+    - clientType: パドルクラブ創設者
+      need: クラブフリート
+      solutionPage: 商業用SUPフリート
+      link: /solutions/club-sup
+    - clientType: レンタル事業者オーナー
+      need: レンタル運営
+      solutionPage: 耐久性の高いレンタルフリートソリューション
+      link: /solutions/rental-operators
+    - clientType: リゾートアクティビティマネージャー
+      need: ホテル体験
+      solutionPage: リゾートウォーターアクティビティパッケージ
+      link: /solutions/resort-sup
+    - clientType: ウォータースポーツアカデミー
+      need: トレーニング・教育
+      solutionPage: SUPアカデミー機材プログラム
+      link: /solutions/school-sup
+    - clientType: クルーズ・ヨット会社
+      need: ヨット体験
+      solutionPage: 高級ポータブルSUPパッケージ
+      link: /product-development
+    - clientType: アウトドアリテールバイヤー
+      need: リテールチャネル
+      solutionPage: リテールプライベートラベルプログラム
+      link: /solutions/retail-partners
+    - clientType: ディストリビューター・輸入業者
+      need: 地域流通
+      solutionPage: 地域OEM・サプライチェーンパートナー
+      link: /solutions/distributors
+    - clientType: 企業プロジェクトバイヤー
+      need: 企業イベント
+      solutionPage: 企業向けSUPイベントパッケージ
+      link: /contact
+    - clientType: ウォータースポーツブランドマネージャー
+      need: ウォータースポーツブランドの拡大
+      solutionPage: ウォータースポーツポートフォリオを拡大
+      link: /solutions/private-label-sup
+    - clientType: ペットアドベンチャーブランドオーナー
+      need: ペットアウトドア
+      solutionPage: ペット対応パドルボードプログラム
+      link: /product-development
+    - clientType: ビーチレクリエーション事業者
+      need: ビーチエンターテインメント
+      solutionPage: ビーチアクティビティ機材のトータルソリューション
+      link: /solutions/rental-operators
+    - clientType: ウォーターパーク開発事業者
+      need: テーマエンターテインメント
+      solutionPage: 商業用ウォーターパークSUPフリート
+      link: /solutions/resort-sup
+    - clientType: プライベートアイランド・高級クラブオーナー
+      need: ハイエンドライフスタイル
+      solutionPage: プレミアムカスタムSUPコレクション
+      link: /product-development
+    - clientType: 観光局・公共公園事業者
+      need: 公共観光プロジェクト
+      solutionPage: 観光地ウォータースポーツパッケージ
+      link: /solutions/rental-operators
+    - clientType: キッズアドベンチャー・サマーキャンプ事業者
+      need: 青少年教育
+      solutionPage: キッズ探検SUPプログラム
+      link: /solutions/school-sup
+    - clientType: 水上救助・安全組織
+      need: プロフェッショナル救助
+      solutionPage: プロフェッショナル水上救助SUPシステム
+      link: /product-development
+    - clientType: 海洋保全・研究機関
+      need: 環境調査
+      solutionPage: エコ調査・モニタリングSUPプラットフォーム
+      link: /product-development
+
+cta:
+  title: '貴社のビジネスに合うソリューションがわからない場合'
+  subtitle: 'プロジェクトの内容をB2Bチームにお聞かせください。適切な構成と価格をご提案します。'
+  actions:
+    - variant: primary
+      text: B2Bチームに相談する
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: カタログをダウンロード
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>このマトリクスのすべてのルートは、同じ2つの要素から始まります: 当社の<a href="/oem-manufacturing">OEM/ODM製造プログラム</a>と、その背景にある<a href="/factory">工場</a> — 一つの12,500 m²の工場、一つの品質基準セットで、すべてのチャネルに対応します。</p>
+  </div>

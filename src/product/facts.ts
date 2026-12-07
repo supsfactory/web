@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -410,6 +410,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · 24 órás nyomásfenntartás',
     pressureReject: '>0,50 PSI/24 h nyomáscsökkenés (automatikus elutasítás)',
+  },
+  ja: {
+    moq: {
+      existingPlatform: '5–10 台（既存形状へのロゴのみ、同一材料ロール）',
+      trialStandard: '20–50 台（カスタムグラフィックまたは軽微な仕様変更、同一材料ロール）',
+      standardRun: '90–100+ 台/承認済み構成あたり（材料ロールおよび包装要件による）',
+      customMould: '90–100+ 台（新しい形状には専用金型が必要。金型制作で15–20日追加）',
+    },
+    leadTime: '25–35日',
+    leadTimeDetail: '確定PO・デポジット後25–35日。カスタム金型の開発には金型制作で15–20日を追加。',
+    sampleTime: '7–12日',
+    annualCapacity: '120,000+ 台',
+    ndaWindow: '4営業時間',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · 24時間保持',
+    pressureReject: '>0.50 PSI/24h の圧力低下（自動不合格）',
   },
 }
 

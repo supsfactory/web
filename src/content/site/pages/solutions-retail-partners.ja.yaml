@@ -1,0 +1,104 @@
+meta:
+  title: 'リテール業者向けカスタム・プライベートラベルSUP製造 | {SITE}'
+  description: 'リテールブランド向けのカスタムおよびプライベートラベルSUP製造: ボード仕様、ブランドグラフィック、低トライアルMOQ、工場QC — サンプルから量産まで。'
+  dateModified: '2026-08'
+
+hero:
+  tagline: リテールブランド
+  title: 'リテールブランド向けカスタムSUP製造'
+  subtitle: 'リテールブランドが当社工場で自社のパドルボードラインを立ち上げます: 貴社のご要望から開発されるボード仕様、製品に入る貴社ブランド、そしてエンドツーエンドで管理される生産QC。'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: リテールブランド向けに製造されたVatrad SUPボード
+
+answer:
+  label: '率直な回答'
+  text: 'MOQはプロジェクト構成により確定します: リテールブランドはサンプル（1〜2台）またはパイロットバッチ（20〜50台、サンプルは7〜12日）から始め、デザインあたり90〜100+台の標準量産OEMロット（POおよびデポジット後25〜35日）へ拡大するか、完全オーダーメイドライン向けのカスタム金型に投資します（金型で15〜20日追加）。すべてのボードは出荷前に耐圧試験を実施し、青島からFOB、CIFまたはDDP条件で出荷します。'
+  verified: '2026年9月'
+
+margin_section:
+  title: 'リテールブランド向けの生産段階'
+  subtitle: 'サンプルで始め、パイロットで検証し、標準量産ロットへ拡大するか、カスタム金型に投資します — MOQとリードタイムは生産パスによって決まり、推測によるものではありません。'
+  items:
+    - tier: 'サンプル段階'
+      moq: '1〜2台'
+      margin_note: 'サンプルリードタイムは7〜12日'
+      features:
+        - '貴社ブランドアセットからのアートワーク開発'
+        - '承認用の実物サンプル'
+        - '標準プラットフォームQC'
+    - tier: 'パイロット段階'
+      moq: '20〜50台'
+      margin_note: '在庫プラットフォームでの市場検証'
+      features:
+        - 'ボード全面のグラフィック、ロゴ、EVAレイアウト'
+        - '同じ検証済みプラットフォームでのリピート注文'
+        - '輸出書類付き'
+    - tier: 'カスタム金型'
+      moq: 'プロジェクト構成により確定'
+      margin_note: '金型で15〜20日追加'
+      features:
+        - '新しいボードシェイプと金型の開発'
+        - '完全な仕様コントロール'
+        - '優先的な生産割当'
+
+product_line:
+  title: 完全な製品ライン
+  subtitle: '貴店のあらゆるセグメントに対応する生産プラットフォーム。'
+  items:
+    - name: オールラウンドシリーズ
+      description: '多用途なシェイプ — 最も一般的な出発プラットフォーム'
+    - name: ツーリングシリーズ
+      description: '長距離パドリング向けのディスプレイスメントハル'
+    - name: ヨガシリーズ
+      description: 'ウェルネスセグメント向けのワイドで安定したプラットフォーム'
+    - name: キッズシリーズ
+      description: '年少パドラー向けの短く軽いボード'
+    - name: レーシングシリーズ
+      description: 'コアユーザーセグメント向けの高速ハル'
+    - name: アクセサリー
+      description: 'ラインを完成させるパドル、ベスト、ポンプ、バッグ'
+
+catalog:
+  title: リテールパートナーリソース
+  subtitle: '仕様、注文詳細、製品ドキュメント。'
+  items:
+    - name: '2026年製品カタログ'
+      desc: '仕様と注文情報を含む全ラインナップ'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'リテールパートナーガイド'
+      desc: '仕様ガイド、注文プロセス、QC基準'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: '製品・技術アセット'
+      desc: '高解像度の製品写真、ライフスタイル画像、技術ドキュメント'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: 製造サポート
+  subtitle: 'ご注文を取り巻いて製造パートナーが提供するもの。'
+  items:
+    - '量産前の実物サンプル'
+    - '公差とQC: すべてのボードを出荷前に耐圧試験'
+    - '仕様サポート — シェイプ、グラフィック、EVAレイアウト、アクセサリー'
+    - '量産リードタイムは確定PO後25〜35日'
+    - '貴社のお客様向けのスペアパーツと修理ガイダンス'
+    - '輸出と書類: 青島からのFOB/CIF/DDP'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>続きを読む:</strong> サンプル・パイロット・量産の各段階でプロジェクトごとに確定するMOQ、プライベートラベルブランディング、CEコンプライアンスを含む<a href="/oem-manufacturing">OEM/ODM製造プログラム</a>の全文をご覧ください。または<a href="/oem-moq-guide">MOQ・柔軟なブランディングガイド</a>をお読みいただくか、リテール対応QCがどのように運用されているかを<a href="/factory">工場</a>でご確認ください。</p>
+  </div>
+
+cta:
+  title: 'リテール製品ラインについてご相談ください'
+  subtitle: 'ご要望をお送りください — 当社チームが1営業日以内にご回答します。'
+  actions:
+    - text: 'ご要望を送信する'
+      href: '/contact'
+      variant: 'primary'
+    - text: '製品プラットフォームを見る'
+      href: '/products'
+      variant: 'secondary'

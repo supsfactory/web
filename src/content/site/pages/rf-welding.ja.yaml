@@ -1,0 +1,99 @@
+meta:
+  title: 'RF溶着センター — SUPの誘電シーム接着 | {SITE}'
+  description: '高周波溶着技術による、適合性のある気密SUPボードシーム。剥離試験、気密保持検証、カスタムシーム仕様。'
+  dateModified: '2026-08'
+back_text: 'R&Dセンターに戻る'
+home_label: 'ホーム'
+
+answer:
+  label: '率直な回答'
+  text: '当社は15 kWの誘電RFプレスを稼働させ、200〜600 °Cの熱風相当温度でPVCシームを分子レベルで接着し、すべての溶着を検証します: ASTM D751に基づく剥離試験、18.0 PSIでの気密保持試験、シームは1台ごとに文書化されトレーサブルです。'
+  verified: '2026年9月'
+
+hero:
+  tagline: 'ラボ 03'
+  title: 'RF溶着センター'
+  subtitle: '圧力に耐える溶着を実現する誘電接着技術'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Vatrad RF溶着・誘電接着工程'
+
+intro: 'インフレータブルSUPボードの信頼性は、シーム次第です。たった一つの弱い溶着がチャンバー全体を危険にさらします — 足元でのチャンバー破損は不便なだけでなく、安全上のリスクです。{SITE.name}では、業務用誘電溶着プレスと厳格な工程管理・溶着後試験を組み合わせた専用の高周波（RF）溶着センターに投資しています。当社が製造するすべてのシームは、文書化され、トレーサブルであり、インフレータブル艇の国際規格の要求事項を満たすかそれを上回ると認証されています。'
+
+content_html: |
+  <h2>シームを支える科学</h2>
+  <p>RF溶着は高周波電磁エネルギー（通常27.12 MHz）を利用して、PVCコーティング生地内の極性分子を励起させ、材料の界面で正確に熱を発生させます。熱風溶着や熱くさび溶着とは異なり、RF溶着は真の分子結合を形成します — 2枚の生地層が溶着部で均一な単一材料へと融合し、親材料と同等の強度を持つ接合部が生まれます。</p>
+
+  <h2>溶着設備と工程管理</h2>
+  <p>当社の溶着センターには以下を備えています:</p>
+  <table>
+    <thead><tr><th>設備</th><th>出力/能力</th><th>用途</th></tr></thead>
+    <tbody>
+      <tr><td>誘電RFプレス1</td><td>15 kW、プレート2000 × 600 mm</td><td>ボード本体シーム、レールバンドとデッキの接合</td></tr>
+      <tr><td>誘電RFプレス2</td><td>10 kW、プレート1500 × 500 mm</td><td>ノーズコーン溶着、ハンドルパッチ、バルブパッチ</td></tr>
+      <tr><td>CNC制御RF溶着機</td><td>8 kW、XYテーブル2500 × 1200 mm</td><td>曲線レールシーム、ロゴ/パネルのエンボス加工、精密パッチ作業</td></tr>
+      <tr><td>熱くさび自動溶着機</td><td>可変温度、最大1.2 m/min</td><td>特殊CSM材料用のバックアップ工法</td></tr>
+    </tbody>
+  </table>
+  <p>すべてのRFプレスはクローズドループの温度・圧力モニタリングを備えています。溶着パラメーター — 出力、加圧時間、冷却時間、電極圧力 — は材料タイプごとにプログラムされ、完全なトレーサビリティのために当社の製造実行システム（MES）に記録されます。</p>
+
+  <h2>溶着品質試験 — すべてのシーム、すべてのボード</h2>
+  <p>溶着の完全性は、必須の4試験プロトコルによって検証されます:</p>
+  <ol>
+    <li><strong>外観検査</strong> — シームの100 %を、焼き抜け、ズレ、汚染、融合不全の有無について目視検査します。不合格率のしきい値: 延長メートルの0.5 %。</li>
+    <li><strong>剥離試験</strong> — 各生産バッチの試験片から幅25 mmのストリップを切り出します。最小剥離強度: PVC 1100 dtexで120 N/25 mm。</li>
+    <li><strong>気密保持試験</strong> — 完成したすべてのボードを18.0 PSIまで加圧し、24時間保持します。圧力低下は0.50 PSIを超えてはなりません。</li>
+    <li><strong>熱サイクル試験</strong> — 試験片を-20 °Cから+60 °Cまで50サイクル処理し、再度剥離試験を行います。許容強度低下: &lt; 10 %。</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">剥離強度比較 — RF溶着 vs 熱風溶着（PVC 1100 dtex）</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF溶着</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">熱風溶着</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">規格最低値</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">RF溶着は一貫して親材料強度の90-95 %を達成しており、最低値を大きく上回っています。</p>
+  </div>
+
+  <h2>プロフェッショナルな専門性</h2>
+  <p>当社の溶着チームは、コーティング繊維の誘電溶着に11年の経験を持つシニアプロセスエンジニアが率いています。各オペレーターは、生産シームの作業を許可される前に、6ヶ月間の社内認定プログラムを修了します。年1回の再認定には、当社の内部グレードA基準（剥離強度 ≥ 160 N/25 mm）に照らして評価される実技溶着試験が含まれます。</p>
+
+  <h2>独自要件のためのカスタム溶着ソリューション</h2>
+  <p>一つの溶着仕様がすべての用途に適合するわけではないことを理解しています。当社のRF溶着センターは、特別な要件を持つ顧客向けにカスタムシーム構成を日常的に開発しています:</p>
+  <ul>
+    <li><strong>多層補強パッチ</strong> — レールバンドやノーズキャップなどの高摩耗部位には、柔軟性を損なわずに耐摩耗性の外層を組み込むマルチパスRF溶着を開発します。</li>
+    <li><strong>高圧ボードシーム</strong> — 定格15 PSIを超えるボードには、高い使用圧力で溶着形状を検証し、その限界を試験報告書に文書化します。</li>
+    <li><strong>色替わりパネル溶着</strong> — 2色の生地パネル（例: オレンジのデッキ＋グレーのレール）を見た目のつなぎ目が見えない隠しオーバーラップで溶着し、ブランドの美観を維持します。</li>
+  </ul>
+
+  <h2>お客様へのコミットメント</h2>
+  <p>当社が納品するすべてのボードには溶着品質保証が付いています: 保証期間内に通常使用でシームが破損した場合、影響を受けたチャンバーを無償で修理または交換し、再発防止のために根本原因調査を実施します。これは単なる保証ではありません — 実運用データに基づく継続的改善へのコミットメントです。</p>
+  <p>{SITE.name}を選ぶということは、単に溶着されたのではなく、設計され、試験され、文書化されたシームを選ぶということです。それが「浮くボード」と「性能を発揮するボード」の違いです。</p>
+
+cta:
+  title: '溶着要件についてご相談ください'
+  subtitle: 'カスタムシーム仕様、材料適合性、または工程検証。'
+  actions:
+    - variant: primary
+      text: 溶着チームに問い合わせる
+      href: /contact#project-brief
+    - text: R&Dセンターに戻る
+      href: /randdcenter

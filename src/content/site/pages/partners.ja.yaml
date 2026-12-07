@@ -1,0 +1,83 @@
+meta:
+  title: 'パートナー — 販売・卸売 | {SITE}'
+  description: 'iSupfactoryとの製造パートナーシップ: 販売、卸供給、OEM/プライベートラベルプログラム、世界中のパドルボードビジネス向けの仕様サポート。'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: パートナー・販売
+  title: '製造パートナーシップ・販売'
+  subtitle: "当社は50+カ国のマリンディストリビューター、ディーラー、リテールブランド、組織のために製造を行っています。お客様が製品を指定 — 当社がエンジニアリング、サンプリング、貴社ブランドでの生産を行います。"
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Vatradのグローバルパートナー・ディストリビューターネットワーク
+
+answer:
+  label: '率直な回答'
+  text: 'パートナーシップ条件はサンプル（1〜2台）とパイロットバッチ（20〜50台、サンプルは7〜12日）から始まり、その後、150 mフルドロップステッチロールからの1ロット90〜100+台の標準量産OEMロットへ拡大するか、プライベートラベル製品向けのカスタム金型に投資します。MOQはプロジェクト構成によって確認されます。販売プログラムには独占地域、工場直送の卸価格、45〜60日の支払条件が含まれ、FOB青島またはCIFで出荷されます。'
+  verified: '2026年9月'
+content_programs:
+  tagline: パートナープログラム
+  title: '製造を基盤としたパートナーシップモデル'
+  subtitle: 'ディストリビューター、ディーラー、ブランドパートナーのいずれであっても、プログラムは貴社の製品要件と生産計画を中心に構築されます。'
+  columns: 3
+  items:
+    - title: 'ディストリビュータープログラム'
+      description: '工場への直接アクセス、仕様サポート、地域をまたいだ一貫した再注文品質を備えた販売代理店契約。最小コミットメントは地域の規模に基づきます。'
+      icon: tabler:world
+    - title: 'ディーラープログラム'
+      description: '小売店舗やオンラインストア向けの製品仕様、サンプル承認、保証サポート、確実な再注文。'
+      icon: tabler:building-store
+    - title: 'OEM/ODMパートナーシップ'
+      description: 'カスタムブランディング、包装、製品仕様を備えたフルサービスのOEM・ODM製造。コンセプトからコンテナまで。'
+      icon: tabler:certificate
+    - title: 'ブランドパートナーシップ'
+      description: 'マリン・アウトドアレジャー分野の確立されたブランド向けのプライベートラベルとモデル開発。'
+      icon: tabler:stars
+    - title: '政府・機関向け'
+      description: '政府機関、沿岸警備隊、軍、人道支援組織向けの優先サプライヤープログラム。入札対応可能なドキュメント。'
+      icon: tabler:building-community
+    - title: 'リゾート・レンタルパートナー'
+      description: '世界中のリゾート、ダイビングセンター、レンタル事業者向けのフリート価格、一貫した品質、カスタムブランディング。'
+      icon: tabler:sun
+content_benefits:
+  tagline: 当社と組む理由
+  title: 'パートナーがVatradを選ぶ理由'
+  subtitle: '当社のパートナーは、本物の製造能力、一貫した品質、迅速なエンジニアリングサポートを活用しています。'
+  list:
+    - '工場への直接アクセス: 当社の製造チームと直接仕事をします — 仲介業者はありません。より速い対応、生産の完全な可視性、ボードを製造する人物からのエンジニアリング回答。'
+    - 'カスタマイズ対応: カスタムカラー、ロゴ、包装、仕様で製品をブランド化できます。MOQはプロジェクト構成 — サンプル、パイロット、量産の各段階 — によって確認されます。'
+    - '品質保証: CE、BSCI、REACHコンプライアンスを備えたISO 9001認証生産。すべての製品を出荷前に耐圧試験。'
+    - 'グローバルロジスティクス: 中国・青島からFOB、CIF、DDPオプションで出荷。北米販売向けに米国カリフォルニア州モンクレアの倉庫。'
+    - '技術ドキュメント: 仕様決定と再注文をサポートする製品カタログ、写真、技術ドキュメント。'
+    - '仕様・QCサポート: 量産前のサンプリング、お客様の顧客向け技術サポート、保証サービスの調整。'
+content_process:
+  tagline: パートナーになる方法
+  title: 'パートナーシップのプロセス'
+  subtitle: '申請から初回生産までのシンプルなプロセス。'
+  items:
+    - title: 'ステップ1: 申請の送信'
+      description: '会社概要、対象市場、興味のある製品を記入して、パートナー申請フォームをご送信ください。'
+    - title: 'ステップ2: 審査'
+      description: '当社チームが申請をレビューし、3営業日以内に要件についてご連絡します。'
+    - title: 'ステップ3: 契約・セットアップ'
+      description: 'パートナーシップ契約に署名し、アカウントをセットアップし、製品サンプル、仕様、合意した条件を受け取ります。'
+    - title: 'ステップ4: サンプリング・生産'
+      description: '実物サンプルを承認し、仕様とMOQを確認すると、貴社ブランドで生産が行われます。'
+cta:
+  title: 'パートナーシップについてご相談'
+  subtitle: 'ご要望をお送りください。当社チームが3営業日以内にご回答します。'
+  actions:
+    - variant: primary
+      text: ご要望を送信
+      href: /contact
+    - text: 製品を見る
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>続きを読む:</strong> パートナープログラムは1つの<a href="/oem-manufacturing">OEM/ODM製造エンジン</a>を共有しています — 条件、トライアルMOQ、カスタマイズはそこで定義されます — また、すべての生産は<a href="/factory">12,500 m&sup2;の工場</a>を通じて行われます。</p>
+  </div>

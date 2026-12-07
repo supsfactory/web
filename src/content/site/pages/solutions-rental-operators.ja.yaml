@@ -1,0 +1,82 @@
+meta:
+  title: 'SUPレンタル器材サプライヤーとフリートソリューション'
+  description: '毎日のレンタル使用に向けて設計された業務用SUPボード: 高回転レンタルフリート向けの耐UV性PVC、補強シーム、速乾性材料。'
+  dateModified: '2026-08'
+
+hero:
+  tagline: レンタル事業者
+  title: 'レンタルフリート向けに設計されたSUPボード'
+  subtitle: '毎日のレンタル使用に耐えるフリートを仕様化しましょう: 耐UV性PVC、補強シーム、速乾性材料を採用した高回転ボード — 年間365日の使用に耐えるよう設計されています。'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: 毎日のレンタルに備えて整備され並べられたSUPボード
+
+answer:
+  label: '率直な回答'
+  text: 'レンタルフリート用ボードは、耐UV性マリンPVC、標準構造の3倍の強度を持つシーム、15 PSI定格のドロップステッチコアで製造され、500+回のレンタルサイクルに対応する試験を実施しています。MOQはプロジェクト構成により確定します: サンプル（1〜2台）、パイロット（20〜50台）、標準ロット（150 mロールからの1バッチあたり90〜100+台）。生産はPOおよびデポジット後25〜35日、引渡条件はFOB、CIFまたはDDPに対応します。'
+  verified: '2026年9月'
+
+features:
+  title: レンタルの過酷な使用に耐える設計
+  subtitle: 'すべてのボードは、最小限のメンテナンスで500+回のレンタルサイクルに耐えるよう設計されています。'
+  items:
+    - title: '500+回のレンタルサイクル'
+      description: '海水・日光・砂の中での毎日の使用に耐えるよう試験済みです。'
+      icon: 'tabler:shield-check'
+    - title: '耐UV性生地'
+      description: '屋外保管1年後も褪色や劣化がありません。'
+      icon: 'tabler:sun'
+    - title: '補強シーム'
+      description: '毎日のレンタル運用と繰り返しの空気注入サイクルに耐える補強シーム構造です。'
+      icon: 'tabler:layers-intersect'
+    - title: '速乾性材料'
+      description: '速乾性材料により、セッションの合間もすぐに次のレンタルへ対応できます。'
+      icon: 'tabler:droplet'
+    - title: '積み重ね可能な収納'
+      description: '省スペースの積み重ね設計 — 同じ収納エリアに多くのボードを収納できます。'
+      icon: 'tabler:stack'
+    - title: 'カラーコード化されたサイズ'
+      description: 'カラーコード化されたサイズにより、スタッフが正しいボードをすぐに取り出せます。'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: 運用指標
+  stats:
+    - title: 工場フロア
+      amount: '12,500 m²'
+    - title: 耐圧試験
+      amount: '18 PSI / 24h'
+    - title: 組立チェックリスト
+      amount: '100点'
+    - title: 部品発送
+      amount: '48h'
+
+fleet_guide:
+  title: フリートサイズガイド
+  subtitle: '1日のレンタル回転数をもとに、貴社の運営に必要なボード数を推定できます。'
+  tiers:
+    - label: 小規模キオスク
+      boards: '15-20'
+      note: 'ピークシーズンには1日最大2〜3回のボード回転'
+    - label: 中規模運営
+      boards: '30-50'
+      note: '複数の乗降地点または週末の高需要'
+    - label: 大規模ビーチレンタル
+      boards: '50-100'
+      note: '複数のビーチステーションをまたぐフルサービスのレンタルフリート'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>続きを読む:</strong> レンタルボードは貴社の仕様から始まります — カスタマイズ、低トライアルMOQ、フリート価格については<a href="/oem-manufacturing">OEM/ODMプログラム</a>をご覧ください。すべてのボードは12,500 m²の<a href="/factory">生産ライン</a>で生産され、出荷前に100%耐圧試験を実施しています。</p>
+  </div>
+
+cta:
+  title: 'レンタルフリートの仕様を決める'
+  subtitle: 'フリートのご要望をお送りいただくか、貴社の運営に合わせてボードプラットフォームを比較してください。'
+  actions:
+    - text: 'フリート要件を送信する'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'ボードプラットフォームを比較する'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

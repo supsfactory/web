@@ -1,0 +1,14 @@
+meta:
+  title: 'ニュース — SUPメーカー・マリン業界の最新情報 | {SITE}'
+  description: 'Vatradの最新ニュース: 工場の最新情報、新しいインフレータブルSUPモデル、認証、マリン業界のお知らせ。'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: ニュース
+  subtitle: Vatradの最新情報 — 製品ローンチ、会社の最新情報、ガイド、そして水上からのストーリー
+news_list:
+  limit: 100

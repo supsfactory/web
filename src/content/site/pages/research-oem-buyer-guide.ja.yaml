@@ -1,0 +1,103 @@
+meta:
+  title: 'OEMバイヤーガイド: アジアからのSUPボード調達 | iSupfactory'
+  description: 'アジアからのインフレータブルSUPボード調達: 工場監査チェックリスト、QCプロトコル、コンプライアンス、MOQ交渉、輸送条件と落とし穴。'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'リサーチに戻る'
+
+hero:
+  tagline: '調達'
+  title: 'OEMバイヤーガイド — アジアからのインフレータブルSUPボード調達'
+  subtitle: '約12分'
+
+answer:
+  label: '率直な回答'
+  text: '最小注文数は固定の数字ではなくプロジェクト構成によって確定します: サンプル開発（1〜2台）で製造を検証し、パイロット注文（20〜50台）で既存プラットフォームの市場をテストし、標準的な量産は150 mのドロップステッチロール全体からバッチあたり90〜100+台、スモールバッチのコーブランディングは5〜10台から開始します。サンプルは7〜12日で出荷、量産は確定PO・デポジット後25〜35日、新しい金型が必要な場合はさらに15〜20日加算されます。'
+  verified: '2026年9月'
+
+content_html: |
+  <h2>1. 事前審査: 工場選定のポイント</h2>
+
+  <h3>コンプライアンス認証</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – 品質マネジメントシステム</li>
+    <li><strong>CE認証</strong> – 認証機関（Notified Body）番号を確認</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – 社会的コンプライアンス監査</li>
+    <li><strong>REACH / RoHS</strong> – 材料コンプライアンス宣言</li>
+  </ul>
+
+  <h3>製造能力</h3>
+  <ul>
+    <li>ドロップステッチコアの織成を社内で行うか外注か</li>
+    <li>PVCコーティング/ラミネーションライン</li>
+    <li>RF溶着および熱風溶着設備</li>
+    <li>社内での金型製作（CNC加工）</li>
+    <li>試験ラボ（耐圧試験、UV老化、引張試験）</li>
+  </ul>
+
+  <h3>実績の検証</h3>
+  <ul>
+    <li>インフレータブル艇の製造年数（最低5年以上）</li>
+    <li>在籍エンジニアの人数</li>
+    <li>既存のOEM/ODM顧客（リファレンスの照会）</li>
+    <li>輸出先 — すでに貴社の対象市場へ出荷しているか？</li>
+  </ul>
+
+  <h2>2. 品質管理プロトコル</h2>
+  <p>材料受入検査QC: 引張強度（ASTM D751またはISO 1421）、引き裂き強度（ASTM D2261またはISO 4674）、接着強度、UV老化スポットチェック。</p>
+  <p>工程内QC: 50台ごとのシーム強度モニタリング、バルブトルク確認、ドロップステッチ糸密度チェック、CAD図面との照合による寸法チェック。</p>
+  <p>最終検査: 100%充填保持試験（24時間、最大低下0.50 PSI）、外観検査、バルブ機能試験、ランダムサンプリング試験（ISO 2859に基づくAQL 2.5または4.0）。</p>
+
+  <h2>3. コンプライアンス文書チェックリスト</h2>
+  <ul>
+    <li>正しいEU指令を引用した適合宣言書（DoC）</li>
+    <li>認証機関が発行したCE証明書</li>
+    <li>認定試験所の試験報告書</li>
+    <li>材料安全性データシート（MSDS）</li>
+    <li>REACHコンプライアンス宣言</li>
+    <li>サプライヤートレーサビリティ付き部品表（BOM）</li>
+    <li>工場検査報告書</li>
+  </ul>
+
+  <h2>4. MOQ交渉</h2>
+  <p>インフレータブルSUPボードのMOQは、憶測ではなく生産パスとプロジェクト構成によって決まります。VatradのすべてのOEM/ODMプロジェクトは、サンプル・パイロット・量産という3つの明確な数量段階に従い、その計算ロジックの詳細は<a href="/oem-moq-guide">MOQ・柔軟なブランディングガイド</a>で説明しています:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">生産パス</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">タイムライン</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">サンプル開発（デザインごと）</td><td class="p-3 border">1 – 2台</td><td class="p-3 border">サンプル7 – 12日</td></tr>
+      <tr><td class="p-3 border font-medium">パイロット注文（既存プラットフォーム）</td><td class="p-3 border">20 – 50台</td><td class="p-3 border">在庫材料による市場検証</td></tr>
+      <tr><td class="p-3 border font-medium">標準量産バッチ（デザインごと）</td><td class="p-3 border">90 – 100+台</td><td class="p-3 border">PO・デポジット後25 – 35日</td></tr>
+      <tr><td class="p-3 border font-medium">フルカスタム金型/プライベートラベル</td><td class="p-3 border">プロジェクト構成により確定</td><td class="p-3 border">金型で15 – 20日追加</td></tr>
+    </tbody>
+  </table>
+  <p>サンプル・パイロット・量産の数量はそれぞれ異なります: サンプル開発（1〜2台）で製造を検証し、パイロット注文（20〜50台）で既存プラットフォームの市場をテストし、標準的な量産は150 mのドロップステッチロール全体からバッチあたり90〜100+台 — 注文サイズの増加に応じたボリューム価格階層が適用されます。サプライヤーと契約する前に、貴社のボードに適用されるMOQ計算、リードタイム、支払条件を書面で入手してください。</p>
+
+  <h2>5. 物流と輸送</h2>
+  <p>一般的なインコタームズ: <strong>FOB</strong>（工場が積出港まで納品 — 最も一般的）、<strong>EXW</strong>（バイヤーが工場扉からすべての輸送を手配）、<strong>CIF</strong>（工場が仕向港までの運賃と保険を負担）。</p>
+  <p>インフレータブル製品は軽量・大型であり、容積重量（DIM）が輸送コストを決定することが多いです。真空パック包装を依頼して容積を50〜60%削減できます。中国からEUへの海上輸送は通常25〜35日、米国西海岸へは7〜12日かかります — 25〜35日の生産リードタイムに加えてです。</p>
+
+  <h2>6. よくある落とし穴</h2>
+  <ul>
+    <li><strong>工場監査の未実施:</strong> 必ず第三者監査（QIMA、SGS、Bureau Veritas）を実施または委託する</li>
+    <li><strong>口頭のみの仕様:</strong> 両者が署名した詳細な技術仕様書を作成する</li>
+    <li><strong>サンプル承認の省略:</strong> 量産前にサンプルについて書面で署名承認を得る</li>
+    <li><strong>生産中のQC不在:</strong> 生産中（DUPRO）および出荷前（PSI）の第三者検査を実施する</li>
+    <li><strong>コンプライアンスの軽視:</strong> 生産前にCEマーキング（指令2013/53/EU）と市場固有の文書を確認する</li>
+  </ul>
+
+  <h2>7. Vatradが選ばれる理由</h2>
+  <p>Vatradは2012年からOEM/ODMインフレータブルSUPボードを製造しています。12,500 m&sup2;のISO 9001認証工場、25名以上のエンジニア、EU市場向けモデルのCE認証（範囲はプロジェクトごとに確認）を擁し、本ガイドのすべての基準を満たしています。新しいパートナー向けのトライアルMOQと、完全なコンプライアンス文書パッケージをご提供します。</p>
+  <p><a href="/oem-manufacturing">インフレータブルSUP OEM/ODM製造サービス</a>をご確認いただくか、<a href="/factory">12,500 m&sup2;の工場フロア</a>を見学して、上記各ステップを支える設備とQC工程をご覧ください。</p>
+
+cta:
+  title: '調達を始める準備はできましたか？'
+  subtitle: 'OEMチームがプロジェクト要件についてご相談を承ります。'
+  button_text: 'お見積りを依頼'
+  button_link: /contact

@@ -1,0 +1,145 @@
+meta:
+  title: '品質・検査ラボ — ISO準拠のSUP試験'
+  description: 'インフレータブルSUPボードの独立品質検証: 引張試験、気密サイクル試験、シームピール試験、材料認証。'
+  back_text: 'R&Dセンターに戻る'
+  home_label: 'ホーム'
+
+hero:
+  tagline: 'ラボ 06'
+  title: '品質・検査ラボ'
+  subtitle: '独立した検証 — 納品前にすべての試験に合格'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Vatrad品質検査ラボでのUV試験'
+
+answer:
+  label: '率直な回答'
+  text: 'すべてのボードは、出荷前に公表済みの仕様に基づいて検査されます: 18.0 PSIで24時間の100%加圧保持試験（0.50 PSIを超える圧力低下は自動不合格）、ISO 1421に基づく引張・シームピール試験、そして100点組立チェックリストです。ラボは生産部門ではなく代表取締役に報告しており、出荷を停止する権限を持ちます。'
+  verified: '2026年9月'
+
+intro: '当社のワークショップから出ていくすべてのボードには、定められた品質検査と材料試験に合格したことを示す認証が付されます。当社の品質・検査ラボは組織内の独立した機能であり、生産部門ではなく代表取締役に直接報告します。これにより、商業上の圧力が検査ゲートを妥協することはありません。材料ロットまたは完成ボードが公表済みの仕様を満たさない場合、ラボは不適合が解決されるまで出荷を停止する権限を持ちます。'
+
+content_html: |
+  <h2>信頼し、そして検証する</h2>
+  <p>ラボはISO 9001の原則に沿った品質マネジメントシステムのもとで運営されており、試験方法は適用可能なすべての場面でISO、ASTM、EN規格に基づいています。実施したすべての試験の詳細な記録を維持し、原材料の受入から最終ボードの納品までの完全なトレーサビリティチェーンを構築しています。</p>
+
+  <h2>試験設備と能力</h2>
+  <table>
+    <thead><tr><th>設備</th><th>実施試験</th><th>規格・方法</th></tr></thead>
+    <tbody>
+      <tr><td>汎用試験機（50 kN）</td><td>引張強度（ファブリック）、ピール抵抗（シーム）、引き裂き伝播</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>気密試験装置（プログラマブル）</td><td>1000サイクルの加圧・減圧耐久試験、30分間の圧力保持試験</td><td>社内基準（ISO 6185の方法に基づく）</td></tr>
+      <tr><td>シームピールジグ（電動180°ピール）</td><td>100 mm/minでの溶着および接着シームのピール強度</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>耐水圧試験機</td><td>ファブリックの耐水透過性（0–1000 mbar）</td><td>ISO 811</td></tr>
+      <tr><td>デジタル厚さゲージ &amp; マイクロメーター</td><td>ファブリック厚、溶着厚、接着フィルム厚</td><td>ISO 2286-3</td></tr>
+      <tr><td>環境試験チャンバー</td><td>コールドクラック試験および熱エイジング試験のための温度コンディショニング（-40 °C〜+80 °C）</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>カラースペクトロフォトメーター</td><td>UV曝露後のDelta-E色差測定</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>検査ゲート — 材料から納品まで</h2>
+  <p>すべてのボードは、必須検査ポイントを含む定められた品質計画に従います。ゲートを省略できるボードはありません。各ゲートは、次の生産段階が始まる前に品質検査員のサインオフが必要です。</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">ゲート 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">受入材料検査</p>
+            <p class="text-xs text-gray-500 mt-1">ファブリックロット、ドロップステッチコア、接着剤ロット、ハードウェア — すべて生産へのリリース前に受入仕様と照合してチェック。</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">ゲート 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">工程内溶着検査</p>
+            <p class="text-xs text-gray-500 mt-1">各生産シフトの開始時に初物溶着試験片を試験（ピール+外観）。</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">ゲート 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">チャンバー気密試験</p>
+            <p class="text-xs text-gray-500 mt-1">ボードを18.0 PSI（使用圧力12–15 PSI）まで加圧し、24時間保持。0.50 PSIを超える圧力低下は自動不合格。データはシリアル番号ごとに記録。</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">ゲート 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">納品前検査</p>
+            <p class="text-xs text-gray-500 mt-1">完成ボードを検査: すべての部品の締付、デッキパッドの接着、グラフィックの位置合わせ、外観欠陥なし。100点チェックリスト。</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">ゲート 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">最終認証</p>
+            <p class="text-xs text-gray-500 mt-1">試験レポートの取りまとめ、検査記録のレビュー、適合証明書の発行。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>各ロットの標準チェック</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">チャンバー気密試験で18.0 PSI、24時間保持</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">圧力低下は自動不合格のトリガー</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">組立前に全チャンバーを気密試験</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">品質マネジメントシステム</span>
+    </div>
+  </div>
+
+  <h2>当社の品質チーム</h2>
+  <p>ラボには、品質マネージャー（マリンQA歴10年、ASQ認定品質エンジニア）、2名の品質検査員（各員が外観試験のレベル2NDT資格を保有）、およびすべての物理試験を担当する材料テクニシャンが在籍しています。試験結果の正確性と再現性を確保するため、チームは独立した第三者機関による年次熟練度試験を受けています。</p>
+
+  <h2>お客様向けの独立試験</h2>
+  <p>当社の品質・検査ラボは、独立試験サービスにもご利用いただけます。ファブリック仕様の検証、新しい接着剤システムの検証、または調達認定のための第三者試験レポートの取得が必要な場合、適用規格に従って試験を実施し、認証済み試験レポートを発行できます。</p>
+  <p>最近の第三者試験の例:</p>
+  <ul>
+    <li>欧州の調達プログラム向けに、競合5社の接着フィルム製品のピール強度比較。</li>
+    <li>新しいオレンジ顔料配合PVCの促進エイジング研究（UV+熱サイクル）— 500 h間隔で定期的に中間測定を実施。</li>
+    <li>新しい高圧ボードデザイン向けの試作バルブアセンブリ50個の気密検証。</li>
+  </ul>
+
+  <h2>お客様へのお約束</h2>
+  <p>{SITE.name}のボードをお受け取りいただく際には、その品質記録ファイルも併せて受け取っていただきます — 該当ボードに適用される試験結果をまとめた記録です。ファブリックロット証明書、溶着ピール試験、チャンバー気密試験ログ、納品前検査チェックリスト。すべての数値がトレーサブルであり、すべての検査員が特定できます。これは単なる書類ではありません — 納品したものが仕様どおりであるという当社の約束です。</p>
+  <p>品質に関するご懸念がある場合は、ラボに直接ご連絡いただけます — 連絡先は適合証明書に記載されています。すべてのお問い合わせを真剣に受け止め、48時間以内に正式な調査を開始することをお約束します。</p>
+
+  <h2>ボードが検査に不合格になった場合は？</h2>
+  <p>不合格になったボードが黙って消えることはありません。ラボは固定の不適合ワークフローに従い、問題を封じ込め、修正し、再発を防止します:</p>
+  <ul>
+    <li><strong>隔離</strong> — ボードにタグを付け、ラインから外し、検査員名と不合格基準とともに不適合台帳に記録します。</li>
+    <li><strong>手直しまたは廃棄</strong> — 修理可能な欠陥（バルブ、レール溶着、デッキパッドの角など）は認定オペレーターが手直しし、修理箇所は同じ基準で再試験します。仕様を満たせないボードは、グレードダウンではなく廃棄されます。</li>
+    <li><strong>再検査</strong> — 手直しされたすべてのボードは、梱包ラインに復帰する前に、影響を受けたゲートの全項目に再度合格する必要があります。</li>
+    <li><strong>リリース</strong> — すべてのゲートにサインオフされたボードのみが工場を出ます。不合格率、根本原因、是正処置は、貴社のロット品質レポートに要約されます。</li>
+  </ul>
+
+  <h2>お客様が受け取る品質ドキュメント</h2>
+  <p>すべてのロットには、貴社QCチームが監査できるドキュメントパックが同行します: ロット証明書（ファブリック、接着剤、ハードウェアのロット番号）、溶着ピール試験記録、シリアル番号ごとのチャンバー気密試験ログ、署名済みの100点納品前チェックリスト、梱包リスト、および積込前の貴社ボードの撮影記録です。</p>
+
+cta:
+  title: 'サンプルQCチェックリストを請求'
+  subtitle: '貴社のロットが照合される検査ゲート、試験方法、ドキュメントを正確にご覧いただけます — ボードの種類と数量をお送りください。'
+  actions:
+    - variant: primary
+      text: QCチェックリストを請求する
+      href: /contact#quality-inquiry
+    - text: 7段階検査システム
+      href: /quality
+    - text: 工場品質ラボ・試験レポートのダウンロード
+      href: /factory/quality-lab
+    - text: 不適合管理基準
+      href: /factory/non-conforming-control

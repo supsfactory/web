@@ -1,0 +1,45 @@
+meta:
+  title: '技術 — ドロップステッチとマリンPVC | {SITE}'
+  description: 'Vatradの技術: ドロップステッチ構造、マリンPVC、二層構造、高圧。プロフェッショナルなインフレータブルSUPメーカーによるイノベーション。'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: 技術
+  title: パフォーマンスのために造られている
+  subtitle: すべてのVatradインフレータブルSUPは、ドロップステッチ構造とマリングレードPVCで設計されています — 過酷な海洋環境のために試験された、精密な材料と製造方法です。
+
+sections:
+  - title: ドロップステッチコア
+    description: 何千本もの内部ポリエステル糸が上下の層を接続し、12-15 PSIで剛性の高い構造を実現します。プロフェッショナルなパドルボードやインフレータブルレースSUPと同じ技術です。
+    imageAlt: DSコア図
+  - title: マリングレードPVC
+    description: 海洋環境向けに定格された多層ラミネートPVC生地。各層は接着ではなく溶着されており、剥離のリスクを排除します。耐UV性、耐海水腐食性、耐摩耗性が試験済みです。
+    imageAlt: PVC層
+  - title: ミリタリーグレードPVC
+    description: すべてのSUPモデルに使用されるプレミアムPVCは、優れた耐UV性・耐薬品性を提供します。極端な温度でも柔軟性を維持し、劣化しにくい特性を持ちます。
+    imageAlt: PVC
+  - title: エアデッキフロア
+    description: 高圧インフレータブルドロップステッチ構造が、立位・フィッシング・ヨガに卓越した剛性を提供します。セットアップ時間、全体重量、収納容積を削減します。
+    imageAlt: エアデッキ
+
+related:
+  title: 関連
+  links:
+    - text: R&Dセンター
+      url: /randdcenter
+    - text: 品質試験
+      url: /quality
+    - text: 安全基準
+      url: /quality
+    - text: 保証
+      url: /warranty
+    - text: ツーリズム・レクリエーション
+      url: /tourism-recreation
+    - text: ガイド
+      url: /knowledge
+    - text: 製品
+      url: /products

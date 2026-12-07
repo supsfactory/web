@@ -1,0 +1,109 @@
+meta:
+  title: '製造工程 — 原材料からSUPまで'
+  description: '原材料から海で使えるSUPまで: 裁断や溶着から試験まで、Vatradの製造工程のすべてのステップを当社の管理下で。'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: 工程
+  title: 製造工程
+  subtitle: 原材料から海で使えるSUPまで — すべての工程を当社の管理下で
+  back_label: 工場に戻る
+  back_link: /factory
+
+answer:
+  label: '率直な回答'
+  text: 'ボードは5つの管理された段階を経ます: 材料検査（1–2日）、CNC自動裁断（廃棄率<5%、キットあたり2–4時間）、RF補強シームを用いたチューブ熱溶着（ボードあたり1–2日）、ドロップステッチコアの貼り合わせ、そして包装前の100%気密試験・耐荷重試験を伴う最終組立です。'
+  verified: '2026年9月'
+
+intro: 生産を第三者工場に外注するブランドとは異なり、Vatradは製造チェーン全体を自社で所有・運営しています。この垂直統合により、各段階で厳格な品質管理を維持し、カスタム要件に迅速に対応し、バッチごとに一貫した製品品質を納品できます。以下は、当社工場でSUPボードがどのように作られるかです。
+
+steps:
+  - step: '01'
+    title: 材料受入・検査
+    description: 入荷するPVC生地、ガラス繊維マット、樹脂、金具のすべてのバッチが仕様と照合して検査されます。生地サンプルは、生産へのリリース前に引張強度、厚みの均一性、耐UV性の試験を受けます。不適合材料は隔離され、返品されます。
+    duration: 1–2日
+  - step: '02'
+    title: PVC自動裁断
+    description: <p>承認済みの生地は自動CNC裁断機に載せられ、サブミリ単位の精度で裁断されます。コンピューターによる最適ネスティングがパネルを配置し、廃棄を最小化 — 通常は5%未満です。裁断されたパネルはSUPモデルおよびチャンバーごとにラベル付けされ、溶着作業場への搬送用に束ねられます。</p>
+    duration: ボードキットあたり2–4時間
+  - step: '03'
+    title: チューブ熱溶着・溶接
+    description: パネルは仮固定され、熱溶着機により200–300 °Cの管理された温度でホットエア溶着によって貼り合わされます。主要シームはRF誘電溶着で補強され、気密性の高い高強度の接合部を実現します。完成したチャンバーは、24時間保持試験に先立ち18.0 PSIまで加圧して初期気密チェックが行われます。
+    duration: SUPボードあたり1–2日
+  - step: '04'
+    title: ドロップステッチコアの貼り合わせ
+    description: SUPボードのドロップステッチコアは、熱ラミネーションによって外側のPVCラミネートに貼り合わされます。数千本の内部ポリエステル糸が上下の層を接続し、12-15 PSIで剛性の高い構造を作り出します。レールバンドはエッジ強度のために3層融合接着されます。
+    duration: ボードあたり1–2日
+  - step: '05'
+    title: SUP印刷・装飾
+    description: SUPボードのデッキグラフィックは、フルカラーのフォトクオリティデザインにはデジタル印刷、耐久性の求められるロゴやリピートパターンにはスクリーン印刷で施されます。印刷はUV耐性・耐摩耗性のために硬化・シールされます。
+    duration: 1–2日
+  - step: '06'
+    title: 最終組立・取り付け
+    description: バルブ、Dリング、ハンドル、フィンボックス、デッキパッドが組立ラインで取り付けられます。各ボードは100項目の組立チェックリストに従い、各段階で必須のサインオフが行われます。
+    duration: 1–2日
+  - step: '07'
+    title: 品質試験・検査
+    description: '完成したすべてのボードが必須の品質ゲートを受けます: チャンバー気密試験、金具の機能チェック、締結トルクの確認、外観検査。カスタムおよび試作ボードには、安定性と操縦性を含む水上試験も実施されます。'
+    duration: 1–2日
+  - step: '08'
+    title: 包装・出荷
+    description: ボードは空気を抜き、手順に従って折りたたまれ、丈夫な織バッグまたは小売箱に梱包されて出荷用に積み込まれます。各梱包にはモデル、シリアル番号、送り先のラベルが付けられます。世界中のFCL・LCLコンテナ輸送について、フォワーダーと調整します。
+    duration: 1日
+
+evidence_gates:
+  tagline: 検査エビデンス
+  title: 'すべての工程が記録を残す — 写真とレポート'
+  subtitle: '以下は、7つの管理された品質ゲートからの実際の検査写真と試験レポート一式です。各PDFは、ダウンロードして監査できる実際のバイリンガル記録です — 10年のERPトレーサビリティアーカイブで各バッチを裏付けるのと同じ記録です。7段階のフルフローは /quality でご覧いただけます。'
+  items:
+    - title: 'PPM — プロジェクト品質計画'
+      description: '生産開始前に、生産前会議で範囲、ゴールデンサンプル、品質検査計画を確定します。未解決の項目がある場合、生産はリリースされません。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'QIPをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: OEM SUP注文のゴールデンサンプルと品質検査計画をレビューする生産前会議
+    - title: 'IQC — 受入材料検査'
+      description: '入荷するPVC、生地、金具のすべてのバッチが承認済み仕様と照合してチェックされます。不適合ロットはラインへのリリース前に隔離・拒否されます。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'IQCレポートをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: 工場でのPVC生地およびSUP部品の受入材料検査
+    - title: 'IPQC / FAI — 工程内管理'
+      description: '初品は確定済みベースラインと照合して検証され、各シフトがラインの巡回チェックを実施します。FAI承認によりアートワーク、寸法、BOMがバージョンロックされます。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'IPQCレポートをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: SUP生産中の工程内検査と初品チェック
+    - title: '加圧・気密試験'
+      description: '完成ボードの100% — サンプルではなく — が18.0 PSIで24時間の圧力保持試験を受け、0.50 PSIを超える圧力低下で自動的に不合格となります。チャンバーごとに1件の記録が作成されます。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: '気密試験レポートをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: インフレータブルSUPチャンバーの加圧・気密試験
+    - title: 'FQC — 最終製品検査'
+      description: '完成ボードは図面公差に対して測定され、承認済みゴールデンサンプルと対比してD65昼光ランプの下で外観等級が付けられます。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'FQCレポートをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: 梱包前の完成SUPボードの最終製品検査
+    - title: 'PSI — 包装・出荷前検査'
+      description: '梱包されたキットは、顧客承認済みBOMに対して100%チェックされます — バーコードスキャン（グレード≥ B）、カートン表示、積込前のISTA-1A落下試験。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'PSIレポートをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: BOMと対比して梱包済みSUPキットをチェックする出荷前検査
+    - title: '出荷リリース・トレーサビリティ'
+      description: '品質は、前段の6つのゲートがすべてクローズされた場合にのみバッチをリリース承認します。シリアル番号はバッチに紐づけられ、記録一式が出荷とともに引き渡されます。'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'リリースレポートをダウンロード（PDF）'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: 出荷リリースのサインオフとバッチトレーサビリティ記録の引き渡し
+cta:
+  title: 当社の設備・機械をご覧ください
+  desc: すべてのVatrad SUPボードを支える産業グレードの設備をご紹介します。
+  label: 設備を見る →
+  link: /factory/equipment
