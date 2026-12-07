@@ -1,0 +1,91 @@
+meta:
+  title: 'iSupfactory 소개 — 브랜드 아이덴티티, Qingdao Vatrad Group 제조 부문 | iSupfactory'
+  description: 'iSupfactory 브랜드 아이덴티티: 인플래터블 SUP 및 해양 인플래터블 제조 부문. 공장 위치, 법인, 인증 및 브랜드 포지셔닝.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'iSupfactory identity'
+    - 'Qingdao Vatrad Group'
+    - 'Vatrad SUP manufacturer'
+    - 'SUP factory Laixi Qingdao'
+    - 'inflatable SUP manufacturer China'
+    - 'OEM SUP factory identity'
+
+hero:
+  tagline: '브랜드 아이덴티티'
+  title: 'iSupfactory는 누구인가요?'
+  subtitle: 'iSupfactory는 Qingdao Vatrad Group Co., Ltd.의 해양 제조 부문인 Vatrad의 바이어 대면 제조 브랜드로, 중국 칭다오 라이시에 소재한 인플래터블 SUP 및 해양 인플래터블 제품 제조업체입니다. 당사는 고객 브랜드로만 제조하며 어떤 시장에서도 고객과 경쟁하지 않습니다.'
+
+answer:
+  label: '간략한 답변'
+  text: '법인: Qingdao Vatrad Group Co., Ltd. 제조 부문: Vatrad(iSupfactory 브랜드). 공장: 중국 산둥성 칭다오시 라이시. 범위: 인플래터블 SUP 보드, 패들 및 해양 인플래터블의 OEM, ODM 및 프라이빗 레이블 제조. 인증: ISO 9001:2015, CE(EU 대상 모델), BSCI, REACH, RoHS. 당사는 자체 브랜드로 판매하지 않습니다 — 생산하는 모든 보드에는 구매자의 브랜드가 부착됩니다.'
+  verified: '2026년 9월'
+
+identity_detail:
+  tagline: 법률 및 조직
+  title: '법인 및 조직 구조'
+  subtitle: '기업 구조, 제조 범위 및 인증에 관한 완전한 투명성.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: L
+      icon_bg: blue
+      title: '법인'
+      desc: 'Qingdao Vatrad Group Co., Ltd. — 모든 제조 계약, 구매주문 및 수출 서류의 계약 주체입니다. 중국 산둥성 칭다오에 등록되어 있습니다.'
+    - icon: M
+      icon_bg: green
+      title: '제조 부문'
+      desc: 'Vatrad는 Qingdao Vatrad Group 산하의 해양 제조 부문으로 운영됩니다. iSupfactory는 국제 OEM, ODM 및 프라이빗 레이블 제조 서비스에 사용되는 바이어 대면 브랜드입니다.'
+    - icon: F
+      icon_bg: purple
+      title: '공장 위치'
+      desc: '중국 산둥성 칭다오시 라이시. CNC 절단, 고주파 용접, 내압 시험실 및 재료 창고를 갖춘 총 12,500 m² 규모의 제조 시설(생산 면적 10,000 m² 이상)로, 4개 생산 라인을 운영합니다. 칭다오 항구에서 120 km 떨어져 있습니다.'
+
+manufacturing_scope:
+  heading: '제조 범위'
+  body: |
+    당사의 제조 범위는 인플래터블 SUP 및 해양 제품의 전체 생산 체인을 포괄합니다 — 원자재 입고 검사부터 최종 포장 및 수출 서류까지.
+
+    - **제품 카테고리**: 인플래터블 SUP 보드(올라운드, 투어링, 서프, 피싱, 요가, 레이싱), 인플래터블 카약, 인플래터블 보트, 패들, 펌프 및 액세서리.
+    - **구조 유형**: 단층 PVC, 이층 PVC, PVC 셸을 갖춘 드롭스티치 코어. 프로젝트별 커스텀 구조 사양.
+    - **협업 모델**: OEM(구매자 소유 디자인), ODM(구매자 브리프 기반 공장 개발), 프라이빗 레이블/공동 브랜딩(검증된 플랫폼에 브랜드 적용).
+    - **인증**: ISO 9001:2015(공장 품질 경영), CE(EU 대상 모델, 범위는 프로젝트별), BSCI(사회적 컴플라이언스), REACH(화학물질 안전), RoHS(제한 물질).
+    - **생산 능력**: 연간 120,000대 이상, 4개 자동화 라인에서 월 약 10,000대 생산. 사전 스케줄링을 통해 증산이 가능합니다.
+
+brand_positioning:
+  heading: '브랜드 포지셔닝'
+  body: |
+    iSupfactory는 시장에서 명확한 하나의 위치를 차지합니다 — 당사는 브랜드가 아니라 제조업체입니다. 이 구분은 당사 운영의 모든 측면을 규정합니다:
+
+    - **자체 브랜드로 판매하지 않습니다.** 당사가 생산하는 모든 보드에는 구매자의 브랜드가 부착됩니다. 어떤 시장, 어떤 채널에서도 고객과 경쟁하지 않습니다. 이 정책은 타협의 대상이 아닙니다.
+    - **무역회사가 아닙니다.** 당사는 공장을 직접 운영합니다. 품질 관리, 엔지니어링, 생산 스케줄링, 수출 서류가 모두 사내에서 관리됩니다. 고객의 주문과 생산 현장 사이에 중간 상인이 없습니다.
+    - **인플래터블 제품을 전문으로 합니다.** 이는 부업이나 여러 제품 카테고리 중 하나가 아닙니다. 인플래터블 SUP와 해양 제품이 당사의 핵심 역량입니다. 모든 설비, 공정, QC 게이트가 이 제품 카테고리에 최적화되어 있습니다.
+    - **전문 바이어를 지원합니다.** 당사의 고객은 개인 소비자가 아닌 브랜드, 유통사, 리조트 운영자, 클럽 및 학교입니다. 가격, MOQ 구조, 서류, 커뮤니케이션은 B2B 관계에 맞게 설계되어 있습니다.
+
+evidence_review:
+  tagline: '증빙 및 검증'
+  title: '사양 확인 완료'
+  body: '이 페이지의 모든 조직 및 제조 관련 주장은 검증 가능합니다. ISO 9001 인증서, BSCI 리포트, 사업자등록증 및 공장 등록 서류는 요청 시 제공됩니다. 공장 방문을 환영합니다. 사양 최종 확인: 2026년 9월.'
+
+faqs:
+  tagline: FAQ
+  title: '브랜드 아이덴티티 — 자주 묻는 질문'
+  items:
+    - q: 'iSupfactory는 Qingdao Vatrad Group과 별개의 회사인가요?'
+      a: '아니요. iSupfactory는 Qingdao Vatrad Group Co., Ltd.의 해양 제조 부문인 Vatrad의 바이어 대면 브랜드입니다. 모든 주문의 법적 계약 주체는 Qingdao Vatrad Group Co., Ltd.입니다. 공장, 팀, 품질 시스템은 하나의 운영 체계입니다.'
+    - q: '자체 브랜드로 보드를 판매하나요?'
+      a: '아니요. 당사는 고객 브랜드로만 제조하며 어떤 시장에서도 고객과 경쟁하지 않습니다. 이는 일시적 입장이 아닌 핵심 정책입니다. 시장에서 iSupfactory 브랜드의 보드를 발견하셨다면 당사 공장 제품이 아닙니다.'
+    - q: '공장을 방문할 수 있나요?'
+      a: '가능합니다. 당사는 공장 방문을 환영하며 전체 생산 공정, QC 게이트, 재료 창고 및 서류 검토를 포함하는 체계적인 감사를 주선할 수 있습니다. 방문 일정을 위해 문의해 주세요.'
+    - q: 'Vatrad와 iSupfactory의 관계는 무엇인가요?'
+      a: 'Vatrad는 Qingdao Vatrad Group 내의 해양 제조 부문 이름입니다. iSupfactory는 OEM, ODM 및 프라이빗 레이블 제조 서비스에 사용되는 국제 바이어 대면 브랜드입니다. 두 이름은 칭다오 라이시의 해양 제조 부문이라는 동일한 운영 체계를 가리킵니다.'
+
+cta:
+  title: '당사 공장을 검증할 준비가 되셨나요?'
+  subtitle: '서류를 요청하거나, 공장 방문 일정을 잡거나, 프로젝트 브리프를 시작하세요. 완전한 투명성, 예외는 없습니다.'
+  actions:
+    - variant: primary
+      text: 서류 요청
+      href: /contact#project-brief
+    - text: 인증 및 품질 시스템 검증
+      href: /proof-center
+    - text: OEM 온보딩 프로세스
+      href: /oem-onboarding-guide

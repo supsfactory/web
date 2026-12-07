@@ -1,0 +1,102 @@
+meta:
+  title: 'SUP 프로토타입 워크숍 — 샘플 보드 제작'
+  description: 'CAD에서 시험 완료된 샘플 보드까지 7–12일. 당사 프로토타입 워크숍이 커스텀 SUP 샘플을 제작, 시험, 검증합니다. 오늘 프로토타입 프로젝트를 시작하세요.'
+  dateModified: '2026-08'
+back_text: 'R&D 센터로 돌아가기'
+home_label: '홈'
+
+answer:
+  label: '명확한 답변'
+  text: '당사는 CAD 모델을 7–12일 만에 라이딩 가능하고 시험 완료된 샘플 보드로 완성합니다: 인플래터블 프로토타이핑, 수상 걸 시험 주행, 레일 및 노즈 반복 개선, 그다음 생산 금형 확정. 완전한 커스텀 금형은 표준 25–35일 본 생산 리드타임에 더해 15–20일의 금형 작업이 소요됩니다.'
+  verified: '2026년 9월'
+
+hero:
+  tagline: 'Lab 05'
+  title: '프로토타입 워크숍'
+  subtitle: 'CAD 모델에서 시험 완료된 샘플 보드까지 — 제작, 장착, 검증'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Vatrad 프로토타입 워크숍 SUP 보드 제작'
+
+intro: 'CAD 모델이 아무리 상세하더라도 보드를 실제로 부풀리고 올라서서 패들링하기 전까지는 어떻게 느껴질지 알 수 없습니다. 그래서 당사의 프로토타입 워크숍은 엔지니어링 데이터를 실물 라이딩 가능한 보드로 최대한 빠르고 정확하게 옮기도록 설계되었습니다. 모든 새로운 {SITE.name} 모델 — 그리고 모든 중요한 커스텀 빌드 — 는 생산 금형 확정 전에 이 워크숍을 거칩니다.'
+
+content_html: |
+  <h2>디자인이 현실이 되는 곳</h2>
+  <p>이 워크숍은 패널, 드롭스티치 코어, 레일을 동시에 제작할 수 있도록 갖춰져 있습니다. 이 병렬 워크플로 방식은 엔지니어링 확정 후 프로토타입 리드타임을 7–12일로 단축합니다. 고객의 용도에 전문 솔루션이 필요한 경우, 콘셉트부터 수상 검증까지 3주 이내에 진행할 수 있습니다.</p>
+
+  <h2>워크숍 역량</h2>
+  <table>
+    <thead><tr><th>작업장</th><th>설비</th><th>용도</th></tr></thead>
+    <tbody>
+      <tr><td>패널 재단</td><td>CNC 원단 커터, 네스팅 소프트웨어, 패널 패턴 라이브러리</td><td>모든 보드 사이즈의 데크, 선체, 레일 패널의 정밀 재단</td></tr>
+      <tr><td>코어 조립</td><td>드롭스티치 코어 라미네이팅 테이블, 접착제 도포 롤러</td><td>PVC 스킨 사이 드롭스티치 코어의 균일한 접착제 도포 접합</td></tr>
+      <tr><td>용접</td><td>고주파 용접 프레스, 열풍 임시 고정 스테이션, 가압 시험 지그</td><td>밸브, 핸들, 핀 박스를 포함한 실물 크기 보드 어셈블리의 심 용접</td></tr>
+      <tr><td>장착 및 마감</td><td>데크패드 도포기, 그래픽 라미네이팅 테이블, 하드웨어 벤치</td><td>완전한 장착: 데크패드, 로고, 핸들 마운트, 리시 플러그, 핀 박스</td></tr>
+      <tr><td>계측 베이</td><td>압력 게이지, 데이터 로거, 휨 측정 장비</td><td>샘플 시험: 가압 사이클, 데크 처짐, 에어 리텐션 측정</td></tr>
+    </tbody>
+  </table>
+
+  <h2>프로토타입 여정 — 단계별</h2>
+  <ol>
+    <li><strong>엔지니어링 인계</strong> — 설계 패키지(3D 모델, FEA 보고서, BOM, 패널 레이 플랜)를 워크숍장과 프로젝트 엔지니어가 공식 검토합니다. 제조상 우려 사항은 재단 시작 전에 표시되고 해결됩니다.</li>
+    <li><strong>패널 생산</strong> — 보드는 엔지니어링 사양에 따라 제작됩니다. 패널은 CNC로 재단되고, 드롭스티치 코어는 PVC 스킨 사이에 라미네이팅되며, 데크와 선체는 승인된 재료 스택으로 조립됩니다.</li>
+    <li><strong>용접</strong> — 패널은 고주파 용접으로 완성된 보드 형상으로 만들어집니다. 챔버는 시험 압력까지 가압되어 초기 안정화를 위해 24시간 유지됩니다.</li>
+    <li><strong>조립 및 마감</strong> — 데크패드, 그래픽, 핸들, 리시 플러그, 핀 박스가 장착됩니다. 모든 부품이 설치되고 사양 기준으로 검증됩니다.</li>
+    <li><strong>정적 시험</strong> — 보드가 물에 닿기 전에 가압 사이클, 에어 리텐션 유지 시험, 정격 압력에서의 데크 처짐 측정, 하드웨어 토크 확인을 거칩니다.</li>
+    <li><strong>수상 시험 프로그램</strong> — 아래에 상세히 설명된 10시간의 수중 시험.</li>
+    <li><strong>프로토타입 검토</strong> — 엔지니어링, 생산, 품질 팀과 공식 승인 회의가 진행됩니다. 필요한 설계 변경은 문서화되어 생산 확정에 반영됩니다.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10시간 수상 시험 프로그램 — 시험 일정</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">안정성 확인 — 정지 상태 서서 균형, 측면 하중 허용치</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">패들링 시험 — 3단계 속도에서의 글라이드, 직진성, 회전성, 패들 스트로크 편의성</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">라이더 하중 시험 — 60 / 80 / 100 / 120 kg 라이더에서의 안정성 및 휨</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">걸(Chop) 시험 — 보트 웨이크 걸 통과 반복 주행, 노즈 스프레이, 레일 처짐</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">지속 주행 — 주기적 압력 점검을 동반한 연속 패들링, 에어 리텐션 기록</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">최종 검사 — 시험 후 심, 부품, 그래픽 검사, 결과 문서화</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>특수 용도를 위한 커스텀 프로토타이핑</h2>
+  <p>프로토타입 워크숍은 표준 생산 보드가 해결할 수 없는 문제를 해결하는 곳입니다. 최근 사례는 다음과 같습니다:</p>
+  <ul>
+    <li>유럽 지속 패들링 브랜드를 위한 14'' 투어링 보드 — 함입형 카고 데크와 보강된 노즈를 갖추고 당사 시설에서 프로토타이핑, 장착, 시험되었습니다.</li>
+    <li>전체 길이의 트랙션 데크와 강성을 위한 추가 두께를 갖춘 10'6'' 요가 보드 — 4주 렌탈 시즌 시험을 통해 검증되었습니다.</li>
+    <li>커스텀 데크 그래픽과 이중 핸들을 갖춘 화이트 레이블 함대 보드 — 프로토타입으로 고객이 컨테이너를 확정하기 전에 색상, 로고 배치, 패키징을 검증했습니다.</li>
+  </ul>
+
+  <h2>당사의 프로토타이핑 팀</h2>
+  <p>이 워크숍은 8명의 다기능 생산 기술자가 운영하며, 각 기술자는 3개 핵심 분야(재단, 용접, 장착) 중 최소 두 분야에서 교차 교육을 받았습니다. 팀장은 커스텀 단품 제작부터 생산 시리즈까지 아우르는 16년 경력의 장인입니다. 모든 프로토타입에는 전담 프로젝트 엔지니어가 배정되어 제작 및 시험 전 과정 동안 고객의 단일 연락 창구 역할을 합니다.</p>
+
+  <h2>고객 참여</h2>
+  <p>당사는 고객이 프로토타입 제작의 핵심 마일스톤 — 특히 초기 장착 검토와 수상 시험 — 에 참석하실 것을 적극 권장합니다. 이 단계에서의 운영 피드백은 보드가 생산에 들어가기 전에 미세 조정하는 데 매우 귀중합니다. 당사는 진공 속에서 만들지 않습니다, 고객과의 파트너십 속에서 만듭니다.</p>
+  <p>수상 시험 프로그램은 고객 팀이 보드의 조작 특성과 유지보수 요건을 익히고, 최종 보드 납품 시 생산으로 원활하게 전환할 수 있는 기회이기도 합니다.</p>
+
+cta:
+  title: '프로토타입 프로젝트 시작'
+  subtitle: '필요한 보드에 대해 알려주시면 프로토타입 개발 계획을 제안해 드리겠습니다.'
+  actions:
+    - variant: primary
+      text: 프로토타이핑 팀에 문의
+      href: /contact#project-brief
+    - text: R&D 센터로 돌아가기
+      href: /randdcenter

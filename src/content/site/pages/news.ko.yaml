@@ -1,0 +1,14 @@
+meta:
+  title: '뉴스 — SUP 제조업체 및 해양 소식 | {SITE}'
+  description: 'Vatrad의 최신 뉴스: 공장 업데이트, 새로운 인플래터블 SUP 모델, 인증, 해양 업계 공지.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: 뉴스
+  subtitle: Vatrad의 최신 소식 — 제품 출시, 회사 업데이트, 가이드, 그리고 물 위에서의 이야기
+news_list:
+  limit: 100

@@ -1,0 +1,125 @@
+meta:
+  title: 'SUP 제조 역량 | 인플래터블 패들보드 공장'
+  description: '칭다오의 SUP 제조 역량: 자체 헐 엔지니어링(0.1 mm), 드롭스티치 가공, RF 용접, 인쇄, 금형 제작, 100점 QC 및 연 120,000대 이상.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: 제조 역량
+  title: 'SUP 제조 역량'
+  subtitle: '모든 공정 — 헬 엔지니어링, 드롭스티치 코어 가공, RF 용접, 인쇄, 금형 제작, 조립, 시험, 포장 — 이 12,500 m² 칭다오 공장 내에서 자체 수행되므로, 하나의 책임 팀이 첫 도면부터 선적된 컨테이너까지 프로젝트를 진행합니다.'
+
+answer:
+  label: '명확한 답변'
+  text: 'SUP 제조는 칭다오 공장에서 완전히 자체 수행됩니다: 0.1 mm CNC 정밀도의 헬 디자인 및 치수 엔지니어링; 4개 자동화 라인에서의 드롭스티치 재료 가공 및 RF 용접; 그래픽 인쇄; EVA 패드 다이커팅; 커스텀 금형 제작(신규 셰이프는 +15–20일); 100점 체크리스트 기준 조립; 그리고 0.50 PSI 초과 감소 시 자동 거부되는 18.0 PSI 24시간 내압 유지 시험. 연간 생산 능력은 350명 이상의 작업자가 있는 4개 전동 워크숍에서 120,000대 이상(월 약 10,000대)이며, 고객 브랜드로 50개국 이상에 선적됩니다.'
+  verified: '2026년 9월'
+
+capabilities:
+  tagline: 자체 역량
+  title: '각각 자체 수행되는 역량 그룹'
+  subtitle: '아래의 모든 역량은 공장 내부에서 수행되므로 리드타임이 단축되고, 각 단계에 품질 관리가 고정되며, 고객의 사양이 한곳에서 관리됩니다.'
+  groups:
+    - title: 디자인 & 엔지니어링
+      items:
+        - '헬 디자인 & 치수 엔지니어링'
+        - '0.1 mm CNC 정밀도'
+        - '커스텀 금형 & 툴링 설계'
+        - '패키징 & 리테일 그래픽'
+    - title: 생산
+      items:
+        - '드롭스티치 코어 가공'
+        - '15 kW RF 용접(4개 자동화 라인)'
+        - '그래픽 인쇄 & 아트워크'
+        - 'EVA 패드 다이커팅'
+        - '보드 조립 & 마감'
+        - '액세서리 키팅'
+    - title: 품질 & 컴플라이언스
+      items:
+        - '100점 조립 체크리스트'
+        - '18.0 PSI · 24시간 내압 유지'
+        - 'ISO 2859-1 레벨 II 샘플링'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10년 배치 추적성'
+    - title: 서비스 & 물류
+      items:
+        - '프로토타입 샘플 7–12일'
+        - '생산 25–35일'
+        - '커스텀 금형 +15–20일'
+        - 'FOB 칭다오 · CIF · DDP 50개국 이상'
+
+table:
+  headers:
+    capability: 역량
+    in_house: 자체 수행
+    standard: 표준에 포함되는 내용
+  rows:
+    - capability: '헬 디자인 & 치수 엔지니어링'
+      in_house: '예 — 자체 엔지니어링 팀'
+      standard: '툴링 전에 엔지니어링 및 검증 완료; 금형 및 재단을 위한 0.1 mm CNC 정밀도'
+    - capability: '드롭스티치 재료 가공'
+      in_house: '예 — 자체 코어 생산'
+      standard: '12–15 PSI 드롭스티치 밀도 범위, 보드 사이즈별 최적화된 네팅'
+    - capability: 'RF 용접 & 심 구조'
+      in_house: '예 — 자체 수행'
+      standard: '4개 자동화 생산 라인에서의 15 kW RF 용접 능력'
+    - capability: '그래픽 인쇄 & 아트워크'
+      in_house: '예 — 자체 디자인 & 인쇄'
+      standard: '무제한 팔레트, 풀블리드 그래픽, 공장 팀의 아트워크 지원'
+    - capability: 'EVA 트랙션 패드 다이커팅'
+      in_house: '예 — 자체 수행'
+      standard: '45–55 Shore C 패드 사양, 커스텀 재단 데크 및 로고'
+    - capability: '커스텀 금형 & 툴링'
+      in_house: '예 — 자체 금형 워크숍'
+      standard: '신규 셰이프 툴링은 15–20일 추가; 금형은 별도 합의가 없는 한 공장 소유로 유지'
+    - capability: '보드 조립 & 마감'
+      in_house: '예 — 자체 수행'
+      standard: '100점 조립 체크리스트; 사양에 따라 핸들, D링, 액세서리 장착'
+    - capability: '내압 & 하중 시험'
+      in_house: '예 — 자체 시험 벤치'
+      standard: '18.0 PSI 24시간 내압 유지, 0.50 PSI 초과 감소 시 자동 거부'
+    - capability: '최종 검사 & 추적성'
+      in_house: '예 — 자체 QC 팀'
+      standard: 'ISO 2859-1 레벨 II 샘플링; 시리얼별 10년 ERP 배치 추적성'
+    - capability: '패키징 & 수출'
+      in_house: '자체 키팅 + 인증 물류'
+      standard: '고객 브랜드의 리테일 박스, 해상 운송 가능한 수출 포장 및 시리얼 라벨'
+
+faq_section:
+  tagline: FAQ
+  title: SUP 제조 역량 질문
+  questions:
+    - q: 어떤 제조 공정을 자체 수행하나요?
+      a: '모든 핵심 공정을 자체 수행합니다: 헬 엔지니어링, 드롭스티치 코어 가공, RF 용접, 인쇄, EVA 다이커팅, 조립, 시험, 포장. 액세서리와 일부 원자재는 인증된 공급업체에서 조달하며, 완전한 추적성을 위해 최종 키팅은 공장 내에서 이루어집니다.'
+    - q: 생산 능력은 얼마인가요?
+      a: '12,500 m² 공장의 4개 자동화 라인과 4개 전문 워크숍, 350명 이상의 작업자로 연 120,000대 이상(월 약 10,000대)입니다.'
+    - q: 이러한 역량에는 어떤 MOQ가 적용되나요?
+      a: '승인된 구성당 표준 물량은 90–100대 이상(150 m 드롭스티치 원단 롤 1개); 파일럿 물량은 기존 플랫폼에서 20–50대부터; 로고만 변경하는 주문은 5–10대부터입니다.'
+    - q: 어떤 리드타임을 계획해야 하나요?
+      a: '프로토타입 샘플은 7–12일; 확정 PO 및 계약금 후 생산 25–35일; 커스텀 금형 개발은 툴링에 15–20일이 추가됩니다.'
+    - q: 역량이 품질로 어떻게 이어지나요?
+      a: '각 공정은 7단계 품질 시스템으로 연결됩니다: 100점 조립 체크리스트, 0.50 PSI 초과 감소 시 자동 거부되는 18.0 PSI 24시간 내압 유지, ISO 2859-1 레벨 II 샘플링, 10년 ERP 배치 추적성.'
+
+cta:
+  title: '프로젝트에 맞는 역량 확인'
+  subtitle: '제품 브리프를 보내주세요 — 1영업일 이내에 엔지니어링 검토와 역량에 맞춘 견적을 받으실 수 있습니다.'
+  actions:
+    - variant: primary
+      text: 제조 견적 요청
+      href: /contact#custom-oem
+    - text: 공장 둘러보기
+      href: /factory
+    - text: 공장 생산 공정
+      href: /factory/process
+    - text: 공장 생산 능력 & 리드타임
+      href: /factory/capacity
+    - text: 품질 & 시험
+      href: /quality
+    - text: 프루프 센터 — 공장 증빙
+      href: /proof-center
+    - text: OEM & ODM 제조
+      href: /oem-manufacturing

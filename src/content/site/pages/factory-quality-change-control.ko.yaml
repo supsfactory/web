@@ -1,0 +1,349 @@
+meta:
+  title: '재작업 파라미터 변경 관리 및 검증 | iSupfactory'
+  description: 'ISO 9001에 따른 재작업 파라미터 변경 관리: SUP 생산을 위한 ECR, 리스크 분류, 승인 매트릭스, 검증 및 재검사.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: 재작업 파라미터 변경 관리
+  title: 재작업 공정 파라미터 변경 관리 및 검증 표준
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD.에서는 어떤 작업자, 교대 리더, 단일 부서도 승인된 재작업 파라미터를 현장에서 즉석 변경할 수 없습니다. 승인된 재작업 재료, 공정 조건, 공구, 시험 방법, 검사 기준 또는 승인된 인력에 대한 모든 변경 제안은 문서화된 변경 관리를 통해 처리됩니다 — 엔지니어링 변경 요청(ECR), 영향 및 리스크 평가, 부서 간 공동 승인, 검증 계획, 통제된 구현, 재검사 및 효과성 검토, 이후 종결 및 기록 보존. 이 페이지는 당사의 통제 표준 QMS-SOP-QC-CC-001(Rev 2.0, ISO 9001:2015 기반)과 그 이면의 엔지니어링 증빙을 소개합니다.'
+  actions:
+    - text: 변경 관리 SOP 다운로드(PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: 실행 부속서 A 다운로드(PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: 품질 검토 요청
+      href: /contact
+
+answer:
+  label: '명확한 답변'
+  text: 'QINGDAO VATRAD GROUP.,LTD.에서는 재작업 파라미터 변경이 구두로 또는 사후에 결정되는 일이 없습니다. 승인된 재작업 재료, 공정 조건, 설비, 시험 방법, 검사 기준 또는 승인된 인력에 대한 모든 변경 제안은 구현 전에 공식 변경 관리를 통과해야 합니다: 문서화된 엔지니어링 변경 요청(ECR), 영향 및 리스크 평가, 엔지니어링, 품질, 생산, 구매, 프로젝트의 부서 간 공동 검토, 당사 승인 매트릭스에 정해진 수준에서의 승인, 고위험 변경에 대한 승인된 검증 계획, 통제된 파일럿 구현, 재검사 및 효과성 검토, 그리고 문서 개정과 교육 완료 후에만 종결. 고객 승인 사양, 샘플, BOM, 아트워크 또는 인수 기준에 영향을 주는 변경에는 추가로 고객의 서면 승인이 필요합니다.'
+  verified: '2026년 9월'
+
+stats:
+  tagline: 한눈에 보기
+  title: 숫자로 보는 변경 관리
+  stats:
+    - value: '9'
+      label: 변경 관리 폐쇄 루프의 단계
+    - value: '6'
+      label: 공식 변경 관리가 필요한 변경 카테고리
+    - value: '4'
+      label: 정량화된 파라미터를 가진 핵심 재작업 공정
+    - value: '≥ 5'
+      label: 고위험 검증을 위한 샘플 보드 + 독립 QC 2인
+
+
+cc_intro:
+  tagline: 범위 및 정책
+  title: 핵심 거버넌스 원칙
+  body: |
+    **문서:** QMS-SOP-QC-CC-001 — *재작업 공정 파라미터 변경 관리 표준*(Rev 2.0, 공식 릴리스). **제조업체:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **표준 참조:** ISO 9001:2015 품질 경영 시스템.
+
+    - **통제되지 않은 변경 없음.** 재작업 파라미터 변경은 공식 변경 관리를 통해 처리되어야 합니다. 현장 작업자, 교대 리더 또는 단일 부서가 구두 합의나 재작업 기록에 손글씨로 승인된 재작업 파라미터를 수정하는 것은 결코 허용되지 않습니다.
+    - **전체 요소 커버리지.** 통제 범위는 기밀, 밸브시트, 레일 밴드, 심 접합, 열풍 경화 및 내압 유지 시험을 포괄합니다 — 밀봉, 구조 내구성, 외관, 고객 인수 또는 추적성에 영향을 줄 수 있는 모든 파라미터입니다.
+    - **고객 승인 최종 기준.** 고객 승인 샘플, 기술 사양서, BOM, 아트워크, 포장 요건 또는 인수 기준에서 벗어나게 하는 모든 변경은 고객의 서면 승인이 있어야만 구현됩니다. 승인이 없으면 보드는 원래 요구사항에 따라 재작업, 교체 또는 거부됩니다 — 공장이 단독으로 "완화"하는 일은 결코 없습니다.
+
+cc_scope:
+  tagline: 리스크 분류
+  title: 변경 범위 및 리스크 분류
+  subtitle: 다음 중 하나라도 공식 변경 관리를 촉발합니다 — 재작업 기록에 메모를 적어 처리하는 일은 결코 없습니다. 리스크 수준이 승인자와 필요한 검증 수준을 결정합니다.
+  headers:
+    category: 변경 카테고리
+    examples: 일반적인 예시
+    risk: 리스크
+    requirements: 통제 및 승인 요구사항
+  rows:
+    - category: '재작업 재료'
+      examples: '접착제, 세정제, 패치 재료, 밸브 시일, 프라이머 또는 공급자 변경'
+      risk: '높음'
+      requirements: '부서 간 공동 검토 + 재료 호환성 및 내압 유지 검증 + 해당 시 고객 서명'
+    - category: '공정 조건'
+      examples: '표면 전처리, 열풍 경화 온도/습도, 클램프 압력, 유지 시간'
+      risk: '높음'
+      requirements: '정의된 온도 및 습도 윈도우 검증과 함께 엔지니어링 + 품질 승인'
+    - category: '공구 및 게이지'
+      examples: '압력 게이지, 누설 탐지기, 히트건, 밸브 공구, 시험 소프트웨어'
+      risk: '중간/높음'
+      requirements: '교정 유효성 확인 + 설비 적합성 평가'
+    - category: '결함 범위'
+      examples: '재작업 영역 확대; 표면 미세 누수가 레일, 심 또는 밸브시트 임계 구역으로 확대'
+      risk: '높음'
+      requirements: '구조 하중 부담 표면: 의무 중단 및 재평가'
+    - category: '검사 방법'
+      examples: '누설 탐지 방법, 시험 압력(18.0 PSI), 유지 시간(24h)'
+      risk: '높음'
+      requirements: '품질 승인 + 고객 기술 합의 확인'
+    - category: '문서 및 권한 부여'
+      examples: '재작업 지침, 검사 시트, NCR 처분 로직, 작업자 자격'
+      risk: '중간'
+      requirements: '통제된 문서 개정(Rev A → Rev B) + 교육 기록'
+
+cc_containment:
+  tagline: 하드 스톱 규칙
+  title: 상황이 심각할 때의 즉시 봉쇄
+  body: |
+    > "기존 재작업 방법은 변경이 평가되고 승인될 때까지 추가 영향 제품에 적용되어서는 안 되며, 품질과 엔지니어링이 승인한 문서화된 임시 이탈이 있는 경우는 예외로 합니다."
+
+    재작업 재검사가 계속 실패할 때, 결함이 구조 하중 부담 구역(밸브 베이스, 레일, 심, 노즈/테일 압력 영역)과 관련될 때, 대체 재료가 아직 검증되지 않았을 때, 또는 현재 파라미터가 고객 승인 사양과 충돌할 때 현재 재작업 방법은 즉시 중단되어야 합니다.
+
+    임시 이탈은 영구 관행이 되지 않습니다. 각 임시 이탈에는 정의된 유효 기간, 적용 배치 범위, 수량 상한, 검증 요구사항 및 자동 만료 메커니즘이 있습니다. 구두 예외는 예외가 아닙니다 — 만료일과 함께 문서화되지 않으면 존재하지 않는 것입니다.
+
+cc_flow:
+  tagline: 표준 9단계 폐쇄 루프
+  title: 변경 요청부터 종결 및 보존까지
+  subtitle: '파라미터 변경마다 하나의 문서화된 루프: 제안, 스크리닝, 평가, 승인, 검증, 파일럿, 확인, 개정, 종결.'
+  steps:
+    - step: '01'
+      title: 변경 요청(ECR)
+      desc: '모든 부서가 요청을 제기할 수 있지만 엔지니어링, 품질 또는 생산 관리가 후원합니다. ECR은 변경 제안 이유, 변경 사항, 영향 범위, 검증 방법을 답합니다 — 변경 관리 번호, 관련 NCR/CAPA, 현재 대비 제안 파라미터, 영향 받은 배치, 임시/영구 분류와 함께.'
+    - step: '02'
+      title: 초기 스크리닝 및 봉쇄
+      desc: '요청은 즉시 봉쇄 필요 여부부터 스크리닝됩니다. 현재 방법을 지금 중단해야 합니까? 임시 이탈이 허용되면 유효 기간, 배치 범위, 수량 상한 및 자동 만료로 제한됩니다.'
+    - step: '03'
+      title: 영향 및 리스크 평가
+      desc: '엔지니어링, 품질, 생산, 구매/공급망, 프로젝트가 제품 성능, 인수 기준, 재료 호환성, 외관, 공정 능력, 설비 및 게이지, 인력 자격, 고객 요구사항, 컴플라이언스 및 추적성 범위를 평가합니다.'
+    - step: '04'
+      title: 공동 검토 및 승인
+      desc: '승인은 고정된 승인 매트릭스에 따릅니다 — "가장 큰 목소리를 내는 사람"이 아니라요. 고위험 변경은 부서 간 공동 승인과 필요 시 시험 전 고객의 서면 승인이 필요합니다.'
+    - step: '05'
+      title: 검증 계획
+      desc: '고위험 변경에는 상시 적용 전에 승인된 검증 계획이 필요합니다: 대표 샘플 보드, 현재 대비 제안 방법, 시험 방법, 인수 기준, 검사 단계, 담당자 및 일정.'
+    - step: '06'
+      title: 통제된 파일럿 및 구현
+      desc: '새 문서가 발행되고 폐기 버전은 회수되어 OBSOLETE 표시가 됩니다. 새 재료와 게이지는 확인 및 교정되고, 작업자는 교육 및 자격을 취득하며, 첫 배치는 명확한 상태 식별과 함께 강화 검사 하에 진행됩니다.'
+    - step: '07'
+      title: 재검사 및 효과성 검토
+      desc: '변경이 효과적인 것으로 간주되기 전에 초회 재작업률, 재검사 통과율, 재발률 및 외관 인수가 측정·검토됩니다 — 수리된 보드 한 대가 공정 검증으로 취급되는 일은 결코 없습니다.'
+    - step: '08'
+      title: 문서 개정 및 교육
+      desc: '작업 지침, 검사 시트, NCR 처분 옵션, 파라미터 카드, 교육 자료가 기록된 실습 교육 및 작업자 자격과 함께 새 개정판으로 업데이트됩니다.'
+    - step: '09'
+      title: 종결 및 기록 보존
+      desc: '변경은 검증 증빙, 문서 업데이트, 교육 기록 및 구현 효과성이 검토·승인된 후에만 종결됩니다. 의도한 결과가 달성되지 않으면 변경은 수정, 연장, 중단 또는 철회됩니다.'
+
+cc_approval:
+  tagline: 승인 매트릭스
+  title: 부서 간 승인 매트릭스
+  subtitle: '고정된 승인 표는 즉흥적 의사결정을 방지합니다: 각 변경 유형은 문서 수준의 명확화부터 고객 서명까지 필요한 승인자가 정해져 있습니다.'
+  headers:
+    change: 변경 내용
+    engineering: 엔지니어링
+    quality: 품질
+    production: 생산
+    procurement: 구매
+    project: 프로젝트 / 영업
+    customer: 고객
+  rows:
+    - change: '문서 문구 명확화(파라미터 영향 없음)'
+      engineering: 검토
+      quality: '승인'
+      production: 통보
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: '재작업 작업 순서 조정'
+      engineering: '승인'
+      quality: '승인'
+      production: 대조 서명
+      procurement: '—'
+      project: 통보
+      customer: 필요 시
+    - change: '신규 재작업 작업자 자격 부여'
+      engineering: 검토
+      quality: '승인'
+      production: '승인'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: '공구 / 시험 설비 변경'
+      engineering: '승인'
+      quality: '승인'
+      production: 대조 서명
+      procurement: 필요 시
+      project: '—'
+      customer: 필요 시
+    - change: '대체 재작업 재료 / 공급자'
+      engineering: '승인'
+      quality: '승인'
+      production: 대조 서명
+      procurement: 대조 서명
+      project: 통보
+      customer: 필요할 수 있음
+    - change: '압력 / 유지 / 경화 파라미터 변경'
+      engineering: '승인'
+      quality: '승인'
+      production: 대조 서명
+      procurement: '—'
+      project: 통보
+      customer: 프로젝트 요구 시
+    - change: '레일 / 심 / 밸브시트 재작업 방법 변경'
+      engineering: '승인'
+      quality: '승인'
+      production: 대조 서명
+      procurement: 필요 시
+      project: 통보
+      customer: 일반적으로 권장
+    - change: '고객 사양, 승인 샘플 또는 인수 기준 변경'
+      engineering: '승인'
+      quality: '승인'
+      production: 대조 서명
+      procurement: '—'
+      project: 대조 서명
+      customer: '서면 승인 필수'
+
+cc_validation:
+  tagline: 엔지니어링 검증
+  title: 검증 및 인수 프로토콜 — 선언이 아닌 증빙
+  body: |
+    *"수리된 보드는 좋아야 한다"* 같은 모호한 인수 문구는 받아들여지지 않습니다. 통제된 문구는 다음과 같습니다:
+
+    > "재작업된 샘플은 고객 승인 이탈이 대체 기준을 명시적으로 정의하지 않는 한, 적합한 보드와 동일한 적용 기밀, 외관 작업 품질, 밸브 기능 및 프로젝트별 인수 기준을 충족해야 합니다."
+
+    검증 증빙은 정량적이며, 기밀 재작업의 엔지니어링 기준선에는 다음이 포함됩니다:
+
+    - **누설 제거 및 압력 유지.** 기존 누설이 제거되어 비눗물 누설 탐지에서 지속적인 기포가 없어야 합니다. 보드는 표준 시험 압력 18.0 PSI에서 24시간 유지되며, 온도/습도 보정 후 순 압강 ΔP ≤ 0.2 PSI입니다 — 생산 라인 최종 인수에 적용되는 0.50 PSI 자동 거부 임계값과 구별되는 더 엄격한 재작업 검증 기준선입니다.
+    - **밸브 기능.** 밸브 코어 토크가 15–20 N·m 사양을 충족하며, 고압 가압 및 동적 가압 상태에서 시일에 미세 누수가 없습니다.
+    - **심 접합 및 내구성.** 접합 가장자리에 리프팅, 백화 또는 박리가 없습니다. 열습 노화 사이클 후 접착제 층에 연화나 취성 균열이 없습니다.
+    - **외관 및 작업 품질.** 접착제 흘림 자국, EVA 손상, 보드 뒤틀림, 로고 이동 또는 인쇄면 스크래치가 없습니다.
+
+cc_engineering:
+  tagline: 엔지니어링 실행 매트릭스
+  title: 4개 핵심 재작업 공정의 정량화된 파라미터
+  subtitle: '각 통제 재작업 공정은 정의된 파라미터, 방법론, 인수 기준을 가지고 있습니다 — 당사 작업자가 따르고 고객이 감사 시 검증할 수 있는 동일한 숫자입니다.'
+  headers:
+    process: 재작업 공정
+    parameters: 통제 파라미터
+    methodology: 시험 방법론
+    acceptance: 인수 기준
+  rows:
+    - process: '핀홀 / 미세 누수 패치 수리'
+      parameters: '용매 세정 및 건조 3–5분; 열풍 활성화 60°C ± 5°C; 프레스 롤러 ≥ 0.4 MPa'
+      methodology: '18 PSI로 가압; 전체 수중 침지 또는 비눗물 도포; 10분간 관찰'
+      acceptance: '기포 발생 없음; 180° 가장자리 박리 시 리프팅 및 접착제 흘림 자국 없음'
+    - process: '레일 밴드 / 심 재접합'
+      parameters: '2액형 접착제 비율 엄격 통제; 환경 22–28°C, ≤ 65% RH; 치구 클램프 ≥ 4시간'
+      methodology: '22 PSI 과압 시험 2시간; 이후 50°C 히트박스 베이크 6시간 및 상온 방치 2시간'
+      acceptance: '분리 없음, 균열 없음; 순 압강 ΔP ≤ 0.1 PSI; 접착제 층 백화 및 취화 없음'
+    - process: '밸브 베이스 유동 / 미세 누수'
+      parameters: '전용 렌치 토크 18–20 N·m; 시일 개스킷 변형 없이 평탄; 나사산 청결 확인'
+      methodology: '15 PSI로 가압; 20회 가압/감압 사이클; 수중 침지 관찰'
+      acceptance: '밸브 코어 및 베이스 주변 기포 없음; 사이클 후 토크 ≥ 16 N·m'
+    - process: '최종 24시간 내압 유지 시험'
+      parameters: '기준 가압 18.0 PSI; 디지털 게이지 Class 1.0 / ±0.5%; 주변 온도 및 습도 기록 및 보정'
+      methodology: '디지털 압력 기록기; 연속 24시간 압력 곡선'
+      acceptance: '보정 후 순 압강 ΔP ≤ 0.20 PSI / 24시간; 보드 팽창 또는 변형 없음'
+
+cc_photos:
+  tagline: 공장 현장에서
+  title: 재작업, 재시험, 출하 — 모든 단계가 문서화됩니다
+  subtitle: 칭다오 당사 작업장의 사진은 교정된 게이지, 정의된 파라미터, 현장 기록과 함께 각 통제 재작업 공정을 보여줍니다 — 검사관이 언제든 요청할 수 있는 동일한 증빙입니다.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: 히트건과 프레스 롤러로 인플래터블 SUP의 핀홀 미세 누수를 수리하는 기술자
+      title: 핀홀 수리
+      desc: '기술자가 60°C 사양으로 설정된 히트건과 프레스 롤러로 표시된 미세 누수를 처리합니다. 비눗물로 누수 위치를 확인하고, 작업대의 QC 서명 ECR 티켓이 변경 관리 게이트를 보여줍니다(포카요케 #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: 통제된 환경에서 정밀 브러시로 레일 심에 2액형 PU 접착제를 도포하는 기술자
+      title: 레일 심 접합
+      desc: '보드가 치구 클램프로 고정된 상태에서 정밀 브러시로 레일 심에 2액형 PU 접착제가 도포됩니다. 현장 온도계/습도계가 통제된 24°C / 55% RH 윈도우를 보여줍니다.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: 드롭스티치 재료에 대해 밸브 코어를 고정하는 19 N·m로 설정된 디지털 토크 렌치
+      title: 밸브 베이스 무결성
+      desc: '19 N·m 사양으로 설정된 디지털 토크 렌치가 밸브 코어를 최종 체결하여 드롭스티치 재료에 베이스를 밀봉합니다 — 게이지에는 녹색 CALIBRATED 라벨이 부착되어 있습니다.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: 최종 내압 유지 시험 구역에서 디지털 압력 기록기에 연결된 완성 인플래터블 SUP 보드
+      title: 최종 내압 유지 시험
+      desc: '완성 보드는 고정밀 디지털 압력 기록기에 연결됩니다. 마스터 게이지가 18.00 PSI 기준값을 표시하며, 모든 시험 데이터는 자동으로 업로드되어 계약 추적성 시스템과 연결됩니다.'
+
+cc_pokayoke:
+  tagline: 오류 방지 안전장치
+  title: '포카요케: 통제되지 않은 변경을 차단하는 하드 블록'
+  subtitle: 이 표준은 절차뿐 아니라 통제되지 않은 변경을 실행할 수 없게 만드는 물리적·시스템 수준의 블록으로도 강제됩니다.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 공구 잠금 해제를 위한 ECR 게이트
+      desc: '재작업 스테이션은 공기 주입 밸브와 접착제 믹서가 잠금 해제되기 전에 QA 서명 ECR 바코드를 읽습니다. 승인된 변경 관리 기록이 없으면 공급되지 않습니다 — 사후 서명("먼저 변경, 나중에 서명")은 물리적으로 차단됩니다.'
+    - icon: 2
+      icon_bg: green
+      title: 임시 이탈 자동 만료
+      desc: '임시 이탈은 시스템에서 하드 캡이 적용됩니다(예: 최대 50대 또는 7력일). 캡 도달 시 배치가 잠기고, 변경이 공식적으로 평가될 때까지 선적 패스 태그 인쇄가 차단됩니다.'
+    - icon: 3
+      icon_bg: purple
+      title: 최소 검증 증빙
+      desc: '고위험 변경은 검증 리포트 발행 전에 공차 상한과 하한을 포괄하는 최소 5대의 대표 샘플 보드가 2명의 독립 QC 검사원에 의해 전수 검사되어야 합니다 — 수리된 보드 한 대가 공정 검증으로 취급되는 일은 결코 없습니다.'
+    - icon: 4
+      icon_bg: orange
+      title: 1-In-1-Out 문서 관리
+      desc: '폐기된 작업장 카드는 통제된 적색 인장이 찍힌 새 카드 발행 전에 물리적으로 회수되어 폐기(펀치)됩니다 — 구버전과 신버전이 같은 작업장을 공유하는 일은 결코 없습니다.'
+
+cc_downloads:
+  tagline: 다운로드 가능한 QMS 문서
+  title: 통제된 이중언어 문서(PDF)
+  subtitle: QINGDAO VATRAD GROUP.,LTD.의 공식 EN/ZH 이중언어 문서 — 고객 감사, B2B 기술 백서 및 현장 통제 배포에 바로 사용할 수 있습니다.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 재작업 변경 관리 SOP(PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: 변경 분류 표, 부서 간 승인 매트릭스, 엔지니어링 검증 파라미터, 봉쇄 레드라인 및 품질 서명 블록.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: A
+      icon_bg: green
+      title: 실행 부속서 A(PDF)
+      desc: 'ECR 데이터 스키마, 4개 핵심 재작업 공정의 정량화된 엔지니어링 실행 매트릭스, 포카요케 블록 로직 및 3자 출시 서명 블록.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: R
+      icon_bg: purple
+      title: 통제된 재작업 거버넌스(페이지)
+      desc: '기밀 재작업 시스템을 위한 함께 보는 페이지: 결함 분류 A–G, 승인된 방법 카드 MC-RW-01부터 MC-RW-06까지, 7단계 통제 재작업 워크플로.'
+      link: '/factory/quality-inspection'
+      link_label: 페이지 보기
+    - icon: N
+      icon_bg: orange
+      title: 부적합 제품 관리(페이지)
+      desc: 'ISO 9001:2015 조항 8.7에 따른 부적합 산출물 관리: NCR 등록, 격리, 심각도 기반 처분 권한, SRI 지침에 따른 통제 재작업, 독립 재검사 및 입회 폐기 프로토콜.'
+      link: '/factory/non-conforming-control'
+      link_label: 페이지 보기
+
+faqs:
+  tagline: FAQ
+  title: 재작업 변경 관리에 관한 자주 묻는 질문
+  items:
+    - q: '공장이 재작업 파라미터를 알리지 않고 변경할 수 있나요?'
+      a: '아니요. 승인된 재작업 재료, 공정 조건, 공구, 시험 방법, 검사 기준 또는 승인된 인력에 대한 모든 변경 제안은 먼저 문서화된 변경 관리를 통과해야 합니다. 고객 승인 사양, 샘플, BOM, 아트워크 또는 인수 기준에 영향을 주는 변경은 고객의 서면 승인이 필요합니다.'
+    - q: '고위험 변경은 무엇인가요?'
+      a: '재작업 재료 또는 공급자, 압력/유지 또는 경화 조건, 밸브/레일/심 재작업 방법, 검사 또는 인수 기준, 구조 구역으로의 결함 범위 확대 변경은 고위험으로 분류됩니다. 상시 적용 전에 부서 간 공동 검토, 승인된 검증 계획, 통제된 파일럿 구현이 필요합니다.'
+    - q: '임시 이탈은 무기한 사용될 수 있나요?'
+      a: '아니요. 모든 임시 이탈에는 정의된 유효 기간, 배치 범위, 수량 상한 및 검증 요구사항이 있으며 자동 만료됩니다. 상한 도달 시 배치가 잠기고, 변경이 공식적으로 평가될 때까지 패스 태그 인쇄가 차단됩니다.'
+    - q: '변경된 방법은 전면 적용 전에 어떻게 작동함을 증명하나요?'
+      a: '고위험 변경에는 검증 계획이 필요합니다: 공차 한계를 포괄하는 최소 5대의 대표 샘플 보드가 정량화된 인수 기준(누설 제거, 압력 유지, 밸브 기능, 심 내구성, 외관)에 따라 2명의 독립 QC 검사원에 의해 시험됩니다. 검증 승인은 적용 승인이 아닙니다.'
+    - q: '모든 변경에 대해 승인이 필요한가요?'
+      a: '모든 변경이 아니라, 제품을 고객 승인 샘플, 기술 사양서, BOM, 아트워크, 포장 또는 인수 기준에서 벗어나게 하는 모든 변경은 고객의 서면 승인이 있어야만 구현됩니다. 승인이 없으면 보드는 원래 요구사항에 따라 재작업, 교체 또는 거부됩니다.'
+    - q: '변경이 승인되면 기존 문서는 어떻게 되나요?'
+      a: '기존 작업 지침, 파라미터 카드, 검사 시트는 물리적으로 회수되어 폐기되고(1-In-1-Out) OBSOLETE 표시가 되며, 교육 후 새로운 통제 개정판으로 교체됩니다. 구버전과 신버전이 같은 작업장을 공유하는 일은 결코 없습니다.'
+    - q: '변경 관리 기록은 얼마나 보관되나요?'
+      a: '종결 기록 — 검증 증빙, 문서 개정, 교육 기록 및 효과성 검토 — 은 기록 보존 정책에 따라 보관됩니다(종결 기록 최소 3년). 이를 통해 모든 변경이 감사 및 추적성 검토에서 추적 가능하게 유지됩니다.'
+
+cta:
+  title: 감사에 필요한 변경 관리 문서가 필요하신가요?
+  desc: '이중언어 변경 관리 SOP와 실행 부속서를 다운로드하거나, OEM/ODM 프로젝트를 위한 ECR 템플릿과 검증 계획의 익명화 샘플을 요청하세요.'
+  actions:
+    - text: 품질 검토 요청
+      variant: primary
+      href: /contact
+    - text: 변경 관리 SOP 다운로드(PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: 실행 부속서 A 다운로드(PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

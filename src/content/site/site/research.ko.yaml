@@ -1,0 +1,49 @@
+badge: 최신 리서치
+heading: 지식 센터
+description: SUP 및 인플래터블 수상 기구의 재료, 구조, 안전 기준, 제조에 관한 심층 기술 연구
+topics:
+  - slug: drop-stitch-technology
+    category: 기술
+    readTime: 약 8분
+  - slug: pvc-vs-hypalon
+    category: 재료
+    readTime: 약 10분
+  - slug: ce-certification-guide
+    category: 컴플라이언스
+    readTime: 약 7분
+  - slug: sup-thickness-guide
+    category: 엔지니어링
+    readTime: 약 6분
+  - slug: oem-buyer-guide
+    category: 소싱
+    readTime: 약 12분
+  - slug: sup-manufacturing-process
+    category: 제조
+    readTime: 약 10분
+  - slug: eva-foam-technology
+    category: 재료
+    readTime: 약 7분
+  - slug: uv-printing-vs-eva-block
+    category: 기술
+    readTime: 약 6분
+  - slug: fusion-lamination-vs-glue
+    category: 제조
+    readTime: 약 8분
+  - slug: sup-valve-types
+    category: 엔지니어링
+    readTime: 약 6분
+  - slug: fin-systems-guide
+    category: 엔지니어링
+    readTime: 약 7분
+  - slug: board-hull-design
+    category: 엔지니어링
+    readTime: 약 9분
+  - slug: quality-testing-standards
+    category: 컴플라이언스
+    readTime: 약 8분
+  - slug: sup-paddle-technology
+    category: 장비
+    readTime: 약 7분
+  - slug: military-grade-pvc-specs
+    category: 재료
+    readTime: 약 8분

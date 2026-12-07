@@ -510,6 +510,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 台', label: 'サンプルと承認（数量コミットの前）' },
     float2: { value: FACTS_LOCALE.ja.leadTime, label: '生産リードタイム（PO後）' },
   },
+  ko: {
+    kicker: '커스텀 SUP OEM / ODM 제조업체 — 중국 칭다오',
+    titlePre: '인플래터블 SUP 제조업체 &',
+    titleAccent: 'OEM/ODM 공장',
+    titlePost: '',
+    sub: '커스텀 인플래터블 패들보드의 엔지니어링, 프로토타이핑, 제조를 중국 칭다오 자체 공장에서 수행합니다.',
+    ctaPrimary: 'OEM 견적 요청',
+    ctaSecondary: 'SUP 제품 개발',
+    ctaTertiary: '당사 공장 살펴보기',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · 프라이빗 레이블 · 제품 개발 · 프로토타입 · 양산',
+    stats: [
+      { value: '12,500 m²', label: '자체 공장 — 중국 칭다오' },
+      { value: '120,000+', label: '연간 생산 보드 수' },
+      { value: '50+', label: '수출 국가' },
+      { value: FACTS_LOCALE.ko.ndaWindow, label: 'NDA 회신 시간' },
+    ],
+    mockupLabel: '시그니처 플랫폼',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: '고객의 그래픽 · 고객의 컬러 · 고객의 패키징',
+    heroNote: '공장 직영 제조 · 프로토타입 개발 · 품질 관리된 생산 · 수출 지원',
+    float1: { value: '1–2대', label: '샘플 및 승인(본격 물량 확정 전)' },
+    float2: { value: FACTS_LOCALE.ko.leadTime, label: '생산 리드타임(PO 후)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -755,6 +779,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'お客様のブランドを、決して当社のものにはしません', body: '当社はお客様のブランドのもとでのみ製造し、いかなる市場でもお客様と競合することはありません。' },
     ],
     verifyLabel: '当社の身元を確認する',
+    verifyHref: '/about/identity',
+  },
+  ko: {
+    kicker: '무역회사가 아닌 제조업체',
+    title: '고객님의 주문을 뒷받침하는 공장은 당사 자체 공장입니다',
+    sub: '무역회사는 다른 공장의 생산품을 재판매합니다. 당사는 공장을 직접 운영합니다. 고객님의 주문과 생산 현장 사이에 중개 마진도, 제3자 창고도, 중간 상인도 없습니다.',
+    items: [
+      { title: '등록된 법인', body: 'Qingdao Vatrad Group Co., Ltd.은(는) 모든 주문과 모든 수출 서류상의 계약 당사자입니다.' },
+      { title: '하나의 공장, 하나의 팀', body: '엔지니어링, QC, 생산 스케줄링, 수출 서류는 모두 칭다오 라이시 공장에서 자체 관리합니다.' },
+      { title: '고객의 브랜드, 결코 당사의 것이 아닙니다', body: '당사는 고객의 브랜드 하에서만 제조하며, 어떤 시장에서도 고객과 경쟁하지 않습니다.' },
+    ],
+    verifyLabel: '당사 정체성 확인하기',
     verifyHref: '/about/identity',
   },
 }
@@ -1120,6 +1156,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'MOQは仕様レビュー後に確定します。構造、ボードサイズ、PVCの構成、アートワーク、包装、アクセサリーが材料使用量に影響するためです。',
   },
+  ko: {
+    kicker: '공장 증빙',
+    title: '실재하는 공장, 문서로 증명',
+    sub: '중국 칭다오 공장의 검증 가능한 수치 — 각 숫자는 그 근거가 문서화된 페이지로 연결됩니다.',
+    cta: '이 수치 검증하기',
+    stats: [
+      { value: FACTS.warehouseM2, label: '자체 제조 시설', href: '/factory' },
+      { value: FACTS.workers, label: '공장 상주 인력', href: '/manufacturing-capabilities' },
+      { value: '120,000+', label: '연간 생산 보드 수', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: '수출 국가', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ 및 리드타임', href: '/sup-oem-moq-lead-time' },
+      { label: '품질 관리', href: '/quality' },
+      { label: '공장 감사 체크리스트', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ는 사양 검토 후 확정됩니다. 구조, 보드 사이즈, PVC 구성, 아트워크, 포장, 액세서리가 재료 사용량에 영향을 미치기 때문입니다.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -1346,6 +1400,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'プルーフセンター', body: '認証書、第三者検査レポート、監査記録、納入済みプロジェクトのエビデンスを一か所に集約しています。', href: '/proof-center' },
       { title: '工場検証', body: 'ご契約前に、当社の公開されている登記情報、認証、検証ガイダンスを照合してご確認ください。', href: '/verify-factory' },
       { title: '工場監査チェックリスト', body: 'インフレータブルSUP工場の監査時にバイヤーが使用するチェックリストをダウンロード — 施設、設備、工程。', href: '/factory-audit-checklist' },
+    ],
+  },
+  ko: {
+    kicker: '주문 전에 당사를 검증하세요',
+    title: '공장 증빙 및 검증',
+    sub: '당사의 시설, 설비, 품질 시스템, 수출 기록이 실재한다는 독립적인 증거 — 어떠한 커밋 전에도 검토하고 검증하실 수 있습니다.',
+    cta: '증빙 자료 보기',
+    items: [
+      { title: '프루프 센터', body: '인증서, 제3자 검사 보고서, 감사 기록, 납품 완료 프로젝트 증빙을 한곳에서 확인하실 수 있습니다.', href: '/proof-center' },
+      { title: '공장 검증', body: '계약 전 당사의 공개 사업자 정보, 인증, 검증 가이드를 대조하여 확인하세요.', href: '/verify-factory' },
+      { title: '공장 감사 체크리스트', body: '인플래터블 SUP 공장 감사 시 바이어가 사용하는 체크리스트를 다운로드하세요 — 시설, 설비, 공정.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -1842,6 +1907,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '제조 브랜드',
+    title: 'Vatrad가 뒷받칩니다',
+    sub: 'iSupfactory은(는) Qingdao Vatrad Group Co., Ltd.의 SUP 제품 개발·제조 부문입니다. 칭다오 라이시의 12,500 m² 공장은 2012년부터 인플래터블 제품을 생산해 왔으며, R&D, 금형 설계, 재료 실험실, 생산 기술 분야의 25명 이상 엔지니어가 인플래터블 제조 평균 7년 이상의 경험으로 매일 2교대 생산을 운영합니다.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Vatrad 제조 시설, 중국 칭다오',
+    bullets: [
+      {
+        title: '12,500 m² 공장',
+        body: '칭다오 라이시에서 원재료 PVC부터 완성 보드까지 자체 생산합니다.',
+      },
+      {
+        title: '2012년부터 생산',
+        body: 'SUP와 인플래터블 제품을 매일 2교대로 생산합니다.',
+      },
+      {
+        title: '25명 이상의 엔지니어',
+        body: 'R&D, 금형 설계, 재료 실험실, 생산 기술 전반에 배치되어 있습니다.',
+      },
+      {
+        title: '평균 7년 이상',
+        body: '엔지니어 1인당 인플래터블 제조 경험입니다.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -1866,6 +1956,7 @@ export const strip: Localized<string[]> = {
   hu: ['OEM & ODM', 'Saját márka', 'Mintaszolgáltatás', 'Formatervezés és grafika', 'Minden gyártási sor minőségellenőrzése', 'Világméretű export'],
   ar: ['OEM & ODM', 'علامة خاصة', 'خدمة العينات', 'التصميم والرسومات', 'فحص جودة في كل دفعة', 'تصدير عالمي'],
   ja: ['OEM & ODM', 'プライベートラベル', 'サンプルサービス', 'デザイン・アートワーク', '全ロットでQC検査', '世界各国への輸出'],
+  ko: ['OEM & ODM', '프라이빗 레이블', '샘플 서비스', '디자인 · 아트워크', '전 로트 QC 검사', '전 세계 수출'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -2144,6 +2235,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'EU・米国・豪州・アジアに広がる輸出市場' },
       { value: '18 PSI / 24 h', label: '梱包前の全ボードに100%の加圧・気密試験を実施' },
       { value: 'MSL Fusion', label: '織製drop-stitch構造による多層フュージョン溶着' },
+    ],
+  },
+  ko: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.ko.moq.standardRun}`, label: '양산 기준 · 파일럿 생산은 20–50대부터' },
+      { value: FACTS_LOCALE.ko.sampleTime, label: '아트워크 승인 후 샘플을 전달해 드립니다' },
+      { value: FACTS_LOCALE.ko.leadTime, label: '확정 PO 및 계약금 후 로트 생산' },
+      { value: FACTS_LOCALE.ko.annualCapacity, label: '칭다오 공장의 연간 자체 생산 능력' },
+      { value: FACTS.warehouseM2, label: '자체 공장 — 원재료 PVC부터 완성 보드까지' },
+      { value: FACTS.workers, label: '현장 상주 공장 인력 및 엔지니어' },
+      { value: 'ISO 9001 · CE · BSCI', label: '인증 획득 · REACH/RoHS 적합 재료' },
+      { value: FACTS.exportCountries, label: 'EU·미국·호주·아시아 전역의 수출 시장' },
+      { value: '18 PSI / 24 h', label: '포장 전 모든 보드에 100% 가압·기밀 시험 실시' },
+      { value: 'MSL Fusion', label: '직조 드롭스티치 구조를 적용한 다층 퓨전 용접' },
     ],
   },
 }
@@ -2854,6 +2959,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  ko: {
+    kicker: 'OEM · ODM 제조',
+    title: 'SUP 제품을 만드는 두 가지 방식',
+    sub: '사양을 가지고 오시면 OEM, 아이디어를 가지고 오시면 ODM입니다 — 검증된 플랫폼을 원하는 브랜드를 위한 프라이빗 레이블과 볼륨 공급도 제공합니다.',
+    cta: 'OEM 견적 요청',
+    items: [
+      {
+        title: 'OEM — 고객 사양에 맞춘 제조',
+        body: 'OEM (Original Equipment Manufacturing): 승인된 사양에 따라 제조합니다 — 고객의 도면, 치수, 재료, 구조, 포장 그대로입니다. 디자인, 금형, 지식재산권은 고객의 소유입니다.',
+        short: '승인된 사양에 따라 제조',
+        buyerState: '도면, 사양서 또는 참고 보드를 이미 보유하신 경우',
+        ctaLabel: '고객 사양으로 제조',
+      },
+      {
+        title: 'ODM — 당사 엔지니어링 팀과 함께 보드 개발',
+        body: 'ODM (Original Design Manufacturing): 당사 엔지니어링 팀이 고객의 브리프를 바탕으로 보드 구조, 제조 방식, 그래픽, 포장을 개발합니다 — 시장 콘셉트, 성능 목표, 검증된 플랫폼의 변형 모두 대응합니다. 공장이 디자인을 제안하고, 생산 전에 바이어가 승인합니다.',
+        short: '당사 엔지니어링 팀과 보드 개발',
+        buyerState: '제품 아이디어나 시장 포지셔닝을 보유하신 경우',
+        ctaLabel: '브리프에서 보드 개발',
+      },
+      {
+        title: '프라이빗 레이블 — 검증된 플랫폼에 고객 브랜드를',
+        body: '프라이빗 레이블: 기존 검증된 플랫폼에 고객의 브랜드, 그래픽, 포장을 적용합니다 — 금형 개발도 구조 변경도 없습니다. 콘셉트에서 납품까지 가장 빠른 경로입니다.',
+        short: '검증된 SUP 플랫폼에 고객 그래픽으로 브랜딩',
+        buyerState: '검증된 제품을 자사 브랜드로 빠르게 출시해야 하는 경우',
+        ctaLabel: '검증된 플랫폼에서 출시',
+      },
+      {
+        title: '볼륨 공급 — 리피트 주문 및 함대 주문',
+        body: '유통사, 렌탈 사업자, 리조트 그룹을 위한 대량 생산. 고정 사양, 로트 단위 추적성, 재주문에 걸친 일관된 구조를 제공합니다.',
+        short: '내구성 높은 함대 패키지 구성',
+        buyerState: '렌탈·학교·리조트용 장비를 조달 중이신 경우',
+        ctaLabel: '상업용 SUP 함대 구축',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -3460,6 +3601,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '제조 역량',
+    title: '자체 수행하는 6가지 제조 역량',
+    sub: '아래 모든 공정은 사내에서 진행됩니다. 핵심 공정은 외주를 주지 않습니다.',
+    items: [
+      {
+        name: 'CNC 재단',
+        body: '자동 CNC 기계가 PVC, Hypalon, 드롭스티치 원단을 0.1 mm 위치 정밀도로 재단하며, 컴퓨터 최적화 네스팅으로 재료 낭비를 통제합니다.',
+      },
+      {
+        name: 'RF 유전 용접',
+        body: '15 kW 용접 프레스가 기밀 시임을 형성합니다. 레일 밴드는 에지 강도와 내충격성을 위해 3층 퓨전 접합됩니다.',
+      },
+      {
+        name: '드롭스티치 코어 라미네이션',
+        body: '수천 가닥의 내부 폴리에스터 실이 상하 라미네이트층을 평행하게 유지하여 12–15 PSI에서 강성 있는 플랫폼을 만듭니다. 코어는 최대 14 ft까지 라미네이션 가능합니다.',
+      },
+      {
+        name: '데크 그래픽',
+        body: '고객의 브랜드 파일로 풀컬러 디지털 인쇄 및 다색 스크린 인쇄를 제작합니다. EVA 데크패드는 고객 컬러로 제작하며 커스텀 로고, 절개, 텍스처에 대응합니다.',
+      },
+      {
+        name: '조립 및 리깅',
+        body: '각 보드는 라인장이 서명하는 100점 조립 체크리스트를 따릅니다 — 하드웨어, D링, 밸브, 리시트 고정점, 액세서리 장착.',
+      },
+      {
+        name: '수출 포장',
+        body: '진공 포장 및 박스 포장 후 수출 등급으로 포장하며, 인쇄된 리테일 카톤 제공도 가능합니다.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -4063,6 +4235,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'ロットトレーサビリティ',
         body: 'すべての材料ロットに一意のERP番号を付与します。各ボードのBOMは、元のサプライヤーロットまで遡って紐づけられます。記録はCE 2013/53/EUに従い10年間保管します。',
+      },
+    ],
+  },
+  ko: {
+    kicker: '품질 관리',
+    title: '모든 보드가 검증되는 과정',
+    sub: '품질은 약속이 아니라 문서화된 프로세스입니다. 주문 제품이 출하되기 전에 거치는 단계입니다.',
+    steps: [
+      {
+        title: '입고 재료 QC',
+        body: 'PVC 롤, 드롭스티치 코어, 밸브, 접착제, 하드웨어는 QC 승인 전까지 격리 보관됩니다. 원단은 배치가 라인에 투입되기 전에 인장, 인열 전파, 내자외선 시험을 거칩니다.',
+      },
+      {
+        title: '공정 내 체크포인트',
+        body: '모든 생산 단계에 QC 체크포인트를 두고, 용접 샘플을 추출하여 배치 기준값과 대비한 박리 시험을 실시합니다.',
+      },
+      {
+        title: '압력 유지 시험',
+        body: '모든 챔버를 18.0 PSI까지 가압하고 연속 센서 로깅하에 24시간 유지합니다. 24시간 동안 0.50 PSI를 초과해 압력이 떨어진 챔버는 불합격 처리되어 시임 재검사로 반환됩니다.',
+      },
+      {
+        title: '구조 검증',
+        body: '정격 하중 하의 처짐, D링 인장 강도(D링당 ≥150 kgf), 데크패드 접착 박리 강도(≥3.5 N/cm), 밸브 시팅은 최종 검사 전 사양서와 대비하여 검증됩니다.',
+      },
+      {
+        title: '최종 검사',
+        body: '보드당 100점 체크리스트와 함께 승인 샘플 대비 치수·중량 검증을 실시합니다.',
+      },
+      {
+        title: '배치 추적성',
+        body: '모든 재료 로트에는 고유한 ERP 번호가 부여됩니다. 각 보드의 BOM은 원래 공급업체 배치까지 연결됩니다. 기록은 CE 2013/53/EU에 따라 10년간 보존됩니다.',
       },
     ],
   },
@@ -5311,6 +5514,70 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '상업 조건',
+    title: '상업 조건은 미리 명시합니다',
+    sub: '표준 MOQ, 샘플 제작, 생산 및 납품 조건은 아래와 같습니다. 신규 금형, 특수 재료, 컴플라이언스 시험, 커스텀 포장이 포함된 프로젝트는 별도 견적됩니다.',
+    cells: [
+      {
+        label: '최소 주문 수량',
+        lines: [
+          '공동 브랜딩: 선별된 기존 플랫폼에서 5–10대부터',
+          '파일럿 배치: 기존 플랫폼에서 20–50대',
+          '표준 물량: 승인된 구성당 90–100+대(재료 롤 및 포장 요건에 따름)',
+        ],
+      },
+      {
+        label: '리드타임',
+        lines: [
+          '확정 PO 및 계약금 후 25–35일',
+          '커스텀 금형 개발: 금형 제작 +15–20일',
+          '성수기에는 촉진 생산 대응 가능',
+        ],
+      },
+      {
+        label: '샘플 제작',
+        lines: [
+          '프로토타입 샘플은 7–12일 내 출하',
+          '샘플 비용은 볼륨 주문 대금에서 공제',
+        ],
+      },
+      {
+        label: '수출 및 서류',
+        lines: [
+          '수출 서류는 사내에서 처리',
+          '수출 등급 포장 · 인쇄 리테일 카톤 제공 가능',
+        ],
+      },
+    ],
+    certs: 'ISO 9001 품질 경영 · EU 시장 대상 모델의 CE 인증(범위는 프로젝트별 확인) · BSCI 사회적 컴플라이언스(감사 보고서 요청 시 제공) · 모든 주문에 REACH 및 RoHS 문서를 첨부합니다.',
+    moqTiers: [
+      {
+        stage: '샘플 · 승인',
+        quantity: '승인용 1–2대',
+        purpose: '본격 생산 전 셰이프, 컬러, 인쇄, 포장 확정',
+        note: '7–12일 · 렌더링이 아닌 실물 보드',
+      },
+      {
+        stage: '소량 공동 브랜딩',
+        quantity: '선별된 기존 플랫폼에서 5–10대부터',
+        purpose: '검증된 플랫폼에서 로고 오버프린트로 디자인 테스트',
+        note: '새 그래픽을 검증하는 가장 빠른 방법',
+      },
+      {
+        stage: '파일럿 배치 · 초기 재고',
+        quantity: '기존 플랫폼에서 20–50대',
+        purpose: '시장 검증 또는 실제 재고로 스토어 오픈',
+        note: '기존 플랫폼에서 가장 적은 물량',
+      },
+      {
+        stage: '표준 물량 생산',
+        quantity: '승인된 구성당 90–100+대(재료 롤 및 포장 요건에 따름)',
+        purpose: '최고 단가 조건으로 정기 생산',
+        note: '90–100+대 · 새로운 셰이프에는 전용 금형 필요(금형 제작 +15–20일)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -6073,6 +6340,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '고객 유형',
+    title: '자체 SUP 제품을 만드는 기업을 위한 제조 솔루션',
+    sub: '새 패들보드 브랜드를 론칭하시든 기존 아웃도어 제품 라인을 확장하시든, 당사의 제조 솔루션은 고객님의 비즈니스에 맞게 조정할 수 있습니다.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'SUP 브랜드',
+        body: '브랜드 포지셔닝, 대상 시장, 제품 전략에 부합하는 커스텀 패들보드를 개발합니다.',
+        points: ['커스텀 디자인', '브랜드 그래픽', '제품 개발', '프라이빗 레이블'],
+        cta: '커스텀 SUP 살펴보기',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: '아웃도어 · 워터스포츠 기업',
+        body: '고객님의 시장에 맞춰 설계된 커스터마이징 SUP 제품으로 제품 포트폴리오를 확장할 수 있습니다.',
+        points: ['제품 커스터마이징', '복수 모델', 'OEM 생산'],
+        cta: '커스텀 SUP 보기',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: '유통사 및 리테일러',
+        body: '동일한 표준 제품으로 경쟁하는 대신 차별화된 패들보드 컬렉션을 구축할 수 있습니다.',
+        points: ['프라이빗 레이블', '커스텀 포장', '리테일 판매 가능 제품'],
+        cta: '자세히 보기',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: '리조트, 클럽 및 단체',
+        body: '운영 환경과 이용자에 맞춘 SUP 제품 및 장비를 개발합니다.',
+        points: ['커스텀 사양', '브랜딩', '대량 생산'],
+        cta: '솔루션 보기',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -6601,6 +6907,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: '生産要件',
         body: 'プロジェクトの生産方法を調整します。',
         points: ['数量', '仕様', '用途'],
+      },
+    ],
+  },
+  ko: {
+    kicker: '커스터마이징 역량',
+    title: '고객님의 비즈니스를 위한 커스텀 SUP 제품 솔루션',
+    sub: '브랜드를 위한 OEM/ODM 프로그램부터 유통사와 소싱 팀을 위한 프라이빗 레이블 라인까지 — 모든 요구사항은 제조 가능한 제품으로 구현됩니다.',
+    pillars: [
+      {
+        title: '보드 디자인',
+        body: '제품 요구사항에 맞춰 보드를 정의합니다.',
+        points: ['셰이프', '사이즈', '두께', '구조'],
+      },
+      {
+        title: '그래픽 및 브랜딩',
+        body: '모든 보드에 고객님의 아이덴티티를 담습니다.',
+        points: ['로고', '컬러', '아트워크', '인쇄'],
+      },
+      {
+        title: '액세서리',
+        body: '매칭되는 부품으로 제품을 완성합니다.',
+        points: ['패들', '가방', '핀', '포장'],
+      },
+      {
+        title: '생산 요구사항',
+        body: '프로젝트의 생산 방식을 조정합니다.',
+        points: ['수량', '사양', '용도'],
       },
     ],
   },
@@ -7154,6 +7487,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '컨피규레이터',
+    title: '사양 빌더',
+    sub: '빌드 과정을 스크롤해 보세요 — 보드 셰이프부터 출하용 곤물 박스까지, 모든 레이어는 고객님이 지정합니다.',
+    scrollHint: '스크롤하여 살펴보기',
+    steps: [
+      {
+        title: '셰이프 및 사이즈',
+        body: '검증된 플랫폼을 선택하거나 커스텀 아웃라인을 지정하세요 — 길이, 폭, 두께, 레일 프로파일, 로커.',
+      },
+      {
+        title: '구조',
+        body: '싱글레이어, 듀얼레이어 또는 퓨전 적층. 레일 밴드 수와 보강 존은 용도별로 지정합니다.',
+      },
+      {
+        title: '데크 그래픽',
+        body: '고객님의 컬러로 풀데크 아트워크를 브랜드 파일에서 인쇄합니다. 당사 프리프레스 팀이 초기 콘셉트를 생산 가능한 데이터로 변환합니다.',
+      },
+      {
+        title: '데크패드',
+        body: '브랜드 컬러의 EVA에 커스텀 로고, 그루브 패턴, 컷아웃, 텍스처를 적용합니다.',
+      },
+      {
+        title: '액세서리 및 포장',
+        body: '패들, 펌프, 백, 핀, 리시 — 커스터마이징 후 세트로 구성합니다. 인쇄 곤물 박스와 리테일 슬리브도 사양에 맞춰 제작합니다.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -7450,6 +7811,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'フィッシング' },
       { key: 'kids', label: 'キッズ' },
       { key: 'multi', label: '複数人乗り' },
+    ],
+  },
+  ko: {
+    all: '전체 플랫폼',
+    groups: [
+      { key: 'all-around', label: '올라운드' },
+      { key: 'race', label: '레이스' },
+      { key: 'surf', label: '서프' },
+      { key: 'touring', label: '투어링' },
+      { key: 'yoga', label: '요가' },
+      { key: 'whitewater', label: '화이트워터' },
+      { key: 'fishing', label: '피싱' },
+      { key: 'kids', label: '주니어' },
+      { key: 'multi', label: '다인승' },
     ],
   },
 }
@@ -11578,6 +11953,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '제품 플랫폼',
+    title: '커스터마이징 가능한 SUP 플랫폼',
+    sub: '각 시리즈는 하나의 제조 플랫폼입니다 — 출발점을 선택하시면 셰이프, 그래픽, 사양을 고객님의 제품에 맞게 조정합니다.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: '올라운드 클래식',
+        desc: '당사에서 가장 인기 있는 올라운드 보드 — 초보자를 위한 와이드바디 안정성, 중급자를 위한 기동성, 어떤 모험에도 함께하는 휴대성. 대부분의 신규 브랜드가 시작하는 기본 출발점입니다.',
+        uses: ['초보자', '올라운드', '패밀리'],
+        for: ['스타트업', '렌탈 함대'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: '밀리터리 그레이드 drop-stitch 코어 · 보강 레일 · 2+1 핀 · 풀 패키지',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse 시리즈',
+        tagline: '지형도 웨이브 디자이너 에디션',
+        desc: '해양의 파도를 Tiffany Blue 지형도 등고선으로 표현하고, 고정밀 기계식 엠보싱과 통일된 컬러 매칭 액세서리 키트를 결합했습니다.',
+        uses: ['라이프스타일', '플랫워터', '디자이너'],
+        for: ['라이프스타일 브랜드', '부티크 여행'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV 디지털 인쇄 + 기계식 열 엠보싱 · 컬러 통합 액세서리',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge 에디션',
+        tagline: '야생에서 영감을 받은 프리미엄 에디션',
+        desc: '거친 야생의 힘과 예술적 우아함의 만남 — 파스텔 핑크, 틸, 코랄의 치타 모티프를 변색 없는 멀티컬러 EVA 블록 피싱으로 완성했습니다.',
+        uses: ['라이프스타일', '플랫워터', '디자이너'],
+        for: ['라이프스타일 브랜드', '소셜 중심 브랜드'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '멀티컬러 EVA 블록 피싱 + UV 인쇄 · 박리 방지 구조',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow 시리즈',
+        tagline: '해파리 에디션',
+        desc: '물속의 꿈결 같은 풍경 — 상쾌한 민트 그린 속 생생한 해파리, 불가사리, 산호초. 변색 없는 EVA 아트워크와 요가를 위한 뛰어난 횡방향 안정성을 갖추었습니다.',
+        uses: ['요가', '트로피컬', '라이프스타일'],
+        for: ['요가 스튜디오', '트로피컬 브랜드'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '멀티컬러 EVA 블록 피싱 + UV 인쇄 · PVC 선체에 고정된 핸들',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave 시리즈',
+        tagline: '마린 360° 에디션',
+        desc: '뛰어오르는 돌고래와 겹겹이 층을 이룬 미디벌 블루 웨이브 — CNC 퍼즐 컷 EVA 이음새와 데크를 360° 감싸는 스크린 인쇄 연속 레일 아트.',
+        uses: ['마린', '플랫워터', '디자이너'],
+        for: ['마린 브랜드', '리조트'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC 컷 EVA 컬러 블록 이음새 + 스크린 인쇄 레일 · PANTONE TPG 컬러 매칭',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus 시리즈',
+        tagline: '동양 아트 웰니스 에디션',
+        desc: '연꽃, 잉어, 잠자리 모티프의 전통 동양 붓질 — 트랙션 패드에 레이저 각인되어 닳거나 변색되지 않습니다. 평온한 패들링과 요가를 위해 설계되었습니다.',
+        uses: ['요가', '명상', '플랫워터'],
+        for: ['요가 스튜디오', '웰니스 브랜드'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '2층 레이저 각인 EVA + 그러데이션 UV 인쇄 · 다이내믹 컬러 블록 핀',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala 시리즈',
+        tagline: '트로피컬 성스러운 기하학',
+        desc: '트로피컬의 생명력과 신성한 기하학의 만남 — Tiffany Blue와 Coral Orange의 하이비스커스, 벌새, 만다라 토템. 최대 압력에서도 완벽한 대칭을 유지하도록 설계되었습니다.',
+        uses: ['트로피컬', '해안', '디자이너'],
+        for: ['트로피컬 브랜드', '여행'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '2층 레이저 각인 EVA + UV 인쇄 + 스크린 인쇄 레일 · 변형 방지 지오메트리',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake 시리즈',
+        tagline: '고래 에디션',
+        desc: '기하학적 트라이벌 패턴과 미니멀한 블랙·화이트 스웰 라인이 결합된 위엄 있는 블루 웨일 토템 — 바다와 교감하는 패들러를 위한 보드입니다.',
+        uses: ['오션', '올라운드', '디자이너'],
+        for: ['오션 브랜드', '아웃도어 브랜드'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV 디지털 인쇄 + 기계식 엠보싱 · 바닥면 로고에 신축성 PVC 잉크',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager 시리즈',
+        tagline: '바다거북 에디션',
+        desc: '바다의 위대한 여행자에 대한 헌사 — 딥 틸, 터콰이즈, 코랄 오렌지의 기하학적 바다거북 아트워크와 처음부터 끝까지 통일된 액세서리 키트.',
+        uses: ['투어링', '오션', '올라운드'],
+        for: ['투어링 브랜드', '아웃도어 브랜드'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: '멀티컬러 EVA 블록 피싱 + UV 인쇄 · 컬러 매칭 백팩, 펌프 및 리시',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze 시리즈',
+        tagline: '아일랜드 이스케이프 에디션',
+        desc: '섬 휴양지의 완전한 캔버스 — 미세 일러스트의 노즈에서 테일 쪽 추상 EVA 컬러 블로킹으로 이어지는 햇살, 코코넛 숲, 해변 풍경.',
+        uses: ['휴양', '라이프스타일', '해안'],
+        for: ['여행 브랜드', '리조트'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV 디지털 인쇄 + 다이컷 EVA 패치워크 · 일러스트 노즈 랜드스케이프',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race 시리즈',
+        tagline: '카본 하이브리드 레이스 에디션',
+        desc: '카본 하이브리드 구조와 공격적인 글라이드 로커를 갖춘 최상위 인플래터블 레이스 보드 — 강성과 속도가 결과를 좌우하는 경기 레이스, 스프린트 훈련, 테크니컬 코스를 위해 설계되었습니다.',
+        uses: ['레이싱', '속도', '훈련'],
+        for: ['레이스 팀', '코칭'],
+        specs: '카본 하이브리드 매트릭스 · 글라이드 로커 · 유선형 고속 프로파일',
+        artwork: '카본 하이브리드 인플래터블 구조 · 퍼포먼스 글라이드 로커',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: '피싱 SUP 시리즈',
+        tagline: '카타마란급 안정성 피싱 에디션',
+        desc: '뛰어난 2차 안정성을 위한 양쪽 공기 챔버(카타마란 방식)를 갖춘 피싱 전용 인플래터블 SUP — 로드 홀더 마운트, 데크 위 물고기 자, 보강된 유틸리티 선체를 갖추고 있습니다.',
+        uses: ['피싱', '안정성', '유틸리티'],
+        for: ['피싱 브랜드', '가이드'],
+        specs: '양쪽 공기 챔버 · 10–80 cm 물고기 자 · 로드 홀더 마운트',
+        artwork: '보강 유틸리티 선체 · 멀티포인트 메탈 D링',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP 시리즈',
+        tagline: '3-in-1 키즈 / 서프 / 바디보드',
+        desc: '키즈 SUP, 인플래터블 서프보드, 바디보드로 전환되는 초휴대형 하이브리드 보드 — 짧고 넓은 고안정성 프로파일과 펑크 방지 데크를 갖추고 있습니다.',
+        uses: ['키즈', '서프', '여행'],
+        for: ['키즈 브랜드', '리조트'],
+        specs: '하이브리드 SUP / 서프 / 바디보드 지오메트리 · 짧고 넓은 선체 · 펑크 방지 데크',
+        artwork: '다목적 하이브리드 지오메트리 · 고내구성 데크 소재',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — 다인승 팀 보드',
+        tagline: '6–8인승 팀 플랫폼',
+        desc: '6–8인승 대형 다인승 SUP: 16.4–17 ft 선체, 59–60인치 폭, 8인치 두께, 듀얼 밸브 주입, 8–12개 그랩 핸들과 4+1 핀 시스템.',
+        uses: ['그룹', '팀', '레저'],
+        for: ['리조트', '렌탈 함대'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: '듀얼 밸브 주입 · 8–12개 네오프렌 그랩 핸들 · 4+1 핀 시스템',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: '초와이드 120 cm 루어 피싱',
+        desc: '중앙 컷아웃 수납 공간과 수중 관찰 창을 갖춘 초와이드 120 cm 루어 피싱 보드 — 400 kg 적재력과 폰툰형 선체로 단단한 캐스팅과 좌식 낚시를 구현합니다.',
+        uses: ['피싱', '유틸리티', '안정성'],
+        for: ['피싱 브랜드', '앵글러'],
+        specs: '350 × 120 × 15 cm · 400 kg 적재 · 3핀 · 관찰 창',
+        artwork: '중앙 컷아웃 수납 공간 · 투명 수중 관찰 창 · 폰툰 선체',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -12070,6 +12662,31 @@ export const videoShowcase: Localized<{
         { t: '滑り止めデッキパッド' },
         { t: '金具とバンジーコード' },
         { t: '空気抜き・折りたたみ・梱包' },
+      ],
+    },
+  },
+  ko: {
+    launch: {
+      badge: '브랜드 론칭',
+      title: '자체 SUP 브랜드 론칭을 꿈꾸고 계신가요?',
+      sub: 'SUP 브랜드를 론칭하는 데 자체 공장은 필요 없습니다. 당사는 고객님의 라인 뒤에 있는 제조 파트너입니다: 사양, 엔지니어링, 샘플링, QC, 포장, 수출 준비 완료 생산 — 모두 하나의 계약과 하나의 책임 팀 아래에서 이루어집니다.',
+      points: [
+        { t: '콘셉트부터 생산까지 풀 OEM/ODM', d: '커스텀 보드 그래픽, 로고 적용, 데크패드, 커스텀 포장.' },
+        { t: '저MOQ 유연한 론칭', d: '소량 배치 지원으로 큰 자금을 묶어 두지 않고도 시장을 테스트할 수 있습니다.' },
+        { t: '완전한 액세서리 번들', d: '고성능 패들, 펌프, 리시, 트래블 백을 바로 준비해 드립니다.' },
+        { t: '엔터프라이즈급 품질 및 인증', d: '엄격한 QA/QC 프로토콜, 내압 시험, 글로벌 수출 컴플라이언스.' },
+      ],
+    },
+    process: {
+      badge: '공장 내부',
+      title: '인플래터블 SUP는 이렇게 탄생합니다',
+      sub: '부드러운 보드가 어떻게 바위처럼 단단해지는지 궁금하신 적 있으신가요? 당사 공장에서의 5단계입니다.',
+      points: [
+        { t: '정밀 재단 및 UV 인쇄' },
+        { t: '100% 기밀 열용접' },
+        { t: '미끄럼 방지 데크패드' },
+        { t: '하드웨어 및 번지 코드' },
+        { t: '공기 빼기, 접기 및 포장' },
       ],
     },
   },
@@ -12775,6 +13392,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: '承認済みサンプルが契約です。ロット内のすべてのボードはそれと照合して検査されます。',
   },
+  ko: {
+    kicker: 'SUP 제품 개발',
+    title: '브리프부터 배치까지 — 당사 공장 내에서 이루어지는 제품 개발',
+    sub: '요구사항 접수부터 완제품까지 — 모든 단계가 당사 자체 공장에서 이루어집니다.',
+    steps: [
+      {
+        title: '요구사항 접수',
+        body: '고객의 사양, 대상 시장, 컴플라이언스 요건, 예상 물량을 수집합니다. 모든 파일 교환 전에 NDA를 체결합니다.',
+      },
+      {
+        title: '엔지니어링 검토',
+        body: '보드 타입, 치수, 레이업, 재료, 하드웨어를 제조 가능성 관점에서 평가합니다. 비용 요인을 특정한 서면 리포트를 받으실 수 있습니다.',
+      },
+      {
+        title: '아트워크 프리프레스',
+        body: '고객의 브랜드 파일을 생산 가능한 인쇄 데이터로 변환합니다. 색상은 인쇄 전에 매칭 및 프루프합니다.',
+      },
+      {
+        title: '프로토타입',
+        body: '실물 프로토타입으로 셰이프, 강성, 무게, 마감을 확인합니다. 7–12일 이내에 출하됩니다.',
+      },
+      {
+        title: '샘플 승인',
+        body: '실물 샘플에 대해 서명으로 승인해 주셔야 합니다. 골든 샘플이 승인되어 배치 기준으로 아카이브될 때까지 어떤 것도 생산에 들어가지 않습니다.',
+      },
+      {
+        title: '배치 생산',
+        body: '위에 설명된 QC 공정에 따라 당사 자체 공장에서 제조되며, 재료 로트 수준까지 배치 추적성이 유지됩니다.',
+      },
+      {
+        title: '수출 준비 납품',
+        body: '진공 포장, 박스 포장, 서류 구비를 거쳐 수출 준비 완료 상태로 인도됩니다.',
+      },
+    ],
+    note: '승인된 샘플이 계약입니다. 배치의 모든 보드는 이를 기준으로 검사됩니다.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -13117,6 +13770,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'フィッシング', desc: 'ロッドホルダーとユーティリティハルを備えた安定したプラットフォーム。', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'キッズSUP', desc: '子供向けに設計された、より小さく軽量なボード。', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: '複数人乗り', desc: '6〜8人乗りの大型チームボード。', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  ko: {
+    kicker: '당사의 보드',
+    title: '제품 콘셉트에서 양산 가능한 SUP까지',
+    sub: '모든 보드 카테고리는 제조 플랫폼입니다 — 시작점을 선택하시면 셰이프, 그래픽, 사양을 고객의 제품에 맞춰 커스터마이징해 드립니다.',
+    viewLabel: '보기',
+    items: [
+      { id: 'all-around', label: '올라운드', desc: '모든 스킬 수준의 패들러를 위한 다용도 SUP 보드.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: '투어링 SUP', desc: '탐험과 어드벤처를 위한 장거리 보드.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: '레이스', desc: '레이싱과 스포츠 패들링을 위한 고성능 보드.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: '화이트워터', desc: '강 급류와 라이프스타일 용도로 설계된 견고한 보드.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: '요가', desc: '요가와 피트니스를 위해 설계된 넓은 데크.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: '서프', desc: '파도를 잡고 서핑하기 위한 기동성 좋은 보드.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: '피싱', desc: '로드 홀더와 실용형 선체를 갖춘 안정적인 플랫폼.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: '주니어 SUP', desc: '어린이를 위해 설계된 더 작고 가벼운 보드.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: '다인승', desc: '6–8인 승선용 대형 팀 보드.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -13804,6 +14474,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '제품 플랫폼',
+    title: '베이스 플랫폼',
+    sub: '카탈로그 제품이 아닌 베이스 플랫폼입니다. 모든 치수, 레이업, 그래픽은 프로젝트별로 사양이 확정됩니다.',
+    items: [
+      {
+        title: '올라운드',
+        body: '리테일 라인, 렌탈 함대, 아웃도어 프로그램을 위한 클래식 레저 플랫폼.',
+        uses: ['리테일 라인', '렌탈 함대', '아웃도어 프로그램'],
+        cta: '이 플랫폼 요청',
+        href: '/contact',
+      },
+      {
+        title: '투어링',
+        body: '장거리, 직진성, 익스페디션 사용을 위해 설계된 더 긴 워터라인.',
+        uses: ['장거리', '직진성', '익스페디션'],
+        cta: '이 플랫폼 요청',
+        href: '/contact',
+      },
+      {
+        title: '레이스',
+        body: '클럽, 이벤트, 경기 팀을 위한 고성능 셰이프.',
+        uses: ['클럽', '이벤트', '경기 팀'],
+        cta: '이 플랫폼 요청',
+        href: '/contact',
+      },
+      {
+        title: '다용도',
+        body: '학교, 렌탈 사업자, 기관 구매자를 위한 오랜 반복 사용에 견디는 내구성 높은 보드.',
+        uses: ['학교', '렌탈 사업', '기관 구매자'],
+        cta: '이 플랫폼 요청',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -14356,6 +15061,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '생산 프로젝트',
+    title: '최근 생산 실적',
+    sub: '당사 공장에서 납품된 제조 프로젝트 — 바이어가 실제로 묻는 숫자와 함께 소개합니다.',
+    projects: [
+      {
+        tag: '배치 추적성',
+        title: '출하 승인 및 추적성 인도',
+        body: '모든 배치는 품질 인도 서류와 함께 출하됩니다 — 검사 기록, 보드별 시리얼 번호, 서명된 출하 승인 인도서가 포함되며 10년간 ERP 추적성 하에 보관됩니다. 사진은 공장의 실제 출하 승인·추적성 인도 기록입니다.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: '클럽 팀',
+        title: '클럽 팀 보드 — 레이스 플랫폼',
+        body: '샘플 단계에서 사양 조정과 클럽 그래픽을 확정한 레이스 플랫폼입니다. 금형은 두 시즌에 걸쳐 재사용되어 확장 재주문이 기존 함대와 정확히 일치했습니다.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: '브랜드 라인 확장',
+        title: '브랜드 라인 확장 — 인플래터블 SUP',
+        body: '기존 워터스포츠 브랜드가 인플래터블 SUP 라인을 추가한 사례입니다: 엔지니어링 검토, 커스텀 금형, 3가지 사이즈, 그리고 확대 생산 전 아트워크 일치 확인과 기밀성 검증을 거친 첫 생산 50대 — 디자인과 금형은 브랜드가 소유합니다.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -14788,6 +15521,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'インフレータブルSUPのCE認証',
         body: 'CEが実際にカバーする範囲、要求すべき5つの文書、そして認証書にお客様のモデル名が記載されているかを確認する方法。',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  ko: {
+    kicker: '구매자 가이드',
+    title: '제조 가이드',
+    sub: '모든 SUP 브랜드가 주문 전에 묻는 질문 — 알기 쉬운 언어로, 당사의 실제 조건과 함께 답변합니다.',
+    guides: [
+      {
+        title: '프라이빗 레이블: 완전한 단계별 가이드',
+        body: '공장 선택부터 생산까지 — 신규 브랜드를 위한 완전한 6단계 여정.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ 및 가격',
+        body: '샘플 1–2대부터 90–100+대 양산까지의 MOQ 단계, 6가지 비용 요인, 그리고 품질을 낮추지 않고 비용을 줄이는 5가지 방법.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: '인플래터블 SUP의 CE 인증',
+        body: 'CE가 실제로 커버하는 범위, 요구해야 할 5가지 문서, 인증서에 고객 모델명이 기재되어 있는지 확인하는 방법.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -15496,6 +16251,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'インフレータブルSUPのCE認証',
         body: 'CEが実際にカバーする範囲、要求すべき5つの文書、そして認証書にお客様のモデル名が記載されているかを確認する方法。',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  ko: {
+    kicker: '제조 가이드',
+    title: '공장에서 완제품까지',
+    sub: '완전한 소싱 라이브러리 — 커스텀 SUP 프로젝트의 모든 단계를 당사의 실제 리드타임, 조건, 문서와 함께 안내합니다.',
+    guides: [
+      {
+        title: 'SUP OEM 제조업체 선택 방법',
+        body: '진짜 공장과 무역회사를 가려내는 감사 질문: 인증, QC, 샘플, 소유권.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'SUP 제품 개발 타임라인',
+        body: '샘플 7–12일, 생산 25–35일, 금형 추가 15–20일 — 단계별 전체 일정.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: '주문 전 준비할 정보',
+        body: '공장이 첫 회신에서 정확한 견적을 낼 수 있게 하는 5가지 세부 사항 — 그리고 사양 재작업을 피하는 방법.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: '프라이빗 레이블: 완전한 단계별 가이드',
+        body: '공장 선택부터 생산까지 — 신규 브랜드를 위한 완전한 6단계 여정.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ 및 가격',
+        body: '샘플 1–2대부터 90–100+대 양산까지의 MOQ 단계, 6가지 비용 요인, 그리고 품질을 낮추지 않고 비용을 줄이는 5가지 방법.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: '인플래터블 SUP의 CE 인증',
+        body: 'CE가 실제로 커버하는 범위, 요구해야 할 5가지 문서, 인증서에 고객 모델명이 기재되어 있는지 확인하는 방법.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -16790,6 +17582,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  ko: {
+    kicker: 'FAQ',
+    title: '제조 FAQ',
+    sub: '바이어가 주문 전에 묻는 질문 — 당사의 실제 조건으로 답변합니다.',
+    items: [
+      {
+        q: 'iSupfactory는 무엇을 제조하나요?',
+        a: 'iSupfactory는 글로벌 브랜드와 기업을 위한 커스터마이징된 인플래터블 SUP 보드 및 관련 워터스포츠 제품을 전문으로 하는 프로페셔널 SUP 제조 공장입니다 — 엔지니어링, 샘플링, 생산이 모두 중국 칭다오의 자체 12,500 m² 공장에서 이루어집니다.',
+      },
+      {
+        q: 'OEM과 ODM의 차이는 무엇인가요?',
+        a: `OEM: 승인된 사양에 따라 제조합니다 — 고객의 도면, 치수, 재료, 포장대로 생산하며 디자인과 지식재산권은 고객의 소유입니다. ODM: 당사 엔지니어링 팀이 고객의 브리프 — 시장 콘셉트, 성능 목표 또는 검증된 플랫폼의 변형 — 를 바탕으로 보드를 개발하며 생산 전에 고객이 승인합니다. 프라이빗 레이블은 구조 변경 없이 기존 검증된 플랫폼에 고객 브랜드를 적용하는 방식입니다. OEM과 ODM 경로는 모두 동일한 공장, QC 시스템, 수출 팀을 거칩니다. 브랜드 보드로 가는 가장 빠른 경로는 ODM으로, ${FACTS_LOCALE.ko.moq.standardRun}부터 시작하며 샘플은 ${FACTS_LOCALE.ko.sampleTime} 소요됩니다.`,
+      },
+      {
+        q: '최소 주문 수량(MOQ)은 얼마인가요?',
+        a: `공동 브랜딩 소량은 5–10대부터, 파일럿 배치는 20–50대부터 시작합니다. 표준 양산은 ${FACTS_LOCALE.ko.moq.standardRun}부터 시작합니다. 커스텀 금형 셰이프는 복잡도에 따라 해당 물량 등급으로 생산됩니다.`,
+      },
+      {
+        q: '생산은 얼마나 걸리나요?',
+        a: '확정 PO 및 계약금 후 25–35일입니다. 커스텀 금형은 금형 개발에 15–20일이 추가됩니다. 시즌 급한 주문에는 단축 생산도 가능합니다.',
+      },
+      {
+        q: '샘플은 얼마나 빨리 받을 수 있나요?',
+        a: '프로토타입 샘플은 일반적으로 아트워크 및 사양 승인 후 7–12일 이내에 출하됩니다.',
+      },
+      {
+        q: '어떤 인증을 보유하고 있나요?',
+        a: '품질 경영에 대한 ISO 9001, EU 시장 대상 모델에 대한 CE 인증(범위는 프로젝트별로 확인), 요청 시 감사 리포트 제공이 가능한 유효한 BSCI 사회적 컴플라이언스 인증을 보유하고 있습니다. REACH 및 RoHS 문서는 모든 주문과 함께 제공됩니다.',
+      },
+      {
+        q: '수출 서류도 처리해 주시나요?',
+        a: '네. 수출 서류와 수출 등급 포장은 사내에서 처리하며, EU, 미국, 호주, 아시아를 포함한 50개국 이상의 브랜드에 공급하고 있습니다.',
+      },
+      {
+        q: '저희 디자인이 다른 고객에게 공개되나요?',
+        a: '아니요. 아트워크, 금형, 사양 파일은 고객의 재산으로 남습니다. 모든 파일 교환 전에 NDA를 체결하며, 고객의 금형이나 디자인을 재사용하거나 재판매하지 않습니다.',
+      },
+      {
+        q: '자체 SUP 브랜드를 판매하나요?',
+        a: '아니요. 당사는 고객 브랜드 전용으로만 제조합니다. 최종 소비자에게 판매하지 않으며, 어떤 시장에서도 고객과 경쟁하지 않습니다.',
+      },
+      {
+        q: '이미 판매 중인 보드와 동일하게 만들 수 있나요?',
+        a: '네. 실물 샘플이나 전체 사양을 보내주시면 엔지니어링 팀이 재료, 레이업, 공차, 비용 요인을 담은 제조 가능성 리포트를 회신드립니다.',
+      },
+      {
+        q: '저희 로고가 들어간 SUP 보드를 제조할 수 있나요?',
+        a: '네. 커스텀 브랜딩 — 로고, 색상, 그래픽, 표면 아트워크 — 는 합의된 사양에 따라 제품 디자인과 생산에 반영됩니다. 모든 브랜드 및 아트워크 파일은 고객의 소유입니다.',
+      },
+      {
+        q: '완전히 새로운 SUP 제품을 개발할 수 있나요?',
+        a: '네. 커스텀 제품 개발은 고객의 콘셉트, 스케치, 사양 또는 시장 요구사항에서 시작합니다. 사양 검토, 구조 엔지니어링, 프로토타입 샘플링, 승인을 거친 후 양산에 들어갑니다.',
+      },
+      {
+        q: '인플래터블 SUP 보드에는 어떤 재료를 사용하나요?',
+        a: `인플래터블 SUP는 드롭스티치 구조로 제작되며, 무게·강성·가격 목표에 맞춰 PVC 레이어와 밀도를 선택할 수 있습니다. 재료는 REACH/RoHS 요건을 충족하며 품질 인증(ISO 9001, CE, BSCI)을 보유하고 있습니다.`,
+      },
+      {
+        q: '신규 또는 스타트업 SUP 브랜드와도 작업하나요?',
+        a: `네. OEM/ODM 프로젝트는 고객의 제품 요구사항, 대상 시장, 물량에 따라 진행합니다 — 파일럿 생산은 20–50대부터, 표준 양산은 ${FACTS_LOCALE.ko.moq.standardRun}부터 시작합니다.`,
+      },
+      {
+        q: 'OEM SUP 문의 시 어떤 정보를 제공해야 하나요?',
+        a: '가장 유용한 정보는 제품 유형, 대상 시장, 보드 사이즈 또는 사양, 희망 구조, 브랜딩 요구사항, 예상 수량, 포장 요구사항, 목표 출시 일정입니다. 당사 팀은 1영업일 이내에 엔지니어링 평가와 견적을 회신드립니다.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -17230,6 +18089,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  ko: {
+    kicker: faq.ko.kicker,
+    title: faq.ko.title,
+    sub: faq.ko.sub,
+    items: [
+      {
+        q: 'iSupfactory는 어떤 회사인가요?',
+        a: 'iSupfactory는 중국 칭다오의 SUP OEM·ODM 제조업체로, 브랜드, 유통사, 아웃도어 기업을 위해 제품 개발, 프로토타이핑, 제조, 품질 관리, 수출 생산을 제공합니다.',
+      },
+      {
+        q: 'iSupfactory는 OEM 제조업체인가요?',
+        a: '그렇습니다. iSupfactory는 고객이 승인한 사양 — 치수, 재료, 구조, 아트워크, 액세서리, 포장 — 에 따라 인플래터블 SUP를 제조합니다. 브리프를 바탕으로 SUP를 개발하려는 브랜드를 위한 ODM 제품 개발도 제공합니다.',
+      },
+      faq.ko.items[1],
+      faq.ko.items[2],
+      faq.ko.items[3],
+      faq.ko.items[5],
+      {
+        q: '구매자가 공장을 감사하거나 제3자 검사를 이용할 수 있나요?',
+        a: '그렇습니다. 바이어 감사를 환영하며 SGS, TÜV, BV, Intertek과 정기적으로 협업하고 있습니다. 제3자 검사는 생산의 어느 단계에서든 — 입고 재료, 공정 중 또는 최종 검사 — 수행할 수 있으며, 검사 리포트는 요청 시 제공합니다.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -17355,6 +18237,12 @@ export const cta: Localized<CtaContent> = {
     body: '完成した製品仕様をお持ちの場合も、まだコンセプトの検討段階の場合も、当社チームが次のステップの評価をサポートします。作りたいものをお聞かせください — ご要望をレビューし、コンセプトから生産までの最も実践的な道筋をご提案します。',
     button: 'SUPプロジェクトを開始',
     note: '1営業日以内にご回答 · ファイル交換前はご要望に応じてNDA · info@isupfactory.com · +86-13305324192',
+  },
+  ko: {
+    title: 'SUP 제품을 개발할 준비가 되셨나요?',
+    body: '이미 완성된 제품 사양이 있거나 아직 콘셉트를 개발 중이신 경우에도 당사 팀이 다음 단계를 평가하도록 도와드립니다. 만들고 싶은 제품을 알려주세요 — 요구사항을 검토하고 콘셉트에서 생산까지 가장 실용적인 경로를 논의하겠습니다.',
+    button: 'SUP 프로젝트 시작',
+    note: '1영업일 이내 회신 · 파일 교환 전 요청 시 NDA · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -17962,6 +18850,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  ko: {
+    kicker: '당사의 역할',
+    title: 'SUP 공장 그 이상',
+    sub: '많은 제조업체가 표준 패들보드를 생산할 수 있습니다. 당사의 역할은 다릅니다. iSupfactory는 커스텀 SUP 제품 개발·제조 파트너로서, 기업이 초기 아이디어에서 생산 준비된 제품으로 나아가도록 돕습니다.',
+    cards: [
+      {
+        title: '제품 개발',
+        body: '고객의 콘셉트, 스케치, 사양 또는 시장 요구사항을 제조 가능한 SUP 제품으로 전환합니다.',
+      },
+      {
+        title: '커스텀 제조',
+        body: '고객의 요구사항에 따라 제품 구조, 치수, 그래픽, 색상, 액세서리, 포장을 커스터마이징합니다.',
+      },
+      {
+        title: '프로토타입 개발',
+        body: '샘플 개발과 시험을 통해 양산을 확정하기 전에 제품을 평가합니다.',
+      },
+      {
+        title: '생산 지원',
+        body: '디자인이 승인되면 프로토타입에서 반복 가능한 양산으로의 전환을 관리합니다.',
+      },
+      {
+        title: '품질 관리',
+        body: '생산 전반에 걸친 품질 검사를 통해 완제품이 합의된 사양에 부합하도록 보장합니다.',
+      },
+      {
+        title: '글로벌 공급',
+        body: '포장 및 수출 문서 지원으로 소싱 프로세스를 간소화합니다.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -18290,6 +19209,23 @@ export const boundary: Localized<BoundaryContent> = {
       { ours: '認証書類と輸出等級の包装', theirs: 'エンドユーザーとの関係とアフターセールス' },
     ],
     footer: 'お客様のアートワーク、金型、仕様ファイルはお客様の財産であり、再利用・転売・他の顧客への開示は一切行いません。',
+  },
+  ko: {
+    kicker: '당사는 누구인가',
+    title: '무역 플랫폼이 아닌 SUP 공장이 직접 만듭니다',
+    sub: '당사는 마켓플레이스가 아닌 제조 파트너입니다. 당사의 역할은 고객이 아이디어, 디자인, 제품 요구사항을 제조 가능한 SUP 제품으로 전환하도록 돕는 것입니다. 브랜드는 고객의 것입니다. 시장은 고객이 통제합니다. 당사는 생산 실행을 지원합니다.',
+    oursTitle: '당사가 담당',
+    theirsTitle: '고객이 보유',
+    rows: [
+      { ours: '사양 검토 및 제조 가능성 평가', theirs: '브랜드명, 아이덴티티 및 포지셔닝' },
+      { ours: '구조 엔지니어링, 재료 선정, 금형 개발', theirs: '가격, 채널 및 판매' },
+      { ours: '고객의 브랜드 파일을 활용한 데크 아트워크 사전 처리 및 인쇄 생산', theirs: '모든 브랜드 및 아트워크 파일의 소유권' },
+      { ours: '프로토타이핑, 샘플링 및 샘플 승인 문서화', theirs: '모든 샘플에 대한 최종 승인' },
+      { ours: '배치 생산, 공정 중 QC 및 최종 검사', theirs: '고객의 시장, 고객, 데이터' },
+      { ours: '인증 문서화 및 수출 등급 포장', theirs: '최종 소비자 관계 및 사후 판매' },
+    ],
+    footer:
+      '고객의 아트워크, 금형, 사양 파일은 고객의 재산으로 남으며, 절대 재사용, 재판매 또는 다른 고객에게 공개되지 않습니다.',
   },
 }
 
@@ -19100,6 +20036,42 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  ko: {
+    kicker: '회사 소개',
+    title: 'iSupfactory 소개',
+    sub: '고객의 커스텀 SUP 제조 파트너',
+    story: [
+      '당사는 전 세계 브랜드, 유통사, 소싱 팀을 위해 오랫동안 보드를 제작해 온 인플래터블 SUP OEM/ODM 공장입니다. 그 과정에서 항상 같은 유형의 고객을 만났습니다 — 명확한 제품 비전은 있지만 이를 실현할 자체 공장이 없는 브랜드와 바이어입니다.',
+      '그래서 당사는 그러한 고객을 중심으로 iSupfactory를 만들었습니다. 5–10대 공동 브랜딩 런부터 시작되는 단계별 최소 주문 수량, 완전한 엔지니어링 및 디자인 지원, 그리고 첫 주문도 백 번째 주문만큼 진지하게 대하는 제조 팀. 브랜드는 고객이 가져오시고, 공장은 당사가 운영합니다.',
+    ],
+    values: [
+      { title: '품질 우선', body: '모든 보드는 다중 검사 품질 관리를 통과합니다 — 재료, 용접, 인쇄, 조립, 포장이 생산의 모든 단계에서 검사됩니다.' },
+      { title: '중개업체가 아닌 제조업체', body: '디자인, 금형 엔지니어링, 프로토타입, 생산, 시험이 모두 한 지붕 아래에서 이루어집니다 — 고객과 공장 사이에 무역 중개 단계가 없습니다.' },
+      { title: '설계 기반 유연성', body: '단계별 MOQ, 모듈형 옵션, 정직한 리드타임으로 브랜드는 트라이얼 주문에서 볼륨 생산까지 성장할 수 있습니다.' },
+    ],
+    capabilities: ['OEM / ODM / 프라이빗 레이블', '커스텀 금형', '샘플 서비스', '디자인 및 아트워크', '다중 검사 QC', '수출 문서'],
+    stats: [
+      { value: '90–100+대', label: '표준 물량 MOQ(승인된 구성당)' },
+      { value: '7–12일', label: '샘플 리드타임' },
+      { value: '25–35일', label: '생산 리드타임' },
+      { value: '20–50대', label: '파일럿 주문 MOQ' },
+    ],
+    strength: [
+      { title: '제품 개발', body: '콘셉트 스케치에서 생산 도면까지 — 당사 엔지니어가 셰이프, 로커, 두께, 드롭스티치 구조를 다듬어 목표 성능과 가격을 달성합니다.' },
+      { title: 'OEM 제조', body: '고객의 정확한 사양대로 제작합니다: 재료, 색상, 로고 위치, 액세서리, 포장을 승인된 구성당 90–100+대 표준 물량 배치로 생산합니다.' },
+      { title: 'ODM 솔루션', body: '당사가 검증한 자체 플랫폼 — 올라운드, 투어링, 레이스, 요가 등 — 에서 시작해 브랜딩, 그래픽, 트림을 커스터마이징하여 빠르고 저위험으로 론칭하세요.' },
+      { title: '엔지니어링 지원', body: '금형 엔지니어링, 프로토타이핑, 샘플 반복 개선을 한 지붕 아래에서 제공하며, 양산 전 모든 마일스톤에서 비주얼 프루프와 아트워크 승인을 진행합니다.' },
+      { title: '품질 경영', body: '재료, 용접, 인쇄, 조립, 포장에 걸친 다중 검사 QC에 더해, 제3자로 예약할 수 있는 샘플 및 선적 전 검사도 제공합니다.' },
+      { title: '글로벌 납품', body: '50개 이상 시장의 브랜드를 위한 수출 문서, 수출 등급 포장, 자체 문서 지원을 제공합니다.' },
+    ],
+    partnering: {
+      title: '글로벌 기업과의 파트너십',
+      body: [
+        'iSupfactory는 신뢰할 수 있는 인플래터블 패들보드 공장이 필요한 SUP 브랜드, 유통사, 리조트, 학교, 아웃도어 기업과 협업합니다 — 첫 트라이얼 주문부터 컨테이너 규모 프로그램까지.',
+        '대상 시장과 목표 가격을 알려주시면 고객의 비즈니스 모델에 맞는 사양 시트, MOQ, 리드타임으로 회신드립니다.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -19461,6 +20433,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: '貴社ブランド',
     cta: 'デザインを作成',
   },
+  ko: {
+    kicker: 'SUP 디자인',
+    title: '생산 전에 SUP 콘셉트를 시각화하세요',
+    sub: '고객의 브랜드가 실제 보드에서 어떻게 보일지 미리 확인하세요 — 색상을 선택하고 목업이 실시간으로 업데이트되는 것을 지켜본 후, 전체 디자인을 위해 로고를 보내주세요.',
+    status: '인터랙티브 미리보기',
+    statusBody: '지금 팔레트를 사용해 보신 후 아이디어를 보내주세요 — 당사 팀이 전체 디자인의 무료 목업을 만들어 드립니다.',
+    steps: [
+      { title: '보드 모델 선택', body: '올라운드 플랫폼부터 투어링, 요가 셰이프까지 — 각각 실제에 가까운 비율로 제공됩니다.' },
+      { title: '색상 선택', body: '브랜드 팔레트를 선택하면 보드가 즉시 바뀝니다.' },
+      { title: '로고 업로드', body: '데크에 로고와 아트워크를 배치하세요 — 크기와 위치를 조정할 수 있습니다.' },
+      { title: '목업 생성', body: '커스텀 SUP의 미리보기를 내보내 팀과 공유하세요.' },
+    ],
+    mockupLabel: '실시간 목업 미리보기',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: '단계',
+    boardLabel: '고객님의 브랜드',
+    cta: '디자인 만들기',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -19626,6 +20616,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'すべての製品をカスタマイズ可能',
     customBody: '既製品を出荷することはありません。すべてのボードを、各レイヤーにおける貴社の選択に沿って製造します。',
     customPoints: ['シェイプとサイズ', 'カラーとボード全体のグラフィック', 'ロゴとEVAパッドのデザイン', 'アクセサリーとパッケージング'],
+  },
+  ko: {
+    kicker: '제품 플랫폼',
+    title: '커스터마이징 가능한 SUP 플랫폼',
+    sub: '아래 각 모델은 제조 플랫폼입니다. 하나를 시작점으로 선택하시면 셰이프, 그래픽, 색상, 사양을 고객님의 제품에 맞게 조정합니다.',
+    customTitle: '모든 제품을 커스터마이징할 수 있습니다',
+    customBody: '기성품으로 출하되는 것은 없습니다. 모든 보드는 모든 레이어에서 고객님의 선택에 따라 제작됩니다.',
+    customPoints: ['셰이프 및 사이즈', '색상 및 전체 보드 그래픽', '로고 및 EVA 데크패드 디자인', '액세서리 및 포장'],
   },
 }
 
@@ -19853,6 +20851,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'リクエストを受け付けました',
     successBody: '営業チームが完全な製品カタログとMOQ一覧表を1営業日以内に{email}へお送りします。',
   },
+  ko: {
+    kicker: '제품 카탈로그',
+    title: '전체 카탈로그와 MOQ 표를 받아보세요',
+    body: '사양, 아트워크 옵션, MOQ 단계, 샘플 시기, 포장을 담은 10개 플랫폼 전체 — 영업팀이 1영업일 이내에 받은 편지함으로 보내드립니다.',
+    emailLabel: '업무 이메일',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: '카탈로그 요청하기',
+    secure: '스팸은 없습니다. 카탈로그와 프로젝트에 대한 답변만 보내드립니다.',
+    successTitle: '요청이 접수되었습니다',
+    successBody: '영업팀이 1영업일 이내에 전체 제품 카탈로그와 MOQ 표를 {email}(으)로 보내드립니다.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -19979,6 +20988,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'SUP製品がどのように生まれるかをご紹介 — お客様の要件から完成ボードまで。',
     note: '貴社のプロジェクトをここに掲載しませんか？まずはご相談いただき、一緒にデザインしましょう。',
   },
+  ko: {
+    kicker: '커스텀 SUP 프로젝트',
+    title: '커스텀 SUP 프로젝트',
+    sub: '고객 요구사항에서 완성된 보드까지 — SUP 제품이 탄생하는 과정을 소개합니다.',
+    note: '고객님의 프로젝트를 이곳에 게시하고 싶으신가요? 문의를 시작하여 함께 디자인해 보세요.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -20084,6 +21099,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'お客様のニーズ',
     title: '貴社のビジネスのためのカスタムSUPソリューション',
     sub: '組織向けのブランドボードでも、ビジネス向けのカスタムSUP製品でも、要件を完成品に変えるお手伝いをします。',
+  },
+  ko: {
+    kicker: '고객 니즈',
+    title: '고객님의 비즈니스를 위한 커스텀 SUP 솔루션',
+    sub: '조직을 위한 브랜드 보드가 필요하시든, 비즈니스를 위한 커스터마이징된 SUP 제품이 필요하시든, 요구사항을 완제품으로 실현하도록 돕습니다.',
   },
 }
 
@@ -20231,6 +21251,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: '要件ヒアリング、エンジニアリングレビュー、サンプル製作、生産、輸出 — すべての工程を当社工場内で完結します。',
     consultTitle: '仕様レビューから始めましょう',
     consultBody: '仕様書・リファレンスボード・図面をお送りください。製造可能性の評価と見積りをご返送します — 義務は一切発生しません。',
+  },
+  ko: {
+    kicker: '개발 프로세스',
+    title: '사양서에서 완제품까지',
+    sub: '요구사항 접수, 엔지니어링 검토, 샘플링, 생산, 수출 — 모든 단계가 당사 자체 공장에서 이루어집니다.',
+    consultTitle: '사양 검토부터 시작하세요',
+    consultBody: '사양서, 참고 보드 또는 도면을 보내주시면 제조 가능성 평가와 견적을 회신해 드립니다 — 약속은 필요 없습니다.',
   },
 }
 
@@ -20647,6 +21674,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Medusa Glowシリーズ（クラゲエディション）',
         sku: 'SUP-MG11',
         body: '鮮やかなクラゲ・ヒトデ・サンゴ礁を、色あせしないEVAブロックの組み合わせで清涼感のあるミントグリーンに表現。11 ftのオールラウンド船体で、トロピカルや沿岸のアドベンチャーに最適です。',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  ko: {
+    kicker: '시그니처 시리즈',
+    title: '테마 에디션 보드',
+    sub: '프라이빗 레이블을 위한 바다에서 영감을 받은 테마 에디션 — UV 디지털 인쇄와 기계식 엠보싱이 적용된 바로 사용 가능한 디자인입니다.',
+    items: [
+      {
+        title: 'Leviathan Wake 시리즈(고래 에디션)',
+        sku: 'SUP-LW11',
+        body: '기하학 패턴과 트라이벌 패턴으로 표현된 웅장한 청고래 토템에 미니멀한 흑백 물결 라인을 조합했습니다. 호수, 강, 연안 수역을 위한 11 ft 올라운드 선체입니다.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Medusa Glow 시리즈(해파리 에디션)',
+        sku: 'SUP-MG11',
+        body: '생생한 해파리, 불가사리, 산호초를 변색되지 않는 EVA 블록 조합으로 상쾌한 민트 그린에 담았습니다. 열대 및 연안 어드벤처를 위한 11 ft 올라운드 선체입니다.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

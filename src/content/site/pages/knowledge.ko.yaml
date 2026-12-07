@@ -1,0 +1,111 @@
+meta:
+  title: '지식 — 인플래터블 SUP & OEM 가이드 | {SITE}'
+  description: 'Vatrad 지식 베이스: 인플래터블 SUP, 패들보드 재료, 보드 선정, 브랜드와 전문가를 위한 업계 인사이트에 관한 가이드.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: '지식 센터'
+  title: 'SUP 지식 센터'
+  subtitle: |
+    인플래터블 SUP 기술, 수상 안전, 보드 엔지니어링,
+    어드벤처 기획을 다루는 체계적인 지식 베이스.
+  taglineSection: '탐색하고, 배우고, 자신 있게 나아가세요.'
+
+clusters:
+  tagline: '지식 클러스터'
+  title: '주제별 탐색'
+  subtitle: '모든 Vatrad 제품 뒤에 있는 기술, 안전, 스킬에 대한 심층 분석.'
+  items:
+    - title: 'SUP 구매 가이드'
+      description: '첫 보드 선택부터 고급 투어링 기법까지 —스탠업 패들보딩에 관한 모든 것.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - '첫 인플래터블 SUP 선택 방법'
+        - 'SUP 사이즈 및 하중 용량 가이드'
+        - '초보자, 투어링, 요가, 레이싱에 가장 좋은 SUP'
+        - '피해야 할 흔한 SUP 구매 실수'
+        - '인플래터블 vs 하드 보드 비교'
+    - title: 'SUP 엔지니어링 & 기술'
+      description: '인플래터블 SUP 보드에 관한 기술 가이드 —재료, 구조 방식, 제조 공정.'
+      icon: 'tabler:microscope'
+      topics:
+        - '드롭스티치 기술 심층 분석'
+        - '밀리터리급 PVC 사양'
+        - '퓨전 라미네이션 vs 접착 접합'
+        - 'EVA 폼 기술 및 아트워크 방식'
+        - 'SUP 밸브 유형 및 핀 시스템'
+    - title: 'SUP 안전 & 관리'
+      description: '모든 패들러를 위한 필수 안전 지식 —PFD 선정부터 날씨 판독, 보드 관리 및 수리까지.'
+      icon: 'tabler:shield'
+      topics:
+        - 'SUP 안전 체크리스트 및 PFD 요건'
+        - '원격 수역을 위한 멀티챔버 안전'
+        - 'SUP 가압 PSI 가이드'
+        - '보드 보관 및 겨울철 관리'
+        - '인플래터블 수리 기법'
+    - title: 'SUP 스킬 & 기법'
+      description: '모든 수준을 위한 패들링 기법, 투어링 스킬, 피트니스 훈련.'
+      icon: 'tabler:sailboat'
+      topics:
+        - '초보자 패들링 기법'
+        - '중급자 스트로크 마스터리'
+        - '투어링 및 원정 기획'
+        - 'SUP 피트니스 및 레이싱 훈련'
+        - '화이트워터 및 리버 러닝 스킬'
+    - title: 'SUP 라이프스타일 & 특수 활용'
+      description: '전문 SUP 활동 —요가, 피싱, 반려견, 가족, 여행 팁.'
+      icon: 'tabler:heart'
+      topics:
+        - '수상 SUP 요가 및 명상'
+        - '인플래터블 SUP 피싱'
+        - '반려견 및 아이와 함께하는 패들보딩'
+        - '항공 및 자동차로 SUP 여행하기'
+        - 'SUP 액세서리 및 필수 장비'
+    - title: 'SUP 비교 & 참고자료'
+      description: '합리적인 결정을 돕는 나란히 비교.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP vs 카약 —무엇이 맞을까요?'
+        - 'PVC vs 하팔론 재료 비교'
+        - '단일 챔버 vs 멀티챔버 안전성'
+        - 'SUP 보드 재료 설명'
+        - 'UV 인쇄 vs EVA 블록 아트워크'
+
+featured_guides:
+  tagline: '추천 가이드'
+  title: '가장 인기 있는 지식 리소스'
+  items:
+    - title: 'SUP 기초'
+      href: '/knowledge'
+    - title: '인플래터블 vs 하드 보드'
+      href: '/inflatable-vs-hardboard'
+    - title: '수상 안전 가이드'
+      href: '/guides/safety-tips'
+    - title: '재료 참고자료'
+      href: '/knowledge'
+    - title: 'SUP 구매 가이드'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'SUP 사이즈 가이드'
+      href: '/size-guide'
+    - title: 'SUP 기술 센터'
+      href: '/technology'
+    - title: 'SUP 관리'
+      href: '/knowledge'
+    - title: '투어링 가이드'
+      href: '/products/touring'
+    - title: '패들 기법'
+      href: '/knowledge'
+
+cta:
+  title: '탐색 시작'
+  subtitle: '지식 베이스를 살펴보고 다음 수상 어드벤처에 필요한 정보를 얻으세요.'
+  actions:
+    - variant: primary
+      text: '전체 가이드 탐색'
+      href: '/knowledge'
+    - text: '지식 그래프 탐색'
+      href: '/knowledge'

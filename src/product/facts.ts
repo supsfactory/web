@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -426,6 +426,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · 24時間保持',
     pressureReject: '>0.50 PSI/24h の圧力低下（自動不合格）',
+  },
+  ko: {
+    moq: {
+      existingPlatform: '5–10대 (기존 형태에 로고만 적용, 동일 소재 롤)',
+      trialStandard: '20–50대 (커스텀 그래픽 또는 경미한 사양 변경, 동일 소재 롤)',
+      standardRun: '승인된 구성당 90–100+대 (소재 롤 및 포장 요건에 따라)',
+      customMould: '90–100+대 (새로운 형태에는 전용 금형 필요, 금형 제작 시 15–20일 추가)',
+    },
+    leadTime: '25–35일',
+    leadTimeDetail: '확정 PO 및 계약금 기준 25–35일, 커스텀 금형 개발 시 금형 제작에 15–20일 추가.',
+    sampleTime: '7–12일',
+    annualCapacity: '120,000+대',
+    ndaWindow: '4영업시간',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · 24시간 유지',
+    pressureReject: '>0.50 PSI/24h 압력 강하 (자동 불합격)',
   },
 }
 

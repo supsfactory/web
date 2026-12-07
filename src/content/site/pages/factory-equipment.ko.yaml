@@ -1,0 +1,93 @@
+meta:
+  title: '공장 설비 — 절단, 용접 및 인쇄'
+  description: '산업용 등급의 Vatrad 제조 설비: 인플래터블 SUP 보드를 위한 PVC 절단, 고주파 용접, 디지털 인쇄, 조립 및 시험.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: 설비
+  title: 제조 설비 및 기계
+  subtitle: 절단, 용접, 인쇄, 조립 전반의 산업용 등급 설비
+  back_label: 공장으로 돌아가기
+  back_link: /factory
+
+answer:
+  label: '명확한 답변'
+  text: '당사의 12,500 m² 공장은 CNC 제어 자동 절단(정밀도 0.1 mm, 폐율 5% 미만), 200–600 °C 열풍 밀봉 및 주 접합부용 15 kW 고주파 유전 용접, 최대 14 ft 드롭스티치 코어 라미네이션 프레스, 그리고 모든 챔버를 내압 시험하고 ASTM D751 인장 검사 및 ISO 6185 접합부 박리 검증을 수행하는 QC 실험실을 운영합니다.'
+  verified: '2026년 9월'
+
+categories:
+  - title: 절단 및 재료 준비
+    items:
+      - name: PVC 자동 절단기
+        spec: CNC 제어, 6.5 m × 2.5 m, 정밀도 0.1 mm
+        desc: PVC, Hypalon 및 드롭스티치 원단용 컴퓨터 제어 자동 절단기. 네스팅 소프트웨어가 재료 활용도를 최적화하여 폐율을 5% 미만으로 낮춥니다.
+      - name: 원단 스프레더
+        spec: 최대 폭 3 m, 장력 제어 공급
+        desc: 절단 전 변형을 방지하기 위해 장력을 제어하며 원단을 단층 또는 다층으로 펼쳐줍니다.
+
+  - title: 튜브 용접 및 접합
+    items:
+      - name: 열 밀봉기
+        spec: 열풍 용접, 200–600 °C 가변, 0.5–5 m/min
+        desc: PVC 및 Hypalon 튜브 접합부를 접합·용접하는 열풍식 열 밀봉기. 튜브 챔버와 플로트 조인트의 가고정, 밀봉, 융착에 사용됩니다.
+      - name: 고주파(RF) 프레스
+        spec: 15 kW, 가압판 2000 × 600 mm
+        desc: 주 세로 접합부, 트랜섬-튜브 조인트 및 대형 챔버 제작용 고주파 용접 프레스.
+      - name: CNC 제어 고주파 용접기
+        spec: 8 kW, XY 테이블 2500 × 1200 mm
+        desc: 복잡한 형상의 곡선 접합부 용접, 로고 엠보싱 및 정밀 패치워크를 위한 프로그래밍 가능 용접기.
+
+  - title: SUP 보드 제조
+    items:
+      - name: 드롭스티치 코어 라미네이션 프레스
+        spec: 최대 14 ft LOA 보드 코어용 대형 프레스
+        desc: 드롭스티치 코어와 외부 PVC 라미네이트의 정밀 라미네이션. 각 레이어는 일관된 품질과 강도를 위해 가압 접합됩니다.
+      - name: CNC 라우터(5축)
+        spec: 3 m × 2 m × 1 m 작업 범위, 수냉식 스핀들
+        desc: 핀 박스, 핸들 컷아웃 및 커스텀 보드 부품의 가공.
+
+  - title: SUP 인쇄 및 데코레이션
+    items:
+      - name: 디지털 프린터
+        spec: 고해상도 잉크젯, 최대 2 m 인쇄 폭
+        desc: 풀컬러 SUP 데크 그래픽을 위한 원단 직접 디지털 인쇄. 내자외선 수성 잉크로 커스텀 패턴, 그라데이션 및 사진 품질 이미지를 인쇄합니다.
+      - name: 스크린 인쇄기
+        spec: 수동 및 반자동, 멀티컬러 겹맞춤
+        desc: SUP 보드 로고, 브랜드 마크 및 반복 패턴을 위한 스크린 인쇄. 선명한 색 채도의 내구성 있는 불투명 인쇄를 제공합니다.
+
+  - title: 조립 및 장착
+    items:
+      - name: 보드 조립 스테이션
+        spec: 모듈형 조절식, 멀티 스테이션 레이아웃
+        desc: SUP 보드에 핀 박스, 핸들, D링, 밸브 및 데크패드 조립.
+      - name: 밸브 설치 프레스
+        spec: 공압식, 압력 조절 가능
+        desc: Halkey-Roberts 및 Leafield 밸브의 정밀 설치 및 밀봉.
+      - name: 데크패드 라미네이터
+        spec: 3 m × 1.5 m, 온도 제어
+        desc: EVA 폼 데크패드를 SUP 보드 상면에 일관된 접합 강도로 열 라미네이션.
+
+  - title: 시험 및 품질 관리
+    items:
+      - name: 만능 인장 시험기
+        spec: 50 kN,  / ASTM D751
+        desc: 원단 배치의 파단 강도, 파단 신율 및 찢어짐 전파 시험.
+      - name: 기밀 유지 시험 장비
+        spec: 프로그래밍 가능, 30분 내압 유지
+        desc: 조립 전 모든 튜브 챔버에 대한 자동 내압 유지 시험.
+      - name: 접합부 박리 시험기
+        spec: 100 mm/min 모터 구동 180° 박리
+        desc: ISO 6185 기준 용접 및 접착 접합부 박리 강도 시험.
+      - name: 제논 아크 내후성 챔버
+        spec: 2000 h 노출
+        desc: 색 변화 및 강도 유지율에 대한 내자외선 시험.
+
+cta:
+  title: 공장 투어에 관심이 있으신가요?
+  desc: 당사는 칭다오 시설 방문을 환영합니다. 설비와 공정을 직접 확인해 보세요.
+  label: 방문 일정 잡기 →
+  link: /contact

@@ -1,0 +1,113 @@
+meta:
+  title: 'OEM 제조 보증 & 제품 품질 보증 | {SITE}'
+  description: 'iSupfactory가 제조한 인플래터블 SUP 및 해양 제품에 대한 OEM 제조 보증 약관: 보장 결함, 기간, 문서화된 배치 기록 및 청구 처리 방식.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'OEM 보증'
+headline: 'OEM 제조 보증 & 제품 품질 보증'
+subtitle: '당사가 제조하는 모든 보드는 승인된 샘플과 문서화된 배치 기록을 기준으로 제작됩니다. 본 보증은 고객님의 브랜드로 제조하는 제품에 대해 당사가 보장하는 내용과, 이러한 기록을 기준으로 청구가 판정되는 방식을 정의합니다.'
+seo:
+  headline: 'OEM 제조 보증 & 제품 품질 보증 | iSupfactory'
+  description: 'iSupfactory가 생산하는 인플래터블 SUP 보드 및 기타 해양 제품에 대한 제조 보증: 메인 튜브 원단, 솔기, 드롭스티치 코어 구조 무결성에 5년 보장, 추가로 공기 주입 밸브 및 공장 장착 액세서리.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    본 제조 보증은 Qingdao Vatrad Group Co., Ltd.의 해양 제조 부문인 iSupfactory가 OEM, ODM 및 프라이빗 레이블 프로그램 하에 제조하는 인플래터블 SUP 보드, 카약 및 해양 인플래터블 제품에 적용됩니다. 발효일은 구매주문에서 합의된 검증 가능한 배치 생산일 또는 선적일입니다. 구매자(브랜드 소유자)는 자사 시장의 최종 사용자 보증 정책을 설정하며, 본 보증은 제조된 상품에 대한 공장의 보증입니다.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">제조 보증 범위 &amp; 기간</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5년</h3>
+        <p class="text-sm text-gray-600 mt-1">메인 튜브 원단 무결성(CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5년</h3>
+        <p class="text-sm text-gray-600 mt-1">피버글라스 선체 구조 무결성(해당 시)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5년</h3>
+        <p class="text-sm text-gray-600 mt-1">인플래터블 튜브 솔기 기밀 유지 능력</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5년</h3>
+        <p class="text-sm text-gray-600 mt-1">공기 주입 밸브 기능</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1년</h3>
+        <p class="text-sm text-gray-600 mt-1">공장 장착 액세서리 및 보조 부속</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1년*</h3>
+        <p class="text-sm text-gray-600 mt-1">상업, 렌탈 또는 함대 사용 — 모든 구성 요소</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*상업, 정부, 전세, 렌탈 또는 교육 용도로 사용 시 보증은 1년으로 단축됩니다. 레이싱 또는 경기 사용은 구매 계약에 레이싱 전용 구성이 명시적으로 포함되지 않는 한 보증을 전면 무효화합니다.</p>
+  </div>
+
+  <h2>보장 대상</h2>
+  <h3>메인 튜브 원단 (5년)</h3>
+  <p>공장은 제품의 작동 압력 유지 능력을 실질적으로 저해하는 다공성 열화에 대해 주 튜브 원단을 보증합니다. 이는 CSM(Hypalon) 코팅 원단 및 제조에 사용되는 기타 모든 튜브 원단 재료에 적용됩니다.</p>
+
+  <h3>피버글라스 선체 구조 무결성 (5년)</h3>
+  <p>피버글라스 강화 플라스틱(FRP) 선체를 갖춘 제품의 경우, 기본 복합 구조는 재료 또는 작업상 결함으로 인한 구조 파손에 대해 보증됩니다.</p>
+
+  <h3>인플래터블 튜브 솔기 기밀 유지 능력 (5년)</h3>
+  <p>제조 시 접합된 인플래터블 튜브의 솔기는 솔기를 통한 실질적인 공기 누출을 초래하는 제조 결함에 대해 보증됩니다. 정기적인 검사와 적절한 주입 압력의 유지는 보장 조건입니다.</p>
+
+  <h3>공기 주입 밸브 기능 (5년)</h3>
+  <p>생산 시 원래 장착된 공기 주입 밸브는 설계대로 공기를 유지하지 못하게 하는 재료 또는 작업상 제조 결함에 대해 보증됩니다.</p>
+
+  <h3>공장 장착 액세서리 (1년)</h3>
+  <p>공장에서 장착된 구성 요소와 부속은 1년간 재료 및 작업상 결함에 대해 보증됩니다. 제3자 제품은 제외되며, 해당 제조사의 보증만 적용됩니다.</p>
+
+  <h2>보장 제외 대상</h2>
+  <ul>
+    <li>변색, 얼룩, 퇴색, 초킹(chalking) 등 외관상 변화를 포함한 미적 흠집</li>
+    <li>천공, 절단, 찢어짐, 파열 또는 기타 물리적 손상</li>
+    <li>크레이징, 균열, 마모, 스크래치 또는 마찰·접촉으로 인한 열화</li>
+    <li>자외선 노출, 풍화 또는 대기 조건으로 인한 열화</li>
+    <li>연료, 용제, 산, 알칼리 또는 화학 물질과의 접촉으로 인한 손상</li>
+    <li>과실, 부적절한 사용, 남용, 사고 또는 정상적인 마모로 인한 손상</li>
+    <li>젤코트 또는 도장 표면 문제(기포, 크레이징, 변색, 퇴색)</li>
+    <li>충격, 응력, 부적절한 지지 또는 트레일링으로 인한 손상</li>
+    <li>부적절한 주입/배기 또는 승인되지 않은 주입 장치 사용으로 인한 손상</li>
+    <li>제3자 장비, 구성 요소 또는 시스템(해당 제조사의 보증 적용)</li>
+  </ul>
+
+  <h2>제조사의 의무 &amp; 구제</h2>
+  <p>공장의 유일하고 배타적인 의무는 재료 또는 작업상 결함이 있고 본 보증의 적용 대상으로 판정된 구성 요소를 공장의 선택에 따라 수리 또는 교체하는 것입니다. 수리 또는 교체는 공장 또는 지정된 공식 서비스 시설에서 수행됩니다. 수리 또는 교체된 구성 요소는 원래 보증 기간의 잔여 기간에 대해서만 보증됩니다.</p>
+
+  <h2>보증 조건</h2>
+  <ul>
+    <li><strong>배치 참조:</strong> 청구 시 구매주문, 배치 번호 또는 시리얼 범위를 참조하여 공장이 해당 검사 기록을 조회할 수 있어야 합니다.</li>
+    <li><strong>사양 기준선:</strong> 청구는 배치에 대해 확정된 승인 샘플, 기술 사양서, 아트워크, BOM — 생산 시 사용된 것과 동일한 기준선 — 에 따라 평가됩니다.</li>
+    <li><strong>유지 관리:</strong> 제품은 정기적인 검사와 적절한 주입 압력 유지를 포함하여 공개된 관리 지침에 따라 유지 관리되어야 합니다.</li>
+    <li><strong>협조:</strong> 청구인은 영향을 받은 제품의 검사를 포함하여 보증 청구와 관련된 모든 사항에 대해 공장과 충분히 신속하게 협조해야 합니다.</li>
+    <li><strong>구매자 보증 정책:</strong> 브랜드 소유자인 구매자는 자사 시장의 최종 사용자 보증 프로그램을 정의합니다. 본 제조 보증은 제조된 상품에 대해 공장이 부담하는 보증입니다.</li>
+  </ul>
+
+  <h2>상업적 사용</h2>
+  <p>제품이 상업, 정부, 비영리, 전세, 렌탈, 교육 목적 또는 개인 레저 사용 외의 목적으로 사용되는 경우, 모든 구성 요소의 보증 기간은 발효일로부터 1년으로 단축됩니다. 레이싱, 속도 또는 지구력 경기에 사용 시 구매 계약에 레이싱 전용 구성이 명시적으로 포함되지 않는 한 보증은 전면 무효화됩니다.</p>
+
+  <h2>보증 청구 방법</h2>
+  <p>구매주문 또는 배치 참조와 함께 가능한 경우 보드 시리얼 번호를 포함한 문제에 대한 상세한 설명을 iSupfactory에 알려주십시오. 공장은 배치 기록을 기준으로 청구를 검토하고 검사 및 서비스에 대한 안내를 제공합니다.</p>
+  <p>보증 서비스 문의는 주문 번호와 제품 상세 정보와 함께 <a href="/contact" class="text-sky-600 underline">문의 페이지</a>를 통해 연락해 주십시오.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">문서화된 품질 시스템으로 뒷받침됩니다</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">모든 보드는 포장 전에 시험됩니다 — <a href="/factory/quality-inspection" class="text-sky-600 underline">7단계 검사 게이트</a>가 시리얼 번호별 결과를 기록하고, 배치는 10년 ERP 추적성을 유지합니다. 보증 청구는 추측이 아니라 이러한 배치 기록을 기준으로 판정됩니다. <a href="/quality" class="text-sky-600 underline">전체 품질 시스템</a>을 확인하고 실제 <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">최종 검사 리포트</a>를 다운로드하세요.</p>
+  </div>
+
+  <h2>제3자 제품</h2>
+  <p>제3자가 제조한 장비, 구성 요소 또는 시스템(공장이 장착한 경우라도)은 해당 제조사가 제공하는 보증만 적용됩니다. 공장은 이러한 제3자 제품에 대한 보증 책임을 명시적으로 부인합니다.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    본 보증 문서는 OEM, ODM 및 프라이빗 레이블 프로그램에 대한 공장의 제조 보증 약관을 요약한 것입니다. 모든 보증 약관 및 조건은 전체 구매 계약이 규율합니다. 사양은 사전 통지 없이 변경될 수 있습니다. iSupfactory는 Qingdao Vatrad Group의 제조 부문입니다.
+  </p>

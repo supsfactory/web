@@ -1,0 +1,129 @@
+meta:
+  title: '품질 랩 — 시험 및 품질 보증 | {SITE}'
+  description: 'Vatrad의 ISO 9001 프로세스를 갖춘 독립 품질 랩: 인플래터블 SUP 보드 품질을 보장하기 위해 모든 유닛을 선적 전에 시험합니다.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: 품질 관리 랩
+  title: 시험 랩 및 품질 보증
+  subtitle: ISO 9001 프로세스를 갖춘 독립 품질 랩 — 모든 유닛을 선적 전에 시험합니다
+
+answer:
+  label: '명확한 답변'
+  text: '모든 유닛의 100%가 18.0 PSI에서 24시간 내압 시험을 받으며, 0.50 PSI 초과 압강은 자동 거부됩니다. 원단 원료 배치는 ASTM D751 및 ISO 4674로 검증되고, 용접 박리 시험은 50유닛마다, AQL 2.5 최종 샘플링은 ISO 2859에 따라 진행됩니다.'
+  verified: '2026년 9월'
+
+intro: Vatrad은(는) 생산과 독립적으로 운영되는 전용 품질 관리 연구실을 운영합니다. 모든 원자재 배치와 모든 완성 SUP 보드는 출시 전에 문서화된 검사 프로토콜을 통과합니다. 당사 QC 팀은 경영진에 직접 보고하여 공정한 품질 결정을 보장합니다.
+
+highlights:
+  - value: 100%
+    label: 내압 시험된 유닛
+    detail: 모든 챔버, 모든 보드
+  - value: 24 h
+    label: 기밀 유지 시험 시간
+    detail: 정격 압력 18.0 PSI에서
+  - value: '&lt;5%'
+    label: 최대 허용 압강
+    detail: 24시간 유지 기간 기준
+  - value: AQL 2.5
+    label: 중대 결함 임계값
+    detail: ISO 2859 샘플링 기준
+
+test_procedures:
+  - title: 원자재 검사
+    description: 입고되는 모든 PVC, Hypalon, 드롭스티치 원단, 하드웨어 배치가 인수 전에 시험됩니다. 인장 강도(ASTM D751), 내찢김성(ISO 4674), 내후성이 검증됩니다. 부적합 자재는 격리 후 반품됩니다.
+    standards:
+      - ASTM D751 (인장)
+      - ISO 4674 (내찢김)
+      - ISO 4892 (UV)
+  - title: 공정 중 QC 체크포인트
+    description: 생산 작업자가 각 단계에서 자기 검사를 수행합니다. QC 감사관은 교대 내내 랜덤 샘플링을 실시합니다. 용접 박리 시험은 50유닛마다 수행됩니다. 치수 점검은 20번째 패널마다 이루어집니다.
+    standards:
+      - ASTM D751 (박리)
+      - 자체 100점 체크리스트
+      - ISO 2859 샘플링
+  - title: 48시간 기밀 유지 시험
+    description: 모든 튜브 챔버가 18.0 PSI로 가압되어 24시간 유지됩니다. 압력 센서가 온도 보정과 함께 연속 기록합니다. 0.50 PSI 초과 압강을 보이는 챔버는 자동 배치 재검사를 촉발합니다.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: 하중 및 밸런스 시험
+    description: 완성 보드는 최대 정격 용량에서 안정성, 프리보드, 핸들링이 시험됩니다. 각 보드는 최종 검사 승인 전 수상 시험을 받습니다.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: 만능 재료 시험기(인장)
+    spec: 5 kN, ASTM D751 부합
+  - name: 압강 시험기
+    spec: 멀티채널, 0–50 psi, 데이터로깅
+  - name: UV 내후성 챔버
+    spec: ISO 4892, 1,000시간 사이클
+  - name: 두께 게이지(디지털)
+    spec: 0.01 mm 분해능
+  - name: 박리 시험기(용접)
+    spec: 모터 구동, 50 N 용량
+  - name: 온도 챔버
+    spec: -40 °C ~ +100 °C
+  - name: 누설 탐지 탱크
+    spec: 6 m × 2 m, 조명식
+
+lab_evidence:
+  tagline: 시험 리포트 파일
+  title: '실제 연구실 시험 리포트 다운로드'
+  subtitle: '당사 품질 팀이 종결 근거로 사용하는 동일한 이중언어 통제 기록입니다 — 구조, 방법, 기준, 결과와 함께 기밀 필드는 제거되었습니다. 각 파일은 7개 검사 게이트 중 하나에 매핑됩니다.'
+  items:
+    - title: 'IQC — 입고 자재 리포트'
+      description: '승인된 사양과 대조한 원단, PVC 롤, 밸브 및 부품 검증.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'IQC 리포트 다운로드(PDF)'
+    - title: 'IPQC — 공정 및 초품 리포트'
+      description: '확정 개정 기준 초품 및 공정 검사 기록.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'IPQC 리포트 다운로드(PDF)'
+    - title: '기밀 — 압력 및 누수 기록'
+      description: '100% 심 누설 탐지, 밸브 무결성 및 24시간 내압 유지 검증.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: '기밀 시험 리포트 다운로드(PDF)'
+    - title: 'FQC — 최종 보드 시험 리포트'
+      description: '승인 샘플 대비 최종 검사 — 치수, 외관 및 핀박.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'FQC 리포트 다운로드(PDF)'
+    - title: 'PSI — 포장 및 선적 전 리포트'
+      description: '키트 완전성, 바코드 등급, 곤물 표기 및 낙하 안전 기록.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'PSI 리포트 다운로드(PDF)'
+    - title: '선적 출시 및 추적성 파일'
+      description: '사양, 아트워크, BOM에 매핑된 출시 승인 및 배치 추적성.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: '출시 리포트 다운로드(PDF)'
+    - title: '완전한 품질 파일'
+      description: '전체 문서 시스템을 하나로 묶은 팩 — QIP, 게이트 기록, 추적성 및 NCR 관리.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: '문서 팩 다운로드(PDF)'
+
+cta:
+  title: '주문 이면의 랩을 감사하세요'
+  subtitle: '연구실은 생산과 독립적으로 운영되며 경영진에 직접 보고합니다. 시험 리포트를 검토하고, 검사 기준을 살펴보거나, 생산 기획 중 라이브 랩 투어를 요청하세요.'
+  actions:
+    - variant: primary
+      text: 프로젝트 품질 검토 요청
+      href: /contact#quality-inquiry
+    - text: 7단계 검사 시스템
+      href: /quality
+    - text: 검사 기준 및 QMS 다운로드
+      href: /factory/quality-inspection
+    - text: R&D 자재 시험 랩 방문
+      href: /randdcenter/quality-inspection-lab

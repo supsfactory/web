@@ -1,0 +1,45 @@
+meta:
+  title: '기술 — 드롭스티치 & 해양용 PVC | {SITE}'
+  description: 'Vatrad 기술: 드롭스티치 구조, 해양용 PVC, 이중 레이어 구조, 고압. 전문 인플래터블 SUP 제조업체의 혁신.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: 기술
+  title: 성능을 위해 제작
+  subtitle: 모든 Vatrad 인플래터블 SUP는 드롭스티치 구조와 해양용 PVC로 엔지니어링됩니다 — 까다로운 해양 환경을 위해 시험된 정밀 소재와 제조 방법입니다.
+
+sections:
+  - title: 드롭스티치 코어
+    description: 수천 개의 내부 폴리에스터 실이 상하단 레이어를 연결하여 12-15 PSI에서 강성 구조를 만듭니다. 전문 패들보드와 인플래터블 레이싱 SUP에 사용되는 것과 동일한 기술입니다.
+    imageAlt: DS 코어 다이어그램
+  - title: 해양용 PVC
+    description: 해양 환경에 적합한 등급의 다중 레이어 라미네이트 PVC 원단입니다. 각 레이어는 접착 대신 융접되어 박리 위험을 제거합니다. 자외선 저항, 해수 부식, 마모에 대해 시험되었습니다.
+    imageAlt: PVC 레이어
+  - title: 밀리터리급 PVC
+    description: 모든 SUP 모델에 사용되는 프리미엄 PVC는 뛰어난 자외선 및 화학 저항성을 제공합니다. 극한 온도에서도 유연성을 유지하며 열화를 방지합니다.
+    imageAlt: PVC
+  - title: 에어데크 플로어
+    description: 스탠딩, 낚시, 요가에 뛰어난 강성을 제공하는 고압 인플래터블 드롭스티치 구조입니다. 설치 시간, 전체 중량, 보관 부피를 줄입니다.
+    imageAlt: 에어데크
+
+related:
+  title: 관련 페이지
+  links:
+    - text: R&D 센터
+      url: /randdcenter
+    - text: 품질 시험
+      url: /quality
+    - text: 안전 기준
+      url: /quality
+    - text: 보증
+      url: /warranty
+    - text: 관광 및 레저
+      url: /tourism-recreation
+    - text: 가이드
+      url: /knowledge
+    - text: 제품
+      url: /products

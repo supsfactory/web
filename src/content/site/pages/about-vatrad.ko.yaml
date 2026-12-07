@@ -1,0 +1,100 @@
+meta:
+  title: 'Vatrad 소개 — 해양 제조 부문'
+  description: 'Vatrad는 Qingdao Vatrad Group의 해양 제조 부문으로, 2012년 중국 칭다오에서 설립되었습니다 — 모든 iSupfactory 커스텀 프로젝트를 뒷받침하는 공장입니다.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Vatrad 소개
+  title: 'Vatrad — {SITE} 이면의 해양 제조 부문'
+  subtitle: 'Vatrad는 2012년 중국 칭다오에서 설립되어 iSupfactory 커스텀 프로젝트를 뒷받침하는 인플래터블 수상 크래프트와 SUP 보드를 제작합니다 — 12,500 m² 공장, 350명 이상의 작업자, 연간 120,000대 이상의 생산 능력을 갖추고 있습니다.'
+  actions:
+    - text: '커스텀 프로젝트 시작'
+      href: /contact
+      variant: primary
+    - text: '공장 살펴보기'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong>은(는) 중국 산둥성 칭다오시 라이시 경제개발구에 소재한 <strong>Qingdao Vatrad Group Co., Ltd.</strong>의 해양 제조 부문입니다. 2012년에 설립된 이 회사는 해양 크래프트 장인정신을 추구하는 전문 워크숍에서 출발하여, 현재 50개국 이상의 OEM 및 ODM 고객에게 서비스를 제공하는 인증을 갖춘 공장으로 성장했습니다.</p>
+  <p>iSupfactory는 Vatrad 공장의 B2B 커스텀 개발 부문입니다. 첫 샘플이나 소량 공동 브랜딩 생산부터 전체 프라이빗 레이블 제품 라인까지, 모든 iSupfactory 프로젝트는 이곳에 소개된 것과 동일한 시설에서 동일한 팀이 동일한 품질 시스템 하에 제조됩니다.</p>
+  <p>공장은 12,500 m² 규모로, PVC 절단, 드롭스티치 코어 조립, 고주파 용접, 보드 조립 전용 워크숍과 기밀성, 내압, 접합부 강도 검사를 위한 시험 구역을 갖추고 있습니다. 생산 능력은 연간 120,000대 이상의 인플래터블 제품이며, 시설은 ISO 9001 품질 경영 하에 운영되고 수출 제품에 대해서는 CE, BSCI, REACH 및 USCG 승인 컴플라이언스를 준수합니다.</p>
+  <p>350명 이상의 숙련 작업자와 14명 이상의 R&D 엔지니어가 SUP 브랜드에 중요한 두 가지 업무를 지원합니다: 엔지니어링(선체 디자인, 재료 선정, 프로토타이핑)과 생산(그래픽 적용, 조립, 검사, 수출 포장)입니다. 자체 R&D 센터는 PVC 원단 실험실과 시험 탱크를 갖추고 있으며, 양산 시작 전 커스텀 금형과 구조 검증을 수행합니다.</p>
+stats:
+  title: Vatrad 주요 수치
+  stats:
+    - title: 설립
+      amount: 2012
+    - title: 시설
+      amount: '12,500 m²'
+    - title: 서비스 국가
+      amount: '50+'
+    - title: 연간 생산 능력
+      amount: '120,000+대'
+    - title: 직원
+      amount: '350+'
+    - title: R&D 엔지니어
+      amount: '14+'
+values_section:
+  title: 공장이 브랜드와 일하는 방식
+  subtitle: 'Vatrad 공장의 모든 프로젝트를 규정하는 세 가지 원칙.'
+  columns: 3
+  items:
+    - title: 생산에 앞선 엔지니어링
+      description: '모든 프로젝트는 요구사항, 도면, 실물 샘플에서 시작합니다 — 선체 셰이프, 드롭스티치 등급, 그래픽 배치, 포장은 생산 시작 전에 검증되며, 라인에서 발견되는 것이 아닙니다.'
+      icon: 'tabler:settings'
+    - title: 하나의 팀, 하나의 시설
+      description: '디자인, 절단, 용접, 조립, 시험이 하나의 12,500 m² 시설에서 이루어집니다. 무역회사식 인수인계가 없습니다: 질문에 답하는 사람이 고객님의 보드를 만드는 사람입니다.'
+      icon: 'tabler:building-factory-2'
+    - title: 소량 첫 생산
+      description: '소량 공동 브랜딩은 5–10대부터 시작하고 표준 물량 생산은 배치당 90–100+대(150 m 드롭스티치 롤 1개)로 진행되어, 브랜드는 확장 전에 시장을 검증할 수 있습니다 — 금형과 아트워크는 재주문을 위해 보관됩니다.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: 공장이 제공하는 것
+  subtitle: 'iSupfactory 고객이 이용할 수 있는 제조 서비스.'
+  columns: 2
+  items:
+    - title: 커스텀 SUP 개발
+      description: '커스텀 인플래터블 SUP 제품을 위한 요구사항 평가, 사양 수립, 재료 선정, 그래픽, 프로토타이핑, 샘플 승인 및 생산.'
+      icon: 'tabler:bulb'
+    - title: 프라이빗 레이블 생산
+      description: '검증된 상업용 등급 플랫폼에 고객의 로고, 색상, 포장 적용 — 보드, 데크패드, 액세서리, 곤물 모두에 고객의 아이덴티티가 반영되며 공장 브랜딩은 들어가지 않습니다.'
+      icon: 'tabler:tag'
+    - title: OEM / ODM 제조
+      description: '고객 도면 또는 공동 개발 디자인 기반의 완전한 OEM 및 ODM 인플래터블 SUP 제조, 새 보드 셰이프를 위한 커스텀 금형 포함.'
+      icon: 'tabler:package'
+    - title: 함대 공급
+      description: '리조트, 클럽, 학교, 렌탈 사업자를 위한 브랜드 보드 함대 공급 — 매칭 액세서리 및 함대에 적합한 생산 물량과 함께.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: 인증 및 컴플라이언스
+  subtitle: '공장은 문서화된 컴플라이언스 시스템 하에 EU, 미국, 아시아태평양 지역으로 선적합니다.'
+  columns: 2
+  items:
+    - title: CE 인증
+      description: '인플래터블 SUP 및 수상 크래프트 제품 라인은 EU 안전 지침을 준수하며, 각 시장을 위한 서류가 제공됩니다.'
+      icon: 'tabler:certificate'
+    - title: ISO 9001 품질 시스템
+      description: '제조 시설은 입고 재료, 공정 중 및 최종 검사를 포괄하는 ISO 9001 품질 경영 시스템 하에 운영됩니다.'
+      icon: 'tabler:badge-check'
+    - title: BSCI 사회적 컴플라이언스
+      description: 'BSCI에 따라 사회적 책임이 감사되며, 근로 환경과 공장 컴플라이언스를 포괄합니다.'
+      icon: 'tabler:shield-check'
+    - title: REACH 재료 컴플라이언스
+      description: '재료는 화학물질 안전에 관한 EU REACH 규정을 준수합니다.'
+      icon: 'tabler:flask'
+    - title: USCG 승인
+      description: '인플래터블 수상 크래프트 제품 라인에 대한 미국 해안경비대(USCG) 승인 제조.'
+      icon: 'tabler:anchor'
+    - title: 제품 시험
+      description: '모든 생산 라인에서 부력, 하중 용량, 접합부 강도, 내자외선성, 내마모성 및 내압 유지 시험을 수행합니다.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Vatrad 공장과 함께 SUP 프로젝트를 진행하세요'
+  subtitle: '보드 유형, 사이즈, 수량, 그래픽 등 요구사항을 보내주시면 1영업일 이내에 상세한 견적을 받아보실 수 있습니다.'
+  actions:
+    - text: 브랜드 아이덴티티
+      href: /about/identity

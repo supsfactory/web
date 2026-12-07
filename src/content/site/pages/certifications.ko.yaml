@@ -1,0 +1,513 @@
+meta:
+  title: '커스텀 SUP 품질 관리: 7단계 검사 | iSupfactory'
+  description: '모든 커스텀 SUP 주문이 관리되는 방식: 생산 전 기획부터 선적 출시까지 7개의 검사 게이트, 다운로드 가능한 이중언어 리포트와 함께.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: 커스텀 프로젝트를 위한 품질 관리
+  title: '커스텀 인플래터블 SUP 프로젝트를 위한 품질 관리'
+  subtitle: '품질은 일반적인 주장이 아니라 각 프로젝트의 승인된 샘플, 기술 사양서, 아트워크, BOM 및 포장 요건을 기준으로 검증됩니다. 입고 재료부터 선적 출시까지, 당사의 검사 프로세스는 정의된 생산 단계에서 제품 적합성을 검증하도록 구조화되어 있습니다. Vatrad 이면의 12,500 m² 인플래터블 SUP 공장인 QINGDAO VATRAD GROUP이 운영합니다.'
+stats:
+  - value: 100%
+    label: 전 제품 내압 시험
+  - value: '7'
+    label: 통제된 검사 게이트
+  - value: 18.0 PSI
+    label: 24시간 내압 유지
+  - value: ISO 9001
+    label: 품질 인증
+quality_basis:
+  tagline: 품질 기준
+  title: '제품 인수를 정의하는 것'
+  subtitle: '최종 인수 기준은 생산 출시 전에 확정됩니다. 이러한 통제된 프로젝트 문서는 무엇을 만들지, 핵심 세부 사항을 어떻게 검증할지, 선적 전에 무엇을 확인해야 하는지를 정의합니다 — 바이어와 함께 승인되어 품질 검사 계획(QIP)에 고정됩니다. 모든 변경 요청은 문서화된 변경 관리를 거치며, 라인에서 소리 없이 반영되지 않습니다.'
+  items:
+    - title: '승인된 샘플'
+      description: '바이어가 서명 확인한 실물 기준 보드. 완성된 모든 보드는 치수, 프로파일, 강성 및 마감 기준으로 이 샘플과 비교됩니다.'
+      icon: tabler:medal
+    - title: '기술 사양서'
+      description: '재료, 구조 및 치수 도면이 개정 번호로 고정됩니다. FAI(초품 검사)는 초품을 바로 이 개정판과 대조하여 검증합니다.'
+      icon: tabler:file-check
+    - title: '승인된 아트워크'
+      description: '아트워크, 인쇄 색상 및 배치는 절단 전에 승인되고 버전이 고정되어, 모든 데크가 브랜드가 승인한 모습으로 출하됩니다.'
+      icon: tabler:palette
+    - title: '고객 승인 BOM'
+      description: '자재 명세서(BOM) — 보드, 패들, 펌프, 리시, 백, 매뉴얼 — 은 바이어가 확인합니다. PSI에서 이 BOM 기준으로 키트 완전성 100%를 검사합니다.'
+      icon: tabler:list-checks
+    - title: '포장 및 라벨링 요건'
+      description: '곤물 구조, 표기, 바코드, 라벨 내용 및 화물 표시가 서면으로 고정됩니다. 바코드 판독성과 표기 정확도는 PSI에서 검증됩니다.'
+      icon: tabler:package
+tests:
+  - title: 내압 시험
+    description: 인플래터블 챔버는 권장 작동 한계를 초과하는 압력에 장시간 노출됩니다. 이를 통해 재료와 접합부의 기밀성 및 구조적 완전성을 검증하여, 제품이 의도된 사용과 잠재적 과다 주입에도 파손이나 누수 없이 견딜 수 있도록 합니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: 기밀성 검증을 위한 내압 시험 중인 인플래터블 SUP 챔버
+  - title: 충격 시험
+    description: 제품에 다양한 무게와 각도에서 통제된 충격이 가해집니다. 이를 통해 수중 장애물과의 충돌로 인한 천공, 찢어짐 및 손상에 대한 재료의 저항력을 평가하여 내구성과 수명을 입증합니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: 인플래터블 보트 재료의 천공 저항력을 평가하는 충격 시험 장비
+  - title: 내자외선 시험
+    description: 재료 샘플을 가속 자외선에 노출하여 시간이 지나도 황변, 균열 또는 강도 저하가 발생하지 않음을 검증합니다. 모든 PVC 배치는 생산 투입 전에 태양광 열화 기준으로 검사됩니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: 내자외선 시험 중 가속 자외선에 노출된 PVC 재료 샘플
+  - title: 내마모 시험
+    description: 재료 샘플을 통제된 압력 하에서 규정된 사이클 수만큼 연마 표면에 문지릅니다. 이를 통해 반복 사용, 모래·암석·기타 표면과의 접촉으로 인한 마모를 견디는 재료의 능력을 측정하여 장기 내구성을 확보합니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: 내마모 시험기가 PVC 원단 샘플을 문질러 마모 저항력을 측정
+  - title: 저온 성능 시험
+    description: 제품은 저온 환경에서 시험되어 다양한 온도 조건에서의 기능성과 내구성을 평가하며, 더 차가운 수역에서의 경화나 균열을 방지합니다. 겨울 또는 고위도 용도로 출하되는 보트에 필수적입니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: 저온 성능 시험을 위해 챔버 안에 있는 인플래터블 제품
+  - title: 부력 및 하중 용량 시험
+    description: 제품에 다양한 하중을 가하여 최대 하중 지지 용량을 결정하고 사용자와 장비를 안전하게 지지하는지 확인합니다. 모든 모델의 정격 용량은 출시 전에 검증됩니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: 인플래터블 수상 크래프트에 하중을 실은 부력 및 하중 용량 시험
+  - title: 조종 성능 시험
+    description: 제품의 패들 또는 모터 입력에 대한 반응성을 시험하여 선회 반경과 조작 용이성을 평가합니다. 수상 시운전을 통해 실제 조작 성능이 설계 사양과 일치하는지 검증합니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: 인플래터블 SUP 및 보트 선체의 수상 조종 성능 시험
+  - title: 수밀성 시험
+    description: 완전 조립된 제품을 수중에 담그거나 물 분사에 노출하여 접합부, 밸브 및 재료를 통한 누수를 확인합니다. 모든 보트는 선적 전에 필수 수밀성 검사를 통과합니다.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: 접합부와 밸브의 누수를 확인하는 수중 수밀성 시험
+qc_flow:
+  tagline: 7단계 검사 흐름
+  title: '처음부터 끝까지 7개의 통제된 품질 게이트'
+  subtitle: '아래 각 게이트는 검사 객체, 방법, 인수 기준 및 기록 산출물과 함께 프로젝트 품질 검사 계획에 정의되어 있습니다. 이중언어 리포트 파일은 실제 통제 기록입니다 — 그중 하나를 열면 실제 구조를 확인할 수 있습니다.'
+  obj_label: 검사 객체
+  method_label: 검사 방법
+  criteria_label: 인수 기준
+  record_label: 기록 산출물
+  stages:
+    - stage: STAGE 01
+      title: '프로젝트 품질 기획(PPM)'
+      summary: '생산 전 회의에서 라인 가동 전에 범위, 기준선 및 검사 계획이 확정됩니다.'
+      checks:
+        - '제품명, 내부 코드, 고객 SKU, 주문 번호 및 배치 정의가 기록됩니다.'
+        - '보드 유형, 드롭스티치 코어, 재료, 레일 밴드, EVA, 밸브 및 핀 시스템이 사양으로 확정됩니다.'
+        - '아트워크 파일명, 버전, 색상, 로고 위치 및 인쇄 영역이 확정 및 승인됩니다.'
+        - 'BOM — 세트당 수량, 색상, 부품 번호 및 대체 규칙을 포함한 모든 항목 — 이 고객 승인을 받습니다.'
+        - '포장, 라벨링, 바코드, 매뉴얼 언어 및 제3자 검사 계획이 서면으로 고정됩니다.'
+      object: '프로젝트 범위 대 고객 요구사항 — 재료, 치수, 아트워크, 포장, 대상 시장 및 적용 표준.'
+      method: '영업, 엔지니어링, QC와의 생산 전 회의; 골든 샘플 서명 확정; 주문에 대한 품질 검사 계획(QIP) 발행.'
+      criteria: '5개 기준선 모두가 양산 시작 전에 승인되고 고정됩니다. 미해결 항목이 있으면 생산 출시가 차단됩니다.'
+      record: 'QIP + PPM 회의록, 승인 샘플 기록.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: OEM SUP 주문의 골든 샘플과 품질 검사 계획을 검토하는 생산 전 회의
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'QIP 다운로드(PDF)'
+    - stage: STAGE 02
+      title: '입고 재료 검사(IQC)'
+      summary: '원자재는 생산 투입 전에 승인된 공급업체 사양과 대조하여 검증됩니다.'
+      checks:
+        - '드롭스티치 원단, PVC 롤, 레일 재료 및 EVA 데크패드를 승인된 샘플과 대조 검사합니다 — 색상, 두께, 무게 및 표면 결함.'
+        - '밸브, 핀 박스, D링, 핸들 및 하드웨어는 유형, 사이즈, 마감, 녹 및 정상 작동 여부를 검사합니다.'
+        - '펌프, 패들, 리시, 백 및 수리 키트는 모델, 색상 및 프로젝트 구성이 일치하는지 확인합니다.'
+        - '공급업체 인증서(COA), 재료 선언서 및 REACH/RoHS 컴플라이언스 서류를 배치별로 검토합니다.'
+        - '부적합 로트는 격리되어 반품되며, 어떤 재료도 라인에 투입되지 않습니다.'
+      object: '드롭스티치 원단, PVC 롤, 밸브, 핀, 액세서리 및 포장 재료를 승인된 사양 및 공급업체 시험 인증서와 대조.'
+      method: '외관, 치수 및 무게 검사; AQL 기준 배치 샘플링; 재료 인증서 검토; 승인 공급업체 목록 시행.'
+      criteria: '승인된 사양 및 인증서를 충족해야 합니다. 부적합 로트는 라인 투입 전에 격리·반려됩니다.'
+      record: '로트 참조 및 처리 결과가 포함된 IQC 시험 리포트.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: 공장에서 PVC 원단 및 SUP 부품의 입고 재료 검사
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'IQC 리포트 다운로드(PDF)'
+    - stage: STAGE 03
+      title: '공정 관리 및 초품 검사(IPQC / FAI)'
+      summary: '구조 방법과 검사 포인트는 승인된 보드 플랫폼과 프로젝트 구성에 따라 선정됩니다. 초품은 고정된 기준선과 대조하여 검사하며, 모든 교대조가 라인에서 순회 검사를 수행합니다.'
+      checks:
+        - '양산 시작 전 초품을 승인 샘플, 기술 도면, BOM, 아트워크 및 포장 파일과 대조 검증합니다.'
+        - '보드 치수, 외곽선 및 대칭을 측정하고 잉크와 로고 방향, 위치, 색상 및 개정을 확인합니다.'
+        - '접합부와 레일 연속성을 라인에서 간극, 박리, 주름, 오염 또는 정렬 불량 여부로 검사합니다.'
+        - '밸브, D링, 핸들 및 핀 박스 설치를 고객 승인 BOM 기준 위치, 수량 및 적합성으로 검사합니다.'
+        - 'FAI 승인으로 아트워크, 치수 및 BOM의 버전이 고정됩니다. 이탈 항목은 재작업 결정 흐름으로 이관됩니다 — 라인 내 즉석 수리는 없습니다.'
+      object: '초품 및 공정 중 조립체 — 접합부, 레일, 핀 박스, 밸브 베이스, 아트워크 위치, 하드웨어 체결 토크.'
+      method: '첫 제품에 대한 초품 검사(FAI); 교대조별 순회 검사; 용접 강도 및 접합부 정렬을 라인 내에서 검증.'
+      criteria: 'FAI 승인으로 아트워크, 치수 및 BOM의 버전이 고정됩니다. 이탈 항목은 재작업 결정 흐름으로 이관됩니다 — 라인 내 즉석 수리는 없습니다.'
+      record: 'FAI 기록, 교대조 순회 로그, 재작업 및 처리 메모.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: SUP 생산 중 공정 검사 및 초품 검사
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'IPQC 리포트 다운로드(PDF)'
+    - stage: STAGE 04
+      title: '주입 및 기밀성 시험'
+      summary: '포장 전에 모든 완성 보드가 주입 및 기밀성 검증을 받습니다 — 샘플이 아니라 100% 대상입니다.'
+      checks:
+        - '주입 전 보드 표면, 레일 및 밸브 부위를 핀홀, 균열, 비정상 접힘 또는 박리 여부로 검사합니다.'
+        - '챔버를 교정된 디지털 게이지로 프로젝트 시험 압력까지 주입하고 초기 판독값을 고정합니다.'
+        - '밸브 코어, 밸브 베이스 및 레일 접합부를 노즈, 테일 및 곡면 부위까지 전 둘레에 걸쳐 검사합니다.'
+        - '연속 로깅과 함께 24시간 내압 유지; 허용 압력 강하 초과 시 자동 거부됩니다.'
+        - '불합격 보드는 격리되어 지시에 따라 재작업 후 전체 재시험을 받습니다 — 수리 지점만 재확인하지 않습니다.'
+      object: '주입된 챔버 100% — 전 접합부 누수 탐지, 밸브 완전성 및 압력 강하 유지.'
+      method: '전 접합부 누수 탐지 후 18.0 PSI에서 24시간 내압 유지; 0.50 PSI 초과 강하 시 자동 거부.'
+      criteria: '누수 지점 0건 및 챔버당 0.50 PSI 이내의 압력 강하; 불합격 제품은 격리 후 재작업 또는 폐기됩니다.'
+      record: '챔버당 1부의 기밀성 시험 리포트, 배치와 연결.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: 인플래터블 SUP 챔버의 주입 및 기밀성 시험
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: '기밀성 리포트 다운로드(PDF)'
+    - stage: STAGE 05
+      title: '최종 제품 검사(FQC)'
+      summary: '완성 보드가 승인된 골든 샘플과 대조하여 측정 및 외관 등급을 받습니다.'
+      checks:
+        - '주요 치수 — 길이, 폭, 두께 — 를 작동 압력에서 도면 공차 기준으로 측정합니다.'
+        - '보드 외곽선, 로커 및 대칭을 확인하며, 주입 후 비정상 변형, 뒤틀림 또는 휨이 없어야 합니다.'
+        - 'D65 주광 램프 하에서 외관 등급을 매깁니다: 스크래치, 얼룩, 접착제 자국, 기포, 주름, 색차.'
+        - '기능 검사: 밸브 개폐 및 캡 적합성, 핀 삽입 및 잠금, D링, 핸들 및 패들 기능.'
+        - '고객 승인 BOM 및 SKU 기준 구성 확인 — 액세서리, 라벨, 바코드 및 시리얼 번호.'
+      object: '완성 보드 대 골든 샘플 — 치수, 로커, 프로파일, 외관, 핀 박스 장착 및 액세서리 완전성.'
+      method: '도면 공차 기준 치수 검증; D65 주광 램프 하 외관 등급 판정; 핀 박스 및 하드웨어 적합성 시험.'
+      criteria: '공차 이내 치수(예: 3508 × 814 × 150.3 mm), 승인 샘플 기준 외관 등급, 모든 액세서리 구비.'
+      record: '검사원 서명 및 처리 결과가 포함된 FQC 리포트.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: 포장 전 완성 SUP 보드의 최종 제품 검사
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'FQC 리포트 다운로드(PDF)'
+    - stage: STAGE 06
+      title: '포장 및 선적 전 검사(PSI)'
+      summary: '포장된 키트의 완전성, 표기 정확도 및 선적 준비 상태를 검사합니다.'
+      checks:
+        - 'BOM 대비 키트 완전성 100% 확인: 보드, 패들, 펌프, 리시, 백, 수리 키트 및 매뉴얼 — 한 세트씩 검사.'
+        - '깨지기 쉬운 부품 보호(펌프 및 블레이드 백), 포장 SOP 기준 보드 접기, 액세서리의 모델·색상 일치 확인.'
+        - '곤물 그래픽, 브랜드, 경고 표기 및 언어 버전을 승인된 아트워크 개정판과 대조 확인.'
+        - '바코드 유형, 번호, 위치 및 스캔 가능성 확인; 화물 표시, SKU, PO, 곤물 번호 및 수량 정확성 확인.'
+        - '곤물 사이즈, 총/순중량 및 내부 포장이 포장 사양과 일치; 필요 시 낙하 시험 결과를 기록합니다.'
+      object: '포장된 키트 — 보드, 패들, 펌프, 리시, 백, 매뉴얼 — 을 고객 승인 BOM 및 포장 사양과 대조.'
+      method: 'BOM 대비 키트 완전성 100%; 바코드 스캔(등급 ≥ B); 곤물 표기 정확도; 포장 곤물에 대한 ISTA-1A 낙하 시험.'
+      criteria: '적재 전 BOM과 100% 일치하는 키트, 판독 가능한 바코드, 정확한 표기 및 낙하 안전 포장.'
+      record: '곤물당 PSI 체크리스트 및 포장 기록.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: 포장된 SUP 키트를 BOM과 대조하는 선적 전 검사
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'PSI 리포트 다운로드(PDF)'
+    - stage: STAGE 07
+      title: '선적 출시 및 추적성'
+      summary: '품질 부서는 앞선 6개 게이트가 모두 종결되고 모든 기록이 완비된 경우에만 배치를 승인합니다.'
+      checks:
+        - '생산 배치, 주문 번호, SKU, 수량 및 곤물 수량이 포장 명세서 및 상업 인보이스와 일치합니다.'
+        - '사양, BOM, 아트워크 및 포장 파일이 모두 현재 승인 개정판입니다.'
+        - '출시되는 배치의 IQC, FAI, 공정, 기밀성, FQC 및 PSI 기록이 완비되어 있습니다.'
+        - '모든 부적합 항목이 해결, 재작업, 재검사 및 종결되었습니다 — 출시에 미결 항목이 없습니다.'
+        - '배치별 추적성 항목이 기록됩니다: 프로젝트 코드, PO, SKU, 아트워크/BOM/포장 개정판, 생산일, 검사원 및 기록 번호.'
+      object: '배치의 출시 승인 — 모든 게이트 종결, 기록 완비, 시리얼 번호와 배치 매핑.'
+      method: '품질 부서의 앞선 6개 기록에 대한 게이트 리뷰; 배치 추적성 파일 구성; 기록을 선적물과 함께 인도.'
+      criteria: '모든 게이트가 QA 승인 완료; 배치 기록 및 추적성 파일은 바이어에게 인도되거나 요청 시 NDA 하에 보관됩니다.'
+      record: '선적 출시 승인 및 배치 추적성 파일.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: 선적 출시 서명 및 배치 추적성 기록 인도
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: '출시 리포트 다운로드(PDF)'
+system_map:
+  tagline: 품질 시스템
+  title: '하나의 시스템, 4개의 통제된 표준'
+  subtitle: '위의 7개 게이트는 4개의 문서화된 표준으로 운영되며, 각 표준은 다운로드하여 감사할 수 있는 통제 절차로 공개되어 있습니다. 이들이 함께 모든 OEM/ODM 주문을 뒷받침하는 QMS를 구성합니다 — 검사 기준, 변경 관리, 부적합 관리 및 실험실 시험.'
+  items:
+    - title: '검사 및 출시 표준'
+      description: '프로젝트 QIP가 모든 게이트를 구동합니다: 주문별 검사 객체, 방법, 인수 기준 및 기록 산출물. 4단계 QC 프레임워크, 추적성 체인, 격리 흐름, 결함 매트릭스 및 00–15 문서 등록부를 포함합니다.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: '검사 표준 및 QMS 다운로드'
+    - title: '재작업 변경 관리'
+      description: '문서화된 통제 없이는 어떤 재작업 파라미터도 변경되지 않습니다: 격리, 위험 분류, 9단계 변경 루프, 승인 매트릭스 및 검증. 승인된 사양, 샘플, BOM 또는 인수 기준의 모든 변경에는 고객의 서면 승인이 필요합니다.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: '변경 관리 표준'
+    - title: '부적합 제품 관리'
+      description: 'ISO 9001:2015 조항 8.7에 따른 폐쇄형 7단계 루프: 식별, 격리, NCR 기준 처리, 재작업 또는 반려, 재검사, 출시, 시정. 심각도별 권한, SUP 결함 처리 매트릭스 및 입회 하 폐기를 포함합니다.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: '부적합 제품 관리 표준'
+    - title: '실험실 시험 및 설비'
+      description: '품질 실험실은 생산과 독립적으로 운영됩니다: 인장, 압력 감쇠, 자외선 내후성, 용접 박리, 누수 탐지 및 온도 챔버 — 당사가 공개하는 주장을 뒷받침하는 교정 및 시험 절차와 함께.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: '품질 실험실 및 시험 설비'
+    - title: '재료 시험 실험실(R&D)'
+      description: 'R&D 센터는 PVC/Hypalon 배합, 가속 노화 및 인증 지원을 위한 독립적인 재료 시험을 수행하여 생산에 사용되는 표준에 반영합니다.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'R&D 재료 시험 실험실'
+intelligence_cards:
+  tagline: 문서화 및 추적성
+  title: '프로젝트 추적성을 뒷받침하는 품질 기록'
+  subtitle: '검사 기록은 생산 배치 단위로 유지되며 해당 프로젝트 문서 — 사양 개정판, 아트워크 개정판, BOM 및 포장 요건 — 와 연결됩니다. 고객 기밀을 보호하기 위해 이 페이지의 샘플은 익명화되었습니다: 구조적 필드만 표시됩니다(프로젝트 코드, 제품/SKU, 배치, 검사 단계, 검사 항목, 인수 기준, 결과, 검사원, 날짜 및 출시 상태).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: 입고 재료 검사 기록
+      desc: '원자재, 드롭스티치 원단, PVC 롤 및 부품이 생산 출시 전에 승인된 사양과 대조 검증되었음을 증명합니다.'
+      metrics:
+        - { label: 단계, value: '02 · IQC' }
+        - { label: 배치 참조, value: 'LOT-DEMO-DS-0814' }
+        - { label: 결과, value: '합격 · 생산 승인' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: '익명화 샘플 보기(PDF)'
+    - icon: 2
+      icon_bg: green
+      title: 초품 검사(FAI) 기록
+      desc: '본격 양산에 들어가기 전 버전 고정(아트워크, 치수, BOM 사양)을 입증합니다.'
+      metrics:
+        - { label: 단계, value: '03 · IPQC' }
+        - { label: 샘플 코드, value: 'SN-DEMO-FAI-001' }
+        - { label: 결과, value: '합격 · FAI 승인' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: '익명화 샘플 보기(PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: 주입 및 기밀성 시험 기록
+      desc: '프로젝트 품질 계획에 따라 100% 전 접합부 누수 탐지, 밸브 완전성 및 압력 강하 유지를 검증합니다.'
+      metrics:
+        - { label: 단계, value: '04 · 기밀성' }
+        - { label: 시험 조건, value: '프로젝트 계획 기준(18.0 PSI)' }
+        - { label: 결과, value: '합격 · 최종 검사 승인' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: '익명화 샘플 보기(PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: 최종 제품 검사 리포트
+      desc: '승인 샘플 기준 치수, 로커, 외관(D65 광원) 및 핀 박스 장착에 대해 완성 보드를 검증합니다.'
+      metrics:
+        - { label: 단계, value: '05 · FQC' }
+        - { label: 치수, value: '3508 × 814 × 150.3 mm' }
+        - { label: 결과, value: '합격 · 포장 승인' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: '익명화 샘플 보기(PDF)'
+    - icon: 5
+      icon_bg: green
+      title: 포장 및 선적 전 체크리스트
+      desc: '키트 완전성 100%, 바코드 판독성(등급 ≥ B), 곤물 표기 정확도 및 ISTA-1A 낙하 안전을 보장합니다.'
+      metrics:
+        - { label: 단계, value: '06 · PSI' }
+        - { label: 키트, value: 'BOM 100% 일치' }
+        - { label: 결과, value: '합격 · 선적 승인' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: '익명화 샘플 보기(PDF)'
+doc_register:
+  tagline: 통제 문서 등록부
+  title: '선적물 뒤의 모든 문서, 전체 목록'
+  subtitle: '각 주문은 구조화된 00–15 문서 등록부를 생성합니다 — 프로젝트 색인, 승인 사양, BOM, 아트워크 및 포장 참조, QIP, 검사 기록, NCR, 변경 관리, 제3자 브리프 및 출시 요약. 공개 문서를 다운로드하여 당사가 통제하는 정확한 구조와 기준을 확인하세요.'
+  items:
+    - title: '00 · 프로젝트 품질 검사 계획(QIP)'
+      description: '주문별 품질 계약: 게이트, 검사 범위, 방법, 인수 기준 및 고객이 받게 될 기록.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'QIP 다운로드(PDF)'
+    - title: '01 · 품질 검사 표준'
+      description: '커스텀 인플래터블 SUP 주문에 적용되는 전체 검사 및 보증 표준.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: '표준 다운로드(PDF)'
+    - title: '02 · 품질 문서 팩'
+      description: '프로젝트가 받는 완전한 문서 구조를 하나의 개요 팩으로 정리한 것.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: '팩 다운로드(PDF)'
+    - title: '03 · IQC 시험 리포트'
+      description: '입고 재료 검사 리포트 — 원단, PVC 롤, 밸브 및 부품.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'IQC 리포트 다운로드(PDF)'
+    - title: '04 · IPQC 시험 리포트'
+      description: '고정된 개정판 기준 공정 검사 및 초품 리포트.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'IPQC 리포트 다운로드(PDF)'
+    - title: '05 · 기밀성 시험 리포트'
+      description: '100% 접합부 누수 탐지, 밸브 완전성 및 내압 유지 기록.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: '기밀성 리포트 다운로드(PDF)'
+    - title: '06 · FQC 시험 리포트'
+      description: '승인 샘플 기준 최종 보드 검사 — 치수, 외관, 핀 박스.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'FQC 리포트 다운로드(PDF)'
+    - title: '07 · PSI 시험 리포트'
+      description: '포장 및 선적 전 검사 — 키트 완전성 100%, 바코드 등급, 낙하 안전.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'PSI 리포트 다운로드(PDF)'
+    - title: '08 · 선적 출시 리포트'
+      description: '모든 게이트가 종결되었을 때 배치 파일과 함께 서명되는 출시 승인.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: '출시 리포트 다운로드(PDF)'
+    - title: '09 · 추적성 및 NCR 파일'
+      description: '사양/아트워크/BOM에 매핑된 배치 추적성 및 부적합 관리 기록.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: '파일 다운로드(PDF)'
+    - title: '10 · 부적합 제품 관리 SOP(ISO 8.7)'
+      description: '부적합 제품의 격리, 처리, 재작업 및 출시에 관한 통제 절차.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'SOP 다운로드(PDF)'
+    - title: '11 · 재작업 변경 관리 SOP + 부속서'
+      description: '변경 관리 절차 및 실행 부속서 — 격리, 승인 및 검증.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'SOP 다운로드(PDF)'
+    - title: '12 · 선적 전 출시 요약'
+      description: '모든 배치가 함께 선적되는 이중언어 출시 요약, 등록부를 하나로 연결합니다.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: '요약 다운로드(PDF)'
+    - title: '13 · 제3자 검사 브리프 템플릿'
+      description: '검사관이 선적 전 검사를 통보, 계획 및 보고하기 위해 사용하는 브리핑 템플릿.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: '템플릿 다운로드(PDF)'
+    - title: '14 · PSI 체크리스트'
+      description: '현장에서 사용되는 선적 전 체크리스트 — 키트 완전성, 바코드 등급, 표기 및 낙하 안전.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: '체크리스트 다운로드(PDF)'
+    - title: '15 · OEM 프로젝트 실현 가능성 및 품질 가이드'
+      description: '프로젝트가 문의에서 승인된 골든 샘플까지 이동하는 방식 — 양산 전 엔지니어링 및 품질 단계.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: '가이드 다운로드(PDF)'
+traceability:
+  tagline: 배치 단위 추적성
+  title: '모든 배치가 답하는 4가지 질문'
+  subtitle: '품질 기록은 생산 배치 단위로 유지되며 해당 제품 사양, 아트워크, BOM 및 포장 요건과 연결됩니다. 이를 통해 품질 이슈가 식별되면 조사와 통제된 조치가 가능합니다. 바이어 감사 시 당사 품질 팀은 현장에서 이 4가지 질문에 답합니다 — 각 답변은 통제 기록을 가리킵니다.'
+  items:
+    - title: '무엇이 생산되었는가?'
+      description: '제품, 모델, 구성 및 개정판이 주문 번호와 승인된 사양 개정판에 연결됩니다.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: '추적성 파일 보기(PDF)'
+    - title: '어떤 재료가 투입되었는가?'
+      description: '배치에 투입된 모든 재료 로트는 공급업체, 인증서 및 IQC 처리 결과와 함께 기록됩니다.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: '추적성 파일 보기(PDF)'
+    - title: '누가 언제 검사했는가?'
+      description: '각 기록에는 검사원 역할, 날짜, 사용 도구 및 결과가 포함됩니다 — 익명 승인은 없습니다.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: '추적성 파일 보기(PDF)'
+    - title: '배치는 어떻게 출시되었는가?'
+      description: '모든 게이트가 종결된 경우에만 품질 부서가 출시를 승인하며, 처리 결과는 기록에 문서화됩니다.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: '추적성 파일 보기(PDF)'
+non_conformance:
+  tagline: 부적합 제품 관리
+  title: '결함 발견 시: 격리, 결정, 문서화'
+  subtitle: '정의된 인수 기준을 충족하지 못하는 제품이나 부품은 식별되어 통제된 보류 상태에 놓입니다. 재작업 또는 교체는 해당 품질 절차를 통해서만 허용되며, 승인된 출시 전에 재검사를 받습니다.'
+  items:
+    - title: '탐지 및 분리'
+      description: '불합격 제품은 빨간 태그가 부착되어 격리 스테이션으로 이동합니다 — 처리 결과 결정 전까지 추가 가공이나 포장이 이루어지지 않습니다.'
+      icon: tabler:alert-triangle
+    - title: 'NCR 기준 처리'
+      description: '품질 부서가 부적합 리포트(NCR)를 발행하고 처리 매트릭스에 따라 재작업, 재검사, 반려 또는 폐기로 이관합니다.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: '부적합 제품 관리 표준'
+    - title: '검증 및 출시'
+      description: '재작업된 제품은 동일한 기준으로 재검사되며, NCR은 재검증 통과 후에만 종결됩니다.'
+      icon: tabler:shield-check
+    - title: '폐기 관리'
+      description: '폐기된 재료는 서명된 폐기 인증서와 함께 파괴되어 재고나 시장에 재유입될 수 없습니다.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: '폐기 및 파괴 인증서(PDF)'
+    - title: '근본 원인 피드백'
+      description: '반복 결함은 책임 공정 또는 공급업체와 함께 시정 조치를 촉발합니다 — 서류가 아닌 폐쇄 루프로 작동합니다.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: '재작업 변경 관리 SOP(PDF)'
+third_party:
+  tagline: 바이어 지정 및 독립 검사 지원
+  title: '현장에서 고객님의 검사관을 환영합니다'
+  subtitle: '바이어 지정 및 독립 제3자 검사(SGS, TÜV, Bureau Veritas, 관세사)는 생산 출시 전에 논의할 수 있습니다. 검사 범위, 샘플링 수준, 인수 기준, 일정 및 보고 요건은 생산 시작 전에 확정해야 합니다. 해당하는 경우 당사는 합의된 검사 계획에 따라 관련 생산, 최종 검사 및 포장 단계에 대한 접근을 조율합니다.'
+  items:
+    - title: '검사 일정'
+      description: '사내 또는 제3자 검사는 7개 게이트 중 어느 곳에서든 주선할 수 있으며, 고객님의 검사 계획이 인수 기준으로 적용됩니다.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: '검사 표준 및 QMS 다운로드'
+    - title: '선적 전 브리핑 템플릿'
+      description: '검사관이 당사 시설에서 선적 전 검사를 통보, 계획 및 보고하기 위해 사용하는 브리핑 템플릿.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: '브리핑 템플릿 다운로드(PDF)'
+    - title: 'PSI 체크리스트'
+      description: '현장에서 사용되는 선적 전 체크리스트 — 키트 완전성, 바코드 등급, 표기 및 낙하 안전.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'PSI 체크리스트 다운로드(PDF)'
+    - title: '전체 품질 문서 팩'
+      description: '완전한 문서 시스템을 다루는 하나의 파일 — QIP, 게이트 기록, 추적성 및 NCR 관리.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: '문서 팩 다운로드(PDF)'
+    - title: 'OEM 프로젝트 실현 가능성 및 품질 가이드'
+      description: '프로젝트가 문의에서 승인된 골든 샘플까지 이동하는 방식 — 양산 전 엔지니어링 및 품질 단계.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: '프로젝트 가이드 다운로드(PDF)'
+content_certifications:
+  tagline: 인증 및 표준
+  title: '인증받은 품질, 전 세계적으로 인정'
+  subtitle: '인증은 그 적용 범위만큼 가치가 있습니다. 아래는 인증 범위, 인증서 보유자, 그리고 프로젝트를 위해 서류를 검증하거나 요청하는 방법입니다.'
+  items:
+    - title: 'CE 마킹'
+      description: '지침 2013/53/EU(레저 선박)에 따라 적용 가능한 EU 시장 구성에 대한 CE 적합성 서류를 제공하며, 범위는 프로젝트별로 확인됩니다. 인증서 번호와 시험 리포트는 요청 시 제공됩니다.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: '인플래터블 수상 크래프트 및 해양 장비의 설계, 제조 및 유통을 포괄하는 ISO 9001:2015 인증 품질 경영 시스템. 인증 범위 및 감사 리포트는 요청 시 제공됩니다.'
+      icon: tabler:clipboard-check
+    - title: 'BSCI 사회적 컴플라이언스'
+      description: 'BSCI(Business Social Compliance Initiative) 감사를 받았으며, 근로 환경과 공장 컴플라이언스를 포괄합니다. 감사 리포트는 요청 시 제공됩니다.'
+      icon: tabler:heart-handshake
+    - title: 'REACH 재료 컴플라이언스'
+      description: '재료는 화학물질 안전에 관한 EU REACH 규정을 준수합니다. 재료 선언서는 각 선적물의 생산 서류와 함께 제공됩니다.'
+      icon: tabler:flask
+    - title: 'RoHS 컴플라이언스'
+      description: '해당 부품 및 재료에 대해 RoHS 기준 유해물질 제한 컴플라이언스가 문서화되어 있습니다.'
+      icon: tabler:flame
+    - title: '재료 시험'
+      description: '원단은 인장 강도, 찢어짐 저항, 자외선 열화 및 콜드크랙 성능을 시험합니다. 모든 생산 배치는 공개된 시험 프로토콜에 따라 샘플링되고 검증됩니다.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: FAQ
+  title: 당사 품질 시스템에 관한 자주 묻는 질문
+  items:
+    - q: '실제 검사 리포트를 다운로드할 수 있나요?'
+      a: '가능합니다. 이 페이지의 7개 이중언어 리포트 파일 — QIP, IQC, IPQC/FAI, 기밀성, FQC, PSI 및 선적 출시 — 는 기밀 필드를 제거한 실제 통제 기록입니다. 모든 주문에 사용되는 정확한 구조, 방법 및 인수 기준을 보여줍니다.'
+    - q: '7개 게이트는 저희 프로젝트에 어떻게 적용되나요?'
+      a: '각 프로젝트에는 제품과 시장에 적용 가능한 게이트, 각 게이트의 검사 범위, 고객이 받게 될 기록을 정의하는 품질 검사 계획(QIP)이 제공됩니다. 이 페이지의 QIP 샘플을 다운로드하여 구조를 확인하세요.'
+    - q: '이 검사 기록 샘플은 실제인가요?'
+      a: '그렇습니다. 샘플은 당사의 실제 통제 기록 구조를 따릅니다 — 문서 헤더, 검사 체크리스트, 인수 기준, 방법, 결과, 검사원 역할 및 출시 처리 결과. 모든 식별 값은 데모 값(DEMO-* 코드)으로 대체되어 어떤 고객, 아트워크, 주문 또는 가격 데이터도 노출되지 않습니다.'
+    - q: '샘플이 익명화된 이유는 무엇인가요?'
+      a: '바이어의 기밀이 우선입니다. 고객명, 아트워크, 주문 세부 정보, 공급업체 정보 및 가격은 설계 단계부터 보호됩니다. 익명화를 통해 잠재 바이어 누구나 다른 고객의 비즈니스를 노출하지 않고 당사의 기록 구조와 추적성을 검증할 수 있습니다.'
+    - q: '저희 프로젝트의 전체 검사 리포트를 받을 수 있나요?'
+      a: '가능합니다. 승인된 프로젝트에는 주문에 적용되는 품질 문서 — 품질 검사 계획, 입고, 공정, 기밀성, 최종 및 포장 검사 리포트, 선적 출시 승인 — 를 배치 추적성과 연결하여 공유합니다. 민감한 상업 데이터는 합의된 대로 NDA 하에 유지됩니다.'
+    - q: '배치 단위 검사 기록에는 무엇이 포함되나요?'
+      a: '각 기록은 생산 배치를 해당 사양 또는 도면 개정판에 연결하고, 사용된 방법과 도구로 각 검사 항목을 인수 기준과 대조하여 기록하며, 검사원 역할, 결과 상태 및 품질 부서가 서명한 출시 처리 결과로 마무리됩니다.'
+evidence_review:
+  tagline: '증빙 및 검증'
+  title: '사양 확인 완료'
+  body: '이 페이지의 모든 제조 관련 주장은 칭다오 라이시 공장의 제조 엔지니어링 팀이 검증했습니다. 인증서, QC 검사 기록, 내압 및 구조 시험 리포트, 배치 추적성 기록은 요청 시 제공됩니다. 사양 최종 확인: 2026년 9월.'
+
+cta:
+  title: 'SUP 프로젝트를 위한 품질 요건이 필요하신가요?'
+  subtitle: '제품 카테고리, 대상 시장, 예상 수량 및 검사·서류·포장 요건을 알려주세요. 해당 프로젝트 입력 사항을 검토하고 샘플 개발 또는 생산 기획을 위한 다음 단계를 안내해 드립니다. 비공개 사양, 아트워크 또는 품질 요건을 공유하기 전에 NDA 논의가 가능합니다.'
+  actions:
+    - variant: primary
+      text: 프로젝트 품질 검토 요청
+      href: /contact#quality-inquiry
+    - text: 당사 품질 검사 실험실 방문
+      href: /randdcenter/quality-inspection-lab
+    - text: 검사 표준 및 QMS 다운로드
+      href: /factory/quality-inspection
+    - text: 부적합 제품 관리 표준
+      href: /factory/non-conforming-control

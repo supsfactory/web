@@ -1,0 +1,109 @@
+meta:
+  title: '제조 공정 — 원자재에서 SUP까지'
+  description: '원자재에서 바다에 나갈 수 있는 SUP까지: 재단과 용접부터 시험까지, Vatrad 제조 공정의 모든 단계를 당사가 통제합니다.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: 공정
+  title: 제조 공정
+  subtitle: 원자재에서 바다에 나갈 수 있는 SUP까지 — 모든 단계를 당사가 통제합니다
+  back_label: 공장으로 돌아가기
+  back_link: /factory
+
+answer:
+  label: '명확한 답변'
+  text: '보드는 5개의 통제된 단계를 거칩니다: 자재 검사(1–2일), CNC 자동 재단(폐기율 5% 미만, 키트당 2–4시간), RF 보강 심을 적용한 튜브 히트 실링(보드당 1–2일), 드롭스티치 코어 접합, 그리고 포장 전 100% 기밀 및 하중 시험을 동반한 최종 조립.'
+  verified: '2026년 9월'
+
+intro: 생산을 제3자 공장에 위탁하는 브랜드와 달리 Vatrad은(는) 전체 제조 체인을 직접 소유하고 운영합니다. 이러한 수직 통합 덕분에 모든 단계에서 엄격한 품질 관리를 유지하고, 커스텀 요구사항에 신속하게 대응하며, 배치마다 일관된 제품 품질을 납품할 수 있습니다. 다음은 당사 시설에서 SUP 보드가 만들어지는 과정입니다.
+
+steps:
+  - step: '01'
+    title: 자재 입고 및 검사
+    description: 입고되는 모든 PVC 원단, 유리섬유 매트, 수지, 하드웨어 배치가 사양과 대조하여 검사됩니다. 원단 샘플은 생산 투입 전 인장 강도, 두께 균일성, 내후성 시험을 받습니다. 부적합 자재는 격리 후 반품됩니다.
+    duration: 1–2일
+  - step: '02'
+    title: PVC 자동 재단
+    description: <p>승인된 원단은 자동 CNC 재단기에 올려져 밀리미터 미만의 정밀도로 재단됩니다. 컴퓨터 최적화 네스팅이 패널을 배치하여 폐기율을 최소화합니다 — 일반적으로 5% 미만입니다. 재단된 패널은 SUP 모델과 챔버별로 라벨링된 후 용접 작업장으로 이송하기 위해 묶입니다.</p>
+    duration: 보드 키트당 2–4시간
+  - step: '03'
+    title: 튜브 히트 실링 및 용접
+    description: 패널은 히트 실링 기계로 태킹 및 접합되며, 열풍 용접은 200–300 °C의 통제된 온도에서 이루어집니다. 주요 심은 기밀 고강도 접합을 위해 RF 유전 용접으로 보강됩니다. 완성된 챔버는 24시간 압력 유지에 앞서 초기 기밀 확인을 위해 18.0 PSI로 가압됩니다.
+    duration: SUP 보드당 1–2일
+  - step: '04'
+    title: 드롭스티치 코어 접합
+    description: SUP 보드의 드롭스티치 코어는 열 라미네이션으로 외부 PVC 라미네이트에 접합됩니다. 수천 개의 내부 폴리에스터 실이 상하층을 연결하여 12-15 PSI에서 강성 구조를 만듭니다. 레일 밴드는 가장자리 강도를 위해 3층 퓨전 접합됩니다.
+    duration: 보드당 1–2일
+  - step: '05'
+    title: SUP 인쇄 및 데코레이션
+    description: SUP 보드 데크 그래픽은 풀컬러 포토 품질 디자인을 위해 디지털 인쇄로, 내구성 로고와 반복 패턴을 위해 실크스크린 인쇄로 적용됩니다. 인쇄는 UV 및 내마모성을 위해 경화 및 밀봉됩니다.
+    duration: 1–2일
+  - step: '06'
+    title: 최종 조립 및 부착
+    description: 밸브, D-링, 손잡이, 핀박, 데크패드가 조립 라인에서 설치됩니다. 각 보드는 단계별 의무 서명이 포함된 100점 조립 체크리스트를 따릅니다.
+    duration: 1–2일
+  - step: '07'
+    title: 품질 시험 및 검사
+    description: '완성된 모든 보드는 의무 품질 게이트를 통과합니다: 챔버 기밀 시험, 하드웨어 기능 점검, 체결 토크 검증, 외관 검사. 커스텀 및 프로토타입 제작은 안정성과 핸들링을 포함한 수상 시운전도 받습니다.'
+    duration: 1–2일
+  - step: '08'
+    title: 포장 및 선적
+    description: 보드는 공기가 빠진 후 절차에 따라 접혀지고, 대형 우븐 백이나 리테일 박스에 포장되어 선적을 위해 적재됩니다. 각 패키지에는 모델, 시리얼 번호, 목적지가 라벨링됩니다. 당사는 전 세계 FCL 및 LCL 컨테이너 선적을 위해 포워더와 협조합니다.
+    duration: 1일
+
+evidence_gates:
+  tagline: 검사 증빙
+  title: '모든 단계는 기록을 남깁니다 — 사진 및 리포트'
+  subtitle: '다음은 7개 통제 품질 게이트의 실제 검사 사진과 시험 리포트 파일입니다. 각 PDF는 다운로드하여 감사할 수 있는 실제 이중언어 기록입니다 — 10년 ERP 추적 아카이브의 모든 배치를 뒷받침하는 동일한 기록입니다. 전체 7단계 흐름은 /quality에서 확인하세요.'
+  items:
+    - title: 'PPM — 프로젝트 품질 기획'
+      description: '생산 라인 개시 전 사전 생산 회의에서 범위, 골든 샘플, 품질 검사 계획이 확정됩니다. 미해결 항목은 생산 출시를 차단합니다.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'QIP 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: OEM SUP 주문의 골든 샘플과 품질 검사 계획을 검토하는 사전 생산 회의
+    - title: 'IQC — 입고 자재 검사'
+      description: '입고되는 모든 PVC, 원단, 하드웨어 배치는 승인된 사양과 대조하여 점검됩니다. 부적합 로트는 라인 투입 전 격리 후 거부됩니다.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'IQC 리포트 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: 공장에서의 PVC 원단 및 SUP 부품 입고 자재 검사
+    - title: 'IPQC / FAI — 공정 관리'
+      description: '초품은 확정된 기준선과 대조하여 검증되며, 모든 교대는 라인에서 순회 점검을 수행합니다. FAI 승인은 아트워크, 치수, BOM의 버전을 잠급니다.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'IPQC 리포트 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: SUP 생산 중 공정 검사 및 초품 확인
+    - title: '가압 및 기밀 시험'
+      description: '완성된 보드의 100% — 샘플이 아닌 전수 — 가 18.0 PSI에서 24시간 압력 유지 시험을 받으며, 0.50 PSI 초과 강하는 자동 거부됩니다. 챔버당 한 개의 기록이 작성됩니다.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: '기밀 시험 리포트 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: 인플래터블 SUP 챔버의 가압 및 기밀 시험
+    - title: 'FQC — 최종 제품 검사'
+      description: '완성 보드는 도면 공차와 대조하여 측정되고, 승인된 골든 샘플과 대비해 D65 주광 램프 하에서 외관 등급이 매겨집니다.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'FQC 리포트 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: 포장 전 완성 SUP 보드의 최종 제품 검사
+    - title: 'PSI — 포장 및 선적 전 검사'
+      description: '포장된 키트는 고객 승인 BOM과 100% 대조 확인됩니다 — 바코드 스캔(Grade ≥ B), 곤물 표기, 적재 전 ISTA-1A 낙하 시험.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'PSI 리포트 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: 포장된 SUP 키트를 BOM과 대조 확인하는 선적 전 검사
+    - title: '선적 출시 및 추적성'
+      description: '품질은 앞선 6개 게이트가 모두 종결된 경우에만 배치를 서명 승인합니다. 시리얼 번호는 배치와 매핑되고, 서류 파일은 선적과 함께 인도됩니다.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: '출시 리포트 다운로드(PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: 선적 출시 서명 및 배치 추적성 기록 인도
+cta:
+  title: 당사의 설비 및 기계 보기
+  desc: 모든 Vatrad SUP 보드 이면의 산업용 설비를 둘러보세요.
+  label: 설비 보기 →
+  link: /factory/equipment

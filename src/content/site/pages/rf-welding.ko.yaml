@@ -1,0 +1,99 @@
+meta:
+  title: 'RF 용접 센터 — SUP 유전체 이음매 용접 | {SITE}'
+  description: '규정에 부합하는 기밀 SUP 보드 이음매를 구현하는 고주파(RF) 용접 기술. 박리 시험, 기밀 유지 검증, 커스텀 이음매 사양.'
+  dateModified: '2026-08'
+back_text: 'R&D 센터로 돌아가기'
+home_label: '홈'
+
+answer:
+  label: '명확한 답변'
+  text: '당사는 200–600 °C 열풍 상당 온도에서 PVC 이음매를 분자 수준으로 결합하는 15 kW 유전체 RF 프레스를 운영하며, 모든 용접부를 검증합니다: ASTM D751 기준 박리 시험, 18.0 PSI 기밀 유지 시험, 그리고 대당 기록 및 추적 가능한 이음매 문서화.'
+  verified: '2026년 9월'
+
+hero:
+  tagline: 'Lab 03'
+  title: 'RF 용접 센터'
+  subtitle: '압력 하에서도 견디는 용접부를 위한 유전체 접합 기술'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Vatrad RF 용접 유전체 접합 공정'
+
+intro: '인플래터블 SUP 보드의 신뢰성은 이음매에 달려 있습니다. 단 하나의 약한 용접부가 챔버 전체를 위태롭게 할 수 있습니다 — 발밑에서 챔버 파손은 불편이 아니라 안전상 위험입니다. {SITE.name}은(는) 산업용 유전체 용접 프레스와 엄격한 공정 관리, 용접 후 시험을 결합한 전용 고주파(RF) 용접 센터에 투자했습니다. 당사가 생산하는 모든 이음매는 문서화되고 추적 가능하며, 인플래터블 크래프트에 관한 국제 표준의 요건을 충족하거나 능가하도록 인증되어 있습니다.'
+
+content_html: |
+  <h2>이음매의 과학</h2>
+  <p>RF 용접은 고주파 전자기 에너지(일반적으로 27.12 MHz)로 PVC 코팅 원단 내부의 극성 분자를 여기시켜 재료 계면에서 정확히 열을 발생시킵니다. 열풍 또는 핫웨지 용접과 달리 RF 용접은 진정한 분자 결합을 만듭니다 — 두 원단 층이 용접 영역에서 단일 균질 재료로 융합되어 모재 자체만큼 강한 접합부를 만듭니다.</p>
+
+  <h2>용접 장비 및 공정 관리</h2>
+  <p>당사의 용접 센터는 다음 장비를 갖추고 있습니다:</p>
+  <table>
+    <thead><tr><th>장비</th><th>출력 / 용량</th><th>적용 분야</th></tr></thead>
+    <tbody>
+      <tr><td>유전체 RF 프레스 1</td><td>15 kW, 가압판 2000 × 600 mm</td><td>주 보드 이음매, 레일 밴드-데크 접합부</td></tr>
+      <tr><td>유전체 RF 프레스 2</td><td>10 kW, 가압판 1500 × 500 mm</td><td>노즈 콘 용접, 핸들 패치, 밸브 패치</td></tr>
+      <tr><td>CNC 제어 RF 용접기</td><td>8 kW, XY 테이블 2500 × 1200 mm</td><td>곡면 레일 이음매, 로고/패널 엠보싱, 정밀 패치 작업</td></tr>
+      <tr><td>핫웨지 자동 용접기</td><td>가변 온도, 최대 1.2 m/min</td><td>특수 CSM 재료용 백업 공법</td></tr>
+    </tbody>
+  </table>
+  <p>모든 RF 프레스에는 폐쇄 루프 온도·압력 모니터링이 장착되어 있습니다. 용접 파라미터 — 출력, 가압 시간, 냉각 시간, 전극 압력 — 는 재료 유형별로 프로그래밍되며, 전체 추적성을 위해 당사의 제조 실행 시스템(MES)에 기록됩니다.</p>
+
+  <h2>용접 품질 시험 — 모든 이음매, 모든 보드</h2>
+  <p>용접 완전성은 필수 4종 시험 프로토콜을 통해 검증됩니다:</p>
+  <ol>
+    <li><strong>육안 검사</strong> — 이음매의 100 %를 대상으로 관통 소각, 정렬 오차, 오염, 불완전 융합을 육안 검사합니다. 불량률 기준: 선형 미터당 0.5 %.</li>
+    <li><strong>박리 시험</strong> — 각 생산 배치와 함께 용접된 시험 쿠폰에서 폭 25 mm 스트립을 재단합니다. 최소 박리 강도: PVC 1100 dtex 기준 120 N/25 mm.</li>
+    <li><strong>기밀 유지 시험</strong> — 완성된 모든 보드를 18.0 PSI로 가압하여 24시간 유지합니다. 압력 강하는 0.50 PSI를 초과하지 않아야 합니다.</li>
+    <li><strong>열 사이클 시험</strong> — 시험 쿠폰을 -20 °C에서 +60 °C까지 50사이클 반복한 후 다시 박리 시험합니다. 허용 강도 저하: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">박리 강도 비교 — RF vs 열풍 용접 (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF 용접</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">열풍</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">표준 최소</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">RF 용접은 모재 강도의 90-95 %를 일관되게 달성하며, 최소 기준을 훨씬 상회합니다.</p>
+  </div>
+
+  <h2>전문 역량</h2>
+  <p>당사의 용접 팀은 코팅 직물 유전체 용접 분야에서 11년의 경험을 지닌 수석 공정 엔지니어가 이끕니다. 각 작업자는 생산 이음매 작업을 허용받기 전에 6개월의 자체 인증 프로그램을 이수합니다. 연례 재인증이 필요하며, 당사 내부 A등급 기준(박리 강도 ≥ 160 N/25 mm)으로 평가되는 실기 용접 시험이 포함됩니다.</p>
+
+  <h2>특수 요구사항을 위한 커스텀 용접 솔루션</h2>
+  <p>하나의 용접 사양이 모든 적용 분야에 맞지 않는다는 점을 잘 알고 있습니다. 당사의 RF 용접 센터는 특수 요구사항이 있는 고객을 위해 커스텀 이음매 구성을 정기적으로 개발합니다:</p>
+  <ul>
+    <li><strong>다중 레이어 보강 패치</strong> — 레일 밴드와 노즈 캡처 같은 마모가 심한 영역에는 유연성을 훼손하지 않으면서 내마모 외층을 통합하는 멀티패스 RF 용접을 개발합니다.</li>
+    <li><strong>고압 보드 이음매</strong> — 정격 15 PSI를 초과하는 보드에는 상승된 작동 압력에서 용접 형상을 검증하고 시험 리포트에 한계를 문서화합니다.</li>
+    <li><strong>색상 전환 패널 용접</strong> — 이중 색상 원단 패널(예: 오렌지 데크 + 그레이 레일)을 가시적 접합 라인 없이 브랜드 미학을 유지하도록 은폐된 겹침으로 용접합니다.</li>
+  </ul>
+
+  <h2>고객에 대한 당사의 약속</h2>
+  <p>당사가 납품하는 모든 보드에는 용접 품질 보증이 따릅니다: 보증 기간 내 정상 사용 중 이음매가 실패하면 해당 챔버를 무상으로 수리 또는 교체하며, 재발 방지를 위해 근본 원인 조사를 수행합니다. 이것은 단순한 보증이 아니라 실제 운영 데이터에 기반한 지속적 개선에 대한 약속입니다.</p>
+  <p>{SITE.name}을(를) 선택하시는 것은 그저 용접된 것이 아니라 엔지니어링되고, 시험되고, 문서화된 이음매를 선택하시는 것입니다. 이것이 떠 있는 보드와 성능을 발휘하는 보드의 차이입니다.</p>
+
+cta:
+  title: '용접 요구사항 상담'
+  subtitle: '커스텀 이음매 사양, 재료 호환성 또는 공정 검증.'
+  actions:
+    - variant: primary
+      text: 용접 팀 문의
+      href: /contact#project-brief
+    - text: R&D 센터로 돌아가기
+      href: /randdcenter

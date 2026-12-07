@@ -1,0 +1,69 @@
+meta:
+  title: '인플래터블 SUP 보드의 CE 인증 작동 방식'
+  description: '인플래터블 SUP, 보트, 카약의 CE 인증 작동 방식: 지침(2013/53/EU RCD, PPE 2016/425), 시험, 통지기관 및 기술 문서.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: '연구 가이드로 돌아가기'
+
+hero:
+  tagline: '컴플라이언스'
+  title: '인플래터블 SUP 및 카약의 CE 인증 작동 방식'
+  subtitle: '약 7분'
+
+answer:
+  label: '명확한 답변'
+  text: '인플래터블 SUP는 선체 길이가 2.5 m를 초과할 경우 EU 레저 선박 지침 2013/53/EU의 적용을 받으며, 그보다 작은 경우 일반제품안전 지침이 적용됩니다. 첫 제품에 대한 인증은 대략 13,000&ndash;31,000 EUR와 8&ndash;14주가 소요됩니다: 기술 문서, 통지기관의 형식 시험, 공장 감사, 그리고 적합성 선언서.'
+  verified: '2026년 9월'
+
+content_html: |
+  <h2>CE 인증이란 무엇인가요?</h2>
+  <p>CE 마킹(Conformit&eacute; Europ&eacute;enne)은 제품이 EU의 건강, 안전, 환경 요건을 충족함을 나타냅니다. 인플래터블 워터크래프트의 경우 적용되는 규제 프레임워크는 제품 카테고리에 따라 다릅니다.</p>
+
+  <h2>적용 지침</h2>
+
+  <h3>레저 선박 지침(2013/53/EU)</h3>
+  <p>대부분의 인플래터블 보트, SUP, 카약에 적용되는 주요 지침입니다. 선체 길이 2.5 m에서 24 m까지의 레저 선박, 부분 완성 보트(OEM 공급용), 개인 수상 크래프트에 적용됩니다.</p>
+
+  <h3>개인 보호장비 규정(2016/425)</h3>
+  <p>구명조끼, 부력 보조구, 워터크래프트와 함께 공급되는 안전 장비는 PPE 규정 요건을 충족해야 하며, 여기에는 통지기관의 형식 검사(모듈 B)와 생산 품질 보증(모듈 D 또는 E)이 포함됩니다.</p>
+
+  <h2>인증 프로세스</h2>
+  <ol>
+    <li>제품 분류: 크래프트 설계 카테고리 확인(ISO 8666 기준 A – D)</li>
+    <li>적용 표준: EN ISO 6185(제1 – 4부), EN ISO 10087(HIN), EN ISO 14945(제조사 명판)</li>
+    <li>기술 문서 준비: 설계 도면, BOM, 재료 인증서, 위험성 평가</li>
+    <li>형식 시험: 부력, 안정성, 하중 용량, 재료 시험, 심 강도, 기밀 유지</li>
+    <li>공장 생산 관리: 제조 공정에 대한 통지기관 감사</li>
+    <li>적합성 선언서: 제조업체가 DoC에 서명하고 CE 마킹을 부착</li>
+  </ol>
+
+  <h2>인플래터블 워터크래프트 관련 통지기관</h2>
+  <p>주요 통지기관으로는 Bureau Veritas(프랑스), DNV GL(독일), RINA(이탈리아), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D(독일) 등이 있습니다.</p>
+
+  <h2>일정 및 비용</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">단계</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">소요 기간</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">일반적인 비용(EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">기술 문서 준비</td><td class="p-3 border">2 – 4주</td><td class="p-3 border">2,000 – 5,000</td></tr>
+      <tr><td class="p-3 border">형식 시험</td><td class="p-3 border">4 – 8주</td><td class="p-3 border">8,000 – 20,000</td></tr>
+      <tr><td class="p-3 border">공장 감사</td><td class="p-3 border">1 – 2일(현장)</td><td class="p-3 border">3,000 – 6,000</td></tr>
+      <tr><td class="p-3 border">합계(첫 제품)</td><td class="p-3 border">8 – 14주</td><td class="p-3 border">13,000 – 31,000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>바이어에게 주는 의미</h2>
+  <p>CE 인증 인플래터블 보드를 구매하실 때는 CE 마킹이 제조사 명판에 있는지, 유효한 DoC가 존재하는지, 통지기관 번호가 기재되어 있는지, 소유자 매뉴얼에 현지 언어 안전 지침이 포함되어 있는지 항상 확인하시기 바랍니다. 모든 Vatrad 제품은 통지기관 감사 리포트까지 완전한 추적성을 갖춘 CE 인증을 보유합니다.</p>
+  <p>인증은 당사 칭다오 공장의 모든 생산 런에 포함되어 있습니다 — <a href="/factory">공장 품질 및 시험 워크플로</a>와 당사가 <a href="/oem-manufacturing">OEM/프라이빗 레이블 파트너를 위해 CE 컴플라이언스를 지원하는 방식</a>을 확인해 보세요.</p>
+
+cta:
+  title: 'CE 인증 지원이 필요하신가요?'
+  subtitle: '당사는 전 세계 OEM 파트너를 위해 인증을 처리해 드립니다.'
+  button_text: '인증 프로세스 시작하기'
+  button_link: /contact

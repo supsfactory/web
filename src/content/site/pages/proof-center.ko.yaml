@@ -1,0 +1,169 @@
+meta:
+  title: '프루프 센터 — 모든 제조 주장 뒤에 있는 증빙'
+  description: 'iSupfactory 주장의 증빙 폴더: 법인 관계, 범위가 명시된 인증서, 설비 목록, 배치 추적성 및 검사 문서.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: '공장 증빙 허브'
+  title: '프루프 센터 — 당사의 모든 주장이 이곳에 정리되어 있습니다'
+  subtitle: '이 사이트의 모든 주장을 증빙과 연결한 하나의 페이지: 공장 뒤의 등록 법인, 범위가 명시된 인증서, 작업을 수행하는 기계, 그리고 매 생산마다 보존되는 배치 기록.'
+  actions:
+    - { variant: primary, text: '검증 팩 요청', href: '/contact#trust-verification' }
+    - { variant: ghost, text: '품질 시스템 살펴보기', href: '/quality' }
+
+answer:
+  label: '명확한 답변'
+  text: '주장-증빙 연쇄는 다음과 같습니다: 이 사이트의 모든 진술은 등록, 인증서, 기계, 문서 또는 시험 기록으로 뒷받침되며, 각각은 검토할 수 있습니다. iSupfactory는 Qingdao Vatrad Group Co., Ltd.(2012년부터 칭다오에 등록)의 SUP 제품 개발·제조 부문입니다. 12,500 m² 공장은 ISO 9001:2015 품질 경영, ISO 25649 컴플라이언스, CE 적합성 문서, BSCI 사회적 컴플라이언스(감사 보고서는 요청 시 제공) 및 주문별 REACH/RoHS 재료 문서를 보유하고 있습니다. 모든 인플래터블 챔버는 18.0 PSI로 24시간 시험되며 0.50 PSI 이상 감소 시 자동 거부되고, 배치 기록은 10년 ERP 추적성 하에 보관됩니다. 문서 추적 체인은 공개되어 있거나 공유 가능하며, 공장 자체는 감사에 개방되어 있습니다.'
+  verified: '2026년 9월'
+
+entities:
+  tagline: '공장 뒤에는 누가 있나'
+  title: '하나의 제조 운영, 하나의 법인'
+  subtitle: '영업, 제조 부문, 법인 모두 웹사이트부터 법인 등기부까지 검증할 수 있는 하나의 운영으로 연결됩니다.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — 공개 웹사이트'
+      desc: '공개 문서를 갖춘 SUP OEM/ODM 및 프라이빗 레이블 제품 라인: 카탈로그, MOQ 가이드, 품질 시스템 페이지, 고객 사례. 협상하는 이름이 곧 검사하는 이름입니다.'
+      link: '/about/isupfactory-entity'
+      link_label: '사이트 법인 페이지'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — 제조 부문'
+      desc: '공장 뒤의 마린 제조 부문: 동일한 칭다오 시설에서 생산되는 SUP 보드, 인플래터블 보트, RIB. 제품 및 품질 문서는 이 이름으로 발급됩니다.'
+      link: '/factory'
+      link_label: '공장 살펴보기'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — 법인'
+      desc: '2012년부터 칭다오 라이시 경제개발구의 12,500 m² 공장을 운영하는 등록 제조업체입니다. 등록 정보, 수출 무역 허가증, 감사 기록은 NDA 하에 또는 감사 시 공유됩니다.'
+      link: '/oem-trust-assurance'
+      link_label: '검증 고객 사례 보기'
+
+proof_stats:
+  - value: '12,500 m²'
+    label: '하나의 공장 플로어'
+    detail: '4개 전문 워크숍, 감사에 개방'
+  - value: '350+'
+    label: '현장 작업자'
+    detail: 'R&D, 재료, QC에 25명 이상의 엔지니어'
+  - value: '120,000+'
+    label: '연간 보드 생산 수'
+    detail: '4개 자동화 라인에서 월 약 10,000대'
+  - value: '50+'
+    label: '서비스 국가'
+    detail: '유럽, 아메리카, APAC, 중동'
+  - value: '7단계'
+    label: '검사 게이트 시스템'
+    detail: '노드 01–07, 시리얼 번호별 기록'
+  - value: '10년'
+    label: 'ERP 배치 추적성'
+    detail: '배치 기록이 로트별로 보존·연결됨'
+
+certifications:
+  tagline: '인증서 및 범위'
+  title: '보유한 것, 적용 범위, 검증 방법'
+  subtitle: '공개된 목록 — "요청 시에만 제공"이 아닙니다. 인증서 번호와 감사 기록은 요청 시 또는 감사 시 제공됩니다.'
+  headers:
+    certificate: '인증서 / 표준'
+    scope: '적용 범위'
+    verify: '검증 방법'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'SUP 설계 및 생산에 대한 품질 경영'
+      verify: '인증서 번호 및 감사 기록은 요청 시 또는 감사 시 제공'
+    - certificate: 'ISO 25649'
+      scope: '인플래터블 크래프트의 안전 및 구조 컴플라이언스(유럽)'
+      verify: '제품 패밀리별 적합성 문서'
+    - certificate: 'CE'
+      scope: '인플래터블 SUP 제품에 대한 EU 적합성'
+      verify: '주문 시 CE 문서 제공'
+    - certificate: 'BSCI'
+      scope: '시설 및 근로자에 대한 사회적 컴플라이언스'
+      verify: '감사 보고서는 요청 시 제공'
+    - certificate: 'REACH & RoHS'
+      scope: '규제 물질 및 재료 문서'
+      verify: '모든 주문에 재료 문서 동봉'
+    - certificate: '제3자 검사(옵션)'
+      scope: 'SGS, TÜV, BV 또는 Intertek 선적 전 검사'
+      verify: 'ISO 2859-1 레벨 II, 고객 선택 일정으로 진행'
+
+evidence_gates:
+  tagline: '증빙이 있는 곳'
+  title: '증빙 폴더 — 검토를 위해 개방됨'
+  subtitle: '각 폴더는 지금 검토할 수 있는 라이브 페이지와 주문과 함께 전달되는 파일입니다.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: '설비 및 기계 목록'
+      desc: '재단, 용접, 라미네이팅, 인쇄, 조립과 QC 실험실 — 이름, 사양, 용도가 있는 기계들. 라이브 워크스루를 요청하실 수 있습니다.'
+      link: '/factory/equipment'
+      link_label: '설비 목록 열기'
+    - icon: P
+      icon_bg: green
+      title: '검사 게이트 사진 및 보고서'
+      desc: '공장 현장 사진과 이중언어 보고서 링크가 있는 7개 검사 게이트 — 무엇을, 어떤 방법으로, 어떤 기준으로 검사하고 어디에 기록하는지.'
+      link: '/factory/process'
+      link_label: '검사 게이트 열기'
+    - icon: Q
+      icon_bg: orange
+      title: 'QC 실험실 및 시험 절차'
+      desc: '만능 인장 시험기(ASTM D751), 심 박리 시험기(ISO 6185), 에어 리텐션 장비, 제논 아크 내후성 챔버 — 원단과 챔버를 검증하는 기계들.'
+      link: '/factory/quality-lab'
+      link_label: '실험실 열기'
+    - icon: T
+      icon_bg: purple
+      title: '추적성 샘플 및 격리'
+      desc: '원단 롤에서 출하된 보드까지의 문자 그대로의 연쇄, 부적합 재고에 대한 7단계 격리 흐름, 처분을 결정하는 결함 매트릭스.'
+      link: '/factory/quality-inspection'
+      link_label: '추적성 파일 열기'
+
+traceability:
+  tagline: '롤에서 보드까지 하나의 배치 추적'
+  title: '추적성이 실제로 어떻게 보이는가'
+  body: |
+    모든 배치에는 **10년 ERP 로트 코드**가 부여됩니다. 하나의 로트에 기록되는 연쇄:
+
+    - **입고 롤** — 재료 인증서, 롤 번호, 원단 배치 시험(인장, 인열, 심)
+    - **재단** — CNC 네스팅 작업 vs 설계 파일, 폐기율 기록
+    - **용접 및 라미네이팅** — 챔버별 라인, 작업자, 기계 파라미터
+    - **조립** — 보드 시리얼 번호, 밸브 유형, 데크패드 로트
+    - **시험** — 챔버당 18.0 PSI × 24시간 유지, 0.50 PSI 이상 감소 시 자동 거부
+    - **출시** — 보드당 100점 체크리스트, 배치당 QA 책임자 승인
+    - **이후** — 선적물과 함께 적합성 인증서, 계약서에 감사 권한 명시
+
+    첫 주문 전에 샘플 QC 기록을 요청해 보세요 — 선적물과 함께 받게 되는 것과 동일한 형식입니다.
+
+faqs:
+  tagline: 'FAQ'
+  title: '바이어가 묻는 증빙 질문'
+  items:
+    - q: '이 페이지는 검증용이며 실사(due diligence)를 대체하지 않나요?'
+      a: '맞습니다 — 이 페이지는 모든 주장을 어디에서 검증할 수 있는지 보여줍니다: 법인 등록, 인증서, 기계, 기록, 감사에 개방된 공장. 고객의 일반적인 실사 절차(등록 확인, 감사, 제3자 검사)는 여전히 적용되며 환영합니다.'
+    - q: '주문 서류에는 어떤 법인이 표기되어야 하나요?'
+      a: '주문은 Vatrad(제조 부문)로 운영하는 Qingdao Vatrad Group Co., Ltd.와 체결되며, iSupfactory는 SUP 제품 라인입니다. 계약 문서는 영업 부사장, 수석 엔지니어, QA 책임자가 서명합니다.'
+    - q: '주문 전에 인증서 사본을 받을 수 있나요?'
+      a: '가능합니다 — 인증서 번호와 감사 기록은 요청 시 또는 감사 시 제공됩니다. 목록은 공개되어 있으며 "요청 시에만 제공"이 아닙니다.'
+    - q: '배치 시험 기록을 직접 어떻게 검증하나요?'
+      a: '모든 챔버는 18.0 PSI로 24시간 시험되며 0.50 PSI 이상 감소 시 자동 거부됩니다. 시험 로그는 시리얼 번호와 연결되며 배치별 적합성 인증서와 함께 선적됩니다. ISO 2859-1 레벨 II에 따른 SGS, TÜV, BV 또는 Intertek 선적 전 검사는 고객 선택 일정으로 예약할 수 있습니다.'
+    - q: '인증서는 액세서리도 포함하나요?'
+      a: 'REACH/RoHS 재료 문서는 동일한 주문으로 공급되는 보드와 액세서리에 적용되며, QC 체크리스트는 보드, 패들, 펌프, 리시, 백을 포함한 전체 키트를 다룹니다.'
+    - q: '주문 이후 증빙은 어떻게 되나요?'
+      a: 'ERP 배치 추적성은 10년간 보관됩니다. QMS SOP와 검사 기준은 다운로드 가능한 상태로 유지되며, 구매자는 계약에 따라 생산 중 감사 권한을 보유합니다.'
+
+cta:
+  title: '먼저 검증 — 그다음 사양 논의'
+  subtitle: '등록 팩, 인증서 사본 또는 감사 일정을 요청해 주세요. 검증이 먼저이고 주문 논의는 그다음입니다. 문의를 제출해도 주문 의무가 발생하지 않습니다.'
+  button_text: '검증 팩 요청'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: 브랜드 아이덴티티
+      href: /about/identity
+    - text: 공장 감사 체크리스트
+      href: /factory-audit-checklist

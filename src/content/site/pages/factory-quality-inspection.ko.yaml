@@ -1,0 +1,477 @@
+meta:
+  title: '커스텀 SUP 품질 검사 기준 | OEM 공장 | iSupfactory'
+  description: '인플래터블 SUP OEM 제조: ISO 9001에 따른 기밀 재작업 관리와 함께 재료, 생산, 시험, 포장 및 추적성 검사.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: 품질 검사 및 보증
+  title: 커스텀 인플래터블 SUP 보드를 위한 품질 관리
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD.은(는) 재료 준비, 보드 구조, 최종 가압 시험, 포장, 출하 승인 전체에 걸쳐 프로젝트별 검사 기준을 적용합니다. 품질 요구사항은 각 OEM/ODM 주문의 승인 샘플, 기술 사양서, 아트워크 프루프, BOM(Bill of Materials), 합의된 포장 기준을 기반으로 동적으로 관리됩니다.'
+  actions:
+    - text: 품질 보증 패키지 다운로드
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: 샘플 품질 팩 다운로드(PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: OEM 품질 정보 요청
+      href: /contact
+
+answer:
+  label: '명확한 답변'
+  text: 'QINGDAO VATRAD GROUP.,LTD.은(는) 4단계 검증 시스템으로 인플래터블 SUP 품질을 관리합니다: 입고 자재 관리(IQC), 공정 중 품질 관리(IPQC), 최종 보드 시험 및 가압 검증(FQC), 포장 및 선적 전 출시(OQC). 모든 주문은 승인 샘플, 기술 사양서, 아트워크 프루프, BOM, 포장 기준에 따라 검사되며, 기밀 검증, 외관 및 치수 점검, 액세서리 확인, 배치 추적성이 수반됩니다. 인수 기준을 통과하지 못한 품목은 통제된 보류 또는 격리 상태가 되고, 승인된 지침하에서만 재작업되며, 승인 출시 전에 재검사됩니다.'
+  verified: '2026년 9월'
+
+intro: '당사의 품질 시스템은 OEM/ODM 프로젝트를 위해 구축되었습니다: 검사 기준은 주문별로 정의되고 문서화되며, 입고 자재부터 포장까지 생산 및 품질 팀이 이를 따릅니다. 이를 통해 첫 샘플부터 풀 컨테이너 선적까지 공장과 고객 브랜드 간의 품질 기대가 일치하게 유지됩니다.'
+
+scope_note:
+  tagline: 범위
+  title: 프로젝트별 검사 기준
+  body: |
+    품질 사양은 보드 구조(예: 단일/이중 레이어, 우븐 드롭스티치, 퓨전 레일), 의도된 최종 용도, 대상 시장 규정 및 고객 승인 파라미터에 따라 다를 수 있습니다. 최종 출시 승인은 해당 주문에 대해 합의된 문서화된 검사 기준을 엄격히 따릅니다.
+
+stages:
+  tagline: 품질 프레임워크
+  title: 당사의 4단계 품질 검증 시스템
+  subtitle: 원자재 입고부터 출하 승인까지 완전한 QC 루프입니다.
+  steps:
+    - title: '1. 입고 자재 관리(IQC)'
+      desc: '주요 재료와 구매 부품은 생산 라인에 투입되기 전에 승인된 사양 및 기준 샘플과 대조하여 점검됩니다. 드롭스티치와 PVC는 자재 식별, 공급자 배치, 중량/밀도, 두께, 승인 견본 대비 색상 일치, 표면 결함이 검증됩니다. EVA 트랙션 패드는 패턴, 색상, 두께, 재단 정밀도, 접착제 호환성이 점검됩니다. 밸브와 하드웨어는 기능, 나사산, 시일 무결성, 장착 시험을 받습니다. 액세서리와 포장(펌프, 패들, 핀, 리시, 백, 곤물)은 수량, 색상, 브랜딩, 바코드 정확도, 승인 BOM 대비 아트워크 버전이 확인됩니다.'
+    - title: '2. 공정 중 품질 관리(IPQC)'
+      desc: '보드가 다음 작업장으로 이동하기 전에 부적합을 잡기 위해 중요 제조 단계가 검사됩니다. 재단과 인쇄는 승인된 기술 도면 대비 패널 치수, 아트워크 레이아웃, 미러 방향, 가장자리 청결이 검증됩니다. 보드 조립과 레일 접합은 외곽선 대칭, 심 오버랩 연속성, 고응력 영역의 공극 또는 기포 제거가 점검됩니다. 밸브와 액세서리 부착, 그래픽, 브랜딩은 위치, 방향, 접착제 커버리지, 로고 철자, 아트워크 버전이 검증됩니다.'
+    - title: '3. 최종 보드 시험 및 가압 검증(FQC)'
+      desc: '완성 보드는 포장 승인 전에 의무적인 물리·구조 시험을 받습니다. 보드는 프로젝트 승인 검사 압력으로 가압되어 구조 강성과 압력 안정성이 검증됩니다. 기밀 스캔은 교정된 누설 탐지 방법(압강 모니터링 또는 버블 시험)으로 밸브 하우징, 레일 심, 노즈/테일 콘, 응력 조인트를 포괄합니다. 외관 및 치수 검사는 주광 표준 조명 하에서 치수, 로커 프로파일, EVA 패드 정렬(공차 ±2 mm)을 검증합니다.'
+    - title: '4. 포장 및 선적 전 출시(OQC)'
+      desc: '포괄적인 선적 전 검증은 SKU 구성 및 운송 표기의 불일치를 제로로 만듭니다. 키트 완전성은 주문 BOM 대비 보드, 핀, 리시, 패들, 펌프, 백, 수리 키트, 사용 설명서를 교차 확인합니다. 포장 및 바코드 점검은 곤물 표기, SKU 라벨, 바코드 판독성, 설명서 언어, 곤물 구조 무결성을 검증합니다. 주문은 승인된 품질 담당자가 최종 포장 감사에 서명한 후에만 출시됩니다.'
+
+inspection_points:
+  tagline: 검사 범위
+  title: 핵심 검사 통제 포인트
+  subtitle: 모든 체크포인트는 주문별로 합의된 문서화된 인수 기준에 따라 실행됩니다.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 기밀 검증
+      desc: '완성 보드는 승인된 검사 압력으로 가압되어 압력 유지, 밸브 베이스 상태, 레일 심, 노즈 및 테일 영역, 고응력 위치가 점검됩니다. 검사 절차에서 요구되는 경우 의심되는 누수 영역은 승인된 누설 탐지 방법으로 검사됩니다.'
+    - icon: B
+      icon_bg: green
+      title: 외관 및 치수 검사
+      desc: '보드는 적절한 조명 하에서 재료 표면 상태, 인쇄 결함, 색상 변화, EVA 정렬, 주름, 스크래치, 오염, 접합 외관이 검사됩니다. 핵심 치수와 액세서리 위치는 승인된 도면 또는 사양과 대조 검증됩니다.'
+    - icon: C
+      icon_bg: purple
+      title: 액세서리 및 포장 검증
+      desc: '선적 전 완전한 제품 구성이 검증됩니다: 보드 모델, 핀 시스템, 패들, 펌프, 리시, 캐리 백, 수리 키트, 사용 설명서 및 고객별 액세서리 — 각각 승인 샘플, 도면, BOM과 대조 확인됩니다.'
+    - icon: D
+      icon_bg: orange
+      title: 포장 및 출하 승인
+      desc: '포장된 유닛은 SKU 구성, 액세서리 완전성, 제품 라벨, 바코드 정보, 설명서 버전, 곤물 표기, 포장 수량, 곤물 상태가 점검됩니다. 모든 검사 및 포장 요구사항이 완료된 후에만 출하 승인이 허가됩니다.'
+
+traceability_intro:
+  tagline: 배치 추적성
+  title: 프로젝트 및 배치 추적성 시스템
+  body: |
+    모든 커스텀 SUP 주문은 기술 사양서, 승인 BOM, 아트워크 개정, 자재 로트 번호, 포장 참조, 검사 기록을 연결하는 통합 프로젝트 코드로 관리됩니다. 생산 및 검사 기록은 해당 프로젝트 및 생산 배치별로 유지되며, 각 배치는 승인된 제품 사양, BOM, 아트워크, 포장 참조로 다시 연결될 수 있습니다.
+
+    이를 통해 품질 우려가 식별되면 보드 또는 곤물 식별 정보를 사용해 완제품에서 원천 기록까지 거슬러 올라가 제품 구성, 검사 상태, 영향 범위를 효율적으로 검토할 수 있습니다.
+
+traceability_chain:
+  tagline: 추적성 체인
+  title: 프로젝트 코드에서 출하 승인까지
+  subtitle: 주문 확정부터 승인된 발송까지 하나의 통제된 참조 체인입니다.
+  steps:
+    - step: '01'
+      title: 프로젝트 코드
+      desc: 모든 통제 문서를 주문에 연결하는 통합 프로젝트 참조입니다.
+    - step: '02'
+      title: 문서 개정
+      desc: 현재 사양, BOM, 아트워크, 포장 개정 수준 — 승인된 버전만 생산에 유효합니다.
+    - step: '03'
+      title: 배치 및 자재
+      desc: 생산 배치에 대해 기록된 자재 및 부품 로트입니다.
+    - step: '04'
+      title: 검사 기록
+      desc: 배치별 IQC, 공정 중, 기밀, 최종, 포장 검사 결과입니다.
+    - step: '05'
+      title: 포장 및 출시
+      desc: 포장 배치, NCR 종결 상태 및 승인된 출하 승인 요약입니다.
+
+traceability_sample:
+  tagline: 익명화 샘플
+  title: 추적성 관리 기록(데모)
+  body: |
+    시연 값은 예시 목적으로만 표시된 것입니다 — 기밀 보호를 위해 고객명, PO 번호, 커스텀 아트워크, 공급자 데이터, 상업 정보는 제거되었습니다.
+
+    - **제조업체:** QINGDAO VATRAD GROUP, LTD.
+    - **프로젝트 코드:** DEMO-SUP-2026-01
+    - **SKU 참조:** DEMO-TR-126
+    - **생산 배치:** BATCH-AUG-01
+    - **사양 / BOM / 아트워크 개정:** Rev B / Rev C / Rev B
+    - **기밀 기록:** PASS — 배치별 보존
+    - **검사 상태:** PASS
+    - **선적 상태:** RELEASED
+
+quarantine_intro:
+  tagline: 부적합 관리
+  title: 부적합 제품 및 격리 관리
+  body: |
+    정의된 인수 기준을 충족하지 못하는 제품이나 부품은 명확히 식별되어 통제된 보류 또는 격리 상태가 됩니다. 승인된 처분이 완료될 때까지 다음 생산 단계, 포장 또는 선적으로 진행될 수 없습니다. 재작업은 승인된 지침하에 수행되고 관련 부적합 기록과 연결되며, 재작업된 품목은 품질 출시 전에 적용 프로젝트 요구사항에 따라 재검사됩니다.
+
+quarantine_flow:
+  tagline: 7단계 관리 흐름
+  title: 부적합이 발견되면 어떻게 되나요
+  subtitle: 식별, 통제, 시정, 검증 — 이후 출하 또는 거부. 부적합 제품은 검증 없이 생산이나 포장으로 되돌아가지 않습니다.
+  steps:
+    - step: '01'
+      title: 식별
+      desc: 부적합은 영향 받은 제품, SKU, 배치 또는 공정 단계에 대해 기록됩니다.
+    - step: '02'
+      title: 라벨링
+      desc: 영향 받은 품목은 통제된 상태 라벨로 명확히 식별됩니다 — HOLD, QUARANTINE 또는 REJECTED.
+    - step: '03'
+      title: 격리
+      desc: 품목은 의도하지 않은 사용이나 선적을 방지하기 위해 물리적으로 통제된 격리 구역에 분리되거나 시스템으로 통제됩니다.
+    - step: '04'
+      title: 범위 평가
+      desc: 영향 범위는 배치, 공정 단계, 자재 로트, 문서 개정별로 검토됩니다.
+    - step: '05'
+      title: 재작업 / 교체
+      desc: 시정은 승인된 처분과 통제된 작업 지침을 통해서만 허용됩니다.
+    - step: '06'
+      title: 재검사
+      desc: 시정된 품목은 출시 전 적용 인수 기준에 따라 재검사됩니다.
+    - step: '07'
+      title: 출하 또는 거부
+      desc: 승인된 적합 제품만 포장 또는 출하 승인으로 진행됩니다.
+
+quarantine_evidence:
+  tagline: 공장 현장에서
+  title: 실무 속의 통제 시험 및 격리
+  subtitle: 칭다오 당사 작업장의 사진은 상태 관리와 검사 기록이 현장에서 적용되는 방식을 보여줍니다.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: 디지털 압력 게이지로 모니터링되는 공장 기밀 시험 구역의 가압된 인플래터블 SUP 보드
+      title: 기밀 시험 구역
+      desc: '가압된 보드는 산업용 조명이 설치된 QC 시험 구역에 유지되며, 디지털 압력 게이지가 밸브 베이스, 레일 심, 노즈와 테일, 고응력 위치에서 승인된 공기 유지 시험을 모니터링합니다. 기록은 배치별로 보존되며 최종 검사와 연결됩니다.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: 공장 검사 스테이션의 품질 관리 체크시트 및 통제된 보류 상태 라벨
+      title: 보류 및 격리 스테이션
+      desc: 'QC 체크시트와 상태 라벨링을 갖춘 검사 스테이션. 인수 기준을 통과하지 못한 품목은 태그가 부착되고 기록된 후 격리로 이동됩니다 — 승인된 처분과 의무 재검사가 완료될 때까지 포장으로 진행될 수 없습니다.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: 공장 재작업 스테이션에서 인플래터블 SUP의 통제된 기밀 재작업을 수행하는 QC 기술자
+      title: 통제된 재작업 스테이션
+      desc: '기밀 재작업은 승인된 방법 카드에 따라 전용 스테이션에서 수행됩니다: 결함이 표시되고 보드는 HOLD 상태를 유지하며, 필요한 경화 기간이 지난 후 원래 인수 기준에 따른 재검사를 위해 시험 구역으로 돌아갑니다.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: 칭다오 공장에서의 통제된 격리 분리 작업장 시연
+      title: 격리 구역 시연
+      desc: '통제된 격리 분리가 현장에서 어떻게 작동하는지 보여주는 작업장 시연 사진: 분리된 유닛은 승인된 처분이 완료될 때까지 상태 관리 하에 유지됩니다.'
+
+rework_intro:
+  tagline: 재작업 거버넌스
+  title: 통제된 기밀 부적합 및 재작업 거버넌스
+  body: |
+    QINGDAO VATRAD GROUP.,LTD.에서 재작업은 임시 방편이 아니라 부적합 유닛을 원래 엔지니어링 사양에 완전히 부합하도록 복원하는 것으로 엄격히 정의됩니다. 기밀 부적합으로 식별된 모든 보드는 후속 처리 전에 통제된 보류 상태가 되고 부적합 보고서(NCR)와 연결됩니다. 누수 원인은 승인된 진단 방법으로 위치 파악되고 기록됩니다.
+
+    재작업은 결함이 승인된 재작업 범위 내에 있고 승인된 방법이 있을 때만 진행될 수 있습니다. 재작업 지침은 제품, 배치, 결함 위치, 승인 재료, 방법, 필요 조건 및 재검사 범위를 식별합니다. 필요한 경화 또는 안정화 기간 후 보드는 적합한 보드와 동일한 적용 인수 기준에 따라 재검사됩니다 — 재작업이 인수 기준을 낮추는 일은 결코 없습니다. 재검사 실패는 새로운 엔지니어링 및 품질 처분을 요구하며, 문서화된 승인 없이 반복 재작업은 허용되지 않습니다.
+
+rework_decision:
+  tagline: 인터랙티브 흐름
+  title: 재작업 결정 흐름 — 노드를 클릭하세요
+  subtitle: 기밀 부적합이 탐지부터 출시 또는 스크랩까지 어떻게 처리되는지 따라가 보세요. 노드를 클릭하면 해당 단계의 통제 요구사항이 펼쳐집니다.
+  nodes:
+    - id: detect
+      type: start
+      label: 누수 탐지
+      detail: '검사 중 기밀 부적합이 식별됩니다 — 압력 유지 실패, 가시적 누수 또는 관련 공기 시스템 결함.'
+    - id: hold
+      type: step
+      label: 라인 정지 · HOLD 라벨 · NCR
+      detail: '처리가 중단됩니다. 보드 ID, 제품 코드, 배치, 작업장, 날짜, 검사원이 기록되고, HOLD / QUARANTINE 라벨이 부착되며, 적용 사양 개정에 대한 NCR이 개설됩니다.'
+    - id: locate
+      type: step
+      label: 누수 원인 위치 파악
+      detail: '보드는 프로젝트 승인 진단 압력으로 가압되고, 원인은 승인된 방법으로 위치 파악됩니다 — 압력 유지, 교정된 버블 시험, 음향 또는 누설 탐지 장비.'
+    - id: classify
+      type: step
+      label: 결함 분류(A–G)
+      detail: '결함은 승인 매트릭스에 따라 분류됩니다: A 밸브 인터페이스, B 밸브 베이스 심, C 표면 핀홀, D 국부 레일 심, E 대형 레일 손상, F 반복 누수, G 구조 손상.'
+    - id: authorize
+      type: decision
+      label: 재작업 승인?
+      yes: rework
+      no: escalate
+      detail: 'QC가 결함 카테고리를 확인하고 엔지니어링이 보드를 원래 사양으로 복원할 수 있는지 검토합니다. 승인 기록은 방법 카드, 재료, 조건, 재검사 범위를 기록합니다 — 또는 교체, 거부, 스크랩 또는 고객 특별 채택으로 라우팅됩니다.'
+    - id: rework
+      type: step
+      label: 통제된 재작업
+      detail: '승인된 방법 카드, 재료 배치, 공구를 사용하여 승인된 결함 경계 내에서만 실행됩니다 — 치수, 구조, 그래픽, 액세서리, 포장 요구사항은 결코 변경되지 않습니다.'
+    - id: cure
+      type: step
+      label: 경화 및 안정화
+      detail: '보드는 승인된 재료 및 공정 지침에 정의된 경화·안정화 기간 동안 HOLD 상태를 유지한 후, 외관 및 작업 품질 사전 점검을 받습니다.'
+    - id: reinspect
+      type: decision
+      label: 재검사 통과?
+      yes: release
+      no: escalate
+      detail: '보드는 프로젝트 승인 재검사 압력으로 가압되고, 원래 실패 사항과 영향을 받을 수 있는 모든 특성이 재검증됩니다 — 누수 위치, 밸브, 레일, 심, 고응력 영역, 액세서리, 외관. 재작업이 인수 기준을 낮추는 일은 결코 없습니다.'
+    - id: release
+      type: release
+      label: 품질 출시
+      detail: '품질이 종결된 NCR, 재작업 기록, 재검사 결과를 검토하고 출시를 승인합니다. 승인된 품질 출시 없이 재작업된 보드가 포장 또는 선적되는 일은 없습니다.'
+    - id: escalate
+      type: escalate
+      label: 에스컬레이션 — 교체 / 스크랩 / 특별 채택
+      detail: '문서화된 승인 없는 반복 재작업은 없습니다. 원래 사양을 복원할 수 없는 경우 보드는 교체, 거부, 스크랩 또는 고객의 서면 특별 채택으로 라우팅됩니다.'
+
+defect_matrix:
+  tagline: 결함 분류
+  title: 기밀 결함 분류 및 승인 매트릭스
+  subtitle: 모든 누수가 재작업되는 것은 아닙니다 — 각 결함은 분류되고 QC 검사원부터 공장장까지 적절한 수준에서 처분이 승인됩니다.
+  headers:
+    category: 결함 카테고리
+    area: 일반적인 영역
+    eligibility: 재작업 가능 여부
+    approval: 필요 승인
+  rows:
+    - category: 'A등급 — 밸브 인터페이스'
+      area: '밸브 코어, 캡 시일, 개스킷, 펌프 인터페이스'
+      eligibility: '표준 재작업 승인됨'
+      approval: 'QC 검사원'
+    - category: 'B등급 — 밸브 베이스 심'
+      area: '밸브 테두리를 따른 미세 누수'
+      eligibility: '승인된 방법 카드에 따른 평가 재작업'
+      approval: 'QC + 엔지니어링'
+    - category: 'C등급 — 표면 핀홀'
+      area: '비응력 표면의 국부 미세 핀홀'
+      eligibility: '고객 사양에 부합할 때만 승인'
+      approval: 'QC + 엔지니어링'
+    - category: 'D등급 — 국부 레일 심'
+      area: '레일 밴드의 국부 오버랩 누수'
+      eligibility: '고위험; 엄격한 엔지니어링 처분 필요'
+      approval: '엔지니어링 + QA 책임자'
+    - category: 'E등급 — 대형 레일 손상'
+      area: '고응력 구역의 연속 심 손상'
+      eligibility: '표준 재작업 미승인 — 교체 또는 근본 원인 검토'
+      approval: 'QA 책임자 + 고객 특별 채택'
+    - category: 'F등급 — 반복 누수'
+      area: '위치 파악 불가 누수 또는 재시험 실패'
+      eligibility: '반복 재작업 불가; 교체, 스크랩 또는 엔지니어링 근본 원인 분석'
+      approval: '수석 QA / 엔지니어링'
+    - category: 'G등급 — 구조 손상'
+      area: '자재 손상, 박리, 보드 변형'
+      eligibility: '재작업 출시 미승인 — 교체, 스크랩 또는 고객 서면 특별 채택'
+      approval: '품질 관리자 + 고객 승인'
+
+rework_flow:
+  tagline: 7단계 폐쇄 루프
+  title: 통제된 재작업 워크플로 — 탐지부터 출시 또는 스크랩까지
+  subtitle: '모든 기밀 재작업은 동일한 통제 루프를 따릅니다: 탐지, 격리, 진단, 승인, 재작업, 재검사, 출시.'
+  steps:
+    - step: '01'
+      title: 탐지, 라인 정지 및 격리
+      desc: '영향 받은 보드의 처리가 즉시 중단됩니다. 보드 ID, 제품 코드, 배치, 작업장, 날짜, 검사원이 기록되고, HOLD / QUARANTINE 라벨이 부착되며, 적용 사양 개정에 대한 NCR이 개설됩니다.'
+    - step: '02'
+      title: 체계적 누수 진단
+      desc: '보드는 프로젝트 승인 진단 압력으로 가압되고, 누수 원인은 승인된 방법으로 위치 파악됩니다 — 압력 유지, 교정된 버블 시험, 음향 또는 누설 탐지 장비. 의심 위치는 보드를 손상시키지 않고 표시됩니다.'
+    - step: '03'
+      title: 엔지니어링 처분 및 승인
+      desc: 'QC가 결함 카테고리를 확인하고 엔지니어링이 보드를 원래 사양으로 복원할 수 있는지 검토합니다. NCR을 참조하는 재작업 승인이 승인된 방법, 재료, 조건 및 재검사 범위를 기록합니다 — 또는 교체, 거부, 스크랩, 고객 특별 채택을 배정합니다.'
+    - step: '04'
+      title: 통제된 재작업 실행
+      desc: '재작업은 승인된 방법 카드, 재료 배치, 공구를 사용하여 승인된 결함 경계 내에서만 실행됩니다. 보드 치수, 구조, 그래픽, 액세서리 구성, 포장 요구사항은 결코 변경되지 않습니다.'
+    - step: '05'
+      title: 경화 안정화 및 사전 점검
+      desc: '재작업된 보드는 승인된 재료 및 공정 지침에 정의된 경화·안정화 기간 동안 HOLD 상태를 유지한 후, 재검사 전 외관 및 작업 품질 사전 점검을 받습니다.'
+    - step: '06'
+      title: 재검사 및 증명 시험
+      desc: '보드는 프로젝트 승인 재검사 압력으로 가압되고, 원래 실패 사항과 영향을 받을 수 있는 모든 특성이 재검증됩니다: 누수 위치 및 주변 영역, 밸브, 레일, 심, 고응력 영역, 액세서리, 외관. 재작업이 인수 기준을 낮추는 일은 결코 없습니다.'
+    - step: '07'
+      title: QA 출시 또는 최종 처분
+      desc: '품질이 완결된 NCR, 재작업 기록, 재검사 결과를 검토한 후 출시를 승인합니다 — 또는 교체, 거부, 스크랩, 고객 특별 채택으로 에스컬레이션합니다. 승인된 품질 출시 없이 재작업된 보드가 포장 또는 선적되는 일은 없습니다.'
+
+quality_safeguards:
+  tagline: 품질 안전장치
+  title: 고객 브랜드를 보호하는 오류 방지 규칙
+  subtitle: 통제되지 않은 수리 루프를 방지하는 하드 통제 — 결함당 하나의 문서화된 재작업, 배치 수준 경고 임계값, 교정된 계측기 및 통제된 시험 조건.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 결함당 1회 재작업
+      desc: '하나의 위치는 승인된 지침하에 1회 재작업될 수 있습니다. 재검사가 여전히 실패하면 보드는 교체, 거부, 스크랩 또는 고객 특별 채택으로 에스컬레이션됩니다 — 문서화된 승인 없는 반복 재작업은 허용되지 않습니다.'
+    - icon: 2
+      icon_bg: green
+      title: 배치 경고 및 라인 정지
+      desc: '생산 배치의 부적합이 엔지니어링 설정 임계값을 초과하면 라인이 정지되고, 엔지니어링이 생산 재개 전에 원인 — 자재 로트, 공정 조건, 기록 — 을 조사합니다.'
+    - icon: 3
+      icon_bg: purple
+      title: 교정된 계측기
+      desc: '기밀 시험에 사용되는 압력 게이지, 디지털 마노미터, 타이머는 유효 기간 내에 제3자 시험기관에 의해 관리 및 교정되며, 교정 상태는 검사 구역에 표시됩니다.'
+    - icon: 4
+      icon_bg: orange
+      title: 통제된 시험 조건
+      desc: '기밀 시험 및 경화 구역은 통제된 환경으로 유지되어 결과가 주간 및 야간 온도 변화의 영향을 받지 않습니다.'
+
+rework_boundaries:
+  tagline: 범위 및 경계
+  title: 이 시스템이 다루지 않는 것
+  body: |
+    재작업 관리 시스템은 출하 승인 전 공기 누수, 압력 유지 실패 또는 관련 공기 시스템 결함으로 식별된 완성 또는 공정 중 인플래터블 SUP 보드에 적용됩니다. 이 시스템은 승인된 구조, 재료, 그래픽, 제품 구성 또는 고객 요구사항의 변경을 승인하지 않으며, 다음을 다루지 않습니다:
+
+    - 이미 선적되었거나 고객 채널에 있는 제품.
+    - 엔지니어링이 평가하지 않은 구조 손상 또는 보드 변형.
+    - 광범위한 레일 또는 심 손상, 코어 재료 손상, 안전에 영향을 줄 수 있는 결함.
+    - 재작업이 허용되지 않는 프로젝트: 고객 승인 샘플, 인증 또는 시험 유닛.
+    - 고유한 고객 프로세스, 특수 재료 또는 특수 수리 요구사항이 있는 프로젝트.
+    - 위치를 파악할 수 없는 반복 누수 또는 재작업 후 다시 실패하는 보드.
+
+    고객 사양과의 모든 이탈은 문서화된 엔지니어링 검토와 해당 시 고객의 서면 승인이 필요합니다. 원래 사양으로 복원될 수 없는 보드는 명시적인 고객 특별 채택하에서만 출시됩니다 — 생산 단독으로는 결코 출시되지 않습니다.
+
+method_cards:
+  tagline: 방법 카드 시스템
+  title: 통제된 재작업 방법 카드 인덱스
+  subtitle: '총괄 지침이 공정을 통제하고, 방법 카드가 작업을 통제합니다. 재작업 지침(WI-QC-AT-001)은 방법 카드 MC-RW-01부터 MC-RW-06까지, 그리고 의무 스크랩·거부를 위한 MC-RW-00을 참조합니다.'
+  headers:
+    code: 방법 카드
+    defect: 결함 등급
+    scope: 적용 범위
+    controls: 핵심 엔지니어링 통제
+    approval: 서명 권한
+  rows:
+    - code: MC-RW-01
+      defect: A등급(밸브 인터페이스)
+      scope: '밸브 코어 서비스, 시일 청소 및 재조립'
+      controls: '교정된 토크 렌치, 청결한 개스킷 시트, 밸브 나사산 무손상'
+      approval: 'QC 검사원'
+    - code: MC-RW-02
+      defect: B등급(밸브 주변)
+      scope: '밸브 베이스 플랜지 밀봉 및 통제된 클램핑'
+      controls: '통제된 표면 전처리, 승인된 접합 재료, 원형 압력 치구'
+      approval: 'QC + 엔지니어링'
+    - code: MC-RW-03
+      defect: C등급(표면 미세 누수)
+      scope: '비구조 핀홀 밀봉'
+      controls: '승인된 2액형 접착제, 그래픽 또는 EVA로 흘러내림 없음'
+      approval: 'QC + 엔지니어링'
+    - code: MC-RW-04
+      defect: D등급(국부 레일 심)
+      scope: '국부 레일 오버랩 심 재접합'
+      controls: '온도 통제 열활성화, 프레스 롤러, 안티컬링 치구'
+      approval: '엔지니어링 + QA 책임자'
+    - code: MC-RW-05
+      defect: B/C등급(액세서리 테두리)
+      scope: '핀박 패치 및 액세서리 장착 베이스 밀봉'
+      controls: '표면 접착 촉진제, 프로파일 클램핑 블록, 정의된 유지 시간'
+      approval: 'QC + 엔지니어링'
+    - code: MC-RW-06
+      defect: D등급(노즈/테일 심)
+      scope: '고응력 곡률 심 개입'
+      controls: '고전단 승인 접합 재료, 재시험 전 연장된 경화 기간'
+      approval: '수석 엔지니어'
+    - code: MC-RW-00
+      defect: E/F/G등급(치명 / 파열)
+      scope: '의무 스크랩 및 실물 폐기'
+      controls: '혼입 방지 실물 절단, 스크랩 기록, 부서 간 근본 원인 검토'
+      approval: '공장장'
+
+inspector_friendly:
+  tagline: 제3자 검사
+  title: 검사관 친화적 프로토콜
+  body: |
+    당사는 교정된 압력 게이지, 심 및 그래픽 점검용 표준 광테이블, 사전 작성된 검사 브리프를 갖춘 전용 검사 구역을 제공하여 제3자 기관(SGS, BV, Intertek, QIMA)이 선적 전 검사를 효율적으로 완료할 수 있도록 합니다 — 고객의 검사 비용을 절감해 드립니다.
+
+    각 브리프는 PO에 적용되는 문서 개정, 승인 샘플 참조, 품질 핵심(Critical-to-Quality) 점검, 합의된 샘플링 수준, 기능 시험, 포장 및 바코드 요구사항을 요약합니다. 지정된 수량, 품질, 포장, 기본 안전 항목은 승인된 프로젝트 참조와 대조 검증됩니다 — 현장에서 마지막 순간에 문서를 찾는 일이 없습니다.
+
+document_pack:
+  tagline: 품질 문서 팩
+  title: 샘플 품질 팩 및 프로토콜 템플릿 다운로드
+  subtitle: 'OEM/ODM 프로젝트에 사용되는 표준 통제 템플릿 — 00–15 문서 등록부로 구성됩니다(프로젝트 인덱스, 승인 사양, BOM, 아트워크 및 포장 참조, QIP, 검사 기록, NCR, 변경 관리, 제3자 브리프, 출시 요약).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 품질 문서 팩(PDF)
+      desc: '전체 00–15 통제 문서 구조: 프로젝트 인덱스, 사양, BOM, 아트워크 및 포장 참조, 품질 검사 계획(QIP), 검사 기록, NCR, 변경 관리, 제3자 브리핑, 선적 전 출시 요약.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: T
+      icon_bg: green
+      title: 제3자 검사 브리프(PDF)
+      desc: 'SGS / BV / Intertek / QIMA 검사관을 위한 1페이지 브리프: 주문 수량, AQL 샘플링 수준, 적용 개정, 기밀 기록 검증, 내압 유지 시험, 키트 완전성, 바코드 스캔, 곤물 낙하 시험을 포함한 품질 핵심 점검.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: C
+      icon_bg: purple
+      title: 변경 관리 프로토콜(PDF)
+      desc: '아트워크, 고객 승인 BOM, 곤물 표기 개정을 다루는 변경 관리 로그 — 변경 요약, 사유, 영향 평가, 고객 승인 상태, 적용 배치, 폐기 문서 회수와 함께.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: R
+      icon_bg: orange
+      title: 선적 전 출시 요약(PDF)
+      desc: '1페이지 출시 서명: 품질 게이트 검증(IQC, IPQC, 기밀, 최종 검사, 포장), 미종결 NCR 상태, 품질 및 운영이 서명한 승인 출시 결정.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: W
+      icon_bg: blue
+      title: 기밀 재작업 지침(PDF)
+      desc: '통제된 작업 지침 WI-QC-AT-001 Rev A: 인플래터블 SUP 보드의 범위 및 경계, 결함 분류, NCR 및 재작업 승인, 통제된 실행, 경화, 재검사 및 출시.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: M
+      icon_bg: green
+      title: 방법 카드 인덱스(PDF)
+      desc: '통제 문서 SOP-QC-AT-IDX-001 Rev A: 번호가 매겨진 방법 카드 시스템 MC-RW-01부터 MC-RW-06까지, 스크랩 및 거부를 위한 MC-RW-00, 기밀 재작업 지침과 연결.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: PDF 다운로드
+    - icon: V
+      icon_bg: orange
+      title: 재작업 변경 관리 표준(페이지)
+      desc: '재작업 파라미터에 대한 공식 ISO 9001 변경 관리: ECR, 리스크 분류, 부서 간 승인 매트릭스, 9단계 폐쇄 루프, 정량화된 엔지니어링 검증 및 포카요케 안전장치 — 이중언어 SOP QMS-SOP-QC-CC-001 Rev 2.0 포함.'
+      link: '/factory/quality-change-control'
+      link_label: 페이지 보기
+    - icon: N
+      icon_bg: blue
+      title: 부적합 제품 관리(페이지)
+      desc: 'ISO 9001:2015 조항 8.7에 따른 부적합 산출물 관리: NCR 등록, 격리, 심각도 기반 처분 권한, SRI에 따른 통제 재작업, 독립 재검사 및 SHA-256로 보존되는 입회 폐기 — 이중언어 SOP 및 스크랩 증명서 다운로드 포함.'
+      link: '/factory/non-conforming-control'
+      link_label: 페이지 보기
+
+faqs:
+  tagline: FAQ
+  title: SUP 품질 관리에 관한 자주 묻는 질문
+  items:
+    - q: 'QINGDAO VATRAD GROUP.,LTD.은(는) 인플래터블 SUP 보드 품질을 어떻게 관리하나요?'
+      a: '품질은 입고 자재 검사, 생산 공정 체크포인트, 최종 제품 검증, 포장 검사, 생산 추적성을 통해 관리됩니다 — 각각 프로젝트 승인 샘플, 사양, 검사 기준에 따라 실행됩니다.'
+    - q: 'SUP 생산 중에는 어떤 품질 검사가 수행되나요?'
+      a: '검사에는 자재 검증, 재단 및 인쇄 점검, 보드 구조 검사, 밸브 설치 검증, 액세서리 검사, 기밀 시험, 외관 검사, 포장 검증이 포함됩니다.'
+    - q: 'OEM 고객이 SUP 검사 기록을 요청할 수 있나요?'
+      a: '그렇습니다. 검사 기록과 품질 문서는 샘플 선적 전 검사 리포트를 포함하여 프로젝트 요구사항 및 고객 품질 계약에 따라 제공될 수 있습니다.'
+    - q: '공장은 OEM 생산 일관성을 어떻게 보장하나요?'
+      a: '생산 일관성은 승인 샘플, 기술 사양서, 제조 체크포인트, 검사 절차, 각 주문과 연결된 문서화된 품질 관리 프로세스를 통해 유지됩니다.'
+    - q: 'SGS, BV, Intertek 또는 QIMA에 제3자 검사를 의뢰할 수 있나요?'
+      a: '그렇습니다. 당사는 전용 검사 구역, 교정된 압력 게이지, 사전 작성된 검사 브리프, 접근 가능한 기록을 갖추고 제3자 검사관을 맞이합니다. 사양, 승인 샘플, 아트워크, 포장 요구사항, 결함 기준을 공유해 주세요 — 또는 당사의 제3자 검사 브리프 템플릿을 사용하세요.'
+    - q: '생산 중 아트워크, BOM 또는 포장 변경은 어떻게 처리되나요?'
+      a: '변경은 영향 받은 문서 개정, 변경 요약, 사유, 영향 평가, 고객 승인 상태, 적용 배치와 함께 변경 관리 로그에 기록됩니다. 폐기 버전은 회수되어 생산과 검사가 항상 현재 승인 문서를 사용합니다.'
+    - q: '공장은 커스터마이징된 인플래터블 SUP 프로젝트를 지원하나요?'
+      a: '그렇습니다. 커스터마이징된 인플래터블 SUP OEM/ODM 프로젝트는 고객 사양, 아트워크 요구사항, 액세서리 구성, 포장 니즈에 따라 지원되며, 프로젝트별 검사 기준은 생산 전에 합의됩니다.'
+    - q: '누수가 있는 SUP 보드를 공장에서 재작업할 수 있나요?'
+      a: '그렇습니다 — 통제된 조건하에서입니다. 보드는 HOLD 상태가 되고 NCR과 연결되며, 누수는 승인된 진단 방법으로 위치 파악되고, 재작업은 QC/엔지니어링 승인 후에만, 재작업이 승인된 결함 등급 내에서만 진행됩니다. 이후 보드는 출시 전에 적합한 보드와 동일한 인수 기준에 따라 재검사됩니다.'
+    - q: '공장은 보드를 몇 번까지 재작업할 수 있나요?'
+      a: '하나의 위치는 승인된 지침하에 1회 재작업될 수 있습니다. 재검사가 여전히 실패하면 보드는 교체, 거부, 스크랩 또는 고객 특별 채택으로 에스컬레이션됩니다 — 문서화된 승인 없는 반복 재작업은 허용되지 않습니다.'
+
+cta:
+  title: 완전한 프로젝트 품질 팩 샘플이 필요하신가요?
+  desc: 'OEM/ODM 프로젝트를 위한 익명화된 제3자 검사 지원 팩과 품질 검사 계획(QIP)을 요청하세요 — 또는 샘플 템플릿을 다운로드하여 주문 시 기대할 수 있는 문서 구조를 검토해 보세요.'
+  actions:
+    - text: 품질 검토 요청
+      variant: primary
+      href: /contact
+    - text: 샘플 품질 팩 다운로드(PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: QC 프로토콜 및 PSI 체크리스트 다운로드
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

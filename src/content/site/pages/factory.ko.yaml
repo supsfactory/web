@@ -1,0 +1,347 @@
+meta:
+  title: '공장 및 제조 — 인플래터블 SUP OEM'
+  description: 'Vatrad 공장 투어: 인플래터블 SUP OEM/ODM 제조를 위한 절단, RF 용접, 인쇄, 조립 및 품질 랩을 갖춘 12,500 m² 공장.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: 공장
+  title: 공장 및 제조
+  subtitle: 중국 칭다오의 12,500 m2 SUP 공장 — 원료 PVC 자재부터 완성 인플래터블 패들보드까지 커스텀 SUP 제조
+
+answer:
+  label: '명확한 답변'
+  text: '중국 칭다오의 인증 인플래터블 SUP 공장: ISO 9001, ISO 25649, BSCI, CE, REACH, RoHS. 4개 전문 워크숍에 걸친 12,500 m² 공장, 350명 이상의 작업자, 연간 120,000개 이상의 보드 생산(4개 자동화 라인에서 월 10,000개). 모든 보드는 18.0 PSI에서 24시간 내압 시험을 받고, 100점 조립 체크리스트를 통과하며, 10년 자재 추적성이 보장됩니다.'
+  verified: '2026년 9월'
+
+intro:
+  - Vatrad은(는) **Qingdao Vatrad Group Co., Ltd.**의 제조 사업부로서 인플래터블 SUP 제조의 모든 단계를 통제합니다 — 원료 PVC 자재 입고부터 완성 패들보드의 최종 인도 전 검사까지. 칭다오 경제개발구에 위치한 당사의 제조 시설은 12,500제곱미터 규모이며 PVC 절단, 드롭스티치 코어 접합, SUP 디지털 인쇄, 최종 조립, 품질 시험을 위한 전용 워크숍을 갖추고 있습니다.
+  - 하나의 지붕 아래에서 설계, 엔지니어링, 프로토타이핑, 제조, 시험을 통합함으로써 당사는 위탁 제조의 비효율을 제거하고 빌드 품질, 자재 선정, 납기에 대한 직접적인 통제를 유지합니다. 당사 워크숍을 떠나는 모든 SUP는 당사의 인력이 당사의 장비로 당사의 기준에 따라 제작됩니다.
+
+stats:
+  - value: 12,500 m2
+    label: 제조 면적
+  - value: 350+
+    label: 숙련 작업자
+  - value: 120,000+
+    label: 연간 생산 SUP
+  - value: ISO 9001
+    label: 품질 인증
+
+intelligence_tagline: 공장 인텔리전스
+intelligence_title: 당사의 제조 역량 탐색
+
+intelligence_cards:
+  - title: 생산 용량
+    icon: C
+    icon_bg: blue
+    desc: 'SUP 보드 및 안전 장비 라인에서 연간 120,000개 이상의 SUP를 생산하는 12,500 m² 시설. 350명 이상의 작업자, 2교대.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: 샘플 1–2 / 파일럿 20–50 / 양산 90–100+'
+      - label: 리드타임
+        value: '25–35일'
+    link: /factory/capacity
+    link_label: 전체 생산 용량 상세 →
+  - title: 품질 랩 및 시험
+    icon: Q
+    icon_bg: green
+    desc: '4단계 시험을 수행하는 독립 QC 랩: 원자재 검사(인장, 내찢김, UV), 18.0 PSI에서 24h 내압 유지, 심 박리 시험, 그리고 모든 보드에 대한 굽힘 강성 검증.'
+    metrics:
+      - label: 랩 장비
+        value: '인장 시험기, 온도 챔버, 누수 탱크'
+      - label: 기준
+        value: 'QMS: ISO 9001; 시장: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: '랩 절차 및 장비 →'
+  - title: OEM/ODM 역량
+    icon: O
+    icon_bg: purple
+    desc: '엔드투엔드 OEM/ODM 서비스: 커스텀 금형 설계, 프라이빗 라벨 포장, 커스텀 보드 색상, 데크 그래픽(디지털 및 실크스크린 인쇄), 수출용 포장.'
+    metrics:
+      - label: 인증
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: 수출 시장
+        value: '50개국 이상'
+    link: /factory/oem-capability
+    link_label: '전체 OEM 서비스 →'
+  - title: 품질 검사 기준
+    icon: I
+    icon_bg: orange
+    desc: 'IQC, IPQC, FQC, OQC 전반에 걸친 프로젝트별 품질 검사 기준: 기밀 검증, 외관 및 치수 점검, 액세서리 확인, 배치 추적성, 선적 전 출시 서명 — 그리고 통제된 기밀 부적합 및 재작업 거버넌스.'
+    metrics:
+      - label: 커버리지
+        value: '자재 → 최종 포장'
+      - label: 다운로드
+        value: 'QC 프로토콜, PSI 리포트 및 재작업 문서 (PDF)'
+    link: /factory/quality-inspection
+    link_label: '검사 기준 및 다운로드 →'
+  - title: 재작업 변경 관리 기준
+    icon: C
+    icon_bg: blue
+    desc: '재작업 파라미터에 대한 공식 ISO 9001 변경 관리: ECR, 리스크 분류, 부서 간 승인 매트릭스, 9단계 폐쇄 루프, 정량화된 엔지니어링 검증(18.0 PSI, 24h 유지, ΔP ≤ 0.2 PSI) 및 포카요케(Poka-Yoke) 안전장치 — 이중언어 SOP QMS-SOP-QC-CC-001 Rev 2.0 포함.'
+    metrics:
+      - label: 문서
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: 다운로드
+        value: '변경 관리 SOP 및 실행 부속서 (PDF)'
+    link: /factory/quality-change-control
+    link_label: '변경 관리 기준 및 다운로드 →'
+  - title: 부적합 제품 관리
+    icon: N
+    icon_bg: purple
+    desc: 'ISO 9001:2015 조항 8.7 부적합 산출물 관리: NCR 등록, 격리 및 홀드, 심각도에 따른 처분(라인 서명 / QC 매니저 + 기술 엔지니어 / MRB), SRI 지침에 따른 통제된 재작업, 독립적인 100% 재검사 및 입회 폐기 — 폐기 영상은 SHA-256으로 보관됩니다.'
+    metrics:
+      - label: 기준
+        value: 'ISO 9001:2015 조항 8.7'
+      - label: 폐기 인증서
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: '부적합 관리 및 다운로드 →'
+  - title: 7단계 품질 관리 흐름
+    icon: Q
+    icon_bg: green
+    desc: '게이트별 전체 프로젝트 품질 관리 흐름: 품질 기획(PPM) → 입고 자재 검사 → 공정 관리 및 초품 → 가압 및 기밀 → 최종 검사 → 포장 및 PSI → 선적 출시 및 추적성. 각 게이트는 무엇을 점검하는지, 어떻게 판정하는지, 어떤 이중언어 리포트가 생성되는지 보여줍니다.'
+    metrics:
+      - label: 게이트
+        value: '01 → 07'
+      - label: 다운로드
+        value: '게이트별 리포트 파일 (PDF)'
+    link: /quality
+    link_label: '7단계 흐름 검사 →'
+
+workshops_section:
+  tagline: 워크숍
+  title: 제조 워크숍
+  workshops:
+    - title: PVC 절단 및 자재 준비
+      description: 자동 CNC 절단기가 PVC, Hypalon, 드롭스티치 원단을 서브밀리미터 정밀도로 가공합니다. 컴퓨터 최적화 네스팅이 자재 낭비를 최소화하고 모든 패널이 용접 전 치수 사양을 충족하도록 보장합니다.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: 칭다오 공장에서 인플래터블 SUP 원단 패널을 준비하는 CNC PVC 절단기
+    - title: 튜브 용접 및 열융착
+      description: 열융착기와 RF 유전 프레스를 갖춘 전용 용접 워크숍입니다. 핫에어 열융착기가 PVC 튜브 챔버를 접합·융합하고, RF 용접은 요구 사항을 능가하는 고강도 기밀 심을 형성합니다.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: 칭다오 공장에서 인플래터블 보트 튜브 챔버를 밀봉하는 RF 용접기
+    - title: 드롭스티치 코어 접합
+      description: SUP 보드 드롭스티치 코어는 열 라미네이션으로 외부 PVC 라미네이트에 접합됩니다. 수천 개의 내부 폴리에스터 실이 상하면을 연결하여 12-15 PSI에서 강성 구조를 만듭니다. 레일 밴드는 가장자리 강도를 위해 3층 융합 접합됩니다.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: 칭다오 공장의 드롭스티치 코어 접합 장비를 갖춘 인플래터블 SUP 제조 라인
+    - title: SUP 인쇄 및 데코레이션
+      description: SUP 보드는 풀컬러 그래픽에 디지털 인쇄, 로고 및 반복 패턴에 실크스크린 인쇄로 장식됩니다. 디지털 프린터는 사진 품질의 데크 디자인을 구현하고, 실크스크린 인쇄는 내구성 있고 선명한 브랜드 마크를 선사합니다.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: 칭다오 인플래터블 SUP 공장의 생산부 내부
+    - title: 최종 조립 및 장착
+      description: 각 SUP 보드에 밸브, D링, 핸들, 핀박스, 데크 패드가 장착되는 조립 라인입니다. 각 보드는 팀장이 서명하는 100점 조립 체크리스트를 따릅니다.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: 칭다오 공장의 조립 작업장을 갖춘 생산부
+    - title: 품질 시험 및 검사
+      description: 모든 완성 보드는 출하 전 의무적인 기밀 유지 시험, 심 박리 검증, 전체 시스템 점검을 받습니다. 당사 품질 랩은 생산과 독립적으로 운영되며 경영진에 직접 보고합니다.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: 칭다오 공장에서 출하 전 기밀 유지를 위해 인플래터블 SUP를 내압 시험하는 모습
+
+equipment_section:
+  tagline: 장비
+  title: 주요 제조 장비
+  view_full: 전체 장비 목록 보기 →
+  view_full_link: /factory/equipment
+  items:
+    - name: 자동 PVC 절단기
+      spec: CNC 제어, 0.1 mm 정밀도
+    - name: 열융착기
+      spec: 핫에어, 200°C–300 °C, 튜브 접합용
+    - name: RF 유전 용접 프레스
+      spec: 15 kW, 기밀 심 용접
+    - name: 드롭스티치 코어 라미네이션 프레스
+      spec: 최대 14 ft SUP 코어
+    - name: 디지털 프린터
+      spec: 풀컬러 SUP 데크 그래픽
+    - name: 실크스크린 인쇄기
+      spec: 다색 로고 인쇄
+
+qc_section:
+  tagline: 품질 관리
+  title: 시험 및 품질 보증 프로세스
+  subtitle: 모든 보드는 출하 전 의무적인 시험을 받습니다. 당사 품질 랩은 생산과 독립적으로 운영되며 경영진에 직접 보고합니다.
+  steps:
+    - step: '1'
+      title: 원자재 검사
+      desc: PVC, Hypalon, 드롭스티치 원단은 배치가 생산에 투입되기 전에 인장 시험, 전파 찢김, 내후성 검증을 받습니다.
+    - step: '2'
+      title: 24시간 기밀 유지 시험
+      desc: 모든 튜브 챔버가 18.0 PSI로 가압되어 24시간 유지됩니다. 0.50 PSI 초과 압강은 자동 거부 및 심 재검사로 이어집니다.
+    - step: '3'
+      title: 하중 및 밸런스 시험
+      desc: 완성 보드는 정격 압력으로 가압되어 대칭 팽창, 15 PSI 강성, 하중 하 안정성이 점검됩니다. 각 보드는 최종 검사 전 당사 시험 풀에서 수중 시험을 받습니다.
+
+oem_section:
+  tagline: OEM 프로젝트
+  title: 브랜드 및 OEM 파트너십 사례 연구
+  subtitle: 컨셉부터 생산까지 — 글로벌 브랜드가 인플래터블 SUP 라인을 출시하고 확장하도록 돕는 방식.
+  cases:
+    - challenge: 유럽 아웃도어 리테일러는 고유한 데크 그래픽, 친환경 PVC, 리테일 대응 포장을 갖춘 프라이빗 라벨 SUP 라인이 필요했으며 — 모두 60일 이내 납품이 요구되었습니다.
+      solution: 커스텀 디지털 인쇄 파일을 개발하고, REACH 부합 PVC를 조달했으며, 디자인 팀을 당사 칭다오 공장에 상주시켜 샘플링을 3회에서 1회로 단축했습니다.
+      result: 서명된 PO 기준 25–35일 생산, 첫 납품은 60일 런칭 윈도우 이내에 완료. 4개 SKU에 걸쳐 2,400대. 첫 배치가 완납되기 전에 반복 주문이 접수되었습니다.
+      disclaimer: '익명화된 프로젝트 요약 — 프로젝트 유형과 범위는 대표성을 가지며, 구체적 결과는 독립적으로 검증 가능하지 않습니다.'
+    - challenge: 미국 워터스포츠 스타트업이 커스텀 형상의 고성능 드롭스티치 SUP, 공동브랜드 포장, 리테일 입점을 위한 BSCI 인증을 필요로 했습니다.
+      solution: 기존 SUP 금형을 수정된 아웃라인으로 개조하고, 공동브랜드 포장 아트워크를 개발했으며, 완전한 BSCI 감사 문서를 제공했습니다.
+      result: 미국 주요 아웃도어 리테일러에 성공적으로 입점하여 1년 차 5,000대 이상 판매와 98% 판매율로 강한 모멘텀을 만들었습니다.
+      disclaimer: '익명화된 프로젝트 요약 — 프로젝트 유형과 범위는 대표성을 가지며, 구체적 결과는 독립적으로 검증 가능하지 않습니다.'
+    - challenge: 호주 유통업체가 커스텀 색상과 호주 표준 부합을 갖춘 CE 인증 SUP 레인지를 요구했습니다.
+      solution: 4개 색상 변형의 양산 전 샘플을 제작하고 제3자 적합성 시험을 조율했습니다.
+      result: 3개 모델 SUP 레인지가 AU/NZ 시장에 출시되었습니다. 이후 12대의 순찰용 SUP 정부 조달 입찰에서 수주했습니다.
+      disclaimer: '익명화된 프로젝트 요약 — 프로젝트 유형과 범위는 대표성을 가지며, 구체적 결과는 독립적으로 검증 가능하지 않습니다.'
+
+faq_section:
+  tagline: FAQ
+  title: B2B 및 OEM 자주 묻는 질문
+  questions:
+    - q: OEM 인플래터블 SUP 보드의 최소 주문 수량(MOQ)은 얼마인가요?
+      a: 'MOQ는 고정 숫자가 아니라 프로젝트 구성으로 확정됩니다 — 선체 및 금형, 컬러웨이 및 PVC, 아트워크, 포장 및 액세서리. 표준 양산은 완전한 150 m 드롭스티치 롤에서 배치당 90–100대 이상으로 진행되며, 소량 공동브랜딩은 5–10대부터 시작하고, 모든 프로젝트는 샘플(1–2대) 및 파일럿(20–50대) 단계를 거칩니다. 전체 계산 논리는 당사의 MOQ 및 유연한 브랜딩 가이드를 참조하세요.'
+    - q: Vatrad은(는) BSCI 인증을 보유하고 있나요?
+      a: 네. 당사 공장은 유효한 BSCI 사회적 준수 인증을 유지하고 있습니다(감사 리포트는 요청 시 제공). 품질 관리를 위한 ISO 9001도 보유하고 있습니다. CE 인증은 EU 시장용 모델에 적용되며, 범위는 프로젝트별로 확인됩니다. REACH 및 RoHS 부합 문서는 모든 OEM 주문에 제공됩니다.
+    - q: OEM 주문의 일반적인 리드타임은 얼마나 되나요?
+      a: 표준 리드타임은 확정된 PO 및 계약금 기준 본물량 OEM 생산 25–35일입니다. 커스텀 금형 개발은 금형 제작에 15–20일이 추가됩니다. 긴급 주문 및 성수기 대응을 위한 생산 가속이 가능합니다. 프로토타입 샘플은 일반적으로 7–12일 이내에 준비됩니다.
+    - q: 수출 서류를 처리해 주시나요?
+      a: 네. 당사 팀이 수출 서류 및 통관을 사내에서 직접 처리하며, EU, 미국, 호주, 아시아 시장의 50개국 이상에 공급합니다.
+
+b2b_moq: '프로젝트 구성에 따라 확정되는 MOQ: 샘플 1–2, 파일럿 20–50, 양산 90–100+ (150 m 롤당); 소량 공동브랜딩은 5–10대부터.'
+
+production_flow:
+  tagline: 생산 흐름
+  title: 자재에서 완성 보드까지
+  subtitle: 모든 보드는 단계마다 QC 체크포인트를 거치는 6개 생산 단계를 통과합니다. 지름길도 건너뛴 검사도 없습니다.
+  stages:
+    - stage: '01'
+      title: 자재 입고 및 IQC
+      description: '입고되는 모든 자재는 당사 ERP 시스템에 배치/롯 번호로 기록됩니다. PVC 원단 롤, 드롭스티치 코어, 밸브, 접착제, 하드웨어는 QC 서명 전까지 격리됩니다.'
+      qc_check: '인장 강도(ASTM D751), 내찢김(ISO 4674), 두께 게이지, 접착제 점도, 외관 결함 스캔'
+      qc_threshold: '배치의 100% 시험. 인장이 사양의 90% 미만, 내찢김이 사양 최솟값 미만 또는 외관 결함 발견 시 거부'
+      responsibility: 입고 QC 팀(검사원 3명)
+    - stage: '02'
+      title: CNC 절단 및 자재 준비
+      description: '컴퓨터 최적화 네스팅이 PVC 원자재에 패널을 배치해 낭비를 최소화합니다. 자동 CNC 절단기는 0.1 mm 위치 정밀도를 유지합니다.'
+      qc_check: 'CAD DXF 파일 대비 치수 점검, 가장자리 품질 검사, 패널 수량 확인'
+      qc_threshold: '20번째 패널마다 측정. 공차 ±0.5 mm. 공차 이탈 2% 초과 시 배치 거부'
+      responsibility: 절단 워크숍장
+    - stage: '03'
+      title: 용접 및 드롭스티치 접합
+      description: '드롭스티치 코어는 열 라미네이션으로 외부 PVC 라미네이트에 접합됩니다. 튜브 챔버는 RF 용접 또는 핫에어 용접됩니다. 레일 밴드는 3층 융합 접합됩니다.'
+      qc_check: '50유닛마다 박리 시험(ASTM D751), 용접 폭 측정, 핫에어 온도 로그 검토, 백라이트 하 심 외관 검사'
+      qc_threshold: '박리 강도 최소 8 N/cm. 용접 폭 공차 ±1 mm. 육안 채널링 발견 시 거부'
+      responsibility: 용접 QC(교대당 검사원 2명)
+    - stage: '04'
+      title: 조립 및 리깅
+      description: '보드는 모든 부품이 결합되는 최종 조립으로 이동합니다: 데크 및 선체 패널 융합, 밸브 장착, D링, 핸들, 핀박스, 캐리백 장착. 각 유닛은 100점 조립 체크리스트를 따릅니다.'
+      qc_check: '유닛당 100점 체크리스트 서명, 밸브 기능 시험(10회 개폐), 하드웨어 토크 확인, 외관 검사'
+      qc_threshold: '안전 중요 품목(밸브, D링, 핸들) 무결점 정책. 경미한 외관: AQL 2.5(ISO 2859)'
+      responsibility: 조립 팀장 + 라인 QC
+    - stage: '05'
+      title: 내압 시험 및 품질 홀드
+      description: '모든 챔버가 18.0 PSI로 가압되어(12–15 PSI 정격 SUP 기준) 24시간 유지됩니다. 압력 센서가 연속 기록합니다. 0.50 PSI 초과 압강 챔버는 거부되어 심 재검사로 보내집니다.'
+      qc_check: '24시간 내압 유지 로그, 센서 교정 매일 확인, 온도 보정 압력 판독, 수리 후 심 재시험'
+      qc_threshold: '안정 온도에서 24시간 동안 최대 0.50 PSI 압강. 초과 챔버 발생 시 전체 생산 배치 100% 재시험'
+      responsibility: 품질 랩(생산과 독립, 경영진에 보고)
+    - stage: '06'
+      title: 최종 검사 및 포장
+      description: '최종 외관 및 기능 검사. 표면 결함, 색상 일관성, 라벨/BIN 확인, 포장 무결성, 액세서리 완전성. 유닛은 진공 포장되어 박스 및 팔레트화되어 컨테이너 적재됩니다.'
+      qc_check: '전체 외관 검사, SKU별 액세서리 체크리스트, 포장 낙하 시험(1 m, 랜덤 샘플), 라벨/바코드 스캔 확인'
+      qc_threshold: '중대 결함 AQL 2.5, 경미 결함 AQL 4.0. 안전 결함 무관용. 유닛의 100% 외관 검사'
+      responsibility: 최종 QC 팀(검사원 4명) + 포장 팀장
+
+workforce:
+  tagline: 당사의 사람들
+  title: 인력 및 전문성
+  engineers: 25+
+  engineers_detail: 'R&D, 금형 설계, 자재 랩, 생산 엔지니어링 분야의 엔지니어. 인플래터블 제조 평균 경력 7년 이상.'
+  shift_pattern: '일 2교대(07:00–15:30, 15:30–00:00). 긴급 주문 시 선택적 야간 교대.'
+  training: '월간 QC 교육, 분기별 안전 훈련, 연례 기술 평가. 신입 직원은 생산 라인 투입 전 40시간 입문 교육을 이수합니다.'
+  departments:
+    - name: R&D 및 엔지니어링
+      count: 25+
+      role: 제품 설계, 금형 엔지니어링, 자재 랩
+    - name: 절단 및 자재 준비
+      count: 15
+      role: CNC 절단, 패널 준비, 자재 취급
+    - name: 용접 및 라미네이션
+      count: 40
+      role: RF 용접, 핫에어 용접, 드롭스티치 접합
+    - name: SUP 코어 접합
+      count: 30
+      role: 드롭스티치 라미네이션, 열 접합, 레일 밴드 융합
+    - name: 조립 및 리깅
+      count: 35
+      role: 최종 조립, 하드웨어 장착, 시스템 점검
+    - name: 품질 관리
+      count: 12
+      role: 입고 QC, 공정 QC, 최종 검사, 랩 시험
+    - name: 물류 및 포장
+      count: 20
+      role: 포장, 컨테이너 적재, 수출 서류
+    - name: 경영 및 관리
+      count: 15
+      role: 영업, 구매, 인사, 재무, 컴플라이언스
+
+material_traceability:
+  tagline: 추적성
+  title: 자재 추적 및 배치 관리
+  description: 모든 원자재 배치에는 당사 ERP 시스템에서 고유한 롯 번호가 부여됩니다. 입고부터 생산, 완제품까지 각 보드의 BOM은 원래 공급사 배치로 거슬러 연결됩니다. 이를 통해 모든 품질 또는 컴플라이언스 문의에 대해 완전한 상류 추적성이 가능합니다.
+  system: 커스텀 ERP(Qingdao Vatrad Group 사내 시스템) + 작업 지시서별 물리적 배치 태그
+  coverage: 생산 자재의 100% — PVC, Hypalon, 드롭스티치 원단, 접착제, 밸브, 하드웨어, 포장
+  records_retained: 10년(CE 2013/53/EU 요건에 따름)
+  suppliers:
+    - material: 해양급 PVC
+      source: 중국 및 한국 공급사
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: 일본 공급사
+      certified: ISO 9001, REACH
+    - material: 드롭스티치 원단
+      source: 사내 직조 + 외부 파트너
+      certified: 사내 QC + 공급사 ISO 9001
+    - material: 밸브 및 하드웨어
+      source: 중국 OEM 공급사
+      certified: ISO 9001, 배치별 자재 인증서
+
+qc_dashboard:
+  tagline: 숫자로 보는 QC
+  title: 품질 관리 지표
+  subtitle: 생산 라인의 실제 합격/불합격 데이터. 당사 품질 랩은 생산과 독립적으로 운영되며 경영진에 직접 보고합니다.
+  stats:
+    - value: 100%
+      label: 내압 시험된 유닛
+      detail: 모든 보드, 모든 챔버, 모든 배치
+    - value: '<5%'
+      label: 최대 허용 압강
+      detail: 18.0 PSI에서 24시간 기준
+    - value: AQL 2.5
+      label: 중대 결함 임계값
+      detail: ISO 2859 샘플링 표준 기준
+    - value: 24h
+      label: 내압 유지 시간
+      detail: 모든 보드, 모든 챔버
+    - value: 18 PSI
+      label: 정격 대비 시험 압력
+      detail: 모든 챔버의 안전 마진
+    - value: 0%
+      label: 안전 결함 허용 오차
+      detail: 밸브, D링, 심, 부력
+
+process_cta:
+  title: 당사의 제조 공정 보기
+  desc: 원자재부터 바다에 나갈 준비가 된 보드까지 생산의 모든 단계를 거치는 SUP를 따라가 보세요.
+  label: 생산 공정 보기 →
+  link: /factory/process
+
+evidence_review:
+  tagline: '근거 및 검증'
+  title: '공장 근거 — 검증됨'
+  body: '이 페이지의 모든 제조 관련 주장은 칭다오 라이시 공장의 당사 제조 엔지니어링 팀이 검증했습니다. 인증서, QC 검사 기록, 내압 및 구조 시험 리포트, 배치 추적성 기록은 요청 시 제공됩니다. 사양은 2026년 9월에 마지막으로 검증되었습니다.'
+
+cta:
+  title: '당사 공장 탐색'
+  actions:
+    - text: 공장 감사 체크리스트
+      href: /factory-audit-checklist

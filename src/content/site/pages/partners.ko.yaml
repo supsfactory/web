@@ -1,0 +1,83 @@
+meta:
+  title: '파트너 — 유통 및 도매 | {SITE}'
+  description: 'iSupfactory와의 제조 파트너십: 전 세계 패들보드 비즈니스를 위한 유통, 도매 공급, OEM/프라이빗 레이블 프로그램 및 사양 지원.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: 파트너십 및 유통
+  title: '제조 파트너십 및 유통'
+  subtitle: "당사는 50개국 이상의 마린 유통사, 딜러, 리테일 브랜드, 기관을 위해 제조합니다. 고객이 제품을 정의하시면 당사가 엔지니어링, 샘플링, 생산을 고객 브랜드로 수행합니다."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Vatrad 글로벌 파트너 및 유통 네트워크
+
+answer:
+  label: '명확한 답변'
+  text: '파트너십 조건은 샘플(1–2대)과 파일럿 배치(20–50대, 샘플은 7–12일)에서 시작하여 배치당 90–100+대의 표준 물량 OEM 생산(완전한 150 m 드롭스티치 롤 기준)으로 확장되거나, 프라이빗 레이블 제품을 위한 커스텀 금형에 투자하는 방식으로 진행됩니다. MOQ는 프로젝트 구성에 따라 확정됩니다. 유통 프로그램에는 독점 영토, 공장 직송 도매 가격, 45–60일 결제 조건이 포함되며 FOB 칭다오 또는 CIF 조건으로 선적됩니다.'
+  verified: '2026년 9월'
+content_programs:
+  tagline: 파트너 프로그램
+  title: '제조를 기반으로 한 파트너십 모델'
+  subtitle: '유통사, 딜러, 브랜드 파트너 누구시든, 프로그램은 고객의 제품 요구사항과 생산 계획을 중심으로 구성됩니다.'
+  columns: 3
+  items:
+    - title: '유통사 프로그램'
+      description: '공장 직접 접근, 사양 지원, 영토 전반에 걸친 일관된 재주문 품질을 갖춘 유통 계약. 최소 커밋먼트는 영토 규모에 따라 결정됩니다.'
+      icon: tabler:world
+    - title: '딜러 프로그램'
+      description: '리테일 매장과 온라인 스토어를 위한 제품 사양, 샘플 승인, 보증 지원, 안정적인 재주문.'
+      icon: tabler:building-store
+    - title: 'OEM/ODM 파트너십'
+      description: '커스텀 브랜딩, 패키징, 제품 사양을 갖춘 풀서비스 OEM 및 ODM 제조. 콘셉트부터 컨테이너까지.'
+      icon: tabler:certificate
+    - title: '브랜드 파트너십'
+      description: '마린 및 아웃도어 레크리에이션 분야의 확립된 브랜드를 위한 프라이빗 레이블 및 모델 개발.'
+      icon: tabler:stars
+    - title: '정부 및 공공기관'
+      description: '정부 기관, 해안경비대, 군, 인도적 지원 기관을 위한 우선 공급자 프로그램. 입찰 대비 문서 준비 완료.'
+      icon: tabler:building-community
+    - title: '리조트 및 렌탈 파트너'
+      description: '전 세계 리조트, 다이빙 센터, 렌탈 운영을 위한 함대 가격, 일관된 품질, 커스텀 브랜딩.'
+      icon: tabler:sun
+content_benefits:
+  tagline: 당사와 파트너십을 맺는 이유
+  title: '파트너들이 Vatrad를 선택하는 이유'
+  subtitle: '당사의 파트너는 실제 제조 역량, 일관된 품질, 신속한 엔지니어링 지원을 활용합니다.'
+  list:
+    - '공장 직접 접근: 당사 제조 팀과 직접 작업합니다 — 중간 상인이 없습니다. 더 빠른 대응, 생산 전 과정에 대한 완전한 가시성, 보드를 만드는 사람들로부터의 엔지니어링 답변을 제공합니다.'
+    - '커스터마이징 준비 완료: 커스텀 색상, 로고, 패키징, 사양으로 제품에 브랜드를 입힐 수 있습니다. MOQ는 프로젝트 구성에 따라 확정됩니다 — 샘플, 파일럿, 물량 단계별로.'
+    - '품질 보장: CE, BSCI, REACH 컴플라이언스를 갖춘 ISO 9001 인증 생산. 모든 제품은 출하 전 내압 시험을 받습니다.'
+    - '글로벌 물류: 중국 칭다오에서 FOB, CIF, DDP 옵션으로 선적. 북미 유통을 위한 미국 캘리포니아주 몽클레어 소재 미국 창고.'
+    - '기술 문서: 사양 및 재주문 결정을 지원하는 제품 카탈로그, 사진, 기술 문서.'
+    - '사양 및 QC 지원: 본 생산 전 샘플링, 고객사를 위한 기술 지원, 보증 서비스 조율.'
+content_process:
+  tagline: 파트너가 되는 방법
+  title: '파트너십 절차'
+  subtitle: '신청부터 첫 생산까지 명확한 절차.'
+  items:
+    - title: '1단계: 신청서 제출'
+      description: '회사 소개, 대상 시장, 관심 제품과 함께 파트너 신청서를 작성해 주세요.'
+    - title: '2단계: 자격 검토'
+      description: '당사 팀이 신청서를 검토하고 3영업일 이내에 요구사항 논의를 위해 연락드립니다.'
+    - title: '3단계: 계약 및 설정'
+      description: '파트너십 계약을 체결하고 계정을 설정한 후 제품 샘플, 사양, 합의된 조건을 받으실 수 있습니다.'
+    - title: '4단계: 샘플링 및 생산'
+      description: '실물 샘플을 승인하고 사양과 MOQ를 확정하면 고객 브랜드로 생산이 진행됩니다.'
+cta:
+  title: '파트너십 상담'
+  subtitle: '요구사항을 보내주시면 당사 팀이 3영업일 이내에 회신드립니다.'
+  actions:
+    - variant: primary
+      text: 요구사항 보내기
+      href: /contact
+    - text: 제품 보기
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>계속 읽기:</strong> 파트너 프로그램은 하나의 <a href="/oem-manufacturing">OEM/ODM 제조 엔진</a>을 공유합니다 — 조건, 트라이얼 MOQ, 커스터마이징은 해당 페이지에서 정의됩니다 — 모든 생산은 <a href="/factory">12,500 m&sup2; 공장</a>을 통해 이루어집니다.</p>
+  </div>

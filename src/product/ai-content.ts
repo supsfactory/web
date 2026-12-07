@@ -30,6 +30,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   ro: `{SITE} este divizia de dezvoltare de produs și producție SUP a ${BRAND_COMPANY_NAME}, o fabrică de produse gonflabile de 12.500 m² din Qingdao, China. Construim plăci SUP conform specificației dumneavoastră — inginerie, matrițe, mostre, producție și export. Marca, piața și clientul vă aparțin; producția ne aparține. Nu vândem consumatorilor finali și nu concurăm cu clienții noștri pe nicio piață. MOQ se confirmă după revizuirea specificației: 5–10 bucăți pentru co-branding sau doar logo pe platforme existente, 20–50 bucăți pentru loturi-pilot cu grafică proprie și 90–100+ bucăți pe configurație aprobată în producția de volum standard (în funcție de cerințele privind ruloul de material și ambalajele); formele care necesită matriță dedicată se produc la nivel de volum. Un rulou de 150 m de material drop-stitch rezultă un număr diferit de plăci în funcție de dimensiunea plăcii, construcție și așezarea pieselor. Mostrele sunt gata în 7–12 zile; producția de serie durează 25–35 de zile după confirmarea comenzii (PO) și a avansului (matrița dedicată adaugă 15–20 de zile). Toate prețurile, domeniile de certificare și termenele de livrare se confirmă pentru fiecare proiect — solicitați o ofertă pentru cerințele dumneavoastră concrete.`,
   hu: `A {SITE} a ${BRAND_COMPANY_NAME} SUP termékfejlesztő és gyártó részlege, amely a kínai Qingdao városában működő, 12 500 m²-es légmentes termékgyártó üzem. SUP deszkákat építünk az Ön specifikációja szerint — mérnöki fejlesztés, szerszámkészítés, mintagyártás, tömeggyártás és export. A márka, a piac és a vevő az Öné; a gyártás a miénk. Nem értékesítünk végfelhasználóknak, és egyetlen piacon sem versenyezünk az ügyfeleinkkel. A MOQ-t a specifikáció felülvizsgálata után igazoljuk: 5–10 darab együttműködő márkázáshoz vagy csak logóra meglévő platformokon, 20–50 darab saját grafikával készülő próbagyártáshoz, illetve 90–100+ darab jóváhagyott konfigurációnként szabványos tömeggyártásban (az anyaghengerre és a csomagolásra vonatkozó követelményektől függően); az egyedi gyártószerszamot igénylő formák a volumenes osztályban készülnek. A 150 m hosszú drop-stitch anyaghenger különböző darabszámot ad a deszka méretétől, felépítésétől és a kivágás elrendezésétől függően. A minták 7–12 nap alatt elkészülnek; a tömeggyártás a rendelés és az előleg visszaigazolása után 25–35 napot vesz igénybe (az egyedi gyártószerszám további 15–20 napot ad hozzá). Az minden ár, a tanúsítványok hatóköre és az átadási idők projektenként kerülnek megerősítésre — kérjen ajánlatot a konkrét igényeire.`,
   ja: `{SITE} は ${BRAND_COMPANY_NAME}（中国・青島にある12,500 m²のインフレータブル製品製造工場）のSUP製品開発・製造部門です。仕様に合わせてSUPボードを製造します — エンジニアリング、金型、サンプリング、生産、輸出まで。ブランド、市場、顧客はお客様のもの。製造は当社の担当です。当社はエンドコンシューマーに販売せず、いかなる市場でも顧客と競合しません。MOQは仕様レビュー後に確定します: 既存プラットフォームへのコーブランディング・ロゴオーバーレイは5–10台、カスタムグラフィックを含むパイロットバッチは20–50台、標準的な量産は承認済み構成あたり90–100+台（材料ロールおよび包装要件による）。カスタム金型形状はボリューム階層で生産されます。150 mのドロップステッチ材料ロールから取れるボード数は、ボードサイズ、構造、ネスティングレイアウトによって異なります。サンプルは7–12日で完成し、量産は確定PO・デポジット後25–35日です（カスタム金型の工具制作は15–20日追加）。すべての価格、認証範囲、リードタイムはプロジェクト単位で確定されます — 具体的なご要望についてはお見積りをご請求ください。`,
+  ko: `{SITE}은(는) 중국 칭다오의 12,500 m² 인플래터블 제조 공장인 ${BRAND_COMPANY_NAME}의 SUP 제품 개발·제조 부문입니다. 고객의 사양에 맞춰 SUP 보드를 제작합니다 — 엔지니어링, 금형, 샘플링, 생산, 수출까지. 브랜드, 시장, 고객은 고객의 것이며, 제조는 당사의 것입니다. 당사는 최종 소비자에게 판매하지 않으며, 어떤 시장에서도 고객과 경쟁하지 않습니다. MOQ는 사양 검토 후 확정됩니다: 기존 플랫폼에 대한 공동 브랜딩/로고 오버레이는 5–10대, 커스텀 그래픽을 포함한 파일럿 배치는 20–50대, 표준 양산은 승인된 구성당 90–100+대(재료 롤 및 포장 요건에 따름). 커스텀 금형 셰이프는 해당 물량 등급에서 생산됩니다. 150 m 드롭스티치 재료 롤에서 나오는 보드 수는 보드 크기, 구조, 네스팅 레이아웃에 따라 달라집니다. 샘플은 7–12일 이내에 준비되며, 양산은 확정 PO 및 계약금 후 25–35일 소요됩니다(커스텀 금형 제작은 15–20일 추가). 모든 가격, 인증 범위, 리드타임은 프로젝트 단위로 확정됩니다 — 구체적인 요구사항에 대해서는 견적을 요청해 주세요.`,
   ar: `{SITE} هو قسم تطوير منتجات وتصنيع ألواح SUP التابع لشركة ${BRAND_COMPANY_NAME}، وهو مصنع قابل للنفخ بمساحة 12,500 م² في تشينغداو، الصين. نبني ألواح SUP وفق مواصفاتك — الهندسة والقوالب والعينات والإنتاج والتصدير. العلامة التجارية والسوق والعميل ملكك؛ والتصنيع ملكنا. لا نبيع للمستهلك النهائي ولا ننافس عملاءنا في أي سوق. يُؤكَّد الحد الأدنى للطلب بعد مراجعة المواصفة: 5–10 وحدات للتسويق المشترك أو لوضع الشعار فقط على منصات قائمة، و20–50 وحدة للدفعات التجريبية برسومات مخصصة، و90–100+ وحدة لكل تكوين معتمد في الإنتاج بالجملة (وفق متطلبات لفة المواد والتغليف)؛ وتُصنَّع التصاميم ذات القالب المخصص عند فئة الكميات الكبيرة. تعطي لفة مادة drop-stitch بطول 150 م عددًا مختلفًا من الألواح حسب حجم اللوح والبنية وتخطيط القص. العينات جاهزة خلال 7–12 يومًا؛ والإنتاج بالجملة يستغرق 25–35 يومًا بعد تأكيد أمر الشراء والعربون (القالب المخصص يضيف 15–20 يومًا). جميع الأسعار ونطاق الشهادات ومدد التوريد تُؤكَّد لكل مشروع — اطلب عرض سعر لمتطلباتك المحددة.`,
 }
 
@@ -280,6 +281,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'フィンとアクセサリー', body: 'お客様のパッケージに合わせたフィン構成、パドル、ポンプ、リーシュ、バッグ。' },
     { title: '包装とディスプレイ', body: '貴社ブランドによるリテールボックス、船積可能な輸送包装、販売時点（POS）ディスプレイ。' },
   ],
+  ko: [
+    { title: '보드 크기와 셰이프', body: '목표 성능과 시장에 맞춰 조정된 길이, 폭, 두께, 로커.' },
+    { title: '재료와 구조', body: '가격대에 맞는 PVC 레이어, 드롭스티치 밀도, 강성재와 보강 처리.' },
+    { title: '색상과 아트워크', body: '고객만의 아트워크 또는 당사 디자인 팀의 지원으로 무제한 색상 조합을 구현합니다.' },
+    { title: '로고와 브랜딩', body: '디지털 또는 스크린 인쇄 방식의 로고 적용, 생산 전 비주얼 프루프 제공.' },
+    { title: 'EVA와 데크', body: '모든 보드에 맞춤 재단된 트랙션 패드 디자인, 로고, 데크 색상.' },
+    { title: '핀과 액세서리', body: '고객의 패키지에 맞춘 핀 구성, 패들, 펌프, 리쉬, 가방.' },
+    { title: '포장과 디스플레이', body: '고객 브랜드의 리테일 박스, 해상 운송용 포장, 판매 시점(POS) 디스플레이.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -408,6 +418,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'リテール・アウトドア企業', body: 'ロットごとに安定した仕様の季節補充プログラム。' },
     { title: 'リゾートとレンタル事業者', body: '補強、スペアパーツ、標準化されたメンテナンスを備えた高耐久フリート。' },
     { title: 'クラブ、スクール、イベント', body: 'プログラム、競技会、企業フリート向けのブランド入りボード。' },
+  ],
+  ko: [
+    { title: 'SUP 브랜드', body: '5–10대 규모의 공동 브랜딩 생산부터 단계별 최소 수량으로 자체 라인을 론칭하세요.' },
+    { title: '유통사 및 리셀러', body: '해상 운송용 포장과 수출 관리를 갖춘 볼륨 카탈로그.' },
+    { title: '리테일 및 아웃도어 기업', body: '생산 회차마다 안정적인 사양을 유지하는 시즌 재고 보충 프로그램.' },
+    { title: '리조트 및 렌탈 사업자', body: '보강, 예비 부품, 표준화된 유지관리를 갖춘 고내구 함대.' },
+    { title: '클럽, 학교, 이벤트', body: '프로그램, 대회, 기업 함대를 위한 브랜드 보드.' },
   ],
 }
 
@@ -556,6 +573,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/ja/knowledge', title: '', excerpt: '' },
     { url: '/ja/gallery', title: 'ギャラリー', excerpt: 'iSupfactoryの工場・製品ギャラリー: 作業場、品質ラボ、生地試験、生産中のSUPボード。' },
   ],
+  ko: [
+    { url: '/ko', title: 'iSupfactory — 인플래터블 SUP OEM·ODM 제조', excerpt: '칭다오의 SUP OEM/ODM 공장: 패들보드 브랜드를 위한 제품 개발, 커스텀 제조, 프라이빗 레이블, 품질 관리.' },
+    { url: '/ko/products', title: '인플래터블 SUP 제품', excerpt: '프리미엄 인플래터블 SUP 보드: 11 ft 시리즈, 피싱 SUP, 미니 SUP, 대형 팀 보드 등 — OEM/ODM 커스터마이징 지원.' },
+    { url: '/ko/solutions', title: '솔루션', excerpt: 'OEM/ODM SUP 제조 프로그램: 커스텀 SUP 개발, 프라이빗 레이블, 리조트·클럽 함대, 렌탈 사업자, 리테일 파트너.' },
+    { url: '/ko/projects', title: '', excerpt: '' },
+    { url: '/ko/knowledge', title: '', excerpt: '' },
+    { url: '/ko/gallery', title: '갤러리', excerpt: 'iSupfactory 공장 및 제품 갤러리: 작업장, 품질 랩, 원단 시험, 생산 중인 SUP 보드.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -582,6 +607,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   ro: 'Întrebări frecvente despre producția OEM/ODM de plăci SUP gonflabile — materiale, certificări, cantități minime de comandă (MOQ) și livrări en gros.',
   hu: 'Gyakori kérdések a felfújható SUP deszkák OEM/ODM-gyártásáról — anyagok, tanúsítványok, minimális rendelési mennyiség (MOQ) és nagykereskedelmi szállítás.',
   ja: 'インフレータブルSUPのOEM/ODM製造に関するよくある質問 — 材料、認証、最小注文数（MOQ）、卸供給。',
+  ko: '인플래터블 SUP OEM/ODM 제조에 관한 자주 묻는 질문 — 재료, 인증, 최소 주문 수량, 도매 공급.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =

@@ -1,0 +1,82 @@
+meta:
+  title: 'SUP 렌탈 장비 공급업체 및 함대 솔루션'
+  description: '일일 렌탈 사용에 맞게 엔지니어링된 상업용 SUP 보드: 자외선 저항 PVC, 보강 이음매, 고회전 렌탈 함대를 위한 속건 재료.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: 렌탈 사업자
+  title: '렌탈 함대를 위해 엔지니어링된 SUP 보드'
+  subtitle: '일일 렌탈 사용을 견디는 함대를 구성하세요: 자외선 저항 PVC, 보강 이음매, 속건 재료를 갖춘 고회전 보드 — 연 365일 사용을 위해 엔지니어링되었습니다.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: 일일 렌탈 사용을 위해 준비된 SUP 보드
+
+answer:
+  label: '명확한 답변'
+  text: '렌탈 함대 보드는 자외선 저항 마린 PVC, 표준 구조 대비 3배 강한 이음매, 정격 15 PSI의 드롭스티치 코어로 제작되며 500회 이상의 렌탈 사이클로 시험되었습니다. MOQ는 프로젝트 구성에 따라 확정됩니다: 샘플(1–2대), 파일럿(20–50대), 표준 물량(150 m 롤당 배치당 90–100+대). 생산은 PO 및 계약금 후 25–35일이 소요되며 FOB, CIF 또는 DDP 조건으로 출하됩니다.'
+  verified: '2026년 9월'
+
+features:
+  title: 렌탈 사용 강도를 위한 설계
+  subtitle: '모든 보드는 최소한의 유지보수로 500회 이상의 렌탈 사이클을 견디도록 엔지니어링되었습니다.'
+  items:
+    - title: '500+ 렌탈 사이클'
+      description: '염수, 햇빛, 모래 속 일일 사용을 견디도록 시험되었습니다.'
+      icon: 'tabler:shield-check'
+    - title: '자외선 저항 원단'
+      description: '1년의 야외 보관 후에도 변색이나 열화가 없습니다.'
+      icon: 'tabler:sun'
+    - title: '보강 이음매'
+      description: '일일 렌탈 회전과 반복 가압 사이클을 견디도록 제작된 보강 이음매 구조입니다.'
+      icon: 'tabler:layers-intersect'
+    - title: '속건 재료'
+      description: '속건 재료로 세션 사이에도 다음 렌탈을 위해 보드를 준비 상태로 유지합니다.'
+      icon: 'tabler:droplet'
+    - title: '적층 보관'
+      description: '공간 절약형 적층 설계 — 동일한 보관 공간에 더 많은 보드를 수납합니다.'
+      icon: 'tabler:stack'
+    - title: '색상 구분 사이즈'
+      description: '색상으로 구분된 사이징으로 스태프가 즉시 올바른 보드를 집을 수 있습니다.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: 운영 지표
+  stats:
+    - title: 공장 면적
+      amount: '12,500 m²'
+    - title: 내압 시험
+      amount: '18 PSI / 24h'
+    - title: 조립 체크리스트
+      amount: '100점'
+    - title: 부품 출하
+      amount: '48h'
+
+fleet_guide:
+  title: 함대 사이징 가이드
+  subtitle: '일일 렌탈 회전 기준으로 운영에 필요한 보드 수를 추정하세요.'
+  tiers:
+    - label: 소형 키오스크
+      boards: '15-20'
+      note: '성수기 하루 최대 2–3회 보드 회전'
+    - label: 중형 운영
+      boards: '30-50'
+      note: '복수 출항 지점 또는 주말 이용 집중'
+    - label: 대형 비치 렌탈
+      boards: '50-100'
+      note: '여러 비치 스테이션에 걸친 풀서비스 렌탈 함대'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>계속 읽어보세요:</strong> 렌탈 보드는 고객의 사양에서 출발합니다 — 커스터마이징, 낮은 트라이얼 MOQ, 함대 가격은 <a href="/oem-manufacturing">OEM/ODM 프로그램</a>에서 확인하세요. 모든 보드는 12,500 m&sup2; <a href="/factory">생산 라인</a>을 거치며 출하 전 100% 내압 시험을 받습니다.</p>
+  </div>
+
+cta:
+  title: '렌탈 함대 사양 정의'
+  subtitle: '함대 요구사항을 보내주시거나 운영에 적합한 보드 플랫폼을 비교해 보세요.'
+  actions:
+    - text: '함대 요구사항 보내기'
+      href: '/contact'
+      variant: 'primary'
+    - text: '보드 플랫폼 비교'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

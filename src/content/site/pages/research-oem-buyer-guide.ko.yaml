@@ -1,0 +1,103 @@
+meta:
+  title: 'OEM 바이어 가이드: 아시아에서 SUP 보드 소싱하기 | iSupfactory'
+  description: '아시아에서 인플래터블 SUP 보드를 소싱하는 방법: 공장 감사 체크리스트, QC 프로토콜, 컴플라이언스, MOQ 협상, 운송 조건, 흔한 실수.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: '리서치로 돌아가기'
+
+hero:
+  tagline: '소싱'
+  title: 'OEM 바이어 가이드 — 아시아에서 인플래터블 SUP 보드 소싱하기'
+  subtitle: '약 12분'
+
+answer:
+  label: '명확한 답변'
+  text: '최소 주문 수량은 고정된 숫자가 아니라 프로젝트 구성에 따라 확정됩니다: 샘플 개발(1–2대)이 제작 방식을 검증하고, 파일럿 주문(20–50대)이 기존 플랫폼에서 시장을 테스트하며, 표준 물량 생산은 150 m 드롭스티치 롤 전체에서 배치당 90–100+대를 생산하고, 소량 공동 브랜딩은 5–10대부터 시작합니다. 샘플은 7–12일 내 선적되며, 양산은 확정 PO 및 계약금 후 25–35일, 신규 금형이 필요한 경우 15–20일이 추가됩니다.'
+  verified: '2026년 9월'
+
+content_html: |
+  <h2>1. 사전 검증: 공장에서 확인해야 할 사항</h2>
+
+  <h3>컴플라이언스 인증서</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – 품질 경영 시스템</li>
+    <li><strong>CE 인증</strong> – 노티파이드 바디 번호를 확인하세요</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – 사회적 컴플라이언스 감사</li>
+    <li><strong>REACH / RoHS</strong> – 재료 컴플라이언스 선언서</li>
+  </ul>
+
+  <h3>제조 역량</h3>
+  <ul>
+    <li>드롭스티치 코어 직조의 자체 수행 여부(외주 대비)</li>
+    <li>PVC 코팅 / 라미네이션 라인</li>
+    <li>RF 용접 및 열풍 용접 설비</li>
+    <li>자체 금형 제작(CNC 가공)</li>
+    <li>시험 랩(내압 시험, UV 에이징, 인장 시험)</li>
+  </ul>
+
+  <h3>경력 검증</h3>
+  <ul>
+    <li>인플래터블 수상 크래프트 제조 경력(최소 5년 이상)</li>
+    <li>재직 엔지니어 수</li>
+    <li>기존 OEM/ODM 고객(레퍼런스 요청)</li>
+    <li>수출 목적지 – 이미 귀하의 대상 시장으로 선적하고 있는지 확인하세요</li>
+  </ul>
+
+  <h2>2. 품질 관리 프로토콜</h2>
+  <p>자재 입고 QC: 인장 강도(ASTM D751 또는 ISO 1421), 찢김 저항(ASTM D2261 또는 ISO 4674), 접착 강도, UV 에이징 스팟 체크.</p>
+  <p>공정 중 QC: 50대마다 솔기 강도 모니터링, 밸브 토크 검증, 드롭스티치 실 밀도 검사, CAD 도면 대비 치수 검사.</p>
+  <p>최종 검사: 100% 주입 유지 시험(24시간, 최대 0.50 PSI 강하), 육안 검사, 밸브 기능 시험, 랜덤 샘플링 검사(ISO 2859 기준 AQL 2.5 또는 4.0).</p>
+
+  <h2>3. 컴플라이언스 문서 체크리스트</h2>
+  <ul>
+    <li>올바른 EU 지시문을 인용한 적합성 선언서(DoC)</li>
+    <li>노티파이드 바디의 CE 인증서</li>
+    <li>공인 시험기관의 시험 리포트</li>
+    <li>재료 안전 보건 자료(MSDS)</li>
+    <li>REACH 컴플라이언스 선언서</li>
+    <li>공급망 추적성이 포함된 BOM(Bill of Materials)</li>
+    <li>공장 검사 리포트</li>
+  </ul>
+
+  <h2>4. MOQ 협상</h2>
+  <p>인플래터블 SUP 보드의 MOQ는 추측이 아니라 생산 경로와 프로젝트 구성으로 정해집니다. 모든 Vatrad OEM/ODM 프로젝트는 샘플, 파일럿, 물량의 세 가지 뚜렷한 수량 단계를 따르며, 전체 계산 논리는 당사의 <a href="/oem-moq-guide">MOQ &amp; 유연한 브랜딩 가이드</a>에 설명되어 있습니다:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">생산 경로</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">타임라인</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">샘플 개발(디자인당)</td><td class="p-3 border">1 – 2대</td><td class="p-3 border">샘플 7 – 12일</td></tr>
+      <tr><td class="p-3 border font-medium">파일럿 주문(기존 플랫폼)</td><td class="p-3 border">20 – 50대</td><td class="p-3 border">기존 재료로 시장 검증</td></tr>
+      <tr><td class="p-3 border font-medium">표준 물량 배치(디자인당)</td><td class="p-3 border">90 – 100+대</td><td class="p-3 border">PO 및 계약금 후 25 – 35일</td></tr>
+      <tr><td class="p-3 border font-medium">풀 커스텀 금형 / 프라이빗 레이블</td><td class="p-3 border">프로젝트 구성에 따라 확정</td><td class="p-3 border">금형 작업으로 15 – 20일 추가</td></tr>
+    </tbody>
+  </table>
+  <p>샘플, 파일럿, 물량 생산의 수량은 서로 다릅니다: 샘플 개발(1–2대)이 제작 방식을 검증하고, 파일럿 주문(20–50대)이 기존 플랫폼에서 시장을 테스트하며, 표준 물량 생산은 150 m 드롭스티치 롤 전체에서 배치당 90–100+대를 생산합니다 — 주문 규모가 커질수록 물량별 가격 티어가 적용됩니다. 공급업체와 계약하기 전에 귀하의 보드에 대한 MOQ 계산, 리드타임, 결제 조건을 서면으로 받으세요.</p>
+
+  <h2>5. 물류 및 운송</h2>
+  <p>일반적인 인코텀즈: <strong>FOB</strong>(공장이 출발항까지 인도 – 가장 일반적), <strong>EXW</strong>(구매자가 공장 문에서 모든 운송을 주선), <strong>CIF</strong>(공장이 목적항까지 운임과 보험을 부담).</p>
+  <p>인플래터블 제품은 저중량·고부피이므로 부피 무게(DIM)가 운송비를 결정하는 경우가 많습니다. 진공 포장 패키징을 요청하여 부피를 50–60% 줄이세요. 중국에서 EU까지 해상 운송은 일반적으로 25–35일, 미국 서해안까지는 7–12일이 소요됩니다 — 25–35일의 생산 리드타임에 추가되는 시간입니다.</p>
+
+  <h2>6. 흔한 실수</h2>
+  <ul>
+    <li><strong>공장 감사 생략:</strong> 항상 직접 또는 제3자 감사(QIMA, SGS, Bureau Veritas)를 실시하거나 의뢰하세요</li>
+    <li><strong>구두 사양만 사용:</strong> 양측이 서명한 상세 기술 사양서를 작성하세요</li>
+    <li><strong>샘플 승인 생략:</strong> 양산 전 샘플에 대한 서면 승인을 받으세요</li>
+    <li><strong>생산 중 QC 부재:</strong> 생산 중 제3자 검사(DUPRO) 및 선적 전 검사(PSI)를 실시하세요</li>
+    <li><strong>컴플라이언스 무시:</strong> 생산 전에 CE 마킹(지시문 2013/53/EU)과 시장별 문서를 확인하세요</li>
+  </ul>
+
+  <h2>7. Vatrad을 선택해야 하는 이유</h2>
+  <p>Vatrad은 2012년부터 OEM/ODM 인플래터블 SUP 보드를 제조해 왔습니다. 12,500 m&sup2; ISO 9001 인증 시설, 25명 이상의 엔지니어, EU 시장 대상 모델에 대한 CE 인증(범위는 프로젝트별로 확인)을 갖추고 있어 이 가이드의 모든 기준을 충족합니다. 신규 파트너를 위한 트라이얼 MOQ와 완전한 컴플라이언스 문서 패키지를 제공합니다.</p>
+  <p>위 각 단계를 뒷받침하는 설비와 QC 프로세스를 확인하려면 당사의 <a href="/oem-manufacturing">인플래터블 SUP OEM/ODM 제조 서비스</a>를 검토하시거나 <a href="/factory">12,500 m&sup2; 공장 현장</a>을 둘러보세요.</p>
+
+cta:
+  title: '소싱을 시작할 준비가 되셨나요?'
+  subtitle: '프로젝트 요구사항을 논의하려면 당사 OEM 팀에 연락해 주세요.'
+  button_text: '견적 요청'
+  button_link: /contact

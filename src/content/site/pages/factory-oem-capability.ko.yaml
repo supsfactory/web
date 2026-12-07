@@ -1,0 +1,74 @@
+meta:
+  title: 'OEM 및 프라이빗 라벨 제조 | {SITE}'
+  description: '콘셉트부터 생산까지: 인플래터블 SUP 라인의 모든 디테일을 커스터마이징하세요. 프라이빗 라벨 패들보드 브랜드를 위한 완전한 OEM/ODM 서비스.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: OEM/ODM 제조
+  title: OEM 및 프라이빗 라벨 제조
+  subtitle: 콘셉트부터 생산까지 — 인플래터블 SUP 라인의 모든 디테일을 커스터마이징하세요
+
+answer:
+  label: '명확한 답변'
+  text: 'MOQ는 고정 숫자가 아니라 프로젝트 구성에 따라 확정됩니다: 모든 프로젝트는 샘플(1–2대) 및 파일럿(20–50대) 단계를 거치며, 표준 양산은 완전한 150 m 드롭스티치 롤에서 배치당 90–100+대로 진행됩니다. 샘플은 7–12일 이내에 준비되며, 표준 생산은 확정 PO 및 계약금 후 25–35일 진행됩니다.'
+  verified: '2026년 9월'
+
+intro: Vatrad은(는) 전 세계 브랜드, 유통사, 정부 기관을 위한 포괄적인 OEM 및 ODM 서비스를 제공합니다. 10년 이상의 수출 경험과 ISO 9001 및 BSCI 인증을 받은 12,500 m² 공장을 보유하고 있으며, 제품 디자인과 금형 개발부터 본격 생산, 포장, 수출 관리까지 모든 것을 처리합니다.
+
+highlight:
+  - value: 10+
+    label: 년간 OEM 경험
+    detail: 2012년부터
+  - value: 50+
+    label: 수출 국가
+    detail: 전 세계
+  - value: 200+
+    label: 납품된 커스텀 프로젝트
+    detail: 전체 제품 라인 대상
+  - value: 25–35
+    label: 표준 리드타임(일)
+    detail: 확정 PO 및 계약금 후
+
+services:
+  - title: 제품 디자인 및 엔지니어링
+    description: 당사 자체 R&D 팀이 고객의 콘셉트나 사양으로 CAD 도면, 3D 모델, 프로토타입을 개발합니다. 금형 디자인, 선체 형상 최적화, 재료 선정 가이드를 제공합니다.
+  - title: 커스텀 브랜딩 및 그래픽
+    description: 풀컬러 디지털 인쇄, 실크스크린 인쇄, 엠보싱, 라벨 옵션. 브랜드 전용 데크 그래픽, 튜브 브랜딩, 리테일 바로 사용 가능한 포장을 개발합니다.
+  - title: 재료 및 사양 커스터마이징
+    description: PVC(표준, 친환경, 난연), Hypalon/CSM, 드롭스티치, 하이브리드 구조 중에서 선택할 수 있습니다. 커스텀 튜브 색상, 원단 중량, 보강 옵션.
+  - title: 포장 및 물류
+    description: 커스텀 리테일 포장, 프라이빗 라벨 박스, 진공 포장, 파렛타이징, 수출 등급 포장을 자체적으로 준비합니다.
+
+moq_table:
+  - product: 인플래터블 SUP 보드
+    standard_moq: '샘플 1–2대 | 파일럿 20–50대'
+    custom_moq: '양산 90–100+대(150 m 롤당)'
+    lead_time: 25–35일
+
+why_us:
+  - title: 수직 통합
+    description: 당사는 자체 공장, 금형, 공급망을 보유하고 있습니다 — 중간 상인도 하청업체도 없습니다. 덕분에 품질, 비용, 납기를 직접 통제할 수 있습니다.
+  - title: 이중 인증
+    description: ISO 9001 품질 경영과 BSCI 사회적 컴플라이언스 인증. 공장 감사 리포트는 요청 시 제공됩니다.
+  - title: CE 컴플라이언스
+    description: CE 인증은 EU 시장 출시 모델에 적용됩니다(범위는 프로젝트별로 확인). 커스텀 모델은 당사의 검증된 프로세스를 통해 CE 인증을 받을 수 있습니다.
+  - title: 프로젝트별 MOQ
+    description: 'MOQ는 프로젝트 구성에 따라 확정됩니다 — 소배치 공동 브랜딩은 5–10대부터 시작하며, 표준 양산은 배치당 90–100+대로 진행됩니다. 당사는 신생 브랜드가 재고 과다 부담 없이 론칭할 수 있도록 지원합니다.'
+
+cta:
+  title: '검증된 보드에 자체 브랜드를'
+  subtitle: '사양 검토부터 선적 컨테이너까지 — 오늘 브리프를 보내주시면 1영업일 이내에 상세 OEM 견적을 받으실 수 있습니다. 확약 전에 공장과 품질 시스템을 검증하세요.'
+  actions:
+    - variant: primary
+      text: OEM 견적 요청
+      href: /contact#custom-oem
+    - text: 공장 및 품질 시스템 검증
+      href: /oem-trust-assurance
+    - text: 7단계 검사 시스템
+      href: /quality
+    - text: 생산 라인 보기
+      href: /factory/process

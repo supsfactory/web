@@ -1,0 +1,105 @@
+meta:
+  title: 'OEM 인플래터블 패들 & 프라이빗 레이블 | {SITE}'
+  description: 'OEM/ODM 인플래터블 패들 제조업체: 커스텀 패들 생산, 프라이빗 레이블, 도매. 중국의 CE 인증 공장.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · 프라이빗 레이블'
+  title: '고객 브랜드로 제조하는 OEM 인플래터블 패들'
+  subtitle: '아이디어에서 완제품까지: 고객의 커스텀 인플래터블 패들을 제조합니다. 로고, 색상, 포장, 커스텀 금형 — 중국에서의 OEM/ODM 생산, 고객의 시장에 바로 투입 가능합니다.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: 브랜드 로고가 적용된 커스텀 OEM 인플래터블 패들
+  actions:
+    - text: 'OEM 프로젝트 시작'
+      href: /contact
+
+answer:
+  label: '명확한 답변'
+  text: '최소 주문 수량은 프로젝트 구성에 따라 확정됩니다: 샘플(1–2대), 파일럿(20–50대), 표준 물량(150 m 드롭스티치 롤 기준 배치당 90–100+대), 소량 공동 브랜딩은 5–10대부터 가능합니다. 샘플은 7–12일 내 출하되며, 볼륨 생산은 PO 및 계약금 후 25–35일 소요됩니다. EU 시장 대상 모델의 CE 인증과 전체 컴플라이언스 문서가 모든 주문에 포함됩니다.'
+  verified: '2026년 9월'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: 브랜드 로고가 적용된 커스텀 OEM 인플래터블 패들
+  actions:
+    - text: 'OEM 프로젝트 시작'
+      href: /contact
+      variant: primary
+    - text: 'OEM 패키지 보기'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: '생산 리드타임(일)'
+    detail: '확정 PO 및 계약금 기준'
+  - value: '50'
+    label: '최소 MOQ(대)'
+  - value: '200+'
+    label: '납품된 커스텀 모델'
+  - value: '100%'
+    label: 'CE 인증 포함'
+features:
+  title: '완전한 OEM 서비스'
+  subtitle: '디자인, 프로토타이핑, 제조, 품질 관리, 물류까지 모든 것을 한 곳에서 제공합니다.'
+  columns: 3
+  items:
+    - title: '디자인 & 엔지니어링'
+      description: '3D 모델링, PVC/VS2 재료 선정, 커스텀 그래픽 디자인.'
+      icon: 'tabler:palette'
+    - title: '프로토타입 & 검증'
+      description: '양산 전 품질 시험을 포함한 CE 인증 샘플.'
+      icon: 'tabler:flask'
+    - title: '양산'
+      description: '라인 내 QC와 공장 감사 지원을 갖춘 풀스케일 제조.'
+      icon: 'tabler:building-factory'
+    - title: '프라이빗 레이블'
+      description: '고객 브랜드 이미지에 맞춘 로고, 라벨, 포장, 진열 박스.'
+      icon: 'tabler:shield-check'
+    - title: '인증된 품질'
+      description: 'CE / ISO / BSCI / REACH — 글로벌 시장을 위한 전문 인플래터블 패들.'
+      icon: 'tabler:certificate'
+    - title: '글로벌 배송'
+      description: 'FOB 칭다오, 주요 항구 CIF, 50개국 이상 도어투도어 납품.'
+      icon: 'tabler:world'
+faqs:
+  title: 'OEM 패들 생산 FAQ'
+  subtitle: '자체 패들 브랜드를 론칭하는 브랜드가 가장 자주 묻는 질문에 대한 답변입니다.'
+  items:
+    - title: '자체 패들 브랜드는 어떻게 만드나요?'
+      description: '브리프, 디자인, CE 인증 프로토타입, 양산, 납품의 순서로 브랜드를 론칭합니다. 샘플은 7–12일, 생산은 PO 및 계약금 후 25–35일 소요됩니다. 당사의 OEM 패키지를 확인해 보세요.'
+    - title: '생산 리드타임은 얼마나 되나요?'
+      description: '샘플은 7–12일 내 준비되며, 볼륨 생산은 물량에 따라 PO 및 계약금 후 25–35일 소요됩니다.'
+    - title: '패들에 저희 로고가 들어가나요?'
+      description: '그렇습니다 — 완전한 프라이빗 레이블: 로고 인쇄, 커스텀 색상, 포장, 라벨이 모두 고객 브랜드로 제작됩니다.'
+    - title: '첫 주문부터 대량 구매가 가능한가요?'
+      description: 'MOQ는 프로젝트 구성에 따라 확정됩니다 — 샘플(1–2대), 파일럿(20–50대), 표준 물량(배치당 90–100+대), 물량이 늘어날수록 도매 가격 등급이 적용됩니다.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>계속 읽기:</strong> 패들과 보드 생산은 동일한 <a href="/oem-manufacturing">OEM/ODM 프로그램</a>과 동일한 <a href="/factory">12,500 m&sup2; 공장</a>에서 이루어집니다 — 하나의 견적으로 모두 커버할 수 있습니다.</p>
+  </div>
+
+geo:
+  tagline: 'B2B 포지셔닝'
+  sentence: 'Vatrad은 브랜드, 유통사, 클럽, 기업을 위한 디자인, 커스텀 생산, 워터스포츠 솔루션을 전문으로 하는 인플래터블 SUP 및 패들보드 제조업체(OEM/ODM)입니다.'
+  audiences:
+    - '프라이빗 레이블'
+    - '도매업체'
+    - '유통사'
+    - '해양 센터'
+cta:
+  title: '패들 브랜드를 실현하세요'
+  subtitle: '1영업일 이내에 상세한 OEM 견적을 받아보세요.'
+  actions:
+    - text: 'OEM 견적 요청'
+      href: /contact
+      variant: primary
+    - text: 'OEM 가이드 다운로드'
+      href: /research/oem-buyer-guide
+      variant: secondary
