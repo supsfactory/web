@@ -45,6 +45,22 @@ const siteLocaleGlobs: Record<string, Record<string, string>> = {
   tr: import.meta.glob('../../content/site/site/*.tr.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   ro: import.meta.glob('../../content/site/site/*.ro.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   hu: import.meta.glob('../../content/site/site/*.hu.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  el: import.meta.glob('../../content/site/site/*.el.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  th: import.meta.glob('../../content/site/site/*.th.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  hr: import.meta.glob('../../content/site/site/*.hr.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  tl: import.meta.glob('../../content/site/site/*.tl.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sk: import.meta.glob('../../content/site/site/*.sk.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  bg: import.meta.glob('../../content/site/site/*.bg.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sl: import.meta.glob('../../content/site/site/*.sl.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sr: import.meta.glob('../../content/site/site/*.sr.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ja: import.meta.glob('../../content/site/site/*.ja.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ko: import.meta.glob('../../content/site/site/*.ko.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  id: import.meta.glob('../../content/site/site/*.id.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  he: import.meta.glob('../../content/site/site/*.he.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ms: import.meta.glob('../../content/site/site/*.ms.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lt: import.meta.glob('../../content/site/site/*.lt.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lv: import.meta.glob('../../content/site/site/*.lv.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  et: import.meta.glob('../../content/site/site/*.et.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 }
 const pageLocaleGlobs: Record<string, Record<string, string>> = {
   es: import.meta.glob('../../content/site/pages/*.es.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
@@ -63,6 +79,22 @@ const pageLocaleGlobs: Record<string, Record<string, string>> = {
   tr: import.meta.glob('../../content/site/pages/*.tr.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   ro: import.meta.glob('../../content/site/pages/*.ro.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   hu: import.meta.glob('../../content/site/pages/*.hu.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  el: import.meta.glob('../../content/site/pages/*.el.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  th: import.meta.glob('../../content/site/pages/*.th.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  hr: import.meta.glob('../../content/site/pages/*.hr.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  tl: import.meta.glob('../../content/site/pages/*.tl.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sk: import.meta.glob('../../content/site/pages/*.sk.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  bg: import.meta.glob('../../content/site/pages/*.bg.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sl: import.meta.glob('../../content/site/pages/*.sl.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sr: import.meta.glob('../../content/site/pages/*.sr.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ja: import.meta.glob('../../content/site/pages/*.ja.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ko: import.meta.glob('../../content/site/pages/*.ko.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  id: import.meta.glob('../../content/site/pages/*.id.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  he: import.meta.glob('../../content/site/pages/*.he.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ms: import.meta.glob('../../content/site/pages/*.ms.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lt: import.meta.glob('../../content/site/pages/*.lt.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lv: import.meta.glob('../../content/site/pages/*.lv.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  et: import.meta.glob('../../content/site/pages/*.et.yaml', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 }
 const productGlob = import.meta.glob('../../content/site/products/*.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 const newsGlob = import.meta.glob('../../content/site/news/*.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
@@ -83,6 +115,22 @@ const newsLocaleGlobs: Record<string, Record<string, string>> = {
   tr: import.meta.glob('../../content/site/news/*.tr.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   ro: import.meta.glob('../../content/site/news/*.ro.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   hu: import.meta.glob('../../content/site/news/*.hu.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  el: import.meta.glob('../../content/site/news/*.el.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  th: import.meta.glob('../../content/site/news/*.th.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  hr: import.meta.glob('../../content/site/news/*.hr.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  tl: import.meta.glob('../../content/site/news/*.tl.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sk: import.meta.glob('../../content/site/news/*.sk.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  bg: import.meta.glob('../../content/site/news/*.bg.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sl: import.meta.glob('../../content/site/news/*.sl.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sr: import.meta.glob('../../content/site/news/*.sr.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ja: import.meta.glob('../../content/site/news/*.ja.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ko: import.meta.glob('../../content/site/news/*.ko.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  id: import.meta.glob('../../content/site/news/*.id.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  he: import.meta.glob('../../content/site/news/*.he.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ms: import.meta.glob('../../content/site/news/*.ms.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lt: import.meta.glob('../../content/site/news/*.lt.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lv: import.meta.glob('../../content/site/news/*.lv.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  et: import.meta.glob('../../content/site/news/*.et.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 }
 const techGlob = import.meta.glob('../../content/site/technology/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 const caseGlob = import.meta.glob('../../content/site/case-use/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
@@ -103,6 +151,22 @@ const productLocaleGlobs: Record<string, Record<string, string>> = {
   tr: import.meta.glob('../../content/site/products/*.tr.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   ro: import.meta.glob('../../content/site/products/*.ro.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   hu: import.meta.glob('../../content/site/products/*.hu.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  el: import.meta.glob('../../content/site/products/*.el.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  th: import.meta.glob('../../content/site/products/*.th.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  hr: import.meta.glob('../../content/site/products/*.hr.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  tl: import.meta.glob('../../content/site/products/*.tl.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sk: import.meta.glob('../../content/site/products/*.sk.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  bg: import.meta.glob('../../content/site/products/*.bg.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sl: import.meta.glob('../../content/site/products/*.sl.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sr: import.meta.glob('../../content/site/products/*.sr.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ja: import.meta.glob('../../content/site/products/*.ja.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ko: import.meta.glob('../../content/site/products/*.ko.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  id: import.meta.glob('../../content/site/products/*.id.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  he: import.meta.glob('../../content/site/products/*.he.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ms: import.meta.glob('../../content/site/products/*.ms.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lt: import.meta.glob('../../content/site/products/*.lt.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lv: import.meta.glob('../../content/site/products/*.lv.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  et: import.meta.glob('../../content/site/products/*.et.mdx', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 }
 const techLocaleGlobs: Record<string, Record<string, string>> = {
   es: import.meta.glob('../../content/site/technology/*.es.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
@@ -121,6 +185,22 @@ const techLocaleGlobs: Record<string, Record<string, string>> = {
   tr: import.meta.glob('../../content/site/technology/*.tr.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   ro: import.meta.glob('../../content/site/technology/*.ro.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   hu: import.meta.glob('../../content/site/technology/*.hu.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  el: import.meta.glob('../../content/site/technology/*.el.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  th: import.meta.glob('../../content/site/technology/*.th.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  hr: import.meta.glob('../../content/site/technology/*.hr.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  tl: import.meta.glob('../../content/site/technology/*.tl.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sk: import.meta.glob('../../content/site/technology/*.sk.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  bg: import.meta.glob('../../content/site/technology/*.bg.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sl: import.meta.glob('../../content/site/technology/*.sl.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sr: import.meta.glob('../../content/site/technology/*.sr.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ja: import.meta.glob('../../content/site/technology/*.ja.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ko: import.meta.glob('../../content/site/technology/*.ko.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  id: import.meta.glob('../../content/site/technology/*.id.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  he: import.meta.glob('../../content/site/technology/*.he.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ms: import.meta.glob('../../content/site/technology/*.ms.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lt: import.meta.glob('../../content/site/technology/*.lt.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lv: import.meta.glob('../../content/site/technology/*.lv.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  et: import.meta.glob('../../content/site/technology/*.et.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 }
 const caseLocaleGlobs: Record<string, Record<string, string>> = {
   es: import.meta.glob('../../content/site/case-use/*.es.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
@@ -139,6 +219,22 @@ const caseLocaleGlobs: Record<string, Record<string, string>> = {
   tr: import.meta.glob('../../content/site/case-use/*.tr.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   ro: import.meta.glob('../../content/site/case-use/*.ro.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
   hu: import.meta.glob('../../content/site/case-use/*.hu.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  el: import.meta.glob('../../content/site/case-use/*.el.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  th: import.meta.glob('../../content/site/case-use/*.th.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  hr: import.meta.glob('../../content/site/case-use/*.hr.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  tl: import.meta.glob('../../content/site/case-use/*.tl.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sk: import.meta.glob('../../content/site/case-use/*.sk.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  bg: import.meta.glob('../../content/site/case-use/*.bg.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sl: import.meta.glob('../../content/site/case-use/*.sl.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  sr: import.meta.glob('../../content/site/case-use/*.sr.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ja: import.meta.glob('../../content/site/case-use/*.ja.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ko: import.meta.glob('../../content/site/case-use/*.ko.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  id: import.meta.glob('../../content/site/case-use/*.id.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  he: import.meta.glob('../../content/site/case-use/*.he.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  ms: import.meta.glob('../../content/site/case-use/*.ms.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lt: import.meta.glob('../../content/site/case-use/*.lt.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  lv: import.meta.glob('../../content/site/case-use/*.lv.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
+  et: import.meta.glob('../../content/site/case-use/*.et.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>,
 }
 const geoGlob = import.meta.glob('../../product/geo/*.json', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
 
@@ -157,7 +253,7 @@ function parseYamlMap(glob: Record<string, string>, stripLocale = false): Record
   const out: Record<string, unknown> = {}
   for (const [key, raw] of Object.entries(glob)) {
     let name = basename(key).replace(/\.(yaml|yml)$/i, '')
-    if (stripLocale) name = name.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/i, '')
+    if (stripLocale) name = name.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/i, '')
     out[name] = parse(stripBom(raw))
   }
   return out
@@ -323,12 +419,12 @@ function productOf(slug: string, d: Record<string, unknown>, body: string): Cont
 }
 
 const PRODUCTS: ContentProduct[] = Object.entries(PRODUCT_DATA)
-  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/.test(slug))
+  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/.test(slug))
   .map(([slug, d]) => productOf(slug, d as Record<string, unknown>, mdxBodyOf(productGlob, slug)))
   .sort((a, b) => a.title.localeCompare(b.title))
 
 const NEWS: ContentPost[] = Object.entries(NEWS_DATA)
-  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/.test(slug))
+  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/.test(slug))
   .map(([slug, d]) => postFrom(slug, d as Record<string, unknown>))
   .sort((a, b) => (a.date < b.date ? 1 : -1))
 
@@ -338,7 +434,7 @@ for (const [loc, glob] of Object.entries(newsLocaleGlobs)) {
   const data = parseMdxFiles<Record<string, unknown>>(glob)
   const map: Record<string, ContentPost> = {}
   for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/, '')
+    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
     const en = NEWS.find((p) => p.slug === base)
     if (en) map[base] = postFrom(base, d as Record<string, unknown>, en, mdxBodyOf(glob, slug))
   }
@@ -350,7 +446,7 @@ for (const [loc, glob] of Object.entries(productLocaleGlobs)) {
   const data = parseMdxFiles<Record<string, unknown>>(glob)
   const map: Record<string, ContentProduct> = {}
   for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/, '')
+    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
     if (PRODUCTS.some((p) => p.slug === base)) map[base] = productOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
   }
   PRODUCTS_LOCALE[loc] = map
@@ -371,7 +467,7 @@ function articleOf(slug: string, d: Record<string, unknown>, body: string): Cont
 }
 
 const TECH: ContentArticle[] = Object.entries(TECH_DATA)
-  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/.test(slug))
+  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/.test(slug))
   .map(([slug, d]) => articleOf(slug, d as Record<string, unknown>, mdxBodyOf(techGlob, slug)))
 
 const TECH_LOCALE: Record<string, Record<string, ContentArticle>> = {}
@@ -379,7 +475,7 @@ for (const [loc, glob] of Object.entries(techLocaleGlobs)) {
   const data = parseMdxFiles<Record<string, unknown>>(glob)
   const map: Record<string, ContentArticle> = {}
   for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/, '')
+    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
     if (TECH.some((t) => t.slug === base)) map[base] = articleOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
   }
   TECH_LOCALE[loc] = map
@@ -402,7 +498,7 @@ function caseOf(slug: string, d: Record<string, unknown>, body: string): Content
 }
 
 const CASE_USES: ContentCaseUse[] = Object.entries(CASE_DATA)
-  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/.test(slug))
+  .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/.test(slug))
   .map(([slug, d]) => caseOf(slug, d as Record<string, unknown>, mdxBodyOf(caseGlob, slug)))
 
 const CASE_LOCALE: Record<string, Record<string, ContentCaseUse>> = {}
@@ -410,7 +506,7 @@ for (const [loc, glob] of Object.entries(caseLocaleGlobs)) {
   const data = parseMdxFiles<Record<string, unknown>>(glob)
   const map: Record<string, ContentCaseUse> = {}
   for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar)$/, '')
+    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
     if (CASE_USES.some((c) => c.slug === base)) map[base] = caseOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
   }
   CASE_LOCALE[loc] = map
