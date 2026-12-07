@@ -179,11 +179,16 @@ function alternatesFor(origin: string, path: string, set: readonly Locale[]): st
 }
 
 /** Content-source locales (YAML registry pages, sidecars, guides, series,
- *  faq) — 17 locales: every content source ships all of them and none ships
- *  ar. ar renders template pages only; its content URLs are noindexed EN
- *  duplicates, so sitemap hreflang must not claim them. Template pages,
- *  projects and knowledge DO ship ar and keep the full 18-locale grid. */
-export const CONTENT_SITEMAP_LOCALES: readonly Locale[] = locales.filter((l) => l !== 'ar')
+ *  faq) — explicit 17-locale list: only these locales ship translated
+ *  content sources. ar renders template pages only; its content URLs are
+ *  noindexed EN duplicates, so sitemap hreflang must not claim them — and
+ *  the 16 newer locales (el, th, hr, tl, sk, bg, sl, sr, ja, ko, id, he,
+ *  ms, lt, lv, et) have UI/product dictionaries but no translated content
+ *  yet, so they are excluded here too. Template pages, projects and
+ *  knowledge DO ship all active locales and keep the full grid. */
+export const CONTENT_SITEMAP_LOCALES: readonly Locale[] = [
+  'en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'tr', 'ro', 'hu',
+]
 
 export interface SitemapEntry {
   loc: string

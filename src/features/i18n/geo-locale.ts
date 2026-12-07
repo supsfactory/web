@@ -45,12 +45,22 @@ const COUNTRY_LOCALE: Record<string, Locale> = {
   NL: 'nl',
   // sv / no / da / fi
   SE: 'sv', NO: 'no', DK: 'da', GL: 'da', FI: 'fi',
-  // pl / cs
-  PL: 'pl', CZ: 'cs', SK: 'cs',
+  // pl / cs / sk
+  PL: 'pl', CZ: 'cs', SK: 'sk',
   // ru
   RU: 'ru', BY: 'ru', KZ: 'ru', KG: 'ru',
   // tr / ro / hu
   TR: 'tr', RO: 'ro', MD: 'ro', HU: 'hu',
+  // el / th / hr / tl
+  GR: 'el', CY: 'el', TH: 'th', HR: 'hr', BA: 'hr', PH: 'tl',
+  // sk handled above; bg / sl / sr
+  BG: 'bg', SI: 'sl', RS: 'sr', ME: 'sr',
+  // ja / ko
+  JP: 'ja', KR: 'ko',
+  // id / he / ms
+  ID: 'id', IL: 'he', MY: 'ms',
+  // lt / lv / et
+  LT: 'lt', LV: 'lv', EE: 'et',
   // ar
   SA: 'ar', AE: 'ar', EG: 'ar', LY: 'ar', JO: 'ar', KW: 'ar', QA: 'ar', BH: 'ar',
   OM: 'ar', IQ: 'ar', LB: 'ar', PS: 'ar', YE: 'ar', SD: 'ar', MR: 'ar', SO: 'ar',

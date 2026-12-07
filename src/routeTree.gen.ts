@@ -21,7 +21,12 @@ import { Route as StartSupProjectRouteImport } from './routes/start-sup-project'
 import { Route as SizeGuideRouteImport } from './routes/size-guide'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SitemapTrDotxmlRouteImport } from './routes/sitemap-tr[.]xml'
+import { Route as SitemapTlDotxmlRouteImport } from './routes/sitemap-tl[.]xml'
+import { Route as SitemapThDotxmlRouteImport } from './routes/sitemap-th[.]xml'
 import { Route as SitemapSvDotxmlRouteImport } from './routes/sitemap-sv[.]xml'
+import { Route as SitemapSrDotxmlRouteImport } from './routes/sitemap-sr[.]xml'
+import { Route as SitemapSlDotxmlRouteImport } from './routes/sitemap-sl[.]xml'
+import { Route as SitemapSkDotxmlRouteImport } from './routes/sitemap-sk[.]xml'
 import { Route as SitemapRuDotxmlRouteImport } from './routes/sitemap-ru[.]xml'
 import { Route as SitemapRoDotxmlRouteImport } from './routes/sitemap-ro[.]xml'
 import { Route as SitemapPtDotxmlRouteImport } from './routes/sitemap-pt[.]xml'
@@ -31,14 +36,25 @@ import { Route as SitemapPagesDotxmlRouteImport } from './routes/sitemap-pages[.
 import { Route as SitemapNoDotxmlRouteImport } from './routes/sitemap-no[.]xml'
 import { Route as SitemapNlDotxmlRouteImport } from './routes/sitemap-nl[.]xml'
 import { Route as SitemapNewsDotxmlRouteImport } from './routes/sitemap-news[.]xml'
+import { Route as SitemapMsDotxmlRouteImport } from './routes/sitemap-ms[.]xml'
+import { Route as SitemapLvDotxmlRouteImport } from './routes/sitemap-lv[.]xml'
+import { Route as SitemapLtDotxmlRouteImport } from './routes/sitemap-lt[.]xml'
+import { Route as SitemapKoDotxmlRouteImport } from './routes/sitemap-ko[.]xml'
+import { Route as SitemapJaDotxmlRouteImport } from './routes/sitemap-ja[.]xml'
 import { Route as SitemapItDotxmlRouteImport } from './routes/sitemap-it[.]xml'
+import { Route as SitemapIdDotxmlRouteImport } from './routes/sitemap-id[.]xml'
 import { Route as SitemapHuDotxmlRouteImport } from './routes/sitemap-hu[.]xml'
+import { Route as SitemapHrDotxmlRouteImport } from './routes/sitemap-hr[.]xml'
+import { Route as SitemapHeDotxmlRouteImport } from './routes/sitemap-he[.]xml'
 import { Route as SitemapFrDotxmlRouteImport } from './routes/sitemap-fr[.]xml'
 import { Route as SitemapFiDotxmlRouteImport } from './routes/sitemap-fi[.]xml'
+import { Route as SitemapEtDotxmlRouteImport } from './routes/sitemap-et[.]xml'
 import { Route as SitemapEsDotxmlRouteImport } from './routes/sitemap-es[.]xml'
+import { Route as SitemapElDotxmlRouteImport } from './routes/sitemap-el[.]xml'
 import { Route as SitemapDeDotxmlRouteImport } from './routes/sitemap-de[.]xml'
 import { Route as SitemapDaDotxmlRouteImport } from './routes/sitemap-da[.]xml'
 import { Route as SitemapCsDotxmlRouteImport } from './routes/sitemap-cs[.]xml'
+import { Route as SitemapBgDotxmlRouteImport } from './routes/sitemap-bg[.]xml'
 import { Route as SitemapArDotxmlRouteImport } from './routes/sitemap-ar[.]xml'
 import { Route as SearchIndexDotjsonRouteImport } from './routes/search-index[.]json'
 import { Route as RssDotxmlRouteImport } from './routes/rss[.]xml'
@@ -210,9 +226,34 @@ const SitemapTrDotxmlRoute = SitemapTrDotxmlRouteImport.update({
   path: '/sitemap-tr.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapTlDotxmlRoute = SitemapTlDotxmlRouteImport.update({
+  id: '/sitemap-tl.xml',
+  path: '/sitemap-tl.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapThDotxmlRoute = SitemapThDotxmlRouteImport.update({
+  id: '/sitemap-th.xml',
+  path: '/sitemap-th.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapSvDotxmlRoute = SitemapSvDotxmlRouteImport.update({
   id: '/sitemap-sv.xml',
   path: '/sitemap-sv.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapSrDotxmlRoute = SitemapSrDotxmlRouteImport.update({
+  id: '/sitemap-sr.xml',
+  path: '/sitemap-sr.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapSlDotxmlRoute = SitemapSlDotxmlRouteImport.update({
+  id: '/sitemap-sl.xml',
+  path: '/sitemap-sl.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapSkDotxmlRoute = SitemapSkDotxmlRouteImport.update({
+  id: '/sitemap-sk.xml',
+  path: '/sitemap-sk.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapRuDotxmlRoute = SitemapRuDotxmlRouteImport.update({
@@ -260,14 +301,54 @@ const SitemapNewsDotxmlRoute = SitemapNewsDotxmlRouteImport.update({
   path: '/sitemap-news.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapMsDotxmlRoute = SitemapMsDotxmlRouteImport.update({
+  id: '/sitemap-ms.xml',
+  path: '/sitemap-ms.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapLvDotxmlRoute = SitemapLvDotxmlRouteImport.update({
+  id: '/sitemap-lv.xml',
+  path: '/sitemap-lv.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapLtDotxmlRoute = SitemapLtDotxmlRouteImport.update({
+  id: '/sitemap-lt.xml',
+  path: '/sitemap-lt.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapKoDotxmlRoute = SitemapKoDotxmlRouteImport.update({
+  id: '/sitemap-ko.xml',
+  path: '/sitemap-ko.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapJaDotxmlRoute = SitemapJaDotxmlRouteImport.update({
+  id: '/sitemap-ja.xml',
+  path: '/sitemap-ja.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapItDotxmlRoute = SitemapItDotxmlRouteImport.update({
   id: '/sitemap-it.xml',
   path: '/sitemap-it.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapIdDotxmlRoute = SitemapIdDotxmlRouteImport.update({
+  id: '/sitemap-id.xml',
+  path: '/sitemap-id.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapHuDotxmlRoute = SitemapHuDotxmlRouteImport.update({
   id: '/sitemap-hu.xml',
   path: '/sitemap-hu.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapHrDotxmlRoute = SitemapHrDotxmlRouteImport.update({
+  id: '/sitemap-hr.xml',
+  path: '/sitemap-hr.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapHeDotxmlRoute = SitemapHeDotxmlRouteImport.update({
+  id: '/sitemap-he.xml',
+  path: '/sitemap-he.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapFrDotxmlRoute = SitemapFrDotxmlRouteImport.update({
@@ -280,9 +361,19 @@ const SitemapFiDotxmlRoute = SitemapFiDotxmlRouteImport.update({
   path: '/sitemap-fi.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapEtDotxmlRoute = SitemapEtDotxmlRouteImport.update({
+  id: '/sitemap-et.xml',
+  path: '/sitemap-et.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapEsDotxmlRoute = SitemapEsDotxmlRouteImport.update({
   id: '/sitemap-es.xml',
   path: '/sitemap-es.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapElDotxmlRoute = SitemapElDotxmlRouteImport.update({
+  id: '/sitemap-el.xml',
+  path: '/sitemap-el.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapDeDotxmlRoute = SitemapDeDotxmlRouteImport.update({
@@ -298,6 +389,11 @@ const SitemapDaDotxmlRoute = SitemapDaDotxmlRouteImport.update({
 const SitemapCsDotxmlRoute = SitemapCsDotxmlRouteImport.update({
   id: '/sitemap-cs.xml',
   path: '/sitemap-cs.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapBgDotxmlRoute = SitemapBgDotxmlRouteImport.update({
+  id: '/sitemap-bg.xml',
+  path: '/sitemap-bg.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SitemapArDotxmlRoute = SitemapArDotxmlRouteImport.update({
@@ -905,14 +1001,25 @@ export interface FileRoutesByFullPath {
   '/rss.xml': typeof RssDotxmlRoute
   '/search-index.json': typeof SearchIndexDotjsonRoute
   '/sitemap-ar.xml': typeof SitemapArDotxmlRoute
+  '/sitemap-bg.xml': typeof SitemapBgDotxmlRoute
   '/sitemap-cs.xml': typeof SitemapCsDotxmlRoute
   '/sitemap-da.xml': typeof SitemapDaDotxmlRoute
   '/sitemap-de.xml': typeof SitemapDeDotxmlRoute
+  '/sitemap-el.xml': typeof SitemapElDotxmlRoute
   '/sitemap-es.xml': typeof SitemapEsDotxmlRoute
+  '/sitemap-et.xml': typeof SitemapEtDotxmlRoute
   '/sitemap-fi.xml': typeof SitemapFiDotxmlRoute
   '/sitemap-fr.xml': typeof SitemapFrDotxmlRoute
+  '/sitemap-he.xml': typeof SitemapHeDotxmlRoute
+  '/sitemap-hr.xml': typeof SitemapHrDotxmlRoute
   '/sitemap-hu.xml': typeof SitemapHuDotxmlRoute
+  '/sitemap-id.xml': typeof SitemapIdDotxmlRoute
   '/sitemap-it.xml': typeof SitemapItDotxmlRoute
+  '/sitemap-ja.xml': typeof SitemapJaDotxmlRoute
+  '/sitemap-ko.xml': typeof SitemapKoDotxmlRoute
+  '/sitemap-lt.xml': typeof SitemapLtDotxmlRoute
+  '/sitemap-lv.xml': typeof SitemapLvDotxmlRoute
+  '/sitemap-ms.xml': typeof SitemapMsDotxmlRoute
   '/sitemap-news.xml': typeof SitemapNewsDotxmlRoute
   '/sitemap-nl.xml': typeof SitemapNlDotxmlRoute
   '/sitemap-no.xml': typeof SitemapNoDotxmlRoute
@@ -922,7 +1029,12 @@ export interface FileRoutesByFullPath {
   '/sitemap-pt.xml': typeof SitemapPtDotxmlRoute
   '/sitemap-ro.xml': typeof SitemapRoDotxmlRoute
   '/sitemap-ru.xml': typeof SitemapRuDotxmlRoute
+  '/sitemap-sk.xml': typeof SitemapSkDotxmlRoute
+  '/sitemap-sl.xml': typeof SitemapSlDotxmlRoute
+  '/sitemap-sr.xml': typeof SitemapSrDotxmlRoute
   '/sitemap-sv.xml': typeof SitemapSvDotxmlRoute
+  '/sitemap-th.xml': typeof SitemapThDotxmlRoute
+  '/sitemap-tl.xml': typeof SitemapTlDotxmlRoute
   '/sitemap-tr.xml': typeof SitemapTrDotxmlRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/size-guide': typeof SizeGuideRoute
@@ -1033,14 +1145,25 @@ export interface FileRoutesByTo {
   '/rss.xml': typeof RssDotxmlRoute
   '/search-index.json': typeof SearchIndexDotjsonRoute
   '/sitemap-ar.xml': typeof SitemapArDotxmlRoute
+  '/sitemap-bg.xml': typeof SitemapBgDotxmlRoute
   '/sitemap-cs.xml': typeof SitemapCsDotxmlRoute
   '/sitemap-da.xml': typeof SitemapDaDotxmlRoute
   '/sitemap-de.xml': typeof SitemapDeDotxmlRoute
+  '/sitemap-el.xml': typeof SitemapElDotxmlRoute
   '/sitemap-es.xml': typeof SitemapEsDotxmlRoute
+  '/sitemap-et.xml': typeof SitemapEtDotxmlRoute
   '/sitemap-fi.xml': typeof SitemapFiDotxmlRoute
   '/sitemap-fr.xml': typeof SitemapFrDotxmlRoute
+  '/sitemap-he.xml': typeof SitemapHeDotxmlRoute
+  '/sitemap-hr.xml': typeof SitemapHrDotxmlRoute
   '/sitemap-hu.xml': typeof SitemapHuDotxmlRoute
+  '/sitemap-id.xml': typeof SitemapIdDotxmlRoute
   '/sitemap-it.xml': typeof SitemapItDotxmlRoute
+  '/sitemap-ja.xml': typeof SitemapJaDotxmlRoute
+  '/sitemap-ko.xml': typeof SitemapKoDotxmlRoute
+  '/sitemap-lt.xml': typeof SitemapLtDotxmlRoute
+  '/sitemap-lv.xml': typeof SitemapLvDotxmlRoute
+  '/sitemap-ms.xml': typeof SitemapMsDotxmlRoute
   '/sitemap-news.xml': typeof SitemapNewsDotxmlRoute
   '/sitemap-nl.xml': typeof SitemapNlDotxmlRoute
   '/sitemap-no.xml': typeof SitemapNoDotxmlRoute
@@ -1050,7 +1173,12 @@ export interface FileRoutesByTo {
   '/sitemap-pt.xml': typeof SitemapPtDotxmlRoute
   '/sitemap-ro.xml': typeof SitemapRoDotxmlRoute
   '/sitemap-ru.xml': typeof SitemapRuDotxmlRoute
+  '/sitemap-sk.xml': typeof SitemapSkDotxmlRoute
+  '/sitemap-sl.xml': typeof SitemapSlDotxmlRoute
+  '/sitemap-sr.xml': typeof SitemapSrDotxmlRoute
   '/sitemap-sv.xml': typeof SitemapSvDotxmlRoute
+  '/sitemap-th.xml': typeof SitemapThDotxmlRoute
+  '/sitemap-tl.xml': typeof SitemapTlDotxmlRoute
   '/sitemap-tr.xml': typeof SitemapTrDotxmlRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/size-guide': typeof SizeGuideRoute
@@ -1161,14 +1289,25 @@ export interface FileRoutesById {
   '/rss.xml': typeof RssDotxmlRoute
   '/search-index.json': typeof SearchIndexDotjsonRoute
   '/sitemap-ar.xml': typeof SitemapArDotxmlRoute
+  '/sitemap-bg.xml': typeof SitemapBgDotxmlRoute
   '/sitemap-cs.xml': typeof SitemapCsDotxmlRoute
   '/sitemap-da.xml': typeof SitemapDaDotxmlRoute
   '/sitemap-de.xml': typeof SitemapDeDotxmlRoute
+  '/sitemap-el.xml': typeof SitemapElDotxmlRoute
   '/sitemap-es.xml': typeof SitemapEsDotxmlRoute
+  '/sitemap-et.xml': typeof SitemapEtDotxmlRoute
   '/sitemap-fi.xml': typeof SitemapFiDotxmlRoute
   '/sitemap-fr.xml': typeof SitemapFrDotxmlRoute
+  '/sitemap-he.xml': typeof SitemapHeDotxmlRoute
+  '/sitemap-hr.xml': typeof SitemapHrDotxmlRoute
   '/sitemap-hu.xml': typeof SitemapHuDotxmlRoute
+  '/sitemap-id.xml': typeof SitemapIdDotxmlRoute
   '/sitemap-it.xml': typeof SitemapItDotxmlRoute
+  '/sitemap-ja.xml': typeof SitemapJaDotxmlRoute
+  '/sitemap-ko.xml': typeof SitemapKoDotxmlRoute
+  '/sitemap-lt.xml': typeof SitemapLtDotxmlRoute
+  '/sitemap-lv.xml': typeof SitemapLvDotxmlRoute
+  '/sitemap-ms.xml': typeof SitemapMsDotxmlRoute
   '/sitemap-news.xml': typeof SitemapNewsDotxmlRoute
   '/sitemap-nl.xml': typeof SitemapNlDotxmlRoute
   '/sitemap-no.xml': typeof SitemapNoDotxmlRoute
@@ -1178,7 +1317,12 @@ export interface FileRoutesById {
   '/sitemap-pt.xml': typeof SitemapPtDotxmlRoute
   '/sitemap-ro.xml': typeof SitemapRoDotxmlRoute
   '/sitemap-ru.xml': typeof SitemapRuDotxmlRoute
+  '/sitemap-sk.xml': typeof SitemapSkDotxmlRoute
+  '/sitemap-sl.xml': typeof SitemapSlDotxmlRoute
+  '/sitemap-sr.xml': typeof SitemapSrDotxmlRoute
   '/sitemap-sv.xml': typeof SitemapSvDotxmlRoute
+  '/sitemap-th.xml': typeof SitemapThDotxmlRoute
+  '/sitemap-tl.xml': typeof SitemapTlDotxmlRoute
   '/sitemap-tr.xml': typeof SitemapTrDotxmlRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/size-guide': typeof SizeGuideRoute
@@ -1292,14 +1436,25 @@ export interface FileRouteTypes {
     | '/rss.xml'
     | '/search-index.json'
     | '/sitemap-ar.xml'
+    | '/sitemap-bg.xml'
     | '/sitemap-cs.xml'
     | '/sitemap-da.xml'
     | '/sitemap-de.xml'
+    | '/sitemap-el.xml'
     | '/sitemap-es.xml'
+    | '/sitemap-et.xml'
     | '/sitemap-fi.xml'
     | '/sitemap-fr.xml'
+    | '/sitemap-he.xml'
+    | '/sitemap-hr.xml'
     | '/sitemap-hu.xml'
+    | '/sitemap-id.xml'
     | '/sitemap-it.xml'
+    | '/sitemap-ja.xml'
+    | '/sitemap-ko.xml'
+    | '/sitemap-lt.xml'
+    | '/sitemap-lv.xml'
+    | '/sitemap-ms.xml'
     | '/sitemap-news.xml'
     | '/sitemap-nl.xml'
     | '/sitemap-no.xml'
@@ -1309,7 +1464,12 @@ export interface FileRouteTypes {
     | '/sitemap-pt.xml'
     | '/sitemap-ro.xml'
     | '/sitemap-ru.xml'
+    | '/sitemap-sk.xml'
+    | '/sitemap-sl.xml'
+    | '/sitemap-sr.xml'
     | '/sitemap-sv.xml'
+    | '/sitemap-th.xml'
+    | '/sitemap-tl.xml'
     | '/sitemap-tr.xml'
     | '/sitemap.xml'
     | '/size-guide'
@@ -1420,14 +1580,25 @@ export interface FileRouteTypes {
     | '/rss.xml'
     | '/search-index.json'
     | '/sitemap-ar.xml'
+    | '/sitemap-bg.xml'
     | '/sitemap-cs.xml'
     | '/sitemap-da.xml'
     | '/sitemap-de.xml'
+    | '/sitemap-el.xml'
     | '/sitemap-es.xml'
+    | '/sitemap-et.xml'
     | '/sitemap-fi.xml'
     | '/sitemap-fr.xml'
+    | '/sitemap-he.xml'
+    | '/sitemap-hr.xml'
     | '/sitemap-hu.xml'
+    | '/sitemap-id.xml'
     | '/sitemap-it.xml'
+    | '/sitemap-ja.xml'
+    | '/sitemap-ko.xml'
+    | '/sitemap-lt.xml'
+    | '/sitemap-lv.xml'
+    | '/sitemap-ms.xml'
     | '/sitemap-news.xml'
     | '/sitemap-nl.xml'
     | '/sitemap-no.xml'
@@ -1437,7 +1608,12 @@ export interface FileRouteTypes {
     | '/sitemap-pt.xml'
     | '/sitemap-ro.xml'
     | '/sitemap-ru.xml'
+    | '/sitemap-sk.xml'
+    | '/sitemap-sl.xml'
+    | '/sitemap-sr.xml'
     | '/sitemap-sv.xml'
+    | '/sitemap-th.xml'
+    | '/sitemap-tl.xml'
     | '/sitemap-tr.xml'
     | '/sitemap.xml'
     | '/size-guide'
@@ -1547,14 +1723,25 @@ export interface FileRouteTypes {
     | '/rss.xml'
     | '/search-index.json'
     | '/sitemap-ar.xml'
+    | '/sitemap-bg.xml'
     | '/sitemap-cs.xml'
     | '/sitemap-da.xml'
     | '/sitemap-de.xml'
+    | '/sitemap-el.xml'
     | '/sitemap-es.xml'
+    | '/sitemap-et.xml'
     | '/sitemap-fi.xml'
     | '/sitemap-fr.xml'
+    | '/sitemap-he.xml'
+    | '/sitemap-hr.xml'
     | '/sitemap-hu.xml'
+    | '/sitemap-id.xml'
     | '/sitemap-it.xml'
+    | '/sitemap-ja.xml'
+    | '/sitemap-ko.xml'
+    | '/sitemap-lt.xml'
+    | '/sitemap-lv.xml'
+    | '/sitemap-ms.xml'
     | '/sitemap-news.xml'
     | '/sitemap-nl.xml'
     | '/sitemap-no.xml'
@@ -1564,7 +1751,12 @@ export interface FileRouteTypes {
     | '/sitemap-pt.xml'
     | '/sitemap-ro.xml'
     | '/sitemap-ru.xml'
+    | '/sitemap-sk.xml'
+    | '/sitemap-sl.xml'
+    | '/sitemap-sr.xml'
     | '/sitemap-sv.xml'
+    | '/sitemap-th.xml'
+    | '/sitemap-tl.xml'
     | '/sitemap-tr.xml'
     | '/sitemap.xml'
     | '/size-guide'
@@ -1677,14 +1869,25 @@ export interface RootRouteChildren {
   RssDotxmlRoute: typeof RssDotxmlRoute
   SearchIndexDotjsonRoute: typeof SearchIndexDotjsonRoute
   SitemapArDotxmlRoute: typeof SitemapArDotxmlRoute
+  SitemapBgDotxmlRoute: typeof SitemapBgDotxmlRoute
   SitemapCsDotxmlRoute: typeof SitemapCsDotxmlRoute
   SitemapDaDotxmlRoute: typeof SitemapDaDotxmlRoute
   SitemapDeDotxmlRoute: typeof SitemapDeDotxmlRoute
+  SitemapElDotxmlRoute: typeof SitemapElDotxmlRoute
   SitemapEsDotxmlRoute: typeof SitemapEsDotxmlRoute
+  SitemapEtDotxmlRoute: typeof SitemapEtDotxmlRoute
   SitemapFiDotxmlRoute: typeof SitemapFiDotxmlRoute
   SitemapFrDotxmlRoute: typeof SitemapFrDotxmlRoute
+  SitemapHeDotxmlRoute: typeof SitemapHeDotxmlRoute
+  SitemapHrDotxmlRoute: typeof SitemapHrDotxmlRoute
   SitemapHuDotxmlRoute: typeof SitemapHuDotxmlRoute
+  SitemapIdDotxmlRoute: typeof SitemapIdDotxmlRoute
   SitemapItDotxmlRoute: typeof SitemapItDotxmlRoute
+  SitemapJaDotxmlRoute: typeof SitemapJaDotxmlRoute
+  SitemapKoDotxmlRoute: typeof SitemapKoDotxmlRoute
+  SitemapLtDotxmlRoute: typeof SitemapLtDotxmlRoute
+  SitemapLvDotxmlRoute: typeof SitemapLvDotxmlRoute
+  SitemapMsDotxmlRoute: typeof SitemapMsDotxmlRoute
   SitemapNewsDotxmlRoute: typeof SitemapNewsDotxmlRoute
   SitemapNlDotxmlRoute: typeof SitemapNlDotxmlRoute
   SitemapNoDotxmlRoute: typeof SitemapNoDotxmlRoute
@@ -1694,7 +1897,12 @@ export interface RootRouteChildren {
   SitemapPtDotxmlRoute: typeof SitemapPtDotxmlRoute
   SitemapRoDotxmlRoute: typeof SitemapRoDotxmlRoute
   SitemapRuDotxmlRoute: typeof SitemapRuDotxmlRoute
+  SitemapSkDotxmlRoute: typeof SitemapSkDotxmlRoute
+  SitemapSlDotxmlRoute: typeof SitemapSlDotxmlRoute
+  SitemapSrDotxmlRoute: typeof SitemapSrDotxmlRoute
   SitemapSvDotxmlRoute: typeof SitemapSvDotxmlRoute
+  SitemapThDotxmlRoute: typeof SitemapThDotxmlRoute
+  SitemapTlDotxmlRoute: typeof SitemapTlDotxmlRoute
   SitemapTrDotxmlRoute: typeof SitemapTrDotxmlRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SizeGuideRoute: typeof SizeGuideRoute
@@ -1810,11 +2018,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapTrDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap-tl.xml': {
+      id: '/sitemap-tl.xml'
+      path: '/sitemap-tl.xml'
+      fullPath: '/sitemap-tl.xml'
+      preLoaderRoute: typeof SitemapTlDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-th.xml': {
+      id: '/sitemap-th.xml'
+      path: '/sitemap-th.xml'
+      fullPath: '/sitemap-th.xml'
+      preLoaderRoute: typeof SitemapThDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap-sv.xml': {
       id: '/sitemap-sv.xml'
       path: '/sitemap-sv.xml'
       fullPath: '/sitemap-sv.xml'
       preLoaderRoute: typeof SitemapSvDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-sr.xml': {
+      id: '/sitemap-sr.xml'
+      path: '/sitemap-sr.xml'
+      fullPath: '/sitemap-sr.xml'
+      preLoaderRoute: typeof SitemapSrDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-sl.xml': {
+      id: '/sitemap-sl.xml'
+      path: '/sitemap-sl.xml'
+      fullPath: '/sitemap-sl.xml'
+      preLoaderRoute: typeof SitemapSlDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-sk.xml': {
+      id: '/sitemap-sk.xml'
+      path: '/sitemap-sk.xml'
+      fullPath: '/sitemap-sk.xml'
+      preLoaderRoute: typeof SitemapSkDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap-ru.xml': {
@@ -1880,6 +2123,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapNewsDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap-ms.xml': {
+      id: '/sitemap-ms.xml'
+      path: '/sitemap-ms.xml'
+      fullPath: '/sitemap-ms.xml'
+      preLoaderRoute: typeof SitemapMsDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-lv.xml': {
+      id: '/sitemap-lv.xml'
+      path: '/sitemap-lv.xml'
+      fullPath: '/sitemap-lv.xml'
+      preLoaderRoute: typeof SitemapLvDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-lt.xml': {
+      id: '/sitemap-lt.xml'
+      path: '/sitemap-lt.xml'
+      fullPath: '/sitemap-lt.xml'
+      preLoaderRoute: typeof SitemapLtDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-ko.xml': {
+      id: '/sitemap-ko.xml'
+      path: '/sitemap-ko.xml'
+      fullPath: '/sitemap-ko.xml'
+      preLoaderRoute: typeof SitemapKoDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-ja.xml': {
+      id: '/sitemap-ja.xml'
+      path: '/sitemap-ja.xml'
+      fullPath: '/sitemap-ja.xml'
+      preLoaderRoute: typeof SitemapJaDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap-it.xml': {
       id: '/sitemap-it.xml'
       path: '/sitemap-it.xml'
@@ -1887,11 +2165,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapItDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap-id.xml': {
+      id: '/sitemap-id.xml'
+      path: '/sitemap-id.xml'
+      fullPath: '/sitemap-id.xml'
+      preLoaderRoute: typeof SitemapIdDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap-hu.xml': {
       id: '/sitemap-hu.xml'
       path: '/sitemap-hu.xml'
       fullPath: '/sitemap-hu.xml'
       preLoaderRoute: typeof SitemapHuDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-hr.xml': {
+      id: '/sitemap-hr.xml'
+      path: '/sitemap-hr.xml'
+      fullPath: '/sitemap-hr.xml'
+      preLoaderRoute: typeof SitemapHrDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-he.xml': {
+      id: '/sitemap-he.xml'
+      path: '/sitemap-he.xml'
+      fullPath: '/sitemap-he.xml'
+      preLoaderRoute: typeof SitemapHeDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap-fr.xml': {
@@ -1908,11 +2207,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapFiDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap-et.xml': {
+      id: '/sitemap-et.xml'
+      path: '/sitemap-et.xml'
+      fullPath: '/sitemap-et.xml'
+      preLoaderRoute: typeof SitemapEtDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap-es.xml': {
       id: '/sitemap-es.xml'
       path: '/sitemap-es.xml'
       fullPath: '/sitemap-es.xml'
       preLoaderRoute: typeof SitemapEsDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-el.xml': {
+      id: '/sitemap-el.xml'
+      path: '/sitemap-el.xml'
+      fullPath: '/sitemap-el.xml'
+      preLoaderRoute: typeof SitemapElDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap-de.xml': {
@@ -1934,6 +2247,13 @@ declare module '@tanstack/react-router' {
       path: '/sitemap-cs.xml'
       fullPath: '/sitemap-cs.xml'
       preLoaderRoute: typeof SitemapCsDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap-bg.xml': {
+      id: '/sitemap-bg.xml'
+      path: '/sitemap-bg.xml'
+      fullPath: '/sitemap-bg.xml'
+      preLoaderRoute: typeof SitemapBgDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sitemap-ar.xml': {
@@ -2815,14 +3135,25 @@ const rootRouteChildren: RootRouteChildren = {
   RssDotxmlRoute: RssDotxmlRoute,
   SearchIndexDotjsonRoute: SearchIndexDotjsonRoute,
   SitemapArDotxmlRoute: SitemapArDotxmlRoute,
+  SitemapBgDotxmlRoute: SitemapBgDotxmlRoute,
   SitemapCsDotxmlRoute: SitemapCsDotxmlRoute,
   SitemapDaDotxmlRoute: SitemapDaDotxmlRoute,
   SitemapDeDotxmlRoute: SitemapDeDotxmlRoute,
+  SitemapElDotxmlRoute: SitemapElDotxmlRoute,
   SitemapEsDotxmlRoute: SitemapEsDotxmlRoute,
+  SitemapEtDotxmlRoute: SitemapEtDotxmlRoute,
   SitemapFiDotxmlRoute: SitemapFiDotxmlRoute,
   SitemapFrDotxmlRoute: SitemapFrDotxmlRoute,
+  SitemapHeDotxmlRoute: SitemapHeDotxmlRoute,
+  SitemapHrDotxmlRoute: SitemapHrDotxmlRoute,
   SitemapHuDotxmlRoute: SitemapHuDotxmlRoute,
+  SitemapIdDotxmlRoute: SitemapIdDotxmlRoute,
   SitemapItDotxmlRoute: SitemapItDotxmlRoute,
+  SitemapJaDotxmlRoute: SitemapJaDotxmlRoute,
+  SitemapKoDotxmlRoute: SitemapKoDotxmlRoute,
+  SitemapLtDotxmlRoute: SitemapLtDotxmlRoute,
+  SitemapLvDotxmlRoute: SitemapLvDotxmlRoute,
+  SitemapMsDotxmlRoute: SitemapMsDotxmlRoute,
   SitemapNewsDotxmlRoute: SitemapNewsDotxmlRoute,
   SitemapNlDotxmlRoute: SitemapNlDotxmlRoute,
   SitemapNoDotxmlRoute: SitemapNoDotxmlRoute,
@@ -2832,7 +3163,12 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapPtDotxmlRoute: SitemapPtDotxmlRoute,
   SitemapRoDotxmlRoute: SitemapRoDotxmlRoute,
   SitemapRuDotxmlRoute: SitemapRuDotxmlRoute,
+  SitemapSkDotxmlRoute: SitemapSkDotxmlRoute,
+  SitemapSlDotxmlRoute: SitemapSlDotxmlRoute,
+  SitemapSrDotxmlRoute: SitemapSrDotxmlRoute,
   SitemapSvDotxmlRoute: SitemapSvDotxmlRoute,
+  SitemapThDotxmlRoute: SitemapThDotxmlRoute,
+  SitemapTlDotxmlRoute: SitemapTlDotxmlRoute,
   SitemapTrDotxmlRoute: SitemapTrDotxmlRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SizeGuideRoute: SizeGuideRoute,

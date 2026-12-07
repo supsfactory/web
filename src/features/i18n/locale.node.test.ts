@@ -49,5 +49,5 @@ test('ar 为 RTL，其余激活 locale 为 LTR', () => {
   for (const l of RTL_LOCALES) {
     expect(SUPPORTED_LOCALES).toContain(l)
   }
-  expect(RTL_LOCALES.filter((l) => !locales.includes(l))).toEqual(['he'])
+  expect(RTL_LOCALES.filter((l) => !locales.includes(l))).toEqual([])
 })

@@ -83,6 +83,38 @@ async function importDictionary(locale: Locale): Promise<Dict> {
       return (await import('./dictionaries/hu')).hu
     case 'ar':
       return (await import('./dictionaries/ar')).ar
+    case 'el':
+      return (await import('./dictionaries/el')).el
+    case 'th':
+      return (await import('./dictionaries/th')).th
+    case 'hr':
+      return (await import('./dictionaries/hr')).hr
+    case 'tl':
+      return (await import('./dictionaries/tl')).tl
+    case 'sk':
+      return (await import('./dictionaries/sk')).sk
+    case 'bg':
+      return (await import('./dictionaries/bg')).bg
+    case 'sl':
+      return (await import('./dictionaries/sl')).sl
+    case 'sr':
+      return (await import('./dictionaries/sr')).sr
+    case 'ja':
+      return (await import('./dictionaries/ja')).ja
+    case 'ko':
+      return (await import('./dictionaries/ko')).ko
+    case 'id':
+      return (await import('./dictionaries/id')).id
+    case 'he':
+      return (await import('./dictionaries/he')).he
+    case 'ms':
+      return (await import('./dictionaries/ms')).ms
+    case 'lt':
+      return (await import('./dictionaries/lt')).lt
+    case 'lv':
+      return (await import('./dictionaries/lv')).lv
+    case 'et':
+      return (await import('./dictionaries/et')).et
     case 'en':
     default:
       return (await import('./dictionaries/en')).en

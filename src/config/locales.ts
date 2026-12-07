@@ -55,7 +55,7 @@ export const SUPPORTED_LOCALES = [
   'et',
 ] as const
 
-export const ACTIVE_LOCALES: readonly Locale[] = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'ar', 'tr', 'ro', 'hu']
+export const ACTIVE_LOCALES: readonly Locale[] = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'ar', 'tr', 'ro', 'hu', 'el', 'th', 'hr', 'tl', 'sk', 'bg', 'sl', 'sr', 'ja', 'ko', 'id', 'he', 'ms', 'lt', 'lv', 'et']
 
 export type Locale = (typeof SUPPORTED_LOCALES)[number]
 

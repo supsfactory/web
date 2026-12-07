@@ -11,12 +11,19 @@ test('localeForCountry：映射到活跃非默认语言', () => {
   expect(localeForCountry('CH')).toBe('de')
   expect(localeForCountry('SA')).toBe('ar')
   expect(localeForCountry('CZ')).toBe('cs')
+  expect(localeForCountry('JP')).toBe('ja')
+  expect(localeForCountry('KR')).toBe('ko')
+  expect(localeForCountry('TH')).toBe('th')
+  expect(localeForCountry('GR')).toBe('el')
+  expect(localeForCountry('IL')).toBe('he')
+  expect(localeForCountry('PL')).toBe('pl')
+  expect(localeForCountry('LT')).toBe('lt')
+  expect(localeForCountry('SK')).toBe('sk')
 })
 
 test('localeForCountry：默认语言国家 / 未映射国家 / 缺省返回 null', () => {
   expect(localeForCountry('US')).toBeNull()
   expect(localeForCountry('GB')).toBeNull()
-  expect(localeForCountry('JP')).toBeNull() // ja 受支持但未激活
   expect(localeForCountry('XX')).toBeNull()
   expect(localeForCountry(undefined)).toBeNull()
   expect(localeForCountry(null)).toBeNull()
@@ -46,7 +53,7 @@ test('geoLocaleRedirect：已带语言前缀的路径尊重访客选择', () => 
 test('geoLocaleRedirect：默认/未映射国家不重定向', () => {
   expect(geoLocaleRedirect('/about', 'US', 'GET')).toBeNull()
   expect(geoLocaleRedirect('/about', undefined, 'GET')).toBeNull()
-  expect(geoLocaleRedirect('/', 'JP', 'GET')).toBeNull()
+  expect(geoLocaleRedirect('/', 'XX', 'GET')).toBeNull()
 })
 
 test('GEO_LOCALE_PATHS 与 PUBLIC_PATHS（sitemap 双语 SSOT）一致', () => {

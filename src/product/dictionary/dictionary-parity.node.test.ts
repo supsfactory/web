@@ -1,5 +1,5 @@
 import { test, expect } from 'vitest'
-import { enUi, esUi, frUi, deUi, itUi, ptUi, nlUi, svUi, noUi, plUi, daUi, fiUi, trUi, roUi, huUi, arUi, enProduct, esProduct, frProduct, deProduct, itProduct, ptProduct, nlProduct, svProduct, noProduct, plProduct, daProduct, fiProduct, trProduct, roProduct, huProduct, arProduct } from '@/product/dictionary'
+import { enUi, esUi, frUi, deUi, itUi, ptUi, nlUi, svUi, noUi, plUi, daUi, fiUi, trUi, roUi, huUi, arUi, jaUi, koUi, elUi, thUi, hrUi, tlUi, skUi, bgUi, slUi, srUi, idUi, heUi, msUi, ltUi, lvUi, etUi, enProduct, esProduct, frProduct, deProduct, itProduct, ptProduct, nlProduct, svProduct, noProduct, plProduct, daProduct, fiProduct, trProduct, roProduct, huProduct, arProduct, jaProduct, koProduct, elProduct, thProduct, hrProduct, tlProduct, skProduct, bgProduct, slProduct, srProduct, idProduct, heProduct, msProduct, ltProduct, lvProduct, etProduct } from '@/product/dictionary'
 
 function flatKeys(value: unknown, prefix = ''): string[] {
   if (value === null || typeof value !== 'object') return [prefix]
@@ -37,6 +37,22 @@ test('ui dictionaries: es/fr/de/it/pt/nl/sv/no/pl/da/fi keep exact key parity wi
   keyParity(enUi, roUi, 'roUi')
   keyParity(enUi, huUi, 'huUi')
   keyParity(enUi, arUi, 'arUi')
+  keyParity(enUi, jaUi, 'jaUi')
+  keyParity(enUi, koUi, 'koUi')
+  keyParity(enUi, elUi, 'elUi')
+  keyParity(enUi, thUi, 'thUi')
+  keyParity(enUi, hrUi, 'hrUi')
+  keyParity(enUi, tlUi, 'tlUi')
+  keyParity(enUi, skUi, 'skUi')
+  keyParity(enUi, bgUi, 'bgUi')
+  keyParity(enUi, slUi, 'slUi')
+  keyParity(enUi, srUi, 'srUi')
+  keyParity(enUi, idUi, 'idUi')
+  keyParity(enUi, heUi, 'heUi')
+  keyParity(enUi, msUi, 'msUi')
+  keyParity(enUi, ltUi, 'ltUi')
+  keyParity(enUi, lvUi, 'lvUi')
+  keyParity(enUi, etUi, 'etUi')
 })
 
 test('product dictionaries: es/fr/de/it/pt/nl/sv/no/pl/da/fi keep exact key parity with en', () => {
@@ -55,4 +71,20 @@ test('product dictionaries: es/fr/de/it/pt/nl/sv/no/pl/da/fi keep exact key pari
   keyParity(enProduct, roProduct, 'roProduct')
   keyParity(enProduct, huProduct, 'huProduct')
   keyParity(enProduct, arProduct, 'arProduct')
+  keyParity(enProduct, jaProduct, 'jaProduct')
+  keyParity(enProduct, koProduct, 'koProduct')
+  keyParity(enProduct, elProduct, 'elProduct')
+  keyParity(enProduct, thProduct, 'thProduct')
+  keyParity(enProduct, hrProduct, 'hrProduct')
+  keyParity(enProduct, tlProduct, 'tlProduct')
+  keyParity(enProduct, skProduct, 'skProduct')
+  keyParity(enProduct, bgProduct, 'bgProduct')
+  keyParity(enProduct, slProduct, 'slProduct')
+  keyParity(enProduct, srProduct, 'srProduct')
+  keyParity(enProduct, idProduct, 'idProduct')
+  keyParity(enProduct, heProduct, 'heProduct')
+  keyParity(enProduct, msProduct, 'msProduct')
+  keyParity(enProduct, ltProduct, 'ltProduct')
+  keyParity(enProduct, lvProduct, 'lvProduct')
+  keyParity(enProduct, etProduct, 'etProduct')
 })
