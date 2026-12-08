@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -458,6 +458,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · ditahan 24 jam',
     pressureReject: 'penurunan tekanan >0.50 PSI/24 jam (penolakan otomatis)',
+  },
+  th: {
+    moq: {
+      existingPlatform: '5–10 ลำ (เฉพาะโลโก้บนรูปทรงที่มีอยู่แล้ว ม้วนวัสดุเดียวกัน)',
+      trialStandard: '20–50 ลำ (กราฟิกพิเศษหรือการเปลี่ยนแปลงสเปกเล็กน้อย ม้วนวัสดุเดียวกัน)',
+      standardRun: '90–100+ ลำต่อการกำหนดค่าที่อนุมัติ ขึ้นอยู่กับความต้องการม้วนวัสดุและบรรจุภัณฑ์',
+      customMould: '90–100+ ลำ (รูปทรงใหม่ต้องใช้แม่พิมพ์พิเศษ การทำแม่พิมพ์เพิ่ม 15–20 วัน)',
+    },
+    leadTime: '25–35 วัน',
+    leadTimeDetail: '25–35 วันนับจากยืนยัน PO และเงินมัดจำ การพัฒนาแม่พิมพ์พิเศษเพิ่ม 15–20 วันสำหรับการทำแม่พิมพ์',
+    sampleTime: '7–12 วัน',
+    annualCapacity: '120,000+ ลำ',
+    ndaWindow: '4 ชั่วโมงทำการ',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · รักษาไว้ 24 ชั่วโมง',
+    pressureReject: 'แรงดันลดลง >0.50 PSI/24 ชั่วโมง (ตัดสินไม่ผ่านอัตโนมัติ)',
   },
 }
 

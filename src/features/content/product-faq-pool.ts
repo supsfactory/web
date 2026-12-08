@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro'   | 'hu' | 'ja' | 'ko' | 'id', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -365,6 +365,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Bagaimana kualitas dikontrol sebelum pengiriman?',
       a: 'Setiap papan melewati daftar periksa perakitan 100 titik dan uji tekanan 18.0 PSI · ditahan 24 jam sebelum dikemas; unit dengan penurunan tekanan melebihi 0.50 PSI/24 jam ditolak otomatis.',
+    },
+  ],
+  th: [
+    {
+      q: 'จำนวนสั่งซื้อขั้นต่ำสำหรับการปรับแต่งบอร์ดนี้คือเท่าใด?',
+      a: 'MOQ คือ 90–100+ ลำต่อการกำหนดค่าที่อนุมัติ ขึ้นอยู่กับความต้องการม้วนวัสดุและบรรจุภัณฑ์ โดยใช้ม้วนวัสดุ 150 ม. หนึ่งม้วนสำหรับการผลิตปริมาณมาตรฐาน ล็อตนำร่องเริ่มต้นที่ 20–50 ลำ และ 90–100+ ลำสำหรับแม่พิมพ์พิเศษ',
+    },
+    {
+      q: 'ตัวอย่างและการผลิตใช้เวลานานเท่าใด?',
+      a: 'ตัวอย่างแล้วเสร็จภายใน 7–12 วัน การผลิตจำนวนมากแล้วเสร็จภายใน 25–35 วันหลังยืนยัน PO และเงินมัดจำ',
+    },
+    {
+      q: 'เปลี่ยนสี อาร์ตเวิร์ก และโลโก้ได้หรือไม่?',
+      a: 'ได้ — กราฟิก สี แผ่นรอง EVA โลโก้ บรรจุภัณฑ์ และอุปกรณ์เสริมปรับแต่งได้ทุกแพลตฟอร์ม ส่งโลโก้มาได้เลย เราจะทำภาพตัวอย่างให้ดูก่อนเริ่มผลิต',
+    },
+    {
+      q: 'คุณภาพถูกควบคุมอย่างไรก่อนจัดส่ง?',
+      a: 'ทุกลำต้องผ่านเช็กลิสต์การประกอบ 100 ข้อและการทดสอบแรงดัน 18.0 PSI · รักษาไว้ 24 ชั่วโมงก่อนบรรจุ ลำใดที่แรงดันลดลงเกิน 0.50 PSI/24 ชั่วโมงจะถูกตัดสินไม่ผ่านโดยอัตโนมัติ',
     },
   ],
 }

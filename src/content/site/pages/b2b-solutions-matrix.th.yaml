@@ -1,0 +1,134 @@
+meta:
+  title: 'เมทริกซ์โซลูชันลูกค้า B2B | {SITE}'
+  description: 'เมทริกซ์โซลูชันลูกค้า B2B ของ Vatrad ฉบับสมบูรณ์ ครอบคลุม 24 ประเภทลูกค้า — ตั้งแต่ธุรกิจเริ่มต้นกลางแจ้งไปจนถึงสถาบันอนุรักษ์ทางทะเล'
+  dateModified: '2026-08'
+
+hero:
+  tagline: โซลูชันลูกค้า B2B
+  title: '24 โซลูชัน B2B ที่ตรงกับธุรกิจของคุณ'
+  subtitle: 'ตั้งแต่ผู้ก่อตั้งธุรกิจเริ่มต้นจนถึงตัวแทนจำหน่ายระดับโลก — ค้นหาโซลูชัน Vatrad ที่ออกแบบมาเฉพาะสำหรับโมเดลธุรกิจ อุตสาหกรรม และเป้าหมายของคุณ'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: โรงงานและสถานที่ผลิตของ Vatrad
+
+answer:
+  label: 'คำตอบตรงประเด็น'
+  text: 'โรงงานเดียวให้บริการทุกเส้นทาง B2B: การผลิต OEM/ODM พร้อม MOQ ที่ยืนยันต่อโปรเจกต์ (ตัวอย่าง 1–2 ลำ นำร่อง 20–50 ลำ ปริมาณมาตรฐาน 90–100+ ลำต่อม้วนผ้า 150 ม. ร่วมแบรนด์ตั้งแต่ 5–10 ลำ) ไพรเวตเลเบลบนแพลตฟอร์มที่ผ่านการพิสูจน์ การจัดจำหน่ายแบบขายส่ง และโปรแกรมกองเรือสำหรับรีสอร์ท คลับ และโรงเรียน ทุกประเภทลูกค้าจับคู่กับชุดโซลูชันเฉพาะ — ตัวอย่างภายใน 7–12 วัน ผลิต 25–35 วันหลัง PO และเงินมัดจำ'
+  verified: 'กันยายน 2026'
+
+solutions:
+  title: เมทริกซ์โซลูชันลูกค้า
+  subtitle: 'ทุกประเภทลูกค้า ความต้องการหลัก และหน้าโซลูชัน Vatrad ที่ออกแบบมาเพื่อพวกเขา'
+  items:
+    - clientType: ผู้ก่อตั้งธุรกิจเริ่มต้นกลางแจ้ง
+      need: การสร้างแบรนด์
+      solutionPage: สร้างแบรนด์ SUP ของคุณ
+      link: /solutions/private-label-sup
+    - clientType: ผู้จัดการแบรนด์กลางแจ้ง
+      need: การขยายแบรนด์กลางแจ้งสู่กีฬาทางน้ำ
+      solutionPage: ขยายแบรนด์กลางแจ้งสู่กีฬาทางน้ำ
+      link: /solutions/private-label-sup
+    - clientType: เจ้าของร้านเซิร์ฟ
+      need: ยกระดับธุรกิจเซิร์ฟ
+      solutionPage: นำเทคโนโลยีเปิดปีกเข้าสู่ธุรกิจเซิร์ฟ
+      link: /products/surf
+    - clientType: ผู้ขายบน Amazon
+      need: การเติบโตของอีคอมเมิร์ซ
+      solutionPage: สร้างความต่างของผลิตภัณฑ์และการจัดหาที่รวดเร็ว
+      link: /solutions/private-label-sup
+    - clientType: แบรนด์อุปกรณ์ตกปลา
+      need: SUP ตกปลา
+      solutionPage: สร้างแบรนด์ SUP ตกปลาของคุณ
+      link: /products/fishing
+    - clientType: แบรนด์โยคะและเวลเนส
+      need: ผลิตภัณฑ์เวลเนสทางน้ำ
+      solutionPage: โซลูชันอุปกรณ์ SUP โยคะ
+      link: /products/yoga
+    - clientType: แบรนด์ครีเอเตอร์
+      need: แบรนด์อินฟลูเอนเซอร์
+      solutionPage: เริ่มต้น SUP ครีเอเตอร์อิดิชัน
+      link: /solutions/private-label-sup
+    - clientType: ผู้ก่อตั้งคลับพายเรือ
+      need: กองเรือคลับ
+      solutionPage: กองเรือ SUP เชิงพาณิชย์
+      link: /solutions/club-sup
+    - clientType: เจ้าของธุรกิจให้เช่า
+      need: การดำเนินงานให้เช่า
+      solutionPage: โซลูชันกองเรือเช่าที่ทนทาน
+      link: /solutions/rental-operators
+    - clientType: ผู้จัดการกิจกรรมรีสอร์ท
+      need: ประสบการณ์โรงแรม
+      solutionPage: แพ็กเกจกิจกรรมทางน้ำรีสอร์ท
+      link: /solutions/resort-sup
+    - clientType: สถาบันกีฬาทางน้ำ
+      need: การฝึกอบรมและการศึกษา
+      solutionPage: โปรแกรมอุปกรณ์ SUP Academy
+      link: /solutions/school-sup
+    - clientType: บริษัทเรือสำราญและยอร์ชต์
+      need: ประสบการณ์ยอร์ชต์
+      solutionPage: แพ็กเกจ SUP พกพาระดับหรูหรา
+      link: /product-development
+    - clientType: ผู้ซื้อค้าปลีกกลางแจ้ง
+      need: ช่องทางค้าปลีก
+      solutionPage: โปรแกรมไพรเวตเลเบลค้าปลีก
+      link: /solutions/retail-partners
+    - clientType: ตัวแทนจำหน่ายและผู้นำเข้า
+      need: การจัดจำหน่ายระดับภูมิภาค
+      solutionPage: พันธมิตร OEM และห่วงโซ่อุปทานระดับภูมิภาค
+      link: /solutions/distributors
+    - clientType: ผู้ซื้อโปรเจกต์องค์กร
+      need: อีเวนต์องค์กร
+      solutionPage: แพ็กเกจอีเวนต์ SUP องค์กร
+      link: /contact
+    - clientType: ผู้จัดการแบรนด์กีฬาทางน้ำ
+      need: การขยายแบรนด์กีฬาทางน้ำ
+      solutionPage: ขยายพอร์ตกีฬาทางน้ำของคุณ
+      link: /solutions/private-label-sup
+    - clientType: เจ้าของแบรนด์ผจญภัยสัตว์เลี้ยง
+      need: กิจกรรมกลางแจ้งกับสัตว์เลี้ยง
+      solutionPage: โปรแกรมบอร์ดพาเดิลที่เป็นมิตรกับสัตว์เลี้ยง
+      link: /product-development
+    - clientType: ผู้ประกอบการนันทนาการชายหาด
+      need: ความบันเทิงชายหาด
+      solutionPage: โซลูชันอุปกรณ์กิจกรรมชายหาดครบวงจร
+      link: /solutions/rental-operators
+    - clientType: ผู้พัฒนาสวนน้ำ
+      need: ความบันเทิงเชิงธีม
+      solutionPage: กองเรือ SUP สวนน้ำเชิงพาณิชย์
+      link: /solutions/resort-sup
+    - clientType: เจ้าของเกาะส่วนตัวและคลับหรูหรา
+      need: ไลฟ์สไตล์ระดับไฮเอนด์
+      solutionPage: คอลเลกชัน SUP ปรับแต่งพรีเมียม
+      link: /product-development
+    - clientType: หน่วยงานการท่องเที่ยวและผู้ประกอบการสวนสาธารณะ
+      need: โปรเจกต์ท่องเที่ยวสาธารณะ
+      solutionPage: แพ็กเกจกีฬาทางน้ำประจำจุดหมายปลายทาง
+      link: /solutions/rental-operators
+    - clientType: ผู้ประกอบการค่ายผจญภัยเด็กและค่ายฤดูร้อน
+      need: การศึกษาเยาวชน
+      solutionPage: โปรแกรม SUP สำรวจสำหรับเด็ก
+      link: /solutions/school-sup
+    - clientType: องค์กรกู้ภัยและความปลอดภัยทางน้ำ
+      need: การกู้ภัยระดับมืออาชีพ
+      solutionPage: ระบบ SUP กู้ภัยทางน้ำระดับมืออาชีพ
+      link: /product-development
+    - clientType: สถาบันอนุรักษ์และวิจัยทางทะเล
+      need: งานวิจัยด้านสิ่งแวดล้อม
+      solutionPage: แพลตฟอร์ม SUP วิจัยนิเวศและการเฝ้าระวัง
+      link: /product-development
+
+cta:
+  title: 'ยังไม่แน่ใจว่าโซลูชันใดเหมาะกับธุรกิจของคุณ?'
+  subtitle: 'เล่าโปรเจกต์ของคุณให้ทีม B2B ของเราฟัง แล้วเราจะแนะนำการกำหนดค่าและราคาที่เหมาะสม'
+  actions:
+    - variant: primary
+      text: คุยกับทีม B2B ของเรา
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: ดาวน์โหลดแคตตาล็อก
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>ทุกเส้นทางบนเมทริกซ์นี้เริ่มจากสองสิ่งเดียวกัน: <a href="/oem-manufacturing">โปรแกรมการผลิต OEM/ODM</a> ของเรา และ<a href="/factory">โรงงานเบื้องหลัง</a> — โรงงานเดียว 12,500 ตร.ม. มาตรฐานคุณภาพชุดเดียว ให้บริการทุกช่องทาง</p>
+  </div>

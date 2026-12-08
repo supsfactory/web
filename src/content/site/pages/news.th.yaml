@@ -1,0 +1,14 @@
+meta:
+  title: 'ข่าวสาร — อัปเดตผู้ผลิต SUP และข่าวกิจกรรมทางทะเล | {SITE}'
+  description: 'ข่าวล่าสุดจาก Vatrad: อัปเดตโรงงาน รุ่น SUP เปิดปีกใหม่ การรับรอง และประกาศจากอุตสาหกรรมทางทะเล'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: ข่าวสาร
+  subtitle: ข่าวล่าสุดจาก Vatrad —การเปิดตัวผลิตภัณฑ์ อัปเดตบริษัท คู่มือ และเรื่องราวจากผืนน้ำ
+news_list:
+  limit: 100

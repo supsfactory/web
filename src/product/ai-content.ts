@@ -32,6 +32,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   ja: `{SITE} は ${BRAND_COMPANY_NAME}（中国・青島にある12,500 m²のインフレータブル製品製造工場）のSUP製品開発・製造部門です。仕様に合わせてSUPボードを製造します — エンジニアリング、金型、サンプリング、生産、輸出まで。ブランド、市場、顧客はお客様のもの。製造は当社の担当です。当社はエンドコンシューマーに販売せず、いかなる市場でも顧客と競合しません。MOQは仕様レビュー後に確定します: 既存プラットフォームへのコーブランディング・ロゴオーバーレイは5–10台、カスタムグラフィックを含むパイロットバッチは20–50台、標準的な量産は承認済み構成あたり90–100+台（材料ロールおよび包装要件による）。カスタム金型形状はボリューム階層で生産されます。150 mのドロップステッチ材料ロールから取れるボード数は、ボードサイズ、構造、ネスティングレイアウトによって異なります。サンプルは7–12日で完成し、量産は確定PO・デポジット後25–35日です（カスタム金型の工具制作は15–20日追加）。すべての価格、認証範囲、リードタイムはプロジェクト単位で確定されます — 具体的なご要望についてはお見積りをご請求ください。`,
   ko: `{SITE}은(는) 중국 칭다오의 12,500 m² 인플래터블 제조 공장인 ${BRAND_COMPANY_NAME}의 SUP 제품 개발·제조 부문입니다. 고객의 사양에 맞춰 SUP 보드를 제작합니다 — 엔지니어링, 금형, 샘플링, 생산, 수출까지. 브랜드, 시장, 고객은 고객의 것이며, 제조는 당사의 것입니다. 당사는 최종 소비자에게 판매하지 않으며, 어떤 시장에서도 고객과 경쟁하지 않습니다. MOQ는 사양 검토 후 확정됩니다: 기존 플랫폼에 대한 공동 브랜딩/로고 오버레이는 5–10대, 커스텀 그래픽을 포함한 파일럿 배치는 20–50대, 표준 양산은 승인된 구성당 90–100+대(재료 롤 및 포장 요건에 따름). 커스텀 금형 셰이프는 해당 물량 등급에서 생산됩니다. 150 m 드롭스티치 재료 롤에서 나오는 보드 수는 보드 크기, 구조, 네스팅 레이아웃에 따라 달라집니다. 샘플은 7–12일 이내에 준비되며, 양산은 확정 PO 및 계약금 후 25–35일 소요됩니다(커스텀 금형 제작은 15–20일 추가). 모든 가격, 인증 범위, 리드타임은 프로젝트 단위로 확정됩니다 — 구체적인 요구사항에 대해서는 견적을 요청해 주세요.`,
   id: `{SITE} adalah divisi pengembangan produk dan manufaktur SUP dari ${BRAND_COMPANY_NAME}, pabrik manufaktur produk tiup seluas 12.500 m² di Qingdao, Tiongkok. Kami membangun papan SUP sesuai spesifikasi Anda — rekayasa, tooling, sampling, produksi, dan ekspor. Anda memiliki merek, pasar, dan pelanggan; kami memiliki manufakturnya. Kami tidak menjual ke konsumen akhir dan kami tidak bersaing dengan klien kami di pasar mana pun. MOQ dikonfirmasi setelah peninjauan spesifikasi: 5–10 unit untuk co-branding/overlay logo pada platform yang sudah ada, 20–50 unit untuk batch pilot dengan grafis kustom, dan 90–100+ unit per konfigurasi yang disetujui untuk produksi volume standar (tergantung persyaratan roll material dan pengemasan); bentuk dengan mould kustom diproduksi pada tingkat volume. Satu roll material drop-stitch sepanjang 150 m menghasilkan jumlah papan yang berbeda-beda tergantung pada ukuran papan, konstruksi, dan tata letak nesting. Sampel siap dalam 7–12 hari; produksi massal 25–35 hari setelah PO dan deposit dikonfirmasi (tooling mould kustom menambah 15–20 hari). Semua harga, cakupan sertifikasi, dan lead time dikonfirmasi per proyek — minta penawaran untuk kebutuhan spesifik Anda.`,
+  th: `{SITE} คือฝ่ายพัฒนาผลิตภัณฑ์และการผลิต SUP ของ ${BRAND_COMPANY_NAME} โรงงานผลิตเรือยางพื้นที่ 12,500 ตร.ม. ในเมืองชิงเต่า ประเทศจีน เราสร้างบอร์ด SUP ตามสเปกของคุณ — วิศวกรรม การทำแม่พิมพ์ การทำตัวอย่าง การผลิต และการส่งออก แบรนด์ ตลาด และลูกค้าเป็นของคุณ ส่วนการผลิตเป็นของเรา เราไม่ขายให้ผู้บริโภคปลายทางและไม่แข่งขันกับลูกค้าในตลาดใด ๆ MOQ ยืนยันหลังตรวจทานสเปก: 5–10 ลำสำหรับโค-แบรนดิ้งหรือโลโก้บนแพลตฟอร์มที่มีอยู่ 20–50 ลำสำหรับล็อตนำร่องที่มีกราฟิกพิเศษ และ 90–100+ ลำต่อการกำหนดค่าที่อนุมัติสำหรับการผลิตปริมาณมาตรฐาน (แล้วแต่ความต้องการม้วนวัสดุและบรรจุภัณฑ์) รูปทรงที่ต้องใช้แม่พิมพ์พิเศษผลิตในระดับปริมาณมาตรฐาน ม้วนวัสดุดรอปสติตช์ 150 ม. หนึ่งม้วนให้จำนวนบอร์ดต่างกันแล้วแต่ขนาดบอร์ด โครงสร้าง และรูปแบบการจัดวางชิ้นงาน ตัวอย่างพร้อมใน 7–12 วัน การผลิตจำนวนมากใช้เวลา 25–35 วันหลังยืนยัน PO และเงินมัดจำ (แม่พิมพ์พิเศษเพิ่ม 15–20 วัน) ราคา ขอบเขตการรับรอง และกำหนดการส่งมอบทั้งหมดยืนยันเป็นรายโปรเจกต์ — ขอใบเสนอราคาสำหรับความต้องการเฉพาะของคุณ`,
   ar: `{SITE} هو قسم تطوير منتجات وتصنيع ألواح SUP التابع لشركة ${BRAND_COMPANY_NAME}، وهو مصنع قابل للنفخ بمساحة 12,500 م² في تشينغداو، الصين. نبني ألواح SUP وفق مواصفاتك — الهندسة والقوالب والعينات والإنتاج والتصدير. العلامة التجارية والسوق والعميل ملكك؛ والتصنيع ملكنا. لا نبيع للمستهلك النهائي ولا ننافس عملاءنا في أي سوق. يُؤكَّد الحد الأدنى للطلب بعد مراجعة المواصفة: 5–10 وحدات للتسويق المشترك أو لوضع الشعار فقط على منصات قائمة، و20–50 وحدة للدفعات التجريبية برسومات مخصصة، و90–100+ وحدة لكل تكوين معتمد في الإنتاج بالجملة (وفق متطلبات لفة المواد والتغليف)؛ وتُصنَّع التصاميم ذات القالب المخصص عند فئة الكميات الكبيرة. تعطي لفة مادة drop-stitch بطول 150 م عددًا مختلفًا من الألواح حسب حجم اللوح والبنية وتخطيط القص. العينات جاهزة خلال 7–12 يومًا؛ والإنتاج بالجملة يستغرق 25–35 يومًا بعد تأكيد أمر الشراء والعربون (القالب المخصص يضيف 15–20 يومًا). جميع الأسعار ونطاق الشهادات ومدد التوريد تُؤكَّد لكل مشروع — اطلب عرض سعر لمتطلباتك المحددة.`,
 }
 
@@ -300,6 +301,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'Fin dan aksesori', body: 'Konfigurasi fin, paddle, pompa, leash, dan bag yang disesuaikan dengan paket Anda.' },
     { title: 'Pengemasan dan display', body: 'Kotak retail, pengemasan pengiriman layak laut, dan display point-of-sale dengan merek Anda.' },
   ],
+  th: [
+    { title: 'ขนาดและรูปทรงบอร์ด', body: 'ความยาว ความกว้าง ความหนา และโค้งสันบอร์ดที่ปรับตามสมรรถนะเป้าหมายและตลาดของคุณ' },
+    { title: 'วัสดุและโครงสร้าง', body: 'ชั้น PVC ความหนาแน่นดรอปสติตช์ วัสดุเพิ่มความแข็งแรง และการเสริมแรงให้เหมาะกับช่วงราคาของคุณ' },
+    { title: 'สีและอาร์ตเวิร์ก', body: 'ผสมสีได้ไม่จำกัดด้วยอาร์ตเวิร์กของคุณเองหรือความช่วยเหลือจากทีมออกแบบของเรา' },
+    { title: 'โลโก้และการทำแบรนด์', body: 'ติดโลโก้ด้วยการพิมพ์ดิจิทัลหรือสกรีนพริ้นท์ พร้อมภาพตัวอย่างให้ตรวจก่อนผลิต' },
+    { title: 'EVA และดีค', body: 'ดีไซน์แผ่นรอง EVA ที่ตัดพิเศษ โลโก้ และสีดีคบนทุกบอร์ด' },
+    { title: 'ครีบและอุปกรณ์เสริม', body: 'การจัดครีบ พาย ปั๊ม เชือกผูกข้อ และถุงให้เหมาะกับแพ็กเกจของคุณ' },
+    { title: 'บรรจุภัณฑ์และการจัดแสดง', body: 'กล่องค้าปลีก บรรจุภัณฑ์ขนส่งทางทะเล และชั้นแสดงสินค้า ในชื่อแบรนด์ของคุณ' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -442,6 +452,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'Perusahaan retail dan outdoor', body: 'Program replenishment musiman dengan spesifikasi yang stabil dari batch ke batch.' },
     { title: 'Resor dan operator sewa', body: 'Armada pemakaian berat dengan reinforcement, suku cadang, dan perawatan terstandarisasi.' },
     { title: 'Klub, sekolah, dan acara', body: 'Papan bermerek untuk program, kompetisi, dan armada perusahaan.' },
+  ],
+  th: [
+    { title: 'แบรนด์ SUP', body: 'เปิดตัวไลน์ของคุณเองด้วยจำนวนขั้นต่ำแบบขั้นบันได เริ่มจากการผลิตโค-แบรนดิ้ง 5–10 ลำ' },
+    { title: 'ตัวแทนจำหน่ายและผู้ค้าต่อ', body: 'แคตตาล็อกปริมาณมากพร้อมบรรจุภัณฑ์ขนส่งทางทะเลและการบริหารการส่งออก' },
+    { title: 'บริษัทค้าปลีกและกิจกรรมกลางแจ้ง', body: 'โปรแกรมเติมสต็อกตามฤดูกาลที่รักษาสเปกให้คงที่ทุกล็อตการผลิต' },
+    { title: 'รีสอร์ทและผู้ประกอบการให้เช่า', body: 'กองเรือทนการใช้งานหนักพร้อมการเสริมแรง อะไหล่ และการบำรุงรักษาตามมาตรฐาน' },
+    { title: 'คลับ โรงเรียน และอีเวนต์', body: 'บอร์ดในชื่อแบรนด์สำหรับโปรแกรม การแข่งขัน และกองเรือองค์กร' },
   ],
 }
 
@@ -606,6 +623,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/id/knowledge', title: '', excerpt: '' },
     { url: '/id/gallery', title: 'Galeri', excerpt: 'Galeri pabrik dan produk iSupfactory: workshop, lab kualitas, pengujian kain, dan papan SUP dalam produksi.' },
   ],
+  th: [
+    { url: '/th', title: 'iSupfactory — การผลิต OEM และ ODM บอร์ด SUP เปิดปีก', excerpt: 'โรงงาน OEM/ODM SUP เปิดปีกในชิงเต่า: การพัฒนาผลิตภัณฑ์ การผลิตพิเศษ ไพรเวตเลเบล และการควบคุมคุณภาพสำหรับแบรนด์บอร์ดพาเดิล' },
+    { url: '/th/products', title: 'ผลิตภัณฑ์ SUP เปิดปีก', excerpt: 'บอร์ด SUP เปิดปีกระดับพรีเมียม: ซีรีส์ 11 ฟุต SUP ตกปลา มินิ SUP บอร์ดทีมขนาดใหญ่ และอื่น ๆ — รองรับการปรับแต่ง OEM/ODM' },
+    { url: '/th/solutions', title: 'โซลูชัน', excerpt: 'โปรแกรมการผลิต OEM/ODM SUP: การพัฒนา SUP พิเศษ ไพรเวตเลเบล กองเรือรีสอร์ทและคลับ ผู้ประกอบการให้เช่า และพาร์ตเนอร์ค้าปลีก' },
+    { url: '/th/projects', title: '', excerpt: '' },
+    { url: '/th/knowledge', title: '', excerpt: '' },
+    { url: '/th/gallery', title: 'แกลเลอรี', excerpt: 'แกลเลอรีโรงงานและผลิตภัณฑ์ iSupfactory: โรงผลิต ห้องแล็บคุณภาพ การทดสอบผ้า และบอร์ด SUP ที่อยู่ระหว่างการผลิต' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -634,6 +659,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   ja: 'インフレータブルSUPのOEM/ODM製造に関するよくある質問 — 材料、認証、最小注文数（MOQ）、卸供給。',
   ko: '인플래터블 SUP OEM/ODM 제조에 관한 자주 묻는 질문 — 재료, 인증, 최소 주문 수량, 도매 공급.',
   id: 'Pertanyaan yang sering diajukan tentang manufaktur OEM/ODM SUP tiup — material, sertifikasi, jumlah pesanan minimum (MOQ), dan pasokan grosir.',
+  th: 'คำถามที่พบบ่อยเกี่ยวกับการผลิต OEM/ODM บอร์ด SUP เปิดปีก — วัสดุ การรับรอง จำนวนสั่งซื้อขั้นต่ำ (MOQ) และการจัดหาแบบขายส่ง',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =

@@ -297,7 +297,7 @@ test('id procurement MOQ/lead-time rows embed Indonesian facts (no English fragm
 
 test('localized facts (FACTS_LOCALE) provide Indonesian shorthands for all locales', () => {
   const locales = Object.keys(FACTS_LOCALE).sort() as (keyof typeof FACTS_LOCALE)[]
-  expect(locales).toEqual(['ar', 'cs', 'da', 'de', 'en', 'es', 'fi', 'fr', 'hu', 'id', 'it', 'ja', 'ko', 'nl', 'no', 'pl', 'pt', 'ro', 'ru', 'sv', 'tr'])
+  expect(locales).toEqual(['ar', 'cs', 'da', 'de', 'en', 'es', 'fi', 'fr', 'hu', 'id', 'it', 'ja', 'ko', 'nl', 'no', 'pl', 'pt', 'ro', 'ru', 'sv', 'th', 'tr'])
   const enKeys = Object.keys(FACTS_LOCALE.en)
   for (const l of locales) {
     expect(Object.keys(FACTS_LOCALE[l]).sort()).toEqual([...enKeys].sort())
