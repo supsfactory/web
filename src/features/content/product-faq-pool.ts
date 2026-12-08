@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -401,6 +401,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Paano kinokontrol ang kalidad bago ipadala?',
       a: 'Ang bawat board ay dumadaan sa 100-point assembly checklist at 18.0 PSI · 24-oras na pressure test bago i-pack; ang mga unit na lumampas sa 0.50 PSI/24h pressure drop ay awtomatikong tinatanggihan.',
+    },
+  ],
+  el: [
+    {
+      q: 'Ποια είναι η ελάχιστη ποσότητα παραγγελίας για προσαρμογή αυτού του board;',
+      a: 'Το MOQ είναι 90–100+ μονάδες ανά εγκεκριμένη διαμόρφωση, ανάλογα με το απαιτούμενο ρολό υλικών και συσκευασίας, με ρολό 150 m για τυπική μαζική παραγωγή, δοκιμαστική παρτίδα από 20–50 μονάδες και 90–100+ μονάδες για προσαρμοσμένη μήτρα.',
+    },
+    {
+      q: 'Πόσο διαρκούν τα δείγματα και η παραγωγή;',
+      a: 'Τα δείγματα είναι έτοιμα σε 7–12 ημέρες· η παραγωγή παρτίδας ολοκληρώνεται σε 25–35 ημέρες μετά την επιβεβαίωση της PO και της προκαταβολής.',
+    },
+    {
+      q: 'Μπορούν να αλλάξουν χρώματα, artwork και λογότυπο;',
+      a: 'Ναι — γραφικά, χρώματα, EVA traction, λογότυπο, συσκευασία και αξεσουάρ προσαρμόζονται ανά πλατφόρμα. Στείλτε μας το λογότυπό σας και θα ετοιμάσουμε οπτική απόδειξη πριν ξεκινήσει η παραγωγή.',
+    },
+    {
+      q: 'Πώς ελέγχεται η ποιότητα πριν την αποστολή;',
+      a: 'Κάθε board περνά από checklist συναρμολόγησης 100 σημείων και δοκιμή πίεσης 18.0 PSI · 24 ωρών πριν τη συσκευασία· οι μονάδες που ξεπερνούν την πτώση πίεσης 0.50 PSI/24h απορρίπτονται αυτόματα.',
     },
   ],
 }

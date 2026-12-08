@@ -1,0 +1,134 @@
+meta:
+  title: 'Πίνακας λύσεων πελατών B2B | {SITE}'
+  description: 'Ο πλήρης πίνακας λύσεων πελατών B2B της Vatrad που καλύπτει 24 τύπους πελατών — από νεοσύστατες επιχειρήσεις υπαίθρου έως ιδρύματα θαλάσσιας προστασίας.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Λύσεις πελατών B2B
+  title: '24 λύσεις B2B προσαρμοσμένες στην επιχείρησή σας'
+  subtitle: 'Από ιδρυτές νεοσύστατων επιχειρήσεων έως παγκόσμιους διανομείς — βρείτε την ακριβή λύση Vatrad που σχεδιάστηκε για το επιχειρηματικό σας μοντέλο, τον κλάδο και τους στόχους σας.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Εργοστάσιο και εγκατάσταση κατασκευής Vatrad
+
+answer:
+  label: 'Σαφής απάντηση'
+  text: 'Ένα εργοστάσιο εξυπηρετεί κάθε διαδρομή B2B: κατασκευή OEM/ODM με MOQ επιβεβαιωμένο ανά έργο (δείγμα 1–2 μονάδες, πιλοτική 20–50, τυπικός όγκος 90–100+ ανά ρολό 150 m· συν-επωνυμία από 5–10 μονάδες), ιδιωτική ετικέτα σε δοκιμασμένες πλατφόρμες, χονδρική διανομή και προγράμματα στόλων για θέρετρα, συλλόγους και σχολεία. Κάθε τύπος πελάτη αντιστοιχεί σε συγκεκριμένο σύνολο λύσεων — δείγματα σε 7–12 ημέρες, παραγωγή 25–35 ημέρες μετά από PO και προκαταβολή.'
+  verified: 'Σεπτέμβριος 2026'
+
+solutions:
+  title: Πίνακας λύσεων πελατών
+  subtitle: 'Κάθε τύπος πελάτη, η βασική του ανάγκη και η σελίδα λύσης Vatrad που σχεδιάστηκε γι'' αυτόν.'
+  items:
+    - clientType: Ιδρυτής νεοσύστατης επιχείρησης υπαίθρου
+      need: Δημιουργία επωνυμίας
+      solutionPage: Χτίστε την επωνυμία SUP σας
+      link: /solutions/private-label-sup
+    - clientType: Διευθυντής επωνυμίας υπαίθρου
+      need: Επέκταση επωνυμίας υπαίθρου στα θαλάσσια σπορ
+      solutionPage: Επεκτείνετε την επωνυμία υπαίθρου στα θαλάσσια σπορ
+      link: /solutions/private-label-sup
+    - clientType: Ιδιοκτήτης καταστήματος surf
+      need: Αναβάθμιση επιχείρησης surf
+      solutionPage: Εισάγετε τη φουσκωτή τεχνολογία στην επιχείρηση surf
+      link: /products/surf
+    - clientType: Πωλητής Amazon
+      need: Ανάπτυξη ηλεκτρονικού εμπορίου
+      solutionPage: Διαφοροποίηση προϊόντων & γρήγορη προμήθεια
+      link: /solutions/private-label-sup
+    - clientType: Επωνυμία εξοπλισμού ψαρέματος
+      need: SUP ψαρέματος
+      solutionPage: Δημιουργήστε την επωνυμία SUP ψαρέματός σας
+      link: /products/fishing
+    - clientType: Επωνυμία yoga & ευεξίας
+      need: Προϊόντα ευεξίας στο νερό
+      solutionPage: Λύσεις εξοπλισμού SUP yoga
+      link: /products/yoga
+    - clientType: Επωνυμία δημιουργού
+      need: Επωνυμία influencer
+      solutionPage: Έναρξη SUP έκδοσης δημιουργού
+      link: /solutions/private-label-sup
+    - clientType: Ιδρυτής συλλόγου paddle
+      need: Στόλος συλλόγου
+      solutionPage: Εμπορικός στόλος SUP
+      link: /solutions/club-sup
+    - clientType: Ιδιοκτήτης επιχείρησης ενοικίασης
+      need: Λειτουργίες ενοικίασης
+      solutionPage: Ανθεκτική λύση στόλου ενοικίασης
+      link: /solutions/rental-operators
+    - clientType: Διευθυντής δραστηριοτήτων θέρετρου
+      need: Εμπειρία ξενοδοχείου
+      solutionPage: Πακέτο θαλάσσιων δραστηριοτήτων θέρετρου
+      link: /solutions/resort-sup
+    - clientType: Ακαδημία θαλάσσιων σπορ
+      need: Εκπαίδευση & μάθηση
+      solutionPage: Πρόγραμμα εξοπλισμού ακαδημίας SUP
+      link: /solutions/school-sup
+    - clientType: Εταιρεία κρουαζιέρας & γιοτ
+      need: Εμπειρία γιοτ
+      solutionPage: Πακέτο πολυτελούς φορητού SUP
+      link: /product-development
+    - clientType: Αγοραστής λιανικής υπαίθρου
+      need: Κανάλι λιανικής
+      solutionPage: Πρόγραμμα ιδιωτικής ετικέτας λιανικής
+      link: /solutions/retail-partners
+    - clientType: Διανομέας & εισαγωγέας
+      need: Περιφερειακή διανομή
+      solutionPage: Περιφερειακός εταίρος OEM & εφοδιαστικής
+      link: /solutions/distributors
+    - clientType: Αγοραστής εταιρικών έργων
+      need: Εταιρικές εκδηλώσεις
+      solutionPage: Πακέτο εταιρικών εκδηλώσεων SUP
+      link: /contact
+    - clientType: Διευθυντής επωνυμίας θαλάσσιων σπορ
+      need: Επέκταση επωνυμίας θαλάσσιων σπορ
+      solutionPage: Επεκτείνετε το χαρτοφυλάκιο θαλάσσιων σπορ σας
+      link: /solutions/private-label-sup
+    - clientType: Ιδιοκτήτης επωνυμίας περιπετειών με κατοικίδια
+      need: Κατοικίδια στην ύπαιθρο
+      solutionPage: Πρόγραμμα paddle board φιλικό προς κατοικίδια
+      link: /product-development
+    - clientType: Χειριστής αναψυχής παραλίας
+      need: Ψυχαγωγία παραλίας
+      solutionPage: Ολοκληρωμένες λύσεις εξοπλισμού δραστηριοτήτων παραλίας
+      link: /solutions/rental-operators
+    - clientType: Υπεύθυνος ανάπτυξης υδάτινου πάρκου
+      need: Θεματική ψυχαγωγία
+      solutionPage: Εμπορικός στόλος SUP υδάτινου πάρκου
+      link: /solutions/resort-sup
+    - clientType: Ιδιοκτήτης ιδιωτικού νησιού & πολυτελούς συλλόγου
+      need: Υψηλού επιπέδου τρόπος ζωής
+      solutionPage: Συλλογή premium προσαρμοσμένων SUP
+      link: /product-development
+    - clientType: Φορέας τουρισμού & χειριστής δημόσιου πάρκου
+      need: Δημόσια τουριστικά έργα
+      solutionPage: Πακέτο θαλάσσιων σπορ προορισμού
+      link: /solutions/rental-operators
+    - clientType: Χειριστής παιδικών περιπετειών & καμπ καλοκαιριού
+      need: Εκπαίδευση νέων
+      solutionPage: Πρόγραμμα SUP εξερεύνησης για παιδιά
+      link: /solutions/school-sup
+    - clientType: Οργανισμός διάσωσης νερού & ασφάλειας
+      need: Επαγγελματική διάσωση
+      solutionPage: Επαγγελματικό σύστημα SUP διάσωσης νερού
+      link: /product-development
+    - clientType: Ίδρυμα θαλάσσιας προστασίας & έρευνας
+      need: Περιβαλλοντική έρευνα
+      solutionPage: Πλατφόρμα SUP οικολογικής έρευνας & παρακολούθησης
+      link: /product-development
+
+cta:
+  title: 'Δεν είστε σίγουροι ποια λύση ταιριάζει στην επιχείρησή σας;'
+  subtitle: 'Περιγράψτε το έργο σας στην ομάδα B2B μας και θα σας προτείνουμε τη σωστή διαμόρφωση και τιμολόγηση.'
+  actions:
+    - variant: primary
+      text: Μιλήστε με την ομάδα B2B μας
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Λήψη καταλόγου
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Κάθε διαδρομή σε αυτόν τον πίνακα ξεκινά με τα ίδια δύο πράγματα: το <a href="/oem-manufacturing">πρόγραμμα κατασκευής OEM/ODM μας</a> και το <a href="/factory">εργοστάσιο πίσω του</a> — μία μονάδα 12.500 m&sup2;, ένα σύνολο προτύπων ποιότητας, κάθε κανάλι εξυπηρετείται.</p>
+  </div>

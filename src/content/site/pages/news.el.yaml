@@ -1,0 +1,14 @@
+meta:
+  title: 'Νέα — Κατασκευαστής SUP & θαλάσσιες ενημερώσεις | {SITE}'
+  description: 'Τα τελευταία νέα από τη Vatrad: ενημερώσεις εργοστασίου, νέα μοντέλα φουσκωτών SUP, πιστοποιήσεις και ανακοινώσεις της ναυτικής βιομηχανίας.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Νέα
+  subtitle: Τα τελευταία από τη Vatrad —λανσαρίσματα προϊόντων, ενημερώσεις εταιρείας, οδηγοί και ιστορίες από το νερό
+news_list:
+  limit: 100

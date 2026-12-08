@@ -1,0 +1,85 @@
+meta:
+  title: 'Οδηγός μεγεθών & προδιαγραφών SUP — Φουσκωτά paddle boards | {SITE}'
+  description: 'Διαστάσεις, δυνατότητες φορτίου και προτεινόμενες χρήσεις για κάθε σανίδι Vatrad. Βρείτε το κατάλληλο μέγεθος φουσκωτού SUP για τις ανάγκες σας.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Οδηγός μεγεθών & προδιαγραφών
+  subtitle: Διαστάσεις, δυνατότητες φορτίου και προτεινόμενες χρήσεις για κάθε προϊόν Vatrad.
+
+categories:
+  inflatable: Φουσκωτά SUP σχεδιασμένα για φορητότητα χωρίς θυσία της απόδοσης. Ταιριάξτε το σωστό μέγεθος στο βάρος και το στυλ κωπηλασίας σας.
+  sup: Σανίδια stand-up paddle για touring, yoga, γυμναστική και αναψυχιακή κωπηλασία. Επιλέξτε ανά μήκος και βάρος αναβάτη.
+  accessory: Αξεσουάρ και εξοπλισμός ασφαλείας που συμπληρώνουν το σανίδι SUP σας. Καθολικά μεγέθη με πολλές επιλογές.
+
+table:
+  headers:
+    product: Προϊόν
+    length: Μήκος
+    width: Πλάτος
+    weight: Βάρος
+    max_load: Μέγιστο φορτίο
+    best_for: Καλύτερο για
+  rows:
+    - product: 'All-Around SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8.6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Αρχάριους, αναψυχή, οικογενειακή κωπηλασία σε λίμνες και ήρεμα ποτάμια
+    - product: 'All-Around SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8.2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Ελαφρύτερους αναβάτες, yoga και γενική αναψυχή
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10.4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Κωπηλασία αποστάσεων, ταχύτητα και παράκτιο touring
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11.8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Αγώνες και κωπηλασία αποστολών μεγάλων αποστάσεων
+    - product: 'Surf SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7.7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Ιππασία κυμάτων και ευέλικτο σερφ
+    - product: 'Yoga / Fitness SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Yoga, γυμναστική και σταθερή αναψυχή
+
+how_to_choose:
+  title: Πώς να επιλέξετε το σωστό μέγεθος
+  cards:
+    - title: Σανίδια SUP
+      description: Επιλέξτε μήκος με βάση το βάρος και τη χρήση που προορίζετε. Τα πλατύτερα σανίδια (32"+) προσφέρουν περισσότερη σταθερότητα. Τα μακρύτερα σανίδια (11-12 ft) έχουν καλύτερη πορεία για touring. Οι βαρύτεροι κωπηλάτες χρειάζονται σανίδια μεγαλύτερου όγκου.
+    - title: Touring SUP
+      description: Τα μακρύτερα σανίδια (11–12 ft) είναι τα καλύτερα για κάλυψη αποστάσεων και touring. Τα πλατύτερα σανίδια (32"+) προσφέρουν περισσότερη σταθερότητα. Ελέγξτε τη δυνατότητα φορτίου για το συνολικό φορτίο συμπεριλαμβανομένου του εξοπλισμού.
+    - title: All-Around SUP
+      description: Επιλέξτε μήκος ανά βάρος αναβάτη και χρήση. Τα all-around σανίδια λειτουργούν για αναψυχή, γυμναστική και yoga. Τα μικρότερα σανίδια είναι πιο ευέλικτα.
+
+cta:
+  title: 'Περιηγηθείτε σε σανίδια ανά μέγεθος ή μιλήστε με μηχανικό'
+  subtitle: 'Συγκρίνετε μοντέλα touring, all-around και yoga στην γκάμα προϊόντων μας — ή στείλτε τον συνδυασμό αναβατών σας και θα προτείνουμε τα σωστά μεγέθη για το έργο σας.'
+  actions:
+    - variant: primary
+      text: Περιήγηση σε προϊόντα SUP
+      href: /products
+    - text: Περισσότερες γνώσεις κωπηλασίας
+      href: /knowledge
+    - text: Πώς κατασκευάζονται τα σανίδια
+      href: /factory/process

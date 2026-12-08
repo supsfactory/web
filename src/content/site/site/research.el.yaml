@@ -1,0 +1,49 @@
+badge: Τελευταία έρευνα
+heading: Κέντρο γνώσης
+description: Εμβριθής τεχνική έρευνα για υλικά, κατασκευή, πρότυπα ασφαλείας και παραγωγή SUP και φουσκωτών σκαφών
+topics:
+  - slug: drop-stitch-technology
+    category: Τεχνολογία
+    readTime: 8 λεπτά ανάγνωση
+  - slug: pvc-vs-hypalon
+    category: Υλικά
+    readTime: 10 λεπτά ανάγνωση
+  - slug: ce-certification-guide
+    category: Συμμόρφωση
+    readTime: 7 λεπτά ανάγνωση
+  - slug: sup-thickness-guide
+    category: Μηχανική
+    readTime: 6 λεπτά ανάγνωση
+  - slug: oem-buyer-guide
+    category: Προμήθεια
+    readTime: 12 λεπτά ανάγνωση
+  - slug: sup-manufacturing-process
+    category: Κατασκευή
+    readTime: 10 λεπτά ανάγνωση
+  - slug: eva-foam-technology
+    category: Υλικά
+    readTime: 7 λεπτά ανάγνωση
+  - slug: uv-printing-vs-eva-block
+    category: Τεχνολογία
+    readTime: 6 λεπτά ανάγνωση
+  - slug: fusion-lamination-vs-glue
+    category: Κατασκευή
+    readTime: 8 λεπτά ανάγνωση
+  - slug: sup-valve-types
+    category: Μηχανική
+    readTime: 6 λεπτά ανάγνωση
+  - slug: fin-systems-guide
+    category: Μηχανική
+    readTime: 7 λεπτά ανάγνωση
+  - slug: board-hull-design
+    category: Μηχανική
+    readTime: 9 λεπτά ανάγνωση
+  - slug: quality-testing-standards
+    category: Συμμόρφωση
+    readTime: 8 λεπτά ανάγνωση
+  - slug: sup-paddle-technology
+    category: Εξοπλισμός
+    readTime: 7 λεπτά ανάγνωση
+  - slug: military-grade-pvc-specs
+    category: Υλικά
+    readTime: 8 λεπτά ανάγνωση

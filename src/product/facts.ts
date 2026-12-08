@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -490,6 +490,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · pinapanatili sa loob ng 24 oras',
     pressureReject: 'pressure drop na >0.50 PSI/24 oras (awtomatikong pagtatanggi)',
+  },
+  el: {
+    moq: {
+      existingPlatform: '5–10 μονάδες (μόνο λογότυπο στην υπάρχουσα μήτρα, ίδιο ρολό υλικών)',
+      trialStandard: '20–50 μονάδες (προσαρμοσμένα γραφικά ή μικρές αλλαγές στις προδιαγραφές, ίδιο ρολό υλικών)',
+      standardRun: '90–100+ μονάδες ανά εγκεκριμένη διαμόρφωση, ανάλογα με το απαιτούμενο ρολό υλικών και συσκευασίας',
+      customMould: '90–100+ μονάδες (νέα σχεδίαση απαιτεί προσαρμοσμένη μήτρα· η εργαλειοποίηση προσθέτει 15–20 ημέρες)',
+    },
+    leadTime: '25–35 ημέρες',
+    leadTimeDetail: '25–35 ημέρες από την επιβεβαιωμένη PO και την προκαταβολή· η ανάπτυξη προσαρμοσμένης μήτρας προσθέτει 15–20 ημέρες για εργαλειοποίηση.',
+    sampleTime: '7–12 ημέρες',
+    annualCapacity: '120.000+ μονάδες',
+    ndaWindow: '4 εργάσιμες ώρες',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · διατήρηση 24 ωρών',
+    pressureReject: 'πτώση πίεσης >0.50 PSI/24 ώρες (αυτόματη απόρριψη)',
   },
 }
 

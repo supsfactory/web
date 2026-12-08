@@ -35,6 +35,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   th: `{SITE} คือฝ่ายพัฒนาผลิตภัณฑ์และการผลิต SUP ของ ${BRAND_COMPANY_NAME} โรงงานผลิตเรือยางพื้นที่ 12,500 ตร.ม. ในเมืองชิงเต่า ประเทศจีน เราสร้างบอร์ด SUP ตามสเปกของคุณ — วิศวกรรม การทำแม่พิมพ์ การทำตัวอย่าง การผลิต และการส่งออก แบรนด์ ตลาด และลูกค้าเป็นของคุณ ส่วนการผลิตเป็นของเรา เราไม่ขายให้ผู้บริโภคปลายทางและไม่แข่งขันกับลูกค้าในตลาดใด ๆ MOQ ยืนยันหลังตรวจทานสเปก: 5–10 ลำสำหรับโค-แบรนดิ้งหรือโลโก้บนแพลตฟอร์มที่มีอยู่ 20–50 ลำสำหรับล็อตนำร่องที่มีกราฟิกพิเศษ และ 90–100+ ลำต่อการกำหนดค่าที่อนุมัติสำหรับการผลิตปริมาณมาตรฐาน (แล้วแต่ความต้องการม้วนวัสดุและบรรจุภัณฑ์) รูปทรงที่ต้องใช้แม่พิมพ์พิเศษผลิตในระดับปริมาณมาตรฐาน ม้วนวัสดุดรอปสติตช์ 150 ม. หนึ่งม้วนให้จำนวนบอร์ดต่างกันแล้วแต่ขนาดบอร์ด โครงสร้าง และรูปแบบการจัดวางชิ้นงาน ตัวอย่างพร้อมใน 7–12 วัน การผลิตจำนวนมากใช้เวลา 25–35 วันหลังยืนยัน PO และเงินมัดจำ (แม่พิมพ์พิเศษเพิ่ม 15–20 วัน) ราคา ขอบเขตการรับรอง และกำหนดการส่งมอบทั้งหมดยืนยันเป็นรายโปรเจกต์ — ขอใบเสนอราคาสำหรับความต้องการเฉพาะของคุณ`,
   tl: `Ang {SITE} ang SUP product development at manufacturing division ng ${BRAND_COMPANY_NAME}, isang 12,500 m² na pabrika ng inflatable manufacturing sa Qingdao, China. Binubuo namin ang mga SUP board ayon sa iyong specification — engineering, tooling, sampling, produksyon at export. Ikaw ang may-ari ng brand, merkado at customer; kami ang may-ari ng manufacturing. Hindi kami nagbebenta sa end consumer at hindi kami nakikipagkumpetensya sa aming mga kliyente sa anumang merkado. Kinukumpirma ang MOQ pagkatapos ng specification review: 5–10 unit para sa co-branding/logo overlay sa mga umiiral na platform, 20–50 unit para sa mga pilot batch na may custom graphics, at 90–100+ unit kada aprubadong configuration para sa standard volume production (ayon sa material-roll at packaging requirements); ang mga hugis na may custom mould ay ginagawa sa volume tier. Ang isang 150 m na roll ng drop-stitch material ay nagbibigay ng iba't ibang bilang ng board depende sa laki ng board, konstruksyon at nesting layout. Ang mga sample ay handa sa loob ng 7–12 araw; ang bulk production ay 25–35 araw pagkatapos ma-confirm ang PO at deposito (ang custom mould tooling ay nagdaragdag ng 15–20 araw). Lahat ng presyo, saklaw ng sertipikasyon at lead time ay kumpirmado kada proyekto — humingi ng quote para sa iyong mga partikular na kinakailangan.`,
   ar: `{SITE} هو قسم تطوير منتجات وتصنيع ألواح SUP التابع لشركة ${BRAND_COMPANY_NAME}، وهو مصنع قابل للنفخ بمساحة 12,500 م² في تشينغداو، الصين. نبني ألواح SUP وفق مواصفاتك — الهندسة والقوالب والعينات والإنتاج والتصدير. العلامة التجارية والسوق والعميل ملكك؛ والتصنيع ملكنا. لا نبيع للمستهلك النهائي ولا ننافس عملاءنا في أي سوق. يُؤكَّد الحد الأدنى للطلب بعد مراجعة المواصفة: 5–10 وحدات للتسويق المشترك أو لوضع الشعار فقط على منصات قائمة، و20–50 وحدة للدفعات التجريبية برسومات مخصصة، و90–100+ وحدة لكل تكوين معتمد في الإنتاج بالجملة (وفق متطلبات لفة المواد والتغليف)؛ وتُصنَّع التصاميم ذات القالب المخصص عند فئة الكميات الكبيرة. تعطي لفة مادة drop-stitch بطول 150 م عددًا مختلفًا من الألواح حسب حجم اللوح والبنية وتخطيط القص. العينات جاهزة خلال 7–12 يومًا؛ والإنتاج بالجملة يستغرق 25–35 يومًا بعد تأكيد أمر الشراء والعربون (القالب المخصص يضيف 15–20 يومًا). جميع الأسعار ونطاق الشهادات ومدد التوريد تُؤكَّد لكل مشروع — اطلب عرض سعر لمتطلباتك المحددة.`,
+  el: `Το {SITE} είναι η μονάδα ανάπτυξης προϊόντων και παραγωγής SUP της ${BRAND_COMPANY_NAME}, ενός εργοστασίου κατασκευής φουσκωτών προϊόντων 12.500 m² στο Qingdao της Κίνας. Κατασκευάζουμε σανίδια SUP σύμφωνα με την προδιαγραφή σας — μηχανική, tooling, δειγματοληψία, παραγωγή και εξαγωγή. Η επωνυμία, η αγορά και ο πελάτης ανήκουν σε εσάς· η κατασκευή ανήκει σε εμάς. Δεν πουλάμε σε τελικούς καταναλωτές και δεν ανταγωνιζόμαστε τους πελάτες μας σε καμία αγορά. Το MOQ επιβεβαιώνεται μετά την εξέταση της προδιαγραφής: 5–10 μονάδες για co-branding/logo overlay σε υπάρχουσες πλατφόρμες, 20–50 μονάδες για πιλοτικές παρτίδες με προσαρμοσμένα γραφικά και 90–100+ μονάδες ανά εγκεκριμένη διαμόρφωση για την τυπική παραγωγή όγκου (υπό την προϋπόθεση των απαιτήσεων ρολού υλικού και συσκευασίας)· τα σχήματα με προσαρμοσμένο καλούπι παράγονται στην κατηγορία όγκου. Ένα ρολό υλικού drop-stitch 150 m αποδίδει διαφορετικό αριθμό σανιδιών ανάλογα με το μέγεθος του σανιδιού, την κατασκευή και τη διάταξη κοπής. Τα δείγματα είναι έτοιμα σε 7–12 ημέρες· η παραγωγή όγκου σε 25–35 ημέρες μετά από επιβεβαιωμένη PO και προκαταβολή (το tooling προσαρμοσμένου καλουπίου προσθέτει 15–20 ημέρες). Όλες οι τιμές, το εύρος πιστοποίησης και οι χρόνοι παράδοσης επιβεβαιώνονται ανά έργο — ζητήστε προσφορά για τις συγκεκριμένες απαιτήσεις σας.`,
 }
 
 export const LLM_FACT_BLOCK =
@@ -320,6 +321,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'Mga fin at accessory', body: 'Mga configuration ng fin, paddle, pump, leash at bag na tumutugma sa iyong package.' },
     { title: 'Packaging at display', body: 'Mga retail box, seaworthy na shipping packaging at point-of-sale display sa ilalim ng iyong brand.' },
   ],
+  el: [
+    { title: 'Μέγεθος και σχήμα σανιδιού', body: 'Μήκος, πλάτος, πάχος και rocker ρυθμισμένα στην επιδιωκόμενη απόδοση και στην αγορά σας.' },
+    { title: 'Υλικά και κατασκευή', body: 'Στρώσεις PVC, πυκνότητα drop-stitch, ενισχυτικά και ενισχύσεις ανάλογα με το επίπεδο τιμής σας.' },
+    { title: 'Χρώματα και γραφικά', body: 'Απεριόριστοι χρωματικοί συνδυασμοί με δικά σας γραφικά (artwork) ή με υποστήριξη από την ομάδα σχεδιασμού μας.' },
+    { title: 'Λογότυπο και επωνυμία', body: 'Εφαρμογή λογότυπου με ψηφιακή εκτύπωση ή silk-screen, με οπτική απόδειξη πριν την παραγωγή.' },
+    { title: 'EVA και πάτος', body: 'Σχεδίαση pad πρόσφυσης με προσαρμοσμένη κοπή, λογότυπα και χρώματα πάτου σε κάθε σανίδι.' },
+    { title: 'Πτερύγια και αξεσουάρ', body: 'Διαμορφώσεις πτερυγίων, κουπιά, αντλίες, λουριά και τσάντες συνδυασμένα με το πακέτο σας.' },
+    { title: 'Συσκευασία και προβολή', body: 'Κουτιά λιανικής, συσκευασία αποστολής κατάλληλη για θαλάσσια μεταφορά και προβολές σημείου πώλησης με την επωνυμία σας.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -476,6 +486,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'Mga retail at outdoor na kumpanya', body: 'Mga seasonal replenishment program na may stable na specs kada production run.' },
     { title: 'Mga resort at rental operator', body: 'Mga high-duty na fleet na may reinforcement, mga spare at standardized na maintenance.' },
     { title: 'Mga club, paaralan at event', body: 'Mga branded na board para sa mga programa, kompetisyon at corporate fleet.' },
+  ],
+  el: [
+    { title: 'Επωνυμίες SUP', body: 'Ξεκινήστε τη δική σας σειρά με κλιμακωτές ελάχιστες ποσότητες, από παραγωγές co-branding των 5–10 μονάδων.' },
+    { title: 'Διανομείς και μεταπωλητές', body: 'Κατάλογοι μεγάλων όγκων με συσκευασία κατάλληλη για θαλάσσια μεταφορά και διαχείριση εξαγωγών.' },
+    { title: 'Εταιρείες λιανικής και outdoor', body: 'Εποχιακά προγράμματα αναπλήρωσης αποθέματος με σταθερές προδιαγραφές από παραγωγή σε παραγωγή.' },
+    { title: 'Θέρετρα και επιχειρήσεις ενοικίασης', body: 'Στόλοι υψηλής αντοχής με ενισχύσεις, ανταλλακτικά και τυποποιημένη συντήρηση.' },
+    { title: 'Σύλλογοι, σχολεία και εκδηλώσεις', body: 'Σανίδια με την επωνυμία σας για προγράμματα, αγώνες και εταιρικούς στόλους.' },
   ],
 }
 
@@ -656,6 +673,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/tl/knowledge', title: '', excerpt: '' },
     { url: '/tl/gallery', title: 'Gallery', excerpt: 'Gallery ng pabrika at produkto ng iSupfactory: mga workshop, quality lab, pagsubok sa tela at mga SUP board na nasa produksyon.' },
   ],
+  el: [
+    { url: '/el', title: 'iSupfactory — Κατασκευή φουσκωτών SUP OEM & ODM', excerpt: 'Εργοστάσιο SUP OEM/ODM στο Qingdao: ανάπτυξη προϊόντος, προσαρμοσμένη κατασκευή, ιδιωτική ετικέτα και έλεγχος ποιότητας για επωνυμίες paddle board.' },
+    { url: '/el/products', title: 'Προϊόντα φουσκωτών SUP', excerpt: 'Σανίδια φουσκωτά SUP premium: σανίδια των σειρών 11 ft, SUP ψαρέματος, mini SUP, γιγάντια ομαδικά σανίδια και άλλα — κατασκευασμένα για προσαρμογή OEM/ODM.' },
+    { url: '/el/solutions', title: 'Λύσεις', excerpt: 'Προγράμματα κατασκευής SUP OEM/ODM: ανάπτυξη προσαρμοσμένων SUP, ιδιωτική ετικέτα, στόλοι θερέτρων και συλλόγων, επιχειρήσεις ενοικίασης και εταίροι λιανικής.' },
+    { url: '/el/projects', title: '', excerpt: '' },
+    { url: '/el/knowledge', title: '', excerpt: '' },
+    { url: '/el/gallery', title: 'Πινακοθήκη', excerpt: 'Πινακοθήκη εργοστασίου και προϊόντων iSupfactory: χώροι παραγωγής, εργαστήρια ποιότητας, δοκιμές υφασμάτων και σανίδια SUP σε παραγωγή.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -686,6 +711,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   id: 'Pertanyaan yang sering diajukan tentang manufaktur OEM/ODM SUP tiup — material, sertifikasi, jumlah pesanan minimum (MOQ), dan pasokan grosir.',
   th: 'คำถามที่พบบ่อยเกี่ยวกับการผลิต OEM/ODM บอร์ด SUP เปิดปีก — วัสดุ การรับรอง จำนวนสั่งซื้อขั้นต่ำ (MOQ) และการจัดหาแบบขายส่ง',
   tl: 'Mga madalas itanong tungkol sa inflatable SUP OEM/ODM manufacturing — mga materyal, sertipikasyon, pinakamababang dami ng order at wholesale supply.',
+  el: 'Συχνές ερωτήσεις για την κατασκευή φουσκωτών SUP OEM/ODM — υλικά, πιστοποιήσεις, ελάχιστες ποσότητες παραγγελίας και χονδρική προμήθεια.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =
