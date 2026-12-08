@@ -1,0 +1,94 @@
+meta:
+  title: 'Rekayasa Lambung SUP — Desain Papan CAD & FEA'
+  description: 'Studio rekayasa papan SUP: desain papan CAD, analisis elemen hingga (FEA) struktur drop-stitch dan bentuk lambung kustom untuk proyek OEM.'
+  back_text: 'Kembali ke Pusat R&D'
+  home_label: 'Beranda'
+
+hero:
+  tagline: 'Lab 02'
+  title: 'Studio Rekayasa Papan'
+  subtitle: 'Simulasi digital, kecerdasan struktural, desain papan kustom'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Workstation desain CAD rekayasa papan SUP Vatrad'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Papan SUP kustom dirancang secara internal dengan surfacing 3D SolidWorks, ANSYS FEA dan CFD — setiap papan disimulasikan untuk distribusi tegangan dan kekakuan dek dengan faktor keamanan wajib ≥ 2.5 sebelum pembuatan prototipe. Bentuk kustom membutuhkan 7–12 hari untuk prototipe; tooling cetakan kustom penuh menambah 15–20 hari pada lead time produksi 25–35 hari, dengan MOQ dikonfirmasi oleh konfigurasi proyek (lihat panduan MOQ kami).'
+  verified: 'September 2026'
+
+intro: 'Bentuk papan SUP — rocker, profil rail, volume nose dan tail — menentukan cara papan mendayung, berbelok dan melacak. Di {SITE.name}, Studio Rekayasa Papan kami menggabungkan surfacing CAD, analisis elemen hingga (FEA) struktur drop-stitch, dan pengalaman produksi untuk menghadirkan papan yang dioptimalkan untuk penggunaannya: stabilitas all-around, glide touring, atau performa surf. Setiap papan kustom dimulai dari spesifikasi Anda, bukan bentuk generik dari katalog.'
+
+content_html: |
+  <h2>Di mana kekuatan bertemu hidrodinamika</h2>
+  <p>Papan SUP tiup adalah struktur drop-stitch: ribuan benang polyester menghubungkan kulit PVC atas dan bawah, menjaga dek tetap rata pada 12–15 PSI sementara geometri rail dan nose mengendalikan cara papan berinteraksi dengan air. Kami mendesain bentuk 3D, mensimulasikan struktur yang ditiup, dan memvalidasi hasilnya secara internal sebelum satu pun sampel dipotong.</p>
+
+  <h2>Alat dan standar desain</h2>
+  <p>Lingkungan rekayasa digital kami mencakup:</p>
+  <table>
+    <thead><tr><th>Kemampuan</th><th>Perangkat Lunak / Alat</th><th>Aplikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Pemodelan parametrik 3D</td><td>SolidWorks Professional</td><td>Permukaan papan, garis rocker, profil rail, integrasi handle &amp; fin</td></tr>
+      <tr><td>Analisis elemen hingga</td><td>ANSYS Mechanical</td><td>Pemetaan tegangan inti drop-stitch, kekakuan dek di bawah beban, penguatan titik handle</td></tr>
+      <tr><td>Dinamika fluida komputasional</td><td>Ansys Fluent</td><td>Prediksi hambatan hidrodinamika, optimasi trim planing</td></tr>
+      <tr><td>Rekayasa laminasi</td><td>ESAComp</td><td>Penumpukan lapisan PVC, pemilihan berat fabric, estimasi berat</td></tr>
+      <tr><td>Tinjauan permukaan cetakan</td><td>Moldex3D</td><td>Tinjauan geometri weld-tool untuk pengelasan RF</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Alur kerja rekayasa kami</h2>
+  <p>Setiap desain papan, baik model standar maupun proyek sepenuhnya kustom, mengikuti proses lima tahap yang ketat:</p>
+  <ol>
+    <li><strong>Pengumpulan konsep &amp; kebutuhan</strong> — Kami menetapkan rentang berat pengendara, penggunaan yang dimaksud (all-around, touring, surf, yoga, armada rental), target panjang, lebar dan ketebalan, serta fitur khusus apa pun (sistem kargo, pad dek, titik tie-down).</li>
+    <li><strong>Surfacing 3D &amp; perhitungan volume</strong> — Bentuk papan dimodelkan di SolidWorks dan diperiksa untuk distribusi volume, displacement dan stabilitas terhadap berat pengendara target.</li>
+    <li><strong>FEA struktural</strong> — Papan yang ditiup dianalisis di bawah beban berdiri, statis (pengendara di tengah, 100 kg) dan dinamis (benturan gelombang di rail). Kontur tegangan ditinjau; faktor keamanan ≥ 2.5 bersifat wajib.</li>
+    <li><strong>Optimasi hambatan CFD</strong> — Lambung disimulasikan pada tiga kondisi pembebanan dan lima kecepatan. Permukaan terbasahi, sudut trim dan hambatan residual dikurangi secara iteratif.</li>
+    <li><strong>Tinjauan desain &amp; rilis</strong> — Paket rekayasa lengkap (model 3D, laporan FEA, laporan CFD, estimasi berat, lay plan panel) ditinjau oleh insinyur senior kami sebelum dirilis ke workshop prototipe.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Hasil FEA — Papan All-Around 11''0 (Lebar 32'', Tebal 6'')</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2.8 : 1</span>
+        <span class="text-gray-500">Faktor keamanan pada beban berdiri 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Defleksi dek pada 15 PSI, tanpa beban</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3.2 mm</span>
+        <span class="text-gray-500">Fleksur dek maksimum di bawah pengendara 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Tekanan analisis — rating kerja platform</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Kustomisasi: papan Anda, aturan Anda</h2>
+  <p>Tidak ada dua merek dengan kebutuhan identik. Armada rental membutuhkan papan all-around yang lebar dan stabil dengan rail yang diperkuat; merek touring membutuhkan nose displacement yang lebih panjang dengan tie-down kargo; lini yang berfokus pada surf membutuhkan tail yang ditarik masuk dan profil rocker. Kami tidak memaksa rentang Anda ke bentuk yang sudah ada — kami mendesain dari spesifikasi Anda ke atas.</p>
+  <p>Contoh proyek rekayasa papan kustom terbaru:</p>
+  <ul>
+    <li>Sebuah SUP touring 14'' untuk merek dayung endurance, dengan nose displacement dan dek kargo recessed (+15% panjang waterline untuk glide).</li>
+    <li>Sebuah papan all-around lebar 10'6'' untuk armada resor, dengan rail samping double-layer dan kapasitas teruji 220 lb.</li>
+    <li>Sebuah SUP surf 9'' dengan tail yang ditarik masuk dan rocker progresif, dikembangkan untuk lini sekolah surf khusus.</li>
+  </ul>
+
+  <h2>Insinyur kami</h2>
+  <p>Studio ini dipimpin oleh seorang insinyur produk senior dengan 14 tahun pengalaman dalam desain produk tiup, didukung oleh dua insinyur mesin yang berspesialisasi dalam FEA dan CFD. Ketiganya memegang gelar lanjutan di bidang teknik dari universitas yang diakui secara internasional, dan tim bekerja langsung dengan lantai produksi kami untuk memastikan setiap desain dapat diproduksi pada skala kontainer.</p>
+
+  <h2>Bermitra dengan kami pada papan Anda berikutnya</h2>
+  <p>Dari sketsa konsep pertama hingga laporan tegangan akhir, Studio Rekayasa Papan kami adalah mitra Anda dalam menciptakan papan yang tidak hanya dibangun — tetapi direkayasa. Kami menginvestasikan jam simulasi di awal sehingga setiap lasan, setiap lapisan laminasi, dan setiap kurva rail ada dengan alasan.</p>
+  <p>Baik Anda membutuhkan modifikasi kecil pada model yang ada maupun desain clean-sheet sepenuhnya, kami siap mendiskusikan kebutuhan Anda.</p>
+
+cta:
+  title: 'Mulai konsultasi desain papan Anda'
+  subtitle: 'Ceritakan pengendara target dan kasus penggunaan Anda, dan kami akan mengusulkan jalur rekayasa.'
+  actions:
+    - variant: primary
+      text: Hubungi tim rekayasa kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

@@ -1,0 +1,145 @@
+meta:
+  title: 'Lab Kualitas & Inspeksi — Pengujian SUP Sesuai ISO'
+  description: 'Verifikasi kualitas independen untuk papan SUP tiup: pengujian tarik, siklus retensi udara, uji peel sambungan, dan sertifikasi material.'
+  back_text: 'Kembali ke Pusat R&D'
+  home_label: 'Beranda'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Lab Kualitas & Inspeksi'
+  subtitle: 'Verifikasi independen — setiap uji lolos sebelum pengiriman'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Pengujian UV laboratorium inspeksi kualitas Vatrad'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Setiap papan diinspeksi terhadap spesifikasi yang dipublikasikan sebelum pengiriman: uji tahan peniupan 100% pada 18.0 PSI selama 24 jam (penolakan otomatis di atas penurunan tekanan 0.50 PSI), pengujian tarik dan peel sambungan per ISO 1421, serta daftar periksa perakitan 100 titik. Lab ini melapor kepada direktur utama, bukan produksi, dan dapat menghentikan pengiriman apa pun.'
+  verified: 'September 2026'
+
+intro: 'Setiap papan yang meninggalkan bengkel kami membawa sertifikasi bahwa papan itu telah lolos serangkaian inspeksi kualitas dan uji material yang terdefinisi. Lab Kualitas & Inspeksi kami adalah fungsi independen dalam organisasi — lab ini melapor langsung kepada direktur utama, bukan kepada produksi — memastikan bahwa tidak ada tekanan komersial yang dapat mengorbankan gerbang inspeksi. Jika batch material atau papan jadi tidak memenuhi spesifikasi yang dipublikasikan, lab ini memiliki wewenang untuk menghentikan pengiriman sampai ketidaksesuaian tersebut diselesaikan.'
+
+content_html: |
+  <h2>Percaya, tetapi verifikasi</h2>
+  <p>Lab ini beroperasi di bawah sistem manajemen kualitas yang selaras dengan prinsip ISO 9001, dan metode uji kami didasarkan pada standar ISO, ASTM, dan EN bila berlaku. Kami memelihara catatan terperinci dari setiap uji yang dilakukan, menciptakan rantai traceability lengkap dari penerimaan material mentah hingga pengiriman papan final.</p>
+
+  <h2>Peralatan uji dan kapabilitas</h2>
+  <table>
+    <thead><tr><th>Peralatan</th><th>Uji yang Dilakukan</th><th>Standar / Metode</th></tr></thead>
+    <tbody>
+      <tr><td>Mesin uji universal (50 kN)</td><td>Kekuatan tarik (kain), ketahanan peel (sambungan), propagasi robek</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Rangka uji retensi udara (dapat diprogram)</td><td>Ketahanan peniupan/pengempisan 1000 siklus, uji tahan tekanan 30 menit</td><td>Internal (per metode ISO 6185)</td></tr>
+      <tr><td>Jig peel sambungan (peel 180° bermotor)</td><td>Kekuatan peel sambungan las dan lem pada 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Mesin uji tekanan hidrostatis</td><td>Ketahanan penetrasi air kain (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Pengukur ketebalan digital &amp; mikrometer</td><td>Ketebalan kain, ketebalan las, ketebalan film lem</td><td>ISO 2286-3</td></tr>
+      <tr><td>Ruang lingkungan</td><td>Kondisioning suhu (-40 °C hingga +80 °C) untuk uji retak dingin dan penuaan panas</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Spektrofotometer warna</td><td>Pengukuran warna Delta-E setelah paparan UV</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Gerbang inspeksi — dari material ke pengiriman</h2>
+  <p>Setiap papan mengikuti rencana kualitas terdefinisi dengan titik inspeksi wajib. Tidak ada papan yang dapat melewati satu gerbang; setiap gerbang harus disetujui oleh seorang inspektur kualitas sebelum tahap produksi berikutnya dimulai.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspeksi material masuk</p>
+            <p class="text-xs text-gray-500 mt-1">Batch kain, inti drop-stitch, batch lem, perangkat keras — semuanya diperiksa terhadap spesifikasi masuk sebelum dirilis ke produksi.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspeksi las dalam proses</p>
+            <p class="text-xs text-gray-500 mt-1">Kupon las pertama diuji (peel + visual) di awal setiap shift produksi.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Uji udara ruang</p>
+            <p class="text-xs text-gray-500 mt-1">Papan ditekankan hingga 18.0 PSI (12–15 PSI kerja), ditahan 24 jam. Penurunan tekanan &gt; 0.50 PSI otomatis ditolak. Data dicatat per nomor seri.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspeksi pra-pengiriman</p>
+            <p class="text-xs text-gray-500 mt-1">Papan lengkap diinspeksi: semua kelengkapan ditorque, adhesi pad dek, keselarasan grafis, tanpa cacat kosmetik. Daftar periksa 100 titik.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Sertifikasi akhir</p>
+            <p class="text-xs text-gray-500 mt-1">Laporan uji dikompilasi, catatan inspeksi ditinjau, Certificate of Conformance diterbitkan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Pemeriksaan standar pada setiap batch</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18.0 PSI dalam uji udara ruang, ditahan 24 jam</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5%</span>
+      <span class="text-xs text-gray-500">Penurunan tekanan memicu penolakan otomatis</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100%</span>
+      <span class="text-xs text-gray-500">Ruang diuji udara sebelum perakitan</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Sistem manajemen kualitas</span>
+    </div>
+  </div>
+
+  <h2>Tim kualitas kami</h2>
+  <p>Lab ini dikelola oleh seorang manajer kualitas (10 tahun di QA maritim, ASQ Certified Quality Engineer), dua inspektur kualitas (masing-masing dengan sertifikasi NDT Level 2 dalam pengujian visual), dan seorang teknisi material yang bertanggung jawab atas semua pengujian fisik. Tim ini menjalani uji profisiensi tahunan melalui penyedia pihak ketiga independen untuk memastikan hasil uji kami tetap akurat dan dapat direproduksi.</p>
+
+  <h2>Pengujian independen untuk klien</h2>
+  <p>Lab Kualitas &amp; Inspeksi kami tersedia untuk layanan pengujian independen. Jika Anda perlu memverifikasi spesifikasi kain, memvalidasi sistem lem baru, atau memperoleh laporan uji pihak ketiga untuk kualifikasi pengadaan, kami dapat melakukan pengujian sesuai standar yang berlaku dan menerbitkan laporan uji tersertifikasi.</p>
+  <p>Contoh pekerjaan pengujian pihak ketiga terbaru:</p>
+  <ul>
+    <li>Perbandingan kekuatan peel dari lima produk film lem kompetitif untuk program pengadaan Eropa.</li>
+    <li>Studi penuaan dipercepat (UV + siklus termal) untuk formulasi PVC berpigmen oranye baru, dengan pengukuran sementara berkala pada interval 500 jam.</li>
+    <li>Validasi retensi udara dari 50 rakitan valve prototipe untuk desain papan tekanan tinggi baru.</li>
+  </ul>
+
+  <h2>Komitmen kami kepada Anda</h2>
+  <p>Saat Anda menerima papan {SITE.name}, Anda juga menerima dosir kualitasnya — catatan terkompilasi dari hasil uji yang berlaku untuk papan spesifik Anda. Sertifikat batch kain, uji peel las, log uji udara ruang, dan daftar periksa inspeksi pra-pengiriman. Setiap angka dapat dilacak. Setiap inspektur teridentifikasi. Ini bukan sekadar dokumen administrasi — ini janji kami bahwa apa yang kami kirim adalah apa yang kami spesifikasikan.</p>
+  <p>Jika Anda pernah memiliki kekhawatiran kualitas, Anda dapat menghubungi lab ini secara langsung — detail kontaknya tercetak pada certificate of conformance Anda. Kami menanggapi setiap pertanyaan dengan serius dan berkomitmen pada investigasi formal dalam 48 jam.</p>
+
+  <h2>Apa yang terjadi jika sebuah papan gagal inspeksi?</h2>
+  <p>Papan yang gagal tidak pernah hilang diam-diam. Lab ini mengikuti alur kerja ketidaksesuaian yang tetap sehingga masalah dikendalikan, diperbaiki, dan dicegah terulang:</p>
+  <ul>
+    <li><strong>Isolasi</strong> — papan ditandai, dipindahkan dari lini, dan dicatat dalam register ketidaksesuaian beserta nama inspektur dan kriteria yang gagal.</li>
+    <li><strong>Pengerjaan ulang atau pemusnahan</strong> — cacat yang dapat diperbaiki (mis. valve, las rail, atau sudut pad dek) dikerjakan ulang oleh operator tersertifikasi dan area yang diperbaiki diuji ulang dengan standar yang sama. Papan yang tidak dapat memenuhi spesifikasi dimusnahkan, bukan diturunkan kelasnya.</li>
+    <li><strong>Inspeksi ulang</strong> — setiap papan yang dikerjakan ulang melewati kembali seluruh gerbang yang terdampak sebelum dapat masuk kembali ke lini pengemasan.</li>
+    <li><strong>Rilis</strong> — hanya papan dengan semua gerbang disetujui yang meninggalkan pabrik. Tingkat penolakan, akar penyebab, dan tindakan korektif dirangkum dalam laporan kualitas batch Anda.</li>
+  </ul>
+
+  <h2>Dokumentasi kualitas yang Anda terima</h2>
+  <p>Setiap batch dikirim dengan paket dokumen yang dapat diaudit oleh tim QC Anda: sertifikat batch (nomor lot kain, lem, perangkat keras), catatan uji peel las, log uji udara ruang per nomor seri, daftar periksa pra-pengiriman 100 titik yang ditandatangani, packing list, dan rekaman foto papan Anda sebelum pemuatan.</p>
+
+cta:
+  title: 'Minta contoh daftar periksa QC'
+  subtitle: 'Lihat gerbang inspeksi, metode uji, dan dokumen persis yang akan diperiksa terhadap batch Anda — kirim jenis dan kuantitas papan Anda.'
+  actions:
+    - variant: primary
+      text: Minta daftar periksa QC
+      href: /contact#quality-inquiry
+    - text: Sistem inspeksi 7 tahap
+      href: /quality
+    - text: Unduhan lab kualitas pabrik & laporan uji
+      href: /factory/quality-lab
+    - text: Standar kontrol produk tidak sesuai
+      href: /factory/non-conforming-control

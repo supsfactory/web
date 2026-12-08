@@ -1,0 +1,115 @@
+meta:
+  title: 'Tank Uji Hidrodinamis — Pengujian Performa Papan SUP'
+  description: 'Validasi performa lambung papan SUP dengan tank uji hidrodinamis kami. Penarikan model skala, analisis planing, dan pengukuran hambatan untuk bentuk papan.'
+  dateModified: '2026-08'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Beranda'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Kami menguji bentuk lambung SUP di tank pada skala model 1:3 hingga 1:5 — profil hidung, radius rail, rocker, dan permukaan basah — mengukur hambatan, efisiensi glide, dan stabilitas sebelum berkomitmen pada prototipe ukuran penuh. Seminggu di tank menghasilkan data performa yang akan membutuhkan berbulan-bulan uji coba skala penuh.'
+  verified: 'September 2026'
+
+hero:
+  tagline: 'Lab 04'
+  title: 'Tank Uji Hidrodinamis'
+  subtitle: 'Memvalidasi performa sebelum prototipe skala penuh pertama'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Pengujian performa tank uji hidrodinamis Vatrad'
+
+intro: 'Adalah kesalahpahaman umum bahwa pengujian hidrodinamis hanya untuk kapal dan kendaraan balap. Pada kenyataannya, performa papan SUP — lambung planing sepanjang 10 hingga 14 kaki — sama bergantungnya pada bentuk bawah airnya seperti kendaraan air lainnya. Profil hidung, radius rail, rocker, dan luas permukaan basah semuanya berdampak dramatis pada hambatan, efisiensi glide, dan stabilitas. Di {SITE.name}, kami mengoperasikan tank uji hidrodinamis khusus yang memungkinkan kami mengkuantifikasi efek-efek ini pada skala model — sebelum berkomitmen material dan tooling pada prototipe ukuran penuh.'
+
+content_html: |
+  <h2>Mengapa menguji papan SUP di tank?</h2>
+  <p>Pengujian pada skala model (umumnya 1:3 hingga 1:5) memberi kami kemampuan untuk melakukan iterasi bentuk papan secara cepat dan hemat biaya. Seminggu di tank dapat menghasilkan data performa yang sama yang akan membutuhkan berbulan-bulan uji coba skala penuh — dengan biaya jauh lebih kecil.</p>
+
+  <h2>Spesifikasi fasilitas</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Spesifikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Dimensi tank</td><td>35 m (P) × 3,5 m (L) × 1,8 m (D)</td></tr>
+      <tr><td>Kereta penarik</td><td>Servo-elektrik, kecepatan maksimum 12 m/s (23 kn), akurasi kecepatan ± 0,5 %</td></tr>
+      <tr><td>Pembangkit gelombang</td><td>Tipe flap, kondisi laut reguler &amp; ireguler terprogram, Hs hingga 0,3 m pada skala model</td></tr>
+      <tr><td>Instrumentasi</td><td>Dinamometer 6-komponen (hambatan, gaya samping, momen yaw), akselerometer, inklinometer, probe gelombang</td></tr>
+      <tr><td>Akuisisi data</td><td>Sampling 1000 Hz per kanal, tampilan real-time + paket pascapemrosesan</td></tr>
+      <tr><td>Fabrikasi model</td><td>Frais CNC dan pencetakan 3D internal untuk lambung model hingga LOA 1,8 m</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Program uji kami</h2>
+  <p>Program pengembangan papan standar di tank kami mengikuti urutan berikut:</p>
+  <ol>
+    <li><strong>Pembuatan model</strong> — Model skala 1:4 difrais dari busa densitas tinggi dan dilapisi serat kaca untuk kekakuan. Berat dan pusat gravitasi disesuaikan agar cocok dengan kondisi beban penuh ter-skala Froude.</li>
+    <li><strong>Pengukuran hambatan</strong> — Model ditarik pada 6-10 kecepatan yang mencakup rentang mendayung (2–6 kn skala penuh). Hambatan total diukur dan diurai menjadi komponen gesekan dan residu menggunakan metode ITTC-1957.</li>
+    <li><strong>Pengukuran trim &amp; sinkage</strong> — Trim berjalan dan sinkage dicatat pada setiap kecepatan. Targetnya adalah sudut trim yang meminimalkan permukaan basah sambil menjaga hidung tetap bebas dari gelombang haluan.</li>
+    <li><strong>Survei wake</strong> — Potongan gelombang transversal diukur pada dua kecepatan untuk menilai hambatan pembentukan gelombang dan mengidentifikasi interaksi bentuk hidung yang memperlambat papan di air.</li>
+    <li><strong>Seakeeping (opsional)</strong> — Pengukuran head-sea dalam gelombang reguler untuk mengukur tambahan hambatan dan akselerasi vertikal dalam chop — data di balik desain hidung papan touring.</li>
+    <li><strong>Analisis data &amp; rekomendasi</strong> — Laporan lengkap diserahkan dengan grafik perbandingan, kurva hambatan/kecepatan, dan rekomendasi desain spesifik untuk papan skala penuh.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Hasil Uji Tank Tipikal — Hambatan vs Kecepatan (papan All-Around 11''0, skala 1:4)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Hambatan skala model (N) pada kecepatan ter-skala Froude. Prediksi daya skala penuh mengikuti metode prediksi performa ITTC-1978.</p>
+  </div>
+
+  <h2>Tim ahli</h2>
+  <p>Tank kami dioperasikan oleh seorang hidrodinamisawan dengan gelar PhD di bidang arsitektur naval dan 8 tahun pengalaman tank penarik di sebuah lembaga riset maritim Eropa besar. Ia didukung oleh seorang teknisi yang menyiapkan semua model dan instrumentasi. Tim ini mengikuti Recommended Procedures ITTC (International Towing Tank Conference) untuk memastikan setiap pengujian dapat diulang, terlacak, dan dapat dipertahankan secara internasional.</p>
+
+  <h2>Pengujian tank untuk pengembangan papan kustom</h2>
+  <p>Tank kami tidak hanya digunakan untuk papan desain internal — kami secara rutin menjalankan program uji untuk klien yang ingin memvalidasi bentuk papan kustom atau menyelidiki masalah performa:</p>
+  <ul>
+    <li><strong>Perbandingan bentuk</strong> — Dua atau lebih bentuk papan kandidat diuji dalam kondisi identik, memberikan perbandingan hambatan/kecepatan/stabilitas yang objektif untuk mendukung pilihan desain Anda.</li>
+    <li><strong>Optimisasi rail dan hidung</strong> — Variasi profil hidung dan radius rail dapat diuji dalam berbagai konfigurasi untuk mengkuantifikasi kontribusinya terhadap pengurangan hambatan.</li>
+    <li><strong>Studi beban pengendara</strong> — Data hambatan dipetakan di seluruh rentang berat pengendara nominal, memungkinkan Anda menentukan panjang dan lebar yang tepat untuk pendayung target Anda.</li>
+  </ul>
+
+  <h2>Mengapa menguji bersama kami?</h2>
+  <p>Kami tidak hanya memberi Anda sekumpulan angka mentah. Laporan kami menerjemahkan data tank menjadi rekomendasi rekayasa yang dapat ditindaklanjuti: "Naikkan nose rocker 10 mm untuk mengurangi hambatan gelombang haluan pada kecepatan krus", "Bulatkan rail pada stasiun midship untuk mengurangi permukaan basah", atau "Pindahkan area berdiri 50 mm ke depan untuk trim yang lebih baik". Anda pulang dengan pemahaman yang jelas tentang apa yang perlu diubah dan mengapa.</p>
+  <p>Tank kami juga tersedia untuk pengujian pihak ketiga independen dengan basis jasa berbayar. Jika Anda sedang mengembangkan papan dan menginginkan penilaian hidrodinamis yang tidak bias dan profesional, kami menyambut inquiry Anda.</p>
+
+cta:
+  title: 'Pesan sesi uji tank'
+  subtitle: 'Baik Anda membutuhkan program pengembangan lengkap maupun satu pengujian komparatif, kami dapat menyesuaikan dengan jadwal Anda.'
+  actions:
+    - variant: primary
+      text: Hubungi tim hidrodinamika kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

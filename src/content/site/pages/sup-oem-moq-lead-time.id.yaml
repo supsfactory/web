@@ -1,0 +1,219 @@
+meta:
+  title: 'MOQ & Lead Time SUP Kustom: Dari 1 Sampel hingga Produksi Skala Kontainer'
+  description: 'Tingkat MOQ dan lead time SUP kustom: sampel dalam 7–12 hari, pesanan pilot 20–50 papan, volume standar 90–100+ per roll 150 m, produksi dalam 25–35 hari.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'MOQ & Lead Time SUP Kustom'
+  title: 'Dari 1 Sampel hingga Produksi Skala Kontainer — MOQ dan Lead Time, Dijelaskan'
+  subtitle: 'Uraian berbahasa lugas tentang tingkat kuantitas pesanan dan lead time produksi untuk SUP tiup kustom: apa yang dapat Anda pesan di setiap tahap, berapa lama setiap tahap sebenarnya, dan bagaimana sampel, pilot, dan pesanan volume cocok dalam satu proyek. Direkayasa dan dioperasikan oleh Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Dapatkan Rincian MOQ & Lead Time Proyek
+      href: /contact#moq-guide
+    - text: Panduan MOQ & branding fleksibel
+      href: /oem-moq-guide
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'MOQ dan lead time bersifat spesifik proyek, tetapi kerangkanya tetap. Setiap proyek SUP kustom bergerak melalui tahap bertingkat yang sama: pengembangan sampel (1–2 papan, siap dalam 7–12 hari), pesanan uji dan pilot (20–50 papan), dan produksi volume standar (90–100+ papan per roll kain drop-stitch 150 m). Lead time produksi adalah 25–35 hari dari PO dan deposit yang dikonfirmasi; jika proyek Anda membutuhkan lambung bespoke, pengembangan cetakan menambahkan 15–20 hari sebelum produksi dimulai. Jadi proyek pertama yang tipikal tampak seperti ini: sampel dalam sekitar 1–2 minggu, papan pilot dalam 4–6 minggu, dan produksi penuh pertama dikirim sekitar 6–8 minggu setelah konfirmasi pesanan.'
+  verified: 'September 2026'
+
+moq_lead_table:
+  tagline: Kerangkanya
+  title: 'Tingkat MOQ & Lead Time SUP Kustom Sekilas'
+  subtitle: 'Setiap tahap memvalidasi tahap berikutnya. Anda tidak pernah melompat langsung dari gambar ke kontainer — Anda mengonfirmasi lambung, grafis, dan pengemasan di setiap tingkat sebelum berkomitmen ke lebih banyak papan.'
+  headers:
+    stage: Tahap Pesanan
+    quantity: Kuantitas Tipikal
+    lead_time: Lead Time
+    best_for: Terbaik Untuk
+  rows:
+    - stage: 'Pengembangan sampel'
+      quantity: '1–2 papan'
+      lead_time: '7–12 hari'
+      best_for: 'Memvalidasi kekakuan lambung, tekstur pad traksi EVA, akurasi grafis, dan kesesuaian aksesori. Biaya sampel berlaku dan dikreditkan terhadap pesanan produksi Anda saat kontrak ditandatangani.'
+    - stage: 'Pesanan uji / pilot'
+      quantity: '20–50 papan'
+      lead_time: '25–35 hari'
+      best_for: 'Pengujian komersial pra-musim, validasi pasar, dan sell-through pertama menggunakan platform lambung yang sudah ada, material stok, dan pengemasan sederhana.'
+    - stage: 'Produksi volume standar'
+      quantity: '90–100+ papan per roll 150 m'
+      lead_time: '25–35 hari'
+      best_for: 'Efisiensi produksi penuh pada roll kain 150 m lengkap — tanpa sambungan kain, ketegangan serat seragam, dan penyiapan lini yang teramortisasi. Bentuk cetakan kustom berjalan di tingkat ini.'
+    - stage: 'Program skala besar'
+      quantity: '300+ papan'
+      lead_time: '25–35 hari per batch, pengiriman bertahap'
+      best_for: 'Program skala kontainer dan armada musiman, dijadwalkan di beberapa batch produksi sehingga gudang dan arus kas Anda tetap terkelola.'
+
+moq_drivers:
+  tagline: Apa yang Menentukan MOQ Anda
+  title: 'Enam Faktor yang Menentukan Kuantitas Minimum Anda'
+  subtitle: 'MOQ bukan angka acak yang dipilih tim penjualan. MOQ dihitung dari arsitektur produk lengkap — komponen-komponen ini dievaluasi bersama sebelum penawaran.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Bentuk Lambung & Tooling'
+      desc: 'Cetakan rocker pabrik yang sudah ada memungkinkan pesanan pilot mulai 20 papan. Lambung bespoke membutuhkan dies pemotongan CAD khusus dan tooling hot-press EVA, dan pengembangan tooling menambahkan 15–20 hari ke jadwal.'
+    - icon: C
+      icon_bg: green
+      title: 'Skema Warna & PVC'
+      desc: 'Warna stok standar berjalan dalam kuantitas pilot, sedangkan lembaran PVC celup Pantone milik pihak lain memerlukan produksi pencelupan kimia khusus dengan minimum material bakunya sendiri.'
+    - icon: A
+      icon_bg: purple
+      title: 'Artwork & Cakupan Cetak'
+      desc: 'Logo hidung dapat dicetak layar dalam produksi kecil, sedangkan artwork permukaan penuh atau multi-panel membutuhkan penyiapan pelat cetak digital dan pengujian cakupan, yang menaikkan ukuran batch praktis.'
+    - icon: B
+      icon_bg: orange
+      title: 'Pengemasan Bermerek'
+      desc: 'Kotak hadiah ritel 5-ply kustom memiliki minimum percetakan offset independen. Pesan lebih sedikit kotak dan kami menyimpan kelebihannya serta melepaskannya sesuai jadwal pengiriman Anda.'
+    - icon: G
+      icon_bg: blue
+      title: 'Paket Aksesori'
+      desc: 'Dayung aluminium atau nilon standar, pompa, dan tas mengikuti batch pemasok sub-tier. Dayung karbon bermerek penuh dan pompa kustom mengikuti minimum produksi mereka sendiri.'
+    - icon: S
+      icon_bg: green
+      title: 'Musim & Penjadwalan Pembayaran'
+      desc: 'Pesanan yang ditempatkan di jendela pra-musim mendapatkan slot produksi terkonfirmasi. Jadwal pengiriman bertahap untuk program 300+ papan dikonfirmasi saat kontrak, bukan setelah produksi.'
+
+moq_timeline:
+  tagline: Linimasa Ujung ke Ujung
+  title: 'Dari Brief Produk hingga Papan Terkirim: Hari demi Hari'
+  subtitle: 'Jadwal lengkap untuk program SUP kustom yang tipikal. Platform lambung yang sudah ada memampatkan ke sisi kiri linimasa ini; lambung bespoke menambahkan tahap pengembangan cetakan.'
+  steps:
+    - step: 'Hari 0'
+      title: 'Kirim Brief Produk Anda'
+      desc: 'Model papan, kuantitas target, skema warna, artwork, dan persyaratan pengemasan. Tinjauan rekayasa selesai dalam satu hari kerja.'
+    - step: 'Hari 1–2'
+      title: 'Tinjauan Rekayasa & Kelayakan'
+      desc: 'Tim rekayasa kami memeriksa geometri lambung, material, dan jalur kepatuhan, serta mengonfirmasi apakah proyek cocok dengan platform yang sudah ada atau membutuhkan tooling baru.'
+    - step: 'Hari 3–7'
+      title: 'Spesifikasi & Penawaran Terperinci'
+      desc: 'Anda menerima spesifikasi lengkap dengan perhitungan MOQ, segmen lead time, dan biaya terperinci — termasuk biaya cetakan apa pun — sebelum komitmen apa pun.'
+    - step: 'Hari 7–12'
+      title: 'Pengembangan Sampel (1–2 papan)'
+      desc: 'Sampel fisik dibangun dan diuji: kekakuan lambung, tekstur pad traksi EVA, akurasi grafis, dan kesesuaian aksesori. Biaya sampel dikreditkan terhadap pesanan produksi saat penandatanganan.'
+    - step: '+15–20 hari'
+      title: 'Pengembangan Cetakan Kustom (hanya lambung bespoke)'
+      desc: 'Hanya untuk proyek dengan bentuk lambung baru: dies pemotongan CNC, tooling hot-press EVA, dan uji coba cetakan diselesaikan sebelum produksi volume dapat dimulai.'
+    - step: '25–35 hari'
+      title: 'Produksi Setelah PO & Deposit Dikonfirmasi'
+      desc: 'Roll kain 150 m penuh, material Pantone, pengemasan bermerek, dan perakitan 100 titik. Setiap papan menjalani pengujian tekanan dan kedap udara 24 jam.'
+    - step: '300+ papan'
+      title: 'Penjadwalan Pengiriman Bertahap'
+      desc: 'Program besar dikirim di beberapa batch terjadwal agar sesuai dengan sell-through musiman, kapasitas gudang, dan tonggak pembayaran.'
+    - step: 'Hari 0–90'
+      title: 'Horizon Pesanan Pertama Tipikal'
+      desc: 'Dari brief hingga produksi pertama terkirim: sekitar 6–8 minggu menggunakan platform yang sudah ada, 8–12 minggu termasuk cetakan kustom. Program multi-roll dan kontainer melampaui itu sesuai rancangan.'
+
+expedite:
+  tagline: Jaga Jadwal Tetap Singkat
+  title: 'Apa yang Menjaga Lead Time Tetap Ketat'
+  subtitle: 'Tiga tuas memungkinkan Anda memampatkan linimasa tanpa mengubah fundamental fisika roll.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Sampel Cepat secara Default'
+      desc: 'Pengembangan sampel membutuhkan 7–12 hari di setiap proyek. Gunakan ronde sampel untuk membekukan spesifikasi Anda sehingga produksi tidak pernah menunggu keputusan artwork yang terlambat.'
+    - icon: P
+      icon_bg: green
+      title: 'Slot Produksi Dikonfirmasi di Awal'
+      desc: 'Pesanan pra-musim mengunci slot produksi terkonfirmasi. Banyaknya klien yang memesan slot yang sama itulah alasan deposit lebih awal mendapatkan lini lebih awal.'
+    - icon: T
+      icon_bg: purple
+      title: 'Gerbang Tahap yang Transparan'
+      desc: 'Setiap gerbang — persetujuan sampel, pembekuan BOM, pembekuan artwork, PO dan deposit — disepakati saat kontrak dengan tanggal. Anda selalu tahu hari mana jam dimulai ulang.'
+
+scenarios:
+  tagline: Tiga Titik Masuk Realistis
+  title: 'Rute Mana yang Cocok untuk Proyek Anda?'
+  subtitle: 'Pabrik yang sama, tiga cara masuk berbeda. Pilih skenario yang paling dekat dengan situasi Anda dan gunakan saat menghubungi kami.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Merek Startup: Validasi Sebelum Berkomitmen'
+      desc: 'Pesan 1–2 sampel terlebih dahulu (7–12 hari), uji kualitas tunggangan dan fotografi, lalu tempatkan pesanan uji 20–50 papan untuk menguji sell-through sebelum produksi penuh apa pun. Total eksposur musim pertama tetap di bawah 50 papan.'
+    - icon: B
+      icon_bg: blue
+      title: 'Operator Resor atau Sewa: Pilot, Lalu Skala'
+      desc: 'Pesanan pilot 20–50 papan dengan pengemasan sederhana membawa Anda melewati pra-musim. Setelah data utilisasi kembali, skala ke produksi standar 90–100+ papan dengan pengemasan bermerek.'
+    - icon: C
+      icon_bg: green
+      title: 'Merek Mapan: Program Kontainer Kustom Penuh'
+      desc: 'Merek yang sudah ada memesan 90–100+ papan per roll 150 m dengan lambung bespoke dan branding permukaan penuh. Tooling cetakan kustom menambahkan 15–20 hari; program 300+ papan dikirim dengan jadwal bertahap.'
+
+moq_quality:
+  tagline: 'QC & Kepatuhan'
+  title: 'Sistem Kualitas yang Sama di Setiap Ukuran Pesanan'
+  subtitle: 'Sampel 1 papan dan program 300+ papan menjalani gerbang kualitas yang sama dan dokumentasi kepatuhan yang sama. "MOQ rendah" tidak pernah berarti "standar rendah".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Dokumen Kepatuhan, Skala Apa Pun'
+      desc: 'Dokumentasi sertifikasi CE, ISO 9001, BSCI, REACH, dan RoHS disediakan dengan setiap pesanan — termasuk sampel tunggal — dengan nomor sertifikat tersedia atas permintaan.'
+    - icon: A
+      icon_bg: green
+      title: 'Daftar Periksa Perakitan 100 Titik'
+      desc: 'Setiap papan melewati daftar periksa perakitan 100 titik yang sama tanpa memandang ukuran batch: material, pengelasan, valve, rail, sirip, dan kesesuaian aksesori diperiksa baris demi baris.'
+    - icon: P
+      icon_bg: purple
+      title: 'Pengujian Tekanan & Kedap Udara 24 Jam'
+      desc: 'Setiap papan diisi hingga 18,0 PSI dan ditahan selama 24 jam. Penurunan tekanan di atas 0,50 PSI memicu penolakan otomatis — gerbang yang sama untuk sampel dan kontainer.'
+    - icon: R
+      icon_bg: orange
+      title: 'Verifikasi Pengelasan RF & Fusi Rail'
+      desc: 'Fusi pita rail tiga lapis dan sambungan pengelasan RF diverifikasi secara visual dan dimensional terhadap sampel yang disetujui sebelum produksi dimulai.'
+    - icon: B
+      icon_bg: blue
+      title: 'Traceability Batch ERP (10 Tahun)'
+      desc: 'Setiap papan membawa catatan produksi bernomor seri — material, operator, uji, dan hasil inspeksi — disimpan selama 10 tahun dan tersedia untuk audit.'
+    - icon: I
+      icon_bg: green
+      title: 'Siap Inspeksi Pihak Ketiga'
+      desc: 'Produksi batch siap untuk inspeksi pihak ketiga di tahap mana pun. Sebagian besar klien juga menjalankan sistem inspeksi 7 tahap kami atau inspeksi pra-pengiriman pada program volume.'
+
+moq_faqs:
+  tagline: FAQ
+  title: 'Pertanyaan yang Sering Diajukan Tentang MOQ & Lead Time'
+  items:
+    - q: 'Berapa kuantitas pesanan minimum untuk SUP kustom?'
+      a: 'Tergantung pada tahap proyek Anda: sampel adalah 1–2 papan, co-branding kuantitas kecil mulai 5–10 unit, pesanan uji dan pilot berjalan 20–50 papan, dan produksi volume standar 90–100+ papan per roll kain drop-stitch 150 m. Bentuk cetakan kustom berjalan di tingkat volume. Kami mengonfirmasi perhitungan pasti untuk konfigurasi Anda sebelum penawaran.'
+    - q: 'Berapa lama waktu pembuatan sampel SUP tiup?'
+      a: 'Pengembangan sampel membutuhkan 7–12 hari. Sampel memverifikasi kekakuan lambung, tekstur pad traksi EVA, akurasi grafis, dan kesesuaian aksesori. Biaya sampel berlaku dan dikreditkan terhadap pesanan produksi Anda saat kontrak ditandatangani.'
+    - q: 'Berapa lama produksi setelah saya mengonfirmasi pesanan?'
+      a: 'Lead time produksi adalah 25–35 hari dari PO dan deposit yang dikonfirmasi. Jika proyek Anda mencakup lambung bespoke, pengembangan cetakan kustom menambahkan 15–20 hari tooling sebelum produksi dimulai.'
+    - q: 'Apakah MOQ dihitung per pesanan, per model, atau per skema warna?'
+      a: 'MOQ dapat berlaku per model, skema warna, versi artwork, konfigurasi pengemasan, atau total pesanan. Karena ketebalan drop-stitch dan warna PVC yang berbeda berasal dari roll material baku yang berbeda, memesan 50 papan terbagi dalam 5 warna menciptakan 5 kebutuhan roll kain terpisah. Kami mengonfirmasi perhitungan terhadap matriks SKU Anda.'
+    - q: 'Bisakah saya memulai dengan hanya 1–2 papan untuk menguji pasar?'
+      a: 'Ya. Pesanan sampel 1–2 papan adalah validasi termurah yang mungkin: kekakuan lambung, grafis, dan kesesuaian aksesori dikonfirmasi sebelum komitmen keuangan apa pun ke sebuah produksi. Dari sana Anda naik ke pesanan uji 20–50 papan untuk validasi komersial.'
+    - q: 'Bisakah program 300+ papan dikirim dalam beberapa batch?'
+      a: 'Ya. Program skala besar dapat dijadwalkan sebagai pengiriman bertahap di beberapa batch produksi, sehingga armada musiman tiba saat dibutuhkan dan arus kas serta ruang gudang tetap terkelola. Jadwal dikonfirmasi saat kontrak, bukan setelah produksi.'
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh Tim Rekayasa Manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan & struktur, dan catatan traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'
+
+cta:
+  title: 'Dapatkan MOQ & Lead Time Spesifik Proyek Anda?'
+  subtitle: 'Kirimkan model papan, kuantitas target musim pertama, dan kebutuhan branding Anda. Tim rekayasa kami akan mengonfirmasi apakah rute sampel, uji, atau volume yang cocok — dengan perhitungan MOQ pasti dan jadwal hari demi hari. Mengirim inquiry tidak mengharuskan Anda melakukan pesanan.'
+  actions:
+    - variant: primary
+      text: Minta Rincian MOQ & Lead Time
+      href: /contact#moq-guide
+    - text: Ukur terhadap panduan branding fleksibel
+      href: /oem-moq-guide
+    - text: Luncurkan merek baru dengan pesanan uji MOQ rendah
+      href: /new-brand-trial-order
+    - text: Verifikasi pabrik & sistem kualitas
+      href: /oem-trust-assurance

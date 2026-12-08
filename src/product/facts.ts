@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -442,6 +442,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · 24시간 유지',
     pressureReject: '>0.50 PSI/24h 압력 강하 (자동 불합격)',
+  },
+  id: {
+    moq: {
+      existingPlatform: '5–10 unit (hanya logo pada bentuk yang sudah ada, roll material yang sama)',
+      trialStandard: '20–50 unit (grafis kustom atau perubahan spesifikasi minor, roll material yang sama)',
+      standardRun: '90–100+ unit per konfigurasi yang disetujui, bergantung pada kebutuhan roll material dan pengemasan',
+      customMould: '90–100+ unit (bentuk baru memerlukan cetakan khusus; tooling menambah 15–20 hari)',
+    },
+    leadTime: '25–35 hari',
+    leadTimeDetail: '25–35 hari dari PO dan deposit yang dikonfirmasi; pengembangan cetakan kustom menambah 15–20 hari untuk tooling.',
+    sampleTime: '7–12 hari',
+    annualCapacity: '120.000+ unit',
+    ndaWindow: '4 jam kerja',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · ditahan 24 jam',
+    pressureReject: 'penurunan tekanan >0.50 PSI/24 jam (penolakan otomatis)',
   },
 }
 

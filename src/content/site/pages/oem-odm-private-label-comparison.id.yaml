@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM vs ODM vs Private Label Manufaktur SUP — Panduan Perbandingan'
+  description: 'OEM vs ODM vs private label manufaktur SUP dibandingkan: definisi, kepemilikan, titik masuk MOQ, lead time, tooling, aturan IP, dan skenario yang paling cocok.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Pilih Jalur Kolaborasi Anda'
+  title: 'OEM vs ODM vs Private Label — Model Mana yang Cocok untuk Proyek Anda?'
+  subtitle: 'Tiga cara bekerja dengan pabrik SUP, masing-masing dengan pertukaran kepemilikan, investasi, dan kecepatan yang berbeda. Panduan ini menjelaskan perbedaannya agar Anda dapat memilih jalur yang tepat sebelum inquiry pertama Anda.'
+
+answer:
+  label: 'Perbandingan cepat'
+  text: 'OEM: Anda memiliki desain dan spesifikasinya — kami memproduksi sesuai gambar teknis Anda. ODM: tim rekayasa kami mengembangkan papan dari brief Anda — Anda menyetujui sebelum produksi. Private Label: merek Anda pada platform yang sudah ada dan teruji tanpa perubahan struktural — jalur tercepat ke pasar. Ketiga jalur berjalan melalui pabrik, sistem QC, dan tim ekspor yang sama di Qingdao, Tiongkok.'
+  verified: 'September 2026'
+
+comparison_table:
+  tagline: 'Bersebelahan'
+  title: 'Perbandingan OEM / ODM / Private Label'
+  subtitle: 'Perbedaan utama dalam kepemilikan desain, MOQ, tooling, lead time, dan kekayaan intelektual.'
+  headers:
+    dimension: Dimensi
+    oem: Manufaktur OEM
+    odm: Pengembangan ODM
+    pl: Private Label
+  rows:
+    - dimension: 'Siapa yang mendesain papannya?'
+      oem: 'Anda memberikan spesifikasi, gambar teknis, atau papan referensi'
+      odm: 'Tim rekayasa pabrik mengembangkan dari brief Anda'
+      pl: 'Platform pabrik yang sudah ada — tidak perlu pekerjaan desain'
+    - dimension: 'Kepemilikan desain & IP'
+      oem: 'Anda memiliki semua desain, cetakan, dan kekayaan intelektual'
+      odm: 'Anda memiliki desain final yang disetujui; pabrik memegang IP proses pengembangan'
+      pl: 'Pabrik memiliki desain platform; Anda memiliki merek dan grafis Anda'
+    - dimension: 'Cetakan / tooling'
+      oem: 'Cetakan kustom diperlukan untuk bentuk baru — biaya tooling sekali bayar, 15–20 hari tambahan'
+      odm: 'Dapat memerlukan cetakan kustom tergantung spesifikasi — linimasa tooling yang sama'
+      pl: 'Tidak ada cetakan baru — menggunakan tooling platform yang sudah ada'
+    - dimension: 'Kuantitas pesanan minimum'
+      oem: '90–100+ unit per konfigurasi yang disetujui'
+      odm: '90–100+ unit per konfigurasi yang disetujui; batch pilot mulai 20–50'
+      pl: '5–10 unit (co-branding) atau 20–50 (batch pilot pada platform yang sudah ada)'
+    - dimension: 'Lead time tipikal'
+      oem: '25–35 hari + 15–20 hari tooling bila cetakan baru'
+      odm: '25–35 hari + waktu iterasi pengembangan (bervariasi sesuai kompleksitas)'
+      pl: '25–35 hari (tanpa penundaan tooling)'
+    - dimension: 'Tingkat kustomisasi'
+      oem: 'Penuh — bentuk, konstruksi, material, grafis, pengemasan'
+      odm: 'Penuh — pabrik mengusulkan, Anda menyetujui setiap elemen'
+      pl: 'Hanya grafis dan pengemasan — tanpa perubahan struktural'
+    - dimension: 'Proses sampel'
+      oem: '1–2 sampel prototipe dalam 7–12 hari setelah persetujuan spesifikasi'
+      odm: '1–2 sampel prototipe dalam 7–12 hari setelah persetujuan desain'
+      pl: '1–2 sampel dalam 7–12 hari — platform sudah tervalidasi'
+    - dimension: 'Paling cocok untuk'
+      oem: 'Pembeli dengan desain yang sudah ada, papan referensi, atau spesifikasi detail'
+      odm: 'Pembeli dengan ide produk atau kebutuhan pasar tetapi tanpa spesifikasi detail'
+      pl: 'Pembeli yang butuh papan bermerek dengan cepat tanpa pengembangan produk'
+
+scenario_cards:
+  tagline: 'Kapan Memilih Setiap Jalur'
+  title: 'Skenario Dunia Nyata'
+  subtitle: 'Situasi pembeli yang umum dan model kolaborasi yang direkomendasikan.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Anda memiliki spesifikasi lengkap dan memiliki desainnya'
+      desc: 'Anda memiliki gambar CAD, papan referensi, atau lembar spesifikasi detail dengan dimensi, material, konstruksi, dan kebutuhan pengemasan. Pilih OEM — kami memproduksi persis sesuai spesifikasi Anda.'
+      link: '/factory/oem-capability'
+      link_label: 'Detail Manufaktur OEM'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Anda memiliki konsep produk tetapi tanpa spesifikasi rekayasa'
+      desc: 'Anda mengetahui pasar target, titik harga, dan kebutuhan performa, tetapi membutuhkan dukungan rekayasa untuk mengembangkan papannya. Pilih ODM — tim kami mengembangkan dari brief Anda, Anda menyetujui sebelum produksi.'
+      link: '/odm-manufacturing'
+      link_label: 'Detail Pengembangan ODM'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Anda butuh papan bermerek dengan cepat, tanpa pengembangan produk'
+      desc: 'Anda distributor, resor, atau operator sewa yang ingin logo Anda pada papan berkualitas tanpa berinvestasi dalam pengembangan produk. Pilih Private Label — jalur tercepat dari konsep ke pengiriman.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Detail Private Label'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Anda mengoperasikan resor, klub, atau armada sewa'
+      desc: 'Anda membutuhkan paket SUP yang tahan lama dan berintensitas penggunaan tinggi dengan konsistensi batch, suku cadang, dan pengelolaan warna antar pemesanan ulang. Pilih Program Armada Komersial kami.'
+      link: '/solutions/resort-sup'
+      link_label: 'Detail Armada Komersial'
+
+ip_rules:
+  tagline: 'Perlindungan Kekayaan Intelektual'
+  title: 'Bagaimana Kami Melindungi Desain dan Merek Anda'
+  subtitle: 'Apa pun model kolaborasinya, artwork, tooling, dan file spesifikasi Anda tetap menjadi milik Anda.'
+  body: |
+    **NDA sebelum pertukaran file.** Kami menandatangani perjanjian kerahasiaan sebelum pertukaran file teknis apa pun — waktu respons standar dalam 4 jam kerja.
+
+    **Tanpa penggunaan ulang desain.** Artwork, tooling, dan file spesifikasi Anda tidak pernah dibagikan atau dijual kepada klien lain. Cetakan OEM sepenuhnya milik Anda. Desain ODM disetujui oleh Anda sebelum produksi. Platform Private Label adalah struktur bersama, tetapi grafis dan branding Anda bersifat eksklusif.
+
+    **Hanya B2B.** Kami memproduksi secara eksklusif di bawah merek klien kami. Kami tidak menjual ke konsumen akhir dan tidak bersaing dengan klien kami di pasar mana pun.
+
+    **Kepemilikan cetakan.** Cetakan kustom yang dibayar oleh pembeli menjadi milik pembeli. Kami menyimpan dan memeliharanya, tetapi tidak dapat menggunakannya untuk klien lain tanpa otorisasi tertulis.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Pertanyaan Umum Tentang OEM, ODM, dan Private Label'
+  items:
+    - q: 'Bisakah saya beralih dari private label ke OEM nanti?'
+      a: 'Ya. Banyak klien memulai dengan batch private-label atau pilot untuk memvalidasi pasar, lalu berinvestasi dalam tooling kustom untuk program OEM penuh setelah permintaannya terbukti. Pabrik dan sistem QC yang sama mendukung kedua jalur.'
+    - q: 'Apakah ODM berarti pabrik memiliki merek saya?'
+      a: 'Tidak. Dalam ODM, Anda memiliki merek, grafis, dan pengemasan Anda. Pabrik mengembangkan struktur papan dari brief Anda dan Anda menyetujui desainnya sebelum produksi. Pabrik mempertahankan IP proses pengembangan, tetapi spesifikasi produk yang disetujui adalah milik Anda.'
+    - q: 'Apakah private label kualitasnya lebih rendah daripada OEM?'
+      a: 'Tidak. Ketiga jalur berjalan melalui pabrik yang sama, sistem QC yang sama, dan tim ekspor yang sama. Papan private-label dibangun di atas platform teruji dan tervalidasi dengan pengujian tekanan penuh 18 PSI / 24 jam dan checklist perakitan 100 titik yang sama.'
+    - q: 'Bagaimana jika saya belum yakin model mana yang dipilih?'
+      a: 'Hubungi kami dengan situasi Anda — tim rekayasa kami akan merekomendasikan jalur paling praktis berdasarkan kebutuhan produk, linimasa, dan target volume Anda. Tanpa komitmen yang diperlukan sebelum tinjauan spesifikasi.'
+    - q: 'Bisakah saya mendapatkan sampel sebelum berkomitmen pada model apa pun?'
+      a: 'Ya. 1–2 sampel prototipe dikirim dalam 7–12 hari. Biaya sampel dikreditkan terhadap pesanan massal Anda. Ini memungkinkan Anda mengevaluasi konstruksi dan kualitas sebelum komitmen volume apa pun.'
+
+cta:
+  title: 'Siap Membahas Proyek SUP Anda?'
+  subtitle: 'Ceritakan kebutuhan produk, pasar, dan target volume Anda — kami akan merekomendasikan jalur kolaborasi yang paling praktis.'
+  button: 'Mulai Proyek SUP Anda'
+  note: 'Balasan dalam 1 hari kerja · NDA tersedia sebelum pertukaran file'

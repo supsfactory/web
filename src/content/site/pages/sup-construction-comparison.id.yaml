@@ -1,0 +1,123 @@
+meta:
+  title: 'Perbandingan Konstruksi SUP — PVC Satu Lapis vs Dua Lapis vs Drop-Stitch | iSupfactory'
+  description: 'Perbandingan konstruksi SUP tiup: PVC satu lapis, PVC dua lapis, dan inti drop-stitch — kekakuan, berat, daya tahan, harga, dan kasus penggunaan terbaik.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Panduan Konstruksi'
+  title: 'Perbandingan Konstruksi SUP'
+  subtitle: 'Tiga jenis konstruksi, satu lini produksi. Pahami pertukaran kekakuan, berat, daya tahan, dan biaya antara papan SUP PVC satu lapis, PVC dua lapis, dan inti drop-stitch — serta mana yang cocok dengan pengendara target dan posisi pasar Anda.'
+
+answer:
+  label: 'Perbandingan cepat'
+  text: 'PVC satu lapis adalah yang paling ringan dan paling terjangkau — terbaik untuk pengendara kasual dan pasar yang sensitif harga. PVC dua lapis menambahkan lapisan PVC kedua untuk kekakuan dan daya tahan dengan berat sedang — pilihan standar industri untuk armada sewa dan merek kelas menengah. Inti drop-stitch dengan cangkang PVC memberikan kekakuan dan toleransi tekanan tertinggi — diutamakan untuk aplikasi performa, selancar, dan pengendara berat. Ketiga konstruksi diproduksi di lini produksi yang sama dengan gerbang QC yang sama; perbedaannya terletak pada material dan tahapan laminasi.'
+  verified: 'September 2026'
+
+comparison_table:
+  tagline: Berdampingan
+  title: 'Perbandingan Jenis Konstruksi'
+  headers:
+    - 'Atribut'
+    - 'PVC Satu Lapis'
+    - 'PVC Dua Lapis'
+    - 'Inti Drop-Stitch + Cangkang PVC'
+  rows:
+    - - 'Kekakuan (peringkat PSI)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Berat (papan 11 ft)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Daya tahan'
+      - 'Baik — penggunaan rekreasi'
+      - 'Sangat baik — sewa dan komersial'
+      - 'Sangat baik — performa dan pengendara berat'
+    - - 'Lapisan konstruksi'
+      - '1 lapis PVC + inti drop-stitch'
+      - '2 lapis PVC + inti drop-stitch'
+      - 'Drop-stitch diperkuat + cangkang PVC + rail tape'
+    - - 'Kasus penggunaan tipikal'
+      - 'Entry-level, kasual, pasar sensitif harga'
+      - 'All-around, sewa, klub, merek kelas menengah'
+      - 'Touring, selancar, pengendara berat, merek premium'
+    - - 'Biaya relatif'
+      - 'Terendah'
+      - 'Menengah'
+      - 'Lebih tinggi'
+    - - 'Metode pengelasan'
+      - 'Sambungan disegel panas RF'
+      - 'Sambungan disegel panas RF + laminasi'
+      - 'Sambungan disegel panas RF + rail diperkuat'
+    - - 'Standar uji tekanan'
+      - 'Uji tahan 18.0 PSI'
+      - 'Uji tahan 18.0 PSI'
+      - 'Uji tahan 18.0 PSI (peringkat lebih tinggi)'
+
+use_cases:
+  tagline: Konstruksi Mana untuk Pembeli Mana
+  title: 'Cocokkan Konstruksi dengan Pasar Target Anda'
+  subtitle: 'Pilihan konstruksi bukan sekadar keputusan biaya — ia menentukan pengalaman pengendara, profil risiko garansi, dan positioning merek yang dapat Anda pertahankan.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Satu Lapis untuk Entry & Volume'
+      desc: 'Papan paling ringan di titik harga terendah. Ideal untuk merek yang menargetkan pembeli pertama kali, ritel big-box, dan marketplace online tempat harga adalah pendorong pembelian utama. Kekakuan yang dapat diterima untuk pendayungan air tenang pada PSI sedang. Tingkat klaim garansi lebih rendah bila digunakan dalam rentang tekanan peringkat.'
+      link_label: 'Lihat papan entry-level OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Dua Lapis untuk Sewa & Komersial'
+      desc: 'Konstruksi pekerja keras untuk armada sewa, klub, resor, dan program sekolah. Lapisan PVC ekstra menahan benturan, paparan UV, dan penanganan harian yang menghancurkan papan satu lapis di lingkungan komersial. Toleransi tekanan lebih tinggi berarti tunggangan lebih kaku untuk pengendara yang lebih berat. Tingkat konstruksi paling populer secara global.'
+      link_label: 'Solusi sewa & resor'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Inti Drop-Stitch untuk Performa'
+      desc: 'Kekakuan maksimum untuk aplikasi touring, selancar, memancing, dan pengendara berat. Konstruksi rail diperkuat dan peringkat PSI lebih tinggi memberikan performa seperti papan keras dalam paket portabel. Diutamakan oleh merek performa dan pendayung berpengalaman. Biaya material lebih tinggi, tetapi positioning merek lebih kuat dan tingkat garansi per unit lebih rendah.'
+      link_label: 'Pengembangan papan performa'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Faktor Kunci di Luar Jenis Konstruksi'
+  body: |
+    Jenis konstruksi hanyalah satu variabel dalam performa papan. Tiga faktor tambahan sama pentingnya atau lebih:
+
+    - **Kepadatan drop-stitch** — Benang per inci menentukan seberapa seragam papan mempertahankan bentuknya di bawah tekanan. Kami menggunakan 96 benang/inci standar dan 140 benang/inci untuk build performa. Kepadatan lebih tinggi = papan lebih datar = luncuran lebih baik.
+    - **Kualitas dan ketebalan PVC** — Tidak semua PVC setara. PVC 0,7 mm impor Korea memiliki kekuatan sobek dan ketahanan UV lebih tinggi daripada alternatif yang lebih tipis. Kami menetapkan kualitas material per proyek.
+    - **Konstruksi rail** — Rail satu lapis adalah titik kegagalan paling umum pada papan murah. Rail tape dua lapis dan diperkuat secara dramatis mengurangi risiko bocor pada rail. Semua papan kami menggunakan rail diperkuat tanpa memandang tingkat konstruksi.
+
+faqs:
+  tagline: FAQ
+  title: 'Konstruksi SUP — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Jenis konstruksi mana yang harus saya pilih untuk merek saya?'
+      a: 'Tergantung pada pasar target dan positioning harga Anda. Entry-level dan ritel big-box: satu lapis. Armada sewa, klub, dan merek kelas menengah: dua lapis. Performa, touring, dan premium: inti drop-stitch. Sebagian besar merek memulai dengan dua lapis sebagai keseimbangan terbaik antara biaya, daya tahan, dan pengalaman pengendara. Kami merekomendasikan berdasarkan pasar spesifik Anda selama tinjauan kelayakan.'
+    - q: 'Bisakah saya menawarkan beberapa tingkat konstruksi di bawah satu merek?'
+      a: 'Ya — banyak merek menawarkan dua atau tiga tingkat. Kami memproduksi ketiga konstruksi di lini yang sama dengan gerbang QC yang sama, sehingga Anda dapat mencampur jenis konstruksi dalam satu pesanan. Bentuk lambung dan grafis bisa identik di seluruh tingkat; hanya konstruksi dan materialnya yang berubah.'
+    - q: 'Apa standar uji tekanan untuk semua konstruksi?'
+      a: 'Setiap papan tanpa memandang jenis konstruksinya lolos uji tahan 18.0 PSI dengan penolakan otomatis di atas penurunan tekanan 0,50 PSI selama 24 jam. Papan satu lapis diberi peringkat tekanan pengendaraan 12–15 PSI, dua lapis 15–18 PSI, dan inti drop-stitch 18–25 PSI. Tekanan uji melebihi tekanan peringkat untuk semua jenis.'
+    - q: 'Bagaimana konstruksi memengaruhi klaim garansi?'
+      a: 'Papan satu lapis memiliki tingkat klaim garansi sedikit lebih tinggi dalam penggunaan komersial/sewa karena paparan rail dan risiko bocor. Konstruksi dua lapis dan inti drop-stitch memiliki tingkat klaim jauh lebih rendah. Kami menyediakan data garansi per tingkat dari catatan produksi kami selama tahap penawaran.'
+
+cta:
+  title: 'Butuh Bantuan Memilih Konstruksi yang Tepat?'
+  subtitle: 'Beri tahu kami pengendara target, titik harga, dan pasar Anda — kami akan merekomendasikan tingkat konstruksi dan menyediakan papan sampel untuk evaluasi Anda.'
+  actions:
+    - variant: primary
+      text: Mulai Brief Proyek Anda
+      href: /contact#project-brief
+    - text: Lihat detail manufaktur OEM
+      href: /oem-manufacturing
+    - text: Bandingkan OEM, ODM, dan Private Label
+      href: /oem-odm-private-label-comparison

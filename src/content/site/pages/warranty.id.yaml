@@ -1,0 +1,113 @@
+meta:
+  title: 'Garansi Manufaktur OEM & Jaminan Kualitas Produk | {SITE}'
+  description: 'Ketentuan garansi manufaktur OEM untuk produk SUP tiup dan maritim buatan iSupfactory: cacat yang dicakup, durasi, catatan batch terdokumentasi, dan bagaimana klaim ditangani.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'Garansi OEM'
+headline: 'Garansi Manufaktur OEM & Jaminan Kualitas Produk'
+subtitle: 'Setiap papan yang kami produksi dibangun berdasarkan sampel yang disetujui dan catatan batch terdokumentasi. Garansi ini mendefinisikan apa yang kami jamin pada produk yang kami buat di bawah merek Anda, dan bagaimana klaim dinilai terhadap catatan tersebut.'
+seo:
+  headline: 'Garansi Manufaktur OEM & Jaminan Kualitas Produk | iSupfactory'
+  description: 'Garansi manufaktur pada papan SUP tiup dan produk maritim lainnya yang diproduksi oleh iSupfactory: cakupan 5 tahun pada kain tabung utama, sambungan, dan integritas struktural inti drop-stitch, ditambah valve inflasi dan aksesori terpasang pabrik.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    Garansi Manufaktur ini berlaku untuk papan SUP tiup, kayak, dan produk tiup maritim yang diproduksi oleh iSupfactory — divisi manufaktur maritim Qingdao Vatrad Group Co., Ltd. — di bawah program OEM, ODM, dan private-label. Tanggal efektif adalah tanggal produksi batch terverifikasi atau tanggal pengiriman yang disepakati dalam purchase order. Pembeli (pemilik merek) menetapkan kebijakan garansi pengguna akhir untuk pasar mereka sendiri; garansi ini adalah jaminan pabrik atas barang sebagaimana diproduksi.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Cakupan &amp; Durasi Garansi Manufaktur</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 Tahun</h3>
+        <p class="text-sm text-gray-600 mt-1">Integritas kain tabung utama (CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 Tahun</h3>
+        <p class="text-sm text-gray-600 mt-1">Integritas struktural lambung fiberglass (bila berlaku)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 Tahun</h3>
+        <p class="text-sm text-gray-600 mt-1">Kemampuan menahan udara sambungan tabung tiup</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 Tahun</h3>
+        <p class="text-sm text-gray-600 mt-1">Fungsionalitas valve inflasi</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 Tahun</h3>
+        <p class="text-sm text-gray-600 mt-1">Aksesori dan fitting tambahan terpasang pabrik</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 Tahun*</h3>
+        <p class="text-sm text-gray-600 mt-1">Penggunaan komersial, sewa, atau armada — semua komponen</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Penggunaan komersial, pemerintahan, charter, sewa, atau instruksional mengurangi garansi menjadi 1 tahun. Penggunaan balap atau kompetisi menghapus garansi sepenuhnya kecuali konfigurasi khusus balap secara tegas dicakup dalam perjanjian pembelian.</p>
+  </div>
+
+  <h2>Apa yang Dicakup</h2>
+  <h3>Kain Tabung Utama (5 Tahun)</h3>
+  <p>Pabrik menjamin kain tabung utama terhadap deteriorasi porositas yang secara substansial mengganggu kemampuan produk mempertahankan inflasi operasional. Ini berlaku untuk kain berlapis CSM (Hypalon) dan semua material kain tabung lainnya yang digunakan dalam produksi.</p>
+
+  <h3>Integritas Struktural Lambung Fiberglass (5 Tahun)</h3>
+  <p>Untuk produk dengan lambung plastik diperkuat fiberglass (FRP), struktur komposit fundamentalnya dijamin terhadap kegagalan struktural akibat cacat material atau pengerjaan.</p>
+
+  <h3>Kemampuan Menahan Udara Sambungan Tabung Tiup (5 Tahun)</h3>
+  <p>Sambungan tabung tiup, yang disambung selama produksi, dijamin terhadap cacat manufaktur yang mengakibatkan kebocoran udara substansial melalui sambungan. Inspeksi berkala dan pemeliharaan tekanan inflasi yang tepat merupakan syarat cakupan.</p>
+
+  <h3>Fungsionalitas Valve Inflasi (5 Tahun)</h3>
+  <p>Valve inflasi udara yang dipasang asli selama produksi dijamin terhadap cacat manufaktur pada material atau pengerjaan yang mencegah valve menahan udara sesuai desain.</p>
+
+  <h3>Aksesori Terpasang Pabrik (1 Tahun)</h3>
+  <p>Komponen dan fitting yang dipasang di pabrik dijamin terhadap cacat material dan pengerjaan selama satu tahun. Ini tidak mencakup item pihak ketiga, yang hanya dicakup oleh garansi masing-masing produsennya.</p>
+
+  <h2>Apa yang Tidak Dicakup</h2>
+  <ul>
+    <li>Cacat kosmetik termasuk perubahan warna, noda, pudar, mengapur, atau perubahan tampilan apa pun</li>
+    <li>Tusukan, potongan, sobekan, robekan, atau kerusakan fisik lainnya</li>
+    <li>Crazing, keretakan, abrasi, scuffing, atau deteriorasi akibat gesekan atau kontak</li>
+    <li>Degradasi akibat paparan cahaya UV, pelapukan, atau kondisi atmosfer</li>
+    <li>Kerusakan akibat kontak dengan bahan bakar, pelarut, asam, alkali, atau bahan kimia</li>
+    <li>Kerusakan akibat kelalaian, penggunaan tidak semestinya, penyalahgunaan, kecelakaan, atau keausan normal</li>
+    <li>Masalah permukaan gelcoat atau cat (menggelembung, crazing, perubahan warna, pudar)</li>
+    <li>Kerusakan akibat benturan, tekanan, penopangan tidak semestinya, atau pengangkutan dengan trailer</li>
+    <li>Kerusakan akibat inflasi/deflasi tidak semestinya atau penggunaan perangkat inflasi yang tidak disetujui</li>
+    <li>Peralatan, komponen, atau sistem pihak ketiga (dicakup oleh masing-masing produsennya)</li>
+  </ul>
+
+  <h2>Kewajiban &amp; Penyelesaian Produsen</h2>
+  <p>Kewajiban tunggal dan eksklusif pabrik adalah memperbaiki atau mengganti, atas pilihannya, komponen mana pun yang ditentukan cacat pada material atau pengerjaan dan dicakup oleh garansi ini. Perbaikan atau penggantian dilakukan oleh pabrik atau fasilitas layanan resmi yang ditunjuknya. Komponen yang diperbaiki atau diganti hanya dijamin untuk sisa periode garansi asli yang belum berakhir.</p>
+
+  <h2>Syarat Garansi</h2>
+  <ul>
+    <li><strong>Referensi batch:</strong> Klaim harus merujuk pada purchase order, nomor batch, atau rentang nomor seri agar pabrik dapat menarik catatan inspeksi terkait.</li>
+    <li><strong>Baseline spesifikasi:</strong> Klaim dievaluasi terhadap sampel yang disetujui, spesifikasi teknis, artwork, dan BOM yang dibekukan untuk batch tersebut — baseline yang sama yang digunakan saat produksi.</li>
+    <li><strong>Pemeliharaan:</strong> Produk harus dipelihara sesuai panduan perawatan yang dipublikasikan, termasuk inspeksi berkala dan pemeliharaan tekanan inflasi yang tepat.</li>
+    <li><strong>Kooperasi:</strong> Pengklaim harus berkooperasi sepenuhnya dan segera dengan pabrik dalam semua hal terkait klaim garansi, termasuk inspeksi unit yang terdampak.</li>
+    <li><strong>Kebijakan garansi pembeli:</strong> Pembeli, sebagai pemilik merek, mendefinisikan program garansi pengguna akhir di pasar mereka. Garansi manufaktur ini adalah kewajiban pabrik atas barang sebagaimana diproduksi.</li>
+  </ul>
+
+  <h2>Penggunaan Komersial</h2>
+  <p>Jika produk digunakan untuk tujuan komersial, pemerintahan, nirlaba, charter, sewa, instruksional, atau tujuan apa pun selain penggunaan rekreasi pribadi, periode garansi untuk semua komponen dikurangi menjadi satu (1) tahun dari tanggal efektif. Penggunaan dalam balap, kompetisi kecepatan, atau ketahanan menghapus garansi sepenuhnya, kecuali konfigurasi khusus balap secara tegas dicakup dalam perjanjian pembelian.</p>
+
+  <h2>Cara Mengajukan Klaim Garansi</h2>
+  <p>Hubungi iSupfactory dengan purchase order atau referensi batch dan deskripsi rinci masalahnya, termasuk nomor seri papan bila tersedia. Pabrik akan meninjau klaim terhadap catatan batch dan memberikan instruksi untuk inspeksi dan layanan.</p>
+  <p>Untuk pertanyaan layanan garansi, hubungi kami melalui <a href="/contact" class="text-sky-600 underline">halaman kontak</a> kami dengan nomor pesanan dan detail produk Anda.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">Didukung oleh Sistem Kualitas Terdokumentasi</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">Setiap papan diuji sebelum dikemas — <a href="/factory/quality-inspection" class="text-sky-600 underline">gerbang inspeksi 7 tahap</a> mencatat hasil per nomor seri, dan batch mempertahankan traceability ERP 10 tahun. Klaim garansi dinilai terhadap catatan batch ini, bukan dugaan. Lihat <a href="/quality" class="text-sky-600 underline">sistem kualitas lengkap</a> dan unduh <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">laporan inspeksi final</a> yang sebenarnya.</p>
+  </div>
+
+  <h2>Item Pihak Ketiga</h2>
+  <p>Peralatan, komponen, atau sistem yang diproduksi oleh pihak ketiga (meskipun dipasang oleh pabrik) secara eksklusif dicakup oleh garansi apa pun yang ditawarkan oleh masing-masing produsennya. Pabrik secara tegas menolak segala tanggung jawab garansi atas item pihak ketiga tersebut.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    Pernyataan garansi ini adalah ringkasan ketentuan garansi manufaktur pabrik untuk program OEM, ODM, dan private-label. Perjanjian pembelian lengkap mengatur semua syarat dan ketentuan garansi. Spesifikasi dapat berubah tanpa pemberitahuan. iSupfactory adalah divisi manufaktur Qingdao Vatrad Group.
+  </p>

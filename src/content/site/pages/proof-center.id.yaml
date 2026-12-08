@@ -1,0 +1,169 @@
+meta:
+  title: 'Pusat Bukti — Bukti di Balik Setiap Klaim Manufaktur'
+  description: 'Folder bukti di balik klaim iSupfactory: hubungan entitas, sertifikat beserta cakupannya, daftar peralatan, traceability batch, dan dokumentasi inspeksi.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Pusat Bukti Pabrik'
+  title: 'Pusat Bukti — Setiap Klaim Kami, Tersimpan di Sini'
+  subtitle: 'Satu halaman yang memetakan setiap klaim di situs ini ke buktinya: entitas terdaftar di balik pabrik, sertifikat beserta cakupannya, mesin yang mengerjakan pekerjaannya, dan catatan batch yang bertahan dari setiap proses produksi.'
+  actions:
+    - { variant: primary, text: 'Minta Paket Verifikasi', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Jelajahi Sistem Kualitas', href: '/quality' }
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Rantai klaim-ke-bukti adalah: setiap pernyataan di situs ini didukung oleh registrasi, sertifikat, mesin, dokumen, atau catatan uji — dan masing-masing dapat ditinjau. iSupfactory adalah divisi pengembangan produk dan manufaktur SUP dari Qingdao Vatrad Group Co., Ltd. (terdaftar di Qingdao sejak 2012). Pabrik seluas 12.500 m² memegang manajemen kualitas ISO 9001:2015, kepatuhan ISO 25649, dokumentasi kesesuaian CE, kepatuhan sosial BSCI (laporan audit atas permintaan), dan dokumentasi material REACH/RoHS per pesanan. Setiap ruang tiup diuji pada 18.0 PSI selama 24 jam dengan penolakan otomatis di atas penurunan 0.50 PSI, dan catatan batch disimpan di bawah traceability ERP 10 tahun. Jejak dokumennya dipublikasikan atau dapat dibagikan, dan pabriknya sendiri terbuka untuk audit.'
+  verified: 'September 2026'
+
+entities:
+  tagline: 'Siapa yang Berada di Balik Pabrik'
+  title: 'Satu Operasi Manufaktur, Satu Entitas Hukum'
+  subtitle: 'Sisi penjualan, divisi manufaktur, dan entitas hukum semuanya menelusur ke satu operasi yang dapat Anda verifikasi dari situs web hingga daftar perusahaan.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — situs web publik'
+      desc: 'Lini produk SUP OEM/ODM dan private label beserta dokumentasi publiknya: katalog, panduan MOQ, halaman sistem kualitas, dan studi kasus. Nama yang Anda ajak bernegosiasi adalah nama yang Anda inspeksi.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Halaman entitas situs'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — divisi manufaktur'
+      desc: 'Divisi manufaktur maritim di balik pabrik: papan SUP, perahu tiup, dan RIB diproduksi di fasilitas Qingdao yang sama. Dokumentasi produk dan kualitas diterbitkan dengan nama ini.'
+      link: '/factory'
+      link_label: 'Jelajahi pabriknya'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — entitas hukum'
+      desc: 'Produsen terdaftar (sejak 2012) yang mengoperasikan pabrik seluas 12.500 m² di Zona Pengembangan Ekonomi Laixi, Qingdao. Detail registrasi, lisensi perdagangan ekspor, dan catatan audit dibagikan di bawah NDA atau selama audit.'
+      link: '/oem-trust-assurance'
+      link_label: 'Lihat studi kasus verifikasinya'
+
+proof_stats:
+  - value: '12.500 m²'
+    label: 'Satu lantai pabrik'
+    detail: '4 bengkel spesialis, terbuka untuk audit'
+  - value: '350+'
+    label: 'Pekerja di lokasi'
+    detail: '25+ insinyur di R&D, material, dan QC'
+  - value: '120.000+'
+    label: 'Papan per tahun'
+    detail: '~10.000 papan/bulan pada 4 lini otomatis'
+  - value: '50+'
+    label: 'Negara yang dilayani'
+    detail: 'Eropa, Amerika, APAC, Timur Tengah'
+  - value: '7-stage'
+    label: 'Sistem gerbang inspeksi'
+    detail: 'Node 01–07, dicatat per nomor seri'
+  - value: '10 years'
+    label: 'Traceability batch ERP'
+    detail: 'Catatan batch disimpan dan ditautkan per lot'
+
+certifications:
+  tagline: 'Sertifikat & Cakupan'
+  title: 'Apa yang Kami Pegang, Apa yang Dicakupnya, Bagaimana Diverifikasi'
+  subtitle: 'Daftar yang dipublikasikan — bukan sekadar "tersedia atas permintaan". Nomor sertifikat dan catatan audit disediakan atas permintaan atau selama audit.'
+  headers:
+    certificate: 'Sertifikat / standar'
+    scope: 'Cakupan'
+    verify: 'Cara memverifikasi'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Manajemen kualitas untuk desain dan produksi SUP'
+      verify: 'Nomor sertifikat dan catatan audit atas permintaan atau selama audit'
+    - certificate: 'ISO 25649'
+      scope: 'Keselamatan kendaraan tiup dan kepatuhan struktural (Eropa)'
+      verify: 'Dokumentasi kesesuaian per keluarga produk'
+    - certificate: 'CE'
+      scope: 'Kesesuaian UE untuk produk SUP tiup'
+      verify: 'Dokumentasi CE disertakan dengan pesanan'
+    - certificate: 'BSCI'
+      scope: 'Kepatuhan sosial untuk fasilitas dan tenaga kerja'
+      verify: 'Laporan audit tersedia atas permintaan'
+    - certificate: 'REACH & RoHS'
+      scope: 'Zat terbatas dan dokumentasi material'
+      verify: 'Dokumentasi material dengan setiap pesanan'
+    - certificate: 'Inspeksi pihak ketiga (opsi)'
+      scope: 'Inspeksi pra-pengiriman SGS, TÜV, BV, atau Intertek'
+      verify: 'ISO 2859-1 Level II, dijadwalkan sesuai pilihan Anda'
+
+evidence_gates:
+  tagline: 'Di Mana Bukti Itu Berada'
+  title: 'Folder Bukti — Dibuka Untuk Inspeksi'
+  subtitle: 'Setiap folder adalah halaman langsung yang dapat Anda tinjau sekarang, plus file-file yang menyertai pesanan Anda.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Daftar peralatan & mesin'
+      desc: 'Pemotongan, pengelasan, laminasi, pencetakan, dan perakitan plus lab QC — mesin dengan nama, spesifikasi, dan fungsi masing-masing. Minta tur langsung.'
+      link: '/factory/equipment'
+      link_label: 'Buka daftar peralatan'
+    - icon: P
+      icon_bg: green
+      title: 'Foto & laporan gerbang inspeksi'
+      desc: 'Tujuh gerbang inspeksi dengan foto lantai pabrik dan tautan laporan dwibahasa — apa yang diperiksa, dengan metode apa, terhadap kriteria apa, dicatat di mana.'
+      link: '/factory/process'
+      link_label: 'Buka gerbang inspeksi'
+    - icon: Q
+      icon_bg: orange
+      title: 'Lab QC & prosedur uji'
+      desc: 'Mesin uji tarik universal (ASTM D751), mesin uji peel sambungan (ISO 6185), rangka uji retensi udara, dan ruang weathering busur xenon — mesin-mesin yang memverifikasi kain dan ruang udara.'
+      link: '/factory/quality-lab'
+      link_label: 'Buka labnya'
+    - icon: T
+      icon_bg: purple
+      title: 'Sampel traceability & karantina'
+      desc: 'Rantai literal dari roll mentah ke papan yang dikirim, alur karantina 7 langkah untuk stok tidak sesuai, dan matriks cacat yang mengatur disposisi.'
+      link: '/factory/quality-inspection'
+      link_label: 'Buka file traceability'
+
+traceability:
+  tagline: 'Satu Batch, Diikuti Dari Roll Ke Papan'
+  title: 'Seperti Apa Traceability Itu Sebenarnya'
+  body: |
+    Setiap batch diterbitkan **kode lot ERP 10 tahun**. Rantai yang dicatat di bawah satu lot:
+
+    - **Roll masuk** — sertifikat material, nomor roll, batch kain diuji (tarik, robek, sambungan)
+    - **Pemotongan** — pekerjaan nesting CNC vs file desain, persentase limbah dicatat
+    - **Pengelasan & laminasi** — lini, operator, parameter mesin per ruang
+    - **Perakitan** — nomor seri papan, jenis valve, lot pad dek
+    - **Uji** — penahanan 18.0 PSI × 24 jam per ruang, penolakan otomatis di atas penurunan 0.50 PSI
+    - **Rilis** — daftar periksa 100 titik per papan, persetujuan Direktur QA per batch
+    - **Selanjutnya** — Certificate of Conformance menyertai pengiriman; hak audit dicadangkan dalam kontrak
+
+    Minta catatan QC sampel sebelum pesanan pertama Anda — formatnya sama dengan yang Anda terima bersama pengiriman Anda.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Pertanyaan Bukti yang Diajukan Pembeli'
+  items:
+    - q: 'Apakah halaman ini hanya untuk verifikasi, dan tidak menggantikan due diligence?'
+      a: 'Benar — halaman ini menunjukkan di mana setiap klaim dapat diverifikasi: registrasi entitas, sertifikat, mesin, catatan, dan pabrik yang terbuka untuk audit. Langkah due diligence Anda biasanya (pemeriksaan registrasi, audit, inspeksi pihak ketiga) tetap berlaku dan kami terima dengan terbuka.'
+    - q: 'Entitas mana yang seharusnya muncul dalam dokumentasi pesanan saya?'
+      a: 'Pesanan dibuat dengan Qingdao Vatrad Group Co., Ltd., yang beroperasi sebagai Vatrad (divisi manufaktur), dengan iSupfactory sebagai lini produk SUP. Dokumen kontrak ditandatangani oleh VP Penjualan, Chief Engineer, dan Direktur QA.'
+    - q: 'Bisakah saya mendapatkan salinan sertifikatnya sebelum memesan?'
+      a: 'Ya — nomor sertifikat dan catatan audit disediakan atas permintaan atau selama audit. Daftarnya dipublikasikan, tidak pernah "hanya tersedia atas permintaan".'
+    - q: 'Bagaimana saya memverifikasi catatan uji batch sendiri?'
+      a: 'Setiap ruang diuji pada 18.0 PSI selama 24 jam dengan penolakan otomatis di atas penurunan 0.50 PSI; log uji ditautkan ke nomor seri dan dikirim bersama Certificate of Conformance per batch. Inspeksi pra-pengiriman SGS, TÜV, BV, atau Intertek per ISO 2859-1 Level II dapat dijadwalkan sesuai pilihan Anda.'
+    - q: 'Apakah sertifikatnya juga mencakup aksesori?'
+      a: 'Dokumentasi material REACH/RoHS berlaku untuk papan dan aksesori yang dipasok dalam pesanan yang sama, dan daftar periksa QC mencakup kit lengkap — papan, dayung, pompa, leash, dan tas.'
+    - q: 'Apa yang terjadi pada bukti setelah pesanan?'
+      a: 'Traceability batch ERP disimpan selama 10 tahun. SOP QMS dan standar inspeksi tetap dapat diunduh, dan pembeli mencadangkan hak audit selama produksi sesuai kontrak.'
+
+cta:
+  title: 'Verifikasi Dulu — Lalu Bicara Spesifikasi'
+  subtitle: 'Minta paket registrasi, salinan sertifikat, atau slot audit. Verifikasi datang lebih dulu; percakapan pesanan menyusul. Mengirim inquiry tidak mengikat Anda pada pesanan.'
+  button_text: 'Minta Paket Verifikasi'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Identitas Merek
+      href: /about/identity
+    - text: Daftar Periksa Audit Pabrik
+      href: /factory-audit-checklist

@@ -1,0 +1,104 @@
+meta:
+  title: 'Produksi SUP Kustom & Private Label untuk Pengecer | {SITE}'
+  description: 'Produksi SUP kustom dan private label untuk merek ritel: spesifikasi papan, grafis bermerek, MOQ uji coba rendah, dan QC pabrik — dari sampel hingga massal.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Merek Ritel
+  title: 'Produksi SUP Kustom untuk Merek Ritel'
+  subtitle: 'Merek ritel meluncurkan lini papan paddle mereka sendiri bersama pabrik kami: spesifikasi papan dikembangkan dari kebutuhan Anda, merek Anda pada produknya, dan QC produksi ditangani dari ujung ke ujung.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Papan SUP Vatrad yang diproduksi untuk sebuah merek ritel
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'MOQ dikonfirmasi oleh konfigurasi proyek: merek ritel memulai dengan sampel (1–2 unit) atau batch pilot (20–50 unit, sampel dalam 7–12 hari), meningkat ke produksi OEM volume standar 90–100+ unit per desain (25–35 hari setelah PO dan deposit), atau berinvestasi dalam cetakan kustom untuk lini bespoke penuh (tooling menambah 15–20 hari). Setiap papan diuji tekanan sebelum dikirim, dengan ketentuan FOB, CIF, atau DDP dari Qingdao.'
+  verified: 'September 2026'
+
+margin_section:
+  title: 'Tahap Produksi untuk Merek Ritel'
+  subtitle: 'Mulai dengan sampel, pilot untuk validasi, tingkatkan ke produksi volume standar, atau berinvestasi dalam cetakan kustom — MOQ dan lead time ditetapkan oleh jalur produksi, bukan oleh perkiraan.'
+  items:
+    - tier: 'Tahap Sampel'
+      moq: '1–2 unit'
+      margin_note: 'Lead time sampel 7–12 hari'
+      features:
+        - 'Pengembangan artwork dari aset merek Anda'
+        - 'Sampel fisik untuk persetujuan'
+        - 'QC platform standar'
+    - tier: 'Tahap Pilot'
+      moq: '20–50 unit'
+      margin_note: 'Validasi pasar pada platform stok'
+      features:
+        - 'Grafis papan penuh, logo, dan tata letak EVA'
+        - 'Pemesanan ulang pada platform terverifikasi yang sama'
+        - 'Dokumentasi ekspor termasuk'
+    - tier: 'Cetakan Kustom'
+      moq: 'Dikonfirmasi oleh konfigurasi proyek'
+      margin_note: 'Tooling menambah 15–20 hari'
+      features:
+        - 'Pengembangan bentuk papan dan cetakan baru'
+        - 'Kontrol spesifikasi penuh'
+        - 'Alokasi produksi prioritas'
+
+product_line:
+  title: Lini Produk Lengkap
+  subtitle: 'Platform produksi untuk setiap segmen di toko Anda.'
+  items:
+    - name: Seri All-Round
+      description: 'Bentuk serbaguna — platform awal yang paling umum'
+    - name: Seri Touring
+      description: 'Lambung displacement untuk dayung jarak jauh'
+    - name: Seri Yoga
+      description: 'Platform lebar dan stabil untuk segmen kebugaran'
+    - name: Seri Anak
+      description: 'Papan pendek dan ringan untuk pendayung yang lebih muda'
+    - name: Seri Balap
+      description: 'Lambung cepat untuk segmen penggemar'
+    - name: Aksesori
+      description: 'Dayung, rompi, pompa, dan tas untuk melengkapi lini'
+
+catalog:
+  title: Sumber Daya Mitra Ritel
+  subtitle: 'Spesifikasi, detail pemesanan, dan dokumentasi produk.'
+  items:
+    - name: 'Katalog Produk 2026'
+      desc: 'Lini lengkap dengan spesifikasi dan informasi pemesanan'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Panduan Mitra Ritel'
+      desc: 'Panduan spesifikasi, proses pemesanan, dan standar QC'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Aset Produk & Teknis'
+      desc: 'Foto produk resolusi tinggi, gambar lifestyle, dan dokumentasi teknis'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Dukungan Manufaktur
+  subtitle: 'Apa yang disediakan mitra manufaktur Anda di sekitar pesanan.'
+  items:
+    - 'Sampel fisik sebelum produksi massal'
+    - 'Toleransi dan QC: setiap papan diuji tekanan sebelum dikirim'
+    - 'Dukungan spesifikasi — bentuk, grafis, tata letak EVA, aksesori'
+    - 'Lead time massal 25–35 hari setelah PO dikonfirmasi'
+    - 'Suku cadang dan panduan perbaikan untuk pelanggan Anda'
+    - 'Ekspor dan dokumentasi: FOB/CIF/DDP dari Qingdao'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruslah membaca:</strong> lihat <a href="/oem-manufacturing">program manufaktur OEM/ODM</a> lengkap — MOQ terkonfirmasi per proyek di seluruh tahap sampel, pilot, dan volume, branding private label, dan kepatuhan CE — atau baca <a href="/oem-moq-guide">Panduan MOQ &amp; Branding Fleksibel</a>, atau kunjungi <a href="/factory">pabriknya</a> untuk melihat bagaimana QC siap ritel dijalankan.</p>
+  </div>
+
+cta:
+  title: 'Diskusikan Lini Produk Ritel Anda'
+  subtitle: 'Kirim kebutuhan Anda — tim kami merespons dalam 1 hari kerja.'
+  actions:
+    - text: 'Kirim Kebutuhan Anda'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Lihat Platform Produk'
+      href: '/products'
+      variant: 'secondary'

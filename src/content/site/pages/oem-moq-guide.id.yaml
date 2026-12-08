@@ -1,0 +1,170 @@
+meta:
+  title: 'Panduan MOQ SUP: Branding Fleksibel & Kuantitas Pesanan Minimum'
+  description: 'Bagaimana MOQ SUP tiup dihitung: roll drop-stitch 150 m menghasilkan 90–100 papan, co-branding mulai 5–10 unit, dan biaya cetakan yang transparan.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP MOQ'
+    - 'minimum order quantity inflatable SUP'
+    - 'SUP co-branding program'
+    - 'small batch SUP'
+    - 'custom paddle board MOQ'
+    - 'OEM SUP factory China'
+
+hero:
+  tagline: 'Transparan & Spesifik Proyek'
+  title: 'Panduan Branding Fleksibel & MOQ Manufaktur'
+  subtitle: 'Pahami fisika material mentah drop-stitch yang menentukan produksi SUP — dan bagaimana program co-branding berambang rendah kami bekerja untuk operator sewa, klub, resor, dan merek olahraga air yang sedang berkembang. Direkayasa dan dioperasikan oleh Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'MOQ bukan angka yang seragam untuk semua proyek. Setiap MOQ dikonfirmasi oleh konfigurasi proyek: bentuk lambung dan tooling, kombinasi warna dan PVC, kompleksitas artwork, pengemasan, dan campuran aksesori. Produksi volume kustom penuh berjalan 90–100 unit per batch dari satu roll kain drop-stitch standar 150 m; co-branding batch kecil dimulai dari 5–10 unit; dan setiap proyek dibagi ke dalam tiga tahap berbeda — pengembangan sampel (1–2 unit), pesanan pilot (20–50 unit), dan produksi volume (90–100+ unit). Kami mengonfirmasi perhitungan yang tepat untuk campuran SKU Anda sebelum penawaran — tanpa janji "MOQ rendah" yang samar, tanpa kompromi tersembunyi.'
+  verified: 'September 2026'
+
+moq_principle:
+  tagline: Logika Rekayasa
+  title: 'Mengapa MOQ Volume Standar 90–100 Unit: Fisika Roll Material Mentah'
+  subtitle: 'Ukuran produksi bukan angka sembarangan yang ditetapkan tim penjualan — ukuran itu ditentukan oleh panjang roll kain drop-stitch mentah dan fisika pergantian lini.'
+  body: |
+    **Baseline kain mentah 150 meter.** Kain drop-stitch tenunan berkekuatan tarik tinggi diproduksi dan dilapisi pada master roll kontinu. Panjang roll industri standar untuk satu batch adalah 150 meter material kontinu.
+
+    **Perhitungan hasil (90 hingga 100 papan).** Untuk lambung SUP touring atau all-around standar (10 ft 6 in hingga 11 ft 6 in), satu master roll 150 m penuh menghasilkan sekitar 90 hingga 100 papan paddle jadi.
+
+    **Kebijakan tanpa sambungan kain.** Roll kain penuh memastikan kesinambungan struktural yang lengkap — tanpa penyambungan kain melintang berisiko tinggi, dan ketegangan serat yang seragam di seluruh permukaan atas dan bawah papan.
+
+    **Kalibrasi termal dan adhesif.** Lini pengelasan udara panas frekuensi tinggi otomatis dan laminasi adhesif laut memerlukan 2 jam pemanasan awal, pemetaan suhu, dan kalibrasi tekanan. Batch penuh 90–100 unit mengamortisasi biaya setup tetap ini, menghasilkan biaya per unit serendah mungkin.
+
+moq_tiers:
+  tagline: Dua Jalur Menuju Merek Anda
+  title: 'OEM Volume Kustom Penuh vs Co-Branding Batch Kecil'
+  subtitle: 'Satu pabrik, dua titik masuk: produksi massal kustom penuh untuk lini yang sudah mapan, dan program co-branding berambang rendah untuk klub, pusat sewa, dan merek yang sedang berkembang.'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 'OEM Volume Kustom Penuh — 90–100 Unit per Batch'
+      desc: 'Ditentukan oleh panjang roll standar 150 m dari kain drop-stitch mentah kelas tinggi untuk memastikan utilisasi material dan konsistensi struktural yang optimal. · 100% kustomisasi penuh: bentuk lambung eksklusif dan kombinasi warna Pantone kustom · Cakupan artwork digital atau silk-screen seluruh permukaan · Pengemasan ritel bermerek kustom, karton tercetak, dan aksesori bermerek · Efisiensi biaya dan skala ekonomi maksimum'
+      link: '/contact#custom-oem'
+      link_label: 'Inquiry untuk OEM Volume'
+    - icon: B
+      icon_bg: green
+      title: 'Co-Branding Batch Kecil — Di Bawah 20 Unit'
+      desc: 'Solusi berambang rendah yang dibangun di atas koleksi produk tahunan kami yang teruji lapangan untuk klub, pusat sewa, dan resor — tanpa inventori berat. · Cangkang dan geometri tetap: bentuk lambung teruji lapangan dengan kepatuhan CE / ISO 25649 · Identifikasi utama: branding resmi iSupfactory di bagian tengah · Branding kustom sekunder: logo Anda dicetak di hidung atau rail samping · Pengujian tekanan dan kedap udara 24 jam pada 100% produksi'
+      link: '/contact#cobranding'
+      link_label: 'Mulai Co-Branding Batch Kecil'
+
+moq_fees:
+  tagline: Biaya Screen-Printing Transparan
+  title: 'Struktur Biaya Co-Branding — Dirinci di Depan'
+  subtitle: 'Harga yang jelas dan dirinci untuk pencetakan screen batch kecil. Biaya cetakan ditagih sekali saat setup awal dan dihapuskan untuk pemesanan ulang dengan dimensi artwork yang sama.'
+  headers:
+    fee: Item Biaya
+    amount: Jumlah
+    detail: Detail
+  rows:
+    - fee: 'Biaya cetakan screen-printing (sekali bayar, logo hingga 30 cm)'
+      amount: '$10.00 USD'
+      detail: 'Ditagih sekali saat setup awal; dihapuskan untuk pemesanan ulang dengan dimensi artwork yang sama.'
+    - fee: 'Biaya cetakan screen-printing (sekali bayar, logo hingga 50 cm)'
+      amount: '$15.00 USD'
+      detail: 'Ditagih sekali saat setup awal; dihapuskan untuk pemesanan ulang dengan dimensi artwork yang sama.'
+    - fee: 'Biaya penanganan pabrik & pencetakan presisi'
+      amount: '$1.00 USD per papan'
+      detail: 'Mencakup penempatan koordinat manual, pra-perlakuan pelarut, transfer tinta, dan pengeringan dengan pemanasan.'
+
+moq_stages:
+  tagline: Sampel · Pilot · Volume
+  title: 'Tiga Tahap Kuantitas yang Berbeda'
+  subtitle: 'Kuantitas sampel, pilot, dan produksi volume berbeda. Setiap proyek dikategorikan ke dalam tiga tingkat yang berbeda sehingga Anda memvalidasi sebelum berkomitmen.'
+  steps:
+    - step: '01'
+      title: 'Pengembangan Sampel (1–2 unit)'
+      desc: 'Konfirmasi fisik atas kekakuan lambung, tekstur pad traksi EVA, akurasi grafis, dan kecocokan aksesori sebelum komitmen keuangan apa pun. Biaya sampel berlaku dan dikreditkan ke pesanan produksi Anda saat kontrak ditandatangani.'
+    - step: '02'
+      title: 'Pesanan Pilot (20–50 unit)'
+      desc: 'Pengujian komersial pra-musim dan validasi pasar regional menggunakan platform lambung yang sudah ada, material stok, dan pengemasan yang disederhanakan untuk meminimalkan hambatan setup.'
+    - step: '03'
+      title: 'Produksi Volume (90–100+ unit)'
+      desc: 'Dikonfirmasi setelah BOM dibekukan, artwork final, pengemasan kustom, dan rencana pengiriman terjadwal — roll kain 150 m penuh, kain Pantone kustom, pengemasan bespoke, diskon volume, dan traceability batch rantai penuh.'
+
+moq_factors:
+  tagline: Apa yang Menentukan MOQ Anda
+  title: 'Mengapa MOQ Kustom Penuh Selalu Spesifik Proyek'
+  subtitle: 'Untuk manufaktur 100% bespoke, MOQ dihitung dari arsitektur produk lengkap — keempat komponen ini dievaluasi bersama sebelum penawaran.'
+  headers:
+    component: Komponen Proyek
+    driver: Pendorong Manufaktur
+    impact: Dampak pada Kuantitas Minimum
+  rows:
+    - component: 'Bentuk Lambung & Tooling'
+      driver: 'Cetakan rocker pabrik yang sudah ada vs dies pemotongan CAD bespoke dan tooling hot-press EVA'
+      impact: 'Platform yang sudah ada: pesanan pilot mulai 20 pcs. Lambung bespoke: diperlukan amortisasi tooling khusus.'
+    - component: 'Kombinasi Warna & PVC'
+      driver: 'Warna stok standar tunggal vs lembaran PVC celup Pantone eksklusif'
+      impact: 'PVC Pantone kustom memerlukan proses pewarnaan kimia khusus dengan MOQ material mentah tersendiri.'
+    - component: 'Pengemasan Bermerek'
+      driver: 'Karton generik dengan stiker barcode vs kotak hadiah ritel 5 lapis warna penuh dan manual bermerek'
+      impact: 'Kotak warna kustom memiliki minimum mesin cetak offset tersendiri (umumnya 500+ kotak).'
+    - component: 'Paket Aksesori'
+      driver: 'Dayung aluminium atau nilon standar vs dayung karbon yang dipadukan kustom dan pompa bermerek'
+      impact: 'Aksesori bermerek penuh mengikuti batch produksi pemasok sub-tier.'
+
+moq_downloads:
+  tagline: Dokumen Resmi
+  title: 'File Kebijakan Dwibahasa — Unduh & Bagikan'
+  subtitle: 'Dokumen resmi dari Qingdao Vatrad Group Co., Ltd., siap dilampirkan ke inquiry pembeli. Kedua file dwibahasa (Inggris / Mandarin).'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Panduan Branding Fleksibel & MOQ (PDF)'
+      desc: 'Panduan B2B resmi (Bagian I, DOC-MOQ-EXP-2026-EN, dirilis 14 Agustus 2026): logika rekayasa di balik hasil roll drop-stitch 150 m (90–100 papan), program co-branding mulai 5–10 unit, biaya screen-printing transparan, dan tiga tahap produksi.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Unduh Panduan (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Kebijakan Branding Fleksibel & Co-Branding (PDF)'
+      desc: 'Dosir kebijakan resmi (Bagian 1, POL-MOQ-2026-V1): aturan co-branding batch kecil, kerangka MOQ spesifik proyek, empat faktor yang menentukan minimum, dan tanda tangan bersama VP Penjualan, Chief Engineer, dan Direktur QA.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-policy.pdf'
+      link_label: 'Unduh Kebijakan (PDF)'
+
+moq_faqs:
+  tagline: FAQ
+  title: 'Pertanyaan yang Sering Diajukan Tentang MOQ'
+  items:
+    - q: 'Apakah MOQ dihitung per pesanan, per model, atau per kombinasi warna?'
+      a: 'MOQ dapat berlaku per model, kombinasi warna, versi artwork, konfigurasi pengemasan, atau total pesanan. Karena ketebalan drop-stitch yang berbeda (12 cm vs 15 cm) dan warna PVC berasal dari roll material mentah yang berbeda, memesan 50 papan yang terbagi ke 5 warna menciptakan 5 kebutuhan roll kain terpisah. Kami mengonfirmasi perhitungan yang tepat terhadap matriks SKU Anda sebelum penawaran sehingga Anda dapat merencanakan campuran Anda dengan jelas.'
+    - q: 'Bisakah saya memesan sampel sebelum produksi massal?'
+      a: 'Ya. Pengembangan sampel (1–2 unit) memverifikasi kekakuan lambung, tekstur pad traksi EVA, akurasi grafis, dan kecocokan aksesori sebelum rilis produksi massal. Biaya sampel berlaku dan dikreditkan ke pesanan produksi Anda saat kontrak ditandatangani.'
+    - q: 'Mengapa pengemasan ritel kustom memiliki MOQ tersendiri?'
+      a: 'Mesin cetak karton fleksografis atau offset kustom memerlukan setup produksi minimum 500+ unit. Kami menawarkan Solusi Penyimpanan Pengemasan Hybrid: kami memproduksi 500 karton tercetak kustom, menyimpan kelebihannya di gudang bersih kami, dan melepaskannya secara bertahap pada pengiriman papan Anda yang terjadwal — sehingga pesanan papan yang lebih kecil tetap dapat dikirim dalam pengemasan ritel bermerek penuh.'
+    - q: 'Mengapa MOQ volume standar 90–100 unit?'
+      a: 'MOQ volume standar mengikuti material mentahnya: satu master roll 150 m kain drop-stitch kelas tinggi menghasilkan sekitar 90–100 papan jadi untuk lambung touring atau all-around standar. Menjalankan roll penuh menghilangkan penyambungan kain, menjaga ketegangan serat tetap seragam, dan mengamortisasi kalibrasi lini pengelasan dan laminasi 2 jam — menghasilkan biaya per unit serendah mungkin.'
+    - q: 'Apakah kuantitas yang lebih tinggi mengurangi biaya per unit?'
+      a: 'Pada sebagian besar proyek, ya. Kuantitas yang lebih tinggi meningkatkan hasil material, mendistribusikan overhead setup lini produksi tetap ke lebih banyak papan, dan mengurangi biaya pengemasan per unit.'
+    - q: 'Apakah biaya cetakan co-branding berlaku lagi saat pemesanan ulang?'
+      a: 'Tidak. Biaya cetakan screen-printing ditagih sekali saat setup awal dan dihapuskan untuk pemesanan ulang dengan dimensi artwork yang sama. Anda hanya membayar biaya penanganan pabrik dan pencetakan $1.00 USD per papan.'
+    - q: 'Apakah meminta panduan MOQ mengikat saya pada pesanan?'
+      a: 'Tidak. Meminta panduan MOQ proyek hanya memungkinkan tim rekayasa kami di Qingdao Vatrad Group Co., Ltd. meninjau brief teknis Anda dan menyarankan jalur produksi paling efisien biaya. Perjanjian Kerahasiaan (NDA) tersedia sebelum Anda membagikan spesifikasi teknis atau artwork milik sendiri.'
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh Tim Rekayasa Manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan & struktur, dan catatan traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'
+
+cta:
+  title: 'Butuh Panduan MOQ untuk Proyek SUP Anda?'
+  subtitle: 'Bagikan model papan target Anda, rentang pesanan pertama yang diperkirakan, dan kebutuhan branding Anda. Kami akan menyarankan apakah jalur sampel, pilot, atau volume yang paling sesuai sebagai langkah berikutnya. Mengirim inquiry tidak mengikat Anda pada kuantitas pesanan final — diskusi NDA tersedia.'
+  actions:
+    - variant: primary
+      text: Minta Panduan MOQ Proyek
+      href: /contact#moq-guide
+    - text: Rincian MOQ & lead time SUP kustom
+      href: /sup-oem-moq-lead-time
+    - text: Luncurkan merek baru dengan pesanan uji
+      href: /new-brand-trial-order
+    - text: Verifikasi pabrik & sistem kualitas
+      href: /oem-trust-assurance
+    - text: Sistem inspeksi 7 tahap
+      href: /quality
+    - text: Ikhtisar manufaktur OEM & ODM
+      href: /oem-manufacturing
+    - text: Perbandingan Konstruksi SUP
+      href: /sup-construction-comparison

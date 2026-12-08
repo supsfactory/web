@@ -1,0 +1,83 @@
+meta:
+  title: 'Mitra — Distribusi & Grosir | {SITE}'
+  description: 'Kemitraan manufaktur dengan iSupfactory: distribusi, pasokan grosir, program OEM/private-label, dan dukungan spesifikasi untuk bisnis papan paddle di seluruh dunia.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Mitra & Distribusi
+  title: 'Kemitraan Manufaktur & Distribusi'
+  subtitle: "Kami memproduksi untuk distributor maritim, dealer, merek ritel, dan organisasi di 50+ negara. Anda menetapkan produknya — kami merekayasanya, membuat sampelnya, dan memproduksinya di bawah merek Anda."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Jaringan mitra dan distributor global Vatrad
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Ketentuan kemitraan dimulai dengan sampel (1–2 unit) dan batch pilot (20–50 unit, sampel dalam 7–12 hari), lalu meningkat ke produksi OEM volume standar 90–100+ unit per batch dari roll drop-stitch 150 m penuh, atau berinvestasi pada cetakan kustom untuk produk private label. MOQ dikonfirmasi oleh konfigurasi proyek. Program distribusi mencakup wilayah eksklusif, harga grosir langsung dari pabrik, dan ketentuan pembayaran 45–60 hari, dikirim FOB Qingdao atau CIF.'
+  verified: 'September 2026'
+content_programs:
+  tagline: Program Mitra
+  title: 'Model Kemitraan yang Dibangun di Atas Manufaktur'
+  subtitle: 'Apa pun peran Anda — distributor, dealer, atau mitra merek — program dibangun di sekitar kebutuhan produk dan rencana produksi Anda.'
+  columns: 3
+  items:
+    - title: 'Program Distributor'
+      description: 'Perjanjian distribusi dengan akses langsung ke pabrik, dukungan spesifikasi, dan kualitas pemesanan ulang yang konsisten antar wilayah. Komitmen minimum berdasarkan ukuran wilayah.'
+      icon: tabler:world
+    - title: 'Program Dealer'
+      description: 'Spesifikasi produk, persetujuan sampel, dukungan garansi, dan pemesanan ulang yang andal untuk lokasi ritel dan toko online.'
+      icon: tabler:building-store
+    - title: 'Kemitraan OEM/ODM'
+      description: 'Manufaktur OEM dan ODM layanan penuh dengan branding, pengemasan, dan spesifikasi produk kustom. Dari konsep ke kontainer.'
+      icon: tabler:certificate
+    - title: 'Kemitraan Merek'
+      description: 'Private label dan pengembangan model untuk merek mapan di ruang maritim dan rekreasi outdoor.'
+      icon: tabler:stars
+    - title: 'Pemerintah & Institusi'
+      description: 'Program pemasok pilihan untuk instansi pemerintah, penjaga pantai, militer, dan organisasi kemanusiaan. Dokumentasi siap tender.'
+      icon: tabler:building-community
+    - title: 'Mitra Resor & Sewa'
+      description: 'Harga armada, kualitas konsisten, dan branding kustom untuk resor, pusat selam, dan operasi sewa di seluruh dunia.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Mengapa Bermitra dengan Kami
+  title: 'Mengapa Mitra Memilih Vatrad'
+  subtitle: 'Mitra kami bekerja dengan kapabilitas manufaktur nyata, kualitas konsisten, dan dukungan rekayasa yang responsif.'
+  list:
+    - 'Akses Langsung ke Pabrik: Bekerja langsung dengan tim manufaktur kami — tanpa perantara. Respons lebih cepat, visibilitas penuh ke produksi, dan jawaban rekayasa dari orang-orang yang membangun papannya.'
+    - 'Siap Kustomisasi: Beri merek pada produk Anda dengan warna, logo, pengemasan, dan spesifikasi kustom. MOQ dikonfirmasi oleh konfigurasi proyek — tahap sampel, pilot, dan volume.'
+    - 'Kualitas Terjamin: Produksi tersertifikasi ISO 9001 dengan kepatuhan CE, BSCI, dan REACH. Setiap produk diuji tekanan sebelum dikirim.'
+    - 'Logistik Global: Pengiriman dari Qingdao, Tiongkok dengan opsi FOB, CIF, dan DDP. Gudang AS di Montclair, CA untuk distribusi Amerika Utara.'
+    - 'Dokumentasi Teknis: Katalog produk, fotografi, dan dokumentasi teknis untuk mendukung keputusan spesifikasi dan pemesanan ulang.'
+    - 'Dukungan Spesifikasi & QC: Sampling sebelum produksi massal, dukungan teknis untuk pelanggan Anda, dan koordinasi layanan garansi.'
+content_process:
+  tagline: Cara Menjadi Mitra
+  title: 'Proses Kemitraan'
+  subtitle: 'Proses yang lugas — dari aplikasi hingga produksi pertama Anda.'
+  items:
+    - title: 'Langkah 1: Kirim Aplikasi'
+      description: 'Lengkapi formulir aplikasi mitra kami dengan profil perusahaan, pasar target, dan minat produk Anda.'
+    - title: 'Langkah 2: Tinjauan Kualifikasi'
+      description: 'Tim kami meninjau aplikasi Anda dan menghubungi Anda dalam 3 hari kerja untuk membahas kebutuhan.'
+    - title: 'Langkah 3: Perjanjian & Penyiapan'
+      description: 'Tandatangani perjanjian kemitraan, siapkan akun Anda, dan terima sampel produk, spesifikasi, serta ketentuan yang disepakati.'
+    - title: 'Langkah 4: Sampling & Produksi'
+      description: 'Setujui sampel fisik, konfirmasikan spesifikasi dan MOQ, dan produksi berjalan di bawah merek Anda.'
+cta:
+  title: 'Diskusikan Kemitraan'
+  subtitle: 'Kirim kebutuhan Anda dan tim kami akan merespons dalam 3 hari kerja.'
+  actions:
+    - variant: primary
+      text: Kirim kebutuhan Anda
+      href: /contact
+    - text: Lihat produk kami
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Terus baca:</strong> program mitra berbagi satu <a href="/oem-manufacturing">mesin manufaktur OEM/ODM</a> — ketentuan, MOQ uji, dan kustomisasi ditetapkan di sana — dan semua produksi berjalan melalui <a href="/factory">pabrik 12.500 m&sup2;</a>.</p>
+  </div>

@@ -1,0 +1,349 @@
+meta:
+  title: 'Kontrol & Validasi Perubahan Parameter Pengerjaan Ulang | iSupfactory'
+  description: 'Kontrol perubahan parameter pengerjaan ulang di bawah ISO 9001: ECR, klasifikasi risiko, matriks persetujuan, validasi dan inspeksi ulang untuk produksi SUP.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Kontrol Perubahan Parameter Pengerjaan Ulang
+  title: Standar Kontrol & Validasi Perubahan Parameter Proses Pengerjaan Ulang
+  subtitle: 'Di QINGDAO VATRAD GROUP.,LTD., tidak ada operator, pemimpin shift, atau satu departemen pun yang boleh mengubah parameter pengerjaan ulang yang disetujui secara spontan. Setiap usulan perubahan terhadap material pengerjaan ulang yang disetujui, kondisi proses, tooling, metode uji, kriteria inspeksi, atau personel yang berwenang dikelola melalui change control terdokumentasi — Engineering Change Request, penilaian dampak & risiko, persetujuan lintas fungsi, rencana validasi, implementasi terkontrol, inspeksi ulang dan tinjauan efektivitas, lalu penutupan dan penyimpanan catatan. Halaman ini menyajikan standar terkontrol kami QMS-SOP-QC-CC-001 (Rev 2.0, berbasis ISO 9001:2015) dan bukti rekayasa di baliknya.'
+  actions:
+    - text: Unduh SOP Change Control (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Unduh Execution Annex A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Minta Tinjauan Kualitas
+      href: /contact
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Perubahan parameter pengerjaan ulang tidak pernah diputuskan secara verbal atau retroaktif di QINGDAO VATRAD GROUP.,LTD. Setiap usulan perubahan terhadap material pengerjaan ulang yang disetujui, kondisi proses, peralatan, metode uji, kriteria inspeksi, atau personel yang berwenang harus melewati change control formal sebelum implementasi: Engineering Change Request (ECR) terdokumentasi, penilaian dampak dan risiko, tinjauan lintas fungsi oleh Engineering, Quality, Production, Procurement, dan Project, persetujuan pada tingkat yang ditetapkan oleh matriks otorisasi kami, rencana validasi yang disetujui untuk perubahan berisiko tinggi, implementasi pilot terkontrol, inspeksi ulang dan tinjauan efektivitas, serta penutupan hanya setelah revisi dokumen dan pelatihan. Setiap perubahan yang memengaruhi spesifikasi yang disetujui pelanggan, sampel, BOM, artwork, atau kriteria penerimaan juga memerlukan persetujuan tertulis dari pelanggan.'
+  verified: 'September 2026'
+
+stats:
+  tagline: Sekilas
+  title: Change Control dalam Angka
+  stats:
+    - value: '9'
+      label: Langkah dalam loop tertutup change control
+    - value: '6'
+      label: Kategori perubahan yang memerlukan change control formal
+    - value: '4'
+      label: Proses pengerjaan ulang inti dengan parameter terkuantifikasi
+    - value: '≥ 5'
+      label: Papan sampel + 2 QC independen untuk validasi berisiko tinggi
+
+
+cc_intro:
+  tagline: Cakupan & Kebijakan
+  title: Prinsip Tata Kelola Inti
+  body: |
+    **Dokumen:** QMS-SOP-QC-CC-001 — *Standar Kontrol Perubahan Parameter Proses Pengerjaan Ulang* (Rev 2.0, Rilis Resmi). **Produsen:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Referensi standar:** ISO 9001:2015 Sistem Manajemen Kualitas.
+
+    - **Tidak ada perubahan tak terkontrol.** Perubahan parameter pengerjaan ulang harus dialirkan melalui change control formal. Operator di lokasi, pemimpin shift, atau satu departemen tidak pernah diizinkan mengubah parameter pengerjaan ulang yang disetujui melalui kesepakatan verbal atau tulisan tangan pada catatan pengerjaan ulang.
+    - **Cakupan elemen penuh.** Cakupan terkontrol mencakup kedap udara, valve seat, pita rail, penempelan sambungan, curing udara panas, dan uji tahan tekanan — setiap parameter yang dapat memengaruhi penyegelan, daya tahan struktural, penampilan, penerimaan pelanggan, atau traceability.
+    - **Batas bawah persetujuan pelanggan.** Setiap perubahan yang menjauhkan produk dari sampel yang disetujui pelanggan, spesifikasi teknis, BOM, artwork, kebutuhan pengemasan, atau kriteria penerimaan hanya diimplementasikan dengan persetujuan tertulis pelanggan. Tanpa itu, papan dikerjakan ulang sesuai kebutuhan awal, diganti, atau ditolak — tidak pernah "dilonggarkan" oleh pabrik sendiri.
+
+cc_scope:
+  tagline: Klasifikasi Risiko
+  title: Cakupan Perubahan & Klasifikasi Risiko
+  subtitle: Salah satu dari berikut memicu change control formal — tidak pernah ditangani hanya dengan menulis catatan pada catatan pengerjaan ulang. Tingkat risiko menentukan siapa yang menyetujui dan seberapa banyak validasi yang dibutuhkan.
+  headers:
+    category: Kategori Perubahan
+    examples: Contoh Tipikal
+    risk: Risiko
+    requirements: Kebutuhan Kontrol & Persetujuan
+  rows:
+    - category: 'Material Pengerjaan Ulang'
+      examples: 'Adhesive, pembersih, material patch, seal valve, primer, atau perubahan pemasok'
+      risk: 'Tinggi'
+      requirements: 'Tinjauan lintas departemen + validasi kompatibilitas material & tahan tekanan + persetujuan pelanggan bila berlaku'
+    - category: 'Kondisi Proses'
+      examples: 'Persiapan permukaan, suhu/kelembapan curing udara panas, tekanan clamp, durasi penahanan'
+      risk: 'Tinggi'
+      requirements: 'Persetujuan Engineering + Quality dengan validasi jendela suhu & kelembapan yang ditetapkan'
+    - category: 'Tooling & Alat Ukur'
+      examples: 'Pengukur tekanan, pendeteksi kebocoran, heat gun, alat valve, software uji'
+      risk: 'Sedang/Tinggi'
+      requirements: 'Pemeriksaan validitas kalibrasi + penilaian kesesuaian peralatan'
+    - category: 'Cakupan Cacat'
+      examples: 'Perluasan area pengerjaan ulang; kebocoran mikro permukaan yang meluas ke zona kritis rail, sambungan, atau valve seat'
+      risk: 'Tinggi'
+      requirements: 'Permukaan struktural penahan beban: penghentian dan penilaian ulang wajib'
+    - category: 'Metode Inspeksi'
+      examples: 'Metode deteksi kebocoran, tekanan uji (18.0 PSI), durasi penahanan (24h)'
+      risk: 'Tinggi'
+      requirements: 'Persetujuan Quality + konfirmasi perjanjian teknis pelanggan'
+    - category: 'Dokumentasi & Otorisasi'
+      examples: 'Instruksi pengerjaan ulang, lembar inspeksi, logika disposisi NCR, kualifikasi operator'
+      risk: 'Sedang'
+      requirements: 'Revisi dokumen terkontrol (Rev A → Rev B) + catatan pelatihan'
+
+cc_containment:
+  tagline: Aturan Penghentian Keras
+  title: Penahanan Segera Saat Kondisi Memburuk
+  body: |
+    > "Metode pengerjaan ulang yang ada harus ditempatkan di bawah tinjauan dan tidak boleh diterapkan pada produk terdampak tambahan sampai perubahan dinilai dan diotorisasi, kecuali deviasi sementara terdokumentasi disetujui oleh Quality dan Engineering."
+
+    Metode pengerjaan ulang saat ini harus ditangguhkan segera ketika inspeksi ulang pengerjaan ulang terus gagal, ketika cacat melibatkan zona struktural penahan beban (dasar valve, rail, sambungan, area tekanan hidung/ekor), ketika material pengganti belum tervalidasi, atau ketika parameter saat ini bertentangan dengan spesifikasi yang disetujui pelanggan.
+
+    Deviasi sementara tidak pernah menjadi praktik permanen: masing-masing membawa jendela validitas yang ditetapkan, cakupan batch yang berlaku, batas kuantitas, kebutuhan validasi, dan mekanisme kedaluwarsa otomatis. Pengecualian verbal bukanlah pengecualian — jika tidak didokumentasikan dengan masa berlakunya, ia tidak ada.
+
+cc_flow:
+  tagline: Loop Tertutup Standar 9 Langkah
+  title: Dari Permintaan Perubahan hingga Penutupan & Penyimpanan
+  subtitle: 'Satu loop terdokumentasi untuk setiap perubahan parameter: usulkan, saring, nilai, setujui, validasi, pilot, verifikasi, revisi, tutup.'
+  steps:
+    - step: '01'
+      title: Permintaan Perubahan (ECR)
+      desc: Setiap departemen dapat mengajukan permintaan, tetapi manajemen Engineering, Quality, atau Production yang mensponsornya. ECR menjawab mengapa perubahan diusulkan, apa yang berubah, apa yang terdampak, dan bagaimana akan diverifikasi — dengan nomor change control, NCR/CAPA terkait, parameter saat ini vs usulan, batch terdampak, dan klasifikasi sementara/permanen.
+    - step: '02'
+      title: Penyaringan Awal & Penahanan
+      desc: 'Permintaan disaring lebih dulu untuk penahanan segera: apakah metode saat ini harus berhenti sekarang? Jika deviasi sementara diizinkan, ia dibatasi oleh jendela validitas, cakupan batch, batas kuantitas, dan kedaluwarsa otomatis.'
+    - step: '03'
+      title: Penilaian Dampak & Risiko
+      desc: Engineering, Quality, Production, Procurement/Rantai Pasokan, dan Project menilai kinerja produk, kriteria penerimaan, kompatibilitas material, penampilan, kapabilitas proses, peralatan dan alat ukur, kualifikasi personel, kebutuhan pelanggan, kepatuhan, dan cakupan traceability.
+    - step: '04'
+      title: Tinjauan & Persetujuan Bersama
+      desc: Persetujuan mengikuti matriks otorisasi yang tetap — bukan "siapa yang paling lantang". Perubahan berisiko tinggi memerlukan persetujuan lintas departemen dan, bila disyaratkan, persetujuan tertulis pelanggan sebelum uji coba apa pun.
+    - step: '05'
+      title: Rencana Validasi
+      desc: 'Untuk perubahan berisiko tinggi, rencana validasi yang disetujui disyaratkan sebelum penerapan rutin: papan sampel representatif, metode saat ini vs usulan, metode uji, kriteria penerimaan, tahap inspeksi, penanggung jawab, dan jadwal.'
+    - step: '06'
+      title: Pilot Terkontrol & Implementasi
+      desc: Dokumen baru dirilis dan versi usang ditarik serta ditandai OBSOLETE; material dan alat ukur baru diverifikasi dan dikalibrasi; operator dilatih dan memenuhi kualifikasi; batch pertama berjalan di bawah inspeksi yang diperketat dengan identifikasi status yang jelas.
+    - step: '07'
+      title: Inspeksi Ulang & Tinjauan Efektivitas
+      desc: Tingkat keberhasilan pengerjaan ulang percobaan pertama, tingkat kelulusan inspeksi ulang, tingkat kekambuhan, dan penerimaan penampilan diukur dan ditinjau sebelum perubahan dapat dianggap efektif — satu papan yang diperbaiki tidak pernah diperlakukan sebagai validasi proses.
+    - step: '08'
+      title: Revisi Dokumen & Pelatihan
+      desc: Instruksi kerja, lembar inspeksi, opsi disposisi NCR, kartu parameter, dan materi pelatihan diperbarui ke revisi baru dengan pelatihan praktik tercatat dan kualifikasi operator.
+    - step: '09'
+      title: Penutupan & Penyimpanan Catatan
+      desc: Perubahan ditutup hanya setelah bukti validasi, pembaruan dokumen, catatan pelatihan, dan efektivitas implementasi ditinjau dan disetujui. Jika hasil yang diharapkan tidak tercapai, perubahan direvisi, diperpanjang, ditangguhkan, atau ditarik.
+
+cc_approval:
+  tagline: Matriks Persetujuan
+  title: Matriks Otorisasi Lintas Departemen
+  subtitle: 'Tabel otorisasi yang tetap mencegah pengambilan keputusan ad-hoc: setiap jenis perubahan memiliki pemberi persetujuan yang disyaratkan, dari klarifikasi tingkat dokumen hingga persetujuan pelanggan.'
+  headers:
+    change: Konten Perubahan
+    engineering: Engineering
+    quality: Quality
+    production: Production
+    procurement: Procurement
+    project: Project / Sales
+    customer: Pelanggan
+  rows:
+    - change: 'Klarifikasi redaksi dokumen (tanpa dampak parameter)'
+      engineering: Tinjau
+      quality: 'Setujui'
+      production: Beri tahu
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Penyesuaian urutan operasi pengerjaan ulang'
+      engineering: 'Setujui'
+      quality: 'Setujui'
+      production: Paraf
+      procurement: '—'
+      project: Beri tahu
+      customer: Sesuai kebutuhan
+    - change: 'Kualifikasi operator pengerjaan ulang baru'
+      engineering: Tinjau
+      quality: 'Setujui'
+      production: 'Setujui'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Perubahan tooling / peralatan uji'
+      engineering: 'Setujui'
+      quality: 'Setujui'
+      production: Paraf
+      procurement: Sesuai kebutuhan
+      project: '—'
+      customer: Sesuai kebutuhan
+    - change: 'Material / pemasok pengerjaan ulang pengganti'
+      engineering: 'Setujui'
+      quality: 'Setujui'
+      production: Paraf
+      procurement: Paraf
+      project: Beri tahu
+      customer: Mungkin disyaratkan
+    - change: 'Perubahan parameter tekanan / penahanan / curing'
+      engineering: 'Setujui'
+      quality: 'Setujui'
+      production: Paraf
+      procurement: '—'
+      project: Beri tahu
+      customer: Ketika proyek mensyaratkan
+    - change: 'Perubahan metode pengerjaan ulang rail / sambungan / valve seat'
+      engineering: 'Setujui'
+      quality: 'Setujui'
+      production: Paraf
+      procurement: Sesuai kebutuhan
+      project: Beri tahu
+      customer: Biasanya direkomendasikan
+    - change: 'Perubahan spesifikasi pelanggan, sampel persetujuan, atau kriteria penerimaan'
+      engineering: 'Setujui'
+      quality: 'Setujui'
+      production: Paraf
+      procurement: '—'
+      project: Paraf
+      customer: 'Persetujuan tertulis wajib'
+
+cc_validation:
+  tagline: Validasi Rekayasa
+  title: Protokol Validasi & Penerimaan — Bukti di Atas Pernyataan
+  body: |
+    Redaksi penerimaan yang samar seperti *"papan yang diperbaiki harus bagus"* tidak diterima. Redaksi terkontrolnya adalah:
+
+    > "Sampel yang dikerjakan ulang harus memenuhi kriteria penerimaan kedap udara, pengerjaan visual, fungsi valve, dan spesifik proyek yang sama seperti papan yang sesuai, kecuali deviasi yang disetujui pelanggan secara spesifik mendefinisikan kriteria alternatif."
+
+    Bukti validasi bersifat kuantitatif, dan baseline rekayasa untuk pengerjaan ulang kedap udara mencakup:
+
+    - **Eliminasi kebocoran & tahan tekanan.** Kebocoran awal dihilangkan tanpa gelembung berkelanjutan dalam deteksi kebocoran air sabun; papan menahan tekanan uji standar 18.0 PSI selama 24 jam, dengan penurunan tekanan bersih ΔP ≤ 0.2 PSI setelah kompensasi suhu/kelembapan — baseline validasi pengerjaan ulang yang lebih ketat, berbeda dari ambang penolakan otomatis 0.50 PSI yang diterapkan pada penerimaan akhir lini produksi.
+    - **Fungsi valve.** Torsi inti valve memenuhi spesifikasi 15–20 N·m, tanpa kebocoran mikro pada seal di bawah inflasi tekanan tinggi dan penekanan dinamis.
+    - **Penempelan sambungan & daya tahan.** Tepi bond tidak menunjukkan pengangkatan, pemutihan, atau delaminasi; setelah siklus penuaan panas-kelembapan, lapisan adhesive tidak menunjukkan pelunakan atau retak rapuh.
+    - **Penampilan & pengerjaan.** Tanpa jejak adhesive meluber, tanpa kerusakan EVA, tanpa distorsi papan, dan tanpa pergeseran logo atau goresan permukaan cetak.
+
+cc_engineering:
+  tagline: Matriks Eksekusi Rekayasa
+  title: Parameter Terkuantifikasi untuk Empat Proses Pengerjaan Ulang Inti
+  subtitle: 'Setiap proses pengerjaan ulang terkontrol membawa parameter, metodologi, dan kriteria penerimaan yang ditetapkan — angka yang sama yang diikuti operator kami dan dapat diverifikasi pelanggan kami selama audit.'
+  headers:
+    process: Proses Pengerjaan Ulang
+    parameters: Parameter Terkontrol
+    methodology: Metodologi Uji
+    acceptance: Kriteria Penerimaan
+  rows:
+    - process: 'Perbaikan Patch Lubang Jarum / Kebocoran Mikro'
+      parameters: 'Pembersihan & pengeringan pelarut 3–5 menit; aktivasi udara panas 60°C ± 5°C; roller tekan ≥ 0.4 MPa'
+      methodology: 'Inflasi hingga 18 PSI; perendaman air penuh atau aplikasi sabun; amati selama 10 menit'
+      acceptance: 'Nol emisi gelembung; peel tepi 180° tanpa pengangkatan dan tanpa jejak adhesive meluber'
+    - process: 'Penempelan Ulang Pita Rail / Sambungan'
+      parameters: 'Rasio adhesive dua komponen dikontrol ketat; lingkungan 22–28°C, ≤ 65% RH; clamp fixture ≥ 4 jam'
+      methodology: 'Uji tekanan berlebih 22 PSI selama 2 jam; lalu pemanggangan heat-box 50°C 6 jam dan istirahat suhu ruang 2 jam'
+      acceptance: 'Nol separasi, nol retak; penurunan tekanan bersih ΔP ≤ 0.1 PSI; lapisan adhesive tanpa pemutihan atau kerapuhan'
+    - process: 'Pelonggaran Dasar Valve / Kebocoran Mikro'
+      parameters: 'Torsi kunci khusus 18–20 N·m; gasket seal rata tanpa distorsi; kebersihan ulir dikonfirmasi'
+      methodology: 'Inflasi hingga 15 PSI; 20 siklus inflasi/deflasi; observasi perendaman bawah air'
+      acceptance: 'Nol gelembung pada inti valve dan perifer dasar; torsi setelah siklus ≥ 16 N·m'
+    - process: 'Uji Tahan Tekanan Akhir 24h'
+      parameters: 'Inflasi referensi 18.0 PSI; pengukur digital Class 1.0 / ±0.5%; suhu & kelembapan lingkungan dicatat dan dikompensasi'
+      methodology: 'Perekam tekanan digital; kurva tekanan 24 jam kontinu'
+      acceptance: 'Penurunan tekanan bersih ΔP ≤ 0.20 PSI / 24 jam setelah kompensasi; tanpa penggelembungan atau deformasi papan'
+
+cc_photos:
+  tagline: Di Lantai Pabrik
+  title: Bangun Ulang, Uji Ulang, Rilis — Terdokumentasi di Setiap Langkah
+  subtitle: Foto dari workshop Qingdao kami menunjukkan setiap proses pengerjaan ulang terkontrol dengan alat ukur terkalibrasinya, parameter yang ditetapkan, dan catatan di lokasi — bukti yang sama yang dapat diminta inspektur kapan saja.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Teknisi memperbaiki kebocoran mikro lubang jarum pada SUP tiup dengan heat gun dan roller tekan
+      title: Perbaikan Lubang Jarum
+      desc: 'Seorang teknisi menangani kebocoran mikro yang ditandai dengan heat gun yang diatur ke spesifikasi 60°C dan roller tekan; air sabun mengonfirmasi lokasi kebocoran, dan tiket ECR bertanda tangan QC di meja kerja menunjukkan gerbang change control (Poka-Yoke #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Teknisi mengaplikasikan adhesive PU dua komponen ke sambungan rail dengan kuas presisi di bawah iklim terkontrol
+      title: Penempelan Sambungan Rail
+      desc: 'Adhesive PU dua komponen diaplikasikan ke sambungan rail dengan kuas presisi sementara papan ditahan dalam clamp fixture; termometer/higrometer di lokasi menunjukkan jendela terkontrol 24°C / 55% RH.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Kunci torsi digital yang diatur ke 19 N·m mengencangkan inti valve terhadap material drop-stitch
+      title: Integritas Dasar Valve
+      desc: 'Kunci torsi digital yang diatur ke spesifikasi 19 N·m melakukan pengencangan akhir inti valve, menyegel dasarnya terhadap material drop-stitch — alat ukur tersebut membawa label hijau CALIBRATED.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Papan SUP tiup jadi terhubung ke perekam tekanan digital di area uji tahan tekanan akhir
+      title: Pengujian Tahan Tekanan Akhir
+      desc: 'Papan jadi dihubungkan ke perekam tekanan digital berpresisi tinggi; pengukur utama membaca referensi 18.00 PSI, dan semua data uji diunggah otomatis dan ditautkan ke sistem traceability kontrak.'
+
+cc_pokayoke:
+  tagline: Pengaman Anti-Kesalahan
+  title: 'Poka-Yoke: Blok Keras yang Menghentikan Perubahan Tak Terkontrol'
+  subtitle: Standar ini ditegakkan tidak hanya oleh prosedur tetapi juga oleh blok fisik dan level sistem yang membuat perubahan tak terkontrol mustahil dieksekusi.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Gerbang ECR untuk Pembukaan Tooling
+      desc: 'Stasiun pengerjaan ulang membaca barcode ECR bertanda tangan QA sebelum valve inflasi pneumatik dan mixer lem terbuka. Tanpa catatan change control yang disetujui, tidak ada pasokan — persetujuan retroaktif ("ubah dulu, tanda tangan belakangan") diblokir secara fisik.'
+    - icon: 2
+      icon_bg: green
+      title: Kedaluwarsa Otomatis Deviasi Sementara
+      desc: 'Deviasi sementara dibatasi keras dalam sistem (misalnya maksimum 50 papan atau 7 hari kalender). Mencapai batas mengunci batch dan memblokir pencetakan tag lolos pengiriman sampai perubahan dinilai secara formal.'
+    - icon: 3
+      icon_bg: purple
+      title: Bukti Validasi Minimum
+      desc: 'Perubahan berisiko tinggi memerlukan setidaknya 5 papan sampel representatif yang mencakup batas toleransi atas dan bawah, diinspeksi penuh oleh 2 inspektur QC independen, sebelum laporan validasi dapat diterbitkan — satu papan yang diperbaiki tidak pernah diperlakukan sebagai validasi proses.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontrol Dokumen 1-Masuk-1-Keluar
+      desc: 'Kartu stasiun kerja usang dikumpulkan secara fisik dan dibatalkan (dilubangi) sebelum kartu baru yang dicap stempel merah terkontrol diterbitkan — versi lama dan baru tidak pernah berbagi satu stasiun kerja.'
+
+cc_downloads:
+  tagline: Dokumen QMS yang Dapat Diunduh
+  title: Dokumen Dwibahasa Terkontrol (PDF)
+  subtitle: Dokumen dwibahasa EN/ZH resmi dari QINGDAO VATRAD GROUP.,LTD. — siap untuk audit pelanggan, whitepaper teknis B2B, dan distribusi terkontrol di lantai pabrik.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: SOP Change Control Pengerjaan Ulang (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: tabel klasifikasi perubahan, matriks otorisasi lintas departemen, parameter validasi rekayasa, garis merah penahanan, dan blok tanda tangan kualitas.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: A
+      icon_bg: green
+      title: Execution Annex A (PDF)
+      desc: 'Skema data ECR, matriks eksekusi rekayasa terkuantifikasi untuk empat proses pengerjaan ulang inti, logika blok Poka-Yoke, dan blok persetujuan rilis tiga pihak.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: R
+      icon_bg: purple
+      title: Tata Kelola Pengerjaan Ulang Terkontrol (Halaman)
+      desc: 'Halaman pendamping untuk sistem pengerjaan ulang kedap udara: klasifikasi cacat A–G, kartu metode yang disetujui MC-RW-01 hingga MC-RW-06, dan alur kerja pengerjaan ulang terkontrol 7 langkah.'
+      link: '/factory/quality-inspection'
+      link_label: Lihat halaman
+    - icon: N
+      icon_bg: orange
+      title: Kontrol Produk Tidak Sesuai (Halaman)
+      desc: 'Klausul 8.7 ISO 9001:2015 kontrol output tidak sesuai: registrasi NCR, karantina, otoritas disposisi berdasarkan tingkat keparahan, pengerjaan ulang terkontrol di bawah instruksi SRI, inspeksi ulang independen, dan protokol pemusnahan yang disaksikan.'
+      link: '/factory/non-conforming-control'
+      link_label: Lihat halaman
+
+faqs:
+  tagline: FAQ
+  title: Pertanyaan yang Sering Diajukan tentang Kontrol Perubahan Pengerjaan Ulang
+  items:
+    - q: 'Bisakah pabrik mengubah parameter pengerjaan ulang tanpa memberi tahu kami?'
+      a: 'Tidak. Setiap usulan perubahan terhadap material pengerjaan ulang yang disetujui, kondisi proses, tooling, metode uji, kriteria inspeksi, atau personel yang berwenang harus melewati change control terdokumentasi terlebih dahulu. Perubahan yang memengaruhi spesifikasi yang disetujui pelanggan, sampel, BOM, artwork, atau kriteria penerimaan memerlukan persetujuan tertulis pelanggan.'
+    - q: 'Apa yang dihitung sebagai perubahan berisiko tinggi?'
+      a: 'Perubahan pada material atau pemasok pengerjaan ulang, kondisi tekanan/penahanan atau curing, metode pengerjaan ulang valve/rail/sambungan, kriteria inspeksi atau penerimaan, dan perluasan cakupan cacat ke zona struktural diklasifikasikan berisiko tinggi. Perubahan tersebut memerlukan tinjauan lintas departemen, rencana validasi yang disetujui, dan implementasi pilot terkontrol sebelum digunakan secara rutin.'
+    - q: 'Bisakah deviasi sementara digunakan tanpa batas waktu?'
+      a: 'Tidak. Setiap deviasi sementara membawa jendela validitas, cakupan batch, batas kuantitas, dan kebutuhan validasi yang ditetapkan, dengan kedaluwarsa otomatis. Mencapai batas mengunci batch dan memblokir pencetakan tag lolos sampai perubahan dinilai secara formal.'
+    - q: 'Bagaimana metode yang diubah dibuktikan berhasil sebelum digunakan penuh?'
+      a: 'Perubahan berisiko tinggi memerlukan rencana validasi: setidaknya 5 papan sampel representatif yang mencakup batas toleransi, diuji oleh 2 inspektur QC independen terhadap kriteria penerimaan terkuantifikasi (eliminasi kebocoran, tahan tekanan, fungsi valve, daya tahan sambungan, penampilan). Persetujuan untuk memvalidasi bukan persetujuan untuk menerapkan.'
+    - q: 'Apakah kami perlu menyetujui setiap perubahan?'
+      a: 'Tidak setiap perubahan, tetapi setiap perubahan yang menjauhkan produk dari sampel yang disetujui pelanggan, spesifikasi teknis, BOM, artwork, pengemasan, atau kriteria penerimaan hanya diimplementasikan dengan persetujuan tertulis pelanggan. Tanpa itu, papan dikerjakan ulang sesuai kebutuhan awal, diganti, atau ditolak.'
+    - q: 'Apa yang terjadi pada dokumen lama ketika perubahan disetujui?'
+      a: 'Instruksi kerja, kartu parameter, dan lembar inspeksi lama dikumpulkan secara fisik dan dibatalkan (1-masuk-1-keluar), ditandai OBSOLETE, dan digantikan oleh revisi terkontrol baru setelah pelatihan. Versi lama dan baru tidak pernah berbagi satu stasiun kerja.'
+    - q: 'Berapa lama catatan change control disimpan?'
+      a: 'Catatan penutupan — bukti validasi, revisi dokumen, catatan pelatihan, dan tinjauan efektivitas — disimpan sesuai kebijakan penyimpanan catatan kami (minimum 3 tahun untuk catatan penutupan) sehingga setiap perubahan tetap dapat ditelusuri untuk audit dan tinjauan traceability.'
+
+cta:
+  title: Butuh Dokumen Change Control untuk Audit Anda?
+  desc: 'Unduh SOP Change Control dwibahasa dan Execution Annex, atau minta sampel teranonimkan dari template ECR dan rencana validasi kami untuk proyek OEM/ODM Anda.'
+  actions:
+    - text: Minta Tinjauan Kualitas
+      variant: primary
+      href: /contact
+    - text: Unduh SOP Change Control (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Unduh Execution Annex A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

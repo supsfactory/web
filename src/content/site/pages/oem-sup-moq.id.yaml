@@ -1,0 +1,67 @@
+meta:
+  title: "MOQ SUP Tiup — Kuantitas Pesanan Minimum Dijelaskan"
+  description: "Tingkat MOQ yang jelas untuk manufaktur SUP tiup kustom: 5–10 co-branding, 20–50 pilot, 90–100+ volume per roll. Pohon keputusan berdasarkan tingkat kustomisasi."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Jawaban Langsung"
+    directAnswer:
+      answer: "Produksi pilot pada platform yang sudah ada dimulai dari 20–50 pcs; MOQ volume standar adalah 90–100+ pcs per roll drop-stitch 150 m (~180–220 papan)."
+      condition: "MOQ spesifik bergantung pada bentuk papan, roll material, pencetakan, pengemasan, dan apakah cetakan baru diperlukan."
+      value: "5–10 co-branding · 20–50 pilot · 90–100+ volume per roll"
+      verifiedDate: "September 2026"
+      sourceType: "factory-record"
+    body: |
+      MOQ di iSupfactory bertingkat berdasarkan tingkat kustomisasi, bukan satu angka tetap.
+      Setiap tingkat sesuai dengan skenario produksi tertentu:
+
+      | Skenario | MOQ | Unit | Kondisi |
+      |----------|-----|------|-----------|
+      | Platform yang sudah ada, hanya overlay logo | 5–10 pcs | per desain | Bentuk sama, roll material sama, kombinasi warna sama |
+      | Grafis / EVA / pengemasan kustom pada platform yang sudah ada | 20–50 pcs | batch pilot | Bentuk sama; artwork baru memerlukan bukti visual |
+      | Produksi volume standar (platform apa pun) | 90–100+ pcs | per roll 150 m (~180–220 papan) | Per roll material; beberapa SKU = roll terpisah |
+      | Bentuk baru / cetakan kustom | 90–100+ pcs | produksi | Tooling cetakan menambah 15–20 hari; biaya cetakan sekali bayar |
+
+  - title: "Apa yang dihitung sebagai 'roll material'?"
+    body: |
+      Satu roll kain drop-stitch sepanjang 150 meter menghasilkan sekitar 180–220 papan tergantung
+      pada dimensi papan (umumnya 10–11 ft). Setiap SKU yang berbeda — artinya ukuran, kombinasi
+      warna, atau spesifikasi material yang berbeda — memerlukan roll tersendiri dan karenanya MOQ tersendiri.
+
+      Inilah alasan MOQ dinyatakan "per roll 150 m" dan bukan "per desain": dua kombinasi warna
+      dari bentuk papan yang sama adalah dua roll, dua MOQ.
+
+  - title: "Co-branding vs pilot vs volume"
+    body: |
+      **Co-branding (5–10 pcs)**: Logo Anda diterapkan pada platform yang sudah ada yang sedang
+      diproduksi untuk merek lain. Tidak ada perubahan artwork di luar penempatan logo. Jalur
+      tercepat menuju sampel bermerek.
+
+      **Batch pilot (20–50 pcs)**: Grafis kustom, desain pad traksi EVA, atau pengemasan pada
+      bentuk platform yang sudah ada. Memerlukan persetujuan bukti visual sebelum produksi.
+      Ideal untuk menguji pasar dengan tampilan baru.
+
+      **Produksi volume (90–100+ pcs per roll)**: Produksi penuh dengan kombinasi kustomisasi
+      apa pun. Ini adalah tingkat komersial standar. Setiap roll material menghasilkan
+      ~180–220 papan.
+
+  - title: "MOQ cetakan kustom"
+    body: |
+      Ketika desain Anda memerlukan bentuk papan baru (bukan sekadar grafis baru pada bentuk yang
+      sudah ada), cetakan khusus harus dibuat. Ini berjalan pada tingkat volume (90–100+ pcs)
+      karena investasi cetakan memerlukan produksi untuk diamortisasi. Tooling menambahkan
+      15–20 hari pada lead time standar.
+
+      Kepemilikan cetakan: cetakan milik Anda. Cetakan disimpan di fasilitas kami dan digunakan
+      secara eksklusif untuk produksi Anda.
+
+  - title: "Pesanan sampel"
+    body: |
+      Sampel pra-produksi tersedia dalam 1–2 papan untuk konfirmasi kesesuaian dan penyelesaian.
+      Sampel ini dibuat tangan sesuai spesifikasi Anda dan umumnya membutuhkan 7–12 hari. Biaya
+      sampel dikreditkan terhadap pesanan volume pertama Anda.
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh Tim Rekayasa Manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan & struktur, dan catatan traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'

@@ -1,0 +1,100 @@
+meta:
+  title: 'Tentang Vatrad — Divisi Manufaktur Maritim'
+  description: 'Vatrad adalah divisi manufaktur maritim Qingdao Vatrad Group, didirikan pada 2012 di Qingdao, Tiongkok — pabrik di balik setiap proyek kustom iSupfactory.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Tentang Vatrad
+  title: 'Vatrad — Divisi Manufaktur Maritim di Balik {SITE}'
+  subtitle: 'Didirikan pada 2012 di Qingdao, Tiongkok, Vatrad membangun kendaraan air tiup dan papan SUP di balik proyek kustom iSupfactory — pabrik seluas 12.500 m², 350+ pekerja, dan kapasitas tahunan 120.000+ unit.'
+  actions:
+    - text: 'Mulai Proyek Kustom'
+      href: /contact
+      variant: primary
+    - text: 'Lihat Pabriknya'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> adalah divisi manufaktur maritim dari <strong>Qingdao Vatrad Group Co., Ltd.</strong>, berbasis di Zona Pengembangan Ekonomi Laixi, Qingdao, Shandong, Tiongkok. Didirikan pada 2012, perusahaan ini memulai sebagai workshop kendaraan air khusus yang berkomitmen pada keterampilan maritim, dan telah tumbuh menjadi pabrik tersertifikasi yang melayani klien OEM dan ODM di lebih dari 50 negara.</p>
+  <p>iSupfactory adalah divisi pengembangan kustom B2B dari pabrik Vatrad. Setiap proyek iSupfactory — dari sampel pertama atau run co-branded batch kecil hingga lini produk private label penuh — diproduksi di fasilitas yang sama, oleh tim yang sama, dan di bawah sistem kualitas yang sama yang dijelaskan di sini.</p>
+  <p>Pabrik ini mencakup 12.500 m² dengan workshop khusus untuk pemotongan PVC, perakitan inti drop-stitch, pengelasan frekuensi tinggi, perakitan papan, dan area pengujian untuk pemeriksaan kedap udara, penahanan tekanan, dan kekuatan sambungan. Kapasitas produksi melampaui 120.000 unit tiup per tahun, dan fasilitas ini beroperasi di bawah manajemen kualitas ISO 9001 dengan kepatuhan CE, BSCI, REACH, dan disetujui USCG untuk produk ekspor.</p>
+  <p>Lebih dari 350 pekerja terampil dan 14+ insinyur R&D mendukung dua jalur pekerjaan yang penting bagi merek SUP: rekayasa (desain lambung, pemilihan material, prototipe) dan produksi (penerapan grafis, perakitan, inspeksi, pengemasan ekspor). Pusat R&D internal dengan lab kain PVC dan tangki uji menangani cetakan kustom dan validasi struktur sebelum produksi massal dimulai.</p>
+stats:
+  title: Vatrad dalam Angka
+  stats:
+    - title: Didirikan
+      amount: 2012
+    - title: Fasilitas
+      amount: '12.500 m²'
+    - title: Negara yang Dilayani
+      amount: '50+'
+    - title: Kapasitas Tahunan
+      amount: '120.000+ unit'
+    - title: Karyawan
+      amount: '350+'
+    - title: Insinyur R&D
+      amount: '14+'
+values_section:
+  title: Bagaimana Pabrik Bekerja dengan Merek
+  subtitle: 'Tiga prinsip yang membentuk setiap proyek yang dibangun oleh pabrik Vatrad.'
+  columns: 3
+  items:
+    - title: Rekayasa Sebelum Produksi
+      description: 'Setiap proyek dimulai dengan kebutuhan, gambar, dan sampel fisik — bentuk lambung, grade drop-stitch, penempatan grafis, dan pengemasan divalidasi sebelum run produksi apa pun, bukan ditemukan di lini.'
+      icon: 'tabler:settings'
+    - title: Satu Tim, Satu Fasilitas
+      description: 'Desain, pemotongan, pengelasan, perakitan, dan pengujian terjadi di satu fasilitas seluas 12.500 m². Tidak ada serah terima perusahaan trading: orang yang menjawab pertanyaan Anda adalah orang yang membangun papan Anda.'
+      icon: 'tabler:building-factory-2'
+    - title: Run Pertama yang Kecil
+      description: 'Co-branding batch kecil mulai dari 5–10 unit dan produksi volume standar berjalan 90–100+ unit per batch (satu roll drop-stitch 150 m), sehingga merek memvalidasi pasar sebelum meningkatkan skala — dengan tooling dan artwork disimpan untuk pemesanan ulang.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Apa yang Disampaikan Pabrik
+  subtitle: 'Layanan manufaktur yang tersedia bagi klien iSupfactory.'
+  columns: 2
+  items:
+    - title: Pengembangan SUP Kustom
+      description: 'Evaluasi kebutuhan, spesifikasi, pemilihan material, grafis, prototipe, persetujuan sampel, dan produksi untuk produk SUP tiup kustom.'
+      icon: 'tabler:bulb'
+    - title: Produksi Private Label
+      description: 'Logo, warna, dan pengemasan Anda pada platform grade komersial teruji — papan, pad dek, aksesori, dan karton semuanya membawa identitas Anda, tanpa branding pabrik.'
+      icon: 'tabler:tag'
+    - title: Manufaktur OEM / ODM
+      description: 'Manufaktur SUP tiup OEM dan ODM penuh dari gambar klien atau desain yang dikembangkan bersama, termasuk cetakan kustom untuk bentuk papan baru.'
+      icon: 'tabler:package'
+    - title: Pasokan Armada
+      description: 'Armada papan bermerek untuk resor, klub, sekolah, dan operator sewa, dengan aksesori yang cocok dan run produksi yang ramah armada.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Sertifikasi & Kepatuhan
+  subtitle: 'Pabrik mengirim ke UE, AS, dan Asia-Pasifik di bawah sistem kepatuhan terdokumentasi.'
+  columns: 2
+  items:
+    - title: Sertifikasi CE
+      description: 'Lini produk SUP tiup dan kendaraan air mematuhi direktif keamanan UE, dengan dokumentasi disediakan untuk setiap pasar.'
+      icon: 'tabler:certificate'
+    - title: Sistem Kualitas ISO 9001
+      description: 'Fasilitas manufaktur beroperasi di bawah sistem manajemen kualitas ISO 9001 yang mencakup inspeksi material masuk, dalam proses, dan final.'
+      icon: 'tabler:badge-check'
+    - title: Kepatuhan Sosial BSCI
+      description: 'Tanggung jawab sosial diaudit di bawah BSCI, mencakup kondisi kerja dan kepatuhan pabrik.'
+      icon: 'tabler:shield-check'
+    - title: Kepatuhan Material REACH
+      description: 'Material mematuhi regulasi REACH UE untuk keamanan kimia.'
+      icon: 'tabler:flask'
+    - title: Persetujuan USCG
+      description: 'Manufaktur disetujui US Coast Guard untuk lini produk kendaraan air tiup.'
+      icon: 'tabler:anchor'
+    - title: Pengujian Produk
+      description: 'Pengujian daya apung, kapasitas beban, kekuatan sambungan, ketahanan UV, ketahanan abrasi, dan penahanan tekanan pada setiap lini produksi.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Bangun proyek SUP Anda bersama pabrik Vatrad'
+  subtitle: 'Kirim kebutuhan Anda — jenis papan, ukuran, kuantitas, dan grafis — dan terima penawaran terperinci dalam satu hari kerja.'
+  actions:
+    - text: Identitas Merek
+      href: /about/identity

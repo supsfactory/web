@@ -1,0 +1,52 @@
+meta:
+  title: "Sertifikasi SUP Tiup — CE, REACH, RoHS & Panduan Kepatuhan"
+  description: "Cakupan sertifikasi untuk manufaktur SUP tiup: CE (model UE), BSCI, ISO 9001, REACH, RoHS. Nomor sertifikat tersedia per proyek atas permintaan."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Jawaban Langsung"
+    directAnswer:
+      answer: "iSupfactory memegang sertifikasi BSCI, ISO 9001, ISO 25649, CE, REACH, dan RoHS. CE berlaku untuk model yang ditujukan bagi pasar UE — tidak universal untuk 'semua produk'."
+      condition: "Cakupan sertifikasi bervariasi berdasarkan pasar target dan konfigurasi produk. Nomor sertifikat, validitas, dan otoritas penerbit tersedia per proyek atas permintaan."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "September 2026"
+      sourceType: "certificate"
+    body: |
+      Sertifikasi adalah kekhawatiran utama pengadaan dan harus dinyatakan secara presisi.
+      Klaim menyeluruh seperti "CE pada semua produk" dapat menimbulkan masalah kepercayaan jika
+      pembeli kemudian menemukan cakupannya lebih sempit dari yang diharapkan.
+
+  - title: "Detail sertifikasi"
+    body: |
+      | Sertifikasi | Cakupan | Otoritas | Berlaku untuk |
+      |---------------|-------|-----------|------------|
+      | BSCI | Audit tanggung jawab sosial | amfori BSCI | Fasilitas manufaktur |
+      | ISO 9001 | Sistem manajemen kualitas | Badan sertifikasi (tersedia atas permintaan) | Fasilitas manufaktur |
+      | ISO 25649 | Keselamatan kendaraan air tiup | ISO | Model SUP yang berlaku per pasar |
+      | CE | Kesesuaian pasar UE (EN ISO 6185 / 10087 / 10240) | Badan notifikasi UE | Model yang ditujukan bagi pasar UE |
+      | REACH | Keselamatan kimia UE | ECHA | Material yang digunakan dalam produksi |
+      | RoHS | Pembatasan zat berbahaya | Direktif UE | Aksesori elektronik (pompa) |
+
+  - title: "Catatan cakupan penting"
+    body: |
+      - **CE** berlaku untuk model yang dikonfigurasi untuk penjualan pasar UE. Papan yang diproduksi
+        untuk distribusi AS atau Australia tidak membawa tanda CE kecuali diminta secara khusus.
+      - **ISO 9001** mencakup sistem manajemen kualitas fasilitas manufaktur, bukan sertifikasi
+        produk individual.
+      - Kepatuhan **REACH** mencakup material yang digunakan dalam produksi — dokumentasi tersedia
+        bagi importir yang wajib mendaftarkan zat.
+      - Nomor sertifikat, tanggal validitas, dan otoritas penerbit tersedia per proyek atas
+        permintaan. Kami tidak mempublikasikan nomor sertifikat secara publik karena alasan keamanan.
+      - Inspeksi pihak ketiga tersedia melalui SGS, TÜV, BV, atau Intertek untuk pengiriman apa pun.
+
+  - title: "Cara meminta dokumen sertifikasi"
+    body: |
+      Selama proses inquiry, sebutkan pasar target Anda dan kami akan mengonfirmasi sertifikasi
+      mana yang berlaku untuk konfigurasi produk spesifik Anda. Salinan sertifikat
+      (dengan detail komersial disamarkan bila diperlukan) disediakan sebagai bagian dari
+      paket dokumentasi proyek.
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh Tim Rekayasa Manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan & struktur, dan catatan traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'

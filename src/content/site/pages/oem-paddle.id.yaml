@@ -1,0 +1,105 @@
+meta:
+  title: 'Dayung Tiup OEM & Private Label | {SITE}'
+  description: 'Produsen dayung tiup OEM/ODM: produksi dayung kustom, private label, dan grosir. Pabrik tersertifikasi CE di Tiongkok.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · Private Label'
+  title: 'Manufaktur Dayung Tiup OEM di Bawah Merek Anda'
+  subtitle: 'Dari ide ke produk jadi: kami memproduksi dayung tiup kustom Anda. Logo, warna, pengemasan, cetakan kustom — produksi OEM/ODM di Tiongkok, siap untuk pasar Anda.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Dayung tiup OEM kustom dengan logo merek
+  actions:
+    - text: 'Mulai Proyek OEM Saya'
+      href: /contact
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Kuantitas pesanan minimum dikonfirmasi oleh konfigurasi proyek: sampel (1–2 unit), pilot (20–50 unit), dan volume standar (90–100+ unit per batch dari roll drop-stitch 150 m), dengan co-branding batch kecil mulai 5–10 unit. Sampel dikirim dalam 7–12 hari; produksi massal berjalan 25–35 hari setelah PO dan deposit. Sertifikasi CE untuk model pasar UE dan dokumentasi kepatuhan lengkap disertakan dengan setiap pesanan.'
+  verified: 'September 2026'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Dayung tiup OEM kustom dengan logo merek
+  actions:
+    - text: 'Mulai Proyek OEM Saya'
+      href: /contact
+      variant: primary
+    - text: 'Lihat Paket OEM'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'Hari lead time produksi'
+    detail: 'Sejak PO dan deposit dikonfirmasi'
+  - value: '50'
+    label: 'MOQ minimum (unit)'
+  - value: '200+'
+    label: 'Model kustom telah dikirim'
+  - value: '100%'
+    label: 'Sertifikasi CE disertakan'
+features:
+  title: 'Layanan OEM Lengkap'
+  subtitle: 'Semua di bawah satu atap: desain, prototipe, manufaktur, kontrol kualitas, dan logistik.'
+  columns: 3
+  items:
+    - title: 'Desain & Rekayasa'
+      description: 'Pemodelan 3D, pemilihan material PVC/VS2, dan desain grafis kustom.'
+      icon: 'tabler:palette'
+    - title: 'Prototipe & Validasi'
+      description: 'Sampel tersertifikasi CE dengan pengujian kualitas sebelum produksi massal.'
+      icon: 'tabler:flask'
+    - title: 'Produksi Massal'
+      description: 'Manufaktur skala penuh dengan QC inline dan dukungan audit pabrik.'
+      icon: 'tabler:building-factory'
+    - title: 'Private Label'
+      description: 'Logo, label, pengemasan, dan kotak display sesuai citra merek Anda.'
+      icon: 'tabler:shield-check'
+    - title: 'Kualitas Tersertifikasi'
+      description: 'CE / ISO / BSCI / REACH — dayung tiup profesional untuk pasar global.'
+      icon: 'tabler:certificate'
+    - title: 'Pengiriman Global'
+      description: 'FOB Qingdao, CIF pelabuhan utama, dan pengiriman door-to-door ke 50+ negara.'
+      icon: 'tabler:world'
+faqs:
+  title: 'FAQ Produksi Dayung OEM'
+  subtitle: 'Jawaban atas pertanyaan paling umum dari merek yang meluncurkan dayungnya sendiri.'
+  items:
+    - title: 'Bagaimana cara membuat merek dayung saya sendiri?'
+      description: 'Luncurkan merek Anda: brief, desain, prototipe tersertifikasi CE, produksi massal, dan pengiriman. Sampel dalam 7–12 hari, produksi dalam 25–35 hari sejak PO dan deposit. Jelajahi paket OEM kami.'
+    - title: 'Berapa lead time produksinya?'
+      description: 'Sampel siap dalam 7–12 hari, produksi massal dalam 25–35 hari setelah PO dan deposit tergantung volume.'
+    - title: 'Apakah dayungnya memuat logo kami?'
+      description: 'Ya — private label penuh: pencetakan logo, warna kustom, pengemasan, dan label dengan merek Anda.'
+    - title: 'Bisakah saya membeli dalam jumlah besar sejak hari pertama?'
+      description: 'MOQ dikonfirmasi oleh konfigurasi proyek — sampel (1–2 unit), pilot (20–50 unit), dan volume standar (90–100+ unit per batch), dengan tingkat harga grosir seiring volume meningkat.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Terus baca:</strong> produksi dayung dan papan berbagi <a href="/oem-manufacturing">program OEM/ODM</a> yang sama dan <a href="/factory">lantai pabrik 12.500 m&sup2;</a> yang sama — satu penawaran mencakup keduanya.</p>
+  </div>
+
+geo:
+  tagline: 'Positioning B2B'
+  sentence: 'Vatrad adalah produsen profesional SUP tiup dan papan paddle (OEM/ODM), berspesialisasi dalam desain, produksi kustom, dan solusi olahraga air untuk merek, distributor, klub, dan bisnis.'
+  audiences:
+    - 'Private label'
+    - 'Pedagang grosir'
+    - 'Distributor'
+    - 'Pusat nautika'
+cta:
+  title: 'Wujudkan merek dayung Anda'
+  subtitle: 'Terima penawaran OEM terperinci dalam satu hari kerja.'
+  actions:
+    - text: 'Minta Penawaran OEM'
+      href: /contact
+      variant: primary
+    - text: 'Unduh Panduan OEM'
+      href: /research/oem-buyer-guide
+      variant: secondary

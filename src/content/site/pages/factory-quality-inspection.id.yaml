@@ -1,0 +1,477 @@
+meta:
+  title: 'Standar Inspeksi Kualitas SUP Kustom | Pabrik OEM | iSupfactory'
+  description: 'Manufaktur OEM SUP tiup: inspeksi material, produksi, pengujian, pengemasan, dan traceability, dengan kontrol pengerjaan ulang kedap udara di bawah ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Inspeksi & Penjaminan Kualitas
+  title: Kontrol Kualitas untuk Papan SUP Tiup Kustom
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. menerapkan kriteria inspeksi spesifik proyek di seluruh tahap persiapan material, konstruksi papan, pengujian inflasi akhir, pengemasan, dan rilis pengiriman. Kebutuhan Kualitas dikelola secara dinamis berdasarkan sampel yang disetujui, spesifikasi teknis, bukti artwork, Bill of Materials (BOM), dan standar pengemasan yang disepakati untuk setiap pesanan OEM/ODM.'
+  actions:
+    - text: Unduh Paket Penjaminan Kualitas
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Unduh Paket Kualitas Sampel (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Minta Informasi Kualitas OEM
+      href: /contact
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'QINGDAO VATRAD GROUP.,LTD. mengontrol kualitas SUP tiup melalui sistem verifikasi 4 tahap: kontrol material masuk (IQC), kontrol kualitas dalam proses (IPQC), pengujian papan akhir dan verifikasi inflasi (FQC), serta pengemasan dan rilis pra-pengiriman (OQC). Setiap pesanan diinspeksi terhadap sampel yang disetujui, spesifikasi teknis, bukti artwork, BOM, dan standar pengemasan, dengan verifikasi kedap udara, pemeriksaan visual dan dimensi, konfirmasi aksesori, serta traceability batch. Item yang gagal memenuhi kriteria penerimaan ditempatkan di bawah penahanan terkontrol atau karantina, dikerjakan ulang hanya di bawah instruksi yang disetujui, dan diinspeksi ulang sebelum rilis yang diotorisasi.'
+  verified: 'September 2026'
+
+intro: 'Sistem kualitas kami dibangun untuk proyek OEM/ODM: kriteria inspeksi ditetapkan per pesanan, didokumentasikan, dan diikuti oleh tim produksi dan kualitas dari material masuk hingga pengemasan. Ini menjaga ekspektasi kualitas selaras antara pabrik dan merek Anda dari sampel pertama hingga pengiriman kontainer penuh.'
+
+scope_note:
+  tagline: Cakupan
+  title: Kriteria Inspeksi Spesifik Proyek
+  body: |
+    Spesifikasi kualitas dapat bervariasi tergantung pada konstruksi papan (mis. satu/dua lapis, drop-stitch woven, rail fusi), penggunaan akhir yang dimaksudkan, regulasi pasar target, dan parameter yang disetujui pelanggan. Otorisasi rilis final didasarkan secara ketat pada kriteria inspeksi terdokumentasi yang disepakati untuk pesanan tersebut.
+
+stages:
+  tagline: Kerangka Kualitas
+  title: Sistem Verifikasi Kualitas 4 Tahap Kami
+  subtitle: Loop QC lengkap dari kedatangan material mentah hingga rilis pengiriman.
+  steps:
+    - title: '1. Kontrol Material Masuk (IQC)'
+      desc: 'Material utama dan komponen yang dibeli diperiksa terhadap spesifikasi yang disetujui dan sampel referensi sebelum memasuki lini produksi. Drop-stitch dan PVC diverifikasi untuk identifikasi material, batch pemasok, berat/kepadatan, ketebalan, kecocokan warna terhadap swatch yang disetujui, dan cacat permukaan. Pad traksi EVA diperiksa untuk pola, warna, ketebalan, akurasi pemotongan, dan kompatibilitas adhesive. Valve dan hardware menjalani uji fungsi, ulir, integritas seal, dan kecocokan. Aksesori dan pengemasan (pompa, dayung, fin, leash, tas, karton) dicocokkan untuk kuantitas, warna, branding, akurasi barcode, dan versi artwork terhadap BOM yang disetujui.'
+    - title: '2. Kontrol Kualitas Dalam Proses (IPQC)'
+      desc: 'Langkah manufaktur kritis diinspeksi untuk menangkap ketidaksesuaian sebelum papan berpindah ke stasiun kerja berikutnya. Pemotongan dan pencetakan diverifikasi untuk dimensi panel, tata letak artwork, orientasi cermin, dan kebersihan tepi terhadap gambar teknis yang disetujui. Perakitan papan dan penempelan rail diperiksa untuk simetri outline, kesinambungan overlap sambungan, dan eliminasi rongga atau kantong udara di sepanjang area bertekanan tinggi. Pelekatan valve dan aksesori, grafis, serta branding diverifikasi untuk posisi, orientasi, cakupan adhesive, ejaan logo, dan versi artwork.'
+    - title: '3. Pengujian Papan Akhir & Verifikasi Inflasi (FQC)'
+      desc: 'Papan jadi menjalani pengujian fisik dan struktural wajib sebelum persetujuan pengemasan. Papan dikembangkan ke tekanan inspeksi yang disetujui proyek dan ditahan untuk memverifikasi kekakuan struktural dan stabilitas tekanan. Pemindaian kedap udara mencakup rumah valve, sambungan rail, kerucut hidung/ekor, dan sambungan bertekanan menggunakan metode deteksi kebocoran terkalibrasi (pemantauan penurunan tekanan atau uji gelembung). Inspeksi kosmetik dan dimensi memverifikasi dimensi, profil rocker, dan penyelarasan pad EVA (toleransi ±2 mm) di bawah pencahayaan standar cahaya siang.'
+    - title: '4. Pengemasan & Rilis Pra-Pengiriman (OQC)'
+      desc: 'Verifikasi pra-pengiriman menyeluruh memastikan nol ketidakcocokan dalam konfigurasi SKU atau shipping mark. Kelengkapan kit memeriksa silang papan, fin, leash, dayung, pompa, tas, kit perbaikan, dan manual pengguna terhadap BOM pesanan. Pemeriksaan pengemasan dan barcode memverifikasi tanda karton, label SKU, keterbacaan barcode, bahasa manual, dan integritas struktural karton. Pesanan dirilis hanya setelah audit pengemasan akhir ditandatangani oleh personel kualitas yang berwenang.'
+
+inspection_points:
+  tagline: Cakupan Inspeksi
+  title: Titik Kontrol Inspeksi Utama
+  subtitle: Setiap titik pemeriksaan dieksekusi terhadap kriteria penerimaan terdokumentasi yang disepakati per pesanan.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Verifikasi Kedap Udara
+      desc: 'Papan jadi dikembangkan ke tekanan inspeksi yang disetujui dan diperiksa untuk retensi tekanan, kondisi dasar valve, sambungan rail, area hidung dan ekor, serta lokasi bertekanan tinggi. Bila disyaratkan oleh prosedur inspeksi, area kebocoran yang dicurigai diperiksa dengan metode deteksi kebocoran yang disetujui.'
+    - icon: B
+      icon_bg: green
+      title: Inspeksi Visual & Dimensi
+      desc: 'Papan diinspeksi di bawah pencahayaan yang sesuai untuk kondisi permukaan material, cacat pencetakan, variasi warna, penyelarasan EVA, kerutan, goresan, kontaminasi, dan penampilan bond. Dimensi kunci dan posisi aksesori diverifikasi terhadap gambar atau spesifikasi yang disetujui.'
+    - icon: C
+      icon_bg: purple
+      title: Verifikasi Aksesori & Pengemasan
+      desc: 'Konfigurasi produk lengkap diverifikasi sebelum pengiriman: model papan, sistem fin, dayung, pompa, leash, tas bawaan, kit perbaikan, manual pengguna, dan aksesori spesifik pelanggan — masing-masing dicocokkan dengan sampel, gambar, dan BOM yang disetujui.'
+    - icon: D
+      icon_bg: orange
+      title: Pengemasan & Rilis Pengiriman
+      desc: 'Unit yang dikemas diperiksa untuk konfigurasi SKU, kelengkapan aksesori, label produk, informasi barcode, versi manual instruksi, penandaan karton, kuantitas pengemasan, dan kondisi karton. Rilis pengiriman diotorisasi hanya setelah semua kebutuhan inspeksi dan pengemasan selesai.'
+
+traceability_intro:
+  tagline: Traceability Batch
+  title: Sistem Traceability Tingkat Proyek & Batch
+  body: |
+    Setiap pesanan SUP kustom dikelola di bawah kode proyek terpadu yang menautkan spesifikasi teknis, BOM yang disetujui, revisi artwork, nomor lot material, referensi pengemasan, dan catatan inspeksi. Catatan produksi dan inspeksi dipelihara berdasarkan proyek dan batch produksi yang berlaku, dan setiap batch dapat ditautkan kembali ke spesifikasi produk, BOM, artwork, dan referensi pengemasan yang disetujui.
+
+    Ini mendukung tinjauan konfigurasi produk, status inspeksi, dan cakupan terdampak yang efisien jika ada masalah kualitas — dari produk jadi kembali ke catatan sumber menggunakan identifikasi papan atau karton.
+
+traceability_chain:
+  tagline: Rantai Traceability
+  title: Dari Kode Proyek hingga Rilis Pengiriman
+  subtitle: Satu rantai referensi terkontrol dari konfirmasi pesanan hingga pengiriman yang diotorisasi.
+  steps:
+    - step: '01'
+      title: Kode Proyek
+      desc: Referensi proyek terpadu yang menautkan setiap dokumen terkontrol ke pesanan.
+    - step: '02'
+      title: Revisi Dokumen
+      desc: Tingkat revisi spesifikasi, BOM, artwork, dan pengemasan saat ini — hanya versi yang disetujui yang valid untuk produksi.
+    - step: '03'
+      title: Batch & Material
+      desc: Lot material dan komponen dicatat terhadap batch produksi.
+    - step: '04'
+      title: Catatan Inspeksi
+      desc: Hasil inspeksi IQC, dalam proses, kedap udara, final, dan pengemasan per batch.
+    - step: '05'
+      title: Pengemasan & Rilis
+      desc: Batch pengemasan, status penutupan NCR, dan ringkasan rilis pengiriman yang diotorisasi.
+
+traceability_sample:
+  tagline: Sampel Teranonimkan
+  title: Catatan Kontrol Traceability (Demo)
+  body: |
+    Nilai demonstrasi ditampilkan hanya sebagai ilustrasi — nama pelanggan, nomor PO, artwork kustom, data pemasok, dan informasi komersial dihapus untuk melindungi kerahasiaan.
+
+    - **Produsen:** QINGDAO VATRAD GROUP, LTD.
+    - **Kode Proyek:** DEMO-SUP-2026-01
+    - **Referensi SKU:** DEMO-TR-126
+    - **Batch Produksi:** BATCH-AUG-01
+    - **Revisi Spesifikasi / BOM / Artwork:** Rev B / Rev C / Rev B
+    - **Catatan Kedap Udara:** PASS — disimpan per batch
+    - **Status Inspeksi:** PASS
+    - **Status Pengiriman:** RELEASED
+
+quarantine_intro:
+  tagline: Kontrol Ketidaksesuaian
+  title: Kontrol Produk Tidak Sesuai & Karantina
+  body: |
+    Produk atau komponen yang tidak memenuhi kriteria penerimaan yang ditetapkan diidentifikasi dengan jelas dan ditempatkan di bawah status penahanan terkontrol atau karantina. Produk tersebut tidak dapat melanjutkan ke tahap produksi berikutnya, pengemasan, atau pengiriman sampai disposisi yang diotorisasi selesai. Pengerjaan ulang dilakukan di bawah instruksi yang disetujui dan ditautkan ke catatan ketidaksesuaian terkait; item yang dikerjakan ulang diinspeksi ulang terhadap kebutuhan proyek yang berlaku sebelum rilis kualitas.
+
+quarantine_flow:
+  tagline: Alur Kontrol 7 Langkah
+  title: Apa yang Terjadi Ketika Ketidaksesuaian Ditemukan
+  subtitle: Identifikasi, kontrol, koreksi, verifikasi — lalu rilis atau tolak. Produk tidak sesuai tidak pernah mengalir kembali ke produksi atau pengemasan tanpa diperiksa.
+  steps:
+    - step: '01'
+      title: Identifikasi
+      desc: Ketidaksesuaian dicatat terhadap produk, SKU, batch, atau tahap proses yang terdampak.
+    - step: '02'
+      title: Labeli
+      desc: Item terdampak diidentifikasi dengan jelas dengan label status terkontrol — HOLD, QUARANTINE, atau REJECTED.
+    - step: '03'
+      title: Karantina
+      desc: Item dipisahkan di area karantina yang dikontrol fisik atau terkontrol sistem untuk mencegah penggunaan atau pengiriman yang tidak disengaja.
+    - step: '04'
+      title: Nilai Cakupan
+      desc: Cakupan terdampak ditinjau berdasarkan batch, tahap proses, lot material, dan revisi dokumen.
+    - step: '05'
+      title: Kerjakan Ulang / Ganti
+      desc: Koreksi hanya diizinkan melalui disposisi yang disetujui dan instruksi kerja terkontrol.
+    - step: '06'
+      title: Inspeksi Ulang
+      desc: Item yang dikoreksi diinspeksi ulang terhadap kriteria penerimaan yang berlaku sebelum rilis.
+    - step: '07'
+      title: Rilis atau Tolak
+      desc: Hanya produk sesuai yang diotorisasi melanjutkan ke pengemasan atau rilis pengiriman.
+
+quarantine_evidence:
+  tagline: Di Lantai Pabrik
+  title: Pengujian Terkontrol & Karantina dalam Praktik
+  subtitle: Foto dari workshop kami di Qingdao menunjukkan bagaimana kontrol status dan catatan inspeksi diterapkan di lokasi.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Papan SUP tiup yang dikembangkan di area uji kedap udara pabrik dipantau oleh pengukur tekanan digital
+      title: Area Uji Kedap Udara
+      desc: 'Papan yang dikembangkan ditahan di area pengujian QC di bawah pencahayaan industri, dengan pengukur tekanan digital memantau uji tahan udara yang disetujui di dasar valve, sambungan rail, hidung dan ekor, serta lokasi bertekanan tinggi. Catatan disimpan per batch dan ditautkan ke inspeksi final.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Lembar pemeriksaan kontrol kualitas dan label status penahanan terkontrol di stasiun inspeksi pabrik
+      title: Stasiun Penahanan & Karantina
+      desc: 'Stasiun inspeksi dengan lembar pemeriksaan QC dan pelabelan status. Setiap item yang gagal memenuhi kriteria penerimaan ditandai, dicatat, dan dipindahkan ke karantina — tidak dapat melanjutkan ke pengemasan sampai disposisi yang diotorisasi dan inspeksi ulang wajib selesai.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: Teknisi QC melakukan pengerjaan ulang kedap udara terkontrol pada SUP tiup di stasiun pengerjaan ulang pabrik
+      title: Stasiun Pengerjaan Ulang Terkontrol
+      desc: 'Pengerjaan ulang kedap udara dilakukan di stasiun khusus di bawah kartu metode yang disetujui: cacat ditandai, papan tetap dalam HOLD, dan setelah periode curing yang disyaratkan papan kembali ke area uji untuk inspeksi ulang terhadap kriteria penerimaan awal.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Demonstrasi workshop pemisahan karantina terkontrol di pabrik Qingdao
+      title: Demonstrasi Area Karantina
+      desc: 'Foto demonstrasi dari workshop yang menunjukkan bagaimana pemisahan karantina terkontrol bekerja di lokasi: unit yang dipisahkan dijaga di bawah kontrol status sampai disposisi yang diotorisasi selesai.'
+
+rework_intro:
+  tagline: Tata Kelola Pengerjaan Ulang
+  title: Tata Kelola Ketidaksesuaian & Pengerjaan Ulang Kedap Udara Terkontrol
+  body: |
+    Di QINGDAO VATRAD GROUP.,LTD., pengerjaan ulang didefinisikan secara ketat sebagai memulihkan unit tidak sesuai ke kepatuhan penuh terhadap spesifikasi rekayasa awalnya — bukan sebagai perbaikan cepat. Setiap papan yang teridentifikasi dengan ketidaksesuaian kedap udara ditempatkan dalam penahanan terkontrol dan ditautkan ke Non-Conformance Report (NCR) sebelum diproses lebih lanjut; sumber kebocoran ditemukan dan dicatat menggunakan metode diagnostik yang disetujui.
+
+    Pengerjaan ulang hanya dapat dilanjutkan ketika cacat berada dalam cakupan pengerjaan ulang yang disetujui dan metode yang diotorisasi tersedia. Instruksi pengerjaan ulang mengidentifikasi produk, batch, lokasi cacat, material yang disetujui, metode, kondisi yang disyaratkan, dan cakupan inspeksi ulang. Setelah periode curing atau stabilisasi yang disyaratkan, papan diinspeksi ulang terhadap kriteria penerimaan yang sama seperti papan yang sesuai — pengerjaan ulang tidak pernah menurunkan standar penerimaan. Kegagalan inspeksi ulang memerlukan disposisi rekayasa dan kualitas baru; pengerjaan ulang berulang tidak diizinkan tanpa persetujuan terdokumentasi.
+
+rework_decision:
+  tagline: Alur Interaktif
+  title: Alur Keputusan Pengerjaan Ulang — Klik Simpul Mana Pun
+  subtitle: Ikuti bagaimana ketidaksesuaian kedap udara ditangani dari deteksi hingga rilis atau pemusnahan. Klik simpul untuk memperluas kebutuhan kontrol pada langkah tersebut.
+  nodes:
+    - id: detect
+      type: start
+      label: Kebocoran Terdeteksi
+      detail: 'Ketidaksesuaian kedap udara teridentifikasi selama inspeksi — kegagalan retensi tekanan, kebocoran terlihat, atau cacat sistem udara terkait.'
+    - id: hold
+      type: step
+      label: Hentikan Lini · Label HOLD · NCR
+      detail: 'Pemrosesan berhenti. ID papan, kode produk, batch, stasiun kerja, tanggal, dan inspektur dicatat; label HOLD / QUARANTINE dilampirkan dan NCR dibuka terhadap revisi spesifikasi yang berlaku.'
+    - id: locate
+      type: step
+      label: Temukan Sumber Kebocoran
+      detail: 'Papan dikembangkan ke tekanan diagnostik yang disetujui proyek dan sumbernya ditemukan dengan metode yang disetujui — retensi tekanan, uji gelembung terkalibrasi, peralatan akustik atau deteksi kebocoran.'
+    - id: classify
+      type: step
+      label: Klasifikasikan Cacat (A–G)
+      detail: 'Cacat diklasifikasikan terhadap matriks persetujuan: A antarmuka valve, B sambungan dasar valve, C lubang jarum permukaan, D sambungan rail lokal, E kegagalan rail besar, F kebocoran berulang, G kerusakan struktural.'
+    - id: authorize
+      type: decision
+      label: Pengerjaan Ulang Diotorisasi?
+      yes: rework
+      no: escalate
+      detail: 'QC mengonfirmasi kategori cacat dan Engineering meninjau apakah papan dapat dipulihkan ke spesifikasi awalnya. Otorisasi mencatat kartu metode, material, kondisi, dan cakupan inspeksi ulang — atau mengarahkan ke penggantian, penolakan, pemusnahan, atau konsesi pelanggan.'
+    - id: rework
+      type: step
+      label: Pengerjaan Ulang Terkontrol
+      detail: 'Dieksekusi hanya dalam batas cacat yang disetujui menggunakan kartu metode, batch material, dan tooling yang disetujui — tidak pernah mengubah dimensi, konstruksi, grafis, aksesori, atau kebutuhan pengemasan.'
+    - id: cure
+      type: step
+      label: Curing & Stabilisasi
+      detail: 'Papan tetap dalam HOLD selama periode curing dan stabilisasi yang ditetapkan oleh material dan instruksi proses yang disetujui, lalu menerima pra-pemeriksaan visual dan pengerjaan.'
+    - id: reinspect
+      type: decision
+      label: Inspeksi Ulang Lolos?
+      yes: release
+      no: escalate
+      detail: 'Papan dikembangkan ke tekanan inspeksi ulang yang disetujui proyek dan kegagalan awal serta semua karakteristik yang berpotensi terdampak diverifikasi ulang — lokasi kebocoran, valve, rail, sambungan, area bertekanan tinggi, aksesori, dan penampilan. Pengerjaan ulang tidak pernah menurunkan standar penerimaan.'
+    - id: release
+      type: release
+      label: Rilis Kualitas
+      detail: 'Kualitas meninjau NCR yang ditutup, catatan pengerjaan ulang, dan hasil inspeksi ulang, lalu mengotorisasi rilis. Tidak ada papan yang dikerjakan ulang dikemas atau dikirim tanpa rilis kualitas yang diotorisasi.'
+    - id: escalate
+      type: escalate
+      label: Eskalasi — Ganti / Musnahkan / Konsesi
+      detail: 'Tidak ada pengerjaan ulang berulang tanpa persetujuan terdokumentasi. Papan diarahkan ke penggantian, penolakan, pemusnahan, atau konsesi tertulis pelanggan bila spesifikasi awal tidak dapat dipulihkan.'
+
+defect_matrix:
+  tagline: Klasifikasi Cacat
+  title: Klasifikasi Cacat Kedap Udara & Matriks Persetujuan
+  subtitle: Tidak setiap kebocoran dikerjakan ulang — setiap cacat diklasifikasikan dan disposisinya disetujui pada tingkat yang tepat, dari inspektur QC hingga manajer pabrik.
+  headers:
+    category: Kategori Cacat
+    area: Area Tipikal
+    eligibility: Kelayakan Pengerjaan Ulang
+    approval: Persetujuan yang Disyaratkan
+  rows:
+    - category: 'Class A — Antarmuka Valve'
+      area: 'Inti valve, seal cap, gasket, antarmuka pompa'
+      eligibility: 'Pengerjaan ulang standar diotorisasi'
+      approval: 'Inspektur QC'
+    - category: 'Class B — Sambungan Dasar Valve'
+      area: 'Kebocoran mikro di sepanjang bibir valve'
+      eligibility: 'Pengerjaan ulang dievaluasi sesuai kartu metode yang disetujui'
+      approval: 'QC + Engineering'
+    - category: 'Class C — Lubang Jarum Permukaan'
+      area: 'Lubang jarum mikro lokal pada permukaan non-tekanan'
+      eligibility: 'Diotorisasi hanya bila sesuai spesifikasi klien'
+      approval: 'QC + Engineering'
+    - category: 'Class D — Sambungan Rail Lokal'
+      area: 'Kebocoran overlap lokal pada pita rail'
+      eligibility: 'Risiko tinggi; disposisi rekayasa ketat disyaratkan'
+      approval: 'Engineering + Kepala QA'
+    - category: 'Class E — Kegagalan Rail Besar'
+      area: 'Kegagalan sambungan kontinu di zona bertekanan tinggi'
+      eligibility: 'Pengerjaan ulang standar tidak diotorisasi — penggantian atau tinjauan akar penyebab'
+      approval: 'Kepala QA + Konsesi Pelanggan'
+    - category: 'Class F — Kebocoran Berulang'
+      area: 'Kebocoran tidak dapat ditemukan atau kegagalan uji ulang'
+      eligibility: 'Tidak ada pengerjaan ulang berulang; penggantian, pemusnahan, atau analisis akar penyebab rekayasa'
+      approval: 'QA Utama / Engineering'
+    - category: 'Class G — Kerusakan Struktural'
+      area: 'Kerusakan material, delaminasi, deformasi papan'
+      eligibility: 'Rilis pengerjaan ulang tidak diotorisasi — penggantian, pemusnahan, atau konsesi tertulis pelanggan'
+      approval: 'Manajer Kualitas + Persetujuan Pelanggan'
+
+rework_flow:
+  tagline: Loop Tertutup 7 Langkah
+  title: Alur Kerja Pengerjaan Ulang Terkontrol — Dari Deteksi hingga Rilis atau Pemusnahan
+  subtitle: 'Setiap pengerjaan ulang kedap udara mengikuti loop terkontrol yang sama: deteksi, karantina, diagnosis, otorisasi, pengerjaan ulang, inspeksi ulang, rilis.'
+  steps:
+    - step: '01'
+      title: Deteksi, Penghentian Lini & Karantina
+      desc: 'Pemrosesan berhenti segera pada papan terdampak. ID papan, kode produk, batch, stasiun kerja, tanggal, dan inspektur dicatat, label HOLD / QUARANTINE dilampirkan, dan NCR dibuka terhadap revisi spesifikasi yang berlaku.'
+    - step: '02'
+      title: Diagnosis Kebocoran Sistematis
+      desc: 'Papan dikembangkan ke tekanan diagnostik yang disetujui proyek dan sumber kebocoran ditemukan dengan metode yang disetujui — retensi tekanan, uji gelembung terkalibrasi, peralatan akustik atau deteksi kebocoran. Lokasi yang dicurigai ditandai tanpa merusak papan.'
+    - step: '03'
+      title: Disposisi & Otorisasi Rekayasa
+      desc: 'QC mengonfirmasi kategori cacat dan Engineering meninjau apakah papan dapat dipulihkan ke spesifikasi awalnya. Otorisasi pengerjaan ulang yang merujuk NCR mencatat metode, material, kondisi, dan cakupan inspeksi ulang yang disetujui — atau menetapkan penggantian, penolakan, pemusnahan, atau konsesi pelanggan.'
+    - step: '04'
+      title: Eksekusi Pengerjaan Ulang Terkontrol
+      desc: 'Pengerjaan ulang dieksekusi hanya dalam batas cacat yang disetujui, menggunakan kartu metode, batch material, dan tooling yang disetujui. Dimensi papan, konstruksi, grafis, konfigurasi aksesori, dan kebutuhan pengemasan tidak pernah diubah.'
+    - step: '05'
+      title: Stabilisasi Curing & Pra-Pemeriksaan
+      desc: 'Papan yang dikerjakan ulang tetap dalam status HOLD selama periode curing dan stabilisasi yang ditetapkan oleh material dan instruksi proses yang disetujui, lalu menerima pra-pemeriksaan visual dan pengerjaan sebelum inspeksi ulang.'
+    - step: '06'
+      title: Inspeksi Ulang & Uji Bukti
+      desc: 'Papan dikembangkan ke tekanan inspeksi ulang yang disetujui proyek dan kegagalan awal serta semua karakteristik yang berpotensi terdampak diverifikasi ulang: lokasi kebocoran dan area sekitarnya, valve, rail, sambungan, area bertekanan tinggi, aksesori, dan penampilan. Pengerjaan ulang tidak pernah menurunkan standar penerimaan.'
+    - step: '07'
+      title: Rilis QA atau Disposisi Final
+      desc: 'Kualitas meninjau NCR yang diselesaikan, catatan pengerjaan ulang, dan hasil inspeksi ulang, lalu mengotorisasi rilis — atau meningkatkan ke penggantian, penolakan, pemusnahan, atau konsesi pelanggan. Tidak ada papan yang dikerjakan ulang dikemas atau dikirim tanpa rilis kualitas yang diotorisasi.'
+
+quality_safeguards:
+  tagline: Pengaman Kualitas
+  title: Aturan Anti-Kesalahan yang Melindungi Merek Anda
+  subtitle: Kontrol keras yang mencegah loop perbaikan tak terkontrol — satu pengerjaan ulang terdokumentasi per cacat, ambang peringatan tingkat batch, instrumentasi terkalibrasi, dan kondisi uji terkontrol.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Satu Pengerjaan Ulang Per Cacat
+      desc: 'Satu lokasi dapat dikerjakan ulang sekali di bawah instruksi yang diotorisasi. Jika inspeksi ulang masih gagal, papan dieskalasi untuk penggantian, penolakan, pemusnahan, atau konsesi pelanggan — pengerjaan ulang berulang tanpa persetujuan terdokumentasi tidak diizinkan.'
+    - icon: 2
+      icon_bg: green
+      title: Peringatan Batch & Penghentian Lini
+      desc: 'Ketika ketidaksesuaian dalam batch produksi melebihi ambang yang ditetapkan rekayasa, lini dihentikan dan Engineering menyelidiki penyebabnya — lot material, kondisi proses, dan catatan — sebelum produksi dilanjutkan.'
+    - icon: 3
+      icon_bg: purple
+      title: Instrumentasi Terkalibrasi
+      desc: 'Pengukur tekanan, manometer digital, dan timer yang digunakan untuk pengujian kedap udara dikontrol dan dikalibrasi oleh laboratorium pihak ketiga dalam masa berlakunya, dengan status kalibrasi terlihat di area inspeksi.'
+    - icon: 4
+      icon_bg: orange
+      title: Kondisi Uji Terkontrol
+      desc: 'Pengujian kedap udara dan area curing dijaga dalam lingkungan terkontrol sehingga hasil tidak terpengaruh oleh perubahan suhu antara siang dan malam.'
+
+rework_boundaries:
+  tagline: Cakupan & Batasan
+  title: Apa yang Tidak Dicakup Sistem Ini
+  body: |
+    Sistem kontrol pengerjaan ulang berlaku untuk papan SUP tiup yang telah selesai atau dalam proses yang teridentifikasi dengan kebocoran udara, kegagalan retensi tekanan, atau cacat sistem udara terkait sebelum rilis pengiriman. Sistem ini tidak mengotorisasi perubahan pada konstruksi, material, grafis, konfigurasi produk, atau kebutuhan pelanggan yang telah disetujui, dan tidak mencakup:
+
+    - Produk yang sudah dikirim atau berada di saluran pelanggan.
+    - Kerusakan struktural atau deformasi papan yang tidak dinilai oleh Engineering.
+    - Kegagalan rail atau sambungan yang luas, kerusakan material inti, atau cacat yang dapat memengaruhi keselamatan.
+    - Proyek di mana pengerjaan ulang tidak diizinkan: sampel yang disetujui pelanggan, unit sertifikasi atau uji.
+    - Proyek dengan proses milik pelanggan, material khusus, atau kebutuhan perbaikan khusus.
+    - Kebocoran berulang yang tidak dapat ditemukan, atau papan yang gagal lagi setelah pengerjaan ulang.
+
+    Setiap deviasi dari spesifikasi pelanggan memerlukan tinjauan rekayasa terdokumentasi dan, bila berlaku, persetujuan tertulis pelanggan. Papan yang tidak dapat dipulihkan ke spesifikasi awalnya hanya dirilis di bawah konsesi pelanggan eksplisit — tidak pernah oleh produksi sendiri.
+
+method_cards:
+  tagline: Sistem Kartu Metode
+  title: Indeks Kartu Metode Pengerjaan Ulang Terkontrol
+  subtitle: 'Instruksi umum mengontrol prosesnya; kartu metode mengoperasikannya. Instruksi pengerjaan ulang (WI-QC-AT-001) merujuk kartu metode MC-RW-01 hingga MC-RW-06, plus MC-RW-00 untuk pemusnahan dan penolakan wajib.'
+  headers:
+    code: Kartu Metode
+    defect: Kelas Cacat
+    scope: Cakupan Aplikasi
+    controls: Kontrol Rekayasa Utama
+    approval: Otoritas Persetujuan
+  rows:
+    - code: MC-RW-01
+      defect: Class A (Antarmuka Valve)
+      scope: 'Servis inti valve, pembersihan seal, dan perakitan ulang'
+      controls: 'Kunci torsi terkalibrasi, dudukan gasket bersih, tanpa kerusakan ulir valve'
+      approval: 'Inspektur QC'
+    - code: MC-RW-02
+      defect: Class B (Perimeter Valve)
+      scope: 'Penyegelan flange dasar valve dan penjepitan terkontrol'
+      controls: 'Persiapan permukaan terkontrol, material bond yang disetujui, fixture tekanan melingkar'
+      approval: 'QC + Engineering'
+    - code: MC-RW-03
+      defect: Class C (Kebocoran Mikro Permukaan)
+      scope: 'Penyegelan lubang jarum non-struktural'
+      controls: 'Adhesive dua komponen yang disetujui, tanpa meluber ke grafis atau EVA'
+      approval: 'QC + Engineering'
+    - code: MC-RW-04
+      defect: Class D (Sambungan Rail Lokal)
+      scope: 'Penempelan ulang sambungan overlap rail lokal'
+      controls: 'Aktivasi panas terkontrol suhu, roller tekan, fixture anti-keriting'
+      approval: 'Engineering + Kepala QA'
+    - code: MC-RW-05
+      defect: Class B/C (Bibir Aksesori)
+      scope: 'Patch fin box dan penyegelan dasar pemasangan aksesori'
+      controls: 'Promoter adhesi permukaan, blok penjepit berprofil, periode penahanan yang ditetapkan'
+      approval: 'QC + Engineering'
+    - code: MC-RW-06
+      defect: Class D (Sambungan Hidung/Ekor)
+      scope: 'Intervensi sambungan kelengkungan bertekanan tinggi'
+      controls: 'Material bond berdaya geser tinggi yang disetujui, periode curing diperpanjang sebelum uji ulang'
+      approval: 'Chief Engineer'
+    - code: MC-RW-00
+      defect: Class E/F/G (Kritis / Ruptur)
+      scope: 'Pemusnahan dan penghancuran fisik wajib'
+      controls: 'Pemotongan fisik untuk mencegah campur, catatan pemusnahan, tinjauan akar penyebab lintas departemen'
+      approval: 'Manajer Pabrik'
+
+inspector_friendly:
+  tagline: Inspeksi Pihak Ketiga
+  title: Protokol Ramah Inspektur
+  body: |
+    Kami menyediakan area inspeksi khusus dengan pengukur tekanan terkalibrasi, meja cahaya standar untuk pemeriksaan sambungan dan grafis, serta Brief Inspeksi yang telah terisi sebelumnya sehingga lembaga pihak ketiga (SGS, BV, Intertek, QIMA) dapat menyelesaikan inspeksi pra-pengiriman secara efisien — menghemat biaya inspeksi Anda.
+
+    Setiap brief meringkas revisi dokumen yang berlaku, referensi sampel yang disetujui, pemeriksaan kritis-terhadap-kualitas, tingkat sampling yang disepakati, uji fungsional, serta kebutuhan pengemasan dan barcode untuk PO tersebut. Kuantitas, kualitas, pengemasan, dan item keselamatan dasar yang ditetapkan diverifikasi terhadap referensi proyek yang disetujui — tanpa pencarian dokumen di lokasi di menit terakhir.
+
+document_pack:
+  tagline: Paket Dokumentasi Kualitas
+  title: Unduh Paket Kualitas Sampel & Template Protokol
+  subtitle: 'Template terkontrol standar yang digunakan untuk proyek OEM/ODM — terstruktur sebagai register dokumentasi 00–15 (indeks proyek, spesifikasi yang disetujui, BOM, referensi artwork & pengemasan, QIP, catatan inspeksi, NCR, change control, brief pihak ketiga, ringkasan rilis).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Paket Dokumentasi Kualitas (PDF)
+      desc: 'Struktur dokumen terkontrol 00–15 lengkap: indeks proyek, spesifikasi, BOM, referensi artwork dan pengemasan, Quality Inspection Plan (QIP), catatan inspeksi, NCR, change control, briefing pihak ketiga, dan ringkasan rilis pra-pengiriman.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: T
+      icon_bg: green
+      title: Brief Inspeksi Pihak Ketiga (PDF)
+      desc: 'Brief satu halaman untuk inspektur SGS / BV / Intertek / QIMA: kuantitas pesanan, tingkat sampling AQL, revisi yang berlaku, dan pemeriksaan kritis-terhadap-kualitas termasuk verifikasi catatan kedap udara, uji tahan tekanan, kelengkapan kit, pemindaian barcode, dan uji jatuh karton.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: C
+      icon_bg: purple
+      title: Protokol Change Control (PDF)
+      desc: 'Log Change Control yang mencakup artwork, BOM yang disetujui pelanggan, dan revisi penandaan karton — dengan ringkasan perubahan, alasan, penilaian dampak, status persetujuan pelanggan, batch efektif, dan penarikan dokumen usang.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: R
+      icon_bg: orange
+      title: Ringkasan Rilis Pra-Pengiriman (PDF)
+      desc: 'Persetujuan rilis satu halaman: verifikasi gerbang kualitas (IQC, IPQC, kedap udara, inspeksi final, pengemasan), status NCR terbuka, dan keputusan rilis yang diotorisasi yang ditandatangani oleh kualitas dan operasional.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: W
+      icon_bg: blue
+      title: Instruksi Pengerjaan Ulang Kedap Udara (PDF)
+      desc: 'Instruksi kerja terkontrol WI-QC-AT-001 Rev A: cakupan dan batasan, klasifikasi cacat, NCR dan otorisasi pengerjaan ulang, eksekusi terkontrol, curing, inspeksi ulang, dan rilis untuk papan SUP tiup.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: M
+      icon_bg: green
+      title: Indeks Kartu Metode (PDF)
+      desc: 'Dokumen terkontrol SOP-QC-AT-IDX-001 Rev A: sistem kartu metode bernomor MC-RW-01 hingga MC-RW-06, plus MC-RW-00 untuk pemusnahan dan penolakan, ditautkan ke instruksi pengerjaan ulang kedap udara.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: V
+      icon_bg: orange
+      title: Standar Kontrol Perubahan Pengerjaan Ulang (Halaman)
+      desc: 'Change control ISO 9001 formal untuk parameter pengerjaan ulang: ECR, klasifikasi risiko, matriks persetujuan lintas departemen, loop tertutup 9 langkah, validasi rekayasa terkuantifikasi, dan pengaman Poka-Yoke — dengan SOP dwibahasa QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Lihat halaman
+    - icon: N
+      icon_bg: blue
+      title: Kontrol Produk Tidak Sesuai (Halaman)
+      desc: 'Klausul 8.7 ISO 9001:2015 kontrol output tidak sesuai: registrasi NCR, karantina, otoritas disposisi berdasarkan tingkat keparahan, pengerjaan ulang terkontrol di bawah SRI, inspeksi ulang independen, dan pemusnahan yang disaksikan disimpan dengan SHA-256 — dengan unduhan SOP dwibahasa dan sertifikat pemusnahan.'
+      link: '/factory/non-conforming-control'
+      link_label: Lihat halaman
+
+faqs:
+  tagline: FAQ
+  title: Pertanyaan yang Sering Diajukan tentang Kontrol Kualitas SUP
+  items:
+    - q: 'Bagaimana QINGDAO VATRAD GROUP.,LTD. mengontrol kualitas papan SUP tiup?'
+      a: 'Kualitas dikontrol melalui inspeksi material masuk, titik pemeriksaan proses produksi, verifikasi produk akhir, inspeksi pengemasan, dan traceability produksi — masing-masing dieksekusi terhadap sampel, spesifikasi, dan kriteria inspeksi yang disetujui proyek.'
+    - q: 'Inspeksi kualitas apa yang dilakukan selama produksi SUP?'
+      a: 'Inspeksi mencakup verifikasi material, pemeriksaan pemotongan dan pencetakan, inspeksi konstruksi papan, verifikasi pemasangan valve, inspeksi aksesori, pengujian kedap udara, inspeksi penampilan, dan verifikasi pengemasan.'
+    - q: 'Bisakah pelanggan OEM meminta catatan inspeksi SUP?'
+      a: 'Ya. Catatan inspeksi dan dokumentasi kualitas dapat disediakan sesuai kebutuhan proyek dan perjanjian kualitas pelanggan, termasuk laporan inspeksi pra-pengiriman sampel.'
+    - q: 'Bagaimana pabrik memastikan konsistensi produksi OEM?'
+      a: 'Konsistensi produksi dijaga melalui sampel yang disetujui, spesifikasi teknis, titik pemeriksaan manufaktur, prosedur inspeksi, dan proses kontrol kualitas terdokumentasi yang ditautkan ke setiap pesanan.'
+    - q: 'Bisakah saya mengatur inspeksi pihak ketiga oleh SGS, BV, Intertek, atau QIMA?'
+      a: 'Ya. Kami menerima inspektur pihak ketiga dengan area inspeksi khusus, pengukur tekanan terkalibrasi, brief inspeksi yang telah terisi, dan catatan yang mudah diakses. Bagikan spesifikasi, sampel yang disetujui, artwork, kebutuhan pengemasan, dan kriteria cacat Anda — atau gunakan template Brief Inspeksi Pihak Ketiga kami.'
+    - q: 'Bagaimana perubahan artwork, BOM, atau pengemasan ditangani selama produksi?'
+      a: 'Perubahan dicatat dalam Log Change Control kami dengan revisi dokumen terdampak, ringkasan perubahan, alasan, penilaian dampak, status persetujuan pelanggan, dan batch efektif. Versi usang ditarik sehingga produksi dan inspeksi selalu menggunakan dokumen yang disetujui saat ini.'
+    - q: 'Apakah pabrik mendukung proyek SUP tiup yang dikustomisasi?'
+      a: 'Ya. Proyek OEM/ODM SUP tiup yang dikustomisasi didukung berdasarkan spesifikasi pelanggan, kebutuhan artwork, konfigurasi aksesori, dan kebutuhan pengemasan, dengan kriteria inspeksi spesifik proyek yang disepakati sebelum produksi.'
+    - q: 'Bisakah papan SUP yang bocor dikerjakan ulang di pabrik?'
+      a: 'Ya — dalam kondisi terkontrol. Papan ditempatkan dalam HOLD dan ditautkan ke NCR, kebocoran ditemukan dengan metode diagnostik yang disetujui, dan pengerjaan ulang hanya dilanjutkan setelah otorisasi QC/Engineering dan hanya dalam kelas cacat yang disetujui untuk pengerjaan ulang. Papan kemudian diinspeksi ulang terhadap kriteria penerimaan yang sama seperti papan yang sesuai sebelum rilis.'
+    - q: 'Berapa kali pabrik dapat mengerjakan ulang sebuah papan?'
+      a: 'Satu lokasi dapat dikerjakan ulang sekali di bawah instruksi yang diotorisasi. Jika inspeksi ulang masih gagal, papan dieskalasi untuk penggantian, penolakan, pemusnahan, atau konsesi pelanggan — pengerjaan ulang berulang tanpa persetujuan terdokumentasi tidak diizinkan.'
+
+cta:
+  title: Butuh Sampel Paket Kualitas Proyek Lengkap?
+  desc: 'Minta Paket Pendukung Inspeksi Pihak Ketiga teranonimkan dan Quality Inspection Plan (QIP) untuk proyek OEM/ODM Anda — atau unduh template sampelnya untuk meninjau struktur dokumentasi yang dapat Anda harapkan untuk pesanan Anda.'
+  actions:
+    - text: Minta Tinjauan Kualitas
+      variant: primary
+      href: /contact
+    - text: Unduh Paket Kualitas Sampel (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Unduh Protokol QC & Checklist PSI
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

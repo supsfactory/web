@@ -13397,6 +13397,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['요가 구성', '풀 데크 커버리지', '프로그램 함대'],
     }
   ],
+  id: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Operator Armada Sewa',
+      region: 'Mediterania — Spanyol, Italia, Yunani',
+      productCategory: 'SUP Tiup Kelas Sewa (10′6″ + 11′0″)',
+      projectStage: 'Evaluasi armada → Persetujuan sampel → Pengiriman bertahap 3 batch',
+      manufacturingScope: 'Spesifikasi armada, konstruksi yang diperkuat, produksi bertahap, pasokan suku cadang',
+      keyRequirements: 'Papan sewa yang tahan lama, pengiriman bertahap per stasiun, tingkat penggantian dini yang lebih rendah',
+      qualityFocus: 'Konstruksi yang diperkuat, kedap udara, artwork armada, kelengkapan kit',
+      navLabel: 'Armada Sewa Pesisir',
+      metaTitle: 'Armada Sewa Pesisir | 320 Papan dalam 120 Hari — iSupfactory',
+      metaDescription:
+        'Bagaimana operator sewa Mediterania membangun armada pesisir 320 papan di Spanyol, Italia, dan Yunani — tiga batch bertahap dalam 120 hari, dengan perkiraan penurunan 20–25% pada penggantian dini.',
+      kicker: 'Proyek Sewa Pesisir',
+      h1: 'Bagaimana Operator Sewa Mediterania Membangun Armada Pesisir 320 Papan dalam 120 Hari',
+      intro: [
+        'Operator sewa pesisir yang menjalankan stasiun di Spanyol, Italia, dan Yunani membutuhkan armada yang tahan lama untuk musim panas berotasi tinggi — dikirim dalam tiga batch, tepat waktu untuk pembukaan setiap stasiun.',
+      ],
+      industry: 'Operator Armada Sewa',
+      requirement: '320 papan sewa dalam dua ukuran — 10′6″ dan 11′0″ — di stasiun pesisir di tiga negara, dikirim dalam tiga batch bertahap dalam 120 hari.',
+      challenge:
+        'Rotasi sewa harian cepat mengikis papan, dan tingkat penggantian dini operator berada di kisaran 20–25%. Stasiun-stasiun dibuka pada tanggal berbeda di tiga negara, sehingga satu kali pengiriman tunggal tidak akan memadai — demikian pula armada berukuran seragam.',
+      solution:
+        'Dua platform sewa tahan lama dalam ukuran yang menjangkau sebagian besar penyewa, konstruksi yang diperkuat untuk pemakaian berotasi tinggi, dan tiga batch produksi yang dijadwalkan tiba pada pembukaan setiap stasiun — dengan paket suku cadang dan panduan perbaikan per stasiun.',
+      product: 'SUP tiup kelas sewa — platform 10′6″ dan 11′0″ dengan rail yang diperkuat dan material stabil UV, kit per stasiun.',
+      process: [
+        { title: 'Evaluasi armada', body: 'Jadwal pembukaan stasiun dan volume rotasi menetapkan dua ukuran serta alokasi batch.' },
+        { title: 'Pemilihan papan', body: 'Platform sewa 10′6″ dan 11′0″ dipilih untuk jangkauan penyewa dan daya tahan.' },
+        { title: 'Produksi bertahap', body: 'Tiga batch dijadwalkan mengikuti tanggal pembukaan setiap stasiun.' },
+        { title: 'Pengiriman & dukungan', body: 'Armada dikirim per batch dengan paket suku cadang dan panduan perbaikan per stasiun.' },
+      ],
+      result:
+        'Ketiga batch tiba dalam 120 hari, selaras dengan pembukaan setiap stasiun. Platform yang diperkuat diperkirakan menurunkan tingkat penggantian dini sekitar 20–25%, dengan paket suku cadang yang menjangkau perbaikan lapangan antar musim.',
+      outcome: '320 papan · 120 hari · 3 batch · perkiraan −20–25% penggantian dini.',
+      metrics: [
+        { value: '320', label: 'papan dalam dua ukuran' },
+        { value: '120', label: 'hari dari pemesanan hingga batch terakhir' },
+        { value: '3', label: 'pengiriman bertahap, satu per pembukaan stasiun' },
+        { value: '−20–25%', label: 'perkiraan tingkat penggantian dini' },
+      ],
+      takeaways: [
+        'Batch bertahap membuat armada tiba tepat saat setiap stasiun dibuka — tanpa inventori menganggur, tanpa awal yang terlambat.',
+        'Dua ukuran (10′6″ dan 11′0″) menjangkau sebagian besar penyewa tanpa memecah armada.',
+        'Konstruksi yang diperkuat itulah yang menggerakkan angka penggantian dini, bukan harga semata.',
+        'Paket suku cadang per stasiun menjaga papan tetap beroperasi antar musim penuh.',
+      ],
+      customizations: [
+        'Platform sewa 10′6″ dan 11′0″ yang disesuaikan dengan profil penyewa',
+        'Rail yang diperkuat dan material stabil UV untuk penggunaan berotasi tinggi',
+        'Artwork armada dan penomoran per stasiun',
+        'Jadwal produksi tiga batch yang selaras dengan pembukaan stasiun',
+        'Paket suku cadang dan panduan perbaikan per stasiun',
+        'Pengemasan dan verifikasi pengiriman per batch untuk lokasi terpisah',
+      ],
+      inspectionFocus: [
+        'Verifikasi konstruksi yang diperkuat per papan',
+        'Penggelembungan dan kedap udara pada setiap papan',
+        'Akurasi artwork armada dan penomoran stasiun',
+        'Kelengkapan aksesori dan paket suku cadang per stasiun',
+        'Pemeriksaan pengemasan untuk pengiriman multi-batch lintas lokasi',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama operator dan lokasi stasiun tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Pengiriman armada bertahap', 'Konstruksi kelas sewa', 'Tingkat penggantian lebih rendah'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Distributor & Grosir',
+      region: 'Eropa',
+      productCategory: 'SUP Tiup Private Label (2 SKU)',
+      projectStage: 'Perencanaan lini → Persetujuan sampel → Pengiriman volume 90 hari',
+      manufacturingScope: 'Branding private label, pengemasan ritel, produksi volume, dukungan pemesanan ulang',
+      keyRequirements: 'Dua SKU yang terbukti di pasar dengan merek distributor sendiri, pengemasan ritel UE, penyelarasan tanggal musim',
+      qualityFocus: 'Akurasi artwork, barcode dan label per pasar, kelengkapan kit, kedap udara',
+      navLabel: 'Private Label Distributor',
+      metaTitle: 'Private Label Distributor UE | 1.200 Papan dalam 90 Hari — iSupfactory',
+      metaDescription:
+        'Bagaimana distributor Eropa meluncurkan lini SUP private label 1.200 papan dalam 90 hari — dua SKU, pengemasan ritel UE, dan pemesanan ulang Q4 dengan spesifikasi terkunci yang sama.',
+      kicker: 'Proyek Private Label',
+      h1: 'Bagaimana Distributor Eropa Meluncurkan Lini SUP Private Label 1.200 Papan dalam 90 Hari',
+      intro: [
+        'Distributor Eropa ingin lini SUP bermerek sendiri tersedia di rak untuk musim panas — dua SKU yang terbukti di pasar, pengemasan ritel lengkap, dan tanpa hubungan pabrik miliknya sendiri.',
+      ],
+      industry: 'Distributor & Grosir',
+      requirement: '1.200 papan bermerek dalam dua SKU — 10′6″ all-around dan 12′6″ touring — dengan pengemasan ritel UE, dikirim dalam 90 hari.',
+      challenge:
+        'Jendela rak musim panas bersifat tetap, sehingga seluruh 1.200 papan dan pengemasannya harus tiba bersamaan tepat waktu. Pengemasan private label — barcode, label, manual — harus memenuhi persyaratan ritel UE, dan distributor tidak memiliki pengalaman pabrik SUP untuk dijadikan acuan.',
+      solution:
+        'Dua platform yang terbukti di pasar dipilih untuk lini ritel, artwork private label lengkap dan pengemasan ritel UE ditangani dalam satu program, dan produksi dijadwalkan agar kedua SKU dikirim bersamaan dalam jendela 90 hari — dengan spesifikasi terkunci untuk pemesanan ulang yang bersih.',
+      product: 'SUP tiup private label — 10′6″ all-around dan 12′6″ touring, dengan dayung, pompa, ransel bermerek, dan karton ritel cetak.',
+      process: [
+        { title: 'Perencanaan lini', body: 'Dua SKU dipilih — 10′6″ all-around dan 12′6″ touring — untuk jangkauan ritel.' },
+        { title: 'Persetujuan sampel', body: 'Artwork, pengemasan, dan finishing dikonfirmasi pada papan fisik.' },
+        { title: 'Produksi 90 hari', body: 'Volume dijadwalkan agar kedua SKU dikirim bersamaan untuk jendela musim.' },
+        { title: 'Reorder Q4', body: 'Pemesanan ulang dilakukan dengan spesifikasi terkunci yang sama.' },
+      ],
+      result:
+        'Seluruh 1.200 papan dengan pengemasan ritel lengkap dikirim dalam 90 hari, tepat waktu untuk jendela rak musim panas. Lini tersebut habis terjual dan distributor kembali pada Q4 dengan pemesanan ulang atas spesifikasi terkunci yang sama.',
+      outcome: '1.200 papan · 90 hari · 2 SKU · pemesanan ulang Q4.',
+      metrics: [
+        { value: '1.200', label: 'papan dalam satu peluncuran' },
+        { value: '90', label: 'hari hingga pengiriman penuh' },
+        { value: '2', label: 'SKU ritel, keduanya tepat waktu untuk jendela' },
+        { value: 'Q4', label: 'pemesanan ulang dengan spesifikasi yang sama' },
+      ],
+      takeaways: [
+        'Memulai dengan dua SKU yang terbukti menjaga risiko inventori tetap rendah sambil tetap mengisi lini ritel.',
+        'Satu program yang mencakup papan, aksesori, dan pengemasan menghilangkan titik kegagalan peluncuran yang umum.',
+        'Tanggal musim yang tetap memaksa jadwal — perencanaan produksi harus memperlakukannya sebagai sesuatu yang tidak dapat dinegosiasikan.',
+        'Mengunci spesifikasi saat peluncuran membuat pemesanan ulang bersih dan konsisten.',
+      ],
+      customizations: [
+        'Platform all-around 10′6″ dan touring 12′6″ untuk lini ritel',
+        'Artwork dek, bawah, dan pengemasan private label',
+        'Dayung, pompa, dan ransel bermerek per SKU',
+        'Karton ritel cetak, barcode, label, dan manual pengguna untuk ritel UE',
+        'BOM dan spesifikasi terkunci untuk konsistensi pemesanan ulang',
+        'Pengiriman bertahap yang selaras dengan jendela peluncuran ritel',
+      ],
+      inspectionFocus: [
+        'Akurasi artwork terhadap file private label yang disetujui',
+        'Verifikasi barcode, label, dan manual per pasar',
+        'Kelengkapan kit per SKU di sepanjang produksi 1.200 papan',
+        'Pemeriksaan acak kedap udara selama produksi',
+        'Verifikasi karton dan pengemasan per SKU',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama distributor dan pelanggan ritelnya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Private label', 'Lini ritel 2 SKU', 'Pengiriman jendela musim'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Resor & Perhotelan',
+      region: 'Eropa / Amerika Utara',
+      productCategory: 'SUP Tiup All-Around',
+      projectStage: 'Persetujuan sampel → Produksi volume → Pembaruan armada',
+      manufacturingScope: 'Grafis, aksesori, pengemasan, dan produksi armada',
+      keyRequirements: 'Daya tahan kelas sewa, penyimpanan ringkas, branding properti menyeluruh',
+      qualityFocus: 'Kedap udara, akurasi artwork, kelengkapan aksesori, penandaan karton',
+      navLabel: 'Armada SUP Resor Mewah',
+      metaTitle: 'Armada SUP Resor Mewah | 100 Papan Bermerek — iSupfactory',
+      metaDescription:
+        'Bagaimana resor mewah melengkapi program pantainya dengan 100 papan SUP bermerek — grafis kustom, konstruksi kelas sewa, dan pengelolaan armada musiman.',
+      kicker: 'Proyek Resor',
+      h1: 'Bagaimana Resor Mewah Menstandarkan Armada SUP Bermerek 100 Papan',
+      intro: [
+        'Resor mewah ingin program pantainya terasa seperti bagian dari properti — papan bermerek dengan palet warna resor, cukup tahan lama untuk penggunaan tamu harian, dan mudah disimpan antar musim.',
+      ],
+      industry: 'Resor & Perhotelan',
+      requirement: '100 papan SUP bermerek untuk sewa tamu, dengan palet warna properti.',
+      challenge:
+        'Penggunaan sewa harian cepat mengikis armada generik, dan penyimpanan luar musim terbatas. Resor membutuhkan papan yang bertahan dari pemakaian berat, tersimpan ringkas, dan membawa branding properti menyeluruh.',
+      solution:
+        'Konstruksi tiup kelas sewa dengan rail yang diperkuat dan material tahan UV, grafis seluruh papan dengan warna resor, serta dayung dan pompa bermerek sebagai bagian dari paket armada.',
+      product: 'SUP tiup kustom — platform all-around 11′, grafis dek bermerek dan aksesori.',
+      process: [
+        { title: 'Konsultasi armada', body: 'Volume tamu, garis pantai, dan durasi musim menentukan ukuran armada dan komposisi papan.' },
+        { title: 'Sampel bermerek', body: 'Warna dan logo disetujui pada papan fisik sebelum produksi.' },
+        { title: 'Produksi & QC', body: '100 papan diproduksi dengan QC multi-titik di sepanjang produksi.' },
+        { title: 'Pengiriman & pembaruan', body: 'Pengiriman musiman, suku cadang, dan program pembaruan untuk musim berikutnya.' },
+      ],
+      result:
+        'Armada diluncurkan tepat waktu untuk musim, papan tersimpan dalam satu ruangan saat luar musim, dan masukan tamu atas peralatan bermerek mendorong perluasan armada tahun berikutnya.',
+      outcome: 'Peluncuran musim tepat waktu, armada 100% bermerek, perluasan musim berikutnya.',
+      customizations: [
+        'Platform, ukuran, dan konstruksi papan dipilih untuk penggunaan sewa harian',
+        'Grafis dek seluruh papan dengan palet warna properti',
+        'Branding rail dan penempatan logo disetujui pada sampel fisik',
+        'Dayung, pompa, dan set aksesori bermerek untuk setiap papan',
+        'Penomoran armada dan pengkodean warna di sepanjang produksi',
+        'Konfigurasi penyimpanan ringkas dan cakupan pembaruan musiman',
+      ],
+      inspectionFocus: [
+        'Penggelembungan dan kedap udara pada setiap papan',
+        'Kondisi valve dan rail yang diperkuat',
+        'Akurasi artwork dan kecocokan warna dengan sampel yang disetujui',
+        'Kelengkapan aksesori dan kit per papan',
+        'Penandaan karton dan label armada sebelum rilis pengiriman',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama resor dan aset mereknya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Armada tamu bermerek', 'Konstruksi kelas sewa', 'Pembaruan musiman'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Merek Retail & Outdoor',
+      region: 'Eropa',
+      productCategory: 'SUP Tiup All-Around (private label)',
+      projectStage: 'Persetujuan sampel → Produksi validasi → Skala',
+      manufacturingScope: 'Artwork produk dan pengemasan, sampling, produksi, retensi tooling',
+      keyRequirements: 'Lini yang layak jual tanpa desain atau manufaktur SUP internal',
+      qualityFocus: 'Kontrol versi artwork, akurasi pengemasan, kelengkapan kit',
+      navLabel: 'Peluncuran Merek Private Label',
+      metaTitle: 'Peluncuran SUP Private Label | Ekstensi Merek — iSupfactory',
+      metaDescription:
+        'Bagaimana merek outdoor yang sudah mapan berekspansi ke SUP dengan lini produk private label — dari logo hingga kontainer pertama, dengan MOQ yang dapat diskalakan.',
+      kicker: 'Proyek Private Label',
+      h1: 'Bagaimana Merek Outdoor Meluncurkan Lini SUP Private Label dari Logo hingga Kontainer Pertama',
+      intro: [
+        'Pengecer olahraga dengan merek yang sudah mapan ingin berekspansi ke olahraga paddle tanpa membangun hubungan pabrik — lini SUP yang layak jual dengan namanya sendiri.',
+      ],
+      industry: 'Merek Retail & Outdoor',
+      requirement: 'Lini SUP private label — logo, warna, dan pengemasan pada platform yang terbukti, produksi pertama 50 pcs.',
+      challenge:
+        'Tanpa tim desain SUP internal, tanpa pengalaman manufaktur, dan dengan pesanan pertama yang cukup kecil untuk menguji pasar sebelum menskalakan.',
+      solution:
+        'Artwork produk dan pengemasan lengkap dikembangkan dari aset merek, produksi validasi 50 pcs, lalu penskalaan pada platform terverifikasi yang sama dengan tooling yang disimpan untuk merek tersebut.',
+      product: 'SUP tiup private label — dek, dayung, pompa, ransel bermerek, dan karton cetak.',
+      process: [
+        { title: 'Brief merek', body: 'Logo, warna, dan pedoman merek diubah menjadi artwork papan dan pengemasan.' },
+        { title: 'Persetujuan sampel', body: 'Sampel fisik mengonfirmasi finishing, warna, dan pengemasan.' },
+        { title: 'Produksi validasi', body: 'Produksi pertama 50 pcs habis terjual sebelum penskalaan.' },
+        { title: 'Skala', body: 'Produksi pesanan kontainer dengan kualitas konsisten, desain dimiliki oleh merek.' },
+      ],
+      result:
+        'Lini tersebut menghabiskan produksi validasinya dalam satu musim dan menskala ke pesanan kontainer — dengan merek memiliki seluruh desain dan tooling.',
+      outcome: 'Tervalidasi dalam satu musim, diskalakan ke pesanan kontainer.',
+      customizations: [
+        'Platform, ukuran, dan warna papan dipetakan ke lini merek',
+        'Artwork dek, bawah, dan pengemasan dibangun dari aset merek',
+        'Dayung, pompa, ransel, dan kit aksesori bermerek',
+        'Karton ritel cetak dan tata letak label',
+        'Versi barcode dan manual pengguna untuk pasar target',
+        'Kepemilikan tooling dan artwork dipertahankan untuk merek',
+      ],
+      inspectionFocus: [
+        'Kecocokan versi artwork dengan file yang disetujui',
+        'Akurasi warna dan finishing pada sampel fisik',
+        'Verifikasi pengemasan, barcode, dan manual',
+        'Kelengkapan kit di sepanjang produksi validasi',
+        'Pemeriksaan acak kedap udara selama produksi',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama merek dan detail komersial tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Ekstensi merek', 'Desain pengemasan', 'MOQ dapat diskalakan'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Klub & Tim Paddle',
+      region: 'Amerika Utara',
+      productCategory: 'SUP Tiup Latihan',
+      projectStage: 'Persetujuan sampel → Produksi armada → Pemesanan ulang perluasan',
+      manufacturingScope: 'Branding klub, produksi armada, dukungan suku cadang',
+      keyRequirements: 'Tampilan tim yang seragam, anggaran ketat, perluasan identik di masa depan',
+      qualityFocus: 'Akurasi artwork, kedap udara, kelengkapan kit, konsistensi pemesanan ulang',
+      navLabel: 'Papan Tim Klub',
+      metaTitle: 'Papan SUP Tim Klub | Pembaruan Armada Bermerek — iSupfactory',
+      metaDescription:
+        'Bagaimana klub paddle melakukan rebranding dan memperbarui armadanya dengan 25 papan latihan bermerek — grafis tim, dukungan suku cadang, dan pemesanan ulang yang konsisten.',
+      kicker: 'Proyek Klub',
+      h1: 'Bagaimana Klub Paddle Melakukan Rebranding Armada Latihan 25 Papan',
+      intro: [
+        'Klub paddle melakukan rebranding dan membutuhkan peralatan yang selaras — armada tim yang seragam untuk latihan dan regatta, tanpa stok yang tidak seragam.',
+      ],
+      industry: 'Klub & Tim Paddle',
+      requirement: '25 papan latihan bermerek dengan nama, warna, dan logo klub, plus suku cadang pengganti.',
+      challenge:
+        'Armada yang ada tidak seragam dan tanpa branding; anggaran ketat dan perluasan masa depan membutuhkan stok yang identik.',
+      solution:
+        'Branding klub pada setiap papan, harga armada untuk volume tersebut, serta suku cadang dan panduan perbaikan untuk memperpanjang usia papan.',
+      product: 'SUP tim kustom — bentuk latihan dengan grafis klub, plus fin pengganti dan kit perbaikan.',
+      process: [
+        { title: 'Brief klub', body: 'Keanggotaan, jenis sesi, dan peralatan saat ini ditinjau.' },
+        { title: 'Pemilihan papan', body: 'Bentuk latihan dan pemula disesuaikan dengan program klub.' },
+        { title: 'Branding', body: 'Nama, warna, dan logo klub dicetak di seluruh armada.' },
+        { title: 'Pengiriman & perkembangan', body: 'Armada dikirim dengan suku cadang; pemesanan ulang identik untuk perluasan.' },
+      ],
+      result:
+        'Anggota berlatih dengan peralatan bermerek yang seragam, dan klub memperluas armada musim berikutnya dengan pemesanan ulang identik pada kualitas yang sama.',
+      outcome: 'Armada seragam, pemesanan ulang perluasan identik.',
+      customizations: [
+        'Platform latihan dan pemula yang disesuaikan dengan program klub',
+        'Nama, warna, dan logo klub dicetak di seluruh armada',
+        'Penomoran papan dan pengelompokan ukuran per grup latihan',
+        'Fin pengganti dan kit perbaikan sebagai aksesori armada',
+        'Spesifikasi pemesanan ulang terkunci untuk perluasan identik di masa depan',
+      ],
+      inspectionFocus: [
+        'Akurasi artwork nama, warna, dan logo klub',
+        'Verifikasi penggelembungan dan kedap udara',
+        'Kelengkapan aksesori dan kit perbaikan',
+        'Konsistensi warna di sepanjang produksi 25 papan',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama klub dan lokasinya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Branding klub', 'Harga armada', 'Dukungan suku cadang'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Pendidikan & Program Pemuda',
+      region: 'Eropa',
+      productCategory: 'SUP Tiup Pemula & Multiperson',
+      projectStage: 'Tinjauan program → Persetujuan sampel → Pengiriman armada',
+      manufacturingScope: 'Desain paket, produksi, suku cadang, dan dukungan pembaruan',
+      keyRequirements: 'Peralatan mengutamakan keselamatan, kuantitas seukuran kelas, pengelolaan staf terbatas',
+      qualityFocus: 'Stabilitas, kedap udara, kelengkapan aksesori, panduan penggunaan',
+      navLabel: 'Armada Program Sekolah',
+      metaTitle: 'Program SUP Sekolah | Armada Pemula — iSupfactory',
+      metaDescription:
+        'Bagaimana sekolah meluncurkan mata pelajaran pilihan olahraga paddle dengan armada pemula 15 papan dan papan multiperson — peralatan mengutamakan keselamatan untuk pengajaran.',
+      kicker: 'Proyek Sekolah',
+      h1: 'Bagaimana Sekolah Meluncurkan Armada Pemula 15 Papan untuk Pengajaran Olahraga Paddle',
+      intro: [
+        'Sekolah yang meluncurkan mata pelajaran pilihan olahraga paddle membutuhkan peralatan yang stabil dan aman bagi pemula, berukuran sesuai kelas, dan mudah dikelola dengan staf terbatas.',
+      ],
+      industry: 'Pendidikan & Program Pemuda',
+      requirement: 'Armada pemula seukuran kelas, termasuk papan multiperson untuk pelajaran pertama.',
+      challenge:
+        'Tingkat kemampuan campuran, kebutuhan keselamatan yang ketat, siklus pengadaan sekolah, dan anggaran yang harus menjangkau angkatan mendatang.',
+      solution:
+        'Papan pemula lebar bervolume tinggi dan papan multiperson, harga program yang disesuaikan dengan kuantitas kelas, dan panduan penggunaan yang jelas untuk instruktur.',
+      product: 'Armada SUP pemula — platform stabil dengan konstruksi yang diperkuat untuk usia program yang panjang.',
+      process: [
+        { title: 'Tinjauan program', body: 'Ukuran kelas, area perairan, dan susunan instruktur menentukan paket.' },
+        { title: 'Penyusunan paket', body: 'Jenis dan kuantitas papan disesuaikan dengan pengajaran.' },
+        { title: 'Persetujuan sampel', body: 'Stabilitas dan konstruksi diverifikasi pada papan fisik.' },
+        { title: 'Kirim & perbarui', body: 'Pasokan grosir, suku cadang, dan pemesanan ulang untuk angkatan baru.' },
+      ],
+      result:
+        'Instruktur melaporkan kemajuan sesi pertama yang lebih cepat pada platform stabil, dan program memperbarui peralatan dengan pemesanan ulang serupa tahun berikutnya.',
+      outcome: 'Kurva belajar lebih cepat, peralatan diperbarui tahun berikutnya.',
+      customizations: [
+        'Platform pemula lebar bervolume tinggi untuk sesi pertama',
+        'Papan multiperson disertakan untuk pelajaran kelompok',
+        'Ukuran dan kuantitas papan disesuaikan dengan ukuran kelas',
+        'Panduan penggunaan dan label instruksi yang jelas',
+        'Konstruksi yang diperkuat untuk usia program yang panjang',
+        'Spesifikasi pasokan grosir dan pemesanan ulang pembaruan',
+      ],
+      inspectionFocus: [
+        'Verifikasi stabilitas dan konfigurasi dek',
+        'Penggelembungan dan kedap udara pada setiap papan',
+        'Kelengkapan aksesori per papan dan kit kelas',
+        'Akurasi panduan penggunaan dan pelabelan',
+        'Pemeriksaan penandaan karton dan pengemasan kit kelas',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama sekolah dan wilayahnya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Armada pemula', 'Peluncuran program', 'Pemesanan pembaruan'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Distributor & Grosir',
+      region: 'Dua wilayah ekspor',
+      productCategory: 'SUP Tiup Kelas Menengah (6 SKU)',
+      projectStage: 'Perencanaan lini → Persetujuan sampel → Pasokan multi-pasar',
+      manufacturingScope: 'Papan, aksesori, dan pengemasan ritel dalam satu program',
+      keyRequirements: 'Satu pemilik kualitas, branding konsisten, inventori per SKU lebih rendah',
+      qualityFocus: 'Kedap udara, akurasi artwork, akurasi barcode dan label, kecocokan BOM',
+      navLabel: 'Perluasan Lini Distributor',
+      metaTitle: 'Perluasan Lini SUP Distributor | Program 6 SKU — iSupfactory',
+      metaDescription:
+        'Bagaimana distributor olahraga air menambah lini SUP kelas menengah lengkap dalam enam SKU — satu pabrik, satu program, diekspor ke beberapa pasar.',
+      kicker: 'Proyek Distributor',
+      h1: 'Bagaimana Distributor Meluncurkan Lini SUP 6 SKU di Dua Pasar',
+      intro: [
+        'Distributor olahraga air yang menyediakan kayak dan aksesori ingin lini SUP tiup dengan mereknya sendiri — tanpa memecah pasokan ke beberapa pabrik untuk papan, dayung, dan pompa.',
+      ],
+      industry: 'Distributor & Grosir',
+      requirement: 'Lini SUP kelas menengah enam SKU (10′6″ hingga 12′6″ plus kit aksesori), dengan ekspor ke dua wilayah.',
+      challenge:
+        'Pabrik terpisah untuk papan, dayung, dan pompa berarti branding tidak konsisten, tiga titik pasokan terpisah, dan tidak ada satu pemilik kualitas untuk klaim garansi.',
+      solution:
+        'Satu program yang mencakup papan, aksesori, dan pengemasan ritel; kit aksesori bersama untuk memangkas inventori per SKU; dan opsi pasokan yang disesuaikan dengan tata kelola setiap pasar.',
+      product: 'Enam SKU ritel bermerek — platform SUP tiup dengan kit lengkap bersekat dalam karton cetak.',
+      process: [
+        { title: 'Perencanaan lini', body: 'Celah pasar dan titik harga menentukan enam SKU dan isi bundel.' },
+        { title: 'Branding terpadu', body: 'Satu sistem desain diterapkan pada papan, dayung, pompa, dan karton.' },
+        { title: 'Harga program', body: 'Harga volume untuk seluruh program, bukan per SKU.' },
+        { title: 'Pasokan dua pasar', body: 'Ketentuan ekspor standar untuk wilayah asal, ketentuan layanan penuh untuk pasar kedua.' },
+      ],
+      result:
+        'Lini diluncurkan di kedua pasar dalam satu musim; kit aksesori bersama memangkas inventori terpasang, dan masalah garansi diselesaikan melalui satu kontak pabrik.',
+      outcome: 'Peluncuran multi-pasar satu musim, inventori terpasang lebih rendah, satu titik garansi.',
+      customizations: [
+        'Enam SKU dari 10′6″ hingga 12′6″ plus bundel kit aksesori',
+        'Satu sistem desain diterapkan pada papan, dayung, pompa, dan karton',
+        'Kit aksesori bersama untuk mengurangi inventori per SKU',
+        'Kit lengkap bersekat dalam karton ritel cetak',
+        'Versi barcode, label, dan manual per pasar target',
+        'Ketentuan pasokan dan tata kelola pengemasan disesuaikan dengan setiap pasar',
+      ],
+      inspectionFocus: [
+        'Kecocokan BOM per konfigurasi SKU',
+        'Akurasi artwork dan branding di enam SKU',
+        'Akurasi barcode dan label per pasar',
+        'Kelengkapan kit aksesori dan pengemasan bersekat',
+        'Verifikasi kedap udara di sepanjang produksi',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama distributor dan daftar pelanggannya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Program multi-SKU', 'Kit ritel lengkap'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Merek SUP Startup',
+      region: 'Amerika Utara',
+      productCategory: 'SUP Tiup All-Around ODM',
+      projectStage: 'Konsep → Produksi uji → Pesanan peluncuran',
+      manufacturingScope: 'Pengembangan ODM, grafis, pengemasan, produksi',
+      keyRequirements: 'Produksi pertama MOQ rendah, penyelarasan tanggal peluncuran, tooling disimpan untuk merek',
+      qualityFocus: 'Kedap udara, akurasi artwork, verifikasi pengemasan',
+      navLabel: 'Peluncuran Merek Startup 0→1',
+      metaTitle: 'Peluncuran Merek SUP Startup | dari Konsep ke Batch Pertama — iSupfactory',
+      metaDescription:
+        'Bagaimana startup SUP bergerak dari konsep hingga batch pertama yang habis terjual — pengembangan ODM, produksi uji 10 unit, lalu pesanan peluncuran bermerek 200 unit.',
+      kicker: 'Proyek Startup',
+      h1: 'Dari Konsep hingga Peluncuran 200 Papan Habis Terjual untuk Merek SUP Startup',
+      intro: [
+        'Dua pendiri dengan audiens namun tanpa pabrik ingin menjual SUP mereka sendiri — papan ODM yang dikembangkan sesuai spesifikasi mereka, dengan pesanan berukuran peluncuran yang tidak akan menenggelamkan mereka.',
+      ],
+      industry: 'Merek SUP Startup',
+      requirement: 'Pengembangan ODM dengan MOQ rendah: produksi uji 10 pcs untuk validasi, lalu 200 pcs untuk peluncuran.',
+      challenge:
+        'Tanpa tim desain, tanpa pengalaman impor, dan pesanan pertama yang terlalu kecil bagi sebagian besar pabrik — ditambah tanggal peluncuran yang terkait musim belahan bumi utara.',
+      solution:
+        'Pengembangan ODM dari konsep mereka di atas platform yang terbukti, produksi uji 10 pcs yang mencakup sampel dan verifikasi pasokan, lalu pesanan peluncuran bermerek 200 pcs dengan tooling yang disimpan untuk merek.',
+      product: 'SUP tiup ODM bermerek — grafis dek kustom, pengemasan, dan ukuran karton siap ritel.',
+      process: [
+        { title: 'Diskusi konsep', body: 'Pengendara target, titik harga, dan tanggal peluncuran menentukan platform dasar.' },
+        { title: 'Produksi uji', body: '10 pcs membuktikan produk dan pengemasan dari ujung ke ujung.' },
+        { title: 'Pesanan peluncuran', body: '200 pcs diproduksi dengan artwork dan spesifikasi karton yang terverifikasi.' },
+        { title: 'Jalur skala', body: 'Tooling disimpan untuk merek; pemesanan ulang dengan harga yang lebih baik.' },
+      ],
+      result:
+        'Batch pertama habis terjual dalam beberapa pekan sejak musim dimulai; masukan dari produksi uji memperbaiki masalah pengemasan sebelum pesanan besar masuk produksi.',
+      outcome: 'Batch peluncuran habis terjual, pengemasan diperbaiki sebelum skala, jalur pemesanan ulang tersedia.',
+      customizations: [
+        'Papan ODM dikembangkan dari konsep merek di atas platform yang terbukti',
+        'Grafis dek kustom dan pengemasan bermerek',
+        'Ukuran karton siap ritel untuk pesanan peluncuran',
+        'Set aksesori dan konfigurasi kit disesuaikan dengan pengendara target',
+        'Tooling dan artwork disimpan untuk merek',
+        'Penjadwalan produksi yang selaras dengan tanggal peluncuran',
+      ],
+      inspectionFocus: [
+        'Akurasi artwork terhadap file yang disetujui',
+        'Verifikasi kedap udara pada produksi uji dan pesanan peluncuran',
+        'Verifikasi pengemasan dan karton — termasuk perbaikan dari produksi uji',
+        'Kelengkapan aksesori dan kit',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama merek dan detail peluncuran tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Pengembangan ODM', 'Produksi uji MOQ rendah', 'Perencanaan tanggal musim'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Operator Armada Sewa',
+      region: 'Amerika Utara',
+      productCategory: 'SUP Tiup All-Around Kelas Sewa',
+      projectStage: 'Audit armada → Produksi seragam → Pembaruan musiman',
+      manufacturingScope: 'Spesifikasi armada, produksi, paket suku cadang, program pembaruan',
+      keyRequirements: 'Satu papan seragam di semua lokasi, daya tahan terhadap pemakaian sewa',
+      qualityFocus: 'Verifikasi konstruksi yang diperkuat, kedap udara, kelengkapan kit',
+      navLabel: 'Armada Sewa Multi-Lokasi',
+      metaTitle: 'Perluasan Armada Sewa | 200 Papan, 3 Lokasi — iSupfactory',
+      metaDescription:
+        'Bagaimana operator sewa multi-lokasi mengganti stok campuran dengan 200 papan seragam di tiga lokasi — harga armada, pembaruan musiman, dan pasokan suku cadang.',
+      kicker: 'Proyek Sewa',
+      h1: 'Menstandarkan Armada Sewa 200 Papan di Tiga Lokasi untuk Operator Armada',
+      intro: [
+        'Operator sewa yang menjalankan tiga lokasi tepi air membutuhkan satu armada seragam, bukan stok campuran — papan yang sama di setiap lokasi, dengan harga volume armada.',
+      ],
+      industry: 'Operator Armada Sewa',
+      requirement: '200 papan kelas sewa di tiga lokasi, dengan pembaruan musiman dan suku cadang yang dapat diperbaiki di lapangan.',
+      challenge:
+        'Stok campuran yang menua mempersulit perbaikan dan penetapan harga; pemakaian sewa menuntut konstruksi yang diperkuat, dan penyimpanan luar musim terbagi di tiga lokasi.',
+      solution:
+        'Satu platform kelas sewa di semua lokasi dengan rail yang diperkuat dan material stabil UV, harga level armada untuk volume 200 papan, dan paket suku cadang dengan panduan perbaikan per lokasi.',
+      product: 'SUP tiup kelas sewa — platform all-around 11′ dengan konstruksi yang diperkuat dan kit perbaikan.',
+      process: [
+        { title: 'Audit armada', body: 'Volume dan grafik utilisasi lokasi menentukan alokasi antar lokasi.' },
+        { title: 'Spesifikasi seragam', body: 'Satu papan di semua tempat — perbaikan, harga, dan pelatihan lebih sederhana.' },
+        { title: 'Harga armada', body: 'Diskon volume untuk pesanan gabungan 200 papan.' },
+        { title: 'Suku cadang & pembaruan', body: 'Paket suku cadang per lokasi, plus siklus penggantian musiman yang ditetapkan.' },
+      ],
+      result:
+        'Armada seragam memangkas kebingungan perbaikan per lokasi, pemesanan gabungan membuka harga armada, dan program 200 papan menjadi baseline untuk pembaruan musiman.',
+      outcome: 'Operasi seragam, biaya per unit lebih rendah, siklus musiman yang dapat diulang.',
+      customizations: [
+        'Satu platform kelas sewa di ketiga lokasi',
+        'Rail yang diperkuat dan material stabil UV untuk pemakaian sewa',
+        'Alokasi lokasi dan penomoran armada per tempat',
+        'Paket suku cadang per lokasi dengan panduan perbaikan',
+        'Siklus penggantian musiman yang ditetapkan',
+      ],
+      inspectionFocus: [
+        'Verifikasi konstruksi yang diperkuat per papan',
+        'Penggelembungan dan kedap udara pada setiap papan',
+        'Kelengkapan aksesori dan kit perbaikan per lokasi',
+        'Akurasi penomoran armada dan pelabelan lokasi',
+        'Pemeriksaan pengemasan untuk pengiriman lintas lokasi',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama operator dan lokasi situsnya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Armada multi-lokasi', 'Konstruksi kelas sewa', 'Pembaruan musiman'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Distributor Outdoor & Olahraga Air',
+      region: 'Eropa',
+      productCategory: 'SUP Tiup Touring',
+      projectStage: 'Brief produk → Persetujuan sampel → Produksi volume',
+      manufacturingScope: 'Tinjauan platform, grafis, konfigurasi aksesori, pengemasan ritel, dan produksi',
+      keyRequirements: 'Performa touring, grafis khusus proyek, kit ritel lengkap',
+      qualityFocus: 'Kedap udara, akurasi artwork, kelengkapan aksesori, penandaan karton',
+      navLabel: 'Lini SUP Touring',
+      metaTitle: 'Pengembangan Lini SUP Touring | Distributor Outdoor — iSupfactory',
+      metaDescription:
+        'Bagaimana iSupfactory mendukung lini SUP touring untuk distributor outdoor Eropa — tinjauan platform, grafis khusus proyek, konfigurasi aksesori, dan pengemasan ritel.',
+      kicker: 'Proyek Touring',
+      h1: 'Mengembangkan Lini SUP Touring untuk Distributor Outdoor Eropa',
+      intro: [
+        'Proyek SUP tiup kustom yang mencakup tinjauan platform, grafis khusus proyek, konfigurasi aksesori, pengemasan ritel, dan perencanaan kualitas — dari persetujuan sampel hingga persiapan pengiriman.',
+      ],
+      industry: 'Distributor & Grosir',
+      requirement: 'Lini SUP touring dengan grafis khusus proyek, konfigurasi aksesori, dan pengemasan ritel, dikendalikan dari persetujuan sampel hingga pengiriman.',
+      challenge:
+        'Pendayung touring menuntut stabilitas saat kecepatan tinggi dan luncuran yang dapat diprediksi, sehingga platform, dimensi, dan volume harus ditinjau sebelum produksi. Artwork harus mengakomodasi rail, EVA, dan posisi valve, dan setiap kit ritel harus tiba lengkap di seluruh lini.',
+      solution:
+        'Tinjauan platform dan dimensi untuk performa touring, grafis khusus proyek yang selaras dengan fitur papan, konfigurasi aksesori yang mencakup dayung, leash, dan tas, perencanaan pengemasan ritel, serta produksi volume terkendali dengan titik pemeriksaan kualitas yang ditetapkan.',
+      product: 'Lini SUP tiup touring — platform performa dengan grafis kustom, kit aksesori lengkap, dan pengemasan siap ritel.',
+      process: [
+        { title: 'Tinjauan platform', body: 'Dimensi touring, volume, dan profil rail disesuaikan dengan pengendara dan pasar target.' },
+        { title: 'Spesifikasi & artwork', body: 'Spesifikasi teknis, penyelarasan artwork, dan BOM persetujuan pelanggan disiapkan.' },
+        { title: 'Persetujuan sampel', body: 'Konstruksi, grafis, dan kit dikonfirmasi pada papan fisik.' },
+        { title: 'Produksi & inspeksi', body: 'Produksi volume dengan titik pemeriksaan kualitas, verifikasi pengemasan, dan rilis pengiriman.' },
+      ],
+      result:
+        'Lini berjalan dari persetujuan sampel hingga persiapan pengiriman di bawah dokumentasi produk, artwork, BOM, dan pengemasan yang terkendali — sampel yang disetujui menjadi acuan produksi dan inspeksi akhir.',
+      outcome: 'Jalur sampel-ke-produksi terkendali; grafis dan pengemasan terkunci sebelum produksi.',
+      customizations: [
+        'Konfigurasi platform, dimensi, dan volume touring',
+        'Grafis atas, bawah, dan rail khusus proyek',
+        'Tata letak pad EVA dan konfigurasi warna',
+        'Sistem fin, tata letak bungee, dan set aksesori',
+        'Tas bermerek, versi manual pengguna, dan pengemasan ritel',
+        'Penandaan karton dan persyaratan barcode untuk pasar target',
+      ],
+      inspectionFocus: [
+        'Verifikasi penggelembungan dan kedap udara',
+        'Inspeksi valve, rail, dan sambungan',
+        'Akurasi artwork terhadap file yang disetujui',
+        'Kelengkapan aksesori dan kit',
+        'Verifikasi pengemasan ritel, barcode, dan penandaan karton',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama distributor dan daftar pelanggannya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Lini SUP touring', 'Grafis kustom', 'Pengemasan ritel'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Pengecer Outdoor',
+      region: 'Amerika Utara',
+      productCategory: 'SUP Tiup Memancing',
+      projectStage: 'Tinjauan konsep → Persetujuan sampel → Produksi program',
+      manufacturingScope: 'Konfigurasi platform, tata letak aksesori, pengemasan, dan produksi',
+      keyRequirements: 'Integrasi aksesori memancing, platform stabil, pack yang tertata',
+      qualityFocus: 'Kedap udara, pengikat aksesori, akurasi artwork, kelengkapan pack',
+      navLabel: 'Program SUP Memancing',
+      metaTitle: 'Pengembangan SUP Memancing | Tata Letak Aksesori & Pack — iSupfactory',
+      metaDescription:
+        'Bagaimana iSupfactory mengembangkan konfigurasi SUP memancing untuk pengecer outdoor — tata letak aksesori, pack tertata, dan pengemasan siap ritel dalam satu program terkendali.',
+      kicker: 'Proyek Memancing',
+      h1: 'Pengembangan SUP Memancing untuk Pengecer Outdoor — Tata Letak dan Konfigurasi Pack Aksesori',
+      intro: [
+        'Proyek SUP khusus memancing: platform stabil yang dikonfigurasi dengan zona aksesori memancing, pack tertata, dan pengemasan siap ritel — dari tinjauan konsep hingga produksi program.',
+      ],
+      industry: 'Merek Retail & Outdoor',
+      requirement: 'Konfigurasi SUP memancing dengan pengikat aksesori, pack tertata, dan pengemasan ritel, dari tinjauan konsep hingga produksi program.',
+      challenge:
+        'Papan memancing membutuhkan pengikat aksesori — rod holder, D-ring, dan zona krat — tanpa mengorbankan stabilitas. Pack harus tetap tertata di atas papan, dan pengemasan harus menyajikan kategori dengan jelas di ritel.',
+      solution:
+        'Platform lebar dan stabil dengan zona aksesori yang ditetapkan, posisi D-ring dan bungee untuk peralatan memancing, pack tertata dengan kit perbaikan, serta pengemasan ritel yang dikembangkan dalam satu program terkendali.',
+      product: 'SUP tiup memancing — platform stabil dengan zona aksesori memancing, pack tertata, dan pengemasan siap ritel.',
+      process: [
+        { title: 'Tinjauan konsep', body: 'Penggunaan target, peralatan yang dibawa, dan struktur pack menentukan konfigurasi.' },
+        { title: 'Tata letak aksesori', body: 'D-ring, bungee, dan zona penyimpanan diposisikan di dek.' },
+        { title: 'Persetujuan sampel', body: 'Stabilitas dan pengikat aksesori diverifikasi pada papan fisik.' },
+        { title: 'Produksi program', body: 'Titik pemeriksaan kualitas yang ditetapkan, verifikasi pack, dan rilis pengiriman.' },
+      ],
+      result:
+        'Konfigurasi dikonfirmasi pada sampel yang disetujui — pengikat aksesori, struktur pack, dan pengemasan selaras sebelum produksi — dan program dikirim dengan kit terverifikasi.',
+      outcome: 'Tata letak aksesori dan pack terkunci pada tahap sampel; kit terverifikasi dikirim.',
+      customizations: [
+        'Platform lebar stabil dengan zona aksesori memancing',
+        'Posisi rod holder, D-ring, dan bungee',
+        'Tata letak dek untuk penempatan krat dan tackle',
+        'Pemilihan dayung, fin, dan leash untuk penggunaan memancing',
+        'Pack aksesori tertata dan kit perbaikan',
+        'Pengemasan ritel untuk kategori SUP memancing',
+        'Barcode dan penandaan karton untuk pasar target',
+      ],
+      inspectionFocus: [
+        'Verifikasi pengikat aksesori dan penempatan D-ring',
+        'Verifikasi penggelembungan dan kedap udara',
+        'Akurasi artwork dan tata letak dek',
+        'Kelengkapan pack dan konfigurasi aksesori',
+        'Verifikasi pengemasan ritel dan penandaan karton',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama pengecer dan detail kanalnya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Konfigurasi memancing', 'Tata letak aksesori', 'Penataan pack'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Sekolah & Program Olahraga Air',
+      region: 'Eropa',
+      productCategory: 'SUP Tiup Yoga',
+      projectStage: 'Tinjauan program → Persetujuan sampel → Pengiriman armada',
+      manufacturingScope: 'Konfigurasi platform stabil, cakupan dek, produksi, dan pengemasan program',
+      keyRequirements: 'Stabilitas untuk latihan kelompok, cakupan dek EVA penuh, armada konsisten',
+      qualityFocus: 'Cakupan dek, kedap udara, akurasi artwork, kelengkapan kit',
+      navLabel: 'Program SUP Yoga',
+      metaTitle: 'Pengembangan SUP Yoga | Program Latihan — iSupfactory',
+      metaDescription:
+        'Bagaimana iSupfactory mengembangkan konfigurasi SUP yoga yang stabil untuk program latihan olahraga air — cakupan dek penuh dan armada program yang konsisten.',
+      kicker: 'Proyek Yoga',
+      h1: 'Mengembangkan Konfigurasi SUP Yoga yang Stabil untuk Program Latihan Olahraga Air',
+      intro: [
+        'Konfigurasi SUP yoga untuk program latihan: platform lebar bervolume tinggi dengan cakupan dek EVA penuh, diproduksi sebagai armada konsisten untuk latihan kelompok.',
+      ],
+      industry: 'Pendidikan & Program Pemuda',
+      requirement: 'Konfigurasi SUP yoga yang stabil dengan cakupan dek penuh untuk latihan kelompok, dalam kuantitas program.',
+      challenge:
+        'Latihan yoga menuntut platform lebar bervolume tinggi yang tetap kokoh di air. Kelompok membutuhkan papan yang konsisten, dan instruktur membutuhkan panduan yang jelas serta penyimpanan yang mudah dikelola antar sesi.',
+      solution:
+        'Platform lebar bervolume tinggi dengan cakupan dek EVA penuh, konfigurasi armada konsisten di seluruh program, serta panduan instruktur dan label program yang disertakan.',
+      product: 'SUP tiup yoga — platform stabil dengan cakupan pad dek penuh dan armada program yang konsisten.',
+      process: [
+        { title: 'Tinjauan program', body: 'Gaya latihan, ukuran kelompok, dan penyimpanan menentukan konfigurasi.' },
+        { title: 'Konfigurasi', body: 'Platform, cakupan dek, dan finishing ditetapkan di seluruh armada.' },
+        { title: 'Persetujuan sampel', body: 'Stabilitas dan cakupan dek diverifikasi pada papan fisik.' },
+        { title: 'Pengiriman armada', body: 'Kuantitas program diproduksi dengan verifikasi kit dan pengemasan.' },
+      ],
+      result:
+        'Armada dikirim sebagai satu konfigurasi konsisten — setiap papan sesuai sampel yang disetujui dalam stabilitas, cakupan dek, dan finishing — dengan panduan yang disertakan untuk instruktur.',
+      outcome: 'Armada konsisten sesuai sampel yang disetujui; pengemasan program terverifikasi.',
+      customizations: [
+        'Platform lebar bervolume tinggi untuk stabilitas berdiri',
+        'Cakupan dek EVA penuh di area yang dapat digunakan',
+        'Tata letak dek dan posisi tali untuk latihan',
+        'Warna dan finishing konsisten di seluruh armada',
+        'Panduan instruktur dan label program',
+        'Konfigurasi penyimpanan dan pengemasan program',
+      ],
+      inspectionFocus: [
+        'Inspeksi cakupan dek dan adhesi EVA',
+        'Verifikasi penggelembungan dan kedap udara',
+        'Verifikasi stabilitas pada sampel yang disetujui',
+        'Konsistensi artwork dan finishing di sepanjang produksi',
+        'Pemeriksaan kelengkapan kit dan pengemasan program',
+      ],
+      confidentiality:
+        'Berdasarkan kesepakatan, nama program dan lokasinya tidak diungkapkan. Proyek ini disajikan secara anonim untuk melindungi kerahasiaan komersial.',
+      tags: ['Konfigurasi yoga', 'Cakupan dek penuh', 'Armada program'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -13529,6 +14188,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       '실제 SUP 제조 프로젝트: 리조트, 브랜드, 클럽, 학교가 iSupfactory와 함께 제품 요구사항을 완성된 패들보드로 구현한 사례입니다.',
     h1: '프로젝트 — 고객과 함께 SUP 제품을 개발하는 방법',
+  },
+  id: {
+    metaTitle: 'Proyek Pengembangan SUP & Studi Kasus | iSupfactory',
+    metaDescription:
+      'Proyek manufaktur SUP nyata: bagaimana resor, merek, klub, dan sekolah mengubah kebutuhan produk menjadi papan paddle jadi bersama iSupfactory.',
+    h1: 'Proyek — Bagaimana Kami Mengembangkan Produk SUP Bersama Klien',
   },
 }
 

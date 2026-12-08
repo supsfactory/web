@@ -1,0 +1,163 @@
+meta:
+  title: 'Produsen OEM SUP Tiup | Produksi Papan Paddle Kustom'
+  description: 'Pabrik OEM SUP tiup: memproduksi desain Anda yang sudah ada — tinjauan rekayasa, sampel dalam 7–12 hari, produksi dalam 25–35 hari, kepatuhan CE/ISO/BSCI.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP OEM manufacturer'
+    - 'OEM inflatable SUP'
+    - 'custom SUP production'
+    - 'SUP factory in China'
+    - 'custom paddle board factory'
+
+hero:
+  tagline: Manufaktur OEM
+  title: 'Manufaktur OEM SUP Kustom — Spesifikasi Anda, Pabrik Kami'
+  subtitle: 'Anda membawa desain, gambar teknis, atau platform yang telah teruji — kami memproduksinya dalam skala kontainer. Tinjauan rekayasa dalam satu hari kerja, sampel dalam 7–12 hari, produksi berjalan 25–35 hari setelah PO dan deposit dikonfirmasi, dikirim dengan merek Anda.'
+  answer:
+  label: 'Jawaban lugas'
+  text: 'Produksi OEM berjalan berdasarkan spesifikasi Anda. MOQ dikonfirmasi oleh konfigurasi proyek, bukan angka tetap: produksi volume standar berjalan 90–100 unit per batch dari satu roll material drop-stitch 150 m, produksi pilot dimulai dari 20–50 unit di platform yang sudah ada, dan setiap proyek melalui tahap sampel (1–2 unit) sebelum volume. Sampel dikirim dalam 7–12 hari; produksi berjalan 25–35 hari setelah PO dan deposit dikonfirmasi, ditambah 15–20 hari bila tooling baru diperlukan.'
+  verified: 'September 2026'
+
+features:
+  title: Kapabilitas OEM
+  subtitle: 'Semua yang dibutuhkan untuk mengubah spesifikasi, gambar teknis, atau platform Anda yang sudah ada menjadi kontainer terkirim.'
+  items:
+    - title: Produksi dari Spesifikasi Anda
+      description: 'Gambar teknis, dimensi, tingkat material, dan artwork Anda dieksekusi apa adanya — insinyur kami meninjau spesifikasinya untuk kemanufakturan sebelum memberi penawaran.'
+      icon: 'tabler:file-check'
+    - title: Adaptasi Platform
+      description: 'Platform produksi teruji dapat diadaptasi dengan perubahan bentuk, spesifikasi rail, tata letak valve, dan aksesori Anda — tanpa pengembangan cetakan penuh.'
+      icon: 'tabler:arrows-diff'
+    - title: Cetakan Kustom
+      description: 'Bentuk papan baru dari gambar teknis atau CAD Anda — desain dan rekayasa cetakan secara internal. Tooling menambahkan 15–20 hari pada lead time proyek Anda.'
+      icon: 'tabler:shapes'
+    - title: Prototipe & Sampel
+      description: 'Sampel fisik diproduksi dan disetujui sebelum produksi volume apa pun, umumnya dalam 7–12 hari, dengan uji coba lapangan untuk bentuk baru.'
+      icon: 'tabler:tools'
+    - title: Produksi Skala Kontainer
+      description: 'Batch volume standar 90–100 unit per desain (satu roll material 150 m penuh), produksi pilot mulai 20–50 pcs, lead time 25–35 hari setelah PO dikonfirmasi.'
+      icon: 'tabler:package'
+    - title: Kepatuhan CE & Pasar
+      description: 'Dokumentasi kesesuaian CE tersedia untuk konfigurasi pasar UE yang berlaku — cakupan dikonfirmasi per proyek. Dokumentasi ISO 9001, BSCI, REACH, dan RoHS disiapkan untuk setiap pasar yang Anda tuju.'
+      icon: 'tabler:certificate'
+    - title: Inspeksi & Traceability
+      description: 'Pengujian tahan tekanan 24 jam pada 18,0 PSI dengan penolakan otomatis di atas penurunan 0,50 PSI, checklist perakitan 100 titik, dan traceability batch ERP 10 tahun.'
+      icon: 'tabler:shield-check'
+    - title: Logistik Global
+      description: 'FOB Qingdao, CIF, dan DDP ke lebih dari 50 negara, dengan pengemasan ekspor dan clearance bea cukai ditangani tim logistik kami.'
+      icon: 'tabler:world'
+
+customization:
+  tagline: Dibangun Sesuai Spesifikasi Anda
+  title: Titik Spesifikasi OEM
+  subtitle: 'Ini adalah titik spesifikasi yang Anda kendalikan pada proyek OEM — dokumen spesifikasi Anda adalah kontrak produksi:'
+  items:
+    - 'Dimensi papan — panjang, lebar, ketebalan, rocker, dan volume sesuai gambar teknis atau target pengendara Anda'
+    - 'Struktur material — jumlah dan tingkat lapisan PVC, kepadatan drop-stitch, penguat, dan penguatan rail'
+    - 'Grafis dan warna — artwork Anda diterapkan dengan palet tanpa batas, atau dukungan dari tim desain internal kami'
+    - 'Pad traksi EVA — pad dek potongan kustom, logo, dan warna dek di setiap papan'
+    - 'Handle dan D-ring — penempatan, jumlah, dan spesifikasi perangkat keras sesuai kasus penggunaan Anda'
+    - 'Sistem fin — konfigurasi single, twin, atau tri-fin serta fin box sesuai spesifikasi Anda'
+    - 'Dayung, pompa, tali pengaman, dan aksesori — paket Anda, branding Anda'
+    - 'Pengemasan dan presentasi ritel — kotak ritel, pengemasan pengiriman layak laut, dan display titik penjualan dengan merek Anda'
+    - 'Label dan tanda kepatuhan — label seri, logo, dan dokumentasi per pasar yang disiapkan untuk wilayah ekspor Anda'
+
+faq_section:
+  tagline: FAQ
+  title: Pertanyaan Manufaktur OEM
+  questions:
+    - q: Bagaimana cara memulai proyek OEM dengan desain saya sendiri?
+      a: 'Kirim gambar teknis, papan referensi, atau spesifikasi tertulis Anda. Tinjauan rekayasa kami mengonfirmasi kemanufakturan dan mengembalikan penawaran dalam satu hari kerja — ini komitmen standar kami, dan NDA ditandatangani sebelum pertukaran file apa pun bila diperlukan.'
+    - q: Berapa MOQ untuk SUP tiup OEM?
+      a: 'MOQ dikonfirmasi oleh konfigurasi proyek — lambung dan tooling, varian warna dan PVC, artwork, pengemasan, dan aksesori. Produksi volume standar berjalan 90–100 unit per batch (satu roll drop-stitch 150 m), sementara produksi pilot dimulai dari 20–50 unit di platform yang sudah ada. Baca logika perhitungan lengkapnya di Panduan MOQ & Branding Fleksibel kami.'
+    - q: Berapa lead time tipikal untuk pesanan OEM?
+      a: 'Produksi berjalan 25–35 hari sejak PO dan deposit dikonfirmasi. Pengembangan cetakan kustom menambahkan 15–20 hari untuk tooling. Sampel prototipe biasanya dikirim dalam 7–12 hari.'
+    - q: Bisakah Anda memproduksi hanya dari gambar teknis saya yang sudah ada?
+      a: 'Ya. OEM membangun dari spesifikasi Anda apa adanya — Anda memiliki desainnya. Insinyur kami meninjau gambar teknis untuk kelayakan produksi, menandai konflik spesifikasi apa pun sebelum tooling atau pemotongan dimulai, dan sampel yang disetujui menjadi referensi produksi.'
+    - q: Apakah Anda menyediakan sampel sebelum produksi?
+      a: 'Ya. Sampel fisik diproduksi dan disetujui sebelum produksi apa pun, umumnya dalam 7–12 hari, dan menjadi referensi untuk semua pemeriksaan QC selanjutnya.'
+    - q: Sertifikasi apa yang dimiliki pabrik?
+      a: 'Manajemen kualitas ISO 9001:2015 (seluruh pabrik), kepatuhan sosial BSCI (audit fasilitas amfori), dokumentasi kesesuaian CE untuk konfigurasi pasar UE yang berlaku (cakupan dikonfirmasi per proyek), REACH (material), dan RoHS (aksesori elektronik). Dokumentasi kepatuhan lengkap disertakan dengan setiap pengiriman OEM, disiapkan untuk pasar target Anda.'
+    - q: Bagaimana kualitas dikendalikan pada produksi OEM?
+      a: 'Produksi berjalan di bawah QC multipoin — material masuk, dalam proses, dan inspeksi akhir — dengan pengujian tahan tekanan 24 jam pada 18,0 PSI (penolakan otomatis di atas penurunan 0,50 PSI), checklist perakitan 100 titik, dan traceability batch ERP 10 tahun per nomor seri.'
+    - q: Apa ketentuan pengiriman Anda?
+      a: 'FOB Qingdao, CIF ke pelabuhan global utama, atau DDP untuk mitra yang memenuhi syarat. Kami mengirim ke 50+ negara di pasar UE, AS, AU, dan Asia.'
+
+process:
+  title: Proses OEM — Dari Spesifikasi ke Kontainer Terkirim
+  subtitle: 'Tujuh tahap terkontrol yang dijalankan satu tim pabrik, sehingga setiap langkah dari spesifikasi pertama Anda hingga kontainer terkemas tetap terdokumentasi dan sesuai jadwal.'
+  steps:
+    - phase: '01'
+      title: Tinjauan Spesifikasi & Penawaran
+      period: 1 hari kerja
+      items:
+        - 'Bagikan gambar teknis, spesifikasi, atau papan referensi Anda — insinyur kami memeriksa kemanufakturannya.'
+        - 'Anda menerima penawaran detail dan rencana proyek dalam satu hari kerja.'
+    - phase: '02'
+      title: Konfirmasi Rekayasa
+      period: Minggu 1
+      items:
+        - 'Dimensi lambung, tingkat drop-stitch, spesifikasi PVC, dan konstruksi rail dikonfirmasi terhadap dokumen Anda.'
+        - 'Keputusan cetakan atau platform dikunci — tooling cetakan kustom dimulai di sini bila diperlukan.'
+    - phase: '03'
+      title: Prototipe & Sampel
+      period: 7–12 hari
+      items:
+        - 'Sampel fisik diproduksi dan dikirim untuk tinjauan Anda — uji coba lapangan disertakan untuk bentuk baru.'
+        - 'Sampel (1–2 unit) memvalidasi spesifikasi Anda sebelum komitmen volume apa pun.'
+    - phase: '04'
+      title: Pengujian & Validasi
+      period: Berjalan paralel
+      items:
+        - 'Pemeriksaan retensi udara, tahan tekanan, kekuatan sambungan, beban, dan UV per lini produksi.'
+        - 'Dokumentasi CE, ISO 9001, BSCI, REACH, dan RoHS disiapkan untuk pasar ekspor Anda.'
+    - phase: '05'
+      title: Persetujuan & Konfirmasi
+      period: Setelah persetujuan sampel
+      items:
+        - 'Anda menyetujui sampel dan artwork; PO dan deposit mengunci slot produksi.'
+        - 'Rencana pra-produksi mengonfirmasi tanggal, kuantitas, pengemasan, dan pelabuhan pemuatan.'
+    - phase: '06'
+      title: Produksi
+      period: 25–35 hari
+      items:
+        - 'Produksi berjalan di bawah QC multipoin — material masuk, dalam proses, dan inspeksi akhir.'
+        - 'Dari pesanan pilot (20–50 unit) di platform yang sudah ada hingga batch roll 150 m penuh (90–100+ unit) untuk produksi volume standar.'
+    - phase: '07'
+      title: Pengemasan & Pengiriman
+      period: 1 hari + transit
+      items:
+        - 'Pengemasan ekspor dengan label seri model, lalu FOB Qingdao, CIF, atau DDP ke 50+ negara.'
+        - 'Dokumentasi bea cukai, pelacakan, dan dukungan pemesanan ulang disertakan di setiap tahap.'
+
+geo:
+  tagline: Siapa yang Bekerja dengan Kami
+  title: Mitra OEM di Seluruh Industri SUP
+  sentence: 'Setiap proyek OEM di iSupfactory dipasangkan dengan tim yang telah membangun papan untuk jenis bisnis yang sama sebelumnya — inilah yang kami layani.'
+  audiences:
+    - 'Merek SUP'
+    - 'Perusahaan Outdoor & Olahraga Air'
+    - 'Distributor & Pengecer'
+    - 'Resor, Klub & Organisasi'
+
+cta:
+  title: 'Siap menjalankan lini SUP Anda?'
+  subtitle: 'Terima penawaran OEM detail dalam satu hari kerja — kirim spesifikasi atau gambar teknis Anda.'
+  actions:
+    - variant: primary
+      text: Minta Penawaran OEM
+      href: /contact#custom-oem
+    - text: Verifikasi pabrik & sistem kualitas
+      href: /oem-trust-assurance
+    - text: Sistem inspeksi 7 tahap
+      href: /quality
+    - text: Panduan MOQ & branding fleksibel
+      href: /oem-moq-guide
+    - text: Rincian MOQ & lead time SUP kustom
+      href: /sup-oem-moq-lead-time
+    - text: Luncurkan merek baru dengan pesanan uji
+      href: /new-brand-trial-order
+    - text: Perbandingan Konstruksi SUP
+      href: /sup-construction-comparison
+    - text: Kepatuhan SUP per Pasar
+      href: /sup-compliance-by-market

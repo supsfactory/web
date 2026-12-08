@@ -1,0 +1,108 @@
+meta:
+  title: 'Pengembangan Produk SUP — Desain Kustom, Prototipe & Produksi'
+  description: 'Pengembangan produk SUP dari konsep ke kontainer: spesifikasi, rekayasa, prototipe, pengujian, tooling, dan produksi massal di dalam pabrik SUP khusus.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Pengembangan Produk
+  title: 'Pengembangan Produk SUP Kustom, Dari Konsep ke Kontainer'
+  subtitle: 'Enam tahap mengubah ide produk Anda menjadi papan SUP siap produksi — spesifikasi, rekayasa, prototipe, pengujian, tooling, dan produksi massal, semuanya di dalam satu pabrik dengan satu sistem kualitas yang bertanggung jawab.'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Pengembangan produk SUP di iSupfactory berjalan dalam enam tahap — spesifikasi produk, rekayasa struktural, sampling prototipe, pengujian dan validasi, tooling kustom, dan produksi massal. Sampel fisik pertama dikirim 7–12 hari setelah persetujuan spesifikasi; produksi berjalan 25–35 hari setelah PO dan deposit dikonfirmasi; pengembangan cetakan baru menambah 15–20 hari.'
+  verified: 'September 2026'
+
+stages:
+  title: 'Enam Tahap Pengembangan Produk SUP'
+  subtitle: 'Setiap tahap memiliki hasil kerja yang jelas, sehingga Anda selalu tahu posisi proyek Anda — dan apa yang tiba berikutnya.'
+  items:
+    - title: '1. Ide & Spesifikasi Produk'
+      description: 'Geometri papan, rentang berat pengendara, volume, target konstruksi, dan paket aksesori. Papan referensi, sketsa, atau spesifikasi pesaing sudah cukup untuk memulai.'
+      icon: 'tabler:bulb'
+    - title: '2. Rekayasa & Desain 3D'
+      description: 'Rekayasa struktural, ketebalan drop-stitch dan pemilihan grade PVC, plus tinjauan kemanufakturan dan penawaran — dikembalikan dalam satu hari kerja.'
+      icon: 'tabler:blueprint'
+    - title: '3. Sampling Prototipe'
+      description: 'Sampel fisik pertama Anda dikirim dalam 7–12 hari, didokumentasikan dengan lembar persetujuan yang mencakup konstruksi, warna cetak, dan hasil uji tekanan.'
+      icon: 'tabler:tools'
+    - title: '4. Pengujian & Validasi'
+      description: 'Uji tahan tekanan, kekuatan sambungan, dan pemeriksaan dimensi terhadap sampel yang disetujui, dengan dokumentasi CE dan REACH disiapkan untuk pasar target Anda.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Tooling & Produksi Massal'
+      description: 'Pengembangan cetakan kustom dalam 15–20 hari bila diperlukan; produksi berjalan 25–35 hari dengan titik pemeriksaan QC dalam proses dan traceability batch.'
+      icon: 'tabler:settings'
+    - title: '6. Pengiriman & Skala'
+      description: 'Logistik FOB, CIF, atau DDP ke 50+ negara — lalu pesanan berulang di lini Anda yang sudah mapan dengan lead time stabil dan artwork yang disetujui tersimpan di arsip.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Mengapa Pengembangan di Dalam Pabrik Mengungguli Proyek melalui Perantara'
+  subtitle: 'Pekerjaan pengembangan yang berada di dalam pabrik produksi mengubah apa yang Anda dapatkan di setiap tahap.'
+  items:
+    - title: Tanpa Jeda Serah Terima Desain
+      description: 'Tim rekayasa dan pemetaan bekerja di lantai yang sama dengan lini pengelasan — perubahan gambar masuk ke produksi pada minggu yang sama, bukan setelah bolak-balik komersial.'
+      icon: 'tabler:handshake'
+    - title: Sampel yang Sesuai dengan Produksi
+      description: 'Proses sampel dan proses produksi menggunakan mesin, material, dan stasiun QC yang sama, sehingga sampel yang disetujui adalah yang benar-benar Anda terima pada skala kontainer.'
+      icon: 'tabler:stack-2'
+    - title: Rekayasa yang Tidak Menjual Apa Pun
+      description: 'Keputusan dibuat berdasarkan biaya target, berat, dan daya tahan — bukan margin upsell, karena ini adalah pabrik dan produksi adalah satu-satunya pendapatan.'
+      icon: 'tabler:scale'
+    - title: Kerahasiaan sebagai Kontrak Permanen
+      description: 'NDA ditandatangani sebelum pertukaran file apa pun, dan file artwork, tooling, serta spesifikasi Anda tetap menjadi milik Anda — tidak pernah digunakan ulang, dijual kembali, atau ditunjukkan kepada klien lain.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Panduan Pembeli"
+  title: 'Pustaka Sourcing Lengkap'
+  subtitle: 'Setiap tahap proyek SUP kustom, dijelaskan dengan lead time, ketentuan, dan dokumentasi nyata kami.'
+  items:
+    - title: 'Private Label: Panduan Langkah demi Langkah Lengkap'
+      body: 'Dari memilih pabrik hingga kontainer yang dikirim — perjalanan enam langkah lengkap untuk merek baru.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Cara Memilih Produsen OEM SUP'
+      body: 'Pertanyaan audit yang membedakan pabrik sungguhan dari trader: sertifikasi, QC, sampel, dan kepemilikan.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'Linimasa Pengembangan Produk SUP'
+      body: 'Sampel dalam 7–12 hari, produksi dalam 25–35 hari, tooling plus 15–20 — kalender lengkapnya, tahap demi tahap.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Informasi yang Perlu Disiapkan Sebelum Membuat Pesanan'
+      body: 'Lima detail yang membuat pabrik dapat memberikan penawaran akurat pada percobaan pertama — dan menghindari pengerjaan ulang spesifikasi.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'MOQ dan Harga SUP OEM'
+      body: 'Tingkat MOQ di seluruh tahap sampel (1–2), pilot (20–50), dan volume (90–100+ per roll 150 m), enam pendorong biaya, dan lima cara memangkas biaya tanpa mengurangi kualitas.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'Sertifikasi CE untuk SUP Tiup'
+      body: 'Apa yang benar-benar dicakup CE, lima dokumen yang harus diminta, dan cara memverifikasi sertifikat mencantumkan model Anda.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Pengiriman: FOB vs CIF vs DDP'
+      body: 'Apa yang dicakup dan dibebankan setiap incoterm, linimasa pengapalan laut 4–6 minggu, dan istilah mana yang cocok untuk bisnis Anda.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: FAQ
+  title: 'Pertanyaan yang Sering Diajukan tentang Pengembangan SUP'
+  questions:
+    - q: Bisakah Anda mengembangkan produk SUP dari sebuah ide?
+      a: 'Ya. Kami mendukung perjalanan lengkap dari spesifikasi produk dan rekayasa hingga pengembangan prototipe, kustomisasi, dan produksi massal berdasarkan kebutuhan Anda. Sketsa, papan referensi, atau bahkan spesifikasi pesaing sudah cukup untuk memulai tinjauan rekayasa.'
+    - q: Berapa biaya pengembangan produk SUP?
+      a: 'Tinjauan spesifikasi dan penilaian rekayasa gratis dan dikembalikan dalam satu hari kerja. Sampling prototipe ditawarkan per proyek setelah spesifikasi ditetapkan; harga produksi bergantung pada material, volume, dan apakah tooling kustom diperlukan.'
+    - q: Berapa lama waktu pengembangan produk SUP?
+      a: 'Sampel pertama dikirim 7–12 hari setelah persetujuan spesifikasi, dengan 3–7 hari per putaran revisi. Produksi berjalan 25–35 hari setelah PO dan deposit. Pengembangan cetakan kustom menambah 15–20 hari di awal, dan pengapalan laut menambah 4–6 minggu ke sebagian besar tujuan.'
+    - q: Mana yang lebih dulu — sampel atau produksi?
+      a: 'Selalu sampel. Prototipe fisik diproduksi, diukur, dan disetujui terhadap spesifikasi sebelum proses produksi apa pun dimulai. Kami tidak menjalankan produksi massal atas desain yang belum disetujui.'
+    - q: Apakah Anda menandatangani NDA untuk pengembangan produk?
+      a: 'Ya. NDA ditandatangani sebelum pertukaran file apa pun, dan desain, artwork, serta tooling Anda tetap menjadi milik Anda selama pengembangan dan manufaktur.'
+    - q: Bisakah Anda melindungi desain dan spesifikasi SUP saya?
+      a: 'Desain, spesifikasi, dan konsep produk pelanggan ditangani secara rahasia selama pengembangan dan manufaktur. File tooling Anda tidak pernah digunakan ulang, dijual kembali, atau ditunjukkan kepada klien lain.'
+
+cta:
+  title: 'Mulai proyek produk SUP Anda'
+  subtitle: 'Kirim sketsa, papan referensi, atau spesifikasi — tinjauan rekayasa dan penawaran dalam satu hari kerja.'

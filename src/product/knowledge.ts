@@ -2499,6 +2499,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  id: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Bagaimana Papan SUP Kustom Dikembangkan',
+      metaTitle: 'Bagaimana Papan SUP Kustom Dikembangkan | iSupfactory',
+      metaDescription:
+        'Bagaimana SUP kustom bergerak dari ide ke pabrik: spesifikasi, desain, prototyping, sampling, dan produksi — dijelaskan langkah demi langkah.',
+      kicker: 'Pengetahuan',
+      h1: 'Bagaimana Papan SUP Kustom Dikembangkan',
+      intro:
+        'Sebelum papan paddle kustom dikirim kepada pelanggan Anda, papan tersebut menempuh jalur pengembangan yang terdefinisi. Mengetahui setiap tahap membantu Anda memberikan brief kepada pabrik dengan benar, menetapkan linimasa yang realistis, dan menghindari kesalahan klasik yang dilakukan pembeli pertama kali.',
+      sections: [
+        {
+          title: 'Langkah 1: Definisikan Kebutuhan',
+          body: [
+            'Setiap proyek pengembangan dimulai dari kasus penggunaan: siapa yang mengendarai papan, di mana, dan seberapa sering. Papan untuk armada sewa berbeda dari papan peluncuran merek atau papan sekolah — stabilitas, daya tahan, dan target biaya semuanya bergeser mengikuti jawabannya.',
+            'Tuliskan kuantitas, harga target, dan fitur wajib sebelum menghubungi pabrik. Kebutuhan yang jelas menghasilkan penawaran pertama yang lebih baik dan komunikasi bolak-balik yang lebih singkat.',
+          ],
+        },
+        {
+          title: 'Langkah 2: Tetapkan Spesifikasi',
+          body: [
+            'Spesifikasi mengubah kebutuhan menjadi nilai yang terukur: panjang, lebar, ketebalan, volume, material (kepadatan drop-stitch, berat kain), konfigurasi fin, batas berat, dan pengemasan.',
+            'Ini adalah dokumen yang menjadi dasar penawaran kedua pihak. Perubahan pada tahap lanjutan proses lebih lambat dan lebih mahal — spesifikasi yang dikunci adalah hal termurah yang dapat Anda kendalikan.',
+          ],
+        },
+        {
+          title: 'Langkah 3: Desain dan Grafis',
+          body: [
+            'Dengan spesifikasi yang ditetapkan, pekerjaan desain dimulai: penyesuaian bentuk, skema warna, penempatan logo, grafis pad dek, dan pencocokan aksesori (leash, dayung, fin, tas).',
+            'Produsen dapat membuat mockup digital sehingga Anda menyetujui tampilannya sebelum sampel fisik apa pun dibuat — lebih murah dan lebih cepat daripada melakukan iterasi pada perangkat keras.',
+          ],
+        },
+        {
+          title: 'Langkah 4: Prototipe dan Sampel',
+          body: [
+            'Sampel adalah bukti fisik pertama. Untuk papan tiup, ini berarti papan yang dibuat secara manual atau berasal dari produksi pilot yang dapat Anda kendarai dan uji terhadap spesifikasi.',
+            'Uji sampel seperti yang akan dilakukan pengguna akhir Anda: stabilitas, kekakuan, pelacakan arah, berat, dan bagaimana grafisnya bertahan. Satu putaran sampel yang menyeluruh biasanya menangkap sebagian besar masalah sebelum produksi.',
+          ],
+        },
+        {
+          title: 'Langkah 5: Produksi dan Pengiriman',
+          body: [
+            'Setelah sampel disetujui, produksi berjalan dalam batch dengan titik pemeriksaan QC. Inspeksi pabrik sebelum pengiriman — foto, video, atau inspeksi pihak ketiga — melindungi batch yang Anda terima.',
+            'Jadwal proyek yang baik disusun mundur dari tanggal peluncuran Anda, bukan maju dari tanggal pesanan.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Konstruksi SUP Tiup Dijelaskan',
+      metaTitle: 'Konstruksi SUP Tiup: Material & Lapisan | iSupfactory',
+      metaDescription:
+        'Dari apa SUP tiup dibuat — lapisan PVC, material drop-stitch, rail, dan indikator kualitas — untuk menspesifikasikan papan yang lebih baik bagi proyek Anda.',
+      kicker: 'Pengetahuan',
+      h1: 'Konstruksi SUP Tiup Dijelaskan',
+      intro:
+        'Sebagian besar proyek SUP kustom saat ini adalah papan tiup. Papan ini lebih ringan, lebih mudah disimpan dan dikirim, serta lebih memaafkan bagi pemula. Panduan ini menjelaskan konstruksinya agar Anda dapat menspesifikasikan kualitas dengan percaya diri.',
+      sections: [
+        {
+          title: 'Inti: Material Drop-Stitch',
+          body: [
+            'Papan tiup dibangun di sekeliling material drop-stitch: ribuan benang poliester yang menghubungkan lapisan PVC atas dan bawah. Saat ditiup, benang tersebut menjaga papan pada ketebalan tetap — inilah yang memberi iSUP bentuk dan kekakuannya.',
+            'Kepadatan benang yang lebih tinggi (jahitan per inci persegi) menghasilkan papan yang lebih padat dan lebih stabil pada tekanan yang sama. Papan kelas bawah menggunakan kepadatan lebih rendah; papan premium menggunakan kepadatan lebih tinggi.',
+          ],
+        },
+        {
+          title: 'Lapisan PVC dan Rail',
+          body: [
+            'Material tersebut berada di antara lapisan PVC, yang melindunginya dari abrasi, UV, dan benturan. PVC yang lebih tebal (lebih banyak mils atau mm) lebih tahan tusukan tetapi menambah berat.',
+            'Rail — tepi papan — menyerap sebagian besar benturan dalam penggunaan sehari-hari. Konstruksi rail dua atau tiga lapis adalah indikator kuat daya tahan dan kesesuaian untuk sewa.',
+          ],
+        },
+        {
+          title: 'Yang Menambah Berat vs. Yang Menambah Kekuatan',
+          body: [
+            'Berat adalah pertukaran: PVC yang lebih tebal menambah daya tahan dan berat; susunan lapisan yang lebih ringan cocok untuk rider yang membawa papan mereka jauh. Ini adalah salah satu cara paling jelas sebuah spesifikasi kustom disesuaikan dengan realitas pembeli.',
+            'Indikator kualitas yang perlu ditanyakan: peringkat tekanan inflasi, konstruksi sambungan, jenis valve, dan kepadatan drop-stitch. Pabrik yang bereputasi mempublikasikan angka-angka ini.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Bagaimana Organisasi Memilih Peralatan SUP',
+      metaTitle: 'Bagaimana Resor, Klub, dan Sekolah Memilih Peralatan SUP',
+      metaDescription:
+        'Bagaimana resor, klub, dan sekolah memilih peralatan SUP: penentuan ukuran armada, jenis papan, daya tahan, penyimpanan, dan penganggaran untuk program yang bertahan lama.',
+      kicker: 'Pengetahuan',
+      h1: 'Bagaimana Organisasi Memilih Peralatan SUP',
+      intro:
+        'Resor, klub, dan sekolah membeli secara berbeda dari merek konsumen: peralatan harus tahan penggunaan harian, melayani tingkat keterampilan yang beragam, dan sesuai anggaran program. Kerangka kerja ini mencakup keputusan-keputusan yang penting.',
+      sections: [
+        {
+          title: 'Tentukan Ukuran Armada Berdasarkan Penggunaan',
+          body: [
+            'Hitung berapa rider yang akan berada di air secara bersamaan, bukan berapa tamu yang Anda miliki. Resor yang menyewakan secara bergiliran membutuhkan lebih sedikit papan daripada sekolah yang menjalankan kelas bersamaan — dan lebih banyak papan cadangan.',
+            'Aturan praktis yang baik: satu papan per rider simultan, plus 10–15% kapasitas cadangan untuk perawatan dan pertumbuhan.',
+          ],
+        },
+        {
+          title: 'Sesuaikan Jenis Papan dengan Tingkat Keterampilan',
+          body: [
+            'Pemula diuntungkan oleh papan yang lebih lebar dan bervolume lebih besar yang terasa stabil; rider berpengalaman lebih menyukai papan yang lebih sempit yang lebih cepat dikayuh. Armada campuran — sebagian besar ramah pemula dengan beberapa papan performa — melayani sebagian besar program.',
+            'Papan multiperson layak mendapat tempatnya di sekolah dan pengalaman grup: papan ini memungkinkan instruktur mengajar dan dapat menggantikan beberapa papan tunggal dalam rotasi kelas.',
+          ],
+        },
+        {
+          title: 'Daya Tahan Adalah Keputusan Anggaran',
+          body: [
+            'Konstruksi kelas sewa membutuhkan biaya lebih besar di awal dan menghemat uang selama dua hingga tiga musim. Tanyakan tentang penguatan rail, ketebalan PVC, dan garansi apa yang diberikan pabrik untuk pesanan armada.',
+            'Rencanakan juga penyimpanan dan inflasi: kompresor, rak, dan rutinitas pengemasan menentukan besarnya pekerjaan harian program. Pemasok yang ramah armada menyertakan hal-hal ini dalam paketnya.',
+          ],
+        },
+        {
+          title: 'Rencanakan Programnya, Bukan Hanya Pesanannya',
+          body: [
+            'Pesanan peralatan terbaik adalah bagian dari rencana program: pelatihan instruktur, rutinitas perawatan, dan siklus penggantian untuk papan yang aus. Organisasi yang merencanakan programnya memperbarui peralatan sesuai jadwal; yang tidak merencanakannya membeli pengganti darurat dengan harga penuh.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -2631,5 +2755,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       '커스텀 SUP 제품 개발, 인플래터블 보드 구조, 리조트·클럽·학교를 위한 SUP 장비 선정에 관한 실용 가이드입니다.',
     h1: '지식 센터 — 제품 개발 해설',
+  },
+  id: {
+    metaTitle: 'Pusat Pengetahuan: Panduan Pengembangan Produk SUP | iSupfactory',
+    metaDescription:
+      'Panduan praktis tentang pengembangan produk SUP kustom, konstruksi papan tiup, dan pemilihan peralatan SUP untuk resor, klub, dan sekolah.',
+    h1: 'Pusat Pengetahuan — Pengembangan Produk, Dijelaskan',
   },
 }

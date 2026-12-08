@@ -1,0 +1,131 @@
+meta:
+  title: 'Pusat R&D — Rekayasa SUP Tiup | {SITE}'
+  description: 'Riset & Pengembangan — pengujian kain PVC, rekayasa lambung, pengelasan RF, pengujian hidrodinamika, dan kontrol kualitas. Layanan R&D kustom tersedia.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Pusat R&D
+  title: Pusat R & D
+  subtitle: Fokus pada Kemajuan
+
+intro:
+  - Pusat Riset dan Pengembangan (R&D) Vatrad adalah kekuatan pendorong di balik misi kami merevolusi peralatan olahraga air. Kami memberdayakan penggemar olahraga air di seluruh dunia dengan produk yang lebih aman, lebih nyaman, dan lebih menyenangkan melalui inovasi tanpa henti dalam papan paddle berdiri (SUP) dan perahu tiup. Tim kami yang berdedikasi, terdiri dari insinyur, desainer, dan pakar olahraga air yang berpassion, membentuk masa depan industri, terus meningkatkan standar kualitas, performa, dan keberlanjutan.
+  - Fasilitas R&D kami menyatukan ilmuwan material, arsitek kapal, dan insinyur produksi di bawah satu atap. Dari formulasi kain dan simulasi lambung hingga pengembangan proses pengelasan dan uji laut skala penuh, setiap tahap pengembangan produk didorong oleh data dan divalidasi oleh pengujian.
+
+mission:
+  tagline: Misi Kami
+  title: Berinovasi untuk Masa Depan Olahraga Air
+  pillars:
+    - icon: lightning
+      title: Kemajuan Teknologi
+      desc: Membuka jalan bagi material, desain, dan manufaktur baru untuk performa dan umur produk yang unggul.
+    - icon: design
+      title: Desain Berpusat pada Pengguna
+      desc: Memahami secara mendalam dan melampaui kebutuhan pengguna melalui desain produk yang ergonomis dan intuitif.
+    - icon: globe
+      title: Praktik Berkelanjutan
+      desc: Meminimalkan jejak lingkungan kami dengan memanfaatkan material dan proses yang ramah lingkungan.
+    - icon: shield
+      title: Keselamatan Tanpa Kompromi
+      desc: Memastikan standar keselamatan tertinggi melalui pengujian dan sertifikasi yang ketat.
+
+pillars:
+  - title: Kemajuan Teknologi
+    desc: Membuka jalan bagi material, desain, dan proses manufaktur baru untuk menghadirkan performa dan umur produk yang unggul.
+    icon: tech
+  - title: Material Canggih
+    desc: Meneliti PVC, Hypalon, komposit, dan alternatif berkelanjutan terdepan untuk karakteristik produk yang lebih baik.
+    icon: materials
+  - title: Keberlanjutan
+    desc: 'Komitmen Inti: Kami berdedikasi pada pengelolaan lingkungan melalui manufaktur berkelanjutan dan material yang dapat didaur ulang.'
+    icon: sustainability
+
+capabilities:
+  tagline: Kapabilitas
+  title: Kapabilitas R&D
+  subtitle: Empat disiplin inti yang memberi kami kendali end-to-end atas pengembangan produk — dari riset material mentah hingga sertifikasi akhir.
+  groups:
+    - title: Ilmu Material & Teknologi Kain
+      items:
+        - Analisis dan optimasi formulasi PVC dan Hypalon
+        - Stabilisasi UV, ketahanan api, dan pengembangan aditif antimikroba
+        - Laminasi kain berlapis dan rekayasa adhesi
+        - Pengujian penuaan dipercepat (UV, termal, kelembapan, salt spray)
+    - title: Rekayasa Lambung & Hidrodinamika
+      items:
+        - Desain lambung 3D parametrik dan optimasi CFD
+        - Analisis elemen hingga untuk beban struktural dan beban benturan
+        - Pengujian tangki penundaan model skala dan validasi performa
+        - Pengembangan lambung kustom untuk profil misi khusus
+    - title: Teknologi Pengelasan & Penyambungan
+      items:
+        - Pengembangan dan optimasi proses pengelasan dielektrik RF
+        - Metode pengelasan udara panas, baji panas, dan ultrasonik
+        - Perekatan lem dan kualifikasi tape sambungan
+        - Pemodelan kekuatan las dan prediksi umur
+    - title: Pengujian, Sertifikasi & Kepatuhan
+      items:
+        - Manajemen kualitas dan pengujian kepatuhan CE
+        - Pengujian pihak ketiga independen dan dukungan sertifikasi
+        - Pengembangan protokol uji kustom untuk kualifikasi pengadaan
+        - Analisis kegagalan saat penggunaan dan investigasi akar penyebab
+
+rd_numbers:
+  tagline: Inovasi
+  title: R&D dalam Angka
+  stats:
+    - value: '14'
+      label: Insinyur & ilmuwan R&D
+    - value: '8'
+      label: Paten & pengajuan aktif
+    - value: '6'
+      label: Lab terspesialisasi
+    - value: 12 yr
+      label: Rata-rata pengalaman tim
+
+rd_services:
+  tagline: R&D Kustom
+  title: Layanan R&D untuk Mitra
+  services:
+    - title: Pengembangan Material Kustom
+      desc: Kami mengembangkan formulasi kain kustom, susunan laminat, dan sistem lem yang disesuaikan dengan lingkungan operasional dan target performa Anda.
+    - title: Rekayasa Produk OEM / ODM
+      desc: Kami mengembangkan formulasi kain kustom, susunan laminat, dan sistem lem yang disesuaikan dengan lingkungan operasional dan target performa Anda.
+    - title: Pengujian & Sertifikasi Pihak Ketiga
+      desc: Gunakan fasilitas uji kami yang sesuai ISO untuk pengujian material independen, validasi produk, dan dukungan sertifikasi.
+  cta: Diskusikan kebutuhan R&D Anda →
+  cta_link: /contact
+
+vision:
+  tagline: Visi Kami
+  title: Membentuk Masa Depan Olahraga Air
+  body: Vatrad berupaya memimpin industri perahu tiup dan SUP melalui inovasi berkelanjutan, kualitas yang tak goyah, dan komitmen teguh pada keselamatan dan keberlanjutan — pada akhirnya memperkaya pengalaman penggemar olahraga air di seluruh dunia. Pusat R&D Vatrad adalah tempat passion bertemu inovasi, menetapkan standar baru bagi industri olahraga air.
+
+labs_section:
+  tagline: Lab
+  title: Laboratorium Kami
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: Lab Kain PVC
+      description: Riset dan pengujian berkelanjutan atas kain tabung PVC dan Hypalon untuk kekuatan tarik, ketahanan UV, abrasi, dan fleksibilitas suhu rendah guna memastikan keandalan jangka panjang di lingkungan laut.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Studio Rekayasa Lambung
+      description: Desain berbasis CAD dan analisis elemen hingga untuk lambung HDPE, aluminium, dan fiberglass. Setiap lambung disimulasikan secara digital untuk distribusi tegangan dan ketahanan benturan sebelum prototipe pertama dibangun.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: Pusat Pengelasan RF
+      description: Fasilitas pengelasan frekuensi radio khusus dengan kontrol suhu dan tekanan presisi, menghasilkan sambungan kedap udara berkekuatan tinggi yang memenuhi standar industri laut untuk kendaraan tiup.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Tangki Uji Hidrodinamika
+      description: Pengujian model skala di tangki uji internal kami untuk mengoptimalkan bentuk lambung, performa planing, stabilitas, dan efisiensi bahan bakar di berbagai kondisi beban dan laut.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Bengkel Prototipe
+      description: Fasilitas pembuatan prototipe dan rigging skala penuh tempat model baru dibangun, dilengkapi, dan diuji di laut. Setiap prototipe menjalani program uji di air minimal 20 jam sebelum persetujuan produksi.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Lab Kualitas & Inspeksi
+      description: Lab penjaminan kualitas khusus yang melakukan pengujian tarik, siklus retensi udara, uji peel sambungan, dan sertifikasi material untuk memastikan setiap perahu yang meninggalkan bengkel memenuhi spesifikasi yang kami publikasikan.
+      href: /randdcenter/quality-inspection-lab

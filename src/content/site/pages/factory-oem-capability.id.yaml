@@ -1,0 +1,74 @@
+meta:
+  title: 'Manufaktur OEM & Private Label | {SITE}'
+  description: 'Dari konsep ke produksi: kustomisasi setiap detail lini SUP tiup Anda. Layanan OEM/ODM penuh untuk merek papan paddle private label.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: Manufaktur OEM/ODM
+  title: Manufaktur OEM & Private Label
+  subtitle: Dari konsep ke produksi — kustomisasi setiap detail lini SUP tiup Anda
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'MOQ dikonfirmasi oleh konfigurasi proyek, bukan angka tetap: setiap proyek melalui tahap sampel (1–2 unit) dan pilot (20–50 unit), dengan produksi volume standar 90–100+ unit per batch dari satu roll drop-stitch penuh 150 m. Sampel siap dalam 7–12 hari; produksi standar berjalan 25–35 hari setelah PO dan deposit dikonfirmasi.'
+  verified: 'September 2026'
+
+intro: Vatrad menawarkan layanan OEM dan ODM menyeluruh untuk merek, distributor, dan lembaga pemerintah di seluruh dunia. Dengan pengalaman ekspor lebih dari 10 tahun dan pabrik seluas 12.500 m² bersertifikat ISO 9001 & BSCI, kami menangani semuanya — dari desain produk dan pengembangan cetakan hingga produksi skala penuh, pengemasan, dan manajemen ekspor.
+
+highlight:
+  - value: 10+
+    label: Tahun pengalaman OEM
+    detail: Sejak 2012
+  - value: 50+
+    label: Negara ekspor
+    detail: Jangkauan global
+  - value: 200+
+    label: Proyek kustom terkirim
+    detail: Di semua lini produk
+  - value: 25–35
+    label: Lead time standar (hari)
+    detail: Setelah PO dan deposit dikonfirmasi
+
+services:
+  - title: Desain Produk & Rekayasa
+    description: Tim R&D internal kami bekerja dengan konsep atau spesifikasi Anda untuk mengembangkan gambar CAD, model 3D, dan prototipe. Kami menawarkan desain cetakan, optimasi bentuk lambung, dan panduan pemilihan material.
+  - title: Branding & Grafis Kustom
+    description: Pencetakan digital penuh warna, screen printing, embossing, dan opsi label. Kami mengembangkan grafis dek khas merek, branding tabung, dan pengemasan siap ritel.
+  - title: Kustomisasi Material & Spesifikasi
+    description: Pilih dari PVC (standar, ramah lingkungan, tahan api), Hypalon/CSM, drop-stitch, dan konstruksi hibrida. Warna tabung kustom, berat kain, dan opsi penguatan.
+  - title: Pengemasan & Logistik
+    description: Pengemasan ritel kustom, kotak private-label, vacuum packing, palletizing, dan pengemasan kelas ekspor disiapkan secara internal.
+
+moq_table:
+  - product: Papan SUP Tiup
+    standard_moq: 'Sampel 1–2 | Pilot 20–50'
+    custom_moq: 'Volume 90–100+ (per roll 150 m)'
+    lead_time: 25–35 hari
+
+why_us:
+  - title: Integrasi Vertikal
+    description: Kami memiliki pabrik, cetakan, dan rantai pasokan kami sendiri — tanpa perantara, tanpa subkontraktor. Ini memberi kami kendali atas kualitas, biaya, dan pengiriman.
+  - title: Sertifikasi Ganda
+    description: Manajemen kualitas ISO 9001 dan sertifikasi kepatuhan sosial BSCI. Laporan audit pabrik tersedia atas permintaan.
+  - title: Kepatuhan CE
+    description: Sertifikasi CE berlaku untuk model yang ditujukan ke pasar UE (cakupan dikonfirmasi per proyek). Model kustom dapat disertifikasi CE melalui proses mapan kami.
+  - title: MOQ Spesifik Proyek
+    description: 'MOQ dikonfirmasi oleh konfigurasi proyek Anda — co-branding batch kecil mulai 5–10 unit, produksi volume standar 90–100+ unit per batch. Kami membantu merek baru meluncur tanpa komitmen persediaan yang berlebihan.'
+
+cta:
+  title: 'Pasang Merek Anda Sendiri pada Papan yang Teruji'
+  subtitle: 'Dari tinjauan spesifikasi hingga kontainer terkirim — kirim brief Anda hari ini dan terima penawaran OEM terperinci dalam satu hari kerja. Verifikasi pabrik dan sistem kualitasnya sebelum Anda berkomitmen.'
+  actions:
+    - variant: primary
+      text: Minta Penawaran OEM
+      href: /contact#custom-oem
+    - text: Verifikasi pabrik & sistem kualitas
+      href: /oem-trust-assurance
+    - text: Sistem inspeksi 7 tahap
+      href: /quality
+    - text: Lihat lini produksi
+      href: /factory/process

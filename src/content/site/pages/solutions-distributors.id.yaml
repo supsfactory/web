@@ -1,0 +1,135 @@
+meta:
+  title: 'Private Label & Distribusi Grosir untuk Distributor | {SITE}'
+  description: 'Program private label langsung dari pabrik dan distribusi grosir untuk distributor dan pengecer: wilayah eksklusif, manufaktur SUP white-label, dan manajemen akun khusus.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Distributor & Private Label
+  title: 'Program Langsung dari Pabrik untuk Distributor dan Merek'
+  subtitle: 'Program grosir dan private label dari fasilitas manufaktur SUP tiup. Beli dengan harga langsung dari pabrik, bangun rentang produk di bawah merek Anda sendiri, dan kirim ke wilayah eksklusif di 50+ negara.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Operasi manufaktur dan pengiriman iSupfactory
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Distributor dan merek bekerja langsung dengan pabrik: papan SUP white-label dibangun di bawah merek Anda, harga grosir langsung dari pabrik, wilayah eksklusif per program, 3–8 SKU untuk membuka dan ketentuan pembayaran 45–60 hari (semuanya tunduk pada perjanjian komersial), dengan 100% stok teruji tekanan sebelum dikirim. Volume pembukaan minimum dan ketentuan kargo disepakati per wilayah, dikirim FOB Qingdao atau CIF.'
+  verified: 'September 2026'
+
+intro:
+  tagline: Tentang program ini
+  title: 'Distribusi Private Label, Dibangun di Atas Kapasitas Manufaktur'
+  body: |
+    iSupfactory merancang, membangun, dan menguji kualitas setiap SUP tiup, kayak, dan aksesori di fasilitasnya sendiri di Laixi, Qingdao. Perjanjian private label dengan kami berarti sumber pasokan terpasang ke dalam merek Anda: Anda menerima papan yang diproduksi di bawah nama Anda sendiri oleh pabrik, bukan stok yang dijual ulang dari distributor lain.
+
+    Karena kami merencanakan produksi di sekitar perkiraan klien kami, kami dapat menjadwalkan produksi besar untuk awal musim belahan bumi utara, menstabilkan biaya kargo dengan pesanan forward, dan membebaskan modal kerja dengan ketentuan grosir yang transparan dan jadwal pembayaran yang disepakati. Rekayasa, sampling, QC, dan dokumentasi ekspor semuanya ditangani secara internal — tidak ada broker atau perantara trading dalam rantainya.
+
+    Program ini adalah satu dari dua cara bekerja dengan pabrik. Jika Anda membawa merek grosir Anda sendiri dan ingin dibangun untuk Anda, halaman ini untuk Anda. Resor, sekolah pelatihan, dan armada sewa yang membeli langsung untuk penggunaan mereka sendiri sebaiknya meninjau program manufaktur OEM/ODM dan armada.
+
+wholesale_pricing:
+  tagline: Mengapa bergabung
+  title: 'Apa yang Diterima Distributor'
+  subtitle: 'Semua yang Anda butuhkan untuk meluncurkan rentang produk bermerek di pasar Anda.'
+  intro: 'Mitra distribusi menerima kualitas pabrik dan kedalaman rekayasa yang sama yang kami berikan kepada merek OEM/ODM, dikemas untuk kanal grosir di bawah label mereka sendiri. Ketentuan program — eksklusivitas wilayah, rentang SKU pembukaan, dan ketentuan pembayaran — dikonfirmasi per program dalam perjanjian komersial.'
+  stats:
+    - value: '50+'
+      label: 'Negara tujuan pengiriman'
+    - value: '1'
+      label: 'Manajer akun khusus'
+    - value: '45–60'
+      label: 'Hari ketentuan pembayaran'
+    - value: '120.000+'
+      label: 'Papan kapasitas tahunan'
+    - value: '3–8'
+      label: 'SKU untuk membuka program'
+    - value: '100%'
+      label: 'Diuji pabrik sebelum dikirim'
+
+steps:
+  tagline: Cara kerjanya
+  title: 'Jalur dari Aplikasi hingga Kontainer Pertama'
+  subtitle: 'Proses onboarding multi-tahap yang jelas agar program bermerek Anda terkirim tepat waktu di musim pertamanya.'
+  steps:
+    - step: 1
+      title: Ajukan aplikasi
+      desc: 'Kirim aplikasi distributor beserta profil perusahaan, omzet grosir yang sudah ada, dan wilayah Anda.'
+    - step: 2
+      title: Pemetaan wilayah
+      desc: 'Kami mengonfirmasi negara atau wilayah mana yang akan dicakup program merek Anda dan apakah wilayahnya eksklusif.'
+    - step: 3
+      title: Rencana rentang produk & branding
+      desc: 'Pilih model fondasi Anda dari katalog manufaktur, bekukan spesifikasi, dan finalisasi artwork merek Anda untuk produksi.'
+    - step: 4
+      title: Persetujuan sampel & kualitas
+      desc: 'Pesan sampel sertifikasi untuk menguji kualitas, pengemasan, dan penanganan drop-ship. Sampel disetujui sebelum produksi massal dimulai.'
+    - step: 5
+      title: Pengisian ulang musiman
+      desc: 'Manajer akun Anda menjadwalkan produksi dan pengisian ulang di sekitar perkiraan Anda dan kalender musim.'
+
+benefits:
+  title: Apa yang Diterima Distributor
+  subtitle: 'Semua yang Anda butuhkan untuk sukses di pasar Anda.'
+  items:
+    - 'Private label di bawah merek Anda sendiri (white-label OEM)'
+    - 'Hak wilayah eksklusif (per perjanjian komersial)'
+    - 'Katalog manufaktur: SUP, aksesori, suku cadang'
+    - 'Harga kompetitif langsung dari pabrik'
+    - 'Materi pemasaran & penjualan (diterjemahkan)'
+    - 'Program pelatihan (produk, penjualan, perawatan)'
+    - 'Dukungan pameran dagang'
+    - 'Program persetujuan sampel & pra-produksi'
+    - 'Kemampuan drop-ship'
+    - 'Manajer akun distributor khusus'
+    - 'Ketentuan pembayaran 45-60 hari (tunduk pada perjanjian komersial)'
+
+coverage:
+  title: Distribusi Saat Ini
+  subtitle: 'iSupfactory saat ini mengirim langsung ke pasar-pasar ini.'
+  regions:
+    - name: Eropa
+      countries: 'Prancis, Jerman, Inggris, Spanyol, Italia, Belanda, Swedia, Norwegia, Polandia, Yunani'
+    - name: Asia
+      countries: 'Jepang, Korea Selatan, Tiongkok, Thailand, Singapura'
+    - name: Timur Tengah
+      countries: 'UEA, Arab Saudi'
+    - name: Amerika
+      countries: 'AS, Kanada, Brasil, Meksiko'
+    - name: Oseania
+      countries: 'Australia, Selandia Baru'
+    - name: Afrika
+      countries: 'Afrika Selatan, Maroko'
+
+faqs:
+  tagline: FAQ Distributor
+  title: 'Program Distribusi Grosir — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Berapa pesanan minimum untuk distributor baru?'
+      a: 'Mitra distribusi baru umumnya membuka dengan pesanan persetujuan sampel dan pra-produksi yang diikuti kontainer pertama yang dijadwalkan sesuai musim mereka. Minimum pasti bergantung pada ukuran wilayah dan rentang produk yang dipilih; manajer akun Anda mengonfirmasi volume pembukaan selama perencanaan rentang produk dan branding.'
+    - q: 'Apakah kami bisa menjual papan di bawah merek kami sendiri?'
+      a: 'Ya. Private label adalah model standar di sini: papan diproduksi di bawah merek Anda dengan artwork, pengemasan, dan spesifikasi Anda. iSupfactory memproduksi secara eksklusif untuk kliennya dan tidak bersaing dengan mereka di pasar mana pun.'
+    - q: 'Apakah wilayahnya eksklusif?'
+      a: 'Ya. Program distributor dibangun di atas wilayah eksklusif — setiap mitra grosir mencakup negara atau wilayah yang ditetapkan dan menerima harga serta dukungan program untuk pasar tersebut, sebagaimana ditetapkan dalam perjanjian komersial.'
+    - q: 'Apakah Anda mendukung drop-shipping?'
+      a: 'Kemampuan drop-ship termasuk dalam program. Sampel, pengemasan, dan penanganan divalidasi selama tahap persetujuan sampel sehingga pesanan drop-ship berjalan lancar sejak hari pertama.'
+    - q: 'Model apa saja yang bisa kami pesan?'
+      a: 'Katalog manufaktur mencakup papan SUP tiup di berbagai bentuk all-around, touring, dan selancar, kayak tiup, pompa, dayung, rompi pelampung, dan aksesori perawatan, ditambah bentuk kustom yang dikembangkan bersama tim rekayasa kami. Sebagian besar mitra membuka dengan 4–8 SKU terlaris dan memperluasnya di musim-musim berikutnya.'
+    - q: 'Bagaimana pesanan dikirim?'
+      a: 'Pesanan meninggalkan pabrik sesuai jadwal pelayaran, dengan pesanan forward tersedia untuk menstabilkan biaya kargo. Manajer akun khusus Anda merencanakan produksi dan pengiriman di sekitar perkiraan Anda dan kalender musim.'
+    - q: 'Bagaimana cara mengajukan aplikasi?'
+      a: 'Gunakan formulir aplikasi di halaman ini atau hubungi kami langsung. Aplikasi ditinjau oleh tim distribusi, dan kami merespons dengan langkah berikutnya, termasuk pemetaan wilayah dan draf perjanjian, dalam beberapa hari kerja.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruslah membaca:</strong> mitra distribusi membawa papan yang diproduksi untuk mereka di bawah merek mereka sendiri — tinjau <a href="/oem-manufacturing">program manufaktur OEM/private-label</a> dan <a href="/factory">proses kualitas pabrik</a> agar Anda dapat memposisikan produk dengan percaya diri.</p>
+  </div>
+
+cta:
+  title: 'Siap meluncurkan rentang produk bermerek Anda?'
+  subtitle: 'Ajukan aplikasi untuk program distributor atau jelajahi katalog manufaktur.'
+  actions:
+    - text: 'Ajukan Aplikasi Program Distributor'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Jelajahi Katalog Manufaktur'
+      href: '/products'
+      variant: 'secondary'

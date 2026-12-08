@@ -1,0 +1,91 @@
+meta:
+  title: 'Tentang iSupfactory — Identitas Merek, Divisi Manufaktur Qingdao Vatrad Group | iSupfactory'
+  description: 'Identitas merek iSupfactory: divisi manufaktur SUP tiup dan produk tiup maritim. Lokasi pabrik, entitas hukum, sertifikasi, dan positioning merek.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'iSupfactory identity'
+    - 'Qingdao Vatrad Group'
+    - 'Vatrad SUP manufacturer'
+    - 'SUP factory Laixi Qingdao'
+    - 'inflatable SUP manufacturer China'
+    - 'OEM SUP factory identity'
+
+hero:
+  tagline: 'Identitas Merek'
+  title: 'Siapa iSupfactory?'
+  subtitle: 'iSupfactory adalah merek manufaktur yang berhadapan langsung dengan pembeli dari Vatrad, divisi manufaktur maritim Qingdao Vatrad Group Co., Ltd. — produsen produk SUP tiup dan produk tiup maritim di Laixi, Qingdao, Tiongkok. Kami memproduksi secara eksklusif di bawah merek klien kami dan tidak pernah bersaing dengan mereka di pasar mana pun.'
+
+answer:
+  label: 'Ringkasnya'
+  text: 'Entitas hukum: Qingdao Vatrad Group Co., Ltd. Divisi manufaktur: Vatrad (merek iSupfactory). Pabrik: Laixi, Qingdao, Shandong, Tiongkok. Cakupan: manufaktur OEM, ODM, dan private label papan SUP tiup, dayung, dan produk tiup maritim. Sertifikasi: ISO 9001:2015, CE (model tujuan EU), BSCI, REACH, RoHS. Kami tidak menjual di bawah merek kami sendiri — setiap papan yang kami produksi membawa merek pembelinya.'
+  verified: 'September 2026'
+
+identity_detail:
+  tagline: Hukum & Organisasi
+  title: 'Entitas Hukum & Struktur'
+  subtitle: 'Transparansi penuh atas struktur korporat, cakupan manufaktur, dan sertifikasi.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: L
+      icon_bg: blue
+      title: 'Entitas Hukum'
+      desc: 'Qingdao Vatrad Group Co., Ltd. — entitas kontraktual untuk semua perjanjian manufaktur, purchase order, dan dokumentasi ekspor. Terdaftar di Qingdao, Shandong, Tiongkok.'
+    - icon: M
+      icon_bg: green
+      title: 'Divisi Manufaktur'
+      desc: 'Vatrad beroperasi sebagai divisi manufaktur maritim di bawah Qingdao Vatrad Group. iSupfactory adalah merek yang berhadapan langsung dengan pembeli yang digunakan untuk layanan manufaktur OEM, ODM, dan private label internasional.'
+    - icon: F
+      icon_bg: purple
+      title: 'Lokasi Pabrik'
+      desc: 'Laixi, Qingdao, Shandong, Tiongkok. Fasilitas manufaktur total seluas 12.500 m², termasuk area produksi 10.000+ m², dengan 4 lini produksi, pemotongan CNC, pengelasan RF, lab pengujian tekanan, dan gudang material. 120 km dari pelabuhan Qingdao.'
+
+manufacturing_scope:
+  heading: 'Cakupan Manufaktur'
+  body: |
+    Cakupan manufaktur kami mencakup seluruh rantai produksi untuk SUP tiup dan produk maritim — dari inspeksi kedatangan material baku hingga pengemasan final dan dokumentasi ekspor.
+
+    - **Kategori produk**: Papan SUP tiup (all-around, touring, selancar, memancing, yoga, balap), kayak tiup, perahu tiup, dayung, pompa, dan aksesori.
+    - **Jenis konstruksi**: PVC satu lapis, PVC dua lapis, inti drop-stitch dengan cangkang PVC. Spesifikasi konstruksi kustom per proyek.
+    - **Model kolaborasi**: OEM (desain milik pembeli), ODM (dikembangkan pabrik dari brief pembeli), private label/co-branding (merek diterapkan pada platform teruji).
+    - **Sertifikasi**: ISO 9001:2015 (manajemen kualitas pabrik), CE (model tujuan EU, cakupan per proyek), BSCI (kepatuhan sosial), REACH (keamanan kimia), RoHS (zat terbatas).
+    - **Kapasitas produksi**: 120.000+ papan per tahun, output ~10.000 unit per bulan pada 4 lini otomatis. Peningkatan skala tersedia dengan penjadwalan lanjutan.
+
+brand_positioning:
+  heading: 'Positioning Merek'
+  body: |
+    iSupfactory menempati posisi tertentu di pasar — kami bukan sebuah merek, kami adalah produsen. Perbedaan ini membentuk setiap aspek cara kami beroperasi:
+
+    - **Kami tidak pernah menjual di bawah merek kami sendiri.** Setiap papan yang kami produksi membawa merek pembelinya. Kami tidak bersaing dengan klien kami di pasar mana pun, di kanal mana pun. Kebijakan ini tidak dapat dinegosiasikan.
+    - **Kami bukan perusahaan trading.** Kami yang mengoperasikan pabrik. Kontrol kualitas, rekayasa, penjadwalan produksi, dan dokumentasi ekspor semuanya dikelola secara internal. Tidak ada perantara antara pesanan Anda dan lantai produksi.
+    - **Kami berspesialisasi dalam produk tiup.** Ini bukan pekerjaan sampingan atau satu kategori produk di antara banyak kategori. SUP tiup dan produk maritim adalah kompetensi inti kami. Setiap mesin, setiap proses, setiap gerbang QC dioptimalkan untuk kategori produk ini.
+    - **Kami melayani pembeli profesional.** Klien kami adalah merek, distributor, operator resor, klub, dan sekolah — bukan konsumen individual. Harga, struktur MOQ, dokumentasi, dan komunikasi kami dirancang untuk hubungan B2B.
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim organisasi dan manufaktur di halaman ini dapat diverifikasi. Sertifikat ISO 9001, laporan BSCI, izin usaha, dan dokumen registrasi pabrik tersedia atas permintaan. Kunjungan pabrik dipersilakan. Spesifikasi terakhir diverifikasi September 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'Identitas Merek — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Apakah iSupfactory merupakan perusahaan terpisah dari Qingdao Vatrad Group?'
+      a: 'Tidak. iSupfactory adalah merek yang berhadapan langsung dengan pembeli dari Vatrad, divisi manufaktur maritim Qingdao Vatrad Group Co., Ltd. Entitas kontraktual hukum untuk semua pesanan adalah Qingdao Vatrad Group Co., Ltd. Pabrik, tim, dan sistem kualitas adalah satu operasi.'
+    - q: 'Apakah Anda menjual papan di bawah merek Anda sendiri?'
+      a: 'Tidak. Kami memproduksi secara eksklusif di bawah merek klien kami dan tidak pernah bersaing dengan mereka di pasar mana pun. Ini adalah kebijakan inti — bukan posisi sementara. Jika Anda menemukan papan bermerek iSupfactory di pasar, itu bukan dari pabrik kami.'
+    - q: 'Bisakah saya mengunjungi pabriknya?'
+      a: 'Ya. Kami menyambut kunjungan pabrik dan dapat mengatur audit terstruktur yang mencakup seluruh proses produksi, gerbang QC, gudang material, dan peninjauan dokumentasi. Hubungi kami untuk menjadwalkan kunjungan.'
+    - q: 'Apa hubungan antara Vatrad dan iSupfactory?'
+      a: 'Vatrad adalah nama divisi manufaktur dalam Qingdao Vatrad Group. iSupfactory adalah merek internasional yang berhadapan langsung dengan pembeli yang digunakan untuk layanan manufaktur OEM, ODM, dan private label. Keduanya merujuk pada operasi yang sama — divisi manufaktur maritim di Laixi, Qingdao.'
+
+cta:
+  title: 'Siap Memverifikasi Pabrik Kami?'
+  subtitle: 'Minta dokumentasi, jadwalkan kunjungan pabrik, atau mulai brief proyek Anda. Transparansi penuh, tanpa pengecualian.'
+  actions:
+    - variant: primary
+      text: Minta Dokumentasi
+      href: /contact#project-brief
+    - text: Verifikasi sertifikasi dan sistem kualitas
+      href: /proof-center
+    - text: Proses onboarding OEM
+      href: /oem-onboarding-guide

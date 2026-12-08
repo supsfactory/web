@@ -1,0 +1,100 @@
+meta:
+  title: 'Kepatuhan SUP per Pasar — Persyaratan CE, REACH, RoHS, BSCI, ISO 9001 | iSupfactory'
+  description: 'Panduan kepatuhan untuk papan SUP tiup per pasar: CE (UE), CPSIA (AS), AS/NZS (AU), ISO 9001, BSCI, REACH, dan RoHS — cakupan dan dokumen per pasar.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Panduan Kepatuhan'
+  title: 'Kepatuhan SUP per Pasar'
+  subtitle: 'Setiap pasar target memiliki persyaratan sertifikasi, pelabelan, dan dokumentasi yang berbeda. Panduan ini memetakan lanskap kepatuhan untuk papan SUP tiup di berbagai pasar utama — UE, Amerika Utara, Australia, dan lainnya — sehingga Anda dapat menetapkan cakupan yang tepat saat penawaran, bukan setelah produksi.'
+
+answer:
+  label: 'Jawaban cepat'
+  text: 'Untuk UE: penandaan CE wajib untuk papan yang dijual di Wilayah Ekonomi Eropa — kami menyertifikasi model yang ditujukan untuk pasar UE, cakupan dikonfirmasi per proyek. Untuk AS: CPSIA dan regulasi VOC tingkat negara bagian berlaku. Untuk Australia: kepatuhan AS/NZS 1586. Semua pasar: ISO 9001 (pabrik), BSCI (audit sosial), REACH dan RoHS (material) adalah standar di seluruh produksi kami tanpa memandang tujuannya. Cakupan dan biaya kepatuhan dirinci dalam penawaran Anda — tanpa kejutan pascaproduksi.'
+  verified: 'September 2026'
+
+market_cards:
+  tagline: Persyaratan per Wilayah
+  title: 'Persyaratan Kepatuhan per Pasar Target'
+  subtitle: 'Cakupan sertifikasi dikonfirmasi per proyek selama tinjauan kelayakan. Berikut menunjukkan persyaratan tipikal per pasar.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Uni Eropa'
+      desc: 'Penandaan CE wajib. REACH (keamanan kimia), RoHS (zat terbatas), sertifikasi pabrik ISO 9001. Pengujian spesifik produk per direktif PPE atau recreational craft yang berlaku. Pelabelan dalam bahasa resmi negara tujuan. Audit sosial BSCI tersedia.'
+    - icon: US
+      icon_bg: green
+      title: 'Amerika Serikat'
+      desc: 'Kepatuhan CPSIA (keamanan produk konsumen). California Prop 65 dan regulasi VOC tingkat negara bagian untuk emisi PVC dan perekat. Tidak ada padanan CE federal. Pengujian ASTM tersedia atas permintaan. Persyaratan pelabelan FTC untuk negara asal dan konten material.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Australia & Selandia Baru'
+      desc: 'AS/NZS 1586 untuk kendaraan air tiup. Jaminan Australian Consumer Law. Dokumentasi impor dan penilaian kesesuaian sesuai persyaratan Australian Border Force. Dokumentasi keamanan kimia setara REACH. Audit sosial BSCI tersedia.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Global / Multi-Pasar'
+      desc: 'Sertifikasi pabrik ISO 9001:2015 (diaudit tahunan). Audit kepatuhan sosial BSCI. Kepatuhan material REACH dan RoHS di seluruh produksi tanpa memandang tujuan. Traceability tingkat batch dan laporan uji tersedia untuk pasar mana pun. Cakupan sertifikasi kustom dikonfirmasi per proyek.'
+
+certifications_detail:
+  heading: 'Cakupan Sertifikasi Kami'
+  body: |
+    Sertifikasi berikut dimiliki atau tersedia di seluruh produksi kami. Cakupan sertifikasi spesifik untuk proyek Anda dikonfirmasi selama tinjauan kelayakan dan dirinci dalam penawaran Anda.
+
+    - **ISO 9001:2015** — Sistem manajemen kualitas pabrik, diaudit tahunan oleh pihak ketiga terakreditasi. Mencakup seluruh proses manufaktur dari inspeksi material kedatangan hingga pengemasan final.
+    - **Penandaan CE** — Diterapkan pada model yang ditujukan untuk pasar UE. Pengujian dan dokumentasi per direktif UE yang berlaku. Cakupan dikonfirmasi per proyek — tidak semua model memerlukan cakupan CE yang sama.
+    - **BSCI** — Audit Business Social Compliance Initiative. Mencakup hak buruh, keselamatan tempat kerja, kepatuhan lingkungan, dan etika bisnis. Tersedia untuk semua pasar.
+    - **REACH** — Regulasi keamanan kimia UE. Semua material PVC, perekat, dan pelapis memenuhi REACH. Dokumentasi zat dan laporan uji tersedia per batch.
+    - **RoHS** — Direktif Restriction of Hazardous Substances. Semua aksesori elektronik (pompa dengan motor, aksesori LED) memenuhi RoHS. Material papan secara inheren patuh.
+
+compliance_process:
+  tagline: Bagaimana Kepatuhan Bekerja dalam Pesanan Anda
+  title: 'Kepatuhan dalam Alur Onboarding'
+  subtitle: 'Kepatuhan bukan tambahan — ia terintegrasi ke dalam setiap gerbang proses onboarding.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Gerbang 1: Konfirmasi Cakupan'
+      desc: 'Saat inquiry, Anda menetapkan pasar target. Kami mengonfirmasi sertifikasi, pengujian, dan dokumentasi mana yang berlaku untuk produk dan tujuan spesifik Anda. Cakupan kepatuhan dan biaya terkait apa pun dirinci dalam penawaran.'
+    - icon: 2
+      icon_bg: green
+      title: 'Gerbang 3: Sertifikasi Sampel'
+      desc: 'Sampel diproduksi sesuai cakupan kepatuhan yang dikonfirmasi. Jika pengujian laboratorium pihak ketiga diperlukan (CE, CPSIA, AS/NZS), kami mengoordinasikan pengujian melalui laboratorium terakreditasi. Laporan uji diserahkan bersama sampel.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Gerbang 7: Paket Dokumentasi'
+      desc: 'Setiap pesanan produksi dikirim dengan paket dokumentasi kepatuhan: sertifikat kesesuaian, laporan uji, catatan traceability batch, data keamanan material, dan kepatuhan pelabelan. Dokumentasi bersifat spesifik per pasar.'
+
+faqs:
+  tagline: FAQ
+  title: 'Kepatuhan SUP — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Apakah semua papan SUP memerlukan penandaan CE?'
+      a: 'Penandaan CE hanya diperlukan untuk papan yang dijual di Wilayah Ekonomi Eropa. Kami menyertifikasi model yang ditujukan untuk pasar UE dengan cakupan dikonfirmasi per proyek. Papan yang dikirim ke pasar non-UE tidak membawa penandaan CE kecuali Anda secara khusus memintanya.'
+    - q: 'Apakah material Anda memenuhi REACH dan RoHS?'
+      a: 'Ya. Semua material PVC, perekat, dan pelapis memenuhi REACH. Semua aksesori elektronik (pompa dengan motor, aksesori LED) memenuhi RoHS. Material konstruksi papan secara inheren memenuhi RoHS. Dokumentasi zat dan laporan uji tersedia per batch atas permintaan.'
+    - q: 'Bisakah Anda menangani sertifikasi untuk pasar yang tidak tercantum di sini?'
+      a: 'Ya. Kami telah mengirim ke 50+ negara dan dapat mengoordinasikan sertifikasi dan dokumentasi untuk sebagian besar pasar. Beri tahu negara tujuan Anda selama inquiry dan kami akan mengonfirmasi cakupan kepatuhan spesifik serta pengujian atau dokumentasi tambahan yang diperlukan.'
+    - q: 'Bagaimana biaya kepatuhan ditangani?'
+      a: 'Cakupan kepatuhan dan biaya terkait apa pun (pengujian laboratorium pihak ketiga, biaya sertifikasi) dirinci dalam penawaran Anda selama tinjauan kelayakan. Tidak ada biaya kepatuhan pascaproduksi. Sertifikasi standar (ISO 9001, BSCI) berada di tingkat pabrik dan tidak menambah biaya per unit.'
+
+cta:
+  title: 'Sampaikan Persyaratan Kepatuhan Anda'
+  subtitle: 'Beri tahu kami pasar target Anda dan kami akan mengonfirmasi cakupan sertifikasi, persyaratan pengujian, dan paket dokumentasi — dirinci dalam penawaran Anda.'
+  actions:
+    - variant: primary
+      text: Mulai Brief Proyek Anda
+      href: /contact#project-brief
+    - text: Verifikasi sertifikasi dan sistem kualitas
+      href: /proof-center
+    - text: Proses onboarding OEM
+      href: /oem-onboarding-guide

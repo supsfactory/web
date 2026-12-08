@@ -1,0 +1,14 @@
+meta:
+  title: 'Berita — Produsen SUP & Pembaruan Nautika | {SITE}'
+  description: 'Berita terbaru dari Vatrad: pembaruan pabrik, model SUP tiup baru, sertifikasi, dan pengumuman industri nautika.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Berita
+  subtitle: Terbaru dari Vatrad —peluncuran produk, pembaruan perusahaan, panduan, dan kisah dari air
+news_list:
+  limit: 100

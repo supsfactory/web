@@ -1,0 +1,125 @@
+meta:
+  title: 'Panduan Onboarding OEM — Proses Langkah demi Langkah dari Kontak Pertama hingga Produksi | iSupfactory'
+  description: 'Panduan onboarding OEM: NDA, tinjauan kelayakan, produksi sampel, persetujuan, perencanaan pra-produksi, QC produksi, dan pengiriman. Langkah demi langkah dengan linimasa.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'Onboarding Pembeli OEM'
+  title: 'Pesanan SUP Pertama Anda, Langkah demi Langkah'
+  subtitle: 'Dari kontak pertama hingga papan terkirim, proses onboarding OEM di iSupfactory berjalan melalui tujuh gerbang yang terdefinisi — masing-masing dengan linimasa yang jelas, hasil terdokumentasi, dan titik keputusan lanjut/berhenti. Tanpa ambiguitas, tanpa langkah tersembunyi, tanpa kejutan setelah deposit.'
+  actions:
+    - variant: primary
+      text: Mulai Brief Proyek Anda
+      href: /contact#project-brief
+    - text: Bandingkan jalur OEM, ODM, dan Private Label
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Onboarding OEM tipikal membutuhkan 2–4 minggu untuk persetujuan sampel dan 6–8 minggu untuk produksi pertama sejak PO dikonfirmasi. Anda memulai dengan mengirimkan brief proyek (spesifikasi papan, volume, kebutuhan kepatuhan). Kami merespons dalam satu hari kerja, menawarkan NDA sebelum Anda membagikan detail milik sendiri, dan memproduksi 1–2 sampel fisik dalam 7–12 hari untuk tinjauan dan persetujuan Anda. Setelah spesifikasi dibekukan, perencanaan produksi dan manufaktur menyusul dengan gerbang QC tetap di setiap tahap. Setiap langkah terdokumentasi dan dapat ditelusuri.'
+  verified: 'September 2026'
+
+process_steps:
+  tagline: Tujuh Gerbang
+  title: 'Alur Onboarding — Tujuh Gerbang dari Brief hingga Pengiriman'
+  subtitle: 'Setiap gerbang memiliki masukan yang terdefinisi, keluaran yang terdefinisi, dan linimasa yang Anda setujui di awal. Anda tidak pernah melanjutkan melewati gerbang tanpa persetujuan eksplisit.'
+  steps:
+    - step: 'Gerbang 1'
+      title: 'Inquiry Awal & NDA (Hari 0)'
+      desc: 'Kirim brief proyek melalui /contact dengan spesifikasi papan target Anda, volume pesanan, kebutuhan kepatuhan, dan linimasa. NDA tersedia segera — sebelum Anda membagikan spesifikasi teknis atau artwork milik sendiri apa pun. Respons dalam satu hari kerja.'
+    - step: 'Gerbang 2'
+      title: 'Tinjauan Kelayakan & Penawaran (Hari 1–5)'
+      desc: 'Tim rekayasa meninjau brief Anda terhadap kapabilitas manufaktur, ketersediaan material, dan cakupan kepatuhan. Anda menerima penawaran terperinci dengan perhitungan MOQ, biaya sampel (dikreditkan ke produksi), dan segmen lead time — bukan rentang kasar, melainkan jadwal per gerbang.'
+    - step: 'Gerbang 3'
+      title: 'Produksi Sampel (Hari 6–17)'
+      desc: '1–2 papan fisik diproduksi sesuai spesifikasi Anda: kekakuan lambung, tekstur pad traksi EVA, akurasi grafis, kecocokan aksesori. Anda mengayuh dan mengevaluasi papan sebelum berkomitmen pada apa pun. Biaya sampel dikreditkan ke pesanan produksi Anda saat kontrak ditandatangani.'
+    - step: 'Gerbang 4'
+      title: 'Tinjauan & Persetujuan Sampel (Hari 18–21)'
+      desc: 'Anda mengevaluasi sampel terhadap spesifikasi Anda — kualitas pengayuhan, ketepatan grafis, pengemasan, aksesori. Penyesuaian dicatat dalam BOM revisi dan persetujuan artwork. Spesifikasi yang dibekukan menjadi referensi produksi untuk semua produksi selanjutnya.'
+    - step: 'Gerbang 5'
+      title: 'Perencanaan Pra-Produksi (Hari 22–28)'
+      desc: 'Pengadaan material, setup tooling, konfirmasi pengemasan, dan reservasi slot produksi. Semua material diinspeksi saat masuk terhadap BOM yang dibekukan. Jadwal produksi dengan tanggal gerbang QC diterbitkan sebelum manufaktur dimulai.'
+    - step: 'Gerbang 6'
+      title: 'Produksi & Gerbang QC (Hari 29–55)'
+      desc: 'Manufaktur berjalan melalui sistem gerbang inspeksi 7 tahap: inspeksi material masuk, inspeksi kain drop-stitch, pengelasan & perakitan, pengujian tekanan & kedap udara (tahan 18,0 PSI, penolakan otomatis di atas penurunan 0,50 PSI), pemasangan pad EVA & aksesori, QC grafis & branding, pengemasan akhir & dokumentasi. Setiap gerbang memiliki kriteria lulus/gagal dan catatan traceability.'
+    - step: 'Gerbang 7'
+      title: 'Pengiriman & Tinjauan Pasca-Pengiriman (Hari 56–63)'
+      desc: 'Pengemasan kelas ekspor, dokumentasi kepatuhan (CE, ISO 9001, BSCI, REACH, RoHS), dan koordinasi angkutan laut ke 50+ negara. Tinjauan pasca-pengiriman mencatat pelajaran dan penyempurnaan untuk siklus pesanan berikutnya.'
+
+collaboration_modes:
+  tagline: Pilih Jalur Anda
+  title: 'Tiga Model Kolaborasi, Satu Proses Onboarding'
+  subtitle: 'Setiap pembeli baru melalui onboarding tujuh gerbang yang sama — yang berubah hanyalah cakupan keterlibatan rekayasa dan posisi kepemilikan IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Manufaktur OEM'
+      desc: 'Anda memberikan spesifikasi desain lengkap — bentuk lambung, konstruksi, grafis, aksesori. Kami memproduksi sesuai spesifikasi Anda. Anda memiliki semua IP. Paling cocok untuk merek dengan lini produk yang sudah ada dan geometri papan yang teruji.'
+      link_label: 'Cara kerja OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Pengembangan ODM'
+      desc: 'Anda memberikan briefnya — berat pengendara target, kasus penggunaan, titik harga — dan tim rekayasa kami mengembangkan papannya dari kebutuhan Anda. Platform yang diadaptasi dengan branding Anda. Paling cocok untuk merek yang memasuki pasar tanpa kapabilitas desain internal.'
+      link_label: 'Cara kerja ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private Label / Co-Branding'
+      desc: 'Terapkan merek Anda pada platform yang teruji lapangan — tanpa tahap rekayasa. Logo Anda di hidung atau rail samping mulai dari 5–10 unit. Paling cocok untuk operator dan distributor yang menginginkan papan bermerek tanpa siklus pengembangan.'
+      link_label: 'Opsi Private Label'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Apa yang Perlu Disiapkan Sebelum Brief Proyek Anda'
+  body: |
+    Semakin lengkap brief Anda, semakin cepat dan akurat penawarannya. Berikut yang perlu Anda siapkan:
+
+    - **Spesifikasi papan** — Panjang, lebar, ketebalan target, rentang berat pengendara, dan penggunaan yang dimaksudkan (touring, all-around, selancar, memancing, yoga, dll.). Jika Anda memiliki dimensi papan referensi atau model kompetitor, sertakan.
+    - **File desain** — Artwork vektor (AI, SVG, atau PDF) untuk grafis papan, logo pad EVA, dan branding sekunder apa pun. Jika artwork belum siap, mood board atau gambar referensi sudah cukup untuk kelayakan awal.
+    - **Volume pesanan & linimasa** — Kuantitas target Anda untuk pesanan pertama dan jadwal musim yang harus Anda capai. Bahkan rentang kasar ("20–50 papan sebelum Maret") sudah cukup untuk mengonfirmasi kelayakan dan ketersediaan slot.
+    - **Kebutuhan kepatuhan** — Pasar target (UE, Amerika Utara, Australia, dll.) dan kebutuhan sertifikasi atau pengujian spesifik apa pun di luar cakupan standar kami (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Rentang anggaran** — Anggaran per papan indikatif atau biaya landed target membantu kami merekomendasikan platform dan tingkat konstruksi yang tepat. Harga pasti dikonfirmasi setelah tinjauan rekayasa — tidak pernah sebelumnya.
+
+    Jika Anda belum memiliki semua ini, kirimkan yang Anda miliki. Kami akan memandu sisanya.
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh tim rekayasa manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan dan struktur, serta log traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'Onboarding OEM — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Berapa lama keseluruhan proses onboarding?'
+      a: 'Persetujuan sampel umumnya membutuhkan 2–4 minggu (termasuk produksi sampel dalam 7–12 hari dan periode tinjauan Anda). Produksi pertama membutuhkan 6–8 minggu sejak PO dan deposit dikonfirmasi. Bentuk lambung bespoke menambahkan 15–20 hari pengembangan cetakan. Setiap gerbang memiliki linimasa tetap yang Anda setujui di awal.'
+    - q: 'Apakah saya perlu menandatangani NDA sebelum membagikan desain saya?'
+      a: 'NDA tersedia segera atas permintaan — sebelum Anda membagikan spesifikasi teknis atau artwork milik sendiri apa pun. Kami memproduksi secara eksklusif di bawah merek klien kami dan tidak pernah bersaing dengan mereka di pasar mana pun. Kebijakan yang sama berlaku untuk sampel 1 papan maupun program kontainer.'
+    - q: 'Berapa pesanan minimum untuk produksi OEM pertama?'
+      a: 'Titik masuknya bertingkat: 1–2 sampel terlebih dahulu (siap dalam 7–12 hari), pesanan uji atau pilot 20–50 papan (produksi dalam 25–35 hari), lalu produksi volume standar 90–100+ papan per konfigurasi yang disetujui. Co-branding batch kecil dimulai dari 5–10 unit bila tidak ada tahap pengembangan. Biaya sampel dikreditkan ke pesanan produksi Anda.'
+    - q: 'Bagaimana perlindungan IP ditangani selama onboarding?'
+      a: 'Desain dan spesifikasi Anda dilindungi di bawah NDA yang ditandatangani sebelum informasi milik sendiri dibagikan. Semua artwork, data BOM, dan file teknis disimpan dalam sistem dengan kontrol akses dan jejak audit. Dalam mode OEM, Anda memiliki semua IP. Dalam mode ODM, IP platform yang diadaptasi dibagikan sesuai perjanjian. Dalam mode Private Label, IP tetap milik iSupfactory dan Anda melisensikan aplikasi mereknya.'
+    - q: 'Jaminan kualitas apa yang berlaku untuk pesanan pertama?'
+      a: 'Setiap papan — sampel, uji, maupun volume — melewati sistem gerbang inspeksi 7 tahap yang sama: inspeksi material masuk, inspeksi kain drop-stitch, pengelasan & perakitan, pengujian tekanan dan kedap udara 24 jam (tahan 18,0 PSI, penolakan otomatis di atas penurunan 0,50 PSI), pemasangan pad EVA & aksesori, QC grafis & branding, dan pengemasan akhir & dokumentasi. Kualitas tidak pernah diturunkan untuk pesanan yang lebih kecil.'
+
+cta:
+  title: 'Siap Memulai Proyek SUP Anda?'
+  subtitle: 'Kirim spesifikasi papan, target volume, dan linimasa Anda. Kami akan mengonfirmasi kelayakan, memproduksi sampel, dan mengirimkan jadwal produksi — gerbang demi gerbang, dengan QC terdokumentasi di setiap langkah.'
+  actions:
+    - variant: primary
+      text: Mulai Brief Proyek Anda
+      href: /contact#project-brief
+    - text: Bandingkan OEM, ODM, dan Private Label
+      href: /oem-odm-private-label-comparison
+    - text: Verifikasi pabrik & sistem kualitas
+      href: /proof-center

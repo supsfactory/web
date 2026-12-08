@@ -1,0 +1,85 @@
+meta:
+  title: 'Kapasitas Produksi — Pabrik 12.500 m² | {SITE}'
+  description: 'Kapasitas pabrik Vatrad: fasilitas 12.500 m² yang memproduksi 120.000+ papan SUP per tahun dengan ruang untuk peningkatan skala. Manufaktur SUP tiup OEM/ODM skala besar.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup production capacity'
+    - 'inflatable sup factory'
+    - 'paddle board production'
+    - 'sup factory china'
+hero:
+  tagline: Kapasitas Produksi
+  title: Kapasitas Manufaktur & Output Tahunan
+  subtitle: Fasilitas 12.500 m² yang memproduksi 120.000+ papan SUP per tahun dengan ruang untuk peningkatan skala
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Kapasitas pabrik: 12.500 m² di empat workshop khusus, 120.000+ papan SUP per tahun, 350+ pekerja dalam dua shift, mengekspor ke 50+ negara. MOQ dikonfirmasi oleh konfigurasi proyek — sampel (1–2 unit), pilot (20–50 unit), dan volume standar (90–100+ unit per roll 150 m); lihat Panduan MOQ & Branding Fleksibel kami untuk logika lengkapnya. Lead time 25–35 hari, sampel 7–12 hari.'
+  verified: 'September 2026'
+
+intro: Vatrad mengoperasikan salah satu fasilitas manufaktur SUP tiup khusus terbesar di Qingdao, Tiongkok. Pabrik kami seluas 12.500 m² terorganisasi ke dalam empat workshop khusus yang beroperasi paralel. Kapasitas SUP tahunan adalah 120.000+ papan SUP tiup (sekitar 10.000 per bulan), dengan 50.000+ rompi pelampung dan 5.000+ aksesori yang diproduksi pada lini produk terpisah.
+
+highlights:
+  - value: 12.500 m²
+    label: Total lantai manufaktur
+    detail: Di 4 workshop khusus
+  - value: 120.000+
+    label: Kapasitas SUP tahunan
+    detail: Papan SUP tiup, ~10.000/bulan
+  - value: 350+
+    label: Tenaga kerja terampil
+    detail: 25+ insinyur, 2 shift/hari
+  - value: 50+
+    label: Negara ekspor
+    detail: UE, AS, AU, Timur Tengah, Asia
+  - value: 25–35
+    label: Lead time standar (hari)
+    detail: Setelah PO dan deposit dikonfirmasi
+  - value: 10+
+    label: Tahun pengalaman ekspor
+    detail: Sejak 2012
+
+workshops:
+  - title: Produksi Papan SUP
+    description: '4 lini perakitan otomatis untuk papan SUP tiup dengan output gabungan sekitar 10.000 papan per bulan. Stasiun pencetakan digital dan screen printing berjalan bersamaan. Kapasitas SUP tahunan: 120.000+ papan.'
+    output: '120.000+ SUP/tahun'
+  - title: Produksi Papan SUP — Lini Ekspansi
+    description: 'Lini perakitan otomatis tambahan untuk papan SUP, diaktifkan seiring bertambahnya volume. Perekatan inti drop-stitch, pencetakan digital, dan stasiun perakitan berjalan bersamaan.'
+    output: 'Bagian dari kapasitas papan SUP tahunan 120.000+'
+  - title: Aksesori SUP & Perakitan Campuran
+    description: 'Lini perakitan serbaguna untuk aksesori SUP — dayung, fin, leash, tas, dan kit. Stasiun pengelasan udara panas, press dielektrik RF, dan stasiun kerja perakitan dikonfigurasi ulang berdasarkan komposisi pesanan. Kapasitas aksesori tahunan: 5.000+ unit.'
+    output: '5.000+ aksesori/tahun'
+  - title: Peralatan Keselamatan
+    description: 'Area produksi clean-room terpisah untuk rompi pelampung dan peralatan keselamatan. Stasiun penjahitan, penyisipan busa, dan pengujian khusus. Kapasitas rompi pelampung tahunan: 50.000+ unit.'
+    output: '50.000+ rompi pelampung/tahun'
+
+oem_capacity:
+  moq: 'SUP: sampel 1–2 | pilot 20–50 | volume 90–100+ (per roll 150 m)'
+  lead_time: 'Standar 25–35 hari. Sampel 7–12 hari. Rush tersedia.'
+  payment: 'T/T deposit 30% + pelunasan 70%. L/C, Western Union diterima.'
+
+lead_time_explainer:
+  tagline: 'Perencanaan & Penjadwalan'
+  title: 'Bagaimana Kapasitas Diterjemahkan Menjadi Pengiriman Anda'
+  subtitle: 'Kapasitas bukan satu angka — berikut bagaimana lead time sebenarnya dialokasikan.'
+  items:
+    - title: 'Kapasitas bervariasi sesuai spesifikasi Anda'
+      body: 'Slot yang tersedia bergeser sesuai jenis papan, kompleksitas konstruksi, pengemasan, dan permintaan musiman. Selama peningkatan musim semi/panas, lini berjalan mendekati penuh dan slot sampel terisi lebih dulu.'
+    - title: 'Rencanakan lebih awal dari musim peluncuran Anda'
+      body: 'Kunci konfirmasi sampel dan pembekuan artwork Anda lebih awal. Pesanan ulang dijadwalkan ke slot berulang yang disepakati begitu golden sample diarsipkan.'
+    - title: 'Tiga jalur penjadwalan'
+      body: 'Sampel masuk ke lini prototipe lebih dulu, pesanan awal masuk ke jendela perakitan terbuka terdekat, dan pesanan ulang berjalan di slot berulang mereka.'
+    - title: 'Lead time pasti setelah tinjauan'
+      body: 'Kami mengonfirmasi lead time pasti hanya setelah spesifikasi, artwork, pengemasan, dan kuantitas ditinjau — tidak pernah sebagai janji tetap di muka.'
+
+cta:
+  title: 'Periksa ketersediaan produksi untuk tanggal peluncuran Anda'
+  subtitle: 'Kirim jenis papan, kuantitas, dan tanggal pengiriman target Anda — kami membalas dengan jendela produksi terbuka berikutnya dan estimasi lead time pasti.'
+  actions:
+    - variant: primary
+      text: Periksa ketersediaan
+      href: /contact#production-availability
+    - text: Lihat ikhtisar pabrik lengkap
+      href: /factory
+    - text: Bagaimana papan dibangun
+      href: /factory/process

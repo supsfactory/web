@@ -4758,6 +4758,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  id: [
+    {
+      slug: 'all-around',
+      navLabel: 'Platform All-Around',
+      metaTitle: 'Papan SUP All-Around Kustom — Produsen OEM Papan Tiup | iSupfactory',
+      metaDescription:
+        'Papan SUP tiup all-around kustom yang diproduksi di bawah merek Anda — stabilitas wide-body, volume OEM/ODM mulai 90–100+ pcs, sampel dalam 7–12 hari. Langsung dari pabrik di Qingdao, Tiongkok.',
+      kicker: 'Seri · All-Around',
+      h1: 'Papan SUP All-Around Kustom — Platform Awal Default untuk Merek Baru',
+      intro: [
+        'Papan all-around adalah pekerja keras kategori SUP: cukup lebar untuk terasa stabil bagi pemula, cukup lincah untuk menjaga minat rider tingkat menengah, dan cukup ringan untuk dibawa ke mana saja. Sebagian besar merek baru dan sebagian besar armada sewa memulai dari sini.',
+        'Kami memproduksi platform all-around di bawah merek Anda mulai 90–100+ pcs per roll 150 m (volume), dengan batch pilot mulai 20–50 pcs. Bentuk, rail, layup, warna, grafis seluruh papan, dan pengemasan ditetapkan per proyek.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah saya bisa mengkustomisasi papan SUP all-around untuk merek saya?',
+          a: 'Bisa. Setiap platform all-around adalah basis manufaktur — Anda menetapkan dimensi (umumnya 10′6″ hingga 11′6″), lebar, ketebalan, layup (satu/dua lapis atau fusion), konfigurasi rail, pad EVA, grafis seluruh papan, dan pengemasan. Bentuk cetakan kustom mulai 90–100+ pcs per bentuk; produksi volume standar mulai 90–100+ pcs per roll 150 m.',
+        },
+        {
+          q: 'Berapa MOQ untuk papan SUP all-around?',
+          a: 'Batch volume standar mulai 90–100+ pcs per roll 150 m; batch pilot pada platform standar mulai 20–50 pcs; produksi cetakan kustom penuh mulai 90–100+ pcs per bentuk. Sampel dikirim dalam 7–12 hari dan produksi massal berjalan 25–35 hari setelah PO dan deposit dikonfirmasi.',
+        },
+        {
+          q: 'Apa yang termasuk dalam paket siap ritel?',
+          a: 'Paket lengkap: papan tiup dengan inti drop-stitch, dayung yang dapat disesuaikan, pompa tangan (atau pompa listrik dua tahap), kit perbaikan, ransel pembawa, dan karton cetak. Aksesori dapat diganti atau ditingkatkan sesuai pasar target Anda.',
+        },
+        {
+          q: 'Kekerasan deck EVA apa yang Anda produksi?',
+          a: 'Pad traksi deck berada di 45–55 Shore C — sedang-lunak, ramah genggaman di bawah kaki tanpa mengeras terkena sinar matahari. Ketebalan, alur, cutout, dan penempatan logo ditetapkan per proyek.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Platform Balap',
+      metaTitle: 'Papan SUP Balap Kustom — Platform Balap Tiup OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP balap tiup kustom untuk klub, acara, dan merek — hull balap drop-stitch, volume OEM mulai 90–100+ pcs, produksi tersertifikasi CE. Langsung dari pabrik.',
+      kicker: 'Seri · Balap',
+      h1: 'Papan SUP Balap Kustom — Hull Balap yang Diproduksi untuk Merek Anda',
+      intro: [
+        'Papan balap menukar stabilitas dengan kecepatan: profil lebih panjang dan lebih sempit dengan bentuk nose yang disempurnakan dan rocker rendah, dibangun untuk paddling displacement. Versi tiupnya menyamai performa balap papan keras dalam platform yang portabel.',
+        'Kami memproduksi platform balap untuk merek, klub, dan penyelenggara acara dengan inti drop-stitch presisi, layup spesifikasi balap, dan bentuk hull berorientasi kecepatan — diuji secara statistik di tangki uji hidrodinamis kami.',
+      ],
+      faqs: [
+        {
+          q: 'Dimensi SUP balap apa yang bisa Anda produksi?',
+          a: 'Platform balap umumnya berkisar dari 12′6″ × 28″ untuk kelas balap 12′6 hingga 14′ × 23″–25″ untuk format balap Unlimited/Touring. Lebar, rocker, dan profil nose ditetapkan sesuai kelompok pembalap target dan diverifikasi pada sampel fisik.',
+        },
+        {
+          q: 'Apakah papan balap memerlukan konstruksi khusus?',
+          a: 'Ya — papan balap menggunakan inti drop-stitch yang lebih ringan dengan anyaman rapat, psi lebih tinggi (18–20 PSI), serta penguatan rail yang lebih kaku untuk menjaga bentuk hull pada kecepatan tinggi. Pilihan layup (satu vs dua lapis) menyeimbangkan berat terhadap kekakuan, yang kami tetapkan bersama Anda per proyek.',
+        },
+        {
+          q: 'Apakah klub bisa memesan papan balap untuk timnya?',
+          a: 'Bisa. Program klub dan tim memesan mulai 90–100+ pcs (volume) dengan grafis klub, dan dapat mencampur platform balap dan latihan dalam satu pesanan. Harga armada berlaku untuk volume gabungan.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Platform Selancar',
+      metaTitle: 'Papan SUP Selancar Kustom — Platform Selancar Hibrida Tiup OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP selancar tiup kustom — profil selancar hibrida dengan rail membulat dan rocker terangkat, diproduksi di bawah merek Anda mulai 90–100+ pcs di Qingdao, Tiongkok.',
+      kicker: 'Seri · Selancar',
+      h1: 'Papan SUP Selancar Kustom — Platform Hibrida untuk Mengarungi Ombak',
+      intro: [
+        'Papan SUP selancar membawa performa ombak ke platform portabel: panjang lebih pendek, rocker lebih tinggi, rail membulat, dan nose cekung yang mempertahankan garis di muka ombak. Bentuk selancar tiup adalah cara paling memaafkan untuk memperkenalkan paddling selancar.',
+        'Kami memproduksi platform selancar di bawah merek Anda dengan pembentukan dan detail konstruksi khusus ombak — dari paket lengkap bergaya soft-top hingga layup performa.',
+      ],
+      faqs: [
+        {
+          q: 'Ukuran apa yang tersedia untuk papan SUP selancar?',
+          a: 'Platform selancar umumnya berukuran 8′6″ hingga 10′6″ dengan lebar sekitar 30″–34″. Panjang, rocker, dan profil rail ditetapkan sesuai berat rider dan jenis ombak, serta diverifikasi pada sampel fisik sebelum produksi.',
+        },
+        {
+          q: 'Apakah papan selancar tiup cukup tahan lama untuk disewakan?',
+          a: 'Dengan rail yang diperkuat dan PVC tahan UV, platform selancar kami menangani penggunaan sewa dan instruksional di sekolah selancar. Armada sewa biasanya menggabungkan bentuk all-around dan selancar — harga armada berlaku untuk volume campuran tersebut.',
+        },
+        {
+          q: 'Bisakah Anda mencocokkan grafis merek kami pada papan selancar?',
+          a: 'Bisa. Grafis deck seluruh papan, seni bagian bawah, pad traksi EVA, dan pengemasan diproduksi dari artwork Anda atau dikembangkan dari aset merek Anda oleh tim desain kami.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Platform Touring',
+      metaTitle: 'Papan SUP Touring Kustom — Platform Jarak Jauh OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP touring tiup kustom untuk paddling jarak jauh — hull displacement 12′6″+, kemampuan perjalanan berhari-hari, volume OEM mulai 90–100+ pcs, langsung dari pabrik.',
+      kicker: 'Seri · Touring',
+      h1: 'Papan SUP Touring Kustom — Dibangun untuk Jarak, Membawa Muatan, Menempuh Perjalanan',
+      intro: [
+        'Papan touring panjang dan efisien: nose runcing untuk glide, volume moderat untuk stabilitas di perairan terbuka, dan panjang hull yang cukup untuk membawa perlengkapan dalam perjalanan berhari-hari. Ini adalah platform pilihan bagi pendayung jarak jauh dan outfitter ekspedisi.',
+        'Kami memproduksi platform touring di bawah merek Anda dengan pembentukan displacement, titik pemasangan dan ruang deck untuk kargo, serta ekosistem aksesori kompatibel karbon (bungee, D-ring, mount).',
+      ],
+      faqs: [
+        {
+          q: 'Ukuran SUP touring apa yang Anda produksi?',
+          a: 'Platform touring umumnya berukuran 12′6″ hingga 14′ dengan lebar 28″–32″. Hull 14′ yang lebih panjang memprioritaskan glide; versi yang lebih lebar menambah stabilitas kargo. Spesifikasi dikonfirmasi dengan sampel fisik sebelum produksi massal.',
+        },
+        {
+          q: 'Apakah papan touring dilengkapi opsi kargo dan pemasangan?',
+          a: 'Ya — jaring kargo bungee, grid D-ring, mount joran, dan sistem track aksesori ditetapkan per proyek. Paket touring umumnya memasangkan papan dengan tas bergaya ransel dan pompa tekanan tinggi.',
+        },
+        {
+          q: 'Apakah Anda memasok papan touring untuk outfitter dan operator sewa?',
+          a: 'Ya. Outfitter dan operator dapat menjalankan armada touring khusus mulai 20–50 pcs (pilot) dengan harga armada, suku cadang pengganti, dan siklus penyegaran musiman yang terdefinisi.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Platform Yoga',
+      metaTitle: 'Papan SUP Yoga Kustom — Platform Lebar Stabil OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP yoga tiup kustom — platform stabil ekstra lebar dengan deck lembut untuk studio, resor, dan instruktur. Volume OEM mulai 90–100+ pcs, langsung dari pabrik.',
+      kicker: 'Seri · Yoga',
+      h1: 'Papan SUP Yoga Kustom — Platform Ekstra Lebar untuk Berlatih di Atas Air',
+      intro: [
+        'Papan yoga dibangun untuk ketenangan: lebar dan volume ekstra untuk platform yang stabil, soft-top lembut untuk tangan dan kaki, serta profil rendah yang menjaga papan tetap dekat dengan air. Papan ini melayani studio, resor, dan instruktur yang menjalankan program yoga air.',
+        'Kami memproduksi platform yoga di bawah merek Anda dengan profil stabil terlebar, decking EVA premium, dan opsi berskala program untuk studio dan armada resor.',
+      ],
+      faqs: [
+        {
+          q: 'Apa yang membuat sebuah papan SUP baik untuk yoga?',
+          a: 'Stabilitas di atas segalanya: lebar ekstra (33″–36″) dan volume menjaga papan tetap rata dan mantap. Deck EVA sentuhan lembut melindungi tangan, lutut, dan kaki, dan rail profil rendah mengurangi goyangan saat naik dan turun.',
+        },
+        {
+          q: 'Apakah resor bisa memesan papan yoga sebagai bagian dari armada?',
+          a: 'Bisa. Resor umumnya mencampur platform yoga dengan papan all-around untuk tamu. Volume armada gabungan memenuhi syarat harga armada, dan grafis bermerek dengan palet warna properti berlaku untuk seluruh pesanan.',
+        },
+        {
+          q: 'Apakah papan yoga termasuk paket lengkap?',
+          a: 'Ya — papan tiup, dayung, pompa, ransel, dan kit perbaikan, atau kit yang disederhanakan untuk penyimpanan di lokasi (papan + dayung + pompa listrik), sesuai kebutuhan program Anda.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Platform Arus Deras',
+      metaTitle: 'Papan SUP Arus Deras Kustom — Platform Sungai & Rapid OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP arus deras tiup kustom untuk sungai dan arus deras — hull pendek yang mudah bermanuver dengan konstruksi tahan benturan yang diperkuat. Volume OEM mulai 90–100+ pcs di Qingdao, Tiongkok.',
+      kicker: 'Seri · Arus Deras',
+      h1: 'Papan SUP Arus Deras Kustom — Hull Sungai yang Dibangun untuk Menahan Benturan',
+      intro: [
+        'Papan arus deras pendek, lebar, dan tangguh: hull yang mudah bermanuver dan berbelok sesuai permintaan, ketahanan benturan tinggi untuk benturan rail, dan konstruksi heavy-duty untuk dasar sungai dangkal dan titik masuk berbatu.',
+        'Kami memproduksi platform arus deras di bawah merek Anda dengan sambungan yang diperkuat, rail anti-benturan, dan bentuk khusus sungai — dibangun untuk sekolah, pemandu, dan outfitter sungai yang menjalankan pelajaran dan tur harian.',
+      ],
+      faqs: [
+        {
+          q: 'Konstruksi apa yang dibutuhkan papan arus deras?',
+          a: 'Rail yang diperkuat dan konstruksi over-seam menyerap benturan rail; PVC tebal dan layup berlapis menahan tusukan dari dasar sungai. Desain double-chamber menambah redundansi flotasi untuk sungai terpencil.',
+        },
+        {
+          q: 'Apakah Anda memasok outfitter sungai dan sekolah pemandu?',
+          a: 'Ya. Outfitter dan sekolah pemandu menjalankan armada arus deras mulai 20–50 pcs (pilot) dengan harga armada, kit perbaikan heavy-duty, dan komponen fin/valve cadangan — tipikal untuk program sungai dengan utilisasi tinggi.',
+        },
+        {
+          q: 'Bisakah papan arus deras membawa grafis merek?',
+          a: 'Ya — grafis seluruh papan, penempatan logo, dan warna tim diproduksi dari artwork Anda. Lapisan cetak tahan sobek menjaga branding tetap utuh dalam penggunaan berat.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Platform Memancing',
+      metaTitle: 'Papan SUP Memancing Kustom — OEM & Private Label | iSupfactory',
+      metaDescription:
+        'Papan SUP memancing tiup kustom dengan stabilitas, kapasitas beban, dan mount aksesori — volume OEM/private label mulai 90–100+ pcs, langsung dari pabrik di Qingdao, Tiongkok.',
+      kicker: 'Seri · Memancing',
+      h1: 'Papan SUP Memancing Kustom — Dibangun dengan Memikirkan Pemancing',
+      intro: [
+        'Papan memancing adalah platform casting yang stabil: lebar dan bervolume tinggi untuk membawa pemancing beserta perlengkapannya, dengan sistem pemasangan untuk rod holder, cooler, dan tackle, serta konstruksi senyap untuk pendekatan stealth.',
+        'Kami memproduksi platform memancing di bawah merek Anda dengan fitur khusus pemancing yang ditetapkan per proyek — dari paket akhir pekan yang ringkas hingga setelan turnamen lengkap.',
+      ],
+      faqs: [
+        {
+          q: 'Fitur SUP memancing apa yang bisa ditetapkan?',
+          a: 'Grid pemasangan untuk rod holder dan aksesori, gear track, tali cooler, titik jangkar, dan papan kapasitas tinggi hingga 500 lbs untuk pemancing beserta perlengkapan. Paket dapat menyertakan dayung, pompa, dan tas berlabel merek.',
+        },
+        {
+          q: 'Berapa MOQ untuk pesanan OEM SUP memancing?',
+          a: 'Batch volume standar mulai 90–100+ pcs per roll 150 m; batch pilot mulai 20–50 pcs pada platform standar; tooling kustom mulai 90–100+ pcs per bentuk. Sampel dikirim dalam 7–12 hari; produksi berjalan 25–35 hari setelah PO dan deposit dikonfirmasi.',
+        },
+        {
+          q: 'Apakah Anda memproduksi papan memancing untuk operasi sewa dan pemanduan?',
+          a: 'Ya. Operasi pemanduan dan sewa menjalankan armada memancing dengan harga armada, suku cadang, dan kit perbaikan yang disesuaikan dengan program penggunaan harian.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Platform Anak',
+      metaTitle: 'Papan SUP Anak Kustom — Platform Kecil Ringan OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP anak tiup kustom — platform lebih pendek dan lebih ringan dengan deck ramah anak yang dirancang untuk keamanan dan keseruan. Volume OEM mulai 90–100+ pcs, langsung dari pabrik.',
+      kicker: 'Seri · Anak',
+      h1: 'Papan SUP Anak Kustom — Kecil, Ringan, dan Dibangun untuk Dayungan Pertama',
+      intro: [
+        'Papan anak dibuat proporsional untuk rider muda: hull lebih pendek, bobot lebih ringan, lebar lebih sempit yang disesuaikan dengan tubuh kecil, dan deck lembut yang memaafkan jatuh. Ini adalah titik masuk bagi merek keluarga, sekolah, dan armada sewa yang melayani anak-anak.',
+        'Kami memproduksi platform anak di bawah merek Anda dalam ukuran standar dan junior, dengan opsi paket ramah keluarga.',
+      ],
+      faqs: [
+        {
+          q: 'Ukuran apa saja yang tersedia untuk papan SUP anak?',
+          a: 'Platform anak umumnya berkisar 7′ hingga 9′6″ dengan lebar 26″ hingga 30″ dan bobot sekitar 7–9 kg (15–20 lbs). Ukuran disesuaikan dengan usia dan berat rider, diverifikasi pada sampel fisik sebelum produksi.',
+        },
+        {
+          q: 'Apakah Anda memasok sekolah dan program pemuda?',
+          a: 'Ya — platform anak kami adalah komponen umum armada sekolah dan program pemuda, dipesan bersama dayung junior dan aksesori pemula dengan harga program.',
+        },
+        {
+          q: 'Bisakah papan anak membawa grafis merek dan karakter?',
+          a: 'Bisa. Skema warna seluruh papan, artwork karakter, dan penempatan logo dikembangkan dari artwork atau arahan merek Anda — dicetak dengan lapisan tahan sobek yang sama seperti papan dewasa.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Platform Multiperson',
+      metaTitle: 'Papan SUP Multiperson Kustom — Tandem & Keluarga OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP multiperson tiup kustom untuk rekreasi keluarga dan pelajaran kelompok — platform tandem, yard, dan party. Volume OEM mulai 90–100+ pcs, langsung dari pabrik.',
+      kicker: 'Seri · Multiperson',
+      h1: 'Papan SUP Multiperson Kustom — Tandem, Yard, dan Platform Party',
+      intro: [
+        'Papan multiperson membuka SUP untuk grup: tandem dengan posisi dayung ekstra, papan yard untuk bersantai, dan platform party yang membawa beberapa rider. Papan ini menjadi penopang pendapatan sewa di resor, pantai, dan operasi danau.',
+        'Kami memproduksi platform multiperson di bawah merek Anda dengan profil stabilitas dan volume yang dituntut setiap kasus penggunaan.',
+      ],
+      faqs: [
+        {
+          q: 'Jenis papan multiperson apa yang Anda buat?',
+          a: 'Tandem (dua pendayung, ~13′–14′), papan yard (platform santai yang pendek dan lebar), dan platform party bervolume tinggi untuk 3–6 rider. Setiap jenis ditetapkan sesuai kapasitas, beban, dan penggunaan yang dimaksudkan.',
+        },
+        {
+          q: 'Apakah papan multiperson merupakan investasi sewa yang baik?',
+          a: 'Ya — papan ini menarik tarif per jam premium dengan biaya peralatan per rider yang lebih rendah, dan menjaga grup tetap bersama alih-alih memecah mereka ke papan tunggal. Operator sewa biasanya memasangkan papan multiperson dengan armada all-around.',
+        },
+        {
+          q: 'Berapa kapasitas sebuah platform party?',
+          a: 'Kapasitas bergantung pada dimensi dan volume: platform yard dan party umumnya menopang 400–700 lbs dan membawa 3–6 rider tergantung ukuran dan konfigurasi. Spesifikasi dikonfirmasi pada sampel fisik sebelum produksi volume.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

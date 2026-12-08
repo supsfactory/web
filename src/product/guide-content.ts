@@ -5091,7 +5091,274 @@ export const GUIDES_KO: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO }
+export const GUIDES_ID: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Cara Memilih SUP Anda',
+    intro: [
+      'Memilih SUP inflatable pertama Anda pada akhirnya berkaitan dengan ukuran papan, lebar, konstruksi, dan isi paket. Berikut hal-hal yang penting, dalam bahasa yang sederhana.',
+    ],
+    sections: [
+      {
+        title: 'Panjang dan Volume',
+        body: 'Papan yang lebih panjang (11–12 ft) meluncur lebih jauh per dayungan dan jalurnya lebih lurus — ideal untuk touring dan paddle jarak jauh. Papan yang lebih pendek lebih mudah berbelok. Bagi sebagian besar pemain, papan all-around 10′6″–11′0″ adalah pilihan paling ideal.',
+      },
+      {
+        title: 'Lebar dan Stabilitas',
+        body: 'Lebar menentukan stabilitas lebih dari faktor lainnya. Deck 32 inci bersifat memaafkan bagi pemula dan cukup stabil untuk yoga; papan 30 inci cocok untuk pemain yang lebih ringan atau lebih berpengalaman yang menginginkan kecepatan dan kelincahan.',
+      },
+      {
+        title: 'Kualitas Konstruksi',
+        body: 'Carilah inti PVC drop-stitch kelas militer dengan rating minimal 15 PSI, laminasi PVC lapis ganda, dan rail band yang diperkuat. Ketiganya menentukan seberapa kaku papan terasa dan berapa lama papan bertahan dalam penggunaan harian.',
+      },
+      {
+        title: 'Apa yang Harus Ada di dalam Paket',
+        body: 'Paket lengkap menghemat biaya dan kerumitan: papan, paddle adjustable 3 bagian, pompa dual-action dengan pengukur tekanan, leash coiled, fin, travel backpack, dan repair kit.',
+      },
+    ],
+    faqs: [
+      { q: 'Ukuran papan SUP apa yang saya butuhkan?', a: 'Sebagian besar pemula memilih papan all-around sekitar 11′0″ × 32″ × 6″ — stabil, serbaguna, dan mudah diangkut. Pemain yang lebih berat atau yang ingin menempuh jarak jauh sebaiknya memilih ukuran lebih besar.' },
+      { q: 'Apakah SUP inflatable sekaku papan keras?', a: 'Papan inflatable drop-stitch modern pada tekanan 15–20 PSI mendekati kekakuan papan keras kelas pemula, dengan keunggulan dapat dilipat ke dalam backpack.' },
+    ],
+    related: [
+      { label: 'Jelajahi platform SUP kami', href: '/id/products' },
+      { label: 'Inflatable vs papan keras', href: '/id/inflatable-vs-hardboard' },
+      { label: 'Manufaktur OEM', href: '/id/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Panduan Pemula untuk Paddle',
+    intro: [
+      'Semua yang Anda butuhkan untuk sesi pertama Anda di air: inflasi, berdiri pertama kali, dayungan dasar, dan cara tetap aman sambil membangun kepercayaan diri.',
+    ],
+    sections: [
+      {
+        title: 'Inflasi Sesuai Spesifikasi, Bukan Perasaan',
+        body: 'Inflasi hingga tekanan yang ditentukan (biasanya 15 PSI) menggunakan pengukur pada pompa Anda. Papan pada 10 PSI terasa baik-baik saja di rumput tetapi melengkung parah di air. Periksa tekanan pada hari yang hangat — matahari memanaskan udara di dalam dan menaikkan tekanan.',
+      },
+      {
+        title: 'Langkah Pertama di Atas Papan',
+        body: 'Mulai dari pantai atau area dangkal, berlutut dahulu, lalu berdiri satu kaki demi satu kaki di atas garis tengah. Jaga kaki selebar bahu, tekuk lutut sedikit, dan pandanglah horizon — papan Anda mengikuti arah pandangan Anda.',
+      },
+      {
+        title: 'Dayungan Dasar',
+        body: 'Jangkau ke depan dengan paddle, tanam bilah sepenuhnya, lalu tarik di samping papan sambil memutar torso. Ganti sisi setiap beberapa dayungan untuk bergerak lurus; gunakan beberapa sapuan di satu sisi untuk berbelok.',
+      },
+      {
+        title: 'Latih Jatuh Terlebih Dahulu',
+        body: 'Jatuh ke air adalah bagian dari pembelajaran. Latih naik kembali di air dangkal: berenang ke pegangan tengah, tendakan kaki ke permukaan, lalu tarik diri Anda ke atas papan dalam satu gerakan.',
+      },
+    ],
+    faqs: [
+      { q: 'Berapa lama waktu yang dibutuhkan untuk belajar SUP?', a: 'Sebagian besar orang dapat paddle dengan nyaman di air tenang dalam sesi pertama mereka yang berdurasi satu jam. Kepercayaan diri dalam berbelok, menghadapi angin, dan menempuh jarak terbangun dalam beberapa sesi.' },
+      { q: 'Apakah saya harus bugar?', a: 'Tidak — SUP sangat mudah diakses. Keseimbangan, kekuatan inti, dan stamina Anda akan terbangun secara alami dengan paddle rutin.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Inflatable vs Papan Keras',
+    intro: [
+      'Kedua keluarga konstruksi masing-masing unggul dalam skenario berbeda. Berikut perbandingan jujur untuk pemain rekreasional, klub, dan operator rental.',
+    ],
+    sections: [
+      {
+        title: 'Portabilitas dan Penyimpanan',
+        body: 'Papan inflatable dikempiskan ke dalam backpack yang muat di bagasi mobil, RV, atau lemari apartemen — dan merupakan pilihan utama untuk perjalanan. Papan keras membutuhkan roof rack, ruang penyimpanan, dan penanganan yang lebih hati-hati.',
+      },
+      {
+        title: 'Kekakuan dan Performa',
+        body: 'Papan keras premium lebih kaku dan lebih responsif pada tingkat performa tinggi. Pada kecepatan rekreasional, inflatable drop-stitch berkualitas baik pada tekanan 15–20 PSI tampil sepadan dengan biaya penyimpanan yang jauh lebih rendah.',
+      },
+      {
+        title: 'Daya Tahan',
+        body: 'Papan PVC inflatable tahan terhadap gesekan dermaga dan benturan tepi pantai yang akan meretakkan cangkang keras — alasan utama armada rental dan resor memilih inflatable untuk penggunaan tamu harian.',
+      },
+      {
+        title: 'Total Biaya Kepemilikan',
+        body: 'Papan inflatable lebih murah untuk dikirim, disimpan, dan dirawat, serta tahan terhadap penanganan yang lebih kasar. Bagi sebagian besar pengguna dan armada, inflatable adalah nilai keseluruhan yang lebih baik.',
+      },
+    ],
+    faqs: [
+      { q: 'Mana yang lebih baik untuk pemula?', a: 'Papan inflatable — stabil, memaafkan, mudah disimpan, dan cukup tahan terhadap gesekan yang dibuat pemula.' },
+      { q: 'Apakah SUP inflatable bisa secepat papan keras?', a: 'Pada kecepatan rekreasional perbedaannya kecil. Papan keras hanya menang jelas dalam balapan dan skenario performa tinggi.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Tips Keselamatan di Air',
+    intro: [
+      'Sesi yang aman adalah sesi yang menyenangkan. Dasar-dasar ini berlaku untuk paddle di danau, sungai, maupun pesisir.',
+    ],
+    sections: [
+      {
+        title: 'Periksa Angin dan Prakiraan',
+        body: 'Angin offshore adalah jebakan klasik SUP: angin mendorong Anda menjauh dari pantai lebih cepat daripada kemampuan Anda mendayung kembali. Periksa prakiraan, dan jika ragu, tetaplah di perairan yang terlindung.',
+      },
+      {
+        title: 'Selalu Gunakan Leash',
+        body: 'Leash coiled menjaga papan tetap dalam jangkauan jika Anda jatuh — papan adalah alat apung Anda. Pilih leash yang sesuai dengan kondisi Anda: coiled untuk air tenang, lurus untuk surf.',
+      },
+      {
+        title: 'PFD dan Keselamatan Pribadi',
+        body: 'Gunakan bantuan apung ketika kondisi memerlukannya, atau ketika peraturan mewajibkannya. Bawa peluit, beri tahu seseorang rute dan waktu kembali Anda, dan pertimbangkan membawa ponsel dalam kantong tahan air.',
+      },
+      {
+        title: 'Ketahui Batas Anda',
+        body: 'Bangun pengalaman di air tenang sebelum menghadapi angin atau arus. Hormati air dingin — air dingin cepat menguras tenaga. Dan jangan pernah paddle sendirian di area terpencil atau perairan terbuka tanpa rencana.',
+      },
+    ],
+    faqs: [
+      { q: 'Apakah saya membutuhkan pelampung di SUP?', a: 'Persyaratan berbeda tiap negara dan perairan. Meski bersifat opsional, leash ditambah bantuan apung adalah dasar yang bertanggung jawab, dan anak-anak selalu harus mengenakan PFD yang pas.' },
+      { q: 'Apakah aman ber-SUP di danau?', a: 'Ya — danau yang tenang ideal untuk belajar. Periksa arah angin, tetap terlihat oleh lalu lintas perahu, dan hindari jalur perahu yang sibuk.' },
+    ],
+    related: [
+      { label: 'Peralatan keselamatan pada platform kami', href: '/id/products' },
+      { label: 'Kontrol kualitas pabrik', href: '/id/quality' },
+      { label: 'Pilih papan pertama Anda', href: '/id/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Cara Memilih Pabrik OEM SUP Kustom',
+    intro: [
+      'Membeli papan paddle inflatable dengan merek Anda sendiri pada akhirnya bermuara pada satu keputusan: pabrik mana yang Anda percaya untuk batch pertama Anda. Berikut cara mengevaluasi produsen SUP kustom sebelum Anda mengirim PO.',
+    ],
+    sections: [
+      {
+        title: 'Mulai dari Pesanan Uji Coba, Bukan Diskusi MOQ',
+        body: 'Pabrik yang hanya membicarakan minimum adalah tanda meja perdagangan, bukan pabrik sungguhan. Produsen nyata menawarkan minimum bertingkat — co-branding mulai 5–10 unit, batch pilot mulai 20–50 unit, produksi volume standar 90–100+ per roll 150 m, dan proyek custom-mould penuh di tingkat volume. Pesan batch kecil dahulu: ini menguji komunikasi, disiplin spesifikasi, dan kualitas sampel tanpa mempertaruhkan seluruh peluncuran Anda.',
+      },
+      {
+        title: 'Periksa Mana yang Benar-benar In-House',
+        body: 'Produksi SUP drop-stitch memiliki empat tahap inti: laminasi material, pengelasan, pencetakan, dan perakitan. Pabrik sungguhan mengerjakan semuanya di bawah satu atap dan mengizinkan Anda mengaudit lantai produksi. Jika sales tidak dapat menunjukkan lini produksi, kemungkinan Anda membeli melalui perantara tanpa kendali atas kualitas atau lead time.',
+      },
+      {
+        title: 'Sampel Harus Sesuai Produksi Massal',
+        body: 'Sampel yang dikerjakan manual itu mudah; produksi massal yang konsisten itu sulit. Tanyakan bagaimana pabrik mengendalikan repeatability: catatan batch material, parameter pengelasan, dan checklist QC yang dijalankan pada setiap papan — bukan hanya pada papan yang Anda setujui.',
+      },
+      {
+        title: 'Ketahui Biaya Anda Sebelum PO',
+        body: 'Dapatkan gambaran biaya lengkap secara tertulis: harga satuan per kuantitas, biaya tooling atau mould jika Anda menginginkan bentuk baru, setup artwork dan pencetakan, serta pengemasan.',
+      },
+      {
+        title: 'Minta Inspeksi Pihak Ketiga',
+        body: 'Pabrik OEM SUP yang bereputasi menyambut baik inspeksi pra-pengiriman — banyak merek memesan kunjungan QC pihak ketiga per kontainer. Pastikan pabrik dapat mengatur inspeksi pada batch sampel dan produksi, dan bahwa unit yang ditolak (misalnya, papan yang kehilangan tekanan lebih dari 5%) dikeluarkan dari batch.',
+      },
+      {
+        title: 'Lead Time yang Ditepati',
+        body: 'Untuk SUP inflatable, perkirakan sampel dalam 7–12 hari dan produksi batch dalam 25–35 hari setelah PO dikonfirmasi dan deposit dibayar, ditambah waktu tooling saat Anda memesan mould baru. Pabrik yang mengutip waktu jauh lebih singkat dari semua orang lain mengutip dari brosur, bukan dari jadwal.',
+      },
+    ],
+    faqs: [
+      { q: 'Berapa minimum pesanan untuk papan SUP kustom?', a: 'Minimum bertingkat adalah standar: 1–2 unit untuk sampel, 5–10 unit untuk co-branding, 20–50 unit untuk batch pilot, dan 90–100+ unit per roll 150 m untuk volume standar; proyek custom-mould penuh berjalan di tingkat volume.' },
+      { q: 'Apakah saya bisa melihat sampel sebelum produksi massal?', a: 'Ya — sampel siap dalam 7–12 hari. Sebagian besar pabrik mengkreditkan biaya sampel dan mould ke pesanan produksi pertama Anda setelah pesanan dikonfirmasi.' },
+      { q: 'Bagaimana memverifikasi bahwa pabrik SUP itu nyata?', a: 'Minta video tur langsung lantai produksi, periksa alamat pabrik yang beroperasi di Qingdao atau hub manufaktur lainnya, dan minta dokumentasi pesanan ekspor sebelumnya. Pesanan uji coba adalah bukti paling utuh.' },
+      { q: 'Apa yang harus termasuk dalam kutipan pabrik SUP?', a: 'Harga satuan per papan, biaya tooling atau mould, setup artwork, pengemasan, ketentuan QC dan inspeksi, serta ketentuan pembayaran.' },
+    ],
+    related: [
+      { label: 'Manufaktur OEM / ODM kami', href: '/id/oem-manufacturing' },
+      { label: 'Proses pengembangan produk SUP', href: '/id/product-development' },
+      { label: 'Kapasitas pabrik dan fasilitas', href: '/id/factory' },
+      { label: 'Cara kami mengendalikan kualitas — 7 gerbang inspeksi', href: '/id/quality' },
+      { label: 'Panduan MOQ & branding fleksibel (PDF)', href: '/id/oem-moq-guide' },
+      { label: 'Verifikasi kami: kepercayaan & jaminan pabrik', href: '/id/oem-trust-assurance' },
+      { label: 'Mulai proyek SUP kustom', href: '/id/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Private Label SUP: Apa yang Sebenarnya Anda Dapatkan dari Pabrik',
+    intro: [
+      'Private label adalah cara tercepat meluncurkan merek SUP: logo Anda pada platform yang telah teruji, tanpa biaya dan risiko mendesain papan dari nol. Berikut yang sebenarnya termasuk saat bekerja dengan produsen SUP kustom.',
+    ],
+    sections: [
+      {
+        title: 'Private Label Berarti Platform yang Teruji',
+        body: 'Anda mulai dari platform yang sudah dibangun dan diuji pabrik — all-around, touring, yoga, race, dan lainnya. Pabrik mengkustomisasi branding, grafis, dan trim, yang menjaga biaya tetap rendah dan lead time tetap pendek. Minimum bertingkat: co-branding mulai 5–10 unit, batch pilot mulai 20–50 unit, dan 90–100+ unit per roll 150 m untuk volume private label standar.',
+      },
+      {
+        title: 'Branding Tidak Berhenti pada Logo',
+        body: 'Private label mencakup pencetakan logo Anda (digital atau screen), skema warna kustom, EVA traction pad terpotong bentuk dengan logo Anda, branding aksesori (paddle, pompa, leash), desain kotak retail, hingga point-of-sale display. Kirimkan artwork Anda dan pabrik akan membuat visual proof sebelum produksi.',
+      },
+      {
+        title: 'Yang Ditangani Pabrik untuk Anda',
+        body: 'Pabrik SUP full-service mengelola setup artwork, pengadaan material, produksi sampel, checklist QC perakitan 100 titik, pengujian tekanan, dan dokumen ekspor (invoice, packing list, certificate of origin). Anda meninjau proof dan menyetujui sampel — pabrik menjalankan semuanya yang lain.',
+      },
+      {
+        title: 'Milik Anda: Merek, Pasar, Pelanggan',
+        body: 'Dalam skema private label, pabrik membangun papan dan Andalah pemilik mereknya. Produsen bereputasi tidak menjual retail papan mereka sendiri di pasar Anda atau menjual desain kustom Anda ke pihak lain. Tanyakan tentang eksklusivitas pasar dalam kutipan Anda.',
+      },
+      {
+        title: 'Biaya: Sampel, Mould, Setup Artwork',
+        body: 'Perkirakan tiga jenis biaya: biaya sampel (7–12 hari pembuatan), biaya tooling ketika mould baru diperlukan (minimum tingkat volume), dan setup artwork untuk pencetakan. Sebagian besar pabrik mengkreditkan biaya sampel dan mould ke pesanan produksi pertama Anda.',
+      },
+      {
+        title: 'Dari PO hingga Batch Jadi',
+        body: 'Alur private label tipikal: deposit 30% memulai produksi, produksi batch selesai dalam 25–35 hari setelah PO dikonfirmasi dan deposit dibayar, dengan pelunasan terhadap batch yang disetujui. Anggarkan biaya untuk seluruh batch dalam pesanan pertama Anda.',
+      },
+    ],
+    faqs: [
+      { q: 'Berapa minimum pesanan untuk papan SUP private label?', a: 'Co-branding mulai 5–10 unit, batch pilot mulai 20–50 unit, dan volume private label standar mulai 90–100+ unit per roll 150 m; proyek custom-mould penuh berjalan di tingkat volume.' },
+      { q: 'Apakah saya bisa mengirim logo dan artwork saya sendiri?', a: 'Ya — kirimkan logo dan artwork Anda; pabrik membuat visual proof sebelum produksi sehingga Anda dapat menyetujui warna, penempatan, dan finishing.' },
+      { q: 'Apakah desain SUP kustom saya eksklusif untuk merek saya?', a: 'Ya, dengan ketentuan private label standar. Minta klausul eksklusivitas dalam perjanjian pembelian Anda; pabrik seperti kami tidak menjual kembali desain bermerek Anda.' },
+      { q: 'Berapa lama waktu yang dibutuhkan untuk pesanan SUP private label?', a: 'Sampel dikirim dalam 7–12 hari; produksi batch selesai dalam 25–35 hari setelah PO dikonfirmasi dan deposit dibayar. Anggarkan 8–12 minggu untuk batch penuh pertama Anda.' },
+    ],
+    related: [
+      { label: 'Solusi SUP private label', href: '/id/solutions/private-label-sup' },
+      { label: 'Jelajahi platform teruji', href: '/id/products/all-around' },
+      { label: 'Manufaktur OEM / ODM', href: '/id/oem-manufacturing' },
+      { label: 'Mulai proyek SUP kustom', href: '/id/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'Membeli Armada SUP untuk Rental, Resor & Klub',
+    intro: [
+      'Pembeli armada membutuhkan jawaban yang berbeda dari pengguna akhir: daya tahan per sesi, suku cadang terstandarisasi, kuantitas tingkat volume, dan pemasok yang mengirim musim demi musim. Berikut yang perlu direncanakan sebelum memesan armada pertama Anda.',
+    ],
+    sections: [
+      {
+        title: 'Standarisasi pada Satu atau Dua Spesifikasi',
+        body: 'Operasional armada berjalan di atas standarisasi: satu ukuran papan (biasanya 10′6″–11′0″ × 32″) untuk sebagian besar tamu, satu paket tahan pemakaian, satu kit suku cadang. Ini menyederhanakan perbaikan, pelatihan staf, penyimpanan, dan pemesanan ulang. Tahan godaan untuk membeli sepuluh model berbeda.',
+      },
+      {
+        title: 'Papan Tugas Berat adalah Produk yang Berbeda',
+        body: 'Papan rental menanggung lusinan sesi per musim. Spesifikasikan lapisan PVC lebih tebal, rail band yang diperkuat, dan aksesori yang lebih kuat dibandingkan papan retail. Tanyakan kepada pabrik bagaimana spesifikasi armada berbeda dari versi konsumen — pabrik sungguhan memiliki keduanya.',
+      },
+      {
+        title: 'Sesuaikan Kuantitas dengan Permintaan',
+        body: 'Hitung ukuran armada Anda terhadap rotasi harian dan panjang musim: 20–30 papan melayani stan kecil, 100+ untuk resor atau klub yang sibuk. Minta pabrik memberikan panduan kuantitas yang sesuai dengan pola permintaan Anda.',
+      },
+      {
+        title: 'Beli Suku Cadang Bersama Armada',
+        body: 'Pesan valve cadangan, repair kit, pompa, leash, dan paddle dalam PO yang sama — biayanya kecil per unit sekarang dan sulit dicari di tengah musim. Tanyakan rasio suku cadang yang direkomendasikan pabrik (biasanya 5–10% dari ukuran armada untuk barang habis pakai).',
+      },
+      {
+        title: 'Pesan Menjelang Musim, Bukan di Tengah Musim',
+        body: 'Produksi berjalan 25–35 hari setelah PO dikonfirmasi dan deposit dibayar. Agar papan tersedia di pantai saat musim semi, konfirmasikan pesanan pada akhir musim gugur agar produksi selesai sebelum musim tiba.',
+      },
+      {
+        title: 'Branding Armada untuk Nilai Jual Kembali',
+        body: 'Papan armada dapat memuat logo Anda, sistem penomoran rental, dan pengodean warna per ukuran. Logo screen print pada pesanan 200+ unit sangat efisien secara biaya, dan armada bermerek juga berfungsi sebagai pemasaran di atas air.',
+      },
+    ],
+    faqs: [
+      { q: 'SUP apa yang terbaik untuk armada rental?', a: 'Papan all-around 10′6″–11′0″ × 32″ dengan konstruksi diperkuat adalah standar industri — stabil untuk pemula, tahan untuk penggunaan harian, dan mudah dirawat.' },
+      { q: 'Berapa banyak papan yang dibutuhkan operasi rental?', a: 'Rencanakan 20–30 papan untuk stan kecil, sesuaikan dengan rotasi: 100+ unit untuk resor dan klub yang sibuk. Suku cadang sebaiknya 5–10% dari ukuran armada.' },
+      { q: 'Apakah papan armada bisa diberi logo kami?', a: 'Ya — logo screen print, penomoran rental, dan deck berkode warna adalah kustomisasi standar, sangat efisien secara biaya mulai dari 200 unit.' },
+      { q: 'Berapa lama waktu yang dibutuhkan untuk pesanan armada?', a: 'Sampel dalam 7–12 hari, produksi dalam 25–35 hari setelah PO dikonfirmasi dan deposit dibayar — jadi tempatkan pesanan armada jauh sebelum musim Anda dimulai.' },
+    ],
+    related: [
+      { label: 'Solusi resor dan klub', href: '/id/solutions/resort-sup' },
+      { label: 'Studi kasus armada rental', href: '/id/projects/rental-fleet-multi-site' },
+      { label: 'Platform kelas armada', href: '/id/products/all-around' },
+      { label: 'Konsultasikan dengan spesialis proyek', href: '/id/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -5905,6 +6172,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: '렌탈·리조트·클럽을 위한 SUP 함대 구매',
       intro:
         '렌탈 사업자, 리조트, 클럽을 위한 함대 계획: 고내구 사양, 컨테이너당 수량, 예비 부품, 계절 수요.',
+    },
+  ],
+  id: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Cara Memilih SUP Anda',
+      intro:
+        'Memilih SUP inflatable pertama Anda pada akhirnya berkaitan dengan ukuran papan, lebar, konstruksi, dan isi paket. Berikut hal-hal yang penting, dalam bahasa yang sederhana.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Panduan Pemula untuk Paddle',
+      intro:
+        'Semua yang Anda butuhkan untuk sesi pertama Anda di air: inflasi, berdiri pertama kali, dayungan dasar, dan cara tetap aman sambil membangun kepercayaan diri.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Inflatable vs Papan Keras',
+      intro:
+        'Kedua keluarga konstruksi masing-masing unggul dalam skenario berbeda. Berikut perbandingan jujur untuk pemain rekreasional, klub, dan operator rental.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Tips Keselamatan di Air',
+      intro:
+        'Sesi yang aman adalah sesi yang menyenangkan. Dasar-dasar ini berlaku untuk paddle di danau, sungai, maupun pesisir.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Cara Memilih Pabrik OEM SUP Kustom',
+      intro:
+        'Cara mengevaluasi produsen papan SUP kustom sebelum mengirim PO: pesanan uji coba, produksi in-house, sampel, biaya, dan inspeksi.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Private Label SUP: Apa yang Sebenarnya Anda Dapatkan dari Pabrik',
+      intro:
+        'Apa yang sebenarnya termasuk dalam kesepakatan private label: platform teruji, branding menyeluruh, biaya, eksklusivitas, dan lead time.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'Membeli Armada SUP untuk Rental, Resor & Klub',
+      intro:
+        'Perencanaan armada untuk operator rental, resor, dan klub: spesifikasi tahan pemakaian, kuantitas per kontainer, suku cadang, dan musim permintaan.',
     },
   ],
 }

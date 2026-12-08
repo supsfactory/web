@@ -7100,6 +7100,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: '학교 SUP 프로그램 상담하기',
     },
   ],
+  id: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Manufaktur SUP Kustom',
+      metaTitle: 'Pengembangan SUP Kustom | Solusi Papan Paddle yang Dikustomisasi',
+      metaDescription:
+        'Kembangkan produk SUP kustom dengan iSupfactory. Kami mendukung kebutuhan produk, kustomisasi, prototipe, dan manufaktur untuk bisnis dan organisasi.',
+      kicker: 'Produsen SUP Kustom',
+      serviceType: 'Pengembangan Produk SUP Kustom',
+      answer:
+        'Kami mengembangkan SUP tiup, papan keras, dan aksesori kustom dari kebutuhan Anda — bentuk, grafis, material, dan pengemasan — melalui rekayasa, sampling, dan produksi. Proyek kustom mulai 90–100+ pcs per roll 150 m (volume); sampel dikirim dalam 7–12 hari, dan produksi berjalan 25–35 hari setelah PO dan deposit dikonfirmasi.',
+      h1: 'Produk SUP Kustom yang Dibangun di Sekitar Kebutuhan Anda',
+      intro: [
+        'Anda membutuhkan papan paddle yang dibangun sesuai spesifikasi Anda — bentuk, grafis, material, pengemasan — tanpa harus mengoperasikan pabrik sendiri. Kami adalah mitra manufaktur yang menerima kebutuhan Anda dan mengembalikannya sebagai produk siap kirim.',
+        'Setiap proyek ditangani oleh spesialis khusus yang mengelola desain, sampel, produksi, dan pengiriman, sehingga Anda selalu tahu posisi pesanan Anda.',
+      ],
+      scenario: {
+        title: 'Anda membutuhkan papan yang dibangun sesuai spesifikasi Anda',
+        body: 'Ini kebutuhan produk — bukan pilihan katalog. Preferensi bentuk Anda, grafis Anda, tingkat kualitas Anda, pengemasan Anda. Kami melakukan rekayasa, sampling, dan produksinya di platform yang teruji, dengan fleksibilitas sejak batch kecil pertama.',
+      },
+      pairs: [
+        {
+          problem: 'Katalog pabrik hanya menawarkan desain stok yang tidak bisa Anda ubah.',
+          solution: 'Kami memproduksi papan kustom dengan bentuk, grafis, dan spesifikasi Anda — dari sampel pertama hingga produksi penuh.',
+        },
+        {
+          problem: 'Minimum yang besar mengunci Anda pada inventori sebelum pasar tervalidasi.',
+          solution: 'Produksi volume kustom mulai 90–100+ pcs per desain, sementara batch pilot pada platform yang sudah ada mulai 20–50 pcs — sehingga batch pertama tetap kecil sementara harga per unit tetap wajar.',
+        },
+        {
+          problem: 'Anda tidak memiliki tim desain atau rekayasa di pihak Anda.',
+          solution: 'Tim desain dan rekayasa internal kami mengubah ide, sketsa, atau papan referensi menjadi gambar siap produksi.',
+        },
+        {
+          problem: 'Kualitas pabrik tidak diketahui dan komunikasi lambat.',
+          solution: 'Spesialis proyek memegang sampel, milestone QC, dan linimasa pengiriman dari awal hingga akhir — satu titik kontak, pembaruan yang jelas.',
+        },
+      ],
+      steps: [
+        { title: 'Kirim proyek Anda', body: 'Sampaikan kebutuhan Anda, atau bagikan sketsa dan gambar referensi.' },
+        { title: 'Desain & sampel', body: 'Kami mengembangkan gambar dan mengirim sampel fisik dalam 7–12 hari.' },
+        { title: 'Setujui & produksi', body: 'Setelah persetujuan Anda, produksi berjalan 25–35 hari dengan QC multipoin.' },
+        { title: 'Kirim & pesan ulang', body: 'Ekspor ke seluruh dunia dengan pengemasan profesional, plus dukungan pemesanan ulang dengan kualitas yang konsisten.' },
+      ],
+      caseStudy: {
+        title: 'Ekstensi produk merek outdoor',
+        body: 'Sebuah merek perlengkapan outdoor memasuki olahraga paddle dengan papan touring bermerek. Kami mengembangkan papan dari sketsa kasar, mencapai persetujuan sampel dalam 15 hari, dan memproduksi batch produksi pertama dalam 25–35 hari.',
+        tags: ['Pengembangan papan', 'Grafis bermerek', 'Batch produksi pertama'],
+      },
+      faqs: [
+        {
+          q: 'Bisakah Anda mengembangkan produk SUP dari ide saya?',
+          a: 'Bisa. Kami membantu mengevaluasi kebutuhan Anda dan mengembangkan solusi siap produksi — dari konsep dan gambar hingga sampel fisik.',
+        },
+        {
+          q: 'Bisakah saya mengkustomisasi grafis dan warna SUP?',
+          a: 'Bisa. Grafis, warna, dan elemen branding kustom dapat dikembangkan sesuai kebutuhan proyek.',
+        },
+        {
+          q: 'Berapa pesanan minimum untuk manufaktur SUP kustom?',
+          a: 'Produksi volume kustom mulai 90–100+ pcs per desain, dengan batch pilot mulai 20–50 pcs pada platform yang sudah ada. Kuantitas yang lebih besar membuka harga per unit yang lebih baik, dan pemesanan ulang mempertahankan tooling dan desain Anda.',
+        },
+        {
+          q: 'Apa saja yang bisa dikustomisasi pada sebuah papan?',
+          a: 'Bentuk dan dimensi, konstruksi dan material, grafis dan logo, tata letak pad EVA, aksesori (dayung, pompa, tas), dan pengemasan.',
+        },
+        {
+          q: 'Apakah Anda menyediakan sampel sebelum produksi?',
+          a: 'Ya — sampel fisik diproduksi dan disetujui sebelum setiap produksi. Waktu sampel umumnya 7–12 hari.',
+        },
+        {
+          q: 'Bisakah Anda menangani hanya aset merek saya, tanpa tim desain lengkap?',
+          a: 'Bisa. Tim desain kami mengembangkan artwork siap produksi dari logo, warna merek, atau konsep kasar Anda.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Diskusikan Proyek SUP Kustom Anda',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Papan Paddle Private Label',
+      metaTitle: 'Manufaktur SUP Private Label | Produksi SUP Kustom',
+      metaDescription:
+        'iSupfactory menyediakan dukungan manufaktur SUP private label untuk merek yang sudah ada, membantu mengembangkan produk SUP yang dikustomisasi dari spesifikasi hingga produksi.',
+      kicker: 'Papan Paddle Private Label',
+      serviceType: 'Manufaktur SUP Private Label',
+      answer:
+        'Private label menempatkan merek Anda pada platform SUP yang teruji dan siap produksi tanpa tooling baru. Pilih model dasar, terapkan logo, warna, pengemasan, dan aksesori Anda, lalu pesan mulai 90–100+ pcs per roll 150 m (volume). Ini cara peluncuran tercepat dengan risiko paling rendah; sampel membutuhkan 7–12 hari dan produksi 25–35 hari setelah PO.',
+      h1: 'Dukungan Manufaktur SUP Private Label Untuk Merek Anda',
+      intro: [
+        'Produksi private label memungkinkan Anda meluncurkan lini papan paddle di bawah merek Anda sendiri tanpa berinvestasi pada tooling atau pabrik. Logo, warna, dan pengemasan Anda diterapkan pada platform yang kualitasnya terverifikasi, dengan kuantitas yang tumbuh mengikuti permintaan.',
+        'Kami menangani sisi produk sehingga Anda bisa fokus pada sisi merek: desain, pengemasan, dan pengelolaan pemesanan ulang ditangani oleh kami.',
+      ],
+      scenario: {
+        title: 'Anda punya merek — dan membutuhkan produk di bawahnya',
+        body: 'Identitas merek tanpa inventori. Anda menginginkan lini papan paddle yang layak jual dengan nama Anda, pada kuantitas yang sesuai tahapan Anda — dari batch validasi pertama hingga armada berulang.',
+      },
+      pairs: [
+        {
+          problem: 'Branding hanya pada stiker — produknya masih terlihat generik.',
+          solution: 'Integrasi merek penuh: grafis papan, logo, tata letak pad EVA, dayung bermerek, pompa, tas, dan pengemasan.',
+        },
+        {
+          problem: 'Pesanan pertama memaksa Anda membeli ratusan unit yang mungkin tidak terjual.',
+          solution: 'Mulailah dengan batch pilot 20–50 unit pada platform standar, lalu skala ke produksi volume standar mulai 90–100+ pcs — validasi pasar sebelum batch besar.',
+        },
+        {
+          problem: 'Pengembangan desain dan pengemasan terasa di luar jangkauan.',
+          solution: 'Aset merek Anda diubah menjadi artwork papan dan pengemasan siap produksi oleh tim desain kami.',
+        },
+        {
+          problem: 'Pemesanan ulang bergeser dalam kualitas atau ketersediaan.',
+          solution: 'Tooling dan desain tetap milik Anda, dan pemesanan ulang berjalan di platform terverifikasi yang sama dengan kualitas konsisten.',
+        },
+      ],
+      steps: [
+        { title: 'Bagikan merek Anda', body: 'Kirim logo, warna, dan aset merek yang sudah ada.' },
+        { title: 'Kembangkan artwork', body: 'Kami mendesain grafis papan, tata letak EVA, dan pengemasan di sekitar merek Anda.' },
+        { title: 'Setujui sampel', body: 'Sampel fisik mengonfirmasi warna, finishing, dan pengemasan.' },
+        { title: 'Produksi & kirim', body: 'Produksi berjalan sesuai kuantitas Anda, dengan QC dan ekspor ditangani dari ujung ke ujung.' },
+      ],
+      caseStudy: {
+        title: 'Merek baru, pesanan produksi pertama',
+        body: 'Sebuah pengecer olahraga meluncurkan lini papan paddle sendiri hanya dari sebuah logo. Kami mengembangkan artwork papan dan pengemasan lengkap, memproduksi batch pertama 50 pcs untuk pengujian pasar, lalu menskalakan ke pesanan produksi penuh dalam satu musim.',
+        tags: ['Pengembangan merek', 'Desain pengemasan', 'Produksi terskala'],
+      },
+      faqs: [
+        {
+          q: 'Apa itu manufaktur SUP private label?',
+          a: 'Manufaktur SUP private label memungkinkan bisnis menjual produk SUP di bawah merek mereka sendiri dengan spesifikasi yang dikustomisasi dan dukungan produksi.',
+        },
+        {
+          q: 'Apakah merek yang sudah ada bisa mengembangkan produk SUP baru?',
+          a: 'Bisa. iSupfactory mendukung merek yang ingin memperluas ke produk SUP — pemilihan produk, penyesuaian spesifikasi, grafis kustom, dan manufaktur.',
+        },
+        {
+          q: 'Apa yang termasuk dalam program SUP private label?',
+          a: 'Merek Anda pada papan itu sendiri — grafis, logo, pad EVA — ditambah dayung, pompa, ransel, dan pengemasan bermerek opsional: produk lengkap yang layak jual dengan nama Anda.',
+        },
+        {
+          q: 'Apakah desainnya bisa berubah di antara pesanan?',
+          a: 'Bisa. Setelah aset merek siap produksi, pemesanan ulang dapat menyegarkan grafis, warna, atau pengemasan kapan saja.',
+        },
+        {
+          q: 'Kami hanya punya logo. Bisakah Anda tetap membantu?',
+          a: 'Bisa. Tim desain kami mengembangkan artwork papan dan pengemasan lengkap dari logo dan warna merek Anda.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Diskusikan Proyek Private Label Anda',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Papan Paddle Resor',
+      metaTitle: 'Peralatan SUP Kustom untuk Resor | Papan Bermerek',
+      metaDescription:
+        'Ciptakan peralatan SUP yang dikustomisasi untuk resor dan hotel dengan papan, aksesori, dan dukungan produksi bermerek dari iSupfactory.',
+      kicker: 'Papan Paddle Resor',
+      serviceType: 'Peralatan SUP Resor & Hotel',
+      answer:
+        'Kami memasok SUP tiup bermerek untuk resor dan hotel, dibangun untuk penggunaan tamu harian: konstruksi drop-stitch tekanan tinggi, sambungan yang diperkuat, dan MOQ bertingkat dari 20–50 unit pilot hingga 90–100+ untuk peluncuran armada. Papan membawa logo dan warna Anda, dan kami memberi saran tentang penyimpanan, perawatan, dan jadwal pemesanan ulang.',
+      h1: 'Solusi Peralatan SUP Kustom Untuk Resor & Hotel',
+      intro: [
+        'Armada papan paddle resor harus tahan terhadap penggunaan tamu harian, mudah disimpan antar musim, dan membawa merek Anda. Kami membangun papan yang tahan lama dan ramah tamu dalam warna Anda, serta menyusun program armada di sekitar operasional Anda.',
+        'Kuantitas direkomendasikan dari pola penggunaan, bukan perkiraan — dan program pemesanan ulang menjaga armada tetap segar musim demi musim.',
+      ],
+      scenario: {
+        title: 'Anda menjalankan aktivitas air untuk tamu',
+        body: 'Tamu mengharapkan pengalaman air yang berkesan, dan peralatan mewakili properti Anda. Anda membutuhkan papan yang cukup tahan lama untuk sewa harian, mudah disimpan, dan bermerek sesuai resor Anda.',
+      },
+      pairs: [
+        {
+          problem: 'Armada tamu cepat aus oleh penggunaan sewa harian.',
+          solution: 'Konstruksi kelas sewa dengan rail yang diperkuat dan material tahan UV yang dibangun untuk sesi berulang.',
+        },
+        {
+          problem: 'Ruang penyimpanan terbatas di luar musim.',
+          solution: 'Opsi tiup yang ramah penyimpanan dan bisa dimasukkan ke lemari saat musim berakhir.',
+        },
+        {
+          problem: 'Peralatan terlihat generik, tidak seperti properti Anda.',
+          solution: 'Grafis seluruh papan, logo, dan branding EVA dalam warna resor Anda — termasuk aksesori bermerek.',
+        },
+        {
+          problem: 'Penggantian dan penyegaran armada tidak terkoordinasi.',
+          solution: 'Program pemesanan ulang armada dengan kualitas konsisten, dukungan suku cadang, dan panduan kuantitas yang jujur.',
+        },
+      ],
+      steps: [
+        { title: 'Jelaskan operasional Anda', body: 'Volume tamu, garis pantai, penyimpanan, dan panjang musim.' },
+        { title: 'Dapatkan rencana armada', body: 'Kami merekomendasikan jenis dan kuantitas papan berdasarkan pola penggunaan.' },
+        { title: 'Setujui sampel bermerek', body: 'Warna dan logo Anda dikonfirmasi pada papan fisik.' },
+        { title: 'Terima dan rawat', body: 'Pengiriman, suku cadang, dan program pemesanan ulang untuk musim mendatang.' },
+      ],
+      caseStudy: {
+        title: 'Armada tamu resor pesisir',
+        body: 'Sebuah resor pesisir melengkapi program pantainya dengan 40 papan tiup bermerek dalam warna resor, termasuk dayung dan pompa bermerek. Papan tersimpan dalam satu lemari di luar musim, dan armada disegarkan setelah musim kedua dengan kualitas konsisten.',
+        tags: ['Armada tamu bermerek', 'Penyimpanan tiup', 'Penyegaran musiman'],
+      },
+      faqs: [
+        {
+          q: 'Bisakah resor mengkustomisasi peralatan SUP dengan logonya?',
+          a: 'Bisa. Resor dapat mengkustomisasi grafis, warna, dan aksesori sesuai kebutuhan proyek — branding seluruh papan dalam warna properti Anda.',
+        },
+        {
+          q: 'Bisakah Anda memasok beberapa unit SUP untuk operasional resor?',
+          a: 'Bisa. Solusi produksi dapat dikembangkan berdasarkan kebutuhan armada, dari armada pemula hingga program penyegaran musiman.',
+        },
+        {
+          q: 'Berapa banyak papan yang dibutuhkan sebuah resor?',
+          a: 'Sebagian besar resor memulai dengan 20–50 papan dan menskalakan sesuai permintaan. Kami merekomendasikan kuantitas berdasarkan volume tamu dan garis pantai Anda, bukan perkiraan.',
+        },
+        {
+          q: 'Apakah papan tiup cocok untuk penggunaan resor?',
+          a: 'Ya. Papan SUP tiup modern sangat tahan lama dan jauh lebih mudah disimpan dan diangkut — pilihan populer untuk resor dengan penyimpanan terbatas.',
+        },
+        {
+          q: 'Bisakah armada membawa logo dan warna kami?',
+          a: 'Ya — grafis seluruh papan, pencetakan logo, branding pad EVA, dan aksesori bermerek semuanya bagian dari program resor.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Minta Solusi SUP Resor',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Papan Tim SUP Kustom',
+      metaTitle: 'Peralatan SUP Kustom untuk Klub & Tim',
+      metaDescription:
+        'iSupfactory menyediakan solusi peralatan SUP yang dikustomisasi untuk klub, tim, dan acara termasuk grafis, spesifikasi, dan dukungan produksi.',
+      kicker: 'Papan Tim SUP Kustom',
+      serviceType: 'Peralatan SUP Klub & Tim',
+      answer:
+        'Klub dan tim mendapatkan armada yang tahan lama dan konsisten dalam warna mereka: penempatan logo, panjang dayung kustom, dan bundel aksesori pada satu spesifikasi papan terstandarisasi, sehingga perbaikan dan suku cadang tetap sederhana di seluruh pemesanan ulang. MOQ mulai 90–100+ pcs (volume); batch pilot dari 20–50 unit tersedia untuk memvalidasi spesifikasi terlebih dahulu.',
+      h1: 'Peralatan SUP Kustom Untuk Klub dan Tim',
+      intro: [
+        'Klub paddle membutuhkan papan yang tahan pelatihan harian, terlihat seperti tim, dan tetap konsisten di seluruh pemesanan ulang. Kami memproduksi papan tim kustom dengan nama dan warna klub Anda, dengan harga yang ramah armada.',
+        'Program klub juga mencakup sisi praktis: suku cadang, panduan perbaikan, dan dukungan pemesanan ulang dengan kualitas yang sama.',
+      ],
+      scenario: {
+        title: 'Klub Anda menjalankan pelatihan dan sesi tim',
+        body: 'Papan digunakan anggota setiap hari dan mewakili klub di acara dan regatta. Anda menginginkan peralatan tim yang tahan lama dengan branding klub, tanpa harus mengelola hubungan dengan pabrik sendiri.',
+      },
+      pairs: [
+        {
+          problem: 'Papan latihan mendapatkan penggunaan berulang yang berat.',
+          solution: 'Konstruksi diperkuat yang dibangun untuk penggunaan profesional harian, dengan panduan perbaikan dan dukungan suku cadang.',
+        },
+        {
+          problem: 'Armada terlihat tidak serasi dan tanpa branding.',
+          solution: 'Nama klub, warna, dan logo dicetak pada setiap papan untuk armada tim yang menyatu.',
+        },
+        {
+          problem: 'Menumbuhkan armada berarti memburu stok yang cocok.',
+          solution: 'Pemesanan ulang berjalan di platform terverifikasi yang sama, sehingga papan baru cocok dengan yang sudah ada.',
+        },
+        {
+          problem: 'Anggaran armada terbatas.',
+          solution: 'Harga armada dan kontak khusus untuk pertanyaan pemesanan ulang, suku cadang, dan perawatan.',
+        },
+      ],
+      steps: [
+        { title: 'Ceritakan tentang klub Anda', body: 'Jumlah anggota, jenis sesi, dan peralatan saat ini.' },
+        { title: 'Pilih jenis papan', body: 'Bentuk latihan, pemula, dan tim yang disesuaikan dengan program Anda.' },
+        { title: 'Tambahkan branding klub', body: 'Nama, warna, dan logo Anda pada papan dan aksesori.' },
+        { title: 'Pesan & kembangkan', body: 'Pasokan armada, suku cadang, dan pemesanan ulang yang konsisten.' },
+      ],
+      caseStudy: {
+        title: 'Penyegaran armada klub',
+        body: 'Sebuah klub paddle melakukan rebranding dan menyegarkan armadanya dengan 25 papan latihan bermerek dan suku cadang pengganti. Anggota berlatih dengan peralatan yang serasi, dan klub memperluas armada musim berikutnya dengan pemesanan ulang yang identik.',
+        tags: ['Branding klub', 'Penyegaran armada', 'Dukungan suku cadang'],
+      },
+      faqs: [
+        {
+          q: 'Bisakah klub SUP mengkustomisasi papan tim?',
+          a: 'Bisa. Klub dapat mengkustomisasi grafis, warna, dan konfigurasi produk — nama klub, warna, dan logo pada setiap papan.',
+        },
+        {
+          q: 'Bisakah Anda mendukung produksi SUP berbasis acara?',
+          a: 'Bisa. Perencanaan produksi dapat dikembangkan sesuai kebutuhan acara, termasuk papan dan aksesori edisi acara.',
+        },
+        {
+          q: 'Papan apa yang terbaik untuk latihan klub?',
+          a: 'Papan yang stabil dan tahan lama sesuai level anggota Anda — bentuk pemula lebar untuk pelajaran, bentuk touring untuk latihan jarak.',
+        },
+        {
+          q: 'Apakah Anda menawarkan harga armada untuk klub?',
+          a: 'Ya — harga volume berlaku untuk armada klub, dengan kontak khusus untuk pertanyaan pemesanan ulang, suku cadang, dan perawatan.',
+        },
+        {
+          q: 'Bisakah papan yang rusak diperbaiki atau diganti?',
+          a: 'Kami menyediakan suku cadang pengganti, panduan perbaikan, dan dukungan pemesanan ulang agar armada tetap konsisten.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Diskusikan Proyek SUP Klub Anda',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Program Papan Paddle Sekolah',
+      metaTitle: 'Peralatan SUP Sekolah | Papan Paddle Kustom untuk Pendidikan',
+      metaDescription:
+        'Sediakan solusi peralatan SUP yang aman dan andal untuk sekolah, kamp, dan organisasi dengan dukungan produksi yang dikustomisasi dari iSupfactory.',
+      kicker: 'Program Papan Paddle Sekolah',
+      serviceType: 'Peralatan SUP Sekolah & Program',
+      answer:
+        'Untuk sekolah dan program pendidikan kami memasok papan yang stabil dan ramah pemula dengan panduan keselamatan tercetak, dayung berbantalan, dan aksesori pelindung, disesuaikan dengan jumlah kelas dan kondisi penyimpanan Anda. Batch volume standar adalah 90–100+ pcs per roll 150 m dengan batch pilot mulai 20–50 unit; lead time mendukung siklus pengadaan sekolah.',
+      h1: 'Solusi SUP yang Aman dan Andal Untuk Sekolah dan Program',
+      intro: [
+        'Sekolah menjalankan olahraga paddle dengan cara berbeda: kelas besar, kemampuan campuran, kebutuhan keselamatan yang ketat, dan anggaran pendidikan. Program sekolah kami menyediakan papan yang stabil dan ramah pemula, opsi paket yang sesuai ukuran kelas, dan panduan dari sudut pandang instruktur.',
+        'Pasokan massal dan dukungan pemesanan ulang menjaga peralatan tetap tersedia tahun demi tahun untuk kohort siswa baru.',
+      ],
+      scenario: {
+        title: 'Anda mengajarkan olahraga paddle kepada siswa',
+        body: 'Kelasnya besar dan level kemampuannya bervariasi. Anda membutuhkan papan yang stabil dan aman bagi pemula, kuantitas yang sesuai ukuran kelas, dan program peralatan yang sesuai anggaran dan siklus pengadaan sekolah.',
+      },
+      pairs: [
+        {
+          problem: 'Siswa membutuhkan stabilitas maksimal di atas air.',
+          solution: 'Papan pemula lebar dan bervolume tinggi serta papan multiperson yang dirancang memaafkan bagi pemula.',
+        },
+        {
+          problem: 'Ukuran kelas menuntut peralatan yang konsisten dalam skala besar.',
+          solution: 'Harga program massal untuk kuantitas kelas, dengan kualitas yang sama di setiap papan.',
+        },
+        {
+          problem: 'Instruktur mengelola keselamatan dengan bantuan terbatas.',
+          solution: 'Papan hadir dengan panduan penggunaan yang jelas, dan kami memberi saran tentang kuantitas dan tata letak untuk area air Anda.',
+        },
+        {
+          problem: 'Peralatan harus bertahan dari beberapa kohort siswa.',
+          solution: 'Konstruksi diperkuat ditambah suku cadang dan dukungan pemesanan ulang untuk umur program yang panjang.',
+        },
+      ],
+      steps: [
+        { title: 'Bagikan program Anda', body: 'Ukuran kelas, area air, susunan instruktur, dan siklus anggaran.' },
+        { title: 'Susun paketnya', body: 'Jenis dan kuantitas papan yang disesuaikan dengan pengajaran, bukan perkiraan.' },
+        { title: 'Setujui sampel', body: 'Verifikasi stabilitas, konstruksi, dan finishing pada papan fisik.' },
+        { title: 'Kirim & perbarui', body: 'Pasokan massal, suku cadang, dan pemesanan ulang untuk kohort baru.' },
+      ],
+      caseStudy: {
+        title: 'Program olahraga air sekolah',
+        body: 'Sebuah sekolah meluncurkan mata pelajaran pilihan olahraga paddle dengan armada pemula 15 papan dan papan multiperson untuk pelajaran pertama. Instruktur melaporkan kemajuan sesi pertama yang lebih cepat di platform yang stabil, dan program memperbarui peralatan dengan pemesanan ulang yang sama tahun berikutnya.',
+        tags: ['Armada pemula', 'Peluncuran program', 'Pesanan pembaruan'],
+      },
+      faqs: [
+        {
+          q: 'Peralatan SUP apa yang cocok untuk sekolah?',
+          a: 'Pemilihan peralatan SUP bergantung pada usia pengguna, lingkungan penggunaan, dan kebutuhan program — papan yang lebar dan stabil adalah pilihan standar untuk pengajaran.',
+        },
+        {
+          q: 'Bisakah sekolah mengkustomisasi peralatan SUP?',
+          a: 'Bisa. Sekolah dapat mengkustomisasi grafis, warna, dan paket peralatan sesuai program mereka.',
+        },
+        {
+          q: 'Papan apa yang terbaik untuk pelajaran SUP sekolah?',
+          a: 'Papan pemula yang lebar dan stabil serta papan multiperson adalah pilihan ideal — volumenya membuat papan memaafkan bagi pemula dan stabil di bawah beberapa rider.',
+        },
+        {
+          q: 'Bisakah kuantitas disesuaikan dengan ukuran kelas kami?',
+          a: 'Ya — harga program disusun berdasarkan kuantitas kelas, dan kami merekomendasikan jumlah berdasarkan area air dan rotasi Anda.',
+        },
+        {
+          q: 'Apakah Anda bekerja dengan linimasa pengadaan sekolah?',
+          a: 'Ya. Kami merencanakan lead time sampel dan produksi mengikuti siklus anggaran dan musim sekolah.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Diskusikan Program SUP Sekolah Anda',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

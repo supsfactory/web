@@ -1,0 +1,242 @@
+meta:
+  title: 'Kontrol SUP Tidak Sesuai & Rework | Pabrik OEM | iSupfactory'
+  description: 'Kontrol produk tidak sesuai (Klausul ISO 9001:2015 8.7): karantina NCR, rework terkontrol di bawah SRI, inspeksi ulang independen, dan pemusnahan yang disaksikan.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Kontrol Produk Tidak Sesuai
+  title: Proses Isolasi, Rework & Inspeksi Ulang untuk Produk Tidak Sesuai
+  subtitle: 'Di QINGDAO VATRAD GROUP.,LTD., papan yang tidak sesuai tidak pernah mengalir terus. Setiap produk atau komponen yang gagal memenuhi kriteria penerimaan yang ditetapkan diidentifikasi, dicatat terhadap Non-Conformance Report (NCR), dilabeli dan dipisahkan, dinilai cakupan yang terdampak, dan diberi disposisi pada tingkat otoritas yang tepat. Rework yang diizinkan mengikuti instruksi terkontrol, item yang diperbaiki diinspeksi ulang terhadap kriteria penerimaan semula — termasuk pengujian ulang lengkap bila diperlukan — dan produk dikirim hanya setelah persetujuan kualitas yang diotorisasi. Halaman ini menyajikan standar terkontrol kami di bawah Klausul ISO 9001:2015 8.7 dan bukti traceability di baliknya.'
+  actions:
+    - text: Unduh SOP Kontrol NCP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Unduh Sertifikat Pemusnahan & Buangan (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Minta Tinjauan Kualitas
+      href: /contact
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Produk tidak sesuai tidak pernah disembunyikan, dikerjakan ulang secara informal, atau dirilis tanpa verifikasi di QINGDAO VATRAD GROUP.,LTD. Setiap ketidaksesuaian yang teridentifikasi dicatat terhadap produk, batch, atau komponen yang terdampak dan dikaitkan dengan NCR. Item diberi label (HOLD / QUARANTINE / REJECTED), dipisahkan secara fisik, dan cakupan yang terdampak dinilai berdasarkan batch, lot material, tahap proses, dan revisi dokumen. Disposisi diputuskan pada tingkat otoritas yang sesuai dengan tingkat keparahan cacat: Masalah Minor ditandatangani di tingkat lini, masalah Major memerlukan disposisi QC Manager + Technical Engineer dengan instruksi rework terkontrol dan 100% inspeksi ulang independen, dan masalah Critical memerlukan keputusan Material Review Board dengan konsesi tertulis pelanggan bila diperlukan — jika tidak, pemusnahan yang disaksikan bersifat wajib. Item yang dikerjakan ulang diinspeksi ulang terhadap kriteria penerimaan semula, perbaikan kedap udara mendapatkan siklus uji tekanan baru yang lengkap, dan rilis pengiriman hanya terjadi setelah persetujuan kualitas yang diotorisasi. Masalah berulang atau sistemik memicu tindakan korektif akar penyebab (CAPA).'
+  verified: 'September 2026'
+
+stats:
+  tagline: Sekilas
+  title: Kontrol Ketidaksesuaian dalam Angka
+  stats:
+    - value: '7'
+      label: Langkah dari identifikasi hingga tindakan korektif
+    - value: '100%'
+      label: Inspeksi ulang setiap papan yang dikerjakan ulang oleh QA independen
+    - value: '24h'
+      label: Uji tekanan ulang lengkap untuk perbaikan kedap udara
+    - value: '≥ 5 tahun'
+      label: Retensi bukti pemusnahan yang disaksikan (vault SHA-256)
+
+nc_intro:
+  tagline: Kontrol Produk Tidak Sesuai
+  title: Apa yang Terjadi Ketika Produk Tidak Memenuhi Kriteria
+  body: |
+    Produk atau komponen yang tidak memenuhi kriteria penerimaan yang ditetapkan diidentifikasi dan dikontrol untuk mencegah penggunaan yang tidak dimaksudkan, pemrosesan lebih lanjut, atau pengiriman. Kriteria penerimaan yang berlaku didasarkan pada sampel yang disetujui, spesifikasi teknis, artwork, bill of materials, kebutuhan pengemasan, dan rencana inspeksi proyek.
+
+    Item tidak sesuai dievaluasi untuk menentukan cakupan yang terdampak dan disposisi yang tepat. Tergantung pada masalahnya, item dapat ditahan, dikerjakan ulang di bawah instruksi terkontrol, diganti, ditolak, atau ditangani melalui proses yang disetujui. Item yang dikerjakan ulang atau diperbaiki diinspeksi ulang sebelum rilis. Rilis pengiriman hanya diizinkan setelah catatan kualitas yang relevan lengkap dan produk memenuhi kriteria penerimaan yang berlaku.
+
+nc_flow:
+  tagline: Loop Tertutup Standar 7 Langkah
+  title: Dari Identifikasi hingga Tindakan Korektif
+  subtitle: 'Satu loop terkontrol untuk setiap ketidaksesuaian: identifikasi, karantina, tinjauan, rework atau ganti, inspeksi ulang, rilis atau tolak, perbaikan.'
+  steps:
+    - step: '01'
+      title: Identifikasi
+      desc: 'Setiap ketidaksesuaian yang teridentifikasi dicatat terhadap produk, batch, atau komponen yang terdampak dan dinilai terhadap kebutuhan proyek yang berlaku. Deteksi dapat terjadi pada material masuk, kontrol dalam proses, pengujian final, pengemasan, atau inspeksi pelanggan/pihak ketiga.'
+    - step: '02'
+      title: Karantina
+      desc: 'Item diidentifikasi dengan jelas dan ditempatkan di bawah status penahanan atau karantina terkontrol untuk mencegah penggunaan yang tidak dimaksudkan, pemrosesan lebih lanjut, atau pengiriman. Label HOLD / QUARANTINE / REJECTED memuat nomor NCR, SKU, batch, kuantitas, deskripsi cacat, dan tanggal.'
+    - step: '03'
+      title: Tinjauan
+      desc: 'Cakupan yang terdampak dan disposisi yang tepat dievaluasi: unit tunggal, lot shift, batch penuh, atau beberapa batch — melintasi lot material bersama, revisi artwork, tahap proses, dan revisi dokumen. Penahanan tambahan atau inspeksi yang diperketat diterapkan bila diperlukan.'
+    - step: '04'
+      title: Rework atau Penggantian
+      desc: 'Rework yang diizinkan mengikuti instruksi yang disetujui yang mengidentifikasi item yang terdampak, metode, material, titik inspeksi, dan kebutuhan inspeksi ulang. Perubahan yang tidak disetujui pada spesifikasi produk, artwork, konfigurasi aksesori, atau pengemasan tidak pernah diizinkan. Item pengganti masuk kembali ke gerbang inspeksi yang berlaku.'
+    - step: '05'
+      title: Inspeksi Ulang
+      desc: 'Item yang dikerjakan ulang atau diperbaiki diinspeksi ulang terhadap kriteria penerimaan yang berlaku. Karakteristik gagal semula dan karakteristik terkait apa pun yang berpotensi terdampak oleh rework diverifikasi sebelum rilis — oleh QC independen, dan dengan siklus uji tekanan 24 jam baru yang lengkap untuk perbaikan kedap udara.'
+    - step: '06'
+      title: Rilis atau Tolak
+      desc: 'Produk dirilis hanya setelah inspeksi ulang yang diperlukan selesai dan personel kualitas yang diotorisasi mengonfirmasi kesesuaian dengan kebutuhan proyek yang berlaku. Item yang tidak dapat disesuaikan ditolak, diganti, dikembalikan, atau diberi disposisi di bawah prosedur terkontrol — termasuk pemusnahan fisik yang disaksikan.'
+    - step: '07'
+      title: Tindakan Korektif
+      desc: 'Ketidaksesuaian berulang, signifikan, atau sistemik ditinjau untuk akar penyebab dan tindakan korektif (CAPA). Perbaikan dapat mencakup pembaruan instruksi kerja, kontrol material, titik inspeksi, pelatihan, manajemen pemasok, atau kontrol dokumen.'
+
+nc_pillars:
+  tagline: Pilar Kepercayaan Pembeli
+  title: Tiga Kontrol yang Melindungi Merek Anda
+  subtitle: 'Proses ini dirancang di sekitar pertanyaan yang benar-benar diajukan pembeli luar negeri: akankah masalah disembunyikan, akankah rework lepas kendali, dan akankah papan yang diperbaiki diverifikasi ulang.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Hanya Instruksi Terkontrol
+      desc: 'Rework diatur secara ketat oleh Standard Rework Instructions (SRI) yang diotorisasi. Perubahan lapangan yang tidak disetujui, perubahan spesifikasi, atau modifikasi artwork tanpa otorisasi tertulis dilarang keras.'
+    - icon: 2
+      icon_bg: green
+      title: Inspeksi Ulang Independen
+      desc: 'Papan yang dikerjakan ulang menjalani 100% inspeksi ulang oleh inspektur QA terhadap kriteria penerimaan semula. Perbaikan kedap udara memerlukan siklus uji tekanan 24 jam baru yang lengkap — tidak pernah pemeriksaan ulang parsial.'
+    - icon: 3
+      icon_bg: purple
+      title: Persetujuan Terotorisasi & Traceability
+      desc: 'Rilis pengiriman hanya diizinkan setelah dokumentasi NCR lengkap dan persetujuan QC yang diotorisasi, dengan status batch berpindah dari HOLD ke RELEASED. Deviasi sistemik atau berulang otomatis memicu alur kerja CAPA akar penyebab.'
+
+nc_photos:
+  tagline: Di Lantai Pabrik
+  title: Karantina, Rework & Inspeksi Ulang dalam Praktik
+  subtitle: Foto-foto dari workshop kami di Qingdao menunjukkan bagaimana papan tidak sesuai dipisahkan secara fisik, dikerjakan ulang di bawah instruksi terkontrol, dan diverifikasi ulang sebelum keputusan rilis apa pun.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Papan SUP tiup yang diisi di area uji kedap udara pabrik dipantau oleh pengukur tekanan digital
+      title: Gerbang Inspeksi Ulang
+      desc: 'Setelah rework, setiap papan kembali ke area uji QC untuk verifikasi ulang independen: diisi dan dipantau dengan pengukur tekanan digital terhadap kriteria penerimaan yang disetujui proyek — tidak pernah pemeriksaan parsial.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Lembar pemeriksaan kontrol kualitas dan label status penahanan terkontrol di stasiun inspeksi pabrik
+      title: Stasiun Penahanan & Karantina
+      desc: 'Stasiun inspeksi dengan lembar pemeriksaan QC dan pelabelan status. Setiap item yang gagal memenuhi kriteria penerimaan diberi tag HOLD / QUARANTINE, dicatat terhadap NCR, dan dipisahkan secara fisik — tidak dapat melanjutkan ke pengemasan hingga disposisi yang diotorisasi dan inspeksi ulang wajib selesai.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: Teknisi QC melakukan rework kedap udara terkontrol pada SUP tiup di stasiun rework pabrik
+      title: Stasiun Rework Terkontrol
+      desc: 'Rework dilakukan di stasiun khusus di bawah instruksi SRI yang disetujui: cacat ditandai, papan tetap dalam status HOLD, dan setelah periode pengeringan yang diperlukan papan kembali ke area uji untuk inspeksi ulang terhadap kriteria penerimaan semula.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Demonstrasi workshop pemeriksaan kontrol kualitas di pabrik Qingdao
+      title: Demonstrasi QC Workshop
+      desc: 'Foto demonstrasi dari workshop yang menunjukkan pemeriksaan kontrol kualitas yang diterapkan dalam praktik, mendukung catatan inspeksi dan kontrol status yang dirujuk di seluruh halaman ini.'
+
+nc_severity:
+  tagline: Tingkat Keparahan Cacat & Otoritas
+  title: Klasifikasi Tingkat Keparahan & Otoritas Disposisi
+  subtitle: Tidak setiap ketidaksesuaian ditangani pada tingkat yang sama — otoritas disposisi meningkat sesuai tingkat keparahan cacat, dari persetujuan tingkat lini hingga Material Review Board dan konsesi pelanggan.
+  headers:
+    severity: Tingkat Keparahan
+    examples: Contoh Tipikal
+    authority: Otoritas Disposisi & Kontrol
+    control: Kondisi Rilis
+  rows:
+    - severity: 'Minor'
+      examples: 'Kerutan sudut karton, sedikit ketidaksejajaran aksesori non-kritis'
+      authority: 'Pimpinan QC seksi + supervisor lini menandatangani di lokasi, ganti atau rilis'
+      control: 'Dicatat pada NCR; tidak berdampak pada fungsi produk atau kebutuhan pelanggan'
+    - severity: 'Major'
+      examples: 'Kebocoran valve lambat, ketidaksejajaran EVA di luar toleransi (>2 mm), aksesori hilang'
+      authority: 'QC Manager + Technical Engineer menerbitkan instruksi rework terkontrol (SRI)'
+      control: '100% pengujian ulang independen atas karakteristik gagal semula dan yang terdampak sebelum rilis'
+    - severity: 'Critical'
+      examples: 'Kerusakan ruang drop-stitch, gelembung atau retakan rail di bawah tekanan tinggi, salah cetak logo pelanggan atau deviasi warna'
+      authority: 'Keputusan Material Review Board (MRB); konsesi tertulis pelanggan bila diperlukan'
+      control: 'Tidak ada rilis tanpa konsesi yang diotorisasi; jika tidak, pemusnahan fisik yang disaksikan bersifat wajib'
+
+nc_matrix:
+  tagline: Matriks Protokol Rekayasa
+  title: Matriks Disposisi Cacat & Inspeksi Ulang SUP
+  subtitle: Protokol rekayasa standar yang diterapkan pada deviasi manufaktur paling umum — parameter terkuantifikasi yang sama yang dapat diverifikasi pelanggan selama audit.
+  headers:
+    defect: Kategori Cacat
+    protocol: Protokol Disposisi Terkontrol
+    validation: Inspeksi Ulang & Validasi Independen
+  rows:
+    - defect: 'Kebocoran Valve Lambat'
+      protocol: 'Isolasi papan. Bongkar inti valve dengan alat torsi terkalibrasi (25 N·m), bersihkan ulir bagian dalam, ganti O-ring silikon, dan pasang ulang dengan torsi.'
+      validation: 'Rendam dalam larutan busa; isi ulang hingga 18 PSI untuk uji ulang penurunan tekanan penuh 24 jam (ΔP ≤ 0,05 PSI).'
+    - defect: 'Gelembung Udara Sambungan Rail'
+      protocol: 'Karantina lot shift. Delaminasi zona gelembung dengan nozzle berbantu panas, bersihkan permukaan dengan pelarut, terapkan lem PU dua komponen di bawah tekanan 5 bar.'
+      validation: '100% inspeksi visual dan taktil sambungan; uji tekanan bukti struktural (18,0 PSI) ditambah penahanan kedap udara 24 jam.'
+    - defect: 'Ketidaksejajaran Pad EVA'
+      protocol: 'Peel berbantu panas dengan alat teratur suhu (80°C). Sejajarkan ulang menggunakan jig posisi akrilik presisi.'
+      validation: 'Verifikasi toleransi celah (≤ ±1,5 mm), pemeriksaan simetri pola diamond, uji adhesi ikatan tepi 100%.'
+    - defect: 'Salah Ketik Branding / Logo'
+      protocol: 'Hentikan lini cetak segera. Tahan semua panel tercetak. Tinjau revisi vektor dengan klien; nol perubahan tanpa persetujuan.'
+      validation: 'Pemeriksaan warna spektrofotometer (ΔE ≤ 1,5); verifikasi visual 100% keselarasan teks terhadap master PDF vektor yang ditandatangani klien.'
+    - defect: 'Ketidakcocokan Pengemasan / SKU Hilang'
+      protocol: 'Karantina palet ekspor. Buka kemasan dan lakukan pemeriksaan BOM terperinci 100% (pompa, fin, leash, dayung, tube perbaikan).'
+      validation: 'Validasi checkweigher elektronik dinamis inline (variansi ±30 g); verifikasi pemindai barcode 2D optik.'
+
+nc_scrap:
+  tagline: Kebocoran Pasar Nol
+  title: Pemusnahan & Buangan yang Disaksikan — Protokol Anti-Diviasi Zero-Defect
+  body: |
+    Mitra merek luar negeri membutuhkan kepastian bahwa papan yang gagal tidak akan pernah mencapai ritel sekunder, pasar abu-abu, atau kanal e-commerce. Papan yang tidak dapat disesuaikan dimusnahkan di bawah protokol yang disaksikan dan direkam:
+
+    **1. Pemotongan perangkat keras & aksesori.** Di bawah supervisi Direktur QA, gunting hidrolik melepas semua D-ring baja tahan karat 316, webbing pegangan, dan kunci koper. Rakitan valve penggelembungan dan basis fin-box (US-Box / fin snap-in) dipotong pada akar papan, menghilangkan komponen yang dapat diselamatkan.
+
+    **2. Penyayatan drop-stitch & pemotongan rail.** Inti drop-stitch internal dipotong melintang melalui papan dan dek dengan sayatan silang-silang dalam (≥ 50 cm per potongan), dan rail sisi yang diperkuat diputus dalam setidaknya 4 segmen — menghancurkan kemampuan penyegelan dan daya apung secara permanen.
+
+    **3. Vault video & foto.** Pemusnahan direkam sebagai video 1080p tanpa potongan dengan bidikan close-up barcode seri, proses pemotongan, penyayatan inti, dan tumpukan buangan terakhir yang ditimbang. Video di-hash (SHA-256) dan diarsipkan di server terkontrol selama ≥ 5 tahun.
+
+    **4. Pembuangan limbah bersertifikat.** Semua fragmen PVC dan drop-stitch ditimbang, dicatat dalam buku keluar, dan diangkut hanya oleh mitra daur ulang polimer yang memenuhi syarat — tidak ada residu yang meninggalkan fasilitas melalui kanal lain.
+
+    > **Jaminan perlindungan merek:** QINGDAO VATRAD GROUP CO., LTD. menjamin 100% pemusnahan kendaraan air di luar spesifikasi yang tidak dapat dikerjakan ulang. Nol papan detik pabrik atau papan yang dikompromikan akan pernah memasuki ritel sekunder, pasar abu-abu, atau kanal e-commerce. Sertifikat Pemusnahan & Buangan (VAT-QA-SCRAP-CERT-2026) mencatat produk, batch, kesimpulan MRB, foto saksi, dan tanda tangan ganda oleh Direktur QA dan Manajer Pabrik.
+
+nc_downloads:
+  tagline: Dokumen QMS yang Dapat Diunduh
+  title: Dokumen Dwibahasa Terkontrol (PDF)
+  subtitle: Dokumen dwibahasa EN/ZH resmi QINGDAO VATRAD GROUP.,LTD. — terstruktur di bawah Klausul ISO 9001:2015 8.7 dan siap untuk audit pelanggan, whitepaper teknis B2B, serta distribusi terkontrol di lantai pabrik.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: SOP Kontrol Produk Tidak Sesuai (PDF)
+      desc: 'SOP dwibahasa berbasis Klausul ISO 9001:2015 8.7: kontrol loop tertutup 8 tahap, matriks disposisi cacat SUP, struktur data NCR, dan komitmen kualitas pelanggan.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: S
+      icon_bg: orange
+      title: Sertifikat Pemusnahan & Buangan (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: traceability produk dan batch, kesimpulan MRB, protokol pemusnahan fisik 4 langkah, kolom foto saksi, dan blok tanda tangan ganda.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Unduh PDF
+    - icon: R
+      icon_bg: green
+      title: Tata Kelola Rework Terkontrol (Halaman)
+      desc: 'Halaman pendamping untuk kartu metode rework kedap udara yang disetujui MC-RW-01 hingga MC-RW-06 dan alur kerja rework terkontrol 7 langkah.'
+      link: '/factory/quality-inspection'
+      link_label: Lihat halaman
+    - icon: C
+      icon_bg: purple
+      title: Standar Kontrol Perubahan Rework (Halaman)
+      desc: 'Kontrol perubahan ISO 9001 formal untuk parameter rework: ECR, klasifikasi risiko, matriks persetujuan, rencana validasi, dan pengaman Poka-Yoke — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Lihat halaman
+
+faqs:
+  tagline: FAQ
+  title: FAQ Kualitas & Kontrol Cacat untuk Pembeli Global
+  items:
+    - q: 'Bagaimana Anda menjamin papan yang dikerjakan ulang memenuhi standar keselamatan penuh?'
+      a: 'Setiap papan yang dikerjakan ulang diperlakukan sebagai unit baru dan harus menyelesaikan siklus uji penuh yang persis sama dari nol — untuk perbaikan kedap udara, uji tekanan 24 jam lengkap. Inspektur QC independen, bukan operator rework, melakukan validasi rilis.'
+    - q: 'Akankah pabrik mengirim papan dengan deviasi kosmetik minor tanpa memberi tahu kami?'
+      a: 'Tidak pernah. Setiap deviasi yang memengaruhi golden sample yang disetujui pelanggan, artwork logo, colorway, atau pengemasan memerlukan Concession Agreement tertulis formal yang ditandatangani klien sebelum rilis pengiriman.'
+    - q: 'Apa yang terjadi jika papan yang dikerjakan ulang gagal dalam inspeksi ulang?'
+      a: 'Papan tidak dirilis. Papan kembali ke tinjauan disposisi baru, dan jika tidak dapat disesuaikan, papan diganti, ditolak, atau dimusnahkan di bawah protokol buangan yang disaksikan. Kegagalan berulang dari kelas cacat yang sama memicu CAPA akar penyebab.'
+    - q: 'Bisakah papan yang gagal dijual sebagai detik pabrik atau melalui kanal lain?'
+      a: 'Tidak. Papan di luar spesifikasi yang tidak dapat dikerjakan ulang dimusnahkan secara fisik di bawah protokol buangan yang disaksikan — perangkat keras dipotong, inti dan rail diputus, video direkam dengan hash SHA-256 dan diarsipkan selama minimal 5 tahun. Sertifikat Pemusnahan & Buangan ditandatangani oleh Direktur QA dan Manajer Pabrik.'
+    - q: 'Bagaimana cakupan yang terdampak dinilai ketika cacat ditemukan?'
+      a: 'Cakupan ditinjau berdasarkan identifikasi produk, batch produksi, batch material atau komponen, tahap proses, dan revisi dokumen yang berlaku. Jika lot material, revisi artwork, atau stasiun kerja yang sama terlibat, produk yang terdampak ditahan dan diperiksa sesuai.'
+    - q: 'Apakah Anda membutuhkan persetujuan kami sebelum memberikan konsesi?'
+      a: 'Ya. Setiap penerimaan di bawah konsesi terdokumentasi yang memengaruhi kebutuhan pelanggan — sampel yang disetujui, spesifikasi, artwork, pengemasan, atau kriteria penerimaan — memerlukan persetujuan tertulis pelanggan sebelum rilis. Tanpa itu, produk dikerjakan ulang sesuai kebutuhan semula, diganti, atau ditolak.'
+    - q: 'Dokumentasi apa yang kami terima untuk sebuah ketidaksesuaian?'
+      a: 'Catatan NCR mencakup nomor NCR, tahap deteksi, produk/SKU, batch, revisi dokumen yang berlaku, deskripsi cacat, penahanan, disposisi, referensi instruksi rework, hasil inspeksi ulang, dan persetujuan rilis atau penutupan — tersedia sesuai perjanjian kualitas proyek Anda.'
+
+cta:
+  title: Masalah Kualitas Dikelola Melalui Proses Terkontrol
+  desc: 'Bagikan kebutuhan kualitas, inspeksi, atau dokumentasi spesifik proyek Anda selama inquiry — kami dapat meninjau titik kontrol yang berlaku sebelum pengembangan sampel atau perencanaan produksi.'
+  actions:
+    - text: Diskusikan Kebutuhan Kualitas
+      variant: primary
+      href: /contact
+    - text: Unduh SOP Kontrol NCP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Unduh Sertifikat Pemusnahan (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

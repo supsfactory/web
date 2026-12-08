@@ -1,0 +1,45 @@
+meta:
+  title: 'Teknologi — Drop Stitch & PVC Maritim | {SITE}'
+  description: 'Teknologi Vatrad: konstruksi drop stitch, PVC maritim, konstruksi dua lapis, dan tekanan tinggi. Inovasi dari produsen SUP tiup profesional.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Teknologi
+  title: Dibangun untuk Performa
+  subtitle: Setiap papan SUP tiup Vatrad direkayasa dengan konstruksi drop-stitch dan PVC kelas maritim —material dan metode manufaktur presisi yang diuji untuk lingkungan maritim yang menuntut.
+
+sections:
+  - title: Inti Drop-Stitch
+    description: Ribuan benang poliester internal menghubungkan lapisan atas dan bawah, menciptakan struktur yang kaku pada 12-15 PSI. Ini teknologi yang sama yang digunakan pada papan paddle profesional dan SUP balap tiup.
+    imageAlt: Diagram Inti DS
+  - title: PVC Kelas Maritim
+    description: Kain PVC berlaminasi multi-lapis yang dinilai untuk lingkungan maritim. Setiap lapisan dilebur (fusion-welded), bukan dilem, sehingga menghilangkan risiko delaminasi. Diuji untuk ketahanan UV, korosi air laut, dan abrasi.
+    imageAlt: Lapisan PVC
+  - title: PVC Kelas Militer
+    description: Digunakan pada semua model SUP, PVC premium memberikan ketahanan UV dan kimia yang unggul. Tetap fleksibel dalam suhu ekstrem dan tahan terhadap degradasi.
+    imageAlt: PVC
+  - title: Lantai Air Deck
+    description: Konstruksi drop-stitch tiup bertekanan tinggi yang memberikan kekakan luar biasa untuk berdiri, memancing, dan yoga. Mengurangi waktu penyiapan, bobot keseluruhan, dan volume penyimpanan.
+    imageAlt: Air Deck
+
+related:
+  title: Terkait
+  links:
+    - text: Pusat R&D
+      url: /randdcenter
+    - text: Pengujian Kualitas
+      url: /quality
+    - text: Standar Keselamatan
+      url: /quality
+    - text: Garansi
+      url: /warranty
+    - text: Pariwisata & Rekreasi
+      url: /tourism-recreation
+    - text: Panduan
+      url: /knowledge
+    - text: Produk
+      url: /products

@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro'   | 'hu' | 'ja' | 'ko', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro'   | 'hu' | 'ja' | 'ko' | 'id', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -347,6 +347,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: '출하 전 품질은 어떻게 관리되나요?',
       a: '모든 보드는 포장 전에 100점 조립 체크리스트와 18.0 PSI · 24시간 유지 내압 시험을 통과합니다. 0.50 PSI/24h를 초과하는 압력 저하가 발생한 제품은 자동으로 거부됩니다.',
+    },
+  ],
+  id: [
+    {
+      q: 'Berapa kuantitas pesanan minimum untuk mengustomisasi papan ini?',
+      a: 'MOQ adalah 90–100+ unit per konfigurasi yang disetujui, bergantung pada kebutuhan roll material dan pengemasan, dengan satu roll 150 m untuk produksi volume standar, batch pilot mulai 20–50 unit, dan 90–100+ unit untuk cetakan kustom.',
+    },
+    {
+      q: 'Berapa lama waktu yang dibutuhkan untuk sampel dan produksi?',
+      a: 'Sampel siap dalam 7–12 hari; produksi batch selesai dalam 25–35 hari setelah PO dan deposit dikonfirmasi.',
+    },
+    {
+      q: 'Apakah saya bisa mengubah warna, artwork, dan logo?',
+      a: 'Ya — grafis, warna, traksi EVA, logo, pengemasan, dan aksesori semuanya dapat dikustomisasi di setiap platform. Bagikan logo Anda dan kami akan membuat bukti visual sebelum produksi.',
+    },
+    {
+      q: 'Bagaimana kualitas dikontrol sebelum pengiriman?',
+      a: 'Setiap papan melewati daftar periksa perakitan 100 titik dan uji tekanan 18.0 PSI · ditahan 24 jam sebelum dikemas; unit dengan penurunan tekanan melebihi 0.50 PSI/24 jam ditolak otomatis.',
     },
   ],
 }

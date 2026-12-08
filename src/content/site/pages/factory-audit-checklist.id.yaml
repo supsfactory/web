@@ -1,0 +1,105 @@
+meta:
+  title: 'Daftar Periksa Audit Pabrik — Apa yang Diverifikasi Sebelum Memilih Produsen SUP | iSupfactory'
+  description: 'Daftar periksa audit pabrik untuk pembeli SUP tiup: sistem kualitas, kapasitas, traceability material, pengujian tekanan, kepatuhan sosial, dan dokumentasi.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Due Diligence'
+  title: 'Daftar Periksa Audit Pabrik'
+  subtitle: 'Sebelum Anda berkomitmen dengan produsen SUP, verifikasi hal-hal fundamentalnya. Daftar periksa ini mencakup delapan area yang harus diaudit oleh pembeli profesional — dari manajemen kualitas dan kapasitas produksi hingga traceability material dan kepatuhan sosial. Setiap item dalam daftar ini adalah sesuatu yang dapat kami tunjukkan dengan catatan, bukan sekadar klaim.'
+
+answer:
+  label: 'Jawaban cepat'
+  text: 'Delapan area audit yang paling penting: (1) Sistem manajemen kualitas — sertifikasi ISO 9001 dan catatan inspeksi gerbang-demi-gerbang yang nyata, bukan sekadar sertifikat di dinding. (2) Kapasitas produksi — angka output nyata, bukan kapasitas nominal. (3) Traceability material — inspeksi masuk dan laporan uji tingkat batch. (4) Pengujian tekanan dan struktural — protokol uji tahan terdokumentasi. (5) Kontrol pengelasan dan perakitan — parameter pengelasan RF dan inspeksi sambungan. (6) Kepatuhan sosial — audit BSCI atau setara. (7) Dokumentasi dan traceability — catatan batch, log inspeksi, sertifikat kesesuaian. (8) Dukungan pascapengiriman — proses garansi, komponen cadangan, responsivitas komunikasi.'
+  verified: 'September 2026'
+
+audit_areas:
+  tagline: Delapan Area Audit
+  title: 'Apa yang Diverifikasi — Delapan Area Audit'
+  subtitle: 'Setiap area mencakup pertanyaan yang harus diajukan, catatan yang harus diminta, dan red flag yang harus diwaspadai.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Sistem Manajemen Kualitas'
+      desc: 'Minta: sertifikat ISO 9001 (badan terakreditasi, saat ini), jadwal audit internal, log CAPA (tindakan korektif dan preventif), prosedur gerbang inspeksi. Red flag: Hanya sertifikat, tanpa catatan inspeksi tingkat gerbang atau proses CAPA.'
+    - icon: C
+      icon_bg: green
+      title: '2. Kapasitas Produksi'
+      desc: 'Minta: angka output bulanan per jenis produk, jadwal produksi yang menunjukkan utilisasi saat ini, kapasitas tooling (jumlah cetakan, mesin CNC, mesin las RF). Red flag: Hanya kapasitas nominal, tanpa data utilisasi atau jadwal produksi.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Traceability Material'
+      desc: 'Minta: catatan inspeksi material masuk, sertifikat pemasok PVC dan drop-stitch, traceability batch dari material baku hingga papan jadi, deklarasi zat REACH/RoHS. Red flag: Tidak ada traceability tingkat batch, sertifikat material tidak tersedia.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Pengujian Tekanan & Struktural'
+      desc: 'Minta: protokol uji tekanan (PSI, durasi, kriteria lolos/gagal), log uji untuk batch produksi terbaru, catatan uji struktural (jatuh, benturan, tekanan rail). Red flag: "Hanya inspeksi visual" atau tidak ada protokol uji terdokumentasi dengan kriteria lolos/gagal kuantitatif.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Kontrol Pengelasan & Perakitan'
+      desc: 'Minta: catatan parameter pengelasan RF (suhu, tekanan, dwell time), kriteria inspeksi sambungan dan tingkat penolakan, dokumentasi urutan perakitan. Red flag: Tidak ada log parameter pengelasan, tingkat penolakan sambungan tinggi tanpa CAPA.'
+    - icon: S
+      icon_bg: green
+      title: '6. Kepatuhan Sosial'
+      desc: 'Minta: laporan audit BSCI atau SMETA (saat ini, cakupan penuh), catatan jam kerja dan upah, laporan inspeksi kesehatan dan keselamatan, dokumentasi kepatuhan lingkungan. Red flag: Tidak ada audit sosial pihak ketiga, atau audit dengan ketidaksesuaian mayor yang belum terselesaikan.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentasi & Traceability'
+      desc: 'Minta: catatan produksi batch, log inspeksi per gerbang, sertifikat kesesuaian, daftar pengemasan dengan referensi batch, sistem pelacakan klaim garansi. Red flag: Tidak ada dokumentasi tingkat batch, klaim garansi tidak dilacak atau dianalisis.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Dukungan Pascapengiriman'
+      desc: 'Minta: Ketentuan garansi dan proses klaim, waktu rata-rata penyelesaian klaim, ketersediaan komponen cadangan, komitmen waktu respons komunikasi, proses tinjauan pascapengiriman. Red flag: Tidak ada proses garansi terdokumentasi, komunikasi lambat atau tidak konsisten setelah pengiriman.'
+
+our_position:
+  heading: 'Posisi Kami pada Setiap Area Audit'
+  body: |
+    Kami tidak hanya mengklaim kepatuhan — kami menyediakan catatannya. Berikut posisi kami pada masing-masing dari delapan area audit:
+
+    - **Manajemen kualitas**: Tersertifikasi ISO 9001:2015, diaudit tahunan oleh pihak ketiga terakreditasi. Sistem gerbang inspeksi 7 tahap dengan kriteria lolos/gagal terdokumentasi di setiap gerbang. Log CAPA dipelihara dan ditinjau kuartalan.
+    - **Kapasitas produksi**: Kapasitas tahunan 120.000+ papan, output bulanan ~10.000. Jadwal produksi tersedia untuk ditinjau selama kunjungan pabrik. 4 lini produksi otomatis, pemotongan CNC, pengelasan RF, dan lab pengujian tekanan.
+    - **Traceability material**: Traceability tingkat batch dari material masuk hingga papan jadi. Sertifikat pemasok PVC dan drop-stitch tersimpan. Deklarasi zat REACH dan RoHS tersedia per batch.
+    - **Pengujian tekanan**: Uji tahan 18,0 PSI dengan penolakan otomatis di atas penurunan 0,50 PSI selama 24 jam. Log uji tersedia untuk setiap batch produksi. Pengujian struktural dan benturan per jenis konstruksi.
+    - **Kontrol pengelasan**: Parameter pengelasan RF dicatat per run produksi. Inspeksi sambungan di gerbang 3 dengan tingkat penolakan terdokumentasi. CAPA dimulai untuk tingkat penolakan di atas ambang batas.
+    - **Kepatuhan sosial**: Diaudit BSCI. Catatan jam kerja, upah, dan keselamatan tersedia untuk inspeksi selama kunjungan pabrik.
+    - **Dokumentasi**: Catatan produksi batch, log inspeksi per gerbang, sertifikat kesesuaian, dan daftar pengemasan dengan referensi batch dikirim dengan setiap pesanan. Sistem pelacakan klaim garansi dipelihara.
+    - **Dukungan pascapengiriman**: Ketentuan garansi didokumentasikan per kontrak. Rata-rata penyelesaian klaim di bawah 14 hari kerja. Komponen cadangan tersedia dari stok. Tinjauan pascapengiriman ditawarkan untuk setiap pesanan pertama.
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur dan kualitas di halaman ini diverifikasi oleh tim rekayasa manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan dan struktural, serta log traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'Audit Pabrik — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Bisakah saya mengunjungi pabrik untuk audit di lokasi?'
+      a: 'Ya. Kami menyambut kunjungan pabrik dan dapat mengatur audit terstruktur yang mencakup kedelapan area. Kunjungan tipikal mencakup tur lantai produksi, observasi gerbang QC, inspeksi gudang material, peninjauan dokumen, dan tanya jawab dengan manajer kualitas. Alokasikan satu hari penuh. Hubungi kami untuk menjadwalkan.'
+    - q: 'Apakah Anda menyediakan dokumentasi audit sebelum kunjungan?'
+      a: 'Ya. Kami dapat membagikan sertifikat ISO 9001, laporan BSCI, ringkasan kapasitas produksi, protokol uji tekanan, dan sampel catatan inspeksi sebelum kunjungan Anda — agar Anda dapat menyiapkan pertanyaan yang terarah. Catatan batch lengkap tersedia di lokasi selama kunjungan.'
+    - q: 'Inspeksi pihak ketiga apa yang Anda gunakan?'
+      a: 'Kami bekerja sama dengan SGS, Intertek, dan TUV untuk inspeksi dan sertifikasi pihak ketiga. Inspeksi pra-pengiriman pihak ketiga tersedia atas permintaan untuk pesanan apa pun. Cakupan dan biaya inspeksi dikonfirmasi selama fase penawaran.'
+    - q: 'Bagaimana saya tahu sistem kualitas Anda benar-benar ditegakkan, bukan hanya didokumentasikan?'
+      a: 'Setiap papan melewati 7 gerbang inspeksi dengan kriteria lolos/gagal kuantitatif — bukan checklist visual. Data uji tekanan, parameter pengelasan, dan tingkat penolakan dicatat per batch dan tersedia untuk tinjauan Anda. CAPA terpicu otomatis untuk hasil di luar spesifikasi. Kami mendorong Anda mengaudit proses langsungnya selama kunjungan pabrik.'
+
+cta:
+  title: 'Jadwalkan Audit Pabrik'
+  subtitle: 'Minta dokumentasi audit atau jadwalkan kunjungan di lokasi. Kami menyediakan catatannya — Anda memverifikasi prosesnya.'
+  actions:
+    - variant: primary
+      text: Minta Dokumentasi Audit
+      href: /contact#project-brief
+    - text: Verifikasi sertifikasi dan sistem kualitas
+      href: /proof-center
+    - text: Proses onboarding OEM
+      href: /oem-onboarding-guide

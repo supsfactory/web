@@ -1,0 +1,114 @@
+meta:
+  title: 'Mulai Proyek SUP Anda — Dari Brief hingga Papan Terkirim | iSupfactory'
+  description: 'Mulai proyek SUP kustom Anda: kirim brief, dapatkan perlindungan NDA, terima sampel dalam 7–12 hari, setujui dan skala ke produksi. Langkah demi langkah dengan linimasa.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Mulai di Sini'
+  title: 'Mulai Proyek SUP Anda'
+  subtitle: 'Baik Anda meluncurkan merek baru, memperluas lini produk, atau melakukan sourcing papan bermerek untuk operasional Anda — setiap proyek dimulai dengan cara yang sama: brief proyek, NDA, sampel, dan jalur produksi yang jelas. Inilah yang terjadi setelah Anda mengklik "Mulai."'
+  actions:
+    - variant: primary
+      text: Mulai Brief Proyek Anda
+      href: /contact#project-brief
+    - text: Lihat bagaimana prosesnya bekerja
+      href: /how-it-works
+
+answer:
+  label: 'Apa yang terjadi selanjutnya'
+  text: 'Setelah Anda mengirim brief proyek, Anda menerima tanggapan dalam satu hari kerja. NDA tersedia sebelum Anda membagikan detail milik pihak lain. Rekayasa meninjau brief Anda dan mengembalikan penawaran terperinci dengan MOQ, biaya sampel, dan linimasa per gerbang — umumnya 7–12 hari untuk sampel dan 6–8 minggu untuk produksi pertama dari PO yang dikonfirmasi. Biaya sampel dikreditkan terhadap pesanan produksi Anda. Tanpa komitmen sampai Anda menandatangani.'
+  verified: 'September 2026'
+
+process_steps:
+  tagline: Prosesnya
+  title: 'Dari Brief hingga Papan Terkirim — Lima Langkah'
+  subtitle: 'Setiap langkah memiliki linimasa yang terdefinisi, deliverable terdokumentasi, dan titik keputusan lanjut/tidak. Anda melanjutkan hanya saat Anda siap.'
+  steps:
+    - step: 'Langkah 1'
+      title: 'Kirim Brief Proyek Anda'
+      desc: 'Ceritakan tentang papan Anda — spesifikasi target, volume, kebutuhan kepatuhan, dan linimasa. Brief ini membutuhkan 5–10 menit. Jika Anda belum yakin dengan setiap detail, bagikan yang Anda miliki dan kami akan memandu sisanya. NDA tersedia sebelum Anda membagikan desain milik pihak lain.'
+    - step: 'Langkah 2'
+      title: 'NDA & Tinjauan Kelayakan (1–5 Hari)'
+      desc: 'Kami menandatangani NDA bila diminta, lalu rekayasa meninjau brief Anda terhadap kapabilitas manufaktur, ketersediaan material, dan cakupan kepatuhan. Anda menerima penawaran terperinci dengan perhitungan MOQ, biaya sampel, dan linimasa per gerbang.'
+    - step: 'Langkah 3'
+      title: 'Sampel & Persetujuan (7–21 Hari)'
+      desc: '1–2 papan fisik diproduksi sesuai spesifikasi Anda. Anda mencoba dan mengevaluasi — kekakuan lambung, akurasi grafis, kesesuaian aksesori. Penyesuaian dicatat dalam BOM revisi. Sampel yang dibekukan menjadi referensi produksi. Biaya sampel dikreditkan terhadap produksi.'
+    - step: 'Langkah 4'
+      title: 'Perencanaan Pra-Produksi (7 Hari)'
+      desc: 'Pengadaan material, penyiapan tooling, konfirmasi pengemasan, dan reservasi slot produksi. Semua material diinspeksi saat kedatangan terhadap BOM yang dibekukan. Jadwal produksi dengan tanggal gerbang QC diterbitkan sebelum manufaktur dimulai.'
+    - step: 'Langkah 5'
+      title: 'Produksi, QC & Pengiriman (4–6 Minggu)'
+      desc: 'Manufaktur berjalan melalui sistem gerbang inspeksi 7 tahap dengan kriteria lolos/gagal di setiap gerbang. Pengemasan kelas ekspor, dokumentasi kepatuhan, dan koordinasi angkutan laut ke 50+ negara. Tinjauan pascapengiriman mencatat penyempurnaan untuk pesanan berikutnya.'
+
+collaboration_types:
+  tagline: Pilih Jalur Anda
+  title: 'Tiga Cara Bekerja dengan iSupfactory'
+  subtitle: 'Setiap proyek melalui proses yang sama — yang berubah adalah cakupan rekayasa dan posisi kepemilikan IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Manufaktur OEM'
+      desc: 'Anda menyediakan desain. Kami memproduksi sesuai spesifikasi Anda. Anda memiliki seluruh IP. Terbaik untuk merek dengan geometri papan yang telah teruji.'
+      link_label: 'Lihat detail OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Pengembangan ODM'
+      desc: 'Anda menyediakan brief. Kami mengembangkan papannya. Platform yang diadaptasi dengan merek Anda. Terbaik untuk merek yang memasuki pasar tanpa desain internal.'
+      link_label: 'Lihat detail ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private Label / Co-Branding'
+      desc: 'Merek Anda di platform teruji. Tanpa tahap rekayasa. Mulai dari 5–10 unit. Terbaik untuk operator dan distributor.'
+      link_label: 'Lihat opsi Private Label'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Apa yang Perlu Disiapkan Sebelum Brief Anda'
+  body: |
+    Brief yang lengkap mempercepat prosesnya. Berikut yang membantu:
+
+    - **Spesifikasi papan** — Panjang, lebar, ketebalan target, berat pengendara, kasus penggunaan. Dimensi papan referensi atau model pesaing berguna.
+    - **File desain** — Artwork vektor (AI, SVG, PDF) untuk grafis dan logo. Jika belum siap, mood board atau gambar referensi cukup untuk kelayakan awal.
+    - **Volume & linimasa** — Kuantitas target dan jadwal musiman. Bahkan rentang kasar ("20–50 papan untuk Maret") sudah cukup untuk memulai.
+    - **Kebutuhan kepatuhan** — Pasar target dan persyaratan sertifikasi spesifik apa pun di luar CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Rentang anggaran** — Anggaran indikatif per papan atau biaya landed target membantu kami merekomendasikan platform yang tepat.
+
+    **Belum siap dengan semuanya?** Kirimkan yang Anda miliki. Kami akan memandu sisanya.
+
+faqs:
+  tagline: FAQ
+  title: 'Memulai Proyek SUP — Pertanyaan yang Sering Diajukan'
+  items:
+    - q: 'Berapa pesanan minimum untuk memulai?'
+      a: 'Titik masuknya bertingkat: 1–2 sampel terlebih dahulu (7–12 hari), pesanan uji 20–50 papan (25–35 hari), lalu produksi volume standar 90–100+ papan per konfigurasi yang disetujui. Co-branding private label mulai dari 5–10 unit tanpa tahap pengembangan.'
+    - q: 'Berapa lama waktu untuk mendapatkan sampel?'
+      a: 'Sampel fisik diproduksi dalam 7–12 hari dari spesifikasi dan deposit yang dikonfirmasi. Dengan platform lambung yang sudah ada, siklus penuh dari brief hingga pesanan uji terkirim umumnya berlangsung 8–12 minggu. Lambung bespoke menambahkan 15–20 hari pengembangan cetakan.'
+    - q: 'Apakah desain saya dilindungi?'
+      a: 'Ya. NDA tersedia segera — sebelum Anda membagikan informasi milik pihak lain apa pun. Kami memproduksi secara eksklusif di bawah merek klien kami dan tidak pernah bersaing dengan mereka. Semua file teknis disimpan dalam sistem dengan kontrol akses beserta jejak audit.'
+    - q: 'Apa yang diminta oleh formulir brief proyek?'
+      a: 'Brief meminta jenis bisnis Anda, nama perusahaan, spesifikasi papan target, rentang kuantitas pesanan, linimasa, dan persyaratan kepatuhan apa pun. Membutuhkan sekitar 5–10 menit. Anda dapat melampirkan file desain (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) hingga 10 MB. Jika Anda belum yakin dengan suatu bidang, lewati — kami akan menindaklanjuti.'
+    - q: 'Apa yang terjadi setelah saya mengirim brief?'
+      a: 'Anda menerima tanggapan dalam satu hari kerja. Rekayasa meninjau brief Anda dan mengembalikan penawaran terperinci dengan MOQ, biaya sampel, dan linimasa per gerbang. Tidak ada komitmen yang disyaratkan sampai Anda meninjau dan menandatangani kontrak. Biaya sampel dikreditkan terhadap pesanan produksi Anda.'
+
+cta:
+  title: 'Siap Memulai?'
+  subtitle: 'Kirim brief proyek Anda — spesifikasi papan, volume, dan linimasa — dan kami akan mengonfirmasi kelayakan, memproduksi sampel, dan mengirimkan jadwal produksi dengan QC terdokumentasi di setiap langkah.'
+  actions:
+    - variant: primary
+      text: Mulai Brief Proyek Anda
+      href: /contact#project-brief
+    - text: Baca panduan onboarding lengkapnya
+      href: /oem-onboarding-guide
+    - text: Verifikasi pabrik & sistem kualitas
+      href: /proof-center

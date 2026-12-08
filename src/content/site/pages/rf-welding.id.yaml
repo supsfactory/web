@@ -1,0 +1,99 @@
+meta:
+  title: 'Pusat Pengelasan RF — Sambungan Dielektrik SUP | {SITE}'
+  description: 'Teknologi pengelasan frekuensi radio yang menghasilkan sambungan papan SUP kedap udara dan patuh. Pengujian peel, validasi retensi udara, dan spesifikasi sambungan kustom.'
+  dateModified: '2026-08'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Beranda'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Kami mengoperasikan press RF dielektrik 15 kW yang menyatukan sambungan PVC secara molekuler pada ekuivalen udara panas 200–600 °C, lalu memvalidasi setiap lasan: uji peel per ASTM D751, penahanan retensi udara pada 18.0 PSI, dengan sambungan didokumentasikan dan dapat dilacak per unit.'
+  verified: 'September 2026'
+
+hero:
+  tagline: 'Lab 03'
+  title: 'Pusat Pengelasan RF'
+  subtitle: 'Teknologi penyambungan dielektrik untuk lasan yang bertahan di bawah tekanan'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Proses penyambungan dielektrik pengelasan RF Vatrad'
+
+intro: 'Papan SUP tiup hanya seandal sambungannya. Satu lasan lemah dapat mengompromikan seluruh ruang udara — dan di bawah kaki Anda, kegagalan ruang udara bukan sekadar ketidaknyamanan; itu adalah bahaya keselamatan. Di {SITE.name}, kami telah berinvestasi dalam Pusat Pengelasan Frekuensi Radio (RF) khusus yang menggabungkan press pengelasan dielektrik kelas industri dengan kontrol proses yang ketat dan pengujian pasca-pengelasan. Setiap sambungan yang kami produksi didokumentasikan, dapat dilacak, dan disertifikasi memenuhi atau melampaui persyaratan standar internasional untuk kendaraan air tiup.'
+
+content_html: |
+  <h2>Ilmu di balik sambungan</h2>
+  <p>Pengelasan RF menggunakan energi elektromagnetik frekuensi tinggi (umumnya 27.12 MHz) untuk mengeksitasi molekul polar di dalam kain berlapis PVC, menghasilkan panas secara presisi di antarmuka material. Berbeda dengan pengelasan udara panas atau baji panas, pengelasan RF menciptakan ikatan molekuler sejati — dua lapisan kain menyatu menjadi satu material homogen di zona lasan, menghasilkan sambungan yang sekuat material induknya sendiri.</p>
+
+  <h2>Peralatan pengelasan dan kontrol proses</h2>
+  <p>Pusat pengelasan kami dilengkapi dengan:</p>
+  <table>
+    <thead><tr><th>Mesin</th><th>Daya / Kapasitas</th><th>Aplikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Press RF dielektrik 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Sambungan papan utama, sambungan pita rail-ke-dek</td></tr>
+      <tr><td>Press RF dielektrik 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Lasan kerucut hidung, patch pegangan, patch valve</td></tr>
+      <tr><td>Pengelas RF terkontrol CNC</td><td>8 kW, meja XY 2500 × 1200 mm</td><td>Sambungan rail melengkung, embossing logo/panel, tambalan presisi</td></tr>
+      <tr><td>Pengelas otomatis baji panas</td><td>Suhu variabel, maks 1.2 m/min</td><td>Metode cadangan untuk material CSM khusus</td></tr>
+    </tbody>
+  </table>
+  <p>Setiap press RF dilengkapi dengan pemantauan suhu dan tekanan closed-loop. Parameter lasan — daya, waktu penekanan, waktu pendinginan, tekanan elektroda — diprogram per jenis material dan dicatat dalam Manufacturing Execution System (MES) kami untuk traceability penuh.</p>
+
+  <h2>Pengujian kualitas lasan — setiap sambungan, setiap papan</h2>
+  <p>Integritas lasan diverifikasi melalui protokol empat uji wajib:</p>
+  <ol>
+    <li><strong>Inspeksi visual</strong> — 100 % sambungan diinspeksi secara visual untuk mendeteksi tembus bakar, ketidaksejajaran, kontaminasi, atau fusi tidak lengkap. Ambang batas tingkat penolakan: 0.5 % dari meter linier.</li>
+    <li><strong>Uji peel</strong> — Strip selebar 25 mm dipotong dari kupon uji yang dilas bersama setiap batch produksi. Gaya peel minimum: 120 N/25 mm untuk PVC 1100 dtex.</li>
+    <li><strong>Uji retensi udara</strong> — Setiap papan yang telah diselesaikan ditekankan hingga 18.0 PSI dan ditahan selama 24 jam. Penurunan tekanan tidak boleh melebihi 0.50 PSI.</li>
+    <li><strong>Uji siklus termal</strong> — Kupon sampel disiklus dari -20 °C ke +60 °C selama 50 siklus, lalu diuji peel kembali. Kehilangan kekuatan yang dapat diterima: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Perbandingan Kekuatan Peel — Lasan RF vs Udara Panas (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Lasan RF</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Udara Panas</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Minimum standar</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Pengelasan RF secara konsisten mencapai 90-95 % kekuatan material induk, jauh di atas minimum.</p>
+  </div>
+
+  <h2>Keahlian profesional</h2>
+  <p>Tim pengelasan kami dipimpin oleh seorang insinyur proses senior dengan 11 tahun pengalaman dalam pengelasan dielektrik tekstil berlapis. Setiap operator menyelesaikan program sertifikasi internal 6 bulan sebelum diizinkan mengerjakan sambungan produksi. Sertifikasi ulang diwajibkan setiap tahun, termasuk uji lasan praktis yang dievaluasi terhadap standar Grade-A internal kami (kekuatan peel ≥ 160 N/25 mm).</p>
+
+  <h2>Solusi pengelasan kustom untuk kebutuhan unik</h2>
+  <p>Kami memahami bahwa satu spesifikasi pengelasan tidak cocok untuk setiap aplikasi. Pusat Pengelasan RF kami secara rutin mengembangkan konfigurasi sambungan kustom untuk klien dengan kebutuhan khusus:</p>
+  <ul>
+    <li><strong>Patch penguat multi-lapis</strong> — untuk area aus tinggi seperti pita rail dan tutup hidung, kami mengembangkan lasan RF multi-pass yang mengintegrasikan lapisan luar tahan aus tanpa mengorbankan fleksibilitas.</li>
+    <li><strong>Sambungan papan bertekanan tinggi</strong> — untuk papan berperingkat di atas 15 PSI, kami memvalidasi geometri lasan pada tekanan kerja yang ditinggikan dan mendokumentasikan batasnya dalam laporan uji.</li>
+    <li><strong>Pengelasan panel perubahan warna</strong> — panel kain dwiwarna (mis. dek oranye + rail abu-abu) dilas dengan tumpang tindih tersembunyi untuk mempertahankan estetika merek tanpa garis sambungan yang terlihat.</li>
+  </ul>
+
+  <h2>Komitmen kami kepada Anda</h2>
+  <p>Setiap papan yang kami kirim membawa jaminan kualitas lasan kami: jika ada sambungan yang gagal dalam penggunaan normal selama masa garansi, kami memperbaiki atau mengganti ruang udara yang terdampak tanpa biaya, dan investigasi akar penyebab dilakukan untuk mencegah keberulangan. Ini bukan sekadar garansi — ini adalah komitmen terhadap perbaikan berkelanjutan yang didorong oleh data operasional dunia nyata.</p>
+  <p>Saat Anda memilih {SITE.name}, Anda memilih sambungan yang dirancang, diuji, dan didokumentasikan — bukan sekadar dilas. Itulah perbedaan antara papan yang mengapung dan papan yang berperforma.</p>
+
+cta:
+  title: 'Diskusikan kebutuhan pengelasan Anda'
+  subtitle: 'Spesifikasi sambungan kustom, kompatibilitas material, atau validasi proses.'
+  actions:
+    - variant: primary
+      text: Hubungi tim pengelasan kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

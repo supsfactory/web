@@ -1,0 +1,69 @@
+meta:
+  title: 'Bagaimana Sertifikasi CE Bekerja untuk Papan SUP Tiup'
+  description: 'Bagaimana sertifikasi CE bekerja untuk SUP tiup, perahu, dan kayak: direktif (2013/53/EU RCD, PPE 2016/425), pengujian, notified body, dan file teknis.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Kembali ke Riset'
+
+hero:
+  tagline: 'Kepatuhan'
+  title: 'Bagaimana Sertifikasi CE Bekerja untuk SUP Tiup & Kayak'
+  subtitle: '7 menit baca'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'SUP tiup termasuk dalam EU Recreational Craft Directive 2013/53/EU bila panjang lambungnya di atas 2.5 m, atau General Product Safety Directive bila lebih kecil. Sertifikasi memakan biaya sekitar 13.000&ndash;31.000 EUR dan 8&ndash;14 minggu untuk produk pertama: file teknis, type testing oleh notified body, audit pabrik, lalu Declaration of Conformity.'
+  verified: 'September 2026'
+
+content_html: |
+  <h2>Apa Itu Sertifikasi CE?</h2>
+  <p>Penandaan CE (Conformit&eacute; Europ&eacute;enne) menunjukkan bahwa sebuah produk memenuhi persyaratan kesehatan, keselamatan, dan lingkungan UE. Untuk kendaraan air tiup, kerangka regulasi yang relevan bergantung pada kategori produk.</p>
+
+  <h2>Direktif yang Berlaku</h2>
+
+  <h3>Recreational Craft Directive (2013/53/EU)</h3>
+  <p>Direktif utama untuk sebagian besar perahu tiup, SUP, dan kayak. Direktif ini berlaku untuk kendaraan rekreasi dengan panjang lambung 2.5 m hingga 24 m, perahu yang sebagian jadi (untuk pasokan OEM), dan kendaraan air pribadi.</p>
+
+  <h3>Personal Protective Equipment Regulation (2016/425)</h3>
+  <p>Jaket pelampung, alat bantu apung, dan peralatan keselamatan yang dipasok bersama kendaraan air harus memenuhi persyaratan PPE Regulation, termasuk type examination (Modul B) oleh notified body dan penjaminan kualitas produksi (Modul D atau E).</p>
+
+  <h2>Proses Sertifikasi</h2>
+  <ol>
+    <li>Klasifikasi produk: Menentukan kategori desain kendaraan (A – D per ISO 8666)</li>
+    <li>Standar yang berlaku: EN ISO 6185 (Bagian 1 – 4), EN ISO 10087 (HIN), EN ISO 14945 (builder's plate)</li>
+    <li>Penyiapan file teknis: Gambar desain, Bill of Materials, sertifikat material, penilaian risiko</li>
+    <li>Type testing: Daya apung, stabilitas, kapasitas beban, pengujian material, kekuatan sambungan, retensi udara</li>
+    <li>Kontrol produksi pabrik: Audit notified body atas proses manufaktur</li>
+    <li>Declaration of Conformity: Produsen menandatangani DoC, memasang penandaan CE</li>
+  </ol>
+
+  <h2>Notified Body untuk Kendaraan Air Tiup</h2>
+  <p>NB umum mencakup Bureau Veritas (Prancis), DNV GL (Jerman), RINA (Italia), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Jerman).</p>
+
+  <h2>Linimasa dan Biaya</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tahap</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Durasi</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Biaya Tipikal (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Penyiapan file teknis</td><td class="p-3 border">2 – 4 minggu</td><td class="p-3 border">2.000 – 5.000</td></tr>
+      <tr><td class="p-3 border">Type testing</td><td class="p-3 border">4 – 8 minggu</td><td class="p-3 border">8.000 – 20.000</td></tr>
+      <tr><td class="p-3 border">Audit pabrik</td><td class="p-3 border">1 – 2 hari (di lokasi)</td><td class="p-3 border">3.000 – 6.000</td></tr>
+      <tr><td class="p-3 border">Total (produk pertama)</td><td class="p-3 border">8 – 14 minggu</td><td class="p-3 border">13.000 – 31.000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Apa Artinya bagi Pembeli</h2>
+  <p>Saat membeli papan tiup bersertifikat CE, selalu verifikasi bahwa penandaan CE ada di builder's plate, DoC yang valid tersedia, nomor Notified Body tercantum, dan manual pemilik memuat instruksi keselamatan dalam bahasa lokal Anda. Semua produk Vatrad membawa sertifikasi CE dengan traceability penuh hingga laporan audit notified body.</p>
+  <p>Sertifikasi adalah bagian dari setiap proses produksi di pabrik Qingdao kami — lihat <a href="/factory">alur kerja kualitas &amp; pengujian pabrik</a> dan bagaimana kami mendukung <a href="/oem-manufacturing">kepatuhan CE untuk mitra OEM/private label</a>.</p>
+
+cta:
+  title: 'Butuh dukungan sertifikasi CE?'
+  subtitle: 'Kami menangani sertifikasi untuk mitra OEM di seluruh dunia.'
+  button_text: 'Mulai proses sertifikasinya'
+  button_link: /contact

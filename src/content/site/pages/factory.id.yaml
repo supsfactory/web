@@ -1,0 +1,347 @@
+meta:
+  title: 'Pabrik & Manufaktur — SUP Tiup OEM'
+  description: 'Jelajahi pabrik Vatrad: fasilitas seluas 12.500 m² dengan pemotongan, pengelasan RF, pencetakan, perakitan, dan lab kualitas untuk manufaktur OEM/ODM SUP tiup.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Pabrik
+  title: Pabrik & Manufaktur
+  subtitle: Pabrik SUP 12.500 m2 di Qingdao, Tiongkok — manufaktur SUP kustom dari material PVC mentah hingga papan paddle tiup jadi
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Pabrik SUP tiup tersertifikasi di Qingdao, Tiongkok: ISO 9001, ISO 25649, BSCI, CE, REACH, dan RoHS. Fasilitas 12.500 m² di 4 workshop khusus, 350+ pekerja, 120.000+ papan diproduksi per tahun (10.000 papan/bulan pada 4 lini otomatis). Setiap papan diuji tekanan pada 18.0 PSI selama 24 jam, melewati daftar periksa perakitan 100 titik, dan membawa traceability material 10 tahun.'
+  verified: 'September 2026'
+
+intro:
+  - Sebagai divisi manufaktur dari **Qingdao Vatrad Group Co., Ltd.**, Vatrad mengontrol setiap tahap manufaktur SUP tiup — dari kedatangan material PVC mentah hingga inspeksi pra-pengiriman akhir papan paddle jadi. Fasilitas manufaktur kami di Zona Pengembangan Ekonomi Qingdao membentang seluas 12.500 meter persegi dan menampung workshop khusus untuk pemotongan PVC, penempelan inti drop-stitch, pencetakan digital SUP, perakitan akhir, dan pengujian kualitas.
+  - Dengan mengintegrasikan desain, rekayasa, prototipe, manufaktur, dan pengujian di bawah satu atap, kami menghilangkan inefisiensi manufaktur kontrak dan menjaga kendali langsung atas kualitas build, pemilihan material, dan linimasa pengiriman. Setiap SUP yang meninggalkan workshop kami dibangun oleh orang kami, di peralatan kami, sesuai standar kami.
+
+stats:
+  - value: 12.500 m2
+    label: Lantai manufaktur
+  - value: 350+
+    label: Pekerja terampil
+  - value: 120.000+
+    label: SUP diproduksi per tahun
+  - value: ISO 9001
+    label: Tersertifikasi kualitas
+
+intelligence_tagline: Intelijen Pabrik
+intelligence_title: Jelajahi Kapabilitas Manufaktur Kami
+
+intelligence_cards:
+  - title: Kapasitas Produksi
+    icon: C
+    icon_bg: blue
+    desc: 'Fasilitas 12.500 m² memproduksi 120.000+ SUP/tahun di seluruh lini papan SUP dan peralatan keselamatan. 350+ pekerja, 2 shift.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: sampel 1–2 / pilot 20–50 / volume 90–100+'
+      - label: Lead Time
+        value: '25–35 hari'
+    link: /factory/capacity
+    link_label: Detail kapasitas lengkap →
+  - title: Lab Kualitas & Pengujian
+    icon: Q
+    icon_bg: green
+    desc: 'Lab QC independen dengan 4 tahap pengujian: inspeksi material mentah (tarik, sobek, UV), tahan tekanan 24 jam pada 18.0 PSI, uji peel sambungan, dan verifikasi kekakuan fleksural pada setiap papan.'
+    metrics:
+      - label: Peralatan Lab
+        value: 'Alat uji tarik, chamber suhu, tangki kebocoran'
+      - label: Standar
+        value: 'QMS: ISO 9001; Pasar: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Prosedur & peralatan lab →'
+  - title: Kapabilitas OEM/ODM
+    icon: O
+    icon_bg: purple
+    desc: 'Layanan OEM/ODM menyeluruh: desain cetakan kustom, pengemasan private-label, warna papan kustom, grafis dek (digital & screen printing), dan pengemasan siap ekspor.'
+    metrics:
+      - label: Sertifikasi
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Pasar ekspor
+        value: '50+ negara'
+    link: /factory/oem-capability
+    link_label: 'Layanan OEM lengkap →'
+  - title: Standar Inspeksi Kualitas
+    icon: I
+    icon_bg: orange
+    desc: 'Kriteria inspeksi kualitas spesifik proyek di seluruh IQC, IPQC, FQC, dan OQC: verifikasi kedap udara, pemeriksaan visual dan dimensi, konfirmasi aksesori, traceability batch, dan persetujuan rilis pra-pengiriman — plus tata kelola ketidaksesuaian dan pengerjaan ulang kedap udara terkontrol.'
+    metrics:
+      - label: Cakupan
+        value: 'Material → pengemasan akhir'
+      - label: Unduhan
+        value: 'Protokol QC, laporan PSI & dokumen pengerjaan ulang (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Standar inspeksi & unduhan →'
+  - title: Standar Kontrol Perubahan Pengerjaan Ulang
+    icon: C
+    icon_bg: blue
+    desc: 'Change control ISO 9001 formal untuk parameter pengerjaan ulang: ECR, klasifikasi risiko, matriks persetujuan lintas departemen, loop tertutup 9 langkah, validasi rekayasa terkuantifikasi (18.0 PSI, tahan 24 jam, ΔP ≤ 0.2 PSI), dan pengaman Poka-Yoke — dengan SOP dwibahasa QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokumen
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Unduhan
+        value: 'SOP change control & execution annex (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Standar change control & unduhan →'
+  - title: Kontrol Produk Tidak Sesuai
+    icon: N
+    icon_bg: purple
+    desc: 'Klausul 8.7 ISO 9001:2015 kontrol output tidak sesuai: registrasi NCR, karantina dan penahanan, disposisi berdasarkan tingkat keparahan (persetujuan lini / Manajer QC + Insinyur Teknis / MRB), pengerjaan ulang terkontrol di bawah instruksi SRI, inspeksi ulang 100% independen, dan pemusnahan yang disaksikan — video pemusnahan disimpan dengan SHA-256.'
+    metrics:
+      - label: Standar
+        value: 'Klausul 8.7 ISO 9001:2015'
+      - label: Sertifikat pemusnahan
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Kontrol tidak sesuai & unduhan →'
+  - title: Alur Kontrol Kualitas 7 Tahap
+    icon: Q
+    icon_bg: green
+    desc: 'Alur kontrol kualitas proyek lengkap, gerbang demi gerbang: Perencanaan Kualitas (PPM) → Inspeksi Material Masuk → Kontrol Dalam Proses & Artikel Pertama → Inflasi & Kedap Udara → Inspeksi Final → Pengemasan & PSI → Rilis Pengiriman & Traceability. Setiap gerbang menunjukkan apa yang diperiksa, bagaimana dinilai, dan laporan dwibahasa mana yang dihasilkan.'
+    metrics:
+      - label: Gerbang
+        value: '01 → 07'
+      - label: Unduhan
+        value: 'Dosir laporan per gerbang (PDF)'
+    link: /quality
+    link_label: 'Inspeksi alur 7 tahap →'
+
+workshops_section:
+  tagline: Workshop
+  title: Workshop Manufaktur
+  workshops:
+    - title: Pemotongan & Persiapan Material PVC
+      description: Mesin pemotong CNC otomatis memproses PVC, Hypalon, dan kain drop-stitch dengan presisi sub-milimeter. Nesting teroptimasi komputer meminimalkan limbah material dan memastikan setiap panel memenuhi spesifikasi dimensionalnya sebelum pengelasan.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: Mesin pemotong PVC CNC menyiapkan panel kain SUP tiup di pabrik Qingdao
+    - title: Pengelasan Tabung & Penyegelan Panas
+      description: Workshop pengelasan khusus dengan mesin heat sealing dan press dielektrik RF. Heat sealer udara panas menyatukan dan meleburkan ruang tabung PVC, sementara las RF menghasilkan sambungan kedap udara berkekuatan tinggi yang melampaui kebutuhan.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Mesin pengelasan RF menyegel ruang tabung perahu tiup di pabrik Qingdao
+    - title: Penempelan Inti Drop-Stitch
+      description: Inti drop-stitch papan SUP ditempelkan ke laminat PVC luar menggunakan laminasi panas. Ribuan benang poliester internal menghubungkan lapisan atas dan bawah, menciptakan struktur kaku pada 12-15 PSI. Pita rail disatukan dengan fusi tiga lapis untuk kekuatan tepi.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Lini manufaktur SUP tiup dengan peralatan penempelan inti drop-stitch di pabrik Qingdao
+    - title: Pencetakan & Dekorasi SUP
+      description: Papan SUP didekorasi menggunakan digital printing untuk grafis penuh warna dan screen printing untuk logo dan pola berulang. Printer digital menghasilkan desain dek berkualitas foto, sementara screen printing menghasilkan tanda merek yang tahan lama dan vivid.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Interior departemen produksi di pabrik SUP tiup Qingdao
+    - title: Perakitan & Pemasangan Akhir
+      description: Lini perakitan tempat valve, D-ring, pegangan, fin box, dan pad dek dipasang pada setiap papan SUP. Setiap papan mengikuti daftar periksa perakitan 100 titik yang disetujui oleh pemimpin tim.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Departemen produksi dengan stasiun kerja perakitan di pabrik Qingdao
+    - title: Pengujian & Inspeksi Kualitas
+      description: Setiap papan jadi menjalani pengujian retensi udara wajib, verifikasi peel sambungan, dan pemeriksaan sistem penuh sebelum pengiriman. Lab kualitas kami beroperasi independen dari produksi dan melapor langsung ke manajemen.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Pengujian tekanan SUP tiup untuk retensi udara sebelum pengiriman di pabrik Qingdao
+
+equipment_section:
+  tagline: Peralatan
+  title: Peralatan Manufaktur Utama
+  view_full: Lihat daftar peralatan lengkap →
+  view_full_link: /factory/equipment
+  items:
+    - name: Mesin Pemotong PVC Otomatis
+      spec: Terkontrol CNC, akurasi 0.1 mm
+    - name: Mesin Heat Sealing
+      spec: Udara panas, 200°C–300 °C, untuk penempelan tabung
+    - name: Press Pengelasan Dielektrik RF
+      spec: 15 kW, pengelasan sambungan kedap udara
+    - name: Press Laminasi Inti Drop-Stitch
+      spec: Inti SUP hingga 14 ft
+    - name: Printer Digital
+      spec: Grafis dek SUP penuh warna
+    - name: Mesin Screen Printing
+      spec: Pencetakan logo multicolor
+
+qc_section:
+  tagline: Kontrol Kualitas
+  title: Proses Pengujian & Penjaminan Kualitas
+  subtitle: Setiap papan menjalani pengujian wajib sebelum pengiriman. Lab kualitas kami beroperasi independen dari produksi dan melapor langsung ke manajemen.
+  steps:
+    - step: '1'
+      title: Inspeksi Material Mentah
+      desc: PVC, Hypalon, dan kain drop-stitch menjalani pengujian tarik (), propagasi sobek, dan verifikasi ketahanan UV sebelum batch mana pun masuk produksi.
+    - step: '2'
+      title: Uji Retensi Udara 24 Jam
+      desc: Setiap ruang tabung dikembangkan ke 18.0 PSI dan ditahan selama 24 jam. Penurunan tekanan di atas 0.50 PSI memicu penolakan otomatis dan inspeksi ulang sambungan.
+    - step: '3'
+      title: Pengujian Beban & Keseimbangan
+      desc: Papan jadi dikembangkan ke tekanan rating dan diperiksa untuk penggelembungan simetris, kekakuan pada 15 PSI, dan stabilitas di bawah beban. Setiap papan diuji basah di kolam uji kami sebelum inspeksi final.
+
+oem_section:
+  tagline: Proyek OEM
+  title: Studi Kasus Kemitraan Merek & OEM
+  subtitle: Dari konsep ke produksi — bagaimana kami membantu merek global meluncurkan dan memperbesar lini SUP tiup mereka.
+  cases:
+    - challenge: Pengecer outdoor Eropa membutuhkan lini SUP private-label dengan grafis dek unik, PVC ramah lingkungan, dan pengemasan siap ritel — semua dikirim dalam 60 hari.
+      solution: Mengembangkan file cetak digital kustom, mencari PVC yang patuh REACH, dan memampatkan sampling dari 3 putaran menjadi 1 dengan menempatkan tim desain di pabrik Qingdao kami.
+      result: Produksi 25–35 hari dari PO yang ditandatangani, dengan pengiriman pertama dalam jendela peluncuran 60 hari. 2.400 unit di 4 SKU. Pesanan ulang dilakukan sebelum batch pertama sepenuhnya terkirim.
+      disclaimer: 'Ringkasan proyek teranonimkan — jenis dan cakupan proyek bersifat representatif; hasil spesifik tidak dapat diverifikasi secara independen.'
+    - challenge: Startup olahraga air AS membutuhkan SUP drop-stitch berkinerja tinggi dengan bentuk kustom, pengemasan co-branded, dan sertifikasi BSCI untuk penempatan ritel.
+      solution: Mengadaptasi cetakan SUP yang ada dengan outline yang dimodifikasi, mengembangkan artwork pengemasan co-branded, dan menyediakan dokumentasi audit BSCI lengkap.
+      result: Berhasil ditempatkan di pengecer outdoor utama AS, mendorong momentum kuat dengan lebih dari 5.000 unit terjual di Tahun 1 dan tingkat sell-through 98%.
+      disclaimer: 'Ringkasan proyek teranonimkan — jenis dan cakupan proyek bersifat representatif; hasil spesifik tidak dapat diverifikasi secara independen.'
+    - challenge: Distributor Australia memerlukan lini SUP tersertifikasi CE dengan warna kustom dan kepatuhan terhadap standar Australia.
+      solution: Memproduksi sampel pra-produksi dengan 4 varian warna dan mengoordinasikan pengujian kepatuhan pihak ketiga.
+      result: Lini SUP 3 model diluncurkan di pasar AU/NZ. Diikuti kemenangan tender pemerintah untuk 12 SUP patroli.
+      disclaimer: 'Ringkasan proyek teranonimkan — jenis dan cakupan proyek bersifat representatif; hasil spesifik tidak dapat diverifikasi secara independen.'
+
+faq_section:
+  tagline: FAQ
+  title: Pertanyaan yang Sering Diajukan B2B & OEM
+  questions:
+    - q: Berapa kuantitas pesanan minimum (MOQ) untuk papan SUP tiup OEM?
+      a: 'MOQ dikonfirmasi oleh konfigurasi proyek, bukan angka tetap — lambung dan tooling, colorway dan PVC, artwork, pengemasan, dan aksesori. Produksi volume standar berjalan 90–100+ unit per batch dari satu roll drop-stitch penuh 150 m, co-branding batch kecil mulai 5–10 unit, dan setiap proyek melalui tahap sampel (1–2 unit) dan pilot (20–50 unit). Lihat Panduan MOQ & Branding Fleksibel kami untuk logika perhitungan lengkapnya.'
+    - q: Apakah Vatrad memiliki sertifikasi BSCI?
+      a: Ya. Pabrik kami memelihara sertifikasi kepatuhan sosial BSCI yang valid (laporan audit tersedia atas permintaan). Kami juga memiliki ISO 9001 untuk manajemen kualitas. Sertifikasi CE berlaku untuk model yang ditujukan ke pasar UE; cakupannya dikonfirmasi per proyek. Dokumentasi kepatuhan REACH dan RoHS disertakan dengan setiap pesanan OEM.
+    - q: Berapa lead time tipikal untuk pesanan OEM?
+      a: Lead time standar adalah 25–35 hari dari PO dan deposit yang dikonfirmasi untuk produksi OEM massal. Pengembangan cetakan kustom menambah 15–20 hari untuk tooling. Produksi dipercepat tersedia untuk pesanan mendesak dan puncak musiman. Sampel prototipe biasanya siap dalam 7–12 hari.
+    - q: Apakah Anda menangani dokumentasi ekspor?
+      a: Ya. Tim kami mengelola dokumentasi ekspor dan bea cukai secara internal, dan kami memasok ke 50+ negara di pasar UE, AS, AU, dan Asia.
+
+b2b_moq: 'MOQ dikonfirmasi oleh konfigurasi proyek: sampel 1–2, pilot 20–50, volume 90–100+ (per roll 150 m); co-branding batch kecil mulai 5–10 unit.'
+
+production_flow:
+  tagline: Alur Produksi
+  title: Dari Material ke Papan Jadi
+  subtitle: Setiap papan melewati 6 tahap produksi dengan titik pemeriksaan QC di setiap langkah. Tanpa jalan pintas, tanpa inspeksi yang dilewati.
+  stages:
+    - stage: '01'
+      title: Penerimaan Material & QC Masuk
+      description: 'Semua material yang masuk dicatat berdasarkan nomor batch/lot dalam sistem ERP kami. Roll kain PVC, inti drop-stitch, valve, adhesive, dan hardware dikarantina sampai persetujuan QC.'
+      qc_check: 'Kekuatan tarik (ASTM D751), ketahanan sobek (ISO 4674), pengukur ketebalan, viskositas adhesive, pemindaian cacat visual'
+      qc_threshold: '100% batch diuji. Tolak jika tarik < 90% spesifikasi, sobek < minimum spesifikasi, atau ada cacat visual'
+      responsibility: Tim QC masuk (3 inspektur)
+    - stage: '02'
+      title: Pemotongan CNC & Persiapan Material
+      description: 'Nesting teroptimasi komputer menyusun panel pada stok PVC untuk meminimalkan limbah. Mesin pemotong CNC otomatis menjaga akurasi posisi 0.1 mm.'
+      qc_check: 'Pemeriksaan dimensi terhadap file CAD DXF, inspeksi kualitas tepi, verifikasi jumlah panel'
+      qc_threshold: 'Setiap panel ke-20 diukur. Toleransi ±0.5 mm. Tolak batch jika >2% di luar toleransi'
+      responsibility: Pemimpin workshop pemotongan
+    - stage: '03'
+      title: Pengelasan & Penempelan Drop-Stitch
+      description: 'Inti drop-stitch ditempelkan ke laminat PVC luar menggunakan laminasi panas. Ruang tabung dilas RF atau dilas udara panas. Pita rail disatukan dengan fusi tiga lapis.'
+      qc_check: 'Uji peel setiap 50 unit (ASTM D751), pengukuran lebar las, tinjauan log suhu udara panas, inspeksi visual sambungan di bawah cahaya belakang'
+      qc_threshold: 'Kekuatan peel minimum 8 N/cm. Toleransi lebar las ±1 mm. Channeling yang terlihat = tolak'
+      responsibility: QC pengelasan (2 inspektur per shift)
+    - stage: '04'
+      title: Perakitan & Rigging
+      description: 'Papan berpindah ke perakitan akhir tempat semua komponen bersatu: panel dek dan lambung dileburkan, valve dipasang, D-ring, pegangan, fin box, dan pemasangan tas bawaan. Setiap unit mengikuti daftar periksa perakitan 100 titik.'
+      qc_check: 'Persetujuan daftar periksa 100 titik per unit, uji fungsi valve (10 siklus buka/tutup), verifikasi torsi hardware, inspeksi visual'
+      qc_threshold: 'Kebijakan nol cacat pada item kritis keselamatan (valve, D-ring, pegangan). Kosmetik minor: AQL 2.5 (ISO 2859)'
+      responsibility: Pemimpin tim perakitan + QC lini
+    - stage: '05'
+      title: Pengujian Tekanan & Penahanan Kualitas
+      description: 'Setiap ruang dikembangkan ke 18.0 PSI (untuk SUP berating 12–15 PSI) dan ditahan selama 24 jam. Sensor tekanan mencatat terus-menerus. Ruang yang melebihi penurunan tekanan 0.50 PSI ditolak dan dikirim untuk inspeksi ulang sambungan.'
+      qc_check: 'Log tahan tekanan 24 jam, kalibrasi sensor diverifikasi harian, pembacaan tekanan terkompensasi suhu, uji ulang sambungan setelah perbaikan'
+      qc_threshold: 'Maksimum penurunan tekanan 0.50 PSI selama 24 jam pada suhu stabil. Ruang yang melebihinya = uji ulang 100% seluruh batch produksi'
+      responsibility: Lab kualitas (independen dari produksi, melapor ke manajemen)
+    - stage: '06'
+      title: Inspeksi Final & Pengemasan
+      description: 'Inspeksi visual dan fungsional final. Cacat permukaan, konsistensi warna, verifikasi label/BIN, integritas pengemasan, dan kelengkapan aksesori. Unit dikemas vakum, dikotakkan, dan dipaletkan untuk pemuatan kontainer.'
+      qc_check: 'Inspeksi visual penuh, daftar periksa aksesori per SKU, uji jatuh pengemasan (1 m, sampel acak), verifikasi pemindaian label/barcode'
+      qc_threshold: 'AQL 2.5 untuk cacat mayor, AQL 4.0 untuk minor. Toleransi nol pada cacat keselamatan. 100% unit diinspeksi visual'
+      responsibility: Tim QC final (4 inspektur) + Pemimpin tim pengemasan
+
+workforce:
+  tagline: Orang Kami
+  title: Tenaga Kerja & Keahlian
+  engineers: 25+
+  engineers_detail: 'Insinyur di seluruh R&D, desain cetakan, lab material, dan rekayasa produksi. Rata-rata 7+ tahun di manufaktur produk tiup.'
+  shift_pattern: '2 shift/hari (07:00–15:30, 15:30–00:00). Shift malam opsional untuk pesanan mendesak.'
+  training: 'Pelatihan QC bulanan, latihan keselamatan kuartalan, penilaian ketrampilan tahunan. Karyawan baru menyelesaikan induksi 40 jam sebelum bekerja di lini produksi.'
+  departments:
+    - name: R&D & Rekayasa
+      count: 25+
+      role: Desain produk, rekayasa cetakan, lab material
+    - name: Pemotongan & Persiapan Material
+      count: 15
+      role: Pemotongan CNC, persiapan panel, penanganan material
+    - name: Pengelasan & Laminasi
+      count: 40
+      role: Pengelasan RF, pengelasan udara panas, penempelan drop-stitch
+    - name: Penempelan Inti SUP
+      count: 30
+      role: Laminasi drop-stitch, penempelan panas, fusi pita rail
+    - name: Perakitan & Rigging
+      count: 35
+      role: Perakitan akhir, pemasangan hardware, pemeriksaan sistem
+    - name: Kontrol Kualitas
+      count: 12
+      role: QC masuk, QC dalam proses, inspeksi final, pengujian lab
+    - name: Logistik & Pengemasan
+      count: 20
+      role: Pengemasan, pemuatan kontainer, dokumentasi ekspor
+    - name: Manajemen & Admin
+      count: 15
+      role: Penjualan, pengadaan, HR, keuangan, kepatuhan
+
+material_traceability:
+  tagline: Traceability
+  title: Pelacakan Material & Kontrol Batch
+  description: Setiap batch material mentah diberi nomor lot unik dalam sistem ERP kami. Dari kedatangan melalui produksi hingga produk jadi, bill of materials setiap papan tertaut kembali ke batch pemasok aslinya. Ini memungkinkan traceability hulu penuh untuk setiap inquiry kualitas atau kepatuhan.
+  system: ERP kustom (sistem internal Qingdao Vatrad Group) + tag batch fisik pada setiap work order
+  coverage: 100% material produksi — PVC, Hypalon, kain drop-stitch, adhesive, valve, hardware, pengemasan
+  records_retained: 10 tahun (sesuai kebutuhan CE 2013/53/EU)
+  suppliers:
+    - material: PVC kelas marine
+      source: Pemasok Tiongkok dan Korea
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Pemasok Jepang
+      certified: ISO 9001, REACH
+    - material: Kain drop-stitch
+      source: Tenun internal + mitra eksternal
+      certified: QC internal + ISO 9001 pemasok
+    - material: Valve & Hardware
+      source: Pemasok OEM Tiongkok
+      certified: ISO 9001, sertifikat material per batch
+
+qc_dashboard:
+  tagline: QC dalam Angka
+  title: Metrik Kontrol Kualitas
+  subtitle: Data lolos/gagal nyata dari lini produksi kami. Lab kualitas kami beroperasi independen dari produksi dan melapor langsung ke manajemen.
+  stats:
+    - value: 100%
+      label: Unit diuji tekanan
+      detail: Setiap papan, setiap ruang, setiap batch
+    - value: '<5%'
+      label: Penurunan tekanan maksimum yang diizinkan
+      detail: Selama 24 jam pada 18.0 PSI
+    - value: AQL 2.5
+      label: Ambang cacat mayor
+      detail: Per standar sampling ISO 2859
+    - value: 24h
+      label: Durasi tahan tekanan
+      detail: Setiap papan, setiap ruang
+    - value: 18 PSI
+      label: Tekanan uji vs rating
+      detail: Margin keselamatan pada setiap ruang
+    - value: 0%
+      label: Toleransi pada cacat keselamatan
+      detail: Valve, D-ring, sambungan, daya apung
+
+process_cta:
+  title: Lihat proses manufaktur kami
+  desc: Ikuti sebuah SUP melalui setiap tahap produksi — dari material mentah ke papan siap laut.
+  label: Lihat proses produksi →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'Bukti Pabrik — Terverifikasi'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh Tim Rekayasa Manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan & struktural, dan catatan traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'
+
+cta:
+  title: 'Jelajahi Pabrik Kami'
+  actions:
+    - text: Daftar Periksa Audit Pabrik
+      href: /factory-audit-checklist

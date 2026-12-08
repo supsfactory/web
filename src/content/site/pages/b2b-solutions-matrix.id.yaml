@@ -1,0 +1,134 @@
+meta:
+  title: 'Matriks Solusi Klien B2B | {SITE}'
+  description: 'Matriks lengkap solusi klien B2B Vatrad yang mencakup 24 jenis pelanggan — dari startup outdoor hingga institusi konservasi maritim.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Solusi Klien B2B
+  title: '24 Solusi B2B yang Disesuaikan dengan Bisnis Anda'
+  subtitle: 'Dari pendiri startup hingga distributor global — temukan solusi Vatrad yang tepat yang dirancang untuk model bisnis, industri, dan tujuan Anda.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Pabrik dan fasilitas manufaktur Vatrad
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Satu pabrik melayani setiap jalur B2B: manufaktur OEM/ODM dengan MOQ terkonfirmasi per proyek (sampel 1–2 unit, pilot 20–50, volume standar 90–100+ per roll 150 m; co-branding mulai 5–10 unit), private label pada platform teruji, distribusi grosir, dan program armada untuk resor, klub, dan sekolah. Setiap jenis pelanggan dipetakan ke set solusi tertentu — sampel dalam 7–12 hari, produksi 25–35 hari setelah PO dan deposit.'
+  verified: 'September 2026'
+
+solutions:
+  title: Matriks Solusi Klien
+  subtitle: 'Setiap jenis pelanggan, kebutuhan inti mereka, dan halaman solusi Vatrad yang dirancang untuk mereka.'
+  items:
+    - clientType: Pendiri Startup Outdoor
+      need: Pembuatan Merek
+      solutionPage: Bangun Merek SUP Anda
+      link: /solutions/private-label-sup
+    - clientType: Manajer Merek Outdoor
+      need: Ekspansi Merek Outdoor ke Olahraga Air
+      solutionPage: Perluas Merek Outdoor ke Olahraga Air
+      link: /solutions/private-label-sup
+    - clientType: Pemilik Toko Selancar
+      need: Peningkatan Bisnis Selancar
+      solutionPage: Bawa Teknologi Tiup ke Bisnis Selancar
+      link: /products/surf
+    - clientType: Penjual Amazon
+      need: Pertumbuhan E-commerce
+      solutionPage: Diferensiasi Produk & Pasokan Cepat
+      link: /solutions/private-label-sup
+    - clientType: Merek Peralatan Memancing
+      need: SUP Memancing
+      solutionPage: Ciptakan Merek SUP Memancing Anda
+      link: /products/fishing
+    - clientType: Merek Yoga & Kebugaran
+      need: Produk Kebugaran Air
+      solutionPage: Solusi Peralatan SUP Yoga
+      link: /products/yoga
+    - clientType: Merek Kreator
+      need: Merek Influencer
+      solutionPage: Startup SUP Edisi Kreator
+      link: /solutions/private-label-sup
+    - clientType: Pendiri Klub Paddle
+      need: Armada Klub
+      solutionPage: Armada SUP Komersial
+      link: /solutions/club-sup
+    - clientType: Pemilik Bisnis Sewa
+      need: Operasi Sewa
+      solutionPage: Solusi Armada Sewa Tahan Lama
+      link: /solutions/rental-operators
+    - clientType: Manajer Aktivitas Resor
+      need: Pengalaman Hotel
+      solutionPage: Paket Aktivitas Air Resor
+      link: /solutions/resort-sup
+    - clientType: Akademi Olahraga Air
+      need: Pelatihan & Pendidikan
+      solutionPage: Program Peralatan Akademi SUP
+      link: /solutions/school-sup
+    - clientType: Perusahaan Kapal Pesiar & Yacht
+      need: Pengalaman Yacht
+      solutionPage: Paket SUP Portabel Mewah
+      link: /product-development
+    - clientType: Pembeli Ritel Outdoor
+      need: Kanal Ritel
+      solutionPage: Program Private Label Ritel
+      link: /solutions/retail-partners
+    - clientType: Distributor & Importir
+      need: Distribusi Regional
+      solutionPage: Mitra OEM & Rantai Pasok Regional
+      link: /solutions/distributors
+    - clientType: Pembeli Proyek Korporat
+      need: Acara Korporat
+      solutionPage: Paket Acara SUP Korporat
+      link: /contact
+    - clientType: Manajer Merek Olahraga Air
+      need: Ekspansi Merek Olahraga Air
+      solutionPage: Perluas Portofolio Olahraga Air Anda
+      link: /solutions/private-label-sup
+    - clientType: Pemilik Merek Petualangan Hewan Peliharaan
+      need: Outdoor Hewan Peliharaan
+      solutionPage: Program Papan Paddle Ramah Hewan Peliharaan
+      link: /product-development
+    - clientType: Operator Rekreasi Pantai
+      need: Hiburan Pantai
+      solutionPage: Solusi Peralatan Aktivitas Pantai Lengkap
+      link: /solutions/rental-operators
+    - clientType: Pengembang Taman Air
+      need: Hiburan Bertema
+      solutionPage: Armada SUP Taman Air Komersial
+      link: /solutions/resort-sup
+    - clientType: Pemilik Pulau Privat & Klub Mewah
+      need: Gaya Hidup Kelas Atas
+      solutionPage: Koleksi SUP Kustom Premium
+      link: /product-development
+    - clientType: Dinas Pariwisata & Operator Taman Publik
+      need: Proyek Pariwisata Publik
+      solutionPage: Paket Olahraga Air Destinasi
+      link: /solutions/rental-operators
+    - clientType: Operator Petualangan Anak & Kamp Musim Panas
+      need: Pendidikan Anak Muda
+      solutionPage: Program SUP Eksplorasi Anak
+      link: /solutions/school-sup
+    - clientType: Organisasi Penyelamatan & Keselamatan Air
+      need: Penyelamatan Profesional
+      solutionPage: Sistem SUP Penyelamatan Air Profesional
+      link: /product-development
+    - clientType: Institusi Konservasi & Riset Maritim
+      need: Riset Lingkungan
+      solutionPage: Platform SUP Riset & Pemantauan Ekologis
+      link: /product-development
+
+cta:
+  title: 'Belum yakin solusi mana yang cocok untuk bisnis Anda?'
+  subtitle: 'Deskripsikan proyek Anda kepada tim B2B kami dan kami akan merekomendasikan konfigurasi serta harga yang tepat.'
+  actions:
+    - variant: primary
+      text: Bicara dengan Tim B2B Kami
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Unduh Katalog
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Setiap jalur di matriks ini dimulai dengan dua hal yang sama: <a href="/oem-manufacturing">program manufaktur OEM/ODM</a> kami dan <a href="/factory">pabrik di baliknya</a> — satu pabrik seluas 12.500 m&sup2;, satu set standar kualitas, setiap kanal dilayani.</p>
+  </div>

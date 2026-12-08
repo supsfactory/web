@@ -1,0 +1,102 @@
+meta:
+  title: 'Bengkel Prototipe SUP — Pembuatan Papan Sampel'
+  description: 'Dari CAD ke papan sampel teruji dalam 7–12 hari. Bengkel Prototipe kami membangun, menguji, dan memvalidasi sampel SUP kustom. Mulai proyek prototipe Anda hari ini.'
+  dateModified: '2026-08'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Beranda'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Kami mengubah model CAD menjadi papan sampel yang dapat dinaiki dan teruji dalam 7–12 hari: prototipe tiup, uji chop di air, iterasi rail dan nose, lalu komitmen tooling produksi. Cetakan kustom penuh membutuhkan 15–20 hari tooling di atas lead time produksi massal standar 25–35 hari.'
+  verified: 'September 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Bengkel Prototipe'
+  subtitle: 'Dari model CAD ke papan sampel teruji — dibangun, dilengkapi, dan dibuktikan'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Fabrikasi papan SUP bengkel prototipe Vatrad'
+
+intro: 'Model CAD, seberapa pun detailnya, tidak dapat mengungkapkan bagaimana rasanya sebuah papan sampai papan itu ditiup, dinaiki, dan didayung. Itulah mengapa Bengkel Prototipe kami dirancang untuk menerjemahkan data rekayasa menjadi papan fisik yang dapat dinaiki secepat dan seakurat mungkin. Setiap model {SITE.name} yang baru — dan setiap pembuatan kustom signifikan — melewati bengkel ini sebelum tooling produksi dikomitmenkan.'
+
+content_html: |
+  <h2>Di mana desain menjadi kenyataan</h2>
+  <p>Bengkel ini dilengkapi untuk fabrikasi simultan panel, inti drop-stitch, dan rail. Pendekatan alur kerja paralel ini memangkas lead time prototipe menjadi 7–12 hari sejak rilis rekayasa. Ketika aplikasi Anda menuntut solusi terspesialisasi, kami dapat bergerak dari konsep ke validasi di air dalam waktu kurang dari tiga minggu.</p>
+
+  <h2>Kapabilitas bengkel</h2>
+  <table>
+    <thead><tr><th>Stasiun kerja</th><th>Peralatan</th><th>Tujuan</th></tr></thead>
+    <tbody>
+      <tr><td>Pemotongan panel</td><td>Pemotong kain CNC, software nesting, pustaka pola panel</td><td>Pemotongan presisi panel dek, lambung, dan rail untuk ukuran papan apa pun</td></tr>
+      <tr><td>Perakitan inti</td><td>Meja laminasi inti drop-stitch, rol aplikasi lem</td><td>Perekatan inti drop-stitch di antara lapisan PVC dengan cakupan lem yang merata</td></tr>
+      <tr><td>Pengelasan</td><td>Mesin press pengelasan RF, stasiun tacking udara panas, jig uji peniupan</td><td>Pengelasan sambungan rakitan papan ukuran penuh dengan valve, pegangan, dan fin box</td></tr>
+      <tr><td>Pelengkapan &amp; finising</td><td>Aplikator pad dek, meja laminasi grafis, meja perangkat keras</td><td>Pelengkapan lengkap: pad dek, logo, dudukan pegangan, plug leash, fin box</td></tr>
+      <tr><td>Ruang instrumentasi</td><td>Pengukur tekanan, data-logger, rangka pengukur fleksibilitas</td><td>Pengujian sampel: siklus peniupan, defleksi dek, pengukuran retensi udara</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Perjalanan prototipe — langkah demi langkah</h2>
+  <ol>
+    <li><strong>Serah terima rekayasa</strong> — Paket desain (model 3D, laporan FEA, bill of materials, rencana tata letak panel) ditinjau secara formal oleh kepala bengkel dan insinyur proyek. Setiap kekhawatiran manufaktur ditandai dan diselesaikan sebelum pemotongan dimulai.</li>
+    <li><strong>Produksi panel</strong> — Papan dibangun sesuai spesifikasi rekayasa. Panel dipotong dengan CNC, inti drop-stitch dilaminasi di antara lapisan PVC, dan dek serta lambung dirakit dengan susunan material yang disetujui.</li>
+    <li><strong>Pengelasan</strong> — Panel dilas RF menjadi bentuk papan utuh. Ruang ditiup hingga tekanan uji dan dibiarkan selama 24 jam untuk stabilisasi awal.</li>
+    <li><strong>Perakitan &amp; finising</strong> — Pad dek, grafis, pegangan, plug leash, dan fin box dipasang. Semua kelengkapan dipasang dan diverifikasi terhadap spesifikasi.</li>
+    <li><strong>Uji statis</strong> — Sebelum papan menyentuh air, papan menjalani: siklus peniupan, uji tahan retensi udara, pengukuran defleksi dek pada tekanan nominal, dan pemeriksaan torsi perangkat keras.</li>
+    <li><strong>Program uji di air</strong> — 10 jam pengujian di air, dirinci di bawah.</li>
+    <li><strong>Tinjauan prototipe</strong> — Rapat persetujuan formal diadakan bersama tim rekayasa, produksi, dan kualitas. Setiap perubahan desain yang diperlukan didokumentasikan dan dimasukkan ke dalam rilis produksi.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Program Uji di Air 10 Jam — Jadwal Uji</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 jam</span>
+        <span class="flex-1">Pemeriksaan stabilitas — keseimbangan berdiri saat diam, toleransi beban samping</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 jam</span>
+        <span class="flex-1">Uji coba mendayung — glide, tracking, dan berputar pada 3 kecepatan; kenyamanan ayunan dayung</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 jam</span>
+        <span class="flex-1">Uji beban pengendara — stabilitas dan fleksibilitas pada pengendara 60 / 80 / 100 / 120 kg</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 jam</span>
+        <span class="flex-1">Uji chop — lintasan berulang melalui chop gelombang kapal; cipratan nose, defleksi rail</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 jam</span>
+        <span class="flex-1">Uji ketahanan — mendayung terus-menerus dengan pemeriksaan tekanan berkala; pencatatan retensi udara</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 jam</span>
+        <span class="flex-1">Inspeksi akhir — inspeksi pasca-uji terhadap sambungan, kelengkapan, dan grafis; temuan didokumentasikan</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Prototipe kustom untuk aplikasi unik</h2>
+  <p>Bengkel Prototipe adalah tempat kami menyelesaikan masalah yang tidak dapat diatasi oleh papan produksi standar. Contoh terbaru mencakup:</p>
+  <ul>
+    <li>Papan touring 14'' untuk merek dayung ketahanan Eropa, dengan dek kargo cekung dan nose yang diperkuat — dibuat prototipe, dilengkapi, dan diuji di fasilitas kami.</li>
+    <li>Papan yoga 10'6'' dengan dek traksi sepanjang papan dan ketebalan ekstra untuk kekakuan, divalidasi sepanjang uji musim sewa 4 minggu.</li>
+    <li>Papan armada white-label dengan grafis dek kustom dan pegangan ganda, tempat prototipe digunakan untuk memvalidasi warna, penempatan logo, dan pengemasan sebelum klien berkomitmen pada satu kontainer.</li>
+  </ul>
+
+  <h2>Tim prototipe kami</h2>
+  <p>Bengkel ini dikelola oleh delapan teknisi produksi multiketerampilan, masing-masing dilatih silang dalam setidaknya dua dari tiga disiplin inti (pemotongan, pengelasan, pelengkapan). Kepala tim adalah perajin ahli dengan pengalaman 16 tahun mulai dari pembuatan kustom satu kali hingga seri produksi. Setiap prototipe ditugaskan seorang insinyur proyek khusus yang menjadi satu-satunya titik kontak bagi klien sepanjang proses pembuatan dan pengujian.</p>
+
+  <h2>Keterlibatan klien</h2>
+  <p>Kami secara aktif mendorong klien kami untuk menghadiri tonggak-tonggak penting selama pembuatan prototipe — khususnya tinjauan pelengkapan awal dan uji di air. Masukan operasional Anda pada tahap-tahap ini sangat berharga untuk menyempurnakan papan sebelum memasuki produksi. Kami tidak membangun dalam ruang hampa; kami membangun bermitra dengan Anda.</p>
+  <p>Program uji di air juga merupakan kesempatan bagi tim Anda untuk membiasakan diri dengan penanganan dan kebutuhan perawatan papan, memastikan transisi yang mulus ke produksi ketika papan final diserahkan.</p>
+
+cta:
+  title: 'Mulai proyek prototipe Anda'
+  subtitle: 'Ceritakan papan yang Anda butuhkan dan kami akan mengusulkan rencana pengembangan prototipe.'
+  actions:
+    - variant: primary
+      text: Hubungi tim prototipe kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

@@ -1,0 +1,166 @@
+meta:
+  title: 'Kepercayaan OEM & Jaminan Pabrik — Verifikasi Pabrik Kami Sebelum Anda Memesan'
+  description: 'Bagaimana pembeli memverifikasi iSupfactory sebelum memesan: registrasi resmi, audit pabrik, insinyur di bawah NDA, dan inspeksi pihak ketiga (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Manufaktur yang Dapat Anda Verifikasi'
+  title: 'Kepercayaan OEM & Jaminan Pabrik'
+  subtitle: 'Setiap klaim di situs ini dapat diverifikasi: registrasi perusahaan resmi, pabrik fisik seluas 12.500 m² yang dapat Anda kunjungi atau audit, insinyur sungguhan di bawah NDA, dokumen QMS yang dapat diunduh, dan data uji yang dicatat per nomor seri. Direkayasa dan dioperasikan oleh Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Kepercayaan bukan janji — kepercayaan adalah dokumentasi. Kami adalah entitas manufaktur Tiongkok terdaftar (Qingdao Vatrad Group Co., Ltd.) dengan pabrik fisik seluas 12.500 m² di Qingdao, 350+ pekerja, dan kapasitas tahunan 120.000+ papan. Anda dapat memverifikasi registrasinya, mengaudit pabriknya, meninjau SOP QMS, mengunduh contoh catatan kualitas, menjadwalkan inspeksi pihak ketiga (SGS, TÜV, BV, atau Intertek), dan mendapatkan NDA yang ditandatangani dalam 4 jam kerja. Setiap papan diuji tekanan pada 18,0 PSI selama 24 jam dengan penolakan otomatis di atas penurunan 0,50 PSI, dan setiap batch menjaga traceability ERP 10 tahun. Jika sebuah klaim tidak dapat didokumentasikan, kami tidak mengklaimnya.'
+  verified: 'September 2026'
+
+trust_stats:
+  - value: '12.500 m²'
+    label: Lantai pabrik
+    detail: 4 workshop terspesialisasi, terbuka untuk audit
+  - value: '350+'
+    label: Pekerja di lokasi
+    detail: 25+ insinyur di R&D, material, dan QC
+  - value: '120.000+'
+    label: Papan diproduksi per tahun
+    detail: 10.000 papan/bulan pada 4 lini otomatis
+  - value: '4 jam'
+    label: Waktu pemrosesan NDA
+    detail: NDA standar ditandatangani dalam 4 jam kerja
+  - value: '7 tahap'
+    label: Sistem gerbang kualitas
+    detail: Simpul 01–7, dicatat per nomor seri
+  - value: '18.0 PSI'
+    label: Uji tekanan 100%
+    detail: Tahan 24 jam, penolakan otomatis di atas penurunan 0,50 PSI
+
+role_boundary:
+  tagline: 'Apa yang Kami Ada — dan Apa yang Bukan'
+  title: 'Pabrik yang Dapat Anda Verifikasi, Bukan Klaim yang Harus Anda Percaya Begitu Saja'
+  subtitle: 'Perbedaan verifikasi antara pabrik dan meja trading sederhana: setiap klaim memiliki dokumen, orang, atau mesin di belakangnya.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Apa yang Kami Ada — Produsen yang Dapat Diverifikasi'
+      desc: '· Entitas hukum terdaftar: Qingdao Vatrad Group Co., Ltd. — detail registrasi dibagikan di bawah NDA atau selama audit · Pabrik fisik: 12.500 m² di Zona Pengembangan Ekonomi Laixi, Qingdao, dengan 4 workshop terspesialisasi, 350+ pekerja, dan 4 lini otomatis · Tim manufaktur: orang yang menjawab pertanyaan Anda adalah orang yang membangun papan Anda · Dokumen nyata: SOP QMS, standar inspeksi, dan catatan kualitas teranonimkan tersedia untuk diunduh · Verifikasi independen diterima: inspeksi SGS, TÜV, BV, atau Intertek pilihan Anda, sesuai ISO 2859-1 Level II'
+      link: '/factory'
+      link_label: 'Kunjungi Halaman Pabrik'
+    - icon: B
+      icon_bg: green
+      title: 'Apa yang Bukan — Profil Meja Trading'
+      desc: '· Tanpa perusahaan trading: kami tidak meneruskan pesanan Anda ke pabrik ketiga atau menambah margin pialang · Tanpa merek milik kami di papan Anda: Anda memiliki merek, pasar, dan pelanggannya · Tanpa minimum yang samar: MOQ dihitung dari fisika roll material mentah dan dikonfirmasi per proyek · Tanpa sertifikat "hanya atas permintaan": daftarnya dipublikasikan dan catatan audit dapat ditinjau · Tanpa klaim hanya lisan: tekanan uji, ambang batas, dan traceability batch didokumentasikan per nomor seri'
+      link: '/oem-moq-guide'
+      link_label: 'Lihat Panduan MOQ Transparan'
+
+trust_steps:
+  tagline: 'Studi Kasus Nyata'
+  title: 'Bagaimana Armada Sewa Eropa Utara Memverifikasi Kami Sebelum Memesan'
+  subtitle: 'Tujuh langkah verifikasi yang diselesaikan operator sewa komersial sebelum memesan armada 90–100+ unit — daftar periksa yang sama terbuka untuk Anda.'
+  steps:
+    - step: '01'
+      title: 'Verifikasi Entitas Resmi'
+      desc: 'Pembeli meminta Registrasi Bisnis Tiongkok dan lisensi perdagangan ekspor. Entitas hukum di balik iSupfactory adalah Qingdao Vatrad Group Co., Ltd., produsen terdaftar sejak 2012 di Qingdao, Shandong — diverifikasi melalui registri nasional di bawah NDA.'
+    - step: '02'
+      title: 'Pabrik Fisik & Audit Lokasi'
+      desc: 'Audit pabrik (langsung dan melalui tur video) mengonfirmasi pabrik seluas 12.500 m²: empat workshop terspesialisasi, 350+ pekerja, empat lini otomatis, dan output bulanan sekitar 10.000 papan. Laporan audit diarsipkan bersama catatan kontrak.'
+    - step: '03'
+      title: 'Orang: Insinyur Sungguhan, Bukan Naskah Penjualan'
+      desc: 'Pembeli berbicara langsung dengan tim rekayasa — desain lambung, laboratorium material, dan QC. Spesifikasi proyek dan NDA dipertukarkan dalam 4 jam kerja, dan tinjauan rekayasa kembali dalam satu hari kerja.'
+    - step: '04'
+      title: 'Dokumen: QMS, Sertifikat & Inspeksi Pihak Ketiga'
+      desc: 'Dokumentasi ISO 9001:2015, ISO 25649, dan kepatuhan CE, catatan BSCI/REACH/RoHS, serta SOP QMS ditinjau. Pembeli menjadwalkan inspeksi pra-pengiriman SGS sesuai ISO 2859-1 Level II pada pesanan volume pertama — dan menerima Certificate of Conformance per batch.'
+    - step: '05'
+      title: 'Data: Catatan Uji Per Nomor Seri'
+      desc: 'Pembeli mengaudit catatan uji aktual: setiap ruang diuji pada 18,0 PSI selama 24 jam dengan penolakan otomatis di atas penurunan tekanan 0,50 PSI, checklist perakitan 100 titik, dan traceability batch ERP 10 tahun. Contoh catatan QC diberikan sebelum pesanan.'
+    - step: '06'
+      title: 'Perlindungan Kontraktual'
+      desc: 'Kontrak pesanan mencakup lisensi merek, periode eksklusivitas wilayah yang disepakati, kepemilikan dan ketentuan pembelian cetakan, serta menetapkan data dan catatan yang dipindahtangankan bersama tooling. Pembeli menyetujui cetakan di pabrik sebelum produksi.'
+    - step: '07'
+      title: 'Tata Kelola Berkelanjutan'
+      desc: 'Tinjauan bisnis kuartalan dengan VP Penjualan dan Chief Engineer, hak audit yang dicadangkan selama produksi, dan jalur eskalasi ke Direktur QA untuk setiap sengketa kualitas. Perjanjian ditandatangani bersama oleh VP Penjualan, Chief Engineer, dan Direktur QA.'
+
+trust_faqs:
+  tagline: 'FAQ'
+  title: '12 Kekhawatiran yang Ditanyakan Pembeli Sebelum Memesan'
+  items:
+    - q: 'Apakah iSupfactory benar-benar pabrik, atau perusahaan trading?'
+      a: 'iSupfactory adalah divisi pengembangan produk dan manufaktur SUP dari Qingdao Vatrad Group Co., Ltd. Kami sendiri yang mengoperasikan pabrik seluas 12.500 m² di Qingdao — desain, pemotongan, pengelasan, perakitan, dan pengujian terjadi di satu fasilitas. Tidak ada perpindahan tangan perusahaan trading: orang yang menjawab pertanyaan Anda adalah orang yang membangun papan Anda.'
+    - q: 'Dengan siapa persisnya saya akan berurusan selama proyek saya?'
+      a: 'Seorang insinyur proyek yang ditunjuk dan kontak QC yang ditunjuk, ditambah kepala departemen yang menandatangani dokumen Anda. Anda dapat meminta berbicara langsung dengan Chief Engineer, Direktur QA, atau direktur pabrik — sebelum dan sesudah pesanan. Tidak ada lapisan account-manager di antara Anda dan orang yang mengerjakan pekerjaan itu.'
+    - q: 'Bisakah saya mengunjungi atau mengaudit pabriknya?'
+      a: 'Ya. Kami mengatur kunjungan pabrik di Zona Pengembangan Ekonomi Laixi, Qingdao, dan mendukung audit jarak jauh dengan tur video langsung. Audit dapat diatur secara independen (inspektur Anda sendiri atau pihak ketiga seperti SGS, TÜV, BV, atau Intertek) dan jadwal audit dapat dituliskan ke dalam kontrak.'
+    - q: 'Apakah Anda akan menandatangani NDA sebelum saya membagikan desain saya?'
+      a: 'Ya. NDA standar kami ditandatangani dalam 4 jam kerja sejak permintaan Anda, sebelum spesifikasi, artwork, atau file teknis milik pihak lain dibagikan. Versi dwibahasa (Inggris/Mandarin) tersedia dan dokumen tersebut ditandatangani berbalik oleh direktur pabrik.'
+    - q: 'Bagaimana saya tahu klaim kualitas Anda nyata?'
+      a: 'Setiap klaim di situs ini memiliki dokumen pendukung: SOP QMS dan standar inspeksi dapat diunduh, contoh catatan kualitas teranonimkan dipublikasikan, dan data uji dicatat per nomor seri dengan traceability batch ERP 10 tahun. Anda juga dapat menjadwalkan inspeksi pra-pengiriman pihak ketiga pilihan Anda.'
+    - q: 'Apa yang terjadi jika papan saya tiba dengan cacat?'
+      a: 'Setiap papan diuji sebelum dikemas dan catatan level batch memungkinkan penelusuran akar penyebab per nomor seri. Kontrak menetapkan kewajiban inspeksi, penggantian, dan pengerjaan ulang, dan Direktur QA menandatangani rilis batch. Papan yang dikerjakan ulang diuji ulang sepenuhnya — tidak pernah diperiksa sebagian.'
+    - q: 'Bisakah Anda benar-benar menguji 100% papan sebelum pengiriman?'
+      a: 'Ya — dan catatannya membuktikannya. Setiap ruang diisi hingga 18,0 PSI dan ditahan selama 24 jam dengan pencatatan sensor berkelanjutan; setiap ruang yang melampaui penurunan tekanan 0,50 PSI dalam 24 jam ditolak otomatis dan diinspeksi ulang. Log uji terkait dengan setiap nomor seri dan menjadi bagian dari dokumentasi batch.'
+    - q: 'Sertifikasi apa yang benar-benar Anda miliki?'
+      a: 'Manajemen kualitas ISO 9001:2015, kepatuhan ISO 25649 dan CE untuk produk SUP tiup, ditambah kepatuhan BSCI, REACH, dan RoHS untuk fasilitas dan material. Nomor sertifikat dan catatan audit disediakan atas permintaan atau selama audit — daftarnya dipublikasikan, bukan "hanya tersedia atas permintaan".'
+    - q: 'Apakah merek saya aman — desain, cetakan, dan pasar?'
+      a: 'Ya. Merek, desain, dan tooling Anda dilindungi oleh NDA, ketentuan lisensi merek, serta klausul kepemilikan atau pembelian cetakan yang tertulis dalam kontrak. Tooling disimpan untuk merek dan dapat dipindahtangankan. Ketentuan wilayah dan eksklusivitas disepakati secara tertulis sebelum produksi dimulai.'
+    - q: 'Berapa MOQ Anda yang sebenarnya?'
+      a: 'MOQ bersifat spesifik proyek dan dijelaskan dalam panduan MOQ kami: sampel 1–2 unit, co-branding kuantitas kecil 5–10 unit, batch pilot 20–50 unit, dan volume standar 90–100+ unit per roll 150 m (sekitar 180–220 papan). Bentuk cetakan kustom berjalan pada tier volume. Perhitungannya dikonfirmasi sebelum penawaran — tanpa angka "MOQ rendah" yang samar.'
+    - q: 'Apa yang terjadi jika produksi terlambat?'
+      a: 'Lead time dikonfirmasi setelah tinjauan spesifikasi, artwork, dan pengemasan — tidak pernah dijanjikan di awal. Kontrak mencakup penjadwalan, notifikasi keterlambatan, dan jalur penyelesaian, dan tinjauan bisnis kuartalan melacak kinerja pengiriman terhadap kalender yang disepakati.'
+    - q: 'Siapa yang menandatangani dokumen kontrak di pihak Anda?'
+      a: 'Pesanan dan perjanjian ditandatangani bersama oleh VP Penjualan, Chief Engineer, dan Direktur QA — tiga orang yang bertanggung jawab masing-masing atas ketentuan komersial, eksekusi rekayasa, dan rilis kualitas. Anda menerima dokumen yang ditandatangani beserta catatan kontrak.'
+
+governance:
+  tagline: 'Struktur Pertanggungjawaban'
+  title: 'Penandatangan Bernama & Hak yang Dipesan'
+  subtitle: 'Setiap komitmen terkait pada peran yang bernama — bukan pada departemen penjualan.'
+  body: |
+    **Tanda tangan bersama.** Pesanan, rencana kualitas, dan penyelesaian sengketa ditandatangani oleh tiga peran: VP Penjualan (ketentuan komersial), Chief Engineer (eksekusi rekayasa), dan Direktur QA (rilis kualitas). SOP dwibahasa dikontrol versinya dan memuat struktur tanda tangan yang sama.
+
+    **Hak yang dipesan.** Pembeli mempertahankan hak untuk mengaudit produksi, meninjau catatan uji, dan menahan rilis batch hingga persetujuan inspeksi. Pengerjaan ulang hanya terjadi di bawah catatan perubahan yang disetujui, dan rilis divalidasi oleh QC independen — tidak pernah oleh operator pengerjaan ulang.
+
+    **Catatan yang dipindahtangankan.** Log uji batch, sertifikat kesesuaian, dan laporan inspeksi dikirim bersama setiap pengiriman, dan traceability batch ERP disimpan selama 10 tahun. Catatan tooling dan gambar cetakan dipindahtangankan bersama tooling ketika kontrak mengaturnya.
+
+trust_downloads:
+  tagline: 'Dokumen Resmi'
+  title: 'Dokumen Verifikasi — Unduh & Bagikan'
+  subtitle: 'Dokumen resmi dari Qingdao Vatrad Group Co., Ltd., siap dilampirkan ke berkas due diligence pemasok Anda.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Panduan Kepercayaan Pembeli OEM & Jaminan Pabrik (PDF)'
+      desc: 'Panduan B2B resmi (Bagian II, DOC-ENG-2026-EN): verifikasi pabrik langkah demi langkah — registrasi entitas, audit fisik, insinyur sungguhan, dokumen QMS, inspeksi pihak ketiga, perlindungan kontraktual, dan tanda tangan tata kelola.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'Unduh Panduan (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Panduan Branding Fleksibel & MOQ (PDF)'
+      desc: 'Panduan B2B resmi (Bagian I, DOC-MOQ-EXP-2026-EN): logika rekayasa di balik hasil roll drop-stitch 150 m (90–100 papan), co-branding mulai 5–10 unit, batch pilot 20–50 unit, dan tiga tahap produksi.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Unduh Panduan MOQ (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Sistem Kualitas di Balik Klaim Ini'
+      desc: 'Satu halaman yang mengikat semuanya: sistem gerbang inspeksi 7 tahap, empat standar yang mengaturnya, dan register dokumen 00–15 dengan setiap SOP dan laporan yang dapat Anda unduh — QIP, standar inspeksi, dosir traceability, SOP NCP dan pengerjaan ulang.'
+      link: '/quality'
+      link_label: 'Jelajahi Sistem Kualitas'
+
+evidence_review:
+  tagline: 'Bukti & Verifikasi'
+  title: 'SPESIFIKASI TERVERIFIKASI'
+  body: 'Semua klaim manufaktur di halaman ini diverifikasi oleh Tim Rekayasa Manufaktur kami di pabrik Laixi, Qingdao. Sertifikat, catatan inspeksi QC, laporan uji tekanan & struktur, dan catatan traceability batch tersedia atas permintaan. Spesifikasi terakhir diverifikasi September 2026.'
+
+cta:
+  title: 'Mulai Dengan Verifikasi — Lalu Kami Bicarakan Spesifikasinya'
+  subtitle: 'Kirim permintaan NDA Anda, minta paket registrasi, atau pesan slot audit. Verifikasi dahulu; percakapan pesanan menyusul. Mengirim inquiry tidak mengikat Anda pada pesanan.'
+  button_text: 'Minta Paket Verifikasi'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Daftar Periksa Audit Pabrik
+      href: /factory-audit-checklist
+    - text: Identitas Merek
+      href: /about/identity

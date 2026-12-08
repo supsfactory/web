@@ -1,0 +1,125 @@
+meta:
+  title: 'Kapabilitas Manufaktur SUP | Pabrik Papan Paddle Tiup'
+  description: 'Kapabilitas manufaktur SUP di Qingdao: rekayasa lambung internal (0,1 mm), pemrosesan drop-stitch, pengelasan RF, pencetakan, moulding, QC 100 titik, dan 120.000+ papan per tahun.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Kapabilitas Manufaktur
+  title: 'Kapabilitas Manufaktur SUP'
+  subtitle: 'Setiap proses — rekayasa lambung, pemrosesan inti drop-stitch, pengelasan RF, pencetakan, tooling cetakan, perakitan, pengujian, dan pengemasan — berjalan internal di pabrik Qingdao kami seluas 12.500 m², sehingga satu tim yang bertanggung jawab membawa proyek Anda dari gambar pertama hingga kontainer terkirim.'
+
+answer:
+  label: 'Jawaban lugas'
+  text: 'Manufaktur SUP sepenuhnya internal di pabrik Qingdao kami: desain lambung dan rekayasa dimensi dengan akurasi CNC 0,1 mm; pemrosesan material drop-stitch dan pengelasan RF di 4 lini otomatis; pencetakan grafis; die-cutting pad EVA; tooling cetakan kustom (+15–20 hari untuk bentuk baru); perakitan dengan daftar periksa 100 titik; dan pengujian tahan tekanan 24 jam pada 18,0 PSI dengan penolakan otomatis di atas penurunan 0,50 PSI. Kapasitas tahunan 120.000+ papan (~10.000/bulan) dari 4 workshop terspesialisasi dengan 350+ pekerja, dikirim ke 50+ negara di bawah merek Anda.'
+  verified: 'September 2026'
+
+capabilities:
+  tagline: Kapabilitas Internal
+  title: 'Grup Kapabilitas, Semuanya Dikerjakan Internal'
+  subtitle: 'Setiap kapabilitas di bawah ini dikerjakan di dalam pabrik, yang memperpendek lead time, mengunci kontrol kualitas di setiap langkah, dan menjaga spesifikasi Anda tetap di satu tempat.'
+  groups:
+    - title: Desain & Rekayasa
+      items:
+        - 'Desain lambung & rekayasa dimensi'
+        - 'Akurasi CNC 0,1 mm'
+        - 'Desain cetakan & tooling kustom'
+        - 'Pengemasan & grafis ritel'
+    - title: Produksi
+      items:
+        - 'Pemrosesan inti drop-stitch'
+        - 'Pengelasan RF 15 kW (4 lini otomatis)'
+        - 'Pencetakan grafis & artwork'
+        - 'Die-cutting pad EVA'
+        - 'Perakitan & penyelesaian papan'
+        - 'Kitting aksesori'
+    - title: Kualitas & Kepatuhan
+      items:
+        - 'Daftar periksa perakitan 100 titik'
+        - '18,0 PSI · tahan tekanan 24 jam'
+        - 'Sampling ISO 2859-1 Level II'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - 'Traceability batch 10 tahun'
+    - title: Layanan & Logistik
+      items:
+        - 'Sampel prototipe dalam 7–12 hari'
+        - 'Produksi dalam 25–35 hari'
+        - 'Cetakan kustom dalam +15–20 hari'
+        - 'FOB Qingdao · CIF · DDP ke 50+ negara'
+
+table:
+  headers:
+    capability: Kapabilitas
+    in_house: Internal
+    standard: Apa yang termasuk dalam standar
+  rows:
+    - capability: 'Desain lambung & rekayasa dimensi'
+      in_house: 'Ya — tim rekayasa internal'
+      standard: 'Direkayasa dan divalidasi sebelum tooling; akurasi CNC 0,1 mm untuk cetakan dan pemotongan'
+    - capability: 'Pemrosesan material drop-stitch'
+      in_house: 'Ya — produksi inti internal'
+      standard: 'Rentang densitas drop-stitch 12–15 PSI, nesting dioptimalkan per ukuran papan'
+    - capability: 'Pengelasan RF & konstruksi sambungan'
+      in_house: 'Ya — internal'
+      standard: 'Kapasitas pengelasan RF 15 kW di 4 lini produksi otomatis'
+    - capability: 'Pencetakan grafis & artwork'
+      in_house: 'Ya — desain & pencetakan internal'
+      standard: 'Palet tanpa batas, grafis full-bleed, dukungan artwork dari tim pabrik'
+    - capability: 'Die-cutting pad traksi EVA'
+      in_house: 'Ya — internal'
+      standard: 'Spesifikasi pad 45–55 Shore C, dek dan logo potongan kustom'
+    - capability: 'Cetakan & tooling kustom'
+      in_house: 'Ya — workshop cetakan internal'
+      standard: 'Tooling bentuk baru menambah 15–20 hari; cetakan tetap milik pabrik kecuali disepakati lain'
+    - capability: 'Perakitan & penyelesaian papan'
+      in_house: 'Ya — internal'
+      standard: 'Daftar periksa perakitan 100 titik; handle, D-ring, dan aksesori dipasang sesuai spesifikasi'
+    - capability: 'Pengujian tekanan & beban'
+      in_house: 'Ya — bangku uji internal'
+      standard: 'Tahan tekanan 24 jam pada 18,0 PSI, penolakan otomatis di atas penurunan 0,50 PSI'
+    - capability: 'Inspeksi akhir & traceability'
+      in_house: 'Ya — tim QC internal'
+      standard: 'Sampling ISO 2859-1 Level II; traceability batch ERP 10 tahun per nomor seri'
+    - capability: 'Pengemasan & ekspor'
+      in_house: 'Kitting internal + logistik tersertifikasi'
+      standard: 'Kotak ritel, pengemasan ekspor layak laut, dan label seri di bawah merek Anda'
+
+faq_section:
+  tagline: FAQ
+  title: Pertanyaan Kapabilitas Manufaktur SUP
+  questions:
+    - q: Proses manufaktur mana yang dikerjakan internal?
+      a: 'Semua proses inti dikerjakan internal: rekayasa lambung, pemrosesan inti drop-stitch, pengelasan RF, pencetakan, die-cutting EVA, perakitan, pengujian, dan pengemasan. Aksesori dan sebagian material mentah berasal dari pemasok tersertifikasi; kitting akhir terjadi internal untuk traceability penuh.'
+    - q: Berapa kapasitas produksi Anda?
+      a: '120.000+ papan per tahun (sekitar 10.000/bulan) di 4 lini otomatis dan 4 workshop terspesialisasi dalam pabrik seluas 12.500 m² dengan 350+ pekerja.'
+    - q: MOQ apa yang berlaku untuk kapabilitas-kapabilitas ini?
+      a: 'Volume standar 90–100+ unit per konfigurasi yang disetujui (satu roll material drop-stitch 150 m); produksi pilot mulai 20–50 unit pada platform yang sudah ada; pesanan hanya logo mulai 5–10 unit.'
+    - q: Lead time apa yang harus kami rencanakan?
+      a: 'Sampel prototipe dalam 7–12 hari; produksi 25–35 hari setelah PO dan deposit dikonfirmasi; pengembangan cetakan kustom menambah 15–20 hari untuk tooling.'
+    - q: Bagaimana kapabilitas bertransformasi menjadi kualitas?
+      a: 'Setiap proses mengisi sistem kualitas 7 tahap: daftar periksa perakitan 100 titik, tahan tekanan 24 jam pada 18,0 PSI dengan penolakan otomatis di atas penurunan 0,50 PSI, sampling ISO 2859-1 Level II, dan traceability batch ERP 10 tahun.'
+
+cta:
+  title: 'Lihat kapabilitas mana yang cocok untuk proyek Anda'
+  subtitle: 'Kirim brief produk Anda — tinjauan rekayasa dan penawaran yang disesuaikan dengan kapabilitas dalam satu hari kerja.'
+  actions:
+    - variant: primary
+      text: Minta Penawaran Manufaktur
+      href: /contact#custom-oem
+    - text: Telusuri pabriknya
+      href: /factory
+    - text: Proses produksi pabrik
+      href: /factory/process
+    - text: Kapasitas & lead time pabrik
+      href: /factory/capacity
+    - text: Kualitas & pengujian
+      href: /quality
+    - text: Pusat Bukti — bukti pabrik
+      href: /proof-center
+    - text: Manufaktur OEM & ODM
+      href: /oem-manufacturing
