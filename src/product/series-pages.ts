@@ -5754,6 +5754,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  hr: [
+    {
+      slug: 'all-around',
+      navLabel: 'Platforme All-Around',
+      metaTitle: 'Prilagođene SUP daske All-Around — Proizvođač nadvodenih dasaka OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene all-around SUP daske proizvedene pod vašim brendom — stabilnost širokog trupa, OEM/ODM volumen od 90–100+ komada, uzorci u 7–12 dana. Izravno iz tvornice u Qingdaou, Kina.',
+      kicker: 'Serija · All-Around',
+      h1: 'Prilagođene SUP daske All-Around — Zadana početna platforma za nove brendove',
+      intro: [
+        'All-around daska je radni konj SUP kategorije: dovoljno široka da se početnici na njoj osjećaju stabilno, dovoljno okretna da zadrži interes naprednijih vozača i dovoljno lagana za nošenje bilo kamo. Ovdje počinje većina novih brendova i većina najamskih flota.',
+        'Proizvodimo all-around platforme pod vašim brendom od 90–100+ komada po roli od 150 m (volumen), uz pilot serije od 20–50 komada. Oblik, rubovi, layup, boje, grafika po cijeloj dasci i pakiranje definiraju se po projektu.',
+      ],
+      faqs: [
+        {
+          q: 'Mogu li prilagoditi all-around SUP dasku za svoj brend?',
+          a: 'Da. Svaka all-around platforma je proizvodna osnova — definirate dimenzije (uobičajeno 10′6″ do 11′6″), širinu, debljinu, layup (jednoslojni/dvoslojni ili fusion), konfiguraciju rubova, EVA podlogu, grafiku po cijeloj dasci i pakiranje. Oblici s prilagođenim kalupom počinju od 90–100+ komada po obliku; standardna serijska proizvodnja od 90–100+ komada po roli od 150 m.',
+        },
+        {
+          q: 'Koliki je MOQ za all-around SUP daske?',
+          a: 'Standardne serijske količine počinju od 90–100+ komada po roli od 150 m; pilot serije na standardnim platformama počinju od 20–50 komada; proizvodnja s potpuno prilagođenim kalupima od 90–100+ komada po obliku. Uzorci se otpremaju u 7–12 dana, a serijska proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije.',
+        },
+        {
+          q: 'Što uključuje paket spreman za maloprodaju?',
+          a: 'Kompletan paket: nadvodena daska s drop-stitch jezgrom, podesivo veslo, ručna pumpa (ili električna dvostupanjska), komplet za popravak, ruksak za nošenje i tiskani karton. Dodaci se mogu zamijeniti ili nadograditi prema vašem ciljanom tržištu.',
+        },
+        {
+          q: 'Koju tvrdoću EVA palube proizvodite?',
+          a: 'Podloge za prianjanje na palubi kreću se u rasponu 45–55 Shore C — srednje meke, sigurne pod stopalom, bez otvrdnjavanja na suncu. Debljina, utori, otvori i položaj logotipa definiraju se po projektu.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Platforme Race',
+      metaTitle: 'Prilagođene SUP daske Race — Nadvodene trkačke platforme OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene race SUP daske za klubove, događaje i brendove — trkački trupovi od drop-stitcha, OEM volumen od 90–100+ komada, proizvodnja certificirana prema CE. Izravno iz tvornice.',
+      kicker: 'Serija · Race',
+      h1: 'Prilagođene SUP daske Race — Trkački trupovi proizvedeni za vaš brend',
+      intro: [
+        'Race daske zamjenjuju stabilnost brzinom: dulji, uži profili s dotjeranim oblicima pramca i niskim rockerom, izrađeni za displacement veslanje. Nadvodene verzije dostižu trkačku izvedbu tvrdih dasaka unutar prijenosne platforme.',
+        'Proizvodimo race platforme za brendove, klubove i organizatore događaja s preciznim drop-stitch jezgrama, race-spec layupima i oblicima trupa orijentiranim na brzinu — statistički ispitano u našem hidrodinamičkom ispitnom bazenu.',
+      ],
+      faqs: [
+        {
+          q: 'Koje dimenzije race SUP dasaka možete proizvesti?',
+          a: 'Tipične race platforme kreću se od 12′6″ × 28″ za trkačke klase 12′6 do 14′ × 23″–25″ za unlimited/Touring trkačke formate. Širina, rocker i profili pramca definiraju se prema ciljanoj skupini vozača i provjeravaju se na fizičkom uzorku.',
+        },
+        {
+          q: 'Zahtijevaju li race daske posebnu konstrukciju?',
+          a: 'Da — race daske koriste lakšu, gusto tkana drop-stitch jezgru s višim tlakom (18–20 PSI) i krućim ojačanjem rubova kako bi trup zadržao oblik pri velikoj brzini. Izbor layupa (jednoslojni naspram dvoslojnog) balansira težinu i krutost, što zajedno s vama definiramo po projektu.',
+        },
+        {
+          q: 'Mogu li klubovi naručiti race daske za svoj tim?',
+          a: 'Da. Klupski i timski programi naručuju od 90–100+ komada (volumen) s klupskom grafikom i mogu kombinirati race i trenirajuće platforme u jednoj narudžbi. Na združene volumene primjenjuju se cijene za flote.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Platforme Surf',
+      metaTitle: 'Prilagođene SUP daske Surf — Nadvodene hibridne surf platforme OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene surf SUP daske — hibridni surf profili sa zaobljenim rubovima i podignutim rockerom, proizvedeni pod vašim brendom od 90–100+ komada u Qingdaou, Kina.',
+      kicker: 'Serija · Surf',
+      h1: 'Prilagođene SUP daske Surf — Hibridne surf platforme za jahanje valova',
+      intro: [
+        'Surf SUP daske donose izvedbu na valovima u prijenosnu platformu: kraće duljine, viši rocker, zaobljeni rubovi i konkavni pramci koji drže liniju po licu vala. Nadvodeni surf oblici najblaži su način upoznavanja sa surf veslanjem.',
+        'Proizvodimo surf platforme pod vašim brendom s oblikovanjem i detaljima konstrukcije prilagođenima valovima — od kompletnih paketa u stilu soft-topa do performantnih layupa.',
+      ],
+      faqs: [
+        {
+          q: 'Koje su veličine dostupne za surf SUP daske?',
+          a: 'Uobičajene surf platforme kreću se od 8′6″ do 10′6″ sa širinama oko 30″–34″. Duljina, rocker i profil rubova definiraju se prema težini vozača i vrsti vala te se provjeravaju na fizičkom uzorku prije proizvodnje.',
+        },
+        {
+          q: 'Jesu li nadvodene surf daske dovoljno izdržljive za najam?',
+          a: 'Uz ojačane rubove i PVC otporan na UV, naše surf platforme podnose najam i instrukcijsku uporabu u surf školama. Najamske flote obično kombiniraju all-around i surf oblike — na miješani volumen primjenjuju se cijene za flote.',
+        },
+        {
+          q: 'Možete li uskladiti grafiku našeg brenda na surf daskama?',
+          a: 'Da. Grafika po cijeloj dasci, umjetnički dizajn dna, EVA podloge za prianjanje i pakiranje proizvode se iz vaše grafike ili ih naš dizajnerski tim razvija iz materijala vašeg brenda.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Platforme Touring',
+      metaTitle: 'Prilagođene SUP daske Touring — Platforme za duge udaljenosti OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene touring SUP daske za veslanje na duge udaljenosti — displacement trupovi 12′6″+, sposobnost višednevnih putovanja, OEM volumen od 90–100+ komada, izravno iz tvornice.',
+      kicker: 'Serija · Touring',
+      h1: 'Prilagođene SUP daske Touring — Izrađene za udaljenost, nošenje tereta i prijeđene kilometre',
+      intro: [
+        'Touring daske su dugačke i učinkovite: šiljast pramac za klizanje, umjeren volumen za stabilnost na otvorenoj vodi i dovoljna duljina trupa za nošenje opreme na višednevnim putovanjima. Platforma su izbora veslača na duge staze i organizatora ekspedicija.',
+        'Proizvodimo touring platforme pod vašim brendom s displacement oblikovanjem, točkama pričvršćivanja i prostorom na palubi za teret te ekosustavima dodataka kompatibilnim s karbonom (bungeeji, D-prstenovi, nosači).',
+      ],
+      faqs: [
+        {
+          q: 'Koje veličine touring SUP dasaka proizvodite?',
+          a: 'Touring platforme tipično se kreću od 12′6″ do 14′ sa širinama 28″–32″. Dulji trupovi od 14′ daju prednost klizanju; šire verzije dodaju stabilnost za teret. Specifikacije se prije serijske proizvodnje potvrđuju fizičkim uzorkom.',
+        },
+        {
+          q: 'Dolaze li touring daske s opcijama za teret i pričvršćivanje?',
+          a: 'Da — bungee mreže za teret, rešetke D-prstenova, nosači štapova i tračni sustavi za dodatke definiraju se po projektu. Touring paketi uobičajeno spajaju daske s vrećama u stilu ruksaka i pumpama visokog tlaka.',
+        },
+        {
+          q: 'Isporučujete li touring daske organizatorima izleta i najamskim operaterima?',
+          a: 'Da. Organizatori izleta i operateri mogu voditi posvećene touring flote od 20–50 komada (pilot) uz cijene za flote, rezervne dijelove i definirani ciklus sezonskog osvježavanja.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Platforme Yoga',
+      metaTitle: 'Prilagođene SUP daske Yoga — Široke stabilne platforme OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene yoga SUP daske — iznimno široke stabilne platforme s mekanim palubama za studije, odmarališta i instruktore. OEM volumen od 90–100+ komada, izravno iz tvornice.',
+      kicker: 'Serija · Yoga',
+      h1: 'Prilagođene SUP daske Yoga — Iznimno široke platforme za vježbanje na vodi',
+      intro: [
+        'Yoga daske izrađene su za mirnoću: dodatna širina i volumen za stabilnu platformu, meki soft-topovi za ruke i stopala te niski profili koji dasku drže blizu vode. Služe studijima, odmaralištima i instruktorima koji vode programe joge na vodi.',
+        'Proizvodimo yoga platforme pod vašim brendom s najširim stabilnim profilima, premium EVA palubama i opcijama razmjere programa za studije i flote odmarališta.',
+      ],
+      faqs: [
+        {
+          q: 'Što SUP dasku čini dobrom za yogu?',
+          a: 'Prije svega stabilnost: dodatna širina (33″–36″) i volumen drže dasku ravnom i postojanom. EVA paluba meka na dodir štiti ruke, koljena i stopala, a niski profil ruba smanjuje ljuljanje pri ulasku i izlasku.',
+        },
+        {
+          q: 'Mogu li odmarališta naručiti yoga daske kao dio flote?',
+          a: 'Da. Odmarališta uobičajeno kombiniraju yoga platforme s all-around daskama za goste. Združeni volumeni flote ispunjavaju uvjete za cijene za flote, a brendirana grafika u paleti objekta primjenjuje se na cijelu narudžbu.',
+        },
+        {
+          q: 'Uključuju li yoga daske kompletne pakete?',
+          a: 'Da — nadvodena daska, veslo, pumpa, ruksak i komplet za popravak, ili smanjeni komplet za pohranu na lokaciji (daska + veslo + električna pumpa), prema potrebama vašeg programa.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Platforme Whitewater',
+      metaTitle: 'Prilagođene SUP daske Whitewater — Riječne platforme i brzaci OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene whitewater SUP daske za rijeke i brzace — kratki okretni trupovi s ojačanom konstrukcijom otpornom na udarce. OEM volumen od 90–100+ komada u Qingdaou, Kina.',
+      kicker: 'Serija · Whitewater',
+      h1: 'Prilagođene SUP daske Whitewater — Riječni trupovi izrađeni da podnose udarce',
+      intro: [
+        'Whitewater daske su kratke, široke i žilave: okretni trupovi koji skreću na zahtjev, visoka otpornost na udarce u rubove i heavy-duty konstrukcija za plitka riječna korita i stjenovite točke ulaska.',
+        'Proizvodimo whitewater platforme pod vašim brendom s ojačanim šavovima, rubovima otpornim na udarce i oblicima prilagođenima rijekama — izrađene za škole, vodiče i riječne organizatore izleta koji svakodnevno vode poduke i ture.',
+      ],
+      faqs: [
+        {
+          q: 'Koju konstrukciju zahtijevaju whitewater daske?',
+          a: 'Ojačani rubovi i konstrukcija s dvostrukim šavom upijaju udarce u rubove; debeli PVC i višeslojni layupovi odolijevaju probijanju od riječnog korita. Dvokomorni dizajni dodaju rezervu plovnosti za udaljene rijeke.',
+        },
+        {
+          q: 'Opskrbljujete li riječne organizatore izleta i škole za vodiče?',
+          a: 'Da. Organizatori izleta i škole za vodiče vode whitewater flote od 20–50 komada (pilot) uz cijene za flote, heavy-duty komplete za popravak i rezervne komponente peraja i ventila — tipično za riječne programe s intenzivnom uporabom.',
+        },
+        {
+          q: 'Mogu li whitewater daske nositi grafiku brenda?',
+          a: 'Da — grafika po cijeloj dasci, položaj logotipa i boje tima proizvode se iz vaše grafike. Slojevi tiska otporni na kidanje zadržavaju brendiranje netaknutim pri gruboj uporabi.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Platforme Fishing',
+      metaTitle: 'Prilagođene SUP daske Fishing — OEM i Private Label | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene fishing SUP daske sa stabilnošću, nosivošću i nosačima dodataka — OEM/private label volumen od 90–100+ komada, izravno iz tvornice u Qingdaou, Kina.',
+      kicker: 'Serija · Fishing',
+      h1: 'Prilagođene SUP daske Fishing — Izrađene s ribolovcima na umu',
+      intro: [
+        'Fishing daske su stabilne platforme za zabacivanje: široke i voluminozne da nose ribolovca i opremu, s nosačima za držače štapova, hladnjake i pribor te tihom konstrukcijom za prikriveni prilaz.',
+        'Proizvodimo fishing platforme pod vašim brendom s značajkama prilagođenima ribolovcima koje se definiraju po projektu — od paketa za vikend-izlete do kompletnih turnirskih konfiguracija.',
+      ],
+      faqs: [
+        {
+          q: 'Koje značajke fishing SUP dasaka mogu biti definirane?',
+          a: 'Nosači za držače štapova i dodatke, tračnice za opremu, remeni za hladnjake, točke sidrenja te daske velike nosivosti do 500 lbs za ribolovca i opremu. Paketi mogu uključivati vesla, pumpe i vreće s etiketom vašeg brenda.',
+        },
+        {
+          q: 'Koliki je MOQ za fishing SUP OEM narudžbe?',
+          a: 'Standardne serijske količine počinju od 90–100+ komada po roli od 150 m; pilot serije od 20–50 komada na standardnim platformama; prilagođeni alati od 90–100+ komada po obliku. Uzorci se otpremaju u 7–12 dana; proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije.',
+        },
+        {
+          q: 'Proizvodite li fishing daske za najam i vodičke djelatnosti?',
+          a: 'Da. Vodičke i najamske djelatnosti vode fishing flote uz cijene za flote, rezervne dijelove i komplete za popravak prilagođene programima svakodnevne uporabe.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Platforme Kids',
+      metaTitle: 'Prilagođene SUP daske Kids — Male lake platforme OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene kids SUP daske — kraće i lakše platforme s palubama prilagođenim djeci, dizajnirane za sigurnost i zabavu. OEM volumen od 90–100+ komada, izravno iz tvornice.',
+      kicker: 'Serija · Kids',
+      h1: 'Prilagođene SUP daske Kids — Male, lake i izrađene za prve zamahre veslom',
+      intro: [
+        'Kids daske razmjerene su za mlade vozače: kraći trupovi, manja težina, uže širine prilagođene malim tijelima i meke palube koje opraštaju padove. Ulazna su točka za obiteljske brendove, škole i najamske flote koje opslužuju djecu.',
+        'Proizvodimo kids platforme pod vašim brendom u standardnim i junior veličinama, s obiteljskim opcijama paketa.',
+      ],
+      faqs: [
+        {
+          q: 'U kojim veličinama dolaze kids SUP daske?',
+          a: 'Tipične kids platforme kreću se od 7′ do 9′6″ sa širinama od 26″ do 30″ i težinom oko 7–9 kg (15–20 lbs). Veličina se usklađuje s dobi i težinom vozača te se provjerava na fizičkom uzorku prije proizvodnje.',
+        },
+        {
+          q: 'Opskrbljujete li škole i programe za mlade?',
+          a: 'Da — naše kids platforme uobičajen su dio flota škola i programa za mlade, a naručuju se uz junior vesla i dodatke za početnike uz cijene za programe.',
+        },
+        {
+          q: 'Mogu li kids daske nositi grafiku brenda i likova?',
+          a: 'Da. Boje po cijeloj dasci, grafika likova i položaj logotipa razvijaju se iz vaše grafike ili smjera vašeg brenda — tiskane istim slojevima otpornima na kidanje kao daske za odrasle.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Platforme Multi-Person',
+      metaTitle: 'Prilagođene SUP daske Multi-Person — Tandem i obiteljske OEM | iSupfactory',
+      metaDescription:
+        'Prilagođene nadvodene multi-person SUP daske za obiteljsku rekreaciju i grupne poduke — tandem, yard i party platforme. OEM volumen od 90–100+ komada, izravno iz tvornice.',
+      kicker: 'Serija · Multi-Person',
+      h1: 'Prilagođene SUP daske Multi-Person — Tandemi, yard i party platforme',
+      intro: [
+        'Multi-person daske otvaraju SUP skupinama: tandemi s dodatnim mjestima za veslanje, yard daske za odmaranje i party platforme koje nose više vozača. Nose prihode od najama u odmaralištima, na plažama i kod jezerskih operatera.',
+        'Proizvodimo multi-person platforme pod vašim brendom s profilima stabilnosti i volumena koje svaki scenarij korištenja zahtijeva.',
+      ],
+      faqs: [
+        {
+          q: 'Koje vrste multi-person daski proizvodite?',
+          a: 'Tandemi (dva veslača, ~13′–14′), yard daske (kratke, široke platforme za odmaranje) i party platforme s visokim volumenom za 3–6 vozača. Svaka se vrsta definira prema nosivosti, težini i namjeravanoj uporabi.',
+        },
+        {
+          q: 'Jesu li multi-person daske dobra investicija za najam?',
+          a: 'Da — postižu premium satne cijene uz niži trošak opreme po vozaču i drže skupine na okupu umjesto da ih razdvaja na pojedinačne daske. Najamnici uobičajeno spajaju multi-person daske s all-around flotama.',
+        },
+        {
+          q: 'Kolika je nosivost party platforme?',
+          a: 'Nosivost ovisi o dimenzijama i volumenu: tipične yard i party platforme nose 400–700 lbs i prevoze 3–6 vozača ovisno o veličini i konfiguraciji. Specifikacije se potvrđuju na fizičkom uzorku prije serijske proizvodnje.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

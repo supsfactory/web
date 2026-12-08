@@ -1,0 +1,93 @@
+meta:
+  title: 'Oprema tvornice — rezanje, zavarivanje i tisak'
+  description: 'Industrijska proizvodna oprema Vatrad: rezanje PVC-a, RF zavarivanje, digitalni tisak, montaža i ispitivanje za nadvodene SUP daske.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Oprema
+  title: Proizvodna oprema i strojevi
+  subtitle: Industrijska oprema za rezanje, zavarivanje, tisak i montažu
+  back_label: Natrag na tvornicu
+  back_link: /factory
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Naša tvornica od 12.500 m² radi s CNC-kontroliranim automatskim rezanjem (točnost 0,1 mm, otpad ispod 5%), brtvljenjem toplim zrakom na 200–600 °C te 15 kW RF dielektričnim zavarivanjem za glavne šavove, presama za laminaciju drop-stitch jezgre do 14 ft i QC laboratorijem koji ispituje tlak svake komore, provjerama vlačne čvrstoće prema ASTM D751 i provjerom ljuštenja šavova prema ISO 6185.'
+  verified: 'rujan 2026'
+
+categories:
+  - title: Rezanje i priprema materijala
+    items:
+      - name: Automatski stroj za rezanje PVC-a
+        spec: CNC-kontrolirano, 6,5 m × 2,5 m, točnost 0,1 mm
+        desc: Računalno kontrolirani automatski stroj za rezanje PVC-a, Hypalona i drop-stitch tkanina. Softver za gniježđenje optimizira iskorištenje materijala na otpad ispod 5%.
+      - name: Raširitelj tkanine
+        spec: Maks. širina 3 m, nagonsko dovlačenje s kontrolom napetosti
+        desc: Polaže tkaninu u jednom ili više slojeva s kontroliranom napetosti kako bi se spriječilo izobličenje prije rezanja.
+
+  - title: Zavarivanje i spajanje cijevi
+    items:
+      - name: Stroj za termičko brtvljenje
+        spec: Zavarivanje toplim zrakom, podesivo 200–600 °C, 0,5–5 m/min
+        desc: Stroj za termičko brtvljenje toplim zrakom za spajanje i zavarivanje šavova PVC i Hypalon cijevi. Koristi se za pričvršćivanje, brtvljenje i spajanje komora cijevi i spojeva plovnih tijela.
+      - name: Dielektrična RF preša
+        spec: 15 kW, ploča 2000 × 600 mm
+        desc: Radiofrekvencijska preša za zavarivanje glavnih uzdužnih šavova, spojeve zrcala s cijevi i izradu velikih komora.
+      - name: CNC-kontrolirani RF zavarivač
+        spec: 8 kW, XY stol 2500 × 1200 mm
+        desc: Programabilno zavarivanje zakrivljenih šavova za složene geometrije, utiskivanje logotipa i precizne zakrpe.
+
+  - title: Proizvodnja SUP daski
+    items:
+      - name: Preša za laminaciju drop-stitch jezgre
+        spec: Preša velikog formata za jezgre daski do 14 ft LOA
+        desc: Precizna laminacija drop-stitch jezgri na vanjske PVC laminate. Svaki sloj spaja se pod tlakom za dosljednu kvalitetu i čvrstoću.
+      - name: CNC glodalica (5-osi)
+        spec: Radni prostor 3 m × 2 m × 1 m, vodom hlađeno vreteno
+        desc: Obrada kutija peraja, izreza ručki i prilagođenih komponenti daski.
+
+  - title: SUP tisak i dekoracija
+    items:
+      - name: Digitalni pisač
+        spec: Visokorezolucijski inkjet, širina tiska do 2 m
+        desc: Izravan digitalni tisak na tkaninu za grafičke podloge palube u punim bojama. Ispisuje prilagođene uzorke, prijelaze i fotografije fotografske kvalitete UV-otpornim tintama na bazi vode.
+      - name: Stroj za sitotisak
+        spec: Ručni i poluautomatski, višebojna registracija
+        desc: Sitotisak za logotipe SUP daski, oznake brendova i ponavljajuće uzorke. Omogućuje trajne, pokrovne otiske s živom zasićenošću boja.
+
+  - title: Montaža i opremanje
+    items:
+      - name: Stanica za montažu daski
+        spec: Modularna podesiva, raspored s više stanica
+        desc: Montaža kutija peraja, ručki, D-prstenova, ventila i podloga palube na SUP daske.
+      - name: Preša za ugradnju ventila
+        spec: Pneumatska, podesivi tlak
+        desc: Precizna ugradnja i brtvljenje ventila Halkey-Roberts i Leafield.
+      - name: Laminator podloga palube
+        spec: 3 m × 1,5 m, kontrola temperature
+        desc: Toplinska laminacija EVA pjene podloga palube na gornje površine SUP daski s dosljednom čvrstoćom spoja.
+
+  - title: Ispitivanje i kontrola kvalitete
+    items:
+      - name: Univerzalni uređaj za vlačna ispitivanja
+        spec: 50 kN,  / ASTM D751
+        desc: Ispitivanje sile kidanja, izduženja pri kidanju i širenja suza za serije tkanina.
+      - name: Uređaj za ispitivanje zadržavanja zraka
+        spec: Programabilno, 30-minutno izdržavanje tlaka
+        desc: Automatizirano ispitivanje izdržavanja tlaka za svaku komoru cijevi prije montaže.
+      - name: Uređaj za ispitivanje ljuštenja šavova
+        spec: Motorizirano ljuštenje pod 180° pri 100 mm/min
+        desc: Ispitivanje čvrstoće ljuštenja zavarenih i lijepljenih šavova prema ISO 6185.
+      - name: Ksenonska komora za starenje
+        spec: Izloženost 2000 h
+        desc: Ispitivanje UV otpornosti na promjenu boje i zadržavanje čvrstoće.
+
+cta:
+  title: Zanima vas obilazak tvornice?
+  desc: Radujemo se posjetiteljima u našem pogonu u Qingdaou. Pogledajte našu opremu i procese osobno.
+  label: Zakažite posjet →
+  link: /contact

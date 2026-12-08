@@ -1,0 +1,135 @@
+meta:
+  title: 'Private label i veleprodaja za distributere | {SITE}'
+  description: 'Programi private labela i veleprodaje izravno iz tvornice za distributere i maloprodaju: ekskluzivna područja, white-label SUP proizvodnja i namjensko upravljanje računom.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Distributeri i private label
+  title: 'Programi izravno iz tvornice za distributere i brendove'
+  subtitle: 'Veleprodajni i private-label programi iz proizvodnog pogona za nadvodene SUP-ove. Kupujte po tvorničkim cijenama, gradite asortiman pod svojim brendom i otpremajte u ekskluzivna područja u više od 50 zemalja.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Proizvodne i otpremne operacije iSupfactoryja
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Distributeri i brendovi surađuju izravno s tvornicom: white-label SUP daske izrađene pod vašim brendom, veleprodajne cijene izravno iz tvornice, ekskluzivno područje po programu, 3–8 SKU-ova za otvaranje i uvjeti plaćanja od 45–60 dana (sve podložno komercijalnom sporazumu), uz 100% zaliha ispitane na tlak prije otpreme. Minimalni početni volumeni i uvjeti tereta dogovaraju se po području, uz otpremu FOB Qingdao ili CIF.'
+  verified: 'rujan 2026'
+
+intro:
+  tagline: O programu
+  title: 'Distribucija private labela, izgrađena na proizvodnom kapacitetu'
+  body: |
+    iSupfactory dizajnira, izrađuje i ispituje na kvalitetu svaki nadvodeni SUP, kajak i dodatak u svom pogonu u Laixiju, Qingdao. Private-label sporazum s nama znači da je izvor nabave ugrađen u vaš brend: primate daske proizvedene pod vašim imenom od strane tvornice, a ne preprodane zalihe drugog distributera.
+
+    Budući da planiramo proizvodnju oko prognoza naših klijenata, možemo rasporediti velike serije za početak sezone na sjevernoj polutki, stabilizirati troškove tereta unaprijednim narudžbama i osloboditi obrtni kapital transparentnim veleprodajnim uvjetima i dogovorenim rasporedima plaćanja. Inženjering, uzorkovanje, QC i izvozna dokumentacija obavljaju se u kući — u lancu nema posrednika niti trgovačke posredničke tvrtke.
+
+    Ovaj program jedan je od dva načina suradnje s tvornicom. Ako nosite vlastiti veleprodajni brend i želite da ga netko izradi za vas, ova stranica je za vas. Odmarališta, škole obuke i flote za najam koje kupuju izravno za vlastitu uporabu umjesto toga trebaju pregledati OEM/ODM proizvodnju i programe za flote.
+
+wholesale_pricing:
+  tagline: Zašto se pridružiti
+  title: 'Što distributeri dobivaju'
+  subtitle: 'Sve što vam treba za lansiranje brendiranog asortimana na vašem tržištu.'
+  intro: 'Partnersi u distribuciji primaju istu tvorničku kvalitetu i inženjersku dubinu koju isporučujemo OEM/ODM brendovima, pakirano za veleprodajni kanal pod vlastitom etiketom. Uvjeti programa — ekskluzivnost područja, početni raspon SKU-ova i uvjeti plaćanja — potvrđuju se po programu u komercijalnom sporazumu.'
+  stats:
+    - value: '50+'
+      label: 'Zemalja isporučeno'
+    - value: '1'
+      label: 'Namjenski voditelj računa'
+    - value: '45–60'
+      label: 'Dana uvjeti plaćanja'
+    - value: '120.000+'
+      label: 'Daski godišnjeg kapaciteta'
+    - value: '3–8'
+      label: 'SKU-ova za otvaranje programa'
+    - value: '100%'
+      label: 'Ispitano u tvornici prije otpreme'
+
+steps:
+  tagline: Kako funkcionira
+  title: 'Put od prijave do prvog kontejnera'
+  subtitle: 'Jasan višefazni proces onboardinga kako bi vaš brendirani program stigao na vrijeme u svojoj prvoj sezoni.'
+  steps:
+    - step: 1
+      title: Prijavite se
+      desc: 'Pošaljite prijavu distributera sa svojim profilom tvrtke, postojećim veleprodajnim prometom i područjem.'
+    - step: 2
+      title: Mapiranje područja
+      desc: 'Potvrđujemo koje zemlje ili regije pokriva vaš brend program i je li područje ekskluzivno.'
+    - step: 3
+      title: Plan asortimana i brendiranja
+      desc: 'Odaberite svoje osnovne modele iz proizvodnog kataloga, fiksirajte specifikacije i dovršite svoju brend grafiku za proizvodnju.'
+    - step: 4
+      title: Odobrenje uzoraka i kvalitete
+      desc: 'Naručite certifikacijske uzorke za ispitivanje kvalitete, pakiranja i drop-ship rukovanja. Uzorci se odobravaju prije početka serijske proizvodnje.'
+    - step: 5
+      title: Sezonska dopuna
+      desc: 'Vaš voditelj računa raspoređuje proizvodnju i dopunu oko vaše prognoze i kalendara sezone.'
+
+benefits:
+  title: Što distributeri dobivaju
+  subtitle: 'Sve što vam treba za uspjeh na vašem tržištu.'
+  items:
+    - 'Private label pod vašim brendom (OEM white-label)'
+    - 'Ekskluzivna prava područja (prema komercijalnom sporazumu)'
+    - 'Proizvodni katalog: SUP, dodaci, dijelovi'
+    - 'Konkurentne cijene izravno iz tvornice'
+    - 'Marketinški i prodajni materijali (prevedeni)'
+    - 'Program obuke (proizvod, prodaja, održavanje)'
+    - 'Podrška na sajmovima'
+    - 'Program odobrenja uzoraka i predproizvodnje'
+    - 'Drop-ship mogućnost'
+    - 'Namjenski voditelj distributerskog računa'
+    - 'Uvjeti plaćanja 45-60 dana (podložno komercijalnom sporazumu)'
+
+coverage:
+  title: Trenutačna distribucija
+  subtitle: 'iSupfactory trenutačno otprema izravno u ta tržišta.'
+  regions:
+    - name: Europa
+      countries: 'Francuska, Njemačka, UK, Španjolska, Italija, Nizozemska, Švedska, Norveška, Poljska, Grčka'
+    - name: Azija
+      countries: 'Japan, Južna Koreja, Kina, Tajland, Singapur'
+    - name: Bliski istok
+      countries: 'UAE, Saudijska Arabija'
+    - name: Amerike
+      countries: 'SAD, Kanada, Brazil, Meksiko'
+    - name: Oceanija
+      countries: 'Australija, Novi Zeland'
+    - name: Afrika
+      countries: 'Južnoafrička Republika, Maroko'
+
+faqs:
+  tagline: Česta pitanja distributera
+  title: 'Veleprodajni distribucijski program — često postavljana pitanja'
+  items:
+    - q: 'Koja je minimalna narudžba za novog distributera?'
+      a: 'Novi partneri u distribuciji obično počinju s narudžbom uzoraka i predproizvodnog odobrenja, nakon čega slijedi prvi kontejner raspoređen prema njihovoj sezoni. Točni minimumi ovise o veličini područja i odabranom asortimanu; vaš voditelj računa potvrđuje početni volumen tijekom planiranja asortimana i brendiranja.'
+    - q: 'Možemo li prodavati daske pod vlastitim brendom?'
+      a: 'Da. Private label ovdje je standardni model: daske se proizvode pod vašim brendom s vašom grafikom, pakiranjem i specifikacijama. iSupfactory proizvodi isključivo za svoje klijente i ne natječe se s njima ni na kojem tržištu.'
+    - q: 'Jesu li područja ekskluzivna?'
+      a: 'Da. Distributerski programi izgrađeni su na ekskluzivnim područjima — svaki veleprodajni partner pokriva definiranu zemlju ili regiju i prima cijene i podršku programa za to tržište, kako je navedeno u komercijalnom sporazumu.'
+    - q: 'Podržavate li drop-shipping?'
+      a: 'Drop-ship mogućnost uključena je u program. Uzorci, pakiranje i rukovanje validiraju se tijekom faze odobrenja uzoraka kako bi drop-ship narudžbe funkcionirale besprijekorno od prvog dana.'
+    - q: 'Koje modele možemo naručiti?'
+      a: 'Proizvodni katalog pokriva nadvodene SUP daske u all-around, touring i surf oblicima, nadvodene kajake, pumpe, vesla, spasilice prsluke i dodatke za njegu, plus prilagođene oblike razvijene s našim inženjerskim timom. Većina partnera počinje s 4–8 najprodavanijih SKU-ova i širi se u kasnijim sezonama.'
+    - q: 'Kako se otpremaju narudžbe?'
+      a: 'Narudžbe napuštaju tvornicu prema rasporedu plovidbi, a unaprijedna narudžba dostupna je za stabilizaciju troškova tereta. Vaš namjenski voditelj računa planira proizvodnju i otpremu oko vaše prognoze i kalendara sezone.'
+    - q: 'Kako se prijavim?'
+      a: 'Koristite prijavni obrazac na ovoj stranici ili nas kontaktirajte izravno. Prijave pregledava distribucijski tim, a mi odgovaramo sa sljedećim koracima, uključujući mapiranje područja i nacrt sporazuma, u roku od nekoliko radnih dana.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nastavite čitati:</strong> partneri u distribuciji nose daske izrađene za njih pod njihovim brendom — pregledajte <a href="/oem-manufacturing">OEM/private-label proizvodni program</a> i <a href="/factory">tvornički proces kvalitete</a> kako biste proizvod mogli pozicionirati s povjerenjem.</p>
+  </div>
+
+cta:
+  title: 'Spremni lansirati svoj brendirani asortiman?'
+  subtitle: 'Prijavite se za distributerski program ili pregledajte proizvodni katalog.'
+  actions:
+    - text: 'Prijavi se za distributerski program'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Pregledaj proizvodni katalog'
+      href: '/products'
+      variant: 'secondary'

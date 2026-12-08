@@ -6159,7 +6159,274 @@ export const GUIDES_EL: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL }
+export const GUIDES_HR: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Kako odabrati svoj SUP',
+    intro: [
+      'Odabir vaše prve nadvodene SUP daske svodi se na veličinu daske, širinu, konstrukciju i ono što dolazi u paketu. Ovo je ono što je bitno — jednostavnim jezikom.',
+    ],
+    sections: [
+      {
+        title: 'Duljina i volumen',
+        body: 'Duže daske (11–12 ft) klize dalje po potezu i bolje drže pravac — idealne su za touring i veslanje na velike udaljenosti. Kraće daske se lakše okreću. Za većinu vozača all-around daska od 10′6″–11′0″ zlatna je sredina.',
+      },
+      {
+        title: 'Širina i stabilnost',
+        body: 'Ništa ne utječe na stabilnost koliko širina. Paluba od 32 inča oprašta pogreške početnicima i dovoljno je stabilna za jogu; daske od 30 inča odgovaraju lakšim ili iskusnijim veslačima koji žele brzinu i pokretljivost.',
+      },
+      {
+        title: 'Kvaliteta konstrukcije',
+        body: 'Tražite drop-stitch PVC jezgru military-grade klase s nominalnim tlakom od najmanje 15 PSI, dvoslojnu PVC laminaciju i ojačane rubne trake. One određuju koliko će daska biti kruta i koliko će dugo izdržati svakodnevnu uporabu.',
+      },
+      {
+        title: 'Što bi trebalo biti u paketu',
+        body: 'Potpuni paket štedi novac i gnjavažu: daska, podesivo veslo od 3 dijela, dual-action pumpa s manometrom, spiralno sigurnosno uže, peraja, ruksak za putovanje i komplet za popravak.',
+      },
+    ],
+    faqs: [
+      { q: 'Koja veličina SUP daske mi treba?', a: 'Većina početnika odabire all-around dasku oko 11′0″ × 32″ × 6″ — stabilnu, svestranu i laku za prijevoz. Teži vozači ili veslači koji žele veslati na duge udaljenosti trebali bi odabrati veću dasku.' },
+      { q: 'Je li nadvodeni SUP krut kao tvrda daska?', a: 'Moderna drop-stitch nadvodena daska na 15–20 PSI po krutosti je blizu osnovne tvrde daske, uz prednost da se spakuje u ruksak.' },
+    ],
+    related: [
+      { label: 'Pregledajte naše SUP platforme', href: '/hr/products' },
+      { label: 'Nadvodena vs tvrda daska', href: '/hr/inflatable-vs-hardboard' },
+      { label: 'OEM proizvodnja', href: '/hr/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Vodič za početnike u veslanju',
+    intro: [
+      'Sve što vam treba za prve sesije na vodi: napuhivanje, prvo ustajanje, osnovni potez i kako ostati sigurni dok stječete samopouzdanje.',
+    ],
+    sections: [
+      {
+        title: 'Napuhajte prema specifikaciji, ne prema osjećaju',
+        body: 'Napuhajte do nominalnog tlaka (obično 15 PSI) pomoću manometra na pumpi. Daska na 10 PSI na travi djeluje u redu, ali se na vodi loše savija. Toplim danima provjerite tlak — sunce zagrijava zrak u dasci i podiže tlak.',
+      },
+      {
+        title: 'Prvi koraci na dasci',
+        body: 'Krenite s plaže ili iz plitkog ulaza, prvo kleknite, a zatim se podignite stopalo po stopalo preko središnje linije. Držite stopala u širini ramena, koljena opuštena i gledajte u obzor — daska slijedi vaš pogled.',
+      },
+      {
+        title: 'Osnovni potez',
+        body: 'Ispružite veslo prema naprijed, potpuno uronite lopaticu i povlačite je uz dasku uz rotaciju trupa. Mijenjajte strane svakih nekoliko poteza kako biste išli ravno; za okret upotrijebite nekoliko pometnih poteza na jednoj strani.',
+      },
+      {
+        title: 'Prvo vježbajte pad',
+        body: 'Pad u vodu dio je učenja. Vježbajte ponovni uspon u plitkoj vodi: doplivajte do središnje ručke, izbacite noge na površinu i jednim pokretom povucite se na dasku.',
+      },
+    ],
+    faqs: [
+      { q: 'Koliko vremena treba da se nauči SUP?', a: 'Većina ljudi može ugodno veslati na mirnoj vodi već u svojoj prvoj sesiji od sat vremena. Samopouzdanje u okretima, vjetru i na udaljenosti gradi se kroz nekoliko sesija.' },
+      { q: 'Moram li biti u formi?', a: 'Ne — SUP je vrlo pristupačan. Redovitim veslanjem prirodno ćete razviti ravnotežu, snagu trupa i izdržljivost.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Nadvodena vs tvrda daska',
+    intro: [
+      'Obje obitelji konstrukcije pobjeđuju u različitim scenarijima. Ovo je iskrena usporedba za rekreativne veslače, klubove i iznajmljivače.',
+    ],
+    sections: [
+      {
+        title: 'Prenosivost i skladištenje',
+        body: 'Nadvodene daske nakon ispuštanja zraka postaju ruksak koji stane u prtljažnik automobila, kamp-kućicu ili ormar u stanu — i standardni su izbor za putovanja. Tvrde daske zahtijevaju nosače na krovu, prostor za skladištenje i pažljivije rukovanje.',
+      },
+      {
+        title: 'Krutost i performanse',
+        body: 'Premium tvrde daske su krutije i odzivnije na razinama visokih performansi. Pri rekreativnim brzinama dobro izrađena drop-stitch nadvodena daska na 15–20 PSI postiže usporedive rezultate uz djelić troška skladištenja.',
+      },
+      {
+        title: 'Trajnost',
+        body: 'Nadvodene PVC daske podnose ogrebotine od pontona i udarce na obali koji bi razbili tvrdu ljusku — ključni razlog zašto iznajmljivačke flote i odmarališta odabiru nadvodene daske za svakodnevnu uporabu gostiju.',
+      },
+      {
+        title: 'Ukupni trošak vlasništva',
+        body: 'Nadvodene daske su jeftinije za otpremu, skladištenje i održavanje te podnose grublje rukovanje. Za većinu korisnika i većinu flota nadvodena daska bolja je sveukupna vrijednost.',
+      },
+    ],
+    faqs: [
+      { q: 'Što je bolje za početnike?', a: 'Nadvodene daske — stabilne su, opraštaju pogreške, lako se spremaju i dovoljno su trajne za ogrebotine koje stvaraju početnici.' },
+      { q: 'Može li nadvodeni SUP biti jednako brz kao tvrda daska?', a: 'Pri rekreativnim brzinama razlika je mala. Tvrde daske jasno pobjeđuju samo u utrkama i scenarijima visokih performansi.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Savjeti za sigurnost na vodi',
+    intro: [
+      'Sigurna sesija je zabavna sesija. Ove osnove vrijede jednako za veslanje jezerima, rijekama i uz obalu.',
+    ],
+    sections: [
+      {
+        title: 'Provjerite vjetar i prognozu',
+        body: 'Vjetar prema pučini klasična je SUP zamka: odnosi vas od obale brže nego što možete izveslati natrag. Provjerite prognozu i, kad ste u dvojbi, ostanite u zaklonjenim vodama.',
+      },
+      {
+        title: 'Uvijek nosite sigurnosno uže',
+        body: 'Spiralno sigurnosno uže drži dasku u dosegu ako padnete — daska je vaše sredstvo za plutanje. Odaberite uže prema uvjetima: spiralno za mirnu vodu, ravno za surf.',
+      },
+      {
+        title: 'PFD i osobna sigurnost',
+        body: 'Nosite spasilački prsluk kada to opravdavaju uvjeti ili kada to zahtijevaju propisi. Ponesite zviždaljku, recite nekome svoju rutu i vrijeme povratka, a razmislite i o telefonu u vodonepropusnoj torbici.',
+      },
+      {
+        title: 'Poznajte svoje granice',
+        body: 'Iskustvo gradite na mirnoj vodi prije vjetra ili struje. Poštujte hladnu vodu — brzo iscrpljuje snagu. I nikada ne veslajte sami u udaljenim ili otvorenim vodenim područjima bez plana.',
+      },
+    ],
+    faqs: [
+      { q: 'Trebam li prsluk za spašavanje na SUP-u?', a: 'Zahtjevi se razlikuju po državama i vodenim putevima. Čak i tamo gdje je neobavezno, sigurnosno uže plus spasilački prsluk odgovorna je osnova, a djeca bi uvijek trebala nositi pravilno postavljen PFD.' },
+      { q: 'Je li sigurno veslati SUP na jezeru?', a: 'Da — mirna jezera su idealna za učenje. Provjerite smjer vjetra, ostanite vidljivi plovnom prometu i izbjegavajte prometne plovne putove.' },
+    ],
+    related: [
+      { label: 'Sigurnosna oprema na našim platformama', href: '/hr/products' },
+      { label: 'Kontrola kvalitete u tvornici', href: '/hr/quality' },
+      { label: 'Odaberite svoju prvu dasku', href: '/hr/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Kako odabrati OEM tvornicu za prilagođene SUP daske',
+    intro: [
+      'Kupnja nadvodenih dasaka za veslanje pod vlastitim brendom svodi se na jednu odluku: kojoj tvornici ćete povjeriti svoju prvu seriju. Ovako procijenite proizvođača prilagođenih SUP dasaka prije nego što pošaljete PO.',
+    ],
+    sections: [
+      {
+        title: 'Počnite s probnom narudžbom, ne s raspravom o MOQ-u',
+        body: 'Tvornica koja govori samo o minimalnim količinama znak je trgovačkog ureda, a ne proizvodnog pogona. Pravi proizvođači nude stupnjevite minimume — co-branding serije od 5–10 komada, pilot serije od 20–50 komada, standardne serije od 90–100+ komada po roli od 150 m te projekti s potpuno prilagođenim kalupom u količinskoj razini. Prvo naručite malu seriju: ona testira komunikaciju, disciplinu specifikacija i kvalitetu uzorka bez da riskirate cijelo lansiranje.',
+      },
+      {
+        title: 'Provjerite što se stvarno radi u vlastitom pogonu',
+        body: 'Proizvodnja drop-stitch SUP dasaka ima četiri ključne faze: laminacija materijala, zavarivanje, tisak i montaža. Prava tvornica obavlja sve pod jednim krovom i dopušta vam reviziju proizvodnog pogona. Ako vam prodajnik ne može pokazati proizvodnu liniju, vjerojatno kupujete preko posrednika bez kontrole nad kvalitetom ili rokom isporuke.',
+      },
+      {
+        title: 'Uzorci moraju odgovarati serijskoj proizvodnji',
+        body: 'Uzorak završen ručno lako je napraviti; dosljedna serijska proizvodnja teška je. Pitajte kako tvornica kontrolira ponovljivost: zapisi serija materijala, parametri zavarivanja i QC checklist koji se provodi na svakoj dasci — ne samo na onoj koju odobravate.',
+      },
+      {
+        title: 'Upoznajte svoje troškove prije PO-a',
+        body: 'Zatražite potpunu sliku troškova pisano: jedinična cijena po količini, troškovi alata ili kalupa ako želite novi oblik, grafika i priprema tiska te pakiranje.',
+      },
+      {
+        title: 'Zatražite inspekciju treće strane',
+        body: 'Ugledne OEM SUP tvornice rado primaju inspekcije prije otpreme — mnogi brendovi rezerviraju QC posjet treće strane za svaki kontejner. Potvrdite da tvornica može organizirati inspekcije uzoraka i proizvodnih serija te da se odbijene jedinice (na primjer, daske koje izgube više od 5% tlaka) isključuju iz serije.',
+      },
+      {
+        title: 'Rokovi isporuke koji se drže',
+        body: 'Za nadvodene SUP daske očekujte uzorke u roku od 7–12 dana i proizvodnju serije u roku od 25–35 dana nakon potvrđenog PO-a i akontacije, plus vrijeme izrade alata kada naručujete novi kalup. Tvornica koja navodi dramatično kraće rokove od svih ostalih citira iz brošure, a ne prema proizvodnom rasporedu.',
+      },
+    ],
+    faqs: [
+      { q: 'Koja je minimalna narudžba za prilagođene SUP daske?', a: 'Stupnjeviti minimumi su standard: 1–2 komada za uzorke, 5–10 komada za co-branding, 20–50 komada za pilot seriju i 90–100+ komada po roli od 150 m za standardnu količinu; projekti s potpuno prilagođenim kalupom izvode se u količinskoj razini.' },
+      { q: 'Mogu li vidjeti uzorak prije serijske proizvodnje?', a: 'Da — uzorci su spremni u roku od 7–12 dana. Većina tvornica uračunava troškove uzorka i kalupa u vašu prvu proizvodnu narudžbu nakon što bude potvrđena.' },
+      { q: 'Kako provjerim je li SUP tvornica stvarna?', a: 'Zatražite video obilazak proizvodnog pogona uživo, provjerite aktivnu adresu pogona u Qingdaou ili drugom proizvodnom središtu i zatražite dokumentaciju o ranijim izvoznim narudžbama. Probne narudžbe konačan su dokaz.' },
+      { q: 'Što bi ponuda SUP tvornice trebala uključivati?', a: 'Jedinična cijena po dasci, troškovi alata ili kalupa, priprema grafike, pakiranje, QC i uvjeti inspekcije te uvjeti plaćanja.' },
+    ],
+    related: [
+      { label: 'Naša OEM / ODM proizvodnja', href: '/hr/oem-manufacturing' },
+      { label: 'Proces razvoja SUP proizvoda', href: '/hr/product-development' },
+      { label: 'Kapacitet i pogon tvornice', href: '/hr/factory' },
+      { label: 'Kako kontroliramo kvalitetu — 7 točaka inspekcije', href: '/hr/quality' },
+      { label: 'Vodič za MOQ i fleksibilno brendiranje (PDF)', href: '/hr/oem-moq-guide' },
+      { label: 'Provjerite nas: povjerenje i jamstva tvornice', href: '/hr/oem-trust-assurance' },
+      { label: 'Započnite prilagođeni SUP projekt', href: '/hr/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Private label SUP: što stvarno dobivate od tvornice',
+    intro: [
+      'Private label najbrži je put do lansiranja SUP brenda: vaš logotip na provjerenoj platformi, bez troška i rizika dizajniranja daske od nule. Ovo sve uključuje suradnja s proizvođačem prilagođenih SUP dasaka.',
+    ],
+    sections: [
+      {
+        title: 'Private label znači provjerene platforme',
+        body: 'Polazite od platformi koje tvornica već izrađuje i testira — all-around, touring, joga, utrke i drugo. Tvornica prilagođava brendiranje, grafiku i završnu obradu, što troškove drži niskima, a rokove isporuke kratkim. Minimumi su stupnjeviti: co-branding od 5–10 komada, pilot serije od 20–50 komada i 90–100+ komada po roli od 150 m za standardni private label volumen.',
+      },
+      {
+        title: 'Brendiranje ne staje kod logotipa',
+        body: 'Private label obuhvaća tisak vašeg logotipa (digitalni ili sitotisak), prilagođene sheme boja, EVA podloge protiv klizanja izrezane po obliku s vašim logotipom, brendiranje dodataka (veslo, pumpa, sigurnosno uže), dizajn maloprodajne kutije pa čak i point-of-sale displeje. Pošaljite svoju grafiku i tvornica će prije proizvodnje izraditi vizualni prikaz.',
+      },
+      {
+        title: 'Što tvornica obavlja za vas',
+        body: 'Potpuno uslužna SUP tvornica vodi pripremu grafike, nabavu materijala, proizvodnju uzoraka, QC checklist montaže sa 100 točaka, ispitivanje tlaka i izvoznu dokumentaciju (račun, packing list, certifikat o podrijetlu). Vi pregledavate prikaze i odobravate uzorak — tvornica vodi sve ostalo.',
+      },
+      {
+        title: 'Ono što je vaše: brend, tržište, kupac',
+        body: 'U private label aranžmanu tvornica izrađuje daske, a vi ste vlasnik brenda. Ugledni proizvođači ne prodaju vlastite daske u maloprodaji na vašem tržištu niti prodaju vaš prilagođeni dizajn drugima. Pitajte o ekskluzivnosti tržišta u svojoj ponudi.',
+      },
+      {
+        title: 'Troškovi: uzorak, kalup, priprema grafike',
+        body: 'Očekujte tri vrste naknada: troškovi uzoraka (izrada u 7–12 dana), troškovi alata kada je potreban novi kalup (minimum količinske razine) i priprema grafike za tisak. Većina tvornica uračunava troškove uzorka i kalupa u vašu prvu proizvodnu narudžbu.',
+      },
+      {
+        title: 'Od PO-a do gotove serije',
+        body: 'Tipična private label serija: akontacija od 30% pokreće proizvodnju, proizvodnja serije završava u roku od 25–35 dana nakon potvrđenog PO-a i akontacije, a ostatak se podmiruje prema odobrenoj seriji. U prvoj narudžbi predvidite proračun za cijelu seriju.',
+      },
+    ],
+    faqs: [
+      { q: 'Koja je minimalna narudžba za private label SUP daske?', a: 'Co-branding serije od 5–10 komada, pilot serije od 20–50 komada i standardni private label volumen od 90–100+ komada po roli od 150 m; projekti s potpuno prilagođenim kalupom izvode se u količinskoj razini.' },
+      { q: 'Mogu li poslati vlastiti logotip i grafiku?', a: 'Da — pošaljite svoj logotip i grafiku; tvornica prije proizvodnje izrađuje vizualni prikaz kako biste odobrili boje, raspored i završnu obradu.' },
+      { q: 'Je li moj prilagođeni SUP dizajn ekskluzivan za moj brend?', a: 'Da, uz standardne private label uvjete. Zatražite klauzulu o ekskluzivnosti u svom ugovoru o kupnji; tvornice poput naše ne preprodaju vaš brendirani dizajn.' },
+      { q: 'Koliko traje private label SUP narudžba?', a: 'Uzorci se otpremaju u roku od 7–12 dana; proizvodnja serije završava u roku od 25–35 dana nakon potvrđenog PO-a i akontacije. Za prvu kompletnu seriju predvidite 8–12 tjedana.' },
+    ],
+    related: [
+      { label: 'Private label SUP rješenja', href: '/hr/solutions/private-label-sup' },
+      { label: 'Pregledajte provjerene platforme', href: '/hr/products/all-around' },
+      { label: 'OEM / ODM proizvodnja', href: '/hr/oem-manufacturing' },
+      { label: 'Započnite prilagođeni SUP projekt', href: '/hr/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'Kupnja SUP flota za iznajmljivanje, odmarališta i klubove',
+    intro: [
+      'Kupci flota trebaju drugačije odgovore od krajnjih korisnika: trajnost po sesiji, standardizirane rezervne dijelove, količine na razini volumena i dobavljača koji isporučuje sezonu za sezonom. Ovo isplanirajte prije narudžbe prve flote.',
+    ],
+    sections: [
+      {
+        title: 'Standardizirajte na jednu ili dvije specifikacije',
+        body: 'Flotno poslovanje počiva na standardizaciji: jedna veličina daske (obično 10′6″–11′0″ × 32″) za većinu gostiju, jedan izdržljiv paket, jedan komplet rezervnih dijelova. To pojednostavljuje popravke, obuku osoblja, skladištenje i ponovne narudžbe. Oduprite se iskušenju da kupite deset različitih modela.',
+      },
+      {
+        title: 'Daske za intenzivnu uporabu drugačiji su proizvod',
+        body: 'Daska za najam podnosi desetke sesija po sezoni. Odredite deblje PVC slojeve, ojačane rubne trake i dodatke za težu uporabu u usporedbi s maloprodajnim daskama. Pitajte tvornicu kako se flotna specifikacija razlikuje od verzije za potrošače — pravi pogoni imaju obje.',
+      },
+      {
+        title: 'Uskladite količine s potražnjom',
+        body: 'Izračunajte veličinu flote prema dnevnoj rotaciji i duljini sezone: 20–30 daski opslužuje mali štand, 100+ prometno odmaralište ili klub. Zatražite od tvornice smjernice o količinama prilagođene vašem obrascu potražnje.',
+      },
+      {
+        title: 'Kupite rezervne dijelove uz flotu',
+        body: 'Naručite rezervne ventile, komplete za popravak, pumpe, sigurnosna užeta i vesla u istom PO-u — sada malo koštaju po komadu, a usred sezone ih je muka nabaviti. Zatražite od tvornice preporučeni omjer rezervnih dijelova (obično 5–10% veličine flote za potrošni materijal).',
+      },
+      {
+        title: 'Naručite prije sezone, ne usred nje',
+        body: 'Proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije. Da biste do proljeća imali daske na plaži, potvrdite narudžbe u kasnu jesen kako bi proizvodnja stigla prije sezone.',
+      },
+      {
+        title: 'Ozbrendirajte flotu za vrijednost pri preprodaji',
+        body: 'Daske flote mogu nositi vaš logotip, sustav numeriranja za najam i označavanje bojama po veličini. Logotipi u sitotisku na serijama od 200+ komada isplativi su, a ozbrendirana flota ujedno služi i kao marketing na vodi.',
+      },
+    ],
+    faqs: [
+      { q: 'Koji je najbolji SUP za flotu za najam?', a: 'All-around daska od 10′6″–11′0″ × 32″ s ojačanom konstrukcijom standard je industrije — stabilna za početnike, trajna za svakodnevnu uporabu i laka za održavanje.' },
+      { q: 'Koliko daski treba operacija najma?', a: 'Planirajte 20–30 daski za mali štand, uz povećanje prema rotaciji: 100+ komada za prometna odmarališta i klubove. Rezervni dijelovi trebali bi činiti 5–10% veličine flote.' },
+      { q: 'Mogu li daske flote nositi naš logotip?', a: 'Da — logotipi u sitotisku, numeriranje za najam i palube označene bojama po veličini standardne su prilagodbe, posebno isplative od 200 komada.' },
+      { q: 'Koliko traje narudžba flote?', a: 'Uzorci u roku od 7–12 dana, proizvodnja u roku od 25–35 dana nakon potvrđenog PO-a i akontacije — zato flotne narudžbe podnesite dovoljno rano prije početka sezone.' },
+    ],
+    related: [
+      { label: 'Rješenja za odmarališta i klubove', href: '/hr/solutions/resort-sup' },
+      { label: 'Studija slučaja flote za najam', href: '/hr/projects/rental-fleet-multi-site' },
+      { label: 'Platforme pogodne za flote', href: '/hr/products/all-around' },
+      { label: 'Razgovarajte sa specijalistom za projekte', href: '/hr/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -7149,6 +7416,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'Αγορά SUP fleet για ενοικίαση, θέρετρα & συλλόγους',
       intro:
         'Οι αγοραστές fleet χρειάζονται διαφορετικές απαντήσεις από τους τελικούς χρήστες: αντοχή ανά συνεδρία, τυποποιημένα ανταλλακτικά, ποσότητες επιπέδου όγκου και έναν προμηθευτή που παραδίδει σεζόν μετά τη σεζόν. Αυτό πρέπει να σχεδιάσετε πριν παραγγείλετε το πρώτο σας fleet.',
+    },
+  ],
+  hr: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Kako odabrati svoj SUP',
+      intro:
+        'Odabir vaše prve nadvodene SUP daske svodi se na veličinu daske, širinu, konstrukciju i ono što dolazi u paketu. Ovo je ono što je bitno — jednostavnim jezikom.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Vodič za početnike u veslanju',
+      intro:
+        'Sve što vam treba za prve sesije na vodi: napuhivanje, prvo ustajanje, osnovni potez i kako ostati sigurni dok stječete samopouzdanje.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Nadvodena vs tvrda daska',
+      intro:
+        'Obje obitelji konstrukcije pobjeđuju u različitim scenarijima. Ovo je iskrena usporedba za rekreativne veslače, klubove i iznajmljivače.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Savjeti za sigurnost na vodi',
+      intro:
+        'Sigurna sesija je zabavna sesija. Ove osnove vrijede jednako za veslanje jezerima, rijekama i uz obalu.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Kako odabrati OEM tvornicu za prilagođene SUP daske',
+      intro:
+        'Kupnja nadvodenih dasaka za veslanje pod vlastitim brendom svodi se na jednu odluku: kojoj tvornici ćete povjeriti svoju prvu seriju. Ovako procijenite proizvođača prilagođenih SUP dasaka prije nego što pošaljete PO.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Private label SUP: što stvarno dobivate od tvornice',
+      intro:
+        'Private label najbrži je put do lansiranja SUP brenda: vaš logotip na provjerenoj platformi, bez troška i rizika dizajniranja daske od nule. Ovo sve uključuje suradnja s proizvođačem prilagođenih SUP dasaka.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'Kupnja SUP flota za iznajmljivanje, odmarališta i klubove',
+      intro:
+        'Kupci flota trebaju drugačije odgovore od krajnjih korisnika: trajnost po sesiji, standardizirane rezervne dijelove, količine na razini volumena i dobavljača koji isporučuje sezonu za sezonom. Ovo isplanirajte prije narudžbe prve flote.',
     },
   ],
 }

@@ -1,0 +1,52 @@
+meta:
+  title: "Certifikacija nadvodenih SUP-ova — CE, REACH, RoHS i vodič o usklađenosti"
+  description: "Opseg certifikacije za proizvodnju nadvodenih SUP-ova: CE (EU modeli), BSCI, ISO 9001, REACH, RoHS. Brojevi certifikata dostupni su po projektu na zahtjev."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Izravan odgovor"
+    directAnswer:
+      answer: "iSupfactory posjeduje BSCI, ISO 9001, ISO 25649, CE, REACH i RoHS certifikacije. CE primjenjuje se na modele namijenjene tržištima EU — ne univerzalno na 'sve proizvode'."
+      condition: "Opseg certifikacije razlikuje se ovisno o ciljanom tržištu i konfiguraciji proizvoda. Brojevi certifikata, valjanost i izdavatelji dostupni su po projektu na zahtjev."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "rujan 2026"
+      sourceType: "certificate"
+    body: |
+      Certifikacija je ključna nabavna tema i mora se navoditi precizno.
+      Općenite tvrdnje poput "CE na svim proizvodima" mogu stvoriti probleme
+      povjerenja ako kupac kasnije otkrije da je opseg uži od očekivanog.
+
+  - title: "Detalji certifikacije"
+    body: |
+      | Certifikacija | Opseg | Nadležno tijelo | Primjenjuje se na |
+      |---------------|-------|-----------|------------|
+      | BSCI | Revizija društvene odgovornosti | amfori BSCI | Proizvodni pogon |
+      | ISO 9001 | Sustav upravljanja kvalitetom | Certificirajuće tijelo (dostupno na zahtjev) | Proizvodni pogon |
+      | ISO 25649 | Sigurnost nadvodenih plovila | ISO | Primjenjivi SUP modeli po tržištu |
+      | CE | Usklađenost s tržištem EU (EN ISO 6185 / 10087 / 10240) | EU notificirano tijelo | Modeli namijenjeni tržištu EU |
+      | REACH | Kemijska sigurnost EU | ECHA | Materijali korišteni u proizvodnji |
+      | RoHS | Ograničenje opasnih tvari | Direktiva EU | Elektronički dodaci (crpke) |
+
+  - title: "Važne napomene o opsegu"
+    body: |
+      - **CE** primjenjuje se na modele konfigurirane za prodaju na tržištu EU. Daska izrađena za distribuciju
+        u SAD-u ili Australiji ne nosi CE oznaku osim ako to nije posebno zatraženo.
+      - **ISO 9001** pokriva sustav upravljanja kvalitetom proizvodnog pogona, a ne certifikaciju
+        pojedinačnih proizvoda.
+      - Usklađenost s **REACH**-om pokriva materijale korištene u proizvodnji — dokumentacija je dostupna
+        za uvoznike koji moraju registrirati tvari.
+      - Brojevi certifikata, datumi valjanosti i izdavatelji dostupni su po projektu na zahtjev.
+        Brojeve certifikata ne objavljujemo javno iz sigurnosnih razloga.
+      - Inspekcija treće strane dostupna je kroz SGS, TÜV, BV ili Intertek za svaku pošiljku.
+
+  - title: "Kako zatražiti certifikacijske dokumente"
+    body: |
+      Tijekom procesa upita navedite svoja ciljana tržišta i potvrdit ćemo koje se
+      certifikacije primjenjuju na vašu konkretnu konfiguraciju proizvoda. Kopije certifikata
+      (s zacrnjenim komercijalnim detaljima gdje je potrebno) isporučuju se kao dio
+      projektnog dokumentacijskog paketa.
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'PROVJERENE SPECIFIKACIJE'
+  body: 'Sve proizvodne tvrdnje na ovoj stranici provjerava naš tim proizvodnog inženjerstva u pogonu Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te zapisi sljedivosti serija dostupni su na zahtjev. Specifikacije zadnji put provjerene rujan 2026.'

@@ -1,0 +1,79 @@
+meta:
+  title: 'Kako funkcionira drop stitch — krute jezgre nadvodenih SUP-ova'
+  description: 'Kako drop stitch pretvara fleksibilni PVC u krutu, visokotlačnu SUP jezguru (15-20 PSI): konstrukcija, materijali, pokazatelji kvalitete i primjene.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Natrag na istraživanja'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Drop-stitch jest tkanina čiji stupovi poliesterskih niti drže gornji i donji PVC sloj na fiksnoj udaljenosti, tako da tlak zraka dasku čini krutom. Vatradove jezgre: 1.680 DTEX, 2 niti po kvadratnom inču, 1,2 mm vanjski PVC laminat, ocijenjeno na 15 PSI, validirano 24-satnim ispitivanjem držanja na 18,0 PSI.'
+  verified: 'rujan 2026'
+
+hero:
+  tagline: 'Tehnologija'
+  title: 'Kako funkcionira drop stitch — inženjering iza nadvodenih krutih jezgri'
+  subtitle: '8 min čitanja'
+
+content_html: |
+  <h2>Što je drop stitch?</h2>
+  <p>Drop stitch (nazvan i "drop-stitch tkanina" ili "drop-stitch jezgra") metoda je konstrukcije u kojoj tisuće pojedinačnih poliesterskih niti povezuju gornji i donji sloj tkanog omotača. Kada se omotač napuše, te niti djeluju kao unutarnji vlačni elementi — sprječavaju gornje i donje panele da se izbubre prema van u okrugli oblik, tjerajući panel da ostane ravan i krut.</p>
+  <p>Rezultat je laka, prenosiva konstrukcija koja može izdržati 15 – 20 PSI unutarnjeg tlaka — usporedivo s krutošću daske s tvrdom ljuskom, ali potpuno ispustiva za skladištenje i transport.</p>
+
+  <h2>Kako funkcionira: fizika</h2>
+  <p>U konvencionalnoj nadvodenoj konstrukciji (poput balona ili madraca na napuhavanje), unutarnji tlak zraka gura jednako u svim smjerovima. Bez unutarnjeg ograničenja, konstrukcija postaje cilindrična ili sferična. Drop stitch to rješava uvođenjem vlačne armature:</p>
+  <ul>
+    <li>Tisuće niti povezuje gornji i donji sloj tkanine</li>
+    <li>Kada se napuše, tlak zraka pokušava razdvojiti gornji i donji sloj</li>
+    <li>Niti se odupiru ovom razdvajanju, prenoseći opterećenje u vlačnu silu duž osi niti</li>
+    <li>Rezultat je ravan, krut panel koji se odupire savijanju</li>
+  </ul>
+
+  <h2>Postupak konstrukcije</h2>
+  <ol>
+    <li><strong>Tkanje:</strong> Poliesterske niti tkaju se istovremeno u dva odvojena sloja osnovne tkanine (tipično 1.100 DTEX ili 1.680 DTEX PVC-om obloženi poliester). Niti se upliću između slojeva pod kutom od 90&deg;.</li>
+    <li><strong>Premazivanje:</strong> Tkana osnovna tkanina premazuje se PVC-om (ili povremeno TPU-om) postupkom premazivanja nožem ili kalandriranjem. To brtvi niti i stvara zrakonepropusnu membranu.</li>
+    <li><strong>Spajanje slojeva:</strong> Drop-stitch jezgra spaja se s vanjskim laminiranim slojevima (tipično 0,9 mm ili 1,2 mm PVC) toplinskim laminiranjem ili ljepilom.</li>
+    <li><strong>Zavarivanje:</strong> Rubne trake zavaruju se duž rubova zavarivanjem toplim zrakom, RF zavarivanjem ili visokofrekventnim zavarivanjem kako bi se stvorili bočni zidovi daske.</li>
+    <li><strong>Ugradnja ventila:</strong> Ugrađuju se Boston ventili ili Halkey-Roberts ventili, tipično s mehanizmom za odvod tlaka radi sprječavanja prekomjernog napuhivanja.</li>
+  </ol>
+
+  <h2>Ključni pokazatelji kvalitete</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametar</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Ulazna razina</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Gustoća niti</td><td class="p-3 border">1 nit / kv in</td><td class="p-3 border">2 niti / kv in</td></tr>
+      <tr><td class="p-3 border">Osnovna tkanina</td><td class="p-3 border">1.100 DTEX</td><td class="p-3 border">1.680 DTEX</td></tr>
+      <tr><td class="p-3 border">Maksimalni tlak</td><td class="p-3 border">12 – 15 PSI</td><td class="p-3 border">18 – 22 PSI</td></tr>
+      <tr><td class="p-3 border">Debljina PVC-a</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Konstrukcija ruba</td><td class="p-3 border">Preklopljeno i zalijepljeno</td><td class="p-3 border">Zavareno i fusion-spojeno</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Primjene</h2>
+  <ul>
+    <li><strong>SUP daske:</strong> debljina 4" – 6", 15 – 20 PSI, 1 – 2 niti/kv in</li>
+    <li><strong>Kajaci:</strong> Drop-stitch pod + nadvodene bočne komore, pod na 10 – 15 PSI</li>
+    <li><strong>RIB podovi:</strong> Drop-stitch podovi za lagane, sklopive RIB tendere, 12 – 18 PSI</li>
+    <li><strong>Odbojnici za čamce:</strong> Niskotlačni drop stitch za oblikovane odbojnike s ravnim plohama</li>
+  </ul>
+
+  <h2>Drop stitch vs. Air Deck (fiberglass ili drvena jezgra)</h2>
+  <p>Daske s tvrdom ljuskom koriste jezgre od EPS pjene s ojačanjem od fiberglassa ili drvenih stringera. Lakše su, krutije i odazivnije — ali se ne mogu ispuhati. Drop stitch mijenja dio krutosti za potpunu prenosivost. Za većinu rekreativnih korisnika, moderni drop-stitch SUP-ovi na 20 PSI ne razlikuju se od ulaznih dasaka s tvrdom ljuskom u krutosti.</p>
+
+  <h2>Kako Vatrad koristi drop stitch</h2>
+  <p>Vatrad koristi drop-stitch jezguru od 1.680 DTEX u cijeloj svojoj SUP ponudi, s 2 niti po kvadratnom inču i 1,2 mm vanjskim PVC laminatom. Daske su ocijenjene na 15 PSI i prolaze 24-satno ispitivanje držanja tlaka na 18,0 PSI prije otpreme. Rubne trake zavarene su toplim zrakom s troslajnim fusion spojem, a ventili za odvod tlaka standardni su na svim modelima.</p>
+  <p>Drop-stitch je okosnica naše SUP proizvodnje — pogledajte <a href="/technology/drop-stitch-core">stranicu o tehnologiji drop-stitch jezgre</a> i kako se jezgra spaja na <a href="/factory">proizvodnoj liniji tvornice</a>.</p>
+
+cta:
+  title: 'Želite li saznati više o drop stitchu?'
+  subtitle: 'Kontaktirajte nas za tehničke specifikacije i OEM upite.'
+  button_text: 'Kontaktirajte prodaju'
+  button_link: /contact

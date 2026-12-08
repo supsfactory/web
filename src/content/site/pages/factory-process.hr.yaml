@@ -1,0 +1,109 @@
+meta:
+  title: 'Proizvodni proces — od sirovog materijala do SUP-a'
+  description: 'Od sirovog materijala do SUP-a spremnog za more: svaki korak proizvodnog procesa Vatrad pod našom kontrolom, od rezanja i zavarivanja do ispitivanja.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Proces
+  title: Proizvodni proces
+  subtitle: Od sirovog materijala do SUP-a spremnog za more —svaki korak pod našom kontrolom
+  back_label: Natrag na tvornicu
+  back_link: /factory
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Daske prolaze kroz pet kontroliranih faza: inspekcija materijala (1–2 dana), automatsko CNC rezanje (otpad <5%, 2–4 sata po kompletu), termičko brtvljenje cijevi s RF ojačanim šavovima (1–2 dana po dasci), spajanje drop-stitch jezgre i završna montaža s 100% ispitivanjem zadržavanja zraka i nosivosti prije pakiranja.'
+  verified: 'rujan 2026'
+
+intro: Za razliku od brendova koji proizvodnju povjeravaju tvornicama trećih strana, Vatrad posjeduje i vodi cijeli svoj proizvodni lanac. Ova vertikalna integracija omogućuje nam strogu kontrolu kvalitete u svakoj fazi, brz odziv na prilagođene zahtjeve i dosljednu kvalitetu proizvoda iz serije u seriju. Evo kako se SUP daska izrađuje u našem pogonu.
+
+steps:
+  - step: '01'
+    title: Prijem i inspekcija materijala
+    description: Svaka ulazna serija PVC tkanine, fiberglass mata, smole i okova pregledava se prema specifikaciji. Uzorci tkanine ispituju se na vlačnu čvrstoću, ujednačenost debljine i UV otpornost prije puštanja u proizvodnju. Neusklađeni materijali stavljaju se u karantenu i vraćaju.
+    duration: 1–2 dana
+  - step: '02'
+    title: Automatsko rezanje PVC-a
+    description: <p>Odobrene tkanine postavljaju se na automatski CNC stroj za rezanje i režu s točnošću ispod milimetra. Računalno optimizirano gniježđenje raspoređuje panele kako bi se smanjio otpad —tipično ispod 5%. Izrezani paneli označavaju se po SUP modelu i komori, a zatim svežu za prijenos u radionicu zavarivanja.</p>
+    duration: 2–4 sata po kompletu daske
+  - step: '03'
+    title: Termičko brtvljenje i zavarivanje cijevi
+    description: Paneli se pričvršćuju i spajaju strojevima za termičko brtvljenje s zavarivanjem toplim zrakom na kontroliranim temperaturama od 200–300 °C. Glavni šavovi ojačavaju se RF dielektričnim zavarivanjem za nepropusne spojeve velike čvrstoće. Dovršene komore napuhuju se na 18,0 PSI za početnu provjeru nepropusnosti prije 24-satnog izdržavanja tlaka.
+    duration: 1–2 dana po SUP dasci
+  - step: '04'
+    title: Spajanje drop-stitch jezgre
+    description: Drop-stitch jezgre SUP daski spajaju se s vanjskim PVC laminatima toplinskom laminacijom. Tisuće internih poliesterskih niti povezuju gornje i donje slojeve, stvarajući krutu strukturu na 12-15 PSI. Rubne trake spajaju se fuzijskim lijepljenjem u tri sloja za čvrstoću rubova.
+    duration: 1–2 dana po dasci
+  - step: '05'
+    title: SUP tisak i dekoracija
+    description: Grafika podloge palube SUP daske nanosi se digitalnim tiskom za dizajne fotografijse kvalitete u punim bojama i sitotiskom za trajne logotipe i ponavljajuće uzorke. Otisci se stvrdnjavaju i brtve za UV otpornost i otpornost na habanje.
+    duration: 1–2 dana
+  - step: '06'
+    title: Završna montaža i ugradnja
+    description: Ventili, D-prstenovi, ručke, kutije peraja i podloge palube ugrađuju se na liniji montaže. Svaka daska slijedi checklistu montaže sa 100 točaka s obaveznim potpisom u svakoj fazi.
+    duration: 1–2 dana
+  - step: '07'
+    title: Ispitivanje kvalitete i inspekcija
+    description: 'Svaka dovršena daska prolazi obaveznu točku kvalitete: ispitivanje zadržavanja zraka komore, provjeru funkcije okova, provjeru momenta spojnica i kozmetičku inspekciju. Prilagođene i prototipne izrade također prolaze ispitivanja na vodi koja pokrivaju stabilnost i rukovanje.'
+    duration: 1–2 dana
+  - step: '08'
+    title: Pakiranje i otprema
+    description: Daske se ispuhuju, presavijaju prema postupku, pakuju u izdržljive tkane torbe ili maloprodajne kutije i utovaruju za otpremu. Svaki paket označava se modelom, serijskim brojem i odredištem. Koordiniramo s špediterima za FCL i LCL kontejnerske pošiljke diljem svijeta.
+    duration: 1 dan
+
+evidence_gates:
+  tagline: Dokazi inspekcije
+  title: 'Svaka faza ostavlja zapis — fotografije i izvješća'
+  subtitle: 'U nastavku su stvarne fotografije inspekcije i dosjei ispitnih izvješća iz naših sedam kontroliranih točaka kvalitete. Svaki PDF je stvarni dvojezični zapis koji možete preuzeti i auditirati — isti zapisi koji stoje iza svake serije u 10-godišnjoj ERP arhivi sljedivosti. Pogledajte potpuni 7-stupanjski tijek na /quality.'
+  items:
+    - title: 'PPM — planiranje kvalitete projekta'
+      description: 'Sastanak prije proizvodnje fiksira opseg, zlatni uzorak i Plan inspekcije kvalitete prije pokretanja linije. Neriješene stavke blokiraju puštanje u proizvodnju.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Preuzmi QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Sastanak prije proizvodnje pregledava zlatni uzorak i plan inspekcije kvalitete za OEM SUP narudžbu
+    - title: 'IQC — inspekcija ulaznog materijala'
+      description: 'Svaka ulazna serija PVC-a, tkanine i okova provjerava se prema odobrenoj specifikaciji. Neusklađene serije stavljaju se u karantenu i odbijaju prije puštanja na liniju.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi IQC izvješća (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Inspekcija ulaznog materijala PVC tkanine i SUP komponenti u tvornici
+    - title: 'IPQC / FAI — kontrola tijekom procesa'
+      description: 'Prvi primjerak potvrđuje se prema fiksiranim osnovicama, a svaka smjena održava patrole provjere na liniji. FAI odobrenje vezuje grafiku, dimenzije i BOM na verziju.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi IPQC izvješća (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Inspekcija tijekom procesa i provjera prvog primjerka tijekom SUP proizvodnje
+    - title: 'Ispitivanje napuhivanja i nepropusnosti'
+      description: '100% dovršenih daski — ne uzorak — prolazi 24-satno izdržavanje tlaka na 18,0 PSI s automatskim odbijanjem iznad pada od 0,50 PSI. Jedan zapis po komori.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Preuzmi izvješća nepropusnosti (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Ispitivanje napuhivanja i nepropusnosti komore nadvodenog SUP-a
+    - title: 'FQC — završna inspekcija proizvoda'
+      description: 'Gotove daske mjere se prema tolerancijama nacrta i kozmetički ocjenjuju pod D65 svjetiljkama dnevnog svjetla prema odobrenom zlatnom uzorku.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi FQC izvješća (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Završna inspekcija gotovih SUP daski prije pakiranja
+    - title: 'PSI — pakiranje i inspekcija prije otpreme'
+      description: 'Pakirani komplet provjerava se 100% prema kupčevom odobrenom BOM-u — skeniranje barkoda (ocjena ≥ B), oznake kartona i ISTA-1A ispitivanje pada prije utovara.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Preuzmi PSI izvješća (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Inspekcija prije otpreme provjerava pakirani SUP komplet prema BOM-u
+    - title: 'Puštanje pošiljke i sljedivost'
+      description: 'Kvaliteta potpisuje seriju tek kada su svih šest prethodnih točaka zatvorene. Serijski brojevi preslikavaju se na seriju, a dosje se predaje uz pošiljku.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Preuzmi izvješća puštanja (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Potpis puštanja pošiljke i predaja zapisa sljedivosti serije
+cta:
+  title: Pogledajte našu opremu i strojeve
+  desc: Istražite industrijsku opremu iza svake Vatrad SUP daske.
+  label: Pogledajte opremu →
+  link: /factory/equipment

@@ -1,0 +1,85 @@
+meta:
+  title: 'Proizvodni kapacitet — tvornica od 12.500 m² | {SITE}'
+  description: 'Kapacitet tvornice Vatrad: pogon od 12.500 m² koji proizvodi 120.000+ SUP daski godišnje s prostorom za rast. Opsežna OEM/ODM proizvodnja nadvodenih SUP-ova.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup production capacity'
+    - 'inflatable sup factory'
+    - 'paddle board production'
+    - 'sup factory china'
+hero:
+  tagline: Proizvodni kapacitet
+  title: Proizvodni kapacitet i godišnji output
+  subtitle: Pogon od 12.500 m² koji proizvodi 120.000+ SUP daski godišnje s prostorom za rast
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Kapacitet tvornice: 12.500 m² u četiri specijalizirane radionice, 120.000+ SUP daski godišnje, 350+ radnika u dvije smjene, izvoz u 50+ zemalja. MOQ se potvrđuje prema konfiguraciji projekta — uzorak (1–2 komada), pilot (20–50 komada) i standardna količina (90–100+ komada po roli od 150 m); pogledajte naš vodič za MOQ i fleksibilno brendiranje za potpunu logiku. Rok isporuke 25–35 dana, uzorci 7–12 dana.'
+  verified: 'rujan 2026'
+
+intro: Vatrad vodi jedan od najvećih namjenskih pogona za proizvodnju nadvodenih SUP-ova u Qingdaou, Kina. Naša tvornica od 12.500 m² organizirana je u četiri specijalizirane radionice koje rade paralelno. Godišnji kapacitet SUP proizvodnje je 120.000+ nadvodenih SUP daski (otprilike 10.000 mjesečno), uz 50.000+ prsluka za spašavanje i 5.000+ dodataka proizvedenih na odvojenim linijama proizvoda.
+
+highlights:
+  - value: 12.500 m²
+    label: Ukupna proizvodna površina
+    detail: U 4 specijalizirane radionice
+  - value: 120.000+
+    label: Godišnji SUP kapacitet
+    detail: Nadvodene SUP daske, ~10.000/mjesečno
+  - value: 350+
+    label: Vješta radna snaga
+    detail: 25+ inženjera, 2 smjene/dan
+  - value: 50+
+    label: Zemalja izvoza
+    detail: EU, SAD, AU, Bliski istok, Azija
+  - value: 25–35
+    label: Standardni rok isporuke (dana)
+    detail: Nakon potvrđenog PO-a i akontacije
+  - value: 10+
+    label: Godina izvoznog iskustva
+    detail: Od 2012.
+
+workshops:
+  - title: Proizvodnja SUP daski
+    description: '4 automatizirane linije montaže za nadvodene SUP daske s kombiniranim outputom od otprilike 10.000 daski mjesečno. Postaje digitalnog tiska i sitotiska rade istovremeno. Godišnji SUP kapacitet: 120.000+ daski.'
+    output: '120.000+ SUP-ova/godišnje'
+  - title: Proizvodnja SUP daski — proširene linije
+    description: 'Dodatne automatizirane linije montaže za SUP daske, aktiviraju se kako količina raste. Spajanje drop-stitch jezgre, digitalni tisak i postaje montaže rade istovremeno.'
+    output: 'Dio godišnjeg kapaciteta od 120.000+ SUP daski'
+  - title: SUP dodaci i miješana montaža
+    description: 'Višenamjenske linije montaže za SUP dodatke — vesla, peraje, leashevi, torbe i kompleti. Postaje zavarivanja toplim zrakom, RF dielektrični prese i radne stanice montaže rekonfiguriraju se prema strukturi narudžbi. Godišnji kapacitet dodataka: 5.000+ komada.'
+    output: '5.000+ dodataka/godišnje'
+  - title: Sigurnosna oprema
+    description: 'Odvojeno proizvodno područje čiste sobe za prsluke za spašavanje i sigurnosnu opremu. Namjenske postaje šivanja, umetanja pjene i ispitivanja. Godišnji kapacitet prsluka: 50.000+ komada.'
+    output: '50.000+ prsluka/godišnje'
+
+oem_capacity:
+  moq: 'SUP: uzorak 1–2 | pilot 20–50 | količina 90–100+ (po roli od 150 m)'
+  lead_time: 'Standardno 25–35 dana. Uzorak 7–12 dana. HITNO dostupno.'
+  payment: 'T/T 30% akontacija + 70% ostatak. L/C, Western Union prihvaćeni.'
+
+lead_time_explainer:
+  tagline: 'Planiranje i raspoređivanje'
+  title: 'Kako se kapacitet prevodi u vašu isporuku'
+  subtitle: 'Kapacitet nije jedan broj — evo kako se rokovi zapravo dodjeljuju.'
+  items:
+    - title: 'Kapacitet varira ovisno o vašoj specifikaciji'
+      body: 'Dostupni termini mijenjaju se ovisno o vrsti daske, složenosti konstrukcije, pakiranju i sezonskoj potražnji. Tijekom proljetno-ljetnog nakupljanja, linije rade gotovo punim kapacitetom, a termini za uzorke popune se prvi.'
+    - title: 'Planirajte unaprijed za svoju sezonu lansiranja'
+      body: 'Fiksirajte potvrdu uzorka i zamrzavanje grafike rano. Ponovljene narudžbe raspoređuju se u vaš dogovoreni ponavljajući termin nakon što se zlatni uzorak arhivira.'
+    - title: 'Tri trake raspoređivanja'
+      body: 'Uzorci prvo ulaze u liniju prototipova, početne narudžbe se smještaju u najbliže otvoreno okno montaže, a ponovljene narudžbe rade u svom ponavljajućem terminu.'
+    - title: 'Fiksni rokovi nakon pregleda'
+      body: 'Fiksni rok isporuke potvrđujemo tek nakon pregleda specifikacije, grafike, pakiranja i količine — nikad kao unaprijed danu čvrstu obećanje.'
+
+cta:
+  title: 'Provjerite dostupnost proizvodnje za svoj datum lansiranja'
+  subtitle: 'Pošaljite vrstu daske, količinu i ciljani datum otpreme — odgovaramo sa sljedećim otvorenim proizvodnim oknom i čvrstom procjenom roka isporuke.'
+  actions:
+    - variant: primary
+      text: Provjeri dostupnost
+      href: /contact#production-availability
+    - text: Pogledajte potpuni pregled tvornice
+      href: /factory
+    - text: Kako se izrađuju daske
+      href: /factory/process

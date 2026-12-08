@@ -1,0 +1,108 @@
+meta:
+  title: 'Razvoj SUP proizvoda — prilagođeni dizajn, prototip i proizvodnja'
+  description: 'Razvoj SUP proizvoda od koncepta do kontejnera: specifikacija, inženjering, prototipiranje, ispitivanje, izrada alata i serijska proizvodnja u namjenskoj SUP tvornici.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Razvoj proizvoda
+  title: 'Prilagođeni razvoj SUP proizvoda, od koncepta do kontejnera'
+  subtitle: 'Šest faza pretvara vašu ideju o proizvodu u SUP daske spremne za proizvodnju — specifikacija, inženjering, prototipiranje, ispitivanje, izrada alata i serijska proizvodnja, sve unutar jedne tvornice s jednim odgovornim sustavom kvalitete.'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Razvoj SUP proizvoda u iSupfactoryju odvija se u šest faza — specifikacija proizvoda, strukturni inženjering, prototipno uzorkovanje, ispitivanje i validacija, prilagođena izrada alata i serijska proizvodnja. Prvi fizički uzorak otprema se 7–12 dana nakon odobrenja specifikacije; proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije; razvoj novog kalupa dodaje 15–20 dana.'
+  verified: 'rujan 2026'
+
+stages:
+  title: 'Šest faza razvoja SUP proizvoda'
+  subtitle: 'Svaka faza ima jasan isporučeni rezultat, tako da uvijek znate gdje se vaš projekt nalazi — i što slijedi.'
+  items:
+    - title: '1. Ideja i specifikacija proizvoda'
+      description: 'Geometrija daske, raspon težine vozača, volumen, ciljevi konstrukcije i paket dodataka. Referentna daska, skica ili specifikacija konkurenta dovoljni su za početak.'
+      icon: 'tabler:bulb'
+    - title: '2. Inženjering i 3D dizajn'
+      description: 'Strukturni inženjering, debljina drop-stitcha i odabir PVC klase, plus pregled proizvodivosti i ponuda —povrat u roku od jednog radnog dana.'
+      icon: 'tabler:blueprint'
+    - title: '3. Prototipno uzorkovanje'
+      description: 'Vaš prvi fizički uzorak otprema se u 7–12 dana, dokumentiran listom odobrenja koja pokriva konstrukciju, boje tiska i rezultate ispitivanja tlaka.'
+      icon: 'tabler:tools'
+    - title: '4. Ispitivanje i validacija'
+      description: 'Držanje tlaka, čvrstoća šavova i dimenzijske provjere prema odobrenom uzorku, uz pripremljenu CE i REACH dokumentaciju za vaša ciljana tržišta.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Izrada alata i serijska proizvodnja'
+      description: 'Razvoj prilagođenog kalupa u 15–20 dana kada je potrebno; proizvodnja traje 25–35 dana s QC kontrolnim točkama u procesu i sljedivošću serije.'
+      icon: 'tabler:settings'
+    - title: '6. Isporuka i skaliranje'
+      description: 'FOB, CIF ili DDP logistika u više od 50 zemalja — zatim ponovne narudžbe na vašoj etabliranoj liniji sa stabilnim rokovima isporuke i odobrenom grafikom u arhivi.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Zašto razvoj unutar tvornice nadmašuje posredovani projekt'
+  subtitle: 'Razvojni rad unutar proizvodnog pogona mijenja ono što dobivate u svakoj fazi.'
+  items:
+    - title: Nema praznina u predaji dizajna
+      description: 'Inženjerski i nacrtni tim radi na istom katu kao linija zavarivanja — izmjena crteža odlazi u proizvodnju isti tjedan, a ne nakon komercijalnog obilaska.'
+      icon: 'tabler:handshake'
+    - title: Uzorci koji odgovaraju proizvodnji
+      description: 'Serija uzoraka i proizvodna serija dijele iste strojeve, materijale i QC stanice, pa je odobreni uzorak ono što stvarno primite u razmjeru kontejnera.'
+      icon: 'tabler:stack-2'
+    - title: Inženjering koji ništa ne prodaje
+      description: 'Odluke se donose prema ciljanoj cijeni, težini i trajnosti — a ne prema maržama nadogradnje, jer je ovo tvornica, a proizvodnja je jedini prihod.'
+      icon: 'tabler:scale'
+    - title: Povjerljivost kao trajni ugovor
+      description: 'NDA se potpisuje prije svake razmjene datoteka, a vaše datoteke grafike, alata i specifikacija ostaju vaše vlasništvo — nikad ponovno korištene, prodane ili pokazane drugom klijentu.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Vodiči za kupce"
+  title: 'Potpuna biblioteka o nabavi'
+  subtitle: 'Svaka faza prilagođenog SUP projekta, objašnjena s našim stvarnim rokovima, uvjetima i dokumentacijom.'
+  items:
+    - title: 'Private label: potpuni vodič korak po korak'
+      body: 'Od odabira tvornice do isporučenog kontejnera — cjelokupno putovanje u šest koraka za nove brendove.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Kako odabrati SUP OEM proizvođača'
+      body: 'Pitanja revizije koja razdvajaju pravu tvornicu od trgovca: certifikati, QC, uzorci i vlasništvo.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'Vremenska crta razvoja SUP proizvoda'
+      body: 'Uzorak u 7–12 dana, proizvodnja u 25–35 dana, alati plus 15–20 — potpuni kalendar, faza po faza.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Informacije za pripremu prije naručivanja'
+      body: 'Pet detalja koji tvornici omogućuju točnu ponudu iz prvog pokušaja — i izbjegavanje preinake specifikacija.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'SUP OEM MOQ i cijene'
+      body: 'Razine MOQ-a kroz faze uzorka (1–2), pilota (20–50) i serijske količine (90–100+ po roli od 150 m), šest čimbenika cijene i pet načina smanjenja cijene bez smanjenja kvalitete.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'CE certifikacija za nadvodeni SUP'
+      body: 'Što CE stvarno pokriva, pet dokumenata koje treba zatražiti i kako provjeriti da certifikat imenuje vaš model.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Otprema: FOB vs CIF vs DDP'
+      body: 'Što svaki incoterm pokriva i koliko stoji, vremenska crta pomorskog tereta od 4–6 tjedana i koji termin odgovara vašem poslovanju.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: FAQ
+  title: 'Često postavljena pitanja o razvoju SUP-a'
+  questions:
+    - q: Možete li razviti SUP proizvod iz ideje?
+      a: 'Da. Podržavamo cjelokupno putovanje od specifikacije proizvoda i inženjeringa kroz razvoj prototipa, prilagodbu i serijsku proizvodnju prema vašim zahtjevima. Skica, referentna daska ili čak specifikacija konkurenta dovoljni su za početak inženjerskog pregleda.'
+    - q: Koliko košta razvoj SUP proizvoda?
+      a: 'Pregled specifikacije i inženjerska procjena besplatni su i vraćaju se u roku od jednog radnog dana. Prototipno uzorkovanje kotira se po projektu nakon fiksiranja specifikacije; cijene proizvodnje ovise o materijalima, količini i tome je li potrebna prilagođena izrada alata.'
+    - q: Koliko traje razvoj SUP proizvoda?
+      a: 'Prvi uzorak otprema se 7–12 dana nakon odobrenja specifikacije, s 3–7 dana po ciklusu revizije. Proizvodnja traje 25–35 dana nakon PO-a i akontacije. Razvoj prilagođenog kalupa dodaje 15–20 dana unaprijed, a pomorski teret dodaje 4–6 tjedana za većinu odredišta.'
+    - q: Što dolazi prvo — uzorak ili proizvodnja?
+      a: 'Uvijek uzorak. Fizički prototip proizvodi se, mjeri i odobrava prema specifikaciji prije početka bilo koje proizvodne serije. Ne provodimo serijsku proizvodnju po neodobrenim dizajnima.'
+    - q: Potpisujete li NDA-u za razvoj proizvoda?
+      a: 'Da. NDA se potpisuje prije svake razmjene datoteka, a vaši dizajni, grafika i alati ostaju vaše vlasništvo tijekom razvoja i proizvodnje.'
+    - q: Možete li zaštititi moj SUP dizajn i specifikacije?
+      a: 'Dizajni, specifikacije i koncepti proizvoda klijenata rukuju se povjerljivo tijekom razvoja i proizvodnje. Vaše datoteke alata nikad se ponovno ne koriste, ne prodaju niti pokazuju drugom klijentu.'
+
+cta:
+  title: 'Započnite svoj projekt SUP proizvoda'
+  subtitle: 'Pošaljite skicu, referentnu dasku ili specifikaciju — inženjerski pregled i ponuda u roku od jednog radnog dana.'

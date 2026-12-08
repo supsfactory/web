@@ -1,0 +1,349 @@
+meta:
+  title: 'Kontrola i validacija promjena parametara prerade | iSupfactory'
+  description: 'Kontrola promjena parametara prerade prema ISO 9001: ECR, klasifikacija rizika, matrica odobrenja, validacija i ponovna inspekcija za SUP proizvodnju.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Kontrola promjena parametara prerade
+  title: Standard kontrole i validacije promjena parametara procesa prerade
+  subtitle: 'U QINGDAO VATRAD GROUP.,LTD. nijedan operater, vođa smjene ni pojedini odjel ne smije u hodu promijeniti odobreni parametar prerade. Svaki prijedlog promjene odobrenih materijala za preradu, procesnih uvjeta, alata, ispitnih metoda, kriterija inspekcije ili ovlaštenog osoblja vodi se kroz dokumentiranu kontrolu promjena — Zahtjev za inženjersku promjenu, procjenu utjecaja i rizika, unakrsno funkcionalno odobrenje, plan validacije, kontroliranu implementaciju, ponovnu inspekciju i pregled učinkovitosti, zatim zatvaranje i čuvanje zapisa. Ova stranica predstavlja naš kontrolirani standard QMS-SOP-QC-CC-001 (Rev 2.0, temeljen na ISO 9001:2015) i inženjerske dokaze iza njega.'
+  actions:
+    - text: Preuzmite SOP kontrole promjena (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Preuzmite Aneks za izvršavanje A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Zatražite pregled kvalitete
+      href: /contact
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Promjene parametara prerade u QINGDAO VATRAD GROUP.,LTD. nikad se ne odlučuju usmeno niti retroaktivno. Svaki prijedlog promjene odobrenih materijala za preradu, procesnih uvjeta, opreme, ispitnih metoda, kriterija inspekcije ili ovlaštenog osoblja mora proći formalnu kontrolu promjena prije implementacije: dokumentirani Zahtjev za inženjersku promjenu (ECR), procjena utjecaja i rizika, unakrsni pregled Inženjeringa, Kvalitete, Proizvodnje, Nabave i Projekta, odobrenje na razini koju fiksira naša matrica ovlaštenja, odobreni plan validacije za promjene visokog rizika, kontrolirana pilot implementacija, ponovna inspekcija i pregled učinkovitosti te zatvaranje tek nakon revizije dokumenata i osposobljavanja. Svaka promjena koja utječe na kupčeve odobrene specifikacije, uzorke, BOM-ove, grafiku ili kriterije prihvata dodatno zahtijeva pisano odobrenje kupca.'
+  verified: 'rujan 2026'
+
+stats:
+  tagline: Ukratko
+  title: Kontrola promjena u brojkama
+  stats:
+    - value: '9'
+      label: Koraka u zatvorenoj petlji kontrole promjena
+    - value: '6'
+      label: Kategorija promjena koje zahtijevaju formalnu kontrolu
+    - value: '4'
+      label: Osnovna procesa prerade s kvantificiranim parametrima
+    - value: '≥ 5'
+      label: Uzornih daski + 2 neovisna QC-a za validaciju visokog rizika
+
+
+cc_intro:
+  tagline: Opseg i politika
+  title: Temeljna načela upravljanja
+  body: |
+    **Dokument:** QMS-SOP-QC-CC-001 — *Standard kontrole promjena parametara procesa prerade* (Rev 2.0, službeno izdanje). **Proizvođač:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Referentni standard:** ISO 9001:2015 Sustavi upravljanja kvalitetom.
+
+    - **Nema nekontroliranih promjena.** Promjene parametara prerade moraju proći kroz formalnu kontrolu promjena. Operaterima na licu mjesta, vođama smjena ili pojedinom odjelu nikad nije dopušteno mijenjati odobrene parametere prerade usmenim dogovorom ili rukopisom na zapisu prerade.
+    - **Potpuno pokrivanje elemenata.** Kontrolirani opseg pokriva nepropusnost, sjedišta ventila, rubne trake, lijepljenje šavova, stvrdnjavanje toplim zrakom i ispitivanje izdržavanja tlaka — svaki parametar koji može utjecati na brtvljenje, strukturnu trajnost, izgled, prihvat kupca ili sljedivost.
+    - **Odobrenje kupca kao granica.** Svaka promjena koja proizvod udaljava od kupčevog odobrenog uzorka, tehničke specifikacije, BOM-a, grafike, zahtjeva pakiranja ili kriterija prihvata provodi se isključivo uz pisano odobrenje kupca. Bez njega, daska se prerađuje prema izvornom zahtjevu, zamjenjuje ili odbija — nikad je tvornica sama ne "olabavljuje".
+
+cc_scope:
+  tagline: Klasifikacija rizika
+  title: Opseg promjena i klasifikacija rizika
+  subtitle: Svaka od sljedećih stavki pokreće formalnu kontrolu promjena — nikad se ne rješava zapisom bilješke u zapisu prerade. Razina rizika određuje tko odobrava i kolika validacija je potrebna.
+  headers:
+    category: Kategorija promjene
+    examples: Tipični primjeri
+    risk: Rizik
+    requirements: Zahtjevi kontrole i odobrenja
+  rows:
+    - category: 'Materijali za preradu'
+      examples: 'Ljepilo, sredstvo za čišćenje, materijal zakrpe, brtva ventila, primer ili promjena dobavljača'
+      risk: 'Visok'
+      requirements: 'Pregled između odjela + validacija kompatibilnosti materijala i izdržavanja tlaka + potpis kupca gdje je primjenjivo'
+    - category: 'Procesni uvjeti'
+      examples: 'Priprema površine, temperatura/vlažnost stvrdnjavanja toplim zrakom, tlak stege, trajanje držanja'
+      risk: 'Visok'
+      requirements: 'Odobrenje Inženjeringa + Kvalitete s definiranom validacijom temperaturnog i vlažnog okna'
+    - category: 'Alati i mjerila'
+      examples: 'Manometri, detektori curenja, toplotne pištolje, alati za ventile, ispitni softver'
+      risk: 'Srednji/Visok'
+      requirements: 'Provjera valjanosti kalibracije + procjena prikladnosti opreme'
+    - category: 'Opseg greške'
+      examples: 'Proširenje područja prerade; površinsko mikrocurenje koje raste u kritične zone ruba, šava ili sjedišta ventila'
+      risk: 'Visok'
+      requirements: 'Strukturne nosive površine: obavezno zaustavljanje i ponovna procjena'
+    - category: 'Metode inspekcije'
+      examples: 'Metoda detekcije curenja, ispitni tlak (18,0 PSI), trajanje držanja (24h)'
+      risk: 'Visok'
+      requirements: 'Odobrenje Kvalitete + potvrda tehničkog sporazuma s kupcem'
+    - category: 'Dokumentacija i ovlaštenja'
+      examples: 'Uputa za preradu, listovi inspekcije, logika NCR dispozicije, kvalifikacija operatera'
+      risk: 'Srednji'
+      requirements: 'Revizija kontroliranog dokumenta (Rev A → Rev B) + zapisi o osposobljavanju'
+
+cc_containment:
+  tagline: Pravilo čvrstog zaustavljanja
+  title: Neposredno zadržavanje kada se uvjeti pogoršaju
+  body: |
+    > "Postojeća metoda prerade stavlja se pod pregled i ne smije se primjenjivati na dodatni zahvaćeni proizvod dok se promjena ne procijeni i odobri, osim ako dokumentirano privremeno odstupanje ne odobre Kvaliteta i Inženjering."
+
+    Trenutačna metoda prerade mora se odmah obustaviti kada ponovna inspekcija prerade stalno pada, kada greška uključuje strukture nosive zone (baza ventila, rubovi, šavovi, zone tlaka nosa/rep), kada zamjenski materijal još nije validiran ili kada trenutačni parametri proturječe kupčevi odobrenoj specifikaciji.
+
+    Privremena odstupanja nikad ne postaju trajna praksa: svako nosi definirano okno valjanosti, primjenjivi opseg serija, ograničenje količine, zahtjeve validacije i automatski mehanizam isteka. Usmena iznimka nije iznimka — ako nije dokumentirana sa svojim istekom, ne postoji.
+
+cc_flow:
+  tagline: Standardna 9-stupanjska zatvorena petlja
+  title: Od zahtjeva za promjenom do zatvaranja i čuvanja
+  subtitle: 'Jedna dokumentirana petlja za svaku promjenu parametra: predloži, filtriraj, procijeni, odobri, validiraj, pilot, potvrdi, revidiraj, zatvori.'
+  steps:
+    - step: '01'
+      title: Zahtjev za promjenom (ECR)
+      desc: 'Bilo koji odjel može podnijeti zahtjev, ali ga sponzorira uprava Inženjeringa, Kvalitete ili Proizvodnje. ECR odgovara zašto se promjena predlaže, što se mijenja, što je zahvaćeno i kako će se provjeriti — s kontrolnim brojem promjene, povezanim NCR/CAPA-om, trenutačnim naspram predloženim parametrom, zahvaćenim serijama i klasifikacijom privremeno/trajno.'
+    - step: '02'
+      title: Početno filtriranje i zadržavanje
+      desc: 'Zahtjev se prvo filtrira za neposredno zadržavanje: mora li se trenutačna metoda odmah zaustaviti? Ako se dopusti privremeno odstupanje, ograničeno je oknom valjanosti, opsegom serija, ograničenjem količine i automatskim istekom.'
+    - step: '03'
+      title: Procjena utjecaja i rizika
+      desc: 'Inženjering, Kvaliteta, Proizvodnja, Nabava/Lanac opskrbe i Projekt procjenjuju izvedbu proizvoda, kriterije prihvata, kompatibilnost materijala, izgled, sposobnost procesa, opremu i mjerila, kvalifikaciju osoblja, zahtjeve kupca, usklađenost i opseg sljedivosti.'
+    - step: '04'
+      title: Zajednički pregled i odobrenje
+      desc: 'Odobrenje slijedi fiksnu matricu ovlaštenja — ne "tko glasnije govori". Promjene visokog rizika zahtijevaju odobrenje između odjela i, gdje je potrebno, pisano odobrenje kupca prije bilo kakvog probnog pokušaja.'
+    - step: '05'
+      title: Plan validacije
+      desc: 'Za promjene visokog rizika potreban je odobreni plan validacije prije rutinske primjene: reprezentativne uzorne daske, trenutačna naspram predložene metode, ispitne metode, kriteriji prihvata, faze inspekcije, odgovorne osobe i raspored.'
+    - step: '06'
+      title: Kontrolirani pilot i implementacija
+      desc: 'Novi dokumenti izdaju se, a zastarjele verzije povlače i označavaju OBSOLETE; novi materijali i mjerila provjeravaju se i kalibriraju; operateri se osposobljavaju i kvalificiraju; prva serija radi pod pooštrenom inspekcijom s jasnom identifikacijom statusa.'
+    - step: '07'
+      title: Ponovna inspekcija i pregled učinkovitosti
+      desc: 'Stopa prerade iz prvog prolaza, stopa prolaza ponovne inspekcije, stopa ponavljanja i prihvat izgleda mjere se i pregledavaju prije nego što se promjena može smatrati učinkovitom — jedna popravljena daska nikad se ne tretira kao validacija procesa.'
+    - step: '08'
+      title: Revizija dokumenata i osposobljavanje
+      desc: 'Radne upute, listovi inspekcije, opcije NCR dispozicije, kartice parametara i materijali za osposobljavanje ažuriraju se na novu reviziju sa zabilježenim praktičnim osposobljavanjem i kvalifikacijom operatera.'
+    - step: '09'
+      title: Zatvaranje i čuvanje zapisa
+      desc: 'Promjena se zatvara tek nakon pregleda i odobrenja dokaza validacije, ažuriranja dokumenata, zapisa o osposobljavanju i učinkovitosti implementacije. Ako se željeni rezultat ne postigne, promjena se revidira, produžuje, obustavlja ili povlači.'
+
+cc_approval:
+  tagline: Matrica odobrenja
+  title: Matrica unakrsnih ovlaštenja odjela
+  subtitle: 'Fiksna tablica ovlaštenja sprječava ad-hoc odlučivanje: svaka vrsta promjene ima svoje potrebne odobravatelje, od pojašnjenja na razini dokumenta do potpisa kupca.'
+  headers:
+    change: Sadržaj promjene
+    engineering: Inženjering
+    quality: Kvaliteta
+    production: Proizvodnja
+    procurement: Nabava
+    project: Projekt / Prodaja
+    customer: Kupac
+  rows:
+    - change: 'Pojašnjenje formulacije dokumenta (bez utjecaja na parametre)'
+      engineering: Pregled
+      quality: 'Odobri'
+      production: Obavijesti
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Prilagodba slijeda operacija prerade'
+      engineering: 'Odobri'
+      quality: 'Odobri'
+      production: Protupotpis
+      procurement: '—'
+      project: Obavijesti
+      customer: Po potrebi
+    - change: 'Kvalifikacija novog operatera prerade'
+      engineering: Pregled
+      quality: 'Odobri'
+      production: 'Odobri'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Promjena alata / ispitne opreme'
+      engineering: 'Odobri'
+      quality: 'Odobri'
+      production: Protupotpis
+      procurement: Po potrebi
+      project: '—'
+      customer: Po potrebi
+    - change: 'Zamjenski materijal za preradu / dobavljač'
+      engineering: 'Odobri'
+      quality: 'Odobri'
+      production: Protupotpis
+      procurement: Protupotpis
+      project: Obavijesti
+      customer: Može biti potrebno
+    - change: 'Promjena parametara tlaka / držanja / stvrdnjavanja'
+      engineering: 'Odobri'
+      quality: 'Odobri'
+      production: Protupotpis
+      procurement: '—'
+      project: Obavijesti
+      customer: Kada projekt zahtijeva
+    - change: 'Promjena metode prerade rubova / šavova / sjedišta ventila'
+      engineering: 'Odobri'
+      quality: 'Odobri'
+      production: Protupotpis
+      procurement: Po potrebi
+      project: Obavijesti
+      customer: Obično se preporučuje
+    - change: 'Promjena specifikacije kupca, uzorka za odobrenje ili kriterija prihvata'
+      engineering: 'Odobri'
+      quality: 'Odobri'
+      production: Protupotpis
+      procurement: '—'
+      project: Protupotpis
+      customer: 'Pisano odobrenje obavezno'
+
+cc_validation:
+  tagline: Inženjerska validacija
+  title: Protokol validacije i prihvata — dokazi umjesto izjava
+  body: |
+    Nejasna formulacija prihvata poput *"popravljena daska mora biti dobra"* ne prihvaća se. Kontrolirana formulacija glasi:
+
+    > "Prerađeni uzorak mora ispunjavati iste primjenjive kriterije prihvata za nepropusnost, vizualnu izradu, funkciju ventila i projektno specifične kriterije kao usklađena daska, osim ako kupčevim odobrenim odstupanjem nije specifično definiran alternativni kriterij."
+
+    Dokazi validacije su kvantitativni, a inženjerska osnovica za preradu nepropusnosti uključuje:
+
+    - **Uklanjanje curenja i izdržavanje tlaka.** Izvorno curenje uklonjeno je bez trajnih mjehurića u detekciji curenja sapunicom; daska izdržava na standardnom ispitnom tlaku od 18,0 PSI tijekom 24 sata, s neto padom tlaka ΔP ≤ 0,2 PSI nakon kompenzacije temperature/vlažnosti — pooštrena osnovica validacije prerade, različita od praga automatskog odbijanja od 0,50 PSI koji se primjenjuje na završnom prihvatku proizvodne linije.
+    - **Funkcija ventila.** Moment jezgra ventila ispunjava specifikaciju 15–20 N·m, bez mikrocurenja na brtvi pri napuhivanju pod visokim tlakom i dinamičkom pritiskanju.
+    - **Lijepljenje šavova i trajnost.** Rubovi spoja bez dizanja, bijeljenja ili delaminacije; nakon ciklusa starenja na vrućini i vlazi sloj ljepila bez omekšavanja ili krhkog pucanja.
+    - **Izgled i izrada.** Bez tragova curenja ljepila, bez oštećenja EVA, bez izobličenja daske te bez pomaka logotipa ili ogrebotina na tiskanoj površini.
+
+cc_engineering:
+  tagline: Matrica inženjerskog izvršenja
+  title: Kvantificirani parametri za četiri osnovna procesa prerade
+  subtitle: 'Svaki kontrolirani proces prerade nosi definirane parametre, metodologiju i kriterije prihvata — isti brojevi koje slijede naši operateri i koje naši kupci mogu provjeriti tijekom revizija.'
+  headers:
+    process: Proces prerade
+    parameters: Kontrolirani parametri
+    methodology: Ispitna metodologija
+    acceptance: Kriteriji prihvata
+  rows:
+    - process: 'Popravak ubodnih rupa / mikrocurenja'
+      parameters: 'Čišćenje otapalom i sušenje 3–5 min; aktivacija toplim zrakom 60°C ± 5°C; valjak za pritiskanje ≥ 0,4 MPa'
+      methodology: 'Napuhati na 18 PSI; potpuno uranjanje u vodu ili nanošenje sapunice; promatranje 10 minuta'
+      acceptance: 'Nula emisije mjehurića; ljuštenje ruba pod 180° bez dizanja i bez tragova curenja ljepila'
+    - process: 'Ponovno lijepljenje rubnih traka / šavova'
+      parameters: 'Omjer dvokomponentnog ljepila strogo kontroliran; okoliš 22–28°C, ≤ 65% RH; stezna naprava ≥ 4 h'
+      methodology: 'Ispitivanje pretlaka od 22 PSI tijekom 2 h; zatim pečenje u toplinskoj komori na 50°C 6 h i 2 h odmora na sobnoj temperaturi'
+      acceptance: 'Nula odvajanja, nula pucanja; neto pad tlaka ΔP ≤ 0,1 PSI; sloj ljepila bez bijeljenja ili krhkosti'
+    - process: 'Olabavljenje baze ventila / mikrocurenje'
+      parameters: 'Moment namjenskim ključem 18–20 N·m; brtvena podloška ravna bez izobličenja; potvrđena čistoća navoja'
+      methodology: 'Napuhati na 15 PSI; 20 ciklusa napuhivanja/ispuhivanja; promatranje uranjanjem pod vodom'
+      acceptance: 'Nula mjehurića na jezgri ventila i periferiji baze; moment nakon ciklusa ≥ 16 N·m'
+    - process: 'Završno 24-satno ispitivanje izdržavanja tlaka'
+      parameters: 'Referentno napuhivanje 18,0 PSI; digitalni manometar klase 1.0 / ±0,5%; temperatura i vlaga okoliša zabilježeni i kompenzirani'
+      methodology: 'Digitalni zapisnik tlaka; kontinuirana krivulja tlaka 24 h'
+      acceptance: 'Neto pad tlaka ΔP ≤ 0,20 PSI / 24 h nakon kompenzacije; bez napuhivanja ili deformacije daske'
+
+cc_photos:
+  tagline: Na podu tvornice
+  title: Obnovi, ponovno ispitaj, pusti — dokumentirano u svakom koraku
+  subtitle: Fotografije iz naše radionice u Qingdaou prikazuju svaki kontrolirani proces prerade s kalibriranim mjerilima, definiranim parametrima i zapisima na licu mjesta — isti dokazi koje inspektori mogu zatražiti u svakom trenutku.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Tehničar popravlja ubodnu rupu mikrocurenja na nadvodenom SUP-u toplotnim pištoljem i valjkom za pritiskanje
+      title: Popravak ubodne rupe
+      desc: 'Tehničar tretira označeno mikrocurenje toplotnim pištoljem postavljenim na specifikaciju od 60°C i valjkom za pritiskanje; sapunica potvrđuje lokaciju curenja, a QC potpisana ECR kartica na radnom stolu prikazuje točku kontrole promjena (Poka-Yoke #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Tehničar nanosi dvokomponentno PU ljepilo na rubni šav preciznom četkom pod kontroliranom klimom
+      title: Lijepljenje rubnog šava
+      desc: 'Dvokomponentno PU ljepilo nanosi se na rubni šav preciznom četkom dok se daska drži u stegi; termometar/higrometar na licu mjesta prikazuje kontrolirano okno od 24°C / 55% RH.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Digitalni moment ključ postavljen na 19 N·m učvršćuje jezgro ventila na drop-stitch materijal
+      title: Integritet baze ventila
+      desc: 'Digitalni moment ključ postavljen na specifikaciju od 19 N·m izvodi završno pritezanje jezgre ventila, brtveći bazu uz drop-stitch materijal — mjerilo nosi zelenu oznaku CALIBRATED.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Gotove nadvodene SUP daske spojene na digitalne zapisnike tlaka u završnom ispitnom području izdržavanja tlaka
+      title: Završno ispitivanje izdržavanja tlaka
+      desc: 'Gotove daske spajaju se na visokoprecizne digitalne zapisnike tlaka; referentni manometar očitava referencu od 18,00 PSI, a svi ispitni podaci automatski se prenose i povezuju sa sustavom ugovorne sljedivosti.'
+
+cc_pokayoke:
+  tagline: Zaštite protiv pogrešaka
+  title: 'Poka-Yoke: čvrsti blokovi koji zaustavljaju nekontroliranu promjenu'
+  subtitle: Standard se provodi ne samo postupcima već i fizičkim i sustavskim blokovima koji čine nekontrolirane promjene nemogućima za izvršiti.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: ECR točka za otključavanje alata
+      desc: 'Postaje prerade čitaju QA-potpisani ECR barkod prije nego što se pneumatski ventili za napuhivanje i mješalice ljepila otključaju. Nema odobrenog zapisa kontrole promjena, nema opskrbe — retroaktivni potpis ("prvo promijeni, potpiši kasnije") fizički je blokiran.'
+    - icon: 2
+      icon_bg: green
+      title: Automatski istek privremenog odstupanja
+      desc: 'Privremena odstupanja strogo su ograničena u sustavu (na primjer maksimalno 50 daski ili 7 kalendarskih dana). Dosezanje ograničenja zaključava seriju i blokira ispisivanje oznake prolaska pošiljke dok se promjena formalno ne procijeni.'
+    - icon: 3
+      icon_bg: purple
+      title: Minimalni dokazi validacije
+      desc: 'Promjene visokog rizika zahtijevaju najmanje 5 reprezentativnih uzornih daski koje pokrivaju gornje i donje granice tolerancije, u potpunosti pregledanih od strane 2 neovisna QC inspektora, prije nego što se može izdati izvješće o validaciji — jedna popravljena daska nikad se ne tretira kao validacija procesa.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontrola dokumenata 1-u-1-iz
+      desc: 'Zastarjele kartice radnih stanica fizički se prikupljaju i poništavaju (probijaju se rupama) prije nego što se izda nova kartica otisnuta kontroliranim crvenim pečatom — stare i nove verzije nikad ne dijele radnu stanicu.'
+
+cc_downloads:
+  tagline: Dokumenti QMS-a za preuzimanje
+  title: Kontrolirani dvojezični dokumenti (PDF)
+  subtitle: Službeni dvojezični EN/ZH dokumenti QINGDAO VATRAD GROUP.,LTD. — spremni za revizije kupaca, B2B tehničke bijele knjige i kontroliranu distribuciju na podu tvornice.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: SOP kontrole promjena prerade (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: tablica klasifikacije promjena, matrica unakrsnih ovlaštenja odjela, inženjerski parametri validacije, crvene linije zadržavanja i blokovi potpisa kvalitete.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: A
+      icon_bg: green
+      title: Aneks za izvršavanje A (PDF)
+      desc: 'Shema ECR podataka, kvantificirana matrica inženjerskog izvršenja za četiri osnovna procesa prerade, logika Poka-Yoke blokova i blok trostranog potpisa puštanja.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: R
+      icon_bg: purple
+      title: Upravljanje kontroliranom preradom (Stranica)
+      desc: 'Prateća stranica za sustav prerade nepropusnosti: klasifikacija grešaka A–G, odobrene kartice metoda MC-RW-01 do MC-RW-06 i 7-stupanjski kontrolirani tijek prerade.'
+      link: '/factory/quality-inspection'
+      link_label: Pogledaj stranicu
+    - icon: N
+      icon_bg: orange
+      title: Kontrola neusklađenih proizvoda (Stranica)
+      desc: 'Kontrola neusklađenih rezultata prema ISO 9001:2015 stavku 8.7: registracija NCR-a, karantena, ovlasti dispozicije prema ozbiljnosti, kontrolirana prerada pod SRI uputama, neovisna ponovna inspekcija i protokol svjedočenog uništenja.'
+      link: '/factory/non-conforming-control'
+      link_label: Pogledaj stranicu
+
+faqs:
+  tagline: Česta pitanja
+  title: Često postavljena pitanja o kontroli promjena prerade
+  items:
+    - q: 'Može li tvornica promijeniti parametre prerade bez da nam javi?'
+      a: 'Ne. Svaki prijedlog promjene odobrenih materijala za preradu, procesnih uvjeta, alata, ispitnih metoda, kriterija inspekcije ili ovlaštenog osoblja prvo mora proći dokumentiranu kontrolu promjena. Promjene koje utječu na kupčeve odobrene specifikacije, uzorke, BOM-ove, grafiku ili kriterije prihvata zahtijevaju pisano odobrenje kupca.'
+    - q: 'Što se smatra promjenom visokog rizika?'
+      a: 'Promjene materijala za preradu ili dobavljača, uvjeta tlaka/držanja ili stvrdnjavanja, metoda prerade ventila/rubova/šavova, kriterija inspekcije ili prihvata te proširenje opsega greške u strukturne zone klasificiraju se kao visok rizik. Zahtijevaju pregled između odjela, odobreni plan validacije i kontroliranu pilot implementaciju prije rutinske uporabe.'
+    - q: 'Može li se privremeno odstupanje koristiti neograničeno?'
+      a: 'Ne. Svako privremeno odstupanje nosi definirano okno valjanosti, opseg serija, ograničenje količine i zahtjeve validacije, uz automatski istek. Dosezanje ograničenja zaključava seriju i blokira ispisivanje oznake prolaska dok se promjena formalno ne procijeni.'
+    - q: 'Kako se dokazuje da promijenjena metoda radi prije pune uporabe?'
+      a: 'Promjene visokog rizika zahtijevaju plan validacije: najmanje 5 reprezentativnih uzornih daski koje pokrivaju granice tolerancije, ispitanih od strane 2 neovisna QC inspektora prema kvantificiranim kriterijima prihvata (uklanjanje curenja, izdržavanje tlaka, funkcija ventila, trajnost šavova, izgled). Odobrenje za validaciju nije odobrenje za primjenu.'
+    - q: 'Moramo li odobriti svaku promjenu?'
+      a: 'Ne svaku promjenu, ali svaka promjena koja proizvod udaljava od kupčevog odobrenog uzorka, tehničke specifikacije, BOM-a, grafike, pakiranja ili kriterija prihvata provodi se isključivo uz pisano odobrenje kupca. Bez njega, daske se prerađuju prema izvornom zahtjevu, zamjenjuju ili odbijaju.'
+    - q: 'Što se događa sa starim dokumentima kada se promjena odobri?'
+      a: 'Stare radne upute, kartice parametara i listovi inspekcije fizički se prikupljaju i poništavaju (1-u-1-iz), označavaju OBSOLETE i zamjenjuju novom kontroliranom revizijom nakon osposobljavanja. Stare i nove verzije nikad ne dijele radnu stanicu.'
+    - q: 'Koliko dugo se čuvaju zapisi kontrole promjena?'
+      a: 'Zapisi zatvaranja — dokazi validacije, revizije dokumenata, zapisi o osposobljavanju i pregledi učinkovitosti — čuvaju se prema našoj politici čuvanja zapisa (minimalno 3 godine za zapise zatvaranja) kako bi svaka promjena ostala sljediva za revizije i preglede sljedivosti.'
+
+cta:
+  title: Trebate dokumente kontrole promjena za svoju reviziju?
+  desc: 'Preuzmite dvojezični SOP kontrole promjena i Aneks za izvršavanje, ili zatražite anonimizirani uzorak našeg ECR predloška i plana validacije za svoj OEM/ODM projekt.'
+  actions:
+    - text: Zatražite pregled kvalitete
+      variant: primary
+      href: /contact
+    - text: Preuzmite SOP kontrole promjena (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Preuzmite Aneks za izvršavanje A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

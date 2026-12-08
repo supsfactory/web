@@ -1,0 +1,477 @@
+meta:
+  title: 'Standardi inspekcije kvalitete prilagođenih SUP-ova | OEM tvornica | iSupfactory'
+  description: 'OEM proizvodnja nadvodenih SUP-ova: inspekcija materijala, proizvodnje, ispitivanja, pakiranja i sljedivosti, s kontrolom prerade zračnosti prema ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Inspekcija i osiguranje kvalitete
+  title: Kontrola kvalitete za prilagođene nadvodene SUP daske
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. primjenjuje kriterije inspekcije specifične za projekt tijekom pripreme materijala, konstrukcije daski, završnog ispitivanja napuhivanjem, pakiranja i puštanja otpreme. Zahtjevi kvalitete upravljaju se dinamički na temelju odobrenog uzorka, tehničke specifikacije, probne grafike, popisa materijala (BOM) i dogovorenih standarda pakiranja za svaku OEM/ODM narudžbu.'
+  actions:
+    - text: Preuzmite paket osiguranja kvalitete
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Preuzmite ogledni paket kvalitete (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Zatražite informacije o OEM kvaliteti
+      href: /contact
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'QINGDAO VATRAD GROUP.,LTD. kontrolira kvalitetu nadvodenih SUP-ova kroz četverofazni sustav provjere: ulazna kontrola materijala (IQC), kontrola kvalitete u procesu (IPQC), završno ispitivanje daski i provjera napuhivanja (FQC) te pakiranje i puštanje prije otpreme (OQC). Svaka narudžba kontrolira se prema odobrenom uzorku, tehničkoj specifikaciji, probnoj grafici, BOM-u i standardima pakiranja, uz provjeru zračnosti, vizualne i dimenzionalne provjere, potvrdu dodataka i sljedivost serije. Stavke koje ne ispunjavaju kriterije prihvatljivosti stavljaju se pod nadzirani zastoj ili karantenu, prerađuju se samo prema odobrenim uputama i ponovno kontroliraju prije ovlaštenog puštanja.'
+  verified: 'rujan 2026'
+
+intro: 'Naš sustav kvalitete izgrađen je za OEM/ODM projekte: kriteriji inspekcije definiraju se po narudžbi, dokumentiraju ih se i prate proizvodni timovi i timovi za kvalitetu od ulaznog materijala do pakiranja. Time očekivanja kvalitete ostaju usklađena između tvornice i vašeg brenda od prvog uzorka do pošiljki punih kontejnera.'
+
+scope_note:
+  tagline: Opseg
+  title: Kriteriji inspekcije specifični za projekt
+  body: |
+    Specifikacije kvalitete mogu se razlikovati ovisno o konstrukciji daske (npr. jednostruki/dvostruki sloj, tkani drop-stitch, fuzionirani rub), namjeravanoj krajnjoj uporabi, propisima ciljanog tržišta i parametrima odobrenim od strane kupca. Ovlaštenje završnog puštanja strogo se temelji na dokumentiranim kriterijima inspekcije dogovorenima za narudžbu.
+
+stages:
+  tagline: Okvir kvalitete
+  title: Naš četverofazni sustav provjere kvalitete
+  subtitle: Potpuna QC petlja od dolaska sirovina do puštanja otpreme.
+  steps:
+    - title: '1. Ulazna kontrola materijala (IQC)'
+      desc: 'Glavni materijali i kupljene komponente provjeravaju se prema odobrenim specifikacijama i referentnim uzorcima prije ulaska u proizvodnu liniju. Drop-stitch i PVC provjeravaju se na identifikaciju materijala, seriju dobavljača, težinu/gustoću, debljinu, podudaranje boje s odobrenim uzorcima tkanine i površinske greške. EVA podloge za prianjanje provjeravaju se na uzorak, boju, debljinu, točnost rezanja i kompatibilnost ljepila. Ventili i okov podliježu ispitivanjima funkcionalnosti, navoja, cjelovitosti brtvljenja i ugradnje. Dodaci i pakiranje (pumpe, vesla, peraje, sajle, torbe, kartonske kutije) usklađuju se s odobrenim BOM-om po količini, boji, brendiranju, točnosti barkodova i verziji grafike.'
+    - title: '2. Kontrola kvalitete u procesu (IPQC)'
+      desc: 'Kritični proizvodni koraci kontroliraju se kako bi se neusklađenosti otkrile prije nego što daske prijeđu na sljedeća radna mjesta. Rezanje i tisak provjeravaju se na dimenzije panela, raspored grafike, zrcalnu orijentaciju i čistoću rubova prema odobrenim tehničkim nacrtima. Montaža daski i spajanje rubova kontroliraju se na simetriju konture, kontinuitet preklapanja šavova i uklanjanje šupljina ili zračnih džepova duž zona visokog naprezanja. Pričvršćivanje ventila i dodataka, grafika i brendiranje provjeravaju se na položaj, orijentaciju, pokrivenost ljepilom, ispravan tekst logotipa i verziju grafike.'
+    - title: '3. Završno ispitivanje daski i provjera napuhivanja (FQC)'
+      desc: 'Dovršene daske prolaze obavezna fizička i strukturna ispitivanja prije odobrenja pakiranja. Daske se napuhuju na ispitni tlak odobren za projekt i drže se radi provjere strukturne krutosti i stabilnosti tlaka. Ispitivanja zračnosti pokrivaju kućište ventila, rubne šavove, konuse pramca i krme te spojeve pod naprezanjem koristeći kalibrirane metode otkrivanja curenja (nadzor pada tlaka ili ispitivanje mjehurićima). Kozmetička i dimenzionalna inspekcija provjerava dimenzije, rocker profil i poravnanje EVA podloge (tolerancija ±2 mm) pri osvjetljenju prema standardu dnevne svjetlosti.'
+    - title: '4. Pakiranje i puštanje prije otpreme (OQC)'
+      desc: 'Sveobuhvatna provjera prije otpreme osigurava nula nesuglasja u konfiguraciji SKU-a ili oznakama otpreme. Potpunost kompleta unakrsno provjerava dasku, peraju, sajlu, veslo, pumpu, torbu, komplet za popravak i korisnički priručnik prema BOM-u narudžbe. Provjere pakiranja i barkodova provjeravaju oznake kartona, SKU naljepnice, čitljivost barkodova, jezik priručnika i strukturnu cjelovitost kartona. Narudžbe se puštaju tek nakon što završnu reviziju pakiranja potpiše ovlašteno osoblje za kvalitetu.'
+
+inspection_points:
+  tagline: Pokrivenost inspekcije
+  title: Ključne kontrolne točke inspekcije
+  subtitle: Svaka kontrolna točka izvršava se prema dokumentiranim kriterijima prihvatljivosti dogovorenima po narudžbi.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Provjera zračnosti
+      desc: 'Dovršene daske napuhuju se na odobreni ispitni tlak i provjeravaju na zadržavanje tlaka, stanje baze ventila, rubne šavove, područja pramca i krme te lokacije pod visokim naprezanjem. Tamo gdje to zahtijeva postupak inspekcije, sumnjiva područja curenja pregledavaju se odobrenim metodama otkrivanja curenja.'
+    - icon: B
+      icon_bg: green
+      title: Vizualna i dimenzionalna inspekcija
+      desc: 'Daske se pregledavaju pri odgovarajućem osvjetljenju na stanje površine materijala, greške u tisku, varijacije boje, poravnanje EVA podloge, nabore, ogrebotine, onečišćenja i izgled spajanja. Ključne dimenzije i položaji dodataka provjeravaju se prema odobrenim nacrtima ili specifikacijama.'
+    - icon: C
+      icon_bg: purple
+      title: Provjera dodataka i pakiranja
+      desc: 'Potpuna konfiguracija proizvoda provjerava se prije otpreme: model daske, sustav peraja, veslo, pumpa, sajla, torba za nošenje, komplet za popravak, korisnički priručnik i dodaci specifični za kupca —svaki usklađen s odobrenim uzorkom, nacrtima i BOM-om.'
+    - icon: D
+      icon_bg: orange
+      title: Pakiranje i puštanje otpreme
+      desc: 'Pakirane jedinice provjeravaju se na konfiguraciju SKU-a, potpunost dodataka, naljepnice proizvoda, informacije barkodova, verziju priručnika s uputama, označavanje kartona, količinu pakiranja i stanje kartona. Puštanje otpreme odobrava se tek nakon dovršetka svih zahtjeva inspekcije i pakiranja.'
+
+traceability_intro:
+  tagline: Sljedivost serije
+  title: Sustav sljedivosti na razini projekta i serije
+  body: |
+    Svaka narudžba prilagođenih SUP-ova vodi se pod jedinstvenom šifrom projekta koja povezuje tehničke specifikacije, odobreni BOM, revizije grafike, brojeve lotova materijala, reference pakiranja i zapise inspekcije. Proizvodni i inspekcijski zapisi čuvaju se po pripadajućem projektu i proizvodnoj seriji, a svaka se serija može povezati natrag do odobrene specifikacije proizvoda, BOM-a, grafike i referenci pakiranja.
+
+    To omogućuje učinkovit pregled konfiguracije proizvoda, statusa inspekcije i zahvaćenog opsega ako se identificira problem kvalitete —od gotovog proizvoda natrag do izvornih zapisa pomoću identifikacije daske ili kartona.
+
+traceability_chain:
+  tagline: Lanac sljedivosti
+  title: Od šifre projekta do puštanja otpreme
+  subtitle: Jedan lanac nadziranih referenci od potvrde narudžbe do ovlaštene otpreme.
+  steps:
+    - step: '01'
+      title: Šifra projekta
+      desc: Jedinstvena referenca projekta koja povezuje svaki nadzirani dokument s narudžbom.
+    - step: '02'
+      title: Revizije dokumenata
+      desc: Aktualne razine revizija specifikacije, BOM-a, grafike i pakiranja —za proizvodnju vrijede samo odobrene verzije.
+    - step: '03'
+      title: Serija i materijali
+      desc: Lotovi materijala i komponenti evidentirani prema proizvodnoj seriji.
+    - step: '04'
+      title: Zapisi inspekcije
+      desc: Rezultati IQC-a, procesne inspekcije, ispitivanja zračnosti, završne i pakirne inspekcije po seriji.
+    - step: '05'
+      title: Pakiranje i puštanje
+      desc: Pakirna serija, status zatvaranja NCR-a i sažetak ovlaštenog puštanja otpreme.
+
+traceability_sample:
+  tagline: Anonimizirani uzorak
+  title: Kontrolni zapis sljedivosti (demo)
+  body: |
+    Demonstrativne vrijednosti prikazane su samo ilustrativno —imena kupaca, brojevi PO-a, prilagođena grafika, podaci dobavljača i komercijalne informacije uklonjeni su radi zaštite povjerljivosti.
+
+    - **Proizvođač:** QINGDAO VATRAD GROUP, LTD.
+    - **Šifra projekta:** DEMO-SUP-2026-01
+    - **SKU referenca:** DEMO-TR-126
+    - **Proizvodna serija:** BATCH-AUG-01
+    - **Revizija specifikacije / BOM / grafike:** Rev B / Rev C / Rev B
+    - **Zapis zračnosti:** PASS —čuva se po seriji
+    - **Status inspekcije:** PASS
+    - **Status otpreme:** RELEASED
+
+quarantine_intro:
+  tagline: Kontrola neusklađenosti
+  title: Kontrola neusklađenih proizvoda i karantena
+  body: |
+    Proizvodi ili komponente koji ne ispunjavaju definirane kriterije prihvatljivosti jasno se označavaju i stavljaju pod nadzirani zastoj ili status karantene. Ne mogu prijeći u sljedeću fazu proizvodnje, pakiranje ili otpremu dok se ne dovrši ovlašteno postupanje. Prerada se provodi prema odobrenim uputama i povezuje s pripadajućim zapisom o neusklađenosti; prerađene stavke ponovno se kontroliraju prema primjenjivim zahtjevima projekta prije puštanja od strane kvalitete.
+
+quarantine_flow:
+  tagline: Kontrolni tijek u 7 koraka
+  title: Što se događa kada se pronađe neusklađenost
+  subtitle: Identificiraj, nadziri, ispravi, provjeri —zatim puštaj ili odbij. Neusklađeni proizvod nikada se nekontrolirano ne vraća u proizvodnju ili pakiranje.
+  steps:
+    - step: '01'
+      title: Identificiraj
+      desc: Neusklađenost se evidentira prema zahvaćenom proizvodu, SKU-u, seriji ili fazi procesa.
+    - step: '02'
+      title: Označi
+      desc: Zahvaćene stavke jasno se označavaju nadziranim statusnim naljepnicama —HOLD, QUARANTINE ili REJECTED.
+    - step: '03'
+      title: Karantena
+      desc: Stavke se odvajaju u fizički nadziranom području karantene ili se nadziru u sustavu kako bi se spriječila nenamjenska uporaba ili otprema.
+    - step: '04'
+      title: Procijeni opseg
+      desc: Zahvaćeni opseg pregledava se po seriji, fazi procesa, lotu materijala i reviziji dokumenta.
+    - step: '05'
+      title: Prerada / zamjena
+      desc: Ispravljanje je dopušteno samo kroz odobreno postupanje i nadziranu radnu uputu.
+    - step: '06'
+      title: Ponovna inspekcija
+      desc: Ispravljene stavke ponovno se kontroliraju prema primjenjivim kriterijima prihvatljivosti prije puštanja.
+    - step: '07'
+      title: Puštanje ili odbijanje
+      desc: Samo ovlašteni usklađeni proizvod prolazi u pakiranje ili puštanje otpreme.
+
+quarantine_evidence:
+  tagline: Na podu tvornice
+  title: Nadzirana ispitivanja i karantena u praksi
+  subtitle: Fotografije iz naše radionice u Qingdaou pokazuju kako se statusni nadzor i zapisi inspekcije primjenjuju na licu mjesta.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Napuhane nadvodene SUP daske u tvorničkom ispitnom području zračnosti uz nadzor digitalnog manometra
+      title: Ispitno područje zračnosti
+      desc: 'Napuhane daske u QC ispitnom području pod industrijskim osvjetljenjem, s digitalnim manometrima koji nadziru odobreni ispit zadržavanja zraka na bazi ventila, rubnim šavovima, pramcu i krmi te lokacijama visokog naprezanja. Zapisi se čuvaju po seriji i povezuju sa završnom inspekcijom.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kontrolni listovi kontrole kvalitete i naljepnice statusa nadziranog zastoja na tvorničkoj inspekcijskoj stanici
+      title: Stanica zastoja i karantene
+      desc: 'Inspekcijska stanica s QC kontrolnim listićima i statusnim označavanjem. Svaka stavka koja ne prolazi kriterije prihvatljivosti označava se, evidentira i premješta u karantenu —ne može prijeći u pakiranje dok se ne dovrše ovlašteno postupanje i obavezna ponovna inspekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: QC tehničar izvodi nadziranu preradu zračnosti na nadvodenoj SUP dasci na tvorničkoj stanici za preradu
+      title: Stanica nadzirane prerade
+      desc: 'Prerada zračnosti provodi se na namjenskoj stanici prema odobrenoj kartici metode: greška se označava, daska ostaje na HOLD-u, a nakon potrebnog razdoblja stvrdnjavanja vraća se u ispitno područje na ponovnu inspekciju prema izvornim kriterijima prihvatljivosti.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Radionička demonstracija nadziranog karantenskog odvajanja u tvornici u Qingdaou
+      title: Demonstracija područja karantene
+      desc: 'Demonstrativna fotografija iz radionice koja pokazuje kako nadzirano karantensko odvajanje funkcionira na licu mjesta: odvojene jedinice drže se pod statusnim nadzorom dok se ne dovrši ovlašteno postupanje.'
+
+rework_intro:
+  tagline: Upravljanje preradom
+  title: Nadzirana neusklađenost zračnosti i upravljanje preradom
+  body: |
+    U QINGDAO VATRAD GROUP.,LTD. prerada se strogo definira kao vraćanje neusklađene jedinice u potpunu usklađenost s njezinom izvornom inženjerskom specifikacijom — a ne kao brzo rješenje. Svaka daska s identificiranom neusklađenošću zračnosti stavlja se pod nadzirani zastoj i povezuje s izvješćem o neusklađenosti (NCR) prije daljnje obrade; izvor curenja locira se i evidentira odobrenom dijagnostičkom metodom.
+
+    Prerada može započeti samo kada je greška unutar odobrenog opsega prerade i kada je dostupna ovlaštena metoda. Uputa za preradu identificira proizvod, seriju, lokaciju greške, odobreni materijal, metodu, potrebne uvjete i opseg ponovne inspekcije. Nakon potrebnog razdoblja stvrdnjavanja ili stabilizacije, daska se ponovno kontrolira prema istim primjenjivim kriterijima prihvatljivosti kao usklađena daska — prerada nikada ne snižava standard prihvatljivosti. Neuspjeh ponovne inspekcije zahtijeva novo inženjersko i kvalitativno postupanje; ponovljena prerada nije dopuštena bez dokumentiranog odobrenja.
+
+rework_decision:
+  tagline: Interaktivni tijek
+  title: Tijek odluke o preradi — kliknite bilo koji čvor
+  subtitle: Pratite kako se neusklađenost zračnosti rješava od otkrivanja do puštanja ili otpisa. Kliknite čvor da biste proširili zahtjeve nadzora u tom koraku.
+  nodes:
+    - id: detect
+      type: start
+      label: Otkriveno curenje
+      detail: 'Neusklađenost zračnosti identificira se tijekom inspekcije —neuspjeh zadržavanja tlaka, vidljivo curenje ili povezana greška zračnog sustava.'
+    - id: hold
+      type: step
+      label: Zaustavljanje linije · HOLD naljepnica · NCR
+      detail: 'Obrada se zaustavlja. ID daske, šifra proizvoda, serija, radno mjesto, datum i inspektor evidentiraju se; dodaje se naljepnica HOLD / QUARANTINE i otvara se NCR prema primjenjivoj reviziji specifikacije.'
+    - id: locate
+      type: step
+      label: Lociraj izvor curenja
+      detail: 'Daska se napuhuje na dijagnostički tlak odobren za projekt, a izvor se locira odobrenom metodom —zadržavanje tlaka, kalibrirano ispitivanje mjehurićima, akustička oprema ili oprema za otkrivanje curenja.'
+    - id: classify
+      type: step
+      label: Klasificiraj grešku (A–G)
+      detail: 'Greška se klasificira prema matrici odobrenja: A sučelje ventila, B šav baze ventila, C površinska mikro rupica, D lokalni rubni šav, E veliko zatajenje ruba, F ponavljano curenje, G strukturno oštećenje.'
+    - id: authorize
+      type: decision
+      label: Prerada odobrena?
+      yes: rework
+      no: escalate
+      detail: 'QC potvrđuje kategoriju greške, a inženjering pregledava može li se daska vratiti u izvornu specifikaciju. Ovlaštenje evidentira karticu metode, materijale, uvjete i opseg ponovne inspekcije — ili usmjerava na zamjenu, odbijanje, otpis ili kupčev ustupak.'
+    - id: rework
+      type: step
+      label: Nadzirana prerada
+      detail: 'Izvodi se samo unutar odobrene granice greške koristeći odobrenu karticu metode, seriju materijala i alate —nikada ne mijenjajući dimenzije, konstrukciju, grafiku, dodatke ili zahtjeve pakiranja.'
+    - id: cure
+      type: step
+      label: Stvrdnjavanje i stabilizacija
+      detail: 'Daska ostaje na HOLD-u tijekom razdoblja stvrdnjavanja i stabilizacije definiranim odobrenom uputom za materijal i proces, a zatim prolazi vizualnu prethodnu provjeru i provjeru izrade.'
+    - id: reinspect
+      type: decision
+      label: Ponovna inspekcija uspješna?
+      yes: release
+      no: escalate
+      detail: 'Daska se napuhuje na ispitni tlak ponovne inspekcije odobren za projekt, a izvorni neuspjeh i sve potencijalno zahvaćene značajke ponovno se provjeravaju — lokacija curenja, ventil, rubovi, šavovi, zone visokog naprezanja, dodaci i izgled. Prerada nikada ne snižava standard prihvatljivosti.'
+    - id: release
+      type: release
+      label: Puštanje od strane kvalitete
+      detail: 'Kvaliteta pregledava zatvoreni NCR, zapis prerade i rezultat ponovne inspekcije te odobrava puštanje. Nijedna prerađena daska ne pakira se niti otprema bez ovlaštenog puštanja od strane kvalitete.'
+    - id: escalate
+      type: escalate
+      label: Eskalacija — zamjena / otpis / ustupak
+      detail: 'Bez ponovljene prerade bez dokumentiranog odobrenja. Daska se usmjerava na zamjenu, odbijanje, otpis ili pisani kupčev ustupak tamo gdje se izvorna specifikacija ne može vratiti.'
+
+defect_matrix:
+  tagline: Klasifikacija grešaka
+  title: Klasifikacija grešaka zračnosti i matrica odobrenja
+  subtitle: Ne prerađuje se svako curenje — svaka se greška klasificira, a njezino postupanje odobrava na odgovarajućoj razini, od QC inspektora do direktora tvornice.
+  headers:
+    category: Kategorija greške
+    area: Tipično područje
+    eligibility: Prihvatljivost za preradu
+    approval: Potrebno odobrenje
+  rows:
+    - category: 'Klasa A — sučelje ventila'
+      area: 'Jezgra ventila, brtva poklopca, podloška, sučelje pumpe'
+      eligibility: 'Standardna prerada odobrena'
+      approval: 'QC inspektor'
+    - category: 'Klasa B — šav baze ventila'
+      area: 'Mikro-curenje duž ruba ventila'
+      eligibility: 'Prerada se procjenjuje prema odobrenoj kartici metode'
+      approval: 'QC + inženjering'
+    - category: 'Klasa C — površinska mikro rupica'
+      area: 'Lokalna mikro rupica na površini bez naprezanja'
+      eligibility: 'Odobreno samo kada je u skladu sa specifikacijama klijenta'
+      approval: 'QC + inženjering'
+    - category: 'Klasa D — lokalni rubni šav'
+      area: 'Lokalno curenje preklapanja na rubnoj traci'
+      eligibility: 'Visok rizik; potrebno je strogo inženjersko postupanje'
+      approval: 'Inženjering + voditelj QA'
+    - category: 'Klasa E — veliko zatajenje ruba'
+      area: 'Kontinuirano zatajenje šava u zonama visokog naprezanja'
+      eligibility: 'Standardna prerada nije odobrena — zamjena ili pregled korijenskog uzroka'
+      approval: 'Voditelj QA + kupčev ustupak'
+    - category: 'Klasa F — ponavljano curenje'
+      area: 'Nelocirano curenje ili neuspjeh ponovnog ispitivanja'
+      eligibility: 'Bez ponovljene prerade; zamjena, otpis ili inženjerska analiza korijenskog uzroka'
+      approval: 'Vodeći QA / inženjering'
+    - category: 'Klasa G — strukturno oštećenje'
+      area: 'Oštećenje materijala, delaminacija, deformacija daske'
+      eligibility: 'Puštanje preradom nije odobreno — zamjena, otpis ili pisani kupčev ustupak'
+      approval: 'Voditelj kvalitete + odobrenje kupca'
+
+rework_flow:
+  tagline: Zatvorena petlja u 7 koraka
+  title: Nadzirani tijek prerade — od otkrivanja do puštanja ili otpisa
+  subtitle: 'Svaka prerada zračnosti slijedi istu nadziranu petlju: otkrij, stavi u karantenu, dijagnosticiraj, odobri, prerađuj, ponovno kontroliraj, puštaj.'
+  steps:
+    - step: '01'
+      title: Otkrivanje, zaustavljanje linije i karantena
+      desc: 'Obrada zahvaćene daske odmah se zaustavlja. ID daske, šifra proizvoda, serija, radno mjesto, datum i inspektor evidentiraju se, dodaje se naljepnica HOLD / QUARANTINE i otvara se NCR prema primjenjivoj reviziji specifikacije.'
+    - step: '02'
+      title: Sustavna dijagnoza curenja
+      desc: 'Daska se napuhuje na dijagnostički tlak odobren za projekt, a izvor curenja locira se odobrenom metodom —zadržavanje tlaka, kalibrirano ispitivanje mjehurićima, akustička oprema ili oprema za otkrivanje curenja. Sumnjiva lokacija označava se bez oštećivanja daske.'
+    - step: '03'
+      title: Inženjersko postupanje i ovlaštenje
+      desc: 'QC potvrđuje kategoriju greške, a inženjering pregledava može li se daska vratiti u izvornu specifikaciju. Ovlaštenje za preradu s referencom na NCR evidentira odobrenu metodu, materijale, uvjete i opseg ponovne inspekcije —ili dodjeljuje zamjenu, odbijanje, otpis ili kupčev ustupak.'
+    - step: '04'
+      title: Izvršavanje nadzirane prerade
+      desc: 'Prerada se izvodi samo unutar odobrene granice greške, koristeći odobrenu karticu metode, seriju materijala i alate. Dimenzije daske, konstrukcija, grafika, konfiguracija dodataka i zahtjevi pakiranja nikada se ne mijenjaju.'
+    - step: '05'
+      title: Stvrdnjavanje, stabilizacija i prethodna provjera
+      desc: 'Prerađena daska ostaje u statusu HOLD tijekom razdoblja stvrdnjavanja i stabilizacije definiranim odobrenom uputom za materijal i proces, a zatim prolazi vizualnu prethodnu provjeru i provjeru izrade prije ponovne inspekcije.'
+    - step: '06'
+      title: Ponovna inspekcija i ispitno dokazivanje
+      desc: 'Daska se napuhuje na ispitni tlak ponovne inspekcije odobren za projekt, a izvorni neuspjeh i sve potencijalno zahvaćene značajke ponovno se provjeravaju: lokacija curenja i okolno područje, ventil, rubovi, šavovi, zone visokog naprezanja, dodaci i izgled. Prerada nikada ne snižava standard prihvatljivosti.'
+    - step: '07'
+      title: QA puštanje ili konačno postupanje
+      desc: 'Kvaliteta pregledava dovršeni NCR, zapis prerade i rezultat ponovne inspekcije, zatim odobrava puštanje —ili eskalira na zamjenu, odbijanje, otpis ili kupčev ustupak. Nijedna prerađena daska ne pakira se niti otprema bez ovlaštenog puštanja od strane kvalitete.'
+
+quality_safeguards:
+  tagline: Zaštite kvalitete
+  title: Pravila protiv pogrešaka koja štite vaš brend
+  subtitle: Čvrste kontrole koje sprječavaju nekontrolirane petlje popravaka —jedna dokumentirana prerada po grešci, pragovi upozorenja na razini serije, kalibrirana instrumentacija i nadzirani uvjeti ispitivanja.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Jedna prerada po grešci
+      desc: 'Jedna se lokacija može prerađivati jednom pod ovlaštenom uputom. Ako ponovna inspekcija ipak ne uspije, daska se eskalira na zamjenu, odbijanje, otpis ili kupčev ustupak —ponovljena prerada bez dokumentiranog odobrenja nije dopuštena.'
+    - icon: 2
+      icon_bg: green
+      title: Upozorenje serije i zaustavljanje linije
+      desc: 'Kada neusklađenost u proizvodnoj seriji premaši prag koji je postavio inženjering, linija se zaustavlja, a inženjering istražuje uzrok —lot materijala, uvjeti procesa i zapisi —prije nastavka proizvodnje.'
+    - icon: 3
+      icon_bg: purple
+      title: Kalibrirana instrumentacija
+      desc: 'Manometri, digitalni manometri i brojila korišteni za ispitivanje zračnosti nadziru se i kalibriraju u laboratorijima treće strane unutar njihova razdoblja valjanosti, a status kalibracije vidljiv je u području inspekcije.'
+    - icon: 4
+      icon_bg: orange
+      title: Nadzirani uvjeti ispitivanja
+      desc: 'Ispitno područje zračnosti i područja stvrdnjavanja drže se u nadziranom okruženju kako rezultati ne bi bili pogođeni temperaturnim kolebanjima između dana i noći.'
+
+rework_boundaries:
+  tagline: Opseg i granice
+  title: Što ovaj sustav ne pokriva
+  body: |
+    Sustav nadzora prerade primjenjuje se na dovršene nadvodene SUP daske ili daske u procesu s identificiranim curenjem zraka, neuspjehom zadržavanja tlaka ili povezanim greškama zračnog sustava prije puštanja otpreme. Ne odobrava promjene odobrene konstrukcije, materijala, grafike, konfiguracije proizvoda ili zahtjeva kupca i ne pokriva:
+
+    - Proizvode koji su već otpremljeni ili su u kanalima kupca.
+    - Strukturna oštećenja ili deformacije daske koje inženjering nije procijenio.
+    - Opsežno zatajenje rubova ili šavova, oštećenje materijala jezgre ili greške koje mogu utjecati na sigurnost.
+    - Projekte u kojima prerada nije dopuštena: uzorci odobreni od kupca, certifikacijske ili ispitne jedinice.
+    - Projekte s vlasničkim procesima kupca, posebnim materijalima ili posebnim zahtjevima popravka.
+    - Ponavljano curenje koje se ne može locirati ili daske koje ponovno ne uspijevaju nakon prerade.
+
+    Svako odstupanje od specifikacija kupca zahtijeva dokumentirani inženjerski pregled i, ako je primjenjivo, pisano odobrenje kupca. Daske koje se ne mogu vratiti u izvornu specifikaciju puštaju se samo pod izričitim kupčevim ustupkom —nikada samo odlukom proizvodnje.
+
+method_cards:
+  tagline: Sustav kartica metoda
+  title: Kazalo kartica metoda nadzirane prerade
+  subtitle: 'Opća uputa nadzire proces; kartice metoda nadziru operaciju. Uputa za preradu (WI-QC-AT-001) referencira kartice metoda MC-RW-01 do MC-RW-06, plus MC-RW-00 za obavezni otpis i odbijanje.'
+  headers:
+    code: Kartica metode
+    defect: Klasa greške
+    scope: Opseg primjene
+    controls: Ključne inženjerske kontrole
+    approval: Ovlaštenje za potpis
+  rows:
+    - code: MC-RW-01
+      defect: Klasa A (sučelje ventila)
+      scope: 'Servis jezgre ventila, čišćenje brtve i ponovna montaža'
+      controls: 'Kalibrirani momentni ključ, čisto sjedište podloške, bez oštećenja navoja ventila'
+      approval: 'QC inspektor'
+    - code: MC-RW-02
+      defect: Klasa B (obrub ventila)
+      scope: 'Brtvljenje prirubnice baze ventila i nadzirano stezanje'
+      controls: 'Nadzirana priprema površine, odobreni materijal za lijepljenje, kružni tlakni alat'
+      approval: 'QC + inženjering'
+    - code: MC-RW-03
+      defect: Klasa C (površinsko mikro-curenje)
+      scope: 'Nestrukturno brtvljenje mikro rupica'
+      controls: 'Dvokomponentno odobreno ljepilo, bez otjecanja u grafiku ili EVA'
+      approval: 'QC + inženjering'
+    - code: MC-RW-04
+      defect: Klasa D (lokalni rubni šav)
+      scope: 'Ponovno lijepljenje lokalnog šava preklapanja ruba'
+      controls: 'Aktivacija topline s nadzorom temperature, tlakni valjak, naprava protiv uvijanja'
+      approval: 'Inženjering + voditelj QA'
+    - code: MC-RW-05
+      defect: Klasa B/C (obrub dodataka)
+      scope: 'Brtvljenje zakrpe kutije peraja i baze za montažu dodataka'
+      controls: 'Promotor površinske adhezije, profilirani stezni blok, definirano razdoblje držanja'
+      approval: 'QC + inženjering'
+    - code: MC-RW-06
+      defect: Klasa D (šav pramca/krme)
+      scope: 'Intervencija na šavu zakrivljenosti visokog naprezanja'
+      controls: 'Odobreni materijal za lijepljenje visokog smicanja, produženo razdoblje stvrdnjavanja prije ponovnog ispitivanja'
+      approval: 'Glavni inženjer'
+    - code: MC-RW-00
+      defect: Klasa E/F/G (kritično / puknuće)
+      scope: 'Obavezni otpis i fizičko uništenje'
+      controls: 'Fizičko odrezivanje radi sprječavanja miješanja, zapis otpisa, međuodjeljni pregled korijenskog uzroka'
+      approval: 'Direktor tvornice'
+
+inspector_friendly:
+  tagline: Inspekcija treće strane
+  title: Protokol prilagođen inspektorima
+  body: |
+    Osiguravamo namjensko inspekcijsko područje s kalibriranim manometrima, standardiziranim svjetlosnim stolovima za provjere šavova i grafike te unaprijed ispunjenim sažecima inspekcije kako bi agencije treće strane (SGS, BV, Intertek, QIMA) mogle učinkovito dovršiti inspekciju prije otpreme —štedeći vaše troškove inspekcije.
+
+    Svaki sažetak sažima primjenjive revizije dokumenata, referencu odobrenog uzorka, provjere kritične za kvalitetu, dogovorenu razinu uzorkovanja, funkcionalna ispitivanja te zahtjeve pakiranja i barkodova za PO. Navedene količine, kvaliteta, pakiranje i osnovne stavke sigurnosti provjeravaju se prema odobrenim referencama projekta —bez potrage za dokumentima u posljednji trenutak na licu mjesta.
+
+document_pack:
+  tagline: Paket dokumentacije kvalitete
+  title: Preuzmite ogledni paket kvalitete i predloške protokola
+  subtitle: 'Standardni nadzirani predlošci koji se koriste za OEM/ODM projekte — strukturirani kao registar dokumentacije 00–15 (indeks projekta, odobrena specifikacija, BOM, reference grafike i pakiranja, QIP, zapisi inspekcije, NCR, kontrola promjena, sažetak treće strane, sažetak puštanja).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Paket dokumentacije kvalitete (PDF)
+      desc: 'Puna struktura nadziranih dokumenata 00–15: indeks projekta, specifikacija, BOM, reference grafike i pakiranja, plan inspekcije kvalitete (QIP), zapisi inspekcije, NCR, kontrola promjena, upućivanje treće strane i sažetak puštanja prije otpreme.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: T
+      icon_bg: green
+      title: Sažetak inspekcije treće strane (PDF)
+      desc: 'Jednostranični sažetak za inspektore SGS / BV / Intertek / QIMA: količina narudžbe, razina AQL uzorkovanja, primjenjive revizije i provjere kritične za kvalitetu uključujući provjeru zapisa zračnosti, ispitivanje zadržavanja tlaka, potpunost kompleta, skeniranje barkodova i ispit padom kartona.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: C
+      icon_bg: purple
+      title: Protokol kontrole promjena (PDF)
+      desc: 'Dnevnik kontrole promjena koji pokriva revizije grafike, BOM-a odobrenog od kupca i označavanja kartona —sa sažetkom promjene, razlogom, procjenom utjecaja, statusom odobrenja kupca, učinkovitom serijom i povlačenjem zastarjelih dokumenata.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: R
+      icon_bg: orange
+      title: Sažetak puštanja prije otpreme (PDF)
+      desc: 'Jednostranično odobrenje puštanja: provjera kontrolnih točaka kvalitete (IQC, IPQC, zračnost, završna inspekcija, pakiranje), status otvorenih NCR-a i ovlaštena odluka o puštanju koju potpisuju kvaliteta i operacije.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: W
+      icon_bg: blue
+      title: Uputa za preradu zračnosti (PDF)
+      desc: 'Nadzirana radna uputa WI-QC-AT-001 Rev A: opseg i granice, klasifikacija grešaka, NCR i ovlaštenje prerade, nadzirano izvršavanje, stvrdnjavanje, ponovna inspekcija i puštanje za nadvodene SUP daske.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: M
+      icon_bg: green
+      title: Kazalo kartica metoda (PDF)
+      desc: 'Nadzirani dokument SOP-QC-AT-IDX-001 Rev A: numerirani sustav kartica metoda MC-RW-01 do MC-RW-06, plus MC-RW-00 za otpis i odbijanje, povezan s uputom za preradu zračnosti.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: V
+      icon_bg: orange
+      title: Standard kontrole promjena prerade (stranica)
+      desc: 'Formalna ISO 9001 kontrola promjena za parametre prerade: ECR, klasifikacija rizika, međuodjelna matrica odobrenja, zatvorena petlja u 9 koraka, kvantificirana inženjerska validacija i Poka-Yoke zaštite — s dvojezičnim SOP-om QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Pogledaj stranicu
+    - icon: N
+      icon_bg: blue
+      title: Kontrola neusklađenih proizvoda (stranica)
+      desc: 'ISO 9001:2015 klauzula 8.7 kontrola neusklađenih rezultata: registracija NCR-a, karantena, ovlaštenje postupanja prema ozbiljnosti, nadzirana prerada pod SRI, neovisna ponovna inspekcija i uništenje pod nadzorom zaštićeno SHA-256 — s dvojezičnim SOP-om i preuzimanjima certifikata otpisa.'
+      link: '/factory/non-conforming-control'
+      link_label: Pogledaj stranicu
+
+faqs:
+  tagline: Često postavljena pitanja
+  title: Često postavljena pitanja o kontroli kvalitete SUP-ova
+  items:
+    - q: 'Kako QINGDAO VATRAD GROUP.,LTD. kontrolira kvalitetu nadvodenih SUP daski?'
+      a: 'Kvaliteta se kontrolira kroz inspekciju ulaznog materijala, kontrolne točke proizvodnog procesa, provjeru konačnog proizvoda, inspekciju pakiranja i sljedivost proizvodnje —svaka provedena prema uzorcima odobrenim za projekt, specifikacijama i kriterijima inspekcije.'
+    - q: 'Koje se inspekcije kvalitete provode tijekom proizvodnje SUP-ova?'
+      a: 'Inspekcije uključuju provjeru materijala, provjere rezanja i tiska, inspekciju konstrukcije daske, provjeru ugradnje ventila, inspekciju dodataka, ispitivanje zračnosti, inspekciju izgleda i provjeru pakiranja.'
+    - q: 'Mogu li OEM kupci zatražiti zapise inspekcije SUP-ova?'
+      a: 'Da. Zapisi inspekcije i dokumentacija o kvaliteti mogu se dostaviti prema zahtjevima projekta i sporazumima o kvaliteti s kupcem, uključujući izvješća o inspekciji uzoraka prije otpreme.'
+    - q: 'Kako tvornica osigurava dosljednost OEM proizvodnje?'
+      a: 'Dosljednost proizvodnje održava se kroz odobrene uzorke, tehničke specifikacije, proizvodne kontrolne točke, postupke inspekcije i dokumentirane procese kontrole kvalitete povezane sa svakom narudžbom.'
+    - q: 'Mogu li organizirati inspekciju treće strane preko SGS-a, BV-a, Interteka ili QIMA-e?'
+      a: 'Da. Primamo inspektore treće strane s namjenskim inspekcijskim područjem, kalibriranim manometrima, unaprijed ispunjenim sažecima inspekcije i dostupnim zapisima. Podijelite svoju specifikaciju, odobreni uzorak, grafiku, zahtjeve pakiranja i kriterije grešaka —ili koristite naš predložak sažetka inspekcije treće strane.'
+    - q: 'Kako se rješavaju promjene grafike, BOM-a ili pakiranja tijekom proizvodnje?'
+      a: 'Promjene se evidentiraju u našem dnevniku kontrole promjena s zahvaćenom revizijom dokumenta, sažetkom promjene, razlogom, procjenom utjecaja, statusom odobrenja kupca i učinkovitom serijom. Zastarjele verzije se povlače tako da proizvodnja i inspekcija uvijek koriste aktualne odobrene dokumente.'
+    - q: 'Podržava li tvornica prilagođene projekte nadvodenih SUP-ova?'
+      a: 'Da. Prilagođeni OEM/ODM projekti nadvodenih SUP-ova podržani su na temelju specifikacija kupca, zahtjeva grafike, konfiguracija dodataka i potreba pakiranja, s kriterijima inspekcije specifičnim za projekt dogovorenima prije proizvodnje.'
+    - q: 'Može li SUP daska koja curi biti prerađena u tvornici?'
+      a: 'Da —pod nadziranim uvjetima. Daska se stavlja na HOLD i povezuje s NCR-om, curenje se locira odobrenom dijagnostičkom metodom, a prerada se provodi tek nakon QC/inženjerskog ovlaštenja i samo unutar klasa grešaka odobrenih za preradu. Daska se zatim ponovno kontrolira prema istim kriterijima prihvatljivosti kao usklađena daska prije puštanja.'
+    - q: 'Koliko puta tvornica može prerađivati dasku?'
+      a: 'Jedna se lokacija može prerađivati jednom pod ovlaštenom uputom. Ako ponovna inspekcija ipak ne uspije, daska se eskalira na zamjenu, odbijanje, otpis ili kupčev ustupak —ponovljena prerada bez dokumentiranog odobrenja nije dopuštena.'
+
+cta:
+  title: Trebate uzorak potpunog paketa kvalitete projekta?
+  desc: 'Zatražite anonimizirani paket podrške inspekcije treće strane i plan inspekcije kvalitete (QIP) za svoj OEM/ODM projekt —ili preuzmite ogledne predloške kako biste pregledali strukturu dokumentacije koju možete očekivati za svoju narudžbu.'
+  actions:
+    - text: Zatražite pregled kvalitete
+      variant: primary
+      href: /contact
+    - text: Preuzmite ogledni paket kvalitete (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Preuzmite QC protokol i PSI checklist
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

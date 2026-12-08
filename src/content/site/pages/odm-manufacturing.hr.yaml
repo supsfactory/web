@@ -1,0 +1,150 @@
+meta:
+  title: 'SUP ODM proizvođač | Prilagođeni dizajn i razvoj daski za veslanje'
+  description: 'SUP ODM proizvođač u Qingdaou, Kina — razvijte svoju dasku za veslanje iz sažetka proizvoda: dizajn trupa u kući, inženjering, prototipovi u 7–12 dana i proizvodnja u 25–35 dana.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP ODM manufacturer'
+    - 'ODM inflatable SUP'
+    - 'custom paddle board design'
+    - 'SUP product development'
+    - 'paddle board product development'
+
+hero:
+  tagline: ODM proizvodnja
+  title: 'SUP ODM proizvođač — dizajn i razvoj proizvoda'
+  subtitle: 'Ne trebate vam završen SUP dizajn. Počnite s konceptom proizvoda, zahtjevom tržišta ili ciljanom izvedbom — naši inženjeri u kući dizajniraju trup, strukturu, grafiku i pakiranje prema vašem sažetku, zatim izrađuju prototip u 7–12 dana i proizvode u 25–35 dana nakon potvrđenog PO-a.'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'iSupfactory je SUP ODM proizvođač u Qingdaou, Kina. ODM razvoj polazi od vašeg sažetka, a ne od vaših nacrta: dizajn trupa (duljina, širina, rocker, volumen), struktura materijala i grafika razrađuju se u kući, potvrđuju prototipnim uzorcima u 7–12 dana i proizvode u standardnoj količini od 90–100 komada po seriji role drop-stitch tkanine od 150 m (pilot od 20–50 komada). Proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije; izrada prilagođenih kalupa dodaje 15–20 dana. Dokumentacija CE, ISO 9001, BSCI, REACH i RoHS isporučuje se uz svaku narudžbu.'
+  verified: 'rujan 2026'
+
+features:
+  title: ODM sposobnosti
+  subtitle: 'Sve što dobivate kada se dizajnerski rad odvija u tvornici, a ne za vašim stolom.'
+  items:
+    - title: Dizajn trupa
+      description: 'Duljina, širina, debljina, rocker i volumen razrađeni prema vašim ciljanim vozačima, primjenama i tržištima — od prazne stranice ili iz naše dokazane biblioteke platformi.'
+      icon: 'tabler:waves'
+    - title: Strukturni inženjering
+      description: 'Gustoća drop-stitcha, broj i klasa PVC slojeva, raspored učvršćenja i izrada railova specificirani i potvrđeni za vaš dizajn.'
+      icon: 'tabler:building-factory'
+    - title: Grafika i brendiranje
+      description: 'Grafika po palubi daske, brendiranje cijevi, EVA podloge i maloprodajno pakiranje koje razvija naš dizajnerski tim u kući oko vašeg brenda.'
+      icon: 'tabler:palette'
+    - title: Razvoj kalupa
+      description: 'Novi oblici trupova počinju kao alati kalupa dizajnirani i rezani u kući — alati dodaju 15–20 dana vremenskoj crti projekta.'
+      icon: 'tabler:shapes'
+    - title: Validacija prototipa
+      description: 'Fizički prototip gradi se, testira i šalje vama na pregled s probama na stazi — obično u roku od 7–12 dana.'
+      icon: 'tabler:tools'
+    - title: Ispitivanja i usklađenost
+      description: 'Ispitivanje zadržavanja zraka, držanja tlaka i čvrstoće šavova po komadu, uz dokumentaciju o usklađenosti ISO 9001, BSCI, REACH, RoHS i CE primjenjivu na ciljano tržište (opseg potvrđen po projektu).'
+      icon: 'tabler:certificate'
+    - title: Mogućnosti vlasništva nad alatima
+      description: 'Klauzule o vlasništvu ili otkupu kalupa upisane u ugovor — vaš dizajn ostaje vaš, a alati se čuvaju za ponovne narudžbe.'
+      icon: 'tabler:lock'
+    - title: Od prototipa do kontejnera
+      description: 'Potvrđeni ODM dizajn prelazi izravno u proizvodnju standardne količine: 90–100+ komada po seriji role od 150 m, 25–35 dana nakon potvrđenog PO-a.'
+      icon: 'tabler:package'
+
+customization:
+  tagline: Dizajnirano s vama
+  title: Što razvijamo prema vašem sažetku
+  subtitle: 'ODM znači da se proizvod dizajnira za vas od nule ili iz naše biblioteke platformi — ovo su poluge kojima upravlja vaš sažetak:'
+  items:
+    - 'Profil vozača i tržište — pozicioniranje za početnike, touring, utrke, jogu, ribolov ili višenamjensku uporabu'
+    - 'Dimenzije daske — duljina, širina, debljina i volumen usklađeni s ciljanim vozačem i primjenom'
+    - 'Karakter trupa — rocker, profil railova, oblik nosa i krme podešeni za stabilnost ili brzinu'
+    - 'Struktura materijala — gustoća drop-stitcha, broj i klasa PVC slojeva, učvršćenja i ojačanja railova'
+    - 'Grafika i boje — boje brenda, grafika palube i brendiranje cijevi razvijeni u kući'
+    - 'EVA podloga — raspored, boje i integracija logotipa po cijeloj palubi'
+    - 'Paket dodataka — vesla, crpke, peraje, osigurači i torbe usklađeni s daskom'
+    - 'Pakiranje i maloprodajna prezentacija — maloprodajne kutije, displeji i izvozno pakiranje pod vašim brendom'
+
+faq_section:
+  tagline: Često postavljana pitanja
+  title: Pitanja o ODM razvoju
+  questions:
+    - q: Kako se ODM razlikuje od OEM-a?
+      a: 'ODM (Original Design Manufacturing) polazi od vašeg sažetka — naši inženjeri razvijaju strukturu daske, konstrukciju, grafiku i pakiranje, bilo iz tržišnog koncepta, ciljane izvedbe ili prilagodbe dokazane platforme. Vi odobravate dizajn prije proizvodnje. OEM (Original Equipment Manufacturing) proizvodi prema vašoj odobrenoj specifikaciji — vaši nacrti, dimenzije, materijali i pakiranje. Vi ste vlasnik dizajna i intelektualnog vlasništva. Oba prolaze kroz istu tvornicu, QC sustav i izvozni tim; ODM je najbrži put do brendirane daske kada još nemate dizajn.'
+    - q: Imam samo grubu ideju — gdje počinjemo?
+      a: 'Pošaljite kratak sažetak: ciljani vozači, primjene, gruba veličina, tržišta i količine. Naši inženjeri vraćaju se s konceptom, smjerom referentne daske i razvojnim planom u roku od jednog radnog dana — NDA se potpisuje prije bilo koje detaljne razmjene, na zahtjev.'
+    - q: Koliko traje razvoj nove SUP daske?
+      a: 'Prototipni uzorci otpremaju se u 7–12 dana. Novi trup s prilagođenim alatima kalupa dodaje 15–20 dana inženjeringa prije uzoraka. Proizvodnja traje 25–35 dana nakon PO-a i akontacije.'
+    - q: Koliki je MOQ za ODM dasku?
+      a: 'Proizvodnja standardne količine ide sa 90–100 komada po seriji role drop-stitch tkanine od 150 m; pilot serije počinju od 20–50 komada na postojećim platformama. Co-branding u malim serijama počinje od 5–10 komada — pogledajte naš Vodič za MOQ i fleksibilno brendiranje za cjelokupni izračun.'
+    - q: Tko je vlasnik dizajna i kalupa?
+      a: 'Vaš sažetak, dizajn i alati zaštićeni su NDA-om, uvjetima licenciranja brenda i klauzulama o vlasništvu ili otkupu kalupa upisanim u ugovor. Alati se čuvaju za vaš brend i prenosivi su.'
+    - q: Možete li razviti određeni oblik (touring, ribolov, utrke, joga)?
+      a: 'Da. Inženjering trupova pokriva sve glavne SUP kategorije — all-around, touring, utrke, jogu, ribolov i daske za više osoba — s validacijom u ispitnom bazenu dostupnom za izvedbene oblike.'
+    - q: Koje certifikate će razvijena daska nositi?
+      a: 'ISO 9001:2015 upravljanje kvalitetom (cijela tvornica), BSCI socijalna usklađenost (amfori revizija objekta), CE dokumentacija o usklađenosti za primjenjive konfiguracije za tržište EU-a (direktiva o plovilima za rekreaciju — opseg potvrđen po projektu), REACH (materijali), RoHS (elektronički dodaci) i usklađenost s ISO 25649 za primjenjive modele nadvodenih SUP-ova. Certifikacijski dokumenti pripremaju se po narudžbi za vaša izvozna tržišta.'
+
+process:
+  title: ODM proces — od sažetka do proizvodnje u punom opsegu
+  subtitle: 'Šest kontroliranih faza vodi isti tim u kući koji dizajnira, uzorkuje i skalira vašu dasku — sve ostaje dokumentirano.'
+  steps:
+    - phase: '01'
+      title: Sažetak i koncept
+      period: 1 radni dan
+      items:
+        - 'Podijelite ciljane vozače, primjene, veličine, tržišta i količine — ili samo ideju.'
+        - 'Naši inženjeri vraćaju smjer koncepta, opcije platformi i razvojni plan.'
+    - phase: '02'
+      title: Dizajn trupa i strukture
+      period: Tjedan 1–2
+      items:
+        - 'Dimenzije daske, karakter trupa, gustoća drop-stitcha i PVC struktura razrađeni u kući.'
+        - 'Grafika, raspored EVA palube i koncept pakiranja razvijeni oko vašeg brenda.'
+    - phase: '03'
+      title: Kalup i alati
+      period: +15–20 dana (novi oblici)
+      items:
+        - 'Prilagođeni alati kalupa dizajniraju se i režu za nove oblike trupova; postojeće platforme preskaču ovu fazu.'
+        - 'Uvjeti vlasništva nad alatima fiksiraju se u ugovoru prije početka rezanja.'
+    - phase: '04'
+      title: Prototip i uzorak
+      period: 7–12 dana
+      items:
+        - 'Fizički prototip gradi se, testira i šalje vama na pregled — uključujući probe na stazi.'
+        - 'Uzorak (1–2 komada) potvrđuje oblik, strukturu i brendiranje prije serijske proizvodnje.'
+    - phase: '05'
+      title: Validacija i odobrenje
+      period: Paralelno
+      items:
+        - 'Provjere zadržavanja zraka, držanja tlaka, čvrstoće šavova, opterećenja i UV-a po proizvodnoj liniji.'
+        - 'Dokumentacija CE, ISO 9001, BSCI, REACH i RoHS pripremljena za vaša izvozna tržišta.'
+        - 'Vi odobravate prototip; PO i akontacija fiksiraju proizvodni termin.'
+    - phase: '06'
+      title: Proizvodnja i isporuka
+      period: 25–35 dana
+      items:
+        - 'Serije standardne količine idu s 90–100+ komada po roli od 150 m, pilot serije od 20–50 komada.'
+        - 'Izvozno pakiranje, FOB/CIF/DDP otprema u 50+ država i podrška za ponovne narudžbe uključeni.'
+
+geo:
+  tagline: S kime surađujemo
+  title: ODM partneri diljem SUP industrije
+  sentence: 'ODM u iSupfactoryju uparuje vaš sažetak s istim inženjerima, dizajnerima i proizvodnim timom koji su lansirali daske za ove vrste poslovanja — evo kome prodajemo.'
+  audiences:
+    - 'SUP brendovi'
+    - 'Tvrtke za outdoor i vodene sportove'
+    - 'Distributeri i maloprodaja'
+    - 'Odmarališta, klubovi i organizacije'
+
+cta:
+  title: 'Spremni razviti svoju SUP dasku?'
+  subtitle: 'Pošaljite svoj sažetak — koncept, veličine i ciljana tržišta dovoljni su za početak. Inženjerski pregled i ponuda u roku od jednog radnog dana.'
+  actions:
+    - variant: primary
+      text: Započnite ODM projekt
+      href: /contact#custom-oem
+    - text: Pogledajte šestostupanjski razvojni proces proizvoda
+      href: /product-development
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /oem-trust-assurance
+    - text: Vodič za MOQ i fleksibilno brendiranje
+      href: /oem-moq-guide
+    - text: Usporedba SUP konstrukcija
+      href: /sup-construction-comparison

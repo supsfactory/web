@@ -1,0 +1,82 @@
+meta:
+  title: 'Dobavljač opreme za najam SUP-a i rješenja za flote'
+  description: 'Komercijalne SUP daske inženjerski razvijene za svakodnevnu uporabu u najmu: PVC otporan na UV, ojačani šavovi i materijali koji se brzo suše za flote za najam velike rotacije.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Operateri najma
+  title: 'SUP daske inženjerski razvijene za flote u najmu'
+  subtitle: 'Specificirajte flotu koja preživljava svakodnevnu uporabu u najmu: daske velike rotacije s PVC-om otpornim na UV, ojačanim šavovima i materijalima koji se brzo suše — inženjerski razvijene za 365 dana uporabe godišnje.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: SUP daske pripremljene za svakodnevnu uporabu u najmu
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Daske za flote u najmu izrađuju se od morskog PVC-a otpornog na UV, šavova 3× jačih od standardne konstrukcije i drop-stitch jezgri ocijenjenih na 15 PSI — ispitanih na 500+ ciklusa najma. MOQ potvrđuje se prema konfiguraciji projekta: uzorak (1–2 komada), pilot (20–50 komada) i standardna količina (90–100+ komada po seriji iz role od 150 m); proizvodnja traje 25–35 dana nakon PO-a i akontacije, uz FOB, CIF ili DDP uvjete.'
+  verified: 'rujan 2026'
+
+features:
+  title: Izgrađeno za napore najma
+  subtitle: 'Svaka daska inženjerski je razvijena za 500+ ciklusa najma uz minimalno održavanje.'
+  items:
+    - title: '500+ ciklusa najma'
+      description: 'Ispitano da izdrži svakodnevnu uporabu u slanoj vodi, suncu i pijesku.'
+      icon: 'tabler:shield-check'
+    - title: 'Tkanina otporna na UV'
+      description: 'Bez blijeđenja ili degradacije nakon 1 godine skladištenja na otvorenom.'
+      icon: 'tabler:sun'
+    - title: 'Ojačani šavovi'
+      description: 'Konstrukcija s ojačanim šavovima izgrađena za svakodnevnu rotaciju najma i ponovljene cikluse napuhivanja.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Materijali koji se brzo suše'
+      description: 'Materijali koji se brzo suše drže daske spremnima za sljedeći najam između sesija.'
+      icon: 'tabler:droplet'
+    - title: 'Skladištenje u slojevima'
+      description: 'Dizajn koji štedi prostor i omogućuje slaganje — spremite više daski na istom prostoru za skladištenje.'
+      icon: 'tabler:stack'
+    - title: 'Veličine u bojama'
+      description: 'Osoblje odmah grabi pravu dasku zahvaljujući veličinama označenim bojama.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Operativni pokazatelji
+  stats:
+    - title: Pod tvornice
+      amount: '12.500 m²'
+    - title: Ispitivanje tlaka
+      amount: '18 PSI / 24h'
+    - title: Checklist montaže
+      amount: '100 točaka'
+    - title: Otprema dijelova
+      amount: '48h'
+
+fleet_guide:
+  title: Vodič za veličinu flote
+  subtitle: 'Procijenite koliko dasaka vaša operacija treba prema dnevnoj rotaciji najma.'
+  tiers:
+    - label: Mali kiosk
+      boards: '15-20'
+      note: 'Do 2–3 rotacije daski dnevno u vrhuncu sezone'
+    - label: Srednja operacija
+      boards: '30-50'
+      note: 'Više točaka isplovljavanja ili velik promet vikendom'
+    - label: Veliki plažni najam
+      boards: '50-100'
+      note: 'Flote najma pune usluge na nekoliko plažnih stanica'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nastavite čitati:</strong> daske za najam polaze od vaše specifikacije — pogledajte naš <a href="/oem-manufacturing">OEM/ODM program</a> za prilagodbu, niske probne MOQ-ove i cijene za flote. Svaka daska prolazi kroz <a href="/factory">proizvodnu liniju</a> od 12.500 m&sup2; i 100% se ispituje na tlak prije otpreme.</p>
+  </div>
+
+cta:
+  title: 'Specificirajte svoju flotu za najam'
+  subtitle: 'Pošaljite zahtjeve svoje flote ili usporedite platforme daski za svoju operaciju.'
+  actions:
+    - text: 'Pošalji zahtjeve flote'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Usporedi platforme daski'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

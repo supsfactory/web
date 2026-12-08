@@ -1,0 +1,113 @@
+meta:
+  title: 'OEM proizvodno jamstvo i osiguranje kvalitete proizvoda | {SITE}'
+  description: 'Uvjeti OEM proizvodnog jamstva za nadvodene SUP i morske proizvode koje izrađuje iSupfactory: pokriveni nedostaci, trajanje, dokumentirani zapisi serija i kako se zahtjevi rješavaju.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'OEM jamstvo'
+headline: 'OEM proizvodno jamstvo i osiguranje kvalitete proizvoda'
+subtitle: 'Svaka daska koju proizvedimo izrađuje se prema odobrenom uzorku i dokumentiranim zapisima serija. Ovo jamstvo definira što garantujemo na proizvodima koje izrađujemo pod vašim brendom i kako se zahtjevi rješavaju prema tim zapisima.'
+seo:
+  headline: 'OEM proizvodno jamstvo i osiguranje kvalitete proizvoda | iSupfactory'
+  description: 'Proizvodno jamstvo na nadvodene SUP daske i druge morske proizvode koje proizvodi iSupfactory: 5-godišnja pokrivenost primarne tkanine cijevi, šavova i strukturnog integriteta drop-stitch jezgre, plus ventili za napuhavanje i tvornički ugrađeni dodaci.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    Ovo se proizvodno jamstvo primjenjuje na nadvodene SUP daske, kajake i nadvodene morske proizvode koje proizvodi iSupfactory — morska proizvodna divizija Qingdao Vatrad Group Co., Ltd. — pod OEM, ODM i private-label programima. Datum stupanja na snagu jest provjerljivi datum proizvodnje serije ili otpreme dogovoren u nalogu za kupnju. Kupac (vlasnik brenda) postavlja politiku jamstva za krajnjeg korisnika na svojem tržištu; ovo jamstvo jest garancija tvornice na robu onakvu kakva je proizvedena.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Pokrivenost i trajanje proizvodnog jamstva</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 godina</h3>
+        <p class="text-sm text-gray-600 mt-1">Integritet primarne tkanine cijevi (CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 godina</h3>
+        <p class="text-sm text-gray-600 mt-1">Strukturni integritet fiberglass trupa (gdje je primjenjivo)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 godina</h3>
+        <p class="text-sm text-gray-600 mt-1">Sposobnost zadržavanja zraka šavova nadvodene cijevi</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 godina</h3>
+        <p class="text-sm text-gray-600 mt-1">Funkcionalnost ventila za napuhivanje</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 godina</h3>
+        <p class="text-sm text-gray-600 mt-1">Tvornički ugrađeni dodaci i pomoćni priključci</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 godina*</h3>
+        <p class="text-sm text-gray-600 mt-1">Komercijalna uporaba, najam ili uporaba u flotama — sve komponente</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Komercijalna, vladina, charter, najam ili instrukcijska uporaba smanjuje jamstvo na 1 godinu. Uporaba na utrkama ili natjecanjima u potpunosti poništava jamstvo, osim ako konfiguracija specifična za utrke nije izričito pokrivena ugovorom o kupnji.</p>
+  </div>
+
+  <h2>Što je pokriveno</h2>
+  <h3>Primarna tkanina cijevi (5 godina)</h3>
+  <p>Tvornica jamči glavnu tkaninu cijevi protiv propusnosti koja bitno ugrožava sposobnost proizvoda da održava radni tlak napuhivanja. To se primjenjuje na CSM (Hypalon) premazanu tkaninu i sve ostale materijale tkanine cijevi korištene u proizvodnji.</p>
+
+  <h3>Strukturni integritet fiberglass trupa (5 godina)</h3>
+  <p>Za proizvode s trupom od fiberglassom ojačane plastike (FRP), temeljna kompozitna struktura jamči se protiv strukturnog kvara zbog nedostataka u materijalima ili izradi.</p>
+
+  <h3>Sposobnost zadržavanja zraka šavova nadvodene cijevi (5 godina)</h3>
+  <p>Šavovi nadvodenih cijevi, tamo gdje su spojeni tijekom proizvodnje, jamče se protiv proizvodnih nedostataka koji rezultiraju značajnim istjecanjem zraka kroz šav. Periodična inspekcija i održavanje odgovarajućih tlakova napuhivanja uvjeti su pokrivenosti.</p>
+
+  <h3>Funkcionalnost ventila za napuhivanje (5 godina)</h3>
+  <p>Ventili za napuhivanje izvorno ugrađeni tijekom proizvodnje jamče se protiv proizvodnih nedostataka u materijalima ili izradi koji sprječavaju ventil da drži zrak kako je dizajniran.</p>
+
+  <h3>Tvornički ugrađeni dodaci (1 godina)</h3>
+  <p>Komponente i priključci ugrađeni u tvornici jamče se protiv nedostataka u materijalu i izradi tijekom jedne godine. To isključuje stavke trećih strana, koje su pokrivene samo jamstvima svojih proizvođača.</p>
+
+  <h2>Što nije pokriveno</h2>
+  <ul>
+    <li>Estetski nedostaci uključujući promjenu boje, mrlje, blijeđenje, kredastost ili bilo koju promjenu izgleda</li>
+    <li>Probijanja, rezovi, suze, kidanja ili druga fizička oštećenja</li>
+    <li>Pucanje, pukotine, habanje, ogrebotine ili propadanje od trenja ili kontakta</li>
+    <li>Degradacija od izloženosti UV svjetlu, vremenskim uvjetima ili atmosferskim uvjetima</li>
+    <li>Oštećenja od kontakta s gorivima, otapalima, kiselinama, alkalijama ili kemikalijama</li>
+    <li>Oštećenja od nemara, nepravilne uporabe, zlouporabe, nesreće ili normalnog trošenja</li>
+    <li>Problemi površine gelcoata ili boje (mjehurići, pucanje, promjena boje, blijeđenje)</li>
+    <li>Oštećenja od udara, naprezanja, nepravilnog oslanjanja ili transporta prikolicom</li>
+    <li>Oštećenja od nepravilnog napuhivanja/ispuhivanja ili korištenja neodobrenih uređaja za napuhivanje</li>
+    <li>Oprema, komponente ili sustavi trećih strana (pokriveni od strane svojih proizvođača)</li>
+  </ul>
+
+  <h2>Obveza i pravni lijek proizvođača</h2>
+  <p>Jedina i isključiva obveza tvornice jest popravak ili zamjena, po njezinom izboru, bilo koje komponente za koju se utvrdi da je neispravna u materijalima ili izradi i pokrivena ovim jamstvom. Popravci ili zamjene obavljaju tvornica ili njezin određeni ovlašteni servis. Popravljene ili zamijenjene komponente jamče se samo za neistekli dio izvornog razdoblja jamstva.</p>
+
+  <h2>Uvjeti jamstva</h2>
+  <ul>
+    <li><strong>Referenca serije:</strong> Zahtjevi moraju upućivati na nalog za kupnju, broj serije ili raspon serijskih brojeva kako bi tvornica mogla izvući odgovarajuće zapise inspekcije.</li>
+    <li><strong>Osnovna specifikacija:</strong> Zahtjevi se vrednuju prema odobrenom uzorku, tehničkoj specifikaciji, grafici i BOM-u koji su fiksirani za seriju — iste osnovice korištene pri proizvodnji.</li>
+    <li><strong>Održavanje:</strong> Proizvod se mora održavati u skladu s objavljenim smjernicama za njegu, uključujući periodičnu inspekciju i održavanje odgovarajućih tlakova napuhivanja.</li>
+    <li><strong>Suradnja:</strong> Podnositelj zahtjeva mora u potpunosti i pravovremeno surađivati s tvornicom u svim pitanjima koja se tiču zahtjeva za jamstvom, uključujući inspekciju zahvaćenih jedinica.</li>
+    <li><strong>Politika jamstva kupca:</strong> Kupac, kao vlasnik brenda, definira program jamstva za krajnjeg korisnika na svom tržištu. Ovo proizvodno jamstvo jest ono što tvornica duguje na robi onakvoj kakva je proizvedena.</li>
+  </ul>
+
+  <h2>Komercijalna uporaba</h2>
+  <p>Ako se proizvod koristi u komercijalne, vladine, neprofitne, charter, najamske, instrukcijske svrhe ili bilo koju drugu svrhu osim privatne rekreacije, razdoblje jamstva za sve komponente smanjuje se na jednu (1) godinu od datuma stupanja na snagu. Uporaba na utrkama, brzinskim ili natjecanjima izdržljivosti u potpunosti poništava jamstvo, osim ako konfiguracija specifična za utrke nije izričito pokrivena ugovorom o kupnji.</p>
+
+  <h2>Kako podnijeti zahtjev za jamstvom</h2>
+  <p>Kontaktirajte iSupfactory s nalogom za kupnju ili referencom serije i detaljnim opisom problema, uključujući serijske brojeve dasaka gdje su dostupni. Tvornica će pregledati zahtjev prema zapisima serije i dati upute za inspekciju i servis.</p>
+  <p>Za upite o jamstvenom servisu kontaktirajte nas putem naše <a href="/contact" class="text-sky-600 underline">kontaktne stranice</a> sa svojim brojem narudžbe i detaljima proizvoda.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">Poduprto dokumentiranim sustavom kvalitete</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">Svaka daska ispituje se prije pakiranja — <a href="/factory/quality-inspection" class="text-sky-600 underline">7-stupanjske kontrolne točke inspekcije</a> bilježe rezultate po serijskom broju, a serije čuvaju 10-godišnju ERP sljedivost. Zahtjevi za jamstvom rješavaju se prema ovim zapisima serija, a ne pogađanjem. Pogledajte <a href="/quality" class="text-sky-600 underline">potpuni sustav kvalitete</a> i preuzmite stvarna <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">izvješća finalne inspekcije</a>.</p>
+  </div>
+
+  <h2>Stavke trećih strana</h2>
+  <p>Oprema, komponente ili sustavi koje proizvode treće strane (čak i ako ih ugrađuje tvornica) pokriveni su isključivo jamstvom koje nudi njihov proizvođač. Tvornica izričito odbacuje svu jamstvenu odgovornost za takve stavke trećih strana.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    Ova izjava o jamstvu sažetak je uvjeta proizvodnog jamstva tvornice za OEM, ODM i private-label programe. Potpuni ugovor o kupnji uređuje sve uvjete i odredbe jamstva. Specifikacije podložne su promjenama bez prethodne najave. iSupfactory jest proizvodna divizija Qingdao Vatrad Groupa.
+  </p>

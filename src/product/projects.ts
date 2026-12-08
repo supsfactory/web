@@ -16033,6 +16033,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['Διαμόρφωση yoga', 'Πλήρης κάλυψη deck', 'Στόλος προγράμματος'],
     },
   ],
+  hr: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Operateri flota za najam',
+      region: 'Sredozemlje — Španjolska, Italija, Grčka',
+      productCategory: 'Nadvodeni SUP za komercijalni najam (10′6″ + 11′0″)',
+      projectStage: 'Evaluacija flote → Odobrenje uzorka → Stupnjevana isporuka u 3 serije',
+      manufacturingScope: 'Specifikacija flote, ojačana konstrukcija, stupnjevana proizvodnja, opskrba rezervnim dijelovima',
+      keyRequirements: 'Trajne daske za najam, stupnjevana isporuka po postajama, niža stopa rane zamjene',
+      qualityFocus: 'Ojačana konstrukcija, nepropusnost, grafika flote, potpunost kompleta',
+      navLabel: 'Obalna flota za najam',
+      metaTitle: 'Obalna flota za najam | 320 daski u 120 dana — iSupfactory',
+      metaDescription:
+        'Kako je operater najma na Sredozemlju izgradio obalnu flotu od 320 daski u Španjolskoj, Italiji i Grčkoj — tri stupnjevane serije u 120 dana, s procijenjenim smanjenjem ranih zamjena od 20–25%.',
+      kicker: 'Projekt obalnog najma',
+      h1: 'Kako je operater najma na Sredozemlju izgradio obalnu flotu od 320 daski u 120 dana',
+      intro: [
+        'Obalnom operateru najma s postajama u Španjolskoj, Italiji i Grčkoj trebala je trajna flota za ljetnu sezonu velike rotacije — isporučena u tri serije, na vrijeme za otvaranje svake postaje.',
+      ],
+      industry: 'Operateri flota za najam',
+      requirement: '320 daski za najam u dvije veličine — 10′6″ i 11′0″ — za obalne postaje u tri zemlje, isporučeno u tri stupnjevane serije u roku od 120 dana.',
+      challenge:
+        'Svakodnevna rotacija najma brzo troši daske, a stopa rane zamjene operatera kretala se oko 20–25%. Postaje su se otvarale u različite datume u tri zemlje, pa jedna jedina isporuka ne bi funkcionirala — niti flota u jednoj veličini.',
+      solution:
+        'Dvije trajne platforme za najam u veličinama koje pokrivaju većinu iznajmljivača, ojačana konstrukcija za intenzivnu uporabu velike rotacije i tri proizvodne serije isplanirane da stignu uz otvaranje svake postaje — s paketima rezervnih dijelova i uputama za popravak po postajama.',
+      product: 'Nadvodeni SUP za komercijalni najam — platforme 10′6″ i 11′0″ s ojačanim rubovima i UV-stabilnim materijalima, kompletima po postajama.',
+      process: [
+        { title: 'Evaluacija flote', body: 'Otvaranja postaja i volumeni rotacije odredili su dvije veličine i raspodjelu serija.' },
+        { title: 'Odabir daski', body: 'Platforme za najam 10′6″ i 11′0″ odabrane zbog pokrivenosti iznajmljivača i trajnosti.' },
+        { title: 'Stupnjevana proizvodnja', body: 'Tri serije isplanirane prema datumu otvaranja svake postaje.' },
+        { title: 'Isporuka i podrška', body: 'Flota poslana po serijama s paketima rezervnih dijelova i uputama za popravak po postajama.' },
+      ],
+      result:
+        'Sve tri serije stigle su u roku od 120 dana, usklađene s otvaranjem svake postaje. Očekuje se da će ojačane platforme smanjiti stopu rane zamjene za procijenjenih 20–25%, a paketi rezervnih dijelova pokrivaju popravke na terenu između sezona.',
+      outcome: '320 daski · 120 dana · 3 serije · procj. −20–25% ranih zamjena.',
+      metrics: [
+        { value: '320', label: 'daski u dvije veličine' },
+        { value: '120', label: 'dana od narudžbe do posljednje serije' },
+        { value: '3', label: 'stupnjevane isporuke, jedna po otvaranju postaje' },
+        { value: '−20–25%', label: 'procijenjena stopa rane zamjene' },
+      ],
+      takeaways: [
+        'Stupnjevane serije omogućuju da flota stigne točno kad se svaka postaja otvara — bez neiskorištenih zaliha i bez kasnog početka.',
+        'Dvije veličine (10′6″ i 11′0″) pokrile su većinu iznajmljivača bez fragmentiranja flote.',
+        'Ojačana konstrukcija je ono što pomiče brojku ranih zamjena, ne samo cijena.',
+        'Paketi rezervnih dijelova po postajama održavali su daske u uporabi između cijelih sezona.',
+      ],
+      customizations: [
+        'Platforme za najam 10′6″ i 11′0″ prilagođene profilima iznajmljivača',
+        'Ojačani rubovi i UV-stabilni materijali za uporabu velike rotacije',
+        'Grafika flote i numeriranje po postajama',
+        'Proizvodni raspored u tri serije usklađen s otvaranjima postaja',
+        'Paketi rezervnih dijelova i upute za popravak po postajama',
+        'Pakiranje za odvojene lokacije i provjera isporuke po serijama',
+      ],
+      inspectionFocus: [
+        'Provjera ojačane konstrukcije za svaku dasku',
+        'Napuhivanje i nepropusnost svake daske',
+        'Točnost grafike flote i numeriranja postaja',
+        'Potpunost dodataka i paketa rezervnih dijelova po postajama',
+        'Provjere pakiranja za isporuku na odvojene lokacije u više serija',
+      ],
+      confidentiality:
+        'Dogovorno, ime operatera i lokacije postaja ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Stupnjevana isporuka flote', 'Konstrukcija za komercijalni najam', 'Niža stopa zamjene'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Distributeri i veleprodajnici',
+      region: 'Europa',
+      productCategory: 'Nadvodeni SUP pod privatnom markom (2 SKU-a)',
+      projectStage: 'Planiranje asortimana → Odobrenje uzorka → Isporuka volumena u 90 dana',
+      manufacturingScope: 'Brendiranje privatne marke, maloprodajno pakiranje, serijska proizvodnja, podrška za ponovne narudžbe',
+      keyRequirements: 'Dva na tržištu dokazana SKU-a pod vlastitim brendom distributera, EU maloprodajno pakiranje, usklađivanje s datumom sezone',
+      qualityFocus: 'Točnost grafike, barkod i naljepnica po tržištu, potpunost kompleta, nepropusnost',
+      navLabel: 'Privatna marka za distributera',
+      metaTitle: 'Privatna marka distributera u EU | 1.200 daski u 90 dana — iSupfactory',
+      metaDescription:
+        'Kako je europski distributer lansirao liniju nadvodenih SUP daski pod vlastitom markom od 1.200 daski u 90 dana — dva SKU-a, EU maloprodajno pakiranje i ponovna narudžba u Q4 na istoj zaključanoj specifikaciji.',
+      kicker: 'Projekt privatne marke',
+      h1: 'Kako je europski distributer lansirao liniju SUP daski pod vlastitom markom od 1.200 daski u 90 dana',
+      intro: [
+        'Europski distributer želio je vlastitu brendiranu liniju SUP daski na policama za ljetnu sezonu — dva na tržištu dokazana SKU-a, potpuno maloprodajno pakiranje i bez vlastitih odnosa s tvornicama.',
+      ],
+      industry: 'Distributeri i veleprodajnici',
+      requirement: '1.200 brendiranih daski u dva SKU-a — 10′6″ all-around i 12′6″ touring — s EU maloprodajnim pakiranjem, isporučeno u 90 dana.',
+      challenge:
+        'Prozor ljetne police fiksan je, pa je svih 1.200 daski i njihovo pakiranje moralo stići zajedno i na vrijeme. Pakiranje privatne marke — barkodovi, naljepnice, priručnici — moralo je odgovarati EU maloprodajnim zahtjevima, a distributer nije imao iskustva sa SUP tvornicama.',
+      solution:
+        'Dvije na tržištu dokazane platforme odabrane za maloprodajni asortiman, kompletna grafika privatne marke i EU maloprodajno pakiranje obuhvaćeni jednim programom, te proizvodnja isplanirana tako da oba SKU-a otputuju zajedno unutar prozora od 90 dana — sa specifikacijom zaključanom za čistu ponovnu narudžbu.',
+      product: 'Nadvodeni SUP pod privatnom markom — 10′6″ all-around i 12′6″ touring, s brendiranim veslom, pumpom, ruksakom i tiskanim maloprodajnim kutijama.',
+      process: [
+        { title: 'Planiranje asortimana', body: 'Odabrana su dva SKU-a — 10′6″ all-around i 12′6″ touring — za maloprodajnu pokrivenost.' },
+        { title: 'Odobrenje uzorka', body: 'Grafika, pakiranje i završna obrada potvrđeni na fizičkim daskama.' },
+        { title: 'Proizvodnja u 90 dana', body: 'Volumen isplaniran tako da oba SKU-a otputuju zajedno za sezonu.' },
+        { title: 'Ponovna narudžba u Q4', body: 'Ponovna narudžba naručena na istoj zaključanoj specifikaciji.' },
+      ],
+      result:
+        'Svih 1.200 daski s potpunim maloprodajnim pakiranjem poslano je u roku od 90 dana, na vrijeme za ljetni policijski prozor. Linija se prodala i distributer se vratio u Q4 s ponovnom narudžbom na istoj zaključanoj specifikaciji.',
+      outcome: '1.200 daski · 90 dana · 2 SKU-a · ponovna narudžba u Q4.',
+      metrics: [
+        { value: '1.200', label: 'daski u jednom lansiranju' },
+        { value: '90', label: 'dana do pune isporuke' },
+        { value: '2', label: 'maloprodajna SKU-a, oba na vrijeme za prozor' },
+        { value: 'Q4', label: 'ponovna narudžba na istoj specifikaciji' },
+      ],
+      takeaways: [
+        'Početak s dva dokazana SKU-a drži rizik zaliha niskim, a ipak popunjava maloprodajni asortiman.',
+        'Jedan program koji pokriva daske, dodatke i pakiranje uklanja čestu točku neuspjeha pri lansiranju.',
+        'Fiksan datum sezone diktira raspored — planiranje proizvodnje mora ga smatrati nepregovarljivim.',
+        'Zaključavanje specifikacije pri lansiranju čini ponovne narudžbe čistima i dosljednima.',
+      ],
+      customizations: [
+        'Platforme 10′6″ all-around i 12′6″ touring za maloprodajni asortiman',
+        'Grafika palube, dna i pakiranja privatne marke',
+        'Brendirano veslo, pumpa i ruksak po SKU-u',
+        'Tiskane maloprodajne kutije, barkodovi, naljepnice i priručnik za EU maloprodaju',
+        'BOM i specifikacija zaključani za dosljednost ponovnih narudžbi',
+        'Isporuka u serijama usklađena s maloprodajnim prozorom lansiranja',
+      ],
+      inspectionFocus: [
+        'Točnost grafike prema odobrenim datotekama privatne marke',
+        'Provjera barkoda, naljepnica i priručnika po tržištu',
+        'Potpunost kompleta po SKU-u kroz cijelu seriju od 1.200 daski',
+        'Provjere nepropusnosti tijekom proizvodnje',
+        'Provjera kutija i pakiranja po SKU-u',
+      ],
+      confidentiality:
+        'Dogovorno, ime distributera i njegovi maloprodajni kupci ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Private label', 'Maloprodajni asortiman od 2 SKU-a', 'Isporuka u roku sezone'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Odmarališta i hotelijerstvo',
+      region: 'Europa / Sjeverna Amerika',
+      productCategory: 'All-around nadvodeni SUP',
+      projectStage: 'Odobrenje uzorka → Serijska proizvodnja → Obnova flote',
+      manufacturingScope: 'Grafika, dodaci, pakiranje i proizvodnja flote',
+      keyRequirements: 'Trajnost za najam, kompaktna pohrana, potpuno brendiranje objekta',
+      qualityFocus: 'Nepropusnost, točnost grafike, potpunost dodataka, označavanje kutija',
+      navLabel: 'Flota SUP daski za luksuzno odmaralište',
+      metaTitle: 'Flota SUP daski za luksuzno odmaralište | 100 brendiranih daski — iSupfactory',
+      metaDescription:
+        'Kako je luksuzno odmaralište opremilo svoj plažni program sa 100 brendiranih SUP daski — prilagođena grafika, konstrukcija za najam i sezonsko upravljanje flotom.',
+      kicker: 'Projekt odmarališta',
+      h1: 'Kako je luksuzno odmaralište standardiziralo flotu od 100 brendiranih SUP daski',
+      intro: [
+        'Luksuzno odmaralište željelo je da se njegov plažni program doima kao dio objekta — brendirane daske u paleti odmarališta, dovoljno trajne za svakodnevnu uporabu gostiju i lako skladištive između sezona.',
+      ],
+      industry: 'Odmarališta i hotelijerstvo',
+      requirement: '100 brendiranih SUP daski za najam gostima, u paleti objekta.',
+      challenge:
+        'Svakodnevna uporaba najma brzo troši generičke flote, a prostor za pohranu izvan sezone ograničen je. Odmaralištu su trebale daske koje podnose intenzivnu uporabu, kompaktne su za pohranu i nose potpuno brendiranje objekta.',
+      solution:
+        'Konstrukcija za najam s ojačanim rubovima i materijalima otpornim na UV, grafika po cijeloj dasci u bojama odmarališta te brendirana vesla i pumpe kao dio paketa flote.',
+      product: 'Prilagođeni nadvodeni SUP — platforma 11′ all-around, brendirana grafika palube i dodaci.',
+      process: [
+        { title: 'Savjetovanje o floti', body: 'Obujam gostiju, obala i duljina sezone odredili su veličinu flote i miks daski.' },
+        { title: 'Brendirani uzorak', body: 'Boje i logotip odobreni na fizičkoj dasci prije proizvodnje.' },
+        { title: 'Proizvodnja i QC', body: 'Proizvedeno 100 daski s višetočkovnim QC-om kroz cijelu seriju.' },
+        { title: 'Isporuka i obnova', body: 'Sezonska isporuka, rezervni dijelovi i program obnove za kasnije sezone.' },
+      ],
+      result:
+        'Flota je lansirana na vrijeme za sezonu, daske se izvan sezone pohranjuju u jednoj prostoriji, a povratne informacije gostiju o brendiranoj opremi potakle su proširenje flote sljedeće godine.',
+      outcome: 'Lansiranje sezone na vrijeme, 100% brendirana flota, proširenje sljedeće sezone.',
+      customizations: [
+        'Platforma, veličina i konstrukcija daske odabrane za svakodnevnu uporabu najma',
+        'Grafika palube po cijeloj dasci u paleti objekta',
+        'Brendiranje rubova i položaj logotipa odobreni na fizičkom uzorku',
+        'Brendirano veslo, pumpa i set dodataka za svaku dasku',
+        'Numeriranje flote i kodiranje bojama kroz cijelu seriju',
+        'Konfiguracija kompaktne pohrane i opseg sezonske obnove',
+      ],
+      inspectionFocus: [
+        'Napuhivanje i nepropusnost svake daske',
+        'Stanje ventila i ojačanih rubova',
+        'Točnost grafike i podudaranje boja s odobrenim uzorkom',
+        'Potpunost dodataka i kompleta po dasci',
+        'Označavanje kutija i naljepnice flote prije otpuštanja pošiljke',
+      ],
+      confidentiality:
+        'Dogovorno, ime odmarališta i brendirana imovina ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Brendirana flota za goste', 'Konstrukcija za komercijalni najam', 'Sezonska obnova'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Maloprodajni i outdoor brendovi',
+      region: 'Europa',
+      productCategory: 'All-around nadvodeni SUP (private label)',
+      projectStage: 'Odobrenje uzorka → Validacijska serija → Skaliranje',
+      manufacturingScope: 'Grafika proizvoda i pakiranja, uzorkovanje, proizvodnja, zadržavanje alata',
+      keyRequirements: 'Prodajna linija bez vlastitog SUP dizajna ili proizvodnje',
+      qualityFocus: 'Kontrola verzija grafike, točnost pakiranja, potpunost kompleta',
+      navLabel: 'Lansiranje brenda pod privatnom markom',
+      metaTitle: 'Lansiranje SUP-a pod privatnom markom | Proširenje brenda — iSupfactory',
+      metaDescription:
+        'Kako je postojeći outdoor brend ušao u SUP linijom proizvoda pod privatnom markom — od logotipa do prvog kontejnera, sa skalabilnim MOQ-om.',
+      kicker: 'Projekt privatne marke',
+      h1: 'Kako je outdoor brend lansirao liniju SUP daski pod vlastitom markom od logotipa do prvog kontejnera',
+      intro: [
+        'Maloprodajatelj sportske opreme s etabliranim brendom želio se proširiti na veslačke sportove bez uspostavljanja odnosa s tvornicama — prodajna linija SUP daski pod vlastitim imenom.',
+      ],
+      industry: 'Maloprodajni i outdoor brendovi',
+      requirement: 'Linija SUP daski pod privatnom markom — logotip, boje i pakiranje na dokazanim platformama, prva serija od 50 kom.',
+      challenge:
+        'Bez vlastitog SUP dizajnerskog tima, bez proizvodnog iskustva i s prvom narudžbom dovoljno malom da se tržište testira prije skaliranja.',
+      solution:
+        'Kompletna grafika proizvoda i pakiranja razvijena iz imovine brenda, validacijska serija od 50 kom, zatim skaliranje na istim provjerenim platformama uz alate zadržane za brend.',
+      product: 'Nadvodeni SUP pod privatnom markom — brendirana paluba, veslo, pumpa, ruksak i tiskane kutije.',
+      process: [
+        { title: 'Prijam brenda', body: 'Logotip, boje i smjernice brenda pretvoreni su u grafiku daske i pakiranja.' },
+        { title: 'Odobrenje uzorka', body: 'Fizički uzorak potvrdio je završnu obradu, boje i pakiranje.' },
+        { title: 'Validacijska serija', body: 'Prva serija od 50 kom prodana je prije skaliranja.' },
+        { title: 'Skaliranje', body: 'Proizvodnja narudžbi u kontejnerskim količinama uz dosljednu kvalitetu, dizajni u vlasništvu brenda.' },
+      ],
+      result:
+        'Linija je prodala svoju validacijsku seriju unutar jedne sezone i skalirala se na kontejnersku narudžbu — s brendom kao vlasnikom svih dizajna i alata.',
+      outcome: 'Validirano u jednoj sezoni, skalirano na kontejnerske narudžbe.',
+      customizations: [
+        'Platforme, veličine i boje daski mapirane na liniju brenda',
+        'Grafika palube, dna i pakiranja izgrađena iz imovine brenda',
+        'Brendirano veslo, pumpa, ruksak i komplet dodataka',
+        'Tiskane maloprodajne kutije i raspored naljepnica',
+        'Verzija barkoda i priručnika za ciljano tržište',
+        'Vlasništvo nad alatima i grafikom zadržano za brend',
+      ],
+      inspectionFocus: [
+        'Podudaranje verzije grafike s odobrenim datotekama',
+        'Točnost boja i završne obrade na fizičkom uzorku',
+        'Provjera pakiranja, barkoda i priručnika',
+        'Potpunost kompleta kroz validacijsku seriju',
+        'Provjere nepropusnosti tijekom proizvodnje',
+      ],
+      confidentiality:
+        'Dogovorno, ime brenda i poslovni detalji ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Proširenje brenda', 'Dizajn pakiranja', 'Skalabilni MOQ'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Veslački klubovi i timovi',
+      region: 'Sjeverna Amerika',
+      productCategory: 'Trenažni nadvodeni SUP',
+      projectStage: 'Odobrenje uzorka → Proizvodnja flote → Ponovna narudžba za proširenje',
+      manufacturingScope: 'Brendiranje kluba, proizvodnja flote, podrška rezervnim dijelovima',
+      keyRequirements: 'Uniformiran timski izgled, ograničen proračun, identično buduće proširenje',
+      qualityFocus: 'Točnost grafike, nepropusnost, potpunost kompleta, dosljednost ponovnih narudžbi',
+      navLabel: 'Daske klubskog tima',
+      metaTitle: 'Timske SUP daske kluba | Obnova brendirane flote — iSupfactory',
+      metaDescription:
+        'Kako je veslački klub rebrandirao i obnovio flotu s 25 brendiranih trenažnih daski — timska grafika, podrška dijelovima i dosljedne ponovne narudžbe.',
+      kicker: 'Projekt kluba',
+      h1: 'Kako je veslački klub rebrandirao trenažnu flotu od 25 daski',
+      intro: [
+        'Veslački klub proveo je rebranding i trebao je da mu oprema to prati — uniformirana timska flota za treninge i regate, bez neusklađene opreme.',
+      ],
+      industry: 'Veslački klubovi i timovi',
+      requirement: '25 brendiranih trenažnih daski s imenom kluba, bojama i logotipom, plus rezervni dijelovi.',
+      challenge:
+        'Postojeća flota bila je neusklađena i nebrendirana; proračuni su bili ograničeni, a buduće proširenje tražilo je identičnu usklađenu opremu.',
+      solution:
+        'Brendiranje kluba na svakoj dasci, cijene flote za dati obujam te rezervni dijelovi i upute za popravak kojima se produljuje životni vijek daski.',
+      product: 'Prilagođena timska SUP daska — trenažni oblik s grafikom kluba, plus rezervna peraja i kompleti za popravak.',
+      process: [
+        { title: 'Prijam kluba', body: 'Pregledani su članstvo, vrste treninga i postojeća oprema.' },
+        { title: 'Odabir daski', body: 'Trenažni i početnički oblici usklađeni su s programom kluba.' },
+        { title: 'Brendiranje', body: 'Ime kluba, boje i logotip tiskani su na cijeloj floti.' },
+        { title: 'Isporuka i rast', body: 'Flota je isporučena s dijelovima; identična ponovna narudžba za proširenje.' },
+      ],
+      result:
+        'Članovi treniraju na usklađenoj brendiranoj opremi, a klub je proširio flotu sljedeće sezone identičnom ponovnom narudžbom iste kvalitete.',
+      outcome: 'Uniformirana flota, identična ponovna narudžba za proširenje.',
+      customizations: [
+        'Trenažne i početničke platforme usklađene s programom kluba',
+        'Ime kluba, boje i logotip tiskani na cijeloj floti',
+        'Numeriranje daski i grupiranje po veličinama po trenažnim grupama',
+        'Rezervna peraja i kompleti za popravak kao dodaci flote',
+        'Specifikacija ponovne narudžbe zaključana za identično buduće proširenje',
+      ],
+      inspectionFocus: [
+        'Točnost grafike imena kluba, boja i logotipa',
+        'Provjera napuhivanja i nepropusnosti',
+        'Potpunost dodataka i kompleta za popravak',
+        'Dosljednost boja kroz seriju od 25 daski',
+      ],
+      confidentiality:
+        'Dogovorno, ime kluba i lokacija ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Brendiranje kluba', 'Cijene flote', 'Podrška rezervnim dijelovima'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Obrazovanje i programi za mlade',
+      region: 'Europa',
+      productCategory: 'Nadvodeni SUP za početnike i više osoba',
+      projectStage: 'Pregled programa → Odobrenje uzorka → Isporuka flote',
+      manufacturingScope: 'Dizajn paketa, proizvodnja, rezervni dijelovi i podrška obnovi',
+      keyRequirements: 'Oprema sa sigurnosnošću na prvom mjestu, količine po veličini razreda, upravljanje s ograničenim osobljem',
+      qualityFocus: 'Stabilnost, nepropusnost, potpunost dodataka, upute za uporabu',
+      navLabel: 'Flota školskog programa',
+      metaTitle: 'Školski SUP program | Početnička flota — iSupfactory',
+      metaDescription:
+        'Kako je škola pokrenula izborni predmet veslačkih sportova s početničkom flotom od 15 daski i daskama za više osoba — oprema sa sigurnosnošću na prvom mjestu za poduku.',
+      kicker: 'Školski projekt',
+      h1: 'Kako je škola pokrenula početničku flotu od 15 daski za poduku veslačkih sportova',
+      intro: [
+        'Škola koja je pokretala izborni predmet veslačkih sportova trebala je opremu stabilnu i sigurnu za početnike, prilagođenu veličinama razreda i laku za upravljanje s ograničenim osobljem.',
+      ],
+      industry: 'Obrazovanje i programi za mlade',
+      requirement: 'Početnička flota za veličine razreda, uključujući daske za više osoba za prve lekcije.',
+      challenge:
+        'Miješane razine sposobnosti, strogi sigurnosni zahtjevi, školski ciklusi nabave i proračun koji mora pokriti buduće generacije polaznika.',
+      solution:
+        'Široke početničke daske velikog obujma i daske za više osoba, cijene programa usklađene s količinama razreda te jasne upute za uporabu za instruktore.',
+      product: 'Početnička SUP flota — stabilne platforme s ojačanom konstrukcijom za dug životni vijek programa.',
+      process: [
+        { title: 'Pregled programa', body: 'Veličine razreda, vodeno područje i postavka instruktora odredili su paket.' },
+        { title: 'Izgradnja paketa', body: 'Vrste i količine daski usklađene su s podukom.' },
+        { title: 'Odobrenje uzorka', body: 'Stabilnost i konstrukcija provjereni su na fizičkoj dasci.' },
+        { title: 'Isporuka i obnova', body: 'Nabava u velikim količinama, rezervni dijelovi i ponovne narudžbe za nove generacije.' },
+      ],
+      result:
+        'Instruktori su prijavili brži napredak na prvim sesijama na stabilnim platformama, a program je obnovio opremu odgovarajućom ponovnom narudžbom sljedeće godine.',
+      outcome: 'Brža krivulja učenja, obnovljena oprema sljedeće godine.',
+      customizations: [
+        'Široke početničke platforme velikog obujma za prve sesije',
+        'Uključene daske za više osoba za grupne lekcije',
+        'Veličina i količina daski usklađeni s veličinama razreda',
+        'Jasne upute za uporabu i naljepnice za poduku',
+        'Ojačana konstrukcija za dug životni vijek programa',
+        'Specifikacija nabave u velikim količinama i ponovnih narudžbi za obnovu',
+      ],
+      inspectionFocus: [
+        'Provjera stabilnosti i konfiguracije palube',
+        'Napuhivanje i nepropusnost svake daske',
+        'Potpunost dodataka po dasci i kompletu razreda',
+        'Točnost uputa za uporabu i naljepnica',
+        'Označavanje kutija i provjere pakiranja kompleta razreda',
+      ],
+      confidentiality:
+        'Dogovorno, ime škole i regija ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Početnička flota', 'Lansiranje programa', 'Narudžbe obnove'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Distributeri i veleprodajnici',
+      region: 'Dvije izvozne regije',
+      productCategory: 'Nadvodeni SUP srednje klase (6 SKU-a)',
+      projectStage: 'Planiranje asortimana → Odobrenje uzorka → Opskrba više tržišta',
+      manufacturingScope: 'Daske, dodaci i maloprodajno pakiranje u jednom programu',
+      keyRequirements: 'Jedan vlasnik kvalitete, dosljedno brendiranje, smanjene zalihe po SKU-u',
+      qualityFocus: 'Nepropusnost, točnost grafike, točnost barkoda i naljepnica, podudaranje BOM-a',
+      navLabel: 'Proširenje linije distributera',
+      metaTitle: 'Proširenje SUP linije distributera | Program od 6 SKU-a — iSupfactory',
+      metaDescription:
+        'Kako je distributer opreme za vodene sportove dodao pun SUP asortiman srednje klase od šest SKU-a — jedna tvornica, jedan program, izvoz na više tržišta.',
+      kicker: 'Projekt distributera',
+      h1: 'Kako je distributer lansirao SUP asortiman od 6 SKU-a na dva tržišta',
+      intro: [
+        'Distributer opreme za vodene sportove s kajacima i dodacima u ponudi želio je vlastiti asortiman nadvodenih SUP daski — bez fragmentiranja opskrbe na više tvornica za daske, vesla i pumpe.',
+      ],
+      industry: 'Distributeri i veleprodajnici',
+      requirement: 'SUP asortiman srednje klase od šest SKU-a (10′6″ do 12′6″ plus kompleti dodataka), s izvozom u dvije regije.',
+      challenge:
+        'Odvojene tvornice za daske, vesla i pumpe značile su nedosljedno brendiranje, tri odvojene točke opskrbe i nijednog jedinog vlasnika kvalitete za jamstvene zahtjeve.',
+      solution:
+        'Jedan program koji pokriva daske, dodatke i maloprodajno pakiranje; zajednički kompleti dodataka za smanjenje zaliha po SKU-u; i opcije opskrbe usklađene s postavkom svakog tržišta.',
+      product: 'Šest maloprodajnih SKU-a — nadvodene SUP platforme s potpunim kompletima u tiskanim maloprodajnim kutijama s pregradama.',
+      process: [
+        { title: 'Planiranje asortimana', body: 'Rupe na tržištu i cjenovne točke odredile su šest SKU-a i sadržaj paketa.' },
+        { title: 'Objedinjeno brendiranje', body: 'Jedan dizajn sustava primijenjen je na daske, vesla, pumpe i kutije.' },
+        { title: 'Cijene programa', body: 'Volumenske cijene na razini cijelog programa, a ne po SKU-u.' },
+        { title: 'Opskrba podijeljenih tržišta', body: 'Standardni izvozni uvjeti za matičnu regiju, uvjeti pune usluge za drugo tržište.' },
+      ],
+      result:
+        'Asortiman je lansiran na oba tržišta u jednoj sezoni; zajednički kompleti dodataka smanjili su zalihe, a jamstveni su se problemi rješavali kroz jedan kontakt u tvornici.',
+      outcome: 'Lansiranje na više tržišta u jednoj sezoni, niže zalihe, jedna točka jamstva.',
+      customizations: [
+        'Šest SKU-a od 10′6″ do 12′6″ plus paketi kompleta dodataka',
+        'Jedan dizajn sustava primijenjen na daske, vesla, pumpe i kutije',
+        'Zajednički kompleti dodataka za smanjenje zaliha po SKU-u',
+        'Potpuni kompleti u tiskanim maloprodajnim kutijama s pregradama',
+        'Verzije barkoda, naljepnica i priručnika po ciljanom tržištu',
+        'Uvjeti opskrbe i postavka pakiranja usklađeni sa svakim tržištem',
+      ],
+      inspectionFocus: [
+        'Podudaranje BOM-a po konfiguraciji SKU-a',
+        'Točnost grafike i brendiranja kroz šest SKU-a',
+        'Točnost barkoda i naljepnica po tržištu',
+        'Potpunost kompleta dodataka i pakiranje s pregradama',
+        'Provjera nepropusnosti kroz cijelu seriju',
+      ],
+      confidentiality:
+        'Dogovorno, ime distributera i popis kupaca ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Program s više SKU-a', 'Potpuni maloprodajni kompleti'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Startup SUP brendovi',
+      region: 'Sjeverna Amerika',
+      productCategory: 'ODM all-around nadvodeni SUP',
+      projectStage: 'Koncept → Probna serija → Narudžba za lansiranje',
+      manufacturingScope: 'ODM razvoj, grafika, pakiranje, proizvodnja',
+      keyRequirements: 'Prva serija s niskim MOQ-om, usklađivanje s datumom lansiranja, alati zadržani za brend',
+      qualityFocus: 'Nepropusnost, točnost grafike, provjera pakiranja',
+      navLabel: 'Lansiranje startup brenda 0→1',
+      metaTitle: 'Lansiranje SUP startup brenda | Od koncepta do prve serije — iSupfactory',
+      metaDescription:
+        'Kako je SUP startup došao od koncepta do rasprodane prve serije — ODM razvoj, probna serija od 10 kom, zatim brendirana narudžba za lansiranje od 200 kom.',
+      kicker: 'Startup projekt',
+      h1: 'Od koncepta do rasprodanog lansiranja od 200 daski za startup SUP brend',
+      intro: [
+        'Dva osnivača s publikom, ali bez tvornice, željela su prodavati vlastiti SUP — ODM daska razvijena po njihovoj specifikaciji, s narudžbom veličine lansiranja koja ih ne bi potopila.',
+      ],
+      industry: 'Startup SUP brendovi',
+      requirement: 'ODM razvoj uz nizak MOQ: probna serija od 10 kom za validaciju, zatim 200 kom za lansiranje.',
+      challenge:
+        'Bez dizajnerskog tima, bez iskustva u uvozu i s prvom narudžbom premalom za većinu tvornica — plus datum lansiranja vezan uz sezonu sjeverne polutke.',
+      solution:
+        'ODM razvoj iz njihova koncepta na dokazanoj platformi, probna serija od 10 kom koja obuhvaća uzorke i provjeru opskrbe, zatim brendirana narudžba za lansiranje od 200 kom s alatima zadržanim za brend.',
+      product: 'Brendirani ODM nadvodeni SUP — prilagođena grafika palube, pakiranje i veličine maloprodajnih kutija spremnih za policu.',
+      process: [
+        { title: 'Poziv koncepta', body: 'Ciljani vozač, cjenovna točka i datum lansiranja odredili su osnovnu platformu.' },
+        { title: 'Probna serija', body: '10 kom dokazalo je proizvod i pakiranje od početka do kraja.' },
+        { title: 'Narudžba za lansiranje', body: '200 kom proizvedeno je s provjerenom grafikom i specifikacijom kutije.' },
+        { title: 'Put skaliranja', body: 'Alati su zadržani za brend; ponovne narudžbe po poboljšanim cijenama.' },
+      ],
+      result:
+        'Prva serija rasprodana je u tjednima od početka sezone; povratne informacije iz probne serije ispravile su problem s pakiranjem prije nego što je velika narudžba ušla u proizvodnju.',
+      outcome: 'Rasprodana serija lansiranja, pakiranje ispravljeno prije skaliranja, put ponovnih narudžbi na mjestu.',
+      customizations: [
+        'ODM daska razvijena iz koncepta brenda na dokazanoj platformi',
+        'Prilagođena grafika palube i pakiranje brenda',
+        'Veličine maloprodajnih kutija spremnih za policu za narudžbu lansiranja',
+        'Set dodataka i konfiguracija kompleta usklađeni s ciljanim vozačem',
+        'Alati i grafika zadržani za brend',
+        'Proizvodni raspored usklađen s datumom lansiranja',
+      ],
+      inspectionFocus: [
+        'Točnost grafike prema odobrenim datotekama',
+        'Provjera nepropusnosti probne serije i narudžbe za lansiranje',
+        'Provjera pakiranja i kutija — uključujući ispravak iz probne serije',
+        'Potpunost dodataka i kompleta',
+      ],
+      confidentiality:
+        'Dogovorno, ime brenda i detalji lansiranja ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['ODM razvoj', 'Probna serija s niskim MOQ-om', 'Planiranje prema datumu sezone'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Operateri flota za najam',
+      region: 'Sjeverna Amerika',
+      productCategory: 'Nadvodeni all-around SUP za najam',
+      projectStage: 'Revizija flote → Uniformirana proizvodnja → Sezonska obnova',
+      manufacturingScope: 'Specifikacija flote, proizvodnja, paketi dijelova, program obnove',
+      keyRequirements: 'Jedna uniformirana daska kroz sve lokacije, trajnost na grubu uporabu najma',
+      qualityFocus: 'Provjera ojačane konstrukcije, nepropusnost, potpunost kompleta',
+      navLabel: 'Flota za najam na više lokacija',
+      metaTitle: 'Proširenje flote za najam | 200 daski, 3 lokacije — iSupfactory',
+      metaDescription:
+        'Kako je operater najama s više lokacija zamijenio miješanu opremu sa 200 uniformiranih daski na tri lokacije — cijene flote, sezonska obnova i opskrba dijelovima.',
+      kicker: 'Projekt najma',
+      h1: 'Standardizacija flote za najam od 200 daski na tri lokacije za operatera flote',
+      intro: [
+        'Operater najama s tri lokacije uz vodu trebao je jednu uniformiranu flotu umjesto miješane opreme — ista daska na svakoj lokaciji, po cijenama za obujam flote.',
+      ],
+      industry: 'Operateri flota za najam',
+      requirement: '200 daski za najam na tri lokacije, sa sezonskom obnovom i dijelovima za popravak na terenu.',
+      challenge:
+        'Miješana zastarjela oprema komplicirala je popravke i određivanje cijena; gruba uporaba najma zahtijeva ojačanu konstrukciju, a pohrana izvan sezone podijeljena je na tri lokacije.',
+      solution:
+        'Jedna platforma za najam na svim lokacijama s ojačanim rubovima i UV-stabilnim materijalima, cijene na razini flote za obujam od 200 daski te paketi dijelova s uputama za popravak po lokaciji.',
+      product: 'Nadvodeni SUP za najam — platforma 11′ all-around s ojačanom konstrukcijom i kompletima za popravak.',
+      process: [
+        { title: 'Revizija flote', body: 'Obujam lokacija i grafikoni iskorištenosti odredili su raspodjelu među lokacijama.' },
+        { title: 'Uniformirana specifikacija', body: 'Jedna daska svugdje — jednostavniji popravci, cijene i osposobljavanje.' },
+        { title: 'Cijene flote', body: 'Volumenski popust na objedinjenoj narudžbi od 200 daski.' },
+        { title: 'Dijelovi i obnova', body: 'Paketi dijelova po lokaciji, plus definiran ciklus sezonske zamjene.' },
+      ],
+      result:
+        'Uniformirana flota smanjila je zabunu pri popravcima po lokacijama, objedinjeno naručivanje omogućilo je cijene flote, a program od 200 daski postao je osnovica za sezonsku obnovu.',
+      outcome: 'Uniformirano poslovanje, niža cijena po jedinici, ponovljiv sezonski ciklus.',
+      customizations: [
+        'Jedna platforma za najam na sve tri lokacije',
+        'Ojačani rubovi i UV-stabilni materijali za grubu uporabu najma',
+        'Raspodjela po lokacijama i numeriranje flote po lokaciji',
+        'Paketi dijelova po lokaciji s uputama za popravak',
+        'Definiran ciklus sezonske zamjene',
+      ],
+      inspectionFocus: [
+        'Provjera ojačane konstrukcije po dasci',
+        'Napuhivanje i nepropusnost svake daske',
+        'Potpunost dodataka i kompleta za popravak po lokaciji',
+        'Točnost numeriranja flote i naljepnica lokacija',
+        'Provjere pakiranja za isporuku na odvojene lokacije',
+      ],
+      confidentiality:
+        'Dogovorno, ime operatera i lokacije ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Flota na više lokacija', 'Konstrukcija za komercijalni najam', 'Sezonska obnova'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Distributeri outdoor i vodenih sportova',
+      region: 'Europa',
+      productCategory: 'Touring nadvodeni SUP',
+      projectStage: 'Proizvodni brief → Odobrenje uzorka → Serijska proizvodnja',
+      manufacturingScope: 'Pregled platforme, grafika, konfiguracija dodataka, maloprodajno pakiranje i proizvodnja',
+      keyRequirements: 'Touring performanse, grafika specifična za projekt, potpuni maloprodajni komplet',
+      qualityFocus: 'Nepropusnost, točnost grafike, potpunost dodataka, označavanje kutija',
+      navLabel: 'Touring SUP asortiman',
+      metaTitle: 'Razvoj touring SUP asortimana | Outdoor distributer — iSupfactory',
+      metaDescription:
+        'Kako je iSupfactory podržao touring SUP asortiman za europskog outdoor distributera — pregled platforme, grafika specifična za projekt, konfiguracija dodataka i maloprodajno pakiranje.',
+      kicker: 'Touring projekt',
+      h1: 'Razvoj touring SUP asortimana za europskog outdoor distributera',
+      intro: [
+        'Projekt prilagođenog nadvodenog SUP-a koji obuhvaća pregled platforme, grafiku specifičnu za projekt, konfiguraciju dodataka, maloprodajno pakiranje i planiranje kvalitete — od odobrenja uzorka do pripreme pošiljke.',
+      ],
+      industry: 'Distributeri i veleprodajnici',
+      requirement: 'Touring SUP asortiman s grafikom specifičnom za projekt, konfiguracijom dodataka i maloprodajnim pakiranjem, pod kontrolom od odobrenja uzorka do pošiljke.',
+      challenge:
+        'Touring veslači očekuju stabilnost pri brzini i predvidljivo klizanje, pa su platforma, dimenzije i obujam morali biti pregledani prije proizvodnje. Grafika je morala funkcionirati oko rubova, EVA podloge i ventila, a svaki je maloprodajni komplet morao stići potpun kroz cijeli asortiman.',
+      solution:
+        'Pregled platforme i dimenzija za touring performanse, grafika specifična za projekt usklađena sa značajkama daske, konfiguracija dodataka koja pokriva veslo, leash i torbu, planiranje maloprodajnog pakiranja i kontrolirana serijska proizvodnja s definiranim kontrolnim točkama kvalitete.',
+      product: 'Asortiman touring nadvodenih SUP daski — performantna platforma s prilagođenom grafikom, potpunim kompletom dodataka i pakiranjem spremnim za maloprodaju.',
+      process: [
+        { title: 'Pregled platforme', body: 'Touring dimenzije, obujam i profil rubova usklađeni su s ciljanim vozačem i tržištem.' },
+        { title: 'Specifikacija i grafika', body: 'Pripremljeni su tehnička specifikacija, usklađivanje grafike i BOM za odobrenje kupca.' },
+        { title: 'Odobrenje uzorka', body: 'Konstrukcija, grafika i komplet potvrđeni su na fizičkoj dasci.' },
+        { title: 'Proizvodnja i inspekcija', body: 'Serijska proizvodnja s kontrolnim točkama kvalitete, provjera pakiranja i otpuštanje pošiljke.' },
+      ],
+      result:
+        'Asortiman je napredovao od odobrenja uzorka do pripreme pošiljke pod kontroliranom dokumentacijom proizvoda, grafike, BOM-a i pakiranja — odobreni uzorak poslužio je kao referenca za proizvodnju i završnu inspekciju.',
+      outcome: 'Kontrolirani put od uzorka do proizvodnje; grafika i pakiranje zaključani prije proizvodnje.',
+      customizations: [
+        'Konfiguracija touring platforme, dimenzija i obujma',
+        'Grafika vrha, dna i rubova specifična za projekt',
+        'Raspored EVA podloge i konfiguracija boja',
+        'Sustav peraja, raspored bungeeja i set dodataka',
+        'Brendirana torba, verzija priručnika i maloprodajno pakiranje',
+        'Označavanje kutija i zahtjevi barkoda za ciljano tržište',
+      ],
+      inspectionFocus: [
+        'Provjera napuhivanja i nepropusnosti',
+        'Inspekcija ventila, rubova i šavova',
+        'Točnost grafike prema odobrenim datotekama',
+        'Potpunost dodataka i kompleta',
+        'Provjera maloprodajnog pakiranja, barkoda i označavanja kutija',
+      ],
+      confidentiality:
+        'Dogovorno, ime distributera i popis kupaca ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Touring SUP asortiman', 'Prilagođena grafika', 'Maloprodajno pakiranje'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Outdoor maloprodajatelji',
+      region: 'Sjeverna Amerika',
+      productCategory: 'Ribolovni nadvodeni SUP',
+      projectStage: 'Pregled koncepta → Odobrenje uzorka → Proizvodnja programa',
+      manufacturingScope: 'Konfiguracija platforme, raspored dodataka, pakiranje i proizvodnja',
+      keyRequirements: 'Integracija ribolovnih dodataka, stabilna platforma, organiziran paket',
+      qualityFocus: 'Nepropusnost, sidrenje dodataka, točnost grafike, potpunost paketa',
+      navLabel: 'Ribolovni SUP program',
+      metaTitle: 'Razvoj ribolovnog SUP-a | Raspored dodataka i paket — iSupfactory',
+      metaDescription:
+        'Kako je iSupfactory razvio konfiguraciju ribolovnog SUP-a za outdoor maloprodajatelja — raspored dodataka, organiziran paket i pakiranje spremno za maloprodaju u jednom kontroliranom programu.',
+      kicker: 'Ribolovni projekt',
+      h1: 'Razvoj ribolovnog SUP-a za outdoor maloprodajatelja — raspored dodataka i konfiguracija paketa',
+      intro: [
+        'Projekt ribolovnog SUP-a: stabilna platforma konfigurirana s ribolovnim zonama dodataka, organiziranim paketom i pakiranjem spremnim za maloprodaju — od pregleda koncepta do proizvodnje programa.',
+      ],
+      industry: 'Maloprodajni i outdoor brendovi',
+      requirement: 'Konfiguracija ribolovnog SUP-a sa sidrenjem dodataka, organiziranim paketom i maloprodajnim pakiranjem, od pregleda koncepta do proizvodnje programa.',
+      challenge:
+        'Ribolovne daske trebaju sidrenje dodataka — nosači štapova, D-prstenovi i zone za kutije — bez ugrožavanja stabilnosti. Paket je morao ostati organiziran na dasci, a pakiranje je moralo jasno predstaviti kategoriju u maloprodaji.',
+      solution:
+        'Široka, stabilna platforma s definiranim zonama dodataka, pozicioniranje D-prstenova i bungeeja za ribolovnu opremu, organiziran paket s kompletom za popravak i maloprodajno pakiranje razvijeno u jednom kontroliranom programu.',
+      product: 'Ribolovni nadvodeni SUP — stabilna platforma s ribolovnim zonama dodataka, organiziranim paketom i pakiranjem spremnim za maloprodaju.',
+      process: [
+        { title: 'Pregled koncepta', body: 'Ciljana uporaba, nošena oprema i struktura paketa odredili su konfiguraciju.' },
+        { title: 'Raspored dodataka', body: 'D-prstenovi, bungeeji i zone za pohranu pozicionirani su na palubi.' },
+        { title: 'Odobrenje uzorka', body: 'Stabilnost i sidrenje dodataka provjereni su na fizičkoj dasci.' },
+        { title: 'Proizvodnja programa', body: 'Definirane kontrolne točke kvalitete, provjera paketa i otpuštanje pošiljke.' },
+      ],
+      result:
+        'Konfiguracija je potvrđena na odobrenom uzorku — sidrenje dodataka, struktura paketa i pakiranje usklađeni su prije proizvodnje — a program je poslan s provjerenim kompletima.',
+      outcome: 'Raspored dodataka i paket zaključani u fazi uzorka; poslani su provjereni kompleti.',
+      customizations: [
+        'Stabilna široka platforma s ribolovnim zonama dodataka',
+        'Pozicioniranje nosača štapova, D-prstenova i bungeeja',
+        'Raspored palube za smještaj kutija i ribolovnog pribora',
+        'Odabir vesla, peraja i leasha za ribolovnu uporabu',
+        'Organiziran paket dodataka i komplet za popravak',
+        'Maloprodajno pakiranje za kategoriju ribolovnog SUP-a',
+        'Barkod i označavanje kutija za ciljano tržište',
+      ],
+      inspectionFocus: [
+        'Provjera sidrenja dodataka i položaja D-prstenova',
+        'Provjera napuhivanja i nepropusnosti',
+        'Točnost grafike i rasporeda palube',
+        'Potpunost paketa i konfiguracija dodataka',
+        'Provjera maloprodajnog pakiranja i označavanja kutija',
+      ],
+      confidentiality:
+        'Dogovorno, ime maloprodajatelja i detalji prodajnog kanala ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Ribolovna konfiguracija', 'Raspored dodataka', 'Organizacija paketa'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Škole i programi vodenih sportova',
+      region: 'Europa',
+      productCategory: 'Yoga nadvodeni SUP',
+      projectStage: 'Pregled programa → Odobrenje uzorka → Isporuka flote',
+      manufacturingScope: 'Konfiguracija stabilne platforme, pokrivenost palube, proizvodnja i pakiranje programa',
+      keyRequirements: 'Stabilnost za grupnu praksu, potpuna EVA pokrivenost palube, dosljedna flota',
+      qualityFocus: 'Pokrivenost palube, nepropusnost, točnost grafike, potpunost kompleta',
+      navLabel: 'Yoga SUP program',
+      metaTitle: 'Razvoj yoga SUP-a | Trening program — iSupfactory',
+      metaDescription:
+        'Kako je iSupfactory razvio stabilnu konfiguraciju yoga SUP-a za trening program vodenih sportova — potpuna pokrivenost palube i dosljedna flota programa.',
+      kicker: 'Yoga projekt',
+      h1: 'Razvoj stabilne konfiguracije yoga SUP-a za trening program vodenih sportova',
+      intro: [
+        'Konfiguracija yoga SUP-a za trening program: široka platforma velikog obujma s potpunom EVA pokrivenošću palube, proizvedena kao dosljedna flota za grupnu praksu.',
+      ],
+      industry: 'Obrazovanje i programi za mlade',
+      requirement: 'Stabilna konfiguracija yoga SUP-a s potpunom pokrivenošću palube za grupnu praksu, u količinama programa.',
+      challenge:
+        'Yoga praksa zahtijeva široku platformu velikog obujma koja u vodi ostaje nepokolebljiva. Grupe trebaju dosljedne daske, a instruktori jasne upute i upravljivu pohranu između sesija.',
+      solution:
+        'Široka platforma velikog obujma s potpunom EVA pokrivenošću palube, dosljedna konfiguracija flote kroz cijeli program te upute za instruktore i naljepnice programa.',
+      product: 'Yoga nadvodeni SUP — stabilna platforma s potpunom pokrivenošću podloge palube i dosljednom flotom programa.',
+      process: [
+        { title: 'Pregled programa', body: 'Stil prakse, veličina grupe i pohrana odredili su konfiguraciju.' },
+        { title: 'Konfiguracija', body: 'Platforma, pokrivenost palube i završna obrada postavljeni su kroz cijelu flotu.' },
+        { title: 'Odobrenje uzorka', body: 'Stabilnost i pokrivenost palube provjereni su na fizičkoj dasci.' },
+        { title: 'Isporuka flote', body: 'Količine programa proizvedene su s provjerom kompleta i pakiranja.' },
+      ],
+      result:
+        'Flota je poslana kao jedna dosljedna konfiguracija — svaka se daska podudara s odobrenim uzorkom u stabilnosti, pokrivenosti palube i završnoj obradi — s uključenim uputama za instruktore.',
+      outcome: 'Dosljedna flota usklađena s odobrenim uzorkom; pakiranje programa provjereno.',
+      customizations: [
+        'Široka platforma velikog obujma za stabilnost u stajanju',
+        'Potpuna EVA pokrivenost palube na upotrebljivom području',
+        'Raspored palube i pozicioniranje traka za praksu',
+        'Dosljedna boja i završna obrada kroz cijelu flotu',
+        'Upute za instruktore i naljepnice programa',
+        'Konfiguracija pohrane i pakiranja programa',
+      ],
+      inspectionFocus: [
+        'Inspekcija pokrivenosti palube i prianjanja EVA podloge',
+        'Provjera napuhivanja i nepropusnosti',
+        'Provjera stabilnosti na odobrenom uzorku',
+        'Dosljednost grafike i završne obrade kroz cijelu seriju',
+        'Potpunost kompleta i provjere pakiranja programa',
+      ],
+      confidentiality:
+        'Dogovorno, ime programa i lokacija ne otkrivaju se. Ovaj se projekt prikazuje anonimno radi zaštite poslovne povjerljivosti.',
+      tags: ['Yoga konfiguracija', 'Potpuna pokrivenost palube', 'Flota programa'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -16189,6 +16848,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'Πραγματικά έργα κατασκευής SUP: πώς θέρετρα, επωνυμίες, σύλλογοι και σχολεία μετέτρεψαν απαιτήσεις προϊόντος σε ολοκληρωμένα σανίδια paddle με το iSupfactory.',
     h1: 'Έργα — Πώς Αναπτύσσουμε Προϊόντα SUP με τους Πελάτες',
+  },
+  hr: {
+    metaTitle: 'SUP razvojni projekti i studije slučaja | iSupfactory',
+    metaDescription:
+      'Stvarni SUP proizvodni projekti: kako su odmarališta, brendovi, klubovi i škole uz iSupfactory pretvorili zahtjeve proizvoda u gotove daske za veslanje.',
+    h1: 'Projekti — Kako razvijamo SUP proizvode s klijentima',
   },
 }
 

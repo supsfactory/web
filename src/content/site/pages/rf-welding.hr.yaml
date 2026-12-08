@@ -1,0 +1,99 @@
+meta:
+  title: 'Centar za RF zavarivanje — dielektrično spajanje šavova SUP-a | {SITE}'
+  description: 'Tehnologija zavarivanja radiofrekvencijom za sukladne, zrakonepropusne šavove SUP daski. Ispitivanje ljuštenja, validacija zadržavanja zraka i prilagođene specifikacije šavova.'
+  dateModified: '2026-08'
+back_text: 'Natrag na R&D centar'
+home_label: 'Početna'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Koristimo dielektrične RF prese od 15 kW koji molekularno spajaju PVC šavove pri ekvivalentima vrućeg zraka od 200–600 °C, a zatim validiramo svaki zavareni spoj: ispitivanja ljuštenja prema ASTM D751, zadržavanje zraka na 18,0 PSI, uz šavove dokumentirane i sljedive po jedinici.'
+  verified: 'rujan 2026'
+
+hero:
+  tagline: 'Laboratorij 03'
+  title: 'Centar za RF zavarivanje'
+  subtitle: 'Dielektrična tehnologija spajanja za šavove koji izdržavaju tlak'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Vatrad proces dielektričnog spajanja RF zavarivanjem'
+
+intro: 'Nadvodena SUP daska pouzdana je onoliko koliko i njezini šavovi. Jedan slab zavar može ugroziti cijelu komoru — a pod nogama veslača kvar komore nije neugodnost; to je sigurnosni rizik. U {SITE.name} uložili smo u namjenski Centar za RF (radiofrekvencijsko) zavarivanje koji kombinira industrijske dielektrične prese za zavarivanje s rigoroznom kontrolom procesa i ispitivanjem nakon zavarivanja. Svaki šav koji proizvedemo dokumentiran je, sljediv i certificiran da ispunjava ili premašuje zahtjeve međunarodnog standarda za nadvodena plovila.'
+
+content_html: |
+  <h2>Znanost iza šava</h2>
+  <p>RF zavarivanje koristi visokofrekventnu elektromagnetsku energiju (obično 27,12 MHz) za pobudu polarnih molekula unutar tkanine premazane PVC-om, stvarajući toplinu precizno na sučelju materijala. Za razliku od zavarivanja vrućim zrakom ili vrućim klinom, RF zavarivanje stvara pravu molekularnu vezu — dva se sloja tkanine stapaju u jedan homogen materijal u zoni zavarivanja, proizvodeći spoj koji je čvrst poput osnovnog materijala.</p>
+
+  <h2>Oprema za zavarivanje i kontrola procesa</h2>
+  <p>Naš centar za zavarivanje opremljen je sa:</p>
+  <table>
+    <thead><tr><th>Stroj</th><th>Snaga / kapacitet</th><th>Primjena</th></tr></thead>
+    <tbody>
+      <tr><td>Dielektrični RF preša 1</td><td>15 kW, ploča 2000 × 600 mm</td><td>Glavni šavovi daske, spojevi rubne trake s palubom</td></tr>
+      <tr><td>Dielektrični RF preša 2</td><td>10 kW, ploča 1500 × 500 mm</td><td>Zavari nosnog konusa, zakrpe ručki, zakrpe ventila</td></tr>
+      <tr><td>CNC upravljani RF zavarivač</td><td>8 kW, XY stol 2500 × 1200 mm</td><td>Zakrivljeni šavovi rubova, utiskivanje logotipa/panela, precizni zakrpni radovi</td></tr>
+      <tr><td>Automatski zavarivač vrućim klinom</td><td>Podesiva temperatura, maks. 1,2 m/min</td><td>Rezervna metoda za specijalne CSM materijale</td></tr>
+    </tbody>
+  </table>
+  <p>Svaka RF preša opremljena je nadzorom temperature i tlaka u zatvorenoj petlji. Parametri zavarivanja — snaga, vrijeme prešanja, vrijeme hlađenja, tlak elektrode — programiraju se po vrsti materijala i bilježe u našem Sustavu upravljanja proizvodnjom (MES) radi pune sljedivosti.</p>
+
+  <h2>Ispitivanja kvalitete šavova — svaki šav, svaka daska</h2>
+  <p>Integritet šava provjerava se obaveznim protokolom od četiri ispitivanja:</p>
+  <ol>
+    <li><strong>Vizualni pregled</strong> — 100 % šavova vizualno se pregledava na probijanje, neusklađenost, onečišćenje ili nepotpuno spajanje. Prag stope odbacivanja: 0,5 % linearnih metara.</li>
+    <li><strong>Ispitivanje ljuštenja</strong> — Traka širine 25 mm izreže se iz ispitnog uzorka zavarenog sa svakom proizvodnom serijom. Minimalna sila ljuštenja: 120 N/25 mm za PVC 1100 dtex.</li>
+    <li><strong>Ispitivanje zadržavanja zraka</strong> — Svaka dovršena daska napuhuje se na 18,0 PSI i drži 24 sata. Pad tlaka ne smije premašiti 0,50 PSI.</li>
+    <li><strong>Ispitivanje toplinskog cikliranja</strong> — Uzorci se cikliraju od -20 °C do +60 °C kroz 50 ciklusa, a zatim ponovno ispitaju na ljuštenje. Prihvatljiv gubitak čvrstoće: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Usporedba čvrstoće ljuštenja — RF vs zavarivanje vrućim zrakom (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF zavar</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Vrući zrak</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Standard min</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">RF zavarivanje dosljedno postiže 90-95 % čvrstoće osnovnog materijala, znatno iznad minimuma.</p>
+  </div>
+
+  <h2>Profesionalno stručno znanje</h2>
+  <p>Naš tim za zavarivanje vodi viši inženjer procesa s 11 godina iskustva u dielektričnom zavarivanju premazanih tekstila. Svaki operater dovršava šestomjesečni interni program certificiranja prije nego što smije raditi na proizvodnim šavovima. Ponovna certifikacija potrebna je svake godine, uključujući praktični test zavarivanja koji se vrednuje prema našem internom standardu razreda A (čvrstoća ljuštenja ≥ 160 N/25 mm).</p>
+
+  <h2>Prilagođena rješenja zavarivanja za jedinstvene zahtjeve</h2>
+  <p>Razumijemo da jedna specifikacija zavarivanja ne odgovara svakoj primjeni. Naš Centar za RF zavarivanje rutinski razvija prilagođene konfiguracije šavova za klijente sa posebnim zahtjevima:</p>
+  <ul>
+    <li><strong>Višeslojne ojačane zakrpe</strong> — za područja izložena habanju poput rubnih traka i nosnih kapica razvijamo višeprolazne RF zavare koji integriraju otporan vanjski sloj bez ugrožavanja fleksibilnosti.</li>
+    <li><strong>Šavovi visokotlačnih daski</strong> — za daske ocijenjene iznad 15 PSI validiramo geometriju zavarivanja pri povišenom radnom tlaku i dokumentiramo granicu u izvješću o ispitivanju.</li>
+    <li><strong>Zavarivanje panela s promjenom boje</strong> — dvobojni paneli tkanine (npr. narančasta paluba + sivi rub) zavareni sa skrivenim preklopom radi očuvanja estetike brenda bez vidljive crte spajanja.</li>
+  </ul>
+
+  <h2>Naša obveza prema vama</h2>
+  <p>Svaka daska koju isporučujemo nosi naše jamstvo kvalitete šavova: ako bilo koji šav otkaže u normalnoj uporabi tijekom razdoblja jamstva, besplatno ćemo popraviti ili zamijeniti zahvaćenu komoru, a provest će se istraživanje korijenskog uzroka kako bi se spriječilo ponavljanje. To nije samo jamstvo — to je obveza kontinuiranog poboljšanja vođena stvarnim operativnim podacima.</p>
+  <p>Kada odaberete {SITE.name}, odabirete šavove koji su inženjerski razrađeni, ispitani i dokumentirani — ne samo zavareni. To je razlika između daske koja pluta i daske koja izvrsno performira.</p>
+
+cta:
+  title: 'Raspravite o svojim zahtjevima za zavarivanje'
+  subtitle: 'Prilagođene specifikacije šavova, kompatibilnost materijala ili validacija procesa.'
+  actions:
+    - variant: primary
+      text: Kontaktirajte naš tim za zavarivanje
+      href: /contact#project-brief
+    - text: Natrag na R&D centar
+      href: /randdcenter

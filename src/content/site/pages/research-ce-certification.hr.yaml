@@ -1,0 +1,69 @@
+meta:
+  title: 'Kako funkcionira CE certifikacija za nadvodene SUP daske'
+  description: 'Kako CE certifikacija funkcionira za nadvodene SUP-ove, čamce i kajake: direktive (2013/53/EU RCD, PPE 2016/425), ispitivanja, notificirana tijela i tehničke datoteke.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Natrag na istraživanja'
+
+hero:
+  tagline: 'Usklađenost'
+  title: 'Kako CE certifikacija funkcionira za nadvodene SUP-ove i kajake'
+  subtitle: '7 min čitanja'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Nadvodeni SUP-ovi potpadaju pod EU Direktivu o plovilima za rekreaciju 2013/53/EU kada je duljina trupa preko 2,5 m, ili pod Direktivu o općoj sigurnosti proizvoda kada su manji. Certifikacija otprilike košta 13.000&ndash;31.000 EUR i traje 8&ndash;14 tjedana za prvi proizvod: tehnička datoteka, ispitivanje tipa od strane notificiranog tijela, revizija tvornice, zatim Deklaracija o sukladnosti.'
+  verified: 'rujan 2026'
+
+content_html: |
+  <h2>Što je CE certifikacija?</h2>
+  <p>CE oznaka (Conformit&eacute; Europ&eacute;enne) označava da proizvod ispunjava EU zahtjeve za zdravlje, sigurnost i okoliš. Za nadvodena plovila, relevantni regulatorni okvir ovisi o kategoriji proizvoda.</p>
+
+  <h2>Primjenjive direktive</h2>
+
+  <h3>Direktiva o plovilima za rekreaciju (2013/53/EU)</h3>
+  <p>Primarna direktiva za većinu nadvodenih čamaca, SUP-ova i kajaka. Primjenjuje se na plovila za rekreaciju duljine trupa od 2,5 m do 24 m, djelomično dovršena plovila (za OEM opskrbu) i osobna plovila.</p>
+
+  <h3>Uredba o osobnoj zaštitnoj opremi (2016/425)</h3>
+  <p>Prsluci za spašavanje, pomagala za uzgon i sigurnosna oprema isporučena uz plovila moraju ispunjavati zahtjeve Uredbe o OZO-u, uključujući ispitivanje tipa (Modul B) od strane notificiranog tijela i osiguranje kvalitete proizvodnje (Modul D ili E).</p>
+
+  <h2>Postupak certifikacije</h2>
+  <ol>
+    <li>Klasifikacija proizvoda: određivanje kategorije dizajna plovila (A – D prema ISO 8666)</li>
+    <li>Primjenjivi standardi: EN ISO 6185 (Dijelovi 1 – 4), EN ISO 10087 (HIN), EN ISO 14945 (ploča proizvođača)</li>
+    <li>Priprema tehničke datoteke: crteži dizajna, specifikacija materijala, certifikati materijala, procjena rizika</li>
+    <li>Ispitivanje tipa: uzgon, stabilnost, nosivost, ispitivanje materijala, čvrstoća šava, zadržavanje zraka</li>
+    <li>Kontrola proizvodnje u tvornici: revizija proizvodnih postupaka od strane notificiranog tijela</li>
+    <li>Deklaracija o sukladnosti: proizvođač potpisuje DoC, postavlja CE oznaku</li>
+  </ol>
+
+  <h2>Notificirana tijela za nadvodena plovila</h2>
+  <p>Uobičajena NT uključuju Bureau Veritas (Francuska), DNV GL (Njemačka), RINA (Italija), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Njemačka).</p>
+
+  <h2>Vremenska crta i troškovi</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Faza</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Trajanje</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tipični trošak (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Priprema tehničke datoteke</td><td class="p-3 border">2 – 4 tjedna</td><td class="p-3 border">2.000 – 5.000</td></tr>
+      <tr><td class="p-3 border">Ispitivanje tipa</td><td class="p-3 border">4 – 8 tjedana</td><td class="p-3 border">8.000 – 20.000</td></tr>
+      <tr><td class="p-3 border">Revizija tvornice</td><td class="p-3 border">1 – 2 dana (na lokaciji)</td><td class="p-3 border">3.000 – 6.000</td></tr>
+      <tr><td class="p-3 border">Ukupno (prvi proizvod)</td><td class="p-3 border">8 – 14 tjedana</td><td class="p-3 border">13.000 – 31.000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Što ovo znači za kupce</h2>
+  <p>Kada kupujete CE certificirane nadvodene daske, uvijek provjerite je li CE oznaka na ploči proizvođača, postoji li valjani DoC, je li naveden broj notificiranog tijela i uključuje li priručnik za vlasnika sigurnosne upute na vašem lokalnom jeziku. Svi Vatradovi proizvodi nose CE certifikaciju s potpunom sljedivošću do izvješća o reviziji notificiranog tijela.</p>
+  <p>Certifikacija je dio svake proizvodne serije u našem pogonu u Qingdaou — pogledajte <a href="/factory">tijek kontrole kvalitete i ispitivanja u tvornici</a> i kako podržavamo <a href="/oem-manufacturing">CE usklađenost za OEM/private label partnere</a>.</p>
+
+cta:
+  title: 'Trebate li podršku za CE certifikaciju?'
+  subtitle: 'Vodimo certifikaciju za OEM partnere širom svijeta.'
+  button_text: 'Započnite postupak certifikacije'
+  button_link: /contact

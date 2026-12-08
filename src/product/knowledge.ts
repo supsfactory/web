@@ -2995,6 +2995,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  hr: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Kako se razvijaju prilagođene SUP daske',
+      metaTitle: 'Kako se razvijaju prilagođene SUP daske | iSupfactory',
+      metaDescription:
+        'Kako prilagođeni SUP prolazi od ideje do tvornice: specifikacija, dizajn, prototipiranje, uzorkovanje i proizvodnja — objašnjeno korak po korak.',
+      kicker: 'Znanje',
+      h1: 'Kako se razvijaju prilagođene SUP daske',
+      intro:
+        'Prije nego što se prilagođena daska za veslanje otpremi vašim kupcima, prolazi definiranim razvojnim putem. Poznavanje svake faze pomaže vam ispravno uputiti tvornicu, postaviti realistične rokove i izbjeći klasične pogreške kupaca koji naručuju prvi put.',
+      sections: [
+        {
+          title: 'Korak 1: Definirajte zahtjev',
+          body: [
+            'Svaki razvojni projekt počinje od slučaja uporabe: tko vozi dasku, gdje i koliko često. Daska za flotu za najam razlikuje se od daske za lansiranje brenda ili školske daske — stabilnost, trajnost i ciljani trošak mijenjaju se ovisno o odgovoru.',
+            'Zapišite količinu, ciljanu cijenu i obvezne značajke prije nego što kontaktirate tvornicu. Jasni zahtjevi donose bolje prve ponude i kraću prepisku.',
+          ],
+        },
+        {
+          title: 'Korak 2: Fiksirajte specifikaciju',
+          body: [
+            'Specifikacija pretvara zahtjev u mjerljive vrijednosti: duljinu, širinu, debljinu, volumen, materijale (gustoća drop-stitch, gramatura tkanine), konfiguracija peraja, granica težine i pakiranje.',
+            'To je dokument prema kojem obje strane izrađuju ponude. Promjene u kasnijim fazama sporije su i skuplje — fiksirana specifikacija najjeftinija je stvar kojom možete upravljati.',
+          ],
+        },
+        {
+          title: 'Korak 3: Dizajn i grafika',
+          body: [
+            'Kad je specifikacija fiksirana, počinje dizajnerski rad: prilagodbe oblika, kombinacije boja, smještaj logotipa, grafika podloge palube i usklađeni dodaci (leash, veslo, peraja, torba).',
+            'Proizvođači mogu izraditi digitalne mockupove kako biste odobrili izgled prije izrade bilo kojeg fizičkog uzorka — jeftinije i brže nego iteriranje na hardveru.',
+          ],
+        },
+        {
+          title: 'Korak 4: Prototip i uzorak',
+          body: [
+            'Uzorak je prvi fizički dokaz. Za nadvodene daske to znači ručno izrađena daska ili daska iz pilot serije koju možete voziti i testirati prema specifikaciji.',
+            'Testirajte uzorak onako kako će ga koristiti vaš krajnji korisnik: stabilnost, krutost, držanje smjera, težina i kako grafika izdržava. Jedan temeljit krug uzoraka obično otkriva većinu problema prije proizvodnje.',
+          ],
+        },
+        {
+          title: 'Korak 5: Proizvodnja i isporuka',
+          body: [
+            'Nakon odobrenja uzorka proizvodnja se odvija u serijama s QC kontrolnim točkama. Inspekcija u tvornici prije otpreme — fotografije, video ili inspekcija treće strane — štiti seriju koju primate.',
+            'Dobar raspored projekta računa se unatrag od vašeg datuma lansiranja, a ne unaprijed od narudžbe.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Konstrukcija nadvodenih SUP-ova objašnjena',
+      metaTitle: 'Konstrukcija nadvodenih SUP-ova: materijali i slojevi | iSupfactory',
+      metaDescription:
+        'Od čega je načinjen nadvodeni SUP — slojevi PVC-a, drop-stitch tkanina, rails i pokazatelji kvalitete — kako biste za svoj projekt specificirali bolje daske.',
+      kicker: 'Znanje',
+      h1: 'Konstrukcija nadvodenih SUP-ova objašnjena',
+      intro:
+        'Većina današnjih projekata prilagođenih SUP-ova čine nadvodene daske. Lakše su, jednostavnije za skladištenje i otpremu te blagonaklone prema početnicima. Ovaj vodič objašnjava konstrukciju kako biste kvalitetu mogli specificirati sa samopouzdanjem.',
+      sections: [
+        {
+          title: 'Jezgra: drop-stitch tkanina',
+          body: [
+            'Nadvodena daska izgrađena je oko drop-stitch tkanine: tisuće poliesterskih niti povezuje gornji i donji sloj PVC-a. Kad se daska napuše, te niti je drže na fiksnoj debljini — upravo to daje iSUP-u njegov oblik i krutost.',
+            'Veća gustoća niti (šavova po kvadratnom inču) znači čvršću i stabilniju dasku pri istom tlaku. Jeftinije daske koriste niže gustoće, premium daske više.',
+          ],
+        },
+        {
+          title: 'Slojevi PVC-a i rails',
+          body: [
+            'Tkanina je smještena između slojeva PVC-a, koji je štite od habanja, UV zračenja i udaraca. Deblji PVC (više mila ili mm) bolje odolijeva probijanju, ali dodaje težinu.',
+            'Rails — rubovi daske — primaju najviše udaraca u svakodnevnoj uporabi. Rail konstrukcija s dva ili tri sloja snažan je pokazatelj trajnosti i pogodnosti za najam.',
+          ],
+        },
+        {
+          title: 'Što dodaje težinu, a što čvrstoću',
+          body: [
+            'Težina je pitanje kompromisa: deblji PVC povećava trajnost i težinu; lakši slojevi odgovaraju vozačima koji svoje daske nose na velike udaljenosti. Ovo je jedan od najjasnijih načina na koje se prilagođena specifikacija prilagođava stvarnosti kupca.',
+            'Pokazatelji kvalitete koje treba zatražiti: nominalni tlak napuhivanja, izvedba šavova, vrsta ventila i gustoća drop-stitch. Ugledne tvornice objavljuju te brojke.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Kako organizacije odabiru SUP opremu',
+      metaTitle: 'Kako odmarališta, klubovi i škole odabiru SUP opremu',
+      metaDescription:
+        'Kako odmarališta, klubovi i škole odabiru SUP opremu: veličina flote, vrste daski, trajnost, skladištenje i budžetiranje za program koji traje.',
+      kicker: 'Znanje',
+      h1: 'Kako organizacije odabiru SUP opremu',
+      intro:
+        'Odmarališta, klubovi i škole kupuju drugačije od potrošačkih brendova: oprema mora izdržati svakodnevnu uporabu, služiti različitim razinama vještine i uklopiti se u budžet programa. Ovaj okvir obuhvaća odluke koje su bitne.',
+      sections: [
+        {
+          title: 'Odredite veličinu flote prema uporabi',
+          body: [
+            'Izbrojite koliko će vozača istovremeno biti na vodi, a ne koliko imate gostiju. Odmaralište koje iznajmljuje u rotaciji treba manje daski od škole koja vodi istovremene satove — i više rezervnih.',
+            'Dobro pravilo: jedna daska po istovremenom vozaču, plus 10–15% rezervnog kapaciteta za održavanje i rast.',
+          ],
+        },
+        {
+          title: 'Uskladite vrste daski s razinama vještine',
+          body: [
+            'Početnici imaju koristi od širih i voluminoznijih daski koje se osjećaju stabilno; iskusni vozači preferiraju uže daske koje se brže veslaju. Miješana flota — pretežno prilagođena početnicima uz nekoliko performantnih daski — odgovara većini programa.',
+            'Daske za više osoba zaslužuju svoje mjesto u školama i grupnim iskustvima: instruktorima omogućuju podučavanje i mogu zamijeniti nekoliko pojedinačnih daski u rotaciji satova.',
+          ],
+        },
+        {
+          title: 'Trajnost je odluka o budžetu',
+          body: [
+            'Konstrukcija u razini najma košta više unaprijed i štedi novac tijekom dvije do tri sezone. Pitajte o ojačanju railova, debljini PVC-a i jamstvu koje tvornica pruža za narudžbe flota.',
+            'Planirajte i skladištenje i napuhivanje: kompresori, nosači i rutine pakiranja određuju koliko svakodnevnog rada zahtijeva program. Dobavljači orijentirani na flote uključuju to u paket.',
+          ],
+        },
+        {
+          title: 'Planirajte program, a ne samo narudžbu',
+          body: [
+            'Najbolje narudžbe opreme dio su plana programa: obuka instruktora, rutine održavanja i ciklus zamjene za istrošene daske. Organizacije koje planiraju program obnavljaju opremu prema rasporedu; one koje to ne čine kupuju hitne zamjene po punoj cijeni.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -3151,5 +3275,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'Πρακτικοί οδηγοί για την ανάπτυξη προσαρμοσμένων προϊόντων SUP, την κατασκευή φουσκωτών σανιδιών και την επιλογή εξοπλισμού SUP για θέρετρα, συλλόγους και σχολεία.',
     h1: 'Κέντρο γνώσης — Ανάπτυξη προϊόντος, εξηγείται',
+  },
+  hr: {
+    metaTitle: 'Centar znanja: vodiči za razvoj SUP proizvoda | iSupfactory',
+    metaDescription:
+      'Praktični vodiči o razvoju prilagođenih SUP proizvoda, konstrukciji nadvodenih daski i odabiru SUP opreme za odmarališta, klubove i škole.',
+    h1: 'Centar znanja — razvoj proizvoda, objašnjeno',
   },
 }

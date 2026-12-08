@@ -1,0 +1,94 @@
+meta:
+  title: 'Inženjering SUP trupova — CAD i FEA dizajn daski'
+  description: 'Studio inženjeringa SUP daski: CAD dizajn daski, analiza konačnih elemenata (FEA) drop-stitch struktura i prilagođeni oblici trupova za OEM projekte.'
+back_text: 'Natrag na R&D centar'
+home_label: 'Početna'
+
+hero:
+  tagline: 'Lab 02'
+  title: 'Studio za inženjering daski'
+  subtitle: 'Digitalna simulacija, strukturna inteligencija, prilagođeni dizajn daski'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatrad radna stanica za CAD dizajn u inženjeringu SUP daski'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Prilagođene SUP daske dizajniraju se interno s SolidWorks 3D oblikovanjem površina, ANSYS FEA-om i CFD-om — svaka se daska simulira na raspodjelu naprezanja i krutost palube s obveznim sigurnosnim faktorom ≥ 2,5 prije prototipiranja. Prilagođeni oblik zahtijeva 7–12 dana prototipiranja; potpuno prilagođeni kalupni alati dodaju 15–20 dana roku proizvodnje od 25–35 dana, uz MOQ potvrđen konfiguracijom projekta (pogledajte naš MOQ vodič).'
+  verified: 'rujan 2026'
+
+intro: 'Oblik SUP daske — njezin rocker, profil ruba, volumen pramca i krme — određuje kako vesla, skreće i drži smjer. U {SITE.name} naš Studio za inženjering daski spaja CAD oblikovanje površina, analizu konačnih elemenata (FEA) drop-stitch struktura i proizvodno iskustvo kako bi isporučio daske optimizirane za namjeravanu uporabu: all-around stabilnost, touring klizanje ili surf izvedbu. Svaka prilagođena daska počinje od vaše specifikacije, a ne od generičkog oblika iz kataloga.'
+
+content_html: |
+  <h2>Gdje se susreću čvrstoća i hidrodinamika</h2>
+  <p>Nadvodena SUP daska je drop-stitch struktura: tisuće poliesterskih niti povezuje gornju i donju PVC kožu držeći palubu ravnoma pri 12–15 PSI, dok geometrija ruba i pramca određuje kako daska međudjeluje s vodom. Dizajniramo 3D oblik, simuliramo napuhnutu strukturu i validiramo rezultat interno prije nego što se izreče ijedan uzorak.</p>
+
+  <h2>Dizajnerski alati i standardi</h2>
+  <p>Naše digitalno inženjersko okruženje uključuje:</p>
+  <table>
+    <thead><tr><th>Mogućnost</th><th>Softver / Alat</th><th>Primjena</th></tr></thead>
+    <tbody>
+      <tr><td>3D parametrijsko modeliranje</td><td>SolidWorks Professional</td><td>Površina daske, rocker linija, profil ruba, integracija ručke i peraje</td></tr>
+      <tr><td>Analiza konačnih elemenata</td><td>ANSYS Mechanical</td><td>Mapiranje naprezanja drop-stitch jezgre, krutost palube pod opterećenjem, ojačanje točke ručke</td></tr>
+      <tr><td>Računalna dinamika fluida</td><td>Ansys Fluent</td><td>Predviđanje hidrodinamičkog otpora, optimizacija planing trimskog kuta</td></tr>
+      <tr><td>Inženjering laminacije</td><td>ESAComp</td><td>Slaganje PVC slojeva, odabir gramature tkanine, procjena težine</td></tr>
+      <tr><td>Pregled površine kalupa</td><td>Moldex3D</td><td>Pregled geometrije alata za zavarivanje za RF zavarivanje</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Naš inženjerski tijek rada</h2>
+  <p>Svaki dizajn daske, bilo standardni model ili potpuno prilagođeni projekt, slijedi rigorozan proces od pet faza:</p>
+  <ol>
+    <li><strong>Koncept i prikupljanje zahtjeva</strong> — Definiramo raspon težine veslača, namjeravanu uporabu (all-around, touring, surf, yoga, rental flota), ciljeve dužine, širine i debljine te sve posebne značajke (sustavi za teret, podloge paluba, točke vezanja).</li>
+    <li><strong>3D oblikovanje površina i izračun volumena</strong> — Oblik daske modelira se u SolidWorksu i provjerava na raspodjelu volumena, istisninu i stabilnost u odnosu na ciljanu težinu veslača.</li>
+    <li><strong>Strukturna FEA</strong> — Napuhana daska analizira se pod stojećim opterećenjem, statičkim (veslač u središtu, 100 kg) i dinamičkim (udar vala u rub). Pregledavaju se konture naprezanja; sigurnosni faktor ≥ 2,5 obavezan je.</li>
+    <li><strong>CFD optimizacija otpora</strong> — Trup se simulira pri tri stanja opterećenja i pet brzina. Kvašena površina, kut trimiranja i preostali otpor iterativno se smanjuju.</li>
+    <li><strong>Pregled dizajna i puštanje</strong> — Kompletan inženjerski paket (3D model, FEA izvješće, CFD izvješće, procjena težine, plan rasporeda panela) pregledava naš viši inženjer prije puštanja u radionicu prototipova.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">FEA rezultati — all-around daska 11''0 (32'' širine, 6'' debljine)</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2.8 : 1</span>
+        <span class="text-gray-500">Sigurnosni faktor pri stojećem opterećenju od 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Otklon palube pri 15 PSI, bez opterećenja</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3.2 mm</span>
+        <span class="text-gray-500">Maksimalno savijanje palube pod veslačem od 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Tlak analize — radna nazivna vrijednost platforme</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Prilagodba: vaša daska, vaša pravila</h2>
+  <p>Nijedna dva brenda nemaju identične zahtjeve. Rental flota treba široku, stabilnu all-around dasku s ojačanim rubovima; touring brend treba dulji istisni pramac s vezovima za teret; linija orijentirana na surf treba suženu krmu i rocker profil. Ne utjerujemo vaš asortiman u unaprijed postojeće oblike — dizajniramo od vaše specifikacije naviše.</p>
+  <p>Primjeri nedavnih projekata prilagođenog inženjeringa daski:</p>
+  <ul>
+    <li>Touring SUP od 14'' za brend za dugotrajno veslanje, s istisnim pramcem i udubljenom palubom za teret (+15% duljine vodene linije za klizanje).</li>
+    <li>Široka all-around daska od 10'6'' za flotu odmarališta, s dvoslojnim bočnim rubovima i nazivnom nosivošću od 220 lb.</li>
+    <li>Surf SUP od 9'' sa suženom krmom i progresivnim rockerom, razvijen za namjensku liniju surf škole.</li>
+  </ul>
+
+  <h2>Naši inženjeri</h2>
+  <p>Studio vodi viši inženjer proizvoda s 14 godina iskustva u dizajnu nadvodenih proizvoda, uz podršku dva strojarska inženjera specijalizirana za FEA i CFD. Sva trojica imaju napredne inženjerske studije s međunarodno priznatih sveučilišta, a tim izravno surađuje s našim proizvodnim pogonom kako bi se osiguralo da je svaki dizajn izvediv u razmjeru kontejnera.</p>
+
+  <h2>Partnerite s nama na svojoj sljedećoj dasci</h2>
+  <p>Od prve skice koncepta do konačnog izvješća o naprezanjima, naš Studio za inženjering daski vaš je partner u stvaranju daske koja nije samo izgrađena — nego inženjerski projektirana. Ulažemo sate simulacija unaprijed kako bi svaki zavar, svaki sloj laminata i svaka zakrivljenost ruba bili tu s razlogom.</p>
+  <p>Bilo da vam treba manja izmjena postojećeg modela ili potpuno novi dizajn od nule, spremni smo razgovarati o vašim zahtjevima.</p>
+
+cta:
+  title: 'Započnite konzultaciju dizajna svoje daske'
+  subtitle: 'Recite nam o svojim ciljanim veslačima i slučaju uporabe, a mi ćemo predložiti inženjerski put.'
+  actions:
+    - variant: primary
+      text: Kontaktirajte naš inženjerski tim
+      href: /contact#project-brief
+    - text: Natrag na R&D centar
+      href: /randdcenter

@@ -1,0 +1,129 @@
+meta:
+  title: 'Laboratorij kvalitete — Ispitivanja i osiguranje kvalitete | {SITE}'
+  description: 'Neovisni laboratorij kvalitete s ISO 9001 procesima u Vatradu: svaka se jedinica ispituje prije otpreme kako bi se zajamčila kvaliteta nadvodenih SUP daski.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: Laboratorij za kontrolu kvalitete
+  title: Laboratorij za ispitivanje i osiguranje kvalitete
+  subtitle: Neovisni laboratorij kvalitete s ISO 9001 procesima —svaka jedinica ispitana prije otpreme
+
+answer:
+  label: 'Izravan odgovor'
+  text: '100% jedinica ispituje se na tlak od 18,0 PSI tijekom 24 sata, uz automatsko odbijanje iznad pada tlaka od 0,50 PSI. Serije sirove tkanine verificiraju se prema ASTM D751 i ISO 4674, a ispitivanja ljuštenja zavara provode se svakih 50 jedinica uz AQL 2,5 završnog uzorkovanja prema ISO 2859.'
+  verified: 'rujan 2026'
+
+intro: Vatrad vodi namjenski laboratorij za kontrolu kvalitete koji radi neovisno o proizvodnji. Svaka serija sirovog materijala i svaka dovršena SUP daska prolazi kroz dokumentirane protokole inspekcije prije puštanja. Naš QC tim izvještava izravno upravi, čime se osiguravaju nepristrane odluke o kvaliteti.
+
+highlights:
+  - value: 100%
+    label: Jedinice ispitane na tlak
+    detail: Svaka komora, svaka daska
+  - value: 24 h
+    label: Trajanje ispitivanja zadržavanja zraka
+    detail: Pri nazivnom tlaku od 18,0 PSI
+  - value: '&lt;5%'
+    label: Maksimalno dopušteni pad tlaka
+    detail: Tijekom 24-satnog razdoblja držanja
+  - value: AQL 2,5
+    label: Prag glavnih grešaka
+    detail: Prema uzorkovanju ISO 2859
+
+test_procedures:
+  - title: Inspekcija sirovina
+    description: Svaka dolazna serija PVC-a, Hypalona, drop-stitch tkanine i okova ispituje se prije prihvaćanja. Vlačna čvrstoća (ASTM D751), otpornost na kidanje (ISO 4674) i otpornost na UV zračenje provjeravaju se. Neusklađeni materijali stavljaju se u karantenu i vraćaju.
+    standards:
+      - ASTM D751 (vlačna)
+      - ISO 4674 (kidanje)
+      - ISO 4892 (UV)
+  - title: QC kontrolne točke u procesu
+    description: Proizvodni operateri provode samoinspekciju u svakoj fazi. QC revizori provode nasumično uzorkovanje tijekom smjene. Ispitivanja ljuštenja zavara provode se svakih 50 jedinica. Dimenzijske provjere provode se na svakom 20. panelu.
+    standards:
+      - ASTM D751 (ljuštenje)
+      - Interni checklist sa 100 točaka
+      - Uzorkovanje ISO 2859
+  - title: 48-satno ispitivanje zadržavanja zraka
+    description: Svaka se komora cijevi napuhuje na 18,0 PSI i drži 24 sata. Senzori tlaka kontinuirano bilježe s kompenzacijom temperature. Svaka komora koja premaši pad tlaka od 0,50 PSI pokreće automatsku ponovnu inspekciju serije.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: Ispitivanje opterećenja i ravnoteže
+    description: Dovršene daske ispituju se pri maksimalnom nazivnom kapacitetu na stabilnost, slobodni bok i ponašanje u uporabi. Svaka daska prolazi ispitivanje u vodi prije odobrenja završne inspekcije.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: Univerzalna ispitna naprava (vlačna)
+    spec: 5 kN, u skladu s ASTM D751
+  - name: Ispitivač pada tlaka
+    spec: Višekanalni, 0–50 psi, bilježenje podataka
+  - name: Komora za UV starenje
+    spec: ISO 4892, ciklusi od 1.000 h
+  - name: Mjernik debljine (digitalni)
+    spec: 0,01 mm rezolucija
+  - name: Ispitivač ljuštenja (zavar)
+    spec: Motorizirani, kapacitet 50 N
+  - name: Temperaturna komora
+    spec: -40 °C do +100 °C
+  - name: Spremnik za otkrivanje curenja
+    spec: 6 m × 2 m, osvijetljen
+
+lab_evidence:
+  tagline: Spisi izvješća o ispitivanjima
+  title: 'Preuzmite stvarna laboratorijska izvješća o ispitivanjima'
+  subtitle: 'Isti dvojezični nadzirani zapisi prema kojima naš tim za kvalitetu zatvara — struktura, metode, kriteriji i rezultati, s uklonjenim povjerljivim poljima. Svaki se spis preslikava na jedna od sedam inspekcijskih kontrolnih vrata.'
+  items:
+    - title: 'IQC — Izvješća o ulaznom materijalu'
+      description: 'Provjeru tkanine, PVC role, ventila i komponenti prema odobrenoj specifikaciji.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmite IQC izvješća (PDF)'
+    - title: 'IPQC — Izvješća iz procesa i prvog izratka'
+      description: 'Zapisi inspekcije prvog izratka i inspekcije u procesu prema zaključanoj reviziji.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmite IPQC izvješća (PDF)'
+    - title: 'Zračnost — Zapisi o tlaku i curenju'
+      description: '100% otkrivanje curenja šavova, cjelovitost ventila i 24-satna provjera zadržavanja tlaka.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Preuzmite izvješća o zračnosti (PDF)'
+    - title: 'FQC — Završna izvješća o ispitivanju daski'
+      description: 'Završna inspekcija prema odobrenom uzorku — dimenzije, izgled i kutija peraja.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmite FQC izvješća (PDF)'
+    - title: 'PSI — Izvješća o pakiranju i predotpremi'
+      description: 'Potpunost kompleta, ocjena barkoda, oznake kartona i zapisi o sigurnosti od pada.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Preuzmite PSI izvješća (PDF)'
+    - title: 'Spis o puštanju otpreme i sljedivosti'
+      description: 'Ovlaštenje puštanja i sljedivost serije preslikani na specifikaciju, grafiku i BOM.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Preuzmite izvješća o puštanju (PDF)'
+    - title: 'Potpuni spis o kvaliteti'
+      description: 'Jedan paket koji pokriva cijeli sustav dokumentacije — QIP, zapisi kontrolnih vrata, sljedivost i kontrola NCR-a.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Preuzmite paket dokumentacije (PDF)'
+
+cta:
+  title: 'Revidirajte laboratorij iza vaše narudžbe'
+  subtitle: 'Laboratorij radi neovisno o proizvodnji i izvještava izravno upravi. Pregledajte izvješća o ispitivanjima, posjetite standarde inspekcije ili zatražite obilazak laboratorija uživo tijekom planiranja proizvodnje.'
+  actions:
+    - variant: primary
+      text: Zatražite pregled kvalitete projekta
+      href: /contact#quality-inquiry
+    - text: Sustav inspekcije u 7 faza
+      href: /quality
+    - text: Standardi inspekcije i preuzimanja QMS-a
+      href: /factory/quality-inspection
+    - text: Posjetite laboratorij za ispitivanje materijala u R&D centru
+      href: /randdcenter/quality-inspection-lab

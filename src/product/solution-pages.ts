@@ -8584,6 +8584,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'Συζητήστε το Σχολικό Πρόγραμμα SUP',
     },
   ],
+  hr: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Prilagođena proizvodnja SUP',
+      metaTitle: 'Razvoj prilagođenih SUP | Prilagođena rješenja za daske za veslanje',
+      metaDescription:
+        'Razvijte prilagođene SUP proizvode s tvrtkom iSupfactory. Podržavamo zahtjeve proizvoda, prilagodbu, prototipove i proizvodnju za tvrtke i organizacije.',
+      kicker: 'Proizvođač prilagođenih SUP',
+      serviceType: 'Razvoj prilagođenih SUP proizvoda',
+      answer:
+        'Razvijamo prilagođene nadvodene SUP daske, tvrde daske i dodatke prema vašem zahtjevu — oblik, grafika, materijali i pakiranje — kroz inženjering, uzorkovanje i proizvodnju. Prilagođeni projekti počinju od 90–100+ komada po roli od 150 m (standardna količina); uzorci se šalju u roku od 7–12 dana, a proizvodnja traje 25–35 dana nakon potvrđene PO i akontacije.',
+      h1: 'Prilagođeni SUP proizvodi izrađeni prema vašim zahtjevima',
+      intro: [
+        'Trebate daske za veslanje izrađene prema vašoj specifikaciji — oblik, grafika, materijali, pakiranje — a da pritom sami ne vodite tvornicu. Mi smo proizvodni partner koji preuzima vaš zahtjev i vraća vam gotov proizvod.',
+        'Svaki projekt vodi posvećeni specijalist koji upravlja dizajnom, uzorcima, proizvodnjom i isporukom, tako da uvijek znate gdje je vaša narudžba.',
+      ],
+      scenario: {
+        title: 'Trebate daske izrađene prema vašoj specifikaciji',
+        body: 'Zahtjev za proizvodom — ne odabir iz kataloga. Vaše preferencije oblika, vaša grafika, vaša razina kvalitete, vaše pakiranje. Konstruiramo, uzorkujemo i proizvodimo na provjerenim platformama, uz fleksibilnost od prve male serije.',
+      },
+      pairs: [
+        {
+          problem: 'Tvornički katalozi nude samo standardne dizajne koje ne možete promijeniti.',
+          solution: 'Proizvodimo prilagođene daske s vašim oblicima, grafikom i specifikacijama — od prvog uzorka do punih proizvodnih serija.',
+        },
+        {
+          problem: 'Velika minimalna količina narudžbe veže vas uz zalihu prije nego što se tržište potvrdi.',
+          solution: 'Proizvodnja prilagođenih dasaka u standardnim količinama počinje od 90–100+ komada po dizajnu, dok pilot serije na postojećim platformama počinju od 20–50 komada — tako prve serije ostaju male, a cijena po komadu pravedna.',
+        },
+        {
+          problem: 'Nemate dizajnerski ni inženjerski tim na svojoj strani.',
+          solution: 'Naš interni dizajnerski i inženjerski tim pretvara ideju, skicu ili referentnu dasku u crteže spremne za proizvodnju.',
+        },
+        {
+          problem: 'Nepoznata kvaliteta tvornice i spora komunikacija.',
+          solution: 'Specijalist projekta odgovoran je za uzorke, QC kontrolne točke i rokove isporuke od početka do kraja — jedna kontaktna osoba, jasne informacije.',
+        },
+      ],
+      steps: [
+        { title: 'Pošaljite svoj projekt', body: 'Recite nam svoje zahtjeve ili podijelite skice i referentne slike.' },
+        { title: 'Dizajn i uzorak', body: 'Razvijamo crteže i šaljemo fizički uzorak u roku od 7–12 dana.' },
+        { title: 'Odobrenje i proizvodnja', body: 'Nakon vašeg odobrenja proizvodnja traje 25–35 dana uz QC provjere na više točaka.' },
+        { title: 'Isporuka i ponovna narudžba', body: 'Izvoz širom svijeta s profesionalnim pakiranjem te podrška za ponovne narudžbe pri dosljednoj kvaliteti.' },
+      ],
+      caseStudy: {
+        title: 'Proširenje proizvodne linije outdoor brenda',
+        body: 'Brend outdoor opreme krenuo je u sportove veslanja s touring daskom pod vlastitim brendom. Dasku smo razvili iz grube skice, odobrenje uzorka postigli u 15 dana, a prvu proizvodnu seriju proizveli u 25–35 dana.',
+        tags: ['Razvoj daske', 'Grafika s brendom', 'Prva proizvodna serija'],
+      },
+      faqs: [
+        {
+          q: 'Možete li razviti SUP proizvod iz moje ideje?',
+          a: 'Da. Pomažemo vam procijeniti zahtjeve i razviti rješenje spremno za proizvodnju — od koncepta i crteža do fizičkog uzorka.',
+        },
+        {
+          q: 'Mogu li prilagoditi grafiku i boje SUP-a?',
+          a: 'Da. Prilagođena grafika, boje i elementi brenda mogu se razviti prema zahtjevima projekta.',
+        },
+        {
+          q: 'Koja je minimalna narudžba za proizvodnju prilagođenih SUP?',
+          a: 'Proizvodnja prilagođenih dasaka u standardnim količinama počinje od 90–100+ komada po dizajnu, s pilot serijama od 20–50 komada na postojećim platformama. Veće količine otključavaju povoljniju cijenu po komadu, a ponovne narudžbe zadržavaju vaše alate i dizajne.',
+        },
+        {
+          q: 'Što se sve može prilagoditi na dasci?',
+          a: 'Oblik i dimenzije, konstrukcija i materijali, grafika i logotipi, raspored EVA podloge, dodaci (veslo, pumpa, torba) i pakiranje.',
+        },
+        {
+          q: 'Dostavljate li uzorke prije proizvodnje?',
+          a: 'Da — fizički uzorak proizvodi se i odobrava prije svake proizvodne serije. Rok uzorkovanja u pravilu je 7–12 dana.',
+        },
+        {
+          q: 'Možete li preuzeti samo materijale mog brenda, bez cjelovitog dizajnerskog tima?',
+          a: 'Da. Naš dizajnerski tim razvija grafiku spremnu za proizvodnju iz vašeg logotipa, boja brenda ili grube ideje.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Raspravite o svom prilagođenom SUP projektu',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Private label daske za veslanje',
+      metaTitle: 'Proizvodnja private label SUP | Prilagođena SUP proizvodnja',
+      metaDescription:
+        'iSupfactory pruža podršku za proizvodnju private label SUP postojećim brendovima, pomažući u razvoju prilagođenih SUP proizvoda od specifikacije do proizvodnje.',
+      kicker: 'Private label daske za veslanje',
+      serviceType: 'Proizvodnja private label SUP',
+      answer:
+        'Private label stavlja vaš brend na provjerene SUP platforme spremne za proizvodnju, bez novih alata. Odaberite osnovni model, primijenite svoj logotip, boje, pakiranje i dodatke te naručite od 90–100+ komada po roli od 150 m (standardna količina). To je najbrži i najmanje rizičan način lansiranja; uzorci traju 7–12 dana, a proizvodnja 25–35 dana nakon PO.',
+      h1: 'Podrška za proizvodnju private label SUP za vaš brend',
+      intro: [
+        'Private label proizvodnja omogućuje vam lansiranje linije daski za veslanje pod vlastitim brendom bez ulaganja u alate ili tvornicu. Vaš logotip, boje i pakiranje idu na platforme s provjerenom kvalitetom, s količinama koje rastu s potražnjom.',
+        'Pokrivamo stranu proizvoda kako biste se vi mogli usredotočiti na brend: dizajn, pakiranje i upravljanje ponovnim narudžbama preuzimamo mi.',
+      ],
+      scenario: {
+        title: 'Imate brend — a trebate proizvod pod njim',
+        body: 'Identitet brenda bez zalihe. Želite prodajivu liniju daski za veslanje koja nosi vaše ime, u količini koja odgovara vašoj fazi — od prve validacijske serije do ponovljenih flota.',
+      },
+      pairs: [
+        {
+          problem: 'Brendiranje samo na naljepnici — proizvod i dalje izgleda generički.',
+          solution: 'Potpuna integracija brenda: grafika daske, logotip, raspored EVA podloge, veslo, pumpa, torba i pakiranje s brendom.',
+        },
+        {
+          problem: 'Prve narudžbe prisiljavaju vas na kupnju stotina komada koje možda nećete prodati.',
+          solution: 'Počnite s pilot serijom od 20–50 komada na standardnoj platformi, a zatim prijeđite na standardnu serijsku proizvodnju od 90–100+ komada — potvrdite tržište prije velikih serija.',
+        },
+        {
+          problem: 'Razvoj dizajna i pakiranja čini se nedostižnim.',
+          solution: 'Naš dizajnerski tim pretvara vaše materijale brenda u grafiku daske i pakiranja spremnu za proizvodnju.',
+        },
+        {
+          problem: 'Ponovne narudžbe variraju u kvaliteti ili dostupnosti.',
+          solution: 'Alati i dizajni ostaju vaši, a ponovne narudžbe izvode se na istim provjerenim platformama uz dosljednu kvalitetu.',
+        },
+      ],
+      steps: [
+        { title: 'Podijelite svoj brend', body: 'Pošaljite svoj logotip, boje i postojeće materijale brenda.' },
+        { title: 'Razvoj grafike', body: 'Dizajniramo grafiku daske, raspored EVA podloge i pakiranje oko vašeg brenda.' },
+        { title: 'Odobrite uzorak', body: 'Fizički uzorak potvrđuje boje, završnu obradu i pakiranje.' },
+        { title: 'Proizvodnja i isporuka', body: 'Proizvodnja se odvija do vaše količine, uz QC i izvoz riješene od početka do kraja.' },
+      ],
+      caseStudy: {
+        title: 'Novi brend, prva proizvodna narudžba',
+        body: 'Trgovac sportskom opremom lansirao je vlastitu liniju daski za veslanje samo iz logotipa. Razvili smo kompletnu grafiku daske i pakiranja, proizveli prvu seriju od 50 komada za testiranje tržišta, a zatim unutar jedne sezone prešli na punu proizvodnu narudžbu.',
+        tags: ['Razvoj brenda', 'Dizajn pakiranja', 'Skalirana proizvodnja'],
+      },
+      faqs: [
+        {
+          q: 'Što je proizvodnja private label SUP?',
+          a: 'Proizvodnja private label SUP omogućuje tvrtkama prodaju SUP proizvoda pod vlastitim brendom uz prilagođene specifikacije i proizvodnu podršku.',
+        },
+        {
+          q: 'Mogu li postojeći brendovi razviti nove SUP proizvode?',
+          a: 'Da. iSupfactory podržava brendove koji se žele proširiti na SUP proizvode — odabir proizvoda, prilagodba specifikacije, prilagođena grafika i proizvodnja.',
+        },
+        {
+          q: 'Što uključuje private label SUP program?',
+          a: 'Vaš brend na samoj dasci — grafika, logotip, EVA podloga — te po želji veslo, pumpa, ruksak i pakiranje s brendom: potpuno prodajiv proizvod pod vašim imenom.',
+        },
+        {
+          q: 'Može li se dizajn promijeniti između narudžbi?',
+          a: 'Da. Nakon što su materijali brenda spremni za proizvodnju, ponovne narudžbe mogu u svakom trenutku osvježiti grafiku, boje ili pakiranje.',
+        },
+        {
+          q: 'Imamo samo logotip. Možete li ipak pomoći?',
+          a: 'Da. Naš dizajnerski tim razvija kompletnu grafiku daske i pakiranja iz vašeg logotipa i boja brenda.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Raspravite o svom private label projektu',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Daske za veslanje za odmarališta',
+      metaTitle: 'Prilagođena SUP oprema za odmarališta | Daske s brendom',
+      metaDescription:
+        'Stvorite prilagođenu SUP opremu za odmarališta i hotele uz daske s brendom, dodatke i proizvodnu podršku tvrtke iSupfactory.',
+      kicker: 'Daske za veslanje za odmarališta',
+      serviceType: 'SUP oprema za odmarališta i hotele',
+      answer:
+        'Isporučujemo nadvodene SUP daske s brendom za odmarališta i hotele, izrađene za svakodnevnu upotrebu gostiju: drop-stitch konstrukcija pod visokim tlakom, ojačani šavovi i stupnjevani MOQ od 20–50 komada za pilot serije do 90–100+ za uvođenje flota. Daske nose vaš logotip i boje, a savjetujemo i o skladištenju, održavanju i rasporedu ponovnih narudžbi.',
+      h1: 'Prilagođena rješenja SUP opreme za odmarališta i hotele',
+      intro: [
+        'Flote daski za veslanje u odmaralištima moraju izdržati svakodnevnu upotrebu gostiju, lako se skladištiti između sezona i nositi vaš brend. Izrađujemo izdržljive daske prilagođene gostima u vašim bojama i strukturiramo program flote oko vašeg poslovanja.',
+        'Količine se preporučuju na temelju obrazaca korištenja, a ne nagađanja — a programi ponovnih narudžbi održavaju flotu svježom sezonu za sezonom.',
+      ],
+      scenario: {
+        title: 'Vodite vodene aktivnosti za goste',
+        body: 'Gosti očekuju nezaboravno iskustvo na vodi, a oprema predstavlja vaš objekt. Trebate daske dovoljno izdržljive za svakodnevni najam, lake za skladištenje i brendirane u skladu s odmaralištem.',
+      },
+      pairs: [
+        {
+          problem: 'Flote za goste brzo se troše svakodnevnim najmom.',
+          solution: 'Konstrukcija namijenjena najmu s ojačanim rubovima i materijalima otpornima na UV, izrađena za ponovljene sesije.',
+        },
+        {
+          problem: 'Skladišni prostor je ograničen izvan sezone.',
+          solution: 'Nadvodene opcije pogodne za skladištenje koje se na kraju sezone spremaju u ormar.',
+        },
+        {
+          problem: 'Oprema izgleda generički, a ne kao vaš objekt.',
+          solution: 'Grafika preko cijele daske, logotipi i brendiranje EVA podloge u bojama vašeg odmarališta — uključujući dodatke s brendom.',
+        },
+        {
+          problem: 'Zamjena i osvježavanje flote nije usklađeno.',
+          solution: 'Program ponovnih narudžbi flote uz dosljednu kvalitetu, podršku rezervnih dijelova i iskrene smjernice o količinama.',
+        },
+      ],
+      steps: [
+        { title: 'Opišite svoje poslovanje', body: 'Broj gostiju, obalna linija, skladištenje i duljina sezone.' },
+        { title: 'Dobijte plan flote', body: 'Preporučujemo vrste daski i količine na temelju obrazaca korištenja.' },
+        { title: 'Odobrenje uzorka s brendom', body: 'Vaše boje i logotip potvrđeni na fizičkoj dasci.' },
+        { title: 'Preuzmite i održavajte', body: 'Isporuka, rezervni dijelovi i program ponovnih narudžbi za buduće sezone.' },
+      ],
+      caseStudy: {
+        title: 'Flota za goste obalnog odmarališta',
+        body: 'Obalno odmaralište opremilo je svoj plažni program s 40 nadvodenih daski s brendom u bojama odmarališta, uključujući vesla i pumpe s brendom. Daske se izvan sezone spremaju u jedan ormar, a flota je osvježena nakon druge sezone uz dosljednu kvalitetu.',
+        tags: ['Flota za goste s brendom', 'Skladištenje nadvodenih daski', 'Sezonsko osvježavanje'],
+      },
+      faqs: [
+        {
+          q: 'Mogu li odmarališta prilagoditi SUP opremu svojim logotipom?',
+          a: 'Da. Odmarališta mogu prilagoditi grafiku, boje i dodatke prema zahtjevima projekta — brendiranje cijele daske u bojama vašeg objekta.',
+        },
+        {
+          q: 'Možete li isporučiti više SUP komada za poslovanje odmarališta?',
+          a: 'Da. Proizvodna rješenja mogu se razviti prema zahtjevima flote, od početne flote do programa sezonskog osvježavanja.',
+        },
+        {
+          q: 'Koliko daski treba odmaralište?',
+          a: 'Većina odmarališta počinje s 20–50 daski i skalira se s potražnjom. Količine preporučujemo na temelju vašeg broja gostiju i obalne linije, a ne nagađanja.',
+        },
+        {
+          q: 'Jesu li nadvodene daske prikladne za upotrebu u odmaralištima?',
+          a: 'Da. Moderne nadvodene SUP daske iznimno su izdržljive i mnogo lakše za skladištenje i transport — popularan izbor za odmarališta s ograničenim skladišnim prostorom.',
+        },
+        {
+          q: 'Može li flota nositi naš logotip i boje?',
+          a: 'Da — grafika preko cijele daske, tisak logotipa, brendiranje EVA podloge i dodaci s brendom sve su dio programa za odmarališta.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Zatražite SUP rješenje za odmarališta',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Prilagođene SUP daske za timove',
+      metaTitle: 'Prilagođena SUP oprema za klubove i timove',
+      metaDescription:
+        'iSupfactory pruža prilagođena rješenja SUP opreme za klubove, timove i eventove, uključujući grafiku, specifikacije i proizvodnu podršku.',
+      kicker: 'Prilagođene SUP daske za timove',
+      serviceType: 'SUP oprema za klubove i timove',
+      answer:
+        'Klubovi i timovi dobivaju izdržljive, dosljedne flote u svojim bojama: postavljanje logotipa, prilagođene duljine vesala i setovi dodataka na jednoj standardiziranoj specifikaciji daske, tako da popravci i rezervni dijelovi ostaju jednostavni kroz sve ponovne narudžbe. MOQ počinje od 90–100+ komada (standardna količina); dostupne su pilot serije od 20–50 komada za prethodnu provjeru specifikacije.',
+      h1: 'Prilagođena SUP oprema za klubove i timove',
+      intro: [
+        'Veslački klubovi trebaju daske koje podnose svakodnevne treninge, izgledaju kao tim i ostaju dosljedne kroz ponovne narudžbe. Proizvodimo prilagođene timske daske s imenom i bojama vašeg kluba, po cijenama prilagođenima flotama.',
+        'Klubski programi obuhvaćaju i praktičnu stranu: rezervni dijelovi, smjernice za popravke i podrška za ponovne narudžbe pri istoj kvaliteti.',
+      ],
+      scenario: {
+        title: 'Vaš klub provodi treninge i timske sesije',
+        body: 'Daske članovi svakodnevno koriste, a predstavljaju klub na eventima i regatama. Želite izdržljivu timsku opremu s brendom kluba, a da sami ne upravljate odnosima s tvornicom.',
+      },
+      pairs: [
+        {
+          problem: 'Daske za trening podnose tešku ponovljenu upotrebu.',
+          solution: 'Ojačana konstrukcija izrađena za svakodnevnu profesionalnu upotrebu, sa smjernicama za popravke i podrškom rezervnih dijelova.',
+        },
+        {
+          problem: 'Flote izgledaju nepovezano i nebrendirano.',
+          solution: 'Ime kluba, boje i logotip otisnuti na svakoj dasci za jedinstvenu timsku flotu.',
+        },
+        {
+          problem: 'Širenje flote znači traženje odgovarajuće zalihe.',
+          solution: 'Ponovne narudžbe izvode se na istim provjerenim platformama, pa se nove daske podudaraju s postojećima.',
+        },
+        {
+          problem: 'Budžeti flota su ograničeni.',
+          solution: 'Cijene za flote i posvećena kontaktna osoba za ponovne narudžbe, dijelove i pitanja održavanja.',
+        },
+      ],
+      steps: [
+        { title: 'Recite nam o klubu', body: 'Broj članova, vrste sesija i trenutačna oprema.' },
+        { title: 'Odaberite vrste daski', body: 'Oblici za trening, početnike i tim usklađeni s vašim programom.' },
+        { title: 'Dodajte brend kluba', body: 'Vaše ime, boje i logotip na daskama i dodacima.' },
+        { title: 'Naručite i rastite', body: 'Opskrba flote, rezervni dijelovi i dosljedne ponovne narudžbe.' },
+      ],
+      caseStudy: {
+        title: 'Osvježavanje flote kluba',
+        body: 'Veslački klub promijenio je brend i osvježio flotu s 25 daski za trening s brendom i rezervnim dijelovima. Članovi treniraju na usklađenoj opremi, a klub je proširio flotu sljedeće sezone identičnom ponovnom narudžbom.',
+        tags: ['Brend kluba', 'Osvježavanje flote', 'Podrška dijelovima'],
+      },
+      faqs: [
+        {
+          q: 'Mogu li SUP klubovi prilagoditi timske daske?',
+          a: 'Da. Klubovi mogu prilagoditi grafiku, boje i konfiguracije proizvoda — ime kluba, boje i logotip na svakoj dasci.',
+        },
+        {
+          q: 'Možete li podržati SUP proizvodnju vezanu uz eventove?',
+          a: 'Da. Planiranje proizvodnje može se razviti prema zahtjevima eventa, uključujući daske i dodatke u posebnom izdanju za event.',
+        },
+        {
+          q: 'Koje su daske najbolje za klupski trening?',
+          a: 'Stabilne, izdržljive daske prilagođene razini vaših članova — široki oblici za početnike za podučavanje, touring oblici za trening izdržljivosti.',
+        },
+        {
+          q: 'Nudite li cijene flota za klubove?',
+          a: 'Da — volumne cijene primjenjuju se na klupske flote, uz posvećenu kontaktnu osobu za ponovne narudžbe, dijelove i pitanja održavanja.',
+        },
+        {
+          q: 'Mogu li se oštećene daske popraviti ili zamijeniti?',
+          a: 'Osiguravamo rezervne dijelove, smjernice za popravke i podršku za ponovne narudžbe kako bi flota ostala dosljedna.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Raspravite o svom klupskom SUP projektu',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Školski program daski za veslanje',
+      metaTitle: 'Školska SUP oprema | Prilagođene daske za veslanje za obrazovanje',
+      metaDescription:
+        'Osigurajte sigurna i pouzdana rješenja SUP opreme za škole, kampove i organizacije uz prilagođenu proizvodnu podršku tvrtke iSupfactory.',
+      kicker: 'Školski program daski za veslanje',
+      serviceType: 'SUP oprema za škole i programe',
+      answer:
+        'Za škole i obrazovne programe isporučujemo stabilne daske pogodne za početnike s otisnutim sigurnosnim uputama, veslima s oblogom i zaštitnim dodacima, dimenzionirane prema broju vaših razreda i mogućnostima skladištenja. Standardna serijska količina je 90–100+ komada po roli od 150 m, uz pilot serije od 20–50 komada; rokovi isporuke prate školski ciklus nabave.',
+      h1: 'Sigurna i pouzdana SUP rješenja za škole i programe',
+      intro: [
+        'Škole vode sportove veslanja drugačije: veliki razredi, različite razine sposobnosti, strogi sigurnosni zahtjevi i obrazovni budžeti. Naš školski program nudi stabilne daske pogodne za početnike, opcije paketa prilagođene veličinama razreda i smjernice iz perspektive instruktora.',
+        'Nabava u velikim količinama i podrška za ponovne narudžbe drže opremu dostupnom iz godine u godinu za nove generacije učenika.',
+      ],
+      scenario: {
+        title: 'Podučavate učenike sportovima veslanja',
+        body: 'Razredi su veliki, a razine sposobnosti različite. Trebate daske stabilne i sigurne za prve korake, količine koje odgovaraju veličinama razreda te program opreme koji se uklapa u školski budžet i ciklus nabave.',
+      },
+      pairs: [
+        {
+          problem: 'Učenici trebaju maksimalnu stabilnost na vodi.',
+          solution: 'Široke daske velikog volumena za početnike i daske za više osoba, dizajnirane da opraštaju pogreške početnicima.',
+        },
+        {
+          problem: 'Veličine razreda zahtijevaju dosljednu opremu u velikim razmjerima.',
+          solution: 'Volumne programske cijene za količine razreda, s istom kvalitetom na svakoj dasci.',
+        },
+        {
+          problem: 'Instruktori upravljaju sigurnošću uz ograničenu pomoć.',
+          solution: 'Daske dolaze s jasnim uputama za upotrebu, a mi savjetujemo o količinama i rasporedima za vaše vodeno područje.',
+        },
+        {
+          problem: 'Oprema mora izdržati više generacija učenika.',
+          solution: 'Ojačana konstrukcija plus rezervni dijelovi i podrška za ponovne narudžbe za dugotrajan život programa.',
+        },
+      ],
+      steps: [
+        { title: 'Podijelite svoj program', body: 'Veličine razreda, vodeno područje, postava instruktora i ciklus budžeta.' },
+        { title: 'Izgradite paket', body: 'Vrste daski i količine usklađene s podučavanjem, a ne s nagađanjima.' },
+        { title: 'Odobrite uzorak', body: 'Provjerite stabilnost, konstrukciju i završnu obradu na fizičkoj dasci.' },
+        { title: 'Isporuka i obnova', body: 'Nabava u velikim količinama, rezervni dijelovi i ponovne narudžbe za nove generacije.' },
+      ],
+      caseStudy: {
+        title: 'Školski program sportova na vodi',
+        body: 'Škola je pokrenula izborni predmet sportova veslanja s flotom od 15 daski za početnike i daskama za više osoba za prve satove. Instruktori su prijavili brži napredak u prvoj sesiji na stabilnim platformama, a program je obnovio opremu odgovarajućom ponovnom narudžbom sljedeće godine.',
+        tags: ['Flota za početnike', 'Lansiranje programa', 'Narudžbe obnove'],
+      },
+      faqs: [
+        {
+          q: 'Koja je SUP oprema prikladna za škole?',
+          a: 'Odabir SUP opreme ovisi o dobi korisnika, okolini primjene i zahtjevima programa — široke, stabilne daske standardni su izbor za podučavanje.',
+        },
+        {
+          q: 'Mogu li škole prilagoditi SUP opremu?',
+          a: 'Da. Škole mogu prilagoditi grafiku, boje i pakete opreme prema svom programu.',
+        },
+        {
+          q: 'Koje su daske najbolje za školske satove SUP-a?',
+          a: 'Široke, stabilne daske za početnike i daske za više osoba idealne su — njihov volumen oprašta pogreške početnicima i drži ih stabilnima pod više vozača.',
+        },
+        {
+          q: 'Mogu li količine odgovarati veličinama naših razreda?',
+          a: 'Da — programske cijene grade se oko količina razreda, a brojeve preporučujemo na temelju vašeg vodenog područja i rotacije.',
+        },
+        {
+          q: 'Prilagođavate li se vremenskim okvirima školske nabave?',
+          a: 'Da. Rokove uzorkovanja i proizvodnje planiramo prema školskim budžetskim i sezonskim ciklusima.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Raspravite o svom školskom SUP programu',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

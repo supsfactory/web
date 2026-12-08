@@ -1,0 +1,145 @@
+meta:
+  title: 'Laboratorij kvalitete i inspekcije — ispitivanje SUP-a u skladu s ISO-om'
+  description: 'Neovisna provjera kvalitete za nadvodene SUP daske: ispitivanje vlačne čvrstoće, ciklusi zadržavanja zraka, ispitivanja ljuštenja šava i certifikacija materijala.'
+  back_text: 'Natrag na R&D centar'
+  home_label: 'Početna'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Laboratorij kvalitete i inspekcije'
+  subtitle: 'Neovisna provjera — svako ispitivanje prolazi prije isporuke'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Vatradov laboratorij za inspekciju kvalitete — UV ispitivanje'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Svaka daska se prije otpreme pregledava prema objavljenim specifikacijama: 100% ispitivanje držanja napuhavanja na 18,0 PSI tijekom 24 sata (automatsko odbacivanje iznad pada tlaka od 0,50 PSI), ispitivanja vlačne čvrstoće i ljuštenja šava prema ISO 1421 te checklist montaže sa 100 točaka. Laboratorij izvještava direktoru uprave, a ne proizvodnji, i može zaustaviti svaku pošiljku.'
+  verified: 'rujan 2026'
+
+intro: 'Svaka daska koja napušta našu radionicu nosi potvrdu da je prošla definiran skup inspekcija kvalitete i ispitivanja materijala. Naš laboratorij kvalitete i inspekcije neovisna je funkcija u organizaciji — izvještava izravno direktoru uprave, a ne proizvodnji — čime se osigurava da nijedan komercijalni pritisak ne može ugroziti kontrolnu točku inspekcije. Ako serija materijala ili gotova daska ne ispunjava objavljenu specifikaciju, laboratorij ima ovlast zaustaviti otpremu dok se neusklađenost ne riješi.'
+
+content_html: |
+  <h2>Vjeruj, ali provjeri</h2>
+  <p>Laboratorij djeluje pod sustavom upravljanja kvalitetom usklađenim s načelima ISO 9001, a naše ispitne metode temelje se na ISO, ASTM i EN standardima gdje je primjenjivo. Vodimo detaljne zapise o svakom provedenom ispitivanju, stvarajući potpuni lanac sljedivosti od primitka sirovog materijala do konačne isporuke daske.</p>
+
+  <h2>Ispitna oprema i sposobnosti</h2>
+  <table>
+    <thead><tr><th>Oprema</th><th>Provedena ispitivanja</th><th>Standard / metoda</th></tr></thead>
+    <tbody>
+      <tr><td>Univerzalna ispitna naprava (50 kN)</td><td>Vlačna čvrstoća (tkanina), otpornost na ljuštenje (šavovi), širenje kidanja</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Naprava za ispitivanje zadržavanja zraka (programabilna)</td><td>1000-ciklusno izdržljivostno napuhivanje/ispuhivanje, 30 min ispitivanje držanja tlaka</td><td>Interno (prema ISO 6185 metodi)</td></tr>
+      <tr><td>Naprava za ljuštenje šava (motorizirano ljuštenje od 180°)</td><td>Čvrstoća ljuštenja zavarenog i lijepljenog šava pri 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Ispitivač hidrostatskog tlaka</td><td>Otpornost tkanine na prodiranje vode (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Digitalni mjerač debljine i mikrometar</td><td>Debljina tkanine, debljina zavara, debljina ljepila</td><td>ISO 2286-3</td></tr>
+      <tr><td>Klimatska komora</td><td>Temperaturno kondicioniranje (-40 °C do +80 °C) za ispitivanja hladnog pucanja i starenja na vrućini</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Spektofotometar boja</td><td>Mjerenje boje Delta-E nakon UV izloženosti</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Kontrolne točke inspekcije — od materijala do isporuke</h2>
+  <p>Svaka daska slijedi definiran plan kvaliteta s obveznim točkama inspekcije. Nijedna daska ne može preskočiti kontrolnu točku; svaku točku mora odobriti inspektor kvalitete prije početka sljedeće faze proizvodnje.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspekcija dolaznog materijala</p>
+            <p class="text-xs text-gray-500 mt-1">Serija tkanine, drop-stitch jezgra, serija ljepila, hardver — sve se provjerava prema ulaznoj specifikaciji prije puštanja u proizvodnju.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspekcija zavarivanja u procesu</p>
+            <p class="text-xs text-gray-500 mt-1">Prvi zavareni uzorak testira se (ljuštenje + vizualno) na početku svake proizvodne smjene.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Zračni test komore</p>
+            <p class="text-xs text-gray-500 mt-1">Daska se napuhuje na 18,0 PSI (12–15 PSI radno), drži 24 h. Pad tlaka &gt; 0,50 PSI automatski odbacuje. Podaci se bilježe po serijskom broju.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspekcija prije isporuke</p>
+            <p class="text-xs text-gray-500 mt-1">Kompletna daska se pregledava: svi priključci pritegnuti, adhezija podloge palube, poravnanje grafike, bez kozmetičkih grešaka. Checklist sa 100 točaka.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Konačna certifikacija</p>
+            <p class="text-xs text-gray-500 mt-1">Ispitna izvješća se sastavljaju, zapisi inspekcije pregledavaju, izdaje se Potvrda o usklađenosti.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Standardne provjere na svakoj seriji</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18,0 PSI u zračnom testu komore, drži 24 h</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">Pad tlaka pokreće automatsko odbacivanje</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">Komore se zračno testiraju prije montaže</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Sustav upravljanja kvalitetom</span>
+    </div>
+  </div>
+
+  <h2>Naš tim kvalitete</h2>
+  <p>Laboratorij vodi voditelj kvalitete (10 godina u QA-u morske industrije, ASQ Certified Quality Engineer), dva inspektora kvalitete (svaki s Level 2 NDT certifikatom za vizualno ispitivanje) i tehničar za materijale odgovoran za sva fizička ispitivanja. Tim prolazi godišnja ispitivanja osposobljenosti kroz neovisnog pružatelja usluga treće strane kako bi se osiguralo da naši rezultati ispitivanja ostaju točni i reproducibilni.</p>
+
+  <h2>Neovisna ispitivanja za klijente</h2>
+  <p>Naš laboratorij kvalitete i inspekcije dostupan je za usluge neovisnih ispitivanja. Ako trebate provjeriti specifikaciju tkanine, validirati novi sustav ljepila ili dobiti ispitno izvješće treće strane za kvalifikaciju u nabavi, možemo provesti ispitivanja prema primjenjivom standardu i izdati certificirano ispitno izvješće.</p>
+  <p>Primjeri nedavnih ispitivanja treće strane:</p>
+  <ul>
+    <li>Usporedba čvrstoće ljuštenja pet konkurentskih proizvoda ljepila za europski nabavni program.</li>
+    <li>Studija ubrzanog starenja (UV + temperaturni ciklusi) za novu PVC formulaciju s narančastim pigmentom, s redovitim međumjerenjima u intervalima od 500 h.</li>
+    <li>Validacija zadržavanja zraka 50 prototipnih sklopova ventila za novi dizajn visokotlačne daske.</li>
+  </ul>
+
+  <h2>Naša obveza prema vama</h2>
+  <p>Kada primite dasku {SITE.name}, primate i njezin dosje kvalitete — sastavljeni zapis ispitnih rezultata koji se odnose na vašu konkretnu dasku. Certifikat serije tkanine, ispitivanja ljuštenja zavara, zapisi zračnog testa komore i checklist inspekcije prije isporuke. Svaki je broj sljediv. Svaki je inspektor identificiran. Ovo nije samo papirologija — to je naše obećanje da je ono što smo isporučili ono što smo specificirali.</p>
+  <p>Ako ikada imate zabrinutost oko kvalitete, možete kontaktirati laboratorij izravno — kontakt podaci otisnuti su na vašoj potvrdi o usklađenosti. Shvaćamo ozbiljno svaki upit i obvezujemo se na formalnu istragu u roku od 48 sati.</p>
+
+  <h2>Što se događa ako daska ne prođe inspekciju?</h2>
+  <p>Neuspjela daska nikad tiho ne nestane. Laboratorij slijedi fiksni tijek neusklađenosti tako da se problem zadrži, ispravi i spriječi njegovo ponavljanje:</p>
+  <ul>
+    <li><strong>Izolacija</strong> — daska se označi, makne s linije i upiše u registar neusklađenosti s imenom inspektora i nesvršenim kriterijima.</li>
+    <li><strong>Prerada ili otpad</strong> — popravljive greške (npr. ventil, rubni zavar ili kut podloge palube) revidiraju ovlašteni operateri, a popravljeno područje ponovno se ispituje prema istom standardu. Daske koje ne mogu ispuniti specifikaciju otpadaju, ne degradiraju se.</li>
+    <li><strong>Ponovna inspekcija</strong> — svaka prerađena daska ponovno prolazi cijelu zahvaćenu kontrolnu točku prije nego što može ući u liniju pakiranja.</li>
+    <li><strong>Puštanje</strong> — biljaku napuštaju samo daske sa svim odobrenim kontrolnim točkama. Stopa odbacivanja, korijenski uzrok i korektivna radnja sažimaju se u vašem izvješću o kvaliteti serije.</li>
+  </ul>
+
+  <h2>Dokumentacija o kvaliteti koju primate</h2>
+  <p>Svaka serija otprema se s paketom dokumenata prema kojima vaš QC tim može provesti reviziju: certifikat serije (brojevi lotova tkanine, ljepila i hardvera), zapisi ispitivanja ljuštenja zavara, zapisi zračnog testa komore po serijskom broju, potpisana checklist inspekcije prije isporuke sa 100 točaka, otpremnica i fotografski zapis vaših daski prije utovara.</p>
+
+cta:
+  title: 'Zatražite uzorak QC checkliste'
+  subtitle: 'Pogledajte točne kontrolne točke inspekcije, ispitne metode i dokumente prema kojima bi se vaša serija provjeravala — pošaljite vrstu daske i količinu.'
+  actions:
+    - variant: primary
+      text: Zatražite QC checklistu
+      href: /contact#quality-inquiry
+    - text: 7-fazni sustav inspekcije
+      href: /quality
+    - text: Tvornički laboratorij kvalitete i preuzimanja ispitnih izvješća
+      href: /factory/quality-lab
+    - text: Standard kontrole neusklađenih proizvoda
+      href: /factory/non-conforming-control

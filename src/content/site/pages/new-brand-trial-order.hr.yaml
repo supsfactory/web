@@ -1,0 +1,176 @@
+meta:
+  title: 'Pokrenite svoj SUP brend s probnom narudžbom uz nizak MOQ | iSupfactory'
+  description: 'Pokrenite brend nadvodenih SUP daski s probnom narudžbom uz nizak MOQ: uzorci u 7–12 dana, pilot serije od 20–50 daski, proizvodnja u 25–35 dana. Brendiranje i kontrola kvalitete su pokriveni.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'start a SUP brand'
+    - 'SUP brand launch'
+    - 'low MOQ SUP'
+    - 'SUP trial order'
+    - 'startup SUP brand'
+    - 'small batch SUP branding'
+    - 'inflatable SUP private label'
+
+hero:
+  tagline: 'Za nove i rastuće SUP brendove'
+  title: 'Pokrenite svoj SUP brend s probnom narudžbom uz nizak MOQ'
+  subtitle: 'Ne trebate vam kontejner da biste pokrenuli SUP brend. Potvrdite svoju dasku, grafiku i tržište s jednim uzorkom, a zatim testirajte prodaju s probnom narudžbom od 20–50 daski — prije nego što se uopće obvežete na pune proizvodne količine. Brendiranje, kontrolu kvalitete i izvoznu logistiku vodi Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Započnite svoje lansiranje s uzorkom
+      href: /contact#custom-oem
+    - text: Pogledajte kompletan okvir MOQ-a i roka isporuke
+      href: /sup-oem-moq-lead-time
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Da — svoj brend nadvodenih SUP daski možete pokrenuti s probnom narudžbom uz nizak MOQ. Ulazna točka je stupnjevana, a ne sve-ili-ništa: prvo naručite 1–2 uzorka (spremni u 7–12 dana) da biste fiksirali trup, grafiku i pakiranje; zatim položite probnu narudžbu od 20–50 daski (proizvodnja u 25–35 dana) da biste testirali stvarnu prodaju; konačno, kada se format pokaže, prijeđite na standardne serijske količine od 90–100+ daski po roli drop-stitch tkanine od 150 m. Co-branding u malim serijama počinje već od 5–10 komada za operatere koji žele brendirane daske bez ikakve faze razvoja. Vaš prvi kontejner dolazi tek kada podaci to kažu.'
+  verified: 'rujan 2026'
+
+trial_included:
+  tagline: Što obuhvaća probna narudžba
+  title: 'Sve što lansiranje treba, bez dodatnog tereta'
+  subtitle: 'Probna narudžba nije umanjivi račun — to je isti tvornički proces, dimenzioniran za brend koji lansira. Evo što svaki pilot program uključuje.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: B
+      icon_bg: blue
+      title: 'Platforma daske i konstrukcija'
+      desc: 'Terenski testirani touring i all-around trupovi s drop-stitch konstrukcijom, trostranim spajanjem rail traka i krutošću na 12–15 PSI — iste platforme koje koriste naši klijenti s velikim količinama, u standardnim veličinama od 10 ft do 11 ft 6 in.'
+    - icon: L
+      icon_bg: green
+      title: 'Vaše brendiranje, stvarno primijenjeno'
+      desc: 'Grafika po cijeloj površini, digitalna ili sitotisak, EVA podloga s vašim logotipom i sekundarno brendiranje na nosu ili bočnim railovima. Co-branding u malim serijama koristi središnje brendiranje iSupfactoryja s vašim logotipom na nosu ili railovima.'
+    - icon: P
+      icon_bg: purple
+      title: 'Mogućnosti pakiranja koje rastu s vama'
+      desc: 'Počnite s generičkim kartonima i naljepnicama s barkodovima, a za kasnije serije prijeđite na brendirane maloprodajne kutije u punom boji od 5 slojeva. Prilagođeno pakiranje nosi zasebni minimalni tisak; višak kutija čuva se i otpušta prema rasporedu.'
+    - icon: Q
+      icon_bg: orange
+      title: 'Tvornička kontrola kvalitete'
+      desc: 'Svaka daska prolazi isti checklist montaže sa 100 stavki i 24-satno ispitivanje tlaka i zračnosti (držanje na 18,0 PSI, automatsko odbijanje iznad pada od 0,50 PSI) koje vrijedi za svaku narudžbu, uzorak ili kontejner.'
+    - icon: D
+      icon_bg: blue
+      title: 'Izvoz i dokumentacija'
+      desc: 'Dokumentacija o usklađenosti s CE, ISO 9001, BSCI, REACH i RoHS, izvozno pakiranje i koordinacija pomorskog tereta u 50+ država — od uzorka od 1 daske do potpunih programa.'
+    - icon: T
+      icon_bg: green
+      title: 'Vremenski okvir oko kojeg možete planirati'
+      desc: 'Uzorci u 7–12 dana, probna proizvodnja u 25–35 dana nakon potvrđenog PO-a i akontacije te potvrđeni proizvodni termini za predsezonske narudžbe — tako da lansiranje stigne u sezonu, a ne nakon nje.'
+
+trial_steps:
+  tagline: Plan lansiranja
+  title: 'Od ideje do prve prodaje u šest kontrolnih točaka'
+  subtitle: 'Tipično prvo lansiranje traje 8–12 tjedana od sažetka do isporučene probne narudžbe koristeći postojeće platforme — dulje kada prilagođeni trup dodaje izradu kalupa. Svaka kontrolna točka ima datum koji unaprijed dogovorite.'
+  steps:
+    - step: 'Kontrolna točka 1'
+      title: 'Sažetak proizvoda i inženjerski pregled (dani 0–2)'
+      desc: 'Dijelite ciljani model daske, količinu narudžbe, grafiku i namjeru pakiranja. Inženjerski pregled završava u roku od jednog radnog dana, a NDA je dostupna prije nego što podijelite vlasničke specifikacije.'
+    - step: 'Kontrolna točka 2'
+      title: 'Specifikacija, MOQ i ponuda (dani 3–7)'
+      desc: 'Detaljna ponuda s točnim izračunom MOQ-a, troškovima uzoraka i segmentima roka isporuke. Troškovi uzoraka kreditiraju se prema vašoj proizvodnoj narudžbi pri potpisivanju ugovora.'
+    - step: 'Kontrolna točka 3'
+      title: 'Uzorci u 7–12 dana'
+      desc: '1–2 fizičke daske potvrđuju krutost trupa, teksturu EVA podloge, točnost grafike i ugradnju dodataka. Vi isprobavate dasku prije nego što se obvežete na bilo što drugo.'
+    - step: 'Kontrolna točka 4'
+      title: 'Probna narudžba od 20–50 daski (25–35 dana)'
+      desc: 'Proizvodnja na postojećim platformama trupova sa standardnim materijalima i pojednostavljenim pakiranjem — minimalno komercijalno ispitivanje koje odražava stvarne uvjete zaliha.'
+    - step: 'Kontrolna točka 5'
+      title: 'Prodaja i razdoblje povratnih informacija'
+      desc: 'Važna kontrolna točka je na vašem tržištu, a ne u našoj tvornici: iznajmljivači i kupci potvrđuju format daske, grafiku i cjenovnu poziciju prije nego što povećate opseg.'
+    - step: 'Kontrolna točka 6'
+      title: 'Prijelaz na serijske količine (90–100+ daski)'
+      desc: 'Kada se format pokaže, standardne serije po roli od 150 m donose punu proizvodnu učinkovitost, brendirano pakiranje i cijene za veće količine. Kontejnerski program je cilj, a ne uvjet.'
+
+trial_budget:
+  tagline: Smjerni rasponi proračuna
+  title: 'Koliko košta lansiranje — referentni rasponi cijena'
+  subtitle: 'Smjerni referentni rasponi, EXW Qingdao (Kina), za standardni touring ili all-around trup u standardnim veličinama. Konačna ponuda ovisi o obliku trupa, PVC-u, pokrivenosti grafike, pakiranju, dodacima i količini — potvrđuje se prema vašoj konfiguraciji prije bilo kakve obveze.'
+  headers:
+    stage: Faza narudžbe
+    price: Referentna cijena po dasci
+    notes: Bilješke
+  rows:
+    - stage: 'Uzorci (1–2 daske)'
+      price: 'USD 250–350'
+      notes: 'Fizički uzorak s vašom grafikom. Troškovi uzoraka kreditiraju se prema proizvodnoj narudžbi pri potpisivanju ugovora.'
+    - stage: 'Probna / pilot narudžba (20–50 daski)'
+      price: 'USD 180–260'
+      notes: 'Postojeće platforme trupova, standardni materijali i pojednostavljeno pakiranje. Standardni put lansiranja s niskim MOQ-om.'
+    - stage: 'Standardna količina (90–100+ daski po roli od 150 m)'
+      price: 'USD 150–220'
+      notes: 'Pune role tkanine od 150 m, prilagođene Pantone PVC opcije, brendirano pakiranje i cijene za veće količine.'
+    - stage: 'Prilagođeni trup i alati (dodatak)'
+      price: 'Ponuda prema projektu'
+      notes: 'Prilagođeni oblik trupa dodaje 15–20 dana izrade kalupa u ukupni raspored; alati se razrađuju stavka po stavka i kotiraju jednom.'
+
+derisk:
+  tagline: Lansirajte bez rizika
+  title: 'Četiri načina na koja probna narudžba smanjuje rizik lansiranja'
+  subtitle: 'Većina lansiranja novih brendova podbaci na zalihama, a ne na kvaliteti proizvoda. Probna narudžba je dizajnirana tako da izbjegljive pogreške učini nemogućima.'
+  features:
+    - icon: I
+      icon_bg: blue
+      title: 'Bez velike obveze na zalihama'
+      desc: 'Vaša izloženost u prvoj sezoni ostaje ispod 50 daski. Ako format treba prilagodbu, prilagođavate prije velike potrošnje, a ne poslije.'
+    - icon: C
+      icon_bg: green
+      title: 'Novčani tok ostaje upravljiv'
+      desc: 'Manje narudžbe znače manje akontacije, stupnjevita plaćanja i bez besposlenog kapitala u skladištu. Cijene za veće količine čekaju dok se stvarno ne zarade.'
+    - icon: Q
+      icon_bg: purple
+      title: 'Kvaliteta se nikad ne smanjuje'
+      desc: 'Probna narudžba od 20 daski prolazi isti checklist sa 100 stavki i ispitivanje tlaka kao i kontejnerski program — bez kompromisa tipa "prvo probaj, pa kvaliteta".'
+    - icon: G
+      icon_bg: orange
+      title: 'Zagarantiran put do povećanja opsega'
+      desc: 'Svaka probna narudžba nosi potvrđen put do većih količina: zadržani krediti uzoraka, fiksirana grafika i BOM te proizvodni termini rezervirani za vašu sljedeću seriju.'
+
+scale_path:
+  tagline: Nakon probne narudžbe
+  title: 'Što slijedi nakon uspješne probne narudžbe'
+  subtitle: 'Probna narudžba je namjerno dizajnirana kao prvi korak duljeg odnosa. Ovo je put koji dogovaramo prije otpreme prve daske.'
+  steps:
+    - step: 'Faza 1'
+      title: 'Probna narudžba isporučena i pregledana'
+      desc: '20–50 daski stiže u sezoni, podaci o prodaji vraćaju se iz vašeg kanala — najam, maloprodaja ili izravna prodaja.'
+    - step: 'Faza 2'
+      title: 'Povratne informacije i dorada'
+      desc: 'Boje, grafika, pakiranje i kombinacija dodataka prilagođavaju se stvarnom odzivu tržišta. Grafika i BOM fiksiraju se za sljedeću seriju.'
+    - step: 'Faza 3'
+      title: 'Serijska proizvodnja (90–100+ daski)'
+      desc: 'Standardne serije po roli od 150 m s punom proizvodnom učinkovitošću, brendiranim maloprodajnim pakiranjem i cijenama za veće količine — krediti uzoraka već primijenjeni.'
+    - step: 'Faza 4'
+      title: 'Programi u razmjeru kontejnera'
+      desc: 'Programi od 300+ daski s raspodijeljenim otpremama, prilagođenim Pantone materijalima i potpunim razvojnim procesom — ista tvornica, sada u punom kapacitetu.'
+
+trial_faqs:
+  tagline: Često postavljana pitanja
+  title: 'Često postavljena pitanja o lansiranju s probnom narudžbom'
+  items:
+    - q: 'Mogu li stvarno pokrenuti SUP brend bez kontejnerske narudžbe?'
+      a: 'Da. Ulazna točka je stupnjevana: 1–2 uzorka potvrđuju dasku (spremni u 7–12 dana), probna narudžba od 20–50 daski potvrđuje tržište (proizvodnja u 25–35 dana), a serije od 90–100+ daski slijede tek kada prodaja dokaže format. Co-branding u malim serijama počinje već od 5–10 komada kada želite brendirane daske bez ikakve faze razvoja.'
+    - q: 'Koliko traje cjelokupno lansiranje, od početka do kraja?'
+      a: 'Koristeći postojeće platforme trupova, tipično prvo lansiranje traje 8–12 tjedana od sažetka proizvoda do isporučene probne narudžbe: uzorci u 7–12 dana, probna proizvodnja u 25–35 dana nakon potvrđenog PO-a i akontacije. Prilagođeni trup dodaje 15–20 dana izrade kalupa.'
+    - q: 'Što cijena uključuje — a što ne?'
+      a: 'Referentni rasponi su EXW Qingdao za same daske, uključujući primjenu brendiranja i standardnu kontrolu kvalitete. Oni su smjerni: konačna ponuda potvrđuje se prema vašoj konfiguraciji — trup, PVC, pokrivenost grafike, pakiranje i dodaci — prije bilo kakve obveze. Teret, carine i carinsko raspremanje u odredištu kotiraju se zasebno.'
+    - q: 'Moram li kupiti 100 ili 500 daski da bih dobio svoj logotip na dascama?'
+      a: 'Ne. Co-branding u malim serijama stavlja vaš logotip na nos ili bočne railove već od 5–10 komada, a probne narudžbe od 20–50 daski podržavaju punu primjenu grafike u istoj kvaliteti kao serijska proizvodnja. S količinom se mijenja cijena po komadu, a ne dostupnost.'
+    - q: 'Što ako želim promijeniti dizajn nakon probne narudžbe?'
+      a: 'Promjene između probne i serijske proizvodnje su normalne i dobrodošle — u tome je poenta probne narudžbe. Boje, grafika, pakiranje i dodaci ponovno se kotiraju prema novoj konfiguraciji, a zatim fiksiraju potpisivanjem grafike i BOM-a prije serijske proizvodnje. Troškovi kalupa za sitotisak ne naplaćuju se ponovno kod ponovnih narudžbi s istom dimenzijom grafike.'
+    - q: 'Potpisujete li NDA-u prije nego što podijelim svoje dizajne?'
+      a: 'Da. Ugovor o neotkrivanju informacija dostupan je prije nego što podijelite vlasničke tehničke specifikacije ili grafiku. Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima na nijednom tržištu — isto pravilo vrijedi za uzorak od 1 daske kao i za kontejnerski program.'
+
+cta:
+  title: 'Spremni pokrenuti svoj SUP brend?'
+  subtitle: 'Pošaljite nam svoj ciljani model daske, količinu za prvu sezonu i ideje za brendiranje. Potvrdit ćemo točan put uzorkovanja i probne narudžbe s detaljnim troškovima i rasporedom iz dana u dan — bez obveze dok ne potpišete.'
+  actions:
+    - variant: primary
+      text: Započnite svoje lansiranje
+      href: /contact#custom-oem
+    - text: Prvo razumijte prilagođeni SUP MOQ i rok isporuke
+      href: /sup-oem-moq-lead-time
+    - text: Vodič za fleksibilno brendiranje i MOQ
+      href: /oem-moq-guide
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /oem-trust-assurance

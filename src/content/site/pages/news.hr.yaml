@@ -1,0 +1,14 @@
+meta:
+  title: 'Vijesti — Vijesti proizvođača SUP-a i nautike | {SITE}'
+  description: 'Najnovije vijesti iz Vatrada: aktualnosti iz tvornice, novi modeli nadvodenih SUP daski, certifikati i obavijesti iz nautičke industrije.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Vijesti
+  subtitle: Najnovije iz Vatrada — lansiranja proizvoda, novosti iz tvrtke, vodiči i priče s vode
+news_list:
+  limit: 100

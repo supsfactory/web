@@ -1,0 +1,103 @@
+meta:
+  title: 'Vodič za OEM kupce: nabava SUP daski iz Azije | iSupfactory'
+  description: 'Nabava nadvodenih SUP daski iz Azije: checklist revizije tvornice, QC protokoli, usklađenost, pregovaranje o MOQ-u, uvjeti otpreme i zamke.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Natrag na istraživanja'
+
+hero:
+  tagline: 'Nabava'
+  title: 'Vodič za OEM kupce — nabava nadvodenih SUP daski iz Azije'
+  subtitle: '12 min čitanja'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Minimalna količina narudžbe potvrđuje se konfiguracijom projekta, a ne fiksnim brojem: razvoj uzorka (1–2 komada) validira izradu, pilot narudžbe (20–50 komada) testiraju tržište na postojećim platformama, standardna serijska proizvodnja ide s 90–100+ komada po seriji iz pune role drop-stitch tkanine od 150 m, a co-branding u malim količinama počinje od 5–10 komada. Uzorci se otpremaju u 7–12 dana; serijska proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije, plus 15–20 dana kada je potrebna nova izrada alata.'
+  verified: 'rujan 2026'
+
+content_html: |
+  <h2>1. Predkvalifikacija: što tražiti u tvornici</h2>
+
+  <h3>Certifikati o usklađenosti</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Sustav upravljanja kvalitetom</li>
+    <li><strong>CE certifikacija</strong> – Provjerite broj notificiranog tijela</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Revizije društvene usklađenosti</li>
+    <li><strong>REACH / RoHS</strong> – Deklaracije o usklađenosti materijala</li>
+  </ul>
+
+  <h3>Proizvodne sposobnosti</h3>
+  <ul>
+    <li>Tkanje drop-stitch jezgre u kući vs. outsourced</li>
+    <li>Linija za PVC premazivanje / laminiranje</li>
+    <li>Oprema za RF zavarivanje i zavarivanje toplim zrakom</li>
+    <li>Izrada kalupa u kući (CNC obrada)</li>
+    <li>Ispitni laboratorij (ispitivanje tlaka, UV starenje, ispitivanje vlačne čvrstoće)</li>
+  </ul>
+
+  <h3>Provjera iskustva</h3>
+  <ul>
+    <li>Godina u proizvodnji nadvodenih plovila (minimalno 5+ godina)</li>
+    <li>Broj inženjera u stalnom zaposlenju</li>
+    <li>Postojeći OEM/ODM klijenti (zatražite reference)</li>
+    <li>Izvozna odredišta – otpremaju li već na vaše ciljano tržište?</li>
+  </ul>
+
+  <h2>2. Protokoli kontrole kvalitete</h2>
+  <p>QC dolaznog materijala: vlačna čvrstoća (ASTM D751 ili ISO 1421), otpornost na kidanje (ASTM D2261 ili ISO 4674), čvrstoća adhezije, kontrolne provjere UV starenja.</p>
+  <p>QC u procesu: nadzor čvrstoće šava svakih 50 komada, provjera momenta ventila, provjere gustoće drop-stitch niti, dimenzijske provjere prema CAD crtežima.</p>
+  <p>Završna inspekcija: 100% ispitivanje držanja napuhavanja (24 sata, maksimalno 0,50 PSI pada), vizualna inspekcija, test funkcije ventila, ispitivanje slučajnih uzoraka (AQL 2,5 ili 4,0 prema ISO 2859).</p>
+
+  <h2>3. Checklist dokumentacije o usklađenosti</h2>
+  <ul>
+    <li>Deklaracija o sukladnosti (DoC) s pozivom na ispravnu EU direktivu</li>
+    <li>CE certifikat od notificiranog tijela</li>
+    <li>Ispitno izvješće iz akreditiranog laboratorija</li>
+    <li>Sigurnosno-tehnički listovi materijala (MSDS)</li>
+    <li>Deklaracija o REACH usklađenosti</li>
+    <li>Specifikacija materijala sa sljedivošću dobavljača</li>
+    <li>Izvješće o inspekciji tvornice</li>
+  </ul>
+
+  <h2>4. Pregovaranje o MOQ-u</h2>
+  <p>MOQ-ovi za nadvodene SUP daske određeni su proizvodnim putem i konfiguracijom projekta, a ne pogađanjem. Svi Vatradovi OEM/ODM projekti slijede tri različite količinske faze — uzorak, pilot i serijska količina — a potpuna logika izračuna objašnjena je u našem <a href="/oem-moq-guide">vodiču za MOQ i fleksibilno brendiranje</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Proizvodni put</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Vremenska crta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Razvoj uzorka (po dizajnu)</td><td class="p-3 border">1 – 2 komada</td><td class="p-3 border">Uzorci u 7 – 12 dana</td></tr>
+      <tr><td class="p-3 border font-medium">Pilot narudžba (postojeće platforme)</td><td class="p-3 border">20 – 50 komada</td><td class="p-3 border">Validacija tržišta s materijalima sa zalihe</td></tr>
+      <tr><td class="p-3 border font-medium">Standardna serijska količina (po dizajnu)</td><td class="p-3 border">90 – 100+ komada</td><td class="p-3 border">25 – 35 dana nakon PO-a i akontacije</td></tr>
+      <tr><td class="p-3 border font-medium">Potpuno prilagođeni kalup / private label</td><td class="p-3 border">Potvrđuje se konfiguracijom projekta</td><td class="p-3 border">Dodaje 15 – 20 dana za izradu alata</td></tr>
+    </tbody>
+  </table>
+  <p>Količine proizvodnje uzoraka, pilota i serijske proizvodnje razlikuju se: razvoj uzorka (1–2 komada) validira izradu, pilot narudžbe (20–50 komada) testiraju tržište na postojećim platformama, a standardna serijska proizvodnja ide s 90–100+ komada po seriji iz pune role drop-stitch tkanine od 150 m — s količinskim cjenovnim razinama kako raste veličina narudžbe. Nabavite izračun MOQ-a, rok isporuke i uvjete plaćanja za svoju konkretnu dasku u pisanom obliku prije nego što se obvežete dobavljaču.</p>
+
+  <h2>5. Logistika i otprema</h2>
+  <p>Uobičajeni Incotermsi: <strong>FOB</strong> (Tvornica isporučuje do luke otpreme – najčešće), <strong>EXW</strong> (Kupac organizira svu otpremu od vrata tvornice), <strong>CIF</strong> (Tvornica plaća teret i osiguranje do luke odredišta).</p>
+  <p>Nadvodeni proizvodi su male težine, velikog obujma – volumna težina (DIM) često određuje trošak otpreme. Zatražite pakiranje u vakuumu za smanjenje obujma za 50–60%. Pomorski teret iz Kine u EU obično traje 25–35 dana, a 7–12 dana do zapadne obale SAD-a — povrh 25–35 dana roka proizvodnje.</p>
+
+  <h2>6. Česte zamke</h2>
+  <ul>
+    <li><strong>Bez revizije tvornice:</strong> Uvijek provedite ili naručite reviziju treće strane (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Samo usmene specifikacije:</strong> Detaljni tehnički list specifikacije potpisan od obje strane</li>
+    <li><strong>Preskakanje odobrenja uzorka:</strong> Pisano odobrenje uzoraka prije serijske proizvodnje</li>
+    <li><strong>Bez QC-a tijekom proizvodnje:</strong> Inspekcija treće strane tijekom proizvodnje (DUPRO) i prije otpreme (PSI)</li>
+    <li><strong>Zanemarivanje usklađenosti:</strong> Provjerite CE oznaku (Direktiva 2013/53/EU) i dokumentaciju specifičnu za tržište prije proizvodnje</li>
+  </ul>
+
+  <h2>7. Zašto Vatrad</h2>
+  <p>Vatrad proizvodi OEM/ODM nadvodene SUP daske od 2012. S objektom od 12.500 m&sup2; certificiranim prema ISO 9001, 25+ inženjera i CE certifikacijom za modele namijenjene EU tržištima (opseg potvrđen po projektu), ispunjavamo svaki kriterij iz ovog vodiča. Nudimo probne MOQ-ove za nove partnere i pune pakete dokumentacije o usklađenosti.</p>
+  <p>Pregledajte naše <a href="/oem-manufacturing">usluge OEM/ODM proizvodnje nadvodenih SUP-ova</a> ili obiđite <a href="/factory">proizvodni pogon od 12.500 m&sup2;</a> kako biste vidjeli opremu i QC procese iza svakog koraka gore.</p>
+
+cta:
+  title: 'Spremni započeti nabavu?'
+  subtitle: 'Kontaktirajte naš OEM tim kako biste razgovarali o zahtjevima svog projekta.'
+  button_text: 'Zatražite ponudu'
+  button_link: /contact

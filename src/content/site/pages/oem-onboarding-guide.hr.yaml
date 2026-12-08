@@ -1,0 +1,125 @@
+meta:
+  title: 'Vodič za OEM onboarding — postupni proces od prvog kontakta do proizvodnje | iSupfactory'
+  description: 'Vodič za OEM onboarding: NDA, pregled izvedivosti, proizvodnja uzoraka, odobrenje, planiranje predprodukcije, QC proizvodnje i otprema. Korak po korak s vremenskim okvirima.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'OEM onboarding kupaca'
+  title: 'Vaša prva SUP narudžba, korak po korak'
+  subtitle: 'Od prvog kontakta do isporučenih daski, OEM onboarding proces u iSupfactoryju prolazi kroz sedam definiranih kontrolnih točaka — svaka s jasnim vremenskim okvirom, dokumentiranim rezultatom i točkom odluke nastavak/zaustavljanje. Bez dvosmislenosti, bez skrivenih koraka, bez iznenađenja nakon akontacije.'
+  actions:
+    - variant: primary
+      text: Započnite sažetak svog projekta
+      href: /contact#project-brief
+    - text: Usporedite puteve OEM, ODM i private label
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Tipičan OEM onboarding traje 2–4 tjedna za odobrenje uzorka i 6–8 tjedana za prvu proizvodnu seriju od potvrđenog PO-a. Počinjete slanjem sažetka projekta (specifikacije daske, količina, zahtjevi usklađenosti). Odgovaramo u roku od jednog radnog dana, nudimo NDA-u prije nego što podijelite vlasničke detalje i izrađujemo 1–2 fizička uzorka u 7–12 dana na vaš pregled i odobrenje. Kada se uzorak fiksira, slijede planiranje proizvodnje i proizvodnja s fiksnim QC kontrolnim točkama u svakoj fazi. Svaki korak je dokumentiran i sljediv.'
+  verified: 'rujan 2026'
+
+process_steps:
+  tagline: Sedam kontrolnih točaka
+  title: 'Tijek onboardinga — sedam kontrolnih točaka od sažetka do isporuke'
+  subtitle: 'Svaka kontrolna točka ima definiran ulaz, definiran izlaz i vremenski okvir koji unaprijed dogovorite. Nikad ne prelazite dalje od kontrolne točke bez izričitog odobrenja.'
+  steps:
+    - step: 'Kontrolna točka 1'
+      title: 'Početni upit i NDA (dan 0)'
+      desc: 'Pošaljite sažetak projekta putem /contact sa svojim ciljanim specifikacijama daske, količinom narudžbe, zahtjevima usklađenosti i vremenskim okvirom. NDA je dostupna odmah — prije nego što podijelite bilo koje vlasničke tehničke specifikacije ili grafiku. Odgovor u roku od jednog radnog dana.'
+    - step: 'Kontrolna točka 2'
+      title: 'Pregled izvedivosti i ponuda (dani 1–5)'
+      desc: 'Inženjering pregledava vaš sažetak u odnosu na proizvodne sposobnosti, dostupnost materijala i opseg usklađenosti. Primaju se detaljnu ponudu s izračunom MOQ-a, troškovima uzoraka (kreditiraju se prema proizvodnji) i segmentima roka isporuke — ne okvirni raspon, već raspored po kontrolnim točkama.'
+    - step: 'Kontrolna točka 3'
+      title: 'Proizvodnja uzorka (dani 6–17)'
+      desc: '1–2 fizičke daske proizvedene prema vašoj specifikaciji: krutost trupa, tekstura EVA podloge, točnost grafike, ugradnja dodataka. Vi isprobavate i procjenjujete dasku prije nego što se obvežete na bilo što drugo. Troškovi uzoraka kreditiraju se prema vašoj proizvodnoj narudžbi pri potpisivanju ugovora.'
+    - step: 'Kontrolna točka 4'
+      title: 'Pregled i odobrenje uzorka (dani 18–21)'
+      desc: 'Procjenjujete uzorak prema svojim specifikacijama — kvalitetu vožnje, vjernost grafike, pakiranje, dodatke. Prilagodbe se bilježe u revidiranom BOM-u i potpisu grafike. Fiksirana specifikacija postaje proizvodna referenca za sve naknadne serije.'
+    - step: 'Kontrolna točka 5'
+      title: 'Planiranje predprodukcije (dani 22–28)'
+      desc: 'Nabava materijala, postavljanje alata, potvrda pakiranja i rezervacija proizvodnog termina. Svi materijali prolaze ulaznu kontrolu prema fiksiranom BOM-u. Proizvodni raspored s datumima QC kontrolnih točaka izdaje se prije početka proizvodnje.'
+    - step: 'Kontrolna točka 6'
+      title: 'Proizvodnja i QC kontrolne točke (dani 29–55)'
+      desc: 'Proizvodnja prolazi kroz sustav inspekcijskih kontrolnih točaka u 7 faza: ulazna kontrola materijala, inspekcija drop-stitch tkanine, zavarivanje i montaža, ispitivanje tlaka i zračnosti (držanje na 18,0 PSI, automatsko odbijanje iznad pada od 0,50 PSI), ugradnja EVA podloga i dodataka, QC grafike i brendiranja, završno pakiranje i dokumentacija. Svaka kontrolna točka ima kriterije prolaz/pad i zapise sljedivosti.'
+    - step: 'Kontrolna točka 7'
+      title: 'Otprema i pregled nakon isporuke (dani 56–63)'
+      desc: 'Izvozno pakiranje, dokumentacija o usklađenosti (CE, ISO 9001, BSCI, REACH, RoHS) i koordinacija pomorskog tereta u 50+ država. Pregled nakon isporuke bilježi naučene lekcije i poboljšanja za sljedeći ciklus narudžbe.'
+
+collaboration_modes:
+  tagline: Odaberite svoj put
+  title: 'Tri modela suradnje, jedan onboarding proces'
+  subtitle: 'Svaki novi kupac prolazi kroz isti onboarding sa sedam kontrolnih točaka — mijenja se samo opseg inženjerskog uključivanja i mjesto vlasništva nad intelektualnim vlasništvom.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM proizvodnja'
+      desc: 'Vi dostavljate kompletnu specifikaciju dizajna — oblik trupa, konstrukciju, grafiku, dodatke. Mi proizvodimo prema vašoj specifikaciji. Vi ste vlasnik svih prava. Najbolje za brendove s postojećom linijom proizvoda i dokazanom geometrijom daske.'
+      link_label: 'Kako funkcionira OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM razvoj'
+      desc: 'Vi dostavljate sažetak — ciljana težina vozača, primjena, cjenovna pozicija — a naš inženjerski tim razvija dasku iz vaših zahtjeva. Prilagođena platforma s vašim brendiranjem. Najbolje za brendove koji ulaze na tržište bez dizajnerskih sposobnosti u kući.'
+      link_label: 'Kako funkcionira ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private label / co-branding'
+      desc: 'Primijenite svoj brend na terenski testiranu platformu — inženjerska faza nije potrebna. Vaš logotip na nosu ili bočnim railovima već od 5–10 komada. Najbolje za operatere i distributere koji žele brendirane daske bez razvojnog ciklusa.'
+      link_label: 'Mogućnosti private labela'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Što pripremiti prije sažetka projekta'
+  body: |
+    Što je vaš sažetak potpuniji, ponuda je brža i točnija. Evo što treba imati spremno:
+
+    - **Specifikacije daske** — Ciljana duljina, širina, debljina, raspon težine vozača i namjeravana uporaba (touring, all-around, surf, ribolov, joga itd.). Ako imate dimenzije referentne daske ili model konkurencije, uključite ih.
+    - **Dizajnerske datoteke** — Vektorska grafika (AI, SVG ili PDF) za grafiku daske, logotip EVA podloge i eventualno sekundarno brendiranje. Ako grafika nije spremna, ploča raspoloženja ili referentne slike dovoljne su za početnu procjenu izvedivosti.
+    - **Količina narudžbe i vremenski okvir** — Vaša ciljana količina za prvu narudžbu i raspored sezone koji morate pogoditi. Čak i grubi raspon ("20–50 daski do ožujka") dovoljan je za potvrdu izvedivosti i dostupnosti termina.
+    - **Zahtjevi usklađenosti** — Ciljana tržišta (EU, Sjeverna Amerika, Australija itd.) i eventualni specifični zahtjevi za certifikaciju ili ispitivanja izvan našeg standardnog opsega (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Raspon proračuna** — Smjerni proračun po dasci ili ciljana krajnja cijena pomaže nam preporučiti pravu platformu i razinu konstrukcije. Točne cijene potvrđuju se nakon inženjerskog pregleda — nikad prije.
+
+    Ako još nemate sve ovo, pošaljite ono što imate. Ostalo ćemo vas voditi.
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'SPECIFIKACIJE PROVJERENE'
+  body: 'Sve proizvodne tvrdnje na ovoj stranici provjerava naš tim proizvodnog inženjeringa u tvornici Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te zapisi sljedivosti serije dostupni su na zahtjev. Specifikacije zadnji put provjerene rujna 2026.'
+
+faqs:
+  tagline: Često postavljana pitanja
+  title: 'OEM onboarding — često postavljena pitanja'
+  items:
+    - q: 'Koliko traje cjelokupni onboarding proces?'
+      a: 'Odobrenje uzorka obično traje 2–4 tjedna (uključujući proizvodnju uzorka u 7–12 dana i vaše razdoblje pregleda). Prva proizvodna serija traje 6–8 tjedana od potvrđenog PO-a i akontacije. Prilagođeni oblik trupa dodaje 15–20 dana izrade kalupa. Svaka kontrolna točka ima fiksan vremenski okvir koji unaprijed dogovorite.'
+    - q: 'Moram li potpisati NDA-u prije dijeljenja svog dizajna?'
+      a: 'NDA je dostupna odmah na zahtjev — prije nego što podijelite bilo koje vlasničke tehničke specifikacije ili grafiku. Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima na nijednom tržištu. Isto pravilo vrijedi za uzorak od 1 daske kao i za kontejnerski program.'
+    - q: 'Kolika je minimalna narudžba za prvu OEM seriju?'
+      a: 'Ulazna točka je stupnjevana: prvo 1–2 uzorka (spremni u 7–12 dana), probna ili pilot narudžba od 20–50 daski (proizvodnja u 25–35 dana), zatim standardne serije od 90–100+ daski po odobrenoj konfiguraciji. Co-branding u malim serijama počinje od 5–10 komada kada razvojna faza nije potrebna. Troškovi uzoraka kreditiraju se prema vašoj proizvodnoj narudžbi.'
+    - q: 'Kako se rješava zaštita intelektualnog vlasništva tijekom onboardinga?'
+      a: 'Vaši dizajni i specifikacije zaštićeni su NDA-om potpisanom prije dijeljenja bilo kojih vlasničkih informacija. Sva grafika, BOM podaci i tehničke datoteke pohranjuju se u sustavima s kontroliranim pristupom i tragovima revizije. U OEM modu vi ste vlasnik svih prava. U ODM modu intelektualno vlasništvo prilagođene platforme dijeli se prema dogovoru. U private label modu intelektualno vlasništvo ostaje kod iSupfactoryja, a vi licencirate primjenu brenda.'
+    - q: 'Koja jamstva kvalitete vrijede za prvu narudžbu?'
+      a: 'Svaka daska — uzorak, probna ili serijska — prolazi isti sustav inspekcijskih kontrolnih točaka u 7 faza: ulazna kontrola materijala, inspekcija drop-stitch tkanine, zavarivanje i montaža, 24-satno ispitivanje tlaka i zračnosti (držanje na 18,0 PSI, automatsko odbijanje iznad pada od 0,50 PSI), ugradnja EVA podloga i dodataka, QC grafike i brendiranja te završno pakiranje i dokumentacija. Kvaliteta se nikad ne smanjuje za manje narudžbe.'
+
+cta:
+  title: 'Spremni započeti svoj SUP projekt?'
+  subtitle: 'Pošaljite nam svoje specifikacije daske, ciljanu količinu i vremenski okvir. Potvrdit ćemo izvedivost, izraditi uzorke i isporučiti proizvodni raspored — kontrolna točka po kontrolna točka, s dokumentiranim QC-om u svakom koraku.'
+  actions:
+    - variant: primary
+      text: Započnite sažetak svog projekta
+      href: /contact#project-brief
+    - text: Usporedite OEM, ODM i private label
+      href: /oem-odm-private-label-comparison
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /proof-center

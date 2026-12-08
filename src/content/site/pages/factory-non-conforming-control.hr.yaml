@@ -1,0 +1,242 @@
+meta:
+  title: 'Kontrola neusklađenih SUP-ova i prerada | OEM tvornica | iSupfactory'
+  description: 'Kontrola neusklađenih proizvoda (ISO 9001:2015 stavak 8.7): karantena po NCR-u, kontrolirana prerada pod SRI, neovisna ponovna inspekcija i svjedočeno uništenje.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Kontrola neusklađenih proizvoda
+  title: Proces izolacije, prerade i ponovne inspekcije neusklađenih proizvoda
+  subtitle: 'U QINGDAO VATRAD GROUP.,LTD. neusklađena daska nikad ne teče dalje. Svaki proizvod ili komponenta koja ne prolazi definirane kriterije prihvata identificira se, bilježi uz Izvješće o neusklađenosti (NCR), označava i odvaja, procjenjuje se opseg zahvaćenosti i donosi dispozicija na odgovarajućoj razini ovlasti. Dopuštena prerada slijedi kontrolirane upute, ispravljene stavke ponovno se pregledavaju prema izvornim kriterijima prihvata — uključujući potpuno ponovno ispitivanje gdje je potrebno — a proizvod se isporučuje tek nakon ovlaštenog potpisa kvalitete. Ova stranica predstavlja naš kontrolirani standard prema ISO 9001:2015 stavku 8.7 i dokaze sljedivosti iza njega.'
+  actions:
+    - text: Preuzmite SOP kontrole NCP-a (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Preuzmite certifikat o otpadu i uništenju (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Zatražite pregled kvalitete
+      href: /contact
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Neusklađeni proizvodi u QINGDAO VATRAD GROUP.,LTD. nikad se ne skrivaju, ne prerađuju neformalno niti puštaju bez provjere. Svaka identificirana neusklađenost bilježi se uz zahvaćeni proizvod, seriju ili komponentu i povezuje s NCR-om. Stavka se označava (HOLD / QUARANTINE / REJECTED), fizički odvaja, a zahvaćeni opseg procjenjuje se po seriji, seriji materijala, fazi procesa i reviziji dokumenta. Dispozicija se odlučuje na razini ovlasti koja odgovara ozbiljnosti greške: Manji problemi potpisuju se na razini linije, Veći problemi zahtijevaju dispoziciju QC menadžera + tehničkog inženjera s kontroliranom uputom za preradu i 100% neovisnom ponovnom inspekcijom, a Kritični problemi zahtijevaju odluku Material Review Boarda s pisanim ustupkom kupca gdje je potrebno — u protivnom obavezno svjedočeno uništenje. Prerađene stavke ponovno se pregledavaju prema izvornim kriterijima prihvata, popravci nepropusnosti prolaze potpuno novi ciklus ispitivanja tlaka, a puštanje pošiljke događa se tek nakon ovlaštenog potpisa kvalitete. Ponavljani ili sustavni problemi pokreću korektivnu radnju na korijenskom uzroku (CAPA).'
+  verified: 'rujan 2026'
+
+stats:
+  tagline: Ukratko
+  title: Kontrola neusklađenosti u brojkama
+  stats:
+    - value: '7'
+      label: Koraka od identifikacije do korektivne radnje
+    - value: '100%'
+      label: Ponovna inspekcija svake prerađene daske od strane neovisnog QA
+    - value: '24h'
+      label: Potpuno ponovno ispitivanje tlaka za popravke nepropusnosti
+    - value: '≥ 5 god.'
+      label: Čuvanje dokaza svjedočenog uništenja (SHA-256 trezor)
+
+nc_intro:
+  tagline: Kontrola neusklađenih proizvoda
+  title: Što se događa kada proizvod ne ispunjava kriterije
+  body: |
+    Proizvodi ili komponente koje ne ispunjavaju definirane kriterije prihvata identificiraju se i kontroliraju kako bi se spriječila nenamjeravana uporaba, daljnja obrada ili isporuka. Primjenjivi kriteriji prihvata temelje se na odobrenom uzorku, tehničkoj specifikaciji, grafici, listi materijala, zahtjevima pakiranja i projektnom planu inspekcije.
+
+    Neusklađene stavke procjenjuju se kako bi se utvrdio zahvaćeni opseg i odgovarajuća dispozicija. Ovisno o problemu, stavka se može zadržati, preraditi pod kontroliranim uputama, zamijeniti, odbiti ili na drugi način obraditi kroz odobreni proces. Prerađene ili ispravljene stavke ponovno se pregledavaju prije puštanja. Puštanje pošiljke dopušteno je tek nakon dovršetka relevantnih zapisa kvaliteta i kada proizvod ispunjava primjenjive kriterije prihvata.
+
+nc_flow:
+  tagline: Standardna 7-stupanjska zatvorena petlja
+  title: Od identifikacije do korektivne radnje
+  subtitle: 'Jedna kontrolirana petlja za svaku neusklađenost: identificiraj, stavi u karantenu, pregledaj, preradi ili zamijeni, ponovno pregledaj, pusti ili odbij, poboljšaj.'
+  steps:
+    - step: '01'
+      title: Identificiraj
+      desc: 'Svaka identificirana neusklađenost bilježi se uz zahvaćeni proizvod, seriju ili komponentu i procjenjuje prema primjenjivim zahtjevima projekta. Detekcija se može dogoditi na ulaznom materijalu, kontroli tijekom procesa, završnom ispitivanju, pakiranju ili inspekciji kupca/treće strane.'
+    - step: '02'
+      title: Karantena
+      desc: 'Stavke se jasno identificiraju i stavljaju pod kontrolirani zastoj ili status karantene kako bi se spriječila nenamjeravana uporaba, daljnja obrada ili isporuka. Oznake HOLD / QUARANTINE / REJECTED nose broj NCR-a, SKU, seriju, količinu, opis greške i datum.'
+    - step: '03'
+      title: Pregled
+      desc: 'Procjenjuje se zahvaćeni opseg i odgovarajuća dispozicija: pojedinačna jedinica, serija smjene, puna serija ili više serija — kroz zajedničke serije materijala, revizije grafike, faze procesa i revizije dokumenata. Dodatno zadržavanje ili pooštrena inspekcija primjenjuje se gdje je potrebno.'
+    - step: '04'
+      title: Prerada ili zamjena
+      desc: 'Dopuštena prerada slijedi odobrene upute koje identificiraju zahvaćenu stavku, metodu, materijale, točke inspekcije i zahtjeve ponovne inspekcije. Neodobrene promjene specifikacije proizvoda, grafike, konfiguracije dodataka ili pakiranja nikad nisu dopuštene. Zamjenske stavke ponovno ulaze u primjenjive točke inspekcije.'
+    - step: '05'
+      title: Ponovna inspekcija
+      desc: 'Prerađene ili ispravljene stavke ponovno se pregledavaju prema primjenjivim kriterijima prihvata. Izvorno neuspjela karakteristika i sve povezane karakteristike potencijalno zahvaćene preradom potvrđuju se prije puštanja — od strane neovisnog QC-a, uz potpuno novi 24-satni ciklus ispitivanja tlaka za popravke nepropusnosti.'
+    - step: '06'
+      title: Puštanje ili odbijanje
+      desc: 'Proizvod se pušta tek nakon dovršetka potrebne ponovne inspekcije i potvrde usklađenosti s primjenjivim zahtjevima projekta od strane ovlaštenog osoblja kvalitete. Stavke koje nije moguće dovesti u usklađenost odbijaju se, zamjenjuju, vraćaju ili disponiraju pod kontroliranim postupcima — uključujući svjedočeno fizičko uništenje.'
+    - step: '07'
+      title: Korektivna radnja
+      desc: 'Ponavljane, značajne ili sustavne neusklađenosti pregledavaju se radi korijenskog uzroka i korektivne radnje (CAPA). Poboljšanja mogu uključivati ažuriranja radnih uputa, kontrola materijala, točaka inspekcije, osposobljavanja, upravljanja dobavljačima ili kontrole dokumenata.'
+
+nc_pillars:
+  tagline: Stupovi povjerenja kupca
+  title: Tri kontrole koje štite vaš brend
+  subtitle: 'Proces je dizajniran oko pitanja koja inozemni kupci zapravo postavljaju: hoće li se problemi skrivati, hoće li prerada izmaći kontroli i hoće li se popravljene daske ponovno provjeriti.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Isključivo kontrolirane upute
+      desc: 'Preradom se strogo upravlja putem ovlaštenih Standardnih uputa za preradu (SRI). Neodobrene izmjene na terenu, mijenjanje specifikacija ili modifikacija grafike bez pisane ovlasti strogo su zabranjeni.'
+    - icon: 2
+      icon_bg: green
+      title: Neovisna ponovna inspekcija
+      desc: 'Prerađene daske prolaze 100% ponovnu inspekciju od strane QA inspektora prema izvornim kriterijima prihvata. Popravci nepropusnosti zahtijevaju potpuno novi, cjeloviti 24-satni ciklus ispitivanja tlaka — nikad djelomičnu provjeru.'
+    - icon: 3
+      icon_bg: purple
+      title: Ovlašteni potpis i sljedivost
+      desc: 'Puštanje pošiljke dopušteno je isključivo nakon potpune NCR dokumentacije i ovlaštenog QC potpisa, uz status serije koji prelazi iz HOLD u RELEASED. Sustavna ili ponavljana odstupanja automatski pokreću CAPA tijekove rada na korijenskom uzroku.'
+
+nc_photos:
+  tagline: Na podu tvornice
+  title: Karantena, prerada i ponovna inspekcija u praksi
+  subtitle: Fotografije iz naše radionice u Qingdaou pokazuju kako se neusklađene daske fizički odvajaju, prerađuju pod kontroliranim uputama i ponovno provjeravaju prije bilo koje odluke o puštanju.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Napuhane nadvodene SUP daske u ispitnom području nepropusnosti tvornice pod nadzorom digitalnih manometara
+      title: Točka ponovne inspekcije
+      desc: 'Nakon prerade svaka daska se vraća u QC ispitno područje za neovisnu ponovnu provjeru: napuhuje se i prati digitalnim manometrima prema projektom odobrenim kriterijima prihvata — nikad djelomična provjera.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kontrolne liste kvalitete i oznake statusa kontroliranog zastoja na postaji inspekcije u tvornici
+      title: Postaja zastoja i karantene
+      desc: 'Postaja inspekcije s QC kontrolnim listama i označavanjem statusa. Svaka stavka koja ne prolazi kriterije prihvata označava se HOLD / QUARANTINE, bilježi uz NCR i fizički odvaja — ne može prijeći na pakiranje dok se ne dovrše ovlaštena dispozicija i obavezna ponovna inspekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: QC tehničar izvodi kontrolirani popravak nepropusnosti na nadvodenom SUP-u na postaji prerade u tvornici
+      title: Kontrolirana postaja prerade
+      desc: 'Prerada se izvodi na namjenskoj postaji pod odobrenom SRI uputom: greška se označava, daska ostaje na HOLD-u, a nakon potrebnog razdoblja stvrdnjavanja vraća se u ispitno područje na ponovnu inspekciju prema izvornim kriterijima prihvata.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Demonstracija u radionici kontrola kvalitete u tvornici u Qingdaou
+      title: Demonstracija QC-a u radionici
+      desc: 'Demonstracijska fotografija iz radionice koja prikazuje kontrole kvalitete primijenjene u praksi, podržavajući zapise inspekcije i kontrole statusa referencirane kroz ovu stranicu.'
+
+nc_severity:
+  tagline: Ozbiljnost greške i ovlasti
+  title: Klasifikacija ozbiljnosti i ovlasti dispozicije
+  subtitle: Ne svaka neusklađenost se rješava na istoj razini — ovlasti dispozicije rastu s ozbiljnošću greške, od potpisa na razini linije do Material Review Boarda i ustupka kupca.
+  headers:
+    severity: Ozbiljnost
+    examples: Tipični primjeri
+    authority: Ovlasti i kontrola dispozicije
+    control: Uvjet puštanja
+  rows:
+    - severity: 'Manja'
+      examples: 'Nabor na kutu kartona, blago nekritično odstupanje dodataka od pozicije'
+      authority: 'QC voditelj odjela + nadzornik linije potpisuju na licu mjesta, zamijeni ili pusti'
+      control: 'Zabilježeno u NCR-u; bez utjecaja na funkciju proizvoda ili zahtjeve kupca'
+    - severity: 'Veća'
+      examples: 'Sporo curenje ventila, odstupanje EVA izvan tolerancije (>2 mm), nedostajući dodatak'
+      authority: 'QC menadžer + tehnički inženjer izdaju kontroliranu uputu za preradu (SRI)'
+      control: '100% neovisno ponovno ispitivanje izvorno neuspalih i zahvaćenih karakteristika prije puštanja'
+    - severity: 'Kritična'
+      examples: 'Oštećenje drop-stitch komore, mjehur ili pukotina na rubu pod visokim tlakom, pogrešan otisak logotipa kupca ili odstupanje boje'
+      authority: 'Odluka Material Review Boarda (MRB); pisani ustupak kupca gdje je potrebno'
+      control: 'Nema puštanja bez ovlaštenog ustupka; u protivnom obavezno svjedočeno fizičko uništenje'
+
+nc_matrix:
+  tagline: Matrica inženjerskog protokola
+  title: Matrica dispozicije SUP grešaka i ponovne inspekcije
+  subtitle: Standardni inženjerski protokoli primijenjeni na najčešća odstupanja u proizvodnji — isti kvantificirani parametri koje kupci mogu provjeriti tijekom revizija.
+  headers:
+    defect: Kategorija greške
+    protocol: Kontrolirani protokol dispozicije
+    validation: Neovisna ponovna inspekcija i validacija
+  rows:
+    - defect: 'Sporo curenje ventila'
+      protocol: 'Izolirati dasku. Rastaviti jezgro ventila kalibriranim alatom za moment (25 N·m), očistiti unutarnje navoje, zamijeniti silikonski O-prsten i ponovno pritegnuti.'
+      validation: 'Uroniti u otopinu za mjehuriće; ponovno napuhati na 18 PSI za potpuno 24-satno ponovno ispitivanje pada tlaka (ΔP ≤ 0,05 PSI).'
+    - defect: 'Zračni mjehurići u rubnom šavu'
+      protocol: 'Staviti seriju smjene u karantenu. Delaminirati zonu mjehura s mlaznicom za toplinsku pomoć, očistiti površinu otapalom, nanijeti dvokomponentno PU ljepilo pod tlakom od 5 bar.'
+      validation: '100% vizualna i taktilna inspekcija šavova; strukturno ispitivanje dokaznim tlakom (18,0 PSI) plus 24-satno izdržavanje nepropusnosti.'
+    - defect: 'Odstupanje EVA podloge'
+      protocol: 'Ljuštenje s toplinskom pomoći alatom s regulacijom temperature (80°C). Ponovno poravnati pomoću precizne akrilne pozicijske naprave.'
+      validation: 'Provjera tolerancije zazora (≤ ±1,5 mm), provjera simetrije diamond uzorka, 100% ispitivanje prianjanja lijepljenja rubova.'
+    - defect: 'Brendiranje / tipfeler u logotipu'
+      protocol: 'Neposredno zaustavljanje linije tiska. Zadržati sve ispisane panele. Pregledati vektorsku reviziju s klijentom; nula neodobrenih izmjena.'
+      validation: 'Provjera boje spektrofotometrom (ΔE ≤ 1,5); 100% vizualna provjera poravnanja teksta prema vektorskom master PDF-u koji je potpisao klijent.'
+    - defect: 'Neusklađenost pakiranja / nedostajući SKU'
+      protocol: 'Staviti izvoznu paletu u karantenu. Raspakirati i provesti 100% stavkisanu provjeru BOM-a (pumpa, peraja, leash, veslo, tuba za popravak).'
+      validation: 'Validacija dinamičkog elektroničkog checkweighera u liniji (odstupanje ±30 g); provjera optičkim 2D barkod skenerima.'
+
+nc_scrap:
+  tagline: Nula curenja na tržište
+  title: Svjedočeni otpad i uništenje — protokol protiv diverzije s nulom grešaka
+  body: |
+    Inozemni partnerski brendovi trebaju sigurnost da neuspješne daske nikad neće stići do sekundarne maloprodaje, sivih tržišta ili e-trgovine. Daske koje nije moguće dovesti u usklađenost uništavaju se pod svjedočenim, zabilježenim protokolom:
+
+    **1. Smicanje okova i dodataka.** Pod nadzorom QA direktora, hidrauličke škare uklanjaju sve 316 nehrđajuće D-prstenove, trake nošne ručke i kopče za prtljagu. Sklop ventila za napuhivanje i baza kutije peraje (US-Box / snap-in peraja) izrezuju se iz korijena daske, čime se uklanjaju sve upotrebljive komponente.
+
+    **2. Zarezivanje drop-stitcha i sječenje rubova.** Unutarnja drop-stitch jezgra prereže se poprečno kroz dasku i palubu dubokim križnim zarezima (≥ 50 cm po rezu), a ojačani bočni rubovi presijecaju se u najmanje 4 segmenta — trajno uništavajući sposobnost brtvljenja i uzgon.
+
+    **3. Video i foto trezor.** Uništenje se snima kao neraskinjeni 1080p video s krupnim planovima serijskog barkoda, procesa smicanja, zarezivanja jezgre i konačne izvagane hrpe otpada. Video se hashira (SHA-256) i arhivira na kontroliranom poslužitelju ≥ 5 godina.
+
+    **4. Certificirano zbrinjavanje otpada.** Svi fragmenti PVC-a i drop-stitcha vagaju se, bilježe u izlaznu knjigu i prevoze isključivo kvalificiranim partnerima za recikliranje polimera — nijedan ostatak ne napušta pogel ni po kojem drugom kanalu.
+
+    > **Garancija zaštite brenda:** QINGDAO VATRAD GROUP CO., LTD. jamči 100% uništenje plovila izvan specifikacije koja se ne mogu preraditi. Nijedna tvornička sekunda ili kompromitirana daska nikad neće ući u sekundarnu maloprodaju, siva tržišta ili kanale e-trgovine. Certifikat o otpadu i uništenju (VAT-QA-SCRAP-CERT-2026) bilježi proizvod, seriju, MRB zaključak, fotografije svjedoka i dvostruki potpis QA direktora i ravnatelja tvornice.
+
+nc_downloads:
+  tagline: Dokumenti QMS-a za preuzimanje
+  title: Kontrolirani dvojezični dokumenti (PDF)
+  subtitle: Službeni dvojezični EN/ZH dokumenti QINGDAO VATRAD GROUP.,LTD. — strukturirani prema ISO 9001:2015 stavku 8.7 i spremni za revizije kupaca, B2B tehničke bijele knjige i kontroliranu distribuciju na podu tvornice.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: SOP kontrole neusklađenih proizvoda (PDF)
+      desc: 'Dvojezični SOP temeljen na ISO 9001:2015 stavku 8.7: 8-stupanjska zatvorena petlja kontrole, matrica dispozicije SUP grešaka, struktura NCR podataka i obveza kvalitete prema kupcu.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: S
+      icon_bg: orange
+      title: Certifikat o otpadu i uništenju (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: sljedivost proizvoda i serije, MRB zaključak, 4-stupanjsvi fizički protokol uništenja, polja fotografija svjedoka i blok dvostrukog potpisa.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Preuzmi PDF
+    - icon: R
+      icon_bg: green
+      title: Upravljanje kontroliranom preradom (Stranica)
+      desc: 'Prateća stranica za odobrene kartice metoda prerade nepropusnosti MC-RW-01 do MC-RW-06 i 7-stupanjski kontrolirani tijek prerade.'
+      link: '/factory/quality-inspection'
+      link_label: Pogledaj stranicu
+    - icon: C
+      icon_bg: purple
+      title: Standard kontrole promjena prerade (Stranica)
+      desc: 'Formalna ISO 9001 kontrola promjena za parametre prerade: ECR, klasifikacija rizika, matrica odobrenja, plan validacije i Poka-Yoke zaštite — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Pogledaj stranicu
+
+faqs:
+  tagline: Česta pitanja
+  title: Česta pitanja o kvaliteti i kontroli grešaka za globalne kupce
+  items:
+    - q: 'Kako jamčite da prerađene daske ispunjavaju pune sigurnosne standarde?'
+      a: 'Svaka prerađena daska tretira se kao nova jedinica i mora od nule dovršiti isti potpuni ciklus ispitivanja — za popravke nepropusnosti, potpuno 24-satno ispitivanje tlaka. Validaciju puštanja izvode neovisni QC inspektori, a ne operateri prerade.'
+    - q: 'Hoće li tvornica isporučiti daske s manjim kozmetičkim odstupanjima bez da nam javi?'
+      a: 'Nikad. Svako odstupanje koje utječe na kupčeve odobrene zlatne uzorke, grafiku logotipa, kombinacije boja ili pakiranje zahtijeva formalni pisani Ugovor o ustupku koji je potpisao klijent prije puštanja pošiljke.'
+    - q: 'Što se događa ako prerađena daska ne prođe ponovnu inspekciju?'
+      a: 'Daska se ne pušta. Vraća se na novi pregled dispozicije, a ako je nije moguće dovesti u usklađenost, zamjenjuje se, odbija ili uništava pod svjedočenim protokolom otpada. Ponovljeni neuspjeh iste klase greške pokreće CAPA na korijenskom uzroku.'
+    - q: 'Mogu li neuspješne daske biti prodane kao tvorničke sekunde ili kroz druge kanale?'
+      a: 'Ne. Daske izvan specifikacije koje se ne mogu preraditi fizički se uništavaju pod svjedočenim protokolom otpada — okov smican, jezgra i rubovi presječeni, video snimljen s SHA-256 hashem i arhiviran najmanje 5 godina. Certifikat o otpadu i uništenju potpisuju QA direktor i ravnatelj tvornice.'
+    - q: 'Kako se procjenjuje zahvaćeni opseg kada se pronađe greška?'
+      a: 'Opseg se pregledava po identifikaciji proizvoda, proizvodnoj seriji, seriji materijala ili komponenti, fazi procesa i primjenjivoj reviziji dokumenta. Ako je uključena ista serija materijala, revizija grafike ili radna stanica, zahvaćeni proizvodi se zadržavaju i provjeravaju u skladu s time.'
+    - q: 'Trebate li naše odobrenje prije nego što napravite ustupak?'
+      a: 'Da. Svaki prihvat pod dokumentiranim ustupkom koji utječe na zahtjeve kupca — odobreni uzorci, specifikacija, grafika, pakiranje ili kriteriji prihvata — zahtijeva pisano odobrenje kupca prije puštanja. Bez njega proizvod se prerađuje prema izvornom zahtjevu, zamjenjuje ili odbija.'
+    - q: 'Kakvu dokumentaciju primamo za neusklađenost?'
+      a: 'NCR zapis obuhvaća broj NCR-a, fazu detekcije, proizvod/SKU, seriju, primjenjive revizije dokumenata, opis greške, zadržavanje, dispoziciju, referencu upute za preradu, rezultat ponovne inspekcije i odobrenje puštanja ili zatvaranja — dostupno prema vašem projektnom sporazumu o kvaliteti.'
+
+cta:
+  title: Pitanja kvalitete rješavaju se kroz kontrolirani proces
+  desc: 'Podijelite svoje projektne zahtjeve za kvalitetu, inspekcijom ili dokumentacijom tijekom upita — možemo pregledati primjenjive točke kontrole prije razvoja uzorka ili planiranja proizvodnje.'
+  actions:
+    - text: Razgovarajte o zahtjevima kvalitete
+      variant: primary
+      href: /contact
+    - text: Preuzmite SOP kontrole NCP-a (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Preuzmite certifikat o otpadu (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

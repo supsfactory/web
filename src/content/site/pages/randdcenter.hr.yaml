@@ -1,0 +1,131 @@
+meta:
+  title: 'R&D centar — inženjering nadvodenih SUP-ova | {SITE}'
+  description: 'Istraživanje i razvoj — ispitivanje PVC tkanina, inženjering trupa, RF zavarivanje, hidrodinamička ispitivanja i kontrola kvalitete. Prilagođene R&D usluge dostupne su.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: R&D centar
+  title: R & D centar
+  subtitle: Fokusirani na napredak
+
+intro:
+  - Vatradov centar za istraživanje i razvoj (R&D) pokretačka je snaga naše misije revolucioniranja opreme za vodene sportove. Osnažujemo ljubitelje vodenih sportova diljem svijeta sigurnijim, udobnijim i ugodnijim proizvodima kroz neprestane inovacije u nadvodenim daskama za veslanje stojeći (SUP) i čamcima. Naš predani tim inženjera, dizajnera i strastvenih stručnjaka za vodene sportove oblikuje budućnost industrije, stalno podižući ljestvicu kvalitete, izvedbe i održivosti.
+  - Naš R&D objekt okuplja znanstvenike materijala, brodarske projektante i proizvodne inženjere pod jednim krovom. Od formulacije tkanina i simulacije trupa do razvoja postupka zavarivanja i ispitivanja na moru u punoj veličini, svaku fazu razvoja proizvoda pokreću podaci, a validiraju je ispitivanja.
+
+mission:
+  tagline: Naša misija
+  title: Inoviranje budućnosti vodenih sportova
+  pillars:
+    - icon: lightning
+      title: Tehnološki napredak
+      desc: Utiranje puta novim materijalima, dizajnu i proizvodnji za superiornu izvedbu i dugovječnost proizvoda.
+    - icon: design
+      title: Dizajn usmjeren na korisnika
+      desc: Duboko razumijevanje i premašivanje korisničkih potreba kroz ergonomski i intuitivan dizajn proizvoda.
+    - icon: globe
+      title: Održive prakse
+      desc: Minimiziranje našeg ekološkog otiska korištenjem ekološki prihvatljivih materijala i postupaka.
+    - icon: shield
+      title: Bezkompromisna sigurnost
+      desc: Osiguravanje najviših standarda sigurnosti kroz rigorozna ispitivanja i certifikaciju.
+
+pillars:
+  - title: Tehnološki napredak
+    desc: Utiranje puta novim materijalima, dizajnu i proizvodnim postupcima za superiornu izvedbu i dugovječnost proizvoda.
+    icon: tech
+  - title: Napredni materijali
+    desc: Istraživanje naprednog PVC-a, Hypalona, kompozita i održivih alternativa za poboljšane karakteristike proizvoda.
+    icon: materials
+  - title: Održivost
+    desc: 'Temeljna obveza: Posvećeni smo skrbi za okoliš kroz održivu proizvodnju i reciklabilne materijale.'
+    icon: sustainability
+
+capabilities:
+  tagline: Sposobnosti
+  title: R&D sposobnosti
+  subtitle: Četiri temeljne discipline koje nam daju potpunu kontrolu nad razvojem proizvoda —od istraživanja sirovih materijala do konačne certifikacije.
+  groups:
+    - title: Znanost o materijalima i tehnologija tkanina
+      items:
+        - Analiza i optimizacija formulacija PVC-a i Hypalona
+        - Razvoj UV stabilizacije, nepaljivosti i antimikrobnih aditiva
+        - Višeslojno laminiranje tkanina i inženjering adhezije
+        - Ubrzana ispitivanja starenja (UV, toplinska, vlažnost, slana magla)
+    - title: Inženjering trupa i hidrodinamika
+      items:
+        - Parametrijski 3D dizajn trupa i CFD optimizacija
+        - Analiza konačnih elemenata za strukturna i udarna opterećenja
+        - Ispitivanja modela u reduziranom mjerilu u vučnom bazenu i validacija izvedbe
+        - Razvoj prilagođenih trupova za posebne profilne misije
+    - title: Tehnologija zavarivanja i spajanja
+      items:
+        - Razvoj i optimizacija postupka RF dielektričnog zavarivanja
+        - Metode zavarivanja toplim zrakom, toplim klinom i ultrazvukom
+        - Lijepljenje i kvalifikacija traka za šavove
+        - Modeliranje čvrstoće zavara i predviđanje vijeka trajanja
+    - title: Ispitivanje, certifikacija i usklađenost
+      items:
+        - Upravljanje kvalitetom i ispitivanje CE usklađenosti
+        - Neovisna ispitivanja treće strane i podrška certifikaciji
+        - Razvoj prilagođenih ispitnih protokola za kvalifikaciju u nabavi
+        - Analiza kvarova u uporabi i istraživanje korijenskih uzroka
+
+rd_numbers:
+  tagline: Inovacije
+  title: 'R&D u brojkama'
+  stats:
+    - value: '14'
+      label: R&D inženjera i znanstvenika
+    - value: '8'
+      label: Aktivnih patenata i prijava
+    - value: '6'
+      label: Specijaliziranih laboratorija
+    - value: 12 god.
+      label: Prosječno iskustvo tima
+
+rd_services:
+  tagline: Prilagođeni R&D
+  title: R&D usluge za partnere
+  services:
+    - title: Razvoj prilagođenih materijala
+      desc: Razvijamo prilagođene formulacije tkanina, slojeve laminata i sustave ljepila prilagođene vašem operativnom okruženju i ciljevima izvedbe.
+    - title: OEM / ODM produktni inženjering
+      desc: Razvijamo prilagođene formulacije tkanina, slojeve laminata i sustave ljepila prilagođene vašem operativnom okruženju i ciljevima izvedbe.
+    - title: Ispitivanje i certifikacija treće strane
+      desc: Koristite naše ispitne objekte u skladu s ISO-om za neovisno ispitivanje materijala, validaciju proizvoda i podršku certifikaciji.
+  cta: Raspravite o svojim R&D zahtjevima →
+  cta_link: /contact
+
+vision:
+  tagline: Naša vizija
+  title: Oblikovanje budućnosti vodenih sportova
+  body: Vatrad teži vodstvu u industriji nadvodenih čamaca i SUP-ova kroz kontinuirane inovacije, nepokolebljivu kvalitetu i postojanu posvećenost sigurnosti i održivosti —konačno obogaćujući doživljaje ljubitelja vodenih sportova širom svijeta. Vatradov R&D centar mjesto je gdje se strast susreće s inovacijom, postavljajući nove standarde industriji vodenih sportova.
+
+labs_section:
+  tagline: Laboratoriji
+  title: Naši laboratoriji
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: Laboratorij za PVC tkanine
+      description: Kontinuirano istraživanje i ispitivanje PVC i Hypalon tkanina za cijevi na vlačnu čvrstoću, UV otpornost, habanje i savitljivost na niskim temperaturama radi osiguranja dugoročne pouzdanosti u morskim okruženjima.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Studio za inženjering trupa
+      description: Dizajn vođen CAD-om i analiza konačnih elemenata trupova od HDPE-a, aluminija i fiberglassa. Svaki se trup digitalno simulira na raspodjelu naprezanja i otpornost na udarce prije izrade prvog prototipa.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: Centar za RF zavarivanje
+      description: Namjenski objekt za zavarivanje radiofrekvencijom s preciznom kontrolom temperature i tlaka, koji proizvodi visokočvrste, zrakonepropusne šavove koji ispunjavaju standarde morske industrije za plovila za napuhavanje.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hidrodinamički ispitni bazen
+      description: Ispitivanja modela u reduciranoj skali u našem kućnom ispitnom bazenu za optimizaciju oblika trupa, izvedbe glisanja, stabilnosti i učinkovitosti goriva u rasponu uvjeta opterećenja i mora.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Radionica prototipova
+      description: Objekt za prototipiranje i opremanje u punoj veličini gdje se novi modeli grade, opremaju i ispituju na moru. Svaki prototip prolazi minimalno 20-satni program ispitivanja u vodi prije odobrenja proizvodnje.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Laboratorij kvalitete i inspekcije
+      description: Namjenski laboratorij osiguranja kvalitete koji provodi ispitivanja vlačne čvrstoće, cikluse zadržavanja zraka, ispitivanja ljuštenja šava i certifikaciju materijala kako bi se osiguralo da svaki čamac koji napušta radionicu ispunjava naše objavljene specifikacije.
+      href: /randdcenter/quality-inspection-lab

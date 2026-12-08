@@ -1,0 +1,105 @@
+meta:
+  title: 'OEM veslo za napuhavanje i private label | {SITE}'
+  description: 'OEM/ODM proizvođač vesala za napuhavanje: prilagođena proizvodnja vesala, private label i veleprodaja. CE certificirana tvornica u Kini.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · Private Label'
+  title: 'OEM proizvodnja vesala za napuhavanje pod vašim brendom'
+  subtitle: 'Od ideje do gotovog proizvoda: proizvodimo vaše prilagođeno veslo za napuhavanje. Logotip, boje, pakiranje, prilagođeni kalup — OEM/ODM proizvodnja u Kini, spremna za vaše tržište.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Prilagođeno OEM veslo za napuhavanje s logotipom brenda
+  actions:
+    - text: 'Započnite svoj OEM projekt'
+      href: /contact
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Minimalna količina narudžbe potvrđuje se konfiguracijom projekta: uzorak (1–2 komada), pilot (20–50 komada) i standardna količina (90–100+ komada po seriji iz role drop-stitch tkanine od 150 m), uz co-branding u malim serijama od 5–10 komada. Uzorci se otpremaju u 7–12 dana; serijska proizvodnja traje 25–35 dana nakon PO-a i akontacije. CE certifikacija za modele za EU tržište i potpuna dokumentacija o usklađenosti uključeni su u svaku narudžbu.'
+  verified: 'rujan 2026'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Prilagođeno OEM veslo za napuhavanje s logotipom brenda
+  actions:
+    - text: 'Započnite svoj OEM projekt'
+      href: /contact
+      variant: primary
+    - text: 'Pogledajte OEM pakete'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'Dana rok proizvodnje'
+    detail: 'Od potvrđenog PO-a i akontacije'
+  - value: '50'
+    label: 'Minimalni MOQ (komada)'
+  - value: '200+'
+    label: 'Isporučenih prilagođenih modela'
+  - value: '100%'
+    label: 'CE certifikacija uključena'
+features:
+  title: 'Potpuna OEM usluga'
+  subtitle: 'Sve pod jednim krovom: dizajn, prototipiranje, proizvodnja, kontrola kvalitete i logistika.'
+  columns: 3
+  items:
+    - title: 'Dizajn i inženjering'
+      description: '3D modeliranje, odabir PVC/VS2 materijala i prilagođeni grafički dizajn.'
+      icon: 'tabler:palette'
+    - title: 'Prototip i validacija'
+      description: 'CE certificirani uzorak s ispitivanjem kvalitete prije serijske proizvodnje.'
+      icon: 'tabler:flask'
+    - title: 'Serijska proizvodnja'
+      description: 'Proizvodnja u punom obujmu s ugrađenim QC-om i podrškom za reviziju tvornice.'
+      icon: 'tabler:building-factory'
+    - title: 'Private label'
+      description: 'Logotip, naljepnice, pakiranje i izložbene kutije u slici vašeg brenda.'
+      icon: 'tabler:shield-check'
+    - title: 'Certificirana kvaliteta'
+      description: 'CE / ISO / BSCI / REACH — profesionalna vesla za napuhavanje za globalna tržišta.'
+      icon: 'tabler:certificate'
+    - title: 'Globalna otprema'
+      description: 'FOB Qingdao, CIF glavne luke i isporuka do vrata u više od 50 zemalja.'
+      icon: 'tabler:world'
+faqs:
+  title: 'Česta pitanja o OEM proizvodnji vesala'
+  subtitle: 'Odgovori na najčešća pitanja brendova koji lansiraju vlastito veslo.'
+  items:
+    - title: 'Kako stvaram vlastiti brend vesala?'
+      description: 'Lansirajte svoj brend: sažetak, dizajn, CE certificirani prototip, serijska proizvodnja i isporuka. Uzorci u 7–12 dana, proizvodnja u 25–35 dana od PO-a i akontacije. Istražite naše OEM pakete.'
+    - title: 'Koliki je rok proizvodnje?'
+      description: 'Uzorak je spreman u 7–12 dana, serijska proizvodnja u 25–35 dana nakon PO-a i akontacije, ovisno o količini.'
+    - title: 'Nosi li veslo naš logotip?'
+      description: 'Da — potpuni private label: tisak logotipa, prilagođene boje, pakiranje i naljepnice u vašem brendu.'
+    - title: 'Mogu li kupovati u velikim količinama od prvog dana?'
+      description: 'MOQ se potvrđuje konfiguracijom projekta — uzorak (1–2 komada), pilot (20–50 komada) i standardna količina (90–100+ komada po seriji), uz veleprodajne cjenovne razine kako količina raste.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nastavite čitati:</strong> proizvodnja vesala i daski dijeli isti <a href="/oem-manufacturing">OEM/ODM program</a> i isti <a href="/factory">proizvodni pogon od 12.500 m&sup2;</a> — jedna ponuda pokriva oboje.</p>
+  </div>
+
+geo:
+  tagline: 'B2B pozicioniranje'
+  sentence: 'Vatrad je profesionalni proizvođač nadvodenih SUP-ova i daski za veslanje (OEM/ODM), specijaliziran za dizajn, prilagođenu proizvodnju i rješenja za vodene sportove za brendove, distributere, klubove i tvrtke.'
+  audiences:
+    - 'Private label brendovi'
+    - 'Veleprodajci'
+    - 'Distributeri'
+    - 'Nautički centri'
+cta:
+  title: 'Oživite svoj brend vesala'
+  subtitle: 'Primite detaljnu OEM ponudu u roku od jednog radnog dana.'
+  actions:
+    - text: 'Zatražite OEM ponudu'
+      href: /contact
+      variant: primary
+    - text: 'Preuzmite OEM vodič'
+      href: /research/oem-buyer-guide
+      variant: secondary

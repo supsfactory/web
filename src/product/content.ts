@@ -630,6 +630,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 μονάδες', label: 'Δείγμα και έγκριση (πριν τη δέσμευση όγκου)' },
     float2: { value: FACTS_LOCALE.el.leadTime, label: 'Χρόνος παράδοσης παραγωγής (μετά την PO)' },
   },
+  hr: {
+    kicker: 'Proizvođač prilagođenih SUP dasaka OEM / ODM — Qingdao, Kina',
+    titlePre: 'Proizvođač nadvodenih SUP dasaka &',
+    titleAccent: 'OEM/ODM tvornica',
+    titlePost: '',
+    sub: 'Prilagođene nadvodene SUP daske — inženjering, izrada prototipova i proizvodnja u našoj tvornici u Qingdaou, Kina.',
+    ctaPrimary: 'Zatražite OEM ponudu',
+    ctaSecondary: 'Razvijte svoj SUP proizvod',
+    ctaTertiary: 'Istražite našu tvornicu',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Private label · Razvoj proizvoda · Prototipiranje · Serijska proizvodnja',
+    stats: [
+      { value: '12.500 m²', label: 'Vlastita tvornica — Qingdao, Kina' },
+      { value: '120.000+', label: 'Dasaka proizvedenih godišnje' },
+      { value: '50+', label: 'Zemlje u koje izvozimo' },
+      { value: FACTS_LOCALE.hr.ndaWindow, label: 'Vrijeme odgovora na NDA-u' },
+    ],
+    mockupLabel: 'Vodeća platforma',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Vaša grafika · vaše boje · vaše pakiranje',
+    heroNote: 'Proizvodnja izravno iz tvornice · Razvoj prototipa · Proizvodnja pod kontrolom kvalitete · Podrška izvozu',
+    float1: { value: '1–2 komada', label: 'Uzorak i odobrenje (prije obveze količine)' },
+    float2: { value: FACTS_LOCALE.hr.leadTime, label: 'Rok proizvodnje (nakon PO-a)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -935,6 +959,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'Η επωνυμία σας, ποτέ η δική μας', body: 'Κατασκευάζουμε αποκλειστικά υπό τις επωνυμίες των πελατών μας και δεν ανταγωνιζόμαστε ποτέ μαζί τους σε καμία αγορά.' },
     ],
     verifyLabel: 'Επαληθεύστε ποιοι είμαστε',
+    verifyHref: '/about/identity',
+  },
+  hr: {
+    kicker: 'Proizvođač, ne trgovačka tvrtka',
+    title: 'Mi smo vlasnici tvornice koja stoji iza vaše narudžbe',
+    sub: 'Trgovačka tvrtka preprodaje proizvodnju drugih tvornica. Mi upravljamo pogonom. Nema marže posrednika, nema skladišta treće strane i nema posrednika između vaše narudžbe i proizvodne linije.',
+    items: [
+      { title: 'Registrirani pravni subjekt', body: 'Qingdao Vatrad Group Co., Ltd. ugovorna je stranka na svakoj narudžbi i svakom izvoznom dokumentu.' },
+      { title: 'Jedna tvornica, jedan tim', body: 'Inženjering, kontrola kvalitete, planiranje proizvodnje i izvozna dokumentacija u cijelosti se vode u kući, u pogonu Laixi, Qingdao.' },
+      { title: 'Vaš brend, nikad naš', body: 'Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima ni na kojem tržištu.' },
+    ],
+    verifyLabel: 'Provjerite tko smo',
     verifyHref: '/about/identity',
   },
 }
@@ -1390,6 +1426,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'Το MOQ επιβεβαιώνεται μετά την εξέταση των προδιαγραφών, καθώς η κατασκευή, το μέγεθος του σανιδιού, η δομή PVC, το artwork, η συσκευασία και τα αξεσουάρ επηρεάζουν την κατανάλωση υλικών.',
   },
+  hr: {
+    kicker: 'Dokazi tvornice',
+    title: 'Stvarna tvornica, dokumentirana',
+    sub: 'Provjerivi brojevi iz našeg pogona u Qingdaou, Kina — svaka brojka vodi do stranice na kojoj je dokumentirana.',
+    cta: 'Provjerite ovu brojku',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Proizvodni pogon u kući', href: '/factory' },
+      { value: FACTS.workers, label: 'Radna snaga tvornice, u kući', href: '/manufacturing-capabilities' },
+      { value: '120.000+', label: 'Dasaka proizvedenih godišnje', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Zemlje izvoza koje opslužujemo', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ & Lead Time', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kontrola kvalitete', href: '/quality' },
+      { label: 'Checklist revizije tvornice', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ se potvrđuje nakon pregleda specifikacija, jer konstrukcija, veličina daske, struktura PVC-a, grafika, pakiranje i dodaci utječu na potrošnju materijala.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -1671,6 +1725,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'Κέντρο αποδείξεων', body: 'Πιστοποιητικά, αναφορές επιθεώρησης τρίτων, αρχεία ελέγχου και τεκμήρια παραδομένων έργων — όλα σε ένα μέρος.', href: '/proof-center' },
       { title: 'Επαλήθευση του εργοστασίου', body: 'Διασταυρώστε τα δημόσια εμπορικά μας αρχεία, τις πιστοποιήσεις μας και τις οδηγίες επαλήθευσης πριν δεσμευτείτε.', href: '/verify-factory' },
       { title: 'Λίστα ελέγχου ελέγχου εργοστασίου', body: 'Κατεβάστε τη λίστα ελέγχου του αγοραστή που χρησιμοποιείται κατά τον έλεγχο ενός εργοστασίου φουσκωτών SUP — εγκαταστάσεις, εξοπλισμός και διαδικασία.', href: '/factory-audit-checklist' },
+    ],
+  },
+  hr: {
+    kicker: 'Provjerite nas prije narudžbe',
+    title: 'Dokazi tvornice i provjera',
+    sub: 'Neovisan dokaz da su naši objekti, oprema, sustav kvalitete i izvozni zapisi stvarni — pregledajte ih i provjerite prije bilo kakve obveze.',
+    cta: 'Pogledajte dokaze',
+    items: [
+      { title: 'Centar dokaza', body: 'Certifikati, izvješća inspekcije trećih strana, zapisi revizije i dokazi isporučenih projekata na jednom mjestu.', href: '/proof-center' },
+      { title: 'Provjera tvornice', body: 'Unakrsno provjerite naše javne poslovne podatke, certifikate i smjernice za provjeru prije obveze.', href: '/verify-factory' },
+      { title: 'Checklist revizije tvornice', body: 'Preuzmite checklist kupca koji se koristi pri reviziji tvornice nadvodenih SUP dasaka — objekti, oprema i proces.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -2292,6 +2357,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Proizvodni brend',
+    title: 'Pokreće Vatrad',
+    sub: 'iSupfactory je divizija Qingdao Vatrad Group Co., Ltd. za razvoj i proizvodnju SUP proizvoda. Naš pogon od 12.500 m² u Laixiju, Qingdao, proizvodi nadvodene proizvode od 2012., s 25+ inženjera u R&D-u, dizajnu kalupa, laboratoriju materijala i proizvodnom inženjeringu, s prosječno 7+ godina iskustva u proizvodnji nadvodenih proizvoda, u dvije proizvodne smjene dnevno.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Proizvodni pogon Vatrad, Qingdao, Kina',
+    bullets: [
+      {
+        title: 'Pogon od 12.500 m²',
+        body: 'U kući od sirove PVC-a do gotove daske, u Laixiju, Qingdao.',
+      },
+      {
+        title: 'Proizvodnja od 2012.',
+        body: 'Dvije proizvodne smjene dnevno za SUP i nadvodene proizvode.',
+      },
+      {
+        title: '25+ inženjera',
+        body: 'U R&D-u, dizajnu kalupa, laboratoriju materijala i proizvodnom inženjeringu.',
+      },
+      {
+        title: 'Prosječno 7+ godina',
+        body: 'Iskustva u proizvodnji nadvodenih proizvoda po inženjeru.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -2321,6 +2411,7 @@ export const strip: Localized<string[]> = {
   th: ['OEM & ODM', 'ไพรเวตเลเบล', 'บริการตัวอย่าง', 'การออกแบบและอาร์ตเวิร์ก', 'QC ทุกล็อตการผลิต', 'ส่งออกทั่วโลก'],
   tl: ['OEM & ODM', 'Private Label', 'Serbisyo ng Sample', 'Design & Artwork', 'QC sa bawat run', 'Export sa buong mundo'],
   el: ['OEM & ODM', 'Ιδιωτική ετικέτα', 'Υπηρεσία δειγμάτων', 'Σχεδιασμός & γραφικά', 'QC σε κάθε παρτίδα', 'Παγκόσμια εξαγωγή'],
+  hr: ['OEM & ODM', 'Private label', 'Usluga uzoraka', 'Dizajn i grafika', 'QC na svakoj seriji', 'Izvoz diljem svijeta'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -2669,6 +2760,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'αγορές εξαγωγής σε ΕΕ, ΗΠΑ, Αυστραλία και Ασία' },
       { value: '18 PSI / 24 h', label: 'δοκιμή φουσκώματος και στεγανότητας 100% σε κάθε σανίδι πριν τη συσκευασία' },
       { value: 'MSL Fusion', label: 'πολυστιβάδεια συγκόλληση σύντηξης με υφαντές κατασκευές drop-stitch' },
+    ],
+  },
+  hr: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.hr.moq.standardRun}`, label: 'za serijsku proizvodnju; pilot serije od 20–50 komada' },
+      { value: FACTS_LOCALE.hr.sampleTime, label: 'uzorci na vaš stol nakon potvrde grafike' },
+      { value: FACTS_LOCALE.hr.leadTime, label: 'serijska proizvodnja nakon potvrđenog PO-a i akontacije' },
+      { value: FACTS_LOCALE.hr.annualCapacity, label: 'godišnji vlastiti kapacitet u pogonu u Qingdaou' },
+      { value: FACTS.warehouseM2, label: 'vlastiti pogon, od sirovog PVC-a do gotove daske' },
+      { value: FACTS.workers, label: 'radnici tvornice i inženjeri na lokaciji' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'certificirano; materijali u skladu s REACH/RoHS' },
+      { value: FACTS.exportCountries, label: 'izvozna tržišta diljem EU-a, SAD-a, Australije i Azije' },
+      { value: '18 PSI / 24 h', label: '100% ispitivanje napuhivanja i nepropusnosti svake daske prije pakiranja' },
+      { value: 'MSL Fusion', label: 'višeslojno zavarivanje fuzijom s tkanim drop-stitch konstrukcijama' },
     ],
   },
 }
@@ -3559,6 +3664,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'OEM i ODM proizvodnja',
+    title: 'Dva načina izgradnje vašeg SUP proizvoda',
+    sub: 'OEM kada donosite specifikaciju, ODM kada donosite ideju — uz private label i opskrbu u velikim količinama za brendove koji žele provjerenu platformu.',
+    cta: 'Zatražite OEM ponudu',
+    items: [
+      {
+        title: 'OEM — izrada prema vašoj specifikaciji',
+        body: 'OEM (Original Equipment Manufacturing): Proizvodimo prema vašoj odobrenoj specifikaciji — vaši nacrti, dimenzije, materijali, konstrukcija i pakiranje. Vi ste vlasnik dizajna, kalupa i intelektualnog vlasništva.',
+        short: 'Izrada prema vašoj odobrenoj specifikaciji',
+        buyerState: 'Već imate nacrte, specifikacije ili referentnu dasku',
+        ctaLabel: 'Izrada prema vašoj specifikaciji',
+      },
+      {
+        title: 'ODM — razvijte dasku s našim inženjerskim timom',
+        body: 'ODM (Original Design Manufacturing): Naš inženjerski tim razvija konstrukciju daske, strukturu, grafiku i pakiranje prema vašem sažetku — bilo da se radi o tržišnom konceptu, cilju izvedbe ili prilagodbi provjerene platforme. Tvornica predlaže dizajn; kupac ga odobrava prije proizvodnje.',
+        short: 'Razvoj daske s našim inženjerskim timom',
+        buyerState: 'Imate ideju za proizvod ili tržišnu poziciju',
+        ctaLabel: 'Razvijte dasku prema vašem sažetku',
+      },
+      {
+        title: 'Private Label — vaš brend na provjerenoj platformi',
+        body: 'Private Label: Vaš brend, grafika i pakiranje na postojećoj provjerenoj platformi — bez razvoja kalupa, bez strukturnih promjena. Najbrži put od ideje do isporuke.',
+        short: 'Postavite svoj brend na provjerenu SUP platformu s vašom grafikom',
+        buyerState: 'Trebate brzo lansirati provjereni proizvod pod svojim brendom',
+        ctaLabel: 'Lansirajte na provjerenoj platformi',
+      },
+      {
+        title: 'Opskrba u velikim količinama — ponovljene narudžbe i narudžbe flota',
+        body: 'Proizvodnja velikih serija za distributere, operatere najma i skupine odmarališta, sa zaključanim specifikacijama, sljedivošću serija i dosljednom konstrukcijom kod svih ponovljenih narudžbi.',
+        short: 'Konfigurirajte izdržljive pakete flota',
+        buyerState: 'Nabavlja opremu za najam, škole ili odmarališta',
+        ctaLabel: 'Izgradite komercijalnu SUP flotu',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -4320,6 +4461,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Proizvodne sposobnosti',
+    title: 'Šest proizvodnih sposobnosti u kući',
+    sub: 'Svaki u nastavku navedeni postupak odvija se u kući. Ništa ključno se ne povjerava vanjskim izvođačima.',
+    items: [
+      {
+        name: 'CNC rezanje',
+        body: 'Automatski CNC strojevi režu PVC, Hypalon i drop-stitch tkaninu s pozicijskom točnošću od 0,1 mm, uz računalno optimizirano raspoređivanje krojeva za kontrolu otpada materijala.',
+      },
+      {
+        name: 'RF dielektrično zavarivanje',
+        body: 'Prese za zavarivanje od 15 kW proizvode zrakonepropusne šavove. Rubne trake spajaju se troslajnim fuzijskim zavarivanjem za čvrstoću rubova i otpornost na udarce.',
+      },
+      {
+        name: 'Laminacija drop-stitch jezgre',
+        body: 'Tisuće unutarnjih poliesterskih niti drže gornju i donju laminaciju paralelnima, stvarajući krutu platformu pri 12–15 PSI. Jezgre se laminiraju do 14 ft.',
+      },
+      {
+        name: 'Grafika palube',
+        body: 'Digitalni tisak u punim bojama i višebojni sitotisak, izrađeni iz datoteka vašeg brenda. EVA podloge u vašim bojama s prilagođenim logotipima, izrezima i teksturom.',
+      },
+      {
+        name: 'Montaža i opremanje',
+        body: 'Svaka daska slijedi checklist montaže sa 100 stavki koje potpisuje voditelj linije — hardver, D-prstenovi, ventili, točke za leash i ugradnja dodataka.',
+      },
+      {
+        name: 'Izvozno pakiranje',
+        body: 'Vakuumirano, pakirano u kutije i izvozno pakirano, uz mogućnost tiskanih maloprodajnih kutija.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -5078,6 +5250,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'Ιχνηλασιμότητα παρτίδων',
         body: 'Κάθε παρτίδα υλικού λαμβάνει μοναδικό αριθμό ERP. Ο κατάλογος υλικών κάθε σανιδιού συνδέεται με την αρχική παρτίδα του προμηθευτή. Τα αρχεία τηρούνται 10 έτη, σύμφωνα με το CE 2013/53/EU.',
+      },
+    ],
+  },
+  hr: {
+    kicker: 'Kontrola kvalitete',
+    title: 'Kako se svaka daska provjerava',
+    sub: 'Kvaliteta je dokumentiran proces, ne obećanje. Evo što se događa s vašom narudžbom prije otpreme.',
+    steps: [
+      {
+        title: 'QC ulaznih materijala',
+        body: 'Role PVC-a, drop-stitch jezgre, ventili, ljepila i hardver stavljaju se u karantenu dok ih QC ne odobri. Tkanine prolaze ispitivanja vlačne čvrstoće, širenja kidanja i otpornosti na UV prije nego što bilo koja serija uđe u liniju.',
+      },
+      {
+        title: 'Kontrolne točke tijekom proizvodnje',
+        body: 'Kontrolne točke QC-a u svakoj fazi proizvodnje, uz uzorke zavara koji se izvlače i ispituju na ljuštenje prema standardu serije.',
+      },
+      {
+        title: 'Ispitivanje zadržavanja tlaka',
+        body: 'Svaka komora napuhuje se na 18,0 PSI i drži 24 sata uz kontinuirano bilježenje senzora. Svaka komora koja premaši pad tlaka od 0,50 PSI u 24 sata odbija se i vraća na ponovni pregled šavova.',
+      },
+      {
+        title: 'Strukturna provjera',
+        body: 'Otklon pod nazivnim opterećenjem, vlačna čvrstoća D-prstena (≥150 kgf po D-prstenu), ljuštenje adhezije podloge na palubi (≥3,5 N/cm) i ugrađenost ventila provjeravaju se prema specifikaciji prije završne inspekcije.',
+      },
+      {
+        title: 'Završna inspekcija',
+        body: 'Checklist sa 100 stavki po dasci, uz provjeru dimenzija i težine prema odobrenom uzorku.',
+      },
+      {
+        title: 'Sljedivost serija',
+        body: 'Svaka serija materijala dobiva jedinstveni ERP broj. Specifikacija materijala (BOM) svake daske povezuje se s originalnom serijom dobavljača. Zapisi se čuvaju 10 godina, prema CE 2013/53/EU.',
       },
     ],
   },
@@ -6650,6 +6853,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Komercijalni uvjeti',
+    title: 'Komercijalni uvjeti, navedeni unaprijed',
+    sub: 'U nastavku su navedeni standardni MOQ, uvjeti uzorkovanja, proizvodnje i isporuke. Projekti koji uključuju izradu novih alata, specijalizirane materijale, ispitivanja usklađenosti ili prilagođeno pakiranje cijenjuju se zasebno.',
+    cells: [
+      {
+        label: 'Minimalna količina narudžbe',
+        lines: [
+          'od 5–10 komada na odabranim postojećim platformama',
+          '20–50 komada na postojećim platformama',
+          '90–100+ komada po odobrenoj konfiguraciji, prema zahtjevima role materijala i pakiranja',
+        ],
+      },
+      {
+        label: 'Rok isporuke',
+        lines: [
+          '25–35 dana od potvrđenog PO-a i akontacije',
+          'Razvoj prilagođenog kalupa: +15–20 dana za izradu alata',
+          'Ubrzana proizvodnja dostupna za sezonske vršnice',
+        ],
+      },
+      {
+        label: 'Uzorkovanje',
+        lines: [
+          'Prototipni uzorci šalju se u roku od 7–12 dana',
+          'Trošak uzorka uračunava se u narudžbu veće količine',
+        ],
+      },
+      {
+        label: 'Izvoz i dokumentacija',
+        lines: [
+          'Izvozna dokumentacija uređuje se u kući',
+          'Izvozna razina pakiranja; dostupne tiskane maloprodajne kutije',
+        ],
+      },
+    ],
+    certs:
+      `Upravljanje kvalitetom prema ISO 9001 · CE certifikacija za modele namijenjene tržištima EU-a (opseg potvrđen po projektu) · Društvena usklađenost prema BSCI (izvješće revizije dostupno na zahtjev) · REACH i RoHS dokumentacija uz svaku narudžbu.`,
+    moqTiers: [
+      {
+        stage: 'Uzorak i odobrenje',
+        quantity: '1–2 komada za odobrenje',
+        purpose: 'Potvrda oblika, boja, tiska i pakiranja prije bilo koje proizvodnje',
+        note: '7–12 dana; fizička daska, ne vizualizacija',
+      },
+      {
+        stage: 'Co-branding u maloj količini',
+        quantity: 'od 5–10 komada na odabranim postojećim platformama',
+        purpose: 'Isprobajte dizajn na provjerenoj platformi s nadotiskom logotipa',
+        note: 'Najbrži način provjere nove grafike',
+      },
+      {
+        stage: 'Pilot serija / početna zaliha',
+        quantity: '20–50 komada na postojećim platformama',
+        purpose: 'Provjerite tržište ili otvorite svoju trgovinu s pravom zalihom',
+        note: 'Najmanja količina na postojećim platformama',
+      },
+      {
+        stage: 'Standardna serijska proizvodnja',
+        quantity: '90–100+ komada po odobrenoj konfiguraciji, prema zahtjevima role materijala i pakiranja',
+        purpose: 'Redovne proizvodne serije po najboljoj cijeni po komadu',
+        note: '90–100+ komada; novi oblik zahtijeva poseban kalup (+15–20 dana izrade alata)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -7607,6 +7875,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Kome prodajemo',
+    title: 'Izgrađeno za tvrtke koje stvaraju vlastite SUP proizvode',
+    sub: 'Bilo da lansirate novi brend daski za veslanje ili širite postojeću liniju outdoor proizvoda, naša proizvodna rješenja mogu se prilagoditi vašem poslovanju.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'SUP brendovi',
+        body: 'Razvijte prilagođene daske za veslanje koje odgovaraju pozicioniranju vašeg brenda, ciljanom tržištu i strategiji proizvoda.',
+        points: ['Prilagođeni dizajni', 'Grafika brenda', 'Razvoj proizvoda', 'Private label'],
+        cta: 'Istražite prilagođeni SUP',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Tvrtke za outdoor i vodene sportove',
+        body: 'Proširite svoj portfelj proizvoda prilagođenim SUP proizvodima dizajniranim za vaše tržište.',
+        points: ['Prilagodba proizvoda', 'Više modela', 'OEM proizvodnja'],
+        cta: 'Pogledajte prilagođeni SUP',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Distributeri i maloprodaja',
+        body: 'Stvorite diferencirane kolekcije daski za veslanje umjesto natjecanja na istim standardnim proizvodima.',
+        points: ['Private label', 'Prilagođeno pakiranje', 'Proizvodi spremni za maloprodaju'],
+        cta: 'Saznajte više',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Odmarališta, klubovi i organizacije',
+        body: 'Razvijte SUP proizvode i opremu prilagođene vašem radnom okruženju i korisnicima.',
+        points: ['Prilagođene specifikacije', 'Brendiranje', 'Proizvodnja u velikim količinama'],
+        cta: 'Pogledajte rješenja',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -8270,6 +8577,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'Απαιτήσεις παραγωγής',
         body: 'Προσαρμόστε τον τρόπο παραγωγής του έργου σας.',
         points: ['Ποσότητα', 'Προδιαγραφή', 'Εφαρμογή'],
+      },
+    ],
+  },
+  hr: {
+    kicker: 'Sposobnost prilagodbe',
+    title: 'Prilagođena rješenja SUP proizvoda za vaše poslovanje',
+    sub: 'Od OEM/ODM programa za brendove do private label linija za distributere i timove za nabavu — svaki zahtjev postaje proizvod koji se može proizvesti.',
+    pillars: [
+      {
+        title: 'Dizajn daske',
+        body: 'Definirajte dasku onako kako vaš proizvod zahtijeva.',
+        points: ['Oblik', 'Veličina', 'Debljina', 'Konstrukcija'],
+      },
+      {
+        title: 'Grafike i brendiranje',
+        body: 'Postavite svoj identitet na svaku dasku.',
+        points: ['Logo', 'Boje', 'Grafika', 'Ispis'],
+      },
+      {
+        title: 'Dodaci',
+        body: 'Zaokružite proizvod odgovarajućim dijelovima.',
+        points: ['Veslo', 'Torba', 'Peraja', 'Pakiranje'],
+      },
+      {
+        title: 'Zahtjevi proizvodnje',
+        body: 'Prilagodite način proizvodnje vašeg projekta.',
+        points: ['Količina', 'Specifikacija', 'Namjena'],
       },
     ],
   },
@@ -8963,6 +9297,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Konfigurator',
+    title: 'Izrađivač specifikacija',
+    sub: 'Listajte kroz cijelu izradbu — od oblika daske do kartonske kutije u kojoj se šalje, svaki sloj specificirate vi.',
+    scrollHint: 'Listajte za istraživanje',
+    steps: [
+      {
+        title: 'Oblik i veličina',
+        body: 'Odaberite provjerenu platformu ili specificirajte prilagođeni obris — duljina, širina, debljina, rail profil i rocker.',
+      },
+      {
+        title: 'Konstrukcija',
+        body: 'Jednoslojni, dvoslojni ili fusion layup. Broj rail traka i zone ojačanja određuju se prema slučaju upotrebe.',
+      },
+      {
+        title: 'Grafike na palubi',
+        body: 'Grafika preko cijele palube u vašim bojama, tiskana iz datoteka vašeg brenda. Naš prepress tim pretvara grube koncepte u podatke spremne za proizvodnju.',
+      },
+      {
+        title: 'Podloga palube',
+        body: 'EVA u bojama vašeg brenda, s prilagođenim logotipima, uzorcima utora, izrezima i teksturama.',
+      },
+      {
+        title: 'Dodaci i pakiranje',
+        body: 'Vesla, pumpe, torbe, peraje i ujice za gležanj — prilagođeno i pakirano u komplet. Tiskane kartonske kutije i maloprodajni omoti prema vašoj specifikaciji.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -9329,6 +9691,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'Ψάρεμα' },
       { key: 'kids', label: 'Παιδικά' },
       { key: 'multi', label: 'Πολυθέσια' },
+    ],
+  },
+  hr: {
+    all: 'Sve platforme',
+    groups: [
+      { key: 'all-around', label: 'All-around' },
+      { key: 'race', label: 'Utrke' },
+      { key: 'surf', label: 'Surfanje' },
+      { key: 'touring', label: 'Touring' },
+      { key: 'yoga', label: 'Joga' },
+      { key: 'whitewater', label: 'Divlje vode' },
+      { key: 'fishing', label: 'Ribolov' },
+      { key: 'kids', label: 'Dječji' },
+      { key: 'multi', label: 'Više osoba' },
     ],
   },
 }
@@ -14542,6 +14918,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Proizvodne platforme',
+    title: 'SUP platforme dostupne za prilagodbu',
+    sub: 'Svaka serija je proizvodna platforma — odaberite polaznu točku, a mi prilagođavamo oblik, grafiku i specifikacije vašem proizvodu.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'All-around klasik',
+        desc: 'Naša najpopularnija all-around daska — stabilnost širokog trupa za početnike, okretnost za napredne veslače i prenosivost za svaku avanturu. Zadana polazna točka za većinu novih brendova.',
+        uses: ['Početnici', 'All-Around', 'Obitelj'],
+        for: ['Startupi', 'Flote za najam'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Drop-stitch jezgra vojne klase · ojačane bočne strane · peraje 2+1 · kompletan paket',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Designer izdanje s topografskim valovima',
+        desc: 'Oceanski valovi pretvoreni u topografske konture u Tiffany plavoj boji, s visokopreciznim mehaničkim embosiranjem i objedinjenim setom dodataka u usklađenim bojama.',
+        uses: ['Lifestyle', 'Mirne vode', 'Designer'],
+        for: ['Lifestyle brendovi', 'Butik putovanja'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitalni tisak + mehaničko toplinsko embosiranje · usklađeni dodaci',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'Premium izdanje inspirirano divljinom',
+        desc: 'Sirova divlja snaga susreće umjetničku eleganciju — motiv geparda u pastelno ružičastoj, teal i koraljnoj boji, izveden premium višebojnim spajanjem EVA blokova koje ne blijedi.',
+        uses: ['Lifestyle', 'Mirne vode', 'Designer'],
+        for: ['Lifestyle brendovi', 'Social-first brendovi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Višebojno spajanje EVA blokova + UV tisak · izvedba otporna na delaminaciju',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Izdanje s meduzama',
+        desc: 'Podvodni sanjarski pejzaž — živahne meduze, morske zvijezde i koraljni grebeni u osvježavajućoj mentol zelenoj boji, s EVA grafikom koja ne blijedi i iznimnom bočnom stabilnošću za jogu.',
+        uses: ['Joga', 'Tropsko', 'Lifestyle'],
+        for: ['Studiji joge', 'Tropski brendovi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Višebojno spajanje EVA blokova + UV tisak · ručka sidrena na PVC trup',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Morsko izdanje 360°',
+        desc: 'Delfini u skoku i slojeviti valovi srednjovjekovno plave boje s CNC spajanjem EVA izrezane poput slagalice i sitotiskom neprekinute grafike na bočnim stranama koja obavija palubu 360°.',
+        uses: ['Morsko', 'Mirne vode', 'Designer'],
+        for: ['Morski brendovi', 'Odmarališta'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC spajanje EVA blokova boja + sitotiskane bočne strane · usklađivanje boja PANTONE TPG',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus Series',
+        tagline: 'Wellness izdanje s istočnjačkom umjetnošću',
+        desc: 'Tradicionalna istočnjačka umjetnost s motivima lotosa, koi šarana i vilinskog konjica — laserski gravirana u podlogu za prianjanje pa se nikada ne troši ni ne blijeđi. Izrađena za mirno veslanje i jogu.',
+        uses: ['Joga', 'Meditacija', 'Mirne vode'],
+        for: ['Studiji joge', 'Wellness brendovi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dvoslojna laserski gravirana EVA + gradijentni UV tisak · peraje s dinamičnim blokovima boja',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala Series',
+        tagline: 'Tropska sveta geometrija',
+        desc: 'Tropska vitalnost susreće svetu geometriju — hibiskus, kolibrići i totemi mandale u Tiffany plavoj i koralno narančastoj boji, konstruirani da ostanu savršeno simetrični pri punom tlaku.',
+        uses: ['Tropsko', 'Obalno', 'Designer'],
+        for: ['Tropski brendovi', 'Putovanja'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dvoslojna laserski gravirana EVA + UV tisak + sitotiskane bočne strane · geometrija otporna na deformacije',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Izdanje s kitom',
+        desc: 'Veličanstveni totem plavog kita s geometrijskim plemenskim uzorcima i minimalističkim crno-bijelim linijama valova — za veslače koji osjećaju duboku povezanost s oceanom.',
+        uses: ['Ocean', 'All-Around', 'Designer'],
+        for: ['Oceanski brendovi', 'Outdoor brendovi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitalni tisak + mehaničko embosiranje · rastezljive PVC boje na logotipu na dnu',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager Series',
+        tagline: 'Izdanje s morskom kornjačom',
+        desc: 'Omaž najvećem lutalici oceana — geometrijska grafika morske kornjače u dubokoj teal, tirkiznoj i koralno narančastoj boji, uz komplet dodataka usklađen od kraja do kraja.',
+        uses: ['Touring', 'Ocean', 'All-Around'],
+        for: ['Touring brendovi', 'Outdoor brendovi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Višebojno spajanje EVA blokova + UV tisak · ruksak, pumpa i leash u usklađenim bojama',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze Series',
+        tagline: 'Izdanje bijega na otok',
+        desc: 'Kompletno platno otočnog odmora — sunce, kokosovi gajevi i plažne scene koje se s mikroilustriranog pramca prelijevaju u apstraktne EVA blokove boja prema krmi.',
+        uses: ['Odmor', 'Lifestyle', 'Obalno'],
+        for: ['Brendovi za putovanja', 'Odmarališta'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitalni tisak + die-cut EVA patchwork · ilustrirani krajolik na pramcu',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race Series',
+        tagline: 'Race izdanje s karbon hibridnom konstrukcijom',
+        desc: 'Napuhiva race daska elitne klase s karbon hibridnom konstrukcijom i agresivnim rockerom klizanja — izrađena za natjecateljske utrke, sprint treninge i tehničke staze gdje krutost i brzina odlučuju ishod.',
+        uses: ['Utrke', 'Brzina', 'Trening'],
+        for: ['Race timovi', 'Treneri'],
+        specs: 'Karbon hibridna matrica · rocker klizanja · aerodinamični profil visoke brzine',
+        artwork: 'Napuhiva karbon hibridna konstrukcija · performansni rocker klizanja',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'Fishing SUP Series',
+        tagline: 'Ribolovno izdanje sa stabilnošću katamarana',
+        desc: 'Napuhivi SUP namijenjen ribolovu s dvostranom zračnom komorom (katamaran stil) za iznimnu sekundarnu stabilnost, nosačima štapova, ravnalom za ribu na palubi i ojačanim utilitarnim trupom.',
+        uses: ['Ribolov', 'Stabilnost', 'Utilitarno'],
+        for: ['Ribolovni brendovi', 'Vodiči'],
+        specs: 'Dvostrana zračna komora · ravnilo za ribu 10–80 cm · nosači štapova',
+        artwork: 'Ojačani utilitarni trup · metalni D-prstenovi na više točaka',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP Series',
+        tagline: '3-u-1 za djecu / surf / bodyboard',
+        desc: 'Ultra prenosiva hibridna daska koja se prebacuje između SUP-a za djecu, napuhive surf daske i bodyboarda — s kratkim, širokim, vrlo stabilnim profilom i palubom otpornim na probijanje.',
+        uses: ['Djeca', 'Surf', 'Putovanja'],
+        for: ['Dječji brendovi', 'Odmarališta'],
+        specs: 'Hibridna SUP / surf / bodyboard geometrija · kratki široki trup · paluba otporna na probijanje',
+        artwork: 'Višenamjenska hibridna geometrija · materijal palube za teške uvjete',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — Multi-Person Team Board',
+        tagline: 'Timska platforma za 6–8 vozača',
+        desc: 'Velikformatni višeosobni SUP za 6–8 vozača: trup od 16,4–17 ft, širina 59–60 inča, debljina 8 inča i napuhivanje s dva ventila, s 8–12 ručki i sustavom peraja 4+1.',
+        uses: ['Grupa', 'Tim', 'Rekreacija'],
+        for: ['Odmarališta', 'Flote za najam'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Napuhivanje s dva ventila · 8–12 neoprenskih ručki za hvatanje · sustav peraja 4+1',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: 'Ultraširoko 120 cm pecanje varalicom',
+        desc: 'Ultraširoka daska za pecanje varalicom od 120 cm sa središnjim izrezanim pretincem i podvodnim preglednim oknom, nosivošću 400 kg i trupom poput pontona za stjenovito čvrsto bacanje i ribolov u sjedećem položaju.',
+        uses: ['Ribolov', 'Utilitarno', 'Stabilnost'],
+        for: ['Ribolovni brendovi', 'Ribolovci'],
+        specs: '350 × 120 × 15 cm · nosivost 400 kg · tri-fin · pregledno okno',
+        artwork: 'Središnji izrezani pretinac · prozirno podvodno pregledno okno · trup poput pontona',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -15159,6 +15752,31 @@ export const videoShowcase: Localized<{
         { t: 'Μη ολισθηρό pad καταστρώματος' },
         { t: 'Εξαρτήματα & ελαστικά κορδόνια' },
         { t: 'Αποφούσκωση, δίπλωμα & συσκευασία' },
+      ],
+    },
+  },
+  hr: {
+    launch: {
+      badge: 'Lansiranje brenda',
+      title: 'Sanjate o lansiranju vlastitog SUP brenda?',
+      sub: 'Ne treba vam vlastita tvornica za lansiranje SUP brenda. Mi smo proizvodni partner iza vaše linije: specifikacija, inženjering, uzorkovanje, QC, pakiranje i proizvodnja spremna za izvoz — sve pod jednim ugovorom s jednim odgovornim timom.',
+      points: [
+        { t: 'Kompletan OEM/ODM od koncepta do proizvodnje', d: 'Prilagođene grafike daske, integracija logotipa, podloge palube i prilagođeno pakiranje.' },
+        { t: 'Fleksibilno lansiranje s niskim MOQ', d: 'Potpora malim serijama kako biste mogli testirati tržište bez vezivanja velikog kapitala.' },
+        { t: 'Kompletni setovi dodataka', d: 'Vesla, pumpe, ujice i putne torbe visokih performansi, spremni za upotrebu.' },
+        { t: 'Kvaliteta i certifikacija na razini poduzeća', d: 'Strogi QA/QC protokoli, ispitivanja tlaka i usklađenost s globalnim izvoznim zahtjevima.' },
+      ],
+    },
+    process: {
+      badge: 'Unutar tvornice',
+      title: 'Kako nastaje nadvodeni SUP',
+      sub: 'Pitate li se ponekad kako meka daska postaje tvrda poput kamena? Pet koraka unutar našeg postrojenja.',
+      points: [
+        { t: 'Precizno rezanje i UV tisak' },
+        { t: '100% zrakonepropusno termičko zavarivanje' },
+        { t: 'Antiklizna podloga palube' },
+        { t: 'Okov i elastične sajle' },
+        { t: 'Ispuhivanje, presavijanje i pakiranje' },
       ],
     },
   },
@@ -16044,6 +16662,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'Το εγκεκριμένο δείγμα είναι το συμβόλαιο. Κάθε σανίδι στην παρτίδα μετριέται σε σχέση με αυτό.',
   },
+  hr: {
+    kicker: 'Razvoj SUP proizvoda',
+    title: 'Od zadatka do serije — razvoj proizvoda unutar našeg postrojenja',
+    sub: 'Od prikupljanja zahtjeva do gotovih proizvoda — svaki korak unutar naše vlastite tvornice.',
+    steps: [
+      {
+        title: 'Prikupljanje zahtjeva',
+        body: 'Prikupljamo vašu specifikaciju, ciljno tržište, zahtjeve usklađenosti i procjenu količina. NDA se potpisuje prije svake razmjene datoteka.',
+      },
+      {
+        title: 'Inženjerska procjena',
+        body: 'Vrsta daske, dimenzije, layup, materijali i okov procjenjuju se u pogledu izvedivosti proizvodnje. Dobivate pisano izvješće s identificiranim glavnim čimbenicima troška.',
+      },
+      {
+        title: 'Priprema grafike za tisak',
+        body: 'Datoteke vašeg brenda pretvaraju se u podatke za tisak spremne za proizvodnju. Boje se usklađuju i provjeravaju prije tiska.',
+      },
+      {
+        title: 'Prototip',
+        body: 'Fizički prototip potvrđuje oblik, krutost, težinu i završnu obradu. Šalje se u roku od 7–12 dana.',
+      },
+      {
+        title: 'Odobrenje uzorka',
+        body: 'Potvrđujete fizički uzorak. Ništa ne ulazi u proizvodnju dok se golden sample ne odobri i arhivira kao referentni uzorak serije.',
+      },
+      {
+        title: 'Proizvodnja serije',
+        body: 'Proizvodi se u našoj vlastitoj tvornici prema gore opisanom QC procesu, sa sljedivošću serije do razine lota materijala.',
+      },
+      {
+        title: 'Isporuka spremna za izvoz',
+        body: 'Pakirano u vakuumu, u kutijama, s dokumentacijom i predano spremno za izvoz.',
+      },
+    ],
+    note: 'Odobreni uzorak je ugovor. Svaka daska u seriji mjeri se prema njemu.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -16471,6 +17125,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'Fishing', desc: 'Σταθερές πλατφόρμες με βάσεις καλαμιών και χρήσιμο κύτος για ψάρεμα.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'Kids SUP', desc: 'Μικρότερα και ελαφρύτερα σανίδια σχεδιασμένα για παιδιά.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'Multi-Person', desc: 'Μεγάλα ομαδικά σανίδια για 6–8 αναβάτες.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  hr: {
+    kicker: 'Naše daske',
+    title: 'Od koncepta proizvoda do SUP-a spremnog za proizvodnju',
+    sub: 'Svaka kategorija daski je proizvodna platforma — odaberite svoju polaznu točku, a mi prilagođavamo oblik, grafiku i specifikacije vašem proizvodu.',
+    viewLabel: 'Pogledaj',
+    items: [
+      { id: 'all-around', label: 'All-around', desc: 'Svestrane SUP daske za veslače svih razina vještine.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Daske za duge udaljenosti, namijenjene istraživanju i avanturi.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Utrke', desc: 'Daske visokih performansi za utrke i sportsko veslanje.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Divlje vode', desc: 'Izdržljive daske konstruirane za riječne brzace i lifestyle.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Joga', desc: 'Prostrane palube dizajnirane za jogu i fitness.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Surf', desc: 'Okretne daske za hvatanje valova i surfanje.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Ribolov', desc: 'Stabilne platforme s nosačima štapova i praktičnim trupom za ribolov.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'SUP za djecu', desc: 'Manje i lakše daske dizajnirane za djecu.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Višeosobne', desc: 'Velike timske daske za 6–8 veslača.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -17333,6 +18004,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Proizvodne platforme',
+    title: 'Osnovne platforme',
+    sub: 'Osnovne platforme, a ne kataloški proizvodi. Svaka dimenzija, layup i grafika određuju se po projektu.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Klasične rekreativne platforme za maloprodajne linije, flote za najam i outdoor programe.',
+        uses: ['Maloprodajne linije', 'Flote za najam', 'Outdoor programi'],
+        cta: 'Zatražite ovu platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Duže vodne linije namijenjene dugim dionicama, držanju smjera i ekspedicijama.',
+        uses: ['Duge dionice', 'Držanje smjera', 'Ekspedicije'],
+        cta: 'Zatražite ovu platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Utrke',
+        body: 'Oblici visokih performansi za klubove, eventove i natjecateljske timove.',
+        uses: ['Klubovi', 'Eventovi', 'Natjecateljski timovi'],
+        cta: 'Zatražite ovu platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Višenamjenske',
+        body: 'Izdržljive daske za intenzivnu uporabu, namijenjene školama, najamskim operaterima i institucionalnim kupcima.',
+        uses: ['Škole', 'Najamski operateri', 'Institucionalni kupci'],
+        cta: 'Zatražite ovu platformu',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -18025,6 +18731,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Proizvodni projekti',
+    title: 'Nedavna proizvodnja',
+    sub: 'Proizvodni projekti isporučeni iz naše tvornice — s brojkama o kojima kupci stvarno pitaju.',
+    projects: [
+      {
+        tag: 'Sljedivost serije',
+        title: 'Otprema pošiljke i predaja sljedivosti',
+        body: 'Svaka serija otprema se sa svojom predajom kvalitete — zapisima inspekcije, serijskim brojevima pojedinačnih daski i potpisanom predajom otpuštanja, arhiviranim u ERP-u sa sljedivošću od 10 godina. Fotografija prikazuje stvarni zapis otpuštanja i predaje sljedivosti u tvornici.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Klupski tim',
+        title: 'Daske klupskog tima — platforma za utrke',
+        body: 'Platforma za utrke s prilagodbama specifikacije i klupskom grafikom fiksiranom u fazi uzorka, uz alate ponovno korištene kroz dvije sezone, tako da je ponovna narudžba za proširenje u potpunosti odgovarala originalnoj floti.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Proširenje linije brenda',
+        title: 'Proširenje linije brenda — nadvodeni SUP',
+        body: 'Utvrđeni watersports brend dodao je liniju nadvodenih SUP daski: inženjerski pregled, prilagođeni kalup, tri veličine i prva proizvodna serija od 50 komada s usporedbom grafike i provjerom zračne nepropusnosti prije povećanja opsega — dizajni i alati u vlasništvu brenda.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -18567,6 +19301,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'Πιστοποίηση CE για φουσκωτό SUP',
         body: 'Τι καλύπτει πραγματικά το CE, τα πέντε έγγραφα που πρέπει να ζητήσετε και πώς να επαληθεύσετε ότι το πιστοποιητικό αναφέρει το μοντέλο σας.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  hr: {
+    kicker: 'Vodiči za kupce',
+    title: 'Vodiči o proizvodnji',
+    sub: 'Pitanja koja svaki SUP brend postavlja prije naručivanja — odgovorena jasnim jezikom, s našim stvarnim uvjetima.',
+    guides: [
+      {
+        title: 'Private label: potpuni vodič korak po korak',
+        body: 'Od odabira tvornice do proizvodnje — cijeli put od šest koraka za nove brendove.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ i cijene',
+        body: 'MOQ razine od 1–2 uzorka do serijskih narudžbi od 90–100+ komada, šest pokretača troškova i pet načina smanjenja troškova bez smanjenja kvalitete.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE certifikacija za nadvodeni SUP',
+        body: 'Što CE stvarno pokriva, pet dokumenata koje treba zatražiti i kako provjeriti navodi li certifikat vaš model.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -19460,6 +20216,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'Πιστοποίηση CE για φουσκωτό SUP',
         body: 'Τι καλύπτει πραγματικά το CE, τα πέντε έγγραφα που πρέπει να ζητήσετε και πώς να επαληθεύσετε ότι το πιστοποιητικό αναφέρει το μοντέλο σας.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  hr: {
+    kicker: 'Vodiči o proizvodnji',
+    title: 'Od tvornice do gotovog proizvoda',
+    sub: 'Potpuna biblioteka o nabavi — svaka faza prilagođenog SUP projekta s našim stvarnim rokovima isporuke, uvjetima i dokumentacijom.',
+    guides: [
+      {
+        title: 'Kako odabrati SUP OEM proizvođača',
+        body: 'Pitanja revizije koja razdvajaju pravu tvornicu od trgovačkog posrednika: certifikati, QC, uzorci i vlasništvo.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'Vremenska crta razvoja SUP proizvoda',
+        body: 'Uzorak u 7–12 dana, proizvodnja u 25–35 dana, izrada alata još 15–20 — potpuni kalendar, faza po faza.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Informacije koje treba pripremiti prije naručivanja',
+        body: 'Pet detalja koji tvornici omogućuju točnu ponudu iz prve — i izbjegavanje prepravljanja specifikacije.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Private label: potpuni vodič korak po korak',
+        body: 'Od odabira tvornice do proizvodnje — cijeli put od šest koraka za nove brendove.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ i cijene',
+        body: 'MOQ razine od 1–2 uzorka do serijskih narudžbi od 90–100+ komada, šest pokretača troškova i pet načina smanjenja troškova bez smanjenja kvalitete.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE certifikacija za nadvodeni SUP',
+        body: 'Što CE stvarno pokriva, pet dokumenata koje treba zatražiti i kako provjeriti navodi li certifikat vaš model.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -21089,6 +21882,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Često postavljana pitanja',
+    title: 'Česta pitanja o proizvodnji',
+    sub: 'Pitanja koja kupci postavljaju prije slanja narudžbe — odgovorena s našim stvarnim uvjetima.',
+    items: [
+      {
+        q: 'Što proizvodi iSupfactory?',
+        a: 'iSupfactory je profesionalna tvornica za proizvodnju SUP-a specijalizirana za prilagođene nadvodene SUP daske i povezane proizvode za vodene sportove za globalne brendove i tvrtke — inženjerstvo, uzorkovanje i proizvodnja u našem vlastitom pogonu od 12.500 m² u Qingdaou, Kina.',
+      },
+      {
+        q: 'Koja je razlika između OEM-a i ODM-a?',
+        a: `OEM: proizvodimo prema vašoj odobrenoj specifikaciji — vaši nacrti, dimenzije, materijali i pakiranje. Dizajn i intelektualno vlasništvo u vašem su vlasništvu. ODM: naš inženjerski tim razvija dasku prema vašem sažetku — bilo da je riječ o tržišnom konceptu, ciljanoj performansi ili prilagodbi dokazane platforme — a vi odobravate prije proizvodnje. Private label stavlja vaš brend na postojeću provjerenu platformu bez strukturnih promjena. Oba puta, OEM i ODM, prolaze kroz istu tvornicu, QC sustav i izvozni tim; ODM je najbrži put do daske pod vašim brendom, počevši od ${FACTS_LOCALE.hr.moq.standardRun} s uzorcima u ${FACTS_LOCALE.hr.sampleTime}.`,
+      },
+      {
+        q: 'Kolika je vaša minimalna količina narudžbe?',
+        a: `Co-branding u malim količinama počinje od 5–10 komada; pilot serije od 20–50 komada. Standardna serijska proizvodnja počinje od ${FACTS_LOCALE.hr.moq.standardRun}. Oblici s prilagođenim kalupom proizvode se u količinskoj razini, ovisno o složenosti.`,
+      },
+      {
+        q: 'Koliko traje proizvodnja?',
+        a: '25–35 dana od potvrđenog PO-a i akontacije. Prilagođeni alati dodaju 15–20 dana za razvoj kalupa. Ubrzana proizvodnja dostupna je za sezonske hitne narudžbe.',
+      },
+      {
+        q: 'Koliko brzo mogu dobiti uzorak?',
+        a: 'Prototipni uzorci obično se otpremaju u roku od 7–12 dana od odobrenja grafike i specifikacije.',
+      },
+      {
+        q: 'Koje certifikate posjedujete?',
+        a: 'ISO 9001 za upravljanje kvalitetom, CE certifikacija za modele namijenjene tržištima EU (opseg se potvrđuje po projektu) te valjana BSCI certifikacija socijalne usklađenosti sa izvješćem o reviziji dostupnim na zahtjev. REACH i RoHS dokumentacija dostavlja se uz svaku narudžbu.',
+      },
+      {
+        q: 'Rukujete li izvoznom dokumentacijom?',
+        a: 'Da. Izvoznom dokumentacijom i pakiranjem izvozne klase rukujemo interno, a opskrbljujemo brendove u više od 50 zemalja diljem EU-a, SAD-a, Australije i Azije.',
+      },
+      {
+        q: 'Hoće li se moj dizajn pokazati drugim klijentima?',
+        a: 'Ne. Grafika, alati i datoteke specifikacije ostaju vaše vlasništvo. NDA potpisujemo prije svake razmjene datoteka i nikada ne koristimo ponovno niti prodajemo alate ili dizajne klijenata.',
+      },
+      {
+        q: 'Prodajete li vlastiti SUP brend?',
+        a: 'Ne. Proizvodimo isključivo pod brendovima naših klijenata. Ne prodajemo krajnjim potrošačima i ne natječemo se s našim klijentima ni na kojem tržištu.',
+      },
+      {
+        q: 'Možete li izraditi dasku istovjetnu onoj koju već prodajem?',
+        a: 'Da. Pošaljite fizički uzorak ili potpunu specifikaciju, a naš će inženjerski tim vratiti izvješće o proizvodivosti s materijalima, layupom, tolerancijama i pokretačima troškova.',
+      },
+      {
+        q: 'Možete li proizvesti SUP daske s našim logotipom?',
+        a: 'Da. Prilagođeno brendiranje — logotipi, boje, grafika i grafika na površini — ugrađuje se u dizajn i proizvodnju proizvoda prema dogovorenim specifikacijama. Sve datoteke brenda i grafike u vašem su vlasništvu.',
+      },
+      {
+        q: 'Možete li razviti potpuno novi SUP proizvod?',
+        a: 'Da. Razvoj prilagođenog proizvoda polazi od vašeg koncepta, skica, specifikacija ili tržišnih zahtjeva. Prolazimo kroz pregled specifikacije, strukturno inženjerstvo, izradu prototipnih uzoraka i odobrenje prije serijske proizvodnje.',
+      },
+      {
+        q: 'Koje materijale koristite za nadvodene SUP daske?',
+        a: `Nadvodeni SUP izrađuje se drop-stitch konstrukcijom i odabirom PVC slojeva i gustoća u skladu s ciljevima težine, krutosti i cijene, s materijalima u skladu s REACH/RoHS propisima i certifikacijom kvalitete (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Radite li s novim ili startup SUP brendovima?',
+        a: `Da. OEM/ODM projekti razvijaju se prema vašim zahtjevima za proizvod, ciljanom tržištu i količini — pilot serije počinju od 20–50 komada, a standardna serijska proizvodnja od ${FACTS_LOCALE.hr.moq.standardRun}.`,
+      },
+      {
+        q: 'Koje informacije trebam pružiti za OEM SUP upit?',
+        a: 'Najkorisnije informacije: vrsta proizvoda, ciljano tržište, veličina daske ili specifikacije, željena konstrukcija, zahtjevi brendiranja, procijenjena količina, zahtjevi za pakiranjem i ciljani rok lansiranja. Naš tim vraća inženjersku procjenu i ponudu u roku od jednog radnog dana.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -21644,6 +22504,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  hr: {
+    kicker: faq.hr.kicker,
+    title: faq.hr.title,
+    sub: faq.hr.sub,
+    items: [
+      {
+        q: 'Tko je iSupfactory?',
+        a: 'iSupfactory je SUP OEM i ODM proizvođač u Qingdaou, Kina, koji brendovima, distributerima i tvrtkama za aktivnosti na otvorenom pruža razvoj proizvoda, izradu prototipova, proizvodnju, kontrolu kvalitete i proizvodnju za izvoz.',
+      },
+      {
+        q: 'Je li iSupfactory OEM proizvođač?',
+        a: 'Da. iSupfactory proizvodi nadvodene SUP daske prema specifikacijama odobrenim od strane kupca, uključujući dimenzije, materijale, konstrukciju, grafiku, dodatke i pakiranje. ODM razvoj proizvoda dostupan je i za brendove koji žele razviti SUP prema sažetku.',
+      },
+      faq.hr.items[1],
+      faq.hr.items[2],
+      faq.hr.items[3],
+      faq.hr.items[5],
+      {
+        q: 'Mogu li kupci auditirati tvornicu ili koristiti inspekciju treće strane?',
+        a: 'Da. Radujemo se auditima kupaca i redovito surađujemo sa SGS-om, TÜV-om, BV-om i Intertekom. Inspekcija treće strane može se organizirati u bilo kojoj fazi proizvodnje — ulazni materijal, kontrola tijekom procesa ili završna inspekcija — a izvješća o inspekciji dostavljaju se na zahtjev.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -21799,6 +22682,12 @@ export const cta: Localized<CtaContent> = {
     body: 'Είτε έχετε ήδη πλήρη προδιαγραφή προϊόντος είτε αναπτύσσετε ακόμα την ιδέα σας, η ομάδα μας μπορεί να σας βοηθήσει να αξιολογήσετε το επόμενο βήμα. Πείτε μας τι θέλετε να κατασκευάσετε — θα εξετάσουμε τις απαιτήσεις σας και θα συζητήσουμε την πιο πρακτική διαδρομή από την ιδέα στην παραγωγή.',
     button: 'Ξεκινήστε το έργο SUP σας',
     note: 'Απάντηση εντός 1 εργάσιμης ημέρας · NDA κατόπιν αιτήματος πριν την ανταλλαγή αρχείων · info@isupfactory.com · +86-13305324192',
+  },
+  hr: {
+    title: 'Spremni razviti svoj SUP proizvod?',
+    body: 'Već imate li potpunu specifikaciju proizvoda ili još razvijate svoj koncept, naš tim može pomoći u procjeni sljedećeg koraka. Recite nam što želite izgraditi — pregledat ćemo vaše zahtjeve i razgovarati o najpraktičnijem putu od koncepta do proizvodnje.',
+    button: 'Započnite svoj SUP projekt',
+    note: 'Odgovor u roku od 1 radnog dana · NDA na zahtjev prije razmjene datoteka · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -22561,6 +23450,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  hr: {
+    kicker: 'Naša uloga',
+    title: 'Više od SUP tvornice',
+    sub: 'Mnogi proizvođači mogu proizvesti standardnu dasku za veslanje. Naša uloga je drugačija. iSupfactory je partner u razvoju i proizvodnji prilagođenih SUP proizvoda koji tvrtkama pomaže prijelaz od početne ideje do proizvoda spremnog za proizvodnju.',
+    cards: [
+      {
+        title: 'Razvoj proizvoda',
+        body: 'Pretvorite svoj koncept, skice, specifikacije ili tržišne zahtjeve u SUP proizvod spreman za proizvodnju.',
+      },
+      {
+        title: 'Prilagođena proizvodnja',
+        body: 'Prilagodite konstrukciju proizvoda, dimenzije, grafiku, boje, dodatke i pakiranje prema svojim zahtjevima.',
+      },
+      {
+        title: 'Razvoj prototipa',
+        body: 'Procijenite proizvod prije prelaska na serijsku proizvodnju kroz razvoj i ispitivanje uzoraka.',
+      },
+      {
+        title: 'Podrška proizvodnje',
+        body: 'Nakon odobrenja dizajna upravljamo prijelazom s prototipa na ponovljivu serijsku proizvodnju.',
+      },
+      {
+        title: 'Kontrola kvalitete',
+        body: 'Provjere kvalitete tijekom cijele proizvodnje pomažu osigurati da gotovi proizvodi ispunjavaju dogovorene specifikacije.',
+      },
+      {
+        title: 'Globalna opskrba',
+        body: 'Podrška pri pakiranju i izvoznoj dokumentaciji pojednostavljuje proces nabave.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -22974,6 +23894,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'Τα αρχεία artwork, tooling και προδιαγραφών σας παραμένουν ιδιοκτησία σας και δεν επαναχρησιμοποιούνται, μεταπωλούνται ή εμφανίζονται ποτέ σε άλλον πελάτη.',
+  },
+  hr: {
+    kicker: 'Tko smo mi',
+    title: 'Izgrađeno od SUP tvornice, ne od trgovačke platforme',
+    sub: 'Mi smo proizvodni partner, ne tržište. Naša je uloga pomoći kupcima da ideje, dizajne i zahtjeve proizvoda pretvore u SUP proizvode pogodne za proizvodnju. Vaš brend je vaše vlasništvo. Vi kontrolirate svoje tržište. Mi podržavamo izvođenje proizvodnje.',
+    oursTitle: 'Mi preuzimamo',
+    theirsTitle: 'Vi zadržavate',
+    rows: [
+      { ours: 'Pregled specifikacije i procjena proizvodivosti', theirs: 'Naziv brenda, identitet i pozicioniranje' },
+      { ours: 'Strukturno inženjerstvo, odabir materijala, razvoj kalupa', theirs: 'Cijene, kanali i prodaja' },
+      { ours: 'Priprema grafike daske za tisak i tiskarska proizvodnja iz vaših datoteka brenda', theirs: 'Vlasništvo nad svim datotekama brenda i grafike' },
+      { ours: 'Izrada prototipova, uzorkovanje i dokumentacija odobrenja uzoraka', theirs: 'Konačno odobrenje svakog uzorka' },
+      { ours: 'Proizvodnja u serijama, QC tijekom procesa i završna inspekcija', theirs: 'Vaše tržište, vaši kupci, vaši podaci' },
+      { ours: 'Certifikacijska dokumentacija i pakiranje izvozne klase', theirs: 'Odnosi s krajnjim kupcima i podrška nakon prodaje' },
+    ],
+    footer:
+      'Vaše datoteke grafike, alata i specifikacije ostaju vaše vlasništvo i nikada se ne koriste ponovno, ne prodaju niti pokazuju drugom klijentu.',
   },
 }
 
@@ -24072,6 +25009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  hr: {
+    kicker: 'O nama',
+    title: 'O iSupfactoryju',
+    sub: 'Vaš partner za prilagođenu proizvodnju SUP-a',
+    story: [
+      'Mi smo tvornica nadvodenih SUP dasaka u OEM/ODM režimu koja je godinama izrađivala daske za brendove, distributere i timove za nabavu diljem svijeta. Tom smo putu stalno sretali istu vrstu kupca — brendove i kupce s jasnom vizijom proizvoda, ali bez vlastitog pogona za njezinu izradu.',
+      'Zato smo iSupfactory izgradili upravo oko njih. Stupnjevane minimalne količine od co-branding serija od 5–10 komada, potpuna inženjerska i dizajnerska podrška te proizvodni tim koji vašu prvu narudžbu shvaća jednako ozbiljno kao i stotu. Vi donosite brend; mi vodimo tvornicu.',
+    ],
+    values: [
+      {
+        title: 'Kvaliteta na prvom mjestu',
+        body: 'Svaka daska prolazi višetočkovni QC — materijali, zavarivanje, tisak, montaža i pakiranje provjeravaju se u svakoj fazi proizvodnje.',
+      },
+      {
+        title: 'Proizvođač, ne posrednik',
+        body: 'Dizajn, inženjerstvo kalupa, prototip, proizvodnja i ispitivanje odvijaju se sve pod jednim krovom — bez trgovačkog posrednika između vas i pogona.',
+      },
+      {
+        title: 'Prilagodljiv po dizajnu',
+        body: 'Stupnjevani MOQ-ovi, modularne opcije i pošteni rokovi isporuke omogućuju brendovima rast od probnih narudžbi do velikih serija.',
+      },
+    ],
+    capabilities: ['OEM / ODM / private label', 'Prilagođeni kalupi', 'Usluga uzoraka', 'Dizajn i grafika', 'Višetočkovni QC', 'Izvozna dokumentacija'],
+    stats: [
+      { value: '90–100+ komada', label: 'Standardni MOQ za serijsku proizvodnju (po odobrenoj konfiguraciji)' },
+      { value: '7–12 dana', label: 'Rok uzorkovanja' },
+      { value: '25–35 dana', label: 'Rok proizvodnje' },
+      { value: '20–50 komada', label: 'MOQ pilot narudžbe' },
+    ],
+    strength: [
+      {
+        title: 'Razvoj proizvoda',
+        body: 'Od konceptualnih skica do proizvodnih nacrta — naši inženjeri preciziraju oblik, rocker, debljinu i drop-stitch konstrukciju kako bi postigli ciljanu izvedbu i cijenu.',
+      },
+      {
+        title: 'OEM proizvodnja',
+        body: 'Izgradite svoju točnu specifikaciju: materijali, boje, položaj logotipa, dodaci i pakiranje, u standardnim serijama od 90–100+ komada po odobrenoj konfiguraciji.',
+      },
+      {
+        title: 'ODM rješenja',
+        body: 'Krenite od naših provjerenih internih platformi — all-around, touring, race, yoga i više — i prilagodite brendiranje, grafiku i detalje za brzo lansiranje uz minimalan rizik.',
+      },
+      {
+        title: 'Inženjerska podrška',
+        body: 'Inženjerstvo kalupa, izrada prototipova i iteracije uzoraka pod jednim krovom, s vizualnim dokazima i odobrenjima grafike na svakoj kontrolnoj točki prije serijske proizvodnje.',
+      },
+      {
+        title: 'Upravljanje kvalitetom',
+        body: 'Višetočkovni QC materijala, zavarivanja, tiska, montaže i pakiranja, plus inspekcije uzoraka i predotpremne inspekcije koje možete naručiti kao treća strana.',
+      },
+      {
+        title: 'Globalna isporuka',
+        body: 'Izvozna dokumentacija, pakiranje izvozne klase i interna podrška dokumentacije za brendove u 50+ tržišta.',
+      },
+    ],
+    partnering: {
+      title: 'Suradnja s globalnim tvrtkama',
+      body: [
+        'iSupfactory surađuje sa SUP brendovima, distributerima, odmaralištima, školama i tvrtkama za aktivnosti na otvorenom kojima je potrebna pouzdana tvornica nadvodenih daski za veslanje — od prve probne narudžbe do programa u opsegu kontejnera.',
+        'Recite nam svoje tržište i ciljanu cijenu, a mi odgovaramo sa specifikacijskim listom, MOQ-om i rokovima isporuke za vaš konkretan poslovni model.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -24523,6 +25523,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'Η ΕΠΩΝΥΜΙΑ ΣΑΣ',
     cta: 'Δημιουργήστε τον σχεδιασμό σας',
   },
+  hr: {
+    kicker: 'Dizajnirajte svoj SUP',
+    title: 'Vizualizirajte svoj SUP koncept prije proizvodnje',
+    sub: 'Pogledajte kako će vaš brend izgledati na pravoj dasci — odaberite boju, pratite kako se mockup ažurira u stvarnom vremenu, a zatim nam pošaljite svoj logotip za cjeloviti dizajn.',
+    status: 'Interaktivni pregled',
+    statusBody: 'Isprobajte paletu boja sada, a zatim nam pošaljite svoju ideju — naš tim će izraditi besplatan mockup vašeg cjelovitog dizajna.',
+    steps: [
+      { title: 'Odaberite model daske', body: 'Od all-around platformi do touring i yoga oblika — svaka s realnim proporcijama.' },
+      { title: 'Odaberite boje', body: 'Odaberite paletu svog brenda i gledajte kako se daska mijenja u trenu.' },
+      { title: 'Prenesite logotip', body: 'Smjestite svoj logotip i grafiku na dasku — prilagodite veličinu i položaj.' },
+      { title: 'Generirajte mockup', body: 'Izvezite pregled svog prilagođenog SUP-a za dijeljenje sa svojim timom.' },
+    ],
+    mockupLabel: 'Pregled mockupa uživo',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Korak',
+    boardLabel: 'VAŠ BREND',
+    cta: 'Stvorite svoj dizajn',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -24728,6 +25746,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'Κάθε προϊόν μπορεί να προσαρμοστεί',
     customBody: 'Τίποτα δεν αποστέλλεται έτοιμο από το ράφ. Κάθε σανίδι κατασκευάζεται για εσάς, με τις επιλογές σας σε κάθε στρώμα.',
     customPoints: ['Σχήμα & μέγεθος', 'Χρώματα & γραφικά σε όλο το σανίδι', 'Σχεδιασμός λογοτύπου & πάτωματος EVA', 'Αξεσουάρ & συσκευασία'],
+  },
+  hr: {
+    kicker: 'Proizvodne platforme',
+    title: 'SUP platforme dostupne za prilagodbu',
+    sub: 'Svaki model u nastavku proizvodna je platforma. Odaberite jednu kao polazište, a mi ćemo oblik, grafiku, boje i specifikacije prilagoditi vašem proizvodu.',
+    customTitle: 'Svaki se proizvod može prilagoditi',
+    customBody: 'Ništa se ne isporučuje gotovo s police. Svaka se daska izrađuje za vas, prema vašim izborima u svakom sloju.',
+    customPoints: ['Oblik i veličina', 'Boje i grafika po cijeloj dasci', 'Dizajn logotipa i EVA podloge', 'Dodaci i pakiranje'],
   },
 }
 
@@ -25010,6 +26036,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'Το αίτημα ελήφθη',
     successBody: 'Η ομάδα πωλήσεών μας θα στείλει τον πλήρη κατάλογο προϊόντων και το φύλλο MOQ στο {email} εντός μίας εργάσιμης ημέρας.',
   },
+  hr: {
+    kicker: 'Katalog proizvoda',
+    title: 'Zatražite potpuni katalog i MOQ listu',
+    body: 'Svih deset platformi sa specifikacijama, opcijama grafike, MOQ razinama, rokovima uzorkovanja i pakiranjem — naš prodajni tim šalje ih u vašu e-poštu u roku od jednog radnog dana.',
+    emailLabel: 'Poslovna e-pošta',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Zatražite katalog',
+    secure: 'Bez neželjene pošte. Samo katalog i odgovori na vaš projekt.',
+    successTitle: 'Zahtjev primljen',
+    successBody: 'Naš prodajni tim poslat će potpuni katalog proizvoda i MOQ listu na {email} u roku od jednog radnog dana.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -25166,6 +26203,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'Μια ματιά στο πώς ζωντανεύουν τα προϊόντα SUP — από τις απαιτήσεις του πελάτη στα τελειωμένα σανίδια.',
     note: 'Θέλετε να παρουσιαστεί το έργο σας εδώ; Ξεκινήστε μια συζήτηση και ας το σχεδιάσουμε μαζί.',
   },
+  hr: {
+    kicker: 'Prilagođeni SUP projekti',
+    title: 'Prilagođeni SUP projekti',
+    sub: 'Pogledajte kako SUP proizvodi nastaju — od zahtjeva klijenta do gotovih daski.',
+    note: 'Želite li da vaš projekt bude predstavljen ovdje? Započnite razgovor i dizajnirajmo ga zajedno.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -25296,6 +26339,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'Ανάγκες πελατών',
     title: 'Προσαρμοσμένες λύσεις SUP για την επιχείρησή σας',
     sub: 'Είτε χρειάζεστε σανίδια με την επωνυμία σας για τον οργανισμό σας είτε προσαρμοσμένα προϊόντα SUP για την επιχείρησή σας, σας βοηθάμε να μετατρέψετε τις απαιτήσεις σε τελικά προϊόντα.',
+  },
+  hr: {
+    kicker: 'Potrebe kupaca',
+    title: 'Prilagođena SUP rješenja za vaše poslovanje',
+    sub: 'Bilo da vam trebaju brendirane daske za vašu organizaciju ili prilagođeni SUP proizvodi za vaše poslovanje, pomažemo pretvoriti zahtjeve u gotove proizvode.',
   },
 }
 
@@ -25478,6 +26526,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'Καταγραφή απαιτήσεων, μηχανικός έλεγχος, δειγματοληψία, παραγωγή και εξαγωγή — κάθε βήμα μέσα στο δικό μας εργοστάσιο.',
     consultTitle: 'Ξεκινήστε με μια αξιολόγηση της τεχνικής προδιαγραφής',
     consultBody: 'Στείλτε μας την προδιαγραφή σας, ένα σανίδι αναφοράς ή σχέδια. Επιστρέφουμε μια αξιολόγηση κατασκευασιμότητας και μια προσφορά — χωρίς καμία δέσμευση.',
+  },
+  hr: {
+    kicker: 'Proces razvoja',
+    title: 'Od specifikacije do gotovog proizvoda',
+    sub: 'Prijem zahtjeva, inženjerski pregled, uzorkovanje, proizvodnja i izvoz — svaki korak unutar našeg vlastitog pogona.',
+    consultTitle: 'Započnite pregledom specifikacije',
+    consultBody: 'Pošaljite nam svoju specifikaciju, referentnu dasku ili nacrte. Vraćamo procjenu proizvodivosti i ponudu — bez ikakve obveze.',
   },
 }
 
@@ -25999,6 +27054,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Σειρά Medusa Glow (The Jellyfish Edition)',
         sku: 'SUP-MG11',
         body: 'Ζωντανές μέδουσες, αστερίες και κοραλλιογενείς ύφαλοι με συναρμολόγηση μπλοκ EVA χωρίς ξεθώριασμα, σε δροσερό πράσινο μέντα. All-around κύτος 11 ft για τροπικές και παράκτιες περιπέτειες.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  hr: {
+    kicker: 'Signature serija',
+    title: 'Daske tematskih izdanja',
+    sub: 'Tematska izdanja inspirirana oceanom, spremna za vaš private label — gotovi dizajni spremni za ugradnju, s UV digitalnim tiskom i mehaničkim embossingom.',
+    items: [
+      {
+        title: 'Serija Leviathan Wake (The Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Impresivan totem plavog kita s geometrijskim i plemenskim uzorcima, u paru s minimalističkim crno-bijelim linijama valova. All-around trup od 11 ft za jezera, rijeke i obalne vode.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Serija Medusa Glow (The Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Žarke meduze, morske zvijezde i koraljni grebeni s EVA blokovima koji ne blijede u osvježavajućoj boji metvice. All-around trup od 11 ft za tropske i obalne pustolovine.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

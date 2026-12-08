@@ -1,0 +1,513 @@
+meta:
+  title: 'Kontrola kvalitete prilagođenog SUP-a: 7-stupanjska inspekcija | iSupfactory'
+  description: 'Kako se kontrolira svaka narudžba prilagođenog SUP-a: 7 kontrolnih točaka inspekcije od planiranja pred proizvodnju do puštanja pošiljke, s preuzimanjem dvojezičnih izvješća.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Kontrola kvalitete za prilagođene projekte
+  title: 'Kontrola kvalitete za projekte prilagođenih nadvodenih SUP-ova'
+  subtitle: 'Kvaliteta se potvrđuje prema odobrenom uzorku, tehničkoj specifikaciji, grafici, listi materijala i zahtjevima za pakiranje za svaki projekt — a ne prema općoj tvrdnji. Od ulaznih materijala do puštanja pošiljke, naš je proces inspekcije strukturiran tako da potvrdi usklađenost proizvoda u definiranim fazama proizvodnje. Pokreće nas QINGDAO VATRAD GROUP, tvornica nadvodenih SUP-ova od 12.500 m² iza Vatrada.'
+stats:
+  - value: 100%
+    label: Komada ispitano na tlak
+  - value: '7'
+    label: Kontroliranih točaka inspekcije
+  - value: 18,0 PSI
+    label: 24-satno izdržavanje tlaka
+  - value: ISO 9001
+    label: Certificirana kvaliteta
+quality_basis:
+  tagline: Osnova kvalitete
+  title: 'Što definira prihvat proizvoda'
+  subtitle: 'Kriteriji konačnog prihvata utvrđuju se prije puštanja u proizvodnju. Ovi kontrolirani projektni dokumenti definiraju što se izrađuje, kako se provjeravaju ključni detalji i što se mora provjeriti prije otpreme — odobreni s kupcem i zamrznuti u Planu inspekcije kvalitete (QIP). Svaki zahtjev za promjenom prolazi kroz dokumentiranu kontrolu promjena, nikad tiho kroz liniju.'
+  items:
+    - title: 'Odobreni uzorak'
+      description: 'Fizička referentna daska koju je odobrio kupac. Svaka gotova daska uspoređuje se s njom po dimenzijama, profilu, krutosti i završnoj obradi.'
+      icon: tabler:medal
+    - title: 'Tehnička specifikacija'
+      description: 'Materijali, konstrukcija i dimenzijski nacrti vezani na broj revizije. FAI potvrđuje prvi primjerak prema točno toj reviziji.'
+      icon: tabler:file-check
+    - title: 'Odobrena grafika'
+      description: 'Grafika, boje tiska i raspored odobreni i vezani na verziju prije rezanja, tako da svaka paluba stiže u izgledu koji je brend odobrio.'
+      icon: tabler:palette
+    - title: 'Kupčev odobreni BOM'
+      description: 'Lista materijala — daska, veslo, pumpa, leash, torba, priručnik — potvrđena od strane kupca. PSI provjerava 100% potpunost kompleta prema ovom BOM-u.'
+      icon: tabler:list-checks
+    - title: 'Zahtjevi za pakiranje i označavanje'
+      description: 'Struktura kartona, oznake, barkodovi, sadržaj etiketa i transportne oznake fiksirani pisano. Čitljivost barkodova i točnost označavanja provjeravaju se na PSI-u.'
+      icon: tabler:package
+tests:
+  - title: Ispitivanje tlaka
+    description: Nadvodene komore izlažu se tlakovima koji premašuju preporučene radne granice kroz dulja razdoblja. Time se potvrđuje nepropusnost i strukturni integritet materijala i šavova, čime se osigurava da proizvod podnosi namjeravanu uporabu i moguće prekomjerno napuhivanje bez kvara ili curenja.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Komora nadvodenog SUP-a pod ispitivanjem tlaka za potvrdu nepropusnosti
+  - title: Ispitivanje udaraca
+    description: Proizvodi se izlažu kontroliranim udarcima različitih težina i kutova. Time se procjenjuje otpornost materijala na probijanje, kidanje i oštećenja od sudara s preprekama u vodi, dokazujući trajnost i dugotrajnost.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Uređaj za ispitivanje udaraca procjenjuje otpornost materijala nadvodenog čamca na probijanje
+  - title: Ispitivanje UV otpornosti
+    description: Uzorci materijala izlažu se ubrzanom UV zračenju kako bi se potvrdilo da ne žute, ne pucaju i ne gube čvrstoću tijekom vremena. Svaka PVC serija provjerava se na degradaciju sunčevim zračenjem prije uporabe u proizvodnji.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: Uzorci PVC materijala pod ubrzanim UV zračenjem u ispitivanju otpornosti
+  - title: Ispitivanje otpornosti na habanje
+    description: Uzorci materijala trljaju se o abrazivne površine određeni broj ciklusa pod kontroliranim pritiskom. Time se mjeri sposobnost materijala da izdrži trošenje od ponovljene uporabe, kontakta s pijeskom, stijenama ili drugim površinama, osiguravajući dugotrajnu trajnost.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Uređaj za ispitivanje habanja trlja uzorak PVC tkanine radi mjerenja otpornosti na trošenje
+  - title: Ispitivanje performansi na niskim temperaturama
+    description: Proizvodi se iskušavaju u hladnim okruženjima kako bi se procijenila funkcionalnost i trajnost u različitim temperaturnim uvjetima, sprječavajući ukočenost ili pucanje u hladnijim vodama. Ključno za čamce namijenjene zimskoj uporabi ili uporabi na visokim geografskim širinama.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Nadvodeni proizvod u hladnoj komori za ispitivanje performansi na niskim temperaturama
+  - title: Ispitivanje uzgona i nosivosti
+    description: Proizvodi se iskušavaju s različitim utegima kako bi se utvrdila njihova maksimalna nosivost i osiguralo da sigurno nose korisnike i opremu. Nominalna nosivost svakog modela potvrđuje se prije puštanja.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Ispitivanje uzgona i nosivosti s utezima na nadvodenom plovilu
+  - title: Ispitivanje upravljivosti
+    description: Proizvodi se iskušavaju na odzivnost na veslanje ili motorni pogon, uz procjenu polumjera okretanja i lakoće rukovanja. Ispitivanja na vodi potvrđuju da stvarno rukovanje odgovara projektnim specifikacijama.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: Ispitivanje upravljivosti na vodi nadvodenih SUP i trupova čamaca
+  - title: Ispitivanje vodonepropusnosti
+    description: Potpuno sastavljeni proizvodi uranjaju se ili izlažu vodenom spreju kako bi se provjerilo ima li curenja kroz šavove, ventile ili materijale. Svaki čamac prolazi obaveznu provjeru vodonepropusnosti prije otpreme.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Ispitivanje vodonepropusnosti uranjanjem provjerava šavove i ventile na curenje
+qc_flow:
+  tagline: 7-stupanjski tijek inspekcije
+  title: 'Sedam kontroliranih točaka kvalitete, od početka do kraja'
+  subtitle: 'Svaka točka u nastavku definirana je u projektnom Planu inspekcije kvalitete sa svojim objektom inspekcije, metodom, kriterijima prihvata i izlaznim zapisom. Dosjee dvojezičnih izvješća čine stvarni kontrolirani zapisi — otvorite bilo koji od njih da biste vidjeli stvarnu strukturu.'
+  obj_label: Objekt inspekcije
+  method_label: Metoda inspekcije
+  criteria_label: Kriteriji prihvata
+  record_label: Izlazni zapis
+  stages:
+    - stage: FAZA 01
+      title: 'Planiranje kvalitete projekta (PPM)'
+      summary: 'Sastanak prije proizvodnje fiksira opseg, osnovice i plan inspekcije prije pokretanja linije.'
+      checks:
+        - 'Naziv proizvoda, interni kod, kupčev SKU, broj narudžbe i definicija serije bilježe se.'
+        - 'Vrsta daske, drop-stitch jezgra, materijali, rubne trake, EVA, ventili i sustav peraja specificiraju se.'
+        - 'Naziv datoteke grafike, verzija, boje, pozicija logotipa i površina tiska fiksiraju se i odobravaju.'
+        - 'BOM — svaka stavka po kompletu s količinom, bojom, brojem dijela i pravilima zamjene — odobren je od strane kupca.'
+        - 'Pakiranje, označavanje, barkodovi, jezik priručnika i aranžmani inspekcije treće strane fiksiraju se pisano.'
+      object: 'Opseg projekta naspram kupčevih zahtjeva — materijali, dimenzije, grafika, pakiranje, ciljano tržište i primjenjivi standardi.'
+      method: 'Sastanak prije proizvodnje s prodajom, inženjeringom i QC-om; potvrda zlatnog uzorka; Plan inspekcije kvalitete (QIP) izdan za narudžbu.'
+      criteria: 'Svih pet osnovica odobreno i zamrznuto prije početka serijske proizvodnje. Neriješene stavke blokiraju puštanje u proizvodnju.'
+      record: 'QIP + zapisnik PPM-a, zapisi odobrenog uzorka.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Sastanak prije proizvodnje pregledava zlatni uzorak i plan inspekcije kvalitete za OEM SUP narudžbu
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Preuzmi QIP (PDF)'
+    - stage: FAZA 02
+      title: 'Inspekcija ulaznog materijala (IQC)'
+      summary: 'Sirovi materijali provjeravaju se prema odobrenoj specifikaciji dobavljača prije ulaska u proizvodnju.'
+      checks:
+        - 'Drop-stitch tkanina, PVC role, materijal za rubove i EVA podloge palube provjeravaju se prema odobrenom uzorku — boja, debljina, težina i površinske greške.'
+        - 'Ventili, kutije peraja, D-prstenovi, ručke i okov provjeravaju se na vrstu, veličinu, završnu obradu, hrđu i ispravnu funkciju.'
+        - 'Pumpe, vesla, leashevi, torbe i kompleti za popravak potvrđuju se po modelu, boji i konfiguraciji projekta.'
+        - 'Certifikati dobavljača (COA), deklaracije materijala i REACH/RoHS dokumenti usklađenosti pregledavaju se po seriji.'
+        - 'Neusklađene serije stavljaju se u karantenu i vraćaju prije nego što bilo koji materijal dođe do linije.'
+      object: 'Drop-stitch tkanina, PVC role, ventili, peraje, dodaci i materijali za pakiranje prema odobrenoj specifikaciji i ispitnim certifikatima dobavljača.'
+      method: 'Vizualne, dimenzijske i težinske provjere; uzorkovanje serija prema AQL-u; pregled certifikata materijala; primijenjen popis odobrenih dobavljača.'
+      criteria: 'U skladu s odobrenom specifikacijom i certifikatima. Neusklađene serije stavljaju se u karantenu i odbijaju prije puštanja na liniju.'
+      record: 'IQC ispitna izvješća s referencama serija i dispozicijama.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Inspekcija ulaznog materijala PVC tkanine i SUP komponenti u tvornici
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi IQC izvješća (PDF)'
+    - stage: FAZA 03
+      title: 'Kontrola tijekom procesa i prvi primjerak (IPQC / FAI)'
+      summary: 'Metode konstrukcije i kontrolne točke odabiru se prema odobrenoj platformi daske i konfiguraciji projekta. Prvi primjerak provjerava se prema fiksiranim osnovicama; svaka smjena održava patrole provjere na liniji.'
+      checks:
+        - 'Prvi primjerak potvrđuje se prema odobrenom uzorku, tehničkom nacrtu, BOM-u, grafici i datotekama pakiranja prije početka serijske proizvodnje.'
+        - 'Dimenzije daske, kontura i simetrija mjere se; smjer tinte i logotipa, pozicija, boje i revizija potvrđuju se.'
+        - 'Kontinuitet šavova i rubova provjerava se na pukotine, delaminaciju, naboranje, onečišćenje ili pogrešno poravnanje na liniji.'
+        - 'Ugradnja ventila, D-prstena, ručke i kutije peraje provjerava se na poziciju, količinu i uklapanje prema kupčevom odobrenom BOM-u.'
+        - 'FAI odobrenje vezuje grafiku, dimenzije i BOM na verziju; odstupanja idu u tijek odluke o preradi — nikakve popravke u hodu.'
+      object: 'Prvi primjerak i sklopovi u procesu — šavovi, rubovi, kutija peraje, baza ventila, pozicija grafike, moment okova.'
+      method: 'Inspekcija prvog primjerka na prvoj jedinici; patrole provjere po smjeni; čvrstoća zavarivanja i poravnanje šavova potvrđuju se na liniji.'
+      criteria: 'FAI odobrenje vezuje grafiku, dimenzije i BOM na verziju. Odstupanja idu u tijek odluke o preradi — nikakve popravke u hodu.'
+      record: 'FAI zapis, dnevnici patroli smjena, bilješke o preradi i dispoziciji.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Inspekcija tijekom procesa i provjera prvog primjerka tijekom SUP proizvodnje
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi IPQC izvješća (PDF)'
+    - stage: FAZA 04
+      title: 'Ispitivanje napuhivanja i nepropusnosti'
+      summary: 'Svaka dovršena daska prolazi provjeru napuhivanja i nepropusnosti prije pakiranja — 100% komada, ne uzorak.'
+      checks:
+        - 'Površina daske, rubovi i područje ventila provjeravaju se na sitne rupe, pukotine, abnormalne nabore ili delaminaciju prije napuhivanja.'
+        - 'Komore se napuhuju kalibriranim digitalnim manometrom na ispitni tlak projekta i početno očitavanje se fiksira.'
+        - 'Jezgra ventila, baza ventila i rubni šavovi provjeravaju se po cijelom opsegu — nos, rep i zakrivljena područja.'
+        - '24-satno izdržavanje tlaka s kontinuiranim bilježenjem; automatsko odbijanje iznad dopuštenog pada tlaka.'
+        - 'Neispravne daske stavljaju se u karantenu, prerađuju prema uputi u potpunosti se ponovno ispituju — ne samo ponovno provjeravaju na mjestu popravka.'
+      object: '100% napuhanih komora — detekcija curenja po cijelom šavu, integritet ventila i zadržavanje pada tlaka.'
+      method: 'Detekcija curenja po cijelom šavu nakon čega slijedi 24-satno izdržavanje tlaka na 18,0 PSI; automatsko odbijanje iznad pada od 0,50 PSI.'
+      criteria: 'Nula točaka curenja i pad tlaka unutar 0,50 PSI po komori; neispravne jedinice stavljaju se u karantenu i prerađuju ili odbacuju.'
+      record: 'Izvješća ispitivanja nepropusnosti, po jedan za svaku komoru, povezana sa serijom.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Ispitivanje napuhivanja i nepropusnosti komore nadvodenog SUP-a
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Preuzmi izvješća nepropusnosti (PDF)'
+    - stage: FAZA 05
+      title: 'Završna inspekcija proizvoda (FQC)'
+      summary: 'Gotove daske mjere se i kozmetički ocjenjuju prema odobrenom zlatnom uzorku.'
+      checks:
+        - 'Ključne dimenzije — duljina, širina i debljina — mjere se na radnom tlaku prema tolerancijama nacrta.'
+        - 'Kontura daske, rocker i simetrija potvrđuju se; bez abnormalnog izobličenja, uvrtanja ili savijanja nakon napuhivanja.'
+        - 'Kozmetika se ocjenjuje pod D65 svjetiljkama dnevnog svjetla: ogrebotine, mrlje, tragovi ljepila, mjehurići, nabori, odstupanje boje.'
+        - 'Funkcionalne provjere: otvaranje/zatvaranje ventila i uklapanje čepa, umetanje i zaključavanje peraje, D-prstenovi, ručke i funkcija vesla.'
+        - 'Konfiguracija potvrđuje se prema kupčevom odobrenom BOM-u i SKU-u — dodaci, etikete, barkodovi i serijski brojevi.'
+      object: 'Gotova daska naspram zlatnog uzorka — dimenzije, rocker, profil, kozmetika, ugradnja kutije peraje i potpunost dodataka.'
+      method: 'Dimenzijska provjera prema tolerancijama nacrta; kozmetika ocjenjena pod D65 svjetiljkama dnevnog svjetla; ispitivanja uklapanja kutije peraje i okova.'
+      criteria: 'Dimenzije unutar tolerancije (npr. 3508 × 814 × 150.3 mm), kozmetička ocjena prema odobrenom uzorku, svi dodaci prisutni.'
+      record: 'FQC izvješća s potpisom inspektora i dispozicijom.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Završna inspekcija gotovih SUP daski prije pakiranja
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi FQC izvješća (PDF)'
+    - stage: FAZA 06
+      title: 'Pakiranje i inspekcija prije otpreme (PSI)'
+      summary: 'Pakirani komplet provjerava se na potpunost, točnost označavanja i spremnost za otpremu.'
+      checks:
+        - '100% potpunost kompleta naspram BOM-a: daska, veslo, pumpa, leash, torba, komplet za popravak i priručnik — jedan komplet odjednom.'
+        - 'Lomljivi dijelovi zaštićeni (torbe za pumpu i lopaticu), daska se presavija prema SOP-u pakiranja, dodaci odgovaraju modelu i boji.'
+        - 'Grafika kartona, brend, upozorenja i jezične verzije provjeravaju se prema odobrenoj reviziji grafike.'
+        - 'Vrsta barkoda, broj, pozicija i skenirivost potvrđuju se; transportne oznake, SKU, PO, broj kartona i količina točni.'
+        - 'Veličina kartona, bruto/neto težina i unutarnje pakiranje odgovaraju specifikaciji pakiranja; rezultat ispitivanja pada bilježi se kada je potrebno.'
+      object: 'Pakirani komplet — daska, veslo, pumpa, leash, torba, priručnik — prema kupčevom odobrenom BOM-u i specifikaciji pakiranja.'
+      method: '100% potpunost kompleta naspram BOM-a; skeniranje barkoda (ocjena ≥ B); točnost označavanja kartona; ISTA-1A ispitivanje pada na pakiranim kartonima.'
+      criteria: '100% podudaranje kompleta s BOM-om, čitljivi barkodovi, ispravne oznake i pakiranje otporno na pad prije utovara.'
+      record: 'PSI checkliste i zapisi pakiranja po kartonu.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Inspekcija prije otpreme provjerava pakirani SUP komplet prema BOM-u
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Preuzmi PSI izvješća (PDF)'
+    - stage: FAZA 07
+      title: 'Puštanje pošiljke i sljedivost'
+      summary: 'Kvaliteta potpisuje seriju tek kada su svih šest prethodnih točaka zatvorene i svaki zapis dovršen.'
+      checks:
+        - 'Proizvodna serija, broj narudžbe, SKU, količina i broj kartona odgovaraju listi pakiranja i komercijalnom računu.'
+        - 'Specifikacija, BOM, grafika i datoteke pakiranja svi su na trenutačnoj odobrenoj reviziji.'
+        - 'IQC, FAI, zapisi iz procesa, nepropusnosti, FQC i PSI zapisi potpuni su za seriju koja se pušta.'
+        - 'Sve neusklađenosti riješene su, prerađene, ponovno pregledane i zatvorene — nema otvorenih stavki na puštanju.'
+        - 'Polja sljedivosti bilježe se po seriji: projektni kod, PO, SKU, revizije grafike/BOM-a/pakiranja, datum proizvodnje, inspektor i brojevi zapisa.'
+      object: 'Odobrenje puštanja za seriju — sve točke zatvorene, zapisi potpuni, serijski brojevi preslikani na seriju.'
+      method: 'Pregled točaka svih šest prethodnih zapisa od strane kvalitete; sastavljen dosje sljedivosti serije; zapisi predani uz pošiljku.'
+      criteria: 'Sve točke odobrio QA; zapisi serije i dosje sljedivosti isporučeni kupcu ili čuvani pod NDA-om na zahtjev.'
+      record: 'Odobrenje puštanja pošiljke i dosje sljedivosti serije.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Potpis puštanja pošiljke i predaja zapisa sljedivosti serije
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Preuzmi izvješća puštanja (PDF)'
+system_map:
+  tagline: Sustav kvalitete
+  title: 'Jedan sustav, četiri kontrolirana standarda'
+  subtitle: 'Sedam točaka u nastavku radi na četiri dokumentirana standarda, a svaki je objavljen kao kontrolirani postupak koji možete preuzeti i auditirati. Zajedno čine QMS iza svake OEM/ODM narudžbe — kriteriji inspekcije, kontrola promjena, neusklađenost i laboratorijska ispitivanja.'
+  items:
+    - title: 'Standardi inspekcije i puštanja'
+      description: 'Projektni QIP pokreće svaku točku: objekt inspekcije, metoda, kriteriji prihvata i izlazni zapis po narudžbi. Uključuje 4-stupanjski QC okvir, lanac sljedivosti, tijek karantene, matricu grešaka i registar dokumentacije 00–15.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Standardi inspekcije i QMS preuzimanja'
+    - title: 'Kontrola promjena prerade'
+      description: 'Nema promjena parametara prerade bez dokumentirane kontrole: zadržavanje, klasifikacija rizika, 9-stupanjska petlja promjena, matrica odobrenja i validacija. Svaka promjena odobrenih specifikacija, uzoraka, BOM-a ili kriterija prihvata zahtijeva pisano odobrenje kupca.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Standard kontrole promjena'
+    - title: 'Kontrola neusklađenih proizvoda'
+      description: 'Zatvorena 7-stupanjska petlja prema ISO 9001:2015 stavku 8.7: identificiraj, stavi u karantenu, dispozicija prema NCR-u, preradi ili odbij, ponovno pregledaj, pusti, ispravi. Uključuje ovlasti po ozbiljnosti, matricu dispozicije SUP grešaka i svjedočeno uništenje.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Standard kontrole neusklađenih proizvoda'
+    - title: 'Laboratorijska ispitivanja i oprema'
+      description: 'Laboratorij kvalitete radi neovisno o proizvodnji: vlačna ispitivanja, raspad tlaka, UV starenje, ljuštenje zavara, detekcija curenja i temperaturne komore — s kalibracijom i ispitnim postupcima iza naših objavljenih tvrdnji.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Laboratorij kvalitete i ispitna oprema'
+    - title: 'Laboratorij za ispitivanje materijala (R&D)'
+      description: 'R&D centar vodi neovisno ispitivanje materijala za PVC/Hypalon formulacije, ubrzano starenje i podršku certifikaciji, hraneći standarde koje proizvodnja koristi.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'R&D laboratorij za ispitivanje materijala'
+intelligence_cards:
+  tagline: Dokumentacija i sljedivost
+  title: 'Zapisi kvalitete koji podržavaju sljedivost projekta'
+  subtitle: 'Zapisi inspekcije vode se po proizvodnoj seriji i povezuju s primjenjivom projektnom dokumentacijom — revizija specifikacije, revizija grafike, BOM i zahtjevi pakiranja. Radi zaštite povjerljivosti kupaca, uzorci na ovoj stranici su anonimizirani: prikazuju se samo strukturna polja (projektni kod, proizvod/SKU, serija, faza inspekcije, stavka inspekcije, kriteriji prihvata, rezultat, inspektor, datum i status puštanja).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Zapis inspekcije ulaznog materijala
+      desc: 'Dokazuje da su sirovi materijali, drop-stitch tkanine, PVC role i komponente potvrđeni prema odobrenoj specifikaciji prije puštanja u proizvodnju.'
+      metrics:
+        - { label: Faza, value: '02 · IQC' }
+        - { label: Referenca serije, value: 'LOT-DEMO-DS-0814' }
+        - { label: Rezultat, value: 'Prolaz · Odobreno za proizvodnju' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Pogledaj anonimizirani uzorak (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: Zapis inspekcije prvog primjerka (FAI)
+      desc: 'Pokazuje vezivanje na verziju (grafika, dimenzije, BOM specifikacije) prije ulaska u punu serijsku proizvodnju.'
+      metrics:
+        - { label: Faza, value: '03 · IPQC' }
+        - { label: Kod uzorka, value: 'SN-DEMO-FAI-001' }
+        - { label: Rezultat, value: 'Prolaz · FAI odobren' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Pogledaj anonimizirani uzorak (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Zapis ispitivanja napuhivanja i nepropusnosti
+      desc: 'Potvrđuje 100% detekciju curenja po cijelom šavu, integritet ventila i zadržavanje pada tlaka prema projektnom planu kvalitete.'
+      metrics:
+        - { label: Faza, value: '04 · Nepropusnost' }
+        - { label: Uvjet ispitivanja, value: 'Prema projektnom planu (18,0 PSI)' }
+        - { label: Rezultat, value: 'Prolaz · Odobreno za završnu inspekciju' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Pogledaj anonimizirani uzorak (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Izvješće završne inspekcije proizvoda
+      desc: 'Potvrđuje gotovu dasku prema odobrenom uzorku za dimenzije, rocker, kozmetiku (D65 svjetlo) i ugradnju kutije peraje.'
+      metrics:
+        - { label: Faza, value: '05 · FQC' }
+        - { label: Dimenzija, value: '3508 × 814 × 150.3 mm' }
+        - { label: Rezultat, value: 'Prolaz · Odobreno za pakiranje' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Pogledaj anonimizirani uzorak (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Checklista pakiranja i predotpremne inspekcije
+      desc: 'Osigurava 100% potpunost kompleta, čitljivost barkoda (ocjena ≥ B), točnost označavanja kartona i ISTA-1A sigurnost pada.'
+      metrics:
+        - { label: Faza, value: '06 · PSI' }
+        - { label: Komplet, value: '100% podudaranje s BOM-om' }
+        - { label: Rezultat, value: 'Prolaz · Odobreno za otpremu' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Pogledaj anonimizirani uzorak (PDF)'
+doc_register:
+  tagline: Registar kontroliranih dokumenata
+  title: 'Svaki dokument iza pošiljke, izlistan'
+  subtitle: 'Svaka narudžba generira strukturirani registar dokumentacije 00–15 — projektni indeks, odobrena specifikacija, BOM, reference grafike i pakiranja, QIP, zapisi inspekcije, NCR, kontrola promjena, sažetak treće strane i sažetak puštanja. Preuzmite javne dokumente da biste vidjeli točnu strukturu i kriterije prema kojima kontroliramo.'
+  items:
+    - title: '00 · Plan inspekcije kvalitete projekta (QIP)'
+      description: 'Ugovor o kvaliteti po narudžbi: točke, opseg inspekcije, metode, kriteriji prihvata i zapisi koje ćete primiti.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Preuzmi QIP (PDF)'
+    - title: '01 · Standardi inspekcije kvalitete'
+      description: 'Potpuni standard inspekcije i osiguranja primijenjen na narudžbe prilagođenih nadvodenih SUP-ova.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'Preuzmi standarde (PDF)'
+    - title: '02 · Paket dokumentacije o kvaliteti'
+      description: 'Potpuna struktura dokumenata koju projekt prima, u jednom preglednom paketu.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'Preuzmi paket (PDF)'
+    - title: '03 · IQC ispitna izvješća'
+      description: 'Izvješća inspekcije ulaznog materijala — tkanina, PVC role, ventili i komponente.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi IQC izvješća (PDF)'
+    - title: '04 · IPQC ispitna izvješća'
+      description: 'Izvješća inspekcije tijekom procesa i prvog primjerka prema fiksiranoj reviziji.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi IPQC izvješća (PDF)'
+    - title: '05 · Izvješća ispitivanja nepropusnosti'
+      description: '100% detekcija curenja šavova, integritet ventila i zapisi izdržavanja tlaka.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Preuzmi izvješća nepropusnosti (PDF)'
+    - title: '06 · FQC ispitna izvješća'
+      description: 'Završna inspekcija daske prema odobrenom uzorku — dimenzije, kozmetika, kutija peraje.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Preuzmi FQC izvješća (PDF)'
+    - title: '07 · PSI ispitna izvješća'
+      description: 'Inspekcija pakiranja i predotpremna inspekcija — 100% potpunost kompleta, ocjena barkoda, sigurnost pada.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Preuzmi PSI izvješća (PDF)'
+    - title: '08 · Izvješća puštanja pošiljke'
+      description: 'Odobrenje puštanja potpisano kada su sve točke zatvorene, uz dosje serije.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Preuzmi izvješća puštanja (PDF)'
+    - title: '09 · Dosje sljedivosti i NCR-a'
+      description: 'Sljedivost serije preslikana na specifikaciju/grafiku/BOM, plus zapisi kontrole neusklađenosti.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Preuzmi dosje (PDF)'
+    - title: '10 · SOP kontrole NCP-a (ISO 8.7)'
+      description: 'Kontrolirani postupak za karantenu, dispoziciju, preradu i puštanje neusklađenih proizvoda.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'Preuzmi SOP (PDF)'
+    - title: '11 · SOP kontrole promjena prerade + aneks'
+      description: 'Postupak kontrole promjena i njegov aneks za izvršavanje — zadržavanje, odobrenje i validacija.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Preuzmi SOP (PDF)'
+    - title: '12 · Sažetak puštanja prije otpreme'
+      description: 'Dvojezični sažetak puštanja s kojim svaka serija putuje, koji povezuje registar u cjelinu.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'Preuzmi sažetak (PDF)'
+    - title: '13 · Predložak sažetka inspekcije treće strane'
+      description: 'Predložak kojeg inspektori koriste za najavu, planiranje i izvještavanje inspekcije prije otpreme.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Preuzmi predložak (PDF)'
+    - title: '14 · PSI checklista'
+      description: 'Checklista prije otpreme za uporabu na podu tvornice — potpunost kompleta, ocjena barkoda, oznake i sigurnost pada.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Preuzmi checklistu (PDF)'
+    - title: '15 · Vodič za izvedivost i kvalitetu OEM projekta'
+      description: 'Kako projekt prelazi iz upita u odobreni zlatni uzorak — inženjerski koraci i koraci kvalitete prije serijske proizvodnje.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Preuzmi vodič (PDF)'
+traceability:
+  tagline: Sljedivost na razini serije
+  title: 'Četiri pitanja na koje odgovara svaka serija'
+  subtitle: 'Zapisi kvalitete vode se po proizvodnoj seriji i povezuju s primjenjivom specifikacijom proizvoda, grafikom, BOM-om i zahtjevima pakiranja. To podržava istragu i kontroliranu radnju ako se identificira problem kvalitete. Tijekom revizije kupca, naš tim za kvalitetu odgovara na ova četiri pitanja na podu tvornice — svaki odgovor upućuje na kontrolirani zapis.'
+  items:
+    - title: 'Što je proizvedeno?'
+      description: 'Proizvod, model, konfiguracija i revizija vezani su na broj narudžbe i odobrenu reviziju specifikacije.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Pogledaj dosje sljedivosti (PDF)'
+    - title: 'Koji su materijali ušli?'
+      description: 'Svaka serija materijala koja napaja batch bilježi se sa svojim dobavljačem, certifikatom i IQC dispozicijom.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Pogledaj dosje sljedivosti (PDF)'
+    - title: 'Tko je pregledao i kada?'
+      description: 'Svaki zapis nosi ulogu inspektora, datum, korištene alate i rezultat — nema anonimnih potpisa.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Pogledaj dosje sljedivosti (PDF)'
+    - title: 'Kako je serija puštena?'
+      description: 'Puštanje odobrava isključivo kvaliteta kada su sve točke zatvorene; dispozicija je dokumentirana u zapisu.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Pogledaj dosje sljedivosti (PDF)'
+non_conformance:
+  tagline: Kontrola neusklađenih proizvoda
+  title: 'Kada se pronađe greška: zadrži, odluči, dokumentiraj'
+  subtitle: 'Proizvodi ili komponente koje ne ispunjavaju definirane kriterije prihvata identificiraju se i stavljaju pod kontrolirani zastoj. Prerada ili zamjena dopuštena je isključivo kroz primjenjivi postupak kvalitete, nakon čega slijedi ponovna inspekcija prije ovlaštenog puštanja.'
+  items:
+    - title: 'Otkrij i odvoji'
+      description: 'Neispravne jedinice dobivaju crvenu oznaku i premještaju se na postaju karantene — bez daljnje obrade ili pakiranja do dispozicije.'
+      icon: tabler:alert-triangle
+    - title: 'Dispozicija prema NCR-u'
+      description: 'Kvaliteta izdaje Izvješće o neusklađenosti i usmjerava jedinicu na preradu, ponovnu inspekciju, odbijanje ili otpad prema matrici dispozicije.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Standard kontrole neusklađenih proizvoda'
+    - title: 'Potvrdi i pusti'
+      description: 'Prerađene jedinice ponovno se pregledavaju prema istim kriterijima; NCR se zatvara tek nakon što ponovna provjera prođe.'
+      icon: tabler:shield-check
+    - title: 'Kontrola otpada'
+      description: 'Odbačeni materijal uništava se s potpisanim certifikatom o otpadu, tako da nikada ne može ponovno ući u zalihe ili na tržište.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Certifikat o otpadu i uništenju (PDF)'
+    - title: 'Povratna informacija o korijenskom uzroku'
+      description: 'Ponavljane greške pokreću korektivnu radnju s odgovornim procesom ili dobavljačem — zatvorena petlja, ne papirologija.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'SOP kontrole promjena prerade (PDF)'
+third_party:
+  tagline: 'Podrška za inspekciju u ime kupca i neovisne inspekcije'
+  title: 'Vaš inspektor je dobrodošao na podu tvornice'
+  subtitle: 'Inspekcija treće strane u ime kupca i neovisna inspekcija (SGS, TÜV, Bureau Veritas, carinski agenti) može se dogovoriti prije puštanja u proizvodnju. Opseg inspekcije, razina uzorkovanja, kriteriji prihvata, vrijeme i zahtjevi izvještavanja trebaju se potvrditi prije početka proizvodnje. Gdje je primjenjivo, koordiniramo pristup relevantnim fazama proizvodnje, završne inspekcije i pakiranja u skladu s dogovorenim planom inspekcije.'
+  items:
+    - title: 'Raspoređivanje inspekcija'
+      description: 'Interne ili inspekcije treće strane mogu se organizirati na bilo kojoj od sedam točaka, s vašim planom inspekcije primijenjenim kao osnovom prihvata.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Standardi inspekcije i QMS preuzimanja'
+    - title: 'Predložak sažetka prije otpreme'
+      description: 'Predložak kojeg inspektori koriste za najavu, planiranje i izvještavanje inspekcije prije otpreme u našem pogonu.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Preuzmi predložak sažetka (PDF)'
+    - title: 'PSI checklista'
+      description: 'Checklista prije otpreme koja se koristi na podu tvornice — potpunost kompleta, ocjena barkoda, oznake i sigurnost pada.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Preuzmi PSI checklistu (PDF)'
+    - title: 'Potpuni paket dokumentacije o kvaliteti'
+      description: 'Jedan dosje koji pokriva potpuni sustav dokumentacije — QIP, zapisi točaka, sljedivost i kontrola NCR-a.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Preuzmi paket dokumentacije (PDF)'
+    - title: 'Vodič za izvedivost i kvalitetu OEM projekta'
+      description: 'Kako projekt prelazi iz upita u odobreni zlatni uzorak — inženjerski koraci i koraci kvalitete prije serijske proizvodnje.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Preuzmi vodič za projekte (PDF)'
+content_certifications:
+  tagline: Certifikati i standardi
+  title: 'Certificirana kvaliteta, globalno priznata'
+  subtitle: 'Certifikati su vrijedni onoliko koliko pokrivaju. U nastavku je opseg certifikacije, nositelj certifikata i kako provjeriti ili zatražiti dokumente za vaš projekt.'
+  items:
+    - title: 'CE označavanje'
+      description: 'CE dokumentacija o usklađenosti dostupna je za primjenjive konfiguracije za tržište EU prema Direktivi 2013/53/EU (plovila za rekreaciju); opseg se potvrđuje po projektu. Brojevi certifikata i ispitna izvješća dostupni su na zahtjev.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Sustav upravljanja kvalitetom certificiran prema ISO 9001:2015, koji pokriva dizajn, proizvodnju i distribuciju nadvodenih plovila i opreme za more. Opseg certifikacije i izvješće o reviziji dostupni su na zahtjev.'
+      icon: tabler:clipboard-check
+    - title: 'BSCI društvena usklađenost'
+      description: 'BSCI (Business Social Compliance Initiative) auditiran, pokriva radne uvjete i usklađenost tvornice. Izvješće o reviziji dostupno je na zahtjev.'
+      icon: tabler:heart-handshake
+    - title: 'REACH usklađenost materijala'
+      description: 'Materijali su u skladu s EU REACH uredbom o kemijskoj sigurnosti. Deklaracije materijala prilažu se uz proizvodnu dokumentaciju za svaku pošiljku.'
+      icon: tabler:flask
+    - title: 'RoHS usklađenost'
+      description: 'Usklađenost s ograničenjem opasnih tvari dokumentirana prema RoHS-u za primjenjive komponente i materijale.'
+      icon: tabler:flame
+    - title: 'Ispitivanje materijala'
+      description: 'Tkanine se ispituju na vlačnu čvrstoću, otpornost na kidanje, UV degradaciju i performanse na hladno pucanje. Svaka proizvodna serija uzorkuje se i potvrđuje prema objavljenom ispitnom protokolu.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: Česta pitanja
+  title: Često postavljena pitanja o našem sustavu kvalitete
+  items:
+    - q: 'Mogu li preuzeti stvarna izvješća inspekcije?'
+      a: 'Da. Sedam dosjea dvojezičnih izvješća na ovoj stranici — QIP, IQC, IPQC/FAI, nepropusnost, FQC, PSI i puštanje pošiljke — stvarni su kontrolirani zapisi s uklonjenim povjerljivim poljima. Prikazuju točnu strukturu, metode i kriterije prihvata korištene na svakoj narudžbi.'
+    - q: 'Kako se sedam točaka preslikava na moj projekt?'
+      a: 'Svaki projekt dobiva Plan inspekcije kvalitete (QIP) koji definira točke primjenjive na vaš proizvod i tržište, opseg inspekcije na svakoj točki i zapise koje ćete primiti. Preuzmite uzorak QIP-a na ovoj stranici da biste vidjeli strukturu.'
+    - q: 'Jesu li ovi uzor zapisa inspekcije stvarni?'
+      a: 'Da. Uzorci slijede našu stvarnu strukturu kontroliranih zapisa — zaglavlje dokumenta, checklista inspekcije, kriteriji prihvata, metoda, rezultati, uloga inspektora i dispozicija puštanja. Sve identifikacijske vrijednosti zamijenjene su demonstracijskim vrijednostima (DEMO-* kodovi), tako da nijedan podatak o kupcu, grafici, narudžbi ili cijenama nije izložen.'
+    - q: 'Zašto su uzorci anonimizirani?'
+      a: 'Povjerljivost kupca na prvom je mjestu. Imena kupaca, grafika, detalji narudžbi, informacije o dobavljačima i cijene zaštićeni su dizajnom. Anonimizacija omogućuje svakom potencijalnom kupcu provjeru naše strukture zapisa i sljedivosti bez izlaganja poslovanja drugog klijenta.'
+    - q: 'Možemo li primiti potpuna izvješća inspekcije za naš projekt?'
+      a: 'Da. Za odobrene projekte dijelimo dokumentaciju o kvaliteti primjenjivu na vašu narudžbu — plan inspekcije kvalitete, izvješća ulazne, procesne inspekcije, nepropusnosti, završne inspekcije i inspekcije pakiranja te odobrenje puštanja pošiljke — povezanu sa sljedivošću vaše serije. Osjetljivi komercijalni podaci ostaju pod NDA-om prema dogovoru.'
+    - q: 'Što sadrži zapis inspekcije na razini serije?'
+      a: 'Svaki zapis povezuje proizvodnu seriju s primjenjivom revizijom specifikacije ili nacrta, bilježi svaku stavku inspekcije prema njezinim kriterijima prihvata s korištenom metodom i alatom, i zatvara se s ulogom inspektora, statusom rezultata i dispozicijom puštanja koju je potpisala kvaliteta.'
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'POTVRĐENE SPECIFIKACIJE'
+  body: 'Sve proizvodne tvrdnje na ovoj stranici potvrdio je naš tim proizvodnog inženjeringa u pogonu Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te zapisi sljedivosti serija dostupni su na zahtjev. Specifikacije zadnje potvrđene rujan 2026.'
+
+cta:
+  title: 'Trebate zahtjeve kvalitete za svoj SUP projekt?'
+  subtitle: 'Podijelite svoju kategoriju proizvoda, ciljano tržište, procijenjenu količinu i sve zahtjeve za inspekcijom, dokumentacijom ili pakiranjem. Pregledat ćemo primjenjive projektne ulaze i savjetovati sljedeći korak za razvoj uzorka ili planiranje proizvodnje. Razgovor o NDA-i dostupan je prije dijeljenja nejavnih specifikacija, grafike ili zahtjeva kvalitete.'
+  actions:
+    - variant: primary
+      text: Zatražite pregled kvalitete projekta
+      href: /contact#quality-inquiry
+    - text: Posjetite naš laboratorij inspekcije kvalitete
+      href: /randdcenter/quality-inspection-lab
+    - text: Standardi inspekcije i QMS preuzimanja
+      href: /factory/quality-inspection
+    - text: Standard kontrole neusklađenih proizvoda
+      href: /factory/non-conforming-control

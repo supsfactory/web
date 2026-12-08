@@ -1,0 +1,74 @@
+meta:
+  title: 'OEM i private label proizvodnja | {SITE}'
+  description: 'Od koncepta do proizvodnje: prilagodite svaki detalj svoje linije nadvodenih SUP-ova. Potpuna OEM/ODM usluga za private label brendove daski za veslanje.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: OEM/ODM proizvodnja
+  title: OEM i private label proizvodnja
+  subtitle: Od koncepta do proizvodnje —prilagodite svaki detalj svoje linije nadvodenih SUP-ova
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'MOQ se potvrđuje prema konfiguraciji projekta, a ne kao fiksni broj: svaki projekt prolazi kroz faze uzorka (1–2 komada) i pilota (20–50 komada), a standardna serijska proizvodnja ide 90–100+ komada po seriji iz pune role drop-stitcha od 150 m. Uzorci su spremni za 7–12 dana; standardna proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije.'
+  verified: 'rujan 2026'
+
+intro: Vatrad nudi sveobuhvatne OEM i ODM usluge za brendove, distributere i vladine institucije diljem svijeta. S više od 10 godina izvoznog iskustva i tvornicom od 12.500 m² certificiranom prema ISO 9001 i BSCI, pokrivamo sve od dizajna proizvoda i razvoja kalupa do proizvodnje u punom opsegu, pakiranja i upravljanja izvozom.
+
+highlight:
+  - value: 10+
+    label: Godina OEM iskustva
+    detail: Od 2012.
+  - value: 50+
+    label: Zemalja izvoza
+    detail: Globalni doseg
+  - value: 200+
+    label: Isporučenih prilagođenih projekata
+    detail: Preko svih linija proizvoda
+  - value: 25–35
+    label: Standardni rok isporuke (dana)
+    detail: Nakon potvrđenog PO-a i akontacije
+
+services:
+  - title: Dizajn i inženjering proizvoda
+    description: Naš interni R&D tim radi s vašim konceptom ili specifikacijom na razvoju CAD nacrta, 3D modela i prototipova. Nude dizajn kalupa, optimizaciju oblika trupa i smjernice za odabir materijala.
+  - title: Prilagođeno brendiranje i grafika
+    description: Digitalni tisak u punim bojama, sitotisak, utiskivanje i opcije etiketa. Razvijamo grafičke podloge palube specifične za brend, brendiranje cijevi i pakiranje spremno za maloprodaju.
+  - title: Prilagodba materijala i specifikacije
+    description: Birajte između PVC-a (standardni, ekološki, teško zapaljiv), Hypalon/CSM, drop-stitch i hibridnih konstrukcija. Prilagođene boje cijevi, težine tkanine i opcije ojačanja.
+  - title: Pakiranje i logistika
+    description: Prilagođeno maloprodajno pakiranje, private label kutije, vakuumsko pakiranje, paletizacija i pakiranje izvozne klase pripremaju se u kući.
+
+moq_table:
+  - product: Nadvodene SUP daske
+    standard_moq: 'Uzorak 1–2 | Pilot 20–50'
+    custom_moq: 'Količina 90–100+ (po roli od 150 m)'
+    lead_time: 25–35 dana
+
+why_us:
+  - title: Vertikalna integracija
+    description: Posjedujemo svoju tvornicu, kalupe i lanac opskrbe —bez posrednika, bez podizvođača. To nam daje kontrolu nad kvalitetom, troškovima i isporukom.
+  - title: Dvostruka certifikacija
+    description: ISO 9001 upravljanje kvalitetom i BSCI certifikacija društvene usklađenosti. Izvješća revizije tvornice dostupna su na zahtjev.
+  - title: CE usklađenost
+    description: CE certifikacija primjenjuje se na modele namijenjene tržištima EU (opseg se potvrđuje po projektu). Prilagođeni modeli mogu dobiti CE certifikaciju kroz naš utvrđeni proces.
+  - title: MOQ specifičan za projekt
+    description: 'MOQ se potvrđuje prema konfiguraciji vašeg projekta — co-branding u malim serijama počinje od 5–10 komada, a standardna količina ide 90–100+ komada po seriji. Pomažemo novim brendovima da lansiraju bez prevelikog vezivanja zaliha.'
+
+cta:
+  title: 'Stavite svoj brend na dokazanu dasku'
+  subtitle: 'Od pregleda specifikacije do isporučenog kontejnera — pošaljite svoj sažetak danas i primite detaljnu OEM ponudu u roku od jednog radnog dana. Provjerite tvornicu i njezin sustav kvalitete prije nego što se obvežete.'
+  actions:
+    - variant: primary
+      text: Zatražite OEM ponudu
+      href: /contact#custom-oem
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /oem-trust-assurance
+    - text: 7-stupanjski sustav inspekcije
+      href: /quality
+    - text: Pogledajte proizvodnu liniju
+      href: /factory/process

@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM naspram ODM naspram private label SUP proizvodnje — vodič usporedbe'
+  description: 'Usporedba OEM, ODM i private label SUP proizvodnje: definicije, vlasništvo, ulazne točke MOQ-a, rokovi isporuke, alati, pravila intelektualnog vlasništva i najprikladniji scenariji.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Odaberite svoj put suradnje'
+  title: 'OEM naspram ODM naspram private label — koji model odgovara vašem projektu?'
+  subtitle: 'Tri načina suradnje sa SUP tvornicom, svaki s različitim odnosom vlasništva, ulaganja i brzine. Ovaj vodič objašnjava razlike kako biste mogli odabrati pravi put prije svog prvog upita.'
+
+answer:
+  label: 'Brza usporedba'
+  text: 'OEM: vi ste vlasnik dizajna i specifikacije — mi proizvodimo prema vašim nacrtima. ODM: naš inženjerski tim razvija dasku iz vašeg sažetka — vi odobravate prije proizvodnje. Private label: vaš brend na dokazanoj postojećoj platformi bez strukturnih promjena — najbrži put do tržišta. Sva tri puta prolaze kroz istu tvornicu, QC sustav i izvozni tim u Qingdaou, Kina.'
+  verified: 'rujan 2026'
+
+comparison_table:
+  tagline: 'Usporedno'
+  title: 'Usporedba OEM / ODM / private label'
+  subtitle: 'Ključne razlike u vlasništvu dizajna, MOQ-u, alatima, roku isporuke i intelektualnom vlasništvu.'
+  headers:
+    dimension: Dimenzija
+    oem: OEM proizvodnja
+    odm: ODM razvoj
+    pl: Private label
+  rows:
+    - dimension: 'Tko dizajnira dasku?'
+      oem: 'Vi dostavljate specifikaciju, nacrte ili referentnu dasku'
+      odm: 'Tvornički inženjerski tim razvija iz vašeg sažetka'
+      pl: 'Postojeća tvornička platforma — nije potreban dizajnerski rad'
+    - dimension: 'Vlasništvo nad dizajnom i intelektualno vlasništvo'
+      oem: 'Vi ste vlasnik svih dizajna, kalupa i intelektualnog vlasništva'
+      odm: 'Vi ste vlasnik konačnog odobrenog dizajna; tvornica drži intelektualno vlasništvo razvojnog procesa'
+      pl: 'Tvornica je vlasnik dizajna platforme; vi ste vlasnik svog brenda i grafike'
+    - dimension: 'Kalup / alati'
+      oem: 'Prilagođeni kalup potreban za nove oblike — jednokratni trošak alata, 15–20 dodatnih dana'
+      odm: 'Može zahtijevati prilagođeni kalup ovisno o specifikaciji — isto vrijeme izrade alata'
+      pl: 'Bez novog kalupa — koriste se postojeći alati platforme'
+    - dimension: 'Minimalna količina narudžbe'
+      oem: '90–100+ komada po odobrenoj konfiguraciji'
+      odm: '90–100+ komada po odobrenoj konfiguraciji; pilot serije od 20–50'
+      pl: '5–10 komada (co-branding) ili 20–50 (pilot serija na postojećoj platformi)'
+    - dimension: 'Tipičan rok isporuke'
+      oem: '25–35 dana + 15–20 dana alati ako je novi kalup'
+      odm: '25–35 dana + vrijeme razvojnih iteracija (ovisi o složenosti)'
+      pl: '25–35 dana (bez čekanja na alate)'
+    - dimension: 'Razina prilagodbe'
+      oem: 'Potpuna — oblik, konstrukcija, materijali, grafika, pakiranje'
+      odm: 'Potpuna — tvornica predlaže, vi odobravate svaki element'
+      pl: 'Samo grafika i pakiranje — bez strukturnih promjena'
+    - dimension: 'Proces uzorkovanja'
+      oem: '1–2 prototipna uzorka u 7–12 dana nakon odobrenja specifikacije'
+      odm: '1–2 prototipna uzorka u 7–12 dana nakon odobrenja dizajna'
+      pl: '1–2 uzorka u 7–12 dana — platforma već validirana'
+    - dimension: 'Najbolje za'
+      oem: 'Kupce s postojećim dizajnima, referentnim daskama ili detaljnim specifikacijama'
+      odm: 'Kupce s idejama za proizvod ili zahtjevima tržišta, ali bez detaljne specifikacije'
+      pl: 'Kupce kojima trebaju brendirane daske brzo, bez razvoja proizvoda'
+
+scenario_cards:
+  tagline: 'Kada odabrati koji put'
+  title: 'Scenariji iz stvarnog svijeta'
+  subtitle: 'Česte situacije kupaca i preporučeni model suradnje.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Imate potpune specifikacije i vlasnik ste dizajna'
+      desc: 'Imate CAD nacrte, referentnu dasku ili detaljni list specifikacija s dimenzijama, materijalima, konstrukcijom i zahtjevima za pakiranje. Odaberite OEM — proizvodimo točno prema vašoj specifikaciji.'
+      link: '/factory/oem-capability'
+      link_label: 'Detalji OEM proizvodnje'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Imate koncept proizvoda, ali bez inženjerske specifikacije'
+      desc: 'Poznaje vam se ciljano tržište, cjenovna pozicija i zahtjevi izvedbe, ali trebate inženjersku podršku za razvoj daske. Odaberite ODM — naš tim razvija iz vašeg sažetka, a vi odobravate prije proizvodnje.'
+      link: '/odm-manufacturing'
+      link_label: 'Detalji ODM razvoja'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Trebate brendirane daske brzo, bez razvoja proizvoda'
+      desc: 'Vi ste distributer, odmaralište ili operater najma koji želi svoj logotip na kvalitetnim daskama bez ulaganja u razvoj proizvoda. Odaberite private label — najbrži put od koncepta do isporuke.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Detalji private labela'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Vodite odmaralište, klub ili flotu za najam'
+      desc: 'Trebaju vam izdržljivi SUP paketi za čestu uporabu s dosljednošću serija, rezervnim dijelovima i upravljanjem boja kroz ponovne narudžbe. Odaberite naš program komercijalnih flota.'
+      link: '/solutions/resort-sup'
+      link_label: 'Detalji komercijalnih flota'
+
+ip_rules:
+  tagline: 'Zaštita intelektualnog vlasništva'
+  title: 'Kako štitimo vaše dizajne i brend'
+  subtitle: 'Neovisno o modelu suradnje, vaša grafika, alati i datoteke specifikacija ostaju vaše vlasništvo.'
+  body: |
+    **NDA prije razmjene datoteka.** Ugovor o neotkrivanju informacija potpisujemo prije bilo koje razmjene tehničkih datoteka — standardno vrijeme odgovora je u roku od 4 radna sata.
+
+    **Bez ponovne uporabe dizajna.** Vaša grafika, alati i datoteke specifikacija nikad se ne dijele s drugim klijentima niti se prodaju. OEM kalupi su isključivo vaši. ODM dizajne odobravate vi prije proizvodnje. Private label platforme su dijeljene strukture, ali vaša grafika i brendiranje su ekskluzivni.
+
+    **Samo B2B.** Proizvodimo isključivo pod brendovima naših klijenata. Ne prodajemo krajnjim potrošačima i ne natječemo se s našim klijentima na nijednom tržištu.
+
+    **Vlasništvo nad kalupima.** Prilagođeni kalupi koje plati kupac pripadaju kupcu. Mi ih čuvamo i održavamo, ali ne možemo ih koristiti za druge klijente bez pisane ovlasti.
+
+faqs:
+  tagline: 'Često postavljana pitanja'
+  title: 'Česta pitanja o OEM-u, ODM-u i private labelu'
+  items:
+    - q: 'Mogu li kasnije prijeći s private labela na OEM?'
+      a: 'Da. Mnogi klijenti počinju s private label serijom ili pilot serijom kako bi potvrdili tržište, a zatim ulažu u prilagođene alate za potpuni OEM program kada se potražnja dokaže. Ista tvornica i QC sustav podržavaju oba puta.'
+    - q: 'Znači li ODM da tvornica posjeduje moj brend?'
+      a: 'Ne. Pod ODM-om vi ste vlasnik svog brenda, grafike i pakiranja. Tvornica razvija strukturu daske iz vašeg sažetka, a vi odobravate dizajn prije proizvodnje. Tvornica zadržava intelektualno vlasništvo razvojnog procesa, ali odobrena specifikacija proizvoda je vaša.'
+    - q: 'Je li private label lošije kvalitete od OEM-a?'
+      a: 'Ne. Sva tri puta prolaze kroz istu tvornicu, isti QC sustav i isti izvozni tim. Private label daske građene su na dokazanim, validiranim platformama s punim ispitivanjem tlaka od 18 PSI / 24 h i istim checklistom montaže sa 100 stavki.'
+    - q: 'Što ako nisam siguran koji model odabrati?'
+      a: 'Kontaktirajte nas sa svojom situacijom — naš inženjerski tim preporučit će najpraktičniji put na temelju vaših zahtjeva proizvoda, vremenskog okvira i ciljanih količina. Obveza nije potrebna prije pregleda specifikacije.'
+    - q: 'Mogu li dobiti uzorke prije obveze na bilo koji model?'
+      a: 'Da. 1–2 prototipna uzorka otpremaju se u 7–12 dana. Trošak uzorka kreditira se prema vašoj većoj narudžbi. To vam omogućuje procjenu konstrukcije i kvalitete prije bilo kakve serijske obveze.'
+
+cta:
+  title: 'Spremni razgovarati o svom SUP projektu?'
+  subtitle: 'Recite nam o svojim zahtjevima proizvoda, tržištu i ciljanim količinama — preporučit ćemo najpraktičniji put suradnje.'
+  button: 'Započnite svoj SUP projekt'
+  note: 'Odgovor u roku od 1 radnog dana · NDA dostupna prije razmjene datoteka'

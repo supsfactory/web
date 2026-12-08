@@ -1,0 +1,100 @@
+meta:
+  title: 'O Vatradu — divizija za proizvodnju plovila'
+  description: 'Vatrad je divizija za proizvodnju plovila tvrtke Qingdao Vatrad Group, osnovana 2012. u Qingdaou, Kina — tvornica iza svakog prilagođenog projekta iSupfactory.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: O Vatradu
+  title: 'Vatrad — divizija za proizvodnju plovila iza {SITE}'
+  subtitle: 'Osnovan 2012. u Qingdaou, Kina, Vatrad izrađuje nadvodena plovila i SUP daske iza prilagođenih projekata iSupfactory — tvornica od 12.500 m², 350+ radnika i 120.000+ komada godišnjeg kapaciteta.'
+  actions:
+    - text: 'Započnite prilagođeni projekt'
+      href: /contact
+      variant: primary
+    - text: 'Pogledajte tvornicu'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> je divizija za proizvodnju plovila tvrtke <strong>Qingdao Vatrad Group Co., Ltd.</strong>, sa sjedištem u Gospodarskoj razvojnoj zoni Laixi, Qingdao, Shandong, Kina. Osnovana 2012., tvrtka je počela kao specijalizirana radionica za plovila posvećena pomorskom obrtu, a izrasla je u certificiranu tvornicu koja opslužuje OEM i ODM klijente u više od 50 zemalja.</p>
+  <p>iSupfactory je B2B divizija tvornice Vatrad za prilagođeni razvoj. Svaki iSupfactory projekt — od prvog uzorka ili male co-branding serije do pune private label linije proizvoda — proizvodi se u istom pogonu, isti timovi rade na njemu i vrijedi isti sustav kvalitete koji je opisan ovdje.</p>
+  <p>Tvornica obuhvaća 12.500 m² s namjenskim radionicama za rezanje PVC-a, montažu drop-stitch jezgre, visokofrekventno zavarivanje, montažu daski i ispitno područje za provjere zadržavanja zraka, izdržavanja tlaka i čvrstoće šavova. Proizvodni kapacitet premašuje 120.000 nadvodenih komada godišnje, a pogon radi u okviru ISO 9001 upravljanja kvalitetom uz CE, BSCI, REACH i USCG odobrenu usklađenost za izvezene proizvode.</p>
+  <p>Više od 350 vještih radnika i 14+ R&D inženjera podržava dva područja rada koja su važna SUP brendovima: inženjering (dizajn trupa, odabir materijala, prototipiranje) i proizvodnja (primjena grafika, montaža, inspekcija, izvozno pakiranje). Interni R&D centar s laboratorijem za PVC tkanine i ispitnim bazenom obrađuje prilagođene kalupe i validaciju strukture prije početka serijske proizvodnje.</p>
+stats:
+  title: Vatrad u brojkama
+  stats:
+    - title: Osnovano
+      amount: 2012
+    - title: Pogon
+      amount: '12.500 m²'
+    - title: Obuhvaćene zemlje
+      amount: '50+'
+    - title: Godišnji kapacitet
+      amount: '120.000+ komada'
+    - title: Zaposlenika
+      amount: '350+'
+    - title: R&D inženjera
+      amount: '14+'
+values_section:
+  title: Kako tvornica surađuje s brendovima
+  subtitle: 'Tri načela koja oblikuju svaki projekt izgrađen u tvornici Vatrad.'
+  columns: 3
+  items:
+    - title: Inženjering prije proizvodnje
+      description: 'Svaki projekt počinje s zahtjevima, nacrtima i fizičkim uzorkom — oblik trupa, klasa drop-stitcha, raspored grafika i pakiranje potvrđuju se prije svake proizvodne serije, a ne otkrivaju na liniji.'
+      icon: 'tabler:settings'
+    - title: Jedan tim, jedan pogon
+      description: 'Dizajn, rezanje, zavarivanje, montaža i ispitivanje odvijaju se u jednom pogonu od 12.500 m². Bez posredovanja trgovačkih tvrtki: ljudi koji odgovaraju na vaša pitanja su ljudi koji izrađuju vaše daske.'
+      icon: 'tabler:building-factory-2'
+    - title: Prvo male serije
+      description: 'Co-branding u malim serijama počinje od 5–10 komada, a standardna serijska proizvodnja ide 90–100+ komada po seriji (jedna rola drop-stitcha od 150 m), tako da brendovi potvrđuju tržište prije skaliranja — uz zadržavanje alata i grafika za ponovne narudžbe.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Što tvornica isporučuje
+  subtitle: 'Proizvodne usluge dostupne klijentima iSupfactory.'
+  columns: 2
+  items:
+    - title: Razvoj prilagođenog SUP-a
+      description: 'Procjena zahtjeva, specifikacija, odabir materijala, grafika, prototipiranje, odobrenje uzorka i proizvodnja za prilagođene nadvodene SUP proizvode.'
+      icon: 'tabler:bulb'
+    - title: Private label proizvodnja
+      description: 'Vaš logotip, boje i pakiranje na dokazanim komercijalnim platformama — daska, podloga palube, dodaci i kartonske kutije svi nose vaš identitet, bez tvorničkog brendiranja.'
+      icon: 'tabler:tag'
+    - title: OEM / ODM proizvodnja
+      description: 'Puna OEM i ODM proizvodnja nadvodenih SUP-ova prema nacrtima klijenta ili zajednički razvijenim dizajnima, uključujući prilagođene kalupe za nove oblike daski.'
+      icon: 'tabler:package'
+    - title: Nabava flota
+      description: 'Brendirane flote daski za odmarališta, klubove, škole i iznajmljivače, s pripadajućim dodacima i proizvodnim serijama prilagođenim flotama.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Certifikacija i usklađenost
+  subtitle: 'Tvornica isporučuje u EU, SAD i Aziju-Pacifik u okviru dokumentiranog sustava usklađenosti.'
+  columns: 2
+  items:
+    - title: CE certifikacija
+      description: 'Linije proizvoda nadvodenih SUP-ova i plovila u skladu su s EU direktivama o sigurnosti, uz dokumentaciju za svako tržište.'
+      icon: 'tabler:certificate'
+    - title: ISO 9001 sustav kvalitete
+      description: 'Proizvodni pogon radi u okviru ISO 9001 sustava upravljanja kvalitetom koji pokriva ulaznu kontrolu materijala, kontrolu tijekom procesa i završnu inspekciju.'
+      icon: 'tabler:badge-check'
+    - title: BSCI društvena usklađenost
+      description: 'Društvena odgovornost auditirana u okviru BSCI, uključujući radne uvjete i usklađenost tvornice.'
+      icon: 'tabler:shield-check'
+    - title: REACH usklađenost materijala
+      description: 'Materijali su u skladu s EU REACH uredbom o kemijskoj sigurnosti.'
+      icon: 'tabler:flask'
+    - title: USCG odobrenje
+      description: 'Proizvodnja odobrena od strane US Coast Guarda za linije proizvoda nadvodenih plovila.'
+      icon: 'tabler:anchor'
+    - title: Ispitivanje proizvoda
+      description: 'Ispitivanje uzgona, nosivosti, čvrstoće šavova, UV otpornosti, otpornosti na habanje i izdržavanja tlaka na svakoj proizvodnoj liniji.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Izgradite svoj SUP projekt s tvornicom Vatrad'
+  subtitle: 'Pošaljite svoje zahtjeve — vrsta daske, veličina, količina i grafika — i primite detaljnu ponudu u roku od jednog radnog dana.'
+  actions:
+    - text: Identitet brenda
+      href: /about/identity

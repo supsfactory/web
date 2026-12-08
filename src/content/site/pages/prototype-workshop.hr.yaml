@@ -1,0 +1,102 @@
+meta:
+  title: 'Radionica SUP prototipova — izrada uzornih daski'
+  description: 'Od CAD-a do testirane uzorne daske u 7–12 dana. Naša radionica prototipova gradi, testira i validira prilagođene SUP uzorke. Započnite svoj prototipni projekt danas.'
+  dateModified: '2026-08'
+back_text: 'Natrag na R&D centar'
+home_label: 'Početna'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'CAD model pretvaramo u vožljivu, testiranu uzornu dasku u 7–12 dana: prototipiranje nadvodenih modela, vožnje kroz valove na vodi, iteracije ruba i pramca, zatim obveza proizvodnih alata. Potpuno prilagođeni kalupi zahtijevaju 15–20 dana izrade alata povrh standardnog roka serijske proizvodnje od 25–35 dana.'
+  verified: 'rujan 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Radionica prototipova'
+  subtitle: 'Od CAD modela do testirane uzorne daske — izgrađena, opremljena i dokazana'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Izrada SUP dasaka u Vatradovoj radionici prototipova'
+
+intro: 'CAD model, ma koliko bio detaljan, ne može otkriti kako će se daska zapravo osjećati dok se ne napuše, ne stane na nju i ne zavesla. Zato je naša radionica prototipova dizajnirana da inženjerske podatke prevede u fizičku, vožljivu dasku što brže i točnije. Svaki novi model {SITE.name} — i svaka značajna prilagođena izrada — prolazi kroz ovu radionicu prije obveze proizvodnih alata.'
+
+content_html: |
+  <h2>Gdje dizajn postaje stvarnost</h2>
+  <p>Radionica je opremljena za istovremenu izradu panela, drop-stitch jezgri i rubova. Ovaj pristup paralelnog tijeka rada smanjuje rok izrade prototipa na 7–12 dana od inženjerskog odobrenja. Kada vaša primjena zahtijeva specijalizirano rješenje, možemo prijeći od koncepta do validacije na vodi u manje od tri tjedna.</p>
+
+  <h2>Sposobnosti radionice</h2>
+  <table>
+    <thead><tr><th>Radna stanica</th><th>Oprema</th><th>Svrha</th></tr></thead>
+    <tbody>
+      <tr><td>Rezanje panela</td><td>CNC rezalica tkanine, softver za raspored, knjižnica krojeva panela</td><td>Precizno rezanje panela palube, trupa i rubova za svaku veličinu daske</td></tr>
+      <tr><td>Montaža jezgre</td><td>Stol za laminiranje drop-stitch jezgre, valjci za nanošenje ljepila</td><td>Spajanje drop-stitch jezgre između PVC koža s ravnomjernim nanošenjem ljepila</td></tr>
+      <tr><td>Zavarivanje</td><td>RF preša za zavarivanje, stanica za hot-air privremeno spajanje, naprava za ispitivanje napuhivanja</td><td>Zavarivanje šavova sklopova dasaka u punoj veličini s ventilima, ručkama i kutijama peraja</td></tr>
+      <tr><td>Opremanje i završna obrada</td><td>Aplikator podloga palube, stol za laminiranje grafike, radni stol za hardver</td><td>Potpuno opremanje: podloge palube, logotipi, montaža ručke, leash utikač, kutije peraja</td></tr>
+      <tr><td>Priključak za instrumentaciju</td><td>Manometri, bilježnik podataka, naprava za mjerenje savijanja</td><td>Ispitivanje uzoraka: ciklusi napuhivanja, otklon palube, mjerenje zadržavanja zraka</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Put prototipa — korak po korak</h2>
+  <ol>
+    <li><strong>Inženjerska predaja</strong> — Paket dizajna (3D model, FEA izvješće, specifikacija materijala, plan rasporeda panela) formalno pregledavaju voditelj radionice i projektni inženjer. Sve zabrane proizvodnje označavaju se i rješavaju prije početka rezanja.</li>
+    <li><strong>Izrada panela</strong> — Daska se gradi prema inženjerskoj specifikaciji. Paneli se režu CNC-om, drop-stitch jezgra laminira se između PVC koža, a paluba i trup sastavljaju se s odobrenim slojevima materijala.</li>
+    <li><strong>Zavarivanje</strong> — Paneli se zavaruju RF-om u puni oblik daske. Komora se napuhuje na ispitni tlak i ostavlja 24 h za početnu stabilizaciju.</li>
+    <li><strong>Montaža i završna obrada</strong> — Postavljaju se podloga palube, grafika, ručka, leash utikač i kutije peraja. Svi se priključci ugrađuju i provjeravaju prema specifikaciji.</li>
+    <li><strong>Statička ispitivanja</strong> — Prije nego što daska dotakne vodu, prolazi: cikluse napuhivanja, ispitivanje zadržavanja zraka, mjerenje otklona palube pri nominalnom tlaku i provjere momenta hardvera.</li>
+    <li><strong>Program ispitivanja na vodi</strong> — 10 sati ispitivanja u vodi, detaljno opisano u nastavku.</li>
+    <li><strong>Pregled prototipa</strong> — Održava se formalni sastanak odobrenja s inženjerskim, proizvodnim i kvalitetnim timovima. Sve potrebne izmjene dizajna dokumentiraju se i uključuju u puštanje u proizvodnju.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10-satni program ispitivanja na vodi — raspored ispitivanja</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Provjera stabilnosti — ravnoteža u stajanju u mirovanju, tolerancija bočnog opterećenja</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Veslačko ispitivanje — klizanje, držanje smjera i okretanje pri 3 brzine; udobnost veslačkog zamaha</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Ispitivanje opterećenja vozača — stabilnost i savijanje pri vozačima od 60 / 80 / 100 / 120 kg</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Ispitivanje kroz valove — ponovljene vožnje kroz valove od brodova; prskanje pramca, otklon ruba</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Ispitivanje izdržljivosti — neprekidno veslanje s periodičnim provjerama tlaka; bilježenje zadržavanja zraka</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Završna inspekcija — inspekcija šavova, priključaka i grafike nakon ispitivanja; dokumentiranje nalaza</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Prilagođeno prototipiranje za jedinstvene primjene</h2>
+  <p>Radionica prototipova mjesto je gdje rješavamo probleme koje standardne proizvodne daske ne mogu adresirati. Nedavni primjeri uključuju:</p>
+  <ul>
+    <li>Touring daska od 14'' za europski brend za endurance veslanje, s udubljenom teretnom palubom i ojačanim pramcem — prototipirana, opremljena i testirana u našem objektu.</li>
+    <li>Joga daska od 10'6'' s podlogom za prianjanje preko cijele duljine i dodatnom debljinom za krutost, validirana kroz 4-tjedno probno razdoblje najma.</li>
+    <li>White-label daska za flote s prilagođenom grafikom palube i dvostrukim ručkama, gdje je prototip korišten za validaciju boje, pozicioniranja logotipa i pakiranja prije nego što se klijent obvezao na kontejner.</li>
+  </ul>
+
+  <h2>Naš prototipni tim</h2>
+  <p>Radionicu vodi osam višestrano osposobljenih proizvodnih tehničara, od kojih je svaki unakrsno osposobljen u najmanje dvije od tri temeljne discipline (rezanje, zavarivanje, opremanje). Voditelj tima majstor je zanata s 16 godina iskustva od prilagođenih jedinstvenih izrada do proizvodnih serija. Svaki prototip dobiva namjenskog projektnog inženjera koji je jedina točka kontakta za klijenta tijekom cijelog procesa izrade i ispitivanja.</p>
+
+  <h2>Uključenost klijenta</h2>
+  <p>Aktivno potičemo naše klijente da prisustvuju ključnim točkama tijekom izrade prototipa — posebno početnom pregledu opremanja i ispitivanju na vodi. Vaše operativne povratne informacije tijekom ovih faza neprocjenjive su u fino podešavanje daske prije ulaska u proizvodnju. Ne gradimo u vakuumu; gradimo u partnerstvu s vama.</p>
+  <p>Program ispitivanja na vodi također je prilika da se vaš tim upozna s ponašanjem daske i zahtjevima održavanja, čime se osigurava gladak prijelaz u proizvodnju kada budu isporučene konačne daske.</p>
+
+cta:
+  title: 'Započnite svoj prototipni projekt'
+  subtitle: 'Recite nam koju dasku trebate i predložit ćemo plan razvoja prototipa.'
+  actions:
+    - variant: primary
+      text: Kontaktirajte naš prototipni tim
+      href: /contact#project-brief
+    - text: Natrag na R&D centar
+      href: /randdcenter

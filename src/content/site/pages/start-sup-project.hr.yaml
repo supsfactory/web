@@ -1,0 +1,114 @@
+meta:
+  title: 'Započnite svoj SUP projekt — od sažetka do isporučenih daski | iSupfactory'
+  description: 'Započnite svoj prilagođeni SUP projekt: pošaljite sažetak, ostvarite NDA zaštitu, primite uzorke u 7–12 dana, odobrite ih i skalirajte u proizvodnju. Korak po korak s vremenskim okvirima.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Počnite ovdje'
+  title: 'Započnite svoj SUP projekt'
+  subtitle: 'Bilo da lansirate novi brend, širite liniju proizvoda ili nabavljate brendirane daske za svoju operaciju — svaki projekt počinje jednako: sažetak projekta, NDA, uzorak i jasan put do proizvodnje. Evo što se događa nakon što kliknete "Započni".'
+  actions:
+    - variant: primary
+      text: Započnite svoj sažetak projekta
+      href: /contact#project-brief
+    - text: Pogledajte kako proces funkcionira
+      href: /how-it-works
+
+answer:
+  label: 'Što slijedi'
+  text: 'Nakon što pošaljete sažetak projekta, odgovor primate u roku od jednog radnog dana. NDA je dostupna prije nego što podijelite bilo koje vlasničke detalje. Inženjering pregledava vaš sažetak i vraća ponudu s detaljnim stavkama s MOQ-om, troškovima uzoraka i vremenskom crtom po kontrolnim točkama — obično 7–12 dana za uzorke i 6–8 tjedana za prvu proizvodnju od potvrđenog PO-a. Troškovi uzoraka kreditiraju se prema vašoj proizvodnoj narudžbi. Bez obveze dok ne potpišete.'
+  verified: 'rujan 2026'
+
+process_steps:
+  tagline: Proces
+  title: 'Od sažetka do isporučenih daski — pet koraka'
+  subtitle: 'Svaki korak ima definiran vremenski okvir, dokumentirani rezultat i kontrolnu točku za nastavak/zaustavljanje. Nastavljate samo kada ste spremni.'
+  steps:
+    - step: 'Korak 1'
+      title: 'Pošaljite svoj sažetak projekta'
+      desc: 'Recite nam o svojoj dasci — ciljane specifikacije, količina, zahtjevi usklađenosti i vremenski okvir. Sažetak traje 5–10 minuta. Ako niste sigurni u svaki detalj, podijelite ono što imate, a mi ćemo vas voditi kroz ostalo. NDA je dostupna prije nego što podijelite vlasničke dizajne.'
+    - step: 'Korak 2'
+      title: 'NDA i pregled izvedivosti (1–5 dana)'
+      desc: 'Potpisujemo NDA na zahtjev, a zatim inženjering pregledava vaš sažetak prema proizvodnim mogućnostima, dostupnosti materijala i opsegu usklađenosti. Primate ponudu s detaljnim stavkama s izračunom MOQ-a, troškovima uzoraka i vremenskom crtom po kontrolnim točkama.'
+    - step: 'Korak 3'
+      title: 'Uzorak i odobrenje (7–21 dan)'
+      desc: '1–2 fizičke daske proizvedene prema vašoj specifikaciji. Vi vozite i procjenjujete — krutost trupa, točnost grafike, ugradnju dodataka. Prilagodbe se bilježe u revidiranom BOM-u. Fiksirani uzorak postaje proizvodna referenca. Troškovi uzoraka kreditiraju se prema proizvodnji.'
+    - step: 'Korak 4'
+      title: 'Planiranje predproizvodnje (7 dana)'
+      desc: 'Nabava materijala, postavljanje alata, potvrda pakiranja i rezervacija proizvodnog termina. Svi se materijali kontroliraju po prijemu prema fiksiranom BOM-u. Raspored proizvodnje s datumima QC kontrolnih točaka izdaje se prije početka proizvodnje.'
+    - step: 'Korak 5'
+      title: 'Proizvodnja, QC i otprema (4–6 tjedana)'
+      desc: 'Proizvodnja prolazi kroz sustav od 7 kontrolnih točaka inspekcije s kriterijima prolaz/pad na svakoj točki. Pakiranje izvozne klase, dokumentacija usklađenosti i koordinacija pomorskog tereta u 50+ zemalja. Pregled nakon isporuke bilježi poboljšanja za sljedeću narudžbu.'
+
+collaboration_types:
+  tagline: Odaberite svoj put
+  title: 'Tri načina suradnje s iSupfactoryjem'
+  subtitle: 'Svaki projekt prolazi kroz isti proces — mijenja se inženjerski opseg i mjesto vlasništva nad IP-om.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM proizvodnja'
+      desc: 'Vi dajete dizajn. Mi proizvodimo prema vašoj specifikaciji. Vi posjedujete sav IP. Najbolje za brendove s dokazanom geometrijom daske.'
+      link_label: 'Pogledajte OEM detalje'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM razvoj'
+      desc: 'Vi dajete sažetak. Mi razvijamo dasku. Prilagođena platforma s vašim brendiranjem. Najbolje za brendove koji ulaze na tržište bez vlastitog dizajna.'
+      link_label: 'Pogledajte ODM detalje'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private label / co-branding'
+      desc: 'Vaš brend na provjerenoj platformi. Bez inženjerske faze. Već od 5–10 komada. Najbolje za operatere i distributere.'
+      link_label: 'Pogledajte private label opcije'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Što pripremiti prije sažetka'
+  body: |
+    Potpun sažetak ubrzava proces. Evo što pomaže:
+
+    - **Specifikacije daske** — ciljana duljina, širina, debljina, težina vozača, namjena. Dimenzije referentne daske ili modeli konkurencije korisni su.
+    - **Dizajnerske datoteke** — vektorska grafika (AI, SVG, PDF) za grafike i logotipe. Ako nisu spremne, mood boardovi ili referentne slike služe za početnu procjenu izvedivosti.
+    - **Količina i vremenski okvir** — ciljana količina i raspored sezone. Čak i okvirni raspon ("20–50 daski do ožujka") dovoljan je za početak.
+    - **Zahtjevi usklađenosti** — ciljana tržišta i eventualni posebni certifikacijski zahtjevi izvan CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Raspon proračuna** — indikativni proračun po dasci ili ciljana nabavna cijena pomaže nam preporučiti pravu platformu.
+
+    **Nemate sve spremno?** Pošaljite ono što imate. Mi ćemo vas voditi kroz ostalo.
+
+faqs:
+  tagline: Česta pitanja
+  title: 'Započinjanje SUP projekta — često postavljena pitanja'
+  items:
+    - q: 'Koja je minimalna narudžba za početak?'
+      a: 'Ulazna točka je stupnjevita: prvo 1–2 uzorka (7–12 dana), probna narudžba od 20–50 daski (25–35 dana), zatim standardne serije od 90–100+ daski po odobrenoj konfiguraciji. Private label co-branding počinje od 5–10 komada bez faze razvoja.'
+    - q: 'Koliko traje dobivanje uzoraka?'
+      a: 'Fizički uzorci proizvode se u 7–12 dana od potvrđene specifikacije i akontacije. Uz postojeće platforme trupova, cijeli ciklus od sažetka do isporučene probne narudžbe obično traje 8–12 tjedana. Bespoke trup dodaje 15–20 dana razvoja kalupa.'
+    - q: 'Je li moj dizajn zaštićen?'
+      a: 'Da. NDA je dostupna odmah — prije nego što podijelite bilo koje vlasničke informacije. Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima. Sve se tehničke datoteke čuvaju u sustavima s kontrolom pristupa i tragovima revizije.'
+    - q: 'Što traži obrazac sažetka projekta?'
+      a: 'Sažetak traži vrstu vašeg poslovanja, naziv tvrtke, ciljane specifikacije daske, raspon količine narudžbe, vremenski okvir i eventualne zahtjeve usklađenosti. Traje otprilike 5–10 minuta. Možete priložiti dizajnerske datoteke (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) do 10 MB. Ako niste sigurni u neko polje, preskočite ga — javit ćemo se.'
+    - q: 'Što se događa nakon što pošaljem sažetak?'
+      a: 'Odgovor primajte u roku od jednog radnog dana. Inženjering pregledava vaš sažetak i vraća ponudu s detaljnim stavkama s MOQ-om, troškovima uzoraka i vremenskom crtom po kontrolnim točkama. Nijedna obveza nije potrebna dok ne pregledate i potpišete ugovor. Troškovi uzoraka kreditiraju se prema vašoj proizvodnoj narudžbi.'
+
+cta:
+  title: 'Spremni za početak?'
+  subtitle: 'Pošaljite svoj sažetak projekta — specifikacije daske, količina i vremenski okvir — a mi ćemo potvrditi izvedivost, proizvesti uzorke i isporučiti raspored proizvodnje s dokumentiranim QC-om u svakom koraku.'
+  actions:
+    - variant: primary
+      text: Započnite svoj sažetak projekta
+      href: /contact#project-brief
+    - text: Pročitajte potpuni vodič za onboarding
+      href: /oem-onboarding-guide
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /proof-center

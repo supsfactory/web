@@ -1,0 +1,111 @@
+meta:
+  title: 'Znanje — nadvodeni SUP i OEM vodiči | {SITE}'
+  description: 'Vatrad baza znanja: vodiči o nadvodenim SUP-ovima, materijalima daski za veslanje, odabiru daske i uvidima u industriju za brendove i profesionalce.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Centar znanja'
+  title: 'Centar SUP znanja'
+  subtitle: |
+    Strukturirana baza znanja koja pokriva nadvodenu SUP tehnologiju,
+    sigurnost na vodi, inženjering daski i planiranje avantura.
+  taglineSection: 'Istražujte. Učite. Krenite s povjerenjem.'
+
+clusters:
+  tagline: 'Skupine znanja'
+  title: 'Istražite po temi'
+  subtitle: 'Detaljni pregledi tehnologije, sigurnosti i vještina iza svakog Vatrad proizvoda.'
+  items:
+    - title: 'Vodiči za kupnju SUP-a'
+      description: 'Od odabira prve daske do naprednih touring tehnika —sve o stojećem veslanju daskom.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Kako odabrati svoj prvi nadvodeni SUP'
+        - 'Vodič za SUP veličine i nosivost'
+        - 'Najbolji SUP za početnike, touring, yogu i utrke'
+        - 'Česte pogreške pri kupnji SUP-a koje treba izbjeći'
+        - 'Usporedba nadvodene i tvrde daske'
+    - title: 'SUP inženjering i tehnologija'
+      description: 'Tehnički vodiči o nadvodenim SUP daskama —materijali, metode konstrukcije i proizvodni procesi.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Detaljan pregled drop-stitch tehnologije'
+        - 'Specifikacije PVC-a vojne klase'
+        - 'Fuzijska laminacija vs lijepljenje'
+        - 'EVA tehnologija pjene i metode grafike'
+        - 'Vrste SUP ventila i sustavi peraja'
+    - title: 'SUP sigurnost i održavanje'
+      description: 'Osnovno sigurnosno znanje za svakog veslača —od odabira PFD-a do čitanja vremena te njege i popravka daske.'
+      icon: 'tabler:shield'
+      topics:
+        - 'SUP sigurnosni checklist i PFD zahtjevi'
+        - 'Višekomorna sigurnost za udaljene vode'
+        - 'Vodič za PSI napuhivanja SUP-a'
+        - 'Pohrana daske i zimska njega'
+        - 'Tehnike popravka nadvodenih daski'
+    - title: 'SUP vještine i tehnike'
+      description: 'Tehnike veslanja, touring vještine i fitness trening za sve razine vještina.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Tehnike veslanja za početnike'
+        - 'Svladavanje zamaha srednje razine'
+        - 'Planiranje touringa i ekspedicija'
+        - 'SUP fitness i trening za utrke'
+        - 'Vještine za bijelu vodu i spust rijekama'
+    - title: 'SUP stil života i posebne uporabe'
+      description: 'Specijalizirane SUP aktivnosti —yoga, ribolov, psi, obitelji i savjeti za putovanja.'
+      icon: 'tabler:heart'
+      topics:
+        - 'SUP yoga i meditacija na vodi'
+        - 'Ribolov s nadvodenog SUP-a'
+        - 'Veslanje daskom s psima i djecom'
+        - 'Putovanje sa svojim SUP-om zrakoplovom i autom'
+        - 'SUP dodaci i osnovna oprema'
+    - title: 'SUP usporedbe i referencije'
+      description: 'Usporedbe jedan uz drugi koje vam pomažu donijeti informirane odluke.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP vs kajak — što je pravo za vas?'
+        - 'Usporedba materijala PVC vs Hypalon'
+        - 'Sigurnost jedne komore vs više komora'
+        - 'Objašnjeni materijali SUP daski'
+        - 'UV tisak vs grafika EVA blokovima'
+
+featured_guides:
+  tagline: 'Istaknuti vodiči'
+  title: 'Najpopularniji resursi znanja'
+  items:
+    - title: 'Osnove SUP-a'
+      href: '/knowledge'
+    - title: 'Nadvodeni vs tvrda daska'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Vodič za sigurnost na vodi'
+      href: '/guides/safety-tips'
+    - title: 'Referenca materijala'
+      href: '/knowledge'
+    - title: 'Vodič za kupnju SUP-a'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'Vodič za SUP veličine'
+      href: '/size-guide'
+    - title: 'Centar SUP tehnologije'
+      href: '/technology'
+    - title: 'SUP održavanje'
+      href: '/knowledge'
+    - title: 'Touring vodič'
+      href: '/products/touring'
+    - title: 'Tehnike veslanja'
+      href: '/knowledge'
+
+cta:
+  title: 'Započnite istraživanje'
+  subtitle: 'Zaronite u našu bazu znanja i nabavite informacije potrebne za sljedeću vodenu avanturu.'
+  actions:
+    - variant: primary
+      text: 'Pregledajte sve vodiče'
+      href: '/knowledge'
+    - text: 'Istražite graf znanja'
+      href: '/knowledge'

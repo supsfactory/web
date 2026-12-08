@@ -1,0 +1,81 @@
+meta:
+  title: 'PVC vs Hypalon — tkanine za nadvodene SUP daske | {SITE}'
+  description: 'PVC vs Hypalon za konstrukciju nadvodenih SUP daski: otpornost na UV, trajnost, mogućnost popravka, težina, cijena i koju tkaninu SUP daske stvarno koriste.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Natrag na istraživanja'
+
+hero:
+  tagline: 'Materijali'
+  title: 'PVC vs Hypalon — vodič o materijalima za nadvodene SUP daske'
+  subtitle: '10 min čitanja'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Za SUP daske PVC pobjeđuje u cijeni, težini, mogućnosti printanja i RF zavarivanju pogodnom za automatizaciju — 1.680 DTEX trostruko premazani morski PVC s UV stabilizatorima industrijski je standard. Hypalon/CSM duže odolijeva sunčevoj svjetlosti i kemikalijama, ali košta otprilike 3&ndash;5&times; više, teži je i lijeppi se ručno, zbog čega je danas rijedak na SUP-ovima.'
+  verified: 'rujan 2026'
+
+content_html: |
+  <h2>Pregled materijala</h2>
+
+  <h3>PVC (polivinil klorid)</h3>
+  <p>PVC je standardna tkanina za nadvodene SUP daske. Za konstrukciju daski obično se ojačava poliesterskim scrimom (1.100 – 1.680 DTEX) i premazuje s obje strane, a zatim fuzijski zavaruje oko drop-stitch jezgre. Moderni morski PVC sastavi sadrže UV stabilizatore i plastifikatore koji poboljšavaju fleksibilnost i otpornost na vremenske uvjete, a daske izrađene na ovaj način podnose radne tlakove od 12 – 15 PSI.</p>
+
+  <h3>Hypalon (CSM – klorosulfonirani polietilen)</h3>
+  <p>Hypalon je sintetska gumena smjesa (danas se proizvodi generički kao CSM otkako je DuPont ukinuo zaštitni znak Hypalon). Poznat je po iznimnoj otpornosti na UV zračenje i ozon, što ga čini preferiranom tkaninom za profesionalne i komercijalne cijevi nadvodenih plovila koja dulga razdoblja provode na izravnom suncu. Na SUP daskama Hypalon se rijetko koristi — daske zahtijevaju visokotlačne, dimenzionalno stabilne palube koje PVC i drop-stitch konstrukcija pružaju uz samo djelić težine.</p>
+
+  <h2>Usporedba u paru</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Svojstvo</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">PVC</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hypalon (CSM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Otpornost na UV</td><td class="p-3 border">Dobra (sa stabilizatorima)</td><td class="p-3 border">Iznimna (urođena)</td></tr>
+      <tr><td class="p-3 border font-medium">Otpornost na habanje</td><td class="p-3 border">Dobra</td><td class="p-3 border">Vrlo dobra</td></tr>
+      <tr><td class="p-3 border font-medium">Vlačna čvrstoća</td><td class="p-3 border">3.000 – 5.000 N/5cm</td><td class="p-3 border">2.500 – 4.000 N/5cm</td></tr>
+      <tr><td class="p-3 border font-medium">Težina (po m&sup2;)</td><td class="p-3 border">850 – 1.200 g</td><td class="p-3 border">1.100 – 1.500 g</td></tr>
+      <tr><td class="p-3 border font-medium">Fleksibilnost na hladnoći (niska temp.)</td><td class="p-3 border">-30&deg;C</td><td class="p-3 border">-20&deg;C</td></tr>
+      <tr><td class="p-3 border font-medium">Mogućnost popravka</td><td class="p-3 border">Jednostavno (toplotno zavarivanje ili ljepilo)</td><td class="p-3 border">Zahtijeva posebno CSM ljepilo</td></tr>
+      <tr><td class="p-3 border font-medium">Metoda spajanja</td><td class="p-3 border">RF zavarivanje, zavarivanje vrućim zrakom</td><td class="p-3 border">Ručno lijepljenje (kontaktno ljepilo)</td></tr>
+      <tr><td class="p-3 border font-medium">Cijena (materijal)</td><td class="p-3 border">$8 – $15 / m&sup2;</td><td class="p-3 border">$20 – $40 / m&sup2;</td></tr>
+      <tr><td class="p-3 border font-medium">Životni vijek (tropsko sunce)</td><td class="p-3 border">5 – 8 godina</td><td class="p-3 border">10 – 15 godina</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Što odabrati?</h2>
+
+  <h3>Odaberite PVC kada:</h3>
+  <ul>
+    <li>Izrađujete nadvodene SUP daske (PVC + drop-stitch industrijski je standard)</li>
+    <li>Težina daske je bitna — PVC je 15 – 25% lakši</li>
+    <li>Trebate fleksibilnost na hladnoći ispod -20&deg;C</li>
+    <li>Želite širi raspon opcija boja i završne obrade</li>
+    <li>Treba vam visok radni tlak (12 – 15 PSI) za krutu, stabilnu palubu</li>
+  </ul>
+
+  <h3>Odaberite Hypalon kada:</h3>
+  <ul>
+    <li>Proizvod će biti privezan ili pohranjen na izravnom suncu godinama</li>
+    <li>Nalazite se u tropskom okruženju s visokim UV zračenjem bez mogućnosti skladištenja</li>
+    <li>Maksimalna trajnost i životni vijek nadmašuju težinu i cijenu</li>
+    <li>Izrađujete profesionalna ili komercijalna plovila poput cijevi čamaca</li>
+    <li>Habanje od pijeska, betona ili vezova primarna je zabrinutost</li>
+  </ul>
+
+  <h2>Razlike u proizvodnji</h2>
+  <p>PVC daske proizvode se RF (radiofrekvencijskim) zavarivanjem ili zavarivanjem vrućim zrakom, što stvara molekularnu vezu između premazanih slojeva tkanine. To omogućuje automatiziranu, dosljednu proizvodnju velikog kapaciteta i preciznu čvrstoću šavova na visokotlačnim daskama. Hypalon se sastavlja ručnim lijepljenjem kontaktnim ljepilom; svaki se šav ručno valja i preša, što Hypalon proizvodnju čini radno intenzivnijom i pogodnom za konstrukciju niskotlačnih cijevi.</p>
+
+  <h2>Preporuka Vatrada</h2>
+  <p>Za nadvodene SUP daske, moderni visokokvalitetni PVC s UV stabilizatorima nudi najbolji omjer cijene, težine, izvedbe i trajnosti. Vatrad izrađuje svaki SUP od 1.680 DTEX morskog PVC-a, s trostrukim premazom i drop-stitch jezgrom ocijenjenom na 15 PSI — uz neovisno ispitivanje svake serije tkanine u našem PVC laboratoriju prije proizvodnje. Hypalon ostaje dostupan na zahtjev za komercijalna plovila i posebne primjene, a proizvodi se odvojeno kroz našu komercijalnu morsku liniju.</p>
+  <p>Izbor materijala oblikuje cijenu, težinu i trajnost vaše linije - recite nam svoje ciljano tržište i <a href="/oem-manufacturing">specificirat ćemo pravu tkaninu za vaš OEM projekt</a>, ispitano u našem <a href="/randdcenter/quality-inspection-lab">laboratoriju za ispitivanje materijala</a>.</p>
+
+cta:
+  title: 'Trebate pomoć pri odabiru materijala?'
+  subtitle: 'Naš tim može vas savjetovati o PVC-u vs Hypalonu za vašu specifičnu primjenu.'
+  button_text: 'Pitajte naše stručnjake'
+  button_link: /contact

@@ -1,0 +1,164 @@
+meta:
+  title: 'Proizvođač nadvodenih SUP-ova OEM | Prilagođena proizvodnja daski za veslanje'
+  description: 'Tvornica nadvodenih SUP-ova OEM: proizvodite svoj postojeći dizajn — inženjerski pregled, uzorci u 7–12 dana, proizvodnja u 25–35 dana, usklađenost s CE/ISO/BSCI.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP OEM manufacturer'
+    - 'OEM inflatable SUP'
+    - 'custom SUP production'
+    - 'SUP factory in China'
+    - 'custom paddle board factory'
+
+hero:
+  tagline: OEM proizvodnja
+  title: 'Prilagođena SUP OEM proizvodnja — vaša specifikacija, naša tvornica'
+  subtitle: 'Vi donosite dizajn, nacrt ili dobro testiranu platformu — mi je proizvodimo u razmjeru kontejnera. Inženjerski pregled u roku od jednog radnog dana, uzorci u 7–12 dana, proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije, uz otpremu pod vašim brendom.'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'OEM proizvodnja polazi od vaše specifikacije. MOQ se potvrđuje konfiguracijom projekta, a ne fiksnim brojem: proizvodnja standardne količine ide sa 90–100 komada po seriji iz role drop-stitch tkanine od 150 m, pilot serije počinju od 20–50 komada na postojećim platformama, a svaki projekt prolazi kroz uzorak (1–2 komada) prije serijske proizvodnje. Uzorci se otpremaju u 7–12 dana; proizvodnja traje 25–35 dana nakon potvrđenog PO-a i akontacije, plus 15–20 dana kada su potrebni novi alati.'
+  verified: 'rujan 2026'
+
+features:
+  title: OEM sposobnosti
+  subtitle: 'Sve što je potrebno da vaša postojeća specifikacija, nacrt ili platforma postane isporučeni kontejner.'
+  items:
+    - title: Proizvodnja prema vašoj specifikaciji
+      description: 'Vaši nacrti, dimenzije, klase materijala i grafika izvode se kako su dostavljeni — naši inženjeri pregledavaju specifikaciju za proizvodivost prije ponude.'
+      icon: 'tabler:file-check'
+    - title: Prilagodba platforme
+      description: 'Dokazane proizvodne platforme mogu se prilagoditi vašim promjenama oblika, specifikacijom railova, rasporedom ventila i dodacima — bez pune izrade kalupa.'
+      icon: 'tabler:arrows-diff'
+    - title: Prilagođeni kalupi
+      description: 'Novi oblici daski iz vaših nacrta ili CAD-a — dizajn i inženjering kalupa u kući. Alati dodaju 15–20 dana roku isporuke vašeg projekta.'
+      icon: 'tabler:shapes'
+    - title: Prototip i uzorak
+      description: 'Fizički uzorak proizvodi se i odobrava prije svake serijske proizvodnje, obično u roku od 7–12 dana, s probama na stazi za nove oblike.'
+      icon: 'tabler:tools'
+    - title: Proizvodnja u razmjeru kontejnera
+      description: 'Serije standardne količine od 90–100 komada po dizajnu (jedna puna rola tkanine od 150 m), pilot serije od 20–50 komada, rok isporuke 25–35 dana nakon potvrđenog PO-a.'
+      icon: 'tabler:package'
+    - title: CE i usklađenost s tržištem
+      description: 'Dokumentacija o CE usklađenosti dostupna za primjenjive konfiguracije za tržište EU-a — opseg potvrđen po projektu. Dokumentacija ISO 9001, BSCI, REACH i RoHS pripremljena za svako tržište na koje otpremate.'
+      icon: 'tabler:certificate'
+    - title: Inspekcija i sljedivost
+      description: 'Ispitivanje držanja tlaka na 18,0 PSI tijekom 24 sata s automatskim odbijanjem iznad pada od 0,50 PSI, checklist montaže sa 100 stavki i 10-godišnja sljedivost serije u ERP-u.'
+      icon: 'tabler:shield-check'
+    - title: Globalna logistika
+      description: 'FOB Qingdao, CIF i DDP u više od 50 država, uz izvozno pakiranje i carinsko raspremanje koje vodi naš logistički tim.'
+      icon: 'tabler:world'
+
+customization:
+  tagline: Izrađeno prema vašoj specifikaciji
+  title: Točke OEM specifikacije
+  subtitle: 'Ovo su točke specifikacije kojima upravljate na OEM projektu — vaš dokument specifikacije je proizvodni ugovor:'
+  items:
+    - 'Dimenzije daske — duljina, širina, debljina, rocker i volumen prema vašim nacrtima ili ciljanim vozačima'
+    - 'Struktura materijala — broj i klasa PVC slojeva, gustoća drop-stitcha, učvršćenja i ojačanja railova'
+    - 'Grafika i boje — vaša grafika primijenjena bez ograničenja paleta ili podrška našeg dizajnerskog tima u kući'
+    - 'EVA podloga — podloge palube rezane po mjeri, logotipi i boje palube na svakoj dasci'
+    - 'Drške i D-prstenovi — raspored, broj i specifikacija okova za vašu primjenu'
+    - 'Sustavi peraja — konfiguracije s jednom, dvije ili tri peraje i kutije peraja prema vašoj specifikaciji'
+    - 'Vesla, crpke, osigurači i dodaci — vaš paket, vaše brendiranje'
+    - 'Pakiranje i maloprodajna prezentacija — maloprodajne kutije, transportno pakiranje otporno na more i displeji za prodajna mjesta pod vašim brendom'
+    - 'Oznake i znakovi usklađenosti — serijske oznake, logotipi i dokumentacija po tržištu pripremljeni za vašu izvoznu regiju'
+
+faq_section:
+  tagline: Često postavljana pitanja
+  title: Pitanja o OEM proizvodnji
+  questions:
+    - q: Kako započeti OEM projekt sa svojim dizajnom?
+      a: 'Pošaljite svoje nacrte, referentnu dasku ili pisanu specifikaciju. Naš inženjerski pregled potvrđuje proizvodivost i vraća ponudu u roku od jednog radnog dana — to je naša standardna obveza, a NDA se potpisuje prije bilo koje razmjene datoteka kada je potrebna.'
+    - q: Koliki je MOQ za nadvodeni SUP OEM?
+      a: 'MOQ se potvrđuje konfiguracijom projekta — trup i alati, boje i PVC, grafika, pakiranje i dodaci. Proizvodnja standardne količine ide sa 90–100 komada po seriji (jedna rola drop-stitch tkanine od 150 m), dok pilot serije počinju od 20–50 komada na postojećim platformama. Pročitajte cjelokupnu logiku izračuna u našem Vodiču za MOQ i fleksibilno brendiranje.'
+    - q: Koliki je tipičan rok isporuke za OEM narudžbu?
+      a: 'Proizvodnja traje 25–35 dana od potvrđenog PO-a i akontacije. Razvoj prilagođenog kalupa dodaje 15–20 dana za alate. Prototipni uzorci obično se otpremaju u roku od 7–12 dana.'
+    - q: Možete li proizvoditi samo iz mojih postojećih nacrta?
+      a: 'Da. OEM gradi iz vaše specifikacije takve kakva jest — vi ste vlasnik dizajna. Naši inženjeri pregledavaju nacrte za proizvodnu izvedivost, označavaju sukobe specifikacija prije početka rada na alatima ili rezanja, a odobreni uzorak postaje proizvodna referenca.'
+    - q: Isporučujete li uzorke prije proizvodnje?
+      a: 'Da. Fizički uzorak proizvodi se i odobrava prije svake proizvodnje, obično u roku od 7–12 dana, i on je referenca za sve naknadne kontrole kvalitete.'
+    - q: Koje certifikate ima tvornica?
+      a: 'ISO 9001:2015 upravljanje kvalitetom (cijela tvornica), BSCI socijalna usklađenost (amfori revizija objekta), CE dokumentacija o usklađenosti za primjenjive konfiguracije za tržište EU-a (opseg potvrđen po projektu), REACH (materijali) i RoHS (elektronički dodaci). Kompletna dokumentacija o usklađenosti isporučuje se uz svaku OEM pošiljku, pripremljena za vaša ciljana tržišta.'
+    - q: Kako se kontrolira kvaliteta u OEM proizvodnji?
+      a: 'Proizvodnja se odvija pod QC kontrolom na više točaka — kontrola ulaznog materijala, kontrola tijekom procesa i završna inspekcija — uz ispitivanje držanja tlaka na 18,0 PSI tijekom 24 sata (automatsko odbijanje iznad pada od 0,50 PSI), checklist montaže sa 100 stavki i 10-godišnju sljedivost serije u ERP-u po serijskom broju.'
+    - q: Koji su vaši uvjeti otpreme?
+      a: 'FOB Qingdao, CIF za glavne svjetske luke ili DDP za kvalificirane partnere. Otpremamo u 50+ država diljem tržišta EU-a, SAD-a, Australije i Azije.'
+
+process:
+  title: OEM proces — od specifikacije do otpremljenog kontejnera
+  subtitle: 'Sedam kontroliranih faza vodi jedan tvornički tim, tako da svaki korak od vaše prve specifikacije do pakiranog kontejnera ostaje dokumentiran i u rasporedu.'
+  steps:
+    - phase: '01'
+      title: Pregled specifikacije i ponuda
+      period: 1 radni dan
+      items:
+        - 'Podijelite svoje nacrte, specifikaciju ili referentne daske — naši inženjeri provjeravaju proizvodivost.'
+        - 'Detaljnu ponudu i plan projekta primate u roku od jednog radnog dana.'
+    - phase: '02'
+      title: Inženjerska potvrda
+      period: Tjedan 1
+      items:
+        - 'Dimenzije trupa, klasa drop-stitcha, PVC specifikacije i izrada railova potvrđuju se prema vašem dokumentu.'
+        - 'Odluke o kalupu ili platformi se fiksiraju — izrada prilagođenih alata ovdje počinje kada je potrebna.'
+    - phase: '03'
+      title: Prototip i uzorak
+      period: 7–12 dana
+      items:
+        - 'Fizički uzorak proizvodi se i šalje vama na pregled — uključujući probe na stazi za nove oblike.'
+        - 'Uzorak (1–2 komada) potvrđuje vašu specifikaciju prije bilo kakve serijske obveze.'
+    - phase: '04'
+      title: Ispitivanja i validacija
+      period: Paralelno
+      items:
+        - 'Provjere zadržavanja zraka, držanja tlaka, čvrstoće šavova, opterećenja i UV-a po proizvodnoj liniji.'
+        - 'Dokumentacija CE, ISO 9001, BSCI, REACH i RoHS pripremljena za vaša izvozna tržišta.'
+    - phase: '05'
+      title: Odobrenje i potvrda
+      period: Nakon potpisa uzorka
+      items:
+        - 'Vi odobravate uzorak i grafiku; PO i akontacija fiksiraju proizvodni termin.'
+        - 'Plan predprodukcije potvrđuje datume, količine, pakiranje i luku utovara.'
+    - phase: '06'
+      title: Proizvodnja
+      period: 25–35 dana
+      items:
+        - 'Proizvodnja se odvija pod QC kontrolom na više točaka — kontrola ulaznog materijala, tijekom procesa i završna inspekcija.'
+        - 'Od pilot narudžbi (20–50 komada) na postojećim platformama do punih serija po roli od 150 m (90–100+ komada) za standardnu proizvodnju.'
+    - phase: '07'
+      title: Pakiranje i otprema
+      period: 1 dan + tranzit
+      items:
+        - 'Izvozno pakiranje sa serijskim oznakama modela, zatim FOB Qingdao, CIF ili DDP u 50+ država.'
+        - 'Carinska dokumentacija, praćenje pošiljke i podrška za ponovne narudžbe uključeni u svakoj fazi.'
+
+geo:
+  tagline: S kime surađujemo
+  title: OEM partneri diljem SUP industrije
+  sentence: 'Svaki OEM projekt u iSupfactoryju uparen je s timom koji je već izrađivao daske za istu vrstu poslovanja — evo kome prodajemo.'
+  audiences:
+    - 'SUP brendovi'
+    - 'Tvrtke za outdoor i vodene sportove'
+    - 'Distributeri i maloprodaja'
+    - 'Odmarališta, klubovi i organizacije'
+
+cta:
+  title: 'Spremni pokrenuti svoju SUP liniju?'
+  subtitle: 'Primite detaljnu OEM ponudu u roku od jednog radnog dana — pošaljite svoju specifikaciju ili nacrte.'
+  actions:
+    - variant: primary
+      text: Zatražite OEM ponudu
+      href: /contact#custom-oem
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /oem-trust-assurance
+    - text: Sedmerostupanjski sustav inspekcije
+      href: /quality
+    - text: Vodič za MOQ i fleksibilno brendiranje
+      href: /oem-moq-guide
+    - text: Raščlamba prilagođenog SUP MOQ-a i roka isporuke
+      href: /sup-oem-moq-lead-time
+    - text: Lansirajte novi brend s probnom narudžbom
+      href: /new-brand-trial-order
+    - text: Usporedba SUP konstrukcija
+      href: /sup-construction-comparison
+    - text: SUP usklađenost po tržištima
+      href: /sup-compliance-by-market

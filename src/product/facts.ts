@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -506,6 +506,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · διατήρηση 24 ωρών',
     pressureReject: 'πτώση πίεσης >0.50 PSI/24 ώρες (αυτόματη απόρριψη)',
+  },
+  hr: {
+    moq: {
+      existingPlatform: '5–10 komada (samo logotip na postojećem obliku, ista rola materijala)',
+      trialStandard: '20–50 komada (prilagođena grafika ili manja izmjena specifikacije, ista rola materijala)',
+      standardRun: '90–100+ komada po odobrenoj konfiguraciji, prema zahtjevima role materijala i pakiranja',
+      customMould: '90–100+ komada (novi oblik zahtijeva poseban kalup; izrada alata dodaje 15–20 dana)',
+    },
+    leadTime: '25–35 dana',
+    leadTimeDetail: '25–35 dana od potvrđenog PO-a i akontacije; razvoj prilagođenog kalupa dodaje 15–20 dana za izradu alata.',
+    sampleTime: '7–12 dana',
+    annualCapacity: '120.000+ komada',
+    ndaWindow: '4 radna sata',
+    assemblyChecklist: '100',
+    pressureTest: '18,0 PSI · držanje 24 h',
+    pressureReject: 'pad tlaka >0,50 PSI/24 h (automatsko odbijanje)',
   },
 }
 

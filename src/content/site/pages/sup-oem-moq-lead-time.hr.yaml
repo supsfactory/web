@@ -1,0 +1,219 @@
+meta:
+  title: 'Prilagođeni SUP MOQ i rok isporuke: od 1 uzorka do serija veličine kontejnera'
+  description: 'Razine prilagođenog SUP MOQ-a i rokova isporuke: uzorci u 7–12 dana, probne narudžbe od 20–50 daski, standardna količina od 90–100+ po roli od 150 m, proizvodnja u 25–35 dana.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'Prilagođeni SUP MOQ i rok isporuke'
+  title: 'Od 1 uzorka do serija veličine kontejnera — MOQ i rok isporuke, objašnjeno'
+  subtitle: 'Razumljiva raščlamba razina količine narudžbe i rokova proizvodnje za prilagođene nadvodene SUP-ove: što možete naručiti u svakoj fazi, koliko svaka faza stvarno traje i kako uzorak, pilot i serijska narudžba čine jedan projekt. Inženjerski razvija i vodi Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Nabavite raščlambu MOQ-a i rokova za svoj projekt
+      href: /contact#moq-guide
+    - text: Vodič za MOQ i fleksibilno brendiranje
+      href: /oem-moq-guide
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'MOQ i rok isporuke specifični su za projekt, ali okvir je fiksan. Svaki projekt prilagođenog SUP-a prolazi kroz iste stupnjevite faze: razvoj uzoraka (1–2 daske, spremne u 7–12 dana), probne i pilot narudžbe (20–50 daski) i standardne serije (90–100+ daski po drop-stitch roli tkanine od 150 m). Rok proizvodnje iznosi 25–35 dana od potvrđenog PO-a i akontacije; ako vaš projekt treba bespoke trup, razvoj kalupa dodaje 15–20 dana prije početka proizvodnje. Tipičan prvi projekt izgleda ovako: uzorci u otprilike 1–2 tjedna, pilot daske u 4–6 tjedana, a prva puna serija otprema se otprilike 6–8 tjedana nakon potvrde narudžbe.'
+  verified: 'rujan 2026'
+
+moq_lead_table:
+  tagline: Okvir
+  title: 'Razine prilagođenog SUP MOQ-a i rokova isporuke ukratko'
+  subtitle: 'Svaka faza validira sljedeću. Nikad ne skačete izravno s crteža na kontejner — potvrđujete trup, grafiku i pakiranje na svakoj razini prije nego što se obvežete na više daski.'
+  headers:
+    stage: Faza narudžbe
+    quantity: Tipična količina
+    lead_time: Rok isporuke
+    best_for: Najbolje za
+  rows:
+    - stage: 'Razvoj uzoraka'
+      quantity: '1–2 daske'
+      lead_time: '7–12 dana'
+      best_for: 'Validacija krutosti trupa, teksture EVA podloge, točnosti grafike i ugradnje dodataka. Troškovi uzoraka primjenjuju se i kreditiraju se prema vašoj proizvodnoj narudžbi nakon potpisa ugovora.'
+    - stage: 'Probna / pilot narudžba'
+      quantity: '20–50 daski'
+      lead_time: '25–35 dana'
+      best_for: 'Komercijalno testiranje prije sezone, validacija tržišta i prva prodaja korištenjem postojećih platformi trupova, materijala sa zaliha i pojednostavljenog pakiranja.'
+    - stage: 'Standardna serijska proizvodnja'
+      quantity: '90–100+ daski po roli od 150 m'
+      lead_time: '25–35 dana'
+      best_for: 'Puna proizvodna učinkovitost na cijelim rolama tkanine od 150 m — bez spajanja tkanine, ujednačena napetost vlakana i amortizirano postavljanje linije. Oblici s prilagođenim kalupom idu na ovoj razini.'
+    - stage: 'Program u velikom opsegu'
+      quantity: '300+ daski'
+      lead_time: '25–35 dana po seriji, razdvojene isporuke'
+      best_for: 'Programi veličine kontejnera i sezonske flote, raspoređeni kroz više proizvodnih serija kako bi vaše skladište i novčani tok ostali upravljivi.'
+
+moq_drivers:
+  tagline: Što određuje vaš MOQ
+  title: 'Šest čimbenika koji odlučuju vašu minimalnu količinu'
+  subtitle: 'MOQ nije slučajan broj koji bira prodajni tim. Izračunava se iz pune arhitekture proizvoda — te se komponente vrednuju zajedno prije ponude.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Oblik trupa i alati'
+      desc: 'Postojeći tvornički kalupi rockera omogućuju pilot narudžbe od 20 daski. Bespoke trup treba namjenske CAD noževe za rezanje i alate za vruće prešanje EVA-e, a razvoj alata dodaje 15–20 dana rasporedu.'
+    - icon: C
+      icon_bg: green
+      title: 'Kombinacije boja i PVC'
+      desc: 'Standardne boje sa zaliha idu u pilot količinama, dok vlasnički Pantone bojani PVC listovi zahtijevaju namjenske kemijske bojeve s vlastitim minimumima sirovina.'
+    - icon: A
+      icon_bg: purple
+      title: 'Grafika i pokrivenost printanja'
+      desc: 'Logotip na nosu može se sitotiskom ispisati u malim serijama, dok grafika po cijeloj površini ili s više panela treba digitalnu pripremu i ispitivanje pokrivenosti, što podiže praktičnu veličinu serije.'
+    - icon: B
+      icon_bg: orange
+      title: 'Brendirano pakiranje'
+      desc: 'Prilagođene maloprodajne kutije od 5 slojeva nose vlastiti minimum ofsetnog tiska. Naručite manje kutija, a mi ćemo čuvati višak i ispuštati ga kroz vaše planirane isporuke.'
+    - icon: G
+      icon_bg: blue
+      title: 'Paketi dodataka'
+      desc: 'Standardna aluminijska ili najlonska vesla, pumpe i torbe prate serije dobavljača na nižoj razini. Potpuno brendirana karbonska vesla i prilagođene pumpe slijede vlastite proizvodne minimume.'
+    - icon: S
+      icon_bg: green
+      title: 'Sezona i raspored plaćanja'
+      desc: 'Narudžbe položene u predsezonskom razdoblju dobivaju potvrđene proizvodne termine. Razdvojeni rasporedi isporuka za programe od 300+ daski potvrđuju se ugovorom, a ne nakon proizvodnje.'
+
+moq_timeline:
+  tagline: Vremenska crta od početka do kraja
+  title: 'Od sažetka proizvoda do otpremljenih daski: dan po dan'
+  subtitle: 'Puni raspored za tipičan program prilagođenog SUP-a. Postojeće platforme trupova sažimaju se na lijevu stranu ove vremenske crte; bespoke trup dodaje fazu razvoja kalupa.'
+  steps:
+    - step: 'Dan 0'
+      title: 'Pošaljite svoj sažetak proizvoda'
+      desc: 'Model daske, ciljana količina, kombinacije boja, grafika i zahtjevi pakiranja. Inženjerski pregled dovršava se u roku od jednog radnog dana.'
+    - step: 'Dani 1–2'
+      title: 'Inženjerski pregled i izvedivost'
+      desc: 'Naš inženjerski tim provjerava geometriju trupa, materijale i put usklađenosti te potvrđuje odgovara li projekt postojećim platformama ili treba nove alate.'
+    - step: 'Dani 3–7'
+      title: 'Specifikacija i ponuda s detaljnim stavkama'
+      desc: 'Primate punu specifikaciju s izračunom MOQ-a, segmentima roka isporuke i detaljnim troškovima po stavkama — uključujući eventualne troškove kalupa — prije bilo kakve obveze.'
+    - step: 'Dani 7–12'
+      title: 'Razvoj uzoraka (1–2 daske)'
+      desc: 'Fizički uzorak izrađen i ispitivan: krutost trupa, tekstura EVA podloge, točnost grafike i ugradnja dodataka. Troškovi uzoraka kreditiraju se prema proizvodnoj narudžbi nakon potpisa.'
+    - step: '+15–20 dana'
+      title: 'Razvoj prilagođenog kalupa (samo bespoke trupovi)'
+      desc: 'Samo za projekte s novim oblikom trupa: CNC noževi za rezanje, alati za vruće prešanje EVA-e i probne kalupe dovršavaju se prije početka serijske proizvodnje.'
+    - step: '25–35 dana'
+      title: 'Proizvodnja nakon potvrđenog PO-a i akontacije'
+      desc: 'Pune role tkanine od 150 m, Pantone materijali, brendirano pakiranje i montaža sa 100 točaka. Svaka daska prolazi kroz 24-satno ispitivanje tlaka i zrakonepropusnosti.'
+    - step: '300+ daski'
+      title: 'Raspored razdvojenih isporuka'
+      desc: 'Veliki programi otpremaju se kroz planirane serije kako bi se poklopile sezonska prodaja, kapacitet skladišta i milestone plaćanja.'
+    - step: 'Dan 0–90'
+      title: 'Tipični horizont prve narudžbe'
+      desc: 'Od sažetka do isporučene prve serije: otprilike 6–8 tjedana korištenjem postojećih platformi, 8–12 tjedana s prilagođenim kalupom. Programi s više rola i kontejneri po dizajnu traju dulje.'
+
+expedite:
+  tagline: Održite raspored kratkim
+  title: 'Što drži rok isporuke čvrstim'
+  subtitle: 'Tri poluge omogućuju vam sažimanje vremenske crte bez mijenjanja temelja fizike rola.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Uzorci su brzi po defaultu'
+      desc: 'Razvoj uzoraka traje 7–12 dana na svakom projektu. Iskoristite rundu uzoraka za fiksiranje specifikacije kako proizvodnja nikad ne bi čekala kasne odluke o grafici.'
+    - icon: P
+      icon_bg: green
+      title: 'Proizvodni termini potvrđuju se unaprijed'
+      desc: 'Predsezonske narudžbe zaključavaju potvrđene proizvodne termine. Više klijenata koji rezervira isti termin upravo je razlog zašto ranije akontacije dobivaju ranije linije.'
+    - icon: T
+      icon_bg: purple
+      title: 'Transparentne kontrolne točke faza'
+      desc: 'Svaka kontrolna točka — odobrenje uzorka, fiksiranje BOM-a, fiksiranje grafike, PO i akontacija — dogovara se ugovorom s datumom. Uvijek znate kojeg dana se sat pokreće iznova.'
+
+scenarios:
+  tagline: Tri realistične ulazne točke
+  title: 'Koja ruta odgovara vašem projektu?'
+  subtitle: 'Ista tvornica, tri različita načina ulaska. Odaberite scenarij najbliži svojoj situaciji i koristite ga kada nas kontaktirate.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Startup brend: validirajte prije obveze'
+      desc: 'Prvo naručite 1–2 uzorka (7–12 dana), testirajte kvalitetu vožnje i fotografiranje, zatim položite probnu narudžbu od 20–50 daski za testiranje prodaje prije bilo koje pune serije. Ukupna izloženost u prvoj sezoni ostaje ispod 50 daski.'
+    - icon: B
+      icon_bg: blue
+      title: 'Odmaralište ili operater najma: pilot, zatim skaliranje'
+      desc: 'Pilot narudžba od 20–50 daski s pojednostavljenim pakiranjem vodi vas kroz predsezonu. Nakon što se vrate podaci o iskorištenosti, skalirajte u standardne serije od 90–100+ daski s brendiranim pakiranjem.'
+    - icon: C
+      icon_bg: green
+      title: 'Etablirani brend: potpuno prilagođeni kontejnerski programi'
+      desc: 'Postojeći brendovi naručuju 90–100+ daski po roli od 150 m s bespoke trupovima i brendiranjem po cijeloj površini. Alati za prilagođene kalupe dodaju 15–20 dana; programi od 300+ daski otpremaju se razdvojenim rasporedom.'
+
+moq_quality:
+  tagline: QC i usklađenost
+  title: 'Isti sustav kvalitete pri svakoj veličini narudžbe'
+  subtitle: 'Uzorak od 1 daske i program od 300+ daski prolaze kroz iste kvalitativne točke i istu dokumentaciju usklađenosti. "Nizak MOQ" nikad ne znači "nizak standard".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Dokumenti usklađenosti, bilo koja skala'
+      desc: 'CE, ISO 9001, BSCI, REACH i RoHS certifikacijska dokumentacija pruža se uz svaku narudžbu — uključujući pojedinačne uzorke — s brojevima certifikata na zahtjev.'
+    - icon: A
+      icon_bg: green
+      title: 'Checklist montaže sa 100 točaka'
+      desc: 'Svaka daska prolazi isti checklist montaže sa 100 točaka neovisno o veličini serije: materijali, zavarivanje, ventili, rubovi, peraja i ugradnja dodataka provjereni red po red.'
+    - icon: P
+      icon_bg: purple
+      title: '24-satno ispitivanje tlaka i zrakonepropusnosti'
+      desc: 'Svaka daska napuhuje se na 18,0 PSI i drži 24 sata. Pad tlaka iznad 0,50 PSI pokreće automatsko odbacivanje — ista točka za uzorak i kontejner.'
+    - icon: R
+      icon_bg: orange
+      title: 'Verifikacija RF zavarivanja i fuzije rubova'
+      desc: 'Fuzija trostruke rubne trake i šavovi RF zavarivanja vizualno i dimenzionalno se verificiraju prema odobrenom uzorku prije početka bilo koje proizvodne serije.'
+    - icon: B
+      icon_bg: blue
+      title: 'ERP sljedivost serije (10 godina)'
+      desc: 'Svaka daska nosi proizvodne zapise sa serijskim brojevima — materijali, operateri, ispitivanja i rezultati inspekcije — čuvane 10 godina i dostupne za reviziju.'
+    - icon: I
+      icon_bg: green
+      title: 'Spremnost na inspekciju treće strane'
+      desc: 'Serija proizvodnje spremna je za inspekciju treće strane u bilo kojoj fazi. Većina klijenata također koristi naš sedmerostupanjski sustav inspekcije ili predotpremnu inspekciju na programima s većim količinama.'
+
+moq_faqs:
+  tagline: Česta pitanja
+  title: 'Često postavljena pitanja o MOQ-u i roku isporuke'
+  items:
+    - q: 'Koja je minimalna količina narudžbe za prilagođeni SUP?'
+      a: 'Ovisi o fazi vašeg projekta: uzorci su 1–2 daske, co-branding mala veleprodaja počinje od 5–10 komada, probne i pilot narudžbe idu 20–50 daski, a standardna serijska proizvodnja 90–100+ daski po drop-stitch roli tkanine od 150 m. Oblici s prilagođenim kalupom idu na razini punih količina. Točan izračun za vašu konfiguraciju potvrđujemo prije ponude.'
+    - q: 'Koliko traje uzorak nadvodenog SUP-a?'
+      a: 'Razvoj uzoraka traje 7–12 dana. Uzorak verificira krutost trupa, teksturu EVA podloge, točnost grafike i ugradnju dodataka. Troškovi uzoraka primjenjuju se i kreditiraju se prema vašoj proizvodnoj narudžbi nakon potpisa ugovora.'
+    - q: 'Koliko traje proizvodnja nakon što potvrdim narudžbu?'
+      a: 'Rok proizvodnje iznosi 25–35 dana od potvrđenog PO-a i akontacije. Ako vaš projekt uključuje bespoke trup, razvoj prilagođenog kalupa dodaje 15–20 dana izrade alata prije početka proizvodnje.'
+    - q: 'Računa li se MOQ po narudžbi, po modelu ili po kombinaciji boja?'
+      a: 'MOQ se može primjenjivati po modelu, kombinaciji boja, verziji grafike, konfiguraciji pakiranja ili ukupnoj narudžbi. Budući da različite debljine drop-stitcha i boje PVC-a dolaze iz različitih rola sirovina, narudžba od 50 daski podijeljenih na 5 boja stvara 5 odvojenih zahtjeva za rolama tkanine. Izračun potvrđujemo prema vašoj SKU matrici.'
+    - q: 'Mogu li početi sa samo 1–2 daske za testiranje tržišta?'
+      a: 'Da. Narudžba uzorka od 1–2 daske najjeftinija je moguća validacija: krutost trupa, grafika i ugradnja dodataka potvrđuju se prije bilo kakve financijske obveze prema seriji. Od tuda prelazite na probnu narudžbu od 20–50 daski za komercijalnu validaciju.'
+    - q: 'Može li program od 300+ daski biti otpremljen u više serija?'
+      a: 'Da. Programi u velikom opsegu mogu se planirati kao razdvojene isporuke kroz proizvodne serije, tako da sezonske flote stižu kad su potrebne, a novčani tok i prostor skladišta ostaju upravljivi. Rasporedi se potvrđuju ugovorom, a ne nakon proizvodnje.'
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'PROVJERENE SPECIFIKACIJE'
+  body: 'Sve proizvodne tvrdnje na ovoj stranici verificira naš Tim proizvodnog inženjeringa u pogonu Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te zapisi sljedivosti serije dostupni su na zahtjev. Specifikacije zadnji put verificirane rujan 2026.'
+
+cta:
+  title: 'Nabavite MOQ i rok isporuke specifične za vaš projekt?'
+  subtitle: 'Pošaljite nam svoj model daske, ciljanu količinu za prvu sezonu i zahtjeve brendiranja. Naš inženjerski tim potvrdit će odgovara li ruta uzorka, probne narudžbe ili punih količina — s točnim izračunom MOQ-a i rasporedom dan po dan. Slanjem upita ne obvezujete se na narudžbu.'
+  actions:
+    - variant: primary
+      text: Zatražite raščlambu MOQ-a i rokova
+      href: /contact#moq-guide
+    - text: Izmjerite prema vodiču za fleksibilno brendiranje
+      href: /oem-moq-guide
+    - text: Lansirajte novi brend s probnom narudžbom uz nizak MOQ
+      href: /new-brand-trial-order
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /oem-trust-assurance

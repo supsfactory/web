@@ -1,0 +1,125 @@
+meta:
+  title: 'Proizvodne mogućnosti SUP-a | Tvornica nadvodenih daski za veslanje'
+  description: 'Proizvodne mogućnosti SUP-a u Qingdaou: interno inženjerstvo trupova (0,1 mm), obrada drop-stitcha, RF zavarivanje, tisak, kalupi, 100-točkasti QC i 120.000+ daski godišnje.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Proizvodne mogućnosti
+  title: 'Proizvodne mogućnosti SUP-a'
+  subtitle: 'Svaki proces — inženjering trupa, obrada drop-stitch jezgri, RF zavarivanje, tisak, izrada kalupnih alata, montaža, ispitivanje i pakiranje — odvija se interno u našem pogonu od 12.500 m² u Qingdaou, pa jedan odgovorni tim vodi vaš projekt od prve skice do otpremljenog kontejnera.'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Proizvodnja SUP-ova u potpunosti je interna u našem pogonu u Qingdaou: dizajn trupa i dimenzionalno inženjerstvo s CNC točnošću od 0,1 mm; obrada drop-stitch materijala i RF zavarivanje na 4 automatizirane linije; tisak grafika; izrezivanje EVA podloga; prilagođeni kalupni alati (+15–20 dana za nove oblike); montaža prema checklisti sa 100 točaka; i 24-satno ispitivanje zadržavanja tlaka pri 18,0 PSI s automatskim odbacivanjem iznad pada od 0,50 PSI. Godišnji kapacitet je 120.000+ daski (~10.000 mjesečno) iz 4 specijalizirane radionice s 350+ radnika, uz isporuku u 50+ zemalja pod vašim brendom.'
+  verified: 'rujan 2026'
+
+capabilities:
+  tagline: Interne mogućnosti
+  title: 'Skupine mogućnosti, svaka izvedena interno'
+  subtitle: 'Svaka mogućnost u nastavku izvodi se unutar tvornice, što skraćuje rokove isporuke, ugrađuje kontrolu kvalitete u svaki korak i drži vašu specifikaciju na jednom mjestu.'
+  groups:
+    - title: Dizajn i inženjering
+      items:
+        - 'Dizajn trupa i dimenzionalno inženjerstvo'
+        - 'CNC točnost 0,1 mm'
+        - 'Dizajn prilagođenih kalupa i alata'
+        - 'Pakiranje i maloprodajne grafike'
+    - title: Proizvodnja
+      items:
+        - 'Obrada drop-stitch jezgri'
+        - 'RF zavarivanje 15 kW (4 automatizirane linije)'
+        - 'Tisak i grafika'
+        - 'Izrezivanje EVA podloga'
+        - 'Montaža i završna obrada daski'
+        - 'Kompletiranje dodataka'
+    - title: Kvaliteta i usklađenost
+      items:
+        - 'Checklist montaže sa 100 točaka'
+        - '18,0 PSI · 24-satno zadržavanje tlaka'
+        - 'Uzorkovanje ISO 2859-1 razina II'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10-godišnja sljedivost serija'
+    - title: Usluge i logistika
+      items:
+        - 'Prototipni uzorci u 7–12 dana'
+        - 'Proizvodnja u 25–35 dana'
+        - 'Prilagođeni kalupi u +15–20 dana'
+        - 'FOB Qingdao · CIF · DDP u 50+ zemalja'
+
+table:
+  headers:
+    capability: Mogućnost
+    in_house: Interno
+    standard: Što standard uključuje
+  rows:
+    - capability: 'Dizajn trupa i dimenzionalno inženjerstvo'
+      in_house: 'Da — interni inženjerski tim'
+      standard: 'Inženjerski projektirano i validirano prije izrade alata; CNC točnost od 0,1 mm za kalupe i rezanje'
+    - capability: 'Obrada drop-stitch materijala'
+      in_house: 'Da — interna proizvodnja jezgri'
+      standard: 'Raspon gustoće drop-stitcha 12–15 PSI, slaganje optimizirano po veličini daske'
+    - capability: 'RF zavarivanje i izrada šavova'
+      in_house: 'Da — interno'
+      standard: 'Kapacitet RF zavarivanja 15 kW na 4 automatizirane proizvodne linije'
+    - capability: 'Tisak i grafika'
+      in_house: 'Da — interni dizajn i tisak'
+      standard: 'Neograničene palete, grafike preko cijele površine, podrška za grafiku od tvorničkog tima'
+    - capability: 'Izrezivanje EVA podloga za grip'
+      in_house: 'Da — interno'
+      standard: 'Specifikacija podloga 45–55 Shore C, prilagođeno rezane palube i logotipi'
+    - capability: 'Prilagođeni kalupi i alati'
+      in_house: 'Da — interna radionica kalupa'
+      standard: 'Alati za novi oblik dodaju 15–20 dana; kalupi ostaju u vlasništvu tvornice osim ako nije dogovoreno drugačije'
+    - capability: 'Montaža i završna obrada daski'
+      in_house: 'Da — interno'
+      standard: 'Checklist montaže sa 100 točaka; ručke, D-prstenovi i dodaci ugrađeni prema specifikaciji'
+    - capability: 'Ispitivanje tlaka i opterećenja'
+      in_house: 'Da — interni ispitni stol'
+      standard: '24-satno zadržavanje tlaka pri 18,0 PSI, automatsko odbacivanje iznad pada od 0,50 PSI'
+    - capability: 'Završna inspekcija i sljedivost'
+      in_house: 'Da — interni QC tim'
+      standard: 'Uzorkovanje ISO 2859-1 razina II; 10-godišnja ERP sljedivost serija po serijskom broju'
+    - capability: 'Pakiranje i izvoz'
+      in_house: 'Interno kompletiranje + certificirana logistika'
+      standard: 'Maloprodajne kutije, izvozno pakiranje otporno na uvjete na moru i serijske naljepnice pod vašim brendom'
+
+faq_section:
+  tagline: Često postavljena pitanja
+  title: Pitanja o proizvodnim mogućnostima SUP-a
+  questions:
+    - q: Koji se proizvodni procesi odvijaju interno?
+      a: 'Svi ključni procesi su interni: inženjering trupa, obrada drop-stitch jezgri, RF zavarivanje, tisak, izrezivanje EVA podloga, montaža, ispitivanje i pakiranje. Dodaci i neki sirovi materijali dolaze od certificiranih dobavljača; završno kompletiranje odvija se interno radi pune sljedivosti.'
+    - q: Koliki je vaš proizvodni kapacitet?
+      a: '120.000+ daski godišnje (oko 10.000 mjesečno) na 4 automatizirane linije i u 4 specijalizirane radionice u pogonu od 12.500 m² s 350+ radnika.'
+    - q: Koji se MOQ primjenjuje na ove mogućnosti?
+      a: 'Standardna serijska proizvodnja ide 90–100+ komada po odobrenoj konfiguraciji (jedna rola drop-stitch tkanine od 150 m); pilot serije počinju od 20–50 komada na postojećim platformama; narudžbe samo s logotipom od 5–10 komada.'
+    - q: Koje rokove isporuke trebamo planirati?
+      a: 'Prototipni uzorci u 7–12 dana; proizvodnja 25–35 dana nakon potvrđenog PO-a i akontacije; razvoj prilagođenog kalupa dodaje 15–20 dana za izradu alata.'
+    - q: Kako se mogućnosti prevode u kvalitetu?
+      a: 'Svaki proces napaja 7-fazni sustav kvalitete: checklist montaže sa 100 točaka, 24-satno zadržavanje tlaka pri 18,0 PSI s automatskim odbacivanjem iznad pada od 0,50 PSI, uzorkovanje ISO 2859-1 razine II i 10-godišnja ERP sljedivost serija.'
+
+cta:
+  title: 'Saznajte koje mogućnosti odgovaraju vašem projektu'
+  subtitle: 'Pošaljite svoj kratki opis proizvoda — inženjerska procjena i ponuda prilagođena mogućnostima u roku od jednog radnog dana.'
+  actions:
+    - variant: primary
+      text: Zatražite proizvodnu ponudu
+      href: /contact#custom-oem
+    - text: Prošećite tvornicom
+      href: /factory
+    - text: Proizvodni proces tvornice
+      href: /factory/process
+    - text: Kapacitet i rokovi isporuke tvornice
+      href: /factory/capacity
+    - text: Kvaliteta i ispitivanje
+      href: /quality
+    - text: Centar dokaza — dokazi tvornice
+      href: /proof-center
+    - text: OEM i ODM proizvodnja
+      href: /oem-manufacturing

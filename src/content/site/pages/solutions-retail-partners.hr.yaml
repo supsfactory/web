@@ -1,0 +1,104 @@
+meta:
+  title: 'Prilagođena i private label proizvodnja SUP-a za maloprodaju | {SITE}'
+  description: 'Prilagođena i private label proizvodnja SUP-a za maloprodajne brendove: specifikacije daski, brendirana grafika, nizak probni MOQ i tvornički QC — od uzorka do serijske proizvodnje.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Maloprodajni brendovi
+  title: 'Prilagođena SUP proizvodnja za maloprodajne brendove'
+  subtitle: 'Maloprodajni brendovi lansiraju vlastitu liniju daski za veslanje s našom tvornicom: specifikacije daski razvijene iz vaših zahtjeva, vaš brend na proizvodu i proizvodni QC kojim upravljamo od početka do kraja.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Vatrad SUP daske proizvedene za maloprodajni brend
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'MOQ potvrđuje se prema konfiguraciji projekta: maloprodajni brendovi počinju s uzorkom (1–2 komada) ili pilot serijom (20–50 komada, uzorci u 7–12 dana), skaliraju na standardnu OEM seriju od 90–100+ komada po dizajnu (25–35 dana nakon PO-a i akontacije) ili ulažu u prilagođeni kalup za potpuno bespoke linije (izrada alata dodaje 15–20 dana). Svaka daska ispituje se na tlak prije otpreme, uz FOB, CIF ili DDP uvjete iz Qingdaoa.'
+  verified: 'rujan 2026'
+
+margin_section:
+  title: 'Faze proizvodnje za maloprodajne brendove'
+  subtitle: 'Počnite s uzorkom, validirajte pilot serijom, skalirajte na standardnu seriju ili uložite u prilagođeni kalup — MOQ i rokove isporuke određuje proizvodni put, a ne pogađanje.'
+  items:
+    - tier: 'Faza uzorka'
+      moq: '1–2 komada'
+      margin_note: 'Rok uzorkovanja 7–12 dana'
+      features:
+        - 'Razvoj grafike iz materijala vašeg brenda'
+        - 'Fizički uzorak za odobrenje'
+        - 'QC standardne platforme'
+    - tier: 'Pilot faza'
+      moq: '20–50 komada'
+      margin_note: 'Validacija tržišta na postojećim platformama'
+      features:
+        - 'Grafika po cijeloj dasci, logotip i EVA raspored'
+        - 'Ponovne narudžbe na istim provjerenim platformama'
+        - 'Izvozna dokumentacija uključena'
+    - tier: 'Prilagođeni kalup'
+      moq: 'Potvrđuje se prema konfiguraciji projekta'
+      margin_note: 'Izrada alata dodaje 15–20 dana'
+      features:
+        - 'Novi oblik daske i razvoj kalupa'
+        - 'Puna kontrola specifikacije'
+        - 'Prioritetna alokacija proizvodnje'
+
+product_line:
+  title: Potpuna linija proizvoda
+  subtitle: 'Proizvodna platforma za svaki segment u vašoj trgovini.'
+  items:
+    - name: All-Round serija
+      description: 'Svestrani oblik — najčešća početna platforma'
+    - name: Touring serija
+      description: 'Trup za istiskivanje vode za veslanje na daljinu'
+    - name: Yoga serija
+      description: 'Široka, stabilna platforma za wellness segment'
+    - name: Kids serija
+      description: 'Kratke, lake daske za mlađe veslače'
+    - name: Racing serija
+      description: 'Brzi trupovi za segment entuzijasta'
+    - name: Dodaci
+      description: 'Vesla, prsluci, pumpe i torbe za dovršetak linije'
+
+catalog:
+  title: Resursi za maloprodajne partnere
+  subtitle: 'Specifikacije, detalji narudžbe i dokumentacija proizvoda.'
+  items:
+    - name: 'Katalog proizvoda 2026'
+      desc: 'Puna ponuda sa specifikacijama i informacijama za narudžbu'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Vodič za maloprodajne partnere'
+      desc: 'Vodič kroz specifikacije, proces narudžbe i QC standarde'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Proizvodni i tehnički materijali'
+      desc: 'Fotografije proizvoda u visokoj rezoluciji, lifestyle slike i tehnička dokumentacija'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Proizvodna podrška
+  subtitle: 'Što vaš proizvodni partner pruža oko narudžbe.'
+  items:
+    - 'Fizički uzorak prije serijske proizvodnje'
+    - 'Tolerancije i QC: svaka daska ispitana na tlak prije otpreme'
+    - 'Podrška za specifikacije — oblici, grafika, EVA raspored, dodaci'
+    - 'Rok serijske proizvodnje 25–35 dana nakon potvrđenog PO-a'
+    - 'Rezervni dijelovi i smjernice za popravak za vaše kupce'
+    - 'Izvoz i dokumentacija: FOB/CIF/DDP iz Qingdaoa'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nastavite čitati:</strong> pogledajte potpuni <a href="/oem-manufacturing">OEM/ODM proizvodni program</a> — MOQ-ovi potvrđeni po projektu kroz faze uzorka, pilota i serijske proizvodnje, private-label brendiranje i CE usklađenost — ili pročitajte <a href="/oem-moq-guide">Vodič za MOQ i fleksibilno brendiranje</a>, ili razgledajte <a href="/factory">tvornicu</a> da vidite kako se provodi QC spreman za maloprodaju.</p>
+  </div>
+
+cta:
+  title: 'Raspravite o svojoj maloprodajnoj liniji proizvoda'
+  subtitle: 'Pošaljite svoje zahtjeve — naš tim odgovara u roku od 1 radnog dana.'
+  actions:
+    - text: 'Pošaljite svoje zahtjeve'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Pogledajte proizvodne platforme'
+      href: '/products'
+      variant: 'secondary'

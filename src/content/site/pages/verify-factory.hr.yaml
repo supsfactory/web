@@ -1,0 +1,81 @@
+meta:
+  title: 'Provjerite našu SUP tvornicu | Posjet, revizija i inspekcija u Qingdaou'
+  description: 'Kako provjeriti SUP tvornicu prije obveze: zakažite posjet tvornici, provedite reviziju ili inspekciju treće strane i pregledajte QC zapise, sljedivost serija i certifikate u Qingdaou, Kina.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'verify SUP factory'
+    - 'SUP factory visit Qingdao'
+    - 'SUP factory audit'
+    - 'third-party SUP inspection'
+    - 'inflatable paddle board factory verification'
+
+hero:
+  tagline: Provjera tvornice
+  title: 'Provjerite SUP tvornicu prije obveze'
+  subtitle: 'Ne biste trebali vjerovati tvornici na riječ. Zakažite posjet, provedite neovisnu reviziju ili inspekciju i pregledajte certifikate, QC zapise i sljedivost serija prije prve narudžbe — sve je to otvoreno za ozbiljne kupce.'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Pogon iSupfactory jest objekt od 12.500 m² u Qingdaou, Shandong, Kina s 350+ radnika, 4 automatizirane proizvodne linije i 4 specijalizirane radionice. Kupci ga mogu provjeriti na četiri načina: posjetiti pogon tijekom cijele godine, suorganizirati ili zatražiti revizije (BSCI, ISO 9001), provesti inspekciju treće strane (SGS, TÜV, BV, Intertek; ISO 2859-1 uzorkovanje razine II) ili pregledati dokumentirane dokaze — certifikate, checkliste montaže sa 100 točaka, izvješća 24-satnog zadržavanja tlaka na 18,0 PSI i 10-godišnju ERP sljedivost serija po serijskoj etiketi.'
+  verified: 'rujan 2026'
+
+features:
+  title: Načini provjere tvornice
+  subtitle: 'Četiri rute provjere, svaku organizira vaš specijalist za projekte — odaberite jednu ili ih kombinirajte.'
+  items:
+    - title: Zakažite posjet tvornici
+      description: 'Primamo posjete kupaca u Qingdaou tijekom cijele godine, s preuzimanjem s aerodroma i obilaskom podu tvornice prilagođenim vašim datumima. NDA dobrodošla u svakom trenutku.'
+      icon: 'tabler:map-pin'
+    - title: Revizija treće strane
+      description: 'BSCI i ISO 9001 izvješća revizije dostupna su na zahtjev, a dobrodošle su i suorganizirane revizije kako biste mogli proći podom s revizorom.'
+      icon: 'tabler:clipboard-check'
+    - title: Neovisna inspekcija
+      description: 'Predotpremna inspekcija ili inspekcija tijekom proizvodnje sa SGS-om, TÜV-om, BV-om ili Intertekom prema ISO 2859-1 uzorkovanju razine II — na vaš trošak, organizirano od nas, prijavljeno izravno vama.'
+      icon: 'tabler:zoom-check'
+    - title: Pregled dokumentacije
+      description: 'Kopije certifikata, zapisi ulazne inspekcije/inspekcije tijekom procesa/finalne inspekcije, izvješća ispitivanja zadržavanja tlaka i datoteke sljedivosti serija dijele se prije vaše obveze.'
+      icon: 'tabler:file-search'
+    - title: Obilazak uživo putem videa
+      description: 'Ne možete još putovati? Prolazimo kroz proizvodni pod na pozivu uživo — obrada drop-stitcha, zavarivanje, printanje, montaža, ispitivanje i pakiranje — prije nego što naručite.'
+      icon: 'tabler:device-camera-phone'
+
+faq_section:
+  tagline: Pitanja o provjeri
+  title: 'Pitanja i odgovori o provjeri i inspekciji tvornice'
+  questions:
+    - q: Gdje je tvornica?
+      a: 'Pogon je u Qingdaou, Shandong, Kina — objekt od 12.500 m² s 350+ radnika, 4 automatizirane linije i 4 specijalizirane radionice. Adresa i karta dijele se s provjerenim kupcima kada dogovaramo posjet, a adresa isporuke pojavljuje se u ugovorima, BSCI reviziji i izvoznoj dokumentaciji.'
+    - q: Što tvornica proizvodi?
+      a: 'Nadvodene SUP daske — od inženjeringa trupa i obrade drop-stitch jezgre do grafike, montaže, ispitivanja i izvoznog pakiranja. Svi ključni SUP procesi odvijaju se pod jednim krovom.'
+    - q: Koji se procesi obavljaju u kući?
+      a: 'Dizajn trupa, dimenzijski inženjering, obrada drop-stitch jezgre, RF zavarivanje, ispis grafike, izrezivanje EVA podloga, izrada prilagođenih kalupa, montaža, ispitivanje i pakiranje — sve u kući. Dodaci i neki sirovi materijali dolaze od certificiranih dobavljača i komplektiraju se u kući radi sljedivosti.'
+    - q: Mogu li kupci posjetiti tvornicu?
+      a: 'Da. Posjete kupaca primaju se tijekom cijele godine u Qingdaou. Preuzimanje s međunarodnog aerodroma Qingdao Jiaodong i potpuni obilazak podu tvornice organizira vaš specijalist za projekte.'
+    - q: Mogu li kupci organizirati inspekciju treće strane?
+      a: 'Da. SGS, TÜV, BV i Intertek inspekcije dobrodošle su prije ili tijekom proizvodnje. Predotpremna inspekcija koristi ISO 2859-1 uzorkovanje razine II, a izvješće se šalje izravno vama od inspekcijskog tijela.'
+    - q: Mogu li kupci zatražiti QC dokumentaciju?
+      a: 'Da. Kopije certifikata, zapisi ulazne inspekcije/inspekcije tijekom procesa/finalne inspekcije, izvješća 24-satnog zadržavanja tlaka na 18,0 PSI i checklist montaže sa 100 točaka izdaju se po seriji na zahtjev.'
+    - q: Kako se upravlja sljedivošću serija?
+      a: 'Svaka daska nosi serijsku etiketu. Serije se bilježe u 10-godišnjem ERP zapisu koji povezuje rolu tkanine, materijale, datum proizvodnje, operatere i rezultate ispitivanja sa svakim serijskim brojem.'
+    - q: Kako se koristi odobreni uzorak?
+      a: 'Odobreni uzorak postaje proizvodna referenca. Materijali, dimenzije, grafika, dodaci i završna obrada uspoređuju se s njim na svakoj QC kontrolnoj točki, tako da proizvodnja odgovara onome što ste potpisali.'
+    - q: Kako se kontrolira kvaliteta proizvodnje?
+      a: 'Sedmerostupanjski sustav kvalitete (točke 01–07) vodi kontrolne točke inspekcije ulaznog materijala, inspekcije tijekom procesa i finalne inspekcije, s 24-satnim ispitivanjem zadržavanja tlaka na 18,0 PSI (automatsko odbacivanje iznad pada od 0,50 PSI) i puštanjem s kraja linije prema ISO 2859-1 uzorkovanju razine II.'
+
+cta:
+  title: 'Prvo provjerite, zatim se obvezite'
+  subtitle: 'Rezervirajte obilazak objekta ili zatražite dokumente za provjeru — specijalist za projekte odgovara u roku od jednog radnog dana.'
+  actions:
+    - variant: primary
+      text: Zakažite poziv za provjeru tvornice
+      href: /contact
+    - text: Centar dokaza — dokazi tvornice
+      href: /proof-center
+    - text: Checklist revizije tvornice
+      href: /factory-audit-checklist
+    - text: OEM povjerenje i jamstva tvornice
+      href: /oem-trust-assurance
+    - text: Kvaliteta i ispitivanja
+      href: /quality
+    - text: Tvornica i proizvodnja
+      href: /factory

@@ -1,0 +1,100 @@
+meta:
+  title: 'SUP usklađenost po tržištima — CE, REACH, RoHS, BSCI, ISO 9001 zahtjevi | iSupfactory'
+  description: 'Vodič o usklađenosti za nadvodene SUP daske po tržištima: CE (EU), CPSIA (SAD), AS/NZS (AU), ISO 9001, BSCI, REACH i RoHS — opseg i dokumentacija po tržištu.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Vodič o usklađenosti'
+  title: 'SUP usklađenost po tržištima'
+  subtitle: 'Svako ciljano tržište ima posebne zahtjeve za certifikaciju, označavanje i dokumentaciju. Ovaj vodič mapira područje usklađenosti za nadvodene SUP daske na glavnim tržištima — EU, Sjeverna Amerika, Australija i dalje — kako biste mogli specificirati pravi opseg već kod ponude, a ne nakon proizvodnje.'
+
+answer:
+  label: 'Brzi odgovor'
+  text: 'Za EU: CE označavanje obavezno je za daske koje se prodaju u Europskom gospodarskom prostoru — certificiramo modele namijenjene tržištima EU-a, s opsegom potvrđenim po projektu. Za SAD: primjenjuju se CPSIA i propisi o VOC na razini saveznih država. Za Australiju: usklađenost s AS/NZS 1586. Sva tržišta: ISO 9001 (tvornica), BSCI (socijalna revizija), REACH i RoHS (materijali) standardni su u našoj proizvodnji neovisno o destinaciji. Opseg i troškovi usklađenosti navedeni su po stavkama u vašoj ponudi — bez iznenađenja nakon proizvodnje.'
+  verified: 'rujan 2026'
+
+market_cards:
+  tagline: Zahtjevi po regijama
+  title: 'Zahtjevi usklađenosti po ciljanom tržištu'
+  subtitle: 'Opseg certifikacije potvrđuje se po projektu tijekom pregleda izvedivosti. U nastavku su tipični zahtjevi po tržištima.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Europska unija'
+      desc: 'CE označavanje obavezno. REACH (kemijska sigurnost), RoHS (ograničene tvari), ISO 9001 certifikacija tvornice. Ispitivanje specifično za proizvod prema PPE direktivi ili direktivi za plovila za rekreaciju, prema primjenjivosti. Označavanje na službenom jeziku zemlje destinacije. BSCI socijalna revizija dostupna.'
+    - icon: US
+      icon_bg: green
+      title: 'Sjedinjene Američke Države'
+      desc: 'CPSIA usklađenost (sigurnost proizvoda za potrošače). California Prop 65 i propisi o VOC na razini saveznih država za emisije PVC-a i ljepila. Nema saveznog ekvivalenta CE-u. ASTM ispitivanja dostupna na zahtjev. FTC zahtjevi za označavanje zemlje podrijetla i sadržaja materijala.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Australija i Novi Zeland'
+      desc: 'AS/NZS 1586 za nadvodena plovila. Jamstva Australian Consumer Law. Uvozna dokumentacija i procjena sukladnosti prema zahtjevima Australian Border Force. Dokumentacija o kemijskoj sigurnosti ekvivalentna REACH-u. BSCI socijalna revizija dostupna.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Globalno / više tržišta'
+      desc: 'ISO 9001:2015 certifikacija tvornice (godišnja revizija). BSCI revizija socijalne usklađenosti. REACH i RoHS usklađenost materijala u cijeloj proizvodnji neovisno o destinaciji. Sljedivost na razini serije i izvješća o ispitivanju dostupni za svako tržište. Prilagođeni opseg certifikacije potvrđuje se po projektu.'
+
+certifications_detail:
+  heading: 'Naš opseg certifikacije'
+  body: |
+    Sljedeće certifikacije posjedujemo ili su dostupne u našoj proizvodnji. Specifični opseg certifikacije za vaš projekt potvrđuje se tijekom pregleda izvedivosti i navodi po stavkama u vašoj ponudi.
+
+    - **ISO 9001:2015** — Sustav upravljanja kvalitetom tvornice, s godišnjom revizijom od strane akreditirane treće strane. Pokriva cijeli proizvodni proces od inspekcije ulaznog materijala do finalnog pakiranja.
+    - **CE označavanje** — Primjenjuje se na modele namijenjene tržištima EU-a. Ispitivanja i dokumentacija prema primjenjivoj EU direktivi. Opseg potvrđen po projektu — ne zahtijevaju svi modeli isti CE opseg.
+    - **BSCI** — Revizija Business Social Compliance Initiative. Pokriva radnička prava, sigurnost na radnom mjestu, usklađenost s okolišem i poslovnu etiku. Dostupno za sva tržišta.
+    - **REACH** — EU uredba o kemijskoj sigurnosti. Svi PVC, ljepljivi i prevlačni materijali su REACH usklađeni. Dokumentacija o tvarima i izvješća o ispitivanju dostupni su po seriji.
+    - **RoHS** — Direktiva o ograničenju opasnih tvari. Svi elektronički dodaci (pumpe s motorima, LED dodaci) su RoHS usklađeni. Materijali dasaka su inherentno usklađeni.
+
+compliance_process:
+  tagline: Kako usklađenost funkcionira u vašoj narudžbi
+  title: 'Usklađenost u tijeku onboardinga'
+  subtitle: 'Usklađenost nije dodatak — integrirana je u svaku kontrolnu točku procesa onboardinga.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Kontrolna točka 1: Potvrda opsega'
+      desc: 'Kod upita specificirate ciljana tržišta. Mi potvrđujemo koje certifikacije, ispitivanja i dokumentacija vrijede za vaš specifični proizvod i destinaciju. Opseg usklađenosti i povezani troškovi navode se po stavkama u ponudi.'
+    - icon: 2
+      icon_bg: green
+      title: 'Kontrolna točka 3: Certifikacija uzoraka'
+      desc: 'Uzorci se proizvode prema potvrđenom opsegu usklađenosti. Ako je potrebno ispitivanje u laboratoriju treće strane (CE, CPSIA, AS/NZS), koordiniramo ispitivanja putem akreditiranih laboratorija. Izvješća o ispitivanju isporučuju se uz uzorak.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Kontrolna točka 7: Paket dokumentacije'
+      desc: 'Svaka proizvodna narudžba otprema se s paketom dokumentacije o usklađenosti: potvrde o sukladnosti, izvješća o ispitivanju, zapisi sljedivosti serije, sigurnosne liste materijala i usklađenost označavanja. Dokumentacija je specifična za tržište.'
+
+faqs:
+  tagline: Česta pitanja
+  title: 'SUP usklađenost — često postavljena pitanja'
+  items:
+    - q: 'Trebaju li sve SUP daske CE označavanje?'
+      a: 'CE označavanje potrebno je samo za daske koje se prodaju u Europskom gospodarskom prostoru. Certificiramo modele namijenjene tržištima EU-a s opsegom potvrđenim po projektu. Daske otpremljene na tržišta izvan EU-a ne nose CE označavanje, osim ako ga izričito ne zatražite.'
+    - q: 'Jesu li vaši materijali REACH i RoHS usklađeni?'
+      a: 'Da. Svi PVC, ljepljivi i prevlačni materijali su REACH usklađeni. Svi elektronički dodaci (pumpe s motorima, LED dodaci) su RoHS usklađeni. Materijali konstrukcije dasaka inherentno su RoHS usklađeni. Dokumentacija o tvarima i izvješća o ispitivanju dostupni su po seriji na zahtjev.'
+    - q: 'Možete li se pobrinuti za certifikaciju za tržište koje nije navedeno ovdje?'
+      a: 'Da. Isporuke smo vršili u 50+ zemalja i možemo koordinirati certifikaciju i dokumentaciju za većinu tržišta. Recite nam svoju zemlju destinacije tijekom upita, a mi ćemo potvrditi specifični opseg usklađenosti te eventualna dodatna ispitivanja ili dokumentaciju.'
+    - q: 'Kako se tretiraju troškovi usklađenosti?'
+      a: 'Opseg usklađenosti i povezani troškovi (ispitivanja u laboratoriju treće strane, certifikacijske pristojbe) navode se po stavkama u vašoj ponudi tijekom pregleda izvedivosti. Nema troškova usklađenosti nakon proizvodnje. Standardne certifikacije (ISO 9001, BSCI) jesu na razini tvornice i ne dodaju trošak po jedinici.'
+
+cta:
+  title: 'Specificirajte svoje zahtjeve usklađenosti'
+  subtitle: 'Recite nam svoja ciljana tržišta, a mi ćemo potvrditi opseg certifikacije, zahtjeve ispitivanja i paket dokumentacije — navedeno po stavkama u vašoj ponudi.'
+  actions:
+    - variant: primary
+      text: Započnite svoj sažetak projekta
+      href: /contact#project-brief
+    - text: Provjerite certifikate i sustav kvalitete
+      href: /proof-center
+    - text: OEM proces onboardinga
+      href: /oem-onboarding-guide

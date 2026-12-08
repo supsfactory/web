@@ -1,0 +1,115 @@
+meta:
+  title: 'Hidrodinamički ispitni bazen — ispitivanje izvedbe SUP daski'
+  description: 'Validirajte izvedbu trupa SUP daske u našem hidrodinamičkom ispitnom bazenu. Vuča modela u smanjenom mjerilu, analiza planinga i mjerenje otpora za oblike daski.'
+  dateModified: '2026-08'
+back_text: 'Natrag na R&D centar'
+home_label: 'Početna'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'Oblike SUP trupova ispitujemo u bazenu na modelima u mjerilu 1:3 do 1:5 — profil pramca, radijus ruba, rocker i kvašena površina — mjereći otpor, učinkovitost klizanja i stabilnost prije prelaska na prototip u punoj veličini. Tjedan dana u bazenu vraća podatke o izvedbi koji bi zahtijevali mjesece pokušaja i pogrešaka u punoj veličini.'
+  verified: 'rujan 2026'
+
+hero:
+  tagline: 'Lab 04'
+  title: 'Hidrodinamički ispitni bazen'
+  subtitle: 'Validacija izvedbe prije prvog prototipa u punoj veličini'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Vatrad ispitivanje izvedbe u hidrodinamičkom ispitnom bazenu'
+
+intro: 'Česta je zabluda da je hidrodinamičko ispitivanje rezervirano za brodove i trkaće plovila. U stvarnosti izvedba SUP daske — planing trupa od 10 do 14 stopa — jednako ovisi o svom podvodnom obliku kao i svako drugo plovilo. Profil pramca, radijus ruba, rocker i površina kvašenja dramatično utječu na otpor, učinkovitost klizanja i stabilnost. U {SITE.name} upravljamo namjenskim hidrodinamičkim ispitnim bazenom koji nam omogućuje kvantificiranje tih učinaka na modelu u smanjenom mjerilu — prije nego što se potroše tkanina i alati na prototip u punoj veličini.'
+
+content_html: |
+  <h2>Zašto ispitivati SUP dasku u bazenu?</h2>
+  <p>Ispitivanje na modelu u smanjenom mjerilu (obično 1:3 do 1:5) omogućuje nam brzo i ekonomično iteriranje oblika daski. Tjedan dana u bazenu može generirati iste podatke o izvedbi koji bi zahtijevali mjesece pokušaja i pogrešaka u punoj veličini — a za djelić troška.</p>
+
+  <h2>Tehničke specifikacije objekta</h2>
+  <table>
+    <thead><tr><th>Parametar</th><th>Specifikacija</th></tr></thead>
+    <tbody>
+      <tr><td>Dimenzije bazena</td><td>35 m (D) × 3,5 m (Š) × 1,8 m (G)</td></tr>
+      <tr><td>Vučna kočija</td><td>Električna sa servopogonom, maks. brzina 12 m/s (23 kn), točnost brzine ± 0,5 %</td></tr>
+      <tr><td>Generator valova</td><td>Klapni, programabilna pravilna i nepravilna stanja mora, Hs do 0,3 m u mjerilu modela</td></tr>
+      <tr><td>Instrumentacija</td><td>Šestokomponentni dinamometar (otpor, bočna sila, moment skretanja), akcelerometri, inklinometri, sonde za valove</td></tr>
+      <tr><td>Akvizicija podataka</td><td>Uzorkovanje 1000 Hz po kanalu, prikaz u stvarnom vremenu + paket za naknadnu obradu</td></tr>
+      <tr><td>Izrada modela</td><td>Interno CNC glodanje i 3D ispis za trupove modela do 1,8 m LOA</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Naš program ispitivanja</h2>
+  <p>Standardni program razvoja daske u našem bazenu slijedi ovaj slijed:</p>
+  <ol>
+    <li><strong>Izrada modela</strong> — Model u mjerilu 1:4 CNC-om se izrađuje iz pjene visoke gustoće i staklja radi krutosti. Masa i težište prilagođavaju se Froudeovom skaliranom stanju pune nosivosti.</li>
+    <li><strong>Vučna ispitivanja otpora</strong> — Model se vuče pri 6-10 brzina koje pokrivaju raspon veslanja (2–6 kn u punoj veličini). Ukupni otpor mjeri se i rastavlja na trenja i preostale komponente ITTC-1957 metodom.</li>
+    <li><strong>Mjerenje trimiranja i uronuća</strong> — Trim tijekom vožnje i uronuće bilježe se pri svakoj brzini. Cilj je kut trimiranja koji minimizira kvašenu površinu uz zadržavanje pramca iznad pramčanog vala.</li>
+    <li><strong>Pregled traga valova</strong> — Poprečni presjeci valova mjere se pri dvije brzine kako bi se procijenio otpor stvaranja valova i identificirala međudjelovanja oblika pramca koja usporavaju dasku u vodi.</li>
+    <li><strong>Ponašanje na valovima (opcionalno)</strong> — Vožnje u čelnom moru u pravilnim valovima za mjerenje dodatnog otpora i vertikalnog ubrzanja u uskovitlanom moru — podaci koji stoje iza dizajna pramca touring daske.</li>
+    <li><strong>Analiza podataka i preporuke</strong> — Isporučuje se potpuno izvješće s usporednim grafikonima, krivuljama otpora/brzine i konkretnim dizajnerskim preporukama za dasku u punoj veličini.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tipični rezultati ispitivanja u bazenu — otpor u odnosu na brzinu (all-around daska 11''0, mjerilo 1:4)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Otpor modela u smanjenom mjerilu (N) pri Froude skaliranim brzinama. Predviđanje snage u punoj veličini slijedi ITTC-1978 metodu predviđanja izvedbe.</p>
+  </div>
+
+  <h2>Stručni tim</h2>
+  <p>Našim bazenom upravlja hidrodinamičar s doktoratom iz pomorskog inženjerstva i 8 godina iskustva u vučnom bazenu velikog europskog pomorskog istraživačkog instituta. Podržava ga tehničar koji priprema sve modele i instrumentaciju. Tim slijedi preporučene postupke ITTC-a (International Towing Tank Conference) kako bi se osiguralo da je svako ispitivanje ponovljivo, sljedivo i međunarodno obranjivo.</p>
+
+  <h2>Ispitivanje u bazenu za razvoj prilagođenih daski</h2>
+  <p>Naš bazen ne koristi se samo za daske vlastitog dizajna — redovito provodimo programe ispitivanja za klijente koji žele validirati prilagođeni oblik daske ili istražiti problem izvedbe:</p>
+  <ul>
+    <li><strong>Usporedba oblika</strong> — Dva ili više kandidatskih oblika dasaka ispituje se pod identičnim uvjetima, dajući objektivnu usporedbu otpora/brzine/stabilnosti koja informira vaš dizajnerski izbor.</li>
+    <li><strong>Optimizacija ruba i pramca</strong> — Varijacije profila pramca i radijusa ruba mogu se ispitati u različitim konfiguracijama kako bi se kvantificirao njihov doprinos smanjenju otpora.</li>
+    <li><strong>Studija opterećenja veslača</strong> — Podaci o otporu mapiraju se kroz nazivni raspon težine veslača, omogućujući vam određivanje prave dužine i širine za vašeg ciljanog veslača.</li>
+  </ul>
+
+  <h2>Zašto ispitivati s nama?</h2>
+  <p>Ne dajemo vam samo skup sirovih brojeva. Naša izvješća prevode podatke iz bazena u provedive inženjerske preporuke: "Podignite rocker pramca za 10 mm kako biste smanjili otpor pramčanog vala pri brzini krstarenja", "Zaoblite rub na središnjoj stanici kako biste smanjili kvašenu površinu" ili "Pomaknite stojeće područje 50 mm prema naprijed za bolje trimiranje". Odlazite s jasnim razumijevanjem što promijeniti i zašto.</p>
+  <p>Naš bazen dostupan je i za neovisna ispitivanja treće strane na bazi naknade po usluzi. Ako razvijate dasku i želite nepristranu, profesionalno provedenu hidrodinamičku procjenu, rado ćemo odgovoriti na vaš upit.</p>
+
+cta:
+  title: 'Rezervirajte sesiju ispitivanja u bazenu'
+  subtitle: 'Bilo da vam treba potpuni program razvoja ili jedno jedino usporedno ispitivanje, možemo se prilagoditi vašem rasporedu.'
+  actions:
+    - variant: primary
+      text: Kontaktirajte naš tim hidrodinamike
+      href: /contact#project-brief
+    - text: Natrag na R&D centar
+      href: /randdcenter

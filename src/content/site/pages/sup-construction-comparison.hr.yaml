@@ -1,0 +1,123 @@
+meta:
+  title: 'Usporedba SUP konstrukcija — jednostruki vs dvostruki sloj vs drop-stitch PVC | iSupfactory'
+  description: 'Usporedba konstrukcija nadvodenih SUP-ova: jednostruki sloj PVC-a, dvostruki sloj PVC-a i drop-stitch jezgra — krutost, težina, trajnost, cijena i najbolja namjena.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Vodič o konstrukciji'
+  title: 'Usporedba SUP konstrukcija'
+  subtitle: 'Tri vrste konstrukcije, jedna proizvodna linija. Razumijte kompromise krutosti, težine, trajnosti i cijene između SUP daski s jednostrukim slojem PVC-a, dvostrukim slojem PVC-a i drop-stitch jezgrom — i koja odgovara vašem ciljanom vozaču i tržišnom pozicioniranju.'
+
+answer:
+  label: 'Brza usporedba'
+  text: 'Jednostruki sloj PVC-a najlakši je i najpristupačniji — najbolji za povremene vozače i tržišta osjetljiva na cijenu. Dvostruki sloj PVC-a dodaje drugi PVC sloj za krutost i trajnost uz umjerenu težinu — industrijski standard za flote u najmu i brendove srednjeg segmenta. Drop-stitch jezgra s PVC ljuskom pruža najveću krutost i toleranciju tlaka — preferirana za izvedbu, surf i primjene s teškim vozačima. Sve tri konstrukcije proizvode se na istoj proizvodnoj liniji s istim QC kontrolnim točkama; razlika je u materijalima i koracima laminacije.'
+  verified: 'rujan 2026'
+
+comparison_table:
+  tagline: Usporedba u paru
+  title: 'Usporedba vrsta konstrukcije'
+  headers:
+    - 'Atribut'
+    - 'Jednostruki sloj PVC'
+    - 'Dvostruki sloj PVC'
+    - 'Drop-stitch jezgra + PVC ljuska'
+  rows:
+    - - 'Krutost (nominalni PSI)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Težina (daska od 11 ft)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Trajnost'
+      - 'Dobra — rekreativna uporaba'
+      - 'Vrlo dobra — najam i komercijalna'
+      - 'Iznimna — izvedba i teški vozači'
+    - - 'Slojevi konstrukcije'
+      - '1 PVC sloj + drop-stitch jezgra'
+      - '2 PVC sloja + drop-stitch jezgra'
+      - 'Ojačani drop-stitch + PVC ljuska + traka rubova'
+    - - 'Tipična namjena'
+      - 'Ulazna razina, povremena uporaba, tržišta osjetljiva na cijenu'
+      - 'All-around, najam, klubovi, brendovi srednjeg segmenta'
+      - 'Touring, surf, teški vozači, premium brendovi'
+    - - 'Relativna cijena'
+      - 'Najniža'
+      - 'Srednja'
+      - 'Viša'
+    - - 'Metoda zavarivanja'
+      - 'RF termički zatvoreni šavovi'
+      - 'RF termički zatvoreni šavovi + laminacija'
+      - 'RF termički zatvoreni šavovi + ojačani rubovi'
+    - - 'Standard ispitivanja tlaka'
+      - 'Test zadržavanja na 18,0 PSI'
+      - 'Test zadržavanja na 18,0 PSI'
+      - 'Test zadržavanja na 18,0 PSI (ocjena viša)'
+
+use_cases:
+  tagline: Koja konstrukcija za kojeg kupca
+  title: 'Uskladite konstrukciju s ciljanim tržištem'
+  subtitle: 'Izbor konstrukcije nije samo odluka o cijeni — on definira iskustvo vozača, profil rizika jamstva i brend pozicioniranje koje možete održati.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Jednostruki sloj za ulaznu razinu i volumen'
+      desc: 'Najlakša daska na najnižoj cijeni. Idealno za brendove koji ciljaju kupce prve kupnje, velike maloprodajne lance i online marketplace gdje je cijena glavni pokretač kupnje. Prihvatljiva krutost za veslanje na mirnoj vodi pri umjerenom PSI-u. Niža stopa zahtjeva za jamstvo pri uporabi u rasponu nominalnog tlaka.'
+      link_label: 'Pogledajte OEM daske ulazne razine'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Dvostruki sloj za najam i komercijalu'
+      desc: 'Radna konstrukcija za flote u najmu, klubove, odmarališta i školske programe. Dodatni PVC sloj odolijeva udarima, UV izloženosti i svakodnevnom rukovanju koji uništavaju daske s jednim slojem u komercijalnim uvjetima. Veća tolerancija tlaka znači krutu vožnju za teže vozače. Najpopularnija razina konstrukcije globalno.'
+      link_label: 'Rješenja za najam i odmarališta'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-stitch jezgra za izvedbu'
+      desc: 'Maksimalna krutost za touring, surf, ribolov i primjene s teškim vozačima. Ojačana konstrukcija rubova i viša PSI ocjena pružaju izvedbu poput tvrde daske u prenosivom pakiranju. Preferiraju je performance brendovi i iskusni veslači. Viši trošak materijala, ali jače pozicioniranje brenda i niža stopa jamstva po jedinici.'
+      link_label: 'Razvoj performance daski'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Ključni čimbenici izvan vrste konstrukcije'
+  body: |
+    Vrsta konstrukcije jedna je varijabla u izvedbi daske. Tri dodatna čimbenika jednako su važna ili važnija:
+
+    - **Gustoća drop-stitcha** — Broj niti po inču određuje koliko ravnomjerno daska drži oblik pod tlakom. Koristimo 96 niti/inč standardno i 140 niti/inč za performance izvedbe. Veća gustoća = ravnija daska = bolje klizanje.
+    - **Kvaliteta i debljina PVC-a** — Nije sav PVC jednak. PVC od 0,7 mm uvezen iz Koreje ima veću čvrstoću na kidanje i otpornost na UV od tanjih alternativa. Kvalitetu materijala specificiramo po projektu.
+    - **Konstrukcija rubova** — Rubovi s jednim slojem najčešća su točka kvara na jeftinim daskama. Dvostruki sloj i ojačana traka rubova dramatično smanjuju rizik probijanja rubova. Sve naše daske koriste ojačane rubove neovisno o razini konstrukcije.
+
+faqs:
+  tagline: Česta pitanja
+  title: 'SUP konstrukcija — često postavljena pitanja'
+  items:
+    - q: 'Koju vrstu konstrukcije trebam odabrati za svoj brend?'
+      a: 'Ovisi o vašem ciljanom tržištu i cjenovnom pozicioniranju. Ulazna razina i veliki maloprodajni lanci: jednostruki sloj. Flote u najmu, klubovi i brendovi srednjeg segmenta: dvostruki sloj. Izvedba, touring i premium: drop-stitch jezgra. Većina brendova počinje s dvostrukim slojem kao najboljim balansom cijene, trajnosti i iskustva vozača. Preporučujemo na temelju vašeg specifičnog tržišta tijekom pregleda izvedivosti.'
+    - q: 'Mogu li nuditi više razina konstrukcije pod jednim brendom?'
+      a: 'Da — mnogi brendovi nude dvije ili tri razine. Proizvodimo sve tri konstrukcije na istoj liniji s istim QC kontrolnim točkama, pa možete miješati vrste konstrukcije unutar jedne narudžbe. Oblik trupa i grafika mogu biti identični kroz razine; mijenjaju se samo konstrukcija i materijali.'
+    - q: 'Koji je standard ispitivanja tlaka za sve konstrukcije?'
+      a: 'Svaka daska, neovisno o vrsti konstrukcije, prolazi test zadržavanja na 18,0 PSI uz automatsko odbacivanje iznad pada tlaka od 0,50 PSI tijekom 24 sata. Daske s jednim slojem ocijenjene su za vožnju na 12–15 PSI, s dva sloja na 15–18 PSI, a s drop-stitch jezgrom na 18–25 PSI. Ispitni tlak premašuje nominalni tlak za sve vrste.'
+    - q: 'Kako konstrukcija utječe na zahtjeve za jamstvom?'
+      a: 'Daske s jednim slojem imaju nešto više stope zahtjeva za jamstvom u komercijalnoj uporabi/najmu zbog izloženosti rubova i probijanja. Konstrukcije s dva sloja i drop-stitch jezgrom imaju znatno niže stope zahtjeva. Podatke o jamstvu po razinama pružamo iz naših proizvodnih zapisa tijekom faze ponude.'
+
+cta:
+  title: 'Trebate pomoć pri odabiru prave konstrukcije?'
+  subtitle: 'Recite nam svog ciljanog vozača, cjenovnu točku i tržište — preporučit ćemo razinu konstrukcije i osigurati uzorne daske za vašu procjenu.'
+  actions:
+    - variant: primary
+      text: Započnite svoj sažetak projekta
+      href: /contact#project-brief
+    - text: Pogledajte OEM proizvodne detalje
+      href: /oem-manufacturing
+    - text: Usporedite OEM, ODM i private label
+      href: /oem-odm-private-label-comparison

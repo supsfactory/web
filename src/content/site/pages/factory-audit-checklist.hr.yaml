@@ -1,0 +1,105 @@
+meta:
+  title: 'Checklist revizije tvornice — što provjeriti prije odabira SUP proizvođača | iSupfactory'
+  description: 'Checklist revizije tvornice za kupce nadvodenih SUP-ova: sustav kvalitete, kapacitet, sljedivost materijala, ispitivanje tlaka, društvena usklađenost i dokumentacija.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Due diligence'
+  title: 'Checklist revizije tvornice'
+  subtitle: 'Prije nego što se obvežete na SUP proizvođača, provjerite osnove. Ova checklista pokriva osam područja koja profesionalni kupac treba auditirati — od upravljanja kvalitetom i proizvodnog kapaciteta do sljedivosti materijala i društvene usklađenosti. Svaka stavka na ovom popisu nešto je što možemo dokazati zapisima, ne samo tvrdnjama.'
+
+answer:
+  label: 'Brzi odgovor'
+  text: 'Osam područja revizije koja su najvažnija: (1) Sustav upravljanja kvalitetom — ISO 9001 certifikacija i stvarni zapisi inspekcije po točkama, ne samo certifikat na zidu. (2) Proizvodni kapacitet — stvarne brojke outputa, ne nominalne. (3) Sljedivost materijala — ulazna inspekcija i ispitna izvješća na razini serije. (4) Ispitivanje tlaka i strukture — dokumentirani protokoli ispitivanja izdržavanja. (5) Kontrola zavarivanja i montaže — parametri RF zavarivanja i inspekcija šavova. (6) Društvena usklađenost — BSCI ili ekvivalentna revizija. (7) Dokumentacija i sljedivost — zapisi serija, dnevnici inspekcije, certifikati usklađenosti. (8) Podrška nakon isporuke — proces jamstva, rezervni dijelovi, odzivnost komunikacije.'
+  verified: 'rujan 2026'
+
+audit_areas:
+  tagline: Osam područja revizije
+  title: 'Što provjeriti — osam područja revizije'
+  subtitle: 'Svako područje uključuje pitanja za postaviti, zapise za zatražiti i znakove upozorenja na koje trebate paziti.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Sustav upravljanja kvalitetom'
+      desc: 'Zatražite: ISO 9001 certifikat (akreditirano tijelo, važeći), raspored internih revizija, dnevnik CAPA-e (korektivne i preventivne radnje), postupke kontrolnih točaka inspekcije. Znak upozorenja: Samo certifikat, bez zapisa inspekcije na razini točaka ili CAPA procesa.'
+    - icon: C
+      icon_bg: green
+      title: '2. Proizvodni kapacitet'
+      desc: 'Zatražite: Mjesečne brojke outputa po vrsti proizvoda, proizvodni raspored koji prikazuje trenutačnu iskorištenost, kapacitet alata (broj kalupa, CNC strojeva, RF zavarivača). Znak upozorenja: Samo nominalni kapacitet, bez podataka o iskorištenosti ili proizvodnog rasporeda.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Sljedivost materijala'
+      desc: 'Zatražite: Zapise inspekcije ulaznog materijala, certifikate dobavljača PVC-a i drop-stitcha, sljedivost serije od sirovog materijala do gotove daske, REACH/RoHS deklaracije tvari. Znak upozorenja: Nema sljedivosti na razini serije, certifikati materijala nisu dostupni.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Ispitivanje tlaka i strukture'
+      desc: 'Zatražite: Protokol ispitivanja tlaka (PSI, trajanje, kriteriji prolaz/pad), dnevnike ispitivanja nedavnih proizvodnih serija, zapise strukturnih ispitivanja (pad, udarac, naprezanje rubova). Znak upozorenja: "Samo vizualna inspekcija" ili nema dokumentiranog ispitnog protokola s kvantitativnim kriterijima prolaz/pad.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Kontrola zavarivanja i montaže'
+      desc: 'Zatražite: Zapise parametara RF zavarivanja (temperatura, tlak, vrijeme držanja), kriterije inspekcije šavova i stope odbijanja, dokumentaciju slijeda montaže. Znak upozorenja: Nema dnevnika parametara zavarivanja, visoka stopa odbijanja šavova bez CAPA-e.'
+    - icon: S
+      icon_bg: green
+      title: '6. Društvena usklađenost'
+      desc: 'Zatražite: BSCI ili SMETA izvješće revizije (važeće, puni opseg), zapise o radnim satima i plaćama, izvješća inspekcije zdravlja i sigurnosti, dokumentaciju o usklađenosti s okolišem. Znak upozorenja: Nema revizije društvene usklađenosti treće strane, ili revizija s neriješenim velikim neusklađenostima.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentacija i sljedivost'
+      desc: 'Zatražite: Zapise proizvodnje serija, dnevnike inspekcije po točkama, certifikate usklađenosti, liste pakiranja s referencama serija, sustav praćenja zahtjeva za jamstvom. Znak upozorenja: Nema dokumentacije na razini serije, zahtjevi za jamstvom ne prate se niti analiziraju.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Podrška nakon isporuke'
+      desc: 'Zatražite: Uvjete jamstva i proces zahtjeva, prosječno vrijeme rješavanja zahtjeva, dostupnost rezervnih dijelova, obvezu vremena odziva komunikacije, proces pregleda nakon isporuke. Znak upozorenja: Nema dokumentiranog procesa jamstva, spora ili nedosljedna komunikacija nakon isporuke.'
+
+our_position:
+  heading: 'Naš stav o svakom području revizije'
+  body: |
+    Ne tvrdimo samo usklađenost — dostavljamo zapise. Evo našeg stava o svakom od osam područja revizije:
+
+    - **Upravljanje kvalitetom**: ISO 9001:2015 certificirano, godišnje auditira akreditirana treća strana. 7-stupanjski sustav kontrolnih točaka inspekcije s dokumentiranim kriterijima prolaz/pad na svakoj točki. Dnevnik CAPA-e održava se i pregledava kvartalno.
+    - **Proizvodni kapacitet**: 120.000+ daski godišnjeg kapaciteta, ~10.000 mjesečnog outputa. Proizvodni raspored dostupan za pregled tijekom posjete tvornici. 4 automatizirane proizvodne linije, CNC rezanje, RF zavarivanje i laboratorij za ispitivanje tlaka.
+    - **Sljedivost materijala**: Sljedivost na razini serije od ulaznog materijala do gotove daske. Certifikati dobavljača PVC-a i drop-stitcha u arhivi. REACH i RoHS deklaracije tvari dostupne po seriji.
+    - **Ispitivanje tlaka**: Ispitivanje izdržavanja na 18,0 PSI s automatskim odbijanjem iznad pada od 0,50 PSI tijekom 24 sata. Dnevnici ispitivanja dostupni za svaku proizvodnu seriju. Strukturna ispitivanja i ispitivanja udaraca po vrsti konstrukcije.
+    - **Kontrola zavarivanja**: Parametri RF zavarivanja bilježe se po proizvodnoj seriji. Inspekcija šavova na točki 3 s dokumentiranim stopama odbijanja. CAPA se pokreće za stope odbijanja iznad praga.
+    - **Društvena usklađenost**: BSCI auditirano. Zapisi o radnim satima, plaćama i sigurnosti dostupni za inspekciju tijekom posjete tvornici.
+    - **Dokumentacija**: Zapisi proizvodnje serija, dnevnici inspekcije po točkama, certifikati usklađenosti i liste pakiranja s referencama serija isporučuju se uz svaku narudžbu. Održava se sustav praćenja zahtjeva za jamstvom.
+    - **Podrška nakon isporuke**: Uvjeti jamstva dokumentirani po ugovoru. Prosječno rješavanje zahtjeva ispod 14 radnih dana. Rezervni dijelovi dostupni iz zaliha. Pregled nakon isporuke nudi se za svaku prvu narudžbu.
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'SPECIFIKACIJE POTVRĐENE'
+  body: 'Sve proizvodne i kvalitetne tvrdnje na ovoj stranici potvrdio je naš tim proizvodnog inženjeringa u tvornici Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te dnevnici sljedivosti serija dostupni su na zahtjev. Specifikacije zadnje potvrđene rujan 2026.'
+
+faqs:
+  tagline: Česta pitanja
+  title: 'Revizija tvornice — često postavljena pitanja'
+  items:
+    - q: 'Mogu li posjetiti tvornicu za reviziju na licu mjesta?'
+      a: 'Da. Pozdravljamo posjete tvornici i možemo organizirati strukturiranu reviziju koja pokriva svih osam područja. Tipična posjeta uključuje obilazak proizvodnog poda, promatranje QC točaka, inspekciju skladišta materijala, pregled dokumenata i pitanja s voditeljem kvalitete. Predvidite cijeli dan. Kontaktirajte nas za dogovor.'
+    - q: 'Dostavljate li dokumentaciju revizije prije posjete?'
+      a: 'Da. Prije vaše posjete možemo podijeliti ISO 9001 certifikat, BSCI izvješće, sažetak proizvodnog kapaciteta, protokol ispitivanja tlaka i uzorke zapisa inspekcije — kako biste mogli pripremiti ciljana pitanja. Potpuni zapisi serija dostupni su na licu mjesta tijekom posjete.'
+    - q: 'Koje inspekcije treće strane koristite?'
+      a: 'Surađujemo sa SGS-om, Intertekom i TUV-om za inspekcije i certifikacije treće strane. Predotpremna inspekcija treće strane dostupna je na zahtjev za svaku narudžbu. Opseg inspekcije i troškovi potvrđuju se tijekom faze ponude.'
+    - q: 'Kako znam da je vaš sustav kvalitete stvarno proveden, a ne samo dokumentiran?'
+      a: 'Svaka daska prolazi 7 kontrolnih točaka inspekcije s kvantitativnim kriterijima prolaz/pad — ne vizualne checkliste. Podaci ispitivanja tlaka, parametri zavarivanja i stope odbijanja bilježe se po seriji i dostupni su za vaš pregled. CAPA se pokreće automatski za rezultate izvan specifikacije. Potičemo vas da auditirate proces uživo tijekom posjete tvornici.'
+
+cta:
+  title: 'Zakažite reviziju tvornice'
+  subtitle: 'Zatražite dokumentaciju revizije ili zakažite posjetu na licu mjesta. Mi dostavljamo zapise — vi provjeravate proces.'
+  actions:
+    - variant: primary
+      text: Zatražite dokumentaciju revizije
+      href: /contact#project-brief
+    - text: Provjerite certifikate i sustav kvalitete
+      href: /proof-center
+    - text: OEM proces onboardinga
+      href: /oem-onboarding-guide

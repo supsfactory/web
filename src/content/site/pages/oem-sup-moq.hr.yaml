@@ -1,0 +1,66 @@
+meta:
+  title: "MOQ za nadvodene SUP-ove — objašnjene minimalne količine narudžbe"
+  description: "Jasne MOQ razine za prilagođenu proizvodnju nadvodenih SUP-ova: 5–10 co-branding, 20–50 pilot, 90–100+ standardna količina po roli. Stablo odluka po razini prilagodbe."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Izravan odgovor"
+    directAnswer:
+      answer: "Pilot serije na postojećoj platformi počinju od 20–50 komada; standardna količina MOQ iznosi 90–100+ komada po roli drop-stitch tkanine od 150 m (~180–220 daski)."
+      condition: "Konkretni MOQ ovisi o obliku daske, roli materijala, tisku, pakiranju i tome je li potreban novi kalup."
+      value: "5–10 co-branding · 20–50 pilot · 90–100+ količina po roli"
+      verifiedDate: "rujan 2026"
+      sourceType: "factory-record"
+    body: |
+      MOQ u iSupfactoryju razvrstan je po razinama prilagodbe, a nije jedan jedini fiksni broj.
+      Svaka razina odgovara specifičnom proizvodnom scenariju:
+
+      | Scenarij | MOQ | Jedinica | Uvjet |
+      |----------|-----|------|-----------|
+      | Postojeća platforma, samo logotip | 5–10 komada | po dizajnu | Isti oblik, ista rola materijala, ista kombinacija boja |
+      | Prilagođena grafika / EVA / pakiranje na postojećoj platformi | 20–50 komada | pilot serija | Isti oblik; nova grafika zahtijeva vizualnu provjeru |
+      | Standardna serijska proizvodnja (bilo koja platforma) | 90–100+ komada | po roli od 150 m (~180–220 daski) | Po roli materijala; više SKU-ova = zasebne role |
+      | Novi oblik / prilagođeni kalup | 90–100+ komada | proizvodna serija | Izrada kalupa dodaje 15–20 dana; jednokratna naknada za kalup |
+
+  - title: "Što se smatra 'rolom materijala'?"
+    body: |
+      Rola drop-stitch tkanine duljine 150 metara daje otprilike 180–220 daski, ovisno o
+      dimenzijama daske (tipično 10–11 ft). Svaki zasebni SKU — što znači drugačija kombinacija
+      veličine, boje ili specifikacija materijala — zahtijeva vlastitu rolu i stoga vlastiti MOQ.
+
+      Zato se MOQ navodi "po roli od 150 m", a ne "po dizajnu": dvije kombinacije boja
+      istog oblika daske su dvije role, dva MOQ-a.
+
+  - title: "Co-branding vs pilot vs serijska količina"
+    body: |
+      **Co-branding (5–10 komada)**: Vaš logotip na postojećoj platformi koja se već proizvodi
+      za drugi brend. Bez izmjena grafike izvan postavljanja logotipa. Najbrži put
+      do brendiranog uzorka.
+
+      **Pilot serija (20–50 komada)**: Prilagođena grafika, dizajn EVA podloge za prianjanje ili
+      pakiranje na postojećem obliku platforme. Zahtijeva odobrenje vizualne provjere prije proizvodnje.
+      Idealno za testiranje novog izgleda na tržištu.
+
+      **Serijska proizvodnja (90–100+ komada po roli)**: Puna proizvodna serija s bilo kojom
+      kombinacijom prilagodbe. Ovo je standardna komercijalna razina. Svaka rola materijala daje ~180–220 daski.
+
+  - title: "MOQ za prilagođeni kalup"
+    body: |
+      Kada vaš dizajn zahtijeva novi oblik daske (ne samo novu grafiku na postojećem obliku),
+      mora se izraditi namjenski kalup. To ide u razini serijske količine (90–100+ komada) jer
+      ulaganje u kalup zahtijeva proizvodnu seriju za amortizaciju. Izrada alata dodaje 15–20 dana
+      standardnom roku isporuke.
+
+      Vlasništvo nad kalupom: kalup je vaš. Čuva se u našem pogonu i koristi se isključivo
+      za vaše proizvodne serije.
+
+  - title: "Narudžbe uzoraka"
+    body: |
+      Predproizvodni uzorci dostupni su u količini od 1–2 daske za potvrdu uklapanja i završne obrade.
+      Izrađuju se ručno prema vašoj specifikaciji i tipično traju 7–12 dana. Trošak uzorka
+      uračunava se u vašu prvu narudžbu serijske količine.
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'PROVJERENE SPECIFIKACIJE'
+  body: 'Sve proizvodne tvrdnje na ovoj stranici provjerava naš tim proizvodnog inženjerstva u pogonu Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te zapisi sljedivosti serije dostupni su na zahtjev. Specifikacije zadnji put provjerene rujan 2026.'

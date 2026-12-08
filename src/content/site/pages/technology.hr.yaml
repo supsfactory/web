@@ -1,0 +1,45 @@
+meta:
+  title: 'Tehnologija — drop stitch i morski PVC | {SITE}'
+  description: 'Vatrad tehnologije: drop stitch konstrukcija, morski PVC, dvoslojne izrade i visoki tlak. Inovacije profesionalnog proizvođača nadvodenih SUP-ova.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Tehnologija
+  title: Izgrađeno za izvedbu
+  subtitle: 'Svaki Vatrad nadvodeni SUP inženjerski je razvijen s drop-stitch konstrukcijom i morskim PVC-om — precizni materijali i proizvodne metode ispitane za zahtjevna morska okruženja.'
+
+sections:
+  - title: Drop-stitch jezgra
+    description: Tisuće unutarnjih poliesterskih niti povezuju gornji i donji sloj, stvarajući krutu strukturu na 12-15 PSI. To je ista tehnologija koja se koristi u profesionalnim daskama za veslanje i nadvodenim SUP-ovima za utrke.
+    imageAlt: Dijagram DS jezgre
+  - title: Morski PVC
+    description: Višeslojni laminirani PVC ocijenjen za morska okruženja. Svaki sloj je fuzijski zavaren, a ne zalijepljen, čime se eliminira rizik delaminacije. Ispitan na otpornost na UV, koroziju slane vode i habanje.
+    imageAlt: PVC sloj
+  - title: Vojnički PVC
+    description: Koristi se na svim SUP modelima; premium PVC pruža superiornu otpornost na UV i kemikalije. Zadržava fleksibilnost na ekstremnim temperaturama i odolijeva degradaciji.
+    imageAlt: PVC
+  - title: Napuhani pod Air Deck
+    description: Visokotlačna nadvodena drop-stitch konstrukcija koja pruža iznimnu krutost za stajanje, ribolov i jogu. Smanjuje vrijeme postavljanja, ukupnu težinu i volumen skladištenja.
+    imageAlt: Air Deck
+
+related:
+  title: Povezano
+  links:
+    - text: R&D centar
+      url: /randdcenter
+    - text: Ispitivanje kvalitete
+      url: /quality
+    - text: Standardi sigurnosti
+      url: /quality
+    - text: Jamstvo
+      url: /warranty
+    - text: Turizam i rekreacija
+      url: /tourism-recreation
+    - text: Vodiči
+      url: /knowledge
+    - text: Proizvodi
+      url: /products

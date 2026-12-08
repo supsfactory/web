@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -419,6 +419,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Πώς ελέγχεται η ποιότητα πριν την αποστολή;',
       a: 'Κάθε board περνά από checklist συναρμολόγησης 100 σημείων και δοκιμή πίεσης 18.0 PSI · 24 ωρών πριν τη συσκευασία· οι μονάδες που ξεπερνούν την πτώση πίεσης 0.50 PSI/24h απορρίπτονται αυτόματα.',
+    },
+  ],
+  hr: [
+    {
+      q: 'Koja je minimalna količina narudžbe za prilagodbu ove daske?',
+      a: 'MOQ je 90–100+ komada po odobrenoj konfiguraciji, ovisno o zahtjevima role materijala i pakiranja, s rolom od 150 m za standardnu serijsku proizvodnju, pilot serije od 20–50 komada i 90–100+ komada za prilagođeni kalup.',
+    },
+    {
+      q: 'Koliko traju uzorci i proizvodnja?',
+      a: 'Uzorci su spremni za 7–12 dana; serijska proizvodnja dovršava se u 25–35 dana nakon potvrđenog PO-a i akontacije.',
+    },
+    {
+      q: 'Mogu li se promijeniti boje, grafika i logotip?',
+      a: 'Da — grafika, boje, EVA podloga, logotip, pakiranje i dodaci prilagodljivi su na svakoj platformi. Pošaljite nam svoj logotip i prije proizvodnje pripremit ćemo vizualni prikaz.',
+    },
+    {
+      q: 'Kako se kontrolira kvaliteta prije isporuke?',
+      a: 'Svaka daska prolazi checklist montaže sa 100 stavki i ispitivanje tlaka od 18,0 PSI tijekom 24 h prije pakiranja; komadi s padom tlaka većim od 0,50 PSI/24 h automatski se odbijaju.',
     },
   ],
 }

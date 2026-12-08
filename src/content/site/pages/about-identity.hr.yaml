@@ -1,0 +1,91 @@
+meta:
+  title: 'O iSupfactory — Identitet brenda, proizvodna divizija Qingdao Vatrad Group | iSupfactory'
+  description: 'Identitet brenda iSupfactory: proizvodna divizija za nadvodene SUP i morske nadvodene proizvode. Lokacija tvornice, pravni subjekt, certifikati i pozicioniranje brenda.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'iSupfactory identity'
+    - 'Qingdao Vatrad Group'
+    - 'Vatrad SUP manufacturer'
+    - 'SUP factory Laixi Qingdao'
+    - 'inflatable SUP manufacturer China'
+    - 'OEM SUP factory identity'
+
+hero:
+  tagline: 'Identitet brenda'
+  title: 'Tko je iSupfactory?'
+  subtitle: 'iSupfactory je proizvodni brend orijentiran kupcima tvrtke Vatrad, divizije za proizvodnju plovila grupacije Qingdao Vatrad Group Co., Ltd. — proizvođač nadvodenih SUP i morskih nadvodenih proizvoda u Laixiju, Qingdao, Kina. Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima ni na jednom tržištu.'
+
+answer:
+  label: 'Ukratko'
+  text: 'Pravni subjekt: Qingdao Vatrad Group Co., Ltd. Proizvodna divizija: Vatrad (brend iSupfactory). Tvornica: Laixi, Qingdao, Shandong, Kina. Opseg: OEM, ODM i private-label proizvodnja nadvodenih SUP daski, vesala i morskih nadvodenih proizvoda. Certifikati: ISO 9001:2015, CE (modeli za EU), BSCI, REACH, RoHS. Ne prodajemo pod vlastitim brendom — svaka daska koju proizvodimo nosi brend kupca.'
+  verified: 'rujan 2026'
+
+identity_detail:
+  tagline: Pravno i organizacijski
+  title: 'Pravni subjekt i struktura'
+  subtitle: 'Potpuna transparentnost strukture tvrtke, opsega proizvodnje i certifikata.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: L
+      icon_bg: blue
+      title: 'Pravni subjekt'
+      desc: 'Qingdao Vatrad Group Co., Ltd. — ugovorna stranka za sve proizvodne sporazume, naloge za kupnju i izvoznu dokumentaciju. Registrirana u Qingdaou, Shandong, Kina.'
+    - icon: M
+      icon_bg: green
+      title: 'Proizvodna divizija'
+      desc: 'Vatrad djeluje kao divizija za proizvodnju plovila unutar Qingdao Vatrad Group. iSupfactory je brend orijentiran kupcima koji se koristi za međunarodne OEM, ODM i private-label proizvodne usluge.'
+    - icon: F
+      icon_bg: purple
+      title: 'Lokacija tvornice'
+      desc: 'Laixi, Qingdao, Shandong, Kina. Proizvodni pogon ukupno 12.500 m², uključujući 10.000+ m² proizvodnog prostora, s 4 proizvodne linije, CNC rezanjem, RF zavarivanjem, laboratorijem za ispitivanje tlaka i skladištem materijala. 120 km od luke Qingdao.'
+
+manufacturing_scope:
+  heading: 'Opseg proizvodnje'
+  body: |
+    Naš opseg proizvodnje obuhvaća cijeli proizvodni lanac za nadvodene SUP i morske proizvode — od ulazne inspekcije sirovina do finalnog pakiranja i izvozne dokumentacije.
+
+    - **Kategorije proizvoda**: Nadvodene SUP daske (all-around, touring, surf, ribolov, joga, utrke), nadvodeni kajaci, nadvodene brodice, vesla, pumpe i dodaci.
+    - **Vrste konstrukcije**: Jednoslojni PVC, dvoslojni PVC, drop-stitch jezgra s PVC oplatom. Prilagođene specifikacije konstrukcije po projektu.
+    - **Modeli suradnje**: OEM (dizajn u vlasništvu kupca), ODM (razvoj tvornice prema sažetku kupca), private-label/co-branding (brend primijenjen na provjerene platforme).
+    - **Certifikati**: ISO 9001:2015 (upravljanje kvalitetom tvornice), CE (modeli za EU, opseg po projektu), BSCI (društvena usklađenost), REACH (kemijska sigurnost), RoHS (ograničene tvari).
+    - **Kapacitet proizvodnje**: 120.000+ daski godišnje, ~10.000 komada mjesečnog kapaciteta na 4 automatizirane linije. Povećanje kapaciteta dostupno uz unaprijed dogovoreno planiranje.
+
+brand_positioning:
+  heading: 'Pozicioniranje brenda'
+  body: |
+    iSupfactory zauzima specifičan položaj na tržištu — mi nismo brend, mi smo proizvođač. Ta razlika oblikuje svaki aspekt našeg poslovanja:
+
+    - **Nikad ne prodajemo pod vlastitim brendom.** Svaka daska koju proizvodimo nosi brend kupca. Ne natječemo se s našim klijentima ni na jednom tržištu, ni u jednom kanalu. Ta je politika nepregovarljiva.
+    - **Nismo trgovačka tvrtka.** Sami vodimo tvornicu. Kontrola kvalitete, inženjering, planiranje proizvodnje i izvozna dokumentacija sve se vode interno. Između vaše narudžbe i proizvodnog poda nema posrednika.
+    - **Specijalizirani smo za nadvodene proizvode.** To nije sporedna djelatnost ni jedna kategorija proizvoda među mnogima. Nadvodeni SUP i morski proizvodi naša su temeljna kompetencija. Svaki stroj, svaki proces, svaka kontrola kvalitete optimizirani su za tu kategoriju proizvoda.
+    - **Opslužujemo profesionalne kupce.** Naši klijenti su brendovi, distributeri, odmarališta, klubovi i škole — ne pojedinačni potrošači. Naše cijene, MOQ struktura, dokumentacija i komunikacija dizajnirani su za B2B odnose.
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'SPECIFIKACIJE POTVRĐENE'
+  body: 'Sve organizacijske i proizvodne tvrdnje na ovoj stranici mogu se provjeriti. Certifikat ISO 9001, BSCI izvješće, poslovna licenca i dokumenti o registraciji tvornice dostupni su na zahtjev. Posjete tvornici dobrodošle. Specifikacije zadnji put potvrđene rujan 2026.'
+
+faqs:
+  tagline: Česta pitanja
+  title: 'Identitet brenda — često postavljana pitanja'
+  items:
+    - q: 'Je li iSupfactory zasebna tvrtka od Qingdao Vatrad Group?'
+      a: 'Ne. iSupfactory je brend orijentiran kupcima tvrtke Vatrad, koja je divizija za proizvodnju plovila grupacije Qingdao Vatrad Group Co., Ltd. Pravna ugovorna stranka za sve narudžbe je Qingdao Vatrad Group Co., Ltd. Tvornica, tim i sustav kvalitete jedno su isto poduzeće.'
+    - q: 'Prodajete li daske pod vlastitim brendom?'
+      a: 'Ne. Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima ni na jednom tržištu. To je temeljna politika — ne privremeni stav. Ako na tržištu pronađete dasku s brendom iSupfactory, ona nije iz naše tvornice.'
+    - q: 'Mogu li posjetiti tvornicu?'
+      a: 'Da. Radujemo se posjetama tvornici i možemo organizirati strukturiranu reviziju koja obuhvaća cijeli proizvodni proces, kontrole kvalitete, skladište materijala i pregled dokumentacije. Kontaktirajte nas da biste dogovorili posjet.'
+    - q: 'Kakav je odnos između Vatrada i iSupfactoryja?'
+      a: 'Vatrad je naziv proizvodne divizije unutar Qingdao Vatrad Group. iSupfactory je međunarodni brend orijentiran kupcima koji se koristi za OEM, ODM i private-label proizvodne usluge. Odnose se na istu operaciju — diviziju za proizvodnju plovila u Laixiju, Qingdao.'
+
+cta:
+  title: 'Spremni provjeriti našu tvornicu?'
+  subtitle: 'Zatražite dokumentaciju, dogovorite posjet tvornici ili pošaljite sažetak svog projekta. Potpuna transparentnost, bez izuzetaka.'
+  actions:
+    - variant: primary
+      text: Zatraži dokumentaciju
+      href: /contact#project-brief
+    - text: Provjeri certifikate i sustav kvalitete
+      href: /proof-center
+    - text: OEM onboarding proces
+      href: /oem-onboarding-guide

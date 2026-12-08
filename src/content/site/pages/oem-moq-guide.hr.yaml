@@ -1,0 +1,170 @@
+meta:
+  title: 'Vodič za SUP MOQ: fleksibilno brendiranje i minimalne količine narudžbe'
+  description: 'Kako se izračunava MOQ nadvodenih SUP-ova: role drop-stitch tkanine od 150 m daju 90–100 daski, co-branding od 5–10 komada i transparentni troškovi kalupa.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP MOQ'
+    - 'minimum order quantity inflatable SUP'
+    - 'SUP co-branding program'
+    - 'small batch SUP'
+    - 'custom paddle board MOQ'
+    - 'OEM SUP factory China'
+
+hero:
+  tagline: 'Transparentno i specifično za projekt'
+  title: 'Vodič za fleksibilno brendiranje i proizvodni MOQ'
+  subtitle: 'Razumijte fiziku sirovog drop-stitch materijala koja određuje SUP proizvodne serije — i kako naš program co-brandinga s niskim pragom radi za operatere najma, klubove, odmarališta i rastuće brendove vodenih sportova. Dizajniraju i vode Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Izravan odgovor'
+  text: 'MOQ nije broj koji odgovara svima. Svaki MOQ potvrđuje se konfiguracijom projekta: oblik trupa i alati, boje i PVC, složenost grafike, pakiranje i kombinacija dodataka. Potpuno prilagođena serijska proizvodnja ide sa 90–100 komada po seriji iz standardne role drop-stitch tkanine od 150 m; co-branding u malim serijama počinje od 5–10 komada; a svaki se projekt dijeli na tri posebne faze — razvoj uzorka (1–2 komada), pilot narudžba (20–50 komada) i serijska proizvodnja (90–100+ komada). Točan izračun za vašu kombinaciju SKU-ova potvrđujemo prije ponude — bez nejasnih obećanja o "niskom MOQ-u", bez skrivenih kompromisa.'
+  verified: 'rujan 2026'
+
+moq_principle:
+  tagline: Inženjerska logika
+  title: 'Zašto je standardni serijski MOQ 90–100 komada: fizika rola sirovog materijala'
+  subtitle: 'Veličine proizvodnih serija nisu proizvoljni brojevi koje određuje prodajni tim — određuju ih duljine rola sirove drop-stitch tkanine i fizika preusmjeravanja linija.'
+  body: |
+    **Osnova: sirova tkanina od 150 metara.** Visokootporna tkana drop-stitch tkanina proizvodi se i prevlači na kontinuiranim glavnim rolima. Standardna industrijska rola za jednu seriju je 150 metara neprekidnog materijala.
+
+    **Izračun prinosa (90 do 100 daski).** Za standardni touring ili all-around SUP trup (10 ft 6 in do 11 ft 6 in), puna glavna rola od 150 m daje približno 90 do 100 gotovih daski za veslanje.
+
+    **Pravilo nula spajanja tkanine.** Pune role tkanine osiguravaju potpunu strukturnu kontinuitet — bez poprečnog visokorizičnog spajanja tkanine i s uniformnom napetošću vlakana na gornjoj i donjoj površini daske.
+
+    **Toplinska i ljepljiva kalibracija.** Automatizirane linije visokofrekventnog zavarivanja vrućim zrakom i laminiranja pomorskim ljepilom zahtijevaju 2 sata predgrijavanja, profiliranja temperature i kalibracije tlaka. Punja serija od 90–100 komada amortizira ove fiksne troškove postavljanja i donosi najnižu moguću cijenu po komadu.
+
+moq_tiers:
+  tagline: Dva puta do vašeg brenda
+  title: 'Potpuno prilagođena serijska OEM proizvodnja naspram co-brandinga u malim serijama'
+  subtitle: 'Jedna tvornica, dvije ulazne točke: potpuno prilagođena serijska proizvodnja za utvrđene linije i program co-brandinga s niskim pragom za klubove, centre za najam i rastuće brendove.'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 'Potpuno prilagođena serijska OEM proizvodnja — 90–100 komada po seriji'
+      desc: 'Određeno standardnom duljinom role od 150 m visokokvalitetne sirove drop-stitch tkanine kako bi se osigurala optimalna iskorištenost materijala i strukturna dosljednost. · 100% potpuna prilagodba: ekskluzivan oblik trupa i prilagođene Pantone boje · Grafika po cijeloj površini, digitalna ili sitotisak · Prilagođeno brendirano maloprodajno pakiranje, tiskani kartoni i brendirani dodaci · Maksimalna troškovna učinkovitost i ekonomija razmjera'
+      link: '/contact#custom-oem'
+      link_label: 'Upit za serijski OEM'
+    - icon: B
+      icon_bg: green
+      title: 'Co-branding u malim serijama — ispod 20 komada'
+      desc: 'Rješenje s niskim pragom izgrađeno na našim terenski testiranim godišnjim kolekcijama proizvoda za klubove, centre za najam i odmarališta — bez teških zaliha. · Fiksirana ljuska i geometrija: terenski testirani oblici trupova s usklađenosti CE / ISO 25649 · Primarni identifikator: službeno brendiranje iSupfactoryja u središnjem dijelu · Sekundarno prilagođeno brendiranje: vaš logotip otisnut na nosu ili bočnim railovima · 100% ispitivanje tlaka i zračnosti tijekom 24 sata za cijelu seriju'
+      link: '/contact#cobranding'
+      link_label: 'Započnite co-branding u malim serijama'
+
+moq_fees:
+  tagline: Transparentni troškovi sitotiska
+  title: 'Struktura troškova co-brandinga — detaljno unaprijed'
+  subtitle: 'Jasno, stavkama razrađeno određivanje cijena za sitotisak u malim serijama. Troškovi kalupa naplaćuju se jednom pri početnom postavljanju i ne naplaćuju se za ponovne narudžbe s istom dimenzijom grafike.'
+  headers:
+    fee: Stavka troška
+    amount: Iznos
+    detail: Detalji
+  rows:
+    - fee: 'Trošak kalupa za sitotisak (jednokratno, logotip do 30 cm)'
+      amount: '$10.00 USD'
+      detail: 'Naplaćuje se jednom pri početnom postavljanju; ne naplaćuje se za ponovne narudžbe s istom dimenzijom grafike.'
+    - fee: 'Trošak kalupa za sitotisak (jednokratno, logotip do 50 cm)'
+      amount: '$15.00 USD'
+      detail: 'Naplaćuje se jednom pri početnom postavljanju; ne naplaćuje se za ponovne narudžbe s istom dimenzijom grafike.'
+    - fee: 'Trošak rukovanja u tvornici i preciznog tiska'
+      amount: '$1.00 USD po dasci'
+      detail: 'Pokriva ručno pozicioniranje koordinata, predobradu otapalom, prijenos tinte i toplinsko sušenje.'
+
+moq_stages:
+  tagline: Uzorak · Pilot · Serijska proizvodnja
+  title: 'Tri posebne faze količine'
+  subtitle: 'Količine uzorka, pilot i serijske proizvodnje razlikuju se. Svaki projekt se kategorizira u tri posebne razine tako da potvrđujete prije nego što se obvežete.'
+  steps:
+    - step: '01'
+      title: 'Razvoj uzorka (1–2 komada)'
+      desc: 'Fizička potvrda krutosti trupa, teksture EVA podloge, točnosti grafike i ugradnje dodataka prije bilo kakve financijske obveze. Troškovi uzoraka se primjenjuju i kreditiraju se prema vašoj proizvodnoj narudžbi pri potpisivanju ugovora.'
+    - step: '02'
+      title: 'Pilot narudžba (20–50 komada)'
+      desc: 'Predsezonsko komercijalno testiranje i validacija regionalnog tržišta koristeći postojeće platforme trupova, standardne materijale i pojednostavljeno pakiranje radi smanjenja trenja pri postavljanju.'
+    - step: '03'
+      title: 'Serijska proizvodnja (90–100+ komada)'
+      desc: 'Potvrđuje se nakon fiksiranog BOM-a, završene grafike, prilagođenog pakiranja i isplaniranih isporuka — pune role tkanine od 150 m, prilagođene Pantone tkanine, pakiranje po mjeri, popusti za količinu i sljedivost serije kroz cijeli lanac.'
+
+moq_factors:
+  tagline: Što određuje vaš MOQ
+  title: 'Zašto je potpuno prilagođeni MOQ uvijek specifičan za projekt'
+  subtitle: 'Za 100% prilagođenu proizvodnju MOQ se izračunava iz kompletne arhitekture proizvoda — ove četiri komponente procjenjuju se zajedno prije ponude.'
+  headers:
+    component: Komponenta projekta
+    driver: Proizvodni pokretač
+    impact: Utjecaj na minimalnu količinu
+  rows:
+    - component: 'Oblik trupa i alati'
+      driver: 'Postojeći tvornički rocker kalupi naspram CAD noževa za rezanje po mjeri i alata za vruće prešanje EVA-e'
+      impact: 'Postojeće platforme: pilot narudžbe od 20 komada. Prilagođeni trupovi: potrebna je namjenska amortizacija alata.'
+    - component: 'Boje i PVC'
+      driver: 'Jednostavne standardne boje sa zaliha naspram vlasničkih Pantone bojenih PVC ploča'
+      impact: 'Prilagođeni Pantone PVC zahtijeva namjenske kemijske serije bojenja s neovisnim MOQ-ovima sirovog materijala.'
+    - component: 'Brendirano pakiranje'
+      driver: 'Generički kartoni s naljepnicama s barkodovima naspram maloprodajnih poklon kutija u punom boji od 5 slojeva i brendiranih priručnika'
+      impact: 'Prilagođene kutije u boji nose neovisni minimum ofsetnog tiska (obično 500+ kutija).'
+    - component: 'Paketi dodataka'
+      driver: 'Standardna aluminijska ili najlonska vesla naspram usklađenih karbonskih vesala po mjeri i brendiranih crpki'
+      impact: 'Potpuno brendirani dodaci slijede proizvodne serije dobavljača na nižoj razini.'
+
+moq_downloads:
+  tagline: Službeni dokumenti
+  title: 'Dvojezične datoteke pravila — preuzmite i podijelite'
+  subtitle: 'Službeni dokumenti Qingdao Vatrad Group Co., Ltd., spremni za prilaganje upitima kupaca. Obje datoteke su dvojezične (engleski / kineski).'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Vodič za fleksibilno brendiranje i MOQ (PDF)'
+      desc: 'Službeni B2B vodič (Dio I, DOC-MOQ-EXP-2026-EN, objavljen 14. kolovoza 2026): inženjerska logika iza prinosa rola drop-stitch tkanine od 150 m (90–100 daski), program co-brandinga od 5–10 komada, transparentni troškovi sitotiska i tri faze proizvodnje.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Preuzmite vodič (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Pravila fleksibilnog brendiranja i co-brandinga (PDF)'
+      desc: 'Službeni dosje pravila (Dio 1, POL-MOQ-2026-V1): pravila co-brandinga u malim serijama, okvir MOQ-a specifičan za projekt, četiri čimbenika koji određuju minimume i zajednički potpis potpredsjednika prodaje, glavnog inženjera i direktora QA.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-policy.pdf'
+      link_label: 'Preuzmite pravila (PDF)'
+
+moq_faqs:
+  tagline: Često postavljana pitanja
+  title: 'Često postavljena pitanja o MOQ-u'
+  items:
+    - q: 'Izračunava li se MOQ po narudžbi, po modelu ili po boji?'
+      a: 'MOQ se može primjenjivati po modelu, boji, verziji grafike, konfiguraciji pakiranja ili ukupnoj narudžbi. Budući da različite debljine drop-stitcha (12 cm naspram 15 cm) i PVC boje dolaze iz posebnih rola sirovog materijala, narudžba 50 daski podijeljenih na 5 boja stvara 5 posebnih zahtjeva za rolama tkanine. Točan izračun potvrđujemo prema vašoj SKU matrici prije ponude kako biste mogli jasno planirati svoju kombinaciju.'
+    - q: 'Mogu li naručiti uzorak prije serijske proizvodnje?'
+      a: 'Da. Razvoj uzorka (1–2 komada) provjerava krutost trupa, teksturu EVA podloge, točnost grafike i ugradnju dodataka prije puštanja u serijsku proizvodnju. Troškovi uzoraka se primjenjuju i kreditiraju se prema vašoj proizvodnoj narudžbi pri potpisivanju ugovora.'
+    - q: 'Zašto prilagođeno maloprodajno pakiranje ima neovisan MOQ?'
+      a: 'Preše za fleksografski ili ofsetni tisak kartona zahtijevaju minimalno proizvodno postavljanje od 500+ komada. Nudimo hibridno rješenje pohrane pakiranja: proizvedemo 500 prilagođeno tiskanih kartona, višak pohranimo u našem čistom skladištu i otpuštamo ga prema vašim isplaniranim otpremama daski — tako da manja narudžba daski ipak može biti otpremljena u potpuno brendiranom maloprodajnom pakiranju.'
+    - q: 'Zašto je standardni serijski MOQ 90–100 komada?'
+      a: 'Standardni serijski MOQ slijedi sirovi materijal: glavna rola od 150 m visokokvalitetne drop-stitch tkanine daje približno 90–100 gotovih daski za standardni touring ili all-around trup. Korištenje punih rola eliminira spajanje tkanine, održava napetost vlakana uniformnom i amortizira 2-satnu kalibraciju linija za zavarivanje i laminiranje — donoseći najnižu moguću cijenu po komadu.'
+    - q: 'Smanjuje li veća količina cijenu po komadu?'
+      a: 'U većini projekata, da. Veće količine poboljšavaju iskorištenje materijala, raspodjeljuju fiksne troškove postavljanja proizvodnih linija na više daski i smanjuju troškove pakiranja po komadu.'
+    - q: 'Primjenjuju li se troškovi kalupa za co-branding ponovno kod ponovnih narudžbi?'
+      a: 'Ne. Troškovi kalupa za sitotisak naplaćuju se jednom pri početnom postavljanju i ne naplaćuju se za ponovne narudžbe s istom dimenzijom grafike. Plaćate samo trošak rukovanja i tiska u tvornici od $1.00 USD po dasci.'
+    - q: 'Z obvezuje li me zahtjev za MOQ smjernicama na narudžbu?'
+      a: 'Ne. Zahtjev za MOQ smjernicama za projekt jednostavno omogućuje našem inženjerskom timu Qingdao Vatrad Group Co., Ltd. da pregleda vaš tehnički sažetak i preporuči najisplativiviji proizvodni put. Ugovor o neotkrivanju informacija (NDA) dostupan je prije nego što podijelite vlasničke tehničke specifikacije ili grafiku.'
+
+evidence_review:
+  tagline: 'Dokazi i provjera'
+  title: 'PROVJERENE SPECIFIKACIJE'
+  body: 'Sve proizvodne tvrdnje na ovoj stranici provjerava naš tim proizvodnog inženjeringa u pogonu Laixi, Qingdao. Certifikati, zapisi QC inspekcije, izvješća ispitivanja tlaka i strukture te zapisi sljedivosti serije dostupni su na zahtjev. Specifikacije zadnji put provjerene rujna 2026.'
+
+cta:
+  title: 'Trebate li MOQ smjernice za svoj SUP projekt?'
+  subtitle: 'Podijelite svoj ciljani model daske, procijenjeni raspon prve narudžbe i zahtjeve za brendiranje. Savjetovat ćemo je li uzorak, pilot ili serijski put najprikladniji sljedeći korak. Slanje upita ne obvezuje vas na konačnu količinu narudžbe — razgovor o NDA-i dostupan je.'
+  actions:
+    - variant: primary
+      text: Zatražite MOQ smjernice za projekt
+      href: /contact#moq-guide
+    - text: Raščlamba prilagođenog SUP MOQ-a i roka isporuke
+      href: /sup-oem-moq-lead-time
+    - text: Lansirajte novi brend s probnom narudžbom
+      href: /new-brand-trial-order
+    - text: Provjerite tvornicu i sustav kvalitete
+      href: /oem-trust-assurance
+    - text: Sedmerostupanjski sustav inspekcije
+      href: /quality
+    - text: Pregled OEM i ODM proizvodnje
+      href: /oem-manufacturing
+    - text: Usporedba SUP konstrukcija
+      href: /sup-construction-comparison
