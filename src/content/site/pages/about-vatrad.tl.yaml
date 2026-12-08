@@ -1,0 +1,100 @@
+meta:
+  title: 'Tungkol sa Vatrad — ang Marine Manufacturing Division'
+  description: 'Ang Vatrad ang marine manufacturing division ng Qingdao Vatrad Group, itinatag noong 2012 sa Qingdao, China — ang pabrika sa likod ng bawat custom na proyekto ng iSupfactory.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Tungkol sa Vatrad
+  title: 'Vatrad — ang Marine Manufacturing Division sa Likod ng {SITE}'
+  subtitle: 'Itinatag noong 2012 sa Qingdao, China, ang Vatrad ang gumagawa ng mga inflatable watercraft at SUP board sa likod ng mga custom na proyekto ng iSupfactory — isang 12,500 m² na pabrika, 350+ na manggagawa at 120,000+ unit na taunang kakayahan.'
+  actions:
+    - text: 'Simulan ang Custom na Proyekto'
+      href: /contact
+      variant: primary
+    - text: 'Tingnan ang Pabrika'
+      href: /factory
+      variant: secondary
+intro: |
+  <p>Ang <strong>Vatrad</strong> ay ang marine manufacturing division ng <strong>Qingdao Vatrad Group Co., Ltd.</strong>, na matatagpuan sa Economic Development Zone ng Laixi, Qingdao, Shandong, China. Itinatag noong 2012, nagsimula ang kumpanya bilang isang specialized na watercraft workshop na nakatuon sa marine craftsmanship, at lumaki upang maging sertipikadong pabrika na naglilingkod sa mga kliyenteng OEM at ODM sa mahigit 50 bansa.</p>
+  <p>Ang iSupfactory ang B2B custom-development division ng pabrika ng Vatrad. Ang bawat proyekto ng iSupfactory — mula sa unang sample o maliliit na co-branded na run hanggang sa buong private-label na linya ng produkto — ay ginagawa sa parehong pasilidad, ng parehong mga team, at sa ilalim ng parehong quality system na inilarawan dito.</p>
+  <p>Saklaw ng pabrika ang 12,500 m² na may mga dedicated na workshop para sa PVC cutting, drop-stitch core assembly, high-frequency welding, board assembly at testing area para sa air-retention, pressure-hold at seam-strength na pagsusuri. Lumampas ang kakayahan sa produksyon sa 120,000 inflatable unit kada taon, at ang pasilidad ay gumagana sa ilalim ng ISO 9001 quality management na may CE, BSCI, REACH at USCG-approved na compliance para sa mga na-e-export na produkto.</p>
+  <p>Higit sa 350 bihasang manggagawa at 14+ R&D engineer ang sumusuporta sa dalawang linya ng trabahong mahalaga sa mga SUP brand: engineering (hull design, pagpili ng materyal, prototyping) at produksyon (paglalagay ng graphics, assembly, inspection, export packing). Ang in-house na R&D center na may PVC fabric lab at test tank ang humahawak ng mga custom mould at pagpapatunay ng estruktura bago magsimula ang mass production.</p>
+stats:
+  title: Ang Vatrad sa mga Numero
+  stats:
+    - title: Itinatag
+      amount: 2012
+    - title: Pasilidad
+      amount: '12,500 m²'
+    - title: Mga Bansang Pinaglilingkuran
+      amount: '50+'
+    - title: Taunang Kakayahan
+      amount: '120,000+ unit'
+    - title: Mga Empleyado
+      amount: '350+'
+    - title: Mga R&D Engineer
+      amount: '14+'
+values_section:
+  title: Paano Gumagana ang Pabrika Kasama ang mga Brand
+  subtitle: 'Tatlong prinsipyong humuhubog sa bawat proyektong ginawa ng pabrika ng Vatrad.'
+  columns: 3
+  items:
+    - title: Engineering Bago ang Produksyon
+      description: 'Ang bawat proyekto ay nagsisimula sa mga kinakailangan, drawing at pisikal na sample — ang hugis ng hull, grade ng drop-stitch, pagkakalagay ng graphics at packaging ay pinapatunayan bago ang anumang production run, hindi natutuklasan sa linya.'
+      icon: 'tabler:settings'
+    - title: Isang Team, Isang Pasilidad
+      description: 'Ang disenyo, cutting, welding, assembly at testing ay nangyayari sa isang 12,500 m² na pasilidad. Walang trading-company na handoff: ang mga taong sumasagot sa iyong mga tanong ay ang mga taong gumagawa ng iyong mga board.'
+      icon: 'tabler:building-factory-2'
+    - title: Maliliit na Unang Run
+      description: 'Ang small-batch na co-branding ay nagsisimula sa 5–10 unit at ang standard volume na produksyon ay 90–100+ unit kada batch (isang 150 m na drop-stitch roll), upang mapatunayan ng mga brand ang merkado bago mag-scale — napananatili ang tooling at artwork para sa mga reorder.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Ano ang Ipininapadala ng Pabrika
+  subtitle: 'Ang mga manufacturing service na available sa mga kliyente ng iSupfactory.'
+  columns: 2
+  items:
+    - title: Custom na Pag-develop ng SUP
+      description: 'Pagsusuri ng kinakailangan, specification, pagpili ng materyal, graphics, prototyping, pag-apruba ng sample at produksyon para sa mga custom na inflatable SUP na produkto.'
+      icon: 'tabler:bulb'
+    - title: Private Label na Produksyon
+      description: 'Ang iyong logo, mga kulay at packaging sa mga napatunayang commercial-grade na platform — board, deck pad, accessory at carton ay lahat may dalang iyong pagkakakilanlan, walang branding ng pabrika.'
+      icon: 'tabler:tag'
+    - title: OEM / ODM Manufacturing
+      description: 'Buong OEM at ODM na inflatable SUP manufacturing mula sa drawing ng kliyente o co-developed na disenyo, kabilang ang mga custom mould para sa mga bagong hugis ng board.'
+      icon: 'tabler:package'
+    - title: Pagpuno ng Fleet
+      description: 'Mga branded na fleet ng board para sa mga resort, club, paaralan at rental operator, na may kasamang tugmang accessory at fleet-friendly na production run.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Sertipikasyon at Compliance
+  subtitle: 'Nagpapadala ang pabrika sa EU, US at Asia-Pacific sa ilalim ng naka-documentong compliance system.'
+  columns: 2
+  items:
+    - title: CE Certification
+      description: 'Ang mga linya ng inflatable SUP at watercraft na produkto ay sumusunod sa mga EU safety directive, na may dokumentasyong ibinibigay para sa bawat merkado.'
+      icon: 'tabler:certificate'
+    - title: ISO 9001 Quality System
+      description: 'Ang manufacturing facility ay gumagana sa ilalim ng ISO 9001 quality management system na sumasaklaw sa incoming material, in-process at final inspection.'
+      icon: 'tabler:badge-check'
+    - title: BSCI Social Compliance
+      description: 'Ang pananagutan sa lipunan ay ina-audit sa ilalim ng BSCI, na sumasaklaw sa mga kondisyon ng trabaho at compliance ng pabrika.'
+      icon: 'tabler:shield-check'
+    - title: REACH Material Compliance
+      description: 'Ang mga materyal ay sumusunod sa EU REACH regulation para sa chemical safety.'
+      icon: 'tabler:flask'
+    - title: USCG Approval
+      description: 'US Coast Guard approved na manufacturing para sa mga linya ng inflatable watercraft na produkto.'
+      icon: 'tabler:anchor'
+    - title: Product Testing
+      description: 'Pagsubok sa buoyancy, load capacity, seam strength, UV resistance, abrasion resistance at pressure-hold sa bawat production line.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Ibuon ang iyong SUP project kasama ang pabrika ng Vatrad'
+  subtitle: 'Ipadala ang iyong mga kinakailangan — uri ng board, laki, dami at graphics — at makakatanggap ng detalyadong quote sa loob ng isang business day.'
+  actions:
+    - text: Pagkakakilanlan ng Brand
+      href: /about/identity

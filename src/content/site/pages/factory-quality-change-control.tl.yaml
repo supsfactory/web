@@ -1,0 +1,349 @@
+meta:
+  title: 'Change Control at Validation ng Rework Parameter | iSupfactory'
+  description: 'Change control ng rework parameter sa ilalim ng ISO 9001: ECR, risk classification, approval matrix, validation at muling pagsusuri para sa produksyon ng SUP.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Change Control ng Rework Parameter
+  title: Change Control at Validation Standard ng Rework Process Parameter
+  subtitle: 'Sa QINGDAO VATRAD GROUP.,LTD., walang operator, shift leader o iisang departamento ang maaaring baguhin on the spot ang isang aprubadong rework parameter. Ang anumang iminungkahing pagbabago sa aprubadong rework material, kondisyon ng proseso, tooling, test method, inspection criteria o awtorisadong tauhan ay pinamamahalaan sa pamamagitan ng naka-documentong change control — Engineering Change Request, impact at risk assessment, cross-functional na pag-apruba, validation plan, kontroladong implementasyon, muling pagsusuri at effectiveness review, pagkatapos ay pagsara at pag-iimbak ng tala. Ipinapakita ng pahinang ito ang aming kontroladong standard na QMS-SOP-QC-CC-001 (Rev 2.0, batay sa ISO 9001:2015) at ang engineering evidence sa likod nito.'
+  actions:
+    - text: I-download ang Change Control SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: I-download ang Execution Annex A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Humingi ng Quality Review
+      href: /contact
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga pagbabago sa rework parameter ay hindi kailanman pinagdedesisyunan nang pasalita o retroaktibo sa QINGDAO VATRAD GROUP.,LTD. Ang bawat iminungkahing pagbabago sa aprubadong rework material, kondisyon ng proseso, kagamitan, test method, inspection criteria o awtorisadong tauhan ay dapat makalipas sa pormal na change control bago ipatupad: isang naka-documentong Engineering Change Request (ECR), impact at risk assessment, cross-functional na review ng Engineering, Quality, Production, Procurement at Project, pag-apruba sa antas na itinakda ng aming authorization matrix, aprubadong validation plan para sa mga high-risk na pagbabago, kontroladong pilot implementation, muling pagsusuri at effectiveness review, at pagsara lamang pagkatapos ng pag-revise ng dokumento at training. Ang anumang pagbabagong nakakaapekto sa customer-approved na specification, sample, BOM, artwork o acceptance criteria ay nangangailangan din ng nakasulat na pag-apruba ng kliyente.'
+  verified: 'Setyembre 2026'
+
+stats:
+  tagline: Sa Isang Tingin
+  title: Change Control sa mga Numero
+  stats:
+    - value: '9'
+      label: Mga hakbang sa saradong loop ng change control
+    - value: '6'
+      label: Mga kategorya ng pagbabagong nangangailangan ng pormal na change control
+    - value: '4'
+      label: Mga core na rework process na may kwantipikadong parameter
+    - value: '≥ 5'
+      label: Sample board + 2 independiyenteng QC para sa high-risk validation
+
+
+cc_intro:
+  tagline: Saklaw at Patakaran
+  title: Mga Pangunahing Prinsipyo ng Governance
+  body: |
+    **Dokumento:** QMS-SOP-QC-CC-001 — *Rework Process Parameter Change Control Standard* (Rev 2.0, Official Release). **Manufacturer:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Sangguniang standard:** ISO 9001:2015 Quality Management Systems.
+
+    - **Walang hindi kontroladong pagbabago.** Ang mga pagbabago sa rework parameter ay dapat dumaan sa pormal na change control. Ang mga on-site na operator, shift leader o iisang departamento ay hindi kailanman pinapayagang baguhin ang aprubadong rework parameter sa pamamagitan ng berbal na kasunduan o pag sulat-kamay sa rework record.
+    - **Saklaw na buong elemento.** Ang kontroladong saklaw ay sumasaklaw sa air-tightness, valve seat, rail band, seam bonding, hot-air curing at pressure-hold testing — bawat parameter na maaaring makaapekto sa pag-seal, istruktural na tibay, itsura, pagtanggap ng kliyente o traceability.
+    - **Linya sa ilalim ng pag-apruba ng kliyente.** Ang anumang pagbabagong lumalayo ang produkto mula sa customer-approved na sample, technical specification, BOM, artwork, kinakailangan sa packaging o acceptance criteria ay ipinatutupad lamang may nakasulat na pag-apruba ng kliyente. Kung wala ito, ang board ay nirere-rework ayon sa orihinal na kinakailangan, pinalilitan o tinatanggihan — hindi kailanman binabawasan ang pamantayan ng pabrika nang mag-isa.
+
+cc_scope:
+  tagline: Risk Classification
+  title: Saklaw at Risk Classification ng Pagbabago
+  subtitle: Ang alinman sa mga sumusunod ay nagti-trigger ng pormal na change control — hindi ito kailanman pinangangasiwaan sa pamamagitan ng pag sulat ng note sa rework record. Ang antas ng risk ang tumutukoy kung sino ang mag-aapruba at gaano kalaking validation ang kailangan.
+  headers:
+    category: Kategorya ng Pagbabago
+    examples: Mga Karaniwang Halimbawa
+    risk: Risk
+    requirements: Kontrol at mga Kinakailangan sa Pag-apruba
+  rows:
+    - category: 'Rework Materials'
+      examples: 'Adhesive, cleaner, patch material, valve seal, primer o pagbabago ng supplier'
+      risk: 'High'
+      requirements: 'Cross-department review + validation ng material compatibility at pressure-hold + pagpirma ng kliyente kung naaangkop'
+    - category: 'Process Conditions'
+      examples: 'Paghahanda ng ibabaw, temperatura/humidity ng hot-air curing, clamp pressure, tagal ng hold'
+      risk: 'High'
+      requirements: 'Pag-apruba ng Engineering + Quality na may tinukoy na validation ng temperatura at humidity window'
+    - category: 'Tooling & Gauges'
+      examples: 'Pressure gauge, leak detector, heat gun, valve tool, test software'
+      risk: 'Medium/High'
+      requirements: 'Pagsusuri ng bisa ng calibration + assessment ng angkop na kagamitan'
+    - category: 'Defect Scope'
+      examples: 'Paglawak ng rework area; paglaki ng surface micro-leak patungo sa rail, seam o valve-seat critical zone'
+      risk: 'High'
+      requirements: 'Istruktural na load-bearing surface: mandatoryong paghinto at muling pagsusuri'
+    - category: 'Inspection Methods'
+      examples: 'Paraan ng leak-detection, test pressure (18.0 PSI), tagal ng hold (24h)'
+      risk: 'High'
+      requirements: 'Pag-apruba ng Quality + kumpirmasyon ng technical agreement ng kliyente'
+    - category: 'Documentation & Authorization'
+      examples: 'Rework instruction, inspection sheet, lohika ng NCR disposition, kwalipikasyon ng operator'
+      risk: 'Medium'
+      requirements: 'Pag-revise ng kontroladong dokumento (Rev A → Rev B) + mga tala ng training'
+
+cc_containment:
+  tagline: Hard Stop Rule
+  title: Agad na Containment Kapag Naging Seryoso ang mga Kundisyon
+  body: |
+    > "Ang kasalukuyang rework method ay ilalagay sa ilalim ng review at hindi ito ilalapat sa karagdagang apektadong produkto hanggang masuri at maawtorisa ang pagbabago, maliban kung may naka-documentong pansamantalang desbasyon na aprubado ng Quality at Engineering."
+
+    Ang kasalukuyang rework method ay dapat agad na i-suspend kapag paulit-ulit na nabibigo ang muling pagsusuri ng rework, kapag ang depekto ay may kinalaman sa istruktural na load-bearing zone (valve base, rail, seam, pressure area ng nose/tail), kapag ang substitutong materyal ay hindi pa nabe-beripika, o kapag salungat ang kasalukuyang parameter sa customer-approved na specification.
+
+    Ang mga pansamantalang desbasyon ay hindi kailanman nagiging permanenteng gawi: ang bawat isa ay may tinukoy na validity window, naaangkop na saklaw ng batch, cap sa dami, kinakailangan sa validation at awtomatikong mekanismo ng pag-expire. Ang berbal na eksepsyon ay hindi eksepsyon — kung hindi ito naka-documento kasama ang expiry nito, hindi ito umiiral.
+
+cc_flow:
+  tagline: Standard na 9-Step na Saradong Loop
+  title: Mula Change Request hanggang Pagsara at Pag-iimbak
+  subtitle: 'Isang naka-documentong loop para sa bawat pagbabago ng parameter: imungkahi, i-screen, suriin, aprubahan, i-validate, i-pilot, i-verify, i-revise, isara.'
+  steps:
+    - step: '01'
+      title: Change Request (ECR)
+      desc: 'Kahit anong departamento ay maaaring maghain ng kahilingan, ngunit isponsora ito ng management ng Engineering, Quality o Production. Sinasagot ng ECR kung bakit iminungkahi ang pagbabago, ano ang nagbabago, ano ang apektado at paano ito be-beripikahan — na may change control number, kaugnay na NCR/CAPA, kasalukuyan laban sa iminungkahing parameter, mga apektadong batch at klasipikasyong pansamantala/permanente.'
+    - step: '02'
+      title: Paunang Screening at Containment
+      desc: 'Ang kahilingan ay unang sini-screen para sa agarang containment: kailangan bang huminto ang kasalukuyang method ngayon? Kung pinapayagan ang pansamantalang desbasyon, ito ay may hangganan na validity window, saklaw ng batch, cap sa dami at awtomatikong expiry.'
+    - step: '03'
+      title: Impact at Risk Assessment
+      desc: 'Ang Engineering, Quality, Production, Procurement/Supply Chain at Project ay sumusuri sa performance ng produkto, acceptance criteria, material compatibility, itsura, process capability, kagamitan at gauge, kwalipikasyon ng tauhan, kinakailangan ng kliyente, compliance at saklaw ng traceability.'
+    - step: '04'
+      title: Pinagsamang Review at Pag-apruba
+      desc: 'Ang pag-apruba ay sumusunod sa nakapirmeng authorization matrix — hindi "kung sino ang pinakamalakas magsalita". Ang mga high-risk na pagbabago ay nangangailangan ng cross-departmental na pag-apruba at, kung kinakailangan, nakasulat na pag-apruba ng kliyente bago ang anumang trial.'
+    - step: '05'
+      title: Validation Plan
+      desc: 'Para sa mga high-risk na pagbabago, kinakailangan ng aprubadong validation plan bago ang regular na aplikasyon: representatibong sample board, kasalukuyan laban sa iminungkahing method, test method, acceptance criteria, yugto ng inspeksyon, responsable at iskedyul.'
+    - step: '06'
+      title: Kontroladong Pilot at Implementasyon
+      desc: 'Ang mga bagong dokumento ay inilalabas at ang mga luma ay bina-withdraw at minamarkahang OBSOLETE; ang mga bagong materyal at gauge ay bine-beripika at cina-calibrate; ang mga operator ay tinuturuan at kinukwalipika; ang unang batch ay tumatakbo sa ilalim ng higpit na inspeksyon na may malinaw na pagkakakilanlan ng status.'
+    - step: '07'
+      title: Muling Pagsusuri at Effectiveness Review
+      desc: 'Ang first-pass rework rate, pass rate ng muling pagsusuri, recurrence rate at pagtanggap sa itsura ay sinusukat at sinusuri bago ituring na epektibo ang pagbabago — ang isang naayos na board ay hindi kailanman itinuturing na process validation.'
+    - step: '08'
+      title: Pag-revise ng Dokumento at Training
+      desc: 'Ang mga work instruction, inspection sheet, opsyon ng NCR disposition, parameter card at materyal ng training ay ina-update sa bagong revision na may naitalang hands-on training at kwalipikasyon ng operator.'
+    - step: '09'
+      title: Pagsara at Pag-iimbak ng Tala
+      desc: 'Ang pagbabago ay isinasara lamang pagkatapos suriin at aprubahan ang ebidensya ng validation, update ng dokumento, tala ng training at epektibidad ng implementasyon. Kung hindi nakamit ang layuning resulta, ang pagbabago ay ina-revise, pinalalawak, isinasuso o bina-withdraw.'
+
+cc_approval:
+  tagline: Approval Matrix
+  title: Cross-Department Authorization Matrix
+  subtitle: 'Ang nakapirmeng authorization table ay pumipigil sa ad-hoc na pagdedesisyunan: ang bawat uri ng pagbabago ay may kinakailangang mag-aapruba, mula paglilinaw sa antas ng dokumento hanggang pagpirma ng kliyente.'
+  headers:
+    change: Nilalaman ng Pagbabago
+    engineering: Engineering
+    quality: Quality
+    production: Production
+    procurement: Procurement
+    project: Project / Sales
+    customer: Customer
+  rows:
+    - change: 'Paglilinaw sa pagkasulat ng dokumento (walang epekto sa parameter)'
+      engineering: Review
+      quality: 'Approve'
+      production: Notify
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Pagsasaayos ng sequence ng rework operation'
+      engineering: 'Approve'
+      quality: 'Approve'
+      production: Countersign
+      procurement: '—'
+      project: Notify
+      customer: Kung kinakailangan
+    - change: 'Kwalipikasyon ng bagong rework operator'
+      engineering: Review
+      quality: 'Approve'
+      production: 'Approve'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Pagbabago ng tooling / test equipment'
+      engineering: 'Approve'
+      quality: 'Approve'
+      production: Countersign
+      procurement: Kung kailangan
+      project: '—'
+      customer: Kung kinakailangan
+    - change: 'Substitutong rework material / supplier'
+      engineering: 'Approve'
+      quality: 'Approve'
+      production: Countersign
+      procurement: Countersign
+      project: Notify
+      customer: Maaaring kailanganin
+    - change: 'Pagbabago ng parameter ng pressure / hold / curing'
+      engineering: 'Approve'
+      quality: 'Approve'
+      production: Countersign
+      procurement: '—'
+      project: Notify
+      customer: Kapag kinakailangan ng proyekto
+    - change: 'Pagbabago ng rework method ng rail / seam / valve-seat'
+      engineering: 'Approve'
+      quality: 'Approve'
+      production: Countersign
+      procurement: Kung kailangan
+      project: Notify
+      customer: Karaniwang inirerekomenda
+    - change: 'Pagbabago ng customer specification, approval sample o acceptance criteria'
+      engineering: 'Approve'
+      quality: 'Approve'
+      production: Countersign
+      procurement: '—'
+      project: Countersign
+      customer: 'Mandatoryong nakasulat na pag-apruba'
+
+cc_validation:
+  tagline: Engineering Validation
+  title: Validation at Acceptance Protocol — Ebidensya higit sa Pahayag
+  body: |
+    Ang malabong pagkasulat ng pagtanggap tulad ng *"dapat mabuti ang naayos na board"* ay hindi tinatanggap. Ang kontroladong pagkasulat ay:
+
+    > "Ang na-rework na sample ay dapat tumugma sa parehong naaangkop na air-tightness, visual workmanship, valve-function at project-specific na acceptance criteria ng isang conforming board, maliban kung may customer-approved na desbasyon na partikular na tumutukoy ng alternatibong kriterya."
+
+    Ang ebidensya ng validation ay kwantitatibo, at ang engineering baseline para sa air-tightness rework ay kinabibilangan ng:
+
+    - **Pag-alis ng leak at pressure hold.** Ang orihinal na leak ay inaalis nang walang patuloy na bula sa soap-water leak detection; ang board ay nakahawla sa standard na test pressure na 18.0 PSI sa loob ng 24 oras, na may net pressure drop na ΔP ≤ 0.2 PSI pagkatapos ng temperature/humidity compensation — ang mas mahigpit na rework-validation baseline, naiiba sa 0.50 PSI auto-reject threshold na inilalapat sa final acceptance ng production line.
+    - **Function ng valve.** Ang torque ng valve core ay tumutugma sa 15–20 N·m na specification, nang walang micro-leak sa seal sa ilalim ng high-pressure inflation at dynamic pressing.
+    - **Seam bonding at tibay.** Ang mga gilid ng pagkakadugtong ay walang pag-angat, pagkaputi o delamination; pagkatapos ng heat-humidity aging cycle, ang adhesive layer ay walang pamumuti o marupok na pagkakabiyak.
+    - **Itsura at workmanship.** Walang marka ng tumulong adhesive, walang sirang EVA, walang deformed na board, at walang pagkaalis ng logo o gasgas sa naka-print na ibabaw.
+
+cc_engineering:
+  tagline: Engineering Execution Matrix
+  title: Kwantipikadong Parameter para sa Apat na Core na Rework Process
+  subtitle: 'Ang bawat kontroladong rework process ay may tinukoy na parameter, metodolohiya at acceptance criteria — ang parehong mga numero na sinusunod ng aming mga operator at mabe-beripika ng aming mga kliyente sa panahon ng audit.'
+  headers:
+    process: Rework Process
+    parameters: Kontroladong Parameter
+    methodology: Test Methodology
+    acceptance: Acceptance Criteria
+  rows:
+    - process: 'Patch Repair ng Pinhole / Micro-Leak'
+      parameters: 'Solvent clean at dry 3–5 min; hot-air activation 60°C ± 5°C; press roller ≥ 0.4 MPa'
+      methodology: 'I-inflate sa 18 PSI; buong paglubog sa tubig o aplikasyon ng sabon; obserbahan sa loob ng 10 minuto'
+      acceptance: 'Zero na paglalabas ng bula; 180° edge peel nang walang pag-angat at walang marka ng tumulong adhesive'
+    - process: 'Re-Bonding ng Rail Band / Seam'
+      parameters: 'Mahigpit na kontroladong ratio ng two-component adhesive; kapaligiran 22–28°C, ≤ 65% RH; fixture clamp ≥ 4 h'
+      methodology: '22 PSI over-pressure test sa loob ng 2 h; pagkatapos ay 50°C heat-box bake 6 h at 2 h pahinga sa room temperature'
+      acceptance: 'Zero paghihiwalay, zero pagkakabiyak; net pressure drop ΔP ≤ 0.1 PSI; adhesive layer nang walang pamumuti o pagiging britle'
+    - process: 'Pagkaluwag ng Valve Base / Micro-Leak'
+      parameters: 'Torque ng dedicated wrench 18–20 N·m; pantay na seal gasket nang walang depermensiya; kumpirmadong kalinisan ng thread'
+      methodology: 'I-inflate sa 15 PSI; 20 cycle ng inflation/deflation; obserbasyon sa ilalim ng tubig'
+      acceptance: 'Zero bula sa valve core at paligid ng base; torque pagkatapos ng cycle ≥ 16 N·m'
+    - process: 'Final na 24h Pressure-Hold Test'
+      parameters: 'Reference inflation 18.0 PSI; digital gauge Class 1.0 / ±0.5%; naitala at naccompensate ang ambient temperature at humidity'
+      methodology: 'Digital pressure recorder; tuloy-tuloy na 24 h pressure curve'
+      acceptance: 'Net pressure drop ΔP ≤ 0.20 PSI / 24 h pagkatapos ng compensation; walang pamamaga o depermensiya sa board'
+
+cc_photos:
+  tagline: Sa Factory Floor
+  title: Rebuild, Re-Test, Release — Naka-documento sa Bawat Hakbang
+  subtitle: Ang mga larawan mula sa aming workshop sa Qingdao ay nagpapakita ng bawat kontroladong rework process na may mga calibrated na gauge, tinukoy na parameter at on-site na tala — ang parehong ebidensyang maaaring hingin ng mga inspector anumang oras.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Technician na nag-aayos ng pinhole micro-leak sa isang inflatable SUP gamit ang hot-air gun at pressure roller
+      title: Pinhole Repair
+      desc: 'Ang isang technician ay gumagamot sa minarkahang micro-leak gamit ang hot-air gun na naka-set sa 60°C specification at pressure roller; kinukumpirma ng soapy water ang lokasyon ng leak, at ang QC-signed na ECR ticket sa bench ay nagpapakita ng change control gate (Poka-Yoke #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Technician na naglalapat ng two-component PU adhesive sa rail seam gamit ang precision brush sa kontroladong klima
+      title: Rail Seam Bonding
+      desc: 'Ang two-component PU adhesive ay inilalapat sa rail seam gamit ang precision brush habang hawak ang board sa fixture clamp; ang on-site na thermometer/hygrometer ay nagpapakita ng kontroladong 24°C / 55% RH window.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Digital torque wrench na naka-set sa 19 N·m habang sinisiguro ang valve core laban sa drop-stitch material
+      title: Valve Base Integrity
+      desc: 'Ang digital torque wrench na naka-set sa 19 N·m specification ang gumagawa ng huling higpit sa valve core, pinoprotektahan ang base laban sa drop-stitch material — ang gauge ay may berdeng CALIBRATED label.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Mga tapos na inflatable SUP board na nakakonekta sa mga digital pressure recorder sa final pressure-hold test area
+      title: Final Pressure-Hold Testing
+      desc: 'Ang mga tapos na board ay nakakonekta sa high-precision na digital pressure recorder; binabasa ng master gauge ang 18.00 PSI reference, at lahat ng test data ay awtomatikong ina-upload at iniuugnay sa contract traceability system.'
+
+cc_pokayoke:
+  tagline: Anti-Error Safeguards
+  title: 'Poka-Yoke: Hard Block na Pumipigil sa Hindi Kontroladong Pagbabago'
+  subtitle: Ang standard ay ipinatutupad hindi lamang sa pamamagitan ng prosidimiento kundi sa pamamagitan ng pisikal at system-level na block na gumagawang imposibleng isagawa ang hindi kontroladong pagbabago.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: ECR Gate para sa Tooling Unlock
+      desc: 'Ang mga rework station ay nagbabasa ng QA-signed na ECR barcode bago mag-unlock ang pneumatic inflation valve at glue mixer. Walang aprubadong change control record, walang suplay — ang retroaktibong pagpirma ("baguhin muna, pirmahan mamaya") ay pisikal na hinarangan.'
+    - icon: 2
+      icon_bg: green
+      title: Awtomatikong Expiry ng Pansamantalang Desbasyon
+      desc: 'Ang mga pansamantalang desbasyon ay hard-capped sa system (halimbawa ang maximum na 50 board o 7 calendar day). Ang pag-abot sa cap ay nagla-lock ng batch at humahadlang sa pag-print ng shipment pass tag hanggang masuri nang pormal ang pagbabago.'
+    - icon: 3
+      icon_bg: purple
+      title: Pinakamababang Ebidensya ng Validation
+      desc: 'Ang mga high-risk na pagbabago ay nangangailangan ng hindi bababa sa 5 representatibong sample board na sumasaklaw sa itaas at ibabang tolerance limit, na buong sinusuri ng 2 independiyenteng QC inspector, bago mailabas ang validation report — ang isang naayos na board ay hindi kailanman itinuturing na process validation.'
+    - icon: 4
+      icon_bg: orange
+      title: 1-In-1-Out Document Control
+      desc: 'Ang mga lumang work-station card ay pisikal na kinokolekta at kinakansela (may butas na pinupunit) bago ilabas ang bagong card na may tama ng kontroladong pulang selyo — ang luma at bagong bersyon ay hindi kailanman nagbabahagi ng workstation.'
+
+cc_downloads:
+  tagline: Mga Downloadable na Dokumento ng QMS
+  title: Kontroladong Bilingual na Dokumento (PDF)
+  subtitle: Mga opisyal na EN/ZH bilingual na dokumento ng QINGDAO VATRAD GROUP.,LTD. — handa na para sa customer audit, B2B technical whitepaper at kontroladong distribusyon sa shop-floor.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: Rework Change Control SOP (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: change classification table, cross-department authorization matrix, engineering validation parameter, containment red line at quality signature block.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: A
+      icon_bg: green
+      title: Execution Annex A (PDF)
+      desc: 'Data schema ng ECR, ang kwantipikadong engineering execution matrix para sa apat na core na rework process, Poka-Yoke block logic at tri-party release sign-off block.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: R
+      icon_bg: purple
+      title: Controlled Rework Governance (Pahina)
+      desc: 'Kasamang pahina para sa air-tightness rework system: defect classification A–G, aprubadong method card MC-RW-01 hanggang MC-RW-06, at ang 7-step na kontroladong rework workflow.'
+      link: '/factory/quality-inspection'
+      link_label: Tingnan ang pahina
+    - icon: N
+      icon_bg: orange
+      title: Non-Conforming Product Control (Pahina)
+      desc: 'Kontrol ng ISO 9001:2015 Clause 8.7 sa mga non-conforming output: pagrehistro ng NCR, quarantine, severity-based na awtoridad sa disposition, kontroladong rework sa ilalim ng SRI instruction, independiyenteng muling pagsusuri at witnessed destruction protocol.'
+      link: '/factory/non-conforming-control'
+      link_label: Tingnan ang pahina
+
+faqs:
+  tagline: FAQ
+  title: Mga Madalas Itanong Tungkol sa Rework Change Control
+  items:
+    - q: 'Maaari bang baguhin ng pabrika ang rework parameter nang hindi sinasabi sa amin?'
+      a: 'Hindi. Ang anumang iminungkahing pagbabago sa aprubadong rework material, kondisyon ng proseso, tooling, test method, inspection criteria o awtorisadong tauhan ay dapat makalipas muna sa naka-documentong change control. Ang mga pagbabagong nakakaapekto sa customer-approved na specification, sample, BOM, artwork o acceptance criteria ay nangangailangan ng nakasulat na pag-apruba ng kliyente.'
+    - q: 'Ano ang itinuturing na high-risk na pagbabago?'
+      a: 'Ang mga pagbabago sa rework material o supplier, kondisyon ng pressure/hold o curing, rework method ng valve/rail/seam, inspection o acceptance criteria, at paglawak ng defect scope patungo sa istruktural na zone ay naka-klasipika bilang high-risk. Kinakailangan nila ng cross-department review, aprubadong validation plan at kontroladong pilot implementation bago ang regular na paggamit.'
+    - q: 'Maaari bang gamitin nang walang hanggan ang isang pansamantalang desbasyon?'
+      a: 'Hindi. Ang bawat pansamantalang desbasyon ay may tinukoy na validity window, saklaw ng batch, cap sa dami at kinakailangan sa validation, na may awtomatikong expiry. Ang pag-abot sa cap ay nagla-lock ng batch at humahadlang sa pag-print ng pass tag hanggang masuri nang pormal ang pagbabago.'
+    - q: 'Paano napapatunayang gumagana ang binagong method bago ang buong paggamit?'
+      a: 'Ang mga high-risk na pagbabago ay nangangailangan ng validation plan: hindi bababa sa 5 representatibong sample board na sumasaklaw sa tolerance limit, sinusubukan ng 2 independiyenteng QC inspector laban sa kwantipikadong acceptance criteria (pag-alis ng leak, pressure hold, function ng valve, tibay ng seam, itsura). Ang pag-apruba na i-validate ay hindi pag-apruba na ilapat.'
+    - q: 'Kailangan ba naming aprubahan ang bawat pagbabago?'
+      a: 'Hindi bawat pagbabago, ngunit ang anumang pagbabagong lumalayo ang produkto mula sa customer-approved na sample, technical specification, BOM, artwork, packaging o acceptance criteria ay ipinatutupad lamang may nakasulat na pag-apruba ng kliyente. Kung wala ito, ang mga board ay nirere-rework ayon sa orihinal na kinakailangan, pinalilitan o tinatanggihan.'
+    - q: 'Ano ang nangyayari sa mga lumang dokumento kapag naaprubahan ang isang pagbabago?'
+      a: 'Ang mga lumang work instruction, parameter card at inspection sheet ay pisikal na kinokolekta at kinakansela (1-in-1-out), minamarkahang OBSOLETE, at pinapalitan ng bagong kontroladong revision pagkatapos ng training. Ang luma at bagong bersyon ay hindi kailanman nagbabahagi ng workstation.'
+    - q: 'Gaano katagal iniimbak ang mga tala ng change control?'
+      a: 'Ang mga tala ng pagsara — ebidensya ng validation, pag-revise ng dokumento, tala ng training at effectiveness review — ay iniimbak ayon sa aming record retention policy (minimum na 3 taon para sa mga tala ng pagsara) upang manatiling matutunton ang bawat pagbabago para sa mga audit at traceability review.'
+
+cta:
+  title: Kailangan ng mga Dokumento ng Change Control para sa Iyong Audit?
+  desc: 'I-download ang bilingual na Change Control SOP at Execution Annex, o humingi ng anonimong sample ng aming ECR template at validation plan para sa iyong OEM/ODM proyekto.'
+  actions:
+    - text: Humingi ng Quality Review
+      variant: primary
+      href: /contact
+    - text: I-download ang Change Control SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: I-download ang Execution Annex A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

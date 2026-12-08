@@ -1,0 +1,93 @@
+meta:
+  title: 'Kagamitan ng Pabrika — Cutting, Welding at Printing'
+  description: 'Industrial-grade na kagamitan ng Vatrad: PVC cutting, RF welding, digital printing, assembly, at pagsubok para sa mga inflatable SUP board.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Kagamitan
+  title: Kagamitan at Makinarya sa Produksyon
+  subtitle: Industrial-grade na kagamitan sa cutting, welding, printing, at assembly
+  back_label: Bumalik sa Pabrika
+  back_link: /factory
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang aming 12,500 m² na pabrika ay gumagamit ng CNC-controlled na awtomatikong cutting (0.1 mm na kawastuhan, mas mababa sa 5% na basura), hot-air sealing sa 200–600 °C kasama ang 15 kW na RF dielectric welding para sa mga pangunahing seam, drop-stitch core lamination press na hanggang 14 ft, at QC lab na nagsasagawa ng pressure test sa bawat chamber, pagsusuri ng tensile ayon sa ASTM D751, at beripikasyon ng seam peel ayon sa ISO 6185.'
+  verified: 'Setyembre 2026'
+
+categories:
+  - title: Cutting at Paghahanda ng Materyal
+    items:
+      - name: Awtomatikong PVC Cutting Machine
+        spec: CNC-controlled, 6.5 m × 2.5 m, 0.1 mm na kawastuhan
+        desc: Awtomatikong cutting machine na kontrolado ng computer para sa PVC, Hypalon, at mga drop-stitch fabric. Nag-o-optimize ang nesting software ng paggamit ng materyal hanggang sa mas mababa sa 5% na basura.
+      - name: Fabric Spreader
+        spec: 3 m pinakamalaking lapad, tension-controlled na pagpapakain
+        desc: Naglalatag ng fabric sa isa o maraming ply na may kontroladong tension upang maiwasan ang distorsyon bago mag-cut.
+
+  - title: Tube Welding at Bonding
+    items:
+      - name: Heat Sealing Machine
+        spec: Hot-air welding, variable na 200–600 °C, 0.5–5 m/min
+        desc: Hot-air heat sealing machine para sa pagbond at pagweweld ng mga seam ng tube na PVC at Hypalon. Ginagamit para sa pag-tack, pag-seal, at pagsasanib ng mga chamber ng tube at joint ng float.
+      - name: Dielectric RF Press
+        spec: 15 kW, platen na 2000 × 600 mm
+        desc: Radio-frequency welding press para sa mga pangunahing longitudinal seam, joint ng transom-to-tube, at paggawa ng malalaking chamber.
+      - name: CNC-Controlled RF Welder
+        spec: 8 kW, XY table na 2500 × 1200 mm
+        desc: Programmable na curved-seam welding para sa mga kumplikadong geometry, emboss ng logo, at precision na patchwork.
+
+  - title: Paggawa ng SUP Board
+    items:
+      - name: Drop-Stitch Core Lamination Press
+        spec: Large-format na press para sa mga core ng board na hanggang 14 ft LOA
+        desc: Precision na lamination ng mga drop-stitch core sa panlabas na PVC laminate. Ang bawat layer ay pressure-bonded para sa consistent na kalidad at lakas.
+      - name: CNC Router (5-axis)
+        spec: 3 m × 2 m × 1 m na envelope, water-cooled na spindle
+        desc: Pagmakina ng mga fin box, cutout ng handle, at mga custom na component ng board.
+
+  - title: Printing at Dekorasyon ng SUP
+    items:
+      - name: Digital Printer
+        spec: High-resolution na inkjet, hanggang 2 m na lapad ng print
+        desc: Direct-to-fabric na digital printing para sa full-colour na graphics ng SUP deck. Nagpi-print ng mga custom na pattern, gradient, at photo-quality na imahe gamit ang UV-resistant na water-based na tinta.
+      - name: Screen Printing Machine
+        spec: Manual at semi-awtomatiko, multi-colour na registration
+        desc: Screen printing para sa mga logo ng SUP board, brand mark, at paulit-ulit na pattern. Nagbibigay ng matibay, opaque na print na may matingkad na saturation ng kulay.
+
+  - title: Assembly at Rigging
+    items:
+      - name: Board Assembly Station
+        spec: Modular na adjustable, multi-station na layout
+        desc: Assembly ng mga fin box, handle, D-ring, valve, at deck pad sa mga SUP board.
+      - name: Valve Installation Press
+        spec: Pneumatic, adjustable na presyon
+        desc: Precision na pag-install at pag-seal ng mga valve na Halkey-Roberts at Leafield.
+      - name: Deck Pad Laminator
+        spec: 3 m × 1.5 m, temperature-controlled
+        desc: Heat lamination ng mga EVA foam deck pad sa ibabaw ng SUP board na may consistent na lakas ng pagkakadikit.
+
+  - title: Pagsubok at Kontrol ng Kalidad
+    items:
+      - name: Universal Tensile Tester
+        spec: 50 kN,  / ASTM D751
+        desc: Pagsubok sa breaking force, elongation sa pagkawasak, at tear propagation para sa mga batch ng fabric.
+      - name: Air Retention Test Rig
+        spec: Programmable, 30-min na pressure-hold
+        desc: Awtomatikong pressure-hold test para sa bawat chamber ng tube bago mag-assembly.
+      - name: Seam Peel Tester
+        spec: Motorized na 180° peel sa 100 mm/min
+        desc: Pagsubok sa peel strength ng weld at naka-glue na seam ayon sa ISO 6185.
+      - name: Xenon-Arc Weathering Chamber
+        spec: 2000 h na exposure
+        desc: Pagsubok sa UV resistance para sa pagbabago ng kulay at retention ng lakas.
+
+cta:
+  title: Interesado sa factory tour?
+  desc: Malugod naming tinatanggap ang mga bisita sa aming pasilidad sa Qingdao. Makita nang personal ang aming kagamitan at mga proseso.
+  label: Mag-iskedyul ng pagbisita →
+  link: /contact

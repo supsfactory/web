@@ -1,0 +1,135 @@
+meta:
+  title: 'Private Label at Wholesale Distribution para sa mga Distributor | {SITE}'
+  description: 'Mga factory-direct na private label at wholesale distribution program para sa mga distributor at retailer: mga eksklusibong teritoryo, white-label SUP manufacturing, at nakalaang account management.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Mga Distributor at Private Label
+  title: 'Mga Factory-Direct na Program para sa mga Distributor at Brand'
+  subtitle: 'Mga wholesale at private-label na program mula sa isang pasilidad ng inflatable SUP manufacturing. Bumili sa factory-direct na presyo, buuin ang linya sa ilalim ng iyong sariling brand, at magpadala sa mga eksklusibong teritoryo sa mahigit 50+ bansa.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Mga operasyon ng manufacturing at pagpapadala ng iSupfactory
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga distributor at brand ay direktang nakikipagtulungan sa pabrika: mga white-label SUP board na ginagawa sa ilalim ng iyong brand, factory-direct na wholesale pricing, eksklusibong teritoryo kada program, 3–8 SKU para magsimula at 45–60 araw na tuntunin ng pagbabayad (lahat ay nakasalalay sa komersyal na kasunduan), na may 100% na pressure-tested na stock bago ipadala. Ang mga pinakamababang dami ng pambubukas at tuntunin ng kargamento ay pinagkakasunduan kada teritoryo, ipinapadala nang FOB Qingdao o CIF.'
+  verified: 'Setyembre 2026'
+
+intro:
+  tagline: Tungkol sa program
+  title: 'Private Label Distribution, Itinayo sa Kapasidad ng Produksyon'
+  body: |
+    Nagdidisenyo, gumagawa at sumusuri ng kalidad ang iSupfactory ng bawat inflatable SUP, kayak at accessory sa sarili nitong pasilidad sa Laixi, Qingdao. Ang isang private-label na kasunduan sa amin ay nangangahulugang nakabuilt ang pinagmulan ng suplay sa iyong brand: tumatanggap ka ng mga board na ginawa ng pabrika sa ilalim ng iyong sariling pangalan, hindi muling ibinentang stock mula sa ibang distributor.
+
+    Dahil pinaplanuhan namin ang produksyon ayon sa mga forecast ng aming mga kliyente, makakapag-iskedyul kami ng malalaking run para sa simula ng season sa hilagang hemisphere, makapapatatag ng gastos sa kargamento gamit ang mga forward order, at mapapalaya ang working capital sa malinaw na wholesale na tuntunin at napagkasunduang iskedyul ng pagbabayad. Ang engineering, sampling, QC at export documentation ay lahat hawak nang in-house — walang broker o tagapamagitan sa proseso.
+
+    Ang program na ito ay isa sa dalawang paraan ng pakikipagtulungan sa pabrika. Kung may dala-dalang sariling wholesale brand at gusto mong gawin ito para sa iyo, ang pahinang ito ay para sa iyo. Ang mga resort, training school at rental fleet na bumibili nang direkta para sa sariling gamit ay dapat suriin ang mga OEM/ODM manufacturing at fleet program sa halip.
+
+wholesale_pricing:
+  tagline: Bakit sumali
+  title: 'Ano ang Natatanggap ng mga Distributor'
+  subtitle: 'Lahat ng kailangan mo upang ilunsad ang isang branded na linya sa iyong merkado.'
+  intro: 'Ang mga distribution partner ay tumatanggap ng parehong kalidad ng pabrika at lalim ng engineering na ibinibigay namin sa mga OEM/ODM brand, inihahanda para sa wholesale channel sa ilalim ng sarili nilang label. Ang mga tuntunin ng program — eksklusibo ng teritoryo, saklaw ng pambubukas na SKU at tuntunin ng pagbabayad — ay kinukumpirma kada program sa komersyal na kasunduan.'
+  stats:
+    - value: '50+'
+      label: 'Mga bansang sinilbihan'
+    - value: '1'
+      label: 'Nakalaang account manager'
+    - value: '45–60'
+      label: 'Araw na tuntunin ng pagbabayad'
+    - value: '120,000+'
+      label: 'Board na taunang kapasidad'
+    - value: '3–8'
+      label: 'SKU para magsimula ng program'
+    - value: '100%'
+      label: 'Sinubok ng pabrika bago ipadala'
+
+steps:
+  tagline: Paano ito gumagana
+  title: 'Landas mula sa Aplikasyon hanggang sa Unang Container'
+  subtitle: 'Isang malinaw, maramihang yugtong onboarding process upang mapauunang maipadala ang iyong branded program sa unang season nito.'
+  steps:
+    - step: 1
+      title: Mag-apply
+      desc: 'Isumite ang distributor application kasama ang iyong company profile, umiiral na wholesale turnover at teritoryo.'
+    - step: 2
+      title: Pagmamapa ng teritoryo
+      desc: 'Kinukumpirma namin kung aling mga bansa o rehiyon ang sakop ng iyong brand program at kung eksklusibo ba ang teritoryo.'
+    - step: 3
+      title: Plano ng linya at branding
+      desc: 'Pumili ng iyong mga batayang modelo mula sa manufacturing catalog, i-freeze ang mga specification at pangwakasan ang iyong brand artwork para sa produksyon.'
+    - step: 4
+      title: Aprobasyon ng sample at kalidad
+      desc: 'Umorder ng mga certification sample upang subukan ang kalidad, packaging at drop-ship handling. Inaaprubahan ang mga sample bago magsimula ang mass production.'
+    - step: 5
+      title: Pampaseason na pagpuno
+      desc: 'Iniiskedyul ng iyong account manager ang produksyon at pagpuno ayon sa iyong forecast at kalendaryo ng season.'
+
+benefits:
+  title: Ano ang Natatanggap ng mga Distributor
+  subtitle: 'Lahat ng kailangan mo upang magtagumpay sa iyong merkado.'
+  items:
+    - 'Private label sa ilalim ng iyong sariling brand (OEM white-label)'
+    - 'Mga eksklusibong karapatan sa teritoryo (ayon sa komersyal na kasunduan)'
+    - 'Manufacturing catalog: SUP, mga accessory, piyesa'
+    - 'Mapaglabanan na factory-direct na presyo'
+    - 'Mga materyal sa marketing at benta (isinalin)'
+    - 'Training program (produkto, benta, pagpapanatili)'
+    - 'Suporta sa trade show'
+    - 'Programa ng aprobasyon ng sample at pre-production'
+    - 'Kakayahang mag-drop-ship'
+    - 'Nakalaang account manager para sa distributor'
+    - '45-60 araw na tuntunin ng pagbabayad (nakasalalay sa komersyal na kasunduan)'
+
+coverage:
+  title: Kasalukuyang Distribusyon
+  subtitle: 'Kasalukuyang nagpapadala ang iSupfactory nang direkta sa mga merkadong ito.'
+  regions:
+    - name: Europa
+      countries: 'Pransya, Alemanya, Reyno Unido, Espanya, Italya, Netherlands, Sweden, Norway, Polonya, Gresya'
+    - name: Asya
+      countries: 'Japan, Timog Korea, China, Thailand, Singapore'
+    - name: Gitnang Silangan
+      countries: 'UAE, Saudi Arabia'
+    - name: Americas
+      countries: 'USA, Canada, Brazil, Mexico'
+    - name: Oceania
+      countries: 'Australia, New Zealand'
+    - name: Africa
+      countries: 'Timog Aprika, Morocco'
+
+faqs:
+  tagline: FAQ ng Distributor
+  title: 'Wholesale Distribution Program — Mga Madalas Itanong'
+  items:
+    - q: 'Ano ang pinakamababang order para sa bagong distributor?'
+      a: 'Ang mga bagong distribution partner ay karaniwang nagsisimula sa isang sample at pre-production approval order na sinusundan ng unang container na naka-iskedyul sa kanilang season. Ang eksaktong minimum ay nakadepende sa laki ng teritoryo at napiling linya; kinukumpirma ng iyong account manager ang dami ng pambubukas sa panahon ng pagpaplano ng linya at branding.'
+    - q: 'Maaari ba naming ibenta ang mga board sa ilalim ng aming sariling brand?'
+      a: 'Oo. Ang private label ang standard na modelo dito: ang mga board ay ginagawa sa ilalim ng iyong brand na may iyong artwork, packaging at mga specification. Gumagawa ang iSupfactory nang eksklusibo para sa mga kliyente nito at hindi nakikipagkumpetensya sa kanila sa anumang merkado.'
+    - q: 'Eksklusibo ba ang mga teritoryo?'
+      a: 'Oo. Ang mga distributor program ay itinayo sa mga eksklusibong teritoryo — bawat wholesale partner ay sumasaklaw sa isang tinukoy na bansa o rehiyon at tumatanggap ng presyo at suporta ng program para sa merkadong iyon, ayon sa nakasaad sa komersyal na kasunduan.'
+    - q: 'Sinusuportahan ba ninyo ang drop-shipping?'
+      a: 'Kasama sa program ang kakayahang mag-drop-ship. Ang mga sample, packaging at handling ay pine-validate sa yugto ng aprobasyon ng sample upang ang mga drop-ship order ay maayos na tumakbo mula sa unang araw.'
+    - q: 'Anong mga modelo ang maaari naming i-order?'
+      a: 'Saklaw ng manufacturing catalog ang mga inflatable SUP board sa all-around, touring at surf na hugis, mga inflatable kayak, pump, paddle, life vest at mga accessory sa pagpapanatili, bukod pa sa mga custom na hugis na binuo kasama ng aming engineering team. Karamihan sa mga partner ay nagsisimula sa 4–8 pinakamabiling SKU at lumalawak sa mga susunod na season.'
+    - q: 'Paano ipinapadala ang mga order?'
+      a: 'Ang mga order ay lumalabas ng pabrika sa naka-iskedyul na mga paglalayag, na may forward ordering na available upang mapatatag ang gastos sa kargamento. Pinaplanuhan ng iyong nakalaang account manager ang produksyon at pagpapadala ayon sa iyong forecast at kalendaryo ng season.'
+    - q: 'Paano ako mag-aaplay?'
+      a: 'Gamitin ang application form sa pahinang ito o makipag-ugnayan sa amin nang direkta. Sinusuri ng distribution team ang mga aplikasyon, at sumasagot kami ng mga susunod na hakbang, kabilang ang pagmamapa ng teritoryo at draft ng kasunduan, sa loob ng ilang working day.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Patuloy na basahin:</strong> ang mga distribution partner ay nagdadala ng mga board na ginawa para sa kanila sa ilalim ng sarili nilang brand — suriin ang <a href="/oem-manufacturing">programa ng OEM/private-label manufacturing</a> at ang <a href="/factory">proseso ng kalidad ng pabrika</a> upang makaposisyon ka ng produkto nang may kumpiyansa.</p>
+  </div>
+
+cta:
+  title: 'Handa nang ilunsad ang iyong branded na linya?'
+  subtitle: 'Mag-apply para sa distributor program o tingnan ang manufacturing catalog.'
+  actions:
+    - text: 'Mag-apply para sa Distributor Program'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Tingnan ang Manufacturing Catalog'
+      href: '/products'
+      variant: 'secondary'

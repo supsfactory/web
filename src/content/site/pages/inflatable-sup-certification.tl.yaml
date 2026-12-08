@@ -1,0 +1,52 @@
+meta:
+  title: "Sertipikasyon ng Inflatable SUP — Gabay sa CE, REACH, RoHS at Compliance"
+  description: "Saklaw ng sertipikasyon para sa paggawa ng inflatable SUP: CE (mga modelong EU), BSCI, ISO 9001, REACH, RoHS. Available ang mga numero ng sertipiko kada proyekto sa kahilingan."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Direktang Sagot"
+    directAnswer:
+      answer: "Hawak ng iSupfactory ang mga sertipikasyon na BSCI, ISO 9001, ISO 25649, CE, REACH at RoHS. Ang CE ay nailalapat sa mga modelong nakatuon sa mga merkado ng EU — hindi unibersal na 'lahat ng produkto'."
+      condition: "Nag-iiba ang saklaw ng sertipikasyon ayon sa target na merkado at konpigurasyon ng produkto. Available ang mga numero ng sertipiko, bisa at nag-isyung awtoridad kada proyekto sa kahilingan."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "Setyembre 2026"
+      sourceType: "certificate"
+    body: |
+      Ang sertipikasyon ay isang pangunahing pag-aalala sa procurement at dapat na tukuyin nang tumpak.
+      Ang mga blanket na pahayag tulad ng "CE sa lahat ng produkto" ay maaaring lumikha ng isyu sa tiwala
+      kapag natuklasan ng mamimili sa ibang pagkakataon na mas makitid ang saklaw kaysa inaasahan.
+
+  - title: "Mga detalye ng sertipikasyon"
+    body: |
+      | Sertipikasyon | Saklaw | Awtoridad | Inilalapat sa |
+      |---------------|-------|-----------|------------|
+      | BSCI | Audit ng pananagutan sa lipunan | amfori BSCI | Pasilidad ng paggawa |
+      | ISO 9001 | Sistema ng pamamahala ng kalidad | Certifying body (available sa kahilingan) | Pasilidad ng paggawa |
+      | ISO 25649 | Kaligtasan ng inflatable water craft | ISO | Mga naaangkop na modelo ng SUP ayon sa merkado |
+      | CE | Pagsunod sa merkado ng EU (EN ISO 6185 / 10087 / 10240) | EU notified body | Mga modelong nakatuon sa merkado ng EU |
+      | REACH | Kemikal na kaligtasan ng EU | ECHA | Mga materyal na ginamit sa produksyon |
+      | RoHS | Pagbabawal sa mapanganib na sangkap | EU directive | Mga electronic accessory (pump) |
+
+  - title: "Mahahalagang tala ukol sa saklaw"
+    body: |
+      - Ang **CE** ay nailalapat sa mga modelong nakakonfigura para sa pagbebenta sa merkado ng EU. Ang isang board
+        na ginawa para sa pamamahagi sa US o Australia ay hindi nagdadala ng CE mark maliban kung partikular na hiningi.
+      - Sumasaklaw ang **ISO 9001** sa sistema ng pamamahala ng kalidad ng pasilidad ng paggawa, hindi sa sertipikasyon
+        ng indibidwal na produkto.
+      - Sumasaklaw ang pagsunod sa **REACH** sa mga materyal na ginamit sa produksyon — available ang dokumentasyon para sa
+        mga importer na dapat magrehistro ng mga sangkap.
+      - Available ang mga numero ng sertipiko, petsa ng bisa at nag-isyung awtoridad kada proyekto sa
+        kahilingan. Hindi namin pampublikong inilalathala ang mga numero ng sertipiko dahil sa mga dahilan ng seguridad.
+      - Available ang third-party inspection sa pamamagitan ng SGS, TÜV, BV o Intertek para sa anumang shipment.
+
+  - title: "Paano humingi ng mga dokumento ng sertipikasyon"
+    body: |
+      Sa proseso ng inquiry, tukuyin ang iyong mga target na merkado at kokumpirmahin namin kung aling
+      mga sertipikasyon ang nailalapat sa iyong partikular na konpigurasyon ng produkto. Ang mga kopya ng sertipiko
+      (na may redacted na komersyal na detalye kung kinakailangan) ay ibinibigay bilang bahagi ng
+      package ng dokumentasyon ng proyekto.
+
+evidence_review:
+  tagline: 'Ebidensya at Beripikasyon'
+  title: 'NABERIPIKAHAN ANG MGA SPECIFICATION'
+  body: 'Ang lahat ng pahayag sa paggawa sa pahinang ito ay bine-berifika ng aming Manufacturing Engineering Team sa planta ng Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, tala ng QC inspection, report ng pressure at structural test, at tala ng batch traceability. Huling naberipikahan ang mga specification noong Setyembre 2026.'

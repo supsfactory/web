@@ -1,0 +1,102 @@
+meta:
+  title: 'SUP Prototype Workshop — Paggawa ng Sample Board'
+  description: 'Mula CAD hanggang sa naisubokang sample board sa loob ng 7–12 araw. Ang aming Prototype Workshop ay gumagawa, sumusubok at nagbe-validate ng mga custom na sample ng SUP. Simulan ang iyong prototype project ngayon.'
+  dateModified: '2026-08'
+back_text: 'Bumalik sa R&D Center'
+home_label: 'Home'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ginagawa naming isang sakyanan at naisubokang sample board ang isang CAD model sa loob ng 7–12 araw: inflatable prototyping, mga chop run sa tubig, pag-ulit sa rail at nose, pagkatapos ay commitment sa production tooling. Ang mga buong custom mould ay nangangailangan ng 15–20 araw na tooling bukod pa sa karaniwang 25–35 araw na lead time ng bulk.'
+  verified: 'Setyembre 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Prototype Workshop'
+  subtitle: 'Mula CAD model hanggang sa naisubokang sample board —ginawa, nabuo, at napatunayan'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Paggawa ng SUP board sa prototype workshop ng Vatrad'
+
+intro: 'Anuman gaano kadetalyado ang isang CAD model, hindi nito maire-reveal kung ano talaga ang pakiramdam ng isang board hanggang ito ay mabuhusan ng hangin, tapakan, at sakyan. Kaya naman ang aming Prototype Workshop ay dinisenyo upang isalin ang datos ng engineering sa isang pisikal at sakyanang board nang pinakamabilis at pinakatumpak na maaari. Ang bawat bagong modelo ng {SITE.name} —at bawat mahalagang custom build —ay dumadaan sa workshop na ito bago ikompromiso ang production tooling.'
+
+content_html: |
+  <h2>Kung saan nagiging realidad ang design</h2>
+  <p>Ang workshop ay may kagamitan para sa sabay-sabay na paggawa ng mga panel, drop-stitch core, at rail. Ang paraang parallel-workflow na ito ay pumapaliit sa lead time ng prototype sa 7–12 araw mula sa engineering release. Kapag ang iyong aplikasyon ay nangangailangan ng espesyalisadong solusyon, kaya naming makalipat mula konsepto patungo sa on-water validation sa loob ng wala pang tatlong linggo.</p>
+
+  <h2>Mga kakayahan ng workshop</h2>
+  <table>
+    <thead><tr><th>Workstation</th><th>Kagamitan</th><th>Layunin</th></tr></thead>
+    <tbody>
+      <tr><td>Pagputol ng panel</td><td>CNC fabric cutter, nesting software, library ng panel pattern</td><td>Tumpak na pagputol ng mga panel ng deck, hull at rail para sa anumang laki ng board</td></tr>
+      <tr><td>Pagbubuo ng core</td><td>Lamination table ng drop-stitch core, mga roller ng paglapat ng pandikit</td><td>Pagdugtong ng drop-stitch core sa pagitan ng mga PVC skin nang pantay na pagkakalagay ng pandikit</td></tr>
+      <tr><td>Welding</td><td>RF welding press, hot-air tacking station, inflation test jig</td><td>Seam welding ng buong laki ng assembly ng board kasama ang mga valve, handle at fin box</td></tr>
+      <tr><td>Pagkabit at pagtatapos</td><td>Deck-pad applicator, graphics lamination table, hardware bench</td><td>Kumpletong pagkakabihis: mga deck pad, logo, handle mount, leash plug, mga fin box</td></tr>
+      <tr><td>Instrumentation bay</td><td>Mga pressure gauge, data-logger, rig ng pagsukat ng flex</td><td>Pagsusuri sa sample: inflation cycling, deck deflection, pagsukat ng air retention</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ang paglalakbay ng prototype —hakbang por hakbang</h2>
+  <ol>
+    <li><strong>Turn-over ng engineering</strong> —Ang design package (3D model, FEA report, bill of materials, panel lay plan) ay pormal na sinusuri ng lead ng workshop at ng project engineer. Ang anumang alalahanin sa manufacturing ay tinutukoy at nalulutas bago magsimula ang pagputol.</li>
+    <li><strong>Produksyon ng panel</strong> —Ang board ay ginagawa ayon sa specification ng engineering. Ang mga panel ay pinuputol ng CNC, ang drop-stitch core ay nilalamin sa pagitan ng mga PVC skin, at ang deck at hull ay pinagsasama gamit ang naaprubahang stack ng materyales.</li>
+    <li><strong>Welding</strong> —Ang mga panel ay RF-welded sa buong hugis ng board. Ang chamber ay binubuhusan ng hangin hanggang sa test pressure at iniwan sa loob ng 24 h para sa paunang pagpapanatag.</li>
+    <li><strong>Assembly at pagtatapos</strong> —Ang deck pad, graphics, handle, leash plug at mga fin box ay kinakabit. Lahat ng fitting ay ini-install at bine-verify laban sa specification.</li>
+    <li><strong>Mga static test</strong> —Bago dumampang tubig ang board, ito ay dadaan sa: inflation cycling, air-retention hold test, pagsukat ng deck deflection sa rated pressure, at pagsusuri sa torque ng hardware.</li>
+    <li><strong>Programa ng on-water test</strong> —10 oras ng pagsusuri sa tubig, detalyado sa ibaba.</li>
+    <li><strong>Pagsusuri sa prototype</strong> —Isang pormal na pagpupulong ng sign-off isinasagawa kasama ang mga team ng engineering, produksyon, at kalidad. Ang anumang kinakailangang pagbabago sa design ay naidodokumento at isinisingit sa production release.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10-Oras na Programa ng On-Water Test —Iskedyul ng Pagsusuri</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Pagsusuri sa stability —balanse habang nakatayo sa pahinga, tolerance sa side-load</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Pagsubok sa pag-paddle —glide, tracking at pagliko sa 3 bilis; kaginhahan sa paddle stroke</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Rider-load test —stability at flex sa mga rider na 60 / 80 / 100 / 120 kg</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Chop test —muling pagtakbo sa chop mula sa alon ng bangka; nose spray, rail deflection</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Endurance run —tuloy-tuloy na pag-paddle na may pana-panahong pagsusuri sa pressure; pagtala ng air retention</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Panghuling inspeksyon —inspeksyon pagkatapos ng pagsubok sa mga seam, fitting at graphics; idodokumento ang mga natuklasan</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Custom na prototyping para sa mga natatanging aplikasyon</h2>
+  <p>Ang Prototype Workshop ang lugar kung saan nilulutas namin ang mga problemang hindi kayang tugunan ng mga karaniwang production board. Kasama sa mga kamakailang halimbawa ang:</p>
+  <ul>
+    <li>Isang 14'' touring board para sa isang Europeong brand ng endurance paddling, na may recessed cargo deck at pinalakas na nose —prototype, nabihisan, at naisubok sa aming pasilidad.</li>
+    <li>Isang 10'6'' yoga board na may full-length na traction deck at karagdagang kapal para sa tigas, na na-validate sa buong 4-linggong pagsubok sa rental season.</li>
+    <li>Isang white-label na fleet board na may custom na deck graphics at dobleng handle, kung saan ang prototype ay ginamit upang i-validate ang kulay, pagkakalagay ng logo at packaging bago nag-commit ang client sa isang container.</li>
+  </ul>
+
+  <h2>Ang aming team ng prototyping</h2>
+  <p>Ang workshop ay may walong multi-skilled na technician ng produksyon, bawat isa ay cross-trained sa hindi bababa sa dalawa sa tatlong pangunahing disiplina (cutting, welding, fitting). Ang team lead ay isang master craftsman na may 16 taong karanasan mula sa mga custom na one-off build hanggang sa mga production series. Ang bawat prototype ay may itinalagang project engineer na nagsisilbing tanging tagapag-ugnayan ng client sa buong proseso ng paggawa at pagsusuri.</p>
+
+  <h2>Pakikilahok ng client</h2>
+  <p>Aktibo naming hinihikayat ang aming mga client na dumalo sa mga mahalagang milestone sa panahon ng paggawa ng prototype —lalo na ang paunang fit-out review at ang on-water test. Ang iyong operational na feedback sa mga yugtong ito ay napakahalaga sa pag-fine-tune ng board bago ito pumasok sa produksyon. Hindi kami gumagawa nang nakasara; gumagawa kami sa pakikipagtulungan sa iyo.</p>
+  <p>Ang programa ng on-water test ay isa ring pagkakataon para sa iyong team na maging pamilyar sa paghawak at mga kinakailangan sa pagpapanatili ng board, upang matiyak ang maayos na transisyon sa produksyon kapag naipadala na ang mga panghuling board.</p>
+
+cta:
+  title: 'Simulan ang iyong prototype project'
+  subtitle: 'Sabihin sa amin ang board na kailangan mo at magmumungkahi kami ng plano sa pag-develop ng prototype.'
+  actions:
+    - variant: primary
+      text: Makipag-ugnayan sa aming prototyping team
+      href: /contact#project-brief
+    - text: Bumalik sa R&D Center
+      href: /randdcenter

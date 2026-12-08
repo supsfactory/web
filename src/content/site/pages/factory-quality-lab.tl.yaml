@@ -1,0 +1,129 @@
+meta:
+  title: 'Quality Lab — Testing at Quality Assurance | {SITE}'
+  description: 'Independiyenteng quality lab na may prosesong ISO 9001 sa Vatrad: bawat unit ay sinusubukan bago ang pagpapadala upang garantiyahan ang kalidad ng inflatable SUP board.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: Quality Control Laboratory
+  title: Testing Laboratory at Quality Assurance
+  subtitle: Independiyenteng quality lab na may prosesong ISO 9001 — bawat unit ay sinusubukan bago ang pagpapadala
+
+answer:
+  label: 'Direktang sagot'
+  text: '100% ng mga unit ay pinre-pressure-test sa 18.0 PSI sa loob ng 24 oras, na may awtomatikong pagtanggi kapag lumampas sa 0.50 PSI na pressure drop. Ang mga batch ng raw fabric ay bine-berifika laban sa ASTM D751 at ISO 4674, at ang mga weld peel test ay tumatakbo kada 50 unit na may AQL 2.5 final sampling ayon sa ISO 2859.'
+  verified: 'Setyembre 2026'
+
+intro: Nagpapatakbo ang Vatrad ng dedicated na quality control laboratory na gumagana nang independiyente mula sa produksyon. Ang bawat batch ng raw material at bawat tapos na SUP board ay dumadaan sa naka-documentong inspection protocol bago palayain. Ang aming QC team ay direktang nag-uulat sa management, na nagsisiguro ng walang-kinikiling desisyon sa kalidad.
+
+highlights:
+  - value: 100%
+    label: Unit na pinre-pressure-test
+    detail: Bawat chamber, bawat board
+  - value: 24 h
+    label: Tagal ng air retention test
+    detail: Sa rated pressure na 18.0 PSI
+  - value: '&lt;5%'
+    label: Pinakamataas na pinapayagang pressure drop
+    detail: Sa loob ng 24-oras na hold period
+  - value: AQL 2.5
+    label: Threshold ng major na depekto
+    detail: Ayon sa ISO 2859 sampling
+
+test_procedures:
+  - title: Inspeksyon ng Raw Material
+    description: Ang bawat papasok na batch ng PVC, Hypalon, drop-stitch fabric, at hardware ay sinusubukan bago tanggapin. Bine-berifika ang tensile strength (ASTM D751), tear resistance (ISO 4674), at UV resistance. Ang mga non-conforming na materyal ay iniihiwalay at isinasauli.
+    standards:
+      - ASTM D751 (tensile)
+      - ISO 4674 (tear)
+      - ISO 4892 (UV)
+  - title: Mga QC Checkpoint sa Proseso
+    description: Ang mga production operator ay nagsasagawa ng self-inspection sa bawat yugto. Ang mga QC auditor ay nagsasagawa ng random sampling sa buong shift. Ang mga weld peel test ay isinasagawa kada 50 unit. Ang dimensional check ay nangyayari kada ika-20 panel.
+    standards:
+      - ASTM D751 (peel)
+      - Internal 100-point checklist
+      - ISO 2859 sampling
+  - title: 48-Oras na Air Retention Test
+    description: Ang bawat tube chamber ay ini-inflate sa 18.0 PSI at hinihawla sa loob ng 24 oras. Ang mga pressure sensor ay tuloy-tuloy na nagla-log na may temperature compensation. Ang anumang chamber na lumampas sa 0.50 PSI na pressure drop ay nagti-trigger ng awtomatikong muling inspeksyon ng batch.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: Load at Balance Testing
+    description: Ang mga natapos na board ay sinusubukan sa maximum rated capacity para sa stability, freeboard, at handling. Ang bawat board ay dumadaan sa water testing bago ang pag-apruba sa huling inspeksyon.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: Universal Testing Machine (tensile)
+    spec: '5 kN, sumusunod sa ASTM D751'
+  - name: Pressure Decay Tester
+    spec: 'Multi-channel, 0–50 psi, datalogging'
+  - name: UV Weathering Chamber
+    spec: 'ISO 4892, 1,000 h cycle'
+  - name: Thickness Gauge (digital)
+    spec: Resolusyon na 0.01 mm
+  - name: Peel Tester (weld)
+    spec: 'Motorized, kapasidad na 50 N'
+  - name: Temperature Chamber
+    spec: '-40 °C hanggang +100 °C'
+  - name: Leak Detection Tank
+    spec: '6 m × 2 m, may ilaw'
+
+lab_evidence:
+  tagline: Dossier ng Test Report
+  title: 'I-download ang mga Aktwal na Laboratory Test Report'
+  subtitle: 'Ang parehong bilingual na kontroladong tala na isinasara ng aming quality team — estruktura, method, criteria at resulta, na may inalis na kompidensyal na field. Ang bawat dossier ay tumutugma sa isa sa pitong inspection gate.'
+  items:
+    - title: 'IQC — Mga Incoming Material Report'
+      description: 'Beripikasyon ng fabric, PVC roll, valve at component laban sa aprubadong specification.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga IQC report (PDF)'
+    - title: 'IPQC — Mga In-Process at First Article Report'
+      description: 'Mga tala ng first article at in-process inspection laban sa naka-lock na revision.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga IPQC report (PDF)'
+    - title: 'Air-Tightness — Mga Tala ng Pressure at Leak'
+      description: '100% leak detection ng seam, integridad ng valve at beripikasyon ng 24 h pressure-hold.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga air-tightness report (PDF)'
+    - title: 'FQC — Mga Final Board Test Report'
+      description: 'Huling inspeksyon laban sa aprubadong sample — dimensyon, cosmetics at fin-box.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga FQC report (PDF)'
+    - title: 'PSI — Mga Packing at Pre-Shipment Report'
+      description: 'Pagkakumpleto ng kit, grade ng barcode, carton marking at tala ng drop-safety.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga PSI report (PDF)'
+    - title: 'Shipment Release at Traceability Dossier'
+      description: 'Awtorisasyon sa release at batch traceability na nakaugnay sa spec, artwork at BOM.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'I-download ang mga release report (PDF)'
+    - title: 'Kumpletong Quality Dossier'
+      description: 'Isang pack na sumasaklaw sa buong dokumentasyon system — QIP, gate record, traceability at NCR control.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'I-download ang documentation pack (PDF)'
+
+cta:
+  title: 'I-audit ang Lab sa Likod ng Iyong Order'
+  subtitle: 'Ang lab ay gumagana nang independiyente mula sa produksyon at direktang nag-uulat sa management. Balikan ang mga test report, bisitahin ang mga pamantayan sa inspeksyon, o humingi ng live na lab walkthrough sa panahon ng production planning.'
+  actions:
+    - variant: primary
+      text: Humingi ng Project Quality Review
+      href: /contact#quality-inquiry
+    - text: Ang 7-stage na inspection system
+      href: /quality
+    - text: Mga pamantayan sa inspeksyon at download ng QMS
+      href: /factory/quality-inspection
+    - text: Bisitahin ang R&D material testing lab
+      href: /randdcenter/quality-inspection-lab

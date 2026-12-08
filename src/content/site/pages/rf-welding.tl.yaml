@@ -1,0 +1,99 @@
+meta:
+  title: 'RF Welding Center — Dielectric Seam Bonding ng SUP | {SITE}'
+  description: 'Teknolohiya ng radio-frequency welding na naghahatid ng mga seam ng SUP board na walang hangin na lumalabas at sumusunod sa mga regulasyon. Peel testing, validasyon ng air-retention, at mga custom na seam specification.'
+  dateModified: '2026-08'
+back_text: 'Bumalik sa R&D Center'
+home_label: 'Home'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Nagpapatakbo kami ng mga 15 kW dielectric RF press na nagbubuklod ng mga PVC seam sa antas molekular sa hot-air equivalent na 200–600 °C, pagkatapos ay binaberipika ang bawat weld: mga peel test ayon sa ASTM D751, ang air-retention ay pinapanatili sa 18.0 PSI, at ang bawat seam ay naka-documento at nasusubaybayan kada unit.'
+  verified: 'Setyembre 2026'
+
+hero:
+  tagline: 'Lab 03'
+  title: 'RF Welding Center'
+  subtitle: 'Teknolohiya ng dielectric bonding para sa mga weld na nakakaya ang presyon'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Proseso ng dielectric RF welding at bonding ng Vatrad'
+
+intro: 'Ang isang inflatable SUP board ay kasing-reliable lamang ng mga seam nito. Ang isang mahinang weld ay makasasama sa buong chamber — at sa ilalim ng paa, ang pagkabigo ng chamber ay hindi lamang abala; ito ay panganib sa kaligtasan. Sa {SITE.name}, namuhunan kami sa isang nakalaang Radio-Frequency (RF) Welding Center na nagsasama ng mga industrial-grade na dielectric welding press sa mahigpit na process control at post-weld testing. Ang bawat seam na aming nagagawa ay naka-documento, nasusubaybayan, at sertipikadong tumutugma o lumalampas sa mga kinakailangan ng pandaigdigang pamantayan para sa mga inflatable craft.'
+
+content_html: |
+  <h2>Ang agham sa likod ng seam</h2>
+  <p>Gumagamit ang RF welding ng high-frequency electromagnetic energy (karaniwang 27.12 MHz) upang pasiglahin ang mga polar molecule sa loob ng PVC-coated na tela, na lumilikha ng init nang tumpak sa interface ng materyal. Hindi tulad ng hot-air o hot-wedge welding, lumilikha ang RF welding ng tunay na molecular bond — ang dalawang patong ng tela ay nagsasanib bilang isang homogeneous na materyal sa weld zone, na bumubuo ng dugtong na kasing-tibay ng mismong pinagmulang materyal.</p>
+
+  <h2>Kagamitan sa welding at kontrol ng proseso</h2>
+  <p>Ang aming welding center ay may mga sumusunod na kagamitan:</p>
+  <table>
+    <thead><tr><th>Makina</th><th>Lakas / Kapasidad</th><th>Aplikasyon</th></tr></thead>
+    <tbody>
+      <tr><td>Dielectric RF press 1</td><td>15 kW, platen 2000 × 600 mm</td><td>Mga pangunahing seam ng board, mga dugtong ng rail band papunta sa deck</td></tr>
+      <tr><td>Dielectric RF press 2</td><td>10 kW, platen 1500 × 500 mm</td><td>Mga weld ng nose cone, handle patch, valve patch</td></tr>
+      <tr><td>CNC controlled RF welder</td><td>8 kW, XY table 2500 × 1200 mm</td><td>Mga kurbadang rail seam, embossing ng logo/panel, precision patchwork</td></tr>
+      <tr><td>Hot-wedge automatic welder</td><td>Naabot na temperatura, max na 1.2 m/min</td><td>Backup na paraan para sa mga espesyal na materyal na CSM</td></tr>
+    </tbody>
+  </table>
+  <p>Ang bawat RF press ay may closed-loop na pagsubaybay sa temperatura at presyon. Ang mga parameter ng weld — lakas, press time, cooling time, presyon ng electrode — ay programmado kada uri ng materyal at naitatala sa aming Manufacturing Execution System (MES) para sa kumpletong traceability.</p>
+
+  <h2>Mga quality test ng weld — bawat seam, bawat board</h2>
+  <p>Pinapatunayan ang integridad ng weld sa pamamagitan ng mandatoryong apat na test protocol:</p>
+  <ol>
+    <li><strong>Pagsusuri gamit ang mata</strong> — 100 % ng mga seam ay sinusuri nang visual para sa burn-through, misalignment, kontaminasyon, o hindi kumpletong pagsasama. Hangganan ng reject rate: 0.5 % ng mga linear metro.</li>
+    <li><strong>Peel test</strong> — Isang strip na 25 mm ang lapad ay ginagatas mula sa test coupon na weld kasama ng bawat production batch. Pinakamababang peel force: 120 N/25 mm para sa PVC 1100 dtex.</li>
+    <li><strong>Air-retention test</strong> — Ang bawat kumpletong board ay pinupuno ng hangin hanggang 18.0 PSI at pinapanatili sa loob ng 24 oras. Hindi dapat lumampas sa 0.50 PSI ang pagbaba ng presyon.</li>
+    <li><strong>Thermal cycling test</strong> — Ang mga sample coupon ay iniikot mula -20 °C hanggang +60 °C nang 50 cycle, pagkatapos ay peel-test muli. Katanggap-tanggap na pagbaba ng lakas: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Paghahambing ng Peel Strength — RF vs Hot-Air Welding (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF Weld</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Hot-Air</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Standard na minimum</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Consistent na nakakamit ng RF welding ang 90-95 % ng lakas ng pinagmulang materyal, malayo sa itaas ng minimum.</p>
+  </div>
+
+  <h2>Propesyonal na kadalubhasaan</h2>
+  <p>Ang aming welding team ay pinangungunahan ng senior process engineer na may 11 taon ng karanasan sa dielectric welding ng mga coated textile. Kinukumpleto ng bawat operator ang isang 6-buwang in-house certification programme bago payagang magtrabaho sa mga production seam. Kinakailangan ang muling sertipikasyon taun-taon, kabilang ang praktikal na weld test na sinusuri laban sa aming internal na Grade-A standard (peel strength ≥ 160 N/25 mm).</p>
+
+  <h2>Mga custom na welding solution para sa mga natatanging kinakailangan</h2>
+  <p>Naunawaan namin na ang isang welding specification ay hindi angkop sa lahat ng aplikasyon. Regular na nagde-develop ang aming RF Welding Center ng mga custom na seam configuration para sa mga kliyenteng may espesyal na kinakailangan:</p>
+  <ul>
+    <li><strong>Mga multi-layer reinforcement patch</strong> — para sa mga lugar na mataas ang pagkasira tulad ng rail band at nose cap, nagde-develop kami ng multi-pass RF weld na nagsasama ng wear-resistant na panlabas na patong nang hindi isinasakripisyo ang flexibility.</li>
+    <li><strong>Mga seam ng high-pressure board</strong> — para sa mga board na rated na lampas sa 15 PSI, pine-validate namin ang geometry ng weld sa mataas na working pressure at naitatala ang limit sa test report.</li>
+    <li><strong>Pagweld ng panel na nagpapalit ng kulay</strong> — mga dual-colour na panel ng tela (hal. orange deck + grey rail) na weld na may nakatagong overlap upang mapanatili ang aesthetics ng brand nang walang kitang linya ng dugtong.</li>
+  </ul>
+
+  <h2>Ang aming pangako sa iyo</h2>
+  <p>Ang bawat board na aming maihatid ay may aming garantiya ng weld quality: kung magbigo ang anumang seam sa normal na paglilingkod sa loob ng warranty period, inaayos o pinapalitan namin nang walang bayad ang apektadong chamber, at isinasagawa ang root-cause investigation upang maiwasan ang muling pangyayari. Hindi ito simpleng warranty — ito ay pangako sa tuloy-tuloy na pagpapabuti na hinihimok ng tunay na operational data.</p>
+  <p>Kapag pinili mo ang {SITE.name}, pinipili mo ang mga seam na inengineering, sinusubok at naka-documento — hindi lamang basta hiniweld. Iyon ang pagkakaiba ng board na lumulutang at board na may tunay na performance.</p>
+
+cta:
+  title: 'Pag-usapan ang iyong mga kinakailangan sa welding'
+  subtitle: 'Mga custom na seam specification, compatibility ng materyal, o validasyon ng proseso.'
+  actions:
+    - variant: primary
+      text: Makipag-ugnayan sa aming welding team
+      href: /contact#project-brief
+    - text: Bumalik sa R&D Center
+      href: /randdcenter

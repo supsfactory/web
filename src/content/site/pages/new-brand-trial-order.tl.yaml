@@ -1,0 +1,176 @@
+meta:
+  title: 'Ilunsad ang Iyong SUP Brand gamit ang Low-MOQ na Trial Order | iSupfactory'
+  description: 'Ilunsad ang isang inflatable SUP brand gamit ang low-MOQ na trial order: mga sample sa loob ng 7–12 araw, mga pilot run na 20–50 board, produksyon sa loob ng 25–35 araw. Ang branding at kontrol ng kalidad ay aming pinamamahalaan.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'start a SUP brand'
+    - 'SUP brand launch'
+    - 'low MOQ SUP'
+    - 'SUP trial order'
+    - 'startup SUP brand'
+    - 'small batch SUP branding'
+    - 'inflatable SUP private label'
+
+hero:
+  tagline: 'Para sa Mga Bagong at Lumalaking SUP Brand'
+  title: 'Ilunsad ang Iyong SUP Brand gamit ang Low-MOQ na Trial Order'
+  subtitle: 'Hindi mo kailangan ng container upang magsimula ng SUP brand. Beripikahin ang iyong board, graphics at merkado gamit ang isang sample, pagkatapos ay subukan ang sell-through gamit ang trial order na 20–50 board — bago ka mag-commit sa buong volume ng produksyon. Ang branding, kontrol ng kalidad at export logistics ay pinamamahalaan ng Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Paglulunsad gamit ang Sample
+      href: /contact#custom-oem
+    - text: Tingnan ang buong framework ng MOQ at lead time
+      href: /sup-oem-moq-lead-time
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Oo — maaari mong ilunsad ang isang inflatable SUP brand gamit ang low-MOQ na trial order. May antas ang entry point sa halip na all-or-nothing: umorder muna ng 1–2 sample (ready sa loob ng 7–12 araw) upang i-freeze ang iyong hull, graphics at packaging; pagkatapos ay maglagay ng trial order na 20–50 board (produksyon sa loob ng 25–35 araw) upang subukan ang tunay na sell-through; sa wakas ay mag-scale patungo sa standard volume run na 90–100+ board kada 150 m roll ng drop-stitch na tela kapag napatunayan na ang format. Ang small-batch co-branding ay nagsisimula mula 5–10 unit para sa mga operator na gustong magkaroon ng branded na board nang walang anumang yugto ng pag-develop. Ang iyong unang container ay dumarating lamang kapag sinabi ng datos na dapat na.'
+  verified: 'Setyembre 2026'
+
+trial_included:
+  tagline: Saklaw ng Trial Order
+  title: 'Lahat ng Kailangan ng isang Paglulunsad, Walang Overhead'
+  subtitle: 'Ang trial order ay hindi binawasang invoice — ito ang parehong proseso ng pabrika, binagay sa laki ng naglulunsad na brand. Ito ang saklaw ng bawat trial program.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: B
+      icon_bg: blue
+      title: 'Board Platform at Konstruksyon'
+      desc: 'Mga touring at all-around hull na sinubok sa larangan na may drop-stitch na konstruksyon, triple-layer na rail band fusion at 12–15 PSI na tigas — ang mga parehong platform na ginagamit ng aming mga volume client, sa mga stock na laki mula 10 ft hanggang 11 ft 6 in.'
+    - icon: L
+      icon_bg: green
+      title: 'Ang Iyong Branding, Totoong Inilalapat'
+      desc: 'Full-surface na digital o silk-screen na artwork, EVA traction pad na may iyong logo, at sekundaryang branding sa nose o side rail. Ginagamit ng small-batch co-branding ang sentral na branding ng iSupfactory na may iyong logo sa nose o rail.'
+    - icon: P
+      icon_bg: purple
+      title: 'Mga Opsyon sa Packaging na Kayang Mag-scale'
+      desc: 'Magsimula sa generic na carton at barcode sticker, at mag-upgrade sa full-color na 5-ply branded retail box para sa mga susunod na run. May independiyenteng press minimum ang custom packaging; ang sobrang box ay iniimbak at pinapalabas ayon sa iskedyul.'
+    - icon: Q
+      icon_bg: orange
+      title: 'Kontrol ng Kalidad sa Antas ng Pabrika'
+      desc: 'Ang bawat board ay dumadaan sa parehong 100-point assembly checklist at 24-oras na pressure at airtightness testing (18.0 PSI hold, auto-reject kapag lumampas sa 0.50 PSI na pagbaba) na nalalapat sa anumang order, sample o container.'
+    - icon: D
+      icon_bg: blue
+      title: 'Export at Dokumentasyon'
+      desc: 'CE, ISO 9001, BSCI, REACH at RoHS compliance documentation, export-grade na packing at koordinasyon ng ocean freight papunta sa 50+ bansa — mula sa 1-board na sample hanggang sa buong programa.'
+    - icon: T
+      icon_bg: green
+      title: 'Timeline na Maaari Mong Pagplanuhan'
+      desc: 'Mga sample sa loob ng 7–12 araw, trial production sa loob ng 25–35 araw pagkatapos ng kumpirmadong PO at deposito, at kumpirmadong production slot para sa mga pre-season order — upang ang paglulunsad ay dumating sa season, hindi pagkatapos nito.'
+
+trial_steps:
+  tagline: Ang Roadmap ng Paglulunsad
+  title: 'Mula Idea Hanggang Unang Sell-Through sa Anim na Gate'
+  subtitle: 'Ang karaniwang unang paglulunsad ay tumatakbo nang 8–12 linggo mula brief hanggang sa naihatid na trial order gamit ang mga umiiral na platform — mas mahaba kapag ang bespoke hull ay nagdaragdag ng pag-develop ng mould. Ang bawat gate ay may petsang pinagkasunduan mo nang maaga.'
+  steps:
+    - step: 'Gate 1'
+      title: 'Product Brief at Engineering Review (Araw 0–2)'
+      desc: 'Ibahagi mo ang target na modelo ng board, dami ng order, artwork at intensyon sa packaging. Natatapos ang engineering review sa loob ng isang business day, na may NDA na available bago mo ibahagi ang mga proprietary na spec.'
+    - step: 'Gate 2'
+      title: 'Specification, MOQ at Quotation (Araw 3–7)'
+      desc: 'Itemized na quotation na may eksaktong kalkulasyon ng MOQ, sample fee at mga bahagi ng lead time. Ang mga sample fee ay kinokredito sa iyong production order kapag napirmahan ang kontrata.'
+    - step: 'Gate 3'
+      title: 'Mga Sample sa Loob ng 7–12 Araw'
+      desc: 'Beripikahin ng 1–2 pisikal na board ang tigas ng hull, texture ng EVA traction pad, kawastuhan ng graphic at pagkakatugma ng accessory. Sakyan mo ang board bago mag-commit sa anumang iba pa.'
+    - step: 'Gate 4'
+      title: 'Trial Order na 20–50 Board (25–35 Araw)'
+      desc: 'Produksyon sa mga umiiral na hull platform na may stock na materyal at pinayak na packaging — ang pinakamababang komersyal na pagsubok na sumasalamin sa tunay na kundisyon ng imbentaryo.'
+    - step: 'Gate 5'
+      title: 'Sell-Through at Panahon ng Feedback'
+      desc: 'Ang mahalagang gate ay nasa iyong merkado, hindi sa aming pabrika: ang mga renter at customer ang kumukumpirma sa format ng board, graphics at price point bago ka mag-scale.'
+    - step: 'Gate 6'
+      title: 'Mag-scale Patungo sa Volume Run (90–100+ Board)'
+      desc: 'Kapag napatunayan na ang format, ang standard na 150 m roll run ay nagbibigay ng buong production efficiency, branded packaging at volume pricing. Ang container program ang pakay, hindi ang kinakailangan.'
+
+trial_budget:
+  tagline: Mga Indikatibong Saklaw ng Badyet
+  title: 'Magkano ang Halaga ng Paglulunsad — Mga Reference na Saklaw ng Presyo'
+  subtitle: 'Mga indikatibong reference na saklaw, EXW Qingdao (China), para sa isang standard na touring o all-around hull sa mga stock na laki. Nakadepende ang huling quotation sa hugis ng hull, PVC, saklaw ng artwork, packaging, accessory at dami — kinukumpirma laban sa iyong kunpigurasyon bago ang anumang commitment.'
+  headers:
+    stage: Yugto ng Order
+    price: Reference na Presyo kada Board
+    notes: Mga Tala
+  rows:
+    - stage: 'Mga Sample (1–2 board)'
+      price: 'USD 250–350'
+      notes: 'Pisikal na sample na may inilapat na iyong graphics. Ang mga sample fee ay kinokredito sa production order kapag napirmahan ang kontrata.'
+    - stage: 'Trial / pilot order (20–50 board)'
+      price: 'USD 180–260'
+      notes: 'Mga umiiral na hull platform, stock na materyal at pinayak na packaging. Ang standard na low-MOQ na landas ng paglulunsad.'
+    - stage: 'Standard volume (90–100+ board kada 150 m roll)'
+      price: 'USD 150–220'
+      notes: 'Buong 150 m roll ng tela, custom na Pantone PVC option, branded packaging at volume pricing.'
+    - stage: 'Bespoke hull at tooling (add-on)'
+      price: 'Quoted kada proyekto'
+      notes: 'Ang bespoke na hugis ng hull ay nagdaragdag ng 15–20 araw na pag-develop ng mould sa loob ng pangkalahatang iskedyul; ang tooling ay itemized at quoted nang isang beses.'
+
+derisk:
+  tagline: Maglunsad nang Walang Riesgo
+  title: 'Apat na Paraan ng Trial Order upang Mabawasan ang Riesgo ng Iyong Paglulunsad'
+  subtitle: 'Karamihan sa mga paglulunsad ng bagong brand ay nabibigo sa imbentaryo, hindi sa kalidad ng produkto. Ang trial order ay dinisenyo upang gawing imposible ang mga maiiwasang pagkakamali.'
+  features:
+    - icon: I
+      icon_bg: blue
+      title: 'Walang Mabigat na Commitment sa Imbentaryo'
+      desc: 'Ang iyong exposure sa unang season ay nananatiling mas mababa sa 50 board. Kung ang format ay nangangailangan ng pagsasaayos, inaayos mo ito bago ang malaking gastusin, hindi pagkatapos.'
+    - icon: C
+      icon_bg: green
+      title: 'Ang Cash Flow ay Nananatiling Napamamahalaan'
+      desc: 'Ang mas maliliit na order ay nangangahulugan ng mas maliliit na deposito, staged na pagbabayad at walang idle na kapital sa bodega. Ang volume pricing ay naghihintay hanggang sa tunay na makamit ito.'
+    - icon: Q
+      icon_bg: purple
+      title: 'Ang Kalidad ay Hindi Kailanman Binababaan'
+      desc: 'Ang 20-board na trial order ay dumadaan sa parehong 100-point checklist at pressure testing tulad ng container program — walang "try-before-quality" na kompromiso.'
+    - icon: G
+      icon_bg: orange
+      title: 'Garantisadong Landas Patungo sa Pag-scale'
+      desc: 'Ang bawat trial order ay may kumpirmadong ruta patungo sa volume: retained na sample credit, na-freeze na artwork at BOM, at production slot na nakareserba para sa iyong susunod na run.'
+
+scale_path:
+  tagline: Pagkatapos ng Trial
+  title: 'Ano ang Susunod Pagkatapos ng Matagumpay na Trial Order'
+  subtitle: 'Ang trial order ay sadyang dinisenyo upang maging unang hakbang ng mas mahabang relasyon. Ito ang landas na pinagkakasunduan namin bago mag-ship ang unang board.'
+  steps:
+    - step: 'Phase 1'
+      title: 'Naihatid at Nasuri ang Trial'
+      desc: 'Ang 20–50 board ay dumarating sa season, ang datos ng sell-through ay bumabalik mula sa iyong channel — rental, retail o direct.'
+    - step: 'Phase 2'
+      title: 'Feedback at Pagpipino'
+      desc: 'Ang mga colorway, graphics, packaging at mix ng accessory ay inaayos laban sa tunay na tugon ng merkado. Ang artwork at BOM ay na-freeze para sa susunod.'
+    - step: 'Phase 3'
+      title: 'Volume Run (90–100+ Board)'
+      desc: 'Standard na 150 m roll run na may buong production efficiency, branded retail packaging at volume pricing — nailapat na ang mga sample credit.'
+    - step: 'Phase 4'
+      title: 'Mga Programa sa Antas ng Container'
+      desc: 'Mga programa na 300+ board na may staggered na paghahatid, custom na Pantone na materyal at buong development pipeline — ang parehong pabrika, ngayon ay sa buong sukat.'
+
+trial_faqs:
+  tagline: FAQ
+  title: 'Mga Madalas Itanong Tungkol sa Paglulunsad gamit ang Trial Order'
+  items:
+    - q: 'Totoo bang maaari akong maglunsad ng SUP brand nang walang container order?'
+      a: 'Oo. May antas ang entry point: ang 1–2 sample ay nagbe-beripika sa board (ready sa loob ng 7–12 araw), ang trial order na 20–50 board ay nagbe-beripika sa merkado (produksyon sa loob ng 25–35 araw), at ang mga volume run na 90–100+ board ay sumusunod lamang kapag napatunayan ng sell-through ang format. Ang small-batch co-branding ay nagsisimula mula 5–10 unit kapag gusto mo ng branded na board nang walang anumang yugto ng pag-develop.'
+    - q: 'Gaano katagal ang isang buong paglulunsad, mula simula hanggang dulo?'
+      a: 'Gamit ang mga umiiral na hull platform, ang karaniwang unang paglulunsad ay tumatakbo nang 8–12 linggo mula product brief hanggang sa naihatid na trial order: mga sample sa loob ng 7–12 araw, trial production sa loob ng 25–35 araw pagkatapos ng kumpirmadong PO at deposito. Ang bespoke hull ay nagdaragdag ng 15–20 araw na pag-develop ng mould.'
+    - q: 'Ano ang saklaw ng presyo — at ano ang hindi?'
+      a: 'Ang mga reference na saklaw ay EXW Qingdao para sa mismong mga board, kabilang ang paglalapat ng branding at standard na QC. Indikatibo ang mga ito: ang huling quotation ay kinukumpirma laban sa iyong kunpigurasyon — hull, PVC, saklaw ng artwork, packaging at accessory — bago ang anumang commitment. Ang freight, duty at customs clearance sa patutunguhan ay quoted nang hiwalay.'
+    - q: 'Kailangan ba akong bumili ng 100 o 500 board para makalagay ang logo ko sa mga board?'
+      a: 'Hindi. Inilalagay ng small-batch co-branding ang iyong logo sa nose o side rail mula 5–10 unit, at sinusuportahan ng mga trial order na 20–50 board ang buong paglalapat ng artwork sa parehong kalidad tulad ng volume production. Ang nagbabago ayon sa dami ay presyo kada unit, hindi ang availability.'
+    - q: 'Ano ang mangyayari kung gusto kong baguhin ang disenyo pagkatapos ng trial?'
+      a: 'Ang mga pagbabago sa pagitan ng trial at volume ay normal at tinatanggap — iyon ang punto ng trial. Ang mga colorway, artwork, packaging at accessory ay muling pinapresyo laban sa bagong kunpigurasyon, pagkatapos ay na-freeze kasama ang sign-off ng Artwork at BOM bago ang volume run. Ang mga mould fee para sa screen printing ay winewaive sa mga re-order na gumagamit ng parehong dimensyon ng artwork.'
+    - q: 'Pipirma ba kayo ng NDA bago ko ibahagi ang mga disenyo ko?'
+      a: 'Oo. May available na Non-Disclosure Agreement bago mo ibahagi ang mga proprietary na teknikal na specification o artwork. Gumagawa kami nang eksklusibo sa ilalim ng mga brand ng aming mga kliyente at hindi kailanman nakikipagkumpetensya sa kanila sa anumang merkado — ang parehong patakaran ay nalalapat sa 1-board na sample tulad ng sa container program.'
+
+cta:
+  title: 'Handa Na Bang Ilunsad ang Iyong SUP Brand?'
+  subtitle: 'Ipadala sa amin ang iyong target na modelo ng board, dami sa unang season at mga ideya sa branding. Kokumpirmahin namin ang eksaktong landas ng sample at trial na may itemized na gastos at araw-araw na iskedyul — walang commitment hanggang sa pumirma ka.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Paglulunsad
+      href: /contact#custom-oem
+    - text: Unawain muna ang custom SUP MOQ at lead time
+      href: /sup-oem-moq-lead-time
+    - text: Ang gabay sa flexible branding at MOQ
+      href: /oem-moq-guide
+    - text: Beripikahin ang pabrika at sistema ng kalidad
+      href: /oem-trust-assurance

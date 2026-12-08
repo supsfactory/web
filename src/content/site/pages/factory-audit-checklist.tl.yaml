@@ -1,0 +1,105 @@
+meta:
+  title: 'Factory Audit Checklist — Ano ang Dapat Beripikahan Bago Pumili ng SUP Manufacturer | iSupfactory'
+  description: 'Factory audit checklist para sa mga mamimili ng inflatable SUP: quality system, kakayahan, material traceability, pressure testing, social compliance at dokumentasyon.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Due Diligence'
+  title: 'Factory Audit Checklist'
+  subtitle: 'Bago ka mag-commit sa isang SUP manufacturer, beripikahin ang mga pangunahing bagay. Saklaw ng checklist na ito ang walong lugar na dapat i-audit ng isang propesyonal na mamimili — mula sa quality management at kakayahan sa produksyon hanggang sa material traceability at social compliance. Ang bawat item sa listahang ito ay maaari naming ipakita gamit ang mga tala, hindi lang mga claim.'
+
+answer:
+  label: 'Mabilisang sagot'
+  text: 'Ang walong lugar ng audit na pinakamahalaga: (1) Quality management system — sertipikasyon ng ISO 9001 at aktwal na mga tala ng pagsusuri kada gate, hindi lang certificate sa dingding. (2) Kakayahan sa produksyon — totoong bilang ng output, hindi nameplate. (3) Material traceability — batch-level na incoming inspection at mga ulat ng pagsubok. (4) Pressure at structural testing — naka-documentong hold-test protocol. (5) Mga kontrol sa welding at assembly — mga parameter ng RF welding at pagsusuri ng seam. (6) Social compliance — BSCI o katumbas na audit. (7) Dokumentasyon at traceability — mga tala ng batch, inspection log, mga certificate ng konformidad. (8) Suporta pagkatapos ng paghahatid — proseso ng warranty, mga spare part, pagtugon sa komunikasyon.'
+  verified: 'Setyembre 2026'
+
+audit_areas:
+  tagline: Walong Lugar ng Audit
+  title: 'Ano ang Dapat Beripikahan — Ang Walong Lugar ng Audit'
+  subtitle: 'Ang bawat lugar ay kabilang ang mga tanong na itatanong, mga talang hihilingin at mga red flag na bantayan.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Quality Management System'
+      desc: 'Hilingin ang: ISO 9001 certificate (accredited na body, kasalukuyan), iskedyul ng internal audit, log ng CAPA (corrective and preventive action), mga procedure ng inspection gate. Red flag: Certificate lamang, walang gate-level na inspection record o proseso ng CAPA.'
+    - icon: C
+      icon_bg: green
+      title: '2. Kakayahan sa Produksyon'
+      desc: 'Hilingin ang: Buwanang bilang ng output ayon sa uri ng produkto, production schedule na nagpapakita ng kasalukuyang utilization, kakayahan ng tooling (bilang ng mould, CNC machine, RF welder). Red flag: Nameplate capacity lamang, walang datos ng utilization o production schedule.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Material Traceability'
+      desc: 'Hilingin ang: Mga tala ng incoming material inspection, certificate ng supplier ng PVC at drop-stitch, batch traceability mula hilaw na materyal hanggang tapos na board, REACH/RoHS substance declaration. Red flag: Walang batch-level na traceability, hindi available ang mga certificate ng materyal.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Pressure at Structural Testing'
+      desc: 'Hilingin ang: Pressure test protocol (PSI, tagal, kriterya ng pass/fail), test log para sa mga kamakailang production batch, mga tala ng structural test (drop, impact, rail stress). Red flag: "Visual inspection lang" o walang naka-documentong test protocol na may quantitative na pass/fail.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Mga Kontrol sa Welding at Assembly'
+      desc: 'Hilingin ang: Mga tala ng RF welding parameter (temperatura, presyon, dwell time), kriterya ng seam inspection at reject rate, dokumentasyon ng assembly sequence. Red flag: Walang log ng welding parameter, mataas na seam reject rate nang walang CAPA.'
+    - icon: S
+      icon_bg: green
+      title: '6. Social Compliance'
+      desc: 'Hilingin ang: BSCI o SMETA audit report (kasalukuyan, buong saklaw), mga tala ng oras ng trabaho at sahod, mga ulat ng pagsusuri sa kalusugan at kaligtasan, dokumentasyon ng environmental compliance. Red flag: Walang third-party na social audit, o audit na may malalaking hindi nalutas na non-conformance.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentasyon at Traceability'
+      desc: 'Hilingin ang: Mga tala ng batch production, inspection log kada gate, mga certificate ng konformidad, packing list na may batch reference, sistema ng pag-subaybay sa warranty claim. Red flag: Walang batch-level na dokumentasyon, ang mga warranty claim ay hindi sinusubaybayan o sinusuri.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Suporta Pagkatapos ng Paghahatid'
+      desc: 'Hilingin ang: Mga tuntunin ng warranty at proseso ng claim, karaniwang oras ng pagresolba ng claim, availability ng spare part, commitment sa oras ng pagtugon sa komunikasyon, proseso ng review pagkatapos ng paghahatid. Red flag: Walang naka-documentong proseso ng warranty, mabagal o hindi consistent na komunikasyon pagkatapos ng paghahatid.'
+
+our_position:
+  heading: 'Ang Aming Posisyon sa Bawat Lugar ng Audit'
+  body: |
+    Hindi lang kami nag-a-claim ng compliance — nagbibigay kami ng mga tala. Narito ang aming posisyon sa bawat isa sa walong lugar ng audit:
+
+    - **Quality management**: Sertipikado sa ISO 9001:2015, ina-audit taun-taon ng accredited na third party. 7-stage na sistema ng inspection gate na may naka-documentong kriterya ng pass/fail sa bawat gate. Log ng CAPA na pinananatili at sinusuri quarterly.
+    - **Kakayahan sa produksyon**: 120,000+ board na taunang kakayahan, humigit-kumulang 10,000 buwanang output. Available ang production schedule para sa review sa panahon ng factory visit. 4 na awtomatikong production line, CNC cutting, RF welding at pressure-testing lab.
+    - **Material traceability**: Batch-level na traceability mula sa papasok na materyal hanggang tapos na board. Nasa file ang mga certificate ng supplier ng PVC at drop-stitch. Available ang REACH at RoHS substance declaration kada batch.
+    - **Pressure testing**: 18.0 PSI hold test na may auto-reject kapag lampas sa 0.50 PSI na drop sa loob ng 24 oras. Available ang test log para sa bawat production batch. Structural at impact testing ayon sa uri ng konstruksyon.
+    - **Mga kontrol sa welding**: Naka-log ang mga parameter ng RF welding kada production run. Seam inspection sa gate 3 na may naka-documentong reject rate. CAPA na sinisimulan para sa reject rate na lampas sa hangganan.
+    - **Social compliance**: Naka-audit sa BSCI. Available ang mga tala ng oras ng trabaho, sahod at kaligtasan para sa pagsusuri sa panahon ng factory visit.
+    - **Dokumentasyon**: Mga tala ng batch production, inspection log kada gate, mga certificate ng konformidad at packing list na may batch reference na isinasama sa bawat order. Pinananatili ang sistema ng pag-subaybay sa warranty claim.
+    - **Suporta pagkatapos ng paghahatid**: Naka-documento ang mga tuntunin ng warranty ayon sa kontrata. Karaniwang pagresolba ng claim sa loob ng 14 business day. Available ang mga spare part mula sa stock. Iniaalok ang post-delivery review para sa bawat unang order.
+
+evidence_review:
+  tagline: 'Mga Ebidensya at Beripikasyon'
+  title: 'NABERIPIKAHAN ANG MGA SPECIFICATION'
+  body: 'Lahat ng claim sa produksyon at kalidad sa pahinang ito ay beripikahan ng aming manufacturing engineering team sa pabrika ng Laixi, Qingdao. Available sa kahilingan ang mga certificate, tala ng QC inspection, ulat ng pressure at structural test, at mga log ng batch traceability. Huling beripikasyon ng mga specification noong Setyembre 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'Factory Audit — Mga Madalas Itanong'
+  items:
+    - q: 'Maaari ko bang bisitahin ang pabrika para sa on-site na audit?'
+      a: 'Oo. Malugod naming tinatanggap ang mga factory visit at maaari naming ayusin ang structured na audit na sumasaklaw sa lahat ng walong lugar. Karaniwang kasama sa pagbisita ang walkthrough sa production floor, obserbasyon sa QC gate, pagsusuri sa material warehouse, review ng dokumento at Q&A kasama ang quality manager. Maglaan ng isang buong araw. Makipag-ugnayan sa amin upang mag-iskedyul.'
+    - q: 'Nagbibigay ba kayo ng dokumentasyon ng audit bago ang pagbisita?'
+      a: 'Oo. Maaari naming ibahagi ang ISO 9001 certificate, BSCI report, buod ng kakayahan sa produksyon, pressure test protocol at mga sample ng inspection record bago ang iyong pagbisita — upang makapaghanda ka ng mga target na tanong. Available ang buong mga tala ng batch on-site sa panahon ng pagbisita.'
+    - q: 'Anong third-party inspection ang ginagamit ninyo?'
+      a: 'Nagtatrabaho kami kasama ang SGS, Intertek at TUV para sa third-party inspection at sertipikasyon. Available sa kahilingan ang third-party pre-shipment inspection para sa anumang order. Kinukumpirma ang saklaw at gastos ng pagsusuri sa panahon ng quotation.'
+    - q: 'Paano ko malalaman na ang inyong quality system ay talagang ipinatutupad, hindi lang naka-documento?'
+      a: 'Ang bawat board ay dumadaan sa 7 inspection gate na may quantitative na kriterya ng pass/fail — hindi visual checklist. Naka-log kada batch ang datos ng pressure test, welding parameter at reject rate at available para sa iyong review. Awtomatikong nati-trigger ang CAPA para sa out-of-spec na resulta. Hinihikayat ka naming i-audit ang live na proseso sa panahon ng factory visit.'
+
+cta:
+  title: 'Mag-iskedyul ng Factory Audit'
+  subtitle: 'Humiling ng dokumentasyon ng audit o mag-iskedyul ng on-site na pagbisita. Kami ang nagbibigay ng mga tala — ikaw ang nagbeberipika ng proseso.'
+  actions:
+    - variant: primary
+      text: Humingi ng Dokumentasyon ng Audit
+      href: /contact#project-brief
+    - text: Beripikahin ang mga sertipikasyon at quality system
+      href: /proof-center
+    - text: Proseso ng OEM onboarding
+      href: /oem-onboarding-guide

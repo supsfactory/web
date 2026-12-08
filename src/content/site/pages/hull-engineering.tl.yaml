@@ -1,0 +1,94 @@
+meta:
+  title: 'SUP Hull Engineering — CAD at FEA na Disenyo ng Board'
+  description: 'Engineering studio ng SUP board: CAD na disenyo ng board, finite element analysis (FEA) ng mga drop-stitch na estruktura at custom na hugis ng hull para sa mga OEM proyekto.'
+  back_text: 'Bumalik sa R&D Center'
+  home_label: 'Home'
+
+hero:
+  tagline: 'Lab 02'
+  title: 'Board Engineering Studio'
+  subtitle: 'Digital na simulasyon, istruktural na intelligence, custom na disenyo ng board'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Workstation ng Vatrad SUP board engineering CAD design'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga custom na SUP board ay dinisenyo nang in-house gamit ang SolidWorks 3D surfacing, ANSYS FEA at CFD — ang bawat board ay sinisimulan para sa distribusyon ng stress at tigas ng deck na may mandatoryong safety factor ≥ 2.5 bago ang prototyping. Ang isang custom na hugis ay tumatagal ng 7–12 araw para i-prototype; ang buong custom na mould tooling ay nagdaragdag ng 15–20 araw sa 25–35 araw na lead time ng produksyon, na ang MOQ ay kinukumpirma ayon sa konfigurasyon ng proyekto (tingnan ang aming MOQ guide).'
+  verified: 'Setyembre 2026'
+
+intro: 'Ang hugis ng isang SUP board — ang rocker nito, rail profile, volume ng nose at tail — ang tumutukoy kung paano ito lumalayag, kumakasa at sumusunod sa direksyon. Sa {SITE.name}, ang aming Board Engineering Studio ay nagsasama ng CAD surfacing, finite element analysis (FEA) ng mga drop-stitch na estruktura, at karanasan sa produksyon upang maihahatid ang mga board na na-optimize para sa nilayong paggamit: all-around na stability, touring glide o surf performance. Ang bawat custom na board ay nagsisimula mula sa iyong specification, hindi sa generic na hugis mula sa katalogo.'
+
+content_html: |
+  <h2>Kung saan nagtatagpo ang lakas at hydrodynamics</h2>
+  <p>Ang isang inflatable SUP board ay isang drop-stitch na estruktura: libu-libong polyester thread ang nagdudugtong sa itaas at ibabang PVC skin, hawak nang pantay ang deck sa 12–15 PSI habang ang geometry ng rail at nose ang kumokontrol kung paano nakikilos ng board ang tubig. Dinisenyo namin ang 3D na hugis, sinisimulan ang inflated na estruktura, at bine-berifika ang resulta nang in-house bago pa maputol ang isang sample.</p>
+
+  <h2>Mga tool at pamantayan sa disenyo</h2>
+  <p>Kabilang sa aming digital na engineering environment ang:</p>
+  <table>
+    <thead><tr><th>Kakayahan</th><th>Software / Tool</th><th>Aplikasyon</th></tr></thead>
+    <tbody>
+      <tr><td>3D parametric modelling</td><td>SolidWorks Professional</td><td>Ibabaw ng board, rocker line, rail profile, integrasyon ng handle at fin</td></tr>
+      <tr><td>Finite element analysis</td><td>ANSYS Mechanical</td><td>Pagmamapa ng stress ng drop-stitch core, tigas ng deck sa ilalim ng load, reinforcement ng handle-point</td></tr>
+      <tr><td>Computational fluid dynamics</td><td>Ansys Fluent</td><td>Paghuhula ng hydrodynamic drag, optimisasyon ng planing trim</td></tr>
+      <tr><td>Lamination engineering</td><td>ESAComp</td><td>Pagtumpok ng PVC layer, pagpili ng bigat ng tela, pagtatantiya ng bigat</td></tr>
+      <tr><td>Pag-review ng ibabaw ng mould</td><td>Moldex3D</td><td>Pag-review ng geometry ng weld-tool para sa RF welding</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Aming engineering workflow</h2>
+  <p>Ang bawat disenyo ng board, kapwa standard na modelo o ganap na custom na proyekto, ay sumusunod sa mahigpit na limang-yugtong proseso:</p>
+  <ol>
+    <li><strong>Konsepto at pagtitipon ng kinakailangan</strong> — Tinutukoy namin ang saklaw ng timbang ng rider, nilayong paggamit (all-around, touring, surf, yoga, rental fleet), target na haba, lapad at kapal, at anumang espesyal na feature (cargo system, deck pad, tie-down point).</li>
+    <li><strong>3D surfacing at kalkulasyon ng volume</strong> — Ang anyo ng board ay minomodelo sa SolidWorks at tinitingnan para sa distribusyon ng volume, displacement at stability laban sa target na timbang ng rider.</li>
+    <li><strong>Istruktural na FEA</strong> — Ang inflated na board ay sinusuri sa ilalim ng standing load, static (rider sa gitna, 100 kg) at dynamic (impact ng alon sa rail). Sinusuri ang mga stress contour; mandatoryong safety factor ≥ 2.5.</li>
+    <li><strong>CFD drag optimisation</strong> — Ang hull ay sinisimulan sa tatlong kondisyon ng pagkarga at limang bilis. Ang wetted surface, trim angle at residual resistance ay paulit-ulit na binabawasan.</li>
+    <li><strong>Pag-review at release ng disenyo</strong> — Ang kumpletong engineering package (3D model, FEA report, CFD report, pagtatantiya ng bigat, panel lay plan) ay sinusuri ng aming senior engineer bago palayain sa prototype workshop.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Resulta ng FEA — 11''0 All-Around Board (32'' Lapad, 6'' Kapal)</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2.8 : 1</span>
+        <span class="text-gray-500">Safety factor sa 120 kg standing load</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Deck deflection sa 15 PSI, walang load</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3.2 mm</span>
+        <span class="text-gray-500">Max na flex ng deck sa ilalim ng 120 kg rider</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Presyon ng pagsusuri — working rating ng platform</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Customization: ang board mo, ang patakaran mo</h2>
+  <p>Walang dalawang brand na may magkaparehong kinakailangan. Ang isang rental fleet ay nangangailangan ng malapad at matatag na all-around board na may pinalakas na rail; ang isang touring brand ay nangangailangan ng mas mahabang displacement nose na may cargo tie-down; ang isang surf-focused na linya ay nangangailangan ng mahigpit na tail at rocker profile. Hindi namin pinipilit ang iyong linya sa mga umiiral nang hugis — dinisenyo namin mula sa iyong specification pataas.</p>
+  <p>Mga halimbawa ng mga kamakailang custom na proyekto sa engineering ng board:</p>
+  <ul>
+    <li>Isang 14'' touring SUP para sa isang endurance paddling brand, na may displacement nose at recessed cargo deck (+15% haba ng waterline para sa glide).</li>
+    <li>Isang 10'6'' malapad na all-around board para sa isang resort fleet, na may double-layer na side rail at 220 lb na rated capacity.</li>
+    <li>Isang 9'' surf SUP na may mahigpit na tail at progressive rocker, na binuo para sa isang dedikadong linya ng surf-school.</li>
+  </ul>
+
+  <h2>Mga engineer namin</h2>
+  <p>Pangungunahan ng studio ng isang senior product engineer na may 14 taon ng karanasan sa disenyo ng inflatable na produkto, sinusuportahan ng dalawang mechanical engineer na espesyalista sa FEA at CFD. Lahat ng tatlo ay may advanced na degree sa engineering mula sa mga internasyonal na kinikilalang unibersidad, at ang team ay direktang nagtutulungan sa aming production floor upang matiyak na bawat disenyo ay kayang gawin sa sukat ng container.</p>
+
+  <h2>Makiisa sa amin sa iyong susunod na board</h2>
+  <p>Mula sa unang sketch ng konsepto hanggang sa huling stress report, ang aming Board Engineering Studio ang kapareha mo sa paglikha ng board na hindi lamang binuo — kundi ininyenyero. Inilaan namin ang mga oras ng simulasyon nang maaga upang ang bawat weld, bawat layer ng laminate, at bawat kurba ng rail ay nandoon dahil sa isang dahilan.</p>
+  <p>Magiging minor na pagbabago sa isang umiiral na modelo o ganap na clean-sheet na disenyo ang kailangan mo, handa kaming talakayin ang iyong mga kinakailangan.</p>
+
+cta:
+  title: 'Simulan ang iyong konsultasyon sa disenyo ng board'
+  subtitle: 'Sabihin sa amin ang iyong mga target na rider at use case at magmumungkahi kami ng engineering path.'
+  actions:
+    - variant: primary
+      text: Makipag-ugnayan sa aming engineering team
+      href: /contact#project-brief
+    - text: Bumalik sa R&D Center
+      href: /randdcenter

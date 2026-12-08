@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -383,6 +383,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'คุณภาพถูกควบคุมอย่างไรก่อนจัดส่ง?',
       a: 'ทุกลำต้องผ่านเช็กลิสต์การประกอบ 100 ข้อและการทดสอบแรงดัน 18.0 PSI · รักษาไว้ 24 ชั่วโมงก่อนบรรจุ ลำใดที่แรงดันลดลงเกิน 0.50 PSI/24 ชั่วโมงจะถูกตัดสินไม่ผ่านโดยอัตโนมัติ',
+    },
+  ],
+  tl: [
+    {
+      q: 'Ano ang minimum na order para i-customize ang board na ito?',
+      a: 'Ang MOQ ay 90–100+ unit kada aprubadong konfigurasyon, depende sa kinakailangang roll ng materyales at packaging, na may isang 150 m roll para sa standard na volume production, pilot run mula 20–50 unit, at 90–100+ unit para sa custom na mould.',
+    },
+    {
+      q: 'Gaano katagal ang samples at produksyon?',
+      a: 'Ang samples ay handa na sa loob ng 7–12 araw; ang batch production ay natatapos sa loob ng 25–35 araw pagkatapos makumpirma ang PO at deposito.',
+    },
+    {
+      q: 'Maaari bang palitan ang mga kulay, artwork, at logo?',
+      a: 'Oo — ang graphics, kulay, EVA traction, logo, packaging, at accessories ay pwedeng i-customize sa bawat platform. Ibahagi ang logo mo at gagawa kami ng visual proof bago magsimula ng produksyon.',
+    },
+    {
+      q: 'Paano kinokontrol ang kalidad bago ipadala?',
+      a: 'Ang bawat board ay dumadaan sa 100-point assembly checklist at 18.0 PSI · 24-oras na pressure test bago i-pack; ang mga unit na lumampas sa 0.50 PSI/24h pressure drop ay awtomatikong tinatanggihan.',
     },
   ],
 }

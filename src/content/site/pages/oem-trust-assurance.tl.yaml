@@ -1,0 +1,166 @@
+meta:
+  title: 'OEM Trust at Factory Assurance — Beripikahin ang Aming Pabrika Bago Ka Umorder'
+  description: 'Paano bine-beripika ng mga mamimili ang iSupfactory bago umorder: opisyal na rehistrasyon, mga factory audit, mga engineer sa ilalim ng NDA at third-party inspection (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Manufacturing na Maaari Mong Beripikahin'
+  title: 'OEM Trust at Factory Assurance'
+  subtitle: 'Ang bawat claim sa site na ito ay maaaring beripikahin: opisyal na rehistrasyon ng kumpanya, pisikal na 12,500 m² pabrika na maaari mong bisitahin o i-audit, tunay na mga engineer sa ilalim ng NDA, mga dokumento ng QMS na maaaring i-download, at datos ng test na naitala kada serial number. Engineered at pinapatakbo ng Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang tiwala ay hindi pangako — ito ay dokumentasyon. Kami ay rehistradong Chinese manufacturing entity (Qingdao Vatrad Group Co., Ltd.) na may pisikal na 12,500 m² planta sa Qingdao, 350+ worker at 120,000+ board na annual capacity. Maaari mong beripikahin ang rehistrasyon, i-audit ang pabrika, suriin ang mga QMS SOP, i-download ang mga sample ng quality record, mag-iskedyul ng third-party inspection (SGS, TÜV, BV o Intertek) at mapapirmahan ang NDA sa loob ng 4 business oras. Ang bawat board ay pressure-tested sa 18.0 PSI sa loob ng 24 oras na may auto-reject kapag lumampas sa 0.50 PSI na pagbaba, at ang bawat batch ay nag-iingat ng 10-taong ERP traceability. Kung ang isang claim ay hindi madodokumento, hindi namin ito ginagawa.'
+  verified: 'Setyembre 2026'
+
+trust_stats:
+  - value: '12,500 m²'
+    label: Sahig ng pabrika
+    detail: 4 na espesyal na workshop, bukas sa mga audit
+  - value: '350+'
+    label: Mga worker sa site
+    detail: 25+ engineer sa buong R&D, materyal at QC
+  - value: '120,000+'
+    label: Mga board na ginagawa kada taon
+    detail: 10,000 board/buwan sa 4 automated na linya
+  - value: '4 oras'
+    label: Turnaround ng NDA
+    detail: Ang standard na NDA ay napipirmahan sa loob ng 4 business oras
+  - value: '7-yugto'
+    label: Sistema ng quality gate
+    detail: Node 01—7, naitala kada serial number
+  - value: '18.0 PSI'
+    label: 100% pressure test
+    detail: 24h hold, auto-reject kapag lumampas sa 0.50 PSI na pagbaba
+
+role_boundary:
+  tagline: 'Ano Kami — at Ano ang Hindi Kami'
+  title: 'Isang Pabrika na Maaari Mong Beripikahin, Hindi Kailanman Claim na Dapat Paniwalaan nang Walang Patunay'
+  subtitle: 'Malinaw ang pagkakaiba sa beripikasyon ng isang pabrika at isang trading desk: ang bawat claim ay may dokumento, tao o makina sa likod nito.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Ano Kami — isang Verifiable na Manufacturer'
+      desc: '· Rehistradong legal entity: Qingdao Vatrad Group Co., Ltd. — mga detalye ng rehistrasyon ay ibinabahagi sa ilalim ng NDA o habang nasa audit · Pisikal na pabrika: 12,500 m² sa Laixi Economic Development Zone, Qingdao, na may 4 na espesyal na workshop, 350+ worker at 4 automated na linya · Manufacturing team: ang mga taong sumasagot sa iyong mga tanong ay ang mga taong gumagawa ng iyong mga board · Tunay na mga dokumento: mga QMS SOP, pamantayan sa inspection at anonymized na quality record na available para i-download · Malugod ang independiyenteng beripikasyon: SGS, TÜV, BV o Intertek inspection ayon sa iyong pipilian, ayon sa ISO 2859-1 Level II'
+      link: '/factory'
+      link_label: 'Bisitahin ang Pahina ng Pabrika'
+    - icon: B
+      icon_bg: green
+      title: 'Ano ang Hindi Kami — ang Profile ng Trading Desk'
+      desc: '· Walang trading company: hindi namin ibinabaling sa ibang pabrika ang iyong order o nagdaragdag ng broker margin · Walang sariling brand sa iyong mga board: ikaw ang may-ari ng brand, merkado at customer · Walang malabong minimum: ang MOQ ay kinakalkula mula sa pisika ng raw-material roll at kinukumpirma kada proyekto · Walang sertipiko na "on request only": nai-publish ang listahan at maaaring suriin ang mga audit record · Walang berbal-lang na claim: ang test pressure, mga hangganan at batch traceability ay naka-documento kada serial number'
+      link: '/oem-moq-guide'
+      link_label: 'Tingnan ang Transparent na Gabay sa MOQ'
+
+trust_steps:
+  tagline: 'Isang Totoong Pag-aaral ng Kaso'
+  title: 'Paano Bine-beripika ng isang Northern European Rental Fleet ang Aming Bago Umorder'
+  subtitle: 'Pitong hakbang sa beripikasyon na tinapos ng isang komersyal na rental operator bago maglagay ng fleet order na 90–100+ unit — bukas din sa iyo ang parehong checklist.'
+  steps:
+    - step: '01'
+      title: 'Beripikasyon ng Opisyal na Entity'
+      desc: 'Hiningi ng mamimili ang Chinese Business Registration at export trade license. Ang legal entity sa likod ng iSupfactory ay ang Qingdao Vatrad Group Co., Ltd., isang tagagawa na rehistrado mula noong 2012 sa Qingdao, Shandong — naberipika sa pamamagitan ng pambansang rehistro sa ilalim ng NDA.'
+    - step: '02'
+      title: 'Pisikal na Pabrika at Site Audit'
+      desc: 'Ang factory audit (sa personal at sa pamamagitan ng video walkthrough) ay kumumpirma sa 12,500 m² planta: apat na espesyal na workshop, 350+ worker, apat na automated na linya at buwanang output na humigit-kumulang 10,000 board. Ang ulat ng audit ay naka-file sa mga tala ng kontrata.'
+    - step: '03'
+      title: 'Mga Tao: Tunay na Engineer, Hindi Sales Script'
+      desc: 'Nag-usap nang direkta ang mamimili sa engineering team — hull design, materials lab at QC. Ang project specification at NDA ay napalitan sa loob ng 4 business oras, at ang engineering review ay bumalik sa loob ng isang business day.'
+    - step: '04'
+      title: 'Papel: QMS, Mga Sertipiko at Third-Party Inspection'
+      desc: 'Sinuri ang ISO 9001:2015, ISO 25649 at CE compliance documentation, mga tala ng BSCI/REACH/RoHS, at mga QMS SOP. Nag-iskedyul ang mamimili ng SGS pre-shipment inspection ayon sa ISO 2859-1 Level II sa unang volume order — at nakatanggap ng Certificate of Conformance kada batch.'
+    - step: '05'
+      title: 'Datos: Mga Tala ng Test kada Serial Number'
+      desc: 'In-audit ng mamimili ang aktwal na mga tala ng test: ang bawat chamber ay sinubukan sa 18.0 PSI sa loob ng 24 oras na may auto-reject kapag lumampas sa 0.50 PSI na pagbaba ng presyon, 100-point assembly checklist, at 10-taong ERP batch traceability. Nagbigay ng mga sample ng QC record bago ang order.'
+    - step: '06'
+      title: 'Proteksyon ng Kontrata'
+      desc: 'Saklaw ng kontrata ng order ang brand licensing, napagkasunduang panahon ng territory exclusivity, pag-aari ng mould at mga tuntunin ng buyout, at binigyang-kahulugan ang datos at mga talang lilipat kasama ng tooling. Inaprubahan ng mamimili ang mould sa pabrika bago ang produksyon.'
+    - step: '07'
+      title: 'Tuloy-tuloy na Governance'
+      desc: 'Mga quarterly business review kasama ang Sales VP at Chief Engineer, nakareserbang karapatang mag-audit sa panahon ng produksyon, at landas ng eskalasyon patungo sa QA Director para sa anumang dispute sa kalidad. Pinagsamang pinirmahan ang kasunduan ng Sales VP, Chief Engineer at QA Director.'
+
+trust_faqs:
+  tagline: 'FAQ'
+  title: 'Ang 12 Pag-aalala na Tinatanong ng mga Mamimili Bago Umorder'
+  items:
+    - q: 'Totoo bang pabrika ang iSupfactory, o trading company?'
+      a: 'Ang iSupfactory ang product development at SUP manufacturing division ng Qingdao Vatrad Group Co., Ltd. Kami mismo ang nagpapatakbo ng 12,500 m² na pabrika sa Qingdao — ang disenyo, pagputol, welding, assembly at testing ay lahat nangyayari sa isang pasilidad. Walang tagapamagitan: ang mga taong sumasagot sa iyong mga tanong ay ang mga taong gumagawa ng iyong mga board.'
+    - q: 'Sino ang pakikitunguhan ko sa buong proyekto?'
+      a: 'Isang itinalagang project engineer at isang itinalagang QC contact, kasama ang mga department head na pumipirma sa iyong mga dokumento. Maaari mong hilinging makausap nang direkta ang Chief Engineer, QA Director o factory director — bago at pagkatapos umorder. Walang account-manager na layer sa pagitan mo at ng mga taong gumagawa ng trabaho.'
+    - q: 'Maaari ba akong bisitahin o i-audit ang pabrika?'
+      a: 'Oo. Inaayos namin ang mga factory visit sa Laixi Economic Development Zone sa Qingdao at sinusuportahan ang remote audit gamit ang live video walkthrough. Maaaring ayusin ang mga audit nang independiyente (sarili mong inspector o third party tulad ng SGS, TÜV, BV o Intertek), at maaaring isulat sa kontrata ang iskedyul ng audit.'
+    - q: 'Pipirma ba kayo ng NDA bago ko ibahagi ang aking disenyo?'
+      a: 'Oo. Ang aming standard na NDA ay napipirma sa loob ng 4 business oras mula ng iyong kahilingan, bago ibahagi ang anumang proprietary na specification, artwork o technical file. Available ang mga bilingual na bersyon (English/Chinese) at kinontra-pirma ang dokumento ng factory director.'
+    - q: 'Paano ko malalaman na totoo ang inyong mga claim sa kalidad?'
+      a: 'May dokumento ang bawat claim sa site na ito: madadownload ang mga QMS SOP at inspection standard, nai-publish ang mga anonymized na sample ng quality record, at naitala ang test data kada serial number na may 10-taong ERP batch traceability. Maaari ka ring mag-iskedyul ng third-party pre-shipment inspection na pinili mo.'
+    - q: 'Ano ang mangyayari kung may depekto ang mga board na dumating?'
+      a: 'Ang bawat board ay sinusubukan bago i-pack at ang mga batch record ay tinutunton ang root cause ayon sa serial number. Naglalarawan ang kontrata ng mga obligasyon sa inspection, replacement at rework, at pinapirmahan ng QA Director ang pag-release ng batch. Ang mga na-rework na board ay buong sinusubukan muli — hindi kailanman bahagya.'
+    - q: 'Totoo bang nasusubukan ninyo ang 100% ng mga board bago mag-shipped?'
+      a: 'Oo — at pinapatunayan ito ng mga record. Ang bawat chamber ay pinupuno hanggang 18.0 PSI at pinapanatili sa loob ng 24 oras na may tuloy-tuloy na sensor logging; anumang chamber na lumampas sa 0.50 PSI na pagbaba sa loob ng 24 oras ay awtomatikong re-reject at sinuri muli. Nakaugnay ang mga test record sa bawat serial number at bahagi ng batch documentation.'
+    - q: 'Anong mga sertipikasyon ang talagang hawak ninyo?'
+      a: 'ISO 9001:2015 quality management, ISO 25649 at CE compliance para sa inflatable SUP na produkto, bukod pa sa facility at material na BSCI, REACH at RoHS compliance. Ibinibigay ang mga certificate number at audit record kapag hiningi o habang nasa audit — nai-publish ang listahan, hindi "available only on request".'
+    - q: 'Ligtas ba ang aking brand — disenyo, mould at merkado?'
+      a: 'Oo. Ang iyong brand, disenyo at tooling ay protektado ng NDA, mga tuntunin ng brand licensing at mould ownership o buyout clause na nakasulat sa kontrata. Ang tooling ay hawak para sa brand at transferable. Ang mga tuntunin sa territory at exclusivity ay pinagkasunduan sa pagsulat bago ang produksyon.'
+    - q: 'Ano talaga ang inyong MOQ?'
+      a: 'Project-specific ang MOQ at ipinapaliwanag sa aming gabay sa MOQ: 1–2 unit para sa mga sample, co-branding small bulk na 5–10 unit, pilot batch na 20–50 unit, at standard volume na 90–100+ unit kada 150 m roll (humigit-kumulang 180–220 board). Ang mga custom-mould na hugis ay tumatakbo sa antas ng volume. Kinukumpirma ang kalkulasyon bago mag-quote — walang malabong "low MOQ" na numero.'
+    - q: 'Ano ang mangyayari kung maantal ang produksyon?'
+      a: 'Kinukumpirma ang delivery timing pagkatapos ng spec, artwork at packaging review — hindi kailanman ipinangako nang maaga. Saklaw ng kontrata ang scheduling, delay notification at landas ng resolusyon, at sinusubaybayan ng quarterly business review ang delivery performance laban sa napagkasunduang kalendaryo.'
+    - q: 'Sino pumipirma sa mga dokumento ng kontrata sa inyong panig?'
+      a: 'Ang mga order at kasunduan ay magkakasamang pinipirmahan ng Sales VP, Chief Engineer at QA Director — ang tatlong taong responsable ayon sa pagkakasunod para sa komersyal na tuntunin, engineering execution at quality release. Matatanggap mo ang mga pirmadong dokumento kasama ng contract record.'
+
+governance:
+  tagline: 'Istruktura ng Pananagutan'
+  title: 'Mga Pinangalanang Pumipirma at Nakareserbang Karapatan'
+  subtitle: 'Ang bawat commitment ay nakatali sa isang pinangalanang role — hindi sa isang sales department.'
+  body: |
+    **Pinagsamang sign-off.** Ang mga order, quality plan at dispute resolution ay pinipirmahan ng tatlong role: ang Sales VP (komersyal na tuntunin), ang Chief Engineer (engineering execution) at ang QA Director (quality release). Ang mga bilingual na SOP ay version-controlled at may parehong estruktura ng pirma.
+
+    **Mga nakareserbang karapatan.** Pinapanatili ng mamimili ang karapatang mag-audit sa produksyon, suriin ang mga tala ng test at hawakan ang pag-release ng batch hanggang sa sign-off ng inspection. Ang rework ay nangyayari lamang sa ilalim ng aprubadong change record, at ang release ay bine-beripika ng independiyenteng QC — hindi kailanman ng mga rework operator.
+
+    **Mga talang lumilipat.** Ang mga log ng batch test, sertipiko ng conformance at ulat ng inspection ay inihahatid sa bawat shipment, at ang ERP batch traceability ay iniingatan nang 10 taon. Ang mga tala ng tooling at drawing ng mould ay lumilipat kasama ng tooling kapag ibinigay ito ng kontrata.
+
+trust_downloads:
+  tagline: 'Mga Opisyal na Dokumento'
+  title: 'Mga Dokumento ng Beripikasyon — I-download at Ibahagi'
+  subtitle: 'Mga opisyal na dokumento mula sa Qingdao Vatrad Group Co., Ltd., handang ilakip sa iyong due-diligence file ng supplier.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Gabay sa OEM Buyer Trust at Factory Assurance (PDF)'
+      desc: 'Opisyal na B2B guide (Part II, DOC-ENG-2026-EN): beripikasyon ng pabrika hakbang ayon sa hakbang — rehistrasyon ng entity, pisikal na audit, tunay na mga engineer, mga papel ng QMS, third-party inspection, proteksyon ng kontrata at mga sign-off ng governance.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'I-download ang Gabay (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Gabay sa Flexible Branding at MOQ (PDF)'
+      desc: 'Opisyal na B2B guide (Part I, DOC-MOQ-EXP-2026-EN): ang lohika ng engineering sa likod ng yield ng 150 m drop-stitch roll (90–100 board), co-branding mula 5–10 unit, pilot batch na 20–50 unit, at ang tatlong yugto ng produksyon.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'I-download ang Gabay sa MOQ (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Ang Sistema ng Kalidad sa Likod ng mga Claim na Ito'
+      desc: 'Isang pahinang nagbubuklod nito: ang 7-yugto na sistema ng inspection gate, ang apat na pamantayan na namamahala dito, at ang 00–15 na rehistro ng dokumento na may bawat SOP at ulat na maaaring i-download — QIP, mga pamantayan sa inspection, traceability dossier, NCP at mga SOP sa rework.'
+      link: '/quality'
+      link_label: 'Tuklasin ang Sistema ng Kalidad'
+
+evidence_review:
+  tagline: 'Mga Ebidensya at Beripikasyon'
+  title: 'MGA NABERIPIKAHANG SPECIFICATION'
+  body: 'Ang lahat ng claim sa manufacturing sa pahinang ito ay bine-beripika ng aming Manufacturing Engineering Team sa planta sa Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, tala ng QC inspection, ulat ng pressure at structural test, at mga tala ng batch traceability. Huling beripikasyon ng mga specification: Setyembre 2026.'
+
+cta:
+  title: 'Magsimula sa Beripikasyon — Pagkatapos Ay Pag-usapan Natin ang Specs'
+  subtitle: 'Ipadala ang iyong kahilingan sa NDA, humingi ng registration pack, o mag-book ng audit slot. Beripikasyon muna; susunod ang usapan tungkol sa order. Ang pagsumite ng inquiry ay hindi nagko-commit sa iyo sa isang order.'
+  button_text: 'Humingi ng Verification Pack'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Factory Audit Checklist
+      href: /factory-audit-checklist
+    - text: Pagkakakilanlan ng Brand
+      href: /about/identity

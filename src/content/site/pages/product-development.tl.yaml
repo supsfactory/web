@@ -1,0 +1,107 @@
+meta:
+  title: 'SUP Product Development — Custom Design, Prototype & Production'
+  description: 'Pag-develop ng SUP product mula konsepto hanggang container: specification, engineering, prototyping, testing, tooling at mass production sa loob ng isang nakalaang pabrika ng SUP.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Product Development
+  title: 'Custom na Pag-develop ng SUP Product, Mula Konsepto hanggang Container'
+  subtitle: 'Anim na yugto ang nagpapaging production-ready na SUP board sa iyong ideya ng produkto — specification, engineering, prototyping, testing, tooling at mass production, lahat sa loob ng isang pabrika na may iisang pananagot na sistema ng kalidad.'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang pag-develop ng SUP product sa iSupfactory ay dumadaan sa anim na yugto — specification ng produkto, structural engineering, prototype sampling, testing at validation, custom tooling, at mass production. Ang unang pisikal na sample ay ipinapadala 7–12 araw pagkatapos ma-apruba ang specification; ang produksyon ay tumatakbo nang 25–35 araw pagkatapos ng kumpirmadong PO at deposito; ang pag-develop ng bagong mould ay nagdaragdag ng 15–20 araw.'
+  verified: 'Setyembre 2026'
+
+stages:
+  title: 'Ang Anim na Yugto ng Pag-develop ng SUP Product'
+  subtitle: 'May malinaw na deliverable ang bawat yugto, kaya laging alam mo kung nasaan ang iyong proyekto — at ano ang susunod na darating.'
+  items:
+    - title: '1. Ideya at Specification ng Produkto'
+      description: 'Heometriya ng board, saklaw ng timbang ng rider, volume, target sa konstruksyon at package ng accessory. Sapat na ang isang reference board, sketch o spec ng kalaban upang magsimula.'
+      icon: 'tabler:bulb'
+    - title: '2. Engineering at 3D Design'
+      description: 'Structural engineering, kapal ng drop-stitch at pagpili ng grade ng PVC, bukod sa manufacturability review at quotation — ibinabalik sa loob ng isang business day.'
+      icon: 'tabler:blueprint'
+    - title: '3. Prototype Sampling'
+      description: 'Ang iyong unang pisikal na sample ay ipinapadala sa loob ng 7–12 araw, may dokumentasyong approval sheet na sumasaklaw sa konstruksyon, mga kulay ng print at resulta ng pressure test.'
+      icon: 'tabler:tools'
+    - title: '4. Testing at Validation'
+      description: 'Pressure hold, lakas ng seam at pagsusuri sa dimensyon laban sa naaprubahang sample, kasama ang dokumentasyong CE at REACH na inihanda para sa iyong mga target na merkado.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Tooling at Mass Production'
+      description: 'Pag-develop ng custom mould sa loob ng 15–20 araw kapag kailangan; ang produksyon ay tumatakbo nang 25–35 araw na may mga QC checkpoint habang nagaganap ang proseso at batch traceability.'
+      icon: 'tabler:settings'
+    - title: '6. Delivery at Scale'
+      description: 'FOB, CIF o DDP logistics patungo sa 50+ bansa — pagkatapos ay mga repeat order sa iyong naitatag na linya na may matatag na lead time at naaprubahang artwork na naka-file.'
+
+why_inhouse:
+  title: 'Bakit Mas Maganda ang Pag-develop sa Loob ng Pabrika Kaysa sa Brokered na Proyekto'
+  subtitle: 'Ang paggawa ng development sa loob mismo ng planta ng produksyon ay nagpapabago sa iyong nakukuha sa bawat yugto.'
+  items:
+    - title: Walang Butas sa Pag-abot ng Design
+      description: 'Ang team ng engineering at drafting ay nagtatrabaho sa parehong palapag ng welding line — ang pagbabago sa drawing ay napupunta sa produksyon sa parehong linggo, hindi pagkatapos ng isang komersyal na balikan.'
+      icon: 'tabler:handshake'
+    - title: Mga Sample na Tumutugma sa Produksyon
+      description: 'Ang sample run at ang production run ay parehong gumagamit ng mga makina, materyales at QC station, kaya ang naaprubahang sample mismo ang tunay na tatanggapin mo sa sukat ng container.'
+      icon: 'tabler:stack-2'
+    - title: Engineering na Hindi Nagbebenta ng Anuman
+      description: 'Ang mga desisyon ay ginagawa batay sa target na gastos, timbang at tibay — hindi batay sa margin ng upsell, sapagkat pabrika ito at ang produksyon lang ang kita.'
+      icon: 'tabler:scale'
+    - title: Confidentiality bilang Permanenteng Kontrata
+      description: 'Ang NDA ay pinapirmahan bago ang anumang pagpapalitan ng file, at ang iyong artwork, tooling at mga file ng specification ay nananatiling pag-aari mo — hindi kailanman ginagamit muli, ibinebenta o ipinapakita sa ibang client.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Mga Gabay ng Mamimili"
+  title: 'Ang Kumpletong Aklatan ng Sourcing'
+  subtitle: 'Bawat yugto ng isang custom na proyektong SUP, naipapaliwanag gamit ang aming tunay na lead time, mga tuntunin at dokumentasyon.'
+  items:
+    - title: 'Private Label: Ang Kumpletong Hakbang-hakbang na Gabay'
+      body: 'Mula sa pagpili ng pabrika hanggang sa naipapadala na container — ang buong anim-hakbang na paglalakbay para sa mga bagong brand.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Paano Pumili ng SUP OEM Manufacturer'
+      body: 'Ang mga tanong sa audit na nagpapahiwalay ng tunay na pabrika mula sa trader: mga sertipikasyon, QC, mga sample at pag-aari.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'Timeline ng Pag-develop ng SUP Product'
+      body: 'Sample sa loob ng 7–12 araw, produksyon sa loob ng 25–35 araw, tooling na dagdag na 15–20 — ang buong kalendaryo, yugto por yugto.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Impormasyong Ihanda Bago Umorder'
+      body: 'Ang limang detalye na nagpapahintulot sa isang pabrika na mag-quote nang tumpak sa unang pagkakataon — at iwasan ang muling gawa sa spec.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'SUP OEM MOQ at Pricing'
+      body: 'Mga antas ng MOQ sa buong mga yugto ng sample (1–2), pilot (20–50) at volume (90–100+ kada 150 m roll), ang anim na cost driver at limang paraan upang makatipid nang hindi sinasakripisyo ang kalidad.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'CE Certification para sa Inflatable SUP'
+      body: 'Ano talaga ang saklaw ng CE, ang limang dokumentong dapat hingin, at kung paano i-verify na ang sertipiko ay nagngangalan ng iyong modelo.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Shipping: FOB vs CIF vs DDP'
+      body: 'Ano ang saklaw at gastos ng bawat incoterm, ang 4–6 linggong timeline ng sea freight, at aling tuntunin ang angkop sa iyong negosyo.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: FAQ
+  title: 'Mga Madalas Itanong Tungkol sa Pag-develop ng SUP'
+  questions:
+    - q: Kayo ba ay makakapag-develop ng SUP product mula sa isang ideya?
+      a: 'Oo. Sinusuportahan namin ang buong paglalakbay mula sa specification at engineering ng produkto hanggang sa prototype development, customization at mass production batay sa iyong mga kinakailangan. Sapat na ang isang sketch, isang reference board o kahit specification ng kalaban upang simulan ang engineering review.'
+    - q: Magkano ang halaga ng pag-develop ng SUP product?
+      a: 'Ang specification review at engineering assessment ay libre at ibinabalik sa loob ng isang business day. Ang prototype sampling ay na-quote kada proyekto pagkatapos maayos ang spec; ang pricing ng produksyon ay nakadepende sa mga materyales, volume at kung kailangan ng custom tooling.'
+    - q: Gaano katagal ang pag-develop ng SUP product?
+      a: 'Ang unang sample ay ipinapadala 7–12 araw pagkatapos ma-apruba ang specification, na may 3–7 araw kada round ng rebisyon. Ang produksyon ay tumatakbo nang 25–35 araw pagkatapos ng PO at deposito. Ang pag-develop ng custom mould ay nagdaragdag ng 15–20 araw sa simula, at ang sea freight ay nagdaragdag ng 4–6 linggo sa karamihan ng destinasyon.'
+    - q: Ano ang nauuna — sample o produksyon?
+      a: 'Laging ang sample. Ang isang pisikal na prototype ay ginagawa, sinusukat at inaapruba laban sa specification bago magsimula ang anumang production run. Hindi kami gumagawa ng bulk production sa mga design na hindi pa naaapruba.'
+    - q: Pumapirmahan ba kayo ng NDA para sa pag-develop ng produkto?
+      a: 'Oo. Ang NDA ay pinapirmahan bago ang anumang pagpapalitan ng file, at ang iyong mga design, artwork at tooling ay nananatiling pag-aari mo sa buong pag-develop at manufacturing.'
+    - q: Kayo ba ay makapagsasanggalang sa aking SUP design at mga specification?
+      a: 'Ang mga design, specification at konsepto ng produkto ng customer ay pinangangasiwaan nang kumpidensyal sa buong pag-develop at manufacturing. Ang iyong mga file ng tooling ay hindi kailanman ginagamit muli, ibinebenta o ipinapakita sa ibang client.'
+
+cta:
+  title: 'Simulan ang iyong proyektong SUP product'
+  subtitle: 'Magpadala ng sketch, reference board o specification — engineering review at quotation sa loob ng isang business day.'

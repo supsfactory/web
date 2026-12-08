@@ -1,0 +1,242 @@
+meta:
+  title: 'Kontrol ng Non-Conforming na SUP at Rework | OEM Factory | iSupfactory'
+  description: 'Kontrol ng non-conforming na produkto (ISO 9001:2015 Clause 8.7): quarantine ng NCR, kontroladong rework sa ilalim ng SRI, independiyenteng muling pagsusuri at witnessed destruction.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Kontrol ng Non-Conforming na Produkto
+  title: Proseso ng Paghihiwalay, Rework at Muling Pagsusuri para sa mga Non-Conforming na Produkto
+  subtitle: 'Sa QINGDAO VATRAD GROUP.,LTD., ang isang non-conforming na board ay hindi kailanman dumadaloy pa. Ang anumang produkto o component na nabigo sa mga natukoy na kriterya ng pagtanggap ay natutukoy, naitatala sa isang Non-Conformance Report (NCR), nilalagyan ng label at inihihiwalay, sinusuri ang apektadong saklaw, at idine-dispose sa tamang antas ng awtoridad. Ang pinapayagang rework ay sumusunod sa kontroladong instruksyon, ang mga naayos na item ay muling sinusuri laban sa orihinal na kriterya ng pagtanggap — kabilang ang kumpletong muling pagsubok kung kinakailangan — at ang produkto ay napapadala lamang pagkatapos ng awtorisadong pagpirma ng kalidad. Ipinapakita ng pahinang ito ang aming kontroladong pamantayan sa ilalim ng ISO 9001:2015 Clause 8.7 at ang ebidensya ng traceability sa likod nito.'
+  actions:
+    - text: I-download ang NCP Control SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: I-download ang Scrap at Destruction Certificate (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Humingi ng Quality Review
+      href: /contact
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga non-conforming na produkto ay hindi kailanman itinatago, inaayos nang impormal, o nirere-release nang walang beripikasyon sa QINGDAO VATRAD GROUP.,LTD. Ang bawat natukoy na non-conformance ay naitatala sa apektadong produkto, batch o component at nakaugnay sa isang NCR. Ang item ay nilalagyan ng label (HOLD / QUARANTINE / REJECTED), pisikal na inihihiwalay, at ang apektadong saklaw ay sinusuri ayon sa batch, material lot, yugto ng proseso at revision ng dokumento. Ang disposition ay pinagdedesisyunan sa antas ng awtoridad na tumutugma sa kalubhaan ng depekto: Ang mga minor na isyu ay pinipirmahan sa antas ng linya, ang mga major na isyu ay nangangailangan ng disposition ng QC Manager + Technical Engineer na may kontroladong rework instruction at 100% independiyenteng muling pagsusuri, at ang mga critical na isyu ay nangangailangan ng desisyon ng Material Review Board na may nakasulat na concession ng kliyente kung kinakailangan — kung hindi man ay mandatoryong witnessed destruction. Ang mga na-rework na item ay muling sinusuri laban sa orihinal na kriterya ng pagtanggap, ang mga pag-aayos ng air-tightness ay tumatanggap ng bagong kumpletong cycle ng pressure test, at ang shipment release ay nangyayari lamang pagkatapos ng awtorisadong pagpirma ng kalidad. Ang mga paulit-ulit o systemic na isyu ay nagti-trigger ng root-cause corrective action (CAPA).'
+  verified: 'Setyembre 2026'
+
+stats:
+  tagline: Sa Isang Tingin
+  title: Kontrol ng Non-Conformance sa mga Numero
+  stats:
+    - value: '7'
+      label: Mga hakbang mula pagtukoy hanggang corrective action
+    - value: '100%'
+      label: Muling pagsusuri ng bawat na-rework na board ng independiyenteng QA
+    - value: '24h'
+      label: Kumpletong muling pressure test para sa mga pag-aayos ng air-tightness
+    - value: '≥ 5 yr'
+      label: Pag-iimbak ng ebidensya ng witnessed destruction (SHA-256 vault)
+
+nc_intro:
+  tagline: Kontrol ng mga Non-Conforming na Produkto
+  title: Ano ang Nangyayari Kapag Hindi Tumugma ang Produkto sa mga Kriterya
+  body: |
+    Ang mga produkto o component na hindi tumutugma sa mga natukoy na kriterya ng pagtanggap ay natutukoy at kinokontrol upang maiwasan ang hindi nilayong paggamit, karagdagang proseso o pagpapadala. Ang mga naaangkop na kriterya ng pagtanggap ay batay sa aprubadong sample, technical specification, artwork, bill of materials, mga kinakailangan sa packaging at project inspection plan.
+
+    Ang mga non-conforming na item ay sinusuri upang matukoy ang apektadong saklaw at ang angkop na disposition. Ayon sa isyu, ang item ay maaaring hawakan, ayusin sa ilalim ng kontroladong instruksyon, palitan, tanggihan o pangasiwaan sa ibang paraan sa pamamagitan ng aprubadong proseso. Ang mga na-rework o naayos na item ay muling sinusuri bago i-release. Ang shipment release ay pinapayagan lamang pagkatapos makumpleto ang mga kaugnay na tala ng kalidad at tumutugma ang produkto sa mga naaangkop na kriterya ng pagtanggap.
+
+nc_flow:
+  tagline: Standard na 7-Step na Saradong Loop
+  title: Mula Pagtukoy Hanggang Corrective Action
+  subtitle: 'Isang kontroladong loop para sa bawat non-conformance: tukuyin, i-quarantine, suriin, i-rework o palitan, muling suriin, i-release o tanggihan, pabutihin.'
+  steps:
+    - step: '01'
+      title: Tukuyin
+      desc: 'Ang anumang natukoy na non-conformance ay naitatala sa apektadong produkto, batch o component at sinusuri laban sa mga naaangkop na kinakailangan ng proyekto. Maaaring mangyari ang pagtuklas sa incoming material, in-process control, final testing, packing o pagsusuri ng kliyente/third-party.'
+    - step: '02'
+      title: I-quarantine
+      desc: 'Ang mga item ay malinaw na natutukoy at inilalagay sa ilalim ng kontroladong hold o quarantine status upang maiwasan ang hindi nilayong paggamit, karagdagang proseso o pagpapadala. Ang mga label na HOLD / QUARANTINE / REJECTED ay may dalang numero ng NCR, SKU, batch, dami, paglalarawan ng depekto at petsa.'
+    - step: '03'
+      title: Suriin
+      desc: 'Ang apektadong saklaw at angkop na disposition ay sinusuri: isang unit, shift lot, buong batch o maraming batch — sa mga ibinabahaging material lot, artwork revision, yugto ng proseso at revision ng dokumento. Inilalapat ang karagdagang containment o pinalakas na pagsusuri kung kinakailangan.'
+    - step: '04'
+      title: Rework o Replacement
+      desc: 'Ang pinapayagang rework ay sumusunod sa aprubadong instruksyon na nagtutukoy ng apektadong item, paraan, mga materyal, inspection point at mga kinakailangan sa muling pagsusuri. Ang mga hindi aprubadong pagbabago sa specification ng produkto, artwork, konpigurasyon ng accessory o packaging ay hindi kailanman pinapayagan. Ang mga replacement na item ay muling pumapasok sa mga naaangkop na inspection gate.'
+    - step: '05'
+      title: Muling Pagsusuri
+      desc: 'Ang mga na-rework o naayos na item ay muling sinusuri laban sa mga naaangkop na kriterya ng pagtanggap. Ang orihinal na nabigong katangian at anumang kaugnay na katangiang posibleng maapektuhan ng rework ay beripikahan bago i-release — ng independiyenteng QC, at may bagong kumpletong 24h na cycle ng pressure test para sa mga pag-aayos ng air-tightness.'
+    - step: '06'
+      title: I-release o Tanggihan
+      desc: 'Ang produkto ay nirere-release lamang pagkatapos makumpleto ang kinakailangang muling pagsusuri at kumpirmahin ng awtorisadong tauhan ng kalidad ang konformidad sa mga naaangkop na kinakailangan ng proyekto. Ang mga item na hindi maidala sa konformidad ay tinatanggihan, pinalilitan, isinasauli o idine-dispose sa ilalim ng kontroladong proseso — kabilang ang witnessed physical destruction.'
+    - step: '07'
+      title: Corrective Action
+      desc: 'Ang mga paulit-ulit, mahahalaga o systemic na non-conformance ay sinusuri para sa root cause at corrective action (CAPA). Ang mga pagpapabuti ay maaaring kabilangan ng update sa work instruction, kontrol sa materyal, inspection point, training, supplier management o document control.'
+
+nc_pillars:
+  tagline: Mga Haligi ng Tiwala ng Mamimili
+  title: Tatlong Kontrol na Nagpoprotekta sa Iyong Brand
+  subtitle: 'Ang proseso ay idinisenyo sa mga tanong na aktwal na itanong ng mga overseas na mamimili: itatago ba ang mga problema, lalabas ba sa kontrol ang rework, at muling ba beripikahin ang mga naayos na board.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Mga Kontroladong Instruksyon Lamang
+      desc: 'Ang rework ay mahigpit na pinamamahalaan ng awtorisadong Standard Rework Instructions (SRI). Ang mga hindi aprubadong pagbabago sa field, pagpapalit ng specification, o pagbabago ng artwork nang walang nakasulat na awtorisasyon ay mahigpit na ipinagbabawal.'
+    - icon: 2
+      icon_bg: green
+      title: Independiyenteng Muling Pagsusuri
+      desc: 'Ang mga na-rework na board ay dumadaan sa 100% muling pagsusuri ng mga QA inspector laban sa orihinal na kriterya ng pagtanggap. Ang mga pag-aayos ng air-tightness ay nangangailangan ng bago at kumpletong 24h na cycle ng pressure test — hindi kailanman bahagyang re-check.'
+    - icon: 3
+      icon_bg: purple
+      title: Awtorisadong Pagpirma at Traceability
+      desc: 'Ang shipment release ay pinapayagan lamang pagkatapos ng kumpletong dokumentasyon ng NCR at awtorisadong pagpirma ng QC, na ang status ng batch ay lumilipat mula HOLD patungo RELEASED. Ang mga systemic o paulit-ulit na desbasyon ay awtomatikong nagti-trigger ng root-cause CAPA workflow.'
+
+nc_photos:
+  tagline: Sa Factory Floor
+  title: Quarantine, Rework at Muling Pagsusuri sa Praktika
+  subtitle: Ang mga larawan mula sa aming workshop sa Qingdao ay nagpapakita kung paano pisikal na inihihiwalay ang mga non-conforming na board, inaayos sa ilalim ng kontroladong instruksyon at muling beripikahan bago ang anumang desisyon sa release.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Mga inflated na inflatable SUP board sa factory air-tightness test area na sinusubaybayan ng mga digital pressure gauge
+      title: Gate ng Muling Pagsusuri
+      desc: 'Pagkatapos ng rework, ang bawat board ay babalik sa QC test area para sa independiyenteng muling beripikasyon: ini-inflate at sinusubaybayan gamit ang mga digital pressure gauge laban sa project-approved na kriterya ng pagtanggap — hindi kailanman bahagyang check.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Mga checksheet ng quality control at label ng kontroladong hold status sa inspection station ng pabrika
+      title: Hold at Quarantine Station
+      desc: 'Inspection station na may mga QC checksheet at pag-label ng status. Ang anumang item na nabigo sa kriterya ng pagtanggap ay nagtataglay ng HOLD / QUARANTINE, naitatala sa isang NCR at pisikal na inihihiwalay — hindi ito makakalusot sa packing hanggang makumpleto ang awtorisadong disposition at mandatoryong muling pagsusuri.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: QC technician na nagsasagawa ng kontroladong air-tightness rework sa isang inflatable SUP sa rework station ng pabrika
+      title: Kontroladong Rework Station
+      desc: 'Ang rework ay isinasagawa sa dedicated na station sa ilalim ng aprubadong SRI instruction: minamarkahan ang depekto, nananatiling nasa HOLD ang board, at pagkatapos ng kinakailangang cure period ay babalik ito sa test area para sa muling pagsusuri laban sa orihinal na kriterya ng pagtanggap.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Demonstration ng workshop sa mga pagsusuri ng quality control sa pabrika ng Qingdao
+      title: Workshop QC Demonstration
+      desc: 'Demonstration na larawan mula sa workshop na nagpapakita ng mga pagsusuri ng quality control na inilalapat sa praktika, sumusuporta sa mga tala ng inspection at status-control na binabanggit sa buong pahinang ito.'
+
+nc_severity:
+  tagline: Kalubhaan ng Depekto at Awtoridad
+  title: Klasipikasyon ng Kalubhaan at Awtoridad sa Disposition
+  subtitle: Hindi bawat non-conformance ay panghawakan sa parehong antas — ang awtoridad sa disposition ay lumalaki ayon sa kalubhaan ng depekto, mula pagpirma sa antas ng linya hanggang Material Review Board at concession ng kliyente.
+  headers:
+    severity: Kalubhaan
+    examples: Mga Karaniwang Halimbawa
+    authority: Awtoridad at Kontrol sa Disposition
+    control: Kundisyon ng Release
+  rows:
+    - severity: 'Minor'
+      examples: 'Kulub sa sulok ng carton, bahagyang non-critical na misalignment ng accessory'
+      authority: 'Section QC lead + line supervisor na on-site na pagpirma, palitan o i-release'
+      control: 'Naitatala sa NCR; walang epekto sa function ng produkto o mga kinakailangan ng kliyente'
+    - severity: 'Major'
+      examples: 'Mabagal na leak ng valve, misalignment ng EVA lampas sa tolerance (>2 mm), kulang na accessory'
+      authority: 'Naglalabas ang QC Manager + Technical Engineer ng kontroladong rework instruction (SRI)'
+      control: '100% independiyenteng muling pagsubok sa orihinal na nabigo at apektadong katangian bago i-release'
+    - severity: 'Critical'
+      examples: 'Pinsala sa drop-stitch chamber, bula o bitak sa rail sa ilalim ng mataas na presyon, maling print o desbasyon ng kulay ng logo ng kliyente'
+      authority: 'Desisyon ng Material Review Board (MRB); nakasulat na concession ng kliyente kung kinakailangan'
+      control: 'Walang release nang walang awtorisadong concession; kung hindi man ay mandatoryong witnessed physical destruction'
+
+nc_matrix:
+  tagline: Matrix ng Engineering Protocol
+  title: Matrix ng Disposition at Muling Pagsusuri ng Depekto sa SUP
+  subtitle: Mga standard na engineering protocol na inilalapat sa mga pinakakaraniwang desbasyon sa produksyon — ang parehong mga kwantipikadong parameter na maaaring beripikahan ng mga kliyente sa panahon ng audit.
+  headers:
+    defect: Kategorya ng Depekto
+    protocol: Kontroladong Protocol ng Disposition
+    validation: Independiyenteng Muling Pagsusuri at Validation
+  rows:
+    - defect: 'Mabagal na Leak ng Valve'
+      protocol: 'Ihiwalay ang board. Buoin ang valve core gamit ang calibrated na torque tool (25 N·m), linisin ang panloob na thread, palitan ang silicone O-ring at muling i-torque.'
+      validation: 'Isisid sa bubble solution; muling i-inflate sa 18 PSI para sa buong 24h na muling pagsubok ng pressure drop (ΔP ≤ 0.05 PSI).'
+    - defect: 'Bula ng Hangin sa Rail Seam'
+      protocol: 'I-quarantine ang shift lot. I-delaminate ang zone ng bula gamit ang heat-assist nozzle, linisin ang ibabaw gamit ang solvent, maglapat ng two-component na PU adhesive sa ilalim ng 5 bar na presyon.'
+      validation: '100% visual at tactile na pagsusuri ng seam; structural proof pressure test (18.0 PSI) plus 24h na air-tightness hold.'
+    - defect: 'Misalignment ng EVA Pad'
+      protocol: 'Heat-assist peel gamit ang temperature-regulated na tool (80°C). Muling iposisyon gamit ang precision na acrylic positioning jig.'
+      validation: 'Beripikasyon ng clearance tolerance (≤ ±1.5 mm), pagsusuri ng simetriya ng diamond pattern, 100% pagsubok sa adhesion ng pagdidikit ng gilid.'
+    - defect: 'Typo sa Branding / Logo'
+      protocol: 'Agad na ihinto ang print line. Hawakan ang lahat ng nai-print na panel. Suriin ang vector revision kasama ang kliyente; zero na hindi aprubadong pagbabago.'
+      validation: 'Pagsusuri ng kulay gamit ang spectrophotometer (ΔE ≤ 1.5); 100% visual na beripikasyon ng pagkakatugma ng teksto laban sa client-signed na vector master PDF.'
+    - defect: 'Mismatch sa Packaging / Kulang na SKU'
+      protocol: 'I-quarantine ang export pallet. Buklatin at isagawa ang 100% itemized na pagsusuri ng BOM (pump, fin, leash, paddle, repair tube).'
+      validation: 'Inline na dynamic na electronic checkweigher validation (±30 g variance); beripikasyon gamit ang optical na 2D barcode scanner.'
+
+nc_scrap:
+  tagline: Zero na Paglusot sa Merkado
+  title: Witnessed Scrap at Destruction — Zero-Defect na Anti-Diversion Protocol
+  body: |
+    Kailangan ng mga overseas na brand partner ng katiyakan na ang mga board na nabigo ay hindi kailanman makararating sa secondary retail, grey market o e-commerce channel. Ang mga board na hindi maidala sa konformidad ay sinusira sa ilalim ng witnessed at naitatalang protocol:
+
+    **1. Pagputol ng hardware at accessory.** Sa pangangasiwa ng QA Director, nag-aalis ang hydraulic shear ng lahat ng 316 stainless-steel na D-ring, webbing ng carry-handle at luggage buckle. Ang valve assembly ng inflation at ang base ng fin-box (US-Box / snap-in fin) ay ginugugol sa ugat ng board, inaalis ang anumang masasalbang component.
+
+    **2. Paghihiwa ng drop-stitch at pagbabahagi ng rail.** Ang panloob na drop-stitch core ay kruss-cut sa buong board at deck gamit ang malalalim na criss-cross na hiwa (≥ 50 cm kada hiwa), at ang pinalakas na side rail ay pinuputol sa hindi bababa sa 4 na segment — permanenteng sinisira ang kakayahang mag-seal at ang buoyancy.
+
+    **3. Video at photo vault.** Ang destruction ay naitatala bilang uncut na 1080p video na may close-up ng serial barcode, proseso ng pagputol, paghihiwa ng core at ang huling tinimbang na scrap pile. Ang video ay hash (SHA-256) at ini-archive sa kontroladong server nang ≥ 5 taon.
+
+    **4. Sertipikadong pagtatapon ng basura.** Ang lahat ng fragment ng PVC at drop-stitch ay tinutimbang, naitatala sa outbound ledger at isinasakay lamang ng mga kwalipikadong polymer-recycling partner — walang residue na lumalabas sa pasilidad sa anumang ibang channel.
+
+    > **Garantiya ng proteksyon sa brand:** Ginagarantiya ng QINGDAO VATRAD GROUP CO., LTD. ang 100% destruction ng mga out-of-spec na watercraft na hindi na-rework. Walang factory second o compromised na board na kailanman pumasok sa secondary retail, grey market o e-commerce channel. Ang Scrap at Destruction Certificate (VAT-QA-SCRAP-CERT-2026) ay nagtatala ng produkto, batch, konklusyon ng MRB, witness photo at dual sign-off ng QA Director at Plant Manager.
+
+nc_downloads:
+  tagline: Mga Downloadable na Dokumento ng QMS
+  title: Kontroladong Bilingual na Dokumento (PDF)
+  subtitle: Mga opisyal na EN/ZH bilingual na dokumento ng QINGDAO VATRAD GROUP.,LTD. — nakaayos sa ilalim ng ISO 9001:2015 Clause 8.7 at handa na para sa customer audit, B2B technical whitepaper at kontroladong distribusyon sa shop-floor.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: Non-Conforming Product Control SOP (PDF)
+      desc: 'Bilingual na SOP na batay sa ISO 9001:2015 Clause 8.7: 8-stage na saradong kontrol, matrix ng disposition ng depekto sa SUP, estruktura ng datos ng NCR at commitment sa kalidad ng kliyente.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: S
+      icon_bg: orange
+      title: Scrap at Destruction Certificate (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: traceability ng produkto at batch, konklusyon ng MRB, 4-step na protocol ng physical destruction, mga field ng witness photo at dual sign-off block.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: R
+      icon_bg: green
+      title: Controlled Rework Governance (Pahina)
+      desc: 'Kasamang pahina para sa mga aprubadong method card ng air-tightness rework na MC-RW-01 hanggang MC-RW-06 at ang 7-step na kontroladong rework workflow.'
+      link: '/factory/quality-inspection'
+      link_label: Tingnan ang pahina
+    - icon: C
+      icon_bg: purple
+      title: Rework Change Control Standard (Pahina)
+      desc: 'Pormal na ISO 9001 change control para sa mga rework parameter: ECR, risk classification, approval matrix, validation plan at Poka-Yoke safeguard — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Tingnan ang pahina
+
+faqs:
+  tagline: FAQ
+  title: FAQ ng Kalidad at Kontrol sa Depekto para sa mga Global na Mamimili
+  items:
+    - q: 'Paano ninyo ginagarantiya na ang mga na-rework na board ay tumutugma sa buong pamantayan sa kaligtasan?'
+      a: 'Ang anumang na-rework na board ay itinuturing na bagong unit at dapat kumpletuhin ang eksaktong parehong buong test cycle mula sa simula — para sa mga pag-aayos ng air-tightness, isang kumpletong 24h na pressure test. Ang mga independiyenteng QC inspector, hindi ang mga rework operator, ang nagsasagawa ng release validation.'
+    - q: 'Magpapadala ba ang pabrika ng mga board na may maliliit na cosmetic na desbasyon nang hindi namin sinasabi?'
+      a: 'Hindi kailanman. Ang anumang desbasyon na nakakaapekto sa customer-approved na golden sample, artwork ng logo, colorway o packaging ay nangangailangan ng pormal na nakasulat na Concession Agreement na pinirmahan ng kliyente bago ang shipment release.'
+    - q: 'Ano ang mangyayari kung nabigo ang na-rework na board sa muling pagsusuri?'
+      a: 'Hindi irere-release ang board. Bubalik ito sa bagong review ng disposition, at kung hindi ito maidala sa konformidad ay papalitan, tatanggihan o sisirain sa ilalim ng witnessed scrap protocol. Ang paulit-ulit na pagkabigo ng parehong klase ng depekto ay nagti-trigger ng root-cause CAPA.'
+    - q: 'Maaari bang ibenta ang mga board na nabigo bilang factory second o sa ibang channel?'
+      a: 'Hindi. Ang mga out-of-spec na board na hindi na-rework ay pisikal na sinisira sa ilalim ng witnessed scrap protocol — pinuputol ang hardware, ginugupit ang core at rail, naitatala ang video na may SHA-256 hash at ini-archive nang hindi bababa sa 5 taon. Ang Scrap at Destruction Certificate ay pinipirmahan ng QA Director at Plant Manager.'
+    - q: 'Paano sinusuri ang apektadong saklaw kapag may natagpuang depekto?'
+      a: 'Ang saklaw ay sinusuri ayon sa pagkakakilanlan ng produkto, production batch, batch ng materyal o component, yugto ng proseso at naaangkop na revision ng dokumento. Kung kasangkot ang parehong material lot, artwork revision o workstation, ang mga apektadong produkto ay hinihawakan at sinusuri nang naaayon.'
+    - q: 'Kailangan ba ninyo ng aming pag-apruba bago gumawa ng concession?'
+      a: 'Oo. Ang anumang pagtanggap sa ilalim ng naka-documentong concession na nakakaapekto sa mga kinakailangan ng kliyente — aprubadong sample, specification, artwork, packaging o kriterya ng pagtanggap — ay nangangailangan ng nakasulat na pag-apruba ng kliyente bago i-release. Kung wala ito, ang produkto ay inaayos ayon sa orihinal na kinakailangan, pinalilitan o tinatanggihan.'
+    - q: 'Anong dokumentasyon ang matatanggap namin para sa isang non-conformance?'
+      a: 'Saklaw ng tala ng NCR ang numero ng NCR, yugto ng pagtuklas, produkto/SKU, batch, mga naaangkop na revision ng dokumento, paglalarawan ng depekto, containment, disposition, reference ng rework instruction, resulta ng muling pagsusuri at pag-apruba sa release o pagsara — available ayon sa iyong project quality agreement.'
+
+cta:
+  title: Ang mga Isyu sa Kalidad ay Panghawakan sa Pamamagitan ng Kontroladong Proseso
+  desc: 'Ibahagi ang iyong mga partikular na kinakailangan sa kalidad, pagsusuri o dokumentasyon sa panahon ng inquiry — maaari naming suriin ang mga naaangkop na control point bago ang pag-develop ng sample o production planning.'
+  actions:
+    - text: Pag-usapan ang mga Kinakailangan sa Kalidad
+      variant: primary
+      href: /contact
+    - text: I-download ang NCP Control SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: I-download ang Scrap Certificate (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

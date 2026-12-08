@@ -1,0 +1,169 @@
+meta:
+  title: 'Proof Center —Ang Ebidensya sa Likod ng Bawat Claim sa Manufacturing'
+  description: 'Proof folder sa likod ng mga claim ng iSupfactory: mga relasyon ng entity, mga sertipiko na may saklaw, listahan ng kagamitan, batch traceability at dokumentasyon ng inspeksyon.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Factory Evidence Hub'
+  title: 'Proof Center —Lahat ng Aming Sinasabi, Naka-file Dito'
+  subtitle: 'Isang pahina na nagmamapa ng bawat claim sa site na ito sa ebidensya nito: ang rehistradong entity sa likod ng pabrika, mga sertipiko na may saklaw, ang mga makinang gumagawa ng trabaho, at mga batch record na nabubuhay sa bawat production run.'
+  actions:
+    - { variant: primary, text: 'Humingin ng Verification Pack', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Tuklasin ang Quality System', href: '/quality' }
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang tanikala mula claim patungong ebidensya ay: bawat pahayag sa site na ito ay may suportang rehistrasyon, sertipiko, makina, dokumento o test record — at bawat isa sa mga iyon ay maaaring suriin. Ang iSupfactory ang division ng iSupfactory para sa pag-develop at manufacturing ng SUP product ng Qingdao Vatrad Group Co., Ltd. (norehistro sa Qingdao mula pa noong 2012). Ang 12,500 m² na planta ay may ISO 9001:2015 quality management, ISO 25649 compliance, dokumentasyon ng CE conformity, BSCI social compliance (audit report sa kahilingan) at dokumentasyon ng materyales na REACH/RoHS kada order. Ang bawat inflatable chamber ay sinusubokan sa 18.0 PSI sa loob ng 24 oras na may awtomatikong pag-reject kapag lampas sa 0.50 PSI na pagbaba, at ang mga batch record ay pinapanatili sa ilalim ng 10-taong ERP traceability. Ang paper trail ay nai-publish o naibabahagi, at ang pabrika mismo ay bukas sa audit.'
+  verified: 'Setyembre 2026'
+
+entities:
+  tagline: 'Sino ang Nasa Likod ng Pabrika'
+  title: 'Isang Operasyon ng Manufacturing, Isang Legal na Entity'
+  subtitle: 'Ang panig ng benta, ang division ng manufacturing at ang legal na entity ay lahat nauuusad sa isang operasyon na mabe-verify mo mula sa website hanggang sa rehistro ng kumpanya.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory —ang pampublikong website'
+      desc: 'Ang linya ng SUP OEM/ODM at private label na produkto na may pampublikong dokumentasyon nito: katalogo, MOQ guide, mga pahina ng quality system at case study. Ang pangalang kinakalakalan mo ay ang pangalang sinusuri mo.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Pahina ng site entity'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad —ang division ng manufacturing'
+      desc: 'Ang division ng marine manufacturing sa likod ng planta: mga SUP board, inflatable boat at RIB na ginagawa sa parehong pasilidad ng Qingdao. Ang dokumentasyon ng produkto at kalidad ay inilalabas sa ilalim ng pangalang ito.'
+      link: '/factory'
+      link_label: 'Tuklasin ang pabrika'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. —ang legal na entity'
+      desc: 'Ang rehistradong manufacturer (mula pa noong 2012) na nagpapatakbo ng 12,500 m² na planta sa Laixi Economic Development Zone, Qingdao. Ang mga detalye ng rehistrasyon, export trade license at mga record ng audit ay ibinabahagi sa ilalim ng NDA o sa panahon ng audit.'
+      link: '/oem-trust-assurance'
+      link_label: 'Tingnan ang verification case study'
+
+proof_stats:
+  - value: '12,500 m²'
+    label: 'Isang palapag ng pabrika'
+    detail: '4 na espesyalisadong workshop, bukas sa mga audit'
+  - value: '350+'
+    label: 'Mga manggagawa sa site'
+    detail: '25+ engineer sa R&D, materyales at QC'
+  - value: '120,000+'
+    label: 'Mga board kada taon'
+    detail: '~10,000 board/buwan sa 4 na awtomatikong linya'
+  - value: '50+'
+    label: 'Mga bansang pinaglilingkuran'
+    detail: 'Europa, Americas, APAC, Middle East'
+  - value: '7-stage'
+    label: 'Sistema ng inspection gate'
+    detail: 'Node 01–07, naitala kada serial number'
+  - value: '10 taon'
+    label: 'ERP batch traceability'
+    detail: 'Mga batch record na pinapanatili at naka-link kada lot'
+
+certifications:
+  tagline: 'Mga Sertipiko at Saklaw'
+  title: 'Ano ang Aming Hawak, Ano ang Saklaw Nito, Paano Ito Nabe-verify'
+  subtitle: 'Ang nai-publish na listahan —hindi kailanman "available on request only". Ang mga numero ng sertipiko at record ng audit ay ibinibigay sa kahilingan o sa panahon ng audit.'
+  headers:
+    certificate: 'Sertipiko / standard'
+    scope: 'Saklaw'
+    verify: 'Paano i-verify'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Quality management para sa design at produksyon ng SUP'
+      verify: 'Numero ng sertipiko at mga record ng audit sa kahilingan o sa panahon ng audit'
+    - certificate: 'ISO 25649'
+      scope: 'Kaligtasan at structural compliance ng inflatable craft (Europa)'
+      verify: 'Dokumentasyon ng conformance kada product family'
+    - certificate: 'CE'
+      scope: 'EU conformity para sa mga produktong inflatable SUP'
+      verify: 'Dokumentasyon ng CE na kasama sa mga order'
+    - certificate: 'BSCI'
+      scope: 'Social compliance para sa pasilidad at mga manggagawa'
+      verify: 'Audit report na makukuha sa kahilingan'
+    - certificate: 'REACH & RoHS'
+      scope: 'Mga pinaghihigpitang sangkap at dokumentasyon ng materyales'
+      verify: 'Dokumentasyon ng materyales sa bawat order'
+    - certificate: 'Third-party inspection (opsyon)'
+      scope: 'Pre-shipment inspection ng SGS, TÜV, BV o Intertek'
+      verify: 'ISO 2859-1 Level II, naka-iskedyul ayon sa iyong pagpili'
+
+evidence_gates:
+  tagline: 'Nasaan ang Ebidensya'
+  title: 'Mga Evidence Folder —Binuksan para sa Inspeksyon'
+  subtitle: 'Bawat folder ay isang live na pahina na maaari mong balikan ngayon, bukod pa sa mga file na kasama ng iyong order.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Listahan ng kagamitan at makinarya'
+      desc: 'Cutting, welding, lamination, printing at assembly bukod pa sa QC lab —mga makina na may pangalan, spec at kung ano ang ginagawa ng bawat isa. Humingi ng live na walkthrough.'
+      link: '/factory/equipment'
+      link_label: 'Buksan ang listahan ng kagamitan'
+    - icon: P
+      icon_bg: green
+      title: 'Mga larawan at ulat ng inspection gate'
+      desc: 'Pitong inspection gate na may mga larawan mula sa palapag ng pabrika at link ng bilingual na ulat —ano ang sinusuri, gamit ang aling paraan, laban sa aling pamantayan, naitala saan.'
+      link: '/factory/process'
+      link_label: 'Buksan ang mga inspection gate'
+    - icon: Q
+      icon_bg: orange
+      title: 'QC lab at mga proseso ng pagsusuri'
+      desc: 'Universal tensile tester (ASTM D751), seam peel tester (ISO 6185), air-retention rig at xenon-arc weathering chamber —ang mga makinang nagbe-verify ng mga fabric at chamber.'
+      link: '/factory/quality-lab'
+      link_label: 'Buksan ang lab'
+    - icon: T
+      icon_bg: purple
+      title: 'Sample ng traceability at quarantine'
+      desc: 'Ang literal na tanikala mula sa raw roll hanggang sa naipapadalang board, ang 7-hakbang na quarantine flow para sa hindi kumpirmadong stock, at ang defect matrix na namamahala sa mga disposition.'
+      link: '/factory/quality-inspection'
+      link_label: 'Buksan ang file ng traceability'
+
+traceability:
+  tagline: 'Isang Batch, Sinundan Mula Roll Hanggang Board'
+  title: 'Ano Talaga ang Anyo ng Traceability'
+  body: |
+    Ang bawat batch ay binibigyan ng **10-taong ERP lot code**. Ang tanikalang naitala sa ilalim ng isang lot:
+
+    - **Incoming roll** —sertipiko ng materyales, numero ng roll, batch ng fabric na sinusuri (tensile, tear, seam)
+    - **Cutting** —CNC nesting job laban sa design file, naitala ang porsyento ng basura
+    - **Welding at lamination** —linya, operator, mga parameter ng makina kada chamber
+    - **Assembly** —serial number ng board, uri ng valve, lot ng deck pad
+    - **Test** —18.0 PSI × 24 h na hold kada chamber, awtomatikong pag-reject kapag lampas sa 0.50 PSI na pagbaba
+    - **Release** —100-point checklist kada board, pag-pirmahang muli ng QA Director kada batch
+    - **Onward** —Certificate of Conformance na kasama ng shipment; nakalaang audit right sa kontrata
+
+    Hilingin ang sample QC record bago ang iyong unang order —pareho ito ng format na matatanggap mo kasama ng iyong shipment.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Mga Tanong sa Ebidensya ng mga Mamimili'
+  items:
+    - q: 'Para lang ba sa verification ang pahinang ito, at hindi pumapalit sa due diligence?'
+      a: 'Tama —ipinapakita ng pahinang ito kung saan mabe-verify ang bawat claim: rehistrasyon ng entity, mga sertipiko, mga makina, mga record at isang plantang bukas sa audit.Ang iyong karaniwang mga hakbang sa due diligence (pagsusuri sa rehistrasyon, audit, third-party inspection) ay nananatiling naaangkop at malugod naming tinatanggap.'
+    - q: 'Anong entity ang dapat lumabas sa dokumentasyon ng aking order?'
+      a: 'Ang mga order ay inilalagay sa Qingdao Vatrad Group Co., Ltd., na gumagana bilang Vatrad (division ng manufacturing), na ang iSupfactory ang linya ng SUP product. Ang mga dokumento ng kontrata ay pinapirmahan ng Sales VP, Chief Engineer at QA Director.'
+    - q: 'Makakakuha ba ako ng kopya ng mga sertipiko bago umorder?'
+      a: 'Oo —ang mga numero ng sertipiko at record ng audit ay ibinibigay sa kahilingan o sa panahon ng audit. Ang listahan ay nai-publish, hindi kailanman "available on request only".'
+    - q: 'Paano ko mabe-verify ang mga batch test record nang aking sarili?'
+      a: 'Ang bawat chamber ay sinusubokan sa 18.0 PSI sa loob ng 24 oras na may awtomatikong pag-reject kapag lampas sa 0.50 PSI na pagbaba; ang mga test log ay naka-link sa mga serial number at ipinapadala kasama ang Certificate of Conformance kada batch. Ang pre-shipment inspection ng SGS, TÜV, BV o Intertek ayon sa ISO 2859-1 Level II ay maaaring i-iskedyul ayon sa iyong pagpili.'
+    - q: 'Saklaw ba ng mga sertipiko ang mga accessory?'
+      a: 'Ang dokumentasyon ng materyales na REACH/RoHS ay nalalapat sa mga board at accessory na ibinibigay sa parehong order, at ang mga QC checklist ay sumasaklaw sa kumpletong kit —board, paddle, pump, leash at bag.'
+    - q: 'Ano ang mangyayari sa ebidensya pagkatapos ng order?'
+      a: 'Ang ERP batch traceability ay pinapanatili sa loob ng 10 taon. Ang mga QMS SOP at pamantayan sa inspeksyon ay nananatiling ma-download, at ang mamimili ay nag-iingat ng audit right sa panahon ng produksyon ayon sa kontrata.'
+
+cta:
+  title: 'I-verify Muna —Pagkatapos Ay Pag-usapan Natin ang Specs'
+  subtitle: 'Hilingin ang registration pack, mga kopya ng sertipiko o slot para sa audit. Ang verification ang nauuna; ang usapan tungkol sa order ay susunod. Ang pagsumite ng inquiry ay hindi ka gagawing obligado sa isang order.'
+  button_text: 'Humingin ng Verification Pack'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Pagkakakilanlan ng Brand
+      href: /about/identity
+    - text: Factory Audit Checklist
+      href: /factory-audit-checklist

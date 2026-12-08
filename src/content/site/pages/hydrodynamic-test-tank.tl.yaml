@@ -1,0 +1,115 @@
+meta:
+  title: 'Hydrodynamic Test Tank — Pagsusuri ng Performance ng SUP Board'
+  description: 'I-validate ang performance ng hull ng SUP board gamit ang aming hydrodynamic test tank. Scale-model towing, planing analysis, at pagsukat ng drag para sa mga hugis ng board.'
+  dateModified: '2026-08'
+  back_text: 'Bumalik sa R&D Center'
+  home_label: 'Home'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Sinusubukan namin sa tank ang mga hugis ng SUP hull sa 1:3 hanggang 1:5 model scale — nose profile, rail radius, rocker at wetted surface — sinusukat ang drag, glide efficiency at stability bago mag-commit sa full-size na prototype. Ang isang linggo sa tank ay nagbabalik ng datos ng performance na aabutin ng ilang buwan ng full-scale na trial and error.'
+  verified: 'Setyembre 2026'
+
+hero:
+  tagline: 'Lab 04'
+  title: 'Hydrodynamic Test Tank'
+  subtitle: 'Pinapatunayan ang performance bago ang unang full-scale na prototype'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Pagsusuri ng performance sa hydrodynamic test tank ng Vatrad'
+
+intro: 'Karaniwang maling akala na ang hydrodynamic testing ay nakalaan lamang para sa mga barko at karerahang sasakyan. Sa totoo lang, ang performance ng isang SUP board — isang planing hull na 10 hanggang 14 talampakan — ay kasingdepende rin sa hugis nito sa ilalim ng tubig tulad ng anumang iba pang sasakyan. Ang nose profile, rail radius, rocker at wetted surface area ay lahat may malaking epekto sa drag, glide efficiency at stability. Sa {SITE.name}, nagpapatakbo kami ng dedicated na hydrodynamic test tank na nagpapahintulot sa amin na kwantipikahin ang mga epektong ito sa model scale — bago mag-commit ng tela at tooling para sa isang full-size na prototype.'
+
+content_html: |
+  <h2>Bakit i-tank-test ang isang SUP board?</h2>
+  <p>Ang pagsubok sa model scale (karaniwang 1:3 hanggang 1:5) ay nagbibigay sa amin ng kakayahang paulit-ulit na baguhin ang mga hugis ng board nang mabilis at episyente sa gastos. Ang isang linggo sa tank ay makakabuo ng parehong datos ng performance na mangangailangan ng ilang buwan ng full-scale na trial-and-error — at sa maliit na bahagi lamang ng gastos.</p>
+
+  <h2>Mga specification ng pasilidad</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Specification</th></tr></thead>
+    <tbody>
+      <tr><td>Sukat ng tank</td><td>35 m (L) × 3.5 m (W) × 1.8 m (D)</td></tr>
+      <tr><td>Towing carriage</td><td>Electric servo-driven, max na bilis na 12 m/s (23 kn), katumpakan ng bilis ± 0.5 %</td></tr>
+      <tr><td>Wave generator</td><td>Flap-type, programmable na regular at irregular na sea state, Hs hanggang 0.3 m sa model scale</td></tr>
+      <tr><td>Instrumentasyon</td><td>6-component na dynamometer (drag, side force, yaw moment), accelerometer, inclinometer, wave probe</td></tr>
+      <tr><td>Data acquisition</td><td>Pagsample sa 1000 Hz kada channel, real-time display + suite ng post-processing</td></tr>
+      <tr><td>Paggawa ng modelo</td><td>In-house na CNC milling at 3D printing para sa mga model hull hanggang 1.8 m LOA</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Aming programa ng pagsubok</h2>
+  <p>Ang isang standard na programa ng pag-develop ng board sa aming tank ay sumusunod sa seryeng ito:</p>
+  <ol>
+    <li><strong>Paggawa ng modelo</strong> — Ang isang 1:4 scale na modelo ay CNC-machined mula sa high-density foam at ginagawang rigid. Ang bigat at sentro ng grabidad ay inaayos upang tumugma sa Froude-scaled na full-load condition.</li>
+    <li><strong>Mga run ng resistance</strong> — Ang modelo ay hilahin sa 6-10 bilis na sumasaklaw sa saklaw ng paglalayag (2–6 kn full scale). Sinusukat ang kabuuang resistance at hinahati sa frictional at residuary na bahagi gamit ang ITTC-1957 method.</li>
+    <li><strong>Pagsukat ng trim at sinkage</strong> — Ang running trim at sinkage ay naitatala sa bawat bilis. Ang target ay ang trim angle na mababawasan ang wetted surface habang pinananatiling malaya ang nose sa bow wave.</li>
+    <li><strong>Wake survey</strong> — Ang transverse wave cut ay sinusukat sa dalawang bilis upang masuri ang wave-making resistance at matukoy ang interaksyon ng hugis ng nose na nagpapabagal sa board sa tubig.</li>
+    <li><strong>Seakeeping (opsyonal)</strong> — Mga run sa head-sea sa regular na alon upang masukat ang karagdagang resistance at vertical acceleration sa chop — ang datos sa likod ng disenyo ng nose ng touring board.</li>
+    <li><strong>Pagsusuri ng datos at rekomendasyon</strong> — Ang isang buong report ay inihahatid na may comparative chart, drag/speed curve, at partikular na rekomendasyon sa disenyo para sa full-scale na board.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Karaniwang Resulta ng Tank Test — Drag laban sa Bilis (11''0 All-Around board, 1:4 scale)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Model-scale na drag (N) sa Froude-scaled na bilis. Ang full-scale na paghula ng lakas ay sumusunod sa ITTC-1978 performance-prediction method.</p>
+  </div>
+
+  <h2>Ekspertong team</h2>
+  <p>Ang aming tank ay pinapaandar ng isang hydrodynamicist na may PhD sa naval architecture at 8 taon ng karanasan sa towing tank sa isang pangunahing European maritime research institute. Sinusuportahan siya ng isang technician na naghahanda ng lahat ng modelo at instrumentasyon. Sumusunod ang team sa ITTC (International Towing Tank Conference) Recommended Procedures upang matiyak na ang bawat pagsubok ay maulit, matunton, at mapagtanggol sa internasyonal na antas.</p>
+
+  <h2>Pag-tank-test para sa custom na pag-develop ng board</h2>
+  <p>Ang aming tank ay hindi lamang ginagamit para sa mga board na aming dinisenyo — regular kaming nagpapatakbo ng programa ng pagsubok para sa mga kliyente na nais i-validate ang isang custom na hugis ng board o mag-imbestiga ng isyang performance:</p>
+  <ul>
+    <li><strong>Pagkompara ng hugis</strong> — Dalawa o higit pang kandidatong hugis ng board na sinusubok sa magkaparehong kondisyon, na nagbibigay ng obhetibong pagkompara ng drag/bilis/stability upang gabayan ang iyong pagpili sa disenyo.</li>
+    <li><strong>Optimisasyon ng rail at nose</strong> — Ang mga pagkakaiba-iba ng nose profile at rail radius ay maaaring subukan sa iba't ibang konpigurasyon upang kwantipikahin ang kontribusyon nito sa pagbawas ng drag.</li>
+    <li><strong>Pag-aaral ng rider-load</strong> — Ang datos ng resistance ay namamapa sa buong rated na saklaw ng timbang ng rider, na nagpapahintulot sa iyo na tukuyin ang tamang haba at lapad para sa iyong target na mandaragat.</li>
+  </ul>
+
+  <h2>Bakit sumubok sa amin?</h2>
+  <p>Hindi lamang kami nagbibigay sa iyo ng hanay ng hilaw na numero. Isinasalin ng aming mga report ang datos ng tank sa mga aksyonablang rekomendasyon sa engineering: "Itaas ang nose rocker nang 10 mm upang mabawasan ang bow-wave drag sa cruise speed", "Bilugan ang rail sa midship station upang mabawasan ang wetted surface", o "Ilipat ang standing area nang 50 mm pasulong para sa pinabuting trim". Umuwi ka na may malinaw na pag-unawa kung ano ang dapat baguhin at kung bakit.</p>
+  <p>Available din ang aming tank para sa independiyenteng third-party testing sa fee-for-service na batayan. Kung nagde-develop ka ng board at nais mo ng walang-kinikiling at propesyonal na isinasagawang hydrodynamic assessment, tinatanggap namin ang iyong katanungan.</p>
+
+cta:
+  title: 'Mag-book ng session sa tank test'
+  subtitle: 'Magiging buong programa ng pag-develop o isahang comparative test ang kailangan mo, kaya naming iakma sa iyong iskedyul.'
+  actions:
+    - variant: primary
+      text: Makipag-ugnayan sa aming hydrodynamics team
+      href: /contact#project-brief
+    - text: Bumalik sa R&D Center
+      href: /randdcenter

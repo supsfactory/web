@@ -7842,6 +7842,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'พูดคุยเรื่องโปรแกรม SUP โรงเรียนของคุณ',
     },
   ],
+  tl: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Produksyon ng Custom SUP',
+      metaTitle: 'Pag-develop ng Custom SUP | Mga Solusyon sa Customized Paddle Board',
+      metaDescription:
+        'Mag-develop ng mga custom SUP product kasama ang iSupfactory. Sinusuportahan namin ang mga kinakailangan sa produkto, customization, prototype at produksyon para sa mga negosyo at organisasyon.',
+      kicker: 'Tagagawa ng Custom SUP',
+      serviceType: 'Pag-develop ng Custom SUP Product',
+      answer:
+        'Gumagawa kami ng mga custom inflatable SUP, hard board at accessory mula sa iyong kinakailangan — hugis, graphics, materyales at packaging — mula engineering, sampling hanggang produksyon. Ang mga custom project ay nagsisimula sa 90–100+ unit kada 150 m roll (dami); ang mga sample ay naipapadala sa loob ng 7–12 araw, at ang produksyon ay tumatakbo nang 25–35 araw pagkatapos ng kumpirmadong PO at deposito.',
+      h1: 'Mga Custom SUP Product na Binuo Ayon sa Iyong mga Kinakailangan',
+      intro: [
+        'Kailangan mo ng mga paddle board na ginawa ayon sa iyong specification — hugis, graphics, materyales, packaging — nang hindi mo na kailangang patakbuhin ang sarili mong pabrika. Kami ang manufacturing partner na kumukuha ng iyong kinakailangan at nagbabalik ng maihahatid na produkto.',
+        'Bawat proyekto ay hawak ng isang itinalagang specialist na namamahala sa disenyo, mga sample, produksyon at paghahatid, kaya laging alam mo kung nasaan ang iyong order.',
+      ],
+      scenario: {
+        title: 'Kailangan mo ng mga board na ginawa ayon sa iyong specification',
+        body: 'Isang kinakailangan sa produkto — hindi isang pinili mula sa katalogo. Ang iyong kagustuhan sa hugis, ang iyong graphics, ang iyong antas ng kalidad, ang iyong packaging. Ine-engineer, sinusample at ginagawa namin ito sa mga napatunayang platform, na may flexibility mula sa pinakamaliit na unang run.',
+      },
+      pairs: [
+        {
+          problem: 'Ang mga katalogo ng pabrika ay nag-aalok lamang ng mga stock na disenyo na hindi mo mababago.',
+          solution: 'Gumagawa kami ng mga custom board gamit ang iyong hugis, graphics at specification — mula unang sample hanggang sa buong production run.',
+        },
+        {
+          problem: 'Ang malalaking minimum order ay naglalagay sa iyo sa imbentaryo bago pa ma-validate ang merkado.',
+          solution: 'Ang custom na volume production ay nagsisimula sa 90–100+ unit kada disenyo, habang ang mga pilot run sa mga umiiral na platform ay nagsisimula sa 20–50 unit — kaya nananatiling maliit ang mga unang run habang patas pa rin ang presyo kada unit.',
+        },
+        {
+          problem: 'Wala kang design o engineering team sa iyong panig.',
+          solution: 'Ang aming in-house na design at engineering team ay ginagawang production-ready na drawing ang isang ideya, sketch o reference board.',
+        },
+        {
+          problem: 'Hindi kilalang kalidad ng pabrika at mabagal na komunikasyon.',
+          solution: 'May-ari ang isang project specialist ng mga sample, QC milestone at timeline ng paghahatid mula simula hanggang tapos — isang point of contact, malinaw na mga update.',
+        },
+      ],
+      steps: [
+        { title: 'Isumite ang iyong proyekto', body: 'Sabihin sa amin ang iyong mga kinakailangan, o ibahagi ang mga sketch at reference na imahe.' },
+        { title: 'Disenyo at sample', body: 'Gumagawa kami ng mga drawing at nagpapadala ng pisikal na sample sa loob ng 7–12 araw.' },
+        { title: 'Aprubahan at gawin', body: 'Pagkatapos ng iyong pag-apruba, ang produksyon ay tumatakbo nang 25–35 araw na may multi-point na QC.' },
+        { title: 'Ihahatid at i-reorder', body: 'Export sa buong mundo na may propesyonal na packing, kasama ang reorder support sa tuloy-tuloy na kalidad.' },
+      ],
+      caseStudy: {
+        title: 'Pagpapalawak ng produkto ng outdoor brand',
+        body: 'Isang outdoor gear brand ang pumasok sa paddle sports gamit ang isang branded na touring board. Binuo namin ang board mula sa magaspang na sketch, nakamit ang pag-apruba ng sample sa loob ng 15 araw at ginawa ang unang production run sa loob ng 25–35 araw.',
+        tags: ['Pag-develop ng board', 'Mga branded graphic', 'Unang production run'],
+      },
+      faqs: [
+        {
+          q: 'Maaari ba ninyong i-develop ang isang SUP product mula sa aking ideya?',
+          a: 'Oo. Tinutulungan namin kayong suriin ang iyong mga kinakailangan at magdevelop ng production-ready na solusyon — mula konsepto at mga drawing hanggang sa pisikal na sample.',
+        },
+        {
+          q: 'Maaari ba akong mag-customize ng mga graphic at kulay ng SUP?',
+          a: 'Oo. Ang mga custom na graphic, kulay at elemento ng branding ay maaaring i-develop ayon sa mga kinakailangan ng proyekto.',
+        },
+        {
+          q: 'Ano ang pinakamababang order para sa custom SUP manufacturing?',
+          a: 'Ang custom na volume production ay nagsisimula sa 90–100+ unit kada disenyo, na may mga pilot run mula 20–50 unit sa mga umiiral na platform. Ang mas malalaking dami ay nagbubukas ng mas magandang presyo kada unit, at ang mga reorder ay pinapanatili ang iyong tooling at mga disenyo.',
+        },
+        {
+          q: 'Ano ang maaaring i-customize sa isang board?',
+          a: 'Hugis at mga sukat, konstruksyon at materyales, mga graphic at logo, layout ng EVA pad, mga accessory (paddle, pump, bag) at packaging.',
+        },
+        {
+          q: 'Nagbibigay ba kayo ng mga sample bago ang produksyon?',
+          a: 'Oo — ang isang pisikal na sample ay ginagawa at inaapruba bago ang anumang production run. Karaniwang 7–12 araw ang sample time.',
+        },
+        {
+          q: 'Maaari ba ninyong hawakan lamang ang aking mga brand asset, nang walang kumpletong design team?',
+          a: 'Oo. Ang aming design team ay nagde-develop ng production-ready na artwork mula sa iyong logo, mga kulay ng brand o magaspang na konsepto.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Pag-usapan ang Iyong Custom SUP Project',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Mga Private Label Paddle Board',
+      metaTitle: 'Produksyon ng Private Label SUP | Custom na Produksyon ng SUP',
+      metaDescription:
+        'Nagbibigay ang iSupfactory ng suporta sa private label SUP manufacturing para sa mga umiiral na brand, at tumutulong magdevelop ng mga customized SUP product mula specification hanggang produksyon.',
+      kicker: 'Mga Private Label Paddle Board',
+      serviceType: 'Produksyon ng Private Label SUP',
+      answer:
+        'Inilalagay ng private label ang iyong brand sa mga napatunayan at handang gawing SUP platform nang walang bagong tooling. Pumili ng base model, ilapat ang iyong logo, mga kulay, packaging at mga accessory, at umorder mula 90–100+ unit kada 150 m roll (dami). Ito ang pinakamabilis at pinakamababang-risk na paraan ng paglulunsad; 7–12 araw ang mga sample at 25–35 araw ang produksyon pagkatapos ng PO.',
+      h1: 'Suporta sa Produksyon ng Private Label SUP para sa Iyong Brand',
+      intro: [
+        'Ang private label production ay nagpapahintulot sa iyo na maglunsad ng linya ng paddle board sa ilalim ng iyong sariling brand nang hindi namumuhunan sa tooling o pabrika. Ang iyong logo, mga kulay at packaging ay pupunta sa mga platform na naberipikahan ang kalidad, na may mga daming lumalaki kasama ng demand.',
+        'Sinusuportahan namin ang panig ng produkto upang makapag-focus ka sa panig ng brand: ang disenyo, packaging at pamamahala ng reorder ay hawak namin.',
+      ],
+      scenario: {
+        title: 'May brand ka — at kailangan ng produkto sa ilalim nito',
+        body: 'Isang pagkakakilanlan ng brand nang walang imbentaryo. Gusto mo ng napagbibibilhang linya ng paddle board na may dalang iyong pangalan, sa daming tumutugma sa iyong yugto — mula sa unang validation batch hanggang sa mga paulit-ulit na fleet.',
+      },
+      pairs: [
+        {
+          problem: 'Nasa sticker lamang ang branding — mukhang generic pa rin ang produkto.',
+          solution: 'Buong brand integration: mga graphic ng board, logo, layout ng EVA pad, branded na paddle, pump, bag at packaging.',
+        },
+        {
+          problem: 'Pinipilit ka ng mga unang order na bumili ng daan-daang unit na maaaring hindi mo mabenta.',
+          solution: 'Magsimula sa 20–50 unit na pilot batch sa isang standard na platform, pagkatapos ay mag-scale patungo sa standard volume run mula 90–100+ unit — i-validate ang merkado bago ang malalaking batch.',
+        },
+        {
+          problem: 'Parang hindi abot-kaya ang pag-develop ng disenyo at packaging.',
+          solution: 'Ang iyong mga brand asset ay ginagawang production-ready na artwork ng board at packaging ng aming design team.',
+        },
+        {
+          problem: 'Nag-iiba-iba ang kalidad o availability ng mga reorder.',
+          solution: 'Sa iyo mananatili ang tooling at mga disenyo, at ang mga reorder ay tumatakbo sa parehong naberipikahang platform sa tuloy-tuloy na kalidad.',
+        },
+      ],
+      steps: [
+        { title: 'Ibahagi ang iyong brand', body: 'Ipadala ang iyong logo, mga kulay at anumang umiiral na brand asset.' },
+        { title: 'I-develop ang artwork', body: 'Idinisenyo namin ang mga graphic ng board, EVA layout at packaging sa paligid ng iyong brand.' },
+        { title: 'Aprubahan ang sample', body: 'Ang isang pisikal na sample ay kumukumpirma sa mga kulay, finish at packaging.' },
+        { title: 'Gawin at ihahatid', body: 'Ang produksyon ay tumatakbo ayon sa iyong dami, na ang QC at export ay hawak mula simula hanggang tapos.' },
+      ],
+      caseStudy: {
+        title: 'Bagong brand, unang production order',
+        body: 'Isang sports retailer ang naglunsad ng sarili nitong linya ng paddle board mula sa isang logo lamang. Binuo namin ang kumpletong artwork ng board at packaging, gumawa ng unang run na 50 unit para sa market testing, pagkatapos ay nag-scale patungo sa buong production order sa loob ng isang season.',
+        tags: ['Pag-develop ng brand', 'Disenyo ng packaging', 'Scaled na produksyon'],
+      },
+      faqs: [
+        {
+          q: 'Ano ang private label SUP manufacturing?',
+          a: 'Ang private label SUP manufacturing ay nagpapahintulot sa mga negosyo na magbenta ng mga SUP product sa ilalim ng sarili nilang brand na may customized na specification at suporta sa produksyon.',
+        },
+        {
+          q: 'Maaari bang mag-develop ang mga umiiral na brand ng mga bagong SUP product?',
+          a: 'Oo. Sinusuportahan ng iSupfactory ang mga brand na nais palawakin patungo sa mga SUP product — pagpili ng produkto, pagsasaayos ng specification, mga custom na graphic at produksyon.',
+        },
+        {
+          q: 'Ano ang kasama sa isang private label SUP program?',
+          a: 'Ang iyong brand sa mismong board — mga graphic, logo, EVA pad — bukod pa sa opsyonal na branded na paddle, pump, backpack at packaging: isang kumpletong napagbibilibang produkto sa iyong pangalan.',
+        },
+        {
+          q: 'Maaari bang magbago ang disenyo sa pagitan ng mga order?',
+          a: 'Oo. Kapag production-ready na ang mga brand asset, ang mga reorder ay maaaring mag-refresh ng mga graphic, kulay o packaging anumang oras.',
+        },
+        {
+          q: 'Logo lamang ang meron kami. Maaari pa ba kayong tumulong?',
+          a: 'Oo. Ang aming design team ay nagde-develop ng kumpletong artwork ng board at packaging mula sa iyong logo at mga kulay ng brand.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Pag-usapan ang Iyong Private Label Project',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Mga Paddle Board ng Resort',
+      metaTitle: 'Custom na Kagamitan sa SUP para sa mga Resort | Mga Branded na Board',
+      metaDescription:
+        'Gumawa ng customized na kagamitan sa SUP para sa mga resort at hotel na may mga branded na board, accessory at suporta sa produksyon mula sa iSupfactory.',
+      kicker: 'Mga Paddle Board ng Resort',
+      serviceType: 'Kagamitan sa SUP ng Resort at Hotel',
+      answer:
+        'Nagtutustos kami ng mga branded inflatable SUP para sa mga resort at hotel, na ginawa para sa pang-araw-araw na paggamit ng mga bisita: high-pressure na drop-stitch na konstruksyon, pinalakas na mga tahi at tiered na MOQ mula 20–50 pilot unit hanggang 90–100+ para sa mga rollout ng fleet. Ang mga board ay may dalang iyong logo at mga kulay, at nagbibigay kami ng mga payo sa storage, maintenance at mga iskedyul ng reorder.',
+      h1: 'Mga Solusyon sa Custom na Kagamitan sa SUP para sa mga Resort at Hotel',
+      intro: [
+        'Ang mga fleet ng paddle board ng resort ay dapat makaligtas sa pang-araw-araw na paggamit ng mga bisita, madaling i-store sa pagitan ng mga season at may dalang iyong brand. Gumagawa kami ng mga matibay at bisita-friendly na board sa iyong mga kulay at binubuo ang fleet program sa paligid ng iyong operasyon.',
+        'Ang mga dami ay inirerekomenda mula sa mga pattern ng paggamit, hindi hula-hula — at ang mga reorder program ay pinapanatiling bago ang fleet season pagkatapos ng season.',
+      ],
+      scenario: {
+        title: 'Nagtataguyod ka ng mga water activity para sa mga bisita',
+        body: 'Umasa ang mga bisita sa isang hindi malilimutang karanasan sa tubig, at ang kagamitan ay kumakatawan sa iyong property. Kailangan mo ng mga board na sapat ang tibay para sa pang-araw-araw na rental, madaling i-store, at branded upang tumugma sa resort.',
+      },
+      pairs: [
+        {
+          problem: 'Mabilis nagagasgas ang mga fleet ng bisita sa pang-araw-araw na paggamit sa rental.',
+          solution: 'Rental-grade na konstruksyon na may mga pinalakas na rail at UV-resistant na materyales na ginawa para sa mga paulit-ulit na session.',
+        },
+        {
+          problem: 'Limitado ang espasyo ng storage sa labas ng season.',
+          solution: 'Mga storage-friendly na inflatable na opsyon na kasya sa isang cabinet kapag natapos ang season.',
+        },
+        {
+          problem: 'Mukhang generic ang kagamitan, hindi katulad ng iyong property.',
+          solution: 'Buong-board na mga graphic, logo at EVA branding sa mga kulay ng iyong resort — kabilang ang mga branded na accessory.',
+        },
+        {
+          problem: 'Hindi organisado ang pagpapalit at pag-refresh ng fleet.',
+          solution: 'Isang fleet reorder program na may tuloy-tuloy na kalidad, suporta sa mga spare part at tapat na gabay sa dami.',
+        },
+      ],
+      steps: [
+        { title: 'Ilarawan ang iyong operasyon', body: 'Dami ng bisita, shoreline, storage at haba ng season.' },
+        { title: 'Kumuha ng fleet plan', body: 'Inirerekomenda namin ang mga uri ng board at dami batay sa mga pattern ng paggamit.' },
+        { title: 'Aprubahan ang branded na sample', body: 'Ang iyong mga kulay at logo ay kumpirmadong nasa isang pisikal na board.' },
+        { title: 'Tanggapin at panatilihin', body: 'Paghahatid, mga spare part at isang reorder program para sa mga susunod na season.' },
+      ],
+      caseStudy: {
+        title: 'Fleet ng bisita ng isang coastal resort',
+        body: 'Isang coastal resort ay naglagay ng kagamitan sa beach program nito ng 40 branded inflatable board sa mga kulay ng resort, kabilang ang mga branded na paddle at pump. Ang mga board ay naka-store sa isang cabinet sa off-season, at ang fleet ay na-refresh pagkatapos ng ikalawang season sa tuloy-tuloy na kalidad.',
+        tags: ['Branded na fleet ng bisita', 'Pag-iimbak ng inflatable', 'Pag-refresh kada season'],
+      },
+      faqs: [
+        {
+          q: 'Maaari bang i-customize ng mga resort ang kagamitan sa SUP gamit ang kanilang logo?',
+          a: 'Oo. Ang mga resort ay maaaring mag-customize ng mga graphic, kulay at accessory ayon sa mga kinakailangan ng proyekto — buong-board na branding sa mga kulay ng iyong property.',
+        },
+        {
+          q: 'Maaari ba kayong magtustos ng maraming SUP unit para sa mga operasyon ng resort?',
+          a: 'Oo. Ang mga solusyon sa produksyon ay maaaring i-develop batay sa mga kinakailangan ng fleet, mula sa isang starter fleet hanggang sa mga seasonal refresh program.',
+        },
+        {
+          q: 'Ilang board ang kailangan ng isang resort?',
+          a: 'Karamihan sa mga resort ay nagsisimula sa 20–50 board at lumalaki kasama ng demand. Inirerekomenda namin ang mga dami batay sa iyong dami ng bisita at shoreline, hindi hula-hula.',
+        },
+        {
+          q: 'Angkop ba ang mga inflatable board para sa paggamit ng resort?',
+          a: 'Oo. Ang mga modernong inflatable SUP board ay napakatibay at mas madaling i-store at i-transport — ang sikat na pagpilian para sa mga resort na may limitadong storage.',
+        },
+        {
+          q: 'Maaari bang magdala ang fleet ng aming logo at mga kulay?',
+          a: 'Oo — ang buong-board na mga graphic, pag-print ng logo, EVA pad branding at mga branded na accessory ay bahagi lahat ng resort program.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Humiling ng Solusyon sa Resort SUP',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Mga Custom na Board ng Club Team',
+      metaTitle: 'Custom na Kagamitan sa SUP para sa mga Club at Team',
+      metaDescription:
+        'Nagbibigay ang iSupfactory ng mga customized na solusyon sa kagamitan sa SUP para sa mga club, team at event, kabilang ang mga graphic, specification at suporta sa produksyon.',
+      kicker: 'Mga Custom na Board ng Club Team',
+      serviceType: 'Kagamitan sa SUP ng Club at Team',
+      answer:
+        'Ang mga club at team ay nakakakuha ng matibay at tuloy-tuloy na mga fleet sa kanilang mga kulay: paglalagay ng logo, mga custom na haba ng paddle at mga bundle ng accessory sa isang standardized na spec ng board, upang manatiling simple ang mga repair at spare sa lahat ng reorder. Nagsisimula ang MOQ sa 90–100+ unit (dami); available ang mga pilot run mula 20–50 unit upang i-validate muna ang spec.',
+      h1: 'Custom na Kagamitan sa SUP para sa mga Club at Team',
+      intro: [
+        'Ang mga paddling club ay nangangailangan ng mga board na nakakaligtas sa pang-araw-araw na training, mukhang kabilang sa team at nananatiling pare-pareho sa lahat ng reorder. Gumagawa kami ng mga custom na team board na may pangalan at mga kulay ng iyong club, sa fleet-friendly na presyo.',
+        'Kasama rin ng mga club program ang praktikal na panig: mga spare part, gabay sa repair at suporta sa reorder sa parehong kalidad.',
+      ],
+      scenario: {
+        title: 'Ang iyong club ay nagtataguyod ng training at mga team session',
+        body: 'Ang mga board ay ginagamit ng mga miyembro araw-araw at kumakatawan sa club sa mga event at regatta. Gusto mo ng matibay na kagamitan ng team na may club branding, nang hindi mo na kailangang pamahalaan ang iyong relasyon sa pabrika.',
+      },
+      pairs: [
+        {
+          problem: 'Ang mga training board ay nakakakuha ng mabigat na paulit-ulit na paggamit.',
+          solution: 'Pinalakas na konstruksyon na ginawa para sa pang-araw-araw na propesyonal na paggamit, na may gabay sa repair at suporta sa mga spare part.',
+        },
+        {
+          problem: 'Mukhang hindi tugma at walang brand ang mga fleet.',
+          solution: 'Pangalan ng club, mga kulay at logo na naka-print sa bawat board para sa isang nagkakaisang team fleet.',
+        },
+        {
+          problem: 'Ang paglaki ng fleet ay nangangahulugan ng paghahanap ng tumutugmang stock.',
+          solution: 'Ang mga reorder ay tumatakbo sa parehong naberipikahang platform, kaya tumutugma ang mga bagong board sa mga umiiral.',
+        },
+        {
+          problem: 'Masikip ang mga badyet ng fleet.',
+          solution: 'Fleet pricing at isang itinalagang kontak para sa mga reorder, piyesa at tanong sa maintenance.',
+        },
+      ],
+      steps: [
+        { title: 'Sabihin sa amin ang tungkol sa club', body: 'Bilang ng mga miyembro, mga uri ng session at kasalukuyang kagamitan.' },
+        { title: 'Piliin ang mga uri ng board', body: 'Mga hugis na pang-training, pang-beginner at pang-team na tumutugma sa iyong program.' },
+        { title: 'Magdagdag ng club branding', body: 'Ang iyong pangalan, mga kulay at logo sa mga board at accessory.' },
+        { title: 'Umorder at lumago', body: 'Pagtutustos ng fleet, mga spare part at tuloy-tuloy na mga reorder.' },
+      ],
+      caseStudy: {
+        title: 'Pag-refresh ng fleet ng club',
+        body: 'Isang paddling club ay nag-rebrand at nag-refresh ng fleet nito ng 25 branded training board at mga replacement part. Nagte-training ang mga miyembro sa magkatugmang kagamitan, at pinalawak ng club ang fleet sa susunod na season gamit ang magkamukang reorder.',
+        tags: ['Club branding', 'Pag-refresh ng fleet', 'Suporta sa mga piyesa'],
+      },
+      faqs: [
+        {
+          q: 'Maaari bang mag-customize ang mga SUP club ng mga team board?',
+          a: 'Oo. Ang mga club ay maaaring mag-customize ng mga graphic, kulay at kunpigurasyon ng produkto — pangalan ng club, mga kulay at logo sa bawat board.',
+        },
+        {
+          q: 'Maaari ba kayong sumuporta sa event-based na produksyon ng SUP?',
+          a: 'Oo. Ang pagpaplano ng produksyon ay maaaring i-develop ayon sa mga kinakailangan ng event, kabilang ang mga event edition na board at accessory.',
+        },
+        {
+          q: 'Anong mga board ang pinakaangkop para sa training ng club?',
+          a: 'Mga matatag at matibay na board na angkop sa antas ng iyong mga miyembro — malalapad na hugis na pang-beginner para sa mga aralin, mga hugis na touring para sa distance training.',
+        },
+        {
+          q: 'Nag-aalok ba kayo ng fleet pricing para sa mga club?',
+          a: 'Oo — ang volume pricing ay naaangkop sa mga fleet ng club, na may isang itinalagang kontak para sa mga reorder, piyesa at tanong sa maintenance.',
+        },
+        {
+          q: 'Maaari bang ayusin o palitan ang mga sirang board?',
+          a: 'Nagbibigay kami ng mga replacement part, gabay sa repair at suporta sa reorder upang manatiling pare-pareho ang fleet.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Pag-usapan ang Iyong Club SUP Project',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Programang Paddle Board ng Paaralan',
+      metaTitle: 'Kagamitan sa SUP ng Paaralan | Mga Custom Paddle Board para sa Edukasyon',
+      metaDescription:
+        'Magbigay ng ligtas at maaasahang mga solusyon sa kagamitan sa SUP para sa mga paaralan, kampo at organisasyon na may customized na suporta sa produksyon mula sa iSupfactory.',
+      kicker: 'Programang Paddle Board ng Paaralan',
+      serviceType: 'Kagamitan sa SUP ng Paaralan at Program',
+      answer:
+        'Para sa mga paaralan at education program, nagtutustos kami ng matatag at beginner-friendly na mga board na may naka-print na gabay sa kaligtasan, mga padded paddle at protektibong accessory, na sukat ayon sa bilang ng iyong klase at setup ng storage. Ang standard volume batch ay 90–100+ unit kada 150 m roll na may mga pilot run mula 20–50 unit; sinusuportahan ng mga lead time ang procurement cycle ng paaralan.',
+      h1: 'Ligtas at Maaasahang mga Solusyon sa SUP para sa mga Paaralan at Program',
+      intro: [
+        'Iba ang pagtakbo ng mga paaralan ng paddle sports: malalaking klase, magkakaibang kakayahan, mahigpit na pangangailangan sa kaligtasan at mga badyet sa edukasyon. Ang aming school program ay nagbibigay ng matatag at beginner-friendly na mga board, mga opsyon sa package na umaangkop sa laki ng klase, at gabay mula sa pananaw ng mga instructor.',
+        'Ang bulk supply at suporta sa reorder ay pinapanatiling available ang kagamitan taun-taon para sa mga bagong batch ng mag-aaral.',
+      ],
+      scenario: {
+        title: 'Nagtuturo ka ng paddle sports sa mga mag-aaral',
+        body: 'Malalaki ang mga klase at nag-iiba-iba ang antas ng kakayahan. Kailangan mo ng mga board na matatag at ligtas para sa mga first-timer, mga daming tumutugma sa laki ng klase, at isang equipment program na umaangkop sa badyet at procurement cycle ng paaralan.',
+      },
+      pairs: [
+        {
+          problem: 'Kailangan ng mga mag-aaral ng pinakamataas na katatagan sa tubig.',
+          solution: 'Malalapad at high-volume na mga beginner board at multi-person na mga board na idinisenyo upang mapatawad ang mga first-timer.',
+        },
+        {
+          problem: 'Ang mga laki ng klase ay nangangailangan ng tuloy-tuloy na kagamitan sa malaking sukat.',
+          solution: 'Bulk program pricing para sa mga dami ng klase, na may parehong kalidad sa bawat board.',
+        },
+        {
+          problem: 'Pinamamahalaan ng mga instructor ang kaligtasan nang may limitadong tulong.',
+          solution: 'Ang mga board ay may malinaw na gabay sa paggamit, at nagbibigay kami ng mga payo sa dami at layout para sa iyong water area.',
+        },
+        {
+          problem: 'Dapat makaligtas ang kagamitan sa maraming batch ng mag-aaral.',
+          solution: 'Pinalakas na konstruksyon bukod pa sa mga spare part at suporta sa reorder para sa mahabang buhay ng program.',
+        },
+      ],
+      steps: [
+        { title: 'Ibahagi ang iyong program', body: 'Mga laki ng klase, water area, setup ng instructor at cycle ng badyet.' },
+        { title: 'Buuin ang package', body: 'Mga uri ng board at dami na tumutugma sa pagtuturo, hindi hula-hula.' },
+        { title: 'Aprubahan ang sample', body: 'I-verify ang katatagan, konstruksyon at finish sa isang pisikal na board.' },
+        { title: 'Ihahatid at i-renew', body: 'Bulk supply, mga spare part at mga reorder para sa mga bagong batch.' },
+      ],
+      caseStudy: {
+        title: 'Programa ng water sports ng paaralan',
+        body: 'Isang paaralan ang naglunsad ng elective sa paddle sports gamit ang 15-board na beginner fleet at multi-person na mga board para sa mga unang aralin. Nag-ulat ang mga instructor ng mas mabilis na progreso sa unang session sa mga matatag na platform, at na-renew ng program ang kagamitan gamit ang tumutugmang reorder sa susunod na taon.',
+        tags: ['Beginner fleet', 'Paglulunsad ng program', 'Mga renewal order'],
+      },
+      faqs: [
+        {
+          q: 'Anong kagamitan sa SUP ang angkop para sa mga paaralan?',
+          a: 'Ang pagpili ng kagamitan sa SUP ay nakadepende sa edad ng user, kapaligiran ng paggamit at mga kinakailangan ng program — ang malalapad at matatag na board ang standard na pagpilian para sa pagtuturo.',
+        },
+        {
+          q: 'Maaari bang mag-customize ang mga paaralan ng kagamitan sa SUP?',
+          a: 'Oo. Ang mga paaralan ay maaaring mag-customize ng mga graphic, kulay at package ng kagamitan ayon sa kanilang program.',
+        },
+        {
+          q: 'Anong mga board ang pinakamahusay para sa mga aralin sa SUP ng paaralan?',
+          a: 'Ang malalapad at matatag na beginner board at multi-person na mga board ay perpekto — ang kanilang volume ay nagpapatawad sa mga first-timer at nagpapanatiling matatag kahit maraming rider.',
+        },
+        {
+          q: 'Maaari bang tumugma ang mga dami sa mga laki ng aming klase?',
+          a: 'Oo — ang program pricing ay binuo sa paligid ng mga dami ng klase, at inirerekomenda namin ang mga bilang batay sa iyong water area at rotation.',
+        },
+        {
+          q: 'Nagtatrabaho ba kayo kasama ang mga timeline ng procurement ng paaralan?',
+          a: 'Oo. Iniiskedyul namin ang mga lead time ng sample at produksyon ayon sa cycle ng badyet at season ng paaralan.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Pag-usapan ang Iyong School SUP Program',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

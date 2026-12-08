@@ -1,0 +1,85 @@
+meta:
+  title: 'Kakayahan sa Produksyon — 12,500 m² na Pabrika | {SITE}'
+  description: 'Kakayahan ng pabrika ng Vatrad: 12,500 m² na pasilidad na gumagawa ng 120,000+ SUP board kada taon na may puwang para sa scale. Large-scale na OEM/ODM inflatable SUP manufacturing.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup production capacity'
+    - 'inflatable sup factory'
+    - 'paddle board production'
+    - 'sup factory china'
+hero:
+  tagline: Kakayahan sa Produksyon
+  title: Kakayahan sa Produksyon at Taunang Output
+  subtitle: 12,500 m² na pasilidad na gumagawa ng 120,000+ SUP board kada taon na may puwang para sa scale
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Kakayahan ng pabrika: 12,500 m² sa apat na specialized na workshop, 120,000+ SUP board kada taon, 350+ manggagawa sa dalawang shift, nag-e-export sa 50+ bansa. Kinukumpirma ang MOQ ayon sa konpigurasyon ng proyekto — sample (1–2 unit), pilot (20–50 unit) at standard volume (90–100+ unit kada 150 m roll); tingnan ang aming Gabay sa MOQ at Flexible Branding para sa buong lohika. Lead time na 25–35 araw, mga sample sa loob ng 7–12 araw.'
+  verified: 'Setyembre 2026'
+
+intro: Ang Vatrad ang nagpapatakbo ng isa sa mga pinakamalaking dedicated na inflatable SUP manufacturing facility sa Qingdao, China. Ang aming 12,500 m² na pabrika ay inorganisa sa apat na specialized na workshop na gumagana nang magkakahilera. Ang taunang kakayahan sa SUP ay 120,000+ inflatable SUP board (humigit-kumulang 10,000 kada buwan), na may 50,000+ life vest at 5,000+ accessory na ginagawa sa mga hiwalay na linya ng produkto.
+
+highlights:
+  - value: 12,500 m²
+    label: Kabuuang manufacturing floor
+    detail: Sa 4 na specialized na workshop
+  - value: 120,000+
+    label: Taunang kakayahan sa SUP
+    detail: Mga inflatable SUP board, humigit-kumulang 10,000/buwan
+  - value: 350+
+    label: Bihasang puwersa ng trabaho
+    detail: 25+ engineer, 2 shift/araw
+  - value: 50+
+    label: Mga bansang pinag-e-exportan
+    detail: EU, US, AU, Middle East, Asia
+  - value: 25–35
+    label: Standard na lead time (araw)
+    detail: Pagkatapos ma-confirm ang PO at deposito
+  - value: 10+
+    label: Taon ng karanasan sa export
+    detail: Mula noong 2012
+
+workshops:
+  - title: Produksyon ng SUP Board
+    description: '4 na awtomatikong assembly line para sa mga inflatable SUP board na may pinagsamang output na humigit-kumulang 10,000 board kada buwan. Sabay na gumagana ang mga istasyon ng digital printing at screen printing. Taunang kakayahan sa SUP: 120,000+ board.'
+    output: '120,000+ SUP/taon'
+  - title: Produksyon ng SUP Board — Mga Expansion Line
+    description: 'Mga karagdagang awtomatikong assembly line para sa mga SUP board, naa-activate habang lumalaki ang dami. Sabay na gumagana ang drop-stitch core bonding, digital printing, at mga istasyon ng assembly.'
+    output: 'Bahagi ng 120,000+ taunang kakayahan sa SUP board'
+  - title: Mga Accessory ng SUP at Halong Assembly
+    description: 'Mga multi-purpose na assembly line para sa mga accessory ng SUP — paddle, fin, leash, bag at kit. Ang mga istasyon ng hot-air welding, RF dielectric press, at assembly workstation ay muling kinukumpigura ayon sa mix ng order. Taunang kakayahan sa accessory: 5,000+ unit.'
+    output: '5,000+ accessory/taon'
+  - title: Kagamitan sa Kaligtasan
+    description: 'Hiwalay na clean-room na production area para sa mga life vest at kagamitan sa kaligtasan. Dedicated na mga istasyon ng pananahi, pagpasok ng foam, at pagsubok. Taunang kakayahan sa life vest: 50,000+ unit.'
+    output: '50,000+ life vest/taon'
+
+oem_capacity:
+  moq: 'SUP: sample 1–2 | pilot 20–50 | volume 90–100+ (kada 150 m roll)'
+  lead_time: 'Standard na 25–35 araw. Sample 7–12 araw. Available ang rush.'
+  payment: 'T/T 30% deposito + 70% balanse. Tinatanggap ang L/C, Western Union.'
+
+lead_time_explainer:
+  tagline: 'Pagpaplano at Pag-iskedyul'
+  title: 'Paano Naging Paghahatid Mo ang Kakayahan sa Produksyon'
+  subtitle: 'Ang kakayahan sa produksyon ay hindi isang solong numero — narito kung paano aktwal na inilaan ang mga lead time.'
+  items:
+    - title: 'Nag-iiba ang kakayahan ayon sa iyong specification'
+      body: 'Naglilipat ang mga available na slot ayon sa uri ng board, pagkakumplikado ng konstruksyon, packaging at panseason na demand. Sa panahon ng spring/summer na build-up, halos puno ang mga linya at unang nabubook ang mga sample slot.'
+    - title: 'Magplano nang maaga bago ang iyong launch season'
+      body: 'I-lock nang maaga ang kumpirmasyon ng sample at freeze ng artwork. Ang mga repeat order ay naka-iskedyul sa iyong napagkasunduang paulit-ulit na slot kapag na-archive ang golden sample.'
+    - title: 'Tatlong lane ng pag-iskedyul'
+      body: 'Pumapasok muna ang mga sample sa prototype line, pumapasok ang mga unang order sa pinakamalapit na bukas na assembly window, at tumatakbo ang mga repeat order sa kanilang paulit-ulit na slot.'
+    - title: 'Tiyak na lead time pagkatapos ng review'
+      body: 'Kinukumpirma namin ang tiyak na lead time lamang pagkatapos suriin ang specification, artwork, packaging at dami — hindi kailanman bilang fixed na pangako nang mas maaga.'
+
+cta:
+  title: 'Tingnan ang availability ng produksyon para sa iyong petsa ng paglulunsad'
+  subtitle: 'Ipadala ang uri ng board, dami at target na petsa ng pagpapadala — sasagot kami ng susunod na bukas na production window at tiyak na estimate ng lead time.'
+  actions:
+    - variant: primary
+      text: Tingnan ang availability
+      href: /contact#production-availability
+    - text: Tingnan ang buong pangkalahatang tanaw ng pabrika
+      href: /factory
+    - text: Paano ginagawa ang mga board
+      href: /factory/process

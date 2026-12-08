@@ -33,6 +33,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   ko: `{SITE}은(는) 중국 칭다오의 12,500 m² 인플래터블 제조 공장인 ${BRAND_COMPANY_NAME}의 SUP 제품 개발·제조 부문입니다. 고객의 사양에 맞춰 SUP 보드를 제작합니다 — 엔지니어링, 금형, 샘플링, 생산, 수출까지. 브랜드, 시장, 고객은 고객의 것이며, 제조는 당사의 것입니다. 당사는 최종 소비자에게 판매하지 않으며, 어떤 시장에서도 고객과 경쟁하지 않습니다. MOQ는 사양 검토 후 확정됩니다: 기존 플랫폼에 대한 공동 브랜딩/로고 오버레이는 5–10대, 커스텀 그래픽을 포함한 파일럿 배치는 20–50대, 표준 양산은 승인된 구성당 90–100+대(재료 롤 및 포장 요건에 따름). 커스텀 금형 셰이프는 해당 물량 등급에서 생산됩니다. 150 m 드롭스티치 재료 롤에서 나오는 보드 수는 보드 크기, 구조, 네스팅 레이아웃에 따라 달라집니다. 샘플은 7–12일 이내에 준비되며, 양산은 확정 PO 및 계약금 후 25–35일 소요됩니다(커스텀 금형 제작은 15–20일 추가). 모든 가격, 인증 범위, 리드타임은 프로젝트 단위로 확정됩니다 — 구체적인 요구사항에 대해서는 견적을 요청해 주세요.`,
   id: `{SITE} adalah divisi pengembangan produk dan manufaktur SUP dari ${BRAND_COMPANY_NAME}, pabrik manufaktur produk tiup seluas 12.500 m² di Qingdao, Tiongkok. Kami membangun papan SUP sesuai spesifikasi Anda — rekayasa, tooling, sampling, produksi, dan ekspor. Anda memiliki merek, pasar, dan pelanggan; kami memiliki manufakturnya. Kami tidak menjual ke konsumen akhir dan kami tidak bersaing dengan klien kami di pasar mana pun. MOQ dikonfirmasi setelah peninjauan spesifikasi: 5–10 unit untuk co-branding/overlay logo pada platform yang sudah ada, 20–50 unit untuk batch pilot dengan grafis kustom, dan 90–100+ unit per konfigurasi yang disetujui untuk produksi volume standar (tergantung persyaratan roll material dan pengemasan); bentuk dengan mould kustom diproduksi pada tingkat volume. Satu roll material drop-stitch sepanjang 150 m menghasilkan jumlah papan yang berbeda-beda tergantung pada ukuran papan, konstruksi, dan tata letak nesting. Sampel siap dalam 7–12 hari; produksi massal 25–35 hari setelah PO dan deposit dikonfirmasi (tooling mould kustom menambah 15–20 hari). Semua harga, cakupan sertifikasi, dan lead time dikonfirmasi per proyek — minta penawaran untuk kebutuhan spesifik Anda.`,
   th: `{SITE} คือฝ่ายพัฒนาผลิตภัณฑ์และการผลิต SUP ของ ${BRAND_COMPANY_NAME} โรงงานผลิตเรือยางพื้นที่ 12,500 ตร.ม. ในเมืองชิงเต่า ประเทศจีน เราสร้างบอร์ด SUP ตามสเปกของคุณ — วิศวกรรม การทำแม่พิมพ์ การทำตัวอย่าง การผลิต และการส่งออก แบรนด์ ตลาด และลูกค้าเป็นของคุณ ส่วนการผลิตเป็นของเรา เราไม่ขายให้ผู้บริโภคปลายทางและไม่แข่งขันกับลูกค้าในตลาดใด ๆ MOQ ยืนยันหลังตรวจทานสเปก: 5–10 ลำสำหรับโค-แบรนดิ้งหรือโลโก้บนแพลตฟอร์มที่มีอยู่ 20–50 ลำสำหรับล็อตนำร่องที่มีกราฟิกพิเศษ และ 90–100+ ลำต่อการกำหนดค่าที่อนุมัติสำหรับการผลิตปริมาณมาตรฐาน (แล้วแต่ความต้องการม้วนวัสดุและบรรจุภัณฑ์) รูปทรงที่ต้องใช้แม่พิมพ์พิเศษผลิตในระดับปริมาณมาตรฐาน ม้วนวัสดุดรอปสติตช์ 150 ม. หนึ่งม้วนให้จำนวนบอร์ดต่างกันแล้วแต่ขนาดบอร์ด โครงสร้าง และรูปแบบการจัดวางชิ้นงาน ตัวอย่างพร้อมใน 7–12 วัน การผลิตจำนวนมากใช้เวลา 25–35 วันหลังยืนยัน PO และเงินมัดจำ (แม่พิมพ์พิเศษเพิ่ม 15–20 วัน) ราคา ขอบเขตการรับรอง และกำหนดการส่งมอบทั้งหมดยืนยันเป็นรายโปรเจกต์ — ขอใบเสนอราคาสำหรับความต้องการเฉพาะของคุณ`,
+  tl: `Ang {SITE} ang SUP product development at manufacturing division ng ${BRAND_COMPANY_NAME}, isang 12,500 m² na pabrika ng inflatable manufacturing sa Qingdao, China. Binubuo namin ang mga SUP board ayon sa iyong specification — engineering, tooling, sampling, produksyon at export. Ikaw ang may-ari ng brand, merkado at customer; kami ang may-ari ng manufacturing. Hindi kami nagbebenta sa end consumer at hindi kami nakikipagkumpetensya sa aming mga kliyente sa anumang merkado. Kinukumpirma ang MOQ pagkatapos ng specification review: 5–10 unit para sa co-branding/logo overlay sa mga umiiral na platform, 20–50 unit para sa mga pilot batch na may custom graphics, at 90–100+ unit kada aprubadong configuration para sa standard volume production (ayon sa material-roll at packaging requirements); ang mga hugis na may custom mould ay ginagawa sa volume tier. Ang isang 150 m na roll ng drop-stitch material ay nagbibigay ng iba't ibang bilang ng board depende sa laki ng board, konstruksyon at nesting layout. Ang mga sample ay handa sa loob ng 7–12 araw; ang bulk production ay 25–35 araw pagkatapos ma-confirm ang PO at deposito (ang custom mould tooling ay nagdaragdag ng 15–20 araw). Lahat ng presyo, saklaw ng sertipikasyon at lead time ay kumpirmado kada proyekto — humingi ng quote para sa iyong mga partikular na kinakailangan.`,
   ar: `{SITE} هو قسم تطوير منتجات وتصنيع ألواح SUP التابع لشركة ${BRAND_COMPANY_NAME}، وهو مصنع قابل للنفخ بمساحة 12,500 م² في تشينغداو، الصين. نبني ألواح SUP وفق مواصفاتك — الهندسة والقوالب والعينات والإنتاج والتصدير. العلامة التجارية والسوق والعميل ملكك؛ والتصنيع ملكنا. لا نبيع للمستهلك النهائي ولا ننافس عملاءنا في أي سوق. يُؤكَّد الحد الأدنى للطلب بعد مراجعة المواصفة: 5–10 وحدات للتسويق المشترك أو لوضع الشعار فقط على منصات قائمة، و20–50 وحدة للدفعات التجريبية برسومات مخصصة، و90–100+ وحدة لكل تكوين معتمد في الإنتاج بالجملة (وفق متطلبات لفة المواد والتغليف)؛ وتُصنَّع التصاميم ذات القالب المخصص عند فئة الكميات الكبيرة. تعطي لفة مادة drop-stitch بطول 150 م عددًا مختلفًا من الألواح حسب حجم اللوح والبنية وتخطيط القص. العينات جاهزة خلال 7–12 يومًا؛ والإنتاج بالجملة يستغرق 25–35 يومًا بعد تأكيد أمر الشراء والعربون (القالب المخصص يضيف 15–20 يومًا). جميع الأسعار ونطاق الشهادات ومدد التوريد تُؤكَّد لكل مشروع — اطلب عرض سعر لمتطلباتك المحددة.`,
 }
 
@@ -310,6 +311,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'ครีบและอุปกรณ์เสริม', body: 'การจัดครีบ พาย ปั๊ม เชือกผูกข้อ และถุงให้เหมาะกับแพ็กเกจของคุณ' },
     { title: 'บรรจุภัณฑ์และการจัดแสดง', body: 'กล่องค้าปลีก บรรจุภัณฑ์ขนส่งทางทะเล และชั้นแสดงสินค้า ในชื่อแบรนด์ของคุณ' },
   ],
+  tl: [
+    { title: 'Laki at hugis ng board', body: 'Haba, lapad, kapal at rocker na umaangkop sa iyong target na performance at merkado.' },
+    { title: 'Mga materyal at konstruksyon', body: 'Mga layer ng PVC, drop-stitch density, stiffener at reinforcement na umaangkop sa iyong price point.' },
+    { title: 'Mga kulay at artwork', body: 'Walang limitasyong kombinasyon ng kulay gamit ang sarili mong artwork o suporta mula sa aming design team.' },
+    { title: 'Logo at branding', body: 'Paglalagay ng logo nang digital o screen-print, kasama ang visual proof bago ang produksyon.' },
+    { title: 'EVA at deck', body: 'Mga custom-cut na disenyo ng traction pad, logo at mga kulay ng deck sa bawat board.' },
+    { title: 'Mga fin at accessory', body: 'Mga configuration ng fin, paddle, pump, leash at bag na tumutugma sa iyong package.' },
+    { title: 'Packaging at display', body: 'Mga retail box, seaworthy na shipping packaging at point-of-sale display sa ilalim ng iyong brand.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -459,6 +469,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'บริษัทค้าปลีกและกิจกรรมกลางแจ้ง', body: 'โปรแกรมเติมสต็อกตามฤดูกาลที่รักษาสเปกให้คงที่ทุกล็อตการผลิต' },
     { title: 'รีสอร์ทและผู้ประกอบการให้เช่า', body: 'กองเรือทนการใช้งานหนักพร้อมการเสริมแรง อะไหล่ และการบำรุงรักษาตามมาตรฐาน' },
     { title: 'คลับ โรงเรียน และอีเวนต์', body: 'บอร์ดในชื่อแบรนด์สำหรับโปรแกรม การแข่งขัน และกองเรือองค์กร' },
+  ],
+  tl: [
+    { title: 'Mga SUP brand', body: 'Ilunsad ang sarili mong linya na may mga tiered na minimum simula sa 5–10-unit na co-branding run.' },
+    { title: 'Mga distributor at reseller', body: 'Mga volume catalog na may seaworthy na packaging at export management.' },
+    { title: 'Mga retail at outdoor na kumpanya', body: 'Mga seasonal replenishment program na may stable na specs kada production run.' },
+    { title: 'Mga resort at rental operator', body: 'Mga high-duty na fleet na may reinforcement, mga spare at standardized na maintenance.' },
+    { title: 'Mga club, paaralan at event', body: 'Mga branded na board para sa mga programa, kompetisyon at corporate fleet.' },
   ],
 }
 
@@ -631,6 +648,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/th/knowledge', title: '', excerpt: '' },
     { url: '/th/gallery', title: 'แกลเลอรี', excerpt: 'แกลเลอรีโรงงานและผลิตภัณฑ์ iSupfactory: โรงผลิต ห้องแล็บคุณภาพ การทดสอบผ้า และบอร์ด SUP ที่อยู่ระหว่างการผลิต' },
   ],
+  tl: [
+    { url: '/tl', title: 'iSupfactory — Paggawa ng Inflatable SUP na OEM at ODM', excerpt: 'SUP OEM/ODM factory sa Qingdao: product development, custom manufacturing, private label at quality control para sa mga paddle board brand.' },
+    { url: '/tl/products', title: 'Mga Produkto ng Inflatable SUP', excerpt: 'Mga premium na inflatable SUP board: mga board ng 11 ft series, fishing SUP, mini SUP, malalaking team board at higit pa — ginawa para sa OEM/ODM customization.' },
+    { url: '/tl/solutions', title: 'Mga Solusyon', excerpt: 'Mga programang OEM/ODM SUP manufacturing: custom SUP development, private label, mga fleet ng resort at club, mga rental operator at retail partner.' },
+    { url: '/tl/projects', title: '', excerpt: '' },
+    { url: '/tl/knowledge', title: '', excerpt: '' },
+    { url: '/tl/gallery', title: 'Gallery', excerpt: 'Gallery ng pabrika at produkto ng iSupfactory: mga workshop, quality lab, pagsubok sa tela at mga SUP board na nasa produksyon.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -660,6 +685,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   ko: '인플래터블 SUP OEM/ODM 제조에 관한 자주 묻는 질문 — 재료, 인증, 최소 주문 수량, 도매 공급.',
   id: 'Pertanyaan yang sering diajukan tentang manufaktur OEM/ODM SUP tiup — material, sertifikasi, jumlah pesanan minimum (MOQ), dan pasokan grosir.',
   th: 'คำถามที่พบบ่อยเกี่ยวกับการผลิต OEM/ODM บอร์ด SUP เปิดปีก — วัสดุ การรับรอง จำนวนสั่งซื้อขั้นต่ำ (MOQ) และการจัดหาแบบขายส่ง',
+  tl: 'Mga madalas itanong tungkol sa inflatable SUP OEM/ODM manufacturing — mga materyal, sertipikasyon, pinakamababang dami ng order at wholesale supply.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =

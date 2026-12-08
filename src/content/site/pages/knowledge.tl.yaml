@@ -1,0 +1,111 @@
+meta:
+  title: 'Knowledge — Mga Gabay sa Inflatable SUP at OEM | {SITE}'
+  description: 'Knowledge base ng Vatrad: mga gabay sa mga inflatable SUP, materyal ng paddle board, pagpili ng board, at mga pananaw sa industriya para sa mga brand at propesyonal.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Knowledge Center'
+  title: 'SUP Knowledge Center'
+  subtitle: |
+    Isang estrukturadong knowledge base na sumasaklaw sa teknolohiya ng inflatable SUP,
+    kaligtasan sa tubig, engineering ng board, at pagpaplano ng pakikipagsapalaran.
+  taglineSection: 'Tuklasin. Matuto. Sumulong nang may kumpiyansa.'
+
+clusters:
+  tagline: 'Mga Knowledge Cluster'
+  title: 'Tuklasin ayon sa paksa'
+  subtitle: 'Malalim na pagtalakay sa teknolohiya, kaligtasan, at kasanayan sa likod ng bawat produkto ng Vatrad.'
+  items:
+    - title: 'Mga Gabay sa Pagbili ng SUP'
+      description: 'Mula sa pagpili ng iyong unang board hanggang sa advanced na teknik ng touring — lahat tungkol sa stand-up paddle boarding.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Paano piliin ang iyong unang inflatable SUP'
+        - 'Gabay sa sukat at kapasidad sa timbang ng SUP'
+        - 'Pinakamahusay na SUP para sa mga baguhan, touring, yoga, at racing'
+        - 'Mga karaniwang pagkakamali sa pagbili ng SUP na dapat iwasan'
+        - 'Paghahambing ng inflatable at hard board'
+    - title: 'Engineering at Teknolohiya ng SUP'
+      description: 'Mga technical na gabay sa mga inflatable SUP board — materyal, paraan ng konstruksyon, at proseso ng paggawa.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Malalim na pagtalakay sa teknolohiya ng drop-stitch'
+        - 'Mga specification ng military-grade PVC'
+        - 'Fusion lamination laban sa adhesive bonding'
+        - 'Teknolohiya ng EVA foam at mga paraan ng artwork'
+        - 'Mga uri ng SUP valve at fin system'
+    - title: 'Kaligtasan at Pagpapanatili ng SUP'
+      description: 'Mahalagang kaalaman sa kaligtasan para sa bawat mandaragat — mula sa pagpili ng PFD hanggang sa pagbasa ng panahon at pag-aalaga at pag-aayos ng board.'
+      icon: 'tabler:shield'
+      topics:
+        - 'Checklist ng kaligtasan sa SUP at mga kinakailangan sa PFD'
+        - 'Multi-chamber na kaligtasan para sa malalayong tubig'
+        - 'Gabay sa PSI ng inflation ng SUP'
+        - 'Storage ng board at pangangalaga sa taglamig'
+        - 'Mga teknik sa pag-aayos ng inflatable'
+    - title: 'Kasanayan at Teknik sa SUP'
+      description: 'Mga teknik sa paglalayag, kasanayan sa touring, at fitness training para sa lahat ng antas ng kasanayan.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Mga teknik sa paglalayag para sa mga baguhan'
+        - 'Pagmamastery ng intermediate na stroke'
+        - 'Pagpaplano ng touring at expedition'
+        - 'SUP fitness at training sa racing'
+        - 'Mga kasanayan sa whitewater at river running'
+    - title: 'Lifestyle at Espesyal na Paggamit ng SUP'
+      description: 'Espesyalisadong aktibidad sa SUP — yoga, pangingisda, mga aso, pamilya, at mga tip sa paglalakbay.'
+      icon: 'tabler:heart'
+      topics:
+        - 'SUP yoga at meditasyon sa tubig'
+        - 'Pangisdaan gamit ang inflatable SUP'
+        - 'Paddle boarding kasama ang mga aso at bata'
+        - 'Paglalakbay kasama ang iyong SUP sa eroplano at kotse'
+        - 'Mga accessory ng SUP at mahahalagang kagamitan'
+    - title: 'Mga Paghahambing at Sanggunian ng SUP'
+      description: 'Magkatabing paghahambing upang tulungan kang makagawa ng matalinong desisyon.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP laban sa kayak — alin ang angkop sa iyo?'
+        - 'Paghahambing ng materyal na PVC at Hypalon'
+        - 'Kaligtasan ng single chamber laban sa multi-chamber'
+        - 'Paliwanag sa mga materyal ng SUP board'
+        - 'UV printing laban sa EVA block artwork'
+
+featured_guides:
+  tagline: 'Mga Itinatampok na Gabay'
+  title: 'Mga pinakatanyag na sanggunian ng kaalaman'
+  items:
+    - title: 'Mga Batayan ng SUP'
+      href: '/knowledge'
+    - title: 'Inflatable laban sa Hard Board'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Gabay sa Kaligtasan sa Tubig'
+      href: '/guides/safety-tips'
+    - title: 'Sanggunian ng mga Materyal'
+      href: '/knowledge'
+    - title: 'Gabay sa Pagbili ng SUP'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'Gabay sa Suktan ng SUP'
+      href: '/size-guide'
+    - title: 'SUP Tech Center'
+      href: '/technology'
+    - title: 'Pagpapanatili ng SUP'
+      href: '/knowledge'
+    - title: 'Gabay sa Touring'
+      href: '/products/touring'
+    - title: 'Mga Teknik sa Paddle'
+      href: '/knowledge'
+
+cta:
+  title: 'Simulan ang pagtuklas'
+  subtitle: 'Lubog sa aming knowledge base at kunin ang impormasyong kailangan mo para sa iyong susunod na pakikipagsapalaran sa tubig.'
+  actions:
+    - variant: primary
+      text: 'Tingnan ang lahat ng gabay'
+      href: '/knowledge'
+    - text: 'Tuklasin ang Knowledge Graph'
+      href: '/knowledge'

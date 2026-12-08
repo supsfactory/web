@@ -1,0 +1,79 @@
+meta:
+  title: 'Paano Gumagana ang Drop Stitch —Mga Rigid Core ng Inflatable SUP'
+  description: 'Paano ginagawang matigas at high-pressure na SUP core (15-20 PSI) ng drop stitch ang malambot na PVC: konstruksyon, materyales, mga tagapahiwatig ng kalidad at mga aplikasyon.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Bumalik sa Research'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang drop-stitch ay isang fabric na ang mga haligi ng polyester thread ay nagpapanatili ng nakapirmeng distansya sa pagitan ng itaas at ibabang layer ng PVC, kaya ang pressure ng hangin ay ginagawang matigas ang board. Mga core ng Vatrad: 1,680 DTEX, 2 thread kada square inch, 1.2 mm PVC outer laminate, naka-rate sa 15 PSI, na-validate sa pamamagitan ng 24-oras na hold test sa 18.0 PSI.'
+  verified: 'Setyembre 2026'
+
+hero:
+  tagline: 'Teknolohiya'
+  title: 'Paano Gumagana ang Drop Stitch —Ang Engineering sa Likod ng mga Inflatable Rigid Core'
+  subtitle: '8 minuto ang babasahin'
+
+content_html: |
+  <h2>Ano ang Drop Stitch?</h2>
+  <p>Ang drop stitch (tinatawag ding "drop-stitch fabric" o "drop-stitch core") ay isang paraan ng konstruksyon kung saan libu-libong indibidwal na polyester thread ang nagdudugtong sa itaas at ibabang layer ng isang balat ng fabric. Kapag binuhusan ng hangin ang balat, ang mga thread na ito ay kumikilos bilang panloob na tension member —pinipigilan nilang lumabo paikli ang itaas at ibabang panel sa isang bilog na hugis, na pinipilit ang panel na manatiling patag at matigas.</p>
+  <p>Ang resulta ay isang magaan at dadalhin ding estruktura na makakayanan ang 15 – 20 PSI na panloob na pressure —katumbas ng tigas ng isang hard-shell na board ngunit ganap na mabubuhusan ng hangin para sa pag-iimbak at pagdadala.</p>
+
+  <h2>Paano Ito Gumagana: Ang Pisika</h2>
+  <p>Sa isang karaniwang inflatable na estruktura (tulad ng lobo o air mattress), ang panloob na pressure ng hangin ay tulak pantay-pantay sa lahat ng direksyon. Kapag walang panloob na pagpipigil, ang estruktura ay nagiging silindriko o sperikal. Nilulutas ito ng drop stitch sa pamamagitan ng pagpapakilala ng tensile reinforcement:</p>
+  <ul>
+    <li>Libu-libong thread ang nagdudugtong sa itaas at ibabang layer ng fabric</li>
+    <li>Kapag binuhusan na ng hangin, ang pressure ng hangin ay sumusubukang itulak palayo ang itaas at ibaba</li>
+    <li>Kumukontra ang mga thread sa paghihiwalay na ito, inililipat ang load sa tension sa kahabaan ng axis ng thread</li>
+    <li>Ang resulta ay isang patag at matigas na panel na lumalaban sa pagyuko</li>
+  </ul>
+
+  <h2>Proseso ng Konstruksyon</h2>
+  <ol>
+    <li><strong>Paghabi:</strong> Ang mga polyester thread ay habing sabay-sabay sa dalawang hiwalay na layer ng base fabric (karaniwang 1,100 DTEX o 1,680 DTEX na PVC-coated polyester). Ang mga thread ay loop-woven sa pagitan ng mga layer sa 90&deg; na anggulo.</li>
+    <li><strong>Paglalagay ng coating:</strong> Ang nahabing base fabric ay nilalagyan ng PVC (o kung minsan TPU) gamit ang proseso ng knife-coating o calendar-coating. Nire-seal nito ang mga thread at lumilikha ng membranong hindi lagpasan ng hangin.</li>
+    <li><strong>Pagdugtong ng layer:</strong> Ang drop-stitch core ay idinudugtong sa mga panlabas na laminated layer (karaniwang 0.9 mm o 1.2 mm PVC) gamit ang heat lamination o pandikit.</li>
+    <li><strong>Welding:</strong> Ang mga rail band ay weld sa kahabaan ng mga gilid gamit ang hot air welding, RF welding, o high-frequency welding upang likhain ang mga sidewall ng board.</li>
+    <li><strong>Pag-install ng valve:</strong> Ang mga Boston valve o Halkey-Roberts valve ay ini-install, karaniwang may mekanismo ng pressure relief upang maiwasan ang labis na pagbuhos ng hangin.</li>
+  </ol>
+
+  <h2>Mga Pangunahing Tagapahiwatig ng Kalidad</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Entry Level</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Densidad ng thread</td><td class="p-3 border">1 thread / sq in</td><td class="p-3 border">2 threads / sq in</td></tr>
+      <tr><td class="p-3 border">Base fabric</td><td class="p-3 border">1,100 DTEX</td><td class="p-3 border">1,680 DTEX</td></tr>
+      <tr><td class="p-3 border">Pinakamataas na pressure</td><td class="p-3 border">12 – 15 PSI</td><td class="p-3 border">18 – 22 PSI</td></tr>
+      <tr><td class="p-3 border">Kapal ng PVC</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
+      <tr><td class="p-3 border">Konstruksyon ng rail</td><td class="p-3 border">Tinupi &amp; dinikit</td><td class="p-3 border">Welded &amp; fusion-bonded</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mga Aplikasyon</h2>
+  <ul>
+    <li><strong>Mga SUP Board:</strong> 4" – 6" kapal, 15 – 20 PSI, 1 – 2 threads/sq in</li>
+    <li><strong>Mga Kayak:</strong> Drop-stitch floor + inflatable side chamber, 10 – 15 PSI ang palapag</li>
+    <li><strong>Mga palapag ng RIB:</strong> Drop-stitch floor para sa magagaan at nabubuksang RIB tender, 12 – 18 PSI</li>
+    <li><strong>Mga boat fender:</strong> Low-pressure na drop stitch para sa hugisang fender na may patag na mukha</li>
+  </ul>
+
+  <h2>Drop Stitch laban sa Air Deck (Fiberglass o Wood Core)</h2>
+  <p>Ang mga hard-shell na board ay gumagamit ng EPS foam core na may fiberglass o wood stringer reinforcement. Mas magaan ang mga ito, mas matigas, at mas tumutugon —ngunit hindi mabubuhusan ng hangin. Ipinagpapalit ng drop stitch ang bahagi ng tigas para sa ganap na kadadala. Para sa karamihan ng mga recreational na user, ang mga makabagong drop-stitch SUP sa 20 PSI ay hindi mapagkaiba sa tigas mula sa mga entry-level na hard board.</p>
+
+  <h2>Paano Ginagamit ng Vatrad ang Drop Stitch</h2>
+  <p>Gumagamit ang Vatrad ng 1,680 DTEX na drop-stitch core sa buong linya ng SUP nito, na may 2 thread kada square inch at 1.2 mm PVC outer laminate. Ang mga board ay naka-rate sa 15 PSI at dumadaan sa 24-oras na pressure hold test sa 18.0 PSI bago mag-shipment. Ang mga rail band ay hot-air welded na may triple-layer fusion, at ang mga pressure relief valve ay karaniwan sa lahat ng modelo.</p>
+  <p>Ang drop-stitch ang gulugod ng aming produksyon ng SUP —tingnan ang <a href="/technology/drop-stitch-core">pahina ng teknolohiya ng drop-stitch core</a> at kung paano idinudugtong ang core sa <a href="/factory">linya ng produksyon sa pabrika</a>.</p>
+
+cta:
+  title: 'Gustong matuto pa tungkol sa drop stitch?'
+  subtitle: 'Makipag-ugnayan sa amin para sa mga teknikal na specification at inquiry ng OEM.'
+  button_text: 'Makipag-ugnayan sa sales'
+  button_link: /contact

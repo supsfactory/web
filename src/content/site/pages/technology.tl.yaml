@@ -1,0 +1,45 @@
+meta:
+  title: 'Teknolohiya — Drop Stitch at Marine PVC | {SITE}'
+  description: 'Mga teknolohiya ng Vatrad: drop stitch construction, marine PVC, double-layer builds, at mataas na presyon. Inobasyon mula sa isang propesyonal na tagagawa ng inflatable SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Teknolohiya
+  title: Itinayo para sa Performance
+  subtitle: Ang bawat inflatable SUP ng Vatrad ay iniininyero gamit ang drop-stitch construction at marine-grade PVC —mga presisyong materyal at paraan ng paggawa na sinusubok para sa mga mapaghamong marine environment.
+
+sections:
+  - title: Drop-Stitch Core
+    description: Libu-libong panloob na polyester thread ang nagdudugtong sa itaas at ibabang layer, lumilikha ng matibay na estruktura sa 12-15 PSI. Ito ang parehong teknolohiyang ginagamit sa mga propesyonal na paddle board at inflatable racing SUP.
+    imageAlt: Diagram ng DS Core
+  - title: Marine-Grade PVC
+    description: Multi-layer laminated PVC fabric na sini-serial para sa mga marine environment. Ang bawat layer ay fusion-welded sa halip na dinidikit, na nag-aalis ng panganib ng delamination. Sinusubok para sa UV resistance, kaagnasan ng tubig-dagat, at pagkasira ng rabaw.
+    imageAlt: Layer ng PVC
+  - title: Military-Grade PVC
+    description: Ginagamit sa lahat ng modelo ng SUP, ang premium PVC ay nagbibigay ng higit na UV at chemical resistance. Pinapanatili ang flexibility sa matitinding temperatura at lumalaban sa degradasyon.
+    imageAlt: PVC
+  - title: Air Deck Floor
+    description: High-pressure inflatable drop-stitch construction na nagbibigay ng pambihirang tigas para sa pagtayo, pangingisda, at yoga. Binabawasan ang oras ng setup, kabuuang bigat, at volume ng imbakan.
+    imageAlt: Air Deck
+
+related:
+  title: Kaugnay
+  links:
+    - text: R&D Center
+      url: /randdcenter
+    - text: Pagsusuri ng Kalidad
+      url: /quality
+    - text: Mga Pamantayan ng Kaligtasan
+      url: /quality
+    - text: Warranty
+      url: /warranty
+    - text: Turismo at Rekreasyon
+      url: /tourism-recreation
+    - text: Mga Gabay
+      url: /knowledge
+    - text: Mga Produkto
+      url: /products

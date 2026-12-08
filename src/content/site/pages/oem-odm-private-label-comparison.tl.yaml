@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM vs ODM vs Private Label SUP Manufacturing — Gabay sa Paghahambing'
+  description: 'Paghahambing ng OEM vs ODM vs private-label na SUP manufacturing: mga depinisyon, pag-aari, entry point ng MOQ, mga lead time, tooling, mga tuntunin ng IP at mga senaryong pinakaangkop.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Piliin ang Iyong Landas ng Pakikipagtulungan'
+  title: 'OEM vs ODM vs Private Label — Aling Modelo ang Angkop sa Iyong Proyekto?'
+  subtitle: 'Tatlong paraan upang makipagtulungan sa isang pabrika ng SUP, bawat isa ay may magkakaibang trade-off sa pag-aari, inbestment at bilis. Ipinaliliwanag ng gabay na ito ang mga pagkakaiba upang mapili mo ang tamang landas bago ang iyong unang inquiry.'
+
+answer:
+  label: 'Mabilisang paghahambing'
+  text: 'OEM: ikaw ang may-ari ng disenyo at specification — gumagawa kami ayon sa iyong mga drawing. ODM: ang aming engineering team ang nagde-develop sa board mula sa iyong brief — inaaprubahan mo bago ang produksyon. Private Label: ang iyong brand sa isang napatunayang umiiral na platform nang walang pagbabago sa estruktura — pinakamabilis na landas papunta sa merkado. Ang tatlong landas na ito ay dumadaan sa parehong planta, QC system at export team sa Qingdao, China.'
+  verified: 'Setyembre 2026'
+
+comparison_table:
+  tagline: 'Magkatabi'
+  title: 'Paghahambing ng OEM / ODM / Private Label'
+  subtitle: 'Mga pangunahing pagkakaiba sa pag-aari ng disenyo, MOQ, tooling, lead time at intelektwal na pag-aari.'
+  headers:
+    dimension: Dimensyon
+    oem: OEM Manufacturing
+    odm: Pag-develop ng ODM
+    pl: Private Label
+  rows:
+    - dimension: 'Sino ang nagdidisenyo ng board?'
+      oem: 'Ikaw ang nagbibigay ng specification, mga drawing o reference board'
+      odm: 'Ang engineering team ng pabrika ang nagde-develop mula sa iyong brief'
+      pl: 'Umiiral na platform ng pabrika — walang kailangang gawing disenyo'
+    - dimension: 'Pag-aari ng disenyo at IP'
+      oem: 'Ikaw ang may-ari ng lahat ng disenyo, mould at intelektwal na pag-aari'
+      odm: 'Ikaw ang may-ari ng huling aprubadong disenyo; ang pabrika ang may-hawak ng IP ng proseso ng pag-develop'
+      pl: 'Ang pabrika ang may-ari ng disenyo ng platform; ikaw ang may-ari ng iyong brand at graphics'
+    - dimension: 'Mould / tooling'
+      oem: 'Kailangan ng custom mould para sa mga bagong hugis — one-time na tooling fee, dagdag na 15–20 araw'
+      odm: 'Maaaring mangailangan ng custom mould ayon sa spec — parehong timeline ng tooling'
+      pl: 'Walang bagong mould — gamit ang tooling ng umiiral na platform'
+    - dimension: 'Pinakamababang dami ng order'
+      oem: '90–100+ unit kada aprubadong kunpigurasyon'
+      odm: '90–100+ unit kada aprubadong kunpigurasyon; mga pilot batch mula 20–50'
+      pl: '5–10 unit (co-branding) o 20–50 (pilot batch sa umiiral na platform)'
+    - dimension: 'Karaniwang lead time'
+      oem: '25–35 araw + 15–20 araw na tooling kung bagong mould'
+      odm: '25–35 araw + oras ng iteration ng pag-develop (nag-iiba ayon sa pagiging kumplikado)'
+      pl: '25–35 araw (walang pagkaantal ng tooling)'
+    - dimension: 'Antas ng customization'
+      oem: 'Buong — hugis, konstruksyon, materyal, graphics, packaging'
+      odm: 'Buong — imumungkahi ng pabrika, inaaprubahan mo ang bawat elemento'
+      pl: 'Graphics at packaging lamang — walang pagbabago sa estruktura'
+    - dimension: 'Proseso ng sample'
+      oem: '1–2 prototype sample sa loob ng 7–12 araw pagkatapos ng pag-apruba sa spec'
+      odm: '1–2 prototype sample sa loob ng 7–12 araw pagkatapos ng pag-apruba sa disenyo'
+      pl: '1–2 sample sa loob ng 7–12 araw — naberipikahan na ang platform'
+    - dimension: 'Pinakaangkop para sa'
+      oem: 'Mga mamimili na may umiiral na disenyo, reference board o detalyadong spec'
+      odm: 'Mga mamimili na may ideya ng produkto o kinakailangan ng merkado ngunit walang detalyadong spec'
+      pl: 'Mga mamimili na kailangan ng mga branded na board nang mabilis nang walang pag-develop ng produkto'
+
+scenario_cards:
+  tagline: 'Kailan Piliin ang Bawat Landas'
+  title: 'Mga Senaryo sa Totoong Buhay'
+  subtitle: 'Mga karaniwang sitwasyon ng mamimili at ang inirerekomendang modelo ng pakikipagtulungan.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Kumpleto ang specs mo at ikaw ang may-ari ng disenyo'
+      desc: 'Mayroon kang mga CAD drawing, reference board, o detalyadong spec sheet na may dimensyon, materyal, konstruksyon at mga kinakailangan sa packaging. Piliin ang OEM — gumagawa kami nang eksakto ayon sa iyong specification.'
+      link: '/factory/oem-capability'
+      link_label: 'Mga Detalye ng OEM Manufacturing'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'May product concept ka ngunit walang engineering spec'
+      desc: 'Alam mo ang target na merkado, price point at mga kinakailangan sa performance, ngunit kailangan mo ng suportang engineering upang i-develop ang board. Piliin ang ODM — ang aming team ang nagde-develop mula sa iyong brief, inaaprubahan mo bago ang produksyon.'
+      link: '/odm-manufacturing'
+      link_label: 'Mga Detalye ng Pag-develop ng ODM'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Kailangan mo ng mga branded na board nang mabilis, walang pag-develop ng produkto'
+      desc: 'Distributor, resort o rental operator ka na gustong makalagay ang iyong logo sa mga de-kalidad na board nang hindi namumuhunan sa pag-develop ng produkto. Piliin ang Private Label — pinakamabilis na landas mula konsepto hanggang paghahatid.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Mga Detalye ng Private Label'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Nagpapatakbo ka ng resort, club o rental fleet'
+      desc: 'Kailangan mo ng matibay at madalas-gamiting mga SUP package na may pagkakapareho ng batch, mga piyesang sobra at pamamahala ng kulay sa mga reorder. Piliin ang aming Commercial Fleet Program.'
+      link: '/solutions/resort-sup'
+      link_label: 'Mga Detalye ng Commercial Fleet'
+
+ip_rules:
+  tagline: 'Proteksyon ng Intelektwal na Pag-aari'
+  title: 'Paano Namin Pinoprotektahan ang Iyong Mga Disenyo at Brand'
+  subtitle: 'Anuman ang modelo ng pakikipagtulungan, ang iyong artwork, tooling at mga file ng specification ay nananatiling pag-aari mo.'
+  body: |
+    **NDA bago ang palitan ng file.** Nagpipirma kami ng non-disclosure agreement bago ang anumang palitan ng teknikal na file — ang standard na oras ng pagtugon ay sa loob ng 4 business oras.
+
+    **Walang muling paggamit ng disenyo.** Ang iyong artwork, tooling at mga file ng specification ay hindi kailanman ibinabahagi o ibinebenta sa ibang kliyente. Ang mga OEM mould ay eksklusibo mo. Ang mga disenyo ng ODM ay inaaprubahan mo bago ang produksyon. Ang mga platform ng Private Label ay ibinabahaging estruktura, ngunit ang iyong graphics at branding ay eksklusibo.
+
+    **B2B lamang.** Gumagawa kami nang eksklusibo sa ilalim ng mga brand ng aming mga kliyente. Hindi kami nagbebenta sa end consumer at hindi nakikipagkumpetensya sa aming mga kliyente sa anumang merkado.
+
+    **Pag-aari ng mould.** Ang mga custom mould na binayaran ng mamimili ay pag-aari ng mamimili. Iniimbak at inaalagaan namin ang mga ito, ngunit hindi namin maaaring gamitin ang mga ito para sa ibang kliyente nang walang nakasulat na awtorisasyon.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Mga Karaniwang Tanong Tungkol sa OEM, ODM at Private Label'
+  items:
+    - q: 'Maaari ba akong lumipat mula private label patungong OEM sa ibang pagkakataon?'
+      a: 'Oo. Maraming kliyente ang nagsisimula sa private-label o pilot batch upang beripikahin ang merkado, pagkatapos ay namumuhunan sa custom tooling para sa buong OEM program kapag napatunayan na ang demand. Ang parehong planta at QC system ay sumusuporta sa parehong landas.'
+    - q: 'Ang ODM ba ay nangangahulugang ang pabrika ang may-ari ng aking brand?'
+      a: 'Hindi. Sa ilalim ng ODM, ikaw ang may-ari ng iyong brand, graphics at packaging. Ang pabrika ang nagde-develop sa estruktura ng board mula sa iyong brief at inaaprubahan mo ang disenyo bago ang produksyon. Pinapanatili ng pabrika ang IP ng proseso ng pag-develop, ngunit ang aprubadong specification ng produkto ay sa iyo.'
+    - q: 'Mas mababa ba ang kalidad ng private label kaysa sa OEM?'
+      a: 'Hindi. Ang tatlong landas ay dumadaan sa parehong planta, parehong QC system at parehong export team. Ang mga private-label na board ay nakabatay sa napatunayan at naberipikahang mga platform na may buong 18 PSI / 24h na pressure testing at parehong 100-point assembly checklist.'
+    - q: 'Paano kung hindi ako sigurado kung aling modelo ang pipiliin?'
+      a: 'Makipag-ugnayan sa amin gamit ang iyong sitwasyon — ireerekomenda ng aming engineering team ang pinaka-praktikal na landas batay sa iyong mga kinakailangan sa produkto, timeline at target na dami. Walang commitment na kailangan bago ang pagsusuri sa specification.'
+    - q: 'Maaari ba akong makakuha ng mga sample bago mag-commit sa anumang modelo?'
+      a: 'Oo. Ang 1–2 prototype sample ay pumapadala sa loob ng 7–12 araw. Ang gastos sa sample ay kinokredito sa iyong bulk order. Nakakatulong ito upang maipagsiyasat mo ang konstruksyon at kalidad bago ang anumang commitment sa volume.'
+
+cta:
+  title: 'Handa Nang Pag-usapan ang Iyong SUP Project?'
+  subtitle: 'Sabihin sa amin ang tungkol sa iyong mga kinakailangan sa produkto, merkado at target na dami — ireerekomenda namin ang pinaka-praktikal na landas ng pakikipagtulungan.'
+  button: 'Simulan ang Iyong SUP Project'
+  note: 'Sumasagot sa loob ng 1 business day · May available na NDA bago ang palitan ng file'

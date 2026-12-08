@@ -1,0 +1,100 @@
+meta:
+  title: 'SUP Compliance ayon sa Merkado — CE, REACH, RoHS, BSCI, mga Kinakailangan ng ISO 9001 | iSupfactory'
+  description: 'Gabay sa compliance para sa mga inflatable SUP board ayon sa merkado: CE (EU), CPSIA (USA), AS/NZS (AU), ISO 9001, BSCI, REACH at RoHS — saklaw at mga dokumento kada merkado.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Gabay sa Compliance'
+  title: 'SUP Compliance ayon sa Merkado'
+  subtitle: 'Ang bawat target na merkado ay may natatanging kinakailangan sa sertipikasyon, labeling at dokumentasyon. Minamapa ng gabay na ito ang tanawin ng compliance para sa mga inflatable SUP board sa mga pangunahing merkado — EU, North America, Australia at iba pa — upang matukoy mo ang tamang saklaw sa oras ng quotation, hindi pagkatapos ng produksyon.'
+
+answer:
+  label: 'Mabilisang sagot'
+  text: 'Para sa EU: mandatory ang CE marking para sa mga board na ibinebenta sa European Economic Area — sinisertipikahan namin ang mga modelong nakalaan para sa mga merkado ng EU, ang saklaw ay kinukumpirma kada proyekto. Para sa USA: ang CPSIA at mga regulasyon sa antas-estado na VOC ang naaangkop. Para sa Australia: ang AS/NZS 1586 compliance. Lahat ng merkado: ang ISO 9001 (pabrika), BSCI (social audit), REACH at RoHS (mga materyal) ay standard sa buong aming produksyon anuman ang patutunguhan. Ang saklaw at gastos ng compliance ay naka-itemize sa iyong quotation — walang sorpresa pagkatapos ng produksyon.'
+  verified: 'Setyembre 2026'
+
+market_cards:
+  tagline: Mga Kinakailangan ayon sa Rehiyon
+  title: 'Mga Kinakailangan sa Compliance ayon sa Target na Merkado'
+  subtitle: 'Ang saklaw ng sertipikasyon ay kinukumpirma kada proyekto sa panahon ng pagsusuri ng feasibility. Ang sumusunod ay nagpapakita ng mga karaniwang kinakailangan kada merkado.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'European Union'
+      desc: 'Mandatory ang CE marking. REACH (kaligtasan ng kemikal), RoHS (mga pinaghihigpitang sangkap), sertipikasyon ng pabrika na ISO 9001. Pagsubok na panespipikong produkto ayon sa PPE o recreational craft directive kung naaangkop. Labeling sa opisyal na wika ng bansang patutunguhan. Available ang BSCI social audit.'
+    - icon: US
+      icon_bg: green
+      title: 'United States'
+      desc: 'CPSIA compliance (kaligtasan ng produktong pang-konsumer). California Prop 65 at mga regulasyon sa antas-estado na VOC para sa mga emisyon ng PVC at adhesive. Walang katumbas na pederal na CE. Available ang ASTM testing sa kahilingan. Mga kinakailangan sa labeling ng FTC para sa bansa-ng-pinagmulan at nilalaman ng materyal.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Australia & New Zealand'
+      desc: 'AS/NZS 1586 para sa mga inflatable watercraft. Mga garantiya ng Australian Consumer Law. Import documentation at conformity assessment ayon sa mga kinakailangan ng Australian Border Force. Dokumentasyon ng kaligtasan ng kemikal na katumbas ng REACH. Available ang BSCI social audit.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Pandaigdig / Maramihang Merkado'
+      desc: 'Sertipikasyon ng pabrika na ISO 9001:2015 (ina-audit taun-taon). BSCI social compliance audit. REACH at RoHS material compliance sa buong produksyon anuman ang patutunguhan. Available ang batch-level traceability at mga test report para sa anumang merkado. Ang saklaw ng custom na sertipikasyon ay kinukumpirma kada proyekto.'
+
+certifications_detail:
+  heading: 'Ang Aming Saklaw ng Sertipikasyon'
+  body: |
+    Ang mga sumusunod na sertipikasyon ay hawak o available sa buong aming produksyon. Ang partikular na saklaw ng sertipikasyon para sa iyong proyekto ay kinukumpirma sa panahon ng pagsusuri ng feasibility at naka-itemize sa iyong quotation.
+
+    - **ISO 9001:2015** — Quality management system ng pabrika, ina-audit taun-taon ng accredited na third party. Saklaw nito ang buong proseso ng manufacturing mula sa pagsusuri ng papasok na materyal hanggang sa huling packaging.
+    - **CE marking** — Inilalapat sa mga modelong nakalaan para sa mga merkado ng EU. Pagsubok at dokumentasyon ayon sa naaangkop na EU directive. Ang saklaw ay kinukumpirma kada proyekto — hindi lahat ng modelo ay nangangailangan ng parehong saklaw ng CE.
+    - **BSCI** — Business Social Compliance Initiative audit. Saklaw nito ang mga karapatan sa paggawa, kaligtasan sa lugar ng trabaho, environmental compliance at business ethics. Available para sa lahat ng merkado.
+    - **REACH** — Regulasyon ng EU sa kaligtasan ng kemikal. Lahat ng materyal na PVC, adhesive at coating ay REACH-compliant. Available ang dokumentasyon ng sangkap at mga test report kada batch.
+    - **RoHS** — Restriction of Hazardous Substances directive. Lahat ng elektronikong accessory (mga pump na may motor, mga LED accessory) ay RoHS-compliant. Ang mga materyal ng board ay likas na sumusunod.
+
+compliance_process:
+  tagline: Paano Gumagana ang Compliance sa Iyong Order
+  title: 'Compliance sa Daloy ng Onboarding'
+  subtitle: 'Hindi dagdag ang compliance — naka-integrayto ito sa bawat gate ng proseso ng onboarding.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Gate 1: Kumpirmasyon ng Saklaw'
+      desc: 'Sa inquiry, itinutukoy mo ang mga target na merkado. Kinukumpirma namin kung aling mga sertipikasyon, pagsubok at dokumentasyon ang naaangkop sa iyong partikular na produkto at patutunguhan. Ang saklaw ng compliance at anumang kaakibat na gastos ay naka-itemize sa quotation.'
+    - icon: 2
+      icon_bg: green
+      title: 'Gate 3: Sertipikasyon ng Sample'
+      desc: 'Ginagawa ang mga sample ayon sa kinumpirmang saklaw ng compliance. Kung kinakailangan ng third-party lab testing (CE, CPSIA, AS/NZS), ini-coordinate namin ang pagsubok sa pamamagitan ng mga accredited na laboratoryo. Ibinibigay ang mga test report kasama ng sample.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Gate 7: Package ng Dokumentasyon'
+      desc: 'Ang bawat production order ay ipinapadala kasama ang package ng dokumentasyon ng compliance: mga certificate of conformity, test report, mga tala ng batch traceability, material safety data at labeling compliance. Merkado-espesipiko ang dokumentasyon.'
+
+faqs:
+  tagline: FAQ
+  title: 'SUP Compliance — Mga Madalas Itanong'
+  items:
+    - q: 'Kailangan ba ng CE marking ang lahat ng SUP board?'
+      a: 'Kailangan ng CE marking lamang ang mga board na ibinebenta sa European Economic Area. Sinisertipikahan namin ang mga modelong nakalaan para sa mga merkado ng EU na may saklaw na kinukumpirma kada proyekto. Ang mga board na ipinapadala sa mga merkadong hindi EU ay walang CE marking maliban kung partikular mong hiningi ito.'
+    - q: 'Sumusunod ba sa REACH at RoHS ang inyong mga materyal?'
+      a: 'Oo. Lahat ng materyal na PVC, adhesive at coating ay REACH-compliant. Lahat ng elektronikong accessory (mga pump na may motor, mga LED accessory) ay RoHS-compliant. Ang mga materyal ng konstruksyon ng board ay likas na sumusunod sa RoHS. Available ang dokumentasyon ng sangkap at mga test report kada batch sa kahilingan.'
+    - q: 'Maaari ba ninyong pangasiwaan ang sertipikasyon para sa merkadong wala sa listahang ito?'
+      a: 'Oo. Nagpadala na kami sa 50+ bansa at kayang i-coordinate ang sertipikasyon at dokumentasyon para sa karamihan ng mga merkado. Sabihin sa amin ang iyong bansang patutunguhan sa panahon ng inquiry at kukumpirmahin namin ang partikular na saklaw ng compliance at anumang karagdagang pagsubok o dokumentasyon na kailangan.'
+    - q: 'Paano hinihawakan ang mga gastos sa compliance?'
+      a: 'Ang saklaw ng compliance at anumang kaakibat na gastos (third-party lab testing, mga bayarin sa sertipikasyon) ay naka-itemize sa iyong quotation sa panahon ng pagsusuri ng feasibility. Walang singil sa compliance pagkatapos ng produksyon. Ang mga standard na sertipikasyon (ISO 9001, BSCI) ay nasa antas ng pabrika at hindi nagdaragdag ng gastos kada unit.'
+
+cta:
+  title: 'Itukoy ang Iyong mga Kinakailangan sa Compliance'
+  subtitle: 'Sabihin sa amin ang iyong mga target na merkado at kukumpirmahin namin ang saklaw ng sertipikasyon, mga kinakailangan sa pagsubok at package ng dokumentasyon — naka-itemize sa iyong quotation.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Project Brief
+      href: /contact#project-brief
+    - text: Beripikahin ang mga sertipikasyon at sistema ng kalidad
+      href: /proof-center
+    - text: Proseso ng OEM onboarding
+      href: /oem-onboarding-guide

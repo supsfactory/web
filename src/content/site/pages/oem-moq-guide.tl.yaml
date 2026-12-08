@@ -1,0 +1,170 @@
+meta:
+  title: 'Gabay sa SUP MOQ: Flexible Branding at Minimum Order Quantities'
+  description: 'Paano kinakalkula ang inflatable SUP MOQ: ang mga 150 m drop-stitch roll ay nagbibigay ng 90–100 board, co-branding mula 5–10 unit at transparent na mould fee.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP MOQ'
+    - 'minimum order quantity inflatable SUP'
+    - 'SUP co-branding program'
+    - 'small batch SUP'
+    - 'custom paddle board MOQ'
+    - 'OEM SUP factory China'
+
+hero:
+  tagline: 'Transparent at Project-Specific'
+  title: 'Gabay sa Flexible Branding at Manufacturing MOQ'
+  subtitle: 'Unawain ang pisika ng drop-stitch raw material na namamahala sa mga production run ng SUP — at kung paano gumagana ang aming low-barrier na co-branding program para sa mga rental operator, club, resort at lumalaking water sport brand. Engineered at pinapatakbo ng Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang MOQ ay hindi one-size-fits-all na numero. Ang bawat MOQ ay kinukumpirma ayon sa kunpigurasyon ng proyekto: hugis ng hull at tooling, colorway at PVC, pagiging kumplikado ng artwork, packaging at mix ng accessory. Ang full-custom volume production ay gumagawa ng 90–100 unit kada batch mula sa isang standard na 150 m roll ng drop-stitch na tela; ang small-batch co-branding ay nagsisimula mula 5–10 unit; at ang bawat proyekto ay hinahati sa tatlong natatanging yugto — pag-develop ng sample (1–2 unit), pilot order (20–50 unit) at volume production (90–100+ unit). Kinukumpirma namin ang eksaktong kalkulasyon para sa iyong mix ng SKU bago mag-quote — walang malabong "low MOQ" na pangako, walang nakatagong kompromiso.'
+  verified: 'Setyembre 2026'
+
+moq_principle:
+  tagline: Ang Lohika ng Engineering
+  title: 'Bakit 90–100 Unit ang Standard Volume MOQ: Pisika ng Raw Material Roll'
+  subtitle: 'Ang mga laki ng production run ay hindi arbitraryong numero na itinakda ng sales team — itinuturok sila ng haba ng raw drop-stitch fabric roll at pisika ng line changeover.'
+  body: |
+    **Ang 150-metrong baseline ng raw fabric.** Ang high-tensive woven drop-stitch fabric ay ginagawa at pinapahid sa tuloy-tuloy na master roll. Ang standard na haba ng industrial roll kada batch ay 150 metro ng tuloy-tuloy na materyal.
+
+    **Ang kalkulasyon ng yield (90 hanggang 100 board).** Para sa isang standard na touring o all-around na SUP hull (10 ft 6 in hanggang 11 ft 6 in), ang isang buong 150 m master roll ay nagbibigay ng humigit-kumulang 90 hanggang 100 tapos na paddle board.
+
+    **Patakarang zero fabric splice.** Ang mga buong roll ng tela ay nagsisiguro ng kumpletong pagpapatuloy ng estruktura — walang transverse na high-risk na pagdugtong ng tela, at pare-parehong tension ng fiber sa itaas at ibabang bahagi ng board.
+
+    **Kalibrasyon ng thermal at adhesive.** Ang mga automated high-frequency hot-air welding at marine adhesive laminating line ay nangangailangan ng 2 oras ng pre-heating, temperature profiling at pressure calibration. Ang isang buong batch na 90–100 unit ay nag-a-amortize sa mga fixed na setup cost na ito, na nagbibigay ng pinakamababang posibleng gastos kada unit.
+
+moq_tiers:
+  tagline: Dalawang Landas Patungo sa Iyong Brand
+  title: 'Full-Custom Volume OEM vs Small-Batch Co-Branding'
+  subtitle: 'Isang pabrika, dalawang entry point: full-custom na mass production para sa mga matatag na linya, at low-barrier na co-branding program para sa mga club, rental hub at lumalaking brand.'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 'Full-Custom Volume OEM — 90–100 Unit kada Batch'
+      desc: 'Natutukoy ng standard na 150 m haba ng roll ng high-grade raw drop-stitch fabric upang masiguro ang pinakaangkop na paggamit ng materyal at pagkakapareho ng estruktura. · 100% buong customization: eksklusibong hugis ng hull at custom na Pantone colorway · Full-surface na digital o silk-screen na saklaw ng artwork · Custom branded retail packaging, mga printed carton at branded accessory · Pinakamataas na cost efficiency at economies of scale'
+      link: '/contact#custom-oem'
+      link_label: 'Mag-inquire para sa Volume OEM'
+    - icon: B
+      icon_bg: green
+      title: 'Small-Batch Co-Branding — Mas Mababa sa 20 Unit'
+      desc: 'Low-barrier na solusyon na nakabatay sa aming mga sinubok-sa-larangang taunang koleksyon ng produkto para sa mga club, rental hub at resort — zero mabigat na imbentaryo. · Nakapirming shell at geometry: mga hugis ng hull na sinubok sa larangan na may CE / ISO 25649 compliance · Pangunahing identifier: opisyal na branding ng iSupfactory sa gitnang bahagi · Sekundaryang custom branding: ang iyong logo na naka-print sa nose o side rail · 100% full-run na 24-oras na pressure at airtightness testing'
+      link: '/contact#cobranding'
+      link_label: 'Simulan ang Small-Batch Co-Branding'
+
+moq_fees:
+  tagline: Mga Transparent na Fee sa Screen-Printing
+  title: 'Istruktura ng Co-Branding Fee — Itemized Upfront'
+  subtitle: 'Malinaw at itemized na pagpepresyo para sa small-batch na screen printing. Ang mga mould fee ay siningil nang isang beses sa unang setup at winewaive para sa mga re-order na gumagamit ng parehong dimensyon ng artwork.'
+  headers:
+    fee: Item ng Fee
+    amount: Halaga
+    detail: Mga Detalye
+  rows:
+    - fee: 'Screen-printing mould fee (one-time, logo hanggang 30 cm)'
+      amount: '$10.00 USD'
+      detail: 'Siningil nang isang beses sa unang setup; winewaive para sa mga re-order na may parehong dimensyon ng artwork.'
+    - fee: 'Screen-printing mould fee (one-time, logo hanggang 50 cm)'
+      amount: '$15.00 USD'
+      detail: 'Siningil nang isang beses sa unang setup; winewaive para sa mga re-order na may parehong dimensyon ng artwork.'
+    - fee: 'Factory handling at precision printing fee'
+      amount: '$1.00 USD kada board'
+      detail: 'Saklaw nito ang manual na coordinate positioning, solvent pre-treatment, ink transfer at heated curing.'
+
+moq_stages:
+  tagline: Sample · Pilot · Volume
+  title: 'Tatlong Natatanging Yugto ng Dami'
+  subtitle: 'Magkakaiba ang dami ng sample, pilot at volume production. Ang bawat proyekto ay inuuri sa tatlong natatanging antas upang maberifika mo bago ka mag-commit.'
+  steps:
+    - step: '01'
+      title: 'Pag-develop ng Sample (1–2 unit)'
+      desc: 'Pisikal na kumpirmasyon sa tigas ng hull, texture ng EVA traction pad, kawastuhan ng graphic at pagkakatugma ng accessory bago ang anumang pinansyal na commitment. May apply na sample fee at ito ay kinokredito sa iyong production order kapag napirmahan ang kontrata.'
+    - step: '02'
+      title: 'Pilot Order (20–50 unit)'
+      desc: 'Pre-season na komersyal na pagsubok at beripikasyon ng rehiyonal na merkado gamit ang mga umiiral na hull platform, stock na materyal at pinayak na packaging upang mabawasan ang friction ng setup.'
+    - step: '03'
+      title: 'Volume Production (90–100+ unit)'
+      desc: 'Kinukumpirma pagkatapos ng na-freeze na BOM, tinapos na artwork, custom packaging at naka-iskedyul na planong paghahatid — buong 150 m roll ng tela, custom na Pantone fabric, bespoke packaging, volume discount at full-chain na batch traceability.'
+
+moq_factors:
+  tagline: Ano ang Nagtutulak sa Iyong MOQ
+  title: 'Bakit Project-Specific Lagi ang Full-Custom MOQ'
+  subtitle: 'Para sa 100% bespoke na manufacturing, ang MOQ ay kinakalkula mula sa kumpletong arkitektura ng produkto — ang apat na bahaging ito ay sinasama-samang sinusuri bago mag-quote.'
+  headers:
+    component: Bahagi ng Proyekto
+    driver: Driver ng Manufacturing
+    impact: Epekto sa Pinakamababang Dami
+  rows:
+    - component: 'Hugis ng Hull at Tooling'
+      driver: 'Mga umiiral na rocker mould ng pabrika vs bespoke na CAD cutting die at EVA hot-press tooling'
+      impact: 'Mga umiiral na platform: mga pilot order mula 20 pcs. Mga bespoke hull: kailangan ng dedicated tooling amortization.'
+    - component: 'Mga Colorway at PVC'
+      driver: 'Mga solong standard na kulay ng stock vs proprietary na Pantone-dyed na PVC sheet'
+      impact: 'Ang custom Pantone PVC ay nangangailangan ng dedicated na chemical dyeing run na may independiyenteng raw material MOQ.'
+    - component: 'Branded Packaging'
+      driver: 'Mga generic na carton na may barcode sticker vs full-color na 5-ply retail gift box at branded manual'
+      impact: 'Ang mga custom color box ay may independiyenteng offset printing press minimum (karaniwang 500+ box).'
+    - component: 'Mga Package ng Accessory'
+      driver: 'Mga standard na aluminum o nylon paddle vs custom-matched na carbon paddle at branded pump'
+      impact: 'Ang mga ganap na branded na accessory ay sumusunod sa production batch ng sub-tier supplier.'
+
+moq_downloads:
+  tagline: Mga Opisyal na Dokumento
+  title: 'Mga Bilingual na File ng Patakaran — I-download at Ibahagi'
+  subtitle: 'Mga opisyal na dokumento mula sa Qingdao Vatrad Group Co., Ltd., handang ilakip sa mga inquiry ng mamimili. Bilingual (English / Chinese) ang parehong file.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Gabay sa Flexible Branding at MOQ (PDF)'
+      desc: 'Opisyal na B2B guide (Part I, DOC-MOQ-EXP-2026-EN, inilabas noong 14 Agosto 2026): ang lohika ng engineering sa likod ng yield ng 150 m drop-stitch roll (90–100 board), ang co-branding program mula 5–10 unit, transparent na screen-printing fee at ang tatlong yugto ng produksyon.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'I-download ang Gabay (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Patakaran sa Flexible Branding at Co-Branding (PDF)'
+      desc: 'Opisyal na dossier ng patakaran (Part 1, POL-MOQ-2026-V1): mga tuntunin ng small-batch co-branding, ang project-specific na framework ng MOQ, ang apat na salik na nagtutulak sa mga minimum, at pinagsamang sign-off ng Sales VP, Chief Engineer at QA Director.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-policy.pdf'
+      link_label: 'I-download ang Patakaran (PDF)'
+
+moq_faqs:
+  tagline: FAQ
+  title: 'Mga Madalas Itanong Tungkol sa MOQ'
+  items:
+    - q: 'Ang MOQ ba ay kinakalkula kada order, kada modelo, o kada colorway?'
+      a: 'Maaaring mag-apply ang MOQ kada modelo, colorway, bersyon ng artwork, kunpigurasyon ng packaging o kabuuang order. Dahil ang mga magkakaibang kapal ng drop-stitch (12 cm vs 15 cm) at kulay ng PVC ay nagmumula sa magkakaibang raw material roll, ang pag-order ng 50 board na nahati sa 5 kulay ay lumilikha ng 5 hiwalay na kinakailangan sa fabric roll. Kinukumpirma namin ang eksaktong kalkulasyon laban sa iyong matrix ng SKU bago mag-quote upang malinawan ka sa pagpaplano ng iyong mix.'
+    - q: 'Maaari ba akong umorder ng sample bago ang bulk production?'
+      a: 'Oo. Ang pag-develop ng sample (1–2 unit) ay nagbe-beripika sa tigas ng hull, texture ng EVA traction pad, kawastuhan ng graphic at pagkakatugma ng accessory bago i-release ang mass production. May apply na sample fee at ito ay kinokredito sa iyong production order kapag napirmahan ang kontrata.'
+    - q: 'Bakit may sariling MOQ ang custom retail packaging?'
+      a: 'Ang mga custom na flexographic o offset na carton printing press ay nangangailangan ng pinakamababang production setup na 500+ unit. Nag-aalok kami ng Hybrid Packaging Storage Solution: ginagawa namin ang 500 custom-printed na carton, iniimbak ang sobra sa aming malinis na bodega, at pinapalabas ang mga ito ayon sa iyong mga naka-iskedyul na paghahatid ng board — upang ang mas maliit na order ng board ay maihatid pa rin sa ganap na branded retail packaging.'
+    - q: 'Bakit 90–100 unit ang standard volume MOQ?'
+      a: 'Sinusunod ng standard volume MOQ ang raw material: ang isang 150 m master roll ng high-grade drop-stitch fabric ay nagbibigay ng humigit-kumulang 90–100 tapos na board para sa isang standard na touring o all-around hull. Ang pagtakbo ng buong roll ay nag-aalis ng pagdugtong ng tela, nagpapanatili ng pare-parehong tension ng fiber, at nag-a-amortize sa 2-oras na kalibrasyon ng welding at lamination line — na nagbibigay ng pinakamababang posibleng gastos kada unit.'
+    - q: 'Nababawasan ba ng mas malaking dami ang gastos kada unit?'
+      a: 'Sa karamihan ng mga proyekto, oo. Ang mas malalaking dami ay nagpapabuti sa yield ng materyal, ipinamamahagi ang fixed na overhead ng production line setup sa mas maraming board, at binabawasan ang gastos sa packaging kada unit.'
+    - q: 'Nag-a-apply ba muli ang mga mould fee ng co-branding sa mga re-order?'
+      a: 'Hindi. Ang mga screen-printing mould fee ay siningil nang isang beses sa unang setup at winewaive para sa mga re-order na gumagamit ng parehong dimensyon ng artwork. Ang babayaran mo lamang ay $1.00 USD kada board na factory handling at printing fee.'
+    - q: 'Ang paghingi ng gabay sa MOQ ba ay nagko-commit sa akin sa isang order?'
+      a: 'Hindi. Ang paghingi ng gabay sa project MOQ ay nagbibigay-daan lang sa aming engineering team sa Qingdao Vatrad Group Co., Ltd. na suriin ang iyong teknikal na brief at ipayo ang pinaka-cost-effective na landas ng produksyon. May available na Non-Disclosure Agreement (NDA) bago mo ibahagi ang mga proprietary na teknikal na specification o artwork.'
+
+evidence_review:
+  tagline: 'Mga Ebidensya at Beripikasyon'
+  title: 'MGA NABERIPIKAHANG SPECIFICATION'
+  body: 'Ang lahat ng claim sa manufacturing sa pahinang ito ay bine-beripika ng aming Manufacturing Engineering Team sa planta sa Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, tala ng QC inspection, ulat ng pressure at structural test, at mga tala ng batch traceability. Huling beripikasyon ng mga specification: Setyembre 2026.'
+
+cta:
+  title: 'Kailangan ng Gabay sa MOQ para sa Iyong SUP Project?'
+  subtitle: 'Ibahagi ang iyong target na modelo ng board, tinatayang saklaw ng unang order at mga kinakailangan sa branding. Ipapayo namin kung ang landas ng sample, pilot o volume ang pinakaangkop na susunod na hakbang. Ang pagsumite ng inquiry ay hindi nagko-commit sa iyo sa isang huling dami ng order — available ang diskusyon sa NDA.'
+  actions:
+    - variant: primary
+      text: Humingi ng Gabay sa Project MOQ
+      href: /contact#moq-guide
+    - text: Paghahati-hati ng custom SUP MOQ at lead time
+      href: /sup-oem-moq-lead-time
+    - text: Maglunsad ng bagong brand gamit ang trial order
+      href: /new-brand-trial-order
+    - text: Beripikahin ang pabrika at sistema ng kalidad
+      href: /oem-trust-assurance
+    - text: Ang 7-yugto na sistema ng pagsusuri
+      href: /quality
+    - text: Pangkalahatang tanaw ng OEM at ODM manufacturing
+      href: /oem-manufacturing
+    - text: Paghahambing ng Konstruksyon ng SUP
+      href: /sup-construction-comparison

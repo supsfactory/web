@@ -1,0 +1,477 @@
+meta:
+  title: 'Pamantayan ng Quality Inspection para sa Custom SUP | OEM Factory | iSupfactory'
+  description: 'Inflatable SUP OEM manufacturing: inspeksyon ng materyal, produksyon, testing, packaging at traceability, na may kontrol sa air-tightness rework sa ilalim ng ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Quality Inspection at Assurance
+  title: Quality Control para sa Custom na Inflatable SUP Board
+  subtitle: 'Ang QINGDAO VATRAD GROUP.,LTD. ay naglalapat ng project-specific na inspection criteria sa buong paghahanda ng materyal, konstruksyon ng board, huling inflation testing, packaging, at shipment release. Ang mga Quality Requirement ay pinamamahalaan nang dinamiko batay sa aprubadong sample, technical specification, artwork proof, Bill of Materials (BOM), at napagkasunduang pamantayan sa packaging para sa bawat OEM/ODM order.'
+  actions:
+    - text: I-download ang Quality Assurance Package
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: I-download ang Sample Quality Pack (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Humingi ng OEM Quality Information
+      href: /contact
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Kinokontrol ng QINGDAO VATRAD GROUP.,LTD. ang kalidad ng inflatable SUP sa pamamagitan ng 4-stage na verification system: incoming material control (IQC), in-process quality control (IPQC), huling testing at inflation verification ng board (FQC), at packing at pre-shipment release (OQC). Ang bawat order ay sinusuri laban sa aprubadong sample, technical specification, artwork proof, BOM, at pamantayan sa packaging, na may air-tightness verification, visual at dimensional na pagsusuri, kumpirmasyon ng accessory, at batch traceability. Ang mga aytem na nabigo sa acceptance criteria ay inilalagay sa ilalim ng kontroladong hold o quarantine, nirere-rework lamang sa ilalim ng aprubadong instruksyon, at muling sinusuri bago ang awtorisadong release.'
+  verified: 'Setyembre 2026'
+
+intro: 'Ang aming sistema ng kalidad ay binuo para sa mga OEM/ODM proyekto: ang inspection criteria ay tinutukoy kada order, naka-documento, at sinusunod ng mga production at quality team mula sa papasok na materyal hanggang sa packing. Napananatili nitong magkatugma ang mga inaasahan sa kalidad sa pagitan ng pabrika at ng iyong brand mula sa unang sample hanggang sa buong container shipment.'
+
+scope_note:
+  tagline: Saklaw
+  title: Project-Specific na Inspection Criteria
+  body: |
+    Ang mga specification ng kalidad ay maaaring mag-iba depende sa konstruksyon ng board (hal. single/double layer, woven drop-stitch, fused rail), nilayong paggamit, regulasyon ng target na merkado, at customer-approved na parameter. Ang awtorisasyon sa huling release ay mahigpit na batay sa naka-documentong inspection criteria na napagkasunduan para sa order.
+
+stages:
+  tagline: Quality Framework
+  title: Aming 4-Stage na Quality Verification System
+  subtitle: Kumpletong QC loop mula sa pagdating ng raw material hanggang sa shipment release.
+  steps:
+    - title: '1. Incoming Material Control (IQC)'
+      desc: 'Ang mga pangunahing materyal at biniling component ay tinitingnan laban sa aprubadong specification at reference sample bago pumasok sa production line. Ang drop-stitch at PVC ay bine-beripika para sa pagkakakilanlan ng materyal, batch ng supplier, bigat/densidad, kapal, tugma ng kulay laban sa aprubadong swatch, at depekto sa ibabaw. Ang mga EVA traction pad ay tinitingnan para sa pattern, kulay, kapal, katumpakan ng pagputol, at compatibility ng adhesive. Ang mga valve at hardware ay dumadaan sa test ng functionality, thread, integridad ng seal, at fitment. Ang mga accessory at packaging (pump, paddle, fin, leash, bag, carton) ay itinutugma para sa dami, kulay, branding, katumpakan ng barcode, at bersyon ng artwork laban sa aprubadong BOM.'
+    - title: '2. In-Process Quality Control (IPQC)'
+      desc: 'Ang mga kritikal na hakbang ng paggawa ay sinusuri upang mahuli ang mga non-conformity bago lumipat ang mga board sa susunod na workstation. Ang cutting at printing ay bine-beripika para sa dimensyon ng panel, layout ng artwork, mirror orientation, at kalinisan ng gilid laban sa aprubadong technical drawing. Ang assembly ng board at rail bonding ay tinitingnan para sa simetriya ng outline, pagpapatuloy ng seam overlap, at pag-alis ng void o air pocket sa mga high-stress na area. Ang pagkabit ng valve at accessory, graphics, at branding ay bine-berifika para sa posisyon, orientasyon, saklaw ng adhesive, pagbaybay ng logo, at bersyon ng artwork.'
+    - title: '3. Final Board Testing at Inflation Verification (FQC)'
+      desc: 'Ang mga natapos na board ay dumadaan sa mandatoryong pisikal at istruktural na testing bago ang pag-apruba sa packaging. Ang mga board ay ini-inflate sa project-approved na inspection pressure at hinihawla upang beripikahin ang istruktural na tigas at stability ng presyon. Ang mga air-tightness scan ay sumasaklaw sa valve housing, rail seam, nose/tail cone, at stress joint gamit ang calibrated na paraan ng leak-detection (pagsubaybay ng pressure-drop o bubble testing). Ang cosmetic at dimensional na inspeksyon ay bine-berifika ang dimensyon, rocker profile, at alignment ng EVA pad (tolerance ±2 mm) sa ilalim ng daylight-standard na ilaw.'
+    - title: '4. Packing at Pre-Shipment Release (OQC)'
+      desc: 'Ang komprehensibong pre-shipment verification ay nagsisiguro ng zero mismatch sa konpigurasyon ng SKU o shipping mark. Ang pagkumpleto ng kit ay cross-check ang board, fin, leash, paddle, pump, bag, repair kit, at user manual laban sa BOM ng order. Ang pagsusuri ng packaging at barcode ay bine-berifika ang carton mark, label ng SKU, nababasang barcode, wika ng manual, at istruktural na integridad ng carton. Ang mga order ay nirerelease lamang pagkatapos mapirmahan ng awtorisadong tauhan ng kalidad ang huling packaging audit.'
+
+inspection_points:
+  tagline: Saklaw ng Inspeksyon
+  title: Mga Pangunahing Inspection Control Point
+  subtitle: Ang bawat checkpoint ay isinasagawa laban sa naka-documentong acceptance criteria na napagkasunduan kada order.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Air-Tightness Verification
+      desc: 'Ang mga natapos na board ay ini-inflate sa aprubadong inspection pressure at tinitingnan para sa retention ng presyon, kondisyon ng valve base, rail seam, area ng nose at tail, at mga high-stress na lokasyon. Kapag kinakailangan ng inspection procedure, ang mga pinaghihinalaang area ng leak ay sinusuri gamit ang aprubadong paraan ng leak-detection.'
+    - icon: B
+      icon_bg: green
+      title: Visual at Dimensional na Inspeksyon
+      desc: 'Ang mga board ay sinusuri sa angkop na ilaw para sa kondisyon ng ibabaw ng materyal, depekto sa printing, pagkakaiba ng kulay, alignment ng EVA, kulub, gasgas, kontaminasyon, at itsura ng pagkakadugtong. Ang mga pangunahing dimensyon at posisyon ng accessory ay bine-berifika laban sa aprubadong drawing o specification.'
+    - icon: C
+      icon_bg: purple
+      title: Beripikasyon ng Accessory at Packaging
+      desc: 'Ang kumpletong konpigurasyon ng produkto ay bine-berifika bago ang pagpapadala: modelo ng board, fin system, paddle, pump, leash, carry bag, repair kit, user manual, at customer-specific na accessory — bawat isa ay itinutugma sa aprubadong sample, drawing, at BOM.'
+    - icon: D
+      icon_bg: orange
+      title: Packing at Shipment Release
+      desc: 'Ang mga nakasalansang unit ay tinitingnan para sa konpigurasyon ng SKU, pagkakumpleto ng accessory, label ng produkto, impormasyon ng barcode, bersyon ng instruction manual, carton marking, dami ng packing, at kondisyon ng carton. Ang shipment release ay inaawtorisa lamang pagkatapos makumpleto ang lahat ng kinakailangan sa inspeksyon at packing.'
+
+traceability_intro:
+  tagline: Batch Traceability
+  title: Project-Level at Batch Traceability System
+  body: |
+    Ang bawat custom na SUP order ay pinamamahalaan sa ilalim ng pinag-isang project code na nag-uugnay sa technical specification, aprubadong BOM, revision ng artwork, lot number ng materyal, reference ng packing, at tala ng inspeksyon. Ang mga tala ng produksyon at inspeksyon ay pinapanatili ayon naaangkop na proyekto at production batch, at ang bawat batch ay maaaring iugnay pabalik sa aprubadong specification ng produkto, BOM, artwork, at reference ng packing.
+
+    Sinusuportahan nito ang episyenteng review ng konpigurasyon ng produkto, status ng inspeksyon, at apektadong saklaw kapag may natukoy na isyu sa kalidad — mula sa tapos na produkto pabalik sa pinagmulang tala gamit ang pagkakakilanlan ng board o carton.
+
+traceability_chain:
+  tagline: Traceability Chain
+  title: Mula Project Code hanggang Shipment Release
+  subtitle: Isang chain ng kontroladong reference mula sa kumpirmasyon ng order hanggang sa awtorisadong dispatch.
+  steps:
+    - step: '01'
+      title: Project Code
+      desc: Pinag-isang project reference na nag-uugnay ng bawat kontroladong dokumento sa order.
+    - step: '02'
+      title: Revision ng Dokumento
+      desc: 'Kasalukuyang antas ng revision ng spec, BOM, artwork, at packing — tanging aprubadong bersyon lamang ang may bisa para sa produksyon.'
+    - step: '03'
+      title: Batch at Materyal
+      desc: Naitatala ang lot ng materyal at component laban sa production batch.
+    - step: '04'
+      title: Tala ng Inspeksyon
+      desc: Resulta ng IQC, in-process, air-tightness, final, at packing inspection kada batch.
+    - step: '05'
+      title: Packing at Release
+      desc: Batch ng packing, status ng pagsara ng NCR, at buod ng awtorisadong shipment release.
+
+traceability_sample:
+  tagline: Anonimong Sample
+  title: Traceability Control Record (Demo)
+  body: |
+    Ang mga value ng demonstrasyon ay ipinapakita para sa illustrasyon lamang — inaalis ang mga pangalan ng kliyente, numero ng PO, custom artwork, datos ng supplier, at komersyal na impormasyon upang protektahan ang kompidensyalidad.
+
+    - **Manufacturer:** QINGDAO VATRAD GROUP, LTD.
+    - **Project Code:** DEMO-SUP-2026-01
+    - **SKU Reference:** DEMO-TR-126
+    - **Production Batch:** BATCH-AUG-01
+    - **Specification / BOM / Artwork Revision:** Rev B / Rev C / Rev B
+    - **Air-Tightness Record:** PASS — pinapanatili kada batch
+    - **Inspection Status:** PASS
+    - **Shipment Status:** RELEASED
+
+quarantine_intro:
+  tagline: Non-Conformance Control
+  title: Kontrol sa mga Non-Conforming na Produkto at Quarantine
+  body: |
+    Ang mga produkto o component na hindi tumutugma sa mga tinukoy na acceptance criteria ay malinaw na natutukoy at inilalagay sa ilalim ng kontroladong hold o quarantine status. Hindi sila maaaring magpatuloy sa susunod na yugto ng produksyon, packing, o pagpapadala hanggang makumpleto ang awtorisadong disposition. Ang rework ay isinasagawa sa ilalim ng aprubadong instruksyon at nakakonekta sa kaugnay na non-conformance record; ang mga na-rework na aytem ay muling sinusuri laban sa naaangkop na kinakailangan ng proyekto bago ang quality release.
+
+quarantine_flow:
+  tagline: 7-Step na Control Flow
+  title: Ano ang Nangyayari Kapag May Natagpuang Non-Conformance
+  subtitle: 'Tukuyin, kontrolin, itama, beripikahin — pagkatapos ay i-release o tanggihan. Ang non-conforming na produkto ay hindi kailanman bumabalik sa produksyon o packing nang hindi sinusuri.'
+  steps:
+    - step: '01'
+      title: Tukuyin
+      desc: Ang non-conformance ay naitatala laban sa apektadong produkto, SKU, batch, o yugto ng proseso.
+    - step: '02'
+      title: I-label
+      desc: 'Ang mga apektadong aytem ay malinaw na natutukoy gamit ang kontroladong status label — HOLD, QUARANTINE, o REJECTED.'
+    - step: '03'
+      title: I-quarantine
+      desc: Ang mga aytem ay inihihiwalay sa pisikal na kontroladong quarantine area o system-controlled upang maiwasan ang hindi nilayong paggamit o pagpapadala.
+    - step: '04'
+      title: Suriin ang Saklaw
+      desc: Ang apektadong saklaw ay sinusuri ayon sa batch, yugto ng proseso, lot ng materyal, at revision ng dokumento.
+    - step: '05'
+      title: 'Rework / Palitan'
+      desc: Ang pagwawasto ay pinapayagan lamang sa pamamagitan ng aprubadong disposition at kontroladong work instruction.
+    - step: '06'
+      title: Muling Suriin
+      desc: Ang mga naitamang aytem ay muling sinusuri laban sa naaangkop na acceptance criteria bago ang release.
+    - step: '07'
+      title: I-release o Tanggihin
+      desc: Tanging awtorisadong conforming na produkto lamang ang nagpapatuloy sa packing o shipment release.
+
+quarantine_evidence:
+  tagline: Sa Factory Floor
+  title: Kontroladong Testing at Quarantine sa Praktika
+  subtitle: Ang mga larawan mula sa aming workshop sa Qingdao ay nagpapakita kung paano inilalapat sa site ang status control at mga tala ng inspeksyon.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Mga inflated na inflatable SUP board sa factory air-tightness test area na sinusubaybayan ng digital pressure gauge
+      title: Air-Tightness Test Area
+      desc: 'Ang mga inflated na board ay hinihawla sa QC testing area sa ilalim ng industrial lighting, na may mga digital pressure gauge na sinusubaybayan ang aprubadong air-hold test sa valve base, rail seam, nose at tail, at mga high-stress na lokasyon. Ang mga tala ay pinapanatili kada batch at iniuugnay sa final inspection.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Mga checksheet ng quality control at label ng kontroladong hold status sa inspection station ng pabrika
+      title: Hold at Quarantine Station
+      desc: 'Inspection station na may mga QC checksheet at pag-label ng status. Ang anumang aytem na nabigo sa acceptance criteria ay tinatack, naitatala, at inililipat sa quarantine — hindi ito makakalusot sa packing hanggang makumpleto ang awtorisadong disposition at mandatoryong muling pagsusuri.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: QC technician na nagsasagawa ng kontroladong air-tightness rework sa isang inflatable SUP sa rework station ng pabrika
+      title: Controlled Rework Station
+      desc: 'Ang air-tightness rework ay isinasagawa sa dedicated na station sa ilalim ng aprubadong method card: minamarkahan ang depekto, nananatili sa HOLD ang board, at pagkatapos ng kinakailangang cure period ay babalik ito sa test area para sa muling pagsusuri laban sa orihinal na acceptance criteria.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Demonstration ng workshop sa kontroladong quarantine segregation sa pabrika ng Qingdao
+      title: Quarantine Area Demonstration
+      desc: 'Demonstration na larawan mula sa workshop na nagpapakita kung paano gumagana ang kontroladong quarantine segregation sa site: ang mga inihiwalay na unit ay pinapanatili sa ilalim ng status control hanggang makumpleto ang awtorisadong disposition.'
+
+rework_intro:
+  tagline: Rework Governance
+  title: Kontroladong Air-Tightness Non-Conformance at Rework Governance
+  body: |
+    Sa QINGDAO VATRAD GROUP.,LTD., ang rework ay mahigpit na tinutukoy bilang pagbabalik ng isang non-conforming na unit sa buong pagsunod sa orihinal nitong engineering specification — hindi bilang mabilis na ayos. Ang anumang board na natukoyang may air-tightness non-conformance ay inilalagay sa kontroladong hold at iniuugnay sa isang Non-Conformance Report (NCR) bago ang karagdagang proseso; ang pinagmulan ng leak ay tinutukoy at naitatala gamit ang aprubadong diagnostic method.
+
+    Ang rework ay maaari lamang magpatuloy kapag ang depekto ay nasa loob ng aprubadong rework scope at may available na awtorisadong method. Ang rework instruction ay tumutukoy sa produkto, batch, lokasyon ng depekto, aprubadong materyal, method, kinakailangang kondisyon at saklaw ng muling pagsusuri. Pagkatapos ng kinakailangang cure o stabilization period, ang board ay muling sinusuri laban sa parehong naaangkop na acceptance criteria ng isang conforming board — ang rework ay hindi kailanman nagbabawas ng pamantayan sa pagtanggap. Ang pagkabigo sa muling pagsusuri ay nangangailangan ng panibagong engineering at quality disposition; ang paulit-ulit na rework ay hindi pinapayagan nang walang naka-documentong pag-apruba.
+
+rework_decision:
+  tagline: Interactive Flow
+  title: Rework Decision Flow — I-click ang Alinmang Node
+  subtitle: Sundan kung paano panghawakan ang isang air-tightness non-conformance mula sa pagtuklas hanggang sa release o scrap. I-click ang isang node upang palawakin ang mga kinakailangan sa kontrol sa hakbang na iyon.
+  nodes:
+    - id: detect
+      type: start
+      label: Natukoyang Leak
+      detail: 'Ang isang air-tightness non-conformance ay natutukoy sa panahon ng inspeksyon — pagkabigo sa pressure-retention, kitang pagtulo o kaugnay na depekto sa air system.'
+    - id: hold
+      type: step
+      label: 'Stop Line · HOLD Label · NCR'
+      detail: 'Humihinto ang proseso. Naitatala ang Board ID, product code, batch, workstation, petsa at inspector; inilalagay ang HOLD / QUARANTINE label at bubukas ang NCR laban sa naaangkop na revision ng specification.'
+    - id: locate
+      type: step
+      label: Hanapin ang Pinagmulan ng Leak
+      detail: 'Ang board ay ini-inflate sa project-approved na diagnostic pressure at ang pinagmulan ay tinutukoy gamit ang aprubadong method — pressure retention, calibrated na bubble testing, acoustic o leak-detection equipment.'
+    - id: classify
+      type: step
+      label: 'Klasipikahin ang Depekto (A–G)'
+      detail: 'Ang depekto ay kino-klasipika laban sa approval matrix: A valve interface, B valve base seam, C surface pin-hole, D local rail seam, E large rail failure, F recurring leakage, G structural damage.'
+    - id: authorize
+      type: decision
+      label: Inaawtorisa ang Rework?
+      yes: rework
+      no: escalate
+      detail: 'Kinukumpirma ng QC ang kategorya ng depekto at sinusuri ng Engineering kung mababalik ang board sa orihinal na specification. Naitatala ng awtorisasyon ang method card, materyal, kondisyon at saklaw ng mulating pagsusuri — o niruruta papuntang replacement, rejection, scrap o customer concession.'
+    - id: rework
+      type: step
+      label: Kontroladong Rework
+      detail: 'Isinasagawa lamang sa loob ng aprubadong hangganan ng depekto gamit ang aprubadong method card, batch ng materyal at tooling — hindi kailanman binabago ang dimensyon, konstruksyon, graphics, accessory o kinakailangan sa packing.'
+    - id: cure
+      type: step
+      label: 'Cure at Stabilization'
+      detail: 'Nananatili sa HOLD ang board sa buong cure at stabilization period na tinukoy ng aprubadong materyal at process instruction, pagkatapos ay tumatanggap ng visual at workmanship pre-check.'
+    - id: reinspect
+      type: decision
+      label: Pumasa ang Muling Pagsusuri?
+      yes: release
+      no: escalate
+      detail: 'Ang board ay ini-inflate sa project-approved na re-inspection pressure at ang orihinal na pagkabigo kasama ang lahat ng posibleng apektadong katangian ay muling bine-berifika — lokasyon ng leak, valve, rail, seam, high-stress area, accessory at itsura. Ang rework ay hindi kailanman nagbabawas ng pamantayan sa pagtanggap.'
+    - id: release
+      type: release
+      label: Quality Release
+      detail: 'Sinusuri ng kalidad ang saradong NCR, rework record at resulta ng muling pagsusuri at inaawtorisa ang release. Walang na-rework na board ang nasisalansan o napapadala nang walang awtorisadong quality release.'
+    - id: escalate
+      type: escalate
+      label: 'I-escalate — Palitan / Scrap / Concession'
+      detail: 'Walang paulit-ulit na rework nang walang naka-documentong pag-apruba. Ang board ay niruruta papuntang replacement, rejection, scrap, o nakasulat na customer concession kung hindi maibabalik ang orihinal na specification.'
+
+defect_matrix:
+  tagline: Defect Classification
+  title: Air-Tightness Defect Classification at Approval Matrix
+  subtitle: Hindi lahat ng leak ay nirere-rework — ang bawat depekto ay kino-klasipika at ang disposition nito ay inaaprubahan sa tamang antas, mula QC inspector hanggang plant manager.
+  headers:
+    category: Kategorya ng Depekto
+    area: Karaniwang Area
+    eligibility: Elegibilidad sa Rework
+    approval: Kinakailangang Pag-apruba
+  rows:
+    - category: 'Class A — Valve Interface'
+      area: 'Valve core, cap seal, gasket, pump interface'
+      eligibility: 'Inaawtorisa ang standard na rework'
+      approval: 'QC Inspector'
+    - category: 'Class B — Valve Base Seam'
+      area: 'Micro-leakage sa kahabaan ng valve rim'
+      eligibility: 'Sinusuri ang rework ayon sa aprubadong method card'
+      approval: 'QC + Engineering'
+    - category: 'Class C — Surface Pin-Hole'
+      area: 'Lokal na micro pin-hole sa non-stress na ibabaw'
+      eligibility: 'Inaawtorisa lamang kapag tumutugma sa specification ng kliyente'
+      approval: 'QC + Engineering'
+    - category: 'Class D — Local Rail Seam'
+      area: 'Lokal na pagtulo ng overlap sa rail band'
+      eligibility: 'High risk; mahigpit na engineering disposition ang kailangan'
+      approval: 'Engineering + QA Head'
+    - category: 'Class E — Large Rail Failure'
+      area: 'Tuloy-tuloy na pagkabigo ng seam sa high-stress zone'
+      eligibility: 'Hindi inaawtorisa ang standard na rework — replacement o root-cause review'
+      approval: 'QA Head + Customer Concession'
+    - category: 'Class F — Recurring Leakage'
+      area: 'Hindi matukoy na leak o pagkabigo sa muling pagsubok'
+      eligibility: 'Walang paulit-ulit na rework; replacement, scrap o engineering root-cause analysis'
+      approval: 'Lead QA / Engineering'
+    - category: 'Class G — Structural Damage'
+      area: 'Sirang materyal, delamination, deformed na board'
+      eligibility: 'Hindi inaawtorisa ang rework release — replacement, scrap o nakasulat na customer concession'
+      approval: 'Quality Manager + Customer Approval'
+
+rework_flow:
+  tagline: 7-Step na Saradong Loop
+  title: Kontroladong Rework Workflow — Mula Detection hanggang Release o Scrap
+  subtitle: 'Ang bawat air-tightness rework ay sumusunod sa parehong kontroladong loop: tukuyin, i-quarantine, i-diagnose, i-authorize, i-rework, muling suriin, i-release.'
+  steps:
+    - step: '01'
+      title: 'Detection, Stop-Line at Quarantine'
+      desc: 'Agad humihinto ang proseso sa apektadong board. Naitatala ang Board ID, product code, batch, workstation, petsa at inspector, inilalagay ang HOLD / QUARANTINE label, at bubukas ang NCR laban sa naaangkop na revision ng specification.'
+    - step: '02'
+      title: Systematikong Leak Diagnosis
+      desc: 'Ang board ay ini-inflate sa project-approved na diagnostic pressure at ang pinagmulan ng leak ay tinutukoy gamit ang aprubadong method — pressure retention, calibrated na bubble testing, acoustic o leak-detection equipment. Ang pinaghihinalaang lokasyon ay minamarkahan nang hindi sinisira ang board.'
+    - step: '03'
+      title: Engineering Disposition at Authorization
+      desc: 'Kinukumpirma ng QC ang kategorya ng depekto at sinusuri ng Engineering kung mababalik ang board sa orihinal na specification. Ang rework authorization na tumutukoy sa NCR ay naitatala ang aprubadong method, materyal, kondisyon at saklaw ng muling pagsusuri — o nagtatalaga ng replacement, rejection, scrap o customer concession.'
+    - step: '04'
+      title: Pagsasagawa ng Kontroladong Rework
+      desc: 'Ang rework ay isinasagawa lamang sa loob ng aprubadong hangganan ng depekto, gamit ang aprubadong method card, batch ng materyal at tooling. Ang dimensyon ng board, konstruksyon, graphics, konpigurasyon ng accessory at kinakailangan sa packing ay hindi kailanman binabago.'
+    - step: '05'
+      title: 'Cure Stabilization at Pre-Check'
+      desc: 'Ang na-rework na board ay nananatili sa HOLD status sa buong cure at stabilization period na tinukoy ng aprubadong materyal at process instruction, pagkatapos ay tumatanggap ng visual at workmanship pre-check bago ang muling pagsusuri.'
+    - step: '06'
+      title: 'Muling Pagsusuri at Proof Testing'
+      desc: 'Ang board ay ini-inflate sa project-approved na re-inspection pressure at ang orihinal na pagkabigo kasama ang lahat ng posibleng apektadong katangian ay muling bine-berifika: ang lokasyon ng leak at paligid nito, valve, rail, seam, high-stress area, accessory at itsura. Ang rework ay hindi kailanman nagbabawas ng pamantayan sa pagtanggap.'
+    - step: '07'
+      title: QA Release o Huling Disposition
+      desc: 'Sinusuri ng kalidad ang kumpletong NCR, rework record at resulta ng muling pagsusuri, pagkatapos ay inaawtorisa ang release — o ina-escalate papuntang replacement, rejection, scrap o customer concession. Walang na-rework na board ang nasisalansan o napapadala nang walang awtorisadong quality release.'
+
+quality_safeguards:
+  tagline: Quality Safeguards
+  title: Anti-Error na Patakaran na Nagpoprotekta sa Iyong Brand
+  subtitle: 'Mga hard control na pumipigil sa hindi kontroladong repair loop — isang naka-documentong rework kada depekto, alert threshold sa antas ng batch, calibrated na instrumentasyon at kontroladong kondisyon ng test.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Isang Rework Kada Depekto
+      desc: 'Ang isang lokasyon ay maaaring i-rework nang isang beses sa ilalim ng awtorisadong instruksyon. Kung nabigo pa rin sa muling pagsusuri, ang board ay ina-escalate para sa replacement, rejection, scrap o customer concession — ang paulit-ulit na rework nang walang naka-documentong pag-apruba ay hindi pinapayagan.'
+    - icon: 2
+      icon_bg: green
+      title: Batch Alert at Line-Stop
+      desc: 'Kapag ang non-conformance sa isang production batch ay lumampas sa threshold na itinakda ng engineering, humihinto ang linya at sinisiyasat ng Engineering ang sanhi — lot ng materyal, kondisyon ng proseso at mga tala — bago ipagpatuloy ang produksyon.'
+    - icon: 3
+      icon_bg: purple
+      title: Calibrated na Instrumentasyon
+      desc: 'Ang mga pressure gauge, digital manometer at timer na ginagamit sa air-tightness testing ay kontrolado at cina-calibrate ng third-party laboratory sa loob ng kanilang validity period, na ang calibration status ay nakikita sa inspection area.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontroladong Kondisyon ng Test
+      desc: 'Ang air-tightness testing at cure area ay pinananatili sa kontroladong kapaligiran upang hindi maapektuhan ang resulta ng pagbabago ng temperatura sa pagitan ng araw at gabi.'
+
+rework_boundaries:
+  tagline: Saklaw at Hangganan
+  title: Hindi Sakop ng Sistema na Ito
+  body: |
+    Ang rework control system ay nailalapat sa mga natapos o in-process na inflatable SUP board na natukuyang may air leakage, pagkabigo sa pressure-retention o kaugnay na depekto sa air system bago ang shipment release. Hindi nito inaawtorisa ang mga pagbabago sa aprubadong konstruksyon, materyal, graphics, konpigurasyon ng produkto o kinakailangan ng kliyente, at hindi nito sakop ang:
+
+    - Mga produktong napadala na o nasa channel ng kliyente.
+    - Istruktural na pinsala o deformed na board na hindi sinuri ng Engineering.
+    - Malawak na pagkabigo ng rail o seam, pinsala sa core material, o mga depektong maaaring makaapekto sa kaligtasan.
+    - Mga proyektong hindi pinapayagan ang rework: customer-approved na sample, certification o test unit.
+    - Mga proyekto may proprietary na proseso ng kliyente, espesyal na materyal o espesyal na kinakailangan sa pag-aayos.
+    - Paulit-ulit na leak na hindi matukoy, o mga board na nabibigo muli pagkatapos ng rework.
+
+    Ang anumang desbasyon mula sa specification ng kliyente ay nangangailangan ng naka-documentong engineering review at, kung naaangkop, nakasulat na pag-apruba ng kliyente. Ang mga board na hindi maibabalik sa orihinal na specification ay nirerelease lamang sa ilalim ng malinaw na customer concession — hindi kailanman sa pamamagitan ng produksyon lamang.
+
+method_cards:
+  tagline: Method Card System
+  title: Index ng Kontroladong Rework Method Card
+  subtitle: 'Ang general instruction ang kumokontrol sa proseso; ang mga method card ang kumokontrol sa operasyon. Ang rework instruction (WI-QC-AT-001) ay tumutukoy sa mga method card MC-RW-01 hanggang MC-RW-06, kasama ang MC-RW-00 para sa mandatoryong scrap at reject.'
+  headers:
+    code: Method Card
+    defect: Klase ng Depekto
+    scope: Saklaw ng Aplikasyon
+    controls: Mga Pangunahing Engineering Control
+    approval: Awtoridad sa Pagpirma
+  rows:
+    - code: MC-RW-01
+      defect: Class A (Valve Interface)
+      scope: 'Serbisyo ng valve core, paglilinis ng seal at muling pag-asemble'
+      controls: 'Calibrated na torque wrench, malinis na gasket seat, walang sirang valve thread'
+      approval: 'QC Inspector'
+    - code: MC-RW-02
+      defect: Class B (Valve Perimeter)
+      scope: 'Pag-seal ng valve base flange at kontroladong clamping'
+      controls: 'Kontroladong paghahanda ng ibabaw, aprubadong bonding material, sirkular na pressure fixture'
+      approval: 'QC + Engineering'
+    - code: MC-RW-03
+      defect: Class C (Surface Micro-Leak)
+      scope: 'Pag-seal ng non-structural na pin-hole'
+      controls: 'Aprubadong two-component adhesive, walang tulo papuntang graphics o EVA'
+      approval: 'QC + Engineering'
+    - code: MC-RW-04
+      defect: Class D (Local Rail Seam)
+      scope: 'Muling pag-bond ng lokal na rail overlap seam'
+      controls: 'Temperature-controlled na heat activation, pressure roller, anti-curling fixture'
+      approval: 'Engineering + QA Head'
+    - code: MC-RW-05
+      defect: Class B/C (Accessory Rim)
+      scope: 'Fin box patch at pag-seal ng mounting base ng accessory'
+      controls: 'Surface adhesion promoter, profiled clamping block, tinukoy na hold period'
+      approval: 'QC + Engineering'
+    - code: MC-RW-06
+      defect: Class D (Nose/Tail Seam)
+      scope: 'Interbensyon sa high-stress curvature seam'
+      controls: 'Aprubadong high-shear bonding material, pinalawig na cure period bago ang muling pagsubok'
+      approval: 'Chief Engineer'
+    - code: MC-RW-00
+      defect: Class E/F/G (Critical / Rupture)
+      scope: 'Mandatoryong scrap at pisikal na pagsira'
+      controls: 'Pisikal na pagputol upang maiwasan ang paghalo, scrap record, cross-department root-cause review'
+      approval: 'Plant Manager'
+
+inspector_friendly:
+  tagline: Third-Party Inspection
+  title: Inspector-Friendly na Protocol
+  body: |
+    Nagbibigay kami ng dedicated na inspection area na may calibrated na pressure gauge, standardized na light table para sa pagsusuri ng seam at graphic, at pre-filled na Inspection Brief upang ang mga third-party agency (SGS, BV, Intertek, QIMA) ay makumpleto ang pre-shipment inspection nang episyente — nakakatipid ka sa inspection overhead.
+
+    Ang bawat brief ay bumubuod sa mga naaangkop na revision ng dokumento, reference ng aprubadong sample, critical-to-quality na pagsusuri, napagkasunduang sampling level, functional test, at kinakailangan sa packaging at barcode para sa PO. Ang mga tinukoy na dami, kalidad, packing, at pangunahing aytem sa kaligtasan ay bine-berifika laban sa aprubadong project reference — walang huling-minutong paghahanap ng dokumento sa site.
+
+document_pack:
+  tagline: Quality Documentation Pack
+  title: I-download ang Sample Quality Pack at mga Template ng Protocol
+  subtitle: 'Mga standard na kontroladong template na ginagamit sa mga OEM/ODM proyekto — nakaayos bilang 00–15 documentation register (project index, aprubadong spec, BOM, artwork at packing reference, QIP, tala ng inspeksyon, NCR, change control, third-party brief, release summary).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Quality Documentation Pack (PDF)
+      desc: 'Buong 00–15 na kontroladong estruktura ng dokumento: project index, specification, BOM, artwork at packing reference, Quality Inspection Plan (QIP), tala ng inspeksyon, NCR, change control, third-party briefing, at pre-shipment release summary.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: T
+      icon_bg: green
+      title: Third-Party Inspection Brief (PDF)
+      desc: 'Isang-pahinang brief para sa mga inspector ng SGS / BV / Intertek / QIMA: dami ng order, AQL sampling level, naaangkop na revision, at critical-to-quality na pagsusuri kabilang ang beripikasyon ng air-tightness record, pressure-hold testing, pagkakumpleto ng kit, barcode scan, at carton drop test.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: C
+      icon_bg: purple
+      title: Change Control Protocol (PDF)
+      desc: 'Change Control Log na sumasaklaw sa artwork, customer-approved na BOM, at revision ng carton-marking — na may buod ng pagbabago, dahilan, impact assessment, status ng pag-apruba ng kliyente, epektibong batch, at pag-withdraw ng luma nang dokumento.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: R
+      icon_bg: orange
+      title: Pre-Shipment Release Summary (PDF)
+      desc: 'Isang-pahinang pagpirma sa release: beripikasyon ng quality gate (IQC, IPQC, air-tightness, final inspection, packing), status ng bukas na NCR, at awtorisadong desisyon sa release na pinirmahan ng kalidad at operations.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: W
+      icon_bg: blue
+      title: Air-Tightness Rework Instruction (PDF)
+      desc: 'Kontroladong work instruction WI-QC-AT-001 Rev A: saklaw at hangganan, klasipikasyon ng depekto, NCR at rework authorization, kontroladong pagsasagawa, cure, muling pagsusuri at release para sa mga inflatable SUP board.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: M
+      icon_bg: green
+      title: Method Card Index (PDF)
+      desc: 'Kontroladong dokumento SOP-QC-AT-IDX-001 Rev A: ang may-numero na method card system MC-RW-01 hanggang MC-RW-06, kasama ang MC-RW-00 para sa scrap at reject, na nakakonekta sa air-tightness rework instruction.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: I-download ang PDF
+    - icon: V
+      icon_bg: orange
+      title: Rework Change Control Standard (Pahina)
+      desc: 'Pormal na ISO 9001 change control para sa mga rework parameter: ECR, risk classification, cross-department approval matrix, 9-step na saradong loop, kwantipikadong engineering validation at Poka-Yoke safeguard — na may bilingual na SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Tingnan ang pahina
+    - icon: N
+      icon_bg: blue
+      title: Non-Conforming Product Control (Pahina)
+      desc: 'Kontrol ng ISO 9001:2015 Clause 8.7 sa mga non-conforming output: pagrehistro ng NCR, quarantine, severity-based na awtoridad sa disposition, kontroladong rework sa ilalim ng SRI, independiyenteng muling pagsusuri at witnessed destruction na naka-vault sa ilalim ng SHA-256 — na may bilingual na SOP at download ng scrap certificate.'
+      link: '/factory/non-conforming-control'
+      link_label: Tingnan ang pahina
+
+faqs:
+  tagline: FAQ
+  title: Mga Madalas Itanong Tungkol sa Quality Control ng SUP
+  items:
+    - q: 'Paano kinokontrol ng QINGDAO VATRAD GROUP.,LTD. ang kalidad ng inflatable SUP board?'
+      a: 'Ang kalidad ay kinokontrol sa pamamagitan ng incoming material inspection, checkpoint sa proseso ng produksyon, beripikasyon ng huling produkto, packing inspection, at production traceability — bawat isa ay isinasagawa laban sa project-approved na sample, specification, at inspection criteria.'
+    - q: 'Anong mga quality inspection ang isinasagawa sa panahon ng produksyon ng SUP?'
+      a: 'Kabilang sa mga inspeksyon ang beripikasyon ng materyal, pagsusuri ng cutting at printing, inspeksyon ng konstruksyon ng board, beripikasyon ng pagkabit ng valve, inspeksyon ng accessory, air-tightness testing, inspeksyon ng itsura, at beripikasyon ng packing.'
+    - q: 'Maaari bang humingi ang mga OEM na kliyente ng mga tala ng inspeksyon ng SUP?'
+      a: 'Oo. Ang mga tala ng inspeksyon at dokumentasyon ng kalidad ay maaaring ibigay ayon sa kinakailangan ng proyekto at customer quality agreement, kabilang ang mga sample pre-shipment inspection report.'
+    - q: 'Paano tinitiyak ng pabrika ang konsistensya ng OEM production?'
+      a: 'Ang konsistensya ng produksyon ay pinapanatili sa pamamagitan ng aprubadong sample, technical specification, manufacturing checkpoint, inspection procedure, at naka-documentong proseso ng quality control na nakakonekta sa bawat order.'
+    - q: 'Maaari bang mag-ayos ako ng third-party inspection gamit ang SGS, BV, Intertek, o QIMA?'
+      a: 'Oo. Sinasalubong namin ang mga third-party inspector na may dedicated na inspection area, calibrated na pressure gauge, pre-filled na inspection brief, at accessible na mga tala. Ibahagi ang iyong specification, aprubadong sample, artwork, kinakailangan sa packaging, at criteria sa depekto — o gamitin ang aming Third-Party Inspection Brief template.'
+    - q: 'Paano hinihawakan ang mga pagbabago sa artwork, BOM, o packaging sa panahon ng produksyon?'
+      a: 'Ang mga pagbabago ay naitatala sa aming Change Control Log na may apektadong revision ng dokumento, buod ng pagbabago, dahilan, impact assessment, status ng pag-apruba ng kliyente, at epektibong batch. Ang mga lumang bersyon ay bina-withdraw upang ang produksyon at inspeksyon ay laging gumagamit ng kasalukuyang aprubadong dokumento.'
+    - q: 'Sinusuportahan ba ng pabrika ang mga customized na inflatable SUP project?'
+      a: 'Oo. Sinusuportahan ang mga customized na inflatable SUP OEM/ODM project batay sa specification ng kliyente, kinakailangan sa artwork, konpigurasyon ng accessory, at pangangailangan sa packaging, na may project-specific na inspection criteria na napagkasunduan bago ang produksyon.'
+    - q: 'Maaari bang i-rework sa pabrika ang isang tumutulong SUP board?'
+      a: 'Oo — sa ilalim ng kontroladong kondisyon. Ang board ay inilalagay sa HOLD at iniuugnay sa NCR, ang leak ay tinutukoy gamit ang aprubadong diagnostic method, at ang rework ay nagpapatuloy lamang pagkatapos ng QC/Engineering authorization at tanging sa mga klase ng depekto na aprubado para sa rework. Pagkatapos ay muling sinusuri ang board laban sa parehong acceptance criteria ng isang conforming board bago ang release.'
+    - q: 'Ilang beses maaaring i-rework ng pabrika ang isang board?'
+      a: 'Ang isang lokasyon ay maaaring i-rework nang isang beses sa ilalim ng awtorisadong instruksyon. Kung nabigo pa rin sa muling pagsusuri, ang board ay ina-escalate para sa replacement, rejection, scrap, o customer concession — ang paulit-ulit na rework nang walang naka-documentong pag-apruba ay hindi pinapayagan.'
+
+cta:
+  title: Kailangan ng Kumpletong Sample ng Project Quality Pack?
+  desc: 'Humingi ng anonimong Third-Party Inspection Support Pack at Quality Inspection Plan (QIP) para sa iyong OEM/ODM proyekto — o i-download ang mga sample template upang balikan ang estruktura ng dokumentasyon na aasahan mo para sa iyong order.'
+  actions:
+    - text: Humingi ng Quality Review
+      variant: primary
+      href: /contact
+    - text: I-download ang Sample Quality Pack (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: I-download ang QC Protocol at PSI Checklist
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

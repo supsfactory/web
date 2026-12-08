@@ -1,0 +1,85 @@
+meta:
+  title: 'Gabay sa Laki at Specs ng SUP — Mga Inflatable Paddle Board | {SITE}'
+  description: 'Mga dimensyon, kapasidad at inirerekomendang paggamit para sa bawat board ng Vatrad. Hanapin ang tamang laki ng inflatable SUP para sa iyong pangangailangan.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Gabay sa Laki at Specs
+  subtitle: Mga dimensyon, kapasidad at inirerekomendang paggamit para sa bawat produkto ng Vatrad.
+
+categories:
+  inflatable: Mga inflatable SUP na idinisenyo para madaling dalhin nang hindi isinasakripisyo ang performance. Itugma ang tamang laki sa iyong timbang at estilo ng pagpapaddle.
+  sup: Mga stand-up paddleboard para sa touring, yoga, fitness at recreational paddling. Pumili ayon sa haba at timbang ng rider.
+  accessory: Mga accessory at kagamitang panseguridad na dumudugtong sa iyong SUP board. Unibersal na laki na may maraming opsyon.
+
+table:
+  headers:
+    product: Produkto
+    length: Haba
+    width: Lapad
+    weight: Timbang
+    max_load: Pinakamalaking Load
+    best_for: Pinakaangkop Para Sa
+  rows:
+    - product: 'All-Around SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8.6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Mga baguhan, recreasyon, pampamilyang pagpapaddle sa mga lawa at payapang ilog
+    - product: 'All-Around SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8.2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Mga mas magaan na rider, yoga, at pangkalahatang recreasyon
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10.4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Malayong pagpapaddle, bilis, at touring sa baybayin
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11.8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Racing at malayong ekspedisyon na pagpapaddle
+    - product: 'Surf SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7.7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Pag-akyat sa alon at madaling maniobrashong surfing
+    - product: 'Yoga / Fitness SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Yoga, fitness, at matatag na recreasyon
+
+how_to_choose:
+  title: Paano Pumili ng Tamang Laki
+  cards:
+    - title: Mga SUP Board
+      description: Pumili ng haba batay sa iyong timbang at nilayong paggamit. Ang mas malapad na board (32"+) ay nagbibigay ng higit na stability. Ang mas mahabang board (11-12 ft) ay mas magandang nagta-track para sa touring. Ang mga mas mabibigat na paddler ay nangangailangan ng mas mataas na volume na board.
+    - title: Mga Touring SUP
+      description: Ang mas mahabang board (11–12 ft) ang pinakaangkop para sa malayong biyahe at touring. Ang mas malapad na board (32"+) ay nagbibigay ng higit na stability. Suriin ang weight capacity para sa kabuuang load kabilang ang kagamitan.
+    - title: Mga All-Around SUP
+      description: Pumili ng haba ayon sa timbang ng rider at nilayong paggamit. Ang mga all-around na board ay angkop para sa recreasyon, fitness at yoga. Ang mas maliliit na board ay mas madaling maniobrahin.
+
+cta:
+  title: 'Tingnan ang mga board ayon sa laki, o makipag-usap sa isang engineer'
+  subtitle: 'Ihambing ang mga touring, all-around at yoga na modelo sa buong aming linya ng produkto — o ipadala ang iyong rider mix at ireerekumenda namin ang tamang mga laki para sa iyong proyekto.'
+  actions:
+    - variant: primary
+      text: Tingnan ang mga SUP product
+      href: /products
+    - text: Higit pang kaalaman sa pagpapaddle
+      href: /knowledge
+    - text: Paano ginagawa ang mga board
+      href: /factory/process

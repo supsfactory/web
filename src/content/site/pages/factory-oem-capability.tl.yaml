@@ -1,0 +1,74 @@
+meta:
+  title: 'OEM & Private Label Manufacturing | {SITE}'
+  description: 'Mula konsepto hanggang produksyon: ipasadya ang bawat detalye ng iyong linya ng inflatable SUP. Buong serbisyo ng OEM/ODM para sa mga private label na brand ng paddle board.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: OEM/ODM Manufacturing
+  title: OEM at Private Label Manufacturing
+  subtitle: Mula konsepto hanggang produksyon — ipasadya ang bawat detalye ng iyong linya ng inflatable SUP
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang MOQ ay kinukumpirma ayon sa konfigurasyon ng proyekto sa halip na nakapirming numero: ang bawat proyekto ay dumadaan sa mga yugto ng sample (1–2 unit) at pilot (20–50 unit), kung saan ang standard na volume production ay tumatakbo sa 90–100+ unit kada batch mula sa buong 150 m na drop-stitch roll. Ang mga sample ay handa na sa loob ng 7–12 araw; ang standard na produksyon ay tumatakbo sa loob ng 25–35 araw pagkatapos ma-kumpirma ang PO at deposito.'
+  verified: 'Setyembre 2026'
+
+intro: Nag-aalok ang Vatrad ng komprehensibong serbisyo ng OEM at ODM para sa mga brand, distributor, at ahensya ng gobyerno sa buong mundo. May 10+ taon ng karanasan sa export at 12,500 m² na pabrika na sertipikado sa ISO 9001 at BSCI, hawak namin ang lahat — mula disenyo ng produkto at pag-develop ng mould hanggang full-scale na produksyon, packaging, at pamamahala ng export.
+
+highlight:
+  - value: 10+
+    label: Taon ng karanasan sa OEM
+    detail: Mula pa noong 2012
+  - value: 50+
+    label: Bansang sinilbihan sa export
+    detail: Pandaigdigang abot
+  - value: 200+
+    label: Natapos na custom na proyekto
+    detail: Sa lahat ng linya ng produkto
+  - value: 25–35
+    label: Standard na lead time (araw)
+    detail: Pagkatapos ma-kumpirma ang PO at deposito
+
+services:
+  - title: Disenyo at Engineering ng Produkto
+    description: Ang aming in-house na R&D team ay nagtatrabaho kasama ang iyong konsepto o spec upang bumuo ng mga CAD drawing, 3D model, at prototype. Nag-aalok kami ng disenyo ng mould, optimisasyon ng hugis ng hull, at gabay sa pagpili ng materyal.
+  - title: Custom na Branding at Graphics
+    description: Full-color na digital printing, screen printing, embossing, at mga opsyon ng label. Bumubuo kami ng brand-specific na deck graphics, branding sa tube, at packaging na handa na para sa retail.
+  - title: Pagpapasadya ng Materyal at Specification
+    description: Pumili mula sa PVC (standard, eco-friendly, fire-retardant), Hypalon/CSM, drop-stitch, at hybrid na konstruksyon. Kasama ang mga custom na kulay ng tube, bigat ng tela, at opsyon sa reinforcement.
+  - title: Packaging at Logistics
+    description: Custom na retail packaging, private-label na kahon, vacuum packing, palletizing, at export-grade na packing na inihahanda sa loob ng pabrika.
+
+moq_table:
+  - product: Inflatable SUP Boards
+    standard_moq: 'Sample 1–2 | Pilot 20–50'
+    custom_moq: 'Volume 90–100+ (kada 150 m roll)'
+    lead_time: 25–35 araw
+
+why_us:
+  - title: Vertical Integration
+    description: Amin ang aming pabrika, mga mould, at supply chain — walang middleman, walang subcontractor. Nagbibigay ito sa amin ng kontrol sa kalidad, gastos, at paghahatid.
+  - title: Dobleng Sertipikasyon
+    description: Sertipikasyon ng quality management na ISO 9001 at social compliance na BSCI. Available ang mga factory audit report sa kahilingan.
+  - title: Pagsunod sa CE
+    description: Ang sertipikasyon ng CE ay nailalapat sa mga modelong nakatuon sa mga merkado ng EU (saklaw ay kinukumpirma kada proyekto). Ang mga custom na modelo ay maaaring maging CE certified sa pamamagitan ng aming itinatag na proseso.
+  - title: MOQ na Tukoy sa Proyekto
+    description: 'Ang MOQ ay kinukumpirma ayon sa konfigurasyon ng iyong proyekto — ang small-batch na co-branding ay nagsisimula sa 5–10 unit, ang standard na volume ay tumatakbo sa 90–100+ unit kada batch. Tinutulungan namin ang mga bagong brand na maglunsad nang hindi lumalampas sa kinakailangang inventory.'
+
+cta:
+  title: 'Ilagay ang Iyong Sariling Brand sa isang Napapatunayang Board'
+  subtitle: 'Mula pag-review ng spec hanggang sa na-shipped na container — ipadala ang iyong brief ngayon at tumanggap ng detalyadong OEM quotation sa loob ng isang araw ng negosyo. Beripikahin ang pabrika at ang sistema ng kalidad nito bago ka mag-commit.'
+  actions:
+    - variant: primary
+      text: Humingi ng OEM Quotation
+      href: /contact#custom-oem
+    - text: Beripikahin ang pabrika at sistema ng kalidad
+      href: /oem-trust-assurance
+    - text: Ang 7-stage na inspection system
+      href: /quality
+    - text: Tingnan ang production line
+      href: /factory/process

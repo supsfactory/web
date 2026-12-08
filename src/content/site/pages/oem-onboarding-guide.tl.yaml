@@ -1,0 +1,125 @@
+meta:
+  title: 'Gabay sa OEM Onboarding — Step-by-Step na Proseso Mula Unang Kontak Hanggang Produksyon | iSupfactory'
+  description: 'Gabay sa OEM onboarding: NDA, pagsusuri sa feasibility, paggawa ng sample, pag-apruba, pre-production planning, QC ng produksyon at pagpapadala. Step-by-step na may mga timeline.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'OEM Buyer Onboarding'
+  title: 'Ang Iyong Unang SUP Order, Hakbang ayon sa Hakbang'
+  subtitle: 'Mula sa unang kontak hanggang sa mga naihatid na board, ang proseso ng OEM onboarding sa iSupfactory ay dumadaan sa pitong natukoy na gate — bawat isa ay may malinaw na timeline, naka-documentong deliverable, at go/no-go checkpoint. Walang kalabuan, walang nakatagong hakbang, walang gulat pagkatapos ng deposito.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Project Brief
+      href: /contact#project-brief
+    - text: Ihambing ang mga landas ng OEM, ODM at Private Label
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang isang karaniwang OEM onboarding ay tumatagal nang 2–4 linggo para sa pag-apruba sa sample at 6–8 linggo para sa unang production run mula sa kumpirmadong PO. Nagsisimula ka sa pagsusumite ng project brief (mga spec ng board, dami, mga pangangailangan sa compliance). Sumasagot kami sa loob ng isang business day, nag-aalok ng NDA bago mo ibahagi ang mga proprietary na detalye, at gumagawa ng 1–2 pisikal na sample sa loob ng 7–12 araw para sa iyong pagsusuri at pag-apruba. Kapag na-freeze na ang sample, susunod ang production planning at manufacturing na may nakapirming QC gate sa bawat yugto. Ang bawat hakbang ay naka-documento at matutunton.'
+  verified: 'Setyembre 2026'
+
+process_steps:
+  tagline: Ang Pitong Gate
+  title: 'Daloy ng Onboarding — Pitong Gate Mula Brief Hanggang Paghahatid'
+  subtitle: 'Ang bawat gate ay may natukoy na input, natukoy na output, at timeline na pinagkasunduan mo nang maaga. Hindi ka kailanman lalampas sa isang gate nang walang malinaw na sign-off.'
+  steps:
+    - step: 'Gate 1'
+      title: 'Unang Inquiry at NDA (Araw 0)'
+      desc: 'Magsumite ng project brief sa pamamagitan ng /contact kasama ang iyong mga target na spec ng board, dami ng order, mga kinakailangan sa compliance at timeline. May available na NDA agad — bago mo ibahagi ang anumang proprietary na teknikal na specification o artwork. Sumasagot sa loob ng isang business day.'
+    - step: 'Gate 2'
+      title: 'Pagsusuri sa Feasibility at Quotation (Araw 1–5)'
+      desc: 'Sinusuri ng engineering ang iyong brief laban sa kakayahan sa manufacturing, availability ng materyal at saklaw ng compliance. Matatanggap mo ang itemized na quotation na may kalkulasyon ng MOQ, sample fee (kinokredito sa produksyon), at mga bahagi ng lead time — hindi ballpark na saklaw, kundi iskedyul kada gate.'
+    - step: 'Gate 3'
+      title: 'Paggawa ng Sample (Araw 6–17)'
+      desc: '1–2 pisikal na board na ginawa ayon sa iyong specification: tigas ng hull, texture ng EVA traction pad, kawastuhan ng graphic, pagkakatugma ng accessory. Sakyan at susuriin mo ang board bago mag-commit sa anumang iba pa. Ang mga sample fee ay kinokredito sa iyong production order kapag napirmahan ang kontrata.'
+    - step: 'Gate 4'
+      title: 'Pagsusuri at Pag-apruba sa Sample (Araw 18–21)'
+      desc: 'Sinusuri mo ang sample laban sa iyong mga specification — kalidad ng pagsakay, katapatan ng graphic, packaging, accessory. Ang mga pagsasaayos ay nakatala sa binagong BOM at sign-off ng artwork. Ang na-freeze na specification ang naging reference ng produksyon para sa lahat ng susunod na run.'
+    - step: 'Gate 5'
+      title: 'Pre-Production Planning (Araw 22–28)'
+      desc: 'Pagkuha ng materyal, pag-setup ng tooling, kumpirmasyon sa packaging at pagreserba ng production slot. Ang lahat ng materyal ay sinisiyasat sa pagpasok laban sa na-freeze na BOM. Ang iskedyul ng produksyon na may mga petsa ng QC gate ay inilalabas bago magsimula ang manufacturing.'
+    - step: 'Gate 6'
+      title: 'Produksyon at mga QC Gate (Araw 29–55)'
+      desc: 'Ang manufacturing ay dumadaan sa 7-yugto na sistema ng inspection gate: incoming material inspection, pagsusuri sa drop-stitch fabric, welding at assembly, pressure at airtightness testing (18.0 PSI hold, auto-reject kapag lumampas sa 0.50 PSI na pagbaba), pag-install ng EVA pad at accessory, QC ng graphic at branding, huling packaging at dokumentasyon. Ang bawat gate ay may pamantayan ng pass/fail at tala ng traceability.'
+    - step: 'Gate 7'
+      title: 'Pagpapadala at Pagsusuri Pagkatapos ng Paghahatid (Araw 56–63)'
+      desc: 'Export-grade na packing, dokumentasyon ng compliance (CE, ISO 9001, BSCI, REACH, RoHS), at koordinasyon ng ocean freight papunta sa 50+ bansa. Ang pagsusuri pagkatapos ng paghahatid ay nagtatala ng mga aral at pagpipino para sa susunod na siklo ng order.'
+
+collaboration_modes:
+  tagline: Piliin ang Iyong Landas
+  title: 'Tatlong Modelo ng Pakikipagtulungan, Isang Proseso ng Onboarding'
+  subtitle: 'Ang bawat bagong mamimili ay dumadaan sa parehong pitong-gate na onboarding — ang nagbabago lamang ay saklaw ng involvement ng engineering at kung nasaan ang pag-aari ng IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM Manufacturing'
+      desc: 'Ikaw ang nagbibigay ng kumpletong specification ng disenyo — hugis ng hull, konstruksyon, graphics, accessory. Gumagawa kami ayon sa iyong spec. Ikaw ang may-ari ng lahat ng IP. Pinakaangkop para sa mga brand na may umiiral na linya ng produkto at napatunayang geometry ng board.'
+      link_label: 'Paano gumagana ang OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Pag-develop ng ODM'
+      desc: 'Ikaw ang nagbibigay ng brief — target na timbang ng rider, use case, price point — at ang aming engineering team ang nagde-develop sa board mula sa iyong mga kinakailangan. Na-adapt na platform na may iyong branding. Pinakaangkop para sa mga brand na pumasok sa merkado nang walang in-house na kakayahan sa disenyo.'
+      link_label: 'Paano gumagana ang ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private Label / Co-Branding'
+      desc: 'Ilapat ang iyong brand sa isang platform na sinubok sa larangan — walang kinakailangang yugto ng engineering. Ang iyong logo sa nose o side rail mula 5–10 unit. Pinakaangkop para sa mga operator at distributor na gustong magkaroon ng branded na board nang walang siklo ng pag-develop.'
+      link_label: 'Mga opsyon sa Private Label'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Ano ang Ihahanda Bago ang Iyong Project Brief'
+  body: |
+    Kapag mas kumpleto ang iyong brief, mas mabilis at mas tumpak ang quotation. Ito ang mga dapat maihanda:
+
+    - **Mga specification ng board** — Target na haba, lapad, kapal, saklaw ng timbang ng rider at nilayong paggamit (touring, all-around, surf, fishing, yoga, atbp.). Kung mayroon kang dimensyon ng reference board o modelo ng kakumpetensya, isama ang mga ito.
+    - **Mga file ng disenyo** — Vector na artwork (AI, SVG o PDF) para sa mga graphic ng board, logo ng EVA pad at anumang sekundaryang branding. Kung hindi pa handa ang artwork, sapat na ang mood board o mga reference image para sa paunang feasibility.
+    - **Dami ng order at timeline** — Ang iyong target na dami para sa unang order at ang iskedyul ng season na kailangan mong matugunan. Sapat na ang magaspang na saklaw ("20–50 board pagsapit ng Marso") upang kumpirmahin ang feasibility at availability ng slot.
+    - **Mga kinakailangan sa compliance** — Mga target na merkado (EU, North America, Australia, atbp.) at anumang partikular na kinakailangan sa sertipikasyon o testing bukod sa aming standard na saklaw (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Saklaw ng badyet** — Ang indikatibong badyet kada board o target na landed cost ay nakakatulong upang mairekomenda namin ang tamang platform at antas ng konstruksyon. Ang eksaktong pagpepresyo ay kinukumpirma pagkatapos ng engineering review — hindi kailanman bago ito.
+
+    Kung wala ka pa ng lahat ng ito, isumite ang mayroon ka. Gabayan namin ang natitira.
+
+evidence_review:
+  tagline: 'Mga Ebidensya at Beripikasyon'
+  title: 'MGA NABERIPIKAHANG SPECIFICATION'
+  body: 'Ang lahat ng claim sa manufacturing sa pahinang ito ay bine-beripika ng aming manufacturing engineering team sa pabrika sa Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, tala ng QC inspection, ulat ng pressure at structural test, at log ng batch traceability. Huling beripikasyon ng mga specification: Setyembre 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'OEM Onboarding — Mga Madalas Itanong'
+  items:
+    - q: 'Gaano katagal ang buong proseso ng onboarding?'
+      a: 'Ang pag-apruba sa sample ay karaniwang tumatagal nang 2–4 linggo (kabilang ang paggawa ng sample sa loob ng 7–12 araw at ang iyong panahon ng pagsusuri). Ang unang production run ay tumatagal nang 6–8 linggo mula sa kumpirmadong PO at deposito. Ang bespoke na hugis ng hull ay nagdaragdag ng 15–20 araw na pag-develop ng mould. Ang bawat gate ay may nakapirming timeline na pinagkasunduan mo nang maaga.'
+    - q: 'Kailangan ba akong pumirmahan ng NDA bago ibahagi ang aking disenyo?'
+      a: 'May available na NDA agad kapag hiningi — bago mo ibahagi ang anumang proprietary na teknikal na specification o artwork. Gumagawa kami nang eksklusibo sa ilalim ng mga brand ng aming mga kliyente at hindi kailanman nakikipagkumpetensya sa kanila sa anumang merkado. Ang parehong patakaran ay nalalapat sa 1-board na sample tulad ng sa container program.'
+    - q: 'Ano ang pinakamababang order para sa isang unang OEM run?'
+      a: 'May antas ang entry point: 1–2 sample muna (ready sa loob ng 7–12 araw), trial o pilot order na 20–50 board (produksyon sa loob ng 25–35 araw), pagkatapos ay mga standard volume run na 90–100+ board kada aprubadong kunpigurasyon. Ang small-batch co-branding ay nagsisimula mula 5–10 unit kapag walang kailangang yugto ng pag-develop. Ang mga sample fee ay kinokredito sa iyong production order.'
+    - q: 'Paano pinangangasiwaan ang proteksyon ng IP sa panahon ng onboarding?'
+      a: 'Ang iyong mga disenyo at specification ay protektado sa ilalim ng NDA na napirmahan bago ibahagi ang anumang proprietary na impormasyon. Ang lahat ng artwork, datos ng BOM at teknikal na file ay iniimbak sa mga access-controlled na sistema na may audit trail. Sa mode ng OEM, ikaw ang may-ari ng lahat ng IP. Sa mode ng ODM, ang IP ng na-adapt na platform ay ibinabahagi ayon sa kasunduan. Sa mode ng Private Label, ang IP ay nananatili sa iSupfactory at nilisensyahan mo ang aplikasyon ng brand.'
+    - q: 'Anong mga garantiya sa kalidad ang nalalapat sa isang unang order?'
+      a: 'Ang bawat board — sample, trial o volume — ay dumadaan sa parehong 7-yugto na sistema ng inspection gate: incoming material inspection, pagsusuri sa drop-stitch fabric, welding at assembly, 24-oras na pressure at airtightness testing (18.0 PSI hold, auto-reject kapag lumampas sa 0.50 PSI na pagbaba), pag-install ng EVA pad at accessory, QC ng graphic at branding, at huling packaging at dokumentasyon. Ang kalidad ay hindi kailanman binababaan para sa mas maliliit na order.'
+
+cta:
+  title: 'Handa Nang Simulan ang Iyong SUP Project?'
+  subtitle: 'Ipadala sa amin ang iyong mga specification ng board, target na dami at timeline. Kokumpirmahin namin ang feasibility, gagawa ng mga sample at maghahatid ng iskedyul ng produksyon — gate ayon sa gate, na may naka-documentong QC sa bawat hakbang.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Project Brief
+      href: /contact#project-brief
+    - text: Ihambing ang OEM, ODM at Private Label
+      href: /oem-odm-private-label-comparison
+    - text: Beripikahin ang pabrika at sistema ng kalidad
+      href: /proof-center

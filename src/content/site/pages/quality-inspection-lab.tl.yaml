@@ -1,0 +1,145 @@
+meta:
+  title: 'Quality & Inspection Lab — Pagsusuri sa SUP ayon sa ISO'
+  description: 'Malayang beripikasyon ng kalidad para sa mga inflatable SUP board: tensile testing, air-retention cycling, seam peel test at sertipikasyon ng materyales.'
+  back_text: 'Bumalik sa R&D Center'
+  home_label: 'Home'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Quality & Inspection Lab'
+  subtitle: 'Malayang beripikasyon —bawat pagsubok ay napapasa bago ang delivery'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'UV testing sa laboratoryo ng inspeksyon ng kalidad ng Vatrad'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang bawat board ay sinusuri laban sa mga naisulat na specification bago mag-shipment: 100% inflation hold test sa 18.0 PSI sa loob ng 24 oras (awtomatikong pag-reject kapag lampas sa 0.50 PSI na pagbaba ng pressure), tensile at seam-peel testing ayon sa ISO 1421, at 100-point na checklist ng assembly. Ang lab ay nag-uulat sa managing director, hindi sa produksyon, at maaaring ihinto ang anumang shipment.'
+  verified: 'Setyembre 2026'
+
+intro: 'Ang bawat board na lumalabas sa aming workshop ay may dalang sertipikasyon na napasa nito ang isang tinukoy na hanay ng inspeksyon ng kalidad at pagsubok sa materyales. Ang aming Quality & Inspection Lab ay isang malayang tungkulin sa loob ng organisasyon —ito ay direktang nag-uulat sa managing director, hindi sa produksyon —na nagsisiguro na walang komersyal na presyon ang makakapagpabaya sa inspection gate. Kung ang isang batch ng materyales o isang tapos na board ay hindi tumutugma sa naisulat na specification, ang lab ay may awtoridad na ihinto ang shipment hanggang maayos ang hindi pagsunod.'
+
+content_html: |
+  <h2>Magtiwala, ngunit i-verify</h2>
+  <p>Ang lab ay gumagana sa ilalim ng quality management system na nakabatay sa mga prinsipyo ng ISO 9001, at ang aming mga paraan ng pagsubok ay batay sa mga pamantayang ISO, ASTM, at EN kung saan naaangkop. Nagpapanatili kami ng detalyadong talaan ng bawat pagsubok na isinagawa, na lumilikha ng kumpletong tanikala ng traceability mula sa pagtanggap sa raw na materyales hanggang sa huling delivery ng board.</p>
+
+  <h2>Kagamitan at mga kakayahan sa pagsubok</h2>
+  <table>
+    <thead><tr><th>Kagamitan</th><th>Mga Isinasagawang Pagsubok</th><th>Pamantayan / Paraan</th></tr></thead>
+    <tbody>
+      <tr><td>Universal testing machine (50 kN)</td><td>Tensile strength (fabric), peel resistance (seam), tear propagation</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Air-retention test rig (programmable)</td><td>1000-cycle na inflation/deflation endurance, 30 min na pressure-hold test</td><td>Internal (ayon sa paraan ng ISO 6185)</td></tr>
+      <tr><td>Seam-peel jig (motorised 180° peel)</td><td>Peel strength ng weld at glued seam sa 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Hydrostatic head tester</td><td>Laban sa pagpasok ng tubig sa fabric (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Digital thickness gauge &amp; micrometre</td><td>Kapal ng fabric, kapal ng weld, kapal ng adhesive film</td><td>ISO 2286-3</td></tr>
+      <tr><td>Environmental chamber</td><td>Temperature conditioning (-40 °C hanggang +80 °C) para sa cold-crack at heat-ageing test</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Colour spectrophotometer</td><td>Pagsukat ng kulay na Delta-E pagkatapos ng UV exposure</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ang mga inspection gate —mula materyales hanggang delivery</h2>
+  <p>Ang bawat board ay sumusunod sa isang tinukoy na plano ng kalidad na may mga mandatoryong punto ng inspeksyon. Walang board na makakalusot sa isang gate; bawat gate ay dapat mapirmahan ng isang quality inspector bago magsimula ang susunod na yugto ng produksyon.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspeksyon sa papasok na materyales</p>
+            <p class="text-xs text-gray-500 mt-1">Batch ng fabric, drop-stitch core, batch ng pandikit, hardware —lahat sinusuri laban sa incoming specification bago palayain sa produksyon.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">In-process na inspeksyon sa weld</p>
+            <p class="text-xs text-gray-500 mt-1">First-off na weld coupon ang sinusuri (peel + visual) sa simula ng bawat shift ng produksyon.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Air test ng chamber</p>
+            <p class="text-xs text-gray-500 mt-1">Ang board ay pinupresyur sa 18.0 PSI (12–15 PSI na working), hinahawakan nang 24 h. Ang pagbaba ng pressure na &gt; 0.50 PSI ay awtomatikong magrereject. Naitala ang datos kada serial number.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspeksyon bago ang delivery</p>
+            <p class="text-xs text-gray-500 mt-1">Ang kumpletong board ay sinusuri: lahat ng fitting ay natorque, pagkadikit ng deck pad, pagkakahanay ng graphics, walang cosmetic defect. 100-point na checklist.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gate 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Panghuling sertipikasyon</p>
+            <p class="text-xs text-gray-500 mt-1">Pinagsasama-sama ang mga ulat ng pagsubok, sinusuri ang mga talaan ng inspeksyon, inilalabas ang Certificate of Conformance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Mga karaniwang pagsusuri sa bawat batch</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18.0 PSI sa air test ng chamber, hawak nang 24 h</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">Ang pagbaba ng pressure ay nagtutulak ng awtomatikong pag-reject</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">Mga chamber na air-tested bago ang assembly</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Quality management system</span>
+    </div>
+  </div>
+
+  <h2>Ang aming team ng kalidad</h2>
+  <p>Ang lab ay may isang quality manager (10 taon sa marine QA, ASQ Certified Quality Engineer), dalawang quality inspector (bawat isa may Level 2 NDT certification sa visual testing), at isang materials technician na responsable sa lahat ng pisikal na pagsubok. Ang team ay sumasailalim sa taunang proficiency testing sa pamamagitan ng isang malayang third-party provider upang matiyak na ang aming mga resulta ng pagsubok ay tumpak at maaaring maulit.</p>
+
+  <h2>Malayang pagsusuri para sa mga client</h2>
+  <p>Ang aming Quality &amp; Inspection Lab ay available para sa mga serbisyo ng malayang pagsusuri. Kung kailangan mong i-verify ang isang specification ng fabric, i-validate ang isang bagong sistema ng pandikit, o makakuha ng third-party test report para sa isang kwalipikasyon sa procurement, kaya naming isagawa ang mga pagsubok ayon sa naaangkop na pamantayan at maglabas ng certified na test report.</p>
+  <p>Mga halimbawa ng kamakailang third-party testing:</p>
+  <ul>
+    <li>Pagkokumpara ng peel-strength sa limang kumpetitibong produkto ng adhesive film para sa isang programa ng procurement sa Europa.</li>
+    <li>Pag-aaral ng accelerated ageing (UV + thermal cycling) para sa isang bagong orange-pigmented na formulation ng PVC, na may regular interim na pagsukat sa 500 h na pagitan.</li>
+    <li>Validasyon ng air-retention sa 50 prototype valve assembly para sa isang bagong high-pressure na design ng board.</li>
+  </ul>
+
+  <h2>Ang aming pangako sa iyo</h2>
+  <p>Kapag tumanggap ka ng board mula sa {SITE.name}, tumatanggap ka rin ng kalatas nito ng kalidad —isang pinagsamang talaan ng mga resulta ng pagsubok na nalalapat sa iyong partikular na board. Sertipiko ng batch ng fabric, weld peel test, log ng air test ng chamber, at checklist ng inspeksyon bago ang delivery. Bawat numero ay natutunton. Bawat inspector ay nakikilala. Hindi ito basta papel lamang —ito ang aming pangako na ang aming naipadala ay ang aming sinabi.</p>
+  <p>Kung magkaroon ka man ng alalahanin sa kalidad, maaari kang makipag-ugnayan nang direkta sa lab —nakalimbag ang mga detalye ng kontak sa iyong certificate of conformance. Seryoso naming tinatanggap ang bawat tanong at nangangako kami ng pormal na pagsisiyasat sa loob ng 48 oras.</p>
+
+  <h2>Ano ang mangyayari kung bumagsak ang isang board sa inspeksyon?</h2>
+  <p>Ang isang board na bumagsak ay hindi kailanman tahimik na nawawala. Sinusunod ng lab ang isang nakapirming workflow ng non-conformance upang ang problema ay makokontrol, makukumpuni at maiiwasang mangyari muli:</p>
+  <ul>
+    <li><strong>Paghihiwalay</strong> —ang board ay tinatakan, inaalisan ng linya at itinala sa non-conformance register kasama ang pangalan ng inspector at ang pamantayang hindi napasa.</li>
+    <li><strong>Rework o scrap</strong> —ang mga naipapayari na depekto (hal. valve, rail weld o sulok ng deck pad) ay ginagawa muli ng isang certified operator at ang na-repair na bahagi ay muling sinusuri sa parehong pamantayan. Ang mga board na hindi makatugma sa specification ay sinusira, hindi binababa ang grade.</li>
+    <li><strong>Muling inspeksyon</strong> —ang bawat board na na-rework ay muling dumadaan sa buong naapektuhang gate bago ito makabalik sa linya ng packing.</li>
+    <li><strong>Release</strong> —tanging mga board na may pirmahan sa lahat ng gate ang lumalabas ng planta. Ang rejection rate, sanhi at aksyong pangwasto ay binubuod sa iyong ulat ng kalidad ng batch.</li>
+  </ul>
+
+  <h2>Dokumentasyon ng kalidad na matatanggap mo</h2>
+  <p>Ang bawat batch ay ipinapadala kasama ang isang pack ng dokumento na maaaring i-audit ng iyong QC team laban dito: ang sertipiko ng batch (mga lot number ng fabric, pandikit, hardware), talaan ng weld peel test, log ng air test ng chamber kada serial number, pirmahang 100-point na checklist bago ang delivery, packing list at litrato ng iyong mga board bago i-load.</p>
+
+cta:
+  title: 'Humingi ng sample QC checklist'
+  subtitle: 'Tingnan ang mga eksaktong inspection gate, paraan ng pagsubok at dokumento na susuriin sa iyong batch —ipadala ang uri ng board at dami.'
+  actions:
+    - variant: primary
+      text: Hilingin ang QC checklist
+      href: /contact#quality-inquiry
+    - text: Ang 7-stage na sistema ng inspeksyon
+      href: /quality
+    - text: Factory quality lab at mga download ng test report
+      href: /factory/quality-lab
+    - text: Pamantayan sa pagkontrol ng non-conforming
+      href: /factory/non-conforming-control

@@ -1,0 +1,49 @@
+badge: Pinakabagong Pananaliksik
+heading: Knowledge Center
+description: Malalim na teknikal na pananaliksik sa mga materyal ng SUP at inflatable watercraft, konstruksyon, mga pamantayan sa kaligtasan, at produksyon
+topics:
+  - slug: drop-stitch-technology
+    category: Teknolohiya
+    readTime: 8 minutong babasahin
+  - slug: pvc-vs-hypalon
+    category: Mga Materyal
+    readTime: 10 minutong babasahin
+  - slug: ce-certification-guide
+    category: Compliance
+    readTime: 7 minutong babasahin
+  - slug: sup-thickness-guide
+    category: Engineering
+    readTime: 6 minutong babasahin
+  - slug: oem-buyer-guide
+    category: Sourcing
+    readTime: 12 minutong babasahin
+  - slug: sup-manufacturing-process
+    category: Produksyon
+    readTime: 10 minutong babasahin
+  - slug: eva-foam-technology
+    category: Mga Materyal
+    readTime: 7 minutong babasahin
+  - slug: uv-printing-vs-eva-block
+    category: Teknolohiya
+    readTime: 6 minutong babasahin
+  - slug: fusion-lamination-vs-glue
+    category: Produksyon
+    readTime: 8 minutong babasahin
+  - slug: sup-valve-types
+    category: Engineering
+    readTime: 6 minutong babasahin
+  - slug: fin-systems-guide
+    category: Engineering
+    readTime: 7 minutong babasahin
+  - slug: board-hull-design
+    category: Engineering
+    readTime: 9 minutong babasahin
+  - slug: quality-testing-standards
+    category: Compliance
+    readTime: 8 minutong babasahin
+  - slug: sup-paddle-technology
+    category: Kagamitan
+    readTime: 7 minutong babasahin
+  - slug: military-grade-pvc-specs
+    category: Mga Materyal
+    readTime: 8 minutong babasahin

@@ -2747,6 +2747,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  tl: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Paano Ginagawa ang mga Custom SUP Board',
+      metaTitle: 'Paano Ginagawa ang mga Custom SUP Board | iSupfactory',
+      metaDescription:
+        'Paano gumagalaw ang isang custom SUP mula sa ideya hanggang sa pabrika: specification, disenyo, prototyping, sampling at produksyon — naipapaliwanag hakbang-hakbang.',
+      kicker: 'Kaalaman',
+      h1: 'Paano Ginagawa ang mga Custom SUP Board',
+      intro:
+        'Bago maipadala ang isang custom paddle board sa iyong mga customer, dumadaan ito sa isang tinukoy na landas ng pag-unlad. Ang pag-alam sa bawat yugto ay tumutulong sa iyo na maibigay nang tama ang brief sa pabrika, magtakda ng makatotohanang timeline, at maiwasan ang mga klasikong pagkakamali ng mga first-time na mamimili.',
+      sections: [
+        {
+          title: 'Hakbang 1: Tukuyin ang Kinakailangan',
+          body: [
+            'Ang bawat proyekto ng pag-unlad ay nagsisimula sa use case: sino ang sumasakay sa board, saan, at gaano kadalas. Ang board para sa rental fleet ay iba sa board para sa paglulunsad ng brand o board ng paaralan — ang stability, tibay at target ng gastos ay lahat nagbabago ayon sa sagot.',
+            'Isulat ang dami, target na presyo, at mga must-have na feature bago makipag-ugnayan sa pabrika. Ang malinaw na mga kinakailangan ay lumilikha ng mas mahusay na unang quotation at mas maikling back-and-forth.',
+          ],
+        },
+        {
+          title: 'Hakbang 2: I-fix ang Specification',
+          body: [
+            'Ginagawang nasusukat na halaga ng specification ang kinakailangan: haba, lapad, kapal, volume, mga materyal (drop-stitch density, timbang ng tela), setup ng fin, limitasyon sa timbang, at packaging.',
+            'Ito ang dokumentong pinagbabatayan ng quotation ng parehong panig. Ang mga pagbabago sa mga sumusunod na yugto ay mas mabagal at mas mahal — ang naka-freeze na spec ang pinakamurang bagay na kaya mong kontrolin.',
+          ],
+        },
+        {
+          title: 'Hakbang 3: Disenyo at Graphics',
+          body: [
+            'Kapag na-fix ang spec, nagsisimula ang trabaho sa disenyo: pagsasaayos ng hugis, mga color scheme, pagkakalagay ng logo, graphics ng deck pad, at pagtutugma ng accessory (leash, paddle, fin, bag).',
+            'Kaya ng mga tagagawa ang gumawa ng digital mockup upang maaprubahan mo ang itsura bago gumawa ng anumang pisikal na sample — mas mura at mas mabilis kaysa sa paulit-ulit na pagbabago sa aktwal na board.',
+          ],
+        },
+        {
+          title: 'Hakbang 4: Prototype at Sample',
+          body: [
+            'Ang sample ang unang pisikal na patunay. Para sa mga inflatable board, ibig sabihin nito ay board na ginawa ng kamay o mula sa pilot run na pwede mong sakyan at subukan laban sa specification.',
+            'Subukan ang sample gaya ng paggamit ng iyong end user: stability, tigas, tracking, timbang, at kung gaano katagal tatagal ang graphics. Ang isang masusing pagsubok sa sample ay karaniwang nahuhuli ang karamihan ng isyu bago ang produksyon.',
+          ],
+        },
+        {
+          title: 'Hakbang 5: Produksyon at Paghahatid',
+          body: [
+            'Pagkatapos maaprubahan ang sample, tumatakbo ang produksyon sa mga batch na may QC checkpoint. Ang pagsusuri ng pabrika bago mag-shipped — mga litrato, video o third-party inspection — ay pumoprotekta sa batch na matatanggap mo.',
+            'Ang magandang iskedyul ng proyekto ay binubuo pabalik mula sa petsa ng iyong paglulunsad, hindi pasulong mula sa order.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Naiipaliwanag ang Konstruksyon ng Inflatable SUP',
+      metaTitle: 'Konstruksyon ng Inflatable SUP: Mga Materyal at Layer | iSupfactory',
+      metaDescription:
+        'Ano ang ginagawa ang isang inflatable SUP — mga layer ng PVC, drop-stitch fabric, rail at mga indicator ng kalidad — upang matukoy ang mas mahusay na board para sa iyong proyekto.',
+      kicker: 'Kaalaman',
+      h1: 'Naiipaliwanag ang Konstruksyon ng Inflatable SUP',
+      intro:
+        'Karamihan sa mga custom SUP project ngayon ay inflatable board. Mas magaan ang mga ito, mas madaling iimbak at ipadala, at mas mapagpatawad sa mga baguhan. Ipinaliwanag ng gabay na ito ang konstruksyon upang makapagtukoy ka ng kalidad nang may kumpiyansa.',
+      sections: [
+        {
+          title: 'Ang Core: Drop-Stitch Fabric',
+          body: [
+            'Ang isang inflatable board ay nabubuo sa paligid ng drop-stitch fabric: libu-libong polyester thread na nag-uugnay sa itaas at ilalim na layer ng PVC. Kapag pinresyon, pinapanatili ng mga thread na ito ang nakapirmeng kapal ng board — ito ang nagbibigay sa iSUP ng hugis at tigas nito.',
+            'Ang mas mataas na density ng thread (mga tahi kada square inch) ay nangangahulugan ng mas matigas at mas matatag na board sa parehong presyon. Gumagamit ang mga budget board ng mas mababang density; gumagamit ang mga premium board ng mas mataas.',
+          ],
+        },
+        {
+          title: 'Mga Layer ng PVC at Rail',
+          body: [
+            'Ang tela ay nasa gitna ng mga layer ng PVC na pumoprotekta rito sa abrasion, UV at impact. Ang mas mabigat na PVC (mas maraming mil o mm) ay mas lumalaban sa puncture ngunit nagdaragdag ng timbang.',
+            'Ang mga rail — ang mga gilid ng board — ang sumasapo ng pinakamalaking impact sa pang-araw-araw na paggamit. Ang double- o triple-layer na konstruksyon ng rail ay malakas na indicator ng tibay at angkop sa rental.',
+          ],
+        },
+        {
+          title: 'Ano ang Nagdaragdag ng Timbang kumpara sa Ano ang Nagdaragdag ng Tibay',
+          body: [
+            'Ang timbang ay isang trade-off: ang mas makapal na PVC ay nagdaragdag ng tibay at timbang; ang mas magaan na layup ay angkop sa mga rider na malayo dinadala ang kanilang board. Ito ang isa sa pinakamalinaw na paraan ng pag-angkop ng custom spec sa realidad ng mamimili.',
+            'Mga indicator ng kalidad na dapat itanong: rating ng presyon ng pag-i-inflate, konstruksyon ng seam, uri ng valve, at drop-stitch density. Inilalathala ng mga respetadong pabrika ang mga numerong ito.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Paano Pumipili ang mga Organisasyon ng Kagamitang SUP',
+      metaTitle: 'Paano Pumipili ang mga Resort, Club at Paaralan ng Kagamitang SUP',
+      metaDescription:
+        'Paano pumipili ang mga resort, club at paaralan ng kagamitang SUP: pagtatakdang laki ng fleet, mga uri ng board, tibay, pag-iimbak at pagbabadyet para sa isang pang-matagalang programa.',
+      kicker: 'Kaalaman',
+      h1: 'Paano Pumipili ang mga Organisasyon ng Kagamitang SUP',
+      intro:
+        'Bumibili nang iba ang mga resort, club at paaralan kaysa sa mga consumer brand: dapat makayanan ng kagamitan ang pang-araw-araw na paggamit, makinabang ang mga magkakaibang antas ng kasanayan, at umangkop sa badyet ng programa. Saklaw ng framework na ito ang mga desisyon na mahalaga.',
+      sections: [
+        {
+          title: 'Itakda ang Laki ng Fleet ayon sa Paggamit',
+          body: [
+            'Bilangin kung ilang rider ang sabay-sabay na nasa tubig, hindi kung ilan ang mga bisita mo. Ang resort na nagre-renta nang rota ay nangangailangan ng mas kaunting board kaysa sa paaralang sabay-sabay nagpapatakbo ng mga klase — at mas maraming spare.',
+            'Isang mabuting patakaran: isang board kada sabay na rider, dagdag ang 10–15% na spare capacity para sa maintenance at paglaki.',
+          ],
+        },
+        {
+          title: 'Itugma ang mga Uri ng Board sa mga Antas ng Kasanayan',
+          body: [
+            'Nakikinabang ang mga baguhan sa mas malapad at mas maraming volume na board na parang matatag; mas gusto ng mga bihasang rider ang mas makitid na board na mas mabilis i-paddle. Ang halo-halong fleet — karamihan ay beginner-friendly na may ilang performance board — ay naglilingkod sa karamihan ng programa.',
+            'Nakakamtan ng mga multi-person board ang kanilang lugar sa mga paaralan at group na karanasan: pinapayagan nilang magturo ang mga instructor at maaaring pumalit sa ilang solong board sa rota ng klase.',
+          ],
+        },
+        {
+          title: 'Ang Tibay ay Isang Desisyon sa Badyet',
+          body: [
+            'Ang rental-grade na konstruksyon ay mas magastos sa simula ngunit nakakatipid sa loob ng dalawa hanggang tatlong season. Magtanong tungkol sa reinforcement ng rail, kapal ng PVC, at anong warranty ang ibinibigay ng pabrika sa mga fleet order.',
+            'Plano rin ang pag-iimbak at pag-i-inflate: mga compressor, rack, at gawi sa packing ang nagtatakda kung gaano karaming pang-araw-araw na trabaho ang programa. Sinasama ng mga fleet-friendly na supplier ang mga ito sa package.',
+          ],
+        },
+        {
+          title: 'Plano ang Programa, Hindi Lamang ang Order',
+          body: [
+            'Ang pinakamahusay na order ng kagamitan ay bahagi ng plano ng programa: pagsasanay sa instructor, mga gawi sa maintenance, at cycle ng pagpapalit para sa mga gasgas na board. Ang mga organisasyong nagpaplano ng programa ay nagre-renew ng kagamitan ayon sa iskedyul; ang mga hindi nagpaplano ay bumibili ng emergency na kapalit sa buong presyo.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -2891,5 +3015,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'คู่มือปฏิบัติเกี่ยวกับการพัฒนาผลิตภัณฑ์ SUP พิเศษ โครงสร้างบอร์ดเปิดปีก และการเลือกอุปกรณ์ SUP สำหรับรีสอร์ท คลับ และโรงเรียน',
     h1: 'ศูนย์ความรู้ — การพัฒนาผลิตภัณฑ์ อธิบายเข้าใจง่าย',
+  },
+  tl: {
+    metaTitle: 'Knowledge Center: Mga Gabay sa Pag-develop ng SUP Product | iSupfactory',
+    metaDescription:
+      'Mga praktikal na gabay tungkol sa pag-develop ng custom SUP product, konstruksyon ng inflatable board, at pagpili ng kagamitang SUP para sa mga resort, club at paaralan.',
+    h1: 'Knowledge Center — Pag-develop ng Produkto, Naiipaliwanag',
   },
 }

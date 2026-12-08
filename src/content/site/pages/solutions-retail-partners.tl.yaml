@@ -1,0 +1,104 @@
+meta:
+  title: 'Custom at Private Label SUP Production para sa mga Retailer | {SITE}'
+  description: 'Custom at private label SUP production para sa mga retail brand: mga specification ng board, branded graphics, mababang trial MOQ at QC ng pabrika — mula sample hanggang bulk.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Mga Retail Brand
+  title: 'Custom SUP Production para sa mga Retail Brand'
+  subtitle: 'Ang mga retail brand ay naglulunsad ng sarili nilang linya ng paddle board kasama ang aming pabrika: mga specification ng board na binuo mula sa iyong mga kinakailangan, ang iyong brand sa produkto, at QC ng produksyon na hawak mula simula hanggang wakas.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Mga SUP board ng Vatrad na ginawa para sa isang retail brand
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang MOQ ay kinukumpirma ayon sa configuration ng proyekto: ang mga retail brand ay nagsisimula sa isang sample (1–2 unit) o pilot batch (20–50 unit, mga sample sa loob ng 7–12 araw), lumalawak sa isang standard na dami ng OEM run na 90–100+ unit kada disenyo (25–35 araw pagkatapos ng PO at deposito), o namumuhunan sa isang custom mould para sa buong bespoke na linya (ang tooling ay nagdaragdag ng 15–20 araw). Ang bawat board ay pressure-tested bago ipadala, na may FOB, CIF o DDP na tuntunin mula sa Qingdao.'
+  verified: 'Setyembre 2026'
+
+margin_section:
+  title: 'Mga Yugto ng Produksyon para sa mga Retail Brand'
+  subtitle: 'Magsimula sa isang sample, mag-pilot upang patunayan, lumawak sa isang standard na dami ng run, o mamuhunan sa isang custom mould — ang MOQ at lead time ay itinatakda ng landas ng produksyon, hindi ng hula-hula.'
+  items:
+    - tier: 'Yugto ng Sample'
+      moq: '1–2 unit'
+      margin_note: 'Lead time ng sample 7–12 araw'
+      features:
+        - 'Pag-develop ng artwork mula sa iyong mga brand asset'
+        - 'Pisikal na sample para sa aprobasyon'
+        - 'QC ng standard na platform'
+    - tier: 'Yugto ng Pilot'
+      moq: '20–50 unit'
+      margin_note: 'Validasyon ng merkado sa mga stock platform'
+      features:
+        - 'Full-board graphics, logo at EVA layout'
+        - 'Muling pag-order sa parehong mga beripikadong platform'
+        - 'Kasama ang export documentation'
+    - tier: 'Custom Mould'
+      moq: 'Kinukumpirma ayon sa config ng proyekto'
+      margin_note: 'Ang tooling ay nagdaragdag ng 15–20 araw'
+      features:
+        - 'Bagong hugis ng board at pag-develop ng mould'
+        - 'Kumpletong kontrol sa specification'
+        - 'Prioridad sa alokasyon ng produksyon'
+
+product_line:
+  title: Kumpletong Linya ng Produkto
+  subtitle: 'Isang production platform para sa bawat segment sa iyong tindahan.'
+  items:
+    - name: All-Round Series
+      description: 'Magmulang hugis — ang pinakakaraniwang panimulang platform'
+    - name: Touring Series
+      description: 'Displacement hull para sa malayong pagpapaddle'
+    - name: Yoga Series
+      description: 'Malapad at matatag na platform para sa wellness segment'
+    - name: Kids Series
+      description: 'Mga maikli at magaan na board para sa mas batang paddler'
+    - name: Racing Series
+      description: 'Mga mabilis na hull para sa enthusiast segment'
+    - name: Accessories
+      description: 'Mga paddle, vest, pump at bag upang makumpleto ang linya'
+
+catalog:
+  title: Mga Resource ng Retail Partner
+  subtitle: 'Mga specification, detalye ng pag-order at dokumentasyon ng produkto.'
+  items:
+    - name: '2026 Product Catalog'
+      desc: 'Kumpletong lineup na may specs at impormasyon sa pag-order'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Gabay ng Retail Partner'
+      desc: 'Gabay sa specification, proseso ng pag-order at mga pamantayan ng QC'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Mga Product at Technical Asset'
+      desc: 'Mga hi-res na litrato ng produkto, lifestyle image at teknikal na dokumentasyon'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Suporta sa Produksyon
+  subtitle: 'Ang ibinibigay ng iyong manufacturing partner sa paligid ng order.'
+  items:
+    - 'Pisikal na sample bago ang bulk production'
+    - 'Tolerance at QC: ang bawat board ay pressure-tested bago ipadala'
+    - 'Suporta sa specification — mga hugis, graphics, EVA layout, accessory'
+    - 'Lead time ng bulk 25–35 araw pagkatapos ng kumpirmadong PO'
+    - 'Mga piyesa at gabay sa pag-aayos para sa iyong mga kliyente'
+    - 'Export at dokumentasyon: FOB/CIF/DDP mula sa Qingdao'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Patuloy na basahin:</strong> tingnan ang kumpletong <a href="/oem-manufacturing">programa ng OEM/ODM manufacturing</a> — mga MOQ na kinukumpirma kada proyekto sa mga yugto ng sample, pilot at volume, private-label branding at CE compliance — o basahin ang <a href="/oem-moq-guide">Gabay sa MOQ &amp; Flexible Branding</a>, o bisitahin ang <a href="/factory">pabrika</a> upang makita kung paano pinapatakbo ang retail-ready na QC.</p>
+  </div>
+
+cta:
+  title: 'Pag-usapan ang Iyong Linya ng Retail Produkto'
+  subtitle: 'Ipadala ang iyong mga kinakailangan — sumasagot ang aming team sa loob ng 1 business day.'
+  actions:
+    - text: 'Ipadala ang Iyong mga Kinakailangan'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Tingnan ang mga Product Platform'
+      href: '/products'
+      variant: 'secondary'

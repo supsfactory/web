@@ -1,0 +1,103 @@
+meta:
+  title: 'OEM Buyer Guide: Pagkuha ng SUP Board mula sa Asia | iSupfactory'
+  description: 'Pagkuha ng inflatable SUP board mula sa Asia: factory audit checklist, mga protocol ng QC, compliance, negosasyon sa MOQ, mga tuntunin ng pagpapadala at mga karaniwang pagkakamali.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Bumalik sa Research'
+
+hero:
+  tagline: 'Sourcing'
+  title: 'OEM Buyer Guide —Pagkuha ng Inflatable SUP Board mula sa Asia'
+  subtitle: '12 minuto ang babasahin'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang pinakamababang dami ng order ay kinukumpirma ayon sa kunpigurasyon ng proyekto sa halip na nakapirmeng numero: ang pag-develop ng sample (1–2 unit) ay nagbe-validate ng build, ang mga pilot order (20–50 unit) ay sinusubukan ang merkado sa mga umiiral na platform, ang karaniwang volume production ay 90–100+ unit kada batch mula sa isang buong 150 m drop-stitch roll, at ang maliit-batch na co-branding ay nagsisimula sa 5–10 unit. Ang mga sample ay ipinapadala sa loob ng 7–12 araw; ang bulk production ay tumatakbo nang 25–35 araw pagkatapos ng kumpirmadong PO at deposito, dagdag pa ang 15–20 araw kapag kailangan ng bagong tooling.'
+  verified: 'Setyembre 2026'
+
+content_html: |
+  <h2>1. Paunang Kwalipikasyon: Ano ang Hanapin sa isang Pabrika</h2>
+
+  <h3>Mga Sertipiko ng Compliance</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Quality management system</li>
+    <li><strong>CE certification</strong> – I-verify ang numero ng Notified Body</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Mga audit ng social compliance</li>
+    <li><strong>REACH / RoHS</strong> – Mga deklarasyon ng compliance ng materyales</li>
+  </ul>
+
+  <h3>Mga Kakayahan sa Manufacturing</h3>
+  <ul>
+    <li>Paghabi ng drop-stitch core sa loob ng pabrika kumpara sa outsourced</li>
+    <li>Linya ng PVC coating / lamination</li>
+    <li>Kagamitan sa RF welding at hot air welding</li>
+    <li>Paggawa ng mould sa loob ng pabrika (CNC machining)</li>
+    <li>Testing lab (pressure testing, UV aging, tensile testing)</li>
+  </ul>
+
+  <h3>Beripikasyon ng Karanasan</h3>
+  <ul>
+    <li>Taon sa manufacturing ng inflatable watercraft (pinakamababa 5+ taon)</li>
+    <li>Bilang ng mga engineer sa kawani</li>
+    <li>Mga umiiral na client na OEM/ODM (humingi ng mga reference)</li>
+    <li>Mga destinasyon ng export —may ipinapadala na ba sila sa iyong target na merkado?</li>
+  </ul>
+
+  <h2>2. Mga Protocol ng Kontrol ng Kalidad</h2>
+  <p>QC sa papasok na materyales: tensile strength (ASTM D751 o ISO 1421), tear resistance (ASTM D2261 o ISO 4674), adhesion strength, spot check sa UV aging.</p>
+  <p>QC habang nasa proseso: pagsubaybay sa lakas ng seam kada 50 unit, beripikasyon ng torque ng valve, pagsusuri sa densidad ng drop-stitch thread, pagsusuri sa dimensyon laban sa mga drawing ng CAD.</p>
+  <p>Panghuling inspeksyon: 100% inflation hold test (24 oras, max na 0.50 PSI ang pagbaba), biswal na inspeksyon, pagsubok sa function ng valve, random sample testing (AQL 2.5 o 4.0 ayon sa ISO 2859).</p>
+
+  <h2>3. Checklist ng Dokumentasyon ng Compliance</h2>
+  <ul>
+    <li>Declaration of Conformity (DoC) na tumutukoy sa tamang direktiba ng EU</li>
+    <li>Sertipiko ng CE mula sa notified body</li>
+    <li>Test report mula sa accredited lab</li>
+    <li>Mga material safety data sheet (MSDS)</li>
+    <li>Deklarasyon ng REACH compliance</li>
+    <li>Bill of Materials na may traceability ng supplier</li>
+    <li>Ulat ng inspeksyon sa pabrika</li>
+  </ul>
+
+  <h2>4. Negosasyon sa MOQ</h2>
+  <p>Ang mga MOQ ng inflatable SUP board ay itinatakda ng landas ng produksyon at kunpigurasyon ng proyekto, hindi ng hula-hula. Ang lahat ng proyektong OEM/ODM ng Vatrad ay sumusunod sa tatlong natatanging yugto ng dami —sample, pilot at volume —at ang buong lohika ng pagkalkula ay ipinapaliwanag sa aming <a href="/oem-moq-guide">Gabay sa MOQ at Flexible Branding</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Landas ng Produksyon</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Timeline</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Pag-develop ng sample (kada design)</td><td class="p-3 border">1 – 2 unit</td><td class="p-3 border">Mga sample sa loob ng 7 – 12 araw</td></tr>
+      <tr><td class="p-3 border font-medium">Pilot order (mga umiiral na platform)</td><td class="p-3 border">20 – 50 unit</td><td class="p-3 border">Validasyon sa merkado gamit ang materyales na nasa stock</td></tr>
+      <tr><td class="p-3 border font-medium">Karaniwang volume batch (kada design)</td><td class="p-3 border">90 – 100+ unit</td><td class="p-3 border">25 – 35 araw pagkatapos ng PO at deposito</td></tr>
+      <tr><td class="p-3 border font-medium">Buong custom mould / private label</td><td class="p-3 border">Kinukumpirma ayon sa config ng proyekto</td><td class="p-3 border">Nagdaragdag ng 15 – 20 araw para sa tooling</td></tr>
+    </tbody>
+  </table>
+  <p>Magkakaiba ang mga dami ng sample, pilot at volume production: ang pag-develop ng sample (1–2 unit) ay nagbe-validate ng build, ang mga pilot order (20–50 unit) ay sinusubukan ang merkado sa mga umiiral na platform, at ang karaniwang volume production ay 90–100+ unit kada batch mula sa isang buong 150 m drop-stitch roll —na may mga antas ng volume pricing habang lumalaki ang order. Kunin sa nakasulat ang kalkulasyon ng MOQ, lead time, at mga tuntunin ng pagbabayad para sa iyong partikular na board bago ka mag-commit sa isang supplier.</p>
+
+  <h2>5. Logistics at Pagpapadala</h2>
+  <p>Mga karaniwang Incoterms: <strong>FOB</strong> (Inihahatid ng pabrika sa departure port – pinakakaraniwan), <strong>EXW</strong> (Inaayos ng mamimili ang lahat ng pagpapadala mula sa pinto ng pabrika), <strong>CIF</strong> (Bayad ng pabrika ang freight at insurance hanggang sa destinasyon na port).</p>
+  <p>Ang mga produktong inflatable ay mababa ang timbang, mataas ang volume – ang volumetric weight (DIM) ang kadalasang nagtatakda ng gastos sa pagpapadala. Hilingin ang vacuum-packed na packaging upang mabawasan ang volume ng 50–60%. Ang sea freight mula sa China patungong EU ay karaniwang tumatagal ng 25–35 araw, at 7–12 araw patungong US West Coast —bukod pa sa 25–35 araw na lead time ng produksyon.</p>
+
+  <h2>6. Mga Karaniwang Pagkakamali</h2>
+  <ul>
+    <li><strong>Walang factory audit:</strong> Laging magsagawa o magkomisyon ng third-party audit (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Verbal na spec lamang:</strong> Detalyadong technical specification sheet na pinirmahan ng dalawang panig</li>
+    <li><strong>Laktawan ang pag-apruba sa sample:</strong> Nakasulat na sign-off sa mga sample bago ang bulk production</li>
+    <li><strong>Walang QC habang nagsasagawa ng produksyon:</strong> Third-party inspection sa panahon ng produksyon (DUPRO) at bago ang shipment (PSI)</li>
+    <li><strong>Pabayaan ang compliance:</strong> I-verify ang CE marking (Directive 2013/53/EU) at dokumentasyong partikular sa merkado bago ang produksyon</li>
+  </ul>
+
+  <h2>7. Bakit Vatrad</h2>
+  <p>Gumagawa ang Vatrad ng mga OEM/ODM inflatable SUP board mula pa noong 2012. Sa pasilidad na 12,500 m&sup2; na ISO 9001 certified, 25+ engineer, at CE certification para sa mga modelong nakalaan sa mga merkado ng EU (saklaw na kinukumpirma kada proyekto), tumutugma kami sa bawat pamantayan sa gabay na ito. Nag-aalok kami ng mga trial MOQ para sa mga bagong partner at kumpletong package ng dokumentasyon ng compliance.</p>
+  <p>Suriin ang aming <a href="/oem-manufacturing">mga serbisyo ng OEM/ODM manufacturing ng inflatable SUP</a> o i-tour ang <a href="/factory">12,500 m&sup2; na palapag ng pabrika</a> upang makita ang kagamitan at mga proseso ng QC sa likod ng bawat hakbang sa itaas.</p>
+
+cta:
+  title: 'Handa nang magsimula ng sourcing?'
+  subtitle: 'Makipag-ugnayan sa aming OEM team upang talakayin ang mga kinakailangan ng iyong proyekto.'
+  button_text: 'Humingin ng quote'
+  button_link: /contact

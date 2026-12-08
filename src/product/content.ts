@@ -582,6 +582,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 ลำ', label: 'ตัวอย่างและการอนุมัติ (ก่อนผูกพันปริมาณ)' },
     float2: { value: FACTS_LOCALE.th.leadTime, label: 'ระยะเวลาผลิต (หลัง PO)' },
   },
+  tl: {
+    kicker: 'Tagagawa ng Custom SUP OEM / ODM — Qingdao, China',
+    titlePre: 'Tagagawa ng Inflatable SUP at',
+    titleAccent: 'Pabrika ng OEM/ODM',
+    titlePost: '',
+    sub: 'Mga custom na inflatable paddle board — engineering, prototyping at paggawa sa aming pabrika sa Qingdao, China.',
+    ctaPrimary: 'Humingi ng OEM Quotation',
+    ctaSecondary: 'I-develop ang Iyong SUP Product',
+    ctaTertiary: 'Tuklasin ang Aming Pabrika',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Private Label · Pag-develop ng Produkto · Prototyping · Mass Production',
+    stats: [
+      { value: '12,500 m²', label: 'Sariling pabrika — Qingdao, China' },
+      { value: '120,000+', label: 'Mga board na ginawa kada taon' },
+      { value: '50+', label: 'Mga bansang pinaglilingkuran sa export' },
+      { value: FACTS_LOCALE.tl.ndaWindow, label: 'Oras ng pagtugon sa NDA' },
+    ],
+    mockupLabel: 'Flagship na Platform',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Ang iyong graphics · ang iyong mga kulay · ang iyong packaging',
+    heroNote: 'Paggawa nang direkta mula sa pabrika · Pag-develop ng prototype · Produksyong kontrolado ang kalidad · Suporta sa export',
+    float1: { value: '1–2 unit', label: 'Sample at aprubasyon (bago ang commitment sa dami)' },
+    float2: { value: FACTS_LOCALE.tl.leadTime, label: 'Lead time ng produksyon (pagkatapos ng PO)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -863,6 +887,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'แบรนด์ของคุณ ไม่ใช่ของเรา', body: 'เราผลิตเฉพาะภายใต้แบรนด์ของลูกค้าเท่านั้น และไม่แข่งขันกับลูกค้าในตลาดใด ๆ' },
     ],
     verifyLabel: 'ตรวจสอบว่าเราคือใคร',
+    verifyHref: '/about/identity',
+  },
+  tl: {
+    kicker: 'Tagagawa, Hindi Trading Company',
+    title: 'Amin ang Pabrika sa Likod ng Iyong Order',
+    sub: 'Nagbebenta muli ang trading company ng output ng ibang pabrika. Kami ang nagpapatakbo ng planta. Walang broker margin, walang third-party na bodega at walang tagapamagitan sa pagitan ng iyong order at ng production floor.',
+    items: [
+      { title: 'Rehistradong legal na entity', body: 'Ang Qingdao Vatrad Group Co., Ltd. ang contracting entity sa bawat order at bawat export document.' },
+      { title: 'Isang pabrika, isang team', body: 'Ang engineering, QC, production scheduling at export documentation ay lahat pinamamahalaan nang in-house sa planta ng Laixi, Qingdao.' },
+      { title: 'Ang iyong brand, hindi ang amin', body: 'Gumagawa kami nang eksklusibo sa ilalim ng mga brand ng aming mga kliyente at hindi kailanman nakikipagkumpetensya sa kanila sa anumang merkado.' },
+    ],
+    verifyLabel: 'Beripikahin Kung Sino Kami',
     verifyHref: '/about/identity',
   },
 }
@@ -1282,6 +1318,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'MOQ ยืนยันหลังจากการตรวจทานสเปก เนื่องจากโครงสร้าง ขนาดบอร์ด โครงสร้าง PVC อาร์ตเวิร์ก การบรรจุ และอุปกรณ์เสริมล้วนกระทบการใช้วัสดุ',
   },
+  tl: {
+    kicker: 'Patunay ng Pabrika',
+    title: 'Totoong Pabrika, Naka-dokumento',
+    sub: 'Mga numerong maberipika mula sa aming planta sa Qingdao, China — ang bawat bilang ay nag-uugnay sa pahina kung saan ito naka-dokumento.',
+    cta: 'Beripikahin ang bilang na ito',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Sariling pasilidad ng produksyon', href: '/factory' },
+      { value: FACTS.workers, label: 'Mga tauhan ng pabrika, in-house', href: '/manufacturing-capabilities' },
+      { value: '120,000+', label: 'Mga board na ginawa kada taon', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Mga bansang pinaglilingkuran sa export', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ at Lead Time', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kontrol ng Kalidad', href: '/quality' },
+      { label: 'Factory Audit Checklist', href: '/factory-audit-checklist' },
+    ],
+    note: 'Kinukumpirma ang MOQ pagkatapos ng pagsusuri sa specs, dahil ang konstruksyon, laki ng board, estruktura ng PVC, artwork, packaging at mga accessory ay nakaaapekto sa paggamit ng materyal.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -1541,6 +1595,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'ศูนย์หลักฐาน', body: 'ใบรับรอง รายงานตรวจสอบโดยบุคคลที่สาม บันทึกการตรวจสอบ และหลักฐานโปรเจกต์ที่ส่งมอบแล้ว รวมอยู่ในที่เดียว', href: '/proof-center' },
       { title: 'การตรวจสอบยืนยันโรงงาน', body: 'ตรวจสอบข้อมูลธุรกิจสาธารณะ การรับรอง และคำแนะนำการตรวจสอบยืนยันของเราก่อนที่คุณจะผูกพัน', href: '/verify-factory' },
       { title: 'เช็กลิสต์ตรวจสอบโรงงาน', body: 'ดาวน์โหลดเช็กลิสต์สำหรับผู้ซื้อที่ใช้เมื่อตรวจสอบโรงงาน SUP เปิดปีก — ครอบคลุมสถานที่ อุปกรณ์ และกระบวนการ', href: '/factory-audit-checklist' },
+    ],
+  },
+  tl: {
+    kicker: 'Beripikahin Kami Bago Ka Umorder',
+    title: 'Mga Ebidensya at Beripikasyon ng Pabrika',
+    sub: 'Malayang patunay na totoo ang aming pasilidad, kagamitan, sistema ng kalidad at mga record ng export — suriin at beripikahin bago magcommit.',
+    cta: 'Tingnan ang mga ebidensya',
+    items: [
+      { title: 'Proof Center', body: 'Mga sertipiko, third-party na inspection report, mga record ng audit at ebidensya ng mga naihatid na proyekto — nasa iisang lugar.', href: '/proof-center' },
+      { title: 'Beripikahin ang Pabrika', body: 'I-cross-check ang aming mga public na business record, sertipikasyon at gabay sa beripikasyon bago ka magcommit.', href: '/verify-factory' },
+      { title: 'Factory Audit Checklist', body: 'I-download ang buyer checklist na ginagamit kapag nag-audit ng inflatable SUP na pabrika — pasilidad, kagamitan at proseso.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -2112,6 +2177,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Ang Brand ng Produksyon',
+    title: 'Pinapagana ng Vatrad',
+    sub: 'Ang iSupfactory ang SUP product development at manufacturing division ng Qingdao Vatrad Group Co., Ltd. Ang aming 12,500 m² na planta sa Laixi, Qingdao ay gumagawa ng mga inflatable na produkto mula noong 2012, na may 25+ na engineer sa R&D, mold design, materials lab at production engineering na may average na 7+ taon sa inflatable manufacturing, at tumatakbo nang dalawang production shift araw-araw.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Pasilidad ng produksyon ng Vatrad, Qingdao, China',
+    bullets: [
+      {
+        title: 'Planta na 12,500 m²',
+        body: 'In-house mula sa hilaw na PVC hanggang sa tapos na board, sa Laixi, Qingdao.',
+      },
+      {
+        title: 'Gumagawa mula noong 2012',
+        body: 'Dalawang production shift araw-araw para sa SUP at mga inflatable.',
+      },
+      {
+        title: '25+ na engineer',
+        body: 'Saklaw ang R&D, mold design, materials lab at production engineering.',
+      },
+      {
+        title: 'Average na 7+ taon',
+        body: 'Karanasan sa inflatable manufacturing kada engineer.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -2139,6 +2229,7 @@ export const strip: Localized<string[]> = {
   ko: ['OEM & ODM', '프라이빗 레이블', '샘플 서비스', '디자인 · 아트워크', '전 로트 QC 검사', '전 세계 수출'],
   id: ['OEM & ODM', 'Private Label', 'Layanan Sampel', 'Desain & Artwork', 'QC pada setiap batch', 'Ekspor ke seluruh dunia'],
   th: ['OEM & ODM', 'ไพรเวตเลเบล', 'บริการตัวอย่าง', 'การออกแบบและอาร์ตเวิร์ก', 'QC ทุกล็อตการผลิต', 'ส่งออกทั่วโลก'],
+  tl: ['OEM & ODM', 'Private Label', 'Serbisyo ng Sample', 'Design & Artwork', 'QC sa bawat run', 'Export sa buong mundo'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -2459,6 +2550,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'ตลาดส่งออกทั่วสหภาพยุโรป สหรัฐฯ ออสเตรเลีย และเอเชีย' },
       { value: '18 PSI / 24 h', label: 'ทดสอบการพองตัวและการรั่วซึม 100% ทุกลำก่อนบรรจุ' },
       { value: 'MSL Fusion', label: 'การเชื่อมฟิวชันหลายชั้นกับโครงสร้างดรอปสติตช์แบบทอ' },
+    ],
+  },
+  tl: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.tl.moq.standardRun}`, label: 'para sa volume production; pilot run mula 20–50 unit' },
+      { value: FACTS_LOCALE.tl.sampleTime, label: 'mga sample papunta sa iyong mesa pagkatapos ma-confirm ang artwork' },
+      { value: FACTS_LOCALE.tl.leadTime, label: 'produksyon ng batch pagkatapos ng kumpirmadong PO at deposito' },
+      { value: FACTS_LOCALE.tl.annualCapacity, label: 'taunang kapasidad sa loob ng pabrika sa Qingdao' },
+      { value: FACTS.warehouseM2, label: 'sariling pabrika, mula sa hilaw na PVC hanggang sa tapos na board' },
+      { value: FACTS.workers, label: 'mga trabahador ng pabrika at engineer sa site' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'sertipikado; mga materyal na sumusunod sa REACH/RoHS' },
+      { value: FACTS.exportCountries, label: 'mga export market sa buong EU, US, AU at Asia' },
+      { value: '18 PSI / 24 h', label: '100% na pagsusuri ng inflation at pagtagas sa bawat board bago i-pack' },
+      { value: 'MSL Fusion', label: 'multi-layer na fusion welding gamit ang hinabing drop-stitch na konstruksyon' },
     ],
   },
 }
@@ -3277,6 +3382,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Produksyon ng OEM & ODM',
+    title: 'Dalawang Paraan ng Paggawa ng Iyong SUP Product',
+    sub: 'OEM kapag dala mo ang specification, ODM kapag dala mo ang ideya — bukod pa rito ay private label at volume supply para sa mga brand na nais ng napatunayang platform.',
+    cta: 'Humingi ng OEM Quotation',
+    items: [
+      {
+        title: 'OEM — Gawin Ayon sa Iyong Specification',
+        body: 'OEM (Original Equipment Manufacturing): Gumagawa kami ayon sa iyong aprubadong specification — ang iyong mga drawing, sukat, materyal, konstruksyon at packaging. Ikaw ang may-ari ng disenyo, mga mould at intelektwal na pag-aari.',
+        short: 'Gumawa ayon sa iyong aprubadong specification',
+        buyerState: 'Mayroon nang mga drawing, specs o reference na board',
+        ctaLabel: 'Gawin Ayon sa Iyong Specification',
+      },
+      {
+        title: 'ODM — I-develop ang Board Kasama ang Aming Engineering Team',
+        body: 'ODM (Original Design Manufacturing): Ang aming engineering team ang nagde-develop ng estruktura ng board, konstruksyon, graphics at packaging mula sa iyong brief — maging ito man ay market concept, performance target o pagbagay sa napatunayang platform. Ang pabrika ang nagmumungkahi ng disenyo; inaaprubahan ito ng mamimili bago ang produksyon.',
+        short: 'I-develop ang board kasama ang aming engineering team',
+        buyerState: 'May ideya ng produkto o market positioning',
+        ctaLabel: 'I-develop ang Board Mula sa Iyong Brief',
+      },
+      {
+        title: 'Private Label — Ang Iyong Brand sa Napatunayang Platform',
+        body: 'Private Label: Ang iyong brand, graphics at packaging sa umiiral nang validated na platform — walang pag-develop ng mould, walang pagbabago sa estruktura. Ang pinakamabilis na landas mula sa konsepto hanggang sa paghahatid.',
+        short: 'I-brand ang napatunayang SUP platform gamit ang iyong graphics',
+        buyerState: 'Kailangang mabilis na ilunsad ang napatunayang produkto, naka-brand',
+        ctaLabel: 'Ilunsad sa Napatunayang Platform',
+      },
+      {
+        title: 'Volume Supply — Mga Paulit-ulit na Order at Order ng Fleet',
+        body: 'Produksyon sa malaking dami para sa mga distributor, rental operator at grupo ng resort, na may naka-lock na mga specification, batch traceability at konsistenteng konstruksyon sa lahat ng reorder.',
+        short: 'I-configure ang mga matibay na package ng fleet',
+        buyerState: 'Kumukukuha ng kagamitan para sa rental, paaralan o resort',
+        ctaLabel: 'Bumuo ng Komersyal na SUP Fleet',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -3976,6 +4117,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Mga Kakayahan sa Produksyon',
+    title: 'Anim na Kakayahan sa Produksyon sa Loob ng Pabrika',
+    sub: 'Ang bawat proseso sa ibaba ay tumatakbo sa loob ng pabrika. Walang kritikal na prosesong isina-subcontract.',
+    items: [
+      {
+        name: 'Pagputol gamit ang CNC',
+        body: 'Pinuputol ng mga awtomatikong CNC machine ang PVC, Hypalon at drop-stitch na tela nang may 0.1 mm na katumpakan ng posisyon, na may computer-optimized na nesting upang kontrolin ang pagkasayang ng materyal.',
+      },
+      {
+        name: 'RF Dielectric Welding',
+        body: 'Gumagawa ang mga 15 kW na welding press ng airtight na mga seam. Ang mga rail band ay triple-layer na fusion bonded para sa lakas ng gilid at resistensya sa impact.',
+      },
+      {
+        name: 'Laminasyon ng Drop-Stitch Core',
+        body: 'Pinapanatiling magkahanay ng libu-libong panloob na polyester thread ang pang-itaas at pang-ilalim na laminate, na lumilikha ng matigas na platform sa 12–15 PSI. Mga core na nalaminahang hanggang 14 ft.',
+      },
+      {
+        name: 'Mga Graphic ng Deck',
+        body: 'Full-color na digital printing at multi-color na screen printing, na ginagawa mula sa mga file ng iyong brand. Mga EVA deck pad sa iyong mga kulay na may custom na logo, cutout at texture.',
+      },
+      {
+        name: 'Assembly at Rigging',
+        body: 'Sinusunod ng bawat board ang 100-point na assembly checklist na pinipirmahan ng line lead — hardware, D-ring, valve, mga leash point at pagkakabit ng accessory.',
+      },
+      {
+        name: 'Pag-i-pack para sa Export',
+        body: 'Vacuum-packed, naka-box at export-grade na naka-pack, na may mga printed na retail carton na available.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -4672,6 +4844,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'การตรวจสอบย้อนกลับรายล็อต',
         body: 'ล็อตวัสดุทุกล็อตได้รับหมายเลข ERP ที่ไม่ซ้ำ บิลวัสดุ (BOM) ของบอร์ดแต่ละลำเชื่อมโยงกลับไปยังล็อตของผู้ขายต้นทาง บันทึกเก็บรักษา 10 ปี ตาม CE 2013/53/EU',
+      },
+    ],
+  },
+  tl: {
+    kicker: 'Kontrol ng Kalidad',
+    title: 'Paano Naberipikahan ang Bawat Board',
+    sub: 'Ang kalidad ay naka-documentong proseso, hindi simpleng pangako. Ito ang nangyayari sa iyong order bago ito maipadala.',
+    steps: [
+      {
+        title: 'QC ng Papasok na Materyal',
+        body: 'Ang mga roll ng PVC, drop-stitch core, valve, pandikit at hardware ay iniihiwalay hanggang sa mag-sign off ang QC. Dinaanan ng mga tela ang pagsusuri sa tensile, tear-propagation at paglaban sa UV bago pumasok ang anumang batch sa linya.',
+      },
+      {
+        title: 'Mga Checkpoint sa Proseso',
+        body: 'Mga QC checkpoint sa bawat yugto ng produksyon, na may mga sample ng weld na hinihila at peel-tested laban sa pamantayan ng batch.',
+      },
+      {
+        title: 'Pressure Hold Test',
+        body: 'Ang bawat chamber ay pinupuno hanggang 18.0 PSI at pinapanatili sa loob ng 24 oras na may tuloy-tuloy na sensor logging. Anumang chamber na lumampas sa 0.50 PSI na pagbaba ng presyon sa loob ng 24 oras ay tinatanggi at ibinabalik para sa muling pagsusuri ng seam.',
+      },
+      {
+        title: 'Beripikasyong Estruktural',
+        body: 'Ang pagyuko sa ilalim ng rated load, lakas ng paghila ng D-ring (≥150 kgf kada D-ring), pagkat ng deck pad adhesion peel (≥3.5 N/cm) at pagkakaupo ng valve ay naberipikahan laban sa specification bago ang huling pagsusuri.',
+      },
+      {
+        title: 'Huling Pagsusuri',
+        body: '100-point na checklist kada board, bukod pa ang beripikasyon ng sukat at timbang laban sa aprubadong sample.',
+      },
+      {
+        title: 'Batch Traceability',
+        body: 'Ang bawat lot ng materyal ay nakakatanggap ng natatanging ERP number. Ang bill of materials ng bawat board ay nauugnay pabalik sa orihinal na batch ng supplier. Ang mga tala ay iniimbak nang 10 taon, ayon sa CE 2013/53/EU.',
       },
     ],
   },
@@ -6114,6 +6317,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Mga Komersyal na Tuntunin',
+    title: 'Mga Komersyal na Tuntunin, Inihayag Mula Simula',
+    sub: 'Nakalista sa ibaba ang mga standard na tuntunin sa MOQ, sampling, produksyon at paghahatid. Ang mga proyektong may bagong tooling, espesyal na materyal, compliance testing o custom packaging ay quina-quote nang hiwalay.',
+    cells: [
+      {
+        label: 'Pinakamababang order',
+        lines: [
+          'mula 5–10 unit sa mga napiling umiiral na platform',
+          '20–50 unit sa mga umiiral na platform',
+          '90–100+ unit kada aprubadong konfigurasyon, batay sa mga kinakailangan sa roll ng materyal at packaging',
+        ],
+      },
+      {
+        label: 'Lead time',
+        lines: [
+          '25–35 araw mula sa kumpirmadong PO at deposito',
+          'Pag-develop ng custom mould: +15–20 araw para sa tooling',
+          'May available na pinabilis na produksyon para sa peak na season',
+        ],
+      },
+      {
+        label: 'Sampling',
+        lines: [
+          'Ang mga prototype sample ay pumapadala sa loob ng 7–12 araw',
+          'Ang halaga ng sample ay nakaka-credit sa bulk order',
+        ],
+      },
+      {
+        label: 'Export at dokumentasyon',
+        lines: [
+          'Ang dokumentasyon ng export ay hawak namin sa loob ng pabrika',
+          'Export-grade na pag-pack; may mga printed na retail carton na available',
+        ],
+      },
+    ],
+    certs:
+      `Pamamahala ng kalidad na ISO 9001 · Sertipikasyon ng CE para sa mga modelong itinakda para sa mga merkado ng EU (kinukumpirma ang saklaw kada proyekto) · Sosyal na compliance ng BSCI (available ang audit report kapag hiningi) · Dokumentasyon ng REACH at RoHS sa bawat order.`,
+    moqTiers: [
+      {
+        stage: 'Sample at pag-apruba',
+        quantity: '1–2 unit para sa pag-apruba',
+        purpose: 'Kumpirmahin ang hubog, mga kulay, pag-print at packaging bago ang anumang production run',
+        note: '7–12 araw; pisikal na board, hindi render',
+      },
+      {
+        stage: 'Co-branding na maliit na bulk',
+        quantity: 'mula 5–10 unit sa mga napiling umiiral na platform',
+        purpose: 'Subukan ang isang disenyo sa napatunayang platform na may over-printing ng logo',
+        note: 'Pinakamabilis na paraan upang i-validate ang bagong graphic',
+      },
+      {
+        stage: 'Pilot batch / panimulang stock',
+        quantity: '20–50 unit sa mga umiiral na platform',
+        purpose: 'I-validate ang merkado o buksan ang iyong tindahan nang may tunay na imbentaryo',
+        note: 'Pinakamababang dami sa mga umiiral na platform',
+      },
+      {
+        stage: 'Standard na produksyon ng volume',
+        quantity: '90–100+ unit kada aprubadong konfigurasyon, batay sa mga kinakailangan sa roll ng materyal at packaging',
+        purpose: 'Mga regular na production run sa pinakamagandang presyo kada unit',
+        note: '90–100+ unit; ang bagong hubog ay nangangailangan ng nakalaang mould (+15–20 araw na tooling)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -6993,6 +7261,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Sino ang Aming Pinaglilingkuran',
+    title: 'Binuo para sa mga Negosyong Gumagawa ng Kanilang Sariling SUP Products',
+    sub: 'Mapa’t naglulunsad ka ng bagong paddle board brand o nagpapalawak ng umiiral nang linya ng outdoor product, ang aming mga solusyon sa produksyon ay maaaring iangkop sa iyong negosyo.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'Mga SUP Brand',
+        body: 'Mag-develop ng mga custom paddle board na tumutugma sa iyong brand positioning, target na merkado at estratehiya ng produkto.',
+        points: ['Mga custom na disenyo', 'Mga graphic ng brand', 'Pag-develop ng produkto', 'Private label'],
+        cta: 'Tuklasin ang Custom SUP',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Mga Kumpanya ng Outdoor at Water Sports',
+        body: 'Palawakin ang iyong portfolio ng produkto ng mga customized na SUP product na idinisenyo para sa iyong merkado.',
+        points: ['Customization ng produkto', 'Maraming modelo', 'Produksyon ng OEM'],
+        cta: 'Tingnan ang Custom SUP',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Mga Distributor at Retailer',
+        body: 'Gumawa ng mga natatanging koleksyon ng paddle board sa halip na makipagkumpetensya sa parehong mga standard na produkto.',
+        points: ['Private label', 'Custom packaging', 'Mga produktong handa na para sa retail'],
+        cta: 'Alamin ang Higit Pa',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Mga Resort, Club at Organisasyon',
+        body: 'Mag-develop ng mga SUP product at kagamitan na iniangkop sa iyong operasyonal na kapaligiran at mga user.',
+        points: ['Mga custom na specification', 'Branding', 'Produksyon sa bulk'],
+        cta: 'Tingnan ang Mga Solusyon',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -7602,6 +7909,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'ความต้องการด้านการผลิต',
         body: 'ปรับแต่งวิธีที่โปรเจกต์ของคุณถูกผลิต',
         points: ['จำนวน', 'สเปก', 'การใช้งาน'],
+      },
+    ],
+  },
+  tl: {
+    kicker: 'Kakayahan sa Customization',
+    title: 'Mga Custom na Solusyon sa SUP Product para sa Iyong Negosyo',
+    sub: 'Mula sa mga programang OEM/ODM para sa mga brand hanggang sa mga linyang private label para sa mga distributor at sourcing team — bawat kinakailangan ay nagiging produktong kayang gawin.',
+    pillars: [
+      {
+        title: 'Disenyo ng Board',
+        body: 'Tukuyin ang board ayon sa kinakailangan ng iyong produkto.',
+        points: ['Hugis', 'Laki', 'Kapal', 'Konstruksyon'],
+      },
+      {
+        title: 'Graphics at Branding',
+        body: 'Ilagay ang iyong pagkakakilanlan sa bawat board.',
+        points: ['Logo', 'Mga Kulay', 'Artwork', 'Pag-print'],
+      },
+      {
+        title: 'Mga Accessory',
+        body: 'Buuin ang produkto gamit ang mga katugmang piraso.',
+        points: ['Paddle', 'Bag', 'Fin', 'Packaging'],
+      },
+      {
+        title: 'Mga Kinakailangan sa Produksyon',
+        body: 'I-customize ang paraan ng produksyon ng iyong proyekto.',
+        points: ['Dami', 'Specification', 'Aplikasyon'],
       },
     ],
   },
@@ -8239,6 +8573,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Configurator',
+    title: 'Tagabuo ng Specification',
+    sub: 'I-scroll ang build — mula sa hugis ng board hanggang sa carton na ipapadala nito, bawat layer ay tinutukoy mo.',
+    scrollHint: 'I-scroll upang tuklasin',
+    steps: [
+      {
+        title: 'Hugis at Laki',
+        body: 'Pumili ng napatunayang platform o tukuyin ang custom na outline — haba, lapad, kapal, rail profile at rocker.',
+      },
+      {
+        title: 'Konstruksyon',
+        body: 'Single-layer, dual-layer o fusion na layup. Ang bilang ng rail band at mga zone ng reinforcement ay tinutukoy ayon sa paggamit.',
+      },
+      {
+        title: 'Deck Graphics',
+        body: 'Full-deck na artwork sa iyong mga kulay, naka-print mula sa iyong mga brand file. Ang aming prepress team ay ginagawang production-ready na datos ang mga paunang konsepto.',
+      },
+      {
+        title: 'Deck Pad',
+        body: 'EVA sa mga kulay ng iyong brand, kasama ang mga custom na logo, groove pattern, cutout at texture.',
+      },
+      {
+        title: 'Mga Accessory at Packaging',
+        body: 'Mga paddle, pump, bag, fin at leash — kino-customize at isinasama sa isang set. Mga naka-print na carton at retail sleeve ayon sa iyong specs.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -8577,6 +8939,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'ตกปลา' },
       { key: 'kids', label: 'เด็ก' },
       { key: 'multi', label: 'หลายคน' },
+    ],
+  },
+  tl: {
+    all: 'Lahat ng Platform',
+    groups: [
+      { key: 'all-around', label: 'All-Around' },
+      { key: 'race', label: 'Karera' },
+      { key: 'surf', label: 'Surf' },
+      { key: 'touring', label: 'Touring' },
+      { key: 'yoga', label: 'Yoga' },
+      { key: 'whitewater', label: 'Whitewater' },
+      { key: 'fishing', label: 'Pangisda' },
+      { key: 'kids', label: 'Kids' },
+      { key: 'multi', label: 'Multi-person' },
     ],
   },
 }
@@ -13356,6 +13732,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Mga Platform ng Produkto',
+    title: 'Mga SUP Platform na Handang I-customize',
+    sub: 'Ang bawat serye ay manufacturing platform — pumili ng simulang punto at iniaangkop namin ang hugis, graphics at specs sa iyong produkto.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'Ang klasikong all-around',
+        desc: 'Ang pinakasikat namin na all-around board — malapad na katawan para sa katatagan ng mga baguhan, dali ng paggalaw para sa mga intermediate, at portability para sa anumang pakikipagsapalaran. Ang default na simulang punto ng karamihan sa mga bagong brand.',
+        uses: ['Baguhan', 'All-Around', 'Pamilya'],
+        for: ['Mga startup', 'Mga rental fleet'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Military-grade na drop-stitch core · pinalakas na rails · 2+1 fins · kumpletong package',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Designer edition na topographic wave',
+        desc: 'Mga alon ng karagatan na naging topographic na kontorno sa Tiffany Blue, na may high-precision na mechanical embossing at pinag-isang color-matched na accessory kit.',
+        uses: ['Lifestyle', 'Flatwater', 'Designer'],
+        for: ['Mga lifestyle brand', 'Mga boutique travel'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digital printing + mechanical heat-embossing · magkakaugnay na mga accessory',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'Premium edition na inspirado sa kalikasan',
+        desc: 'Ang hilaw na lakas ng gubat ay nagtatagpo sa artistikong elegansya — cheetah motif sa pastel pink, teal at coral, ginawa gamit ang zero-fade na multi-color na EVA block piecing.',
+        uses: ['Lifestyle', 'Flatwater', 'Designer'],
+        for: ['Mga lifestyle brand', 'Mga social-first na brand'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Multi-color na EVA block piecing + UV printing · anti-delamination na build',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Ang jellyfish edition',
+        desc: 'Tanawin ng pangarap sa ilalim ng tubig — masiglang jellyfish, sea star at coral reef sa sariwang mint green, na may zero-fade na EVA artwork at natatanging lateral stability para sa yoga.',
+        uses: ['Yoga', 'Tropikal', 'Lifestyle'],
+        for: ['Mga yoga studio', 'Mga tropikal na brand'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Multi-color na EVA block piecing + UV printing · handle na nakakabit sa PVC hull',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Marine 360° edition',
+        desc: 'Mga lumulukso na dolphin at patong-patong na medieval blue na alon, na may CNC puzzle-cut na EVA splicing at screen-printed na tuloy-tuloy na rail art na bumabalot sa deck nang 360°.',
+        uses: ['Marine', 'Flatwater', 'Designer'],
+        for: ['Mga marine brand', 'Mga resort'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC-cut na EVA color-block splicing + screen-printed na rails · PANTONE TPG color matching',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus Series',
+        tagline: 'Wellness edition ng sining ng Silangan',
+        desc: 'Tradisyonal na brushwork ng Silangan na may motif ng lotus, koi at tutubi — laser-engraved sa traction pad kaya hindi ito kailanman masisira o kukupas. Ginawa para sa mapayapang pag-paddle at yoga.',
+        uses: ['Yoga', 'Meditasyon', 'Flatwater'],
+        for: ['Mga yoga studio', 'Mga wellness brand'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dual-layer na laser-engraved EVA + gradient UV printing · dinamikong color-blocked na fins',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala Series',
+        tagline: 'Banal na heometriyang tropikal',
+        desc: 'Ang sigla ng tropiko ay nagtatagpo sa banal na heometriya — hibiscus, hummingbird at mandala totem sa Tiffany Blue at Coral Orange, engineered upang manatiling perpektong simetriko sa buong presyon.',
+        uses: ['Tropikal', 'Coastal', 'Designer'],
+        for: ['Mga tropikal na brand', 'Paglalakbay'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dual-layer na laser-engraved EVA + UV printing + screen-printed na rails · anti-distortion na heometriya',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Ang whale edition',
+        desc: 'Maringal na blue whale totem na may heometrikong tribal pattern at minimalist na black-white na linya ng alon — para sa mga paddler na may malalim na koneksyon sa karagatan.',
+        uses: ['Karagatan', 'All-Around', 'Designer'],
+        for: ['Mga ocean brand', 'Mga outdoor brand'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digital printing + mechanical embossing · stretchable na PVC ink sa bottom logo',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager Series',
+        tagline: 'Ang sea turtle edition',
+        desc: 'Pagpupugay sa pinakadakilang manlalakbay ng karagatan — heometrikong sea turtle artwork sa deep teal, turquoise at coral orange, na may end-to-end na magkakaugnay na accessory kit.',
+        uses: ['Touring', 'Karagatan', 'All-Around'],
+        for: ['Mga touring brand', 'Mga outdoor brand'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Multi-color na EVA block piecing + UV printing · color-matched na backpack, pump at leash',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze Series',
+        tagline: 'Island escape edition',
+        desc: 'Kumpletong canvas ng bakasyon sa isla — sikat ng araw, gubat ng niyog at mga tanawin sa dalampasigan na dumadaloy mula sa micro-illustrated na nose papunta sa abstract na EVA color-blocking patungo sa tail.',
+        uses: ['Bakasyon', 'Lifestyle', 'Coastal'],
+        for: ['Mga travel brand', 'Mga resort'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digital printing + die-cut na EVA patchwork · nose landscape na may ilustrasyon',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race Series',
+        tagline: 'Carbon hybrid race edition',
+        desc: 'Elite-tier na inflatable race board na may carbon hybrid na konstruksyon at aggressive na glide rocker — ginawa para sa competitive racing, sprint training at mga technical course kung saan ang tigas at bilis ang nagpapasya ng resulta.',
+        uses: ['Racing', 'Bilis', 'Pagsasanay'],
+        for: ['Mga race team', 'Coaching'],
+        specs: 'Carbon hybrid matrix · glide rocker · streamlined na high-speed profile',
+        artwork: 'Carbon hybrid na inflatable construction · performance glide rocker',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'Fishing SUP Series',
+        tagline: 'Fishing edition na may katatagan ng catamaran',
+        desc: 'Fishing-dedicated na inflatable SUP na may double-sided air chamber (catamaran style) para sa natatanging secondary stability, mga rod holder mount, fish ruler sa deck at pinalakas na utility hull.',
+        uses: ['Fishing', 'Katatagan', 'Utility'],
+        for: ['Mga fishing brand', 'Mga tagagabay'],
+        specs: 'Double-sided air chamber · fish ruler na 10–80 cm · mga rod holder mount',
+        artwork: 'Pinalakas na utility hull · multi-point na metal na D-ring',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP Series',
+        tagline: '3-in-1 na kids / surf / bodyboard',
+        desc: 'Ultra-portable na hybrid board na lumilipat sa pagitan ng kids SUP, inflatable surfboard at bodyboard — na may maikli, malapad at napakatibay na profile at puncture-resistant na deck.',
+        uses: ['Kids', 'Surf', 'Paglalakbay'],
+        for: ['Mga kids brand', 'Mga resort'],
+        specs: 'Hybrid SUP / surf / bodyboard geometry · maikli at malapad na hull · puncture-resistant na deck',
+        artwork: 'Multi-purpose na hybrid geometry · heavy-duty na materyal ng deck',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — Multi-Person Team Board',
+        tagline: 'Team platform para sa 6–8 rider',
+        desc: 'Large-format na multi-person SUP para sa 6–8 rider: 16.4–17 ft na hull, 59–60 pulgada ang lapad, 8 pulgada ang kapal at dual-valve inflation, na may 8–12 grab handle at 4+1 fin system.',
+        uses: ['Grupo', 'Koponan', 'Paglilibang'],
+        for: ['Mga resort', 'Mga rental fleet'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Dual-valve inflation · 8–12 neoprene grab handle · 4+1 fin system',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: 'Ultra-wide na 120 cm lure fishing',
+        desc: 'Ultra-wide na 120 cm lure-fishing board na may central cutout compartment at underwater viewing window, 400 kg payload at parang-pontoon na hull para sa napakatibay na casting at pangingisdang nakaupo.',
+        uses: ['Fishing', 'Utility', 'Katatagan'],
+        for: ['Mga fishing brand', 'Mga mangingisda'],
+        specs: '350 × 120 × 15 cm · 400 kg load · tri-fin · viewing window',
+        artwork: 'Central cutout compartment · transparent na underwater viewing window · pontoon hull',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -13917,12 +14510,37 @@ export const videoShowcase: Localized<{
       badge: 'เบื้องหลังโรงงาน',
       title: 'SUP เปิดปีกเกิดขึ้นได้อย่างไร',
       sub: 'เคยสงสัยไหมว่าบอร์ดที่นุ่มนิ่มกลายเป็นแข็งราวหินได้อย่างไร? ห้าขั้นตอนภายในโรงงานของเรา',
+       points: [
+         { t: 'การตัดแม่นยำและการพิมพ์ UV' },
+         { t: 'การเชื่อมความร้อนปิดผนึกอากาศ 100%' },
+         { t: 'แผ่นรองหน้าบอร์ดกันลื่น' },
+         { t: 'ฮาร์ดแวร์และเชือกยางยืด' },
+         { t: 'ระบายอากาศ พับ และบรรจุ' },
+       ],
+     },
+   },
+  tl: {
+    launch: {
+      badge: 'Paglulunsad ng Brand',
+      title: 'Pangangarap bang ilunsad ang iyong sariling SUP brand?',
+      sub: 'Hindi mo kailangan ng sariling pabrika upang maglunsad ng SUP brand. Kami ang manufacturing partner sa likod ng iyong linya: specification, engineering, sampling, QC, packaging at export-ready na produksyon — lahat sa ilalim ng iisang kontrata kasama ang iisang team na responsable.',
       points: [
-        { t: 'การตัดแม่นยำและการพิมพ์ UV' },
-        { t: 'การเชื่อมความร้อนปิดผนึกอากาศ 100%' },
-        { t: 'แผ่นรองหน้าบอร์ดกันลื่น' },
-        { t: 'ฮาร์ดแวร์และเชือกยางยืด' },
-        { t: 'ระบายอากาศ พับ และบรรจุ' },
+        { t: 'Buong OEM/ODM mula Konsepto hanggang Produksyon', d: 'Mga custom na board graphic, pagsasama ng logo, mga deck pad, at custom packaging.' },
+        { t: 'Flexible na Paglulunsad na Mababang MOQ', d: 'Suporta sa maliit na batch upang masubukan mo ang merkado nang hindi nakatali ang malaking puhunan.' },
+        { t: 'Kumpletong Bundle ng mga Accessory', d: 'Mga high-performance na paddle, pump, leash, at travel bag na handa nang gamitin.' },
+        { t: 'Kalidad at Sertipikasyon na Antas-Enterprise', d: 'Mahigpit na QA/QC protocols, pressure testing, at global export compliance.' },
+      ],
+    },
+    process: {
+      badge: 'Sa Loob ng Pabrika',
+      title: 'Paano Isinisilang ang Isang Inflatable SUP',
+      sub: 'Naitanong mo na ba kung paano nagiging matigas na parang bato ang malambot na board? Limang hakbang sa loob ng aming planta.',
+      points: [
+        { t: 'Precision Cutting at UV Printing' },
+        { t: '100% Air-Tight Heat Welding' },
+        { t: 'Non-Slip Deck Pad' },
+        { t: 'Hardware at Bungee Cords' },
+        { t: 'Deflate, Fold at Pack' },
       ],
     },
   },
@@ -14736,6 +15354,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'ตัวอย่างที่อนุมัติคือสัญญา ทุกบอร์ดในล็อตถูกวัดเทียบกับตัวอย่างนั้น',
   },
+  tl: {
+    kicker: 'Pag-develop ng SUP Product',
+    title: 'Mula Brief hanggang Batch — Product Development sa Loob ng Aming Planta',
+    sub: 'Mula sa pagtanggap ng kinakailangan hanggang sa tapos na produkto — bawat hakbang sa loob ng aming sariling planta.',
+    steps: [
+      {
+        title: 'Pagtanggap ng Kinakailangan',
+        body: 'Kinokolekta namin ang iyong specification, target na merkado, mga kinakailangan sa compliance at tinatayang dami. Napipirmahan ang NDA bago ang anumang pagpapalitan ng file.',
+      },
+      {
+        title: 'Engineering Review',
+        body: 'Ang uri ng board, mga sukat, layup, materyal at hardware ay sinusuri para sa manufacturability. Makakatanggap ka ng nakasulat na ulat na nagsasaad ng mga cost driver.',
+      },
+      {
+        title: 'Artwork Prepress',
+        body: 'Ang iyong mga brand file ay ginagawang production-ready na print data. Inaangkop at pinapatunayan ang mga kulay bago mag-print.',
+      },
+      {
+        title: 'Prototype',
+        body: 'Ang pisikal na prototype ay kumukumpirma sa hugis, tigas, timbang at finish. Naipapadala sa loob ng 7–12 araw.',
+      },
+      {
+        title: 'Pag-apruba ng Sample',
+        body: 'Ikaw ang pumipirma sa pisikal na sample. Walang pumapasok sa produksyon hanggang ma-apruba at ma-archive ang golden sample bilang reference ng batch.',
+      },
+      {
+        title: 'Produksyon ng Batch',
+        body: 'Ginagawa sa aming sariling planta sa ilalim ng QC process sa itaas, na may batch traceability hanggang sa antas ng material lot.',
+      },
+      {
+        title: 'Export-Ready na Paghahatid',
+        body: 'Naka-vacuum pack, naka-carton, naka-dokumento at ipinapasa na handa nang i-export.',
+      },
+    ],
+    note: 'Ang aprubadong sample ang kontrata. Bawat board sa batch ay sinusukat laban dito.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -15129,6 +15783,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'ตกปลา', desc: 'แพลตฟอร์มเสถียรพร้อมที่ยึดคันเบ็ดและตัวลำอเนกประสงค์สำหรับตกปลา', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'SUP เด็ก', desc: 'บอร์ดขนาดเล็กและเบากว่าที่ออกแบบมาเพื่อเด็ก', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'หลายคน', desc: 'บอร์ดทีมขนาดใหญ่สำหรับผู้ขี่ 6–8 คน', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  tl: {
+    kicker: 'Mga Board Namin',
+    title: 'Mula sa Konsepto ng Produkto hanggang sa SUP na Handa sa Produksyon',
+    sub: 'Ang bawat kategorya ng board ay manufacturing platform — piliin ang iyong sisimulang punto at i-customize namin ang hugis, graphics at specs para sa iyong produkto.',
+    viewLabel: 'Tingnan',
+    items: [
+      { id: 'all-around', label: 'All-Around', desc: 'Mga versatile na SUP board para sa mga padler ng lahat ng antas ng kasanayan.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Mga board para sa mahabang distansya, paggalugad at pakikipagsapalaran.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Race', desc: 'Mga performance board para sa racing at palakasang pag-padle.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Whitewater', desc: 'Mga matibay na board na engineered para sa mga rapids ng ilog at lifestyle.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Yoga', desc: 'Mga maluwag na deck na dinisenyo para sa yoga at fitness.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Surf', desc: 'Mga maliksi na board para sa pagsakop ng mga alon at surf riding.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Fishing', desc: 'Mga stable na platform na may rod holder at utility hull para sa pangingisda.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'Mga Kids SUP', desc: 'Mga mas maliit at mas magaan na board na dinisenyo para sa mga bata.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Multi-Person', desc: 'Mga malalaking team board para sa 6–8 rider.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -15921,6 +16592,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Mga Platform ng Produkto',
+    title: 'Mga Batayang Platform',
+    sub: 'Mga batayang platform, hindi mga produkto ng katalogo. Ang bawat dimensyon, layup at graphic ay tinutukoy kada proyekto.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Mga klasikong recreational platform para sa mga retail line, rental fleet at outdoor program.',
+        uses: ['Mga retail line', 'Mga rental fleet', 'Mga outdoor program'],
+        cta: 'Humingi ng Platform na Ito',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Mas mahahabang waterline para sa distansya, tracking at ekspedisyon.',
+        uses: ['Distansya', 'Tracking', 'Ekspedisyon'],
+        cta: 'Humingi ng Platform na Ito',
+        href: '/contact',
+      },
+      {
+        title: 'Race',
+        body: 'Mga performance shape para sa mga club, event at competition team.',
+        uses: ['Mga club', 'Mga event', 'Mga competition team'],
+        cta: 'Humingi ng Platform na Ito',
+        href: '/contact',
+      },
+      {
+        title: 'Maraming Gamit',
+        body: 'Mga matibay at high-cycle na board para sa mga paaralan, rental operation at institutional buyer.',
+        uses: ['Mga paaralan', 'Mga rental operation', 'Mga institutional buyer'],
+        cta: 'Humingi ng Platform na Ito',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -16557,6 +17263,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Mga Proyekto ng Produksyon',
+    title: 'Kamakailang Produksyon',
+    sub: 'Mga proyekto ng manufacturing na naihatid mula sa aming planta — kasama ang mga numerong talagang tinatanong ng mga mamimili.',
+    projects: [
+      {
+        tag: 'Traceability ng Batch',
+        title: 'Pag-release ng Shipment at Paghahatid ng Traceability',
+        body: 'Ang bawat batch ay ipinapadala kasama ang turnover ng kalidad nito — mga inspection record, serial number kada board at pinirmahang release transfer, naka-file sa ilalim ng 10-taong ERP traceability. Ipinapakita ng photo ang aktwal na record ng release at traceability turnover sa planta.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Club Team',
+        title: 'Mga Board ng Club Team — Race Platform',
+        body: 'Race platform na may mga pagsasaayos ng specification at mga graphic ng club na naka-lock sa yugto ng sample, ang tooling ay muling ginamit sa loob ng dalawang season upang tumugma nang eksakto ang reorder ng ekspansyon sa orihinal na fleet.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Ekspansyon ng Linya ng Brand',
+        title: 'Ekspansyon ng Linya ng Brand — Inflatable SUP',
+        body: 'Ang isang kilalang watersports brand ay nagdagdag ng linya ng inflatable SUP: engineering review, custom mould, tatlong laki, at unang production run na 50 pcs na may artwork-match at beripikasyon ng air-tightness bago mag-scale-up — ang mga disenyo at tooling ay pag-aari ng brand.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -17055,6 +17789,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'การรับรอง CE สำหรับ SUP เปิดปีก',
         body: 'สิ่งที่ CE ครอบคลุมจริง เอกสาร 5 ฉบับที่ควรขอ และวิธีตรวจสอบว่าใบรับรองระบุรุ่นของคุณ',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  tl: {
+    kicker: 'Mga Gabay para sa Mamimili',
+    title: 'Mga Gabay sa Produksyon',
+    sub: 'Mga tanong na itinatanong ng bawat SUP brand bago umorder — sinasagot sa malinaw na wika, kasama ang aming mga tunay na tuntunin.',
+    guides: [
+      {
+        title: 'Private Label: Ang Kumpletong Hakbang-hakbang na Gabay',
+        body: 'Mula sa pagpili ng pabrika hanggang sa produksyon — ang buong anim na hakbang na paglalakbay para sa mga bagong brand.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'MOQ at Pagpe-presyo ng SUP OEM',
+        body: 'Mga tier ng MOQ mula 1–2 sample hanggang sa mga volume run na 90–100+ unit, ang anim na cost driver, at limang paraan upang bawasan ang gastos nang hindi binabawasan ang kalidad.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'Sertipikasyon ng CE para sa Inflatable SUP',
+        body: 'Ano talaga ang saklaw ng CE, ang limang dokumentong dapat hilingin, at kung paano beripikahin na binabanggit ng sertipiko ang iyong modelo.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -17874,6 +18630,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'การรับรอง CE สำหรับ SUP เปิดปีก',
         body: 'สิ่งที่ CE ครอบคลุมจริง เอกสาร 5 ฉบับที่ควรขอ และวิธีตรวจสอบว่าใบรับรองระบุรุ่นของคุณ',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  tl: {
+    kicker: 'Mga Gabay sa Produksyon',
+    title: 'Mula sa Pabrika hanggang sa Tapos na Produkto',
+    sub: 'Ang kumpletong sourcing library — ang bawat yugto ng custom SUP project na may aming mga tunay na lead time, tuntunin at dokumentasyon.',
+    guides: [
+      {
+        title: 'Paano Pumili ng SUP OEM Manufacturer',
+        body: 'Mga tanong sa audit na naghihiwalay ng totoong pabrika mula sa trader: mga sertipikasyon, QC, sample at pagmamay-ari.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'Timeline ng Pag-develop ng SUP Product',
+        body: 'Sample sa 7–12 araw, produksyon sa 25–35 araw, tooling na dagdag na 15–20 — ang kumpletong kalendaryo, hakbang por hakbang.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Impormasyon na Dapat Ihanda Bago Umorder',
+        body: 'Ang limang detalyeng nagpapahintulot sa pabrika na mag-quote nang tumpak sa unang pagkakataon — at maiwasan ang rework ng specs.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Private Label: Ang Kumpletong Hakbang-hakbang na Gabay',
+        body: 'Mula sa pagpili ng pabrika hanggang sa produksyon — ang buong anim na hakbang na paglalakbay para sa mga bagong brand.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'MOQ at Pagpe-presyo ng SUP OEM',
+        body: 'Mga tier ng MOQ mula 1–2 sample hanggang sa mga volume run na 90–100+ unit, ang anim na cost driver, at limang paraan upang bawasan ang gastos nang hindi binabawasan ang kalidad.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'Sertipikasyon ng CE para sa Inflatable SUP',
+        body: 'Ano talaga ang saklaw ng CE, ang limang dokumentong dapat hilingin, at kung paano beripikahin na binabanggit ng sertipiko ang iyong modelo.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -19369,6 +20162,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Mga Madalas Itanong',
+    title: 'Mga Madalas Itanong tungkol sa Produksyon',
+    sub: 'Mga tanong ng mga mamimili bago mag-order — sinasagot gamit ang aming mga aktwal na tuntunin.',
+    items: [
+      {
+        q: 'Ano ang ginagawa ng iSupfactory?',
+        a: 'Ang iSupfactory ay propesyonal na pabrika ng SUP manufacturing na dalubhasa sa mga customized inflatable SUP board at kaugnay na water sports product para sa mga global na brand at negosyo — engineered, sinasample at ginagawa sa aming sariling 12,500 m² na planta sa Qingdao, China.',
+      },
+      {
+        q: 'Ano ang pagkakaiba ng OEM at ODM?',
+        a: `OEM: gumagawa kami ayon sa iyong aprubadong specification — ang iyong mga drawing, dimensyon, materyal at packaging. Pag-aari mo ang disenyo at intelektwal na pag-aari. ODM: ang aming engineering team ang nagde-develop ng board mula sa iyong brief — maging ito ay market concept, performance target o pag-adapt sa napatunayang platform — at inaapruba mo bago ang produksyon. Ang private label ay naglalagay ng iyong brand sa umiiral na validated na platform nang walang estruktural na pagbabago. Parehong dinadaan ang landas ng OEM at ODM sa iisang planta, QC system at export team; ang ODM ang pinakamabilis na landas patungo sa branded na board, nagsisimula sa ${FACTS_LOCALE.tl.moq.standardRun} na may mga sample sa loob ng ${FACTS_LOCALE.tl.sampleTime}.`,
+      },
+      {
+        q: 'Ano ang inyong pinakamababang dami ng order?',
+        a: `Ang maliit na co-branding bulk ay nagsisimula sa 5–10 pcs; ang mga pilot batch mula 20–50 pcs. Ang standard volume production ay nagsisimula sa ${FACTS_LOCALE.tl.moq.standardRun}. Ang mga custom-mould na hugis ay tumatakbo sa volume tier, depende sa komplikasyon.`,
+      },
+      {
+        q: 'Gaano katagal ang produksyon?',
+        a: '25–35 araw mula sa kumpirmadong PO at deposito. Ang custom tooling ay nagdaragdag ng 15–20 araw para sa pag-develop ng mould. May available na pinaiksing produksyon para sa mga seasonal rush order.',
+      },
+      {
+        q: 'Gaano kabilis ko makukuha ang sample?',
+        a: 'Ang mga prototype sample ay karaniwang ipinapadala sa loob ng 7–12 araw pagkatapos maaprubahan ang artwork at specification.',
+      },
+      {
+        q: 'Anong mga sertipikasyon ang hawak ninyo?',
+        a: 'ISO 9001 para sa pamamahala ng kalidad, sertipikasyon ng CE para sa mga modelong itinakda para sa mga merkado ng EU (saklaw ay kinukumpirma kada proyekto), at wastong sertipikasyon ng BSCI social compliance na may audit report na available kapag hiningi. Ang dokumentasyon ng REACH at RoHS ay ibinibigay sa bawat order.',
+      },
+      {
+        q: 'Hawak ba ninyo ang dokumentasyon ng export?',
+        a: 'Oo. Ang dokumentasyon ng export at export-grade na packing ay hawak namin sa loob, at nagtutustos kami ng mga brand sa 50+ bansa sa EU, US, AU at Asya.',
+      },
+      {
+        q: 'Ipapakita ba ang aking disenyo sa ibang kliyente?',
+        a: 'Hindi. Ang artwork, tooling at mga file ng specification ay nananatiling pag-aari mo. Pumipirma kami ng NDA bago ang anumang pagpapalitan ng file at hindi kailanman muli naming ginagamit o ibinebenta ang tooling o disenyo ng kliyente.',
+      },
+      {
+        q: 'Nagbebenta ba kayo ng sarili ninyong SUP brand?',
+        a: 'Hindi. Gumagawa kami nang eksklusibo sa ilalim ng mga brand ng aming mga kliyente. Hindi kami nagbebenta sa end consumer at hindi nakikipagkumpetensya sa aming mga kliyente sa anumang merkado.',
+      },
+      {
+        q: 'Kayo ba ay makakagawa ng board na katulad ng binebenta ko na?',
+        a: 'Oo. Magpadala ng pisikal na sample o kumpletong specification at ibabalik ng aming engineering team ng manufacturability report na may mga materyal, layup, tolerance at cost driver.',
+      },
+      {
+        q: 'Pwede ba kayong gumawa ng mga SUP board na may aming logo?',
+        a: 'Oo. Ang custom branding — mga logo, kulay, graphics at artwork sa ibabaw — isinasama sa disenyo at produksyon ng produkto ayon sa napagkasunduang mga specification. Pag-aari mo ang lahat ng file ng brand at artwork.',
+      },
+      {
+        q: 'Pwede ba kayong mag-develop ng ganap na bagong SUP product?',
+        a: 'Oo. Ang custom na product development ay nagsisimula sa iyong konsepto, sketch, specification o mga kinakailangan ng merkado. Tinatalakay namin ang pag-review ng specification, structural engineering, prototype sampling at pag-apruba bago ang mass production.',
+      },
+      {
+        q: 'Anong mga materyal ang ginagamit ninyo para sa mga inflatable SUP board?',
+        a: `Ang mga inflatable SUP ay ginagawa gamit ang drop-stitch na konstruksyon at pagpili ng mga layer at density ng PVC upang tumugma sa mga target na timbang, tigas at presyo, na may mga materyal na sumusunod sa REACH/RoHS at sertipikasyon ng kalidad (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Nagtatrabaho ba kayo sa mga bagong SUP brand o startup?',
+        a: `Oo. Ang mga OEM/ODM project ay binubuo ayon sa iyong mga kinakailangan sa produkto, target na merkado at dami — ang mga pilot run ay nagsisimula sa 20–50 pcs at ang standard volume production sa ${FACTS_LOCALE.tl.moq.standardRun}.`,
+      },
+      {
+        q: 'Anong impormasyon ang dapat kong ibigay para sa OEM SUP inquiry?',
+        a: 'Ang pinakakapaki-pakinabang na impormasyon: uri ng produkto, target na merkado, laki ng board o mga specification, ninanais na konstruksyon, mga kinakailangan sa branding, tinatayang dami, mga kinakailangan sa packaging at target na iskedyul ng paglulunsad. Bumabalik ang aming team ng engineering assessment at quotation sa loob ng isang business day.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -19878,6 +20738,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  tl: {
+    kicker: faq.tl.kicker,
+    title: faq.tl.title,
+    sub: faq.tl.sub,
+    items: [
+      {
+        q: 'Sino ang iSupfactory?',
+        a: 'Ang iSupfactory ay SUP OEM at ODM manufacturer sa Qingdao, China, na nagbibigay ng product development, prototyping, manufacturing, quality control at export production para sa mga brand, distributor at outdoor na negosyo.',
+      },
+      {
+        q: 'OEM manufacturer ba ang iSupfactory?',
+        a: 'Oo. Ginagawa ng iSupfactory ang mga inflatable SUP ayon sa customer-approved na specs, kabilang ang mga dimensyon, materyal, konstruksyon, artwork, accessory at packaging. Available din ang ODM product development para sa mga brand na gustong mag-develop ng SUP mula sa isang brief.',
+      },
+      faq.tl.items[1],
+      faq.tl.items[2],
+      faq.tl.items[3],
+      faq.tl.items[5],
+      {
+        q: 'Maaari bang i-audit ng mga mamimili ang pabrika o gumamit ng third-party inspection?',
+        a: 'Oo. Sinasalubong namin ang mga buyer audit at regular na nagtatrabaho kasama ang SGS, TÜV, BV at Intertek. Maaaring ayusin ang third-party inspection sa anumang yugto ng produksyon — incoming material, in-process o final inspection — at ibinibigay ang mga inspection report kapag hiningi.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -20021,6 +20904,12 @@ export const cta: Localized<CtaContent> = {
     body: 'ไม่ว่าคุณจะมีสเปกผลิตภัณฑ์ฉบับสมบูรณ์แล้วหรือยังอยู่ในขั้นพัฒนาแนวคิด ทีมของเราสามารถช่วยประเมินขั้นตอนถัดไปได้ บอกเราว่าคุณต้องการสร้างอะไร — เราจะตรวจสอบความต้องการของคุณและหารือเรื่องเส้นทางที่ปฏิบัติได้จริงที่สุดจากแนวคิดสู่การผลิต',
     button: 'เริ่มโปรเจกต์ SUP ของคุณ',
     note: 'ตอบกลับภายใน 1 วันทำการ · NDA เมื่อร้องขอก่อนแลกเปลี่ยนไฟล์ · info@isupfactory.com · +86-13305324192',
+  },
+  tl: {
+    title: 'Handa na Bang I-develop ang Iyong SUP Product?',
+    body: 'Kung mayroon ka nang kumpletong product specification o nasa pag-develop ka pa rin ng iyong konsepto, matutulungan ka ng aming team na suriin ang susunod na hakbang. Sabihin sa amin kung ano ang gusto mong gawin — sesuriin namin ang iyong mga kinakailangan at pag-uusapan ang pinaka-praktikal na landas mula sa konsepto hanggang sa produksyon.',
+    button: 'Simulan ang Iyong SUP Project',
+    note: 'Sumasagot sa loob ng 1 business day · NDA kapag hiningi bago magpalitan ng file · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -20721,6 +21610,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  tl: {
+    kicker: 'Ang Aming Role',
+    title: 'Higit Pa sa Isang Pabrika ng SUP',
+    sub: 'Kaya ng maraming tagagawa ang gumawa ng standard na paddle board. Iba ang aming role. Ang iSupfactory ay partner sa custom SUP product development at manufacturing, na tumutulong sa mga negosyo na lumipat mula sa paunang ideya patungo sa produktong handa nang gawin.',
+    cards: [
+      {
+        title: 'Pag-develop ng Produkto',
+        body: 'Gawing SUP product na kayang gawin ang iyong konsepto, mga sketch, specs o mga kinakailangan ng merkado.',
+      },
+      {
+        title: 'Custom na Produksyon',
+        body: 'I-customize ang konstruksyon ng produkto, mga dimensyon, graphics, kulay, accessory at packaging ayon sa iyong mga kinakailangan.',
+      },
+      {
+        title: 'Pag-develop ng Prototype',
+        body: 'Suriin ang produkto bago mag-commit sa mass production sa pamamagitan ng pag-develop at pagsubok ng sample.',
+      },
+      {
+        title: 'Suporta sa Produksyon',
+        body: 'Kapag naaprubahan ang disenyo, pinamamahalaan namin ang paglipat mula sa prototype patungo sa inuulit na mass production.',
+      },
+      {
+        title: 'Kontrol ng Kalidad',
+        body: 'Nakakatulong ang mga pagsusuri ng kalidad sa buong produksyon upang matiyak na tumutugma ang mga tapos na produkto sa napagkasunduang specs.',
+      },
+      {
+        title: 'Pandaigdigang Suplay',
+        body: 'Ang suporta sa packaging at export documentation ay nakakatulong upang gawing simple ang proseso ng sourcing.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -21100,6 +22020,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'อาร์ตเวิร์ก แม่พิมพ์ และไฟล์สเปกของคุณยังคงเป็นทรัพย์สินของคุณ และไม่มีวันนำกลับมาใช้ซ้ำ ขายต่อ หรือแสดงให้ลูกค้ารายอื่นดู',
+  },
+  tl: {
+    kicker: 'Sino Kami',
+    title: 'Ginawa ng Isang SUP Pabrika, Hindi ng Isang Trading Platform',
+    sub: 'Kami ay manufacturing partner, hindi marketplace. Ang aming role ay tulungan ang mga kliyente na gawing kayang gawin na SUP produkto ang mga ideya, disenyo at mga kinakailangan sa produkto. Sa iyo ang iyong brand. Ikaw ang kumokontrol sa iyong merkado. Kami ang sumusuporta sa pagpapatupad ng produksyon.',
+    oursTitle: 'Kami ang Humahawak',
+    theirsTitle: 'Nasa Iyo',
+    rows: [
+      { ours: 'Pagsusuri ng specification at pagtataya ng manufacturability', theirs: 'Pangalan ng brand, pagkakakilanlan at pagpo-position' },
+      { ours: 'Structural engineering, pagpili ng materyal, pag-develop ng mould', theirs: 'Pagpe-presyo, mga channel at pagbebenta' },
+      { ours: 'Prepress ng deck artwork at print production mula sa iyong mga brand file', theirs: 'Pag-aari ng lahat ng brand at artwork file' },
+      { ours: 'Prototyping, sampling at dokumentasyon ng pag-apruba sa sample', theirs: 'Panghuling aprubasyon sa bawat sample' },
+      { ours: 'Batch production, in-process QC at final inspection', theirs: 'Ang iyong merkado, ang iyong mga kliyente, ang iyong datos' },
+      { ours: 'Dokumentasyon ng sertipikasyon at export-grade na packing', theirs: 'Relasyon sa end-customer at after-sales' },
+    ],
+    footer:
+      'Ang iyong artwork, tooling at specification file ay nananatiling pag-aari mo at hindi kailanman ginagamit muli, ibinebenta muli o ipinapakita sa ibang kliyente.',
   },
 }
 
@@ -22072,6 +23009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  tl: {
+    kicker: 'Tungkol sa Amin',
+    title: 'Tungkol sa iSupfactory',
+    sub: 'Ang Iyong Partner sa Custom SUP Manufacturing',
+    story: [
+      'Kami ay isang inflatable SUP OEM/ODM pabrika na ilang taon nang gumagawa ng mga board para sa mga brand, distributor at sourcing team sa buong mundo. Sa paglalakbay na ito, paulit-ulit kaming nakakasalamuha ng iisang uri ng kliyente — mga brand at mamimili na may malinaw na bisyon sa produkto ngunit walang sariling pabrika upang gawin ito.',
+      'Kaya binuo namin ang iSupfactory para sa kanila. Mga tiered na minimum mula sa 5–10-unit na co-branding run, kumpletong suporta sa engineering at disenyo, at manufacturing team na sineseryoso ang iyong unang order kasing seryoso ng iyong ika-sandaang order. Ikaw ang nagdadala ng brand; kami ang nagpapatakbo ng pabrika.',
+    ],
+    values: [
+      {
+        title: 'Kalidad ang Una',
+        body: 'Ang bawat board ay dumadaan sa multi-point na QC — ang mga materyal, welding, pag-print, assembly at packaging ay sinusuri sa bawat yugto ng produksyon.',
+      },
+      {
+        title: 'Tagagawa, Hindi Tagapamagitan',
+        body: 'Ang disenyo, mould engineering, prototype, produksyon at pagsubok ay lahat nangyayari sa ilalim ng iisang bubong — walang trading-desk na puwang sa pagitan mo at ng pabrika.',
+      },
+      {
+        title: 'Flexible sa Lunan ng Disenyo',
+        body: 'Mga tiered na MOQ, modular na opsyon at tapat na lead time ang nagpapahintulot sa mga brand na lumaki mula sa trial order hanggang sa volume run.',
+      },
+    ],
+    capabilities: ['OEM / ODM / private label', 'Mga custom mould', 'Serbisyo sa sample', 'Disenyo at artwork', 'Multi-point na QC', 'Export documentation'],
+    stats: [
+      { value: '90–100+ pcs', label: 'Standard volume MOQ (kada aprubadong kunpigurasyon)' },
+      { value: '7–12 araw', label: 'Lead time ng sample' },
+      { value: '25–35 araw', label: 'Lead time ng produksyon' },
+      { value: '20–50 pcs', label: 'MOQ ng pilot order' },
+    ],
+    strength: [
+      {
+        title: 'Pag-develop ng Produkto',
+        body: 'Mula sa mga konseptong sketch hanggang sa mga production drawing — pinepino ng aming mga engineer ang hugis, rocker, kapal at drop-stitch na konstruksyon upang matugunan ang iyong target na performance at presyo.',
+      },
+      {
+        title: 'OEM Manufacturing',
+        body: 'Gawin ang iyong eksaktong specification: mga materyal, kulay, pagkakalagay ng logo, accessory at packaging, sa standard volume batch mula 90–100+ pcs kada aprubadong kunpigurasyon.',
+      },
+      {
+        title: 'Mga Solusyong ODM',
+        body: 'Magsimula sa aming mga napatunayang in-house na platform — all-around, touring, race, yoga at higit pa — at i-customize ang branding, graphics at trim para sa mabilis at mababang-risk na paglulunsad.',
+      },
+      {
+        title: 'Suporta sa Engineering',
+        body: 'Mould engineering, prototyping at sample iteration sa ilalim ng iisang bubong, kasama ang mga visual proof at pag-apruba ng artwork sa bawat milestone bago ang mass production.',
+      },
+      {
+        title: 'Pamamahala ng Kalidad',
+        body: 'Multi-point na QC sa mga materyal, welding, pag-print, assembly at packaging, plus mga on-sample at pre-shipment inspection na maaari mong i-book bilang third party.',
+      },
+      {
+        title: 'Pandaigdigang Paghahatid',
+        body: 'Export documentation, export-grade na packing at in-house na suporta sa dokumentasyon para sa mga brand sa 50+ merkado.',
+      },
+    ],
+    partnering: {
+      title: 'Pakikipagtulungan sa mga Pandaigdigang Negosyo',
+      body: [
+        'Ang iSupfactory ay nakikipagtulungan sa mga SUP brand, distributor, resort, paaralan at outdoor na kumpanya na nangangailangan ng mapagkakatiwalaang inflatable paddle board pabrika — mula sa unang trial order hanggang sa container-scale na programa.',
+        'Sabihin sa amin ang iyong merkado at target na presyo, at sasagot kami ng spec sheet, MOQ at lead time para sa iyong partikular na business model.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -22487,6 +23487,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'แบรนด์ของคุณ',
     cta: 'สร้างการออกแบบของคุณ',
   },
+  tl: {
+    kicker: 'Idisenyo ang Iyong SUP',
+    title: 'I-visualize ang Iyong SUP Concept Bago ang Produksyon',
+    sub: 'Tingnan kung paano magiging itsura ang iyong brand sa isang totoong board — pumili ng kulay, panoorin ang mockup na nag-a-update nang live, pagkatapos ay ipadala sa amin ang iyong logo para sa buong disenyo.',
+    status: 'Interactive na Preview',
+    statusBody: 'Subukan ang palette ngayon, pagkatapos ay ipadala sa amin ang iyong ideya — gagawa ang aming team ng libreng mockup ng iyong buong disenyo.',
+    steps: [
+      { title: 'Pumili ng model ng board', body: 'Mula sa mga all-around na platform hanggang sa mga touring at yoga na hugis — bawat isa na may makatotohanang proporsyon.' },
+      { title: 'Pumili ng kulay', body: 'Piliin ang palette ng iyong brand at panoorin ang board na nagbabago agad.' },
+      { title: 'I-upload ang logo', body: 'Ilagay ang iyong logo at artwork sa deck — i-adjust ang laki at posisyon.' },
+      { title: 'Gumawa ng mockup', body: 'I-export ang preview ng iyong custom SUP upang ibahagi sa iyong team.' },
+    ],
+    mockupLabel: 'Live na mockup preview',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Hakbang',
+    boardLabel: 'IYONG BRAND',
+    cta: 'Gumawa ng Iyong Disenyo',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -22676,6 +23694,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'ทุกผลิตภัณฑ์ปรับแต่งได้',
     customBody: 'ไม่มีสินค้าสำเร็จรูปจัดส่งแบบพร้อมขาย ทุกบอร์ดผลิตให้คุณโดยเป็นไปตามการเลือกของคุณในทุกชั้น',
     customPoints: ['รูปทรงและขนาด', 'สีและกราฟิกทั่วทั้งบอร์ด', 'การออกแบบโลโก้และแผ่นรอง EVA', 'อุปกรณ์เสริมและบรรจุภัณฑ์'],
+  },
+  tl: {
+    kicker: 'Mga Platform ng Produkto',
+    title: 'Mga Platform ng SUP na Maaaring I-customize',
+    sub: 'Ang bawat model sa ibaba ay manufacturing platform. Pumili ng isa bilang simula at iaangkop namin ang hugis, graphics, kulay at specs sa iyong produkto.',
+    customTitle: 'Ang Bawat Produkto ay Maaaring I-customize',
+    customBody: 'Walang dumedeliver na handa mula sa shelf. Ang bawat board ay ginagawa para sa iyo na may mga pinili mo sa bawat layer.',
+    customPoints: ['Hugis at laki', 'Mga kulay at full-board graphics', 'Disenyo ng logo at EVA pad', 'Mga accessory at packaging'],
   },
 }
 
@@ -22936,6 +23962,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'ได้รับคำขอแล้ว',
     successBody: 'ทีมขายของเราจะส่งแคตตาล็อกผลิตภัณฑ์ฉบับเต็มและตาราง MOQ ไปที่ {email} ภายในหนึ่งวันทำการ',
   },
+  tl: {
+    kicker: 'Katalogo ng Produkto',
+    title: 'Kunin ang Kumpletong Katalogo at MOQ Sheet',
+    body: 'Lahat ng sampung platform na may specs, mga opsyon sa artwork, mga tier ng MOQ, timing ng sample at packaging — ipapadala ng aming sales team sa iyong inbox sa loob ng isang business day.',
+    emailLabel: 'Work email',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Humingi ng Katalogo',
+    secure: 'Walang spam. Ang katalogo lamang at mga sagot sa iyong proyekto.',
+    successTitle: 'Natanggap ang Kahilingan',
+    successBody: 'Ipapadala ng aming sales team ang kumpletong katalogo ng produkto at MOQ sheet sa {email} sa loob ng isang business day.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -23080,6 +24117,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'ดูว่าผลิตภัณฑ์ SUP มามีชีวิตขึ้นมาได้อย่างไร — จากความต้องการของลูกค้าสู่บอร์ดที่สำเร็จ',
     note: 'อยากให้โปรเจกต์ของคุณปรากฏที่นี่หรือไม่? เริ่มบทสนทนากับเราแล้วมาออกแบบไปด้วยกัน',
   },
+  tl: {
+    kicker: 'Mga Custom na SUP Project',
+    title: 'Mga Custom na SUP Project',
+    sub: 'Isang pagtingin kung paano nabubuhay ang mga SUP product — mula sa mga kinakailangan ng kliyente hanggang sa mga tapos na board.',
+    note: 'Gusto bang maipakita ang iyong proyekto dito? Simulan ang usapan at idisenyo natin ito nang magkasama.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -23200,6 +24243,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'ความต้องการของลูกค้า',
     title: 'โซลูชัน SUP ปรับแต่งสำหรับธุรกิจของคุณ',
     sub: 'ไม่ว่าคุณจะต้องการบอร์ดที่มีแบรนด์ของคุณสำหรับองค์กร หรือผลิตภัณฑ์ SUP ปรับแต่งสำหรับธุรกิจของคุณ เราช่วยเปลี่ยนความต้องการให้เป็นผลิตภัณฑ์สำเร็จรูป',
+  },
+  tl: {
+    kicker: 'Mga Pangangailangan ng Kliyente',
+    title: 'Mga Custom na Solusyon sa SUP para sa Iyong Negosyo',
+    sub: 'Kung kailangan mo ng mga branded na board para sa iyong organisasyon o mga custom na SUP product para sa iyong negosyo, tinutulungan naming gawing tapos na produkto ang mga kinakailangan.',
   },
 }
 
@@ -23368,6 +24416,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'รับความต้องการ ตรวจทานวิศวกรรม ทำตัวอย่าง ผลิต และส่งออก — ทุกขั้นตอนอยู่ภายในโรงงานของเราเอง',
     consultTitle: 'เริ่มต้นด้วยการตรวจทานสเปก',
     consultBody: 'ส่งสเปก บอร์ดอ้างอิง หรือแบบแปลนของคุณมาให้เรา เราจะส่งการประเมินความเป็นไปได้ในการผลิตและใบเสนอราคากลับมา — โดยไม่มีข้อผูกมัดใด ๆ',
+  },
+  tl: {
+    kicker: 'Proseso ng Pag-develop',
+    title: 'Mula sa Specification Hanggang sa Tapos na Produkto',
+    sub: 'Pagtanggap ng mga kinakailangan, pagsusuri ng engineering, sampling, produksyon at export — bawat hakbang sa loob ng aming sariling pabrika.',
+    consultTitle: 'Magsimula sa Pagsusuri ng Specification',
+    consultBody: 'Ipadala sa amin ang iyong spec, reference board o mga drawing. Babalikan ka namin ng pagtataya ng manufacturability at quotation — walang obligasyon.',
   },
 }
 
@@ -23847,6 +24902,27 @@ export const series: Localized<SeriesContent> = {
         title: 'ซีรีส์ Medusa Glow (ฉบับแมงกะพรุน)',
         sku: 'SUP-MG11',
         body: 'แมงกะพรุน ดาวทะเล และแนวปะการังสดใส พร้อมงานต่อบล็อก EVA สีสันไม่ซีดจางในโทนเขียวมินต์สดชื่น ตัวลำ all-around ขนาด 11 ฟุต สำหรับการผจญภัยในเขตร้อนและชายฝั่ง',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  tl: {
+    kicker: 'Mga Signature Series',
+    title: 'Mga Board na Themed Edition',
+    sub: 'Mga themed edition na inspirado sa karagatan, handa na para sa iyong private label — mga drop-in na disenyo na may UV digital printing at mechanical embossing.',
+    items: [
+      {
+        title: 'Seryeng Leviathan Wake (Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Isang marilag na totem ng asul na balyena na may geometric at tribal na mga pattern, pinagsama sa minimalist na black-white na linya ng alon. All-around na 11 ft hull para sa mga lawa, ilog at coastal na tubig.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Seryeng Medusa Glow (Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Mga buhay na jellyfish, sea star at coral reef na may zero-fade na EVA block piecing sa sariwang mint green. All-around na 11 ft hull para sa tropical at coastal na pakikipagsapalaran.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

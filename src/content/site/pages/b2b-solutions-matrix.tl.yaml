@@ -1,0 +1,134 @@
+meta:
+  title: 'B2B Client Solutions Matrix | {SITE}'
+  description: 'Kumpletong Vatrad B2B client solutions matrix na sumasaklaw sa 24 na uri ng kliyente — mula sa mga outdoor startup hanggang sa mga institusyon ng marine conservation.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Mga B2B Client Solution
+  title: '24 B2B Solution na Tugma sa Iyong Negosyo'
+  subtitle: 'Mula sa mga startup founder hanggang sa mga global distributor — hanapin ang eksaktong solusyon ng Vatrad na idinisenyo para sa iyong business model, industriya, at mga layunin.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Pabrika at manufacturing facility ng Vatrad
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Isang pabrika ang naglilingkod sa bawat B2B na landas: OEM/ODM manufacturing na may project-confirmed na MOQ (sample 1–2 unit, pilot 20–50, standard volume 90–100+ kada 150 m roll; co-branding mula 5–10 unit), private label sa mga napatunayang platform, wholesale distribution at mga fleet program para sa mga resort, club at paaralan. Ang bawat uri ng kliyente ay tumutugma sa isang partikular na set ng solusyon — mga sample sa loob ng 7–12 araw, produksyon na 25–35 araw pagkatapos ng PO at deposito.'
+  verified: 'Setyembre 2026'
+
+solutions:
+  title: Client Solutions Matrix
+  subtitle: 'Ang bawat uri ng kliyente, ang kanilang pangunahing pangangailangan, at ang pahina ng solusyon ng Vatrad na idinisenyo para sa kanila.'
+  items:
+    - clientType: Outdoor Startup Founder
+      need: Paggawa ng Brand
+      solutionPage: Ibuon ang Iyong SUP Brand
+      link: /solutions/private-label-sup
+    - clientType: Outdoor Brand Manager
+      need: Pagpapalawak ng Outdoor Brand sa Water Sports
+      solutionPage: Palawakin ang Outdoor Brand sa Water Sports
+      link: /solutions/private-label-sup
+    - clientType: May-ari ng Surf Shop
+      need: Pag-upgrade ng Surf Business
+      solutionPage: Idala ang Inflatable Technology sa Surf Business
+      link: /products/surf
+    - clientType: Amazon Seller
+      need: Paglago ng E-commerce
+      solutionPage: Pagkakaiba ng Produkto at Mabilis na Supply
+      link: /solutions/private-label-sup
+    - clientType: Fishing Gear Brand
+      need: Fishing SUP
+      solutionPage: Gawin ang Iyong Fishing SUP Brand
+      link: /products/fishing
+    - clientType: Yoga at Wellness Brand
+      need: Mga Wellness Water Product
+      solutionPage: Mga Solusyon sa SUP Yoga Equipment
+      link: /products/yoga
+    - clientType: Creator Brand
+      need: Influencer Brand
+      solutionPage: Creator Edition SUP Startup
+      link: /solutions/private-label-sup
+    - clientType: Founder ng Paddle Club
+      need: Fleet ng Club
+      solutionPage: Komersyal na SUP Fleet
+      link: /solutions/club-sup
+    - clientType: May-ari ng Rental Business
+      need: Mga Operasyon ng Rental
+      solutionPage: Matibay na Rental Fleet Solution
+      link: /solutions/rental-operators
+    - clientType: Resort Activity Manager
+      need: Karanasan sa Hotel
+      solutionPage: Resort Water Activity Package
+      link: /solutions/resort-sup
+    - clientType: Water Sports Academy
+      need: Training at Edukasyon
+      solutionPage: SUP Academy Equipment Program
+      link: /solutions/school-sup
+    - clientType: Cruise at Yacht Company
+      need: Karanasan sa Yacht
+      solutionPage: Luxury Portable SUP Package
+      link: /product-development
+    - clientType: Outdoor Retail Buyer
+      need: Retail Channel
+      solutionPage: Retail Private Label Program
+      link: /solutions/retail-partners
+    - clientType: Distributor at Importer
+      need: Rehiyonal na Distribusyon
+      solutionPage: Rehiyonal na OEM at Supply Chain Partner
+      link: /solutions/distributors
+    - clientType: Corporate Project Buyer
+      need: Mga Corporate Event
+      solutionPage: Corporate SUP Event Package
+      link: /contact
+    - clientType: Water Sports Brand Manager
+      need: Pagpapalawak ng Water Sports Brand
+      solutionPage: Palawakin ang Iyong Water Sports Portfolio
+      link: /solutions/private-label-sup
+    - clientType: May-ari ng Pet Adventure Brand
+      need: Pet Outdoor
+      solutionPage: Pet-Friendly na Paddle Board Program
+      link: /product-development
+    - clientType: Beach Recreation Operator
+      need: Beach Entertainment
+      solutionPage: Kumpletong Beach Activity Equipment Solution
+      link: /solutions/rental-operators
+    - clientType: Water Park Developer
+      need: Theme Entertainment
+      solutionPage: Komersyal na Water Park SUP Fleet
+      link: /solutions/resort-sup
+    - clientType: May-ari ng Private Island at Luxury Club
+      need: High-End na Lifestyle
+      solutionPage: Premium Custom SUP Collection
+      link: /product-development
+    - clientType: Tourism Board at Public Park Operator
+      need: Mga Publikong Proyekto ng Turismo
+      solutionPage: Destination Water Sports Package
+      link: /solutions/rental-operators
+    - clientType: Kids Adventure at Summer Camp Operator
+      need: Edukasyon ng Kabataan
+      solutionPage: Kids Exploration SUP Program
+      link: /solutions/school-sup
+    - clientType: Water Rescue at Safety Organization
+      need: Propesyonal na Rescue
+      solutionPage: Propesyonal na Water Rescue SUP System
+      link: /product-development
+    - clientType: Marine Conservation at Research Institution
+      need: Pananaliksik sa Kapaligiran
+      solutionPage: Eco Research at Monitoring SUP Platform
+      link: /product-development
+
+cta:
+  title: 'Hindi sigurado kung aling solusyon ang angkop sa iyong negosyo?'
+  subtitle: 'Ilarawan ang iyong proyekto sa aming B2B team at ireerekomenda namin ang tamang konpigurasyon at presyo.'
+  actions:
+    - variant: primary
+      text: Makipag-usap sa Aming B2B Team
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: I-download ang Katalogo
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Ang bawat landas sa matrix na ito ay nagsisimula sa parehong dalawang bagay: ang aming <a href="/oem-manufacturing">OEM/ODM manufacturing program</a> at ang <a href="/factory">pabrika sa likod nito</a> — isang 12,500 m&sup2; na plant, isang set ng mga pamantayan sa kalidad, ang bawat channel ay pinaglilingkuran.</p>
+  </div>

@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -474,6 +474,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · รักษาไว้ 24 ชั่วโมง',
     pressureReject: 'แรงดันลดลง >0.50 PSI/24 ชั่วโมง (ตัดสินไม่ผ่านอัตโนมัติ)',
+  },
+  tl: {
+    moq: {
+      existingPlatform: '5–10 unit (logo lamang sa umiiral nang hubog, parehong roll ng materyales)',
+      trialStandard: '20–50 unit (custom na graphics o maliliit na pagbabago sa specs, parehong roll ng materyales)',
+      standardRun: '90–100+ unit kada aprubadong konfigurasyon, depende sa kinakailangang roll ng materyales at packaging',
+      customMould: '90–100+ unit (bagong hubog ay nangangailangan ng custom na mould; ang tooling ay nagdaragdag ng 15–20 araw)',
+    },
+    leadTime: '25–35 araw',
+    leadTimeDetail: '25–35 araw mula sa kumpirmadong PO at deposito; ang pagbuo ng custom na mould ay nagdaragdag ng 15–20 araw para sa tooling.',
+    sampleTime: '7–12 araw',
+    annualCapacity: '120,000+ unit',
+    ndaWindow: '4 oras ng trabaho',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · pinapanatili sa loob ng 24 oras',
+    pressureReject: 'pressure drop na >0.50 PSI/24 oras (awtomatikong pagtatanggi)',
   },
 }
 

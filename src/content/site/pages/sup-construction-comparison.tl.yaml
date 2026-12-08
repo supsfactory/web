@@ -1,0 +1,123 @@
+meta:
+  title: 'Paghahambing ng SUP Construction — Single-Layer vs Double-Layer vs Drop-Stitch PVC | iSupfactory'
+  description: 'Paghahambing ng konstruksyon ng inflatable SUP: single-layer PVC, double-layer PVC, at drop-stitch core — rigidity, timbang, tibay, presyo at pinakaangkop na use-case.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Gabay sa Konstruksyon'
+  title: 'Paghahambing ng SUP Construction'
+  subtitle: 'Tatlong uri ng konstruksyon, isang linya ng manufacturing. Unawain ang mga trade-off ng rigidity, timbang, tibay at gastos sa pagitan ng mga single-layer PVC, double-layer PVC at drop-stitch core na SUP board — at alin ang tumutugma sa iyong target na rider at posisyon sa merkado.'
+
+answer:
+  label: 'Mabilisang paghahambing'
+  text: 'Ang single-layer PVC ang pinakamagaan at pinakamabenta sa abot-kayang presyo — pinakaangkop para sa mga kaswal na rider at mga merkadong sensitibo sa presyo. Nagdaragdag ang double-layer PVC ng pangalawang PVC skin para sa rigidity at tibay nang katamtaman ang timbang — ang standard na pagpilian ng industriya para sa mga rental fleet at mid-range na brand. Ang drop-stitch core na may PVC shell ang nagbibigay ng pinakamataas na rigidity at pagtitiis sa presyon — ang pinili para sa performance, surf at heavy-rider na aplikasyon. Ang tatlong konstruksyon ay ginagawa sa parehong production line na may parehong mga QC gate; ang pagkakaiba ay nasa mga materyal at mga hakbang ng lamination.'
+  verified: 'Setyembre 2026'
+
+comparison_table:
+  tagline: Magkatabi
+  title: 'Mga Uri ng Konstruksyon na Pinaghambing'
+  headers:
+    - 'Katangian'
+    - 'Single-Layer PVC'
+    - 'Double-Layer PVC'
+    - 'Drop-Stitch Core + PVC Shell'
+  rows:
+    - - 'Rigidity (rating na PSI)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Timbang (11 ft na board)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Tibay'
+      - 'Maganda — recreational na paggamit'
+      - 'Napakabuti — rental at komersyal'
+      - 'Napakahusay — performance at mabigat na rider'
+    - - 'Mga patong ng konstruksyon'
+      - '1 patong ng PVC + drop-stitch core'
+      - '2 patong ng PVC + drop-stitch core'
+      - 'Pinalakas na drop-stitch + PVC shell + rail tape'
+    - - 'Karaniwang use-case'
+      - 'Entry-level, kaswal, mga merkadong sensitibo sa presyo'
+      - 'All-around, rental, mga club, mid-range na brand'
+      - 'Touring, surf, mabibigat na rider, premium na brand'
+    - - 'Relatibong presyo'
+      - 'Pinakamababa'
+      - 'Katamtaman'
+      - 'Mas mataas'
+    - - 'Paraan ng welding'
+      - 'Mga seam na RF heat-sealed'
+      - 'Mga seam na RF heat-sealed + lamination'
+      - 'Mga seam na RF heat-sealed + mga pinalakas na rail'
+    - - 'Pamantayan sa pressure test'
+      - '18.0 PSI hold test'
+      - '18.0 PSI hold test'
+      - '18.0 PSI hold test (rated na mas mataas)'
+
+use_cases:
+  tagline: Alin na Konstruksyon para sa Alin na Mamimili
+  title: 'Itugma ang Konstruksyon sa Iyong Target na Merkado'
+  subtitle: 'Ang pagpili ng konstruksyon ay hindi lamang desisyon ng gastos — tinutukoy nito ang karanasan ng rider, ang profile ng panganib sa warranty, at ang pagpo-posisyon ng brand na kaya mong panatilihin.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Single-Layer para sa Entry at Dami'
+      desc: 'Pinakamagaan na board sa pinakamababang punto ng presyo. Ideal para sa mga brand na tumutukoy sa mga unang beses na mamimili, big-box retail at mga online marketplace kung saan ang presyo ang pangunahing dahilan ng pagbili. Katanggap-tanggap na rigidity para sa pagpapaddle sa payapang tubig sa katamtamang PSI. Mas mababang rate ng warranty claim kapag ginamit sa loob ng rated na saklaw ng presyon.'
+      link_label: 'Tingnan ang mga entry-level na OEM board'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Double-Layer para sa Rental at Komersyal'
+      desc: 'Ang workhorse na konstruksyon para sa mga rental fleet, club, resort at programang pampaaralan. Lumalaban ang dagdag na patong ng PVC sa mga epekto, UV exposure at pang-araw-araw na paghawak nagwawasak ng mga single-layer na board sa komersyal na kapaligiran. Ang mas mataas na pagtitiis sa presyon ay nangangahulugan ng mas matigas na sakay para sa mga mabibigat na rider. Ang pinakasikat na antas ng konstruksyon sa buong mundo.'
+      link_label: 'Mga solusyon sa rental at resort'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-Stitch Core para sa Performance'
+      desc: 'Pinakamataas na rigidity para sa touring, surf, fishing at heavy-rider na aplikasyon. Ang pinalakas na konstruksyon ng rail at mas mataas na rating na PSI ay nagbibigay ng performance na katulad ng hardboard sa isang dadalahing package. Pinipili ito ng mga performance brand at mga bihasang paddler. Mas mataas ang gastos ng materyal, ngunit mas malakas na pagpo-posisyon ng brand at mas mababang rate ng warranty kada unit.'
+      link_label: 'Pag-develop ng performance board'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Mga Pangunahing Salik Bukod sa Uri ng Konstruksyon'
+  body: |
+    Ang uri ng konstruksyon ay isang variable sa performance ng board. Tatlo pang salik ang mahalagang magkasinghalaga o higit pa:
+
+    - **Densidad ng drop-stitch** — Ang bilang ng thread kada pulgada ang tumutukoy kung gaano katiyakang pananatilihin ng board ang hugis nito sa ilalim ng presyon. Gumagamit kami ng 96 threads/inch na standard at 140 threads/inch para sa mga performance build. Mas mataas na densidad = mas flat na board = mas mahusay na glide.
+    - **Grade at kapal ng PVC** — Hindi pare-pareho ang lahat ng PVC. Ang 0.7 mm na PVC na inangkat mula sa Korea ay may mas mataas na tear strength at paglaban sa UV kaysa sa mas manipis na alternatibo. Itinutukoy namin ang grade ng materyal kada proyekto.
+    - **Konstruksyon ng rail** — Ang mga single-layer na rail ang pinakakaraniwang punto ng pagkabigo sa mga murang board. Dramatikong binabawasan ng double-layer at pinalakas na rail tape ang panganib ng butas sa rail. Lahat ng aming board ay gumagamit ng mga pinalakas na rail anuman ang antas ng konstruksyon.
+
+faqs:
+  tagline: FAQ
+  title: 'SUP Construction — Mga Madalas Itanong'
+  items:
+    - q: 'Aling uri ng konstruksyon ang dapat kong piliin para sa aking brand?'
+      a: 'Nakadepende ito sa iyong target na merkado at pagpo-posisyon sa presyo. Entry-level at big-box retail: single-layer. Mga rental fleet, club at mid-range na brand: double-layer. Performance, touring at premium: drop-stitch core. Karamihan sa mga brand ay nagsisimula sa double-layer bilang pinakamainam na balanse ng gastos, tibay at karanasan ng rider. Nagrerekomenda kami batay sa iyong partikular na merkado sa panahon ng pagsusuri ng feasibility.'
+    - q: 'Maaari ba akong mag-alok ng maraming antas ng konstruksyon sa ilalim ng isang brand?'
+      a: 'Oo — maraming brand ang nag-aalok ng dalawa o tatlong antas. Ginagawa namin ang tatlong konstruksyon sa parehong linya na may parehong mga QC gate, kaya maaari mong pagsamahin ang mga uri ng konstruksyon sa loob ng isang order. Ang hugis ng hull at mga graphic ay maaaring magkapareho sa mga antas; ang konstruksyon at mga materyal lamang ang nagbabago.'
+    - q: 'Ano ang pamantayan sa pressure test para sa lahat ng konstruksyon?'
+      a: 'Ang bawat board anuman ang uri ng konstruksyon ay dumadaan sa 18.0 PSI hold test na may auto-reject sa itaas ng 0.50 PSI na pagbaba ng presyon sa loob ng 24 oras. Ang mga single-layer na board ay rated para sa 12–15 PSI na presyon ng pagsakay, ang double-layer para sa 15–18 PSI, at ang drop-stitch core para sa 18–25 PSI. Ang presyon ng pagsubok ay lumalampas sa rated na presyon para sa lahat ng uri.'
+    - q: 'Paano naaapektuhan ng konstruksyon ang mga warranty claim?'
+      a: 'Ang mga single-layer na board ay bahagyang mas mataas ang rate ng warranty claim sa komersyal/rental na paggamit dahil sa pagkakalantad sa rail at pagkakaroon ng butas. Ang mga konstruksyong double-layer at drop-stitch core ay makabuluhang mas mababang rate ng claim. Nagbibigay kami ng data ng warranty kada antas mula sa aming mga production record sa yugto ng quotation.'
+
+cta:
+  title: 'Kailangan ng Tulong sa Pagpili ng Tamang Konstruksyon?'
+  subtitle: 'Sabihin sa amin ang iyong target na rider, punto ng presyo at merkado — ireerekumenda namin ang antas ng konstruksyon at magbibigay ng mga sample board para sa iyong pagsusuri.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Project Brief
+      href: /contact#project-brief
+    - text: Tingnan ang mga detalye ng OEM manufacturing
+      href: /oem-manufacturing
+    - text: Ihambing ang OEM, ODM at Private Label
+      href: /oem-odm-private-label-comparison

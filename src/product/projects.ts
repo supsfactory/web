@@ -14715,6 +14715,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['การกำหนดค่าโยคะ', 'การคลุมหน้าบอร์ดเต็มพื้นที่', 'กองเรือโปรแกรม'],
     },
   ],
+  tl: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Mga Operator ng Rental Fleet',
+      region: 'Mediterranean — Spain, Italy, Greece',
+      productCategory: 'Rental-grade na Inflatable SUP (10′6″ + 11′0″)',
+      projectStage: 'Pagsusuri ng fleet → Pag-apruba ng sample → Phased delivery sa 3 batch',
+      manufacturingScope: 'Spec ng fleet, reinforced na konstruksyon, phased na produksyon, supply ng piyesa',
+      keyRequirements: 'Matibay na rental board, phased delivery sa bawat istasyon, mas mababang rate ng maagang pagpapalit',
+      qualityFocus: 'Reinforced na konstruksyon, air-tightness, artwork ng fleet, kumpleteness ng kit',
+      navLabel: 'Coastal Rental Fleet',
+      metaTitle: 'Coastal Rental Fleet | 320 Board sa 120 Araw — iSupfactory',
+      metaDescription:
+        'Paano nakabuo ang isang rental operator sa Mediterranean ng 320-board na coastal fleet sa Spain, Italy at Greece — tatlong phased na batch sa loob ng 120 araw, na may tinatayang 20–25% na pagbawas sa maagang pagpapalit.',
+      kicker: 'Coastal Rental Project',
+      h1: 'Paano Nakabuo ang Isang Rental Operator sa Mediterranean ng 320-Board na Coastal Fleet sa Loob ng 120 Araw',
+      intro: [
+        'Ang isang coastal rental operator na nagpapatakbo ng mga istasyon sa Spain, Italy at Greece ay nangangailangan ng matibay na fleet para sa high-rotation na tag-araw — naihahatid sa tatlong batch, tama sa pagbubukas ng bawat istasyon.',
+      ],
+      industry: 'Mga Operator ng Rental Fleet',
+      requirement: '320 rental board sa dalawang laki — 10′6″ at 11′0″ — sa mga coastal na istasyon sa tatlong bansa, naihahatid sa tatlong phased na batch sa loob ng 120 araw.',
+      challenge:
+        'Ang pang-araw-araw na rental rotation ay mabilis nakakasira ng board, at ang rate ng maagang pagpapalit ng operator ay umaabot sa 20–25%. Magkakaiba ang petsa ng pagbubukas ng mga istasyon sa tatlong bansa, kaya hindi gagana ang isahang paghahatid — gayundin ang isang-size na fleet.',
+      solution:
+        'Dalawang matibay na rental platform sa mga laking sumasaklaw sa karamihan ng mga nagre-rent, reinforced na konstruksyon para sa high-rotation na paggamit, at tatlong production batch na naka-iskedyul para dumating sa pagbubukas ng bawat istasyon — kasama ang piyesa pack at gabay sa pagkukumpuni kada istasyon.',
+      product: 'Rental-grade na inflatable SUP — 10′6″ at 11′0″ na platform na may reinforced na rail at UV-stable na materyal, kit kada istasyon.',
+      process: [
+        { title: 'Pagsusuri ng fleet', body: 'Ang pagbubukas ng mga istasyon at dami ng rotation ang nagtatakda ng dalawang laki at alokasyon ng batch.' },
+        { title: 'Pagpili ng board', body: 'Pinili ang 10′6″ at 11′0″ na rental platform para sa coverage ng nagre-rent at tibay.' },
+        { title: 'Phased na produksyon', body: 'Tatlong batch na naka-iskedyul ayon sa petsa ng pagbubukas ng bawat istasyon.' },
+        { title: 'Paghahatid at suporta', body: 'Naihatid ang fleet kada batch na may piyesa pack at gabay sa pagkukumpuni kada istasyon.' },
+      ],
+      result:
+        'Lahat ng tatlong batch ay dumating sa loob ng 120 araw, tama sa pagbubukas ng bawat istasyon. Inaasahang mapapababa ng mga reinforced na platform ang rate ng maagang pagpapalit nang tinatayang 20–25%, na may piyesa pack na sumasaklaw sa field repair sa pagitan ng mga season.',
+      outcome: '320 board · 120 araw · 3 batch · tinatayang −20–25% maagang pagpapalit.',
+      metrics: [
+        { value: '320', label: 'board sa dalawang laki' },
+        { value: '120', label: 'araw mula order hanggang huling batch' },
+        { value: '3', label: 'phased na paghahatid, isa kada pagbubukas ng istasyon' },
+        { value: '−20–25%', label: 'tinatayang rate ng maagang pagpapalit' },
+      ],
+      takeaways: [
+        'Pinaparating ng phased na batch ang fleet nang eksakto sa pagbubukas ng bawat istasyon — walang idle na inventory, walang late na simula.',
+        'Ang dalawang laki (10′6″ at 11′0″) ay sumaklaw sa karamihan ng mga nagre-rent nang hindi sinasalaula ang fleet.',
+        'Ang reinforced na konstruksyon ang gumagalaw ng numero ng maagang pagpapalit, hindi lang ang presyo.',
+        'Ang piyesa pack kada istasyon ay nagpapanatiling gamit-ready ang mga board sa pagitan ng buong season.',
+      ],
+      customizations: [
+        '10′6″ at 11′0″ na rental platform na tumutugma sa profile ng nagre-rent',
+        'Reinforced na rail at UV-stable na materyal para sa high-rotation na paggamit',
+        'Fleet artwork at pagbibigay-numero kada istasyon',
+        'Produksyon sa tatlong batch na nakahanay sa pagbubukas ng mga istasyon',
+        'Piyesa pack at gabay sa pagkukumpuni kada istasyon',
+        'Split-site na packing at beripikasyon ng paghahatid kada batch',
+      ],
+      inspectionFocus: [
+        'Beripikasyon ng reinforced na konstruksyon kada board',
+        'Pag-i-inflate at air-tightness sa bawat board',
+        'Katumpakan ng fleet artwork at numero ng istasyon',
+        'Kumpleteness ng accessory at piyesa pack kada istasyon',
+        'Pagsusuri ng packing para sa split-site, multi-batch na paghahatid',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng operator at lokasyon ng mga istasyon. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Phased na paghahatid ng fleet', 'Rental-grade na konstruksyon', 'Mas mababang rate ng pagpapalit'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Mga Distributor at Wholesaler',
+      region: 'Europe',
+      productCategory: 'Private Label na Inflatable SUP (2 SKU)',
+      projectStage: 'Pagpaplano ng linya → Pag-apruba ng sample → Paghahatid ng dami sa 90 araw',
+      manufacturingScope: 'Private-label na branding, retail packaging, volume na produksyon, suporta sa reorder',
+      keyRequirements: 'Dalawang market-proven na SKU sa ilalim ng sariling brand ng distributor, EU retail packaging, pag-align sa petsa ng season',
+      qualityFocus: 'Katampakan ng artwork, barcode at label kada merkado, kumpleteness ng kit, air-tightness',
+      navLabel: 'Distributor Private Label',
+      metaTitle: 'EU Distributor Private Label | 1,200 Board sa 90 Araw — iSupfactory',
+      metaDescription:
+        'Paano nilunsad ng isang European distributor ang 1,200-board na private-label na SUP line sa loob ng 90 araw — dalawang SKU, EU retail packaging, at Q4 na repeat order sa parehong naka-lock na specification.',
+      kicker: 'Private Label Project',
+      h1: 'Paano Nilunsad ng Isang European Distributor ang 1,200-Board na Private-Label na SUP Line sa Loob ng 90 Araw',
+      intro: [
+        'Gusto ng isang European distributor ng sariling branded na SUP line sa shelf para sa tag-araw — dalawang market-proven na SKU, kumpletong retail packaging, at walang sariling ugnayan sa pabrika.',
+      ],
+      industry: 'Mga Distributor at Wholesaler',
+      requirement: '1,200 branded na board sa dalawang SKU — 10′6″ all-around at 12′6″ touring — na may EU retail packaging, naihatid sa loob ng 90 araw.',
+      challenge:
+        'Nakapirmi ang shelf window ng tag-araw, kaya ang lahat ng 1,200 board at packaging nito ay kailangang dumating nang sabay-sabay at on time. Ang private-label na packaging — barcode, label, manual — ay dapat tumugma sa EU retail requirements, at walang karanasang SUP factory ang distributor na mahuhugutan.',
+      solution:
+        'Dalawang market-proven na platform na pinili para sa retail range, buong private-label na artwork at EU retail packaging na pinamahalaan sa isang programa, at produksyon na naka-iskedyul para sabay na maihatid ang dalawang SKU sa loob ng 90-araw na window — na may naka-lock na specification para sa malinis na repeat order.',
+      product: 'Private label na inflatable SUP — 10′6″ all-around at 12′6″ touring, na may branded na paddle, pump, backpack at nakalimbag na retail carton.',
+      process: [
+        { title: 'Pagpaplano ng linya', body: 'Pinili ang dalawang SKU — 10′6″ all-around at 12′6″ touring — para sa retail coverage.' },
+        { title: 'Pag-apruba ng sample', body: 'Kinumpirma ang artwork, packaging at finish sa pisikal na board.' },
+        { title: 'Produksyon sa 90 araw', body: 'Iniskedyul ang volume para sabay na maihatid ang dalawang SKU para sa season window.' },
+        { title: 'Q4 reorder', body: 'Inilagay ang repeat order sa parehong naka-lock na specification.' },
+      ],
+      result:
+        'Lahat ng 1,200 board na may kumpletong retail packaging ay naihatid sa loob ng 90 araw, just in time para sa shelf window ng tag-araw. Nabenta ang linya at bumalik ang distributor sa Q4 na may repeat order sa parehong naka-lock na specification.',
+      outcome: '1,200 board · 90 araw · 2 SKU · Q4 repeat order.',
+      metrics: [
+        { value: '1,200', label: 'board sa isang paglulunsad' },
+        { value: '90', label: 'araw hanggang buong paghahatid' },
+        { value: '2', label: 'retail SKU, parehong on time para sa window' },
+        { value: 'Q4', label: 'repeat order sa parehong spec' },
+      ],
+      takeaways: [
+        'Ang pagsimula sa dalawang proven na SKU ay pinananatiling mababa ang risk ng inventory habang pinupuno pa rin ang retail range.',
+        'Ang isang programang sumasaklaw sa board, accessory at packaging ay nag-aalis ng isang karaniwang punto ng pagkabigo sa paglulunsad.',
+        'Ang nakapirming petsa ng season ay nagpipilit sa iskedyul — dapat ituring ng production planning ito bilang hindi mababago.',
+        'Ang pag-lock sa specification sa paglulunsad ay ginagawang malinis at consistent ang mga repeat order.',
+      ],
+      customizations: [
+        '10′6″ all-around at 12′6″ touring platform para sa retail range',
+        'Private-label na deck, ilalim at packaging artwork',
+        'Branded na paddle, pump at backpack kada SKU',
+        'Nakalimbag na retail carton, barcode, label at user manual para sa EU retail',
+        'Naka-lock na BOM at specification para sa consistency ng repeat order',
+        'Batched na paghahatid na nakahanay sa retail launch window',
+      ],
+      inspectionFocus: [
+        'Katampakan ng artwork laban sa mga aprubadong private-label na file',
+        'Beripikasyon ng barcode, label at manual kada merkado',
+        'Kumpleteness ng kit kada SKU sa buong 1,200-board na run',
+        'Spot check ng air-tightness habang nasa produksyon',
+        'Beripikasyon ng carton at packing kada SKU',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng distributor at mga retail customer nito. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Private label', '2-SKU na retail range', 'Paghahatid ayon sa season window'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Resort at Hospitality',
+      region: 'Europe / North America',
+      productCategory: 'All-Around na Inflatable SUP',
+      projectStage: 'Pag-apruba ng sample → Volume na produksyon → Pag-refresh ng fleet',
+      manufacturingScope: 'Graphics, accessory, packing at produksyon ng fleet',
+      keyRequirements: 'Tibay para sa rental, compact na storage, buong branding ng property',
+      qualityFocus: 'Air-tightness, katampakan ng artwork, kumpleteness ng accessory, pagmamarka ng carton',
+      navLabel: 'Luxury Resort SUP Fleet',
+      metaTitle: 'Luxury Resort SUP Fleet | 100 Branded na Board — iSupfactory',
+      metaDescription:
+        'Paano inakbayan ng isang luxury resort ang beach program nito ng 100 branded na SUP board — custom graphics, rental-grade na konstruksyon at pamamahala ng fleet kada season.',
+      kicker: 'Resort Project',
+      h1: 'Paano Naging Standard ng Isang Luxury Resort ang 100-Board na Branded na SUP Fleet',
+      intro: [
+        'Gusto ng isang luxury resort na maramdaman ng beach program nito na bahagi ito ng property — branded na board sa palette ng resort, sapat ang tibay para sa pang-araw-araw na paggamit ng guest, at madaling iimbak sa pagitan ng mga season.',
+      ],
+      industry: 'Resort at Hospitality',
+      requirement: '100 branded na SUP board para sa rental ng guest, sa palette ng property.',
+      challenge:
+        'Ang pang-araw-araw na rental ay mabilis nakakasira sa generic na fleet, at limitado ang storage sa labas ng season. Kailangan ng resort ang mga board na nakakaligtas sa mabigat na paggamit, kumportableng nakaimbak at may buong branding ng property.',
+      solution:
+        'Rental-grade na inflatable na konstruksyon na may reinforced na rail at UV-resistant na materyal, full-board graphics sa mga kulay ng resort, at branded na paddle at pump bilang bahagi ng fleet package.',
+      product: 'Custom na inflatable SUP — 11′ all-around na platform, branded na deck graphics at accessory.',
+      process: [
+        { title: 'Konsultasyon ng fleet', body: 'Ang dami ng guest, shoreline at haba ng season ang nagtatakda ng laki ng fleet at mix ng board.' },
+        { title: 'Branded na sample', body: 'Inaprubahan ang mga kulay at logo sa pisikal na board bago ang produksyon.' },
+        { title: 'Produksyon at QC', body: 'Ginawa ang 100 board na may multi-point na QC sa buong run.' },
+        { title: 'Paghahatid at refresh', body: 'Paghahatid kada season, piyesa at refresh program para sa mga susunod na season.' },
+      ],
+      result:
+        'Naipaulan ang fleet on time para sa season, nakaimbak ang mga board sa iisang kwarto sa labas ng season, at ang feedback ng guest sa branded na kagamitan ay humantong sa pagpapalawak ng fleet sa susunod na taon.',
+      outcome: 'On time na paglulunsad ng season, 100% branded na fleet, paglawak sa susunod na season.',
+      customizations: [
+        'Pinili ang platform, laki at konstruksyon ng board para sa pang-araw-araw na rental',
+        'Full-board na deck graphics sa palette ng property',
+        'Branding ng rail at pagkakalagay ng logo na inaprubahan sa pisikal na sample',
+        'Branded na paddle, pump at accessory set para sa bawat board',
+        'Pagbibigay-numero at color-coding ng fleet sa buong run',
+        'Compact na konpigurasyon ng storage at saklaw ng seasonal refresh',
+      ],
+      inspectionFocus: [
+        'Pag-i-inflate at air-tightness sa bawat board',
+        'Kondisyon ng valve at reinforced na rail',
+        'Katampakan ng artwork at tugma ng kulay sa aprubadong sample',
+        'Kumpleteness ng accessory at kit kada board',
+        'Pagmamarka ng carton at label ng fleet bago i-release ang pagpapadala',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng resort at mga brand asset nito. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Branded na guest fleet', 'Rental-grade na konstruksyon', 'Seasonal refresh'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Mga Retail at Outdoor Brand',
+      region: 'Europe',
+      productCategory: 'All-Around na Inflatable SUP (private label)',
+      projectStage: 'Pag-apruba ng sample → Validation run → Pag-scale',
+      manufacturingScope: 'Artwork ng produkto at packaging, sampling, produksyon, pagpapanatili ng tooling',
+      keyRequirements: 'Nabebentang linya nang walang sariling SUP design o manufacturing',
+      qualityFocus: 'Version control ng artwork, katampakan ng packaging, kumpleteness ng kit',
+      navLabel: 'Private Label Brand Launch',
+      metaTitle: 'Private Label SUP Launch | Brand Extension — iSupfactory',
+      metaDescription:
+        'Paano pumasok ang isang umiiral na outdoor brand sa SUP gamit ang private label na product line — mula logo hanggang unang container, na may scalable na MOQ.',
+      kicker: 'Private Label Project',
+      h1: 'Paano Nilunsad ng Isang Outdoor Brand ang Private-Label na SUP Line Mula Logo Hanggang Unang Container',
+      intro: [
+        'Gusto ng isang sports retailer na may matatag nang brand na pumasok sa paddle sports nang hindi bumubuo ng ugnayan sa pabrika — isang nabebentang SUP line sa sarili nitong pangalan.',
+      ],
+      industry: 'Mga Retail at Outdoor Brand',
+      requirement: 'Isang private label na SUP line — logo, kulay at packaging sa mga proven na platform, unang run sa 50pcs.',
+      challenge:
+        'Walang sariling SUP design team, walang karanasan sa manufacturing, at unang order na sapat ang liit para subukan ang merkado bago mag-scale.',
+      solution:
+        'Buong produkto at packaging artwork na binuo mula sa brand assets, 50pcs na validation run, pagkatapos ay pag-scale sa parehong beripikadong platform na may tooling na iniingatan para sa brand.',
+      product: 'Private label na inflatable SUP — branded na deck, paddle, pump, backpack at nakalimbag na carton.',
+      process: [
+        { title: 'Brand intake', body: 'Ang logo, mga kulay at brand guidelines ay naging artwork ng board at packaging.' },
+        { title: 'Pag-apruba ng sample', body: 'Kinumpirma ng pisikal na sample ang finish, mga kulay at packaging.' },
+        { title: 'Validation run', body: 'Naipagbili ang unang run na 50pcs bago mag-scale.' },
+        { title: 'Pag-scale', body: 'Produksyon sa antas ng container order na may consistent na kalidad, mga disenyo na pag-aari ng brand.' },
+      ],
+      result:
+        'Naipagbili ng linya ang validation run nito sa loob ng isang season at umakyat sa container order — ang brand ang may-ari ng lahat ng disenyo at tooling.',
+      outcome: 'Naberipika sa isang season, umakyat sa mga container order.',
+      customizations: [
+        'Platform, laki at kulay ng board na naka-map sa brand line',
+        'Deck, ilalim at packaging artwork na binuo mula sa brand assets',
+        'Branded na paddle, pump, backpack at accessory kit',
+        'Nakalimbag na retail carton at layout ng label',
+        'Bersyon ng barcode at user manual para sa target na merkado',
+        'Pag-aari ng tooling at artwork na nakalaan para sa brand',
+      ],
+      inspectionFocus: [
+        'Tugma ng artwork version sa mga aprubadong file',
+        'Katampakan ng kulay at finish sa pisikal na sample',
+        'Beripikasyon ng packaging, barcode at manual',
+        'Kumpleteness ng kit sa buong validation run',
+        'Spot check ng air-tightness habang nasa produksyon',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng brand at mga komersyal na detalye. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Brand extension', 'Disenyo ng packaging', 'Scalable na MOQ'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Mga Paddle Club at Team',
+      region: 'North America',
+      productCategory: 'Training na Inflatable SUP',
+      projectStage: 'Pag-apruba ng sample → Produksyon ng fleet → Reorder para sa paglawak',
+      manufacturingScope: 'Branding ng club, produksyon ng fleet, suporta sa piyesa',
+      keyRequirements: 'Nagkakaisang team look, masikip na badyet, magkakatulad na paglawak sa hinaharap',
+      qualityFocus: 'Katampakan ng artwork, air-tightness, kumpleteness ng kit, consistency ng reorder',
+      navLabel: 'Club Team Boards',
+      metaTitle: 'Club Team SUP Boards | Brand Refresh ng Fleet — iSupfactory',
+      metaDescription:
+        'Paano muling nag-brand at nag-refresh ang isang paddling club ng fleet nito ng 25 branded na training board — team graphics, suporta sa piyesa at consistent na reorder.',
+      kicker: 'Club Project',
+      h1: 'Paano Muling Nag-Brand ang Isang Paddling Club sa 25-Board na Training Fleet',
+      intro: [
+        'Muling nag-brand ang isang paddling club at kailangan nitong tumugma ang kagamitan — isang nagkakaisang team fleet para sa training at regatta, nang walang hindi-tugmang stock.',
+      ],
+      industry: 'Mga Paddle Club at Team',
+      requirement: '25 branded na training board na may pangalan, kulay at logo ng club, kasama ang piyesang pamalit.',
+      challenge:
+        'Hindi nagtutugma at walang brand ang umiiral na fleet; masikip ang badyet at kailangan ng magkakatulad na tugmang stock ang paglawak sa hinaharap.',
+      solution:
+        'Branding ng club sa bawat board, presyo ng fleet para sa dami, at piyesa + gabay sa pagkukumpuni upang pahabain ang buhay ng board.',
+      product: 'Custom na team SUP — hugis na pang-training na may graphics ng club, kasama ang pamalit na fin at repair kit.',
+      process: [
+        { title: 'Club intake', body: 'Sinuri ang membership, uri ng session at kasalukuyang kagamitan.' },
+        { title: 'Pagpili ng board', body: 'Hugis na pang-training at pang-beginner na tumutugma sa programa ng club.' },
+        { title: 'Branding', body: 'Pangalan, mga kulay at logo ng club na naka-print sa buong fleet.' },
+        { title: 'Paghahatid at paglago', body: 'Naihatid ang fleet na may piyesa; magkakatulad na reorder para sa paglawak.' },
+      ],
+      result:
+        'Nagtatrain ang mga miyembro sa magkakatugmang branded na kagamitan, at pinalawak ng club ang fleet sa susunod na season na may magkakatulad na reorder sa parehong kalidad.',
+      outcome: 'Nagkakaisang fleet, magkakatulad na reorder para sa paglawak.',
+      customizations: [
+        'Training at beginner platform na tumutugma sa programa ng club',
+        'Pangalan, mga kulay at logo ng club na naka-print sa buong fleet',
+        'Pagbibigay-numero ng board at pagpapangkat ng laki kada training group',
+        'Pamalit na fin at repair kit bilang accessory ng fleet',
+        'Naka-lock na reorder specification para sa magkakatulad na paglawak sa hinaharap',
+      ],
+      inspectionFocus: [
+        'Katampakan ng artwork ng pangalan, mga kulay at logo ng club',
+        'Beripikasyon ng pag-i-inflate at air-tightness',
+        'Kumpleteness ng accessory at repair kit',
+        'Consistency ng kulay sa buong 25-board na run',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan at lokasyon ng club. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Branding ng club', 'Presyo ng fleet', 'Suporta sa piyesa'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Edukasyon at Mga Programang Pangkabataan',
+      region: 'Europe',
+      productCategory: 'Beginner at Multi-Person na Inflatable SUP',
+      projectStage: 'Pagsusuri ng programa → Pag-apruba ng sample → Paghahatid ng fleet',
+      manufacturingScope: 'Disenyo ng package, produksyon, piyesa at suporta sa renewal',
+      keyRequirements: 'Kagamitang safety-first, dami ayon sa laki ng klase, pamamahala nang may limitadong staff',
+      qualityFocus: 'Stability, air-tightness, kumpleteness ng accessory, gabay sa paggamit',
+      navLabel: 'School Program Fleet',
+      metaTitle: 'School SUP Program | Beginner Fleet — iSupfactory',
+      metaDescription:
+        'Paano nilunsad ng isang paaralan ang paddle sports elective na may 15-board na beginner fleet at multi-person na board — kagamitang safety-first para sa pagtuturo.',
+      kicker: 'School Project',
+      h1: 'Paano Nilunsad ng Isang Paaralan ang 15-Board na Beginner Fleet para sa Pagtuturo ng Paddle Sports',
+      intro: [
+        'Ang isang paaralang naglulunsad ng paddle sports elective ay nangangailangan ng kagamitang stable at ligtas para sa first-timer, sukat ayon sa klase, at madaling pamahalaan nang may limitadong staff.',
+      ],
+      industry: 'Edukasyon at Mga Programang Pangkabataan',
+      requirement: 'Isang beginner fleet para sa laki ng klase, kabilang ang multi-person na board para sa unang aralin.',
+      challenge:
+        'Magkakaibang antas ng kakayahan, mahigpit na pangangailangan sa kaligtasan, procurement cycle ng paaralan, at badyet na dapat sumaklaw sa mga susunod na batch ng mag-aaral.',
+      solution:
+        'Malapad at high-volume na beginner board at multi-person na board, presyo ng programa na tumutugma sa dami ng klase, at malinaw na gabay sa paggamit para sa mga instructor.',
+      product: 'Beginner SUP fleet — stable na platform na may reinforced na konstruksyon para sa mahabang buhay ng programa.',
+      process: [
+        { title: 'Pagsusuri ng programa', body: 'Ang laki ng klase, lugar ng tubig at setup ng instructor ang nagtatakda ng package.' },
+        { title: 'Pagbuo ng package', body: 'Uri at dami ng board na tumutugma sa pagtuturo.' },
+        { title: 'Pag-apruba ng sample', body: 'Beripikado ang stability at konstruksyon sa pisikal na board.' },
+        { title: 'Paghahatid at renewal', body: 'Bulk na supply, piyesa at reorder para sa bagong batch ng mag-aaral.' },
+      ],
+      result:
+        'Iniulat ng mga instructor ang mas mabilis na progreso sa unang session sa mga stable na platform, at nag-renew ang programa ng kagamitan na may tumutugmang reorder sa susunod na taon.',
+      outcome: 'Mas mabilis na kurba ng pagkatuto, na-renew ang kagamitan sa susunod na taon.',
+      customizations: [
+        'Malapad at high-volume na beginner platform para sa mga unang session',
+        'Kasama ang multi-person na board para sa group lesson',
+        'Laki at dami ng board na tumutugma sa laki ng klase',
+        'Malinaw na gabay sa paggamit at label ng instruksyon',
+        'Reinforced na konstruksyon para sa mahabang buhay ng programa',
+        'Bulk na supply at reorder specification para sa renewal',
+      ],
+      inspectionFocus: [
+        'Beripikasyon ng stability at konpigurasyon ng deck',
+        'Pag-i-inflate at air-tightness sa bawat board',
+        'Kumpleteness ng accessory kada board at class kit',
+        'Katampakan ng gabay sa paggamit at label',
+        'Pagmamarka ng carton at pagsusuri ng packing ng class kit',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan at rehiyon ng paaralan. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Beginner fleet', 'Paglulunsad ng programa', 'Renewal order'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Mga Distributor at Wholesaler',
+      region: 'Dalawang export region',
+      productCategory: 'Mid-range na Inflatable SUP (6 SKU)',
+      projectStage: 'Pagpaplano ng linya → Pag-apruba ng sample → Supply sa maraming merkado',
+      manufacturingScope: 'Board, accessory at retail packaging sa iisang programa',
+      keyRequirements: 'Isang may-ari ng kalidad, consistent na branding, mas mababang inventory kada SKU',
+      qualityFocus: 'Air-tightness, katampakan ng artwork, katampakan ng barcode at label, tugma sa BOM',
+      navLabel: 'Distributor Line Expansion',
+      metaTitle: 'Distributor SUP Line Expansion | 6-SKU Program — iSupfactory',
+      metaDescription:
+        'Paano nagdagdag ang isang water-sports distributor ng buong mid-market na SUP range sa anim na SKU — isang pabrika, isang programa, ine-export sa maraming merkado.',
+      kicker: 'Distributor Project',
+      h1: 'Paano Nilunsad ng Isang Distributor ang 6-SKU na SUP Range sa Dalawang Merkado',
+      intro: [
+        'Gusto ng isang water-sports distributor na may dala-dalang kayak at accessory ng sarili nitong inflatable SUP range — nang hindi hinahati ang supply sa maraming pabrika para sa board, paddle at pump.',
+      ],
+      industry: 'Mga Distributor at Wholesaler',
+      requirement: 'Anim na SKU na mid-market na SUP range (10′6″ hanggang 12′6″ kasama ang accessory kit), na ine-export sa dalawang rehiyon.',
+      challenge:
+        'Ang hiwalay na pabrika para sa board, paddle at pump ay naging sanhi ng hindi consistent na branding, tatlong hiwalay na supply point at walang isang may-ari ng kalidad para sa warranty claim.',
+      solution:
+        'Isang programang sumasaklaw sa board, accessory at retail packaging; shared na accessory kit upang bawasan ang inventory kada SKU; at supply option na tumutugma sa setup ng bawat merkado.',
+      product: 'Anim na branded na retail SKU — inflatable SUP platform na may divider-packed na kumpletong kit sa nakalimbag na carton.',
+      process: [
+        { title: 'Pagpaplano ng linya', body: 'Ang mga gap sa merkado at price point ang nagtatakda ng anim na SKU at laman ng bundle.' },
+        { title: 'Nagkakaisang branding', body: 'Isang design system na inilapat sa board, paddle, pump at carton.' },
+        { title: 'Presyo ng programa', body: 'Volume pricing sa buong programa, hindi kada SKU.' },
+        { title: 'Split-market supply', body: 'Standard na export term para sa home region, full-service na term para sa pangalawang merkado.' },
+      ],
+      result:
+        'Nilunsad ang range sa parehong merkado sa loob ng isang season; ang shared na accessory kit ay nagbawas ng landed inventory, at ang mga isyu sa warranty ay naresolba sa pamamagitan ng isang contact sa pabrika.',
+      outcome: 'Multi-market na paglulunsad sa isang season, mas mababang landed inventory, isang punto ng warranty.',
+      customizations: [
+        'Anim na SKU mula 10′6″ hanggang 12′6″ kasama ang bundle ng accessory kit',
+        'Isang design system na inilapat sa board, paddle, pump at carton',
+        'Shared na accessory kit upang bawasan ang inventory kada SKU',
+        'Divider-packed na kumpletong kit sa nakalimbag na retail carton',
+        'Bersyon ng barcode, label at manual kada target na merkado',
+        'Supply term at setup ng packaging na tumutugma sa bawat merkado',
+      ],
+      inspectionFocus: [
+        'Tugma sa BOM kada konpigurasyon ng SKU',
+        'Katampakan ng artwork at branding sa buong anim na SKU',
+        'Katampakan ng barcode at label kada merkado',
+        'Kumpleteness ng accessory kit at divider packing',
+        'Beripikasyon ng air-tightness sa buong run',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng distributor at listahan ng customer. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Multi-SKU program', 'Kumpletong retail kit'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Mga Startup SUP Brand',
+      region: 'North America',
+      productCategory: 'ODM All-Around na Inflatable SUP',
+      projectStage: 'Konsepto → Trial run → Launch order',
+      manufacturingScope: 'ODM development, graphics, packaging, produksyon',
+      keyRequirements: 'Low-MOQ na unang run, pag-align sa petsa ng paglulunsad, tooling na iniingatan para sa brand',
+      qualityFocus: 'Air-tightness, katampakan ng artwork, beripikasyon ng packaging',
+      navLabel: 'Startup Brand 0→1 Launch',
+      metaTitle: 'Startup SUP Brand Launch | Mula Konsepto hanggang Unang Batch — iSupfactory',
+      metaDescription:
+        'Paano umusad ang isang SUP startup mula konsepto hanggang sa sold-out na unang batch — ODM development, 10 pcs na trial run, pagkatapos ay 200 pcs na branded na launch order.',
+      kicker: 'Startup Project',
+      h1: 'Mula Konsepto hanggang sa Sold-Out na 200-Board na Paglulunsad para sa Isang Startup SUP Brand',
+      intro: [
+        'Dalawang founder na may audience pero walang pabrika ang nais magbenta ng sarili nilang SUP — isang ODM board na binuo ayon sa kanilang spec, na may launch-size na order na hindi sila lulubog.',
+      ],
+      industry: 'Mga Startup SUP Brand',
+      requirement: 'ODM development sa mababang MOQ: 10 pcs na trial run para beripikahin, pagkatapos ay 200 pcs para sa paglulunsad.',
+      challenge:
+        'Walang design team, walang karanasan sa pag-import, at unang order na maliit para sa karamihan ng pabrika — pati na ang petsa ng paglulunsad na nakatali sa season ng northern hemisphere.',
+      solution:
+        'ODM development mula sa kanilang konsepto sa isang proven na platform, 10 pcs na trial run na sumasaklaw sa sample at beripikasyon ng supply, pagkatapos ay 200 pcs na branded na launch order na may tooling na iniingatan para sa brand.',
+      product: 'Branded na ODM inflatable SUP — custom na deck graphics, packaging, at retail-ready na sukat ng carton.',
+      process: [
+        { title: 'Concept call', body: 'Ang target rider, price point at petsa ng paglulunsad ang nagtakda ng base platform.' },
+        { title: 'Trial run', body: 'Napatunayan ng 10 pcs ang produkto at packaging nang buo.' },
+        { title: 'Launch order', body: 'Ginawa ang 200 pcs gamit ang beripikadong artwork at spec ng carton.' },
+        { title: 'Landas ng pag-scale', body: 'Iniingatan ang tooling para sa brand; reorder sa pinalaking presyo.' },
+      ],
+      result:
+        'Sold out ang unang batch sa loob ng ilang linggo mula nang magsimula ang season; ang feedback mula sa trial run ay nag-ayos ng isang isyu sa packaging bago pumasok ang malaking order sa produksyon.',
+      outcome: 'Sold-out na launch batch, naayos ang packaging bago mag-scale, mayroong landas ng reorder.',
+      customizations: [
+        'ODM board na binuo mula sa konsepto ng brand sa isang proven na platform',
+        'Custom na deck graphics at brand packaging',
+        'Retail-ready na sukat ng carton para sa launch order',
+        'Accessory set at konpigurasyon ng kit na tumutugma sa target rider',
+        'Tooling at artwork na iniingatan para sa brand',
+        'Produksyon na naka-iskedyul ayon sa petsa ng paglulunsad',
+      ],
+      inspectionFocus: [
+        'Katampakan ng artwork laban sa mga aprubadong file',
+        'Beripikasyon ng air-tightness sa trial run at launch order',
+        'Beripikasyon ng packaging at carton — kabilang ang ayos mula sa trial run',
+        'Kumpleteness ng accessory at kit',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng brand at mga detalye ng paglulunsad. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['ODM development', 'Low-MOQ na trial run', 'Pagpaplano ayon sa petsa ng season'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Mga Operator ng Rental Fleet',
+      region: 'North America',
+      productCategory: 'Rental-grade na All-Around na Inflatable SUP',
+      projectStage: 'Audit ng fleet → Uniform na produksyon → Seasonal refresh',
+      manufacturingScope: 'Spec ng fleet, produksyon, piyesa pack, refresh program',
+      keyRequirements: 'Isang uniform na board sa lahat ng site, tibay laban sa rental abuse',
+      qualityFocus: 'Beripikasyon ng reinforced na konstruksyon, air-tightness, kumpleteness ng kit',
+      navLabel: 'Multi-Site Rental Fleet',
+      metaTitle: 'Rental Fleet Expansion | 200 Board, 3 Site — iSupfactory',
+      metaDescription:
+        'Paano pinalitan ng isang multi-site rental operator ang halo-halong stock ng 200 uniform na board sa tatlong lokasyon — presyo ng fleet, seasonal refresh at supply ng piyesa.',
+      kicker: 'Rental Project',
+      h1: 'Pina-Standard ng Isang Fleet Operator ang 200-Board na Rental Fleet sa Tatlong Site',
+      intro: [
+        'Ang isang rental operator na may tatlong waterfront na lokasyon ay nangangailangan ng isang uniform na fleet sa halip na halo-halong stock — parehong board sa bawat site, may presyo para sa volume ng fleet.',
+      ],
+      industry: 'Mga Operator ng Rental Fleet',
+      requirement: '200 rental-grade na board sa tatlong site, na may seasonal refresh at field-repairable na piyesa.',
+      challenge:
+        'Ang halo-halong lumang stock ay nagpapahirap sa pagkukumpuni at pagpe-presyo; ang rental abuse ay nangangailangan ng reinforced na konstruksyon, at ang storage sa labas ng season ay nahahati sa tatlong site.',
+      solution:
+        'Isang rental-grade na platform sa lahat ng site na may reinforced na rail at UV-stable na materyal, presyo sa antas ng fleet para sa 200-board na volume, at piyesa pack na may gabay sa pagkukumpuni kada site.',
+      product: 'Rental-grade na inflatable SUP — 11′ all-around na platform na may reinforced na konstruksyon at repair kit.',
+      process: [
+        { title: 'Audit ng fleet', body: 'Ang dami bawat site at tsart ng paggamit ang nagtakda ng alokasyon sa mga lokasyon.' },
+        { title: 'Uniform na spec', body: 'Isang board sa lahat ng lugar — mas simpleng pagkukumpuni, pagpe-presyo at training.' },
+        { title: 'Presyo ng fleet', body: 'Volume discount sa pinagsamang 200-board na order.' },
+        { title: 'Piyesa at refresh', body: 'Piyesa pack kada site, pati ang nakatukoy na cycle ng seasonal replacement.' },
+      ],
+      result:
+        'Ang uniform na fleet ay nagbawas ng kalituhan sa pagkukumpuni kada site, ang pinagsamang pag-order ay nagbukas ng presyo ng fleet, at ang 200-board na programa ay naging baseline para sa seasonal renewal.',
+      outcome: 'Uniform na operasyon, mas mababang gastos kada unit, inuulit na seasonal cycle.',
+      customizations: [
+        'Isang rental-grade na platform sa lahat ng tatlong site',
+        'Reinforced na rail at UV-stable na materyal para sa rental abuse',
+        'Alokasyon bawat site at pagbibigay-numero ng fleet kada lokasyon',
+        'Piyesa pack kada site na may gabay sa pagkukumpuni',
+        'Nakatukoy na cycle ng seasonal replacement',
+      ],
+      inspectionFocus: [
+        'Beripikasyon ng reinforced na konstruksyon kada board',
+        'Pag-i-inflate at air-tightness sa bawat board',
+        'Kumpleteness ng accessory at repair kit kada site',
+        'Katampakan ng pagbibigay-numero ng fleet at label ng site',
+        'Pagsusuri ng packing para sa split-site na paghahatid',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng operator at mga lokasyon ng site. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Multi-site fleet', 'Rental-grade na konstruksyon', 'Seasonal renewal'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Mga Distributor ng Outdoor at Water Sports',
+      region: 'Europe',
+      productCategory: 'Touring na Inflatable SUP',
+      projectStage: 'Product brief → Pag-apruba ng sample → Volume na produksyon',
+      manufacturingScope: 'Pagsusuri ng platform, graphics, konpigurasyon ng accessory, retail packaging at produksyon',
+      keyRequirements: 'Performance pang-touring, project-specific na graphics, kumpletong retail kit',
+      qualityFocus: 'Air-tightness, katampakan ng artwork, kumpleteness ng accessory, pagmamarka ng carton',
+      navLabel: 'Touring SUP Range',
+      metaTitle: 'Touring SUP Range Development | Outdoor Distributor — iSupfactory',
+      metaDescription:
+        'Paano sinuportahan ng iSupfactory ang isang touring SUP range para sa isang European outdoor distributor — pagsusuri ng platform, project-specific na graphics, konpigurasyon ng accessory at retail packaging.',
+      kicker: 'Touring Project',
+      h1: 'Pag-develop ng Touring SUP Range para sa Isang European Outdoor Distributor',
+      intro: [
+        'Isang custom na inflatable SUP project na sumasaklaw sa pagsusuri ng platform, project-specific na graphics, konpigurasyon ng accessory, retail packaging at pagpaplano ng kalidad — mula pag-apruba ng sample hanggang paghahanda ng pagpapadala.',
+      ],
+      industry: 'Mga Distributor at Wholesaler',
+      requirement: 'Isang touring SUP range na may project-specific na graphics, konpigurasyon ng accessory at retail packaging, kumokontrol mula pag-apruba ng sample hanggang pagpapadala.',
+      challenge:
+        'Inaasahan ng mga touring paddler ang stability sa bilis at maipapangakong glide, kaya dapat suriin ang platform, dimensyon at volume bago ang produksyon. Dapat umiwas sa mga rail, EVA at posisyon ng valve ang artwork, at ang bawat retail kit ay dapat dumating nang kumpleto sa buong range.',
+      solution:
+        'Pagsusuri ng platform at dimensyon para sa touring performance, project-specific na graphics na nakahanay sa mga tampok ng board, konpigurasyon ng accessory na sumasaklaw sa paddle, leash at bag, pagpaplano ng retail packaging at kontroladong volume production na may nakatukoy na quality checkpoint.',
+      product: 'Touring inflatable SUP range — performance platform na may custom graphics, kumpletong accessory kit at retail-ready packaging.',
+      process: [
+        { title: 'Pagsusuri ng platform', body: 'Ang dimensyon, volume at rail profile pang-touring ay tumutugma sa target rider at merkado.' },
+        { title: 'Specification at artwork', body: 'Inihanda ang technical spec, pag-align ng artwork at customer-approved na BOM.' },
+        { title: 'Pag-apruba ng sample', body: 'Kinumpirma ang konstruksyon, graphics at kit sa pisikal na board.' },
+        { title: 'Produksyon at inspeksyon', body: 'Volume production na may quality checkpoint, beripikasyon ng packing at release ng pagpapadala.' },
+      ],
+      result:
+        'Umusad ang range mula pag-apruba ng sample hanggang paghahanda ng pagpapadala sa ilalim ng kontroladong dokumentasyon ng produkto, artwork, BOM at packing — ang aprubadong sample ang naging reference para sa produksyon at final inspection.',
+      outcome: 'Kontroladong landas mula sample hanggang produksyon; naka-lock ang graphics at packing bago ang produksyon.',
+      customizations: [
+        'Konpigurasyon ng touring platform, dimensyon at volume',
+        'Project-specific na graphics sa itaas, ilalim at rail',
+        'Layout ng EVA pad at konpigurasyon ng kulay',
+        'Fin system, layout ng bungee at accessory set',
+        'Branded na bag, bersyon ng user manual at retail packaging',
+        'Pagmamarka ng carton at mga requirement ng barcode para sa target na merkado',
+      ],
+      inspectionFocus: [
+        'Beripikasyon ng pag-i-inflate at air-tightness',
+        'Inspeksyon ng valve, rail at seam',
+        'Katampakan ng artwork laban sa mga aprubadong file',
+        'Kumpleteness ng accessory at kit',
+        'Beripikasyon ng retail packaging, barcode at pagmamarka ng carton',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng distributor at listahan ng customer. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Touring SUP range', 'Custom graphics', 'Retail packaging'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Mga Outdoor Retailer',
+      region: 'North America',
+      productCategory: 'Fishing Inflatable SUP',
+      projectStage: 'Pagsusuri ng konsepto → Pag-apruba ng sample → Produksyon ng programa',
+      manufacturingScope: 'Konpigurasyon ng platform, layout ng accessory, packaging at produksyon',
+      keyRequirements: 'Integrasyon ng fishing accessory, stable na platform, organisadong pack',
+      qualityFocus: 'Air-tightness, pagkakakabit ng accessory, katampakan ng artwork, kumpleteness ng pack',
+      navLabel: 'Fishing SUP Program',
+      metaTitle: 'Fishing SUP Development | Layout ng Accessory at Pack — iSupfactory',
+      metaDescription:
+        'Paano binuo ng iSupfactory ang konpigurasyon ng fishing SUP para sa isang outdoor retailer — layout ng accessory, organisadong pack at retail-ready na packing sa iisang kontroladong programa.',
+      kicker: 'Fishing Project',
+      h1: 'Fishing SUP Development para sa Isang Outdoor Retailer — Layout ng Accessory at Konpigurasyon ng Pack',
+      intro: [
+        'Isang fishing-specific na SUP project: stable na platform na kinonpigura ng mga fishing accessory zone, organisadong pack at retail-ready na packing — mula pagsusuri ng konsepto hanggang produksyon ng programa.',
+      ],
+      industry: 'Mga Retail at Outdoor Brand',
+      requirement: 'Konpigurasyon ng fishing SUP na may pagkakakabit ng accessory, organisadong pack at retail packaging, mula pagsusuri ng konsepto hanggang produksyon ng programa.',
+      challenge:
+        'Kailangan ng mga fishing board ng pagkakakabit ng accessory — rod holder, D-ring at zone ng crate — nang hindi isinasakripisyo ang stability. Dapat manatiling organisado ang pack sa ibabaw ng board, at dapat malinaw na ipakita ng packaging ang kategorya sa retail.',
+      solution:
+        'Malapad at stable na platform na may nakatukoy na accessory zone, posisyon ng D-ring at bungee para sa fishing gear, organisadong pack na may repair kit, at retail packaging na binuo sa iisang kontroladong programa.',
+      product: 'Fishing inflatable SUP — stable na platform na may mga fishing accessory zone, organisadong pack at retail-ready packaging.',
+      process: [
+        { title: 'Pagsusuri ng konsepto', body: 'Ang target na paggamit, dinadalang gear at estruktura ng pack ang nagtakda ng konpigurasyon.' },
+        { title: 'Layout ng accessory', body: 'Pinosisyon ang D-ring, bungee at storage zone sa deck.' },
+        { title: 'Pag-apruba ng sample', body: 'Beripikado ang stability at pagkakakabit ng accessory sa pisikal na board.' },
+        { title: 'Produksyon ng programa', body: 'Nakatukoy na quality checkpoint, beripikasyon ng pack at release ng pagpapadala.' },
+      ],
+      result:
+        'Nakumpirma ang konpigurasyon sa aprubadong sample — nagkakaugnay ang pagkakakabit ng accessory, estruktura ng pack at packaging bago ang produksyon — at ang programa ay naipadala na may beripikadong kit.',
+      outcome: 'Naka-lock ang layout ng accessory at pack sa yugto ng sample; naipadala ang beripikadong kit.',
+      customizations: [
+        'Stable at malapad na platform na may mga fishing accessory zone',
+        'Posisyon ng rod holder, D-ring at bungee',
+        'Layout ng deck para sa paglalagay ng crate at tackle',
+        'Pagpili ng paddle, fin at leash para sa pagiging pampangingisda',
+        'Organisadong accessory pack at repair kit',
+        'Retail packaging para sa kategorya ng fishing SUP',
+        'Barcode at pagmamarka ng carton para sa target na merkado',
+      ],
+      inspectionFocus: [
+        'Beripikasyon ng pagkakakabit ng accessory at pagkakalagay ng D-ring',
+        'Beripikasyon ng pag-i-inflate at air-tightness',
+        'Katampakan ng artwork at layout ng deck',
+        'Kumpleteness ng pack at konpigurasyon ng accessory',
+        'Beripikasyon ng retail packaging at pagmamarka ng carton',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan ng retailer at mga detalye ng channel. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Konpigurasyon ng fishing', 'Layout ng accessory', 'Organisasyon ng pack'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Mga Paaralan at Programa ng Water Sports',
+      region: 'Europe',
+      productCategory: 'Yoga Inflatable SUP',
+      projectStage: 'Pagsusuri ng programa → Pag-apruba ng sample → Paghahatid ng fleet',
+      manufacturingScope: 'Konpigurasyon ng stable platform, deck coverage, produksyon at packaging ng programa',
+      keyRequirements: 'Stability para sa group practice, buong EVA deck coverage, consistent na fleet',
+      qualityFocus: 'Deck coverage, air-tightness, katampakan ng artwork, kumpleteness ng kit',
+      navLabel: 'Yoga SUP Program',
+      metaTitle: 'Yoga SUP Development | Training Program — iSupfactory',
+      metaDescription:
+        'Paano binuo ng iSupfactory ang stable na yoga SUP na konpigurasyon para sa isang water-sports training program — buong deck coverage at consistent na fleet ng programa.',
+      kicker: 'Yoga Project',
+      h1: 'Pag-develop ng Stable na Yoga SUP na Konpigurasyon para sa Isang Water-Sports Training Program',
+      intro: [
+        'Isang yoga SUP na konpigurasyon para sa training program: malapad at high-volume na platform na may buong EVA deck coverage, ginawa bilang consistent na fleet para sa group practice.',
+      ],
+      industry: 'Edukasyon at Mga Programang Pangkabataan',
+      requirement: 'Stable na yoga SUP na konpigurasyon na may buong deck coverage para sa group practice, sa dami sa antas ng programa.',
+      challenge:
+        'Ang yoga practice ay nangangailangan ng malapad at high-volume na platform na tunay na matatag sa tubig. Kailangan ng mga grupo ng consistent na board, at kailangan ng mga instructor ng malinaw na gabay kasama ang manageable na storage sa pagitan ng session.',
+      solution:
+        'Malapad at high-volume na platform na may buong EVA deck coverage, consistent na konpigurasyon ng fleet sa buong programa, at gabay para sa instructor at label ng programa.',
+      product: 'Yoga inflatable SUP — stable na platform na may buong deck pad coverage at consistent na fleet ng programa.',
+      process: [
+        { title: 'Pagsusuri ng programa', body: 'Ang estilo ng practice, laki ng grupo at storage ang nagtakda ng konpigurasyon.' },
+        { title: 'Konpigurasyon', body: 'Itinakda ang platform, deck coverage at finish sa buong fleet.' },
+        { title: 'Pag-apruba ng sample', body: 'Beripikado ang stability at deck coverage sa pisikal na board.' },
+        { title: 'Paghahatid ng fleet', body: 'Ginawa ang dami sa antas ng programa na may beripikasyon ng kit at packaging.' },
+      ],
+      result:
+        'Naihatid ang fleet bilang isang consistent na konpigurasyon — bawat board ay tumutugma sa aprubadong sample sa stability, deck coverage at finish — kasama ang gabay para sa mga instructor.',
+      outcome: 'Consistent na fleet na tumutugma sa aprubadong sample; beripikado ang packaging ng programa.',
+      customizations: [
+        'Malapad at high-volume na platform para sa stability sa pagtayo',
+        'Buong EVA deck coverage sa buong usable na area',
+        'Layout ng deck at posisyon ng strap para sa practice',
+        'Consistent na kulay at finish sa buong fleet',
+        'Gabay para sa instructor at label ng programa',
+        'Konpigurasyon ng storage at packaging ng programa',
+      ],
+      inspectionFocus: [
+        'Inspeksyon ng deck coverage at pagdikit ng EVA',
+        'Beripikasyon ng pag-i-inflate at air-tightness',
+        'Beripikasyon ng stability sa aprubadong sample',
+        'Consistency ng artwork at finish sa buong run',
+        'Kumpleteness ng kit at pagsusuri ng packaging ng programa',
+      ],
+      confidentiality:
+        'Ayon sa kasunduan, hindi ibinubunyag ang pangalan at lokasyon ng programa. Inihaharap ang proyektong ito nang anonymous upang protektahan ang komersyal na kompidensyalidad.',
+      tags: ['Konpigurasyon ng yoga', 'Buong deck coverage', 'Fleet ng programa'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -14859,6 +15518,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'โปรเจกต์การผลิต SUP จริง: รีสอร์ท แบรนด์ คลับ และโรงเรียนเปลี่ยนความต้องการผลิตภัณฑ์ให้เป็นบอร์ดพาเดิลสำเร็จรูปได้อย่างไรกับ iSupfactory',
     h1: 'โปรเจกต์ — วิธีที่เราพัฒนาผลิตภัณฑ์ SUP ร่วมกับลูกค้า',
+  },
+  tl: {
+    metaTitle: 'Mga Proyekto ng SUP Development at Mga Pag-aaral ng Kaso | iSupfactory',
+    metaDescription:
+      'Mga tunay na proyekto ng SUP manufacturing: kung paano ginawa ng mga resort, brand, club at paaralan ang mga kinakailangan sa produkto bilang tapos na paddle board kasama ang iSupfactory.',
+    h1: 'Mga Proyekto — Kung Paano Namin Nagde-develop ng Mga Produkto ng SUP Kasama ang mga Kliyente',
   },
 }
 

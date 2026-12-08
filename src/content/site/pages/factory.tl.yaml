@@ -1,0 +1,347 @@
+meta:
+  title: 'Factory at Manufacturing — Inflatable SUP OEM'
+  description: 'I-tour ang pabrika ng Vatrad: 12,500 m² na planta na may cutting, RF welding, printing, assembly, at quality lab para sa inflatable SUP OEM/ODM manufacturing.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Factory
+  title: Factory at Manufacturing
+  subtitle: 12,500 m2 na pabrika ng SUP sa Qingdao, China — custom na paggawa ng SUP mula sa raw PVC material hanggang sa tapos na inflatable paddle board
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Sertipikadong pabrika ng inflatable SUP sa Qingdao, China: ISO 9001, ISO 25649, BSCI, CE, REACH at RoHS. 12,500 m² na planta na may 4 na espesyalisadong workshop, 350+ manggagawa, 120,000+ board na nagagawa taun-taon (10,000 board/buwan sa 4 na awtomatikong linya). Ang bawat board ay pinre-pressure-test sa 18.0 PSI sa loob ng 24 oras, dumadaan sa 100-point na assembly checklist, at may 10-taon na material traceability.'
+  verified: 'Setyembre 2026'
+
+intro:
+  - Bilang dibisyon ng paggawa ng **Qingdao Vatrad Group Co., Ltd.**, kinokontrol ng Vatrad ang bawat yugto ng paggawa ng inflatable SUP — mula sa pagdating ng raw PVC material hanggang sa huling pre-delivery inspection ng tapos na paddle board. Ang aming pasilidad ng paggawa sa Qingdao Economic Development Zone ay sumasaklaw sa 12,500 square metro at naglalaman ng mga dedicated na workshop para sa PVC cutting, drop-stitch core bonding, SUP digital printing, huling assembly, at quality testing.
+  - Sa pamamagitan ng pagsasama ng disenyo, engineering, prototyping, paggawa, at testing sa ilalim ng isang bubong, inaalis namin ang mga inepisyensya ng contract manufacturing at pinapanatili ang direktang kontrol sa kalidad ng paggawa, pagpili ng materyal, at iskedyul ng paghahatid. Ang bawat SUP na lumalabas sa aming workshop ay ginawa ng aming mga tao, sa aming kagamitan, ayon sa aming pamantayan.
+
+stats:
+  - value: 12,500 m2
+    label: Sahig ng paggawa
+  - value: 350+
+    label: Bihasang manggagawa
+  - value: 120,000+
+    label: SUP na nagagawa taun-taon
+  - value: ISO 9001
+    label: Sertipikado sa kalidad
+
+intelligence_tagline: Factory Intelligence
+intelligence_title: Tuklasin Ang Aming Kakayahan sa Paggawa
+
+intelligence_cards:
+  - title: Production Capacity
+    icon: C
+    icon_bg: blue
+    desc: '12,500 m² na pasilidad na gumagawa ng 120,000+ SUP/taon sa mga linya ng SUP board at safety equipment. 350+ manggagawa, 2 shift.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: sample 1–2 / pilot 20–50 / volume 90–100+'
+      - label: Lead Time
+        value: '25–35 araw'
+    link: /factory/capacity
+    link_label: Buong detalye ng kapasidad →
+  - title: Quality Lab at Testing
+    icon: Q
+    icon_bg: green
+    desc: 'Independiyenteng QC lab na may 4 na yugto ng testing: inspeksyon ng raw material (tensile, tear, UV), 24h pressure hold sa 18.0 PSI, seam peel testing, at beripikasyon ng flexural rigidity sa bawat board.'
+    metrics:
+      - label: Kagamitan sa Lab
+        value: 'Tensile tester, temp chamber, leak tank'
+      - label: Mga Pamantayan
+        value: 'QMS: ISO 9001; Merkado: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Prosedyur at kagamitan ng lab →'
+  - title: OEM/ODM Capability
+    icon: O
+    icon_bg: purple
+    desc: 'End-to-end na serbisyong OEM/ODM: custom na disenyo ng mould, private-label na packaging, custom na kulay ng board, deck graphics (digital at screen printing), at export-ready na packing.'
+    metrics:
+      - label: Mga Sertipikasyon
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Merkadong sinilbihan sa export
+        value: '50+ bansa'
+    link: /factory/oem-capability
+    link_label: 'Buong serbisyong OEM →'
+  - title: Quality Inspection Standards
+    icon: I
+    icon_bg: orange
+    desc: 'Project-specific na criteria ng quality inspection sa buong IQC, IPQC, FQC, at OQC: air-tightness verification, visual at dimensional na pagsusuri, kumpirmasyon ng accessory, batch traceability, at pagpirma sa pre-shipment release — kasama ang kontroladong air-tightness non-conformance at rework governance.'
+    metrics:
+      - label: Saklaw
+        value: 'Mga Materyal → huling packing'
+      - label: Mga Download
+        value: 'QC protocol, PSI report at rework doc (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Mga pamantayan sa inspeksyon at download →'
+  - title: Rework Change Control Standard
+    icon: C
+    icon_bg: blue
+    desc: 'Pormal na ISO 9001 change control para sa mga rework parameter: ECR, risk classification, cross-department approval matrix, 9-step na saradong loop, kwantipikadong engineering validation (18.0 PSI, 24 h hold, ΔP ≤ 0.2 PSI) at Poka-Yoke safeguard — na may bilingual na SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokumento
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Mga Download
+        value: 'Change control SOP at execution annex (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Change control standard at download →'
+  - title: Non-Conforming Product Control
+    icon: N
+    icon_bg: purple
+    desc: 'Kontrol ng ISO 9001:2015 Clause 8.7 sa mga non-conforming output: pagrehistro ng NCR, quarantine at hold, disposition ayon sa kalubhaan (pagpirma sa linya / QC Manager + Technical Engineer / MRB), kontroladong rework sa ilalim ng SRI instruction, independiyenteng 100% re-inspection at witnessed destruction — ang scrap video ay naka-vault sa ilalim ng SHA-256.'
+    metrics:
+      - label: Pamantayan
+        value: 'ISO 9001:2015 Clause 8.7'
+      - label: Scrap certificate
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Non-conforming control at download →'
+  - title: 7-Stage na Quality Control Flow
+    icon: Q
+    icon_bg: green
+    desc: 'Ang kumpletong daloy ng quality control ng proyekto, gate matapos gate: Quality Planning (PPM) → Incoming Material Inspection → In-Process Control at First Article → Inflation at Air-Tightness → Final Inspection → Packaging at PSI → Shipment Release at Traceability. Ipinapakita ng bawat gate kung ano ang sinusuri, paano ito hinuhusga at aling bilingual na report ang nalilikha.'
+    metrics:
+      - label: Mga Gate
+        value: '01 → 07'
+      - label: Mga Download
+        value: 'Dossier ng report kada gate (PDF)'
+    link: /quality
+    link_label: 'Suriin ang 7-stage na daloy →'
+
+workshops_section:
+  tagline: Mga Workshop
+  title: Mga Workshop ng Paggawa
+  workshops:
+    - title: PVC Cutting at Paghahanda ng Materyal
+      description: Ang mga awtomatikong CNC cutting machine ay nagpoproseso ng PVC, Hypalon, at drop-stitch fabric nang may sub-millimetre na katumpakan. Ang computer-optimised na nesting ay mabawasan ang aksaya ng materyal at sinisiguro na ang bawat panel ay tumutugma sa dimensional specification nito bago ang welding.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: CNC PVC cutting machine na naghahanda ng mga panel ng inflatable SUP fabric sa pabrika ng Qingdao
+    - title: Tube Welding at Heat Sealing
+      description: Dedicated na welding workshop na may mga heat sealing machine at RF dielectric press. Ang mga hot-air heat sealer ay nagbubuklod at nagsasama ng mga PVC tube chamber, habang ang mga RF weld ay lumilikha ng high-strength na airtight seam na lumalampas sa mga kinakailangan.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: RF welding machine na nag-seal ng mga tube chamber ng inflatable boat sa pabrika ng Qingdao
+    - title: Drop-Stitch Core Bonding
+      description: Ang mga drop-stitch core ng SUP board ay pinagbubuklod sa panlabas na PVC laminate gamit ang heat lamination. Libu-libong panloob na polyester thread ang nagdudugtong sa itaas at ibabang layer, lumilikha ng matigas na estruktura sa 12-15 PSI. Ang mga rail band ay triple-layer fusion bonded para sa lakas sa gilid.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Linya ng inflatable SUP manufacturing na may kagamitan sa drop-stitch core bonding sa pabrika ng Qingdao
+    - title: SUP Printing at Dekorasyon
+      description: Ang mga SUP board ay dinedekora gamit ang digital printing para sa full-color na graphics at screen printing para sa mga logo at paulit-ulit na pattern. Ang mga digital printer ay lumilikha ng photo-quality na disenyo ng deck, habang ang screen printing ay nagbibigay ng matibay at malinaw na brand mark.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Loob ng production department sa pabrika ng inflatable SUP sa Qingdao
+    - title: Huling Assembly at Pagkabit ng Fitting
+      description: Assembly line kung saan inilalagay ang mga valve, D-ring, handle, fin box, at deck pad sa bawat SUP board. Sinusunod ng bawat board ang 100-point na assembly checklist na pinipirmahan ng team lead.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Production department na may mga assembly workstation sa pabrika ng Qingdao
+    - title: Quality Testing at Inspeksyon
+      description: Ang bawat natapos na board ay dumadaan sa mandatoryong air-retention testing, beripikasyon ng seam peel, at buong pagsusuri ng system bago ang pagpapadala. Ang aming quality lab ay gumagana nang independiyente mula sa produksyon at direktang nag-uulat sa management.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Pressure testing ng inflatable SUP para sa air retention bago ang pagpapadala sa pabrika ng Qingdao
+
+equipment_section:
+  tagline: Kagamitan
+  title: Mga Pangunahing Kagamitan sa Paggawa
+  view_full: Tingnan ang buong listahan ng kagamitan →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automatic PVC Cutting Machine
+      spec: 'CNC-controlled, katumpakan na 0.1 mm'
+    - name: Heat Sealing Machine
+      spec: 'Hot-air, 200°C–300 °C, para sa bonding ng tube'
+    - name: RF Dielectric Welding Press
+      spec: '15 kW, airtight seam welding'
+    - name: Drop-Stitch Core Lamination Press
+      spec: 'SUP core hanggang 14 ft'
+    - name: Digital Printer
+      spec: Full-color na deck graphics ng SUP
+    - name: Screen Printing Machine
+      spec: Multi-color na pag-print ng logo
+
+qc_section:
+  tagline: Quality Control
+  title: Proseso ng Testing at Quality Assurance
+  subtitle: Ang bawat board ay dumadaan sa mandatoryong testing bago ang pagpapadala. Ang aming quality lab ay gumagana nang independiyente mula sa produksyon at direktang nag-uulat sa management.
+  steps:
+    - step: '1'
+      title: Inspeksyon ng Raw Material
+      desc: Ang mga PVC, Hypalon, at drop-stitch fabric ay dumadaan sa tensile testing, tear propagation, at beripikasyon ng UV resistance bago pumasok ang anumang batch sa produksyon.
+    - step: '2'
+      title: 24-Oras na Air Retention Test
+      desc: Ang bawat tube chamber ay ini-inflate sa 18.0 PSI at hinihawla sa loob ng 24 oras. Ang pressure drop na lampas sa 0.50 PSI ay nagti-trigger ng awtomatikong pagtanggi at muling inspeksyon ng seam.
+    - step: '3'
+      title: Load at Balance Testing
+      desc: Ang mga natapos na board ay ini-inflate sa rated pressure at tinitingnan para sa simetrikong paglawak, tigas sa 15 PSI, at stability sa ilalim ng load. Ang bawat board ay wet-tested sa aming test pool bago ang huling inspeksyon.
+
+oem_section:
+  tagline: Mga OEM Project
+  title: Case Study ng Brand at OEM Partnership
+  subtitle: Mula konsepto hanggang produksyon — kung paano namin tinutulungan ang mga global na brand na maglunsad at palawakin ang kanilang mga linya ng inflatable SUP.
+  cases:
+    - challenge: Kailangan ng European na outdoor retailer ng private-label na linya ng SUP na may natatanging deck graphics, eco-friendly na PVC, at retail-ready na packaging — lahat naihahatid sa loob ng 60 araw.
+      solution: Binuo ang mga custom na digital print file, hanap ang REACH-compliant na PVC, at pinaikli ang sampling mula 3 round papuntang 1 sa pamamagitan ng paglalagay ng design team sa aming pabrika sa Qingdao.
+      result: '25–35 araw na produksyon mula sa napirmahang PO, na ang unang delivery ay nasa loob ng 60-araw na landing window. 2,400 unit sa 4 SKU. Inilagay ang repeat order bago pa lubos na naihahatid ang unang batch.'
+      disclaimer: 'Anonimong buod ng proyekto — representatibo ang uri at saklaw ng proyekto; hindi independiyenteng mabe-berifika ang mga partikular na resulta.'
+    - challenge: Kailangan ng US watersports startup ng high-performance na drop-stitch SUP na may custom na hugis, co-branded na packaging, at BSCI certification para sa retail placement.
+      solution: Inangkop ang umiiral na SUP mould na may binagong outline, binuo ang co-branded na artwork ng packaging, at ibinigay ang kumpletong BSCI audit documentation.
+      result: Matagumpay na inilagay sa mga pangunahing US outdoor retailer, na nagdulot ng malakas na momentum na may higit 5,000 unit na nabenta sa Year 1 at 98% sell-through rate.
+      disclaimer: 'Anonimong buod ng proyekto — representatibo ang uri at saklaw ng proyekto; hindi independiyenteng mabe-berifika ang mga partikular na resulta.'
+    - challenge: Kailangan ng Australian distributor ng CE-certified na linya ng SUP na may custom na kulay at pagsunod sa mga pamantayang Australyano.
+      solution: Gumawa ng pre-production sample na may 4 na color variant at nag-coordinate ng third-party compliance testing.
+      result: Inilunsad ang 3-model na linya ng SUP sa merkado ng AU/NZ. Sinundan ng panalo sa government tender para sa 12 patrol SUP.
+      disclaimer: 'Anonimong buod ng proyekto — representatibo ang uri at saklaw ng proyekto; hindi independiyenteng mabe-berifika ang mga partikular na resulta.'
+
+faq_section:
+  tagline: FAQ
+  title: Mga Madalas Itanong sa B2B at OEM
+  questions:
+    - q: Ano ang minimum order quantity (MOQ) para sa mga OEM inflatable SUP board?
+      a: 'Ang MOQ ay kinukumpirma ayon sa konfigurasyon ng proyekto sa halip na nakapirming numero — hull at tooling, colorway at PVC, artwork, packaging at accessory. Ang standard na volume production ay tumatakbo sa 90–100+ unit kada batch mula sa buong 150 m na drop-stitch roll, ang small-batch na co-branding ay nagsisimula sa 5–10 unit, at ang bawat proyekto ay dumadaan sa mga yugto ng sample (1–2 unit) at pilot (20–50 unit). Tingnan ang aming MOQ at Flexible Branding Guide para sa buong lohika ng kalkulasyon.'
+    - q: May hawak ba ang Vatrad ng BSCI certification?
+      a: Oo. Pinapanatili ng aming pabrika ang may-bisa na BSCI social compliance certification (available ang audit report sa kahilingan). Mayroon din kaming ISO 9001 para sa quality management. Ang CE certification ay nailalapat sa mga modelong nakatuon sa mga merkado ng EU; ang saklaw ay kinukumpirma kada proyekto. Ang dokumentasyon ng pagsunod sa REACH at RoHS ay ibinibigay sa bawat OEM order.
+    - q: Ano ang karaniwang lead time ng isang OEM order?
+      a: Ang standard na lead time ay 25–35 araw mula sa kinumpirmang PO at deposito para sa bulk OEM production. Ang custom na pag-develop ng mould ay nagdaragdag ng 15–20 araw para sa tooling. Available ang expedited production para sa mga urgent na order at seasonal rush. Ang mga prototype sample ay karaniwang handa sa loob ng 7–12 araw.
+    - q: Hawak ba ninyo ang dokumentasyon sa export?
+      a: Oo. Ang aming team ay namamahala sa dokumentasyon sa export at customs clearance nang in-house, at nagbibigay kami sa 50+ bansa sa mga merkado ng EU, US, AU, at Asya.
+
+b2b_moq: 'Ang MOQ ay kinukumpirma ayon sa konfigurasyon ng proyekto: sample 1–2, pilot 20–50, volume 90–100+ (kada 150 m roll); ang small-batch co-branding ay mula 5–10 unit.'
+
+production_flow:
+  tagline: Daloy ng Produksyon
+  title: Mula Materyal hanggang Tapos na Board
+  subtitle: Ang bawat board ay dumadaan sa 6 na yugto ng produksyon na may QC checkpoint sa bawat hakbang. Walang shortcut, walang laktawan na inspeksyon.
+  stages:
+    - stage: '01'
+      title: Pagtanggap ng Materyal at Incoming QC
+      description: 'Ang lahat ng papasok na materyal ay naitatala ayon sa batch/lot number sa aming ERP system. Ang mga roll ng PVC fabric, drop-stitch core, valve, adhesive, at hardware ay iniihiwalay hanggang sa pagpirma ng QC.'
+      qc_check: 'Tensile strength (ASTM D751), tear resistance (ISO 4674), thickness gauge, viscosity ng adhesive, visual defect scan'
+      qc_threshold: '100% ng batch ang sinusubukan. Tanggihan kung tensile < 90% ng spec, tear < spec min, o anumang visual defect'
+      responsibility: Incoming QC team (3 inspector)
+    - stage: '02'
+      title: CNC Cutting at Paghahanda ng Materyal
+      description: 'Ang computer-optimized na nesting ay nag-aayos ng mga panel sa PVC stock upang mabawasan ang aksaya. Ang mga awtomatikong CNC cutting machine ay nagpapanatili ng 0.1 mm na positional accuracy.'
+      qc_check: 'Dimensional check laban sa mga CAD DXF file, inspeksyon ng kalidad ng gilid, beripikasyon ng bilang ng panel'
+      qc_threshold: 'Kada ika-20 panel sinusukat. Tolerance ±0.5 mm. Tanggihan ang batch kung >2% ay lampas sa tolerance'
+      responsibility: Lead ng cutting workshop
+    - stage: '03'
+      title: Welding at Drop-Stitch Bonding
+      description: 'Ang mga drop-stitch core ay pinagbubuklod sa panlabas na PVC laminate gamit ang heat lamination. Ang mga tube chamber ay RF-welded o hot-air welded. Ang mga rail band ay triple-layer fusion bonded.'
+      qc_check: 'Peel test kada 50 unit (ASTM D751), pagsukat ng lapad ng weld, pag-review ng log ng temperatura ng hot-air, visual seam inspection sa ilalim ng backlight'
+      qc_threshold: 'Peel strength na min 8 N/cm. Tolerance ng lapad ng weld ±1 mm. Anumang kitang channeling = tanggihan'
+      responsibility: Welding QC (2 inspector kada shift)
+    - stage: '04'
+      title: Assembly at Rigging
+      description: 'Ang mga board ay lumilipat sa huling assembly kung saan nagkakatipon ang lahat ng component: pinagsasama ang deck at hull panel, inilalagay ang valve, D-ring, handle, fin box, at pagkabit ng carry bag. Sinusunod ng bawat unit ang 100-point na assembly checklist.'
+      qc_check: 'Pagpirma sa 100-point checklist kada unit, valve function test (10 cycle ng bukas/sara), beripikasyon ng torque ng hardware, visual inspection'
+      qc_threshold: 'Zero-defect policy sa mga safety-critical na aytem (valve, D-ring, handle). Minor cosmetic: AQL 2.5 (ISO 2859)'
+      responsibility: Lead ng assembly team + line QC
+    - stage: '05'
+      title: Pressure Testing at Quality Hold
+      description: 'Ang bawat chamber ay ini-inflate sa 18.0 PSI (para sa SUP na naka-rate sa 12–15 PSI) at hinihawla sa loob ng 24 oras. Ang mga pressure sensor ay tuloy-tuloy na nagla-log. Ang mga chamber na lumampas sa 0.50 PSI na pressure drop ay tinatanggihan at ipinapadala para sa muling inspeksyon ng seam.'
+      qc_check: 'Log ng 24h pressure hold, beripikasyon ng calibration ng sensor araw-araw, temperature-compensated na pagbasa ng presyon, muling pagsubok ng seam pagkatapos ng repair'
+      qc_threshold: 'Max na 0.50 PSI pressure drop sa loob ng 24h sa stable na temperatura. Anumang chamber na lumampas = 100% re-test ng buong production batch'
+      responsibility: Quality lab (independiyente sa produksyon, nag-uulat sa management)
+    - stage: '06'
+      title: Huling Inspeksyon at Packing
+      description: 'Huling visual at functional na inspeksyon. Depekto sa ibabaw, konsistensiya ng kulay, beripikasyon ng label/BIN, integridad ng packaging, at pagkakumpleto ng accessory. Ang mga unit ay vacuum-packed, naka-box, at naka-palletize para sa pagkarga sa container.'
+      qc_check: 'Buong visual inspection, accessory checklist kada SKU, packaging drop test (1 m, random sample), beripikasyon ng scan ng label/barcode'
+      qc_threshold: 'AQL 2.5 para sa major na depekto, AQL 4.0 para sa minor. Zero tolerance sa safety defect. 100% ng unit ang visually inspected'
+      responsibility: Final QC team (4 inspector) + Lead ng packing team
+
+workforce:
+  tagline: Ang Aming mga Tao
+  title: Manggagawa at Kaalaman
+  engineers: 25+
+  engineers_detail: 'Mga engineer sa R&D, disenyo ng mould, materials lab, at production engineering. Karaniwang 7+ taon sa inflatable manufacturing.'
+  shift_pattern: '2 shift/araw (07:00–15:30, 15:30–00:00). Opsyonal na night shift para sa mga urgent na order.'
+  training: 'Buwanang QC training, quarterly safety drill, taunang skills assessment. Ang mga bagong tauhan ay kumukumpleto ng 40-oras na induction bago magtrabaho sa production line.'
+  departments:
+    - name: R&D at Engineering
+      count: 25+
+      role: 'Disenyo ng produkto, mold engineering, materials lab'
+    - name: Cutting at Paghahanda ng Materyal
+      count: 15
+      role: 'CNC cutting, paghahanda ng panel, paghawak ng materyal'
+    - name: Welding at Lamination
+      count: 40
+      role: 'RF welding, hot-air welding, drop-stitch bonding'
+    - name: SUP Core Bonding
+      count: 30
+      role: 'Drop-stitch lamination, heat bonding, rail band fusion'
+    - name: Assembly at Rigging
+      count: 35
+      role: 'Huling assembly, pagkabit ng hardware, pagsusuri ng system'
+    - name: Quality Control
+      count: 12
+      role: 'Incoming QC, in-process QC, huling inspeksyon, lab testing'
+    - name: Logistics at Packing
+      count: 20
+      role: 'Packaging, pagkarga sa container, dokumentasyon sa export'
+    - name: Management at Admin
+      count: 15
+      role: 'Sales, procurement, HR, finance, compliance'
+
+material_traceability:
+  tagline: Traceability
+  title: Pagsubaybay ng Materyal at Kontrol sa Batch
+  description: Ang bawat batch ng raw material ay binibigyan ng natatanging lot number sa aming ERP system. Mula sa pagdating, sa produksyon, hanggang sa tapos na produkto, ang bill of materials ng bawat board ay bumabalik sa orihinal na batch ng supplier. Ito ay nagbibigay-daan sa buong upstream traceability para sa anumang katanungan tungkol sa kalidad o compliance.
+  system: Custom ERP (internal system ng Qingdao Vatrad Group) + pisikal na batch tag sa bawat work order
+  coverage: 100% ng materyal sa produksyon — PVC, Hypalon, drop-stitch fabric, adhesive, valve, hardware, packaging
+  records_retained: 10 taon (ayon sa kinakailangan ng CE 2013/53/EU)
+  suppliers:
+    - material: Marine-grade PVC
+      source: Mga supplier na Chinese at Korean
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Supplier na Japanese
+      certified: ISO 9001, REACH
+    - material: Drop-stitch fabric
+      source: In-house weaving + external partner
+      certified: Internal QC + ISO 9001 ng supplier
+    - material: Valve at Hardware
+      source: Mga supplier na Chinese OEM
+      certified: 'ISO 9001, material cert kada batch'
+
+qc_dashboard:
+  tagline: QC sa mga Numero
+  title: Metric ng Quality Control
+  subtitle: Aktwal na datos ng pass/fail mula sa aming production line. Ang aming quality lab ay gumagana nang independiyente mula sa produksyon at direktang nag-uulat sa management.
+  stats:
+    - value: 100%
+      label: Unit na pinre-pressure-test
+      detail: Bawat board, bawat chamber, bawat batch
+    - value: '<5%'
+      label: Pinakamataas na pinapayagang pressure drop
+      detail: Sa loob ng 24h sa 18.0 PSI
+    - value: AQL 2.5
+      label: Threshold ng major na depekto
+      detail: Ayon sa ISO 2859 sampling standard
+    - value: 24h
+      label: Tagal ng pressure hold
+      detail: Bawat board, bawat chamber
+    - value: 18 PSI
+      label: Test pressure laban sa rated
+      detail: Safety margin sa bawat chamber
+    - value: 0%
+      label: Tolerance sa safety defect
+      detail: 'Valve, D-ring, seam, buoyancy'
+
+process_cta:
+  title: Tingnan ang aming proseso ng paggawa
+  desc: Sundan ang isang SUP sa bawat yugto ng produksyon — mula raw material hanggang sa board na handa na para sa dagat.
+  label: Tingnan ang proseso ng produksyon →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Ebidensya at Beripikasyon'
+  title: 'Ebidensya ng Pabrika — Naberipikahan'
+  body: 'Ang lahat ng pahayag sa paggawa sa pahinang ito ay bine-berifika ng aming Manufacturing Engineering Team sa planta ng Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, tala ng QC inspection, report ng pressure at structural test, at tala ng batch traceability. Huling naberipikahan ang mga specification noong Setyembre 2026.'
+
+cta:
+  title: 'Tuklasin Ang Aming Pabrika'
+  actions:
+    - text: Factory Audit Checklist
+      href: /factory-audit-checklist

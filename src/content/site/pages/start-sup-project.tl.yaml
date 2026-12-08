@@ -1,0 +1,114 @@
+meta:
+  title: 'Simulan ang Iyong SUP Project — Mula Brief hanggang Naihatid na mga Board | iSupfactory'
+  description: 'Simulan ang iyong custom SUP project: magsumite ng brief, makakuha ng proteksyon ng NDA, tumanggap ng mga sample sa loob ng 7–12 araw, aprubahan at palawakin papunta sa produksyon. Hakbang-hakbang na may mga timeline.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Magsimula Dito'
+  title: 'Simulan ang Iyong SUP Project'
+  subtitle: 'May ipinapalunsad ka mang bagong brand, lumalawak na linya ng produkto, o naghahanap ng mga branded board para sa iyong operasyon — pare-pareho ang simula ng bawat proyekto: isang project brief, isang NDA, isang sample, at isang malinaw na landas papunta sa produksyon. Ito ang nangyayari pagkatapos mong i-click ang "Start."'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Project Brief
+      href: /contact#project-brief
+    - text: Tingnan kung paano gumagana ang proseso
+      href: /how-it-works
+
+answer:
+  label: 'Ano ang susunod na mangyayari'
+  text: 'Pagkatapos mong magsumite ng project brief, makakatanggap ka ng sagot sa loob ng isang business day. Available ang NDA bago mo ibahagi ang anumang proprietary na detalye. Sinusuri ng engineering ang iyong brief at nagbabalik ng itemized na quotation na may MOQ, mga sample fee at gate-by-gate na timeline — karaniwang 7–12 araw para sa mga sample at 6–8 linggo para sa unang produksyon mula sa kumpirmadong PO. Kinokredito ang mga sample fee sa iyong production order. Walang commitment hanggang sa pumirma ka.'
+  verified: 'Setyembre 2026'
+
+process_steps:
+  tagline: Ang Proseso
+  title: 'Mula Brief hanggang Naihatid na mga Board — Limang Hakbang'
+  subtitle: 'Ang bawat hakbang ay may tinukoy na timeline, naka-documentong deliverable, at go/no-go na checkpoint. Magpapatuloy ka lamang kapag handa ka na.'
+  steps:
+    - step: 'Hakbang 1'
+      title: 'Isumite ang Iyong Project Brief'
+      desc: 'Sabihin sa amin ang tungkol sa iyong board — target specs, dami, mga pangangailangan sa compliance at timeline. Aabutin ng 5–10 minuto ang brief. Kung hindi ka sigurado sa bawat detalye, ibahagi kung ano ang mayroon ka at gagabayan namin ang iba. Available ang NDA bago mo ibahagi ang mga proprietary na disenyo.'
+    - step: 'Hakbang 2'
+      title: 'NDA at Pagsusuri ng Feasibility (1–5 Araw)'
+      desc: 'Nagpapirmahan kami ng NDA kung hiningi, pagkatapos ay sinusuri ng engineering ang iyong brief laban sa kakayahan ng manufacturing, availability ng materyal at saklaw ng compliance. Makakatanggap ka ng itemized na quotation na may kalkulasyon ng MOQ, mga sample fee at gate-by-gate na timeline.'
+    - step: 'Hakbang 3'
+      title: 'Sample at Aprobasyon (7–21 Araw)'
+      desc: 'Ginagawa ang 1–2 pisikal na board ayon sa iyong specification. Sakayan at susuriin mo ito — rigidity ng hull, kawastuhan ng graphic, pagkakaangkop ng accessory. Naitatala ang mga pagsasaayos sa binagong BOM. Ang na-freeze na sample ang nagiging sanggunian ng produksyon. Kinokredito ang mga sample fee sa produksyon.'
+    - step: 'Hakbang 4'
+      title: 'Pagpaplano Bago ang Produksyon (7 Araw)'
+      desc: 'Pagkuha ng mga materyal, pag-setup ng tooling, kumpirmasyon ng packaging at pagreserba ng production slot. Lahat ng materyal ay sinisuri sa pagpasok laban sa na-freeze na BOM. Inilalabas ang iskedyul ng produksyon na may mga petsa ng QC gate bago magsimula ang manufacturing.'
+    - step: 'Hakbang 5'
+      title: 'Produksyon, QC at Pagpapadala (4–6 Linggo)'
+      desc: 'Tumatakbo ang manufacturing sa pamamagitan ng 7-stage na inspection gate system na may pass/fail na pamantayan sa bawat gate. Export-grade na packing, dokumentasyon ng compliance at koordinasyon ng ocean freight sa 50+ bansa. Nagtatala ang pagsusuri pagkatapos ng paghahatid ng mga pagpipino para sa susunod na order.'
+
+collaboration_types:
+  tagline: Piliin ang Iyong Landas
+  title: 'Tatlong Paraan ng Pakikipagtulungan sa iSupfactory'
+  subtitle: 'Ang bawat proyekto ay dumadaan sa parehong proseso — ang nagbabago ay ang saklaw ng engineering at kung saan nakalagay ang pag-aari ng IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM Manufacturing'
+      desc: 'Ikaw ang nagbibigay ng disenyo. Kami ang gumagawa ayon sa iyong spec. Ikaw ang may-ari ng lahat ng IP. Pinakaangkop para sa mga brand na may napatunayang geometry ng board.'
+      link_label: 'Tingnan ang detalye ng OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM Development'
+      desc: 'Ikaw ang nagbibigay ng brief. Kami ang nagde-develop ng board. Inangkop na platform na may iyong branding. Pinakaangkop para sa mga brand na pumasok sa merkado nang walang in-house na disenyo.'
+      link_label: 'Tingnan ang detalye ng ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private Label / Co-Branding'
+      desc: 'Ang iyong brand sa isang napatunayang platform. Walang yugto ng engineering. Mula 5–10 unit pa lamang. Pinakaangkop para sa mga operator at distributor.'
+      link_label: 'Tingnan ang mga opsyon sa Private Label'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Ano ang Ihahanda Bago ang Iyong Brief'
+  body: |
+    Pinupabilis ng kumpletong brief ang proseso. Narito ang nakakatulong:
+
+    - **Mga spec ng board** — Target na haba, lapad, kapal, timbang ng rider, use-case. Nakakatulong ang mga dimensyon ng reference board o mga modelo ng kakumpetensya.
+    - **Mga design file** — Vector artwork (AI, SVG, PDF) para sa mga graphic at logo. Kung hindi pa handa, gumagana ang mga mood board o reference image para sa paunang feasibility.
+    - **Dami at timeline** — Target na dami at iskedyul ng season. Sapat na ang kahit malapad na saklaw ("20–50 board pagsapit ng Marso") para magsimula.
+    - **Mga pangangailangan sa compliance** — Target na mga merkado at anumang partikular na kinakailangan sa sertipikasyon lampas sa CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Saklaw ng badyet** — Isang indicative na badyet kada board o target na landed cost ay nakakatulong sa amin na irekomenda ang tamang platform.
+
+    **Hindi pa kumpleto ang lahat?** Isumite kung ano ang mayroon ka. Gagabayan namin ang iba.
+
+faqs:
+  tagline: FAQ
+  title: 'Pagsisimula ng SUP Project — Mga Madalas Itanong'
+  items:
+    - q: 'Ano ang pinakamababang order para magsimula?'
+      a: 'May antas ang punto ng pagpasok: 1–2 sample muna (7–12 araw), trial order na 20–50 board (25–35 araw), pagkatapos ay mga standard na dami na run na 90–100+ board kada aprubadong configuration. Ang private label co-branding ay nagsisimula mula 5–10 unit nang walang yugto ng pag-develop.'
+    - q: 'Gaano katagal bago makakuha ng mga sample?'
+      a: 'Ginagawa ang mga pisikal na sample sa loob ng 7–12 araw mula sa kumpirmadong spec at deposito. Gamit ang mga umiiral na hull platform, ang buong cycle mula brief hanggang naihatid na trial order ay karaniwang 8–12 linggo. Nagdaragdag ang bespoke na hull ng 15–20 araw ng pag-develop ng mould.'
+    - q: 'Protektado ba ang aking disenyo?'
+      a: 'Oo. Available agad ang NDA — bago mo ibahagi ang anumang proprietary na impormasyon. Gumagawa kami nang eksklusibo sa ilalim ng mga brand ng aming mga kliyente at hindi kailanman nakikipagkumpetensya sa kanila. Iniimbak ang lahat ng technical file sa mga access-controlled na system na may audit trail.'
+    - q: 'Ano ang hinihingi ng project brief form?'
+      a: 'Hinihingi ng brief ang uri ng iyong negosyo, pangalan ng kumpanya, target na specification ng board, saklaw ng dami ng order, timeline at anumang kinakailangan sa compliance. Aabutin ito ng humigit-kumulang 5–10 minuto. Maaari kang mag-attach ng mga design file (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) hanggang 10 MB. Kung hindi ka sigurado sa anumang field, laktawan ito — sasundan namin.'
+    - q: 'Ano ang mangyayari pagkatapos kong isumite ang brief?'
+      a: 'Makakatanggap ka ng sagot sa loob ng isang business day. Sinusuri ng engineering ang iyong brief at nagbabalik ng itemized na quotation na may MOQ, mga sample fee at gate-by-gate na timeline. Walang kinakailangang commitment hanggang suriin at pirmahan mo ang kontrata. Kinokredito ang mga sample fee sa iyong production order.'
+
+cta:
+  title: 'Handa nang Magsimula?'
+  subtitle: 'Isumite ang iyong project brief — mga spec ng board, dami at timeline — at kukumpirmahin namin ang feasibility, gagawa ng mga sample at maghahatid ng iskedyul ng produksyon na may naka-documentong QC sa bawat hakbang.'
+  actions:
+    - variant: primary
+      text: Simulan ang Iyong Project Brief
+      href: /contact#project-brief
+    - text: Basahin ang kumpletong onboarding guide
+      href: /oem-onboarding-guide
+    - text: Beripikahin ang pabrika at sistema ng kalidad
+      href: /proof-center

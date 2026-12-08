@@ -1,0 +1,82 @@
+meta:
+  title: 'Paano Pumili ng Kapal ng SUP — Pagsusuri sa Engineering'
+  description: 'Paano nagkakaiba ang mga inflatable SUP board na 4", 5" at 6" sa rigidity, timbang, stability at tracking, kasama ang payo ukol sa kapal.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Bumalik sa Pananaliksik'
+
+hero:
+  tagline: 'Engineering'
+  title: 'Paano Pumili ng Kapal ng SUP — Pagsusuri sa Engineering'
+  subtitle: '6 minutong babasahin'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang kapal ay isang trade-off ng rigidity laban sa stability: ang 4\" (10 cm) ang pinakatigas, pinakamagaan at pinakamabilis — pinakaangkop para sa touring at racing; ang 5\" (12.7 cm) ang all-around na pagpilian para sa karamihan ng mga paddler; ang 6\" (15.2 cm) ay nagpapataas nang husto ng primary stability para sa yoga at mas mabibigat na paddler (100+ kg). Mas matigas nang estruktural ang mas manipis na cross-section, kaya mas kaunting yumuko ang 4\" na board sa 15 PSI kaysa 6\" na board sa 25 PSI.'
+  verified: 'Setyembre 2026'
+
+content_html: |
+  <h2>Ang Tatlong Standard na Kapal</h2>
+
+  <h3>4" (10 cm) – Touring &amp; Performance</h3>
+  <ul>
+    <li>Pinakamataas na rigidity – mas kaunting flex sa ilalim ng load</li>
+    <li>Pinakamagaan – mas kaunting materyal, mas maliit na air volume</li>
+    <li>Pinakamahusay na tracking – nabawasan ang pag-uga pakanan at pakaliwa</li>
+    <li>Pinakamabilis – nabawasan ang drag, mas madaling glide</li>
+    <li>Pinakaangkop para sa: Touring, racing, fitness paddling, mga bihasang paddler</li>
+  </ul>
+
+  <h3>5" (12.7 cm) – All-Around</h3>
+  <ul>
+    <li>Magandang rigidity – balansehang ratio ng flex-to-stiffness</li>
+    <li>Katamtamang timbang – standard na paggamit ng materyal</li>
+    <li>Magandang primary + secondary stability</li>
+    <li>Pinakaangkop para sa: Recreational paddling, mga baguhan, kaswal na paggamit sa lawa at ilog</li>
+  </ul>
+
+  <h3>6" (15.2 cm) – Stability &amp; Yoga</h3>
+  <ul>
+    <li>Pinakamataas na primary stability – malaking buoyancy</li>
+    <li>Pinakamabigat – mas maraming materyal na PVC, mas malaking air volume</li>
+    <li>Pinakamabagal – mas malaking drag, mas mahirap panatilihin ang glide</li>
+    <li>Pinakaangkop para sa: Yoga/fitness, mga mabibigat na paddler (100+ kg), napakagulong na kondisyon ng tubig</li>
+  </ul>
+
+  <h2>Pagsusuri sa Engineering</h2>
+  <p>Ang tigas ng isang inflatable SUP ay pinamamahalaan ng internal air pressure at moment of inertia ng cross-section ng board. Sa 20 PSI, nagpapakita ang 4" na board ng humigit-kumulang 30% na mas kaunting deflection sa ilalim ng load kaysa 6" na board na may parehong lapad at haba. Ang primary stability ay nagmumula sa lapad ng waterline at buoyancy; ang secondary stability ay naiimpluwensyahan ng hugis ng rail at lapad ng board.</p>
+
+  <h2>Kapal ayon sa Timbang ng Paddler</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Timbang ng Paddler</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Inirerekomendang Kapal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Mas mababa sa 65 kg (143 lbs)</td><td class="p-3 border">4"</td></tr>
+      <tr><td class="p-3 border">65 – 90 kg (143 – 198 lbs)</td><td class="p-3 border">5"</td></tr>
+      <tr><td class="p-3 border">90 – 115 kg (198 – 253 lbs)</td><td class="p-3 border">5" o 6"</td></tr>
+      <tr><td class="p-3 border">Lampas sa 115 kg (253 lbs)</td><td class="p-3 border">6"</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Trade-off ng Kapal vs. PSI</h2>
+  <p>Isang karaniwang maling kaalaman na ang mas mataas na PSI ay makakabawi sa labis na kapal. Sa 25 PSI, mas yumuyuko ang 6" na board kaysa 4" na board sa 15 PSI dahil ang geometric moment of inertia ang nanaig sa equation ng tigas. Para sa mga performance-oriented na paddler, ang mas manipis na board sa mas mababang presyon ay tumatalo sa mas makapal na board sa mas mataas na presyon.</p>
+
+  <h2>Lineup ng Vatrad</h2>
+  <ul>
+    <li><strong>Mga 4" board:</strong> Cheetah Touring series – mga 12' x 30" x 4" touring SUP para sa fitness at malayong pagpapaddle</li>
+    <li><strong>Mga 5" board:</strong> Cheetah All-Round series – 10'6" x 32" x 5" para sa recreational na paggamit</li>
+    <li><strong>Mga 6" board:</strong> Cheetah Ultra-Stable series – 10' x 34" x 6" para sa yoga, malalaking paddler at mga photography platform</li>
+  </ul>
+  <p>Ginagamit ng lahat ng board ang 1,680 DTEX na drop-stitch core na may rated pressure na 15 PSI at 1.2 mm na PVC laminate.</p>
+  <p>Ang kapal, PSI at spec ng tela ay nagagawang i-configure para sa mga custom na linya — tingnan kung paano namin <a href="/oem-manufacturing">ini-engineer ang mga board para sa mga OEM at private-label na brand</a> at pasukin ang aming konstruksyon ng board sa <a href="/factory">floor ng pabrika</a>.</p>
+
+cta:
+  title: 'Hindi pa sigurado kung aling kapal ang tama para sa iyo?'
+  subtitle: 'Tingnan ang aming SUP lineup o kumonsulta sa aming sizing team.'
+  button_text: 'Tingnan ang mga SUP board'
+  button_link: /products

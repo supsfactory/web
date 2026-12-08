@@ -1,0 +1,81 @@
+meta:
+  title: 'Beripikahin ang Aming Pabrika ng SUP | Bisitahin, I-audit at Suriin sa Qingdao'
+  description: 'Paano beripikahin ang pabrika ng SUP bago kayo mag-commit: mag-iskedyul ng pagbisita sa pabrika, magsagawa ng third-party audit o inspection, at suriin ang mga QC record, batch traceability at sertipikasyon sa Qingdao, Tsina.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'verify SUP factory'
+    - 'SUP factory visit Qingdao'
+    - 'SUP factory audit'
+    - 'third-party SUP inspection'
+    - 'inflatable paddle board factory verification'
+
+hero:
+  tagline: Beripikasyon ng Pabrika
+  title: 'Beripikahin ang Pabrika ng SUP Bago Kayo Mag-commit'
+  subtitle: 'Hindi niyo dapat paniwalaan ang isang pabrika nang salita lamang. Mag-iskedyul ng pagbisita, magsagawa ng independiyenteng audit o inspection, at suriin ang mga sertipiko, QC record at batch traceability bago ang inyong unang order — lahat ng ito ay bukas para sa mga seryosong mamimili.'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang pasilidad ng iSupfactory ay isang 12,500 m² na pasilidad sa Qingdao, Shandong, Tsina na may 350+ manggagawa, 4 na automated na production line at 4 na espesyalisadong workshop. Maaaring beripikahin ito ng mga mamimili sa apat na paraan: bisitahin ang pasilidad buong taon, maki-co-host o humingi ng mga audit (BSCI, ISO 9001), magsagawa ng third-party inspection (SGS, TÜV, BV, Intertek; ISO 2859-1 Level II sampling), o suriin ang documented na ebidensya — mga sertipiko, 100-point na assembly checklist, 18.0 PSI 24-oras na pressure-hold report at 10-taong ERP batch traceability kada serial label.'
+  verified: 'Setyembre 2026'
+
+features:
+  title: Mga Paraan ng Pagberipika sa Pabrika
+  subtitle: 'Apat na ruta ng beripikasyon, bawat isa ay inaayos ng inyong project specialist — pumili ng isa o pagsamahin ang mga ito.'
+  items:
+    - title: Mag-iskedyul ng Pagbisita sa Pabrika
+      description: 'Tinatanggap namin ang mga pagbisita ng mamimili sa Qingdao buong taon, na may pickup sa airport at paglalakad sa sahig ng pabrika na inaayos ayon sa inyong mga petsa. Malugod ang NDA anumang oras.'
+      icon: 'tabler:map-pin'
+    - title: Third-Party Audit
+      description: 'Available ang mga audit report ng BSCI at ISO 9001 kapag hiniling, at malugod ang mga co-hosted audit upang makalakad kayo sa sahig ng pabrika kasama ang auditor.'
+      icon: 'tabler:clipboard-check'
+    - title: Independiyenteng Inspection
+      description: 'Pre-shipment o mid-production inspection gamit ang SGS, TÜV, BV o Intertek sa ilalim ng ISO 2859-1 Level II sampling — sa inyong gastos, inaayos namin, iniuulat nang direkta sa inyo.'
+      icon: 'tabler:zoom-check'
+    - title: Pagsusuri ng Dokumentasyon
+      description: 'Mga kopya ng sertipiko, incoming/in-process/final na inspection record, pressure-hold test report at mga file ng batch traceability na ibinabahagi bago kayo mag-commit.'
+      icon: 'tabler:file-search'
+    - title: Live na Video Walk-Through
+      description: 'Hindi pa kayo makakalakad? Ilinakad namin ang production floor sa isang live na tawag — drop-stitch processing, welding, printing, assembly, testing at packing — bago kayo mag-order.'
+      icon: 'tabler:device-camera-phone'
+
+faq_section:
+  tagline: Mga Tanong sa Beripikasyon
+  title: Q&A sa Beripikasyon at Inspeksyon ng Pabrika
+  questions:
+    - q: Nasaan ang pabrika?
+      a: 'Ang pasilidad ay nasa Qingdao, Shandong, Tsina — isang 12,500 m² na pasilidad na may 350+ manggagawa, 4 na automated na linya at 4 na espesyalisadong workshop. Ibinabahagi ang address at mapa sa mga beripikadong mamimili kapag nag-iskedyul ng pagbisita, at ang call-off address ay lumilitaw sa mga kontrata, BSCI audit at export documentation.'
+    - q: Ano ang ginagawa ng pabrika?
+      a: 'Mga inflatable SUP board — mula sa hull engineering at drop-stitch core processing hanggang sa graphics, assembly, testing at export packing. Ang lahat ng pangunahing proseso ng SUP ay tumatakbo sa ilalim ng isang bubong.'
+    - q: Anong mga proseso ang isinasagawa sa loob ng pabrika?
+      a: 'Ang hull design, dimensional engineering, drop-stitch core processing, RF welding, graphics printing, EVA pad die-cutting, custom mould tooling, assembly, testing at packing ay lahat in-house. Ang mga accessory at ilang raw material ay mula sa mga certified supplier at kinikits in-house para sa traceability.'
+    - q: Maaari bang bisitahin ng mga mamimili ang pabrika?
+      a: 'Oo. Ang mga pagbisita ng mamimili ay tinatanggap buong taon sa Qingdao. Ang pickup sa airport mula sa Qingdao Jiaodong International Airport at kumpletong paglalakad sa sahig ng pabrika ay inaayos ng inyong project specialist.'
+    - q: Maaari bang mag-ayos ang mga mamimili ng third-party inspection?
+      a: 'Oo. Malugod ang mga inspection ng SGS, TÜV, BV at Intertek bago o habang ang produksyon. Gumagamit ang pre-shipment inspection ng ISO 2859-1 Level II sampling, at ang report ay ipinapadala nang direkta sa inyo mula sa inspection body.'
+    - q: Maaari bang humiling ang mga mamimili ng QC documentation?
+      a: 'Oo. Ang mga kopya ng sertipiko, incoming/in-process/final na inspection record, 18.0 PSI 24-oras na pressure-hold report at 100-point na assembly checklist ay inisyu kada batch kapag hiniling.'
+    - q: Paano pinamamahalaan ang batch traceability?
+      a: 'Ang bawat board ay may serial label. Ang mga batch ay naka-log sa isang 10-taong ERP record na nag-uugnay ng fabric roll, materyales, petsa ng produksyon, operator at resulta ng pagsubok sa bawat serial number.'
+    - q: Paano ginagamit ang aprubadong sample?
+      a: 'Ang aprubadong sample ay nagiging production reference. Ang materyales, dimensyon, graphics, accessory at finish ay isinasantumbas dito sa bawat QC gate, upang tumugma ang produksyon sa sinulatan niyong aprobasyon.'
+    - q: Paano kinokontrol ang kalidad ng produksyon?
+      a: 'Isang 7-stage na quality system (Node 01–07) ang nagpapatakbo ng incoming-material, in-process at final inspection gate, na may 18.0 PSI 24-oras na pressure-hold testing (awtomatikong pag-reject kapag lumampas sa 0.50 PSI drop) at end-of-line release ayon sa ISO 2859-1 Level II sampling.'
+
+cta:
+  title: 'Beripikahin muna, bago mag-commit'
+  subtitle: 'Mag-book ng walk-through sa pasilidad o humingi ng mga dokumento ng beripikasyon — tumutugon ang isang project specialist sa loob ng isang business day.'
+  actions:
+    - variant: primary
+      text: Mag-iskedyul ng Factory Verification Call
+      href: /contact
+    - text: Proof Center — ebidensya ng pabrika
+      href: /proof-center
+    - text: Checklist ng factory audit
+      href: /factory-audit-checklist
+    - text: OEM trust at factory assurance
+      href: /oem-trust-assurance
+    - text: Kalidad at pagsubok
+      href: /quality
+    - text: Pabrika at produksyon
+      href: /factory

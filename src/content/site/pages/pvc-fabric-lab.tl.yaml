@@ -1,0 +1,111 @@
+meta:
+  title: 'PVC Fabric Lab — Pagsubok sa Materyales para sa mga SUP Board'
+  description: 'Pagsubok sa materyales mula fibre hanggang sa tapos na board: tensile strength, UV weathering, flexibility sa mababang temperatura at abrasion resistance para sa mga PVC fabric ng SUP.'
+  back_text: 'Bumalik sa R&D Center'
+  home_label: 'Home'
+
+hero:
+  tagline: 'Lab 01'
+  title: 'PVC Fabric Lab'
+  subtitle: 'Maka-agham na pagsubok sa materyales —mula fibre hanggang sa tapos na board'
+  image: 'https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp'
+  image_alt: 'Laboratoryo ng pagsubok sa materyales ng PVC fabric ng Vatrad'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga board ay ginagawa mula sa 1,680 DTEX na marine PVC na may tatlong-sanggang coating at drop-stitch core na naka-rate sa 12–15 PSI. Ang bawat papasok na batch ng fabric ay malayang sinusubokan sa loob ng aming pasilidad para sa tensile strength (ISO 1421), UV retention pagkatapos ng 2,000 oras na pagkakalantad sa xenon-arc (ISO 4892), abrasion at flexibility sa mababang temperatura —walang batch na pumapasok sa produksyon batay lamang sa data sheet ng supplier.'
+  verified: 'Setyembre 2026'
+
+intro: 'Ang fabric ng board ang pinakamahalagang solong materyales sa isang inflatable SUP. Dapat nitong makayanan ang tuloy-tuloy na pagkakalantad sa UV, paulit-ulit na inflation cycle, pagkiskis sa mga dock at mabuhanginang daungan, at matitinding pagbabago ng temperatura —lahat habang pinapanatili ang structural integrity nito sa loob ng maraming taon. Sa {SITE.name}, ang aming PVC Fabric Lab ay nakalaan lamang sa characterisation, validation, at tuloy-tuloy na pagpapabuti ng mga fabric na ginagamit namin sa bawat board na ginagawa namin.'
+
+content_html: |
+  <h2>Ang pundasyon ng bawat inflatable SUP</h2>
+  <p>Hindi kami umaasa lamang sa mga data sheet ng supplier. Ang bawat batch ng PVC at drop-stitch core fabric na pumapasok sa aming workshop ay malayang sinusubokan sa loob ng aming pasilidad. Tinitiyak nito na ang specification ng materyales na aming inilalathala ay ang performance ng materyales na matatanggap mo —lot pagkatapos ng lot, taon pagkatapos ng taon.</p>
+
+  <h2>Pamantayang kagamitan sa pagsubok</h2>
+  <p>Ang aming fabric lab ay may mga instrumentong industrial-grade na sumusunod sa mga paraan ng pagsubok na ISO, ASTM, at EN:</p>
+  <table>
+    <thead><tr><th>Kagamitan</th><th>Sinusukat na Parameter</th><th>Pamantayan</th></tr></thead>
+    <tbody>
+      <tr><td>Universal tensile tester (50 kN)</td><td>Breaking force, elongation at break, tear propagation</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Xenon-arc weathering chamber</td><td>UV resistance (pagbabago ng kulay, pagpanatili ng lakas pagkatapos ng 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Low-temperature flex tester</td><td>Crack point sa -30 °C hanggang -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Taber abrasion tester</td><td>Pagbaba ng timbang pagkatapos ng 1000 cycle (CS-10 wheel)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Thickness gauge (digital, 0.001 mm resolution)</td><td>Pagkakapare-pareho sa buong lapad ng roll</td><td>ISO 2286-3</td></tr>
+      <tr><td>Hydrostatic head tester</td><td>Laban sa pagpasok ng tubig</td><td>ISO 811</td></tr>
+    </tbody>
+  </table>
+  <p class="text-sm text-gray-500">* Ang lahat ng kagamitan ay calibrate taun-taon ng mga third-party accredited laboratory.</p>
+
+  <h2>Mula datos tungo sa desisyon: karaniwang workflow ng pagsubok</h2>
+  <p>Kapag may dumating na bagong kandidatong fabric, ito ay sumusunod sa pamantayang pitong-hakbang na proseso ng kwalipikasyon:</p>
+  <ol>
+    <li><strong>Inspeksyon sa pagtanggap</strong> —biswal na pagsusuri sa mga depekto sa ibabaw, pinhole, at pagsunod sa dimensyon.</li>
+    <li><strong>Pagmamapa ng kapal</strong> —20-point na pagsukat sa buong roll; CV &lt; 3% ang kailangan para maaprubahan.</li>
+    <li><strong>Pagsubok sa tensile</strong> —5 specimen sa direksyon ng warp at weft. Pinakamababa ay 3500 N/50 mm para sa 1100 dtex PVC.</li>
+    <li><strong>UV conditioning</strong> —1000 h na pagkakalantad sa xenon-arc chamber; pinakamababa ay 80 % na pagpanatili ng lakas.</li>
+    <li><strong>Cold crack</strong> —4 h sa -35 °C, pagkatapos ay 180° bend sa isang 25 mm mandrel. Walang nakikitang bitak.</li>
+    <li><strong>Abrasion resistance</strong> —1000 cycle, pagbaba ng timbang ≤ 0.05 g.</li>
+    <li><strong>Sign-off ng pag-apruba</strong> —bagkus pagkatapos mapasa ang lahat ng pitong gate palalabasin ang fabric para sa produksyon.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Karaniwang PVC 1100 dtex —Pagpanatili ng Tensile Pagkatapos ng UV Exposure</p>
+    <div class="flex items-end gap-3 h-40">
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
+        <span class="text-xs mt-1">0 h 100%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
+        <span class="text-xs mt-1">500 h 95%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
+        <span class="text-xs mt-1">1000 h 88%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
+        <span class="text-xs mt-1">2000 h 82%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
+        <span class="text-xs mt-1">Competitor ~65%</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Ang aming PVC 1100 dtex fabric ay nagpapanatili ng &gt; 80 % tensile strength pagkatapos ng 2000 h na pagkakalantad sa xenon-arc, kumpara sa mga karaniwang grade sa industriya na bumababa sa ilalim ng 70 %.</p>
+  </div>
+
+  <h2>Ang aming propesyonal na team</h2>
+  <p>Ang laboratoryo ay may dalawang full-time na material engineer, bawat isa ay may degree sa polymer science o textile engineering na may pinakamababang anim na taong karanasan sa industriya. Sinusuportahan sila ng tatlong technician na nagsasagawa ng pang-araw-araw na pagsubok at pagtatala ng datos. Ang team ay regular na lumalahok sa mga inter-laboratory round-robin trial na inorganisa ng International Organization for Standardization (ISO) upang i-validate ang katumpakan ng aming mga paraan ng pagsubok.</p>
+
+  <h2>Paglutas ng iyong pinakamahirap na hamon sa materyales</h2>
+  <p>Magkakaiba ang bawat kapaligiran ng pag-paddle. Ang isang board na gumagana sa tropiko ay nahaharap sa napakalayong magkaibang kondisyon ng UV at temperatura kaysa sa nasa Nordic na lawa o desert reservoir. Tinutulungan ka ng aming Fabric Lab na pumili —o mag-develop —ng specification ng fabric na na-optimize para sa iyong operating profile.</p>
+  <p>Kasama sa mga kamakailang custom na solusyon ang:</p>
+  <ul>
+    <li>Isang high-abrasion na PVC blend para sa isang rental fleet na ang mga board ay regular na nakadampi sa mabuhanginang beach at kongkretong launch ramp (+40 % abrasion life).</li>
+    <li>Isang formulation para sa mababang temperatura para sa isang dealer program ng winter storage sa Canada, sinusubokan hanggang -50 °C nang hindi nagiging brittle.</li>
+    <li>Isang kulay-stabilize na orange deck para sa isang training fleet ng search-and-rescue, na nagpapanatili ng visibility pagkatapos ng 3 taong pagkakalantad sa tropikal na araw.</li>
+  </ul>
+  <p>Hindi kami nagbebenta ng mga "off-the-shelf" na fabric at umaasang gagana ang mga ito. Sinusubok, bine-validate, at inirerekomenda namin —o lumilikha —ng tailored na solusyon para sa iyong partikular na mission profile. Iyon ang pagkakaiba ng {SITE.name}.</p>
+
+  <h2>Paano ka namin pinaglilingkuran</h2>
+  <p>Kapag nagdala ka sa amin ng hamon sa materyales, ito ang aasahan mo:</p>
+  <ol>
+    <li><strong>Konsultasyon</strong> —pinag-uusapan namin ang iyong kapaligiran ng operasyon, mga target sa performance, at badyet.</li>
+    <li><strong>Proposal</strong> —isang test plan ay babalangkas na may malinaw na pamantayan ng pass/fail at timeline.</li>
+    <li><strong>Pagsasagawa</strong> —sinasagawa ng aming lab ang mga pagsubok at gumagawa ng detalyadong ulat na may raw na datos at comparative analysis.</li>
+    <li><strong>Rekomendasyon</strong> —nagpapakita kami ng specification ng fabric, kabilang ang mga alternatibong opsyon kung maraming materyales ang tumutugma sa iyong mga kinakailangan.</li>
+    <li><strong>Follow-up</strong> —pagkatapos ng delivery, nananatiling available kami upang suportahan ang anumang tanong sa materyales habang nasa serbisyo.</li>
+  </ol>
+  <p>Ang aming layunin ay hindi lamang na ibenta sa iyo ang isang board. Kundi tiyakin na ang board na matatanggap mo ay maaasahang gumagana sa mga kondisyong kinapapalooban mo —at doon nagsisimula ang fabric.</p>
+
+cta:
+  title: 'Kailangan ng custom na specification ng fabric?'
+  subtitle: 'Makipag-ugnayan sa aming material engineering team upang talakayin ang iyong mga kinakailangan.'
+  actions:
+    - variant: primary
+      text: Makipag-ugnayan sa aming lab team
+      href: /contact#project-brief
+    - text: Bumalik sa R&D Center
+      href: /randdcenter

@@ -1,0 +1,513 @@
+meta:
+  title: 'Kontrol ng Kalidad para sa Custom SUP: 7-Stage na Pagsusuri | iSupfactory'
+  description: 'Paano kinokontrol ang bawat custom na SUP order: 7 na gate ng pagsusuri mula sa pre-production planning hanggang sa shipment release, na may mga downloadable na bilingual na ulat.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Kontrol ng Kalidad para sa mga Custom na Proyekto
+  title: 'Kontrol ng Kalidad para sa mga Custom na Inflatable SUP Project'
+  subtitle: 'Ang kalidad ay beripikahan laban sa aprubadong sample, technical specification, artwork, bill of materials at mga kinakailangan sa packaging kada proyekto — hindi laban sa pangkalahatang claim. Mula sa papasok na mga materyal hanggang sa shipment release, ang aming proseso ng pagsusuri ay nakaayos upang beripikahin ang konformidad ng produkto sa mga natukoy na yugto ng produksyon. Powered by QINGDAO VATRAD GROUP, ang 12,500 m² na inflatable SUP factory sa likod ng Vatrad.'
+stats:
+  - value: 100%
+    label: Unit na pressure-tested
+  - value: '7'
+    label: Kontroladong gate ng pagsusuri
+  - value: 18.0 PSI
+    label: 24-oras na pressure hold
+  - value: ISO 9001
+    label: Sertipikadong kalidad
+quality_basis:
+  tagline: Batayan ng Kalidad
+  title: 'Ano ang Nagtatakda ng Pagtanggap sa Produkto'
+  subtitle: 'Ang mga panghuling kriterya ng pagtanggap ay itinatakda bago ang production release. Ang mga kontroladong dokumento ng proyektong ito ay nagtatakda kung ano ang gagawin, paano beripikahin ang mga mahahalagang detalye at kung ano ang dapat suriin bago magpadala — aprubado kasama ang mamimili at na-freeze sa Quality Inspection Plan (QIP). Ang anumang kahilingan sa pagbabago ay dumadaan sa naka-documentong change control, hindi kailanman nang palihim sa linya.'
+  items:
+    - title: 'Aprubadong Sample'
+      description: 'Ang pisikal na reference board na pinirmahan ng mamimili. Ang bawat tapos na board ay inihahambing dito para sa mga sukat, profile, tigas at finish.'
+      icon: tabler:medal
+    - title: 'Technical Specification'
+      description: 'Mga materyal, konstruksyon at dimensional na drawing na naka-lock sa isang revision number. Beripikahin ng FAI ang first article laban sa eksaktong revision na ito.'
+      icon: tabler:file-check
+    - title: 'Aprubadong Artwork'
+      description: 'Artwork, mga kulay ng print at pagkakalagay na aprubado at version-locked bago mag-cut, upang ang bawat deck ay maihatid sa itsura na aprubado ng brand.'
+      icon: tabler:palette
+    - title: 'Customer-Approved na BOM'
+      description: 'Bill of materials — board, paddle, pump, leash, bag, manual — kinumpirma ng mamimili. Sinusuri ng PSI ang 100% kumpleteness ng kit laban sa BOM na ito.'
+      icon: tabler:list-checks
+    - title: 'Mga Kinakailangan sa Packaging at Labeling'
+      description: 'Istruktura ng carton, mga marking, barcode, nilalaman ng label at shipping mark ay nakapirmi sa pagsulat. Ang pagbasa ng barcode at kawastuhan ng marking ay beripikahan sa PSI.'
+      icon: tabler:package
+tests:
+  - title: Pressure Testing
+    description: Ang mga inflatable chamber ay sinalaan ng presyong lumalampas sa kanilang inirerekomendang operating limit sa mahabang panahon. Ito ay nagpapatunay ng airtightness at structural integrity ng materyal at mga seam, tinitiyak na makakayanan ng produkto ang nilayong paggamit at posibleng over-inflation nang walang pagkabigo o leak.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Inflatable SUP chamber sa ilalim ng pressure testing upang beripikahin ang airtightness
+  - title: Impact Testing
+    description: Ang mga produkto ay sinasailalim sa kontroladong impact mula sa iba't ibang timbang at anggulo. Sinusuri nito ang paglaban ng materyal sa puncture, pagkakapunit, at pinsala mula sa banggaan sa mga sagabal sa tubig, na nagpapakita ng tibay at mahabang buhay ng produkto.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Impact testing rig na sinusuri ang paglaban ng materyal ng inflatable boat sa puncture
+  - title: UV Resistance Testing
+    description: Ang mga sample ng materyal ay inilalantad sa pinabilis na UV radiation upang patunayan na hindi sila naninilaw, nagkakaroon ng bitak, o nawawalan ng lakas sa paglipas ng panahon. Ang bawat PVC batch ay sinusuri laban sa solar degradation bago gamitin sa produksyon.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: Mga sample ng materyal na PVC sa ilalim ng pinabilis na UV radiation sa pagsubok sa paglaban
+  - title: Abrasion Resistance Testing
+    description: Ang mga sample ng materyal ay kinukuskos sa magaspang na ibabaw para sa isang tinukoy na bilang ng cycle sa ilalim ng kontroladong presyon. Sinusukat nito ang kakayahan ng materyal na makayanan ang pagkasira mula sa paulit-ulit na paggamit, pakikipag-ugnayan sa buhangin, bato, o iba pang ibabaw, tinitiyak ang pangmatagalang tibay.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Abrasion test machine na kumukuskos sa sample ng PVC fabric upang sukatin ang paglaban sa pagkasira
+  - title: Low-Temperature Performance Testing
+    description: Ang mga produkto ay sinusuri sa malamig na kapaligiran upang tasahin ang functionality at tibay sa iba't ibang kondisyon ng temperatura, na pumipigil sa pagtigas o pagkakaroon ng bitak sa mas malalamig na tubig. Mahalaga para sa mga bangkang nakalaan para sa taglamig o high-latitude na paggamit.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Inflatable product sa loob ng cold chamber para sa pagsubok sa performance sa mababang temperatura
+  - title: Buoyancy & Load Capacity Testing
+    description: Ang mga produkto ay sinusuri gamit ang iba't ibang timbang upang matukoy ang kanilang pinakamataas na load-bearing capacity at tiyakin na ligtas nilang sinusuportahan ang mga user at kagamitan. Ang rated capacity ng bawat modelo ay beripikahan bago i-release.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Pagsubok sa buoyancy at load capacity na may mga timbang sa inflatable watercraft
+  - title: Maneuverability Testing
+    description: Ang mga produkto ay sinusuri para sa kanilang pagtugon sa paddle o motor input, sinusuuri ang turning radius at kadalian ng paghawak. Ang mga on-water trial ay nagpapatunay na ang tunay na paghawak ay tumutugma sa mga specification ng disenyo.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: On-water maneuverability testing ng mga hull ng inflatable SUP at bangka
+  - title: Watertightness Testing
+    description: Ang mga ganap na na-assemble na produkto ay isinisisid o sinasailalim sa water spray upang suriin ang anumang leak sa mga seam, valve, o materyal. Ang bawat bangka ay dumadaan sa mandatoryong watertightness check bago mag-shipped.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Submersion watertightness test na sinusuri ang mga seam at valve para sa leak
+qc_flow:
+  tagline: Ang 7-Stage na Daloy ng Pagsusuri
+  title: 'Pitong Kontroladong Gate ng Kalidad, Simula Hanggang Wakas'
+  subtitle: 'Ang bawat gate sa ibaba ay natukoy sa Quality Inspection Plan ng proyekto kasama ang bagay ng pagsusuri nito, paraan, kriterya ng pagtanggap at output ng tala. Ang mga bilingual na dossier ng ulat ay tunay na kontroladong tala — buksan ang alinman sa mga ito upang makita ang aktwal na estruktura.'
+  obj_label: Bagay ng pagsusuri
+  method_label: Paraan ng pagsusuri
+  criteria_label: Kriterya ng pagtanggap
+  record_label: Output ng tala
+  stages:
+    - stage: STAGE 01
+      title: 'Project Quality Planning (PPM)'
+      summary: 'Ang pre-production meeting ay nagla-lock ng saklaw, baseline at inspection plan bago magsimula ang linya.'
+      checks:
+        - 'Naitala ang pangalan ng produkto, internal code, customer SKU, order number at depinisyon ng batch.'
+        - 'Natukoy ang uri ng board, drop-stitch core, mga materyal, rail band, EVA, mga valve at fin system.'
+        - 'Naka-lock at aprubado ang file name ng artwork, bersyon, mga kulay, posisyon ng logo at printing area.'
+        - 'Ang BOM — bawat item kada set na may dami, kulay, part number at mga panuntunan sa substitution — ay customer-approved.'
+        - 'Ang packaging, labeling, barcode, wika ng mga manual at third-party inspection arrangement ay nakapirmi sa pagsulat.'
+      object: 'Saklaw ng proyekto laban sa mga kinakailangan ng kliyente — mga materyal, sukat, artwork, packaging, target na merkado at mga naaangkop na pamantayan.'
+      method: 'Pre-production meeting kasama ang sales, engineering at QC; pagpirma ng Golden Sample; inilabas na Quality Inspection Plan (QIP) para sa order.'
+      criteria: 'Lahat ng limang baseline ay aprubado at na-freeze bago magsimula ang mass production. Ang mga hindi natapos na item ay humahadlang sa production release.'
+      record: 'QIP + minuto ng PPM, mga tala ng aprubadong sample.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Pre-production meeting na sinusuri ang golden sample at quality inspection plan para sa isang OEM SUP order
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'I-download ang QIP (PDF)'
+    - stage: STAGE 02
+      title: 'Incoming Material Inspection (IQC)'
+      summary: 'Ang mga hilaw na materyal ay beripikahan laban sa aprubadong supplier specification bago pumasok sa produksyon.'
+      checks:
+        - 'Drop-stitch fabric, PVC roll, rail material at EVA deck pad na sinusuri laban sa aprubadong sample — kulay, kapal, timbang at mga depekto sa ibabaw.'
+        - 'Mga valve, fin box, D-ring, handle at hardware na sinusuri para sa uri, laki, finish, kalawang at tamang function.'
+        - 'Mga pump, paddle, leash, bag at repair kit na beripikahan para sa modelo, kulay at konpigurasyon ng proyekto.'
+        - 'Mga certificate ng supplier (COA), material declaration at mga dokumento ng REACH/RoHS compliance na sinusuri kada batch.'
+        - 'Ang mga non-conforming na lot ay inihihiwalay at isinasauli bago makarating ang anumang materyal sa linya.'
+      object: 'Drop-stitch fabric, PVC roll, mga valve, fin, accessory at mga materyal ng packaging laban sa aprubadong spec at mga certificate ng pagsubok ng supplier.'
+      method: 'Visual, dimensional at pagsusuri ng timbang; batch sampling ayon sa AQL; mga certificate ng materyal na sinusuri; ipinatutupad ang approved supplier list.'
+      criteria: 'Tumutugma sa aprubadong specification at mga certificate. Ang mga non-conforming na lot ay inihihiwalay at tinatanggihan bago i-release sa linya.'
+      record: 'Mga ulat ng IQC test na may batch reference at disposition.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Incoming material inspection ng PVC fabric at mga component ng SUP sa pabrika
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng IQC (PDF)'
+    - stage: STAGE 03
+      title: 'In-Process Control & First Article (IPQC / FAI)'
+      summary: 'Ang mga paraan ng konstruksyon at checkpoint ay pinipili ayon sa aprubadong board platform at konpigurasyon ng proyekto. Ang first article ay sinusuri laban sa mga naka-lock na baseline; bawat shift ay nagpapanatili ng patrol check sa linya.'
+      checks:
+        - 'Ang first article ay beripikahan laban sa aprubadong sample, technical drawing, BOM, artwork at mga file ng packaging bago magsimula ang mass production.'
+        - 'Sinusukat ang mga sukat, outline at simetriya ng board; direksyon ng tinta at logo, posisyon, mga kulay at revision ay kinumpirma.'
+        - 'Ang mga seam at pagpapatuloy ng rail ay sinusuri para sa puwang, delamination, kulub, kontaminasyon o misalignment sa linya.'
+        - 'Ang pag-install ng valve, D-ring, handle at fin-box ay sinusuri para sa posisyon, dami at akma laban sa customer-approved na BOM.'
+        - 'Ang pag-apruba ng FAI ay nagla-lock ng bersyon ng artwork, mga sukat at BOM; ang mga desbasyon ay dumadaan sa rework decision flow — hindi kailanman inline patching.'
+      object: 'First article at in-process na assembly — mga seam, rail, fin box, valve base, posisyon ng artwork, torque ng hardware.'
+      method: 'First Article Inspection sa unang unit; patrol check kada shift; lakas ng weld at pagkakatugma ng seam na beripikahan nang inline.'
+      criteria: 'Ang pag-apruba ng FAI ay nagla-lock ng bersyon ng artwork, mga sukat at BOM. Ang mga desbasyon ay dumadaan sa rework decision flow — hindi kailanman inline patching.'
+      record: 'Tala ng FAI, mga patrol log kada shift, mga tala ng rework at disposition.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: In-process inspection at first article check habang nagsasagawa ng produksyon ng SUP
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng IPQC (PDF)'
+    - stage: STAGE 04
+      title: 'Inflation & Air-Tightness Testing'
+      summary: 'Ang bawat natapos na board ay dumadaan sa inflation at air-tightness verification bago i-pack — 100% ng mga unit, hindi sample.'
+      checks:
+        - 'Ibabaw ng board, mga rail at bahagi ng valve na sinusuri para sa pinhole, bitak, abnormal na tiklop o delamination bago mag-inflate.'
+        - 'Mga chamber na ini-inflate gamit ang calibrated digital gauge hanggang sa project test pressure at na-lock ang paunang reading.'
+        - 'Valve core, valve base at mga seam ng rail na sinusuri sa buong sirkumperensya — ilong, buntot at mga curved na bahagi.'
+        - '24-oras na pressure hold na may tuloy-tuloy na logging; awtomatikong reject kapag lumampas sa pinapayagang pressure drop.'
+        - 'Ang mga board na nabigo ay inihihiwalay, inaayos ayon sa instruksyon at buong sinusuri muli — hindi lang muling tinitingnan sa repair point.'
+      object: '100% ng mga inflated chamber — full-seam leak detection, integridad ng valve at retention ng pressure drop.'
+      method: 'Full-seam leak detection na sinusundan ng 24-oras na pressure hold sa 18.0 PSI; awtomatikong reject kapag lampas sa 0.50 PSI na drop.'
+      criteria: 'Walang leak point at pressure drop sa loob ng 0.50 PSI kada chamber; ang mga unit na nabigo ay inihihiwalay at inaayos o tinatapon.'
+      record: 'Mga ulat ng air-tightness test, isa kada chamber, na nakaugnay sa batch.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Inflation at air-tightness testing ng isang inflatable SUP chamber
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng air-tightness (PDF)'
+    - stage: STAGE 05
+      title: 'Final Product Inspection (FQC)'
+      summary: 'Ang mga tapos na board ay sinusukat at ginagradong cosmetic laban sa aprubadong golden sample.'
+      checks:
+        - 'Mga pangunahing sukat — haba, lapad at kapal — sinusukat sa working pressure laban sa tolerance ng drawing.'
+        - 'Outline, rocker at simetriya ng board na beripikahan; walang abnormal na distorsyon, baluktot o pagkukulubot pagkatapos ng inflation.'
+        - 'Mga cosmetic na ginagrado sa ilalim ng D65 daylight lamp: gasgas, mantsa, marka ng glue, bula, kulub, desbasyon ng kulay.'
+        - 'Mga functional check: pagbuka/pagsara ng valve at akma ng cap, pagpasok at pag-lock ng fin, mga D-ring, handle at function ng paddle.'
+        - 'Konpigurasyon na beripikahan laban sa customer-approved na BOM at SKU — mga accessory, label, barcode at serial number.'
+      object: 'Tapos na board laban sa golden sample — mga sukat, rocker, profile, cosmetic, pagkakabit ng fin-box at kumpleteness ng accessory.'
+      method: 'Dimensional verification laban sa tolerance ng drawing; mga cosmetic na ginagrado sa ilalim ng D65 daylight lamp; pagsubok sa pagkakabit ng fin box at hardware.'
+      criteria: 'Mga sukat sa loob ng tolerance (hal. 3508 × 814 × 150.3 mm), cosmetic grade ayon sa aprubadong sample, lahat ng accessory ay naroroon.'
+      record: 'Mga ulat ng FQC na may pirma ng inspector at disposition.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Final product inspection ng mga tapos na SUP board bago i-pack
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng FQC (PDF)'
+    - stage: STAGE 06
+      title: 'Packaging & Pre-Shipment Inspection (PSI)'
+      summary: 'Ang nakapack na kit ay sinusuri para sa kumpleteness, kawastuhan ng marking at kahandaan sa pagpapadala.'
+      checks:
+        - '100% kumpleteness ng kit laban sa BOM: board, paddle, pump, leash, bag, repair kit at manual — isang set sa isang pagkakataon.'
+        - 'Mga fragile na bahagi ay protektado (mga bag ng pump at blade), board ay tiniklop ayon sa packing SOP, mga accessory ay tumutugma sa modelo at kulay.'
+        - 'Mga graphic ng carton, brand, babala at bersyon ng wika na beripikahan laban sa aprubadong artwork revision.'
+        - 'Uri, numero, posisyon at pag-scan ng barcode na beripikahan; mga shipping mark, SKU, PO, numero ng carton at dami ay tama.'
+        - 'Laki ng carton, gross/net na timbang at inner packing ay tumutugma sa packing specification; resulta ng drop-test ay naitala kapag kinakailangan.'
+      object: 'Nakapack na kit — board, paddle, pump, leash, bag, manual — laban sa customer-approved na BOM at packaging spec.'
+      method: '100% kumpleteness ng kit laban sa BOM; pag-scan ng barcode (Grade ≥ B); kawastuhan ng carton marking; ISTA-1A drop test sa mga nakapack na carton.'
+      criteria: '100% tugma ng kit sa BOM, nababasang barcode, tamang marking at drop-safe na packing bago ikarga.'
+      record: 'Mga PSI checklist at tala ng packing kada carton.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Pre-shipment inspection na sinusuri ang nakapack na SUP kit laban sa BOM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng PSI (PDF)'
+    - stage: STAGE 07
+      title: 'Shipment Release & Traceability'
+      summary: 'Pipirmahan ng kalidad ang batch lamang kapag nakasara ang lahat ng anim na naunang gate at kumpleto ang bawat tala.'
+      checks:
+        - 'Production batch, order number, SKU, dami at bilang ng carton ay tumutugma sa packing list at commercial invoice.'
+        - 'Specification, BOM, artwork at mga file ng packaging ay nasa kasalukuyang aprubadong revision.'
+        - 'Mga tala ng IQC, FAI, in-process, air-tightness, FQC at PSI ay kumpleto para sa batch na ire-release.'
+        - 'Lahat ng non-conformance ay nalutas, inayos, muling sinuri at naisara — walang bukas na item sa release.'
+        - 'Mga field ng traceability na naitala kada batch: project code, PO, SKU, mga revision ng artwork/BOM/packaging, petsa ng produksyon, inspector at mga numero ng tala.'
+      object: 'Awtorisasyon ng release para sa batch — nakasara ang lahat ng gate, kumpleto ang mga tala, mga serial number ay naka-map sa batch.'
+      method: 'Gate review ng lahat ng anim na naunang tala ng kalidad; binubuo ang batch traceability dossier; mga tala ay ibinibigay kasama ng pagpapadala.'
+      criteria: 'Lahat ng gate ay aprubado ng QA; mga tala ng batch at traceability dossier ay ibinibigay sa mamimili o pinapanatili sa ilalim ng NDA sa kahilingan.'
+      record: 'Awtorisasyon ng shipment release at batch traceability dossier.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Pagpirma sa shipment release at paghahandog ng tala ng batch traceability
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng release (PDF)'
+system_map:
+  tagline: Ang Quality System
+  title: 'Isang System, Apat na Kontroladong Pamantayan'
+  subtitle: 'Ang pitong gate sa itaas ay tumatakbo sa apat na naka-documentong pamantayan, bawat isa ay inilathala bilang kontroladong procedure na maaari mong i-download at i-audit. Magkakasama nilang binubuo ang QMS sa likod ng bawat OEM/ODM order — kriterya ng pagsusuri, change control, non-conformance at laboratory testing.'
+  items:
+    - title: 'Mga Pamantayan sa Inspection at Release'
+      description: 'Ang project QIP ang nagpapatakbo ng bawat gate: bagay ng pagsusuri, paraan, kriterya ng pagtanggap at output ng tala kada order. Kasama ang 4-stage na QC framework, traceability chain, quarantine flow, defect matrix at 00–15 documentation register.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Mga pamantayan sa inspection at mga download ng QMS'
+    - title: 'Rework Change Control'
+      description: 'Walang pagbabago sa rework parameter nang walang naka-documentong kontrol: containment, risk classification, 9-step na change loop, approval matrix at validation. Ang anumang pagbabago sa aprubadong spec, sample, BOM o kriterya ng pagtanggap ay nangangailangan ng nakasulat na pag-apruba ng kliyente.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Pamantayan sa change control'
+    - title: 'Non-Conforming Product Control'
+      description: 'Isang saradong 7-step na loop sa ilalim ng ISO 9001:2015 clause 8.7: tukuyin, ihiwalay, i-dispose ayon sa NCR, i-rework o tanggihan, muling suriin, i-release, itama. Kasama ang severity authority, SUP defect disposition matrix at witnessed destruction.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Pamantayan sa kontrol ng non-conforming na produkto'
+    - title: 'Laboratory Testing at Equipment'
+      description: 'Ang quality lab ay gumagana nang independiyente mula sa produksyon: tensile, pressure decay, UV weathering, weld peel, leak detection at temperature chamber — kasama ang calibration at mga procedure ng pagsubok sa likod ng aming mga inilathalang claim.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Quality lab at test equipment'
+    - title: 'Material Testing Lab (R&D)'
+      description: 'Ang R&D center ay nagpapatakbo ng independiyenteng material testing para sa mga formulation ng PVC/Hypalon, accelerated ageing at suporta sa sertipikasyon, na nagpapakain sa mga pamantiang ginagamit ng produksyon.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'R&D material testing lab'
+intelligence_cards:
+  tagline: Dokumentasyon at Traceability
+  title: 'Mga Tala ng Kalidad na Sumusuporta sa Traceability ng Proyekto'
+  subtitle: 'Ang mga inspection record ay pinapanatili ayon sa production batch at nakaugnay sa naaangkop na dokumentasyon ng proyekto — revision ng specification, revision ng artwork, BOM at mga kinakailangan sa packing. Upang protektahan ang kompidensyalidad ng kliyente, ang mga sample sa pahinang ito ay anonymized: ipinapakita lamang ang mga istruktural na field (project code, produkto/SKU, batch, yugto ng pagsusuri, item ng pagsusuri, kriterya ng pagtanggap, resulta, inspector, petsa at status ng release).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Tala ng Incoming Material Inspection
+      desc: 'Nagpapatunay na ang mga hilaw na materyal, drop-stitch fabric, PVC roll, at component ay beripikahan laban sa aprubadong specification bago ang production release.'
+      metrics:
+        - { label: Yugto, value: '02 · IQC' }
+        - { label: Batch Ref, value: 'LOT-DEMO-DS-0814' }
+        - { label: Resulta, value: 'Pass · Aprubado para sa Produksyon' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Tingnan ang anonymized na sample (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: First Article Inspection (FAI) Record
+      desc: 'Nagpapakita ng version-locking (artwork, mga sukat, spec ng BOM) bago pumasok sa buong mass production.'
+      metrics:
+        - { label: Yugto, value: '03 · IPQC' }
+        - { label: Sample Code, value: 'SN-DEMO-FAI-001' }
+        - { label: Resulta, value: 'Pass · Aprubado ang FAI' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Tingnan ang anonymized na sample (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Inflation & Air-Tightness Test Record
+      desc: 'Nagpapatunay ng 100% full-seam leak detection, integridad ng valve, at retention ng pressure drop ayon sa project quality plan.'
+      metrics:
+        - { label: Yugto, value: '04 · Air-Tightness' }
+        - { label: Kundisyon ng Pagsubok, value: 'Ayon sa Project Plan (18.0 PSI)' }
+        - { label: Resulta, value: 'Pass · Aprubado para sa Final Inspection' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Tingnan ang anonymized na sample (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Final Product Inspection Report
+      desc: 'Nagpapatunay ng tapos na board laban sa aprubadong sample para sa mga sukat, rocker, cosmetic (D65 light), at pagkakabit ng fin-box.'
+      metrics:
+        - { label: Yugto, value: '05 · FQC' }
+        - { label: Sukat, value: '3508 × 814 × 150.3 mm' }
+        - { label: Resulta, value: 'Pass · Aprubado para sa Packing' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Tingnan ang anonymized na sample (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Packing & Pre-Shipment Checklist
+      desc: 'Tinitiyak ang 100% kumpleteness ng kit, pagbasa ng barcode (Grade ≥ B), kawastuhan ng carton marking, at drop safety na ISTA-1A.'
+      metrics:
+        - { label: Yugto, value: '06 · PSI' }
+        - { label: Kit, value: '100% Tugma sa BOM' }
+        - { label: Resulta, value: 'Pass · Aprubado para sa Pagpapadala' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Tingnan ang anonymized na sample (PDF)'
+doc_register:
+  tagline: Controlled Document Register
+  title: 'Bawat Dokumento sa Likod ng Isang Pagpapadala, Nakalista'
+  subtitle: 'Ang bawat order ay gumagawa ng istrukturadong 00–15 documentation register — project index, aprubadong spec, BOM, mga reference ng artwork at packing, QIP, mga inspection record, NCR, change control, third-party brief at release summary. I-download ang mga pampublikong dokumento upang makita ang eksaktong estruktura at mga kriteryang pinamamahalaan namin.'
+  items:
+    - title: '00 · Project Quality Inspection Plan (QIP)'
+      description: 'Ang kontrata ng kalidad kada order: mga gate, saklaw ng pagsusuri, mga paraan, kriterya ng pagtanggap at mga talang matatanggap mo.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'I-download ang QIP (PDF)'
+    - title: '01 · Mga Pamantayan sa Quality Inspection'
+      description: 'Ang buong pamantayan sa inspection at assurance na inilalapat sa mga custom na inflatable SUP order.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'I-download ang mga pamantayan (PDF)'
+    - title: '02 · Quality Documentation Pack'
+      description: 'Ang kumpletong estruktura ng dokumento na matatanggap ng isang proyekto, sa isang overview pack.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'I-download ang pack (PDF)'
+    - title: '03 · Mga Ulat ng IQC Test'
+      description: 'Mga ulat ng incoming material inspection — fabric, PVC roll, mga valve at component.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng IQC (PDF)'
+    - title: '04 · Mga Ulat ng IPQC Test'
+      description: 'Mga ulat ng in-process inspection at first article laban sa naka-lock na revision.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng IPQC (PDF)'
+    - title: '05 · Mga Ulat ng Air-Tightness Test'
+      description: '100% seam leak detection, integridad ng valve at mga tala ng pressure-hold.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng air-tightness (PDF)'
+    - title: '06 · Mga Ulat ng FQC Test'
+      description: 'Pagsusuri sa tapos na board laban sa aprubadong sample — mga sukat, cosmetic, fin-box.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng FQC (PDF)'
+    - title: '07 · Mga Ulat ng PSI Test'
+      description: 'Packing at pre-shipment inspection — 100% kumpleteness ng kit, barcode grade, drop safety.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng PSI (PDF)'
+    - title: '08 · Mga Ulat ng Shipment Release'
+      description: 'Awtorisasyon ng release na napirmahan kapag nakasara ang lahat ng gate, kasama ang batch dossier.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'I-download ang mga ulat ng release (PDF)'
+    - title: '09 · Traceability at NCR Dossier'
+      description: 'Batch traceability na naka-map sa spec/artwork/BOM, kasama ang mga tala ng non-conformance control.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'I-download ang dossier (PDF)'
+    - title: '10 · NCP Control SOP (ISO 8.7)'
+      description: 'Ang kontroladong procedure para sa quarantine, disposition, rework at release ng mga non-conforming na produkto.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'I-download ang SOP (PDF)'
+    - title: '11 · Rework Change Control SOP + Annex'
+      description: 'Ang procedure ng change control at ang execution annex nito — containment, approval at validation.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'I-download ang SOP (PDF)'
+    - title: '12 · Pre-Shipment Release Summary'
+      description: 'Ang bilingual na release summary na kasama ng bawat batch na ipinapadala, na nagbubuklod sa register.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'I-download ang summary (PDF)'
+    - title: '13 · Third-Party Inspection Brief Template'
+      description: 'Ang briefing template na ginagamit ng mga inspector upang i-anunsyo, i-plan at i-report ang isang pre-shipment inspection.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'I-download ang template (PDF)'
+    - title: '14 · PSI Checklist'
+      description: 'Ang pre-shipment checklist na ginagamit sa floor — kumpleteness ng kit, barcode grade, marking at drop-safety.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'I-download ang checklist (PDF)'
+    - title: '15 · OEM Project Feasibility at Quality Guide'
+      description: 'Paano gumagalaw ang isang proyekto mula sa inquiry hanggang sa aprubadong golden sample — mga hakbang sa engineering at kalidad bago ang mass production.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'I-download ang gabay (PDF)'
+traceability:
+  tagline: Batch-Level na Traceability
+  title: 'Apat na Tanong na Sinasagot ng Bawat Batch'
+  subtitle: 'Ang mga tala ng kalidad ay pinapanatili ayon sa production batch at nakaugnay sa naaangkop na produkto specification, artwork, BOM at mga kinakailangan sa packing. Ito ay sumusuporta sa pagsisiyasat at kontroladong aksyon kapag may natukoy na isyu sa kalidad. Sa panahon ng buyer audit, sinasagot ng aming quality team ang apat na tanong na ito sa floor — ang bawat sagot ay tumuturo sa isang kontroladong tala.'
+  items:
+    - title: 'Ano ang ginawa?'
+      description: 'Ang produkto, modelo, konpigurasyon at revision ay nakaugnay sa order number at sa aprubadong revision ng specification.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Tingnan ang traceability dossier (PDF)'
+    - title: 'Anong mga materyal ang ginamit?'
+      description: 'Ang bawat material lot na pumapasok sa batch ay naitala kasama ang supplier, certificate at disposition ng IQC nito.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Tingnan ang traceability dossier (PDF)'
+    - title: 'Sino ang sumuri, at kailan?'
+      description: 'Ang bawat tala ay may dalang role ng inspector, petsa, mga gamit na tool at resulta — walang anonymous na pagpirma.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Tingnan ang traceability dossier (PDF)'
+    - title: 'Paano na-release ang batch?'
+      description: 'Ang release ay inaawtorisa ng kalidad lamang kapag nakasara ang lahat ng gate; ang disposition ay naka-documento sa tala.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Tingnan ang traceability dossier (PDF)'
+non_conformance:
+  tagline: Kontrol ng mga Non-Conforming na Produkto
+  title: 'Kapag May Natagpuang Depekto: Ihiwalay, Magpasya, I-documento'
+  subtitle: 'Ang mga produkto o component na hindi tumutugma sa mga natukoy na kriterya ng pagtanggap ay natutukoy at inilalagay sa ilalim ng kontroladong hold. Ang rework o replacement ay pinapayagan lamang sa pamamagitan ng naaangkop na quality procedure, na sinusundan ng muling pagsusuri bago ang awtorisadong release.'
+  items:
+    - title: 'Tukuyin at Ihiwalay'
+      description: 'Ang mga unit na nabigo ay may red tag at inililipat sa quarantine station — walang karagdagang proseso o packing hanggang sa disposition.'
+      icon: tabler:alert-triangle
+    - title: 'Disposition ayon sa NCR'
+      description: 'Naglalabas ang kalidad ng Non-Conformance Report at dinadala ang unit sa rework, muling pagsusuri, pagtanggi o pagtatapon ayon sa disposition matrix.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Pamantayan sa kontrol ng non-conforming na produkto'
+    - title: 'Beripikahin at I-release'
+      description: 'Ang mga unit na na-rework ay muling sinusuri laban sa parehong kriterya; ang NCR ay nasisara lamang pagkatapos pumasa sa muling beripikasyon.'
+      icon: tabler:shield-check
+    - title: 'Scrap Control'
+      description: 'Ang scrapped na materyal ay sinusira na may pirmadong scrap certificate, upang hindi ito kailanman makabalik sa stock o sa merkado.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Scrap at destruction certificate (PDF)'
+    - title: 'Root-Cause Feedback'
+      description: 'Ang mga paulit-ulit na depekto ay nagti-trigger ng corrective action kasama ang responsable na proseso o supplier — saradong loop, hindi papel lang.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Rework change control SOP (PDF)'
+third_party:
+  tagline: Suporta sa Buyer-Appointed at Independiyenteng Inspection
+  title: 'Malugod Naming Tinatanggap ang Iyong Inspector sa Floor'
+  subtitle: 'Ang buyer-appointed at independiyenteng third-party inspection (SGS, TÜV, Bureau Veritas, mga customs broker) ay maaaring pag-usapan bago ang production release. Ang saklaw ng pagsusuri, antas ng sampling, kriterya ng pagtanggap, timing at mga kinakailangan sa pag-uulat ay dapat kumpirmahin bago magsimula ang produksyon. Kung naaangkop, kino-coordinate namin ang access sa mga kaugnay na yugto ng produksyon, final-inspection at packing ayon sa napagkasunduang inspection plan.'
+  items:
+    - title: 'Pag-iskedyul ng Inspection'
+      description: 'Ang in-house o third-party na pagsusuri ay maaaring ayusin sa alinman sa pitong gate, na ang iyong inspection plan ang batayan ng pagtanggap.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Mga pamantayan sa inspection at mga download ng QMS'
+    - title: 'Pre-Shipment Briefing Template'
+      description: 'Ang briefing template na ginagamit ng mga inspector upang i-anunsyo, i-plan at i-report ang isang pre-shipment inspection sa aming pasilidad.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'I-download ang briefing template (PDF)'
+    - title: 'PSI Checklist'
+      description: 'Ang pre-shipment checklist na ginagamit sa floor — kumpleteness ng kit, barcode grade, marking at drop-safety.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'I-download ang PSI checklist (PDF)'
+    - title: 'Buong Quality Documentation Pack'
+      description: 'Isang dossier na sumasaklaw sa kumpletong sistema ng dokumentasyon — QIP, mga tala ng gate, traceability at NCR control.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'I-download ang documentation pack (PDF)'
+    - title: 'OEM Project Feasibility at Quality Guide'
+      description: 'Paano gumagalaw ang isang proyekto mula sa inquiry hanggang sa aprubadong golden sample — ang mga hakbang sa engineering at kalidad bago ang mass production.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'I-download ang project guide (PDF)'
+content_certifications:
+  tagline: Mga Sertipikasyon at Pamantayan
+  title: 'Sertipikadong Kalidad, Kinikilala sa Buong Mundo'
+  subtitle: 'Ang mga sertipikasyon ay kasing halaga lamang ng saklaw nito. Nasa ibaba ang saklaw ng sertipikasyon, ang may-hawak ng certificate, at kung paano beripikahin o hilingin ang mga dokumento para sa iyong proyekto.'
+  items:
+    - title: 'CE Marking'
+      description: 'Available ang dokumentasyon ng CE conformity para sa mga naaangkop na konpigurasyon ng EU-market ayon sa Directive 2013/53/EU (recreational craft); ang saklaw ay kinukumpirma kada proyekto. Available sa kahilingan ang mga certificate number at ulat ng pagsubok.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Quality management system na sertipikado sa ISO 9001:2015, sumasaklaw sa disenyo, manufacturing, at distribusyon ng inflatable watercraft at marine equipment. Available sa kahilingan ang saklaw ng sertipikasyon at audit report.'
+      icon: tabler:clipboard-check
+    - title: 'BSCI Social Compliance'
+      description: 'Naka-audit sa BSCI (Business Social Compliance Initiative), sumasaklaw sa mga kondisyon ng trabaho at compliance ng pabrika. Available sa kahilingan ang audit report.'
+      icon: tabler:heart-handshake
+    - title: 'REACH Material Compliance'
+      description: 'Ang mga materyal ay sumusunod sa EU REACH regulation para sa chemical safety. Ang mga material declaration ay ibinibigay kasama ng production documentation para sa bawat pagpapadala.'
+      icon: tabler:flask
+    - title: 'RoHS Compliance'
+      description: 'Ang compliance sa restricted hazardous substance ay naka-documento ayon sa RoHS para sa mga naaangkop na component at materyal.'
+      icon: tabler:flame
+    - title: 'Material Testing'
+      description: 'Ang mga fabric ay sinusuri para sa tensile strength, tear resistance, UV degradation, at cold-crack performance. Ang bawat production batch ay sinala at beripikahan ayon sa inilathalang test protocol.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: FAQ
+  title: Mga Madalas Itanong Tungkol sa Aming Quality System
+  items:
+    - q: 'Maaari ko bang i-download ang mga aktwal na ulat ng pagsusuri?'
+      a: 'Oo. Ang pitong bilingual na dossier ng ulat sa pahinang ito — QIP, IQC, IPQC/FAI, air-tightness, FQC, PSI at shipment release — ay tunay na kontroladong tala na inalis ang mga kompidensyal na field. Ipinapakita nila ang eksaktong estruktura, mga paraan at kriterya ng pagtanggap na ginagamit sa bawat order.'
+    - q: 'Paano tumutugma ang pitong gate sa aking proyekto?'
+      a: 'Ang bawat proyekto ay nakakakuha ng Quality Inspection Plan (QIP) na nagtatakda ng mga gate na naaangkop sa iyong produkto at merkado, ang saklaw ng pagsusuri sa bawat gate at ang mga talang matatanggap mo. I-download ang sample ng QIP sa pahinang ito upang makita ang estruktura.'
+    - q: 'Totoo ba ang mga sample ng inspection record na ito?'
+      a: 'Oo. Ang mga sample ay sumusunod sa aming aktwal na kontroladong estruktura ng tala — header ng dokumento, inspection checklist, kriterya ng pagtanggap, paraan, mga resulta, role ng inspector at release disposition. Lahat ng identifying na value ay pinalitan ng mga demonstration value (mga code na DEMO-*), kaya walang nabubunyag na data ng kliyente, artwork, order o presyo.'
+    - q: 'Bakit anonymized ang mga sample?'
+      a: 'Ang kompidensyalidad ng mamimili ang nauuna. Ang mga pangalan ng kliyente, artwork, detalye ng order, impormasyon ng supplier at presyo ay protektado sa pamamagitan ng disenyo. Ang pag-a-anonymize ay nagpapahintulot sa anumang potensyal na mamimili na beripikahin ang aming estruktura ng tala at traceability nang hindi inilalantad ang negosyo ng ibang kliyente.'
+    - q: 'Makakatanggap ba kami ng buong inspection report para sa aming proyekto?'
+      a: 'Oo. Para sa mga aprubadong proyekto, ibinabahagi namin ang dokumentasyon ng kalidad na naaangkop sa iyong order — quality inspection plan, incoming, in-process, air-tightness, final at packing inspection report, at awtorisasyon ng shipment release — na nakaugnay sa iyong batch traceability. Ang sensitibong komersyal na data ay nananatili sa ilalim ng NDA ayon sa napagkasunduan.'
+    - q: 'Ano ang nilalaman ng batch-level na inspection record?'
+      a: 'Ang bawat tala ay nag-uugnay ng production batch sa naaangkop na revision ng specification o drawing, nagtatala ng bawat item ng pagsusuri laban sa kriterya ng pagtanggap nito kasama ang paraan at gamit na tool, at nagtatapos sa role ng inspector, status ng resulta at release disposition na pinirmahan ng kalidad.'
+evidence_review:
+  tagline: 'Mga Ebidensya at Beripikasyon'
+  title: 'NABERIPIKAHAN ANG MGA SPECIFICATION'
+  body: 'Lahat ng claim sa produksyon sa pahinang ito ay beripikahan ng aming Manufacturing Engineering Team sa plant ng Laixi, Qingdao. Available sa kahilingan ang mga certificate, tala ng QC inspection, mga ulat ng pressure at structural test, at mga tala ng batch traceability. Huling beripikasyon ng mga specification noong Setyembre 2026.'
+
+cta:
+  title: 'Kailangan ng mga Kinakailangan sa Kalidad para sa Iyong SUP Project?'
+  subtitle: 'Ibahagi ang iyong kategorya ng produkto, target na merkado, tinatayang dami at anumang kinakailangan sa pagsusuri, dokumentasyon o packing. Ssusuriin namin ang mga naaangkop na input ng proyekto at ireerekomenda ang susunod na hakbang para sa pag-develop ng sample o production planning. Available ang pag-uusap ng NDA bago ibahagi ang mga non-public na specification, artwork o kinakailangan sa kalidad.'
+  actions:
+    - variant: primary
+      text: Humingi ng Project Quality Review
+      href: /contact#quality-inquiry
+    - text: Bisitahin ang aming quality inspection lab
+      href: /randdcenter/quality-inspection-lab
+    - text: Mga pamantayan sa inspection at mga download ng QMS
+      href: /factory/quality-inspection
+    - text: Pamantayan sa kontrol ng non-conforming na produkto
+      href: /factory/non-conforming-control

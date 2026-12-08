@@ -5625,7 +5625,274 @@ export const GUIDES_TH: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH }
+export const GUIDES_TL: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Paano Pumili ng Iyong SUP',
+    intro: [
+      'Ang pagpili ng iyong unang inflatable SUP ay nabubuod sa laki ng board, lapad, konstruksyon at kung ano ang nasa loob ng kahon. Ito ang mga mahalaga, sa malinaw na wika.',
+    ],
+    sections: [
+      {
+        title: 'Haba at Volume',
+        body: 'Ang mas mahabang board (11–12 ft) ay mas malayo ang nilalakbay kada stroke at mas tuwid ang track — perpekto para sa touring at malayong pagpapaddle. Ang mas maikling board ay mas madaling pihitin. Para sa karamihan ng rider, ang all-around na board na 10′6″–11′0″ ang pinakamainam na punto.',
+      },
+      {
+        title: 'Lapad at Katatagan',
+        body: 'Walang higit na nakakaapekto sa katatagan kaysa lapad. Ang 32-inch na deck ay mapagpatawad sa mga baguhan at sapat na matatag para sa yoga; ang mga 30-inch na board ay angkop sa mas magaan o mas bihasang paddler na nais ng bilis at dali ng paggalaw.',
+      },
+      {
+        title: 'Kalidad ng Konstruksyon',
+        body: 'Maghanap ng military-grade na drop-stitch PVC core na rated sa hindi bababa sa 15 PSI, double-layer na PVC lamination at reinforced na rail band. Ito ang nagtatakda kung gaano katigas ang board at gaano katagal ito tatagal sa pang-araw-araw na paggamit.',
+      },
+      {
+        title: 'Ano ang Dapat Nasa Kahon',
+        body: 'Nakakatipid ng pera at abala ang kumpletong package: board, 3-piece na adjustable paddle, dual-action na pump na may gauge, coiled leash, mga fin, travel backpack at repair kit.',
+      },
+    ],
+    faqs: [
+      { q: 'Anong laki ng SUP board ang kailangan ko?', a: 'Pumipili ang karamihan ng mga baguhan ng all-around na board na nasa 11′0″ × 32″ × 6″ — matatag, maraming gamit at madaling dalhin. Ang mas mabigat na rider o mga paddler na nais ng layo ay dapat pumili ng mas malaking sukat.' },
+      { q: 'Kasing-tigas ba ng hard board ang inflatable SUP?', a: 'Ang makabagong drop-stitch na inflatable sa 15–20 PSI ay malapit na sa tigas ng entry-level na hard board, na may kalamangang nakukasya ito sa isang backpack.' },
+    ],
+    related: [
+      { label: 'Tingnan ang aming mga SUP platform', href: '/tl/products' },
+      { label: 'Inflatable vs hardboard', href: '/tl/inflatable-vs-hardboard' },
+      { label: 'OEM manufacturing', href: '/tl/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Gabay sa Pagpapaddle para sa mga Baguhan',
+    intro: [
+      'Lahat ng kailangan mo para sa iyong mga unang session sa tubig: inflation, ang unang pagtayo, ang basic na stroke, at kung paano manatiling ligtas habang bumubuo ng kumpiyansa.',
+    ],
+    sections: [
+      {
+        title: 'I-inflate Ayon sa Spec, Hindi Ayon sa Pakiramdam',
+        body: 'I-inflate hanggang sa rated na presyon (karaniwang 15 PSI) gamit ang gauge sa iyong pump. Maganda ang pakiramdam sa board sa 10 PSI sa damuhan ngunit sobra itong yumuyuko sa tubig. Suriin ang presyon sa mga mainit na araw — pinapainit ng araw ang hangin sa loob at pinalalaki ang presyon.',
+      },
+      {
+        title: 'Mga Unang Hakbang sa Board',
+        body: 'Mag-launch mula sa beach o mababaw na pasukan, lumuhod muna, pagkatapos tumayo nang paisa-isang paa sa ibabaw ng gitnang linya. Panatilihing layo ng balikat ang mga paa, malambot ang mga tuhod, at tumingin sa horizon — sumusunod ang iyong board sa iyong tingin.',
+      },
+      {
+        title: 'Ang Basic na Stroke',
+        body: 'Umabot paharap gamit ang paddle, itanim nang buo ang blade, at hilahin ito sa tabi ng board habang umiikot ang iyong torso. Magpalit ng gilid kada ilang stroke upang tumuwid; gumamit ng ilang sweep sa isang gilid upang lumiko.',
+      },
+      {
+        title: 'Sanayin Muna ang Pagkahulog',
+        body: 'Ang mahulog sa tubig ay bahagi ng pagkatuto. Sanayin ang pag-akyat muli sa mababaw na tubig: lumangoy patungo sa gitnang handle, sipain ang mga paa tungo sa ibabaw ng tubig, at hilahin ang iyong sarili papaitaas sa board sa isang galaw.',
+      },
+    ],
+    faqs: [
+      { q: 'Gaano katagal bago matutong mag-SUP?', a: 'Kayang magpaddle nang komportable ang karamihan ng tao sa mababaw na tubig sa loob ng kanilang unang isang oras na session. Ang kumpiyansa sa pagliko, hangin at layo ay nabubuo sa loob ng ilang session.' },
+      { q: 'Kailangan ba akong maging fit?', a: 'Hindi — napakadaling ma-access ang SUP. Natural mong mabubuo ang balanse, lakas ng core at tibay ng loob sa regular na pagpapaddle.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Inflatable Board vs Hard Board',
+    intro: [
+      'May kanya-kanyang panalo ang dalawang pamilya ng konstruksyon sa magkakaibang senaryo. Ito ang tapat na paghahambing para sa mga recreational paddler, club at rental operator.',
+    ],
+    sections: [
+      {
+        title: 'Kadaliang Dalhin at Pag-iimbak',
+        body: 'Deflate ang mga inflatable board sa isang backpack na kasya sa trunk ng kotse, RV o aparador sa bahay — at ito ang default na pagpipilian kapag naglalakbay. Kailangan ng mga hard board ng roof rack, espasyo sa pag-iimbak at mas maingat na paghawak.',
+      },
+      {
+        title: 'Tigas at Performance',
+        body: 'Mas tigas at mas tumutugon ang mga premium na hard board sa mataas na antas ng performance. Sa recreational na bilis, magkapareho ang performance ng mahusay na ginawang drop-stitch na inflatable sa 15–20 PSI sa maliit na bahagi lamang ng gastos sa pag-iimbak.',
+      },
+      {
+        title: 'Tibay',
+        body: 'Hindi gaanong naaapektuhan ang mga inflatable PVC board ng gasgas mula sa dock at bangga sa pampang na magsasira sa matigas na shell — pangunahing dahilan kung bakit pinipili ng mga rental fleet at resort ang inflatable para sa pang-araw-araw na paggamit ng mga bisita.',
+      },
+      {
+        title: 'Kabuuang Gastos ng Pagmamay-ari',
+        body: 'Mas mababa ang gastos sa pagpapadala, pag-iimbak at pagpapanatili ng mga inflatable board, at nakakayanan nila ang mas mabangis na paghawak. Para sa karamihan ng user at karamihan ng fleet, ang inflatable ang mas magandang all-around na halaga.',
+      },
+    ],
+    faqs: [
+      { q: 'Alin ang mas mainam para sa mga baguhan?', a: 'Ang mga inflatable board — matatag, mapagpatawad, madaling imbakin, at sapat ang tibay sa mga gasgas na likha ng mga baguhan.' },
+      { q: 'Maaari bang umabot sa bilis ng hard board ang inflatable SUP?', a: 'Maliit lang ang pagkakaiba sa recreational na bilis. Malinaw lamang na nananalo ang mga hard board sa racing at mga high-performance na senaryo.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Mga Tip sa Kaligtasan sa Tubig',
+    intro: [
+      'Ang ligtas na session ay masayang session. Naaangkop ang mga batayang ito sa pagpapaddle sa lawa, ilog at baybayin.',
+    ],
+    sections: [
+      {
+        title: 'Suriin ang Hangin at Forecast',
+        body: 'Ang offshore na hangin ang klasikong bitag ng SUP: itinutulak ka nito palayo sa pampang nang mas mabilis kaysa makakaya mong i-paddle pabalik. Suriin ang forecast, at kapag hindi sigurado, manatili sa mga sheltered na tubig.',
+      },
+      {
+        title: 'Laging Isuot ang Leash',
+        body: 'Napananatiling malapit sa iyo ang board ng coiled leash kapag nahulog ka — ang board ang iyong flotation device. Pumili ng leash na tumutugma sa iyong kundisyon: coiled sa mababaw na tubig, straight sa surf.',
+      },
+      {
+        title: 'PFD at Personal na Kaligtasan',
+        body: 'Isuot ang buoyancy aid kapag kinakailangan ng kundisyon o kapag itinatadhana ng regulasyon. Magdala ng whistle, sabihin sa iba ang iyong ruta at oras ng pagbabalik, at isaalang-alang ang telepono sa waterproof na pouch.',
+      },
+      {
+        title: 'Kilalanin ang Iyong mga Limitasyon',
+        body: 'Makaipon ng karanasan sa mababaw na tubig bago harapin ang hangin o current. Igalang ang malamig na tubig — mabilis nito nawawala ang lakas. At hindi kailanman magpaddle nang mag-isa sa malalayong o open-water na lugar nang walang plano.',
+      },
+    ],
+    faqs: [
+      { q: 'Kailangan ba ng life jacket sa SUP?', a: 'Nag-iiba-iba ang mga kinakailangan ayon sa bansa at daluyan ng tubig. Kahit opsyonal, ang leash na may buoyancy aid ang responsableng pinakamababang pamantayan, at ang mga bata ay dapat laging magsuot ng wastong-fit na PFD.' },
+      { q: 'Ligtas ba ang mag-SUP sa lawa?', a: 'Oo — ang mga lawang mababaw ang pinakaangkop sa pagkatuto. Suriin ang direksyon ng hangin, manatiling nakikita sa trapiko ng bangka, at iwasan ang mga abalang daanan ng bangka.' },
+    ],
+    related: [
+      { label: 'Kagamitan sa kaligtasan sa aming mga platform', href: '/tl/products' },
+      { label: 'Kontrol ng kalidad sa pabrika', href: '/tl/quality' },
+      { label: 'Piliin ang iyong unang board', href: '/tl/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Paano Pumili ng Custom na SUP OEM Factory',
+    intro: [
+      'Ang pagbili ng inflatable paddle board sa ilalim ng iyong sariling brand ay nabubuod sa isang desisyon: aling pabrika ang pagkakatiwalaan mo sa iyong unang batch. Ito ang paraan ng pagsusuri sa isang custom na SUP manufacturer bago ka magpadala ng PO.',
+    ],
+    sections: [
+      {
+        title: 'Magsimula sa Trial Order, Hindi sa Usapang MOQ',
+        body: 'Ang pabrikang tungkol lamang sa mga minimum ay senyales ng trading desk, hindi ng tunay na planta. Nag-aalok ang mga tunay na manufacturer ng tiered na minimum — co-branding mula 5–10 unit, pilot batch mula 20–50 unit, standard volume na 90–100+ kada 150 m roll, at mga full custom-mould na proyekto sa antas ng volume. Mag-order muna ng maliit na batch: sinusubukan nito ang komunikasyon, disiplina sa spec at kalidad ng sample nang hindi isinasaalang-alang ang iyong buong paglulunsad.',
+      },
+      {
+        title: 'Suriin kung Ano ang Talagang In-House',
+        body: 'May apat na pangunahing yugto ang drop-stitch na SUP production: material lamination, welding, pag-print at assembly. Ginagawa ng tunay na pabrika ang lahat sa ilalim ng isang bubong at pinapayapan ka nitong i-audit ang floor. Kung hindi maipapakita sa iyo ng salesperson ang isang production line, malamang ay bumibili ka sa pamamagitan ng middleman na walang kontrol sa kalidad o lead time.',
+      },
+      {
+        title: 'Dapat Tumugma ang mga Sample sa Mass Production',
+        body: 'Madali ang hand-finished na sample; mahirap ang consistent na mass production. Itanong kung paano kinokontrol ng pabrika ang repeatability: material batch record, welding parameter, at QC checklist na tumatakbo sa bawat board — hindi lamang sa board na inaprubahan mo.',
+      },
+      {
+        title: 'Alamin ang Iyong mga Gastos Bago ang PO',
+        body: 'Kunin ang kumpletong larawan ng gastos sa nakasulat: presyo kada unit ayon sa dami, tooling o mould cost kung gusto mo ng bagong hugis, artwork at printing setup, at packaging.',
+      },
+      {
+        title: 'Humingi ng Third-Party Inspection',
+        body: 'Tinatanggap ng mga respetadong OEM SUP factory ang pre-shipment inspection — maraming brand ang nagbubukas ng third-party QC visit kada container. Kumpirmahin na kayang ayusin ng pabrika ang inspection sa sample at production run, at na ang mga rejected na unit (halimbawa, mga board na nawawalan ng higit sa 5% na presyon) ay inaalis sa batch.',
+      },
+      {
+        title: 'Mga Lead Time na Natutupad',
+        body: 'Sa mga inflatable SUP, asahan ang mga sample sa loob ng 7–12 araw at batch production sa loob ng 25–35 araw pagkatapos ng kumpirmadong PO at deposito, kasama ang tooling time kapag nag-order ka ng bagong mould. Ang pabrikang nag-aalok nang napakalaki ang pagkakaikli kaysa sa iba ay nag-quote mula sa brochure, hindi mula sa iskedyul.',
+      },
+    ],
+    faqs: [
+      { q: 'Ano ang minimum order para sa mga custom na SUP board?', a: 'Pamantayan ang tiered na minimum: 1–2 unit para sa mga sample, 5–10 unit para sa co-branding, 20–50 unit para sa pilot batch, at 90–100+ unit kada 150 m roll para sa standard volume; tumatakbo sa antas ng volume ang mga full custom-mould na proyekto.' },
+      { q: 'Maaari bang makakita ng sample bago ang mass production?', a: 'Oo — handa na ang mga sample sa loob ng 7–12 araw. Kinokredito ng karamihan ng mga pabrika ang sample at mould cost sa iyong unang production order kapag naikumpirma ito.' },
+      { q: 'Paano ko beripikahin na tunay na pabrika ang isang SUP factory?', a: 'Humiling ng live video walkthrough ng production floor, suriin ang operating na plant address sa Qingdao o ibang manufacturing hub, at humingi ng dokumentasyon ng mga naunang export order. Ang mga trial order ang pinakamalakas na patunay.' },
+      { q: 'Ano ang dapat kasama sa quote ng SUP factory?', a: 'Presyo kada board, tooling o mould cost, artwork setup, packaging, mga tuntunin sa QC at inspection, at mga tuntunin sa pagbabayad.' },
+    ],
+    related: [
+      { label: 'Ang aming OEM / ODM manufacturing', href: '/tl/oem-manufacturing' },
+      { label: 'Proseso ng pag-develop ng SUP product', href: '/tl/product-development' },
+      { label: 'Kakayahan at planta ng pabrika', href: '/tl/factory' },
+      { label: 'Paano namin kinokontrol ang kalidad — 7 inspection gate', href: '/tl/quality' },
+      { label: 'Gabay sa MOQ at flexible branding (PDF)', href: '/tl/oem-moq-guide' },
+      { label: 'Beripikahin kami: trust at factory assurance', href: '/tl/oem-trust-assurance' },
+      { label: 'Simulan ang isang custom na SUP project', href: '/tl/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Private Label SUP: Ang Talagang Nakukuha Mo mula sa isang Pabrika',
+    intro: [
+      'Ang private label ang pinakamabilis na paraan ng paglulunsad ng SUP brand: ang iyong logo sa isang pinatunayang platform, nang walang gastos at panganib ng pagdidisenyo ng board mula sa simula. Ito ang talagang kasama sa pakikipagtulungan sa isang custom na SUP manufacturer.',
+    ],
+    sections: [
+      {
+        title: 'Ang Private Label ay Nangangahulugan ng Pinatunayang Platform',
+        body: 'Magsisimula ka mula sa mga platform na ginagawa at sinubukan na ng pabrika — all-around, touring, yoga, race at marami pa. Inaayos ng pabrika ang branding, graphics at trim, na nagpapanatiling mababa ang gastos at maikli ang lead time. Tiered ang mga minimum: co-branding mula 5–10 unit, pilot batch mula 20–50 unit, at 90–100+ unit kada 150 m roll para sa standard na private-label volume.',
+      },
+      {
+        title: 'Hindi Lamang Logo ang Branding',
+        body: 'Saklaw ng private label ang pag-print ng iyong logo (digital o screen), custom na color scheme, cut-to-shape na EVA traction pad na may iyong logo, branding ng accessory (paddle, pump, leash), disenyo ng retail box at maging point-of-sale display. Ipadala ang iyong artwork at gagawa ang pabrika ng visual proof bago ang produksyon.',
+      },
+      {
+        title: 'Ang Inaasikaso ng Pabrika para sa Iyo',
+        body: 'Pamamahalaan ng full-service na SUP factory ang artwork setup, material sourcing, sample production, 100-point na assembly QC checklist, pressure testing at export documentation (invoice, packing list, certificate of origin). Sinusuri mo ang mga proof at inaaprubahan ang sample — sa pabrika na ang lahat ng iba.',
+      },
+      {
+        title: 'Ang Pag-aari Mo: Brand, Merkado, Kliyente',
+        body: 'Sa private label na kaayusan, ang pabrika ang gumagawa ng mga board at ikaw ang may-ari ng brand. Hindi nagreretail ng sariling board sa iyong merkado o nagbebenta ng iyong custom na disenyo sa iba ang mga respetadong manufacturer. Itanong ang market exclusivity sa iyong quote.',
+      },
+      {
+        title: 'Mga Gastos: Sample, Mould, Artwork Setup',
+        body: 'Asahan ang tatlong uri ng singil: sample fee (7–12 araw ang paggawa), tooling cost kapag kailangan ng bagong mould (minimum sa antas ng volume), at artwork setup para sa pag-print. Kinokredito ng karamihan ng mga pabrika ang sample at mould cost sa iyong unang production order.',
+      },
+      {
+        title: 'Mula PO Hanggang sa Tapos na Batch',
+        body: 'Karaniwang private label run: 30% deposito ang nagsisimula ng produksyon, natatapos ang batch production sa loob ng 25–35 araw pagkatapos ng kumpirmadong PO at deposito, at ang balanse ay nababayaran laban sa inaprubahang batch. I-budget ang buong run sa iyong unang order.',
+      },
+    ],
+    faqs: [
+      { q: 'Ano ang minimum order para sa mga private label na SUP board?', a: 'Co-branding mula 5–10 unit, pilot batch mula 20–50 unit, at standard na private-label volume na 90–100+ unit kada 150 m roll; tumatakbo sa antas ng volume ang mga full custom-mould na proyekto.' },
+      { q: 'Maaari ba akong magpadala ng sarili kong logo at artwork?', a: 'Oo — ipadala ang iyong logo at artwork; gagawa ang pabrika ng visual proof bago ang produksyon upang maaprubahan mo ang mga kulay, pagkakalagay at finishing.' },
+      { q: 'Eksklusibo ba sa aking brand ang aking custom na SUP disenyo?', a: 'Oo, sa karaniwang tuntunin ng private label. Hilingin ang exclusivity clause sa iyong purchase agreement; hindi nagbebenta muli ng iyong branded na disenyo ang mga pabrika tulad namin.' },
+      { q: 'Gaano katagal ang isang private label na SUP order?', a: 'Napapadala ang mga sample sa loob ng 7–12 araw; natatapos ang batch production sa loob ng 25–35 araw pagkatapos ng kumpirmadong PO at deposito. Maglaan ng 8–12 linggo para sa unang buong run.' },
+    ],
+    related: [
+      { label: 'Mga solusyon sa private label SUP', href: '/tl/solutions/private-label-sup' },
+      { label: 'Tingnan ang mga pinatunayang platform', href: '/tl/products/all-around' },
+      { label: 'OEM / ODM manufacturing', href: '/tl/oem-manufacturing' },
+      { label: 'Simulan ang isang custom na SUP project', href: '/tl/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'Pagbili ng mga SUP Fleet para sa Rental, Resort at Club',
+    intro: [
+      'May ibang mga sagot na kailangan ang mga fleet buyer kaysa end user: tibay kada session, standardized na mga piyesa, dami sa antas ng volume at supplier na naghahatid season pagkatapos ng season. Ito ang dapat planuhin bago umorder ng iyong unang fleet.',
+    ],
+    sections: [
+      {
+        title: 'Mag-standardize sa Isa o Dalawang Specification',
+        body: 'Umiikot sa standardization ang fleet operations: isang laki ng board (karaniwang 10′6″–11′0″ × 32″) para sa karamihan ng mga bisita, isang matibay na package, isang spares kit. Napapadali nito ang pagkukumpuni, pagsasanay ng staff, pag-iimbak at muling pag-order. Huwag sumunod sa tukso na bumili ng sampung magkakaibang modelo.',
+      },
+      {
+        title: 'Ibang Produkto ang mga High-Duty na Board',
+        body: 'Sumasaklaw ng dose-dosenang session kada season ang isang rental board. Tukuyin ang mas makapal na PVC layer, reinforced na rail band at mas mabigat na duty na accessory kumpara sa retail board. Itanong sa pabrika kung paano nagkakaiba ang fleet spec mula sa consumer version — may dalawa ang mga tunay na planta.',
+      },
+      {
+        title: 'Iayos ang Dami sa Demand',
+        body: 'Kalkulahin ang laki ng fleet laban sa daily rotation at haba ng season: 20–30 board ang pumapasok sa isang maliit na rental stand, 100+ naman sa abalang resort o club. Humingi ng gabay sa dami mula sa pabrika na tumutugma sa iyong demand pattern.',
+      },
+      {
+        title: 'Bumili ng mga Piyesang Kasama ng Fleet',
+        body: 'Mag-order ng mga spare valve, repair kit, pump, leash at paddle sa parehong PO — maliit lang ang gastos kada piraso ngayon at masakit hanapin sa gitna ng season. Humingi ng inirerekomendang spares ratio mula sa pabrika (karaniwang 5–10% ng laki ng fleet para sa mga consumable).',
+      },
+      {
+        title: 'Umorder Bago ang Season, Hindi sa Gitna Nito',
+        body: 'Tumatakbo ang produksyon nang 25–35 araw pagkatapos ng kumpirmadong PO at deposito. Upang may mga board sa beach pagsapit ng spring, kumpirmahin ang mga order sa huling bahagi ng autumn upang matapos ang produksyon bago ang season.',
+      },
+      {
+        title: 'I-brand ang Fleet para sa Resale Value',
+        body: 'Maaaring taglayin ng mga fleet board ang iyong logo, rental numbering system at color coding ayon sa laki. Sulit ang gastos ng mga screen-printed na logo sa 200+ unit run, at ang branded na fleet ay nagsisilbing marketing sa tubig.',
+      },
+    ],
+    faqs: [
+      { q: 'Ano ang pinakamahusay na SUP para sa isang rental fleet?', a: 'Ang 10′6″–11′0″ × 32″ all-around na board na may reinforced na konstruksyon ang pamantayan sa industriya — matatag para sa mga baguhan, matibay sa pang-araw-araw na paggamit at madaling i-service.' },
+      { q: 'Ilang board ang kailangan ng isang rental operation?', a: 'Magplano ng 20–30 board para sa maliit na stand, na lumalaki ayon sa rotation: 100+ unit para sa mga abalang resort at club. Dapat 5–10% ng laki ng fleet ang mga piyesa.' },
+      { q: 'Maaari bang i-brand ng aming logo ang mga fleet board?', a: 'Oo — ang mga screen-printed na logo, rental numbering at color-coded na deck ay karaniwang customization, lalo nang maging sulit ang gastos mula 200 unit.' },
+      { q: 'Gaano katagal ang isang fleet order?', a: 'Mga sample sa loob ng 7–12 araw, produksyon sa loob ng 25–35 araw pagkatapos ng kumpirmadong PO at deposito — kaya umorder ng fleet nang maaga bago magsimula ang iyong season.' },
+    ],
+    related: [
+      { label: 'Mga solusyon para sa resort at club', href: '/tl/solutions/resort-sup' },
+      { label: 'Pag-aaral ng kaso ng rental fleet', href: '/tl/projects/rental-fleet-multi-site' },
+      { label: 'Mga fleet-grade na platform', href: '/tl/products/all-around' },
+      { label: 'Makipag-usap sa isang project specialist', href: '/tl/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -6527,6 +6794,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'การซื้อกองเรือ SUP สำหรับธุรกิจให้เช่า รีสอร์ท และคลับ',
       intro:
         'ผู้ซื้อกองเรือต้องการคำตอบที่ต่างจากผู้ใช้ปลายทาง: ความทนทานต่อการใช้งานแต่ละครั้ง อะไหล่ที่เป็นมาตรฐาน จำนวนในระดับปริมาณมาก และผู้ส่งมอบที่ส่งได้ทุกฤดูกาล นี่คือสิ่งที่ควรวางแผนก่อนสั่งกองเรือลำแรกของคุณ',
+    },
+  ],
+  tl: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Paano Pumili ng Iyong SUP',
+      intro:
+        'Ang pagpili ng iyong unang inflatable SUP ay nabubuod sa laki ng board, lapad, konstruksyon at kung ano ang nasa loob ng kahon. Ito ang mga mahalaga, sa malinaw na wika.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Gabay sa Pagpapaddle para sa mga Baguhan',
+      intro:
+        'Lahat ng kailangan mo para sa iyong mga unang session sa tubig: inflation, ang unang pagtayo, ang basic na stroke, at kung paano manatiling ligtas habang bumubuo ng kumpiyansa.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Inflatable Board vs Hard Board',
+      intro:
+        'May kanya-kanyang panalo ang dalawang pamilya ng konstruksyon sa magkakaibang senaryo. Ito ang tapat na paghahambing para sa mga recreational paddler, club at rental operator.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Mga Tip sa Kaligtasan sa Tubig',
+      intro:
+        'Ang ligtas na session ay masayang session. Naaangkop ang mga batayang ito sa pagpapaddle sa lawa, ilog at baybayin.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Paano Pumili ng Custom na SUP OEM Factory',
+      intro:
+        'Ang pagbili ng inflatable paddle board sa ilalim ng iyong sariling brand ay nabubuod sa isang desisyon: aling pabrika ang pagkakatiwalaan mo sa iyong unang batch. Ito ang paraan ng pagsusuri sa isang custom na SUP manufacturer bago ka magpadala ng PO.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Private Label SUP: Ang Talagang Nakukuha Mo mula sa isang Pabrika',
+      intro:
+        'Ang private label ang pinakamabilis na paraan ng paglulunsad ng SUP brand: ang iyong logo sa isang pinatunayang platform, nang walang gastos at panganib ng pagdidisenyo ng board mula sa simula. Ito ang talagang kasama sa pakikipagtulungan sa isang custom na SUP manufacturer.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'Pagbili ng mga SUP Fleet para sa Rental, Resort at Club',
+      intro:
+        'May ibang mga sagot na kailangan ang mga fleet buyer kaysa end user: tibay kada session, standardized na mga piyesa, dami sa antas ng volume at supplier na naghahatid season pagkatapos ng season. Ito ang dapat planuhin bago umorder ng iyong unang fleet.',
     },
   ],
 }

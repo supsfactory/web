@@ -5256,6 +5256,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  tl: [
+    {
+      slug: 'all-around',
+      navLabel: 'Mga All-Around Platform',
+      metaTitle: 'Custom na All-Around SUP Board — OEM Manufacturer ng Inflatable Board | iSupfactory',
+      metaDescription:
+        'Custom na all-around inflatable SUP board na ginagawa sa ilalim ng iyong brand — malapad at matatag na katawan, OEM/ODM volume mula 90–100+ unit, mga sample sa loob ng 7–12 araw. Factory direct mula sa Qingdao, China.',
+      kicker: 'Serye · All-Around',
+      h1: 'Custom na All-Around SUP Board — Ang Default na Panimulang Platform para sa mga Bagong Brand',
+      intro: [
+        'Ang all-around board ay ang workhorse ng kategoryang SUP: sapat na malapad upang maramdaming matatag ng mga nagsisimula, sapat na maliksi upang mapanatiling interesado ang mga intermediate, at sapat na magaan upang dalhin kahit saan. Dito nagsisimula ang karamihan sa mga bagong brand at rental fleet.',
+        'Ginagawa namin ang mga all-around platform sa ilalim ng iyong brand mula 90–100+ unit kada 150 m roll (volume), na may pilot run mula 20–50 unit. Ang hugis, rail, layup, kulay, full-board graphic at packaging ay tinutukoy kada proyekto.',
+      ],
+      faqs: [
+        {
+          q: 'Maaari ko bang i-customize ang all-around SUP board para sa aking brand?',
+          a: 'Oo. Ang bawat all-around platform ay manufacturing base — tinutukoy mo ang mga dimensyon (karaniwang 10′6″ hanggang 11′6″), lapad, kapal, layup (single/dual-layer o fusion), konpigurasyon ng rail, EVA pad, full-board graphic at packaging. Ang mga custom-mould na hugis ay nagsisimula sa 90–100+ unit kada hugis; ang standard volume production ay mula 90–100+ unit kada 150 m roll.',
+        },
+        {
+          q: 'Ano ang MOQ para sa mga all-around SUP board?',
+          a: 'Ang mga standard volume batch ay nagsisimula sa 90–100+ unit kada 150 m roll; ang pilot run sa mga standard platform ay nagsisimula sa 20–50 unit; ang buong custom-moulding ay mula 90–100+ unit kada hugis. Ang mga sample ay pumapadala sa loob ng 7–12 araw at ang bulk production ay tumatakbo nang 25–35 araw pagkatapos ma-confirm ang PO at deposito.',
+        },
+        {
+          q: 'Ano ang kasama sa retail-ready na package?',
+          a: 'Ang kumpletong package: inflatable board na may drop-stitch core, adjustable na paddle, hand pump (o electric dual-stage), repair kit, carry backpack at printed na carton. Maaring palitan o i-upgrade ang mga accessory ayon sa iyong target na merkado.',
+        },
+        {
+          q: 'Anong antas ng tigas ng EVA deck ang ginagawa ninyo?',
+          a: 'Ang mga deck traction pad ay nasa 45–55 Shore C — katamtamang malambot, maayap na hawakan sa paa nang hindi tumitigas sa sikat ng araw. Ang kapal, grooves, cutout at pagkakalagay ng logo ay tinutukoy kada proyekto.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Mga Race Platform',
+      metaTitle: 'Custom na Race SUP Board — Inflatable Racing Platform OEM | iSupfactory',
+      metaDescription:
+        'Custom na inflatable race SUP board para sa mga club, event at brand — drop-stitch na racing hull, OEM volume mula 90–100+ unit, CE-certified na produksyon. Factory direct.',
+      kicker: 'Serye · Race',
+      h1: 'Custom na Race SUP Board — Racing Hull na Ginagawa para sa Iyong Brand',
+      intro: [
+        'Ipinagpapalit ng mga race board ang katatagan bilis: mas mahaba at mas makitid na profile na may pinong hugis ng nose at mababang rocker, ginawa para sa displacement paddling. Katumbas ng race performance ng hard board ang mga inflatable na bersyon sa loob ng portable na platform.',
+        'Gumagawa kami ng mga race platform para sa mga brand, club at event organizer na may precision na drop-stitch core, race-spec na layup at hull na nakatuon sa bilis — statistic-tested sa aming hydrodynamic test tank.',
+      ],
+      faqs: [
+        {
+          q: 'Anong mga dimensyon ng race SUP ang kayang gawin ninyo?',
+          a: 'Karaniwang saklaw ng mga race platform ang 12′6″ × 28″ para sa mga 12′6 race class hanggang 14′ × 23″–25″ para sa unlimited/Touring race format. Ang lapad, rocker at nose profile ay tinutukoy ayon sa target na grupo ng racer at beripikado sa pisikal na sample.',
+        },
+        {
+          q: 'Kailangan ba ng espesyal na konstruksyon ang mga race board?',
+          a: 'Oo — gumagamit ang mga race board ng mas magaan at mas mahigpit na hinabi na drop-stitch core na may mas mataas na psi (18–20 PSI) at mas matigas na rail reinforcement upang mapanatili ang hugis ng hull sa mataas na bilis. Ang mga pagpipilian sa layup (single kumpara sa double-layer) ay timbangin ang bigat laban sa tigas, na tinutukoy namin kasama mo kada proyekto.',
+        },
+        {
+          q: 'Maaari bang umorder ang mga club ng race board para sa kanilang team?',
+          a: 'Oo. Umooorder ang mga club at team program mula 90–100+ unit (volume) na may graphic ng club, at maaaring pagsamahin ang race at training platform sa isang order. Ang fleet pricing ay nalalapat sa pinagsamang volume.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Mga Surf Platform',
+      metaTitle: 'Custom na Surf SUP Board — Inflatable Hybrid Surf Platform OEM | iSupfactory',
+      metaDescription:
+        'Custom na inflatable surf SUP board — hybrid surf profile na may bilugan na rail at nakataas na rocker, ginagawa sa ilalim ng iyong brand mula 90–100+ unit sa Qingdao, China.',
+      kicker: 'Serye · Surf',
+      h1: 'Custom na Surf SUP Board — Hybrid Surf Platform para sa Pagsakay sa Alon',
+      intro: [
+        'Dala ng mga surf SUP board ang performance sa alon sa isang portable na platform: mas maiikling haba, mas mataas na rocker, bilugan na rail at concave nose na humahawak ng linya sa mukha ng alon. Ang mga inflatable surf hugis ang pinakamapagpatawad na paraan ng pagsisimula sa surf paddling.',
+        'Ginagawa namin ang mga surf platform sa ilalim ng iyong brand na may hugis at detalye ng konstruksyong para sa alon — mula soft-top style na kumpletong package hanggang performance layup.',
+      ],
+      faqs: [
+        {
+          q: 'Anong mga laki ng surf SUP board ang available?',
+          a: 'Karaniwang tumatakbo ang mga surf platform mula 8′6″ hanggang 10′6″ na may lapad na bandang 30″–34″. Ang haba, rocker at rail profile ay tinutukoy ayon sa timbang ng rider at uri ng alon, at beripikado sa pisikal na sample bago ang produksyon.',
+        },
+        {
+          q: 'Sapat bang matibay ang mga inflatable surf board para sa rental?',
+          a: 'Sa reinforced na rail at UV-resistant na PVC, kayang hawakan ng aming mga surf platform ang rental at instructional na paggamit sa mga surf school. Karaniwang pinagsasama ng mga rental fleet ang all-around at surf na hugis — ang fleet pricing ay nalalapat sa halong volume.',
+        },
+        {
+          q: 'Maaari ninyong tugmain ang aming brand graphic sa mga surf board?',
+          a: 'Oo. Ang full-board deck graphic, bottom art, EVA traction pad at packaging ay ginagawa mula sa iyong artwork o binubuo mula sa iyong brand assets ng aming design team.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Mga Touring Platform',
+      metaTitle: 'Custom na Touring SUP Board — Long-Distance Platform OEM | iSupfactory',
+      metaDescription:
+        'Custom na inflatable touring SUP board para sa malayong paddling — 12′6″+ na displacement hull, kakayahang multi-day trip, OEM volume mula 90–100+ unit, factory direct.',
+      kicker: 'Serye · Touring',
+      h1: 'Custom na Touring SUP Board — Ginawa para sa Distansya, Pagkarga at Paglawak',
+      intro: [
+        'Ang mga touring board ay mahaba at episyente: matulis na nose para sa glide, katamtamang volume para sa katatagan sa bukas na tubig, at sapat na haba ng hull upang magdala ng kagamitan sa multi-day na trip. Ito ang piniling platform ng mga distance paddler at expedition outfitter.',
+        'Gumagawa kami ng mga touring platform sa ilalim ng iyong brand na may displacement shaping, attachment point at deck space para sa kargamento, at carbon-compatible na ecosystem ng accessory (bungee, D-ring, mount).',
+      ],
+      faqs: [
+        {
+          q: 'Anong mga laki ng touring SUP ang ginagawa ninyo?',
+          a: 'Karaniwang tumatakbo ang mga touring platform mula 12′6″ hanggang 14′ na may lapad na 28″–32″. Priyoridad ng mas mahabang 14′ hull ang glide; ang mas malalapad na bersyon ay nagdaragdag ng katatagan sa kargamento. Kinukumpirma ang mga specs sa pisikal na sample bago ang bulk production.',
+        },
+        {
+          q: 'May kasama bang opsyon sa kargamento at attachment ang mga touring board?',
+          a: 'Oo — bungee cargo net, D-ring grid, rod mount at accessory track system ang tinutukoy kada proyekto. Karaniwang pinapares ang mga touring package sa backpack-style na bag at high-pressure na pump.',
+        },
+        {
+          q: 'Nagbibigay ba kayo ng touring board para sa mga outfitter at rental operator?',
+          a: 'Oo. Maaaring patakbuhin ng mga outfitter at operator ang dedikadong touring fleet mula 20–50 unit (pilot) na may fleet pricing, replacement part at tinukoy na seasonal refresh cycle.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Mga Yoga Platform',
+      metaTitle: 'Custom na Yoga SUP Board — Malapad at Matatag na Platform OEM | iSupfactory',
+      metaDescription:
+        'Custom na inflatable yoga SUP board — extra-wide na matatag na platform na may malambot na deck para sa mga studio, resort at instructor. OEM volume mula 90–100+ unit, factory direct.',
+      kicker: 'Serye · Yoga',
+      h1: 'Custom na Yoga SUP Board — Extra-Wide na Platform para sa Pagsasanay sa Tubig',
+      intro: [
+        'Ang mga yoga board ay ginawa para sa katahimikan: extra na lapad at volume para sa matatag na platform, malambot na soft-top para sa kamay at paa, at mababang profile na nagpapanatiling malapit sa tubig ang board. Pinaglilingkuran nito ang mga studio, resort at instructor na nagpapatakbo ng water-yoga program.',
+        'Ginagawa namin ang mga yoga platform sa ilalim ng iyong brand na may pinakamalapad na matatag na profile, premium na EVA decking at opsyon sa antas ng programa para sa mga studio at resort fleet.',
+      ],
+      faqs: [
+        {
+          q: 'Ano ang nagpapaging angkop sa yoga ang isang SUP board?',
+          a: 'Ang katatagan ang una: ang extra na lapad (33″–36″) at volume ay nagpapanatiling patag at matatag ang board. Ang malambot na EVA deck ay sumasanggalang sa kamay, tuhod at paa, at ang low-profile na rail ay nagbabawas ng pag-ugoy kapag sumasakay at bumababa.',
+        },
+        {
+          q: 'Maaari bang umorder ang mga resort ng yoga board bilang bahagi ng fleet?',
+          a: 'Oo. Karaniwang pinaghahalo ng mga resort ang mga yoga platform sa all-around guest board. Kwalipikado ang pinagsamang fleet volume para sa fleet pricing, at ang branded graphic sa palette ng property ay nalalapat sa buong order.',
+        },
+        {
+          q: 'Kasama ba ng mga yoga board ang kumpletong package?',
+          a: 'Oo — inflatable board, paddle, pump, backpack at repair kit, o pinayat na kit para sa on-site na pag-iimbak (board + paddle + electric pump), ayon sa pangangailangan ng iyong programa.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Mga Whitewater Platform',
+      metaTitle: 'Custom na Whitewater SUP Board — River at Rapid Platform OEM | iSupfactory',
+      metaDescription:
+        'Custom na inflatable whitewater SUP board para sa mga ilog at rapid — maiikli at malikas na hull na may reinforced na konstruksyon laban sa impact. OEM volume mula 90–100+ unit sa Qingdao, China.',
+      kicker: 'Serye · Whitewater',
+      h1: 'Custom na Whitewater SUP Board — River Hull na Ginawang Tumanggap ng Impact',
+      intro: [
+        'Ang mga whitewater board ay maiikli, malapad at matibay: malikas na hull na kumikilos ayon sa gusto, mataas na paglaban sa impact para sa pagtama sa rail, at heavy-duty na konstruksyon para sa mababaw na ilog at mabatong put-in.',
+        'Ginagawa namin ang mga whitewater platform sa ilalim ng iyong brand na may reinforced na seam, impact rail at hugis na para sa ilog — ginawa para sa mga school, guide at river outfitter na nagpapatakbo ng pang-araw-araw na aral at tour.',
+      ],
+      faqs: [
+        {
+          q: 'Anong konstruksyon ang kailangan ng mga whitewater board?',
+          a: 'Ang reinforced na rail at over-seamed na konstruksyon ay sumisipsip ng pagtama sa rail; ang makapal na PVC at multi-layer na layup ay lumalaban sa butas mula sa kama ng ilog. Ang double-chamber na disenyo ay nagdaragdag ng float redundancy para sa malalayong ilog.',
+        },
+        {
+          q: 'Nagbibigay ba kayo para sa mga river outfitter at guide school?',
+          a: 'Oo. Pinapatakbo ng mga outfitter at guide school ang whitewater fleet mula 20–50 unit (pilot) na may fleet pricing, heavy-duty na repair kit at reserbang fin/valve component — tipikal sa mga river program na mataas ang paggamit.',
+        },
+        {
+          q: 'Maaari bang magdala ng brand graphic ang mga whitewater board?',
+          a: 'Oo — ang full-board graphic, pagkakalagay ng logo at kulay ng team ay ginagawa mula sa iyong artwork. Ang tear-resistant na print layer ay nagpapanatili ng buo ang branding sa mabigat na paggamit.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Mga Fishing Platform',
+      metaTitle: 'Custom na Fishing SUP Board — OEM at Private Label | iSupfactory',
+      metaDescription:
+        'Custom na inflatable fishing SUP board na may katatagan, kapasidad sa timbang at accessory mount — OEM/private label volume mula 90–100+ unit, factory-direct mula sa Qingdao, China.',
+      kicker: 'Serye · Fishing',
+      h1: 'Custom na Fishing SUP Board — Ginawang Nasa Isip ang mga Nangangingisda',
+      intro: [
+        'Ang mga fishing board ay matatag na platform ng paghahagit: malapad at high-volume upang dalhin ang nangangingisda kasama ang kagamitan, na may mounting system para sa rod holder, cooler at tackle, at tahimik na konstruksyon para makalapit nang hindi napapansin.',
+        'Ginagawa namin ang mga fishing platform sa ilalim ng iyong brand na may feature na para sa nangangingisda na tinutukoy kada proyekto — mula weekend package hanggang kumpletong tournament setup.',
+      ],
+      faqs: [
+        {
+          q: 'Anong mga feature ng fishing SUP ang maaaring tukuyin?',
+          a: 'Mounting grid para sa rod holder at accessory, gear track, cooler strap, anchor point, at high-capacity na board na hanggang 500 lbs para sa nangangingisda kasama ang kagamitan. Maaaring kasama sa package ang paddle, pump at bag na may label ng brand.',
+        },
+        {
+          q: 'Ano ang MOQ para sa fishing SUP OEM order?',
+          a: 'Ang mga standard volume batch ay nagsisimula sa 90–100+ unit kada 150 m roll; ang pilot run ay mula 20–50 unit sa mga standard platform; ang custom tooling ay mula 90–100+ unit kada hugis. Ang mga sample ay pumapadala sa loob ng 7–12 araw; ang produksyon ay tumatakbo nang 25–35 araw pagkatapos ma-confirm ang PO at deposito.',
+        },
+        {
+          q: 'Gumagawa ba kayo ng fishing board para sa rental at guide operation?',
+          a: 'Oo. Pinapatakbo ng mga guide at rental operation ang fishing fleet na may fleet pricing, replacement part at repair kit na angkop sa pang-araw-araw na paggamit.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Mga Kids Platform',
+      metaTitle: 'Custom na Kids SUP Board — Maliit at Magaan na Platform OEM | iSupfactory',
+      metaDescription:
+        'Custom na kids inflatable SUP board — mas maiikli at mas magaan na platform na may child-friendly na deck na dinisenyo para sa kaligtasan at kasiyahan. OEM volume mula 90–100+ unit, factory direct.',
+      kicker: 'Serye · Kids',
+      h1: 'Custom na Kids SUP Board — Maliit, Magaan at Ginawa para sa Unang Paddle',
+      intro: [
+        'Ang mga kids board ay proporsyonado para sa batang rider: mas maiikling hull, mas magaan na timbang, mas makitid na lapad na angkop sa maliit na katawan, at malambot na deck na nagpapatawad sa pagkahulog. Ito ang simulan ng mga pampamilyang brand, paaralan at rental fleet na naglilingkod sa mga bata.',
+        'Ginagawa namin ang mga kids platform sa ilalim ng iyong brand sa standard at junior na laki, na may pampamilyang opsyon sa package.',
+      ],
+      faqs: [
+        {
+          q: 'Anong mga laki ng kids SUP board ang mayroon?',
+          a: 'Karaniwang saklaw ng mga kids platform ang 7′ hanggang 9′6″ na may lapad mula 26″ hanggang 30″ at timbang na bandang 7–9 kg (15–20 lbs). Ang laki ay itinutugma sa edad at timbang ng rider, at beripikado sa pisikal na sample bago ang produksyon.',
+        },
+        {
+          q: 'Nagbibigay ba kayo para sa mga paaralan at youth program?',
+          a: 'Oo — ang aming mga kids platform ay karaniwang bahagi ng fleet ng paaralan at youth program, na inoorder kasama ng junior paddle at beginner accessory na may pricing ng programa.',
+        },
+        {
+          q: 'Maaari bang magdala ang mga kids board ng brand at character graphic?',
+          a: 'Oo. Ang full-board na kulay, character artwork at pagkakalagay ng logo ay binubuo mula sa iyong artwork o brand direction — naka-print gamit ang parehong tear-resistant na layer ng mga adult board.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Mga Multi-Person Platform',
+      metaTitle: 'Custom na Multi-Person SUP Board — Tandem at Pampamilya OEM | iSupfactory',
+      metaDescription:
+        'Custom na multi-person inflatable SUP board para sa pampamilyang libangan at group lesson — tandem, yard at party platform. OEM volume mula 90–100+ unit, factory direct.',
+      kicker: 'Serye · Multi-Person',
+      h1: 'Custom na Multi-Person SUP Board — Tandem, Yard at Party Platform',
+      intro: [
+        'Binubuksan ng mga multi-person board ang SUP sa mga grupo: tandem na may karagdagang posisyon ng pag-paddle, yard board para sa paglilibang, at party platform na nagdadala ng ilang rider. Ito ang salalakan ng rental revenue sa mga resort, beach at lake operation.',
+        'Ginagawa namin ang mga multi-person platform sa ilalim ng iyong brand na may profile ng katatagan at volume na kailangan ng bawat use case.',
+      ],
+      faqs: [
+        {
+          q: 'Anong mga uri ng multi-person board ang ginagawa ninyo?',
+          a: 'Tandem (dalawang rider, ~13′–14′), yard board (maikli at malapad na platform ng paglilibang) at party platform na may mataas na volume para sa 3–6 rider. Ang bawat uri ay tinutukoy ayon sa kapasidad, timbang at nilayong paggamit.',
+        },
+        {
+          q: 'Magandang investment ba sa rental ang mga multi-person board?',
+          a: 'Oo — nakakakuha ito ng premium na bayad kada oras na may mas mababang gastos sa kagamitan kada rider, at pinapanatiling magkakasama ang mga grupo sa halip na mahati sa mga solo board. Karaniwang pinapares ng mga rental operator ang multi-person board sa all-around fleet.',
+        },
+        {
+          q: 'Ano ang kapasidad ng isang party platform?',
+          a: 'Nakadepende ang kapasidad sa dimensyon at volume: karaniwang sinusuportahan ng mga yard at party platform ang 400–700 lbs at nagdadala ng 3–6 rider ayon sa laki at konpigurasyon. Kinukumpirma ang mga specification sa pisikal na sample bago ang volume production.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

@@ -1,0 +1,68 @@
+meta:
+  title: "Inflatable SUP MOQ — Pinapaliwanag ang Mga Minimum Order Quantity"
+  description: "Malinaw na mga antas ng MOQ para sa custom inflatable SUP manufacturing: 5–10 co-branding, 20–50 pilot, 90–100+ volume kada roll. Decision tree ayon sa antas ng customization."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Direktang Sagot"
+    directAnswer:
+      answer: "Ang mga pilot run sa umiiral na platform ay nagsisimula sa 20–50 pcs; ang standard volume MOQ ay 90–100+ pcs kada 150 m drop-stitch roll (~180–220 board)."
+      condition: "Nakadepende ang partikular na MOQ sa hugis ng board, roll ng materyal, pag-print, packaging at kung kailangan ng bagong mould."
+      value: "5–10 co-branding · 20–50 pilot · 90–100+ kada roll na volume"
+      verifiedDate: "Setyembre 2026"
+      sourceType: "factory-record"
+    body: |
+      Ang MOQ sa iSupfactory ay may mga antas ayon sa antas ng customization, hindi isang flat na numero.
+      Ang bawat antas ay tumutugma sa isang partikular na senaryo ng produksyon:
+
+      | Senaryo | MOQ | Unit | Kondisyon |
+      |----------|-----|------|-----------|
+      | Umiiral na platform, logo overlay lamang | 5–10 pcs | kada disenyo | Parehong hugis, parehong roll ng materyal, parehong colorway |
+      | Custom na graphics / EVA / packaging sa umiiral na platform | 20–50 pcs | pilot batch | Parehong hugis; ang bagong artwork ay nangangailangan ng visual proof |
+      | Standard volume production (anumang platform) | 90–100+ pcs | kada 150 m roll (~180–220 board) | Kada roll ng materyal; maraming SKU = magkahiwalay na roll |
+      | Bagong hugis / custom mould | 90–100+ pcs | production run | Ang mould tooling ay nagdaragdag ng 15–20 araw; one-time na mould fee |
+
+  - title: "Ano ang itinuturing na 'roll ng materyal'?"
+    body: |
+      Ang isang 150-metrong roll ng drop-stitch fabric ay gumagawa ng humigit-kumulang 180–220 board ayon sa
+      mga dimensyon ng board (karaniwang 10–11 ft). Ang bawat natatanging SKU — ibig sabihin, magkaibang laki,
+      kombinasyon ng kulay o specification ng materyal — ay nangangailangan ng sariling roll at samakatuwid ng
+      sariling MOQ.
+
+      Kaya nakasaad ang MOQ na "kada 150 m roll" sa halip na "kada disenyo": ang dalawang colorway
+      ng parehong hugis ng board ay dalawang roll, dalawang MOQ.
+
+  - title: "Co-branding vs pilot vs volume"
+    body: |
+      **Co-branding (5–10 pcs)**: Ang iyong logo na inilapat sa isang umiiral na platform na kasalukuyang
+      ginagawa na para sa ibang brand. Walang pagbabago sa artwork bukod sa pagkakalagay ng logo. Pinakamabilis
+      na landas patungo sa branded na sample.
+
+      **Pilot batch (20–50 pcs)**: Custom na graphics, disenyo ng EVA traction pad, o packaging sa
+      hugis ng umiiral na platform. Nangangailangan ng pag-apruba sa visual proof bago ang produksyon. Perpekto
+      para sa market testing ng bagong itsura.
+
+      **Volume production (90–100+ pcs kada roll)**: Buong production run na may anumang kombinasyon ng
+      customization. Ito ang standard na komersyal na antas. Ang bawat roll ng materyal ay nagbibigay ng
+      ~180–220 board.
+
+  - title: "MOQ ng Custom Mould"
+    body: |
+      Kapag ang iyong disenyo ay nangangailangan ng bagong hugis ng board (hindi lamang bagong graphics sa
+      umiiral na hugis), kailangang gumawa ng dedicated na mould. Ito ay tumatakbo sa antas ng volume
+      (90–100+ pcs) dahil ang inbestment sa mould ay nangangailangan ng production run upang ma-amortize.
+      Ang tooling ay nagdaragdag ng 15–20 araw sa standard na lead time.
+
+      Pag-aari ng mould: ikaw ang may-ari ng mould. Iniimbak ito sa aming pasilidad at ginagamit nang
+      eksklusibo para sa iyong mga production run.
+
+  - title: "Mga Order ng Sample"
+    body: |
+      Available ang mga pre-production sample sa 1–2 board para sa kumpirmasyon ng fit/finish.
+      Ang mga ito ay kamay-ginawa ayon sa iyong spec at karaniwang tumatagal nang 7–12 araw. Ang gastos sa
+      sample ay kinokredito sa iyong unang volume order.
+
+evidence_review:
+  tagline: 'Mga Ebidensya at Beripikasyon'
+  title: 'MGA NABERIPIKAHANG SPECIFICATION'
+  body: 'Ang lahat ng claim sa manufacturing sa pahinang ito ay bine-beripika ng aming Manufacturing Engineering Team sa planta sa Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, tala ng QC inspection, ulat ng pressure at structural test, at mga tala ng batch traceability. Huling beripikasyon ng mga specification: Setyembre 2026.'

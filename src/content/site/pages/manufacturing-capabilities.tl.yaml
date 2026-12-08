@@ -1,0 +1,125 @@
+meta:
+  title: 'Mga Kakayahan sa Paggawa ng SUP | Pabrika ng Inflatable Paddle Board'
+  description: 'Mga kakayahan sa paggawa ng SUP sa Qingdao: in-house na hull engineering (0.1 mm), pagpoproseso ng drop-stitch, RF welding, printing, moulding, 100-point QC at 120,000+ board kada taon.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Mga Kakayahan sa Paggawa
+  title: 'Mga Kakayahan sa Paggawa ng SUP'
+  subtitle: 'Ang bawat proseso — hull engineering, pagpoproseso ng drop-stitch core, RF welding, printing, mould tooling, assembly, testing at packing — ay tumatakbo nang in-house sa aming 12,500 m² na planta sa Qingdao, upang ang isang pananagot na team ang magdadala ng iyong proyekto mula sa unang drawing hanggang sa na-shipped na container.'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang paggawa ng SUP ay ganap na in-house sa aming planta sa Qingdao: disenyo ng hull at dimensional engineering sa 0.1 mm na katumpakan ng CNC; pagpoproseso ng drop-stitch material at RF welding sa 4 na awtomatikong linya; graphics printing; die-cutting ng EVA pad; custom na mould tooling (+15–20 araw para sa mga bagong hugis); assembly ayon sa 100-point na checklist; at 18.0 PSI na 24-oras na pressure-hold testing na may awtomatikong pagtanggi kapag lumampas sa 0.50 PSI drop. Ang taunang kapasidad ay 120,000+ board (~10,000/buwan) mula sa 4 na espesyalisadong workshop na may 350+ manggagawa, na ipinapadala sa 50+ bansa sa ilalim ng iyong brand.'
+  verified: 'Setyembre 2026'
+
+capabilities:
+  tagline: Mga In-House na Kakayahan
+  title: 'Mga Grupo ng Kakayahan, Bawat Isa ay Isinasagawa In-House'
+  subtitle: 'Ang bawat kakayahan sa ibaba ay isinasagawa sa loob ng pabrika, na pinaikli ang lead time, naka-lock ang quality control sa bawat hakbang at nananatiling nasa isang lugar ang iyong specification.'
+  groups:
+    - title: Disenyo at Engineering
+      items:
+        - 'Disenyo ng hull at dimensional engineering'
+        - '0.1 mm na katumpakan ng CNC'
+        - 'Disenyo ng custom mould at tooling'
+        - 'Packaging at retail graphics'
+    - title: Produksyon
+      items:
+        - 'Pagpoproseso ng drop-stitch core'
+        - '15 kW RF welding (4 na awtomatikong linya)'
+        - 'Graphics printing at artwork'
+        - 'Die-cutting ng EVA pad'
+        - 'Assembly at pagtatapos ng board'
+        - 'Kitting ng accessory'
+    - title: Kalidad at Compliance
+      items:
+        - '100-point na assembly checklist'
+        - '18.0 PSI · 24-oras na pressure hold'
+        - 'ISO 2859-1 Level II sampling'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10-taon na batch traceability'
+    - title: Serbisyo at Logistics
+      items:
+        - 'Prototype sample sa loob ng 7–12 araw'
+        - 'Produksyon sa loob ng 25–35 araw'
+        - 'Custom mould sa loob ng +15–20 araw'
+        - 'FOB Qingdao · CIF · DDP papuntang 50+ bansa'
+
+table:
+  headers:
+    capability: Kakayahan
+    in_house: In-house
+    standard: Ano ang kasama sa pamantayan
+  rows:
+    - capability: 'Disenyo ng hull at dimensional engineering'
+      in_house: 'Oo — in-house na engineering team'
+      standard: 'Ini-engineer at bine-berifika bago ang tooling; 0.1 mm na katumpakan ng CNC para sa mould at cutting'
+    - capability: 'Pagpoproseso ng drop-stitch material'
+      in_house: 'Oo — in-house na produksyon ng core'
+      standard: '12–15 PSI na saklaw ng drop-stitch density, nesting na naka-optimize ayon sa sukat ng board'
+    - capability: 'RF welding at konstruksyon ng seam'
+      in_house: 'Oo — in-house'
+      standard: '15 kW na kapasidad ng RF welding sa 4 na awtomatikong production line'
+    - capability: 'Graphics printing at artwork'
+      in_house: 'Oo — in-house na disenyo at printing'
+      standard: 'Walang limitasyong palette, full-bleed na graphics, suporta sa artwork mula sa team ng pabrika'
+    - capability: 'Die-cutting ng EVA traction pad'
+      in_house: 'Oo — in-house'
+      standard: '45–55 Shore C na specification ng pad, custom-cut na deck at logo'
+    - capability: 'Custom mould at tooling'
+      in_house: 'Oo — in-house na mould workshop'
+      standard: 'Ang tooling ng bagong hugis ay nagdaragdag ng 15–20 araw; nananatiling pag-aari ng pabrika ang mga mould maliban kung napagkasunduan'
+    - capability: 'Assembly at pagtatapos ng board'
+      in_house: 'Oo — in-house'
+      standard: '100-point na assembly checklist; handle, D-ring at accessory na nakakabit ayon sa spec'
+    - capability: 'Pressure at load testing'
+      in_house: 'Oo — in-house na test bench'
+      standard: '18.0 PSI na 24-oras na pressure hold, awtomatikong pagtanggi kapag lumampas sa 0.50 PSI drop'
+    - capability: 'Huling inspeksyon at traceability'
+      in_house: 'Oo — in-house na QC team'
+      standard: 'ISO 2859-1 Level II sampling; 10-taon na ERP batch traceability kada serial'
+    - capability: 'Packaging at export'
+      in_house: 'In-house na kitting + sertipikadong logistics'
+      standard: 'Retail box, seaworthy na export packing at serial label sa ilalim ng iyong brand'
+
+faq_section:
+  tagline: FAQ
+  title: Mga Tanong Tungkol sa Kakayahan sa Paggawa ng SUP
+  questions:
+    - q: Aling mga proseso sa paggawa ang in-house?
+      a: 'Lahat ng pangunahing proseso ay in-house: hull engineering, pagpoproseso ng drop-stitch core, RF welding, printing, EVA die-cutting, assembly, testing at packing. Ang mga accessory at ilang raw material ay mula sa mga sertipikadong supplier; ang huling kitting ay nangyayari nang in-house para sa buong traceability.'
+    - q: Ano ang kapasidad ninyo sa produksyon?
+      a: '120,000+ board kada taon (mga 10,000/buwan) sa 4 na awtomatikong linya at 4 na espesyalisadong workshop sa loob ng 12,500 m² na planta na may 350+ manggagawa.'
+    - q: Anong MOQ ang inilalapat sa mga kakayahang ito?
+      a: 'Ang standard na volume ay tumatakbo sa 90–100+ unit kada aprubadong konpigurasyon (isang 150 m roll ng drop-stitch fabric); ang pilot run ay nagsisimula sa 20–50 unit sa mga umiiral na platform; ang order na logo lamang ay mula 5–10 unit.'
+    - q: Anong mga lead time ang dapat namin planuhin?
+      a: 'Prototype sample sa loob ng 7–12 araw; produksyon sa loob ng 25–35 araw pagkatapos ng kinumpirmang PO at deposito; ang custom na pag-develop ng mould ay nagdaragdag ng 15–20 araw para sa tooling.'
+    - q: Paano isinasalin ang mga kakayahan sa kalidad?
+      a: 'Ang bawat proseso ay nagpapakain sa 7-stage na sistema ng kalidad: 100-point na assembly checklist, 18.0 PSI na 24-oras na pressure hold na may awtomatikong pagtanggi kapag lumampas sa 0.50 PSI drop, ISO 2859-1 Level II sampling at 10-taon na ERP batch traceability.'
+
+cta:
+  title: 'Tingnan kung aling mga kakayahan ang angkop sa iyong proyekto'
+  subtitle: 'Ipadala ang iyong product brief — engineering review at quotation na angkop sa kakayahan sa loob ng isang araw ng negosyo.'
+  actions:
+    - variant: primary
+      text: Humingi ng Manufacturing Quotation
+      href: /contact#custom-oem
+    - text: Lakarin ang pabrika
+      href: /factory
+    - text: Proseso ng produksyon sa pabrika
+      href: /factory/process
+    - text: Kapasidad at lead time ng pabrika
+      href: /factory/capacity
+    - text: Kalidad at testing
+      href: /quality
+    - text: 'Proof Center — ebidensya ng pabrika'
+      href: /proof-center
+    - text: OEM at ODM manufacturing
+      href: /oem-manufacturing

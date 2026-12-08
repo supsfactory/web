@@ -1,0 +1,82 @@
+meta:
+  title: 'Supplier ng SUP Rental Equipment at mga Fleet Solution'
+  description: 'Mga komersyal na SUP board na inengineering para sa pang-araw-araw na paggamit sa rental: UV-resistant na PVC, pinalakas na mga seam at materyal na mabilis matuyo para sa mga high-rotation na rental fleet.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Mga Rental Operator
+  title: 'Mga SUP Board na Inengineering para sa mga Rental Fleet'
+  subtitle: 'Tukuyin ang isang fleet na nakakayang mabuhay sa pang-araw-araw na paggamit sa rental: mga high-rotation na board na may UV-resistant na PVC, pinalakas na mga seam at materyal na mabilis matuyo — inengineering para sa 365 araw na paggamit kada taon.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: Mga SUP board na inihanda at handa na para sa pang-araw-araw na paggamit sa rental
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga board para sa rental fleet ay ginagawa gamit ang UV-resistant na marine PVC, mga seam na 3× mas malakas kaysa standard na konstruksyon, at mga drop-stitch core na rated hanggang 15 PSI — sinubok para sa 500+ rental cycle. Ang MOQ ay kinukumpirma ayon sa configuration ng proyekto: sample (1–2 unit), pilot (20–50 unit) at standard na dami (90–100+ unit kada batch mula sa 150 m roll); ang produksyon ay tumatakbo nang 25–35 araw pagkatapos ng PO at deposito, na may FOB, CIF o DDP na tuntunin.'
+  verified: 'Setyembre 2026'
+
+features:
+  title: Itinayo para sa Higpit ng Rental
+  subtitle: 'Ang bawat board ay inengineering para sa 500+ rental cycle nang may minimal na pagpapanatili.'
+  items:
+    - title: '500+ Rental Cycle'
+      description: 'Sinubok upang mabuhay sa pang-araw-araw na paggamit sa maalat na tubig, araw at buhangin.'
+      icon: 'tabler:shield-check'
+    - title: 'UV-Resistant na Tela'
+      description: 'Walang kupas o pagkasira pagkatapos ng 1 taon ng pag-iimbak sa labas.'
+      icon: 'tabler:sun'
+    - title: 'Mga Pinalakas na Seam'
+      description: 'Konstruksyon ng pinalakas na seam na itinayo para sa pang-araw-araw na rotasyon ng rental at paulit-ulit na inflation cycle.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Mga Materyal na Mabilis Matuyo'
+      description: 'Ang mga materyal na mabilis matuyo ay nagpapanatili ng mga board na handa na para sa susunod na rental sa pagitan ng session.'
+      icon: 'tabler:droplet'
+    - title: 'Naiimpit na Pag-iimbak'
+      description: 'Space-saving na disenyo na naiimpit — magipon ng mas maraming board sa parehong lugar ng imbakan.'
+      icon: 'tabler:stack'
+    - title: 'Mga Kulay-Kod na Laki'
+      description: 'Agad makukuha ng staff ang tamang board gamit ang mga laking may kulay-kod.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Mga Sukatan ng Operasyon
+  stats:
+    - title: Floor ng Pabrika
+      amount: '12,500 m²'
+    - title: Pressure Test
+      amount: '18 PSI / 24h'
+    - title: Assembly Checklist
+      amount: '100 points'
+    - title: Pagpapadala ng Piyesa
+      amount: '48h'
+
+fleet_guide:
+  title: Gabay sa Pagsukat ng Fleet
+  subtitle: 'Tantyahin kung ilang board ang kailangan ng iyong operasyon ayon sa pang-araw-araw na rotasyon ng rental.'
+  tiers:
+    - label: Maliit na Kiosk
+      boards: '15-20'
+      note: 'Hanggang 2–3 rotasyon ng board kada araw sa rurok na season'
+    - label: Katamtamang Laki ng Operasyon
+      boards: '30-50'
+      note: 'Maraming launch point o mataas na trapiko tuwing weekend'
+    - label: Malaking Beach Rental
+      boards: '50-100'
+      note: 'Full-service na rental fleet sa ilang beach station'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Patuloy na basahin:</strong> ang mga rental board ay nagsisimula sa iyong spec — tingnan ang aming <a href="/oem-manufacturing">programa ng OEM/ODM</a> para sa customization, mababang trial MOQ at fleet pricing. Ang bawat board ay dumadaan sa 12,500 m&sup2; na <a href="/factory">production line</a> at 100% na pressure-tested bago ito ipadala.</p>
+  </div>
+
+cta:
+  title: 'Tukuyin ang Iyong Rental Fleet'
+  subtitle: 'Ipadala ang mga kinakailangan ng iyong fleet o ihambing ang mga board platform para sa iyong operasyon.'
+  actions:
+    - text: 'Ipadala ang mga Kinakailangan ng Fleet'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Ihambing ang mga Board Platform'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

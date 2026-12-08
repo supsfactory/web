@@ -1,0 +1,81 @@
+meta:
+  title: 'PVC vs Hypalon — Mga Tela ng Inflatable SUP Board | {SITE}'
+  description: 'PVC vs Hypalon para sa konstruksyon ng inflatable SUP board: paglaban sa UV, tibay, kakayahang ma-repair, timbang, presyo, at kung aling tela talaga ang ginagamit ng mga SUP board.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Bumalik sa Pananaliksik'
+
+hero:
+  tagline: 'Mga Materyal'
+  title: 'PVC vs Hypalon — Gabay sa Materyal para sa mga Inflatable SUP Board'
+  subtitle: '10 minutong babasahin'
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Para sa mga SUP board, panalo ang PVC sa presyo, timbang, printability, at RF-weldable na awtomasyon — ang 1,680 DTEX na three-layer coated marine PVC na may mga UV stabilizer ang standard ng industriya. Mas matagal nakalalaban ang Hypalon/CSM sa sikat ng araw at mga kemikal ngunit humigit-kumulang 3&ndash;5&times; ang presyo nito, mas mabigat, at idinidikit gamit ang kamay, kaya bihira ito sa mga SUP ngayon.'
+  verified: 'Setyembre 2026'
+
+content_html: |
+  <h2>Pangkalahatang Tanaw ng Materyal</h2>
+
+  <h3>PVC (Polyvinyl Chloride)</h3>
+  <p>Ang PVC ang standard na tela para sa mga inflatable SUP board. Para sa konstruksyon ng board, karaniwang pinalalakas ito ng polyester scrim (1,100 – 1,680 DTEX) at pinapahidan ng coating sa magkabilang panig, pagkatapos ay fusion-welded sa paligid ng drop-stitch core. Kasama sa mga modernong formula ng marine PVC ang mga UV stabilizer at plasticizer upang pahusayin ang flexibility at paglaban sa panahon, at ang mga board na ginawang ganito ay nakapapanatili ng working pressure na 12 – 15 PSI.</p>
+
+  <h3>Hypalon (CSM – Chlorosulfonated Polyethylene)</h3>
+  <p>Ang Hypalon ay sintetikong rubber compound (ngayon ay ginagawa nang generic bilang CSM matapos i-discontinue ng DuPont ang Hypalon trademark). Kilala ito sa pambihirang paglaban sa UV at ozone, kaya ito ang piniling tela para sa mga tubo ng propesyonal at komersyal na inflatable boat na matagal na nasa direktang sikat ng araw. Bihirang ginagamit ang Hypalon sa mga SUP board — nangangailangan ang mga board ng high-pressure at dimensionally stable na deck na nabibigay ng PVC at drop-stitch na konstruksyon nang mas magaan nang husto.</p>
+
+  <h2>Paghahambing nang Magkatabi</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Katangian</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">PVC</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hypalon (CSM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Paglaban sa UV</td><td class="p-3 border">Mabuti (may mga stabilizer)</td><td class="p-3 border">Napakahusay (likas)</td></tr>
+      <tr><td class="p-3 border font-medium">Paglaban sa abrasyon</td><td class="p-3 border">Mabuti</td><td class="p-3 border">Napakabuti</td></tr>
+      <tr><td class="p-3 border font-medium">Tensile strength</td><td class="p-3 border">3,000 – 5,000 N/5cm</td><td class="p-3 border">2,500 – 4,000 N/5cm</td></tr>
+      <tr><td class="p-3 border font-medium">Timbang (kada m&sup2;)</td><td class="p-3 border">850 – 1,200 g</td><td class="p-3 border">1,100 – 1,500 g</td></tr>
+      <tr><td class="p-3 border font-medium">Cold flex (mababang temperatura)</td><td class="p-3 border">-30&deg;C</td><td class="p-3 border">-20&deg;C</td></tr>
+      <tr><td class="p-3 border font-medium">Kakayahang ma-repair</td><td class="p-3 border">Madali (heat weld o adhesive)</td><td class="p-3 border">Nangangailangan ng espesyal na CSM adhesive</td></tr>
+      <tr><td class="p-3 border font-medium">Paraan ng pagdugtong</td><td class="p-3 border">RF welding, hot air welding</td><td class="p-3 border">Pagdidikit gamit ang kamay (contact cement)</td></tr>
+      <tr><td class="p-3 border font-medium">Presyo (materyal)</td><td class="p-3 border">$8 – $15 / m&sup2;</td><td class="p-3 border">$20 – $40 / m&sup2;</td></tr>
+      <tr><td class="p-3 border font-medium">Haba ng buhay (tropikal na sikat ng araw)</td><td class="p-3 border">5 – 8 taon</td><td class="p-3 border">10 – 15 taon</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Alin ang Dapat Mong Piliin?</h2>
+
+  <h3>Pumili ng PVC Kapag:</h3>
+  <ul>
+    <li>Gumagawa ka ng mga inflatable SUP board (ang PVC + drop-stitch ang standard ng industriya)</li>
+    <li>Mahalaga ang timbang ng board — 15 – 25% mas magaan ang PVC</li>
+    <li>Kailangan mo ng flexibility sa malamig na panahon na mas mababa sa -20&deg;C</li>
+    <li>Gusto mo ng mas malawak na pagpilian ng kulay at finish</li>
+    <li>Kailangan mo ng mataas na working pressure (12 – 15 PSI) para sa matigas at matatag na deck</li>
+  </ul>
+
+  <h3>Pumili ng Hypalon Kapag:</h3>
+  <ul>
+    <li>Ang produkto ay mailalagak o iimbak sa direktang sikat ng araw nang maraming taong magkakasunod</li>
+    <li>Nasa tropikal o high-UV na kapaligiran ka na walang opsyon sa imbakan</li>
+    <li>Ang pinakamataas na tibay at haba ng buhay ay mas mahalaga kaysa timbang at presyo</li>
+    <li>Gumagawa ka ng propesyonal o komersyal na sasakyan tulad ng mga tubo ng bangka</li>
+    <li>Pangunahing pag-aalala ang abrasyon mula sa buhangin, kongkreto o dock</li>
+  </ul>
+
+  <h2>Mga Pagkakaiba sa Paggawa</h2>
+  <p>Ang mga PVC board ay ginagawa gamit ang RF (radio frequency) welding o hot air welding, na lumilikha ng molecular bond sa pagitan ng mga naka-coat na patong ng tela. Nagpapahintulot ito ng awtomatiko at konsistenteng produksyon na may mataas na throughput, at tumpak na lakas ng seam sa mga high-pressure na board. Ang Hypalon naman ay pinagsasama sa pamamagitan ng pagdidikit gamit ang kamay at contact cement; ang bawat seam ay mano-manong nirorolyo at pinipress, kaya mas labor-intensive ang produksyon ng Hypalon at angkop sa low-pressure na konstruksyon ng tubo.</p>
+
+  <h2>Rekomendasyon ng Vatrad</h2>
+  <p>Para sa mga inflatable SUP board, ang modernong mataas na kalidad na PVC na may mga UV stabilizer ang nagbibigay ng pinakamainam na balanse ng presyo, timbang, performance at tibay. Ginagawa ng Vatrad ang bawat SUP gamit ang 1,680 DTEX na marine PVC, three-layer na coating, at drop-stitch core na rated hanggang 15 PSI — at ang bawat batch ng tela ay independiyenteng sinusubok sa aming PVC Fabric Lab bago ang produksyon. Available pa rin ang Hypalon sa kahilingan para sa mga komersyal na sasakyan at espesyal na aplikasyon, na ginagawa nang hiwalay sa pamamagitan ng aming komersyal na marine line.</p>
+  <p>Hinuhubog ng pagpili ng materyal ang presyo, timbang at tibay ng iyong linya - sabihin sa amin ang iyong target na merkado at tukuyin namin <a href="/oem-manufacturing">ang tamang tela para sa iyong OEM project</a>, sinubok sa aming <a href="/randdcenter/quality-inspection-lab">material testing lab</a>.</p>
+
+cta:
+  title: 'Kailangan ng tulong sa pagpili ng materyal?'
+  subtitle: 'Maaari naming ipayo ang PVC vs Hypalon para sa iyong partikular na aplikasyon.'
+  button_text: 'Tanungin ang aming mga eksperto'
+  button_link: /contact

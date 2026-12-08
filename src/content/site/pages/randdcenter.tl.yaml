@@ -1,0 +1,131 @@
+meta:
+  title: 'R&D Center — Inflatable SUP Engineering | {SITE}'
+  description: 'Research & Development —pagsubok sa PVC fabric, hull engineering, RF welding, hydrodynamic testing, at quality control. May available na custom na serbisyo ng R&D.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: R&D Center
+  title: R & D Center
+  subtitle: Nakatuon sa Pag-unlad
+
+intro:
+  - Ang Research and Development (R&D) Center ng Vatrad ang nagtutulak sa aming misyon na rebolusyonahin ang kagamitan sa water sports. Pinapangyarihan namin ang mga mahilig sa water sports sa buong mundo ng mas ligtas, mas komportable, at mas kasiyahan ding mga produkto sa pamamagitan ng walang-tigil na inobasyon sa mga inflatable stand-up paddle board (SUP) at bangka. Ang aming nakalaang team ng mga engineer, designer, at masisigasig na eksperto sa water sports ang humuhubog sa kinabukasan ng industriya, patuloy na itinataas ang pamantayan ng kalidad, performance, at sustainability.
+  - Pinagsasama-sama ng aming pasilidad ng R&D ang mga material scientist, naval architect, at production engineer sa iisang bubong. Mula sa formulation ng fabric at simulasyon ng hull hanggang sa pag-develop ng proseso ng welding at buong-sukat na sea trial, bawat yugto ng pag-develop ng produkto ay pinapagana ng datos at bine-verify sa pamamagitan ng pagsubok.
+
+mission:
+  tagline: Aming Misyon
+  title: Inobasyon para sa Kinabukasan ng Water Sports
+  pillars:
+    - icon: lightning
+      title: Pag-unlad sa Teknolohiya
+      desc: Nangunguna sa mga bagong materyales, design, at manufacturing para sa mas mataas na performance at mas mahabang buhay ng produkto.
+    - icon: design
+      title: User-Centric na Design
+      desc: Malalim na pag-unawa at paglampas sa mga pangangailangan ng user sa pamamagitan ng ergonomic at madaling gamiting design ng produkto.
+    - icon: globe
+      title: Mga Sustainableng Praktika
+      desc: Pinapaliit ang aming bakas sa kapaligiran sa pamamagitan ng paggamit ng mga eco-friendly na materyales at proseso.
+    - icon: shield
+      title: Hindi Nababawasang Kaligtasan
+      desc: Tinitiyak ang pinakamataas na pamantayan ng kaligtasan sa pamamagitan ng mahigpit na pagsubok at sertipikasyon.
+
+pillars:
+  - title: Pag-unlad sa Teknolohiya
+    desc: Nangunguna sa mga bagong materyales, design, at proseso ng manufacturing upang makapagbigay ng mas mataas na performance at mas mahabang buhay ng produkto.
+    icon: tech
+  - title: Mga Advanced na Materyales
+    desc: Sinisiyasat ang mga cutting-edge na PVC, Hypalon, composite, at mga sustainableng alternatibo para sa pinahusay na katangian ng produkto.
+    icon: materials
+  - title: Sustainability
+    desc: 'Isang Pangunahing Komitment: Nakatuon kami sa pangangalaga sa kapaligiran sa pamamagitan ng sustainableng manufacturing at mga materyales na nare-recycle.'
+    icon: sustainability
+
+capabilities:
+  tagline: Mga Kakayahan
+  title: Mga Kakayahan ng R&D
+  subtitle: Apat na pangunahing disiplina na nagbibigay sa amin ng end-to-end na kontrol sa pag-develop ng produkto —mula sa pananaliksik sa raw na materyales hanggang sa panghuling sertipikasyon.
+  groups:
+    - title: Material Science at Fabric Technology
+      items:
+        - Pagsusuri at optimisation ng formulation ng PVC at Hypalon
+        - UV stabilisation, flame retardancy, at pag-develop ng anti-microbial additive
+        - Multi-layer na lamination ng fabric at adhesion engineering
+        - Accelerated ageing testing (UV, thermal, humidity, salt spray)
+    - title: Hull Engineering at Hydrodynamics
+      items:
+        - Parametric 3D hull design at CFD optimisation
+        - Finite element analysis para sa structural at impact load
+        - Scale-model towing tank testing at validation ng performance
+        - Custom hull development para sa mga espesyal na mission profile
+    - title: Welding at Joining Technology
+      items:
+        - Pag-develop at optimisation ng proseso ng RF dielectric welding
+        - Hot-air, hot-wedge, at ultrasonic na paraan ng welding
+        - Adhesive bonding at kwalipikasyon ng seam tape
+        - Pagmomodelo ng lakas ng weld at paghula ng haba ng buhay
+    - title: Testing, Certification at Compliance
+      items:
+        - Quality management at pagsubok sa CE compliance
+        - Malayang third-party testing at suporta sa sertipikasyon
+        - Pag-develop ng custom test protocol para sa kwalipikasyon sa procurement
+        - Pagsusuri sa pagkabigo habang nasa serbisyo at pagsisiyasat sa sanhi
+
+rd_numbers:
+  tagline: Inobasyon
+  title: Ang R&D sa mga Bilang
+  stats:
+    - value: '14'
+      label: Mga engineer at scientist ng R&D
+    - value: '8'
+      label: Mga aktibong patent at filing
+    - value: '6'
+      label: Mga espesyalisadong lab
+    - value: 12 taon
+      label: Karaniwang karanasan ng team
+
+rd_services:
+  tagline: Custom na R&D
+  title: Mga Serbisyo ng R&D para sa mga Partner
+  services:
+    - title: Custom na Pag-develop ng Materyales
+      desc: Nagde-develop kami ng mga custom na formulation ng fabric, laminate stack, at sistema ng pandikit na naka-tailor sa iyong kapaligiran ng operasyon at mga target sa performance.
+    - title: OEM / ODM Product Engineering
+      desc: Nagde-develop kami ng mga custom na formulation ng fabric, laminate stack, at sistema ng pandikit na naka-tailor sa iyong kapaligiran ng operasyon at mga target sa performance.
+    - title: Third-Party Testing at Certification
+      desc: Gamitin ang aming mga pasilidad ng pagsubok na sumusunod sa ISO para sa malayang pagsubok sa materyales, validation ng produkto, at suporta sa sertipikasyon.
+  cta: Talakayin ang iyong mga kinakailangan sa R&D →
+  cta_link: /contact
+
+vision:
+  tagline: Aming Bisyon
+  title: Humuhubog sa Kinabukasan ng Water Sports
+  body: Sinisikap ng Vatrad na mamuno sa industriya ng inflatable boat at SUP sa pamamagitan ng tuloy-tuloy na inobasyon, hindi nagagalaw na kalidad, at matatag na komitment sa kaligtasan at sustainability —sa huli, nagpapayaman sa mga karanasan ng mga mahilig sa water sports sa buong mundo. Ang Vatrad R&D Center ang lugar kung saan nagtatagpo ang pasyon at inobasyon, nagtatakda ng mga bagong pamantayan para sa industriya ng water sports.
+
+labs_section:
+  tagline: Mga Lab
+  title: Aming mga Laboratoryo
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: PVC Fabric Lab
+      description: Tuloy-tuloy na pananaliksik at pagsubok sa mga fabric ng PVC at Hypalon tube para sa tensile strength, UV resistance, abrasion, at flexibility sa mababang temperatura upang matiyak ang pangmatagalang kaaasahan sa mga kapaligirang marine.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Hull Engineering Studio
+      description: CAD-driven na design at finite element analysis ng mga hull na HDPE, aluminum, at fiberglass. Ang bawat hull ay digital na sinosimulate para sa distribusyon ng stress at laban sa impact bago gawin ang unang prototype.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: RF Welding Center
+      description: Nakalaang pasilidad ng radio-frequency welding na may tumpak na kontrol sa temperatura at pressure, na gumagawa ng mataas na lakas at hindi hanginang makalusot na seam na sumusunod sa mga pamantayan ng industriyang marine para sa inflatable craft.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hydrodynamic Test Tank
+      description: Scale-model na pagsusuri sa aming sariling test tank upang i-optimize ang anyo ng hull, planing performance, stability, at fuel efficiency sa iba't ibang kondisyon ng load at dagat.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Prototype Workshop
+      description: Pasilidad ng buong-sukat na prototyping at rigging kung saan ginagawa, binubihis, at sinusubukan sa dagat ang mga bagong modelo. Ang bawat prototype ay dumadaan sa pinakamababang 20-oras na programa ng pagsusuri sa tubig bago ang pag-apruba sa produksyon.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Quality & Inspection Lab
+      description: Nakalaang lab ng quality assurance na nagsasagawa ng tensile testing, air-retention cycling, seam peel test, at sertipikasyon ng materyales upang matiyak na ang bawat bangkang lumalabas sa workshop ay tumutugma sa aming mga naisulat na specification.
+      href: /randdcenter/quality-inspection-lab

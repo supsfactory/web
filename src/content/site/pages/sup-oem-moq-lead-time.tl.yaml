@@ -1,0 +1,219 @@
+meta:
+  title: 'Custom SUP MOQ at Lead Time: Mula 1 Sample hanggang Container-Scale na mga Run'
+  description: 'Mga antas ng custom SUP MOQ at lead time: mga sample sa loob ng 7–12 araw, mga pilot order na 20–50 board, standard na dami na 90–100+ kada 150 m roll, produksyon sa loob ng 25–35 araw.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'Custom SUP MOQ at Lead Time'
+  title: 'Mula 1 Sample hanggang Container-Scale na mga Run — Ipinaliliwanag ang MOQ at Lead Time'
+  subtitle: 'Isang malinaw na pagkasira-sira ng mga antas ng dami ng order at lead time ng produksyon para sa mga custom inflatable SUP: ano ang maaari mong i-order sa bawat yugto, gaano katagal talaga ang bawat yugto, at kung paano nabubuhay ang isang sample, pilot at volume order sa loob ng isang proyekto. Inengineering at pinapatakbo ng Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Makakuha ng Breakdown ng Project MOQ at Lead Time
+      href: /contact#moq-guide
+    - text: Ang gabay sa MOQ at flexible branding
+      href: /oem-moq-guide
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Espesipiko sa proyekto ang MOQ at lead time, ngunit nakapirmi ang balangkas. Ang bawat custom SUP project ay dumadaan sa parehong mga antas: sample development (1–2 board, handa na sa loob ng 7–12 araw), mga trial at pilot order (20–50 board), at mga standard na dami na run (90–100+ board kada 150 m drop-stitch fabric roll). Ang lead time ng produksyon ay 25–35 araw mula sa kumpirmadong PO at deposito; kung nangangailangan ang iyong proyekto ng bespoke hull, ang pag-develop ng mould ay nagdaragdag ng 15–20 araw bago magsimula ang produksyon. Kaya ganito ang itsura ng isang karaniwang unang proyekto: mga sample sa humigit-kumulang 1–2 linggo, mga pilot board sa loob ng 4–6 linggo, at ang unang buong run ay ipinapadala nang humigit-kumulang 6–8 linggo pagkatapos ng kumpirmasyon ng order.'
+  verified: 'Setyembre 2026'
+
+moq_lead_table:
+  tagline: Ang Balangkas
+  title: 'Mga Antas ng Custom SUP MOQ at Lead Time sa Isang Tingin'
+  subtitle: 'Ang bawat yugto ay nagpapatunay sa susunod. Hindi ka kailanman tumatalon nang direkta mula sa guhit papunta sa container — kinukumpirma mo ang hull, graphics at packaging sa bawat antas bago mag-commit sa mas maraming board.'
+  headers:
+    stage: Yugto ng Order
+    quantity: Karaniwang Dami
+    lead_time: Lead Time
+    best_for: Pinakaangkop Para Sa
+  rows:
+    - stage: 'Pag-develop ng sample'
+      quantity: '1–2 board'
+      lead_time: '7–12 araw'
+      best_for: 'Pagpapatunay sa rigidity ng hull, tekstura ng EVA traction pad, kawastuhan ng graphic at pagkakaangkop ng accessory. May kaakibat na sample fee na kinokredito sa iyong production order kapag napirmahan ang kontrata.'
+    - stage: 'Trial / pilot order'
+      quantity: '20–50 board'
+      lead_time: '25–35 araw'
+      best_for: 'Komersyal na pagsubok bago ang season, validasyon ng merkado at unang sell-through gamit ang mga umiiral na hull platform, stock na materyal at pinayak na packaging.'
+    - stage: 'Standard na dami na run'
+      quantity: '90–100+ board kada 150 m roll'
+      lead_time: '25–35 araw'
+      best_for: 'Buong kahusayan ng produksyon sa kumpletong 150 m na fabric roll — walang pagdugtong ng tela, pare-parehong tension ng fiber at naa-amortize na pag-setup ng linya. Ang mga hugis na custom-mould ay tumatakbo sa antas na ito.'
+    - stage: 'Malaking programa'
+      quantity: '300+ board'
+      lead_time: '25–35 araw kada batch, mga istagger na pagpapadala'
+      best_for: 'Mga programa sa sukat ng container at pampaseason na fleet, naka-iskedyul sa maraming production batch upang manatiling manage ang iyong bodega at cash flow.'
+
+moq_drivers:
+  tagline: Ano ang Nagtutulak sa Iyong MOQ
+  title: 'Anim na Salik na Nagtatakda ng Iyong Pinakamababang Dami'
+  subtitle: 'Hindi random na numero na pinipili ng sales team ang MOQ. Kinakalkula ito mula sa buong arkitektura ng produkto — pinagsasama-sama ang mga bahaging ito bago ang quotation.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Hugis ng Hull at Tooling'
+      desc: 'Ang mga umiiral na rocker mould ng pabrika ay nagpapahintulot ng mga pilot order mula 20 board. Ang bespoke hull ay nangangailangan ng nakalaang CAD cutting die at EVA hot-press tooling, at ang pag-develop ng tooling ay nagdaragdag ng 15–20 araw sa iskedyul.'
+    - icon: C
+      icon_bg: green
+      title: 'Mga Colorway at PVC'
+      desc: 'Ang mga standard na kulay na nasa stock ay tumatakbo sa daming pilot, habang ang mga proprietary na Pantone-dyed na PVC sheet ay nangangailangan ng nakalaang run ng kemikal na pagdye na may sariling minimum ng hilaw na materyal.'
+    - icon: A
+      icon_bg: purple
+      title: 'Artwork at Saklaw ng Print'
+      desc: 'Ang logo sa ilong ay maaaring i-screen-print sa maliliit na run, habang ang full-surface o multi-panel na artwork ay nangangailangan ng digital printing plate-up at coverage testing, na nagtataas ng praktikal na laki ng batch.'
+    - icon: B
+      icon_bg: orange
+      title: 'Branded Packaging'
+      desc: 'Ang mga custom na 5-ply retail gift box ay may sariling minimum ng independenteng offset printing press. Mag-order ng mas kaunting box at iimbak namin ang sobra at ilalabas ito sa mga nakatakdang pagpapadala mo.'
+    - icon: G
+      icon_bg: blue
+      title: 'Mga Package ng Accessory'
+      desc: 'Ang mga standard na aluminum o nylon paddle, pump at bag ay sumusunod sa mga sub-tier na batch ng supplier. Ang buong branded na carbon paddle at custom na pump ay sumusunod sa sarili nilang minimum ng produksyon.'
+    - icon: S
+      icon_bg: green
+      title: 'Season at Pagsasa-iskedyul ng Pagbabayad'
+      desc: 'Ang mga order na inilagay sa pre-season window ay nakakakuha ng kumpirmadong production slot. Ang mga istagger na iskedyul ng pagpapadala para sa mga programang 300+ board ay kinukumpirma sa kontrata, hindi pagkatapos ng produksyon.'
+
+moq_timeline:
+  tagline: Buong Timeline
+  title: 'Mula Product Brief hanggang Ipinadalang mga Board: Araw-araw'
+  subtitle: 'Ang kumpletong iskedyul ng isang karaniwang custom SUP program. Ang mga umiiral na hull platform ay pumapasok sa kaliwang bahagi ng timeline na ito; ang bespoke hull ay nagdaragdag ng yugto ng pag-develop ng mould.'
+  steps:
+    - step: 'Araw 0'
+      title: 'Isumite ang Iyong Product Brief'
+      desc: 'Modelo ng board, target na dami, mga colorway, artwork at mga kinakailangan sa packaging. Natatapos ang engineering review sa loob ng isang business day.'
+    - step: 'Araw 1–2'
+      title: 'Engineering Review at Feasibility'
+      desc: 'Sinusuri ng aming engineering team ang geometry ng hull, mga materyal at landas ng compliance, at kinukumpirma kung angkop ba ang proyekto sa mga umiiral na platform o nangangailangan ng bagong tooling.'
+    - step: 'Araw 3–7'
+      title: 'Specification at Itemized na Quotation'
+      desc: 'Matatanggap mo ang kumpletong specification na may kalkulasyon ng MOQ, mga segment ng lead time at itemized na gastos — kabilang ang anumang bayarin sa mould — bago ang anumang commitment.'
+    - step: 'Araw 7–12'
+      title: 'Pag-develop ng Sample (1–2 board)'
+      desc: 'Ginagawa at sinusubok ang pisikal na sample: rigidity ng hull, tekstura ng EVA traction pad, kawastuhan ng graphic at pagkakaangkop ng accessory. Kinokredito ang mga sample fee sa production order kapag napirmahan.'
+    - step: '+15–20 araw'
+      title: 'Pag-develop ng Custom Mould (bespoke hull lamang)'
+      desc: 'Para lamang sa mga proyektong may bagong hugis ng hull: natatapos ang CNC cutting die, EVA hot-press tooling at mga pagsubok ng mould bago magsimula ang volume production.'
+    - step: '25–35 araw'
+      title: 'Produksyon Pagkatapos ng Kumpirmadong PO at Deposito'
+      desc: 'Mga buong 150 m na fabric roll, mga materyal na Pantone, branded packaging at 100-point na assembly. Ang bawat board ay dumadaan sa 24-oras na pressure at airtightness testing.'
+    - step: '300+ board'
+      title: 'Istagger na Pagsasa-iskedyul ng Pagpapadala'
+      desc: 'Ang mga malaking programa ay ipinapadala sa mga naka-iskedyul na batch upang tumugma sa pampaseason na sell-through, kapasidad ng bodega at mga milestone ng pagbabayad.'
+    - step: 'Araw 0–90'
+      title: 'Karaniwang Horizon ng Unang Order'
+      desc: 'Mula brief hanggang naihatid na unang run: humigit-kumulang 6–8 linggo gamit ang mga umiiral na platform, 8–12 linggo kung may custom mould. Ang mga multi-roll at container program ay umaabot pa nang mas malayo ayon sa disenyo.'
+
+expedite:
+  tagline: Panatilihing Maikli ang Iskedyul
+  title: 'Ano ang Nagpapanatiling Mahigpit ang Lead Time'
+  subtitle: 'Tatlong lever ang nagpapahintulot sa iyo na paliitin ang timeline nang hindi binabago ang mga pangunahing katotohanan ng physics ng roll.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Mabilis ang mga Sample sa Default'
+      desc: 'Aabutin ng 7–12 araw ang sample development sa bawat proyekto. Gamitin ang round ng sample upang i-freeze ang iyong spec upang hindi kailanman naghihintay ang produksyon sa mga huling desisyon sa artwork.'
+    - icon: P
+      icon_bg: green
+      title: 'Kinukumpirma Agad ang mga Production Slot'
+      desc: 'Ang mga pre-season order ay nagla-lock ng kumpirmadong production slot. Ang maraming kliyenteng nagbabook sa parehong slot ang eksaktong dahilan kung bakit ang mas maagang deposito ay nakakakuha ng mas maagang linya.'
+    - icon: T
+      icon_bg: purple
+      title: 'Malinaw na mga Stage Gate'
+      desc: 'Ang bawat gate — aprobasyon ng sample, freeze ng BOM, freeze ng artwork, PO at deposito — ay pinagkakasunduan sa kontrata na may petsa. Lagi mong alam kung anong araw magsisimula muli ang orasan.'
+
+scenarios:
+  tagline: Tatlong Makatotohanang Punto ng Pagpasok
+  title: 'Aling Rutang Angkop sa Iyong Proyekto?'
+  subtitle: 'Parehong pabrika, tatlong magkakaibang paraan ng pagpasok. Piliin ang senaryong pinakamalapit sa iyong sitwasyon at gamitin ito kapag nakipag-ugnayan ka sa amin.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Startup Brand: Patunayan Bago Mag-commit'
+      desc: 'Mag-order muna ng 1–2 sample (7–12 araw), subukan ang kalidad ng pagsakay at photography, pagkatapos ay maglagay ng trial order na 20–50 board upang subukan ang sell-through bago ang anumang buong run. Ang kabuuang exposure sa unang season ay mananatili sa ilalim ng 50 board.'
+    - icon: B
+      icon_bg: blue
+      title: 'Resort o Rental Operator: Pilot Bago Lumawak'
+      desc: 'Ang pilot order na 20–50 board na may pinayak na packaging ang magdadala sa iyo sa pre-season. Pagkatapos bumalik ang data ng paggamit, lumawak sa standard na 90–100+ board na run na may branded packaging.'
+    - icon: C
+      icon_bg: green
+      title: 'Established Brand: Buong-Custom na Container Program'
+      desc: 'Ang mga umiiral na brand ay nag-oorder ng 90–100+ board kada 150 m roll na may bespoke hull at full-surface branding. Ang custom mould tooling ay nagdaragdag ng 15–20 araw; ang mga programang 300+ board ay ipinapadala sa mga istagger na iskedyul.'
+
+moq_quality:
+  tagline: QC at Compliance
+  title: 'Parehong Sistema ng Kalidad sa Anumang Laki ng Order'
+  subtitle: 'Ang 1-board na sample at ang programang 300+ board ay dumadaan sa parehong quality gate at parehong dokumentasyon ng compliance. Ang "Low MOQ" ay hindi kailanman nangangahulugang "mababang standard".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Mga Dokumento ng Compliance, Anumang Sukat'
+      desc: 'Ang dokumentasyon ng sertipikasyon ng CE, ISO 9001, BSCI, REACH at RoHS ay ibinibigay sa bawat order — kabilang ang mga solong sample — na may mga numero ng sertipiko na ibinibigay sa kahilingan.'
+    - icon: A
+      icon_bg: green
+      title: '100-Point na Assembly Checklist'
+      desc: 'Ang bawat board ay dumadaan sa parehong 100-point na assembly checklist anuman ang laki ng batch: mga materyal, welding, valve, rail, fin at pagkakaangkop ng accessory na sinusuri linya kada linya.'
+    - icon: P
+      icon_bg: purple
+      title: '24-Oras na Pressure at Airtightness Testing'
+      desc: 'Ang bawat board ay pinupuno ng hangin hanggang 18.0 PSI at pinapanatili sa loob ng 24 oras. Ang pagbaba ng presyon na lampas sa 0.50 PSI ay nagti-trigger ng awtomatikong pagtanggi — parehong gate para sa sample at container.'
+    - icon: R
+      icon_bg: orange
+      title: 'Beripikasyon ng RF Welding at Rail Fusion'
+      desc: 'Ang fusion ng triple-layer na rail band at mga seam ng RF welding ay sinusuri nang visual at dimensional laban sa aprubadong sample bago magsimula ang anumang production run.'
+    - icon: B
+      icon_bg: blue
+      title: 'ERP Batch Traceability (10 Taon)'
+      desc: 'Ang bawat board ay may serialized na production record — mga materyal, operator, pagsubok at resulta ng pagsusuri — na iniingatan nang 10 taon at available para sa audit.'
+    - icon: I
+      icon_bg: green
+      title: 'Handa sa Third-Party Inspection'
+      desc: 'Ang batch production ay handa sa third-party inspection sa anumang yugto. Karamihan sa mga kliyente ay nagpapatakbo rin ng aming 7-stage na inspection system o pre-shipment inspection sa mga volume program.'
+
+moq_faqs:
+  tagline: FAQ
+  title: 'Mga Madalas Itanong Tungkol sa MOQ at Lead Time'
+  items:
+    - q: 'Ano ang pinakamababang dami ng order para sa custom SUP?'
+      a: 'Nakadepende ito sa yugto ng iyong proyekto: ang mga sample ay 1–2 board, ang maliit na bulk na co-branding ay nagsisimula sa 5–10 unit, ang mga trial at pilot order ay tumatakbo nang 20–50 board, at ang standard na dami ng produksyon ay tumatakbo nang 90–100+ board kada 150 m drop-stitch fabric roll. Ang mga hugis na custom-mould ay tumatakbo sa antas ng volume. Kinukumpirma namin ang eksaktong kalkulasyon para sa iyong configuration bago ang quotation.'
+    - q: 'Gaano katagal ang isang inflatable SUP sample?'
+      a: 'Aabutin ng 7–12 araw ang sample development. Patunayan ng sample ang rigidity ng hull, tekstura ng EVA traction pad, kawastuhan ng graphic at pagkakaangkop ng accessory. May kaakibat na sample fee na kinokredito sa iyong production order kapag napirmahan ang kontrata.'
+    - q: 'Gaano katagal ang produksyon pagkatapos kong kumpirmahin ang order?'
+      a: 'Ang lead time ng produksyon ay 25–35 araw mula sa kumpirmadong PO at deposito. Kung kasama sa iyong proyekto ang bespoke hull, ang pag-develop ng custom mould ay nagdaragdag ng 15–20 araw ng tooling bago magsimula ang produksyon.'
+    - q: 'Ang MOQ ba ay kinakalkula kada order, kada modelo o kada colorway?'
+      a: 'Maaaring mag-apply ang MOQ kada modelo, colorway, bersyon ng artwork, configuration ng packaging o kabuuang order. Dahil ang magkakaibang kapal ng drop-stitch at kulay ng PVC ay mula sa magkakaibang roll ng hilaw na materyal, ang pag-order ng 50 board na hinati sa 5 kulay ay lumilikha ng 5 magkakaibang kinakailangan sa fabric roll. Kinukumpirma namin ang kalkulasyon laban sa iyong SKU matrix.'
+    - q: 'Maaari ba akong magsimula sa 1–2 board lamang upang subukan ang merkado?'
+      a: 'Oo. Ang sample order na 1–2 board ang pinakamurang posibleng pagpapatunay: ang rigidity ng hull, graphics at pagkakaangkop ng accessory ay kinukumpirma bago ang anumang pinansyal na commitment sa isang run. Mula roon ay umaangat ka sa trial order na 20–50 board para sa komersyal na validasyon.'
+    - q: 'Maaari bang maipadala ang programang 300+ board sa maraming batch?'
+      a: 'Oo. Ang mga malaking programa ay maaaring i-iskedyul bilang istagger na pagpapadala sa maraming production batch, upang dumating ang mga pampaseason na fleet kapag kailangan at manatiling manage ang cash flow at espasyo ng bodega. Kinukumpirma ang mga iskedyul sa kontrata, hindi pagkatapos ng produksyon.'
+
+evidence_review:
+  tagline: 'Ebidensya at Beripikasyon'
+  title: 'MGA NABERIPIKAHANG SPECIFICATION'
+  body: 'Ang lahat ng claim sa manufacturing sa pahinang ito ay binaberipika ng aming Manufacturing Engineering Team sa pasilidad sa Laixi, Qingdao. Available sa kahilingan ang mga sertipiko, QC inspection record, pressure at structural test report, at mga tala ng batch traceability. Huling beripikasyon ng mga specification: Setyembre 2026.'
+
+cta:
+  title: 'Kunin ang Iyong Project-Specific na MOQ at Lead Time?'
+  subtitle: 'Ipadala sa amin ang modelo ng iyong board, target na dami sa unang season at mga kinakailangan sa branding. Kokumpirmahin ng aming engineering team kung angkop ang ruta ng sample, trial o volume — na may eksaktong kalkulasyon ng MOQ at iskedyul na araw-araw. Ang pagsumite ng inquiry ay hindi nagbibigkis sa iyo sa isang order.'
+  actions:
+    - variant: primary
+      text: Humingi ng Breakdown ng MOQ at Lead Time
+      href: /contact#moq-guide
+    - text: Sukatin laban sa gabay sa flexible branding
+      href: /oem-moq-guide
+    - text: Ilunsad ang bagong brand na may low-MOQ na trial order
+      href: /new-brand-trial-order
+    - text: Beripikahin ang pabrika at sistema ng kalidad
+      href: /oem-trust-assurance

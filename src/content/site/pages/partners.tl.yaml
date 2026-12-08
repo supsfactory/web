@@ -1,0 +1,83 @@
+meta:
+  title: 'Mga Partner — Distribution at Wholesale | {SITE}'
+  description: 'Mga partnership sa manufacturing kasama ang iSupfactory: distribution, wholesale supply, mga programang OEM/private-label at suporta sa spec para sa mga negosyong paddle board sa buong mundo.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Mga Partner at Distribution
+  title: 'Mga Partnership sa Manufacturing at Distribution'
+  subtitle: "Gumagawa kami para sa mga marine distributor, dealer, retail brand at organisasyon sa 50+ bansa. Ikaw ang tumutukoy sa produkto — kami ang nag-e-engineer, gumagawa ng sample at gumagawa nito sa ilalim ng iyong brand."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Global na network ng partner at distributor ng Vatrad
+
+answer:
+  label: 'Direktang sagot'
+  text: 'Ang mga tuntunin ng partnership ay nagsisimula sa sample (1–2 unit) at pilot batch (20–50 unit, mga sample sa loob ng 7–12 araw), pagkatapos ay nag-scale patungo sa standard volume OEM run na 90–100+ unit kada batch mula sa isang buong 150 m drop-stitch roll, o namumuhunan sa mga custom mould para sa private label na produkto. Ang MOQ ay kinukumpirma ayon sa kunpigurasyon ng proyekto. Ang mga programang distribution ay may mga eksklusibong territory, factory-direct na wholesale pricing at 45–60 araw na tuntunin ng pagbabayad, na ipinapadala FOB Qingdao o CIF.'
+  verified: 'Setyembre 2026'
+content_programs:
+  tagline: Mga Partner Program
+  title: 'Mga Modelo ng Partnership na Nakabatay sa Manufacturing'
+  subtitle: 'Anuman ikaw — distributor, dealer, o brand partner — ang programa ay nakabatay sa iyong mga kinakailangan sa produkto at planong produksyon.'
+  columns: 3
+  items:
+    - title: 'Programa para sa Distributor'
+      description: 'Mga kasunduan sa distribution na may direktang access sa pabrika, suporta sa specification, at pare-parehong kalidad ng reorder sa iba''t ibang territory. Pinakamababang commitment ayon sa laki ng territory.'
+      icon: tabler:world
+    - title: 'Programa para sa Dealer'
+      description: 'Mga spec ng produkto, pag-apruba sa sample, suporta sa warranty, at maaasahang mga reorder para sa mga lokasyong retail at online na tindahan.'
+      icon: tabler:building-store
+    - title: 'Partnership na OEM/ODM'
+      description: 'Full-service na OEM at ODM manufacturing na may custom branding, packaging, at specification ng produkto. Mula konsepto hanggang container.'
+      icon: tabler:certificate
+    - title: 'Partnership na Brand'
+      description: 'Private label at pag-develop ng modelo para sa mga matatag na brand sa larangan ng marine at outdoor recreation.'
+      icon: tabler:stars
+    - title: 'Pamahalaan at Institusyonal'
+      description: 'Mga preferred supplier program para sa mga ahensya ng pamahalaan, coast guard, militar, at mga organisasyong humanitarian. Dokumentasyong handa-na-sa-tender.'
+      icon: tabler:building-community
+    - title: 'Partner ng Resort at Rental'
+      description: 'Fleet pricing, pare-parehong kalidad, at custom branding para sa mga resort, diving center, at rental operation sa buong mundo.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Bakit Maging Partner sa Amin
+  title: 'Bakit Pinipili ng mga Partner ang Vatrad'
+  subtitle: 'Ang aming mga partner ay nakakatrabaho ang tunay na kakayahan sa manufacturing, pare-parehong kalidad, at tumutugon na suportang engineering.'
+  list:
+    - 'Direktang Access sa Pabrika: Makipagtrabaho nang direkta sa aming manufacturing team — walang tagapamagitan. Mas mabilis na tugon, buong visibility sa produksyon, at mga sagot sa engineering mula sa mga taong gumagawa ng mga board.'
+    - 'Handa sa Customization: I-brand ang iyong mga produkto gamit ang mga custom na kulay, logo, packaging, at specification. Ang MOQ ay kinukumpirma ayon sa kunpigurasyon ng proyekto — mga yugto ng sample, pilot at volume.'
+    - 'Garantisadong Kalidad: ISO 9001 certified na produksyon na may CE, BSCI, at REACH compliance. Ang bawat produkto ay pressure-tested bago mag-shipped.'
+    - 'Global na Logistics: Pagpapadala mula sa Qingdao, China na may mga opsyong FOB, CIF, at DDP. Warehouse sa US sa Montclair, CA para sa North American distribution.'
+    - 'Teknikal na Dokumentasyon: Mga katalogo ng produkto, potograpiya, at teknikal na dokumentasyon upang suportahan ang mga desisyon sa specification at reorder.'
+    - 'Suporta sa Spec at QC: Sampling bago ang bulk, teknikal na suporta para sa iyong mga customer, at koordinasyon ng serbisyong warranty.'
+content_process:
+  tagline: Paano Maging Partner
+  title: 'Proseso ng Partnership'
+  subtitle: 'Isang tuwirang proseso — mula aplikasyon hanggang sa iyong unang production run.'
+  items:
+    - title: 'Hakbang 1: Magsumite ng Aplikasyon'
+      description: 'Punan ang aming form ng aplikasyon ng partner kasama ang profile ng iyong kumpanya, target na merkado, at mga interes sa produkto.'
+    - title: 'Hakbang 2: Pagsusuri sa Kwalipikasyon'
+      description: 'Sinusuri ng aming team ang iyong aplikasyon at nakikipag-ugnayan sa iyo sa loob ng 3 business day upang talakayin ang mga kinakailangan.'
+    - title: 'Hakbang 3: Kasunduan at Setup'
+      description: 'Pumirmahan ng kasunduan sa partnership, i-set up ang iyong account, at tumanggap ng mga sample ng produkto, spec, at napagkasunduang tuntunin.'
+    - title: 'Hakbang 4: Sampling at Produksyon'
+      description: 'I-apruba ang mga pisikal na sample, kumpirmahin ang mga specification at MOQ, at ang produksyon ay tumatakbo sa ilalim ng iyong brand.'
+cta:
+  title: 'Pag-usapan ang isang Partnership'
+  subtitle: 'Ipadala ang iyong mga kinakailangan at sasagot ang aming team sa loob ng 3 business day.'
+  actions:
+    - variant: primary
+      text: Ipadala ang iyong mga kinakailangan
+      href: /contact
+    - text: Tingnan ang aming mga produkto
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Magpatuloy sa pagbasa:</strong> ang mga partner program ay parehong gumagamit ng iisang <a href="/oem-manufacturing">OEM/ODM manufacturing engine</a> — doon nalalaman ang mga tuntunin, trial MOQ at customization — at ang lahat ng produksyon ay dumadaan sa <a href="/factory">12,500 m&sup2; na pabrika</a>.</p>
+  </div>
