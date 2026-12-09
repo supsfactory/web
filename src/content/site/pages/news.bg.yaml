@@ -1,0 +1,14 @@
+meta:
+  title: 'Новини — производител на SUP и морски новини | {SITE}'
+  description: 'Последни новини от Vatrad: заводски обновления, нови модели надуваеми SUP, сертифицирания и съобщения от морската индустрия.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Новини
+  subtitle: Най-новото от Vatrad — старти на продукти, обновления на компанията, ръководства и истории от водата
+news_list:
+  limit: 100

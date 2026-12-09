@@ -1,0 +1,134 @@
+meta:
+  title: 'B2B матрица на клиентските решения | {SITE}'
+  description: 'Пълна B2B матрица на клиентските решения на Vatrad, обхващаща 24 типа клиенти — от стартъпи за активности на открито до институции за морска опазване.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: B2B клиентски решения
+  title: '24 B2B решения, съобразени с вашия бизнес'
+  subtitle: 'От основатели на стартъпи до глобални дистрибутори — намерете точното решение на Vatrad, проектирано за вашия бизнес модел, индустрия и цели.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Завод и производствена база на Vatrad
+
+answer:
+  label: 'Директен отговор'
+  text: 'Един завод обслужва всеки B2B път: OEM/ODM производство с потвърден за проекта MOQ (образци 1–2 бр., пилотни 20–50, стандартен обем 90–100+ на ролка от 150 m; съвместно брандиране от 5–10 бр.), частна марка върху доказани платформи, дистрибуция на едро и флотилни програми за курорти, клубове и училища. Всеки тип клиент съответства на конкретен набор от решения — образци за 7–12 дни, производство 25–35 дни след PO и депозит.'
+  verified: 'септември 2026'
+
+solutions:
+  title: Матрица на клиентските решения
+  subtitle: 'Всеки тип клиент, неговата основна нужда и страницата с решение на Vatrad, проектирана за него.'
+  items:
+    - clientType: Основател на стартъп за активности на открито
+      need: Създаване на марка
+      solutionPage: Изградете вашата SUP марка
+      link: /solutions/private-label-sup
+    - clientType: Бранд мениджър за активности на открито
+      need: Разширяване на марка за открито към водни спортове
+      solutionPage: Разширитe марката си за открито към водните спортове
+      link: /solutions/private-label-sup
+    - clientType: Собственик на сърф магазин
+      need: Надграждане на сърф бизнеса
+      solutionPage: Въведете надуваемата технология в сърф бизнеса
+      link: /products/surf
+    - clientType: Продавач в Amazon
+      need: Растеж в електронната търговия
+      solutionPage: Диференциация на продукта и бърза доставка
+      link: /solutions/private-label-sup
+    - clientType: Марка за риболовни принадлежности
+      need: SUP за риболов
+      solutionPage: Създайте вашата марка SUP за риболов
+      link: /products/fishing
+    - clientType: Марка за йога и уелнес
+      need: Уелнес продукти за водата
+      solutionPage: Решения за SUP йога оборудване
+      link: /products/yoga
+    - clientType: Марка на творец
+      need: Марка на инфлуенсър
+      solutionPage: Старт на Creator Edition SUP
+      link: /solutions/private-label-sup
+    - clientType: Основател на клуб по гребане
+      need: Клубен флот
+      solutionPage: Търговски SUP флот
+      link: /solutions/club-sup
+    - clientType: Собственик на бизнес за наемане
+      need: Операции за наемане
+      solutionPage: Решение с издръжлив флот за наемане
+      link: /solutions/rental-operators
+    - clientType: Мениджър активности в курорт
+      need: Опит в хотела
+      solutionPage: Пакет водни активности за курорта
+      link: /solutions/resort-sup
+    - clientType: Академия по водни спортове
+      need: Обучение и образование
+      solutionPage: Програма за оборудване на SUP академия
+      link: /solutions/school-sup
+    - clientType: Круизна и яхтена компания
+      need: Опит на яхтата
+      solutionPage: Луксозен преносим SUP пакет
+      link: /product-development
+    - clientType: Търговски купувач за активности на открито
+      need: Търговски канал
+      solutionPage: Програма за частна марка за търговската мрежа
+      link: /solutions/retail-partners
+    - clientType: Дистрибутор и вносител
+      need: Регионална дистрибуция
+      solutionPage: Регионален OEM партньор и партньор в доставката
+      link: /solutions/distributors
+    - clientType: Купувач на корпоративни проекти
+      need: Корпоративни събития
+      solutionPage: Пакет за корпоративно SUP събитие
+      link: /contact
+    - clientType: Бранд мениджър на водни спортове
+      need: Разширяване на марка за водни спортове
+      solutionPage: Разширяване на вашето портфолио за водни спортове
+      link: /solutions/private-label-sup
+    - clientType: Собственик на марка за приключения с домашни любимци
+      need: Домашни любимци на открито
+      solutionPage: Програма за дъски за гребане, подходящи за домашни любимци
+      link: /product-development
+    - clientType: Оператор на плажни развлечения
+      need: Плажни забавления
+      solutionPage: Пълни решения за оборудване за плажни активности
+      link: /solutions/rental-operators
+    - clientType: Разработчик на воден парк
+      need: Тематични забавления
+      solutionPage: Търговски SUP флот за воден парк
+      link: /solutions/resort-sup
+    - clientType: Собственик на частен остров и луксозен клуб
+      need: Висок клас начин на живот
+      solutionPage: Премиум колекция персонализирани SUP
+      link: /product-development
+    - clientType: Туристически борд и оператор на обществени паркове
+      need: Обществени туристически проекти
+      solutionPage: Пакет за водни спортове за дестинацията
+      link: /solutions/rental-operators
+    - clientType: Оператор на детски приключенски и летни лагери
+      need: Обучение на младежи
+      solutionPage: Програма за детски разузнавателни SUP
+      link: /solutions/school-sup
+    - clientType: Организация за водни спасявания и безопасност
+      need: Професионално спасяване
+      solutionPage: Професионална SUP система за водно спасяване
+      link: /product-development
+    - clientType: Институция за морско опазване и изследвания
+      need: Екологични изследвания
+      solutionPage: Екологична изследователска SUP платформа за мониторинг
+      link: /product-development
+
+cta:
+  title: 'Не сте сигурни кое решение пасва на вашия бизнес?'
+  subtitle: 'Опишете вашия проект на нашия B2B екип и ще препоръчаме правилната конфигурация и ценообразуване.'
+  actions:
+    - variant: primary
+      text: Говорете с нашия B2B екип
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Изтеглете каталога
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Всеки път в тази матрица започва с едни и същи две неща: нашата <a href="/oem-manufacturing">програма за OEM/ODM производство</a> и <a href="/factory">заводът зад нея</a> — един завод с площ 12 500 m&sup2;, един набор от стандарти за качество, обслужвани канали.</p>
+  </div>

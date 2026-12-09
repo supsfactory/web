@@ -1,0 +1,45 @@
+meta:
+  title: 'Технологии — Drop-stitch и морски PVC | {SITE}'
+  description: 'Технологии на Vatrad: drop-stitch конструкция, морски PVC, двуслойни конструкции и високо налягане. Иновации от професионален производител на надуваеми SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Технологии
+  title: Създадени за представяне
+  subtitle: Всяка надуваема SUP на Vatrad е проектирана с drop-stitch конструкция и морски клас PVC —прецизни материали и производствени методи, изпитани за взискателни морски среди.
+
+sections:
+  - title: Drop-stitch сърцевина
+    description: Хиляди вътрешни полиестерни нишки свързват горния и долния слой и създават твърда структура при 12-15 PSI. Това е същата технология, използвана в професионални дъски за гребане и надуваеми състезателни SUP.
+    imageAlt: Диаграма на drop-stitch сърцевината
+  - title: Морски клас PVC
+    description: Многослойна ламинирана PVC тъкан, сертифицирана за морски среди. Всеки слой е фузионно заварен, а не залепен, което елиминира риска от деламиниране. Изпитана за UV устойчивост, корозия от солена вода и абразия.
+    imageAlt: PVC слой
+  - title: PVC военен клас
+    description: Използва се във всички модели SUP — премиум PVC с превъзходна UV и химична устойчивост. Запазва гъвкавостта си при екстремни температури и устоява на деградация.
+    imageAlt: PVC
+  - title: Надуваем под Air Deck
+    description: Drop-stitch конструкция с високо налягане, осигуряваща изключителна твърдост за стоене, риболов и йога. Намалява времето за подготовка, общото тегло и обема за съхранение.
+    imageAlt: Air Deck
+
+related:
+  title: Свързани
+  links:
+    - text: R&D център
+      url: /randdcenter
+    - text: Изпитване на качеството
+      url: /quality
+    - text: Стандарти за безопасност
+      url: /quality
+    - text: Гаранция
+      url: /warranty
+    - text: Туризъм и recreation
+      url: /tourism-recreation
+    - text: Ръководства
+      url: /knowledge
+    - text: Продукти
+      url: /products
