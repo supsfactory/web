@@ -1,0 +1,145 @@
+meta:
+  title: 'Laboratórium kvality a inšpekcie — testovanie SUP v súlade s ISO'
+  description: 'Nezávislé overenie kvality pre nafukovacie dosky SUP: ťažné testy, cykly retencie vzduchu, testy odierania švov a certifikácia materiálov.'
+back_text: 'Späť do centra R&D'
+home_label: 'Domov'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Laboratórium kvality a inšpekcie'
+  subtitle: 'Nezávislé overenie — každý test prejde pred dodaním'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'UV testovanie v inšpekčnom laboratóriu kvality Vatrad'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Každá doska sa pred odoslaním inšpektuje podľa zverejnených špecifikácií: 100% test držania nafúknutia na 18,0 PSI počas 24 hodín (automatické zamietnutie pri poklese tlaku nad 0,50 PSI), ťažné testy a testy odierania švov podľa ISO 1421 a 100-bodový montážny checklist. Laboratórium reportuje riaditeľovi, nie výrobe, a môže zastaviť akúkoľvek zásielku.'
+  verified: 'september 2026'
+
+intro: 'Každá doska, ktorá opúšťa našu dielňu, nesie potvrdenie, že prešla definovanou sadou kontrol kvality a materiálových testov. Naše laboratórium kvality a inšpekcie je nezávislá funkcia v organizácii — reportuje priamo riaditeľovi, nie výrobe — čo zaisťuje, že žiadny obchodný tlak nemôže ohroziť inšpekčnú bránu. Ak materiálová šarža alebo hotová doska nespĺňa zverejnenú špecifikáciu, laboratórium má oprávnenie zastaviť zásielku, kým sa nezhoda nevyrieši.'
+
+content_html: |
+  <h2>Dôveruj, ale overuj</h2>
+  <p>Laboratórium funguje pod systémom manažérstva kvality v súlade s princípmi ISO 9001 a naše testovacie metódy sa všade, kde je to aplikovateľné, opierajú o normy ISO, ASTM a EN. Udržiavame detailné záznamy o každom vykonanom teste, čím vzniká kompletný reťazec sledovateľnosti od prijatia suroviny po dodanie finálnej dosky.</p>
+
+  <h2>Testovacie vybavenie a možnosti</h2>
+  <table>
+    <thead><tr><th>Vybavenie</th><th>Vykonávané testy</th><th>Norma / metóda</th></tr></thead>
+    <tbody>
+      <tr><td>Univerzálny skúšobný stroj (50 kN)</td><td>Ťažná pevnosť (látka), odpor odieraniu (švy), šírenie trhu</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Skúšobné zariadenie retencie vzduchu (programovateľné)</td><td>1000-cyklová vytrvalosť nafukovania/vypúšťania, 30-min test držania tlaku</td><td>Interná (podľa metódy ISO 6185)</td></tr>
+      <tr><td>Zariadenie na odieranie švov (motorizované odieranie 180°)</td><td>Pevnosť odierania zvarených a lepených švov pri 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Tester hydrostatického tlaku</td><td>Odolnosť látky proti prenikaniu vody (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Digitálny tlomer hrúbky a mikrometer</td><td>Hrúbka látky, hrúbka zvaru, hrúbka lepidlového filmu</td><td>ISO 2286-3</td></tr>
+      <tr><td>Klimatická komora</td><td>Teplotné kondicionovanie (-40 °C až +80 °C) pre testy studeného praskania a tepelného starnutia</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Spektrofotometer farieb</td><td>Meranie farby Delta-E po UV expozícii</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Inšpekčné brány — od materiálu po dodanie</h2>
+  <p>Každá doska nasleduje definovaný plán kvality s povinnými inšpekčnými bodmi. Žiadna doska nemôže preskočiť bránu; každú bránu musí podpísať inšpektor kvality pred začatím ďalšej výrobnej etapy.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inšpekcia príchodného materiálu</p>
+            <p class="text-xs text-gray-500 mt-1">Šarža látky, drop-stitch jadro, šarža lepidla, kovania — všetko skontrolované proti príchodnej špecifikácii pred uvoľnením do výroby.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">In-process kontrola zvarov</p>
+            <p class="text-xs text-gray-500 mt-1">Prvý zvárací vzorkovník otestovaný (odieranie + vizuálne) na začiatku každej výrobnej zmeny.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Vzduchový test komory</p>
+            <p class="text-xs text-gray-500 mt-1">Doska pretlakovaná na 18,0 PSI (pracovných 12–15 PSI), držaná 24 h. Pokles tlaku &gt; 0,50 PSI znamená automatické zamietnutie. Údaje logované podľa sériového čísla.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inšpekcia pred dodaním</p>
+            <p class="text-xs text-gray-500 mt-1">Kompletná kontrola dosky: všetky kovania dotiahnuté na moment, adhézia palubnej podložky, zarovnanie grafiky, bez kozmetických defektov. 100-bodový checklist.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Brána 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Finálna certifikácia</p>
+            <p class="text-xs text-gray-500 mt-1">Správy zo skúšok zostavené, inšpekčné záznamy skontrolované, Certifikát súladu vydaný.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Štandardné kontroly každej šarže</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18,0 PSI vo vzduchovom teste komory, držané 24 h</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5%</span>
+      <span class="text-xs text-gray-500">Pokles tlaku spúšťa automatické zamietnutie</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100%</span>
+      <span class="text-xs text-gray-500">Komory testované na vzduch pred montážou</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Systém manažérstva kvality</span>
+    </div>
+  </div>
+
+  <h2>Náš tím kvality</h2>
+  <p>Laboratórium tvorí manažér kvality (10 rokov v námornom QA, ASQ Certified Quality Engineer), dvaja inšpektori kvality (každý s certifikáciou Level 2 NDT vo vizuálnom testovaní) a materiálový technik zodpovedný za všetky fyzikálne testy. Tím ročne prechádza testami spôsobilosti prostredníctvom nezávislého poskytovateľa tretej strany, aby sme zaistili, že naše výsledky testov zostávajú presné a reprodukovateľné.</p>
+
+  <h2>Nezávislé testovanie pre klientov</h2>
+  <p>Naše laboratórium kvality a inšpekcie je k dispozícii pre služby nezávislého testovania. Ak potrebujete overiť materiálovú špecifikáciu, validovať nový lepidlový systém alebo získať report tretej strany pre kvalifikáciu obstarávania, vieme vykonať testy podľa príslušnej normy a vydať certifikovaný testovací report.</p>
+  <p>Príklady nedávnej práce testovania tretej strany:</p>
+  <ul>
+    <li>Porovnanie pevnosti odierania piatich konkurenčných lepidlových filmov pre európsky obstarávací program.</li>
+    <li>Štúdia zrýchleného starnutia (UV + teplotné cykly) pre novú oranžovo pigmentovanú PVC formuláciu s pravidelnými medzinými meraniami v 500-hodinových intervaloch.</li>
+    <li>Validácia retencie vzduchu 50 prototypových ventilových zostáv pre nový dizajn vysokotlakovej dosky.</li>
+  </ul>
+
+  <h2>Náš záväzok voči vám</h2>
+  <p>Keď dostanete dosku {SITE.name}, dostávate aj jej kvalitatívny spis — zostavený záznam výsledkov testov, ktoré sa vzťahujú na vašu konkrétnu dosku. Certifikát šarže látky, testy odierania zvarov, logy vzduchových testov komôr a checklist inšpekcie pred dodaním. Každé číslo je sledovateľné. Každý inšpektor je identifikovaný. To nie je len papierovanie — to je náš sľub, že to, čo sme dodali, je to, čo sme špecifikovali.</p>
+  <p>Ak niekedy budete mať obavu o kvalitu, môžete kontaktovať laboratórium priamo — kontaktné údaje sú vytlačené na vašom Certifikáte súladu. Každý dopyt berieme vážne a zaväzujeme sa k formálnemu vyšetrovaniu do 48 hodín.</p>
+
+  <h2>Čo sa stane, keď doska neprejde inšpekciou?</h2>
+  <p>Zamietnutá doska nikdy niekto potichu neschová. Laboratórium nasleduje fixný pracovný postup nezhôd, takže problém sa obsiahne, opraví a zabráni sa jeho opakovaniu:</p>
+  <ul>
+    <li><strong>Izolácia</strong> — doska sa označí, presunie z linky a zaznamená do registra nezhôd s menom inšpektora a nesplnenými kritériami.</li>
+    <li><strong>Prepracovanie alebo šrot</strong> — opraviteľné defekty (napr. ventil, zvar límca alebo roh palubnej podložky) prepracuje certifikovaný operátor a opravená oblasť sa retestuje podľa tej istej normy. Dosky, ktoré nemôžu spĺňať špecifikáciu, sa šrotujú, nedegradujú.</li>
+    <li><strong>Reinšpekcia</strong> — každá prepracovaná doska znova prejde celú dotknutú bránu predtým, než sa môže vrátiť na baliacu linku.</li>
+    <li><strong>Uvoľnenie</strong> — závod opúšťajú len dosky so všetkými podpísanými bránami. Miera zamietnutia, koreňová príčina a nápravná akcia sa zhrnú vo vašom kvalitatívnom reporte šarže.</li>
+  </ul>
+
+  <h2>Kvalitatívna dokumentácia, ktorú dostanete</h2>
+  <p>Každá šarža sa expeduje s balíkom dokumentov, proti ktorým môže váš QC tím auditovať: certifikát šarže (čísla šarží látky, lepidla, kovaní), záznamy testov odierania zvarov, logy vzduchových testov komôr podľa sériového čísla, podpísaný 100-bodový checklist pred dodaním, balací list a fotografický záznam vašich dosiek pred nakládkou.</p>
+
+cta:
+  title: 'Vyžiadajte si vzorový QC checklist'
+  subtitle: 'Pozrite si presné inšpekčné brány, testovacie metódy a dokumenty, proti ktorým by sa vaša šarža kontrolovala — pošlite typ dosky a množstvo.'
+  actions:
+    - variant: primary
+      text: Vyžiadať QC checklist
+      href: /contact#quality-inquiry
+    - text: 7-fázový inšpekčný systém
+      href: /quality
+    - text: Laboratórium kvality továrne a sťahovanie testovacích reportov
+      href: /factory/quality-lab
+    - text: Štandard kontroly nezhodných produktov
+      href: /factory/non-conforming-control

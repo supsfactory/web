@@ -1,0 +1,85 @@
+meta:
+  title: 'Výrobná kapacita — továreň s rozlohou 12 500 m² | {SITE}'
+  description: 'Kapacita továrne Vatrad: prevádzka s rozlohou 12 500 m² vyrábajúca 120 000+ dosiek SUP ročne s priestorom na škálovanie. Veľkorozsahová výroba nafukovacích SUP OEM/ODM.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup production capacity'
+    - 'inflatable sup factory'
+    - 'paddle board production'
+    - 'sup factory china'
+hero:
+  tagline: Výrobná kapacita
+  title: Výrobná kapacita a ročný výstup
+  subtitle: Prevádzka s rozlohou 12 500 m² vyrábajúca 120 000+ dosiek SUP ročne s priestorom na škálovanie
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Kapacita továrne: 12 500 m² v štyroch špecializovaných dielňach, 120 000+ dosiek SUP ročne, 350+ pracovníkov na dve zmeny, export do 50+ krajín. MOQ sa potvrdzuje podľa konfigurácie projektu — vzorka (1–2 ks), pilot (20–50 ks) a štandardný objem (90–100+ ks na 150 m rolu); úplnú logiku nájdete v našom sprievodcovi MOQ a flexibilným brandingu. Dodacia lehota 25–35 dní, vzorky 7–12 dní.'
+  verified: 'september 2026'
+
+intro: Vatrad prevádzkuje jednu z najväčších specializovaných výrobných prevádzok nafukovacích SUP v Qingdao v Číne. Naša továreň s rozlohou 12 500 m² je organizovaná do štyroch špecializovaných dielní pracujúcich paralelne. Ročná kapacita SUP je 120 000+ nafukovacích dosiek SUP (približne 10 000 mesačne), pričom 50 000+ záchranných viest a 5 000+ kusov príslušenstva sa vyrába na samostatných produktových linkách.
+
+highlights:
+  - value: 12 500 m²
+    label: Celková výrobná plocha
+    detail: V 4 špecializovaných dielňach
+  - value: 120 000+
+    label: Ročná kapacita SUP
+    detail: Nafukovacie dosky SUP, približne 10 000/mesiac
+  - value: 350+
+    label: Kvalifikovaná pracovná sila
+    detail: 25+ inžinierov, 2 zmeny/deň
+  - value: 50+
+    label: Exportné krajiny
+    detail: EÚ, USA, AU, Blízky východ, Ázia
+  - value: 25–35
+    label: Štandardná dodacia lehota (dni)
+    detail: Po potvrdenom PO a akonte
+  - value: 10+
+    label: Rokov exportných skúseností
+    detail: Od roku 2012
+
+workshops:
+  - title: Výroba dosiek SUP
+    description: '4 automatizované montážne linky na nafukovacie dosky SUP s kombinovaným výstupom približne 10 000 dosiek mesačne. Stanice digitálnej tlače a sieťotlače bežia súbežne. Ročná kapacita SUP: 120 000+ dosiek.'
+    output: '120 000+ SUP ročne'
+  - title: Výroba dosiek SUP — expanzné linky
+    description: 'Ďalšie automatizované montážne linky na dosky SUP, aktivované podľa rastu objemu. Lepenie drop-stitch jadra, digitálna tlač a montážne stanice bežia súbežne.'
+    output: 'Súčasť ročnej kapacity 120 000+ dosiek SUP'
+  - title: Príslušenstvo SUP a zmiešaná montáž
+    description: 'Viacúčelové montážne linky na príslušenstvo SUP — pádla, plutvy, leash, tašky a sady. Stanice horúcovzdušného zvárania, RF dielektrické lisy a montážne pracoviská sa rekonfigurujú podľa mixu objednávok. Ročná kapacita príslušenstva: 5 000+ ks.'
+    output: '5 000+ kusov príslušenstva ročne'
+  - title: Bezpečnostné vybavenie
+    description: 'Samostatná čistá výrobná oblasť pre záchranné viesty a bezpečnostné vybavenie. Dedikované stanice šitia, vkladania peny a testovania. Ročná kapacita záchranných viest: 50 000+ ks.'
+    output: '50 000+ záchranných viest ročne'
+
+oem_capacity:
+  moq: 'SUP: vzorka 1–2 | pilot 20–50 | objem 90–100+ (na 150 m rolu)'
+  lead_time: 'Štandardne 25–35 dní. Vzorka 7–12 dní. Expres k dispozícii.'
+  payment: 'T/T 30 % akonta + 70 % zvyšok. L/C, Western Union akceptované.'
+
+lead_time_explainer:
+  tagline: 'Plánovanie a rozvrhnutie'
+  title: 'Ako sa kapacita premieta do vášho dodania'
+  subtitle: 'Kapacita nie je jediné číslo — takto sa lehoty v skutočnosti alokujú.'
+  items:
+    - title: 'Kapacita sa mení podľa vašej špecifikácie'
+      body: 'Dostupné sloty sa posúvajú podľa typu dosky, zložitosti konštrukcie, balenia a sezónneho dopytu. Počas jarnej/letnej špičky bežia linky takmer naplno a sloty na vzorky sa obsadia ako prvé.'
+    - title: 'Plánujte s predstihom pred vašou sezónou uvedenia na trh'
+      body: 'Zamknite potvrdenie vzorky a zmrazenie grafiky včas. Opakované objednávky sa plánujú do vášho dohodnutého opakovaného slotu, akonáhle je zlatá vzorka archivovaná.'
+    - title: 'Tri plánovacie dráhy'
+      body: 'Vzorky vstupujú najprv na prototypovú linku, prvé objednávky sa zaraďujú do najbližšieho voľného montážneho okna a opakované objednávky bežia vo svojom opakovanom slote.'
+    - title: 'Pevné lehoty po preskúmaní'
+      body: 'Pevnú dodaciu lehotu potvrdíme až po preskúmaní špecifikácie, grafiky, balenia a množstva — nikdy nie ako pevný sľub vopred.'
+
+cta:
+  title: 'Overte výrobnú dostupnosť pre váš dátum uvedenia na trh'
+  subtitle: 'Pošlite typ dosky, množstvo a cieľový dátum odoslania — odpovieme s najbližším voľným výrobným oknom a pevným odhadom lehoty.'
+  actions:
+    - variant: primary
+      text: Overiť dostupnosť
+      href: /contact#production-availability
+    - text: Pozrieť kompletný prehľad továrne
+      href: /factory
+    - text: Ako sa stavajú dosky
+      href: /factory/process

@@ -1,0 +1,150 @@
+meta:
+  title: 'Výrobca SUP ODM | vlastný návrh a vývoj pádlových dosiek'
+  description: 'Výrobca SUP ODM v Qingdao v Číne — vyvíjajte svoju pádlovú dosku z produktového briefu: interný návrh trupu, inžinierstvo, prototypy za 7–12 dní a výroba za 25–35 dní.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP ODM manufacturer'
+    - 'ODM inflatable SUP'
+    - 'custom paddle board design'
+    - 'SUP product development'
+    - 'paddle board product development'
+
+hero:
+  tagline: Výroba ODM
+  title: 'Výrobca SUP ODM — návrh a vývoj produktu'
+  subtitle: 'Nepotrebujete hotový dizajn SUP. Začnite s produktovým konceptom, trhovou požiadavkou alebo výkonnostným cieľom — naši interní inžinieri navrhnú trup, konštrukciu, grafiku a balenie okolo vášho briefu, potom prototyp za 7–12 dní a výroba za 25–35 dní po potvrdenom PO.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'iSupfactory je výrobca SUP ODM v Qingdao v Číne. Vývoj ODM začína od vášho briefu, nie od vašich výkresov: návrh trupu (dĺžka, šírka, rocker, objem), materiálová konštrukcia a grafika sa inžiniersky vyriešia interne, validujú sa prototypovými vzorkami za 7–12 dní a vyrábajú pri štandardnom objemovom MOQ 90–100 ks na 150 m rolovú šaržu (pilot od 20–50 ks). Výroba trvá 25–35 dní po potvrdenom PO a akonte; vlastná výroba foriem pridáva 15–20 dní. Dokumentácia CE, ISO 9001, BSCI, REACH a RoHS sa odosiela s každou objednávkou.'
+  verified: 'september 2026'
+
+features:
+  title: Schopnosti ODM
+  subtitle: 'Všetko, čo získate, keď prebieha návrh v továrni, nie pri vašom stole.'
+  items:
+    - title: Návrh trupu
+      description: 'Dĺžka, šírka, hrúbka, rocker a objem navrhnuté pre vašich cieľových jazdcov, spôsoby použitia a trhy — od prázdnej strany alebo z našej overenej knižnice platforiem.'
+      icon: 'tabler:waves'
+    - title: Konštrukčné inžinierstvo
+      description: 'Hustota drop-stitch, počet a trieda vrstiev PVC, umiestnenie výztuh a konštrukcia límca špecifikované a validované pre váš dizajn.'
+      icon: 'tabler:building-factory'
+    - title: Grafika a branding
+      description: 'Grafika paluby dosky, branding trubíc, EVA podložky a maloobchodné balenie vyvinuté naším interným dizajnérskym tímom okolo vašej značky.'
+      icon: 'tabler:palette'
+    - title: Vývoj foriem
+      description: 'Nové tvary trupov začínajú ako nástroje foriem navrhnuté a vyrobené interne — nástroje pridávajú 15–20 dní do časovej osi projektu.'
+      icon: 'tabler:shapes'
+    - title: Validácia prototypu
+      description: 'Fyzický prototyp sa postaví, otestuje a pošle na vašu kontrolu so skúškami na vode — zvyčajne do 7–12 dní.'
+      icon: 'tabler:tools'
+    - title: Testovanie a súlad
+      description: 'Testy udržania vzduchu, držania tlaku a pevnosti švov na každý kus, s dokumentáciou súladu ISO 9001, BSCI, REACH, RoHS a CE pre príslušný cieľový trh (rozsah potvrdený podľa projektu).'
+      icon: 'tabler:certificate'
+    - title: Možnosti vlastníctva nástrojov
+      description: 'Klauzuly vlastníctva alebo odkúpenia foriem zapísané v zmluve — váš dizajn zostáva váš a nástroje sa uchovávajú pre opakované objednávky.'
+      icon: 'tabler:lock'
+    - title: Od prototypu po kontajner
+      description: 'Validovaný ODM dizajn prechádza priamo do štandardnej objemovej výroby: 90–100+ ks na 150 m rolovú šaržu, 25–35 dní po potvrdenom PO.'
+      icon: 'tabler:package'
+
+customization:
+  tagline: Navrhnuté s vami
+  title: Čo vyvíjame okolo vášho briefu
+  subtitle: 'ODM znamená, že produkt sa pre vás navrhuje od nuly alebo z našej knižnice platforiem — toto sú páky, ktoré ovláda váš brief:'
+  items:
+    - 'Profil jazdca a trh — pozicionovanie pre začiatočníkov, touring, preteky, jogu, rybolov alebo viacúčelové použitie'
+    - 'Rozmery dosky — dĺžka, šírka, hrúbka a objem zladené s cieľovým jazdcom a spôsobom použitia'
+    - 'Charakter trupu — rocker, profil límca, tvar nosu a chvosta naladený pre stabilitu alebo rýchlosť'
+    - 'Materiálová konštrukcia — hustota drop-stitch, počet a trieda vrstiev PVC, výstuže a zosilnenie límcov'
+    - 'Grafika a farby — farby značky, grafika paluby a branding trubíc vyvinuté interne'
+    - 'EVA protišmyková podložka — rozloženie, farby a integrácia loga naprieč palubou'
+    - 'Balík príslušenstva — pádla, pumpy, plutvy, postroje a vaky zladené s doskou'
+    - 'Balenie a maloobchodná prezentácia — maloobchodné krabice, displeje a exportné balenie pod vašou značkou'
+
+faq_section:
+  tagline: Časté otázky
+  title: Otázky k vývoju ODM
+  questions:
+    - q: Čím sa ODM líši od OEM?
+      a: 'ODM (Original Design Manufacturing) začína od vášho briefu — naši inžinieri vyvíjajú konštrukciu dosky, stavbu, grafiku a balenie, či už z trhového konceptu, výkonnostného cieľa alebo adaptácie overenej platformy. Dizajn schvaľujete pred výrobou. OEM (Original Equipment Manufacturing) vyrába podľa vašej schválenej špecifikácie — vaše výkresy, rozmery, materiály a balenie. Dizajn a IP vlastníte vy. Obe prebiehajú cez rovnaký závod, systém kontroly kvality a exportný tím; ODM je najrýchlejšia cesta k značkovej doske, keď ešte nemáte dizajn.'
+    - q: Mám len hrubú predstavu — kde začať?
+      a: 'Pošlite krátky brief: cieľoví jazdci, spôsoby použitia, hrubá veľkosť, trhy a objemy. Naši inžinieri sa do jedného pracovného dňa vrátia s konceptom, smerom referenčnej dosky a plánom vývoja — na žiadosť sa NDA podpíše pred akoukoľvek detailnou výmenou.'
+    - q: Ako dlho trvá vyvinúť novú dosku SUP?
+      a: 'Prototypové vzorky sa odosielajú za 7–12 dní. Nový trup s vlastnou výrobou foriem pridáva 15–20 dní inžinierstva pred vzorkami. Výroba trvá 25–35 dní po PO a akonte.'
+    - q: Aké je MOQ pre dosku ODM?
+      a: 'Štandardná objemová výroba 90–100 ks na 150 m rolovú šaržu drop-stitch; pilotné série začínajú od 20–50 ks na existujúcich platformách. Malé co-branding série začínajú od 5–10 ks — kompletný výpočet nájdete v našom sprievodcovi MOQ a flexibilným brandingom.'
+    - q: Kto vlastní dizajn a formu?
+      a: 'Váš brief, dizajn a nástroje chráni NDA, podmienky licencie značky a klauzuly vlastníctva alebo odkúpenia foriem zapísané v zmluve. Nástroje sa uchovávajú pre vašu značku a sú prenositeľné.'
+    - q: Môžete vyvinúť konkrétny tvar (touring, rybolov, preteky, joga)?
+      a: 'Áno. Inžinierstvo trupov pokrýva všetky hlavné kategórie SUP — all-around, touring, pretekárske, jogové, rybárske a viacmiestne dosky — s validáciou v hydrodynamickom testovacom bazéne pre výkonnostné tvary.'
+    - q: Aké certifikácie bude vyvinutá doska niesť?
+      a: 'ISO 9001:2015 manažérstvo kvality (celý závod), BSCI sociálny súlad (audit zariadenia amfori), dokumentácia súladu CE pre príslušné konfigurácie pre trh EÚ (smernica pre rekreačné plavidlá — rozsah potvrdený podľa projektu), REACH (materiály), RoHS (elektronické príslušenstvo) a súlad ISO 25649 pre príslušné modely nafukovacích SUP. Certifikátne dokumenty sa pripravujú podľa objednávky pre vaše exportné trhy.'
+
+process:
+  title: Proces ODM — od briefu po škálovanú výrobu
+  subtitle: 'Šesť kontrolovaných fáz vedených rovnakým interným tímom, ktorý navrhuje, vzorkuje a škáluje vašu dosku — všetko zostáva zdokumentované.'
+  steps:
+    - phase: '01'
+      title: Brief a koncept
+      period: 1 pracovný deň
+      items:
+        - 'Zdieľajte cieľových jazdcov, spôsoby použitia, veľkosti, trhy a objemy — alebo len nápad.'
+        - 'Naši inžinieri vrátia smer konceptu, možnosti platforiem a plán vývoja.'
+    - phase: '02'
+      title: Návrh trupu a konštrukcie
+      period: Týždeň 1–2
+      items:
+        - 'Rozmery dosky, charakter trupu, hustota drop-stitch a konštrukcia PVC inžiniersky vyriešené interne.'
+        - 'Grafika, rozloženie EVA paluby a koncept balenia vyvinuté okolo vašej značky.'
+    - phase: '03'
+      title: Forma a nástroje
+      period: +15–20 dní (nové tvary)
+      items:
+        - 'Vlastné nástroje foriem navrhnuté a vyrobené pre nové tvary trupov; existujúce platformy túto fázu preskakujú.'
+        - 'Podmienky vlastníctva nástrojov sa fixujú v zmluve pred začatím výroby.'
+    - phase: '04'
+      title: Prototyp a vzorka
+      period: 7–12 dní
+      items:
+        - 'Fyzický prototyp sa postaví, otestuje a pošle na vašu kontrolu — vrátane skúšok na vode.'
+        - 'Vzorka (1–2 ks) validuje tvar, konštrukciu a branding pred objemom.'
+    - phase: '05'
+      title: Validácia a schválenie
+      period: Paralelne
+      items:
+        - 'Kontroly udržania vzduchu, držania tlaku, pevnosti švov, zaťaženia a UV na každej výrobnej linke.'
+        - 'Dokumentácia CE, ISO 9001, BSCI, REACH a RoHS pripravená pre vaše exportné trhy.'
+        - 'Vy schvaľujete prototyp; PO a akonta uzamykajú výrobný termín.'
+    - phase: '06'
+      title: Výroba a dodanie
+      period: 25–35 dní
+      items:
+        - 'Štandardné objemové šarže 90–100+ ks na 150 m rolu, pilotné série od 20–50 ks.'
+        - 'Exportné balenie, preprava FOB/CIF/DDP do 50+ krajín a podpora opakovaných objednávok zahrnuté.'
+
+geo:
+  tagline: S kým pracujeme
+  title: Partneri ODM naprieč odvetvím SUP
+  sentence: 'ODM v iSupfactory spája váš brief s rovnakými inžiniermi, dizajnérmi a výrobným tímom, ktorí spustili dosky pre tieto typy podnikania — tu je, komu slúžime.'
+  audiences:
+    - 'Značky SUP'
+    - 'Outdoorové a vodné športy'
+    - 'Distribútori a maloobchod'
+    - 'Rezorty, kluby a organizácie'
+
+cta:
+  title: 'Pripravení vyvinúť svoju dosku SUP?'
+  subtitle: 'Pošlite svoj brief — koncept, veľkosti a cieľové trhy stačia na začiatok. Inžinierska kontrola a ponuka do jedného pracovného dňa.'
+  actions:
+    - variant: primary
+      text: Začať projekt ODM
+      href: /contact#custom-oem
+    - text: Pozrite šesťkrokový vývojový proces
+      href: /product-development
+    - text: Overte továreň a systém kvality
+      href: /oem-trust-assurance
+    - text: Sprievodca MOQ a flexibilným brandingom
+      href: /oem-moq-guide
+    - text: Porovnanie konštrukcií SUP
+      href: /sup-construction-comparison

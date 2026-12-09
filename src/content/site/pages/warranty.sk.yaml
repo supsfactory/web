@@ -1,0 +1,113 @@
+meta:
+  title: 'Záruka OEM výroby a zabezpečenie kvality produktov | {SITE}'
+  description: 'Záručné podmienky OEM výroby pre nafukovacie SUP a námorné produkty vyrobené spoločnosťou iSupfactory: kryté vady, trvanie, zdokumentované záznamy šarží a ako sa reklamácie posudzujú.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'OEM záruka'
+headline: 'Záruka OEM výroby a zabezpečenie kvality produktov'
+subtitle: 'Každá doska, ktorú vyrobíme, sa vyrába podľa schválenej vzorky a zdokumentovaných záznamov šarží. Táto záruka definuje, čo garantujeme na produktoch, ktoré vyrábame pod vašou značkou, a ako sa reklamácie posudzujú voči týmto záznamom.'
+seo:
+  headline: 'Záruka OEM výroby a zabezpečenie kvality produktov | iSupfactory'
+  description: 'Výrobná záruka na nafukovacie dosky SUP a ďalšie námorné produkty vyrobené spoločnosťou iSupfactory: 5-ročné krytie primárnej látky trubíc, švov a štrukturálnej integrity drop-stitch jadra, plus ventily na nafúkanie a z výroby namontované príslušenstvo.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    Táto výrobná záruka sa vzťahuje na nafukovacie dosky SUP, kajaky a námorné nafukovacie produkty vyrobené spoločnosťou iSupfactory — výrobnou divíziou pre námorné výrobky spoločnosti Qingdao Vatrad Group Co., Ltd. — v rámci programov OEM, ODM a súkromnej značky. Dátumom účinnosti je overiteľný dátum výroby šarže alebo odoslania dohodnutý v objednávke. Kupujúci (vlastník značky) určuje záručnú politiku pre koncových používateľov na svojom trhu; táto záruka je garanciou továrne na tovar v stave, v akom bol vyrobený.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Rozsah a trvanie výrobnej záruky</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 rokov</h3>
+        <p class="text-sm text-gray-600 mt-1">Integrita primárnej látky trubíc (CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 rokov</h3>
+        <p class="text-sm text-gray-600 mt-1">Štrukturálna integrita sklolaminátového trupu (ak sa uplatňuje)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 rokov</h3>
+        <p class="text-sm text-gray-600 mt-1">Schopnosť švov nafukovacích trubíc udržať vzduch</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 rokov</h3>
+        <p class="text-sm text-gray-600 mt-1">Funkčnosť ventilov na nafúkanie</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 rok</h3>
+        <p class="text-sm text-gray-600 mt-1">Z výroby namontované príslušenstvo a pomocné diely</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 rok*</h3>
+        <p class="text-sm text-gray-600 mt-1">Komerčné, prenájomné alebo flotilové použitie — všetky komponenty</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Komerčné, vládne, charterové, prenájomné alebo výučbové použitie skracuje záruku na 1 rok. Použitie na preteky alebo súťaže záruku úplne ruší, pokiaľ sa pretekárska konfigurácia výslovne kryje v kúpnej zmluve.</p>
+  </div>
+
+  <h2>Čo je kryté</h2>
+  <h3>Primárna látka trubíc (5 rokov)</h3>
+  <p>Továreň garantuje hlavnú látku trubíc proti zhoršeniu porozity, ktoré podstatne ohrozuje schopnosť produktu udržiavať prevádzkové nafúkanie. Vzťahuje sa to na látku potiahnutú CSM (Hypalon) a všetky ostatné materiály látky trubíc použité vo výrobe.</p>
+
+  <h3>Štrukturálna integrita sklolaminátového trupu (5 rokov)</h3>
+  <p>Pri produktoch so sklolaminátovým (FRP) trupom sa základná kompozitná konštrukcia garantuje proti štrukturálnemu zlyhaniu v dôsledku vád materiálov alebo spracovania.</p>
+
+  <h3>Schopnosť švov nafukovacích trubíc udržať vzduch (5 rokov)</h3>
+  <p>Švy nafukovacích trubíc, spojené počas výroby, sú garantované proti výrobným vadám, ktoré spôsobujú podstatný únik vzduchu cez šev. Periodická inšpekcia a udržiavanie primeraných tlakov nafúkania sú podmienkou krytia.</p>
+
+  <h3>Funkčnosť ventilov na nafúkanie (5 rokov)</h3>
+  <p>Ventily na nafúkanie vzduchu, pôvodne namontované počas výroby, sú garantované proti výrobným vadám materiálov alebo spracovania, ktoré bránia ventilu udržať vzduch podľa návrhu.</p>
+
+  <h3>Z výroby namontované príslušenstvo (1 rok)</h3>
+  <p>Komponenty a diely namontované v továrni sú jeden rok garantované proti vadám materiálu a spracovania. To sa nevzťahuje na položky tretích strán, ktoré kryjú len záruky ich príslušných výrobcov.</p>
+
+  <h2>Čo nie je kryté</h2>
+  <ul>
+    <li>Kozmetické chyby vrátane odfarbenia, škvŕn, vyblednutia, kriedovatenia alebo akejkoľvek zmeny vzhľadu</li>
+    <li>Prepichnutia, rezy, trhliny, roztrhnutia alebo iné fyzické poškodenia</li>
+    <li>Vlasové praskliny, praskanie, oter, odieranie alebo zhoršenie v dôsledku trenia alebo kontaktu</li>
+    <li>Degradácia vystavením UV žiareniu, poveternostným vplyvom alebo atmosférickým podmienkam</li>
+    <li>Poškodenie kontaktom s palivami, rozpúšťadlami, kyselinami, zásadami alebo chemikáliami</li>
+    <li>Poškodenie z nedbanlivosti, nesprávneho použitia, zneužitia, nehody alebo bežného opotrebovania</li>
+    <li>Problémy povrchu gelcoat alebo náteru (pľuzgiere, vlasové praskliny, odfarbenie, vyblednutie)</li>
+    <li>Poškodenie nárazom, namáhaním, nesprávnym podopretím alebo prepravou na prívese</li>
+    <li>Poškodenie nesprávnym nafúkaním/vypúšťaním alebo použitím neschválených nafukovacích zariadení</li>
+    <li>Zariadenia, komponenty alebo systémy tretích strán (kryté ich príslušnými výrobcami)</li>
+  </ul>
+
+  <h2>Záväzok výrobcu a náprava</h2>
+  <p>Jedinou a výlučnou povinnosťou továrne je oprava alebo výmena — podľa jej voľby — akéhokoľvek komponentu, u ktorého sa zistila vada materiálov alebo spracovania a ktorý je krytý touto zárukou. Opravy alebo výmeny vykonáva továreň alebo jej určené autorizované servisné stredisko. Opravené alebo vymenené komponenty sú kryté len po zvyšok pôvodnej záručnej doby.</p>
+
+  <h2>Podmienky záruky</h2>
+  <ul>
+    <li><strong>Referencia šarže:</strong> Reklamácie musia obsahovať odkaz na objednávku, číslo šarže alebo rozsah sériových čísel, aby továreň mohla vybrať príslušné inšpekčné záznamy.</li>
+    <li><strong>Základná špecifikácia:</strong> Reklamácie sa posudzujú voči schválenej vzorke, technickej špecifikácii, grafike a BOM, ktoré boli pre šaržu zamknuté — rovnakým základom, aký sa použil vo výrobe.</li>
+    <li><strong>Údržba:</strong> Produkt sa musí udržiavať podľa zverejnených pokynov na starostlivosť vrátane periodickej inšpekcie a udržiavania primeraných tlakov nafúkania.</li>
+    <li><strong>Spolupráca:</strong> Reklamujúci musí plne a bezodkladne spolupracovať s továrnou vo všetkých záležitostiach týkajúcich sa záručných reklamácií vrátane inšpekcie dotknutých kusov.</li>
+    <li><strong>Záručná politika kupujúceho:</strong> Kupujúci ako vlastník značky definuje záručný program pre koncových používateľov na svojom trhu. Táto výrobná záruka je to, čo továreň dlhuje na tovare v stave, v akom bol vyrobený.</li>
+  </ul>
+
+  <h2>Komerčné použitie</h2>
+  <p>Ak sa produkt používa na komerčné, vládne, neziskové, charterové, prenájomné, výučbové alebo akýkoľvek iný než súkromný rekreačný účel, záručná doba pre všetky komponenty sa skracuje na jeden (1) rok odo dátumu účinnosti. Použitie na preteky, rýchlostné alebo vytrvalostné súťaže záruku úplne ruší, pokiaľ sa pretekárska konfigurácia výslovne kryje v kúpnej zmluve.</p>
+
+  <h2>Ako uplatniť záručnú reklamáciu</h2>
+  <p>Kontaktujte iSupfactory s objednávkou alebo referenciou šarže a podrobným popisom problému vrátane sériových čísel dosiek, ak sú k dispozícii. Továreň preskúma reklamáciu voči záznamom šarže a poskytne pokyny na inšpekciu a servis.</p>
+  <p>Pri dotazoch na záručný servis nás kontaktujte cez našu <a href="/contact" class="text-sky-600 underline">kontaktnú stránku</a> s číslom objednávky a detailmi produktu.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">Podložené zdokumentovaným systémom kvality</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">Každá doska sa testuje pred balením — <a href="/factory/quality-inspection" class="text-sky-600 underline">7-etapové inšpekčné brány</a> zaznamenávajú výsledky podľa sériového čísla a šarže uchovávajú 10-ročnú sledovateľnosť v ERP. Záručné reklamácie sa posudzujú voči týmto záznamom šarží, nie voči odhadom. Pozrite si <a href="/quality" class="text-sky-600 underline">kompletný systém kvality</a> a stiahnite si skutočné <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">záverečné inšpekčné správy</a>.</p>
+  </div>
+
+  <h2>Položky tretích strán</h2>
+  <p>Zariadenia, komponenty alebo systémy vyrobené tretími stranami (aj keď ich namontovala továreň) sú kryté výhradne zárukou, ktorú ponúka ich príslušný výrobca. Továreň výslovne odmieta akúkoľvek záručnú zodpovednosť za takéto položky tretích strán.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    Toto záručné vyhlásenie je súhrnom záručných podmienok továrne pre výrobu v rámci programov OEM, ODM a súkromnej značky. Všetky záručné podmienky upravuje kompletná kúpna zmluva. Špecifikácie sa môžu zmeniť bez predchádzajúceho upozornenia. iSupfactory je výrobnou divíziou skupiny Qingdao Vatrad Group.
+  </p>

@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -437,6 +437,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Kako se kontrolira kvaliteta prije isporuke?',
       a: 'Svaka daska prolazi checklist montaže sa 100 stavki i ispitivanje tlaka od 18,0 PSI tijekom 24 h prije pakiranja; komadi s padom tlaka većim od 0,50 PSI/24 h automatski se odbijaju.',
+    },
+  ],
+  sk: [
+    {
+      q: 'Aké je minimálne množstvo objednávky na prispôsobenie tejto dosky?',
+      a: 'MOQ je 90–100+ ks na schválenú konfiguráciu, v závislosti od požiadaviek na rolu materiálu a balenia, s rolou 150 m pre štandardnú sériovú výrobu, pilotné série od 20–50 ks a 90–100+ ks pre vlastnú formu.',
+    },
+    {
+      q: 'Ako dlho trvajú vzorky a výroba?',
+      a: 'Vzorky sú hotové za 7–12 dní; sériová výroba sa dokončí za 25–35 dní po potvrdenom PO a akonte.',
+    },
+    {
+      q: 'Možno zmeniť farby, grafiku a logotyp?',
+      a: 'Áno — grafika, farby, EVA podložka, logotyp, balenie a príslušenstvo sa dajú prispôsobiť na každej platforme. Pošlite nám svoj logotyp a pred výrobou pripravíme vizuálny návrh.',
+    },
+    {
+      q: 'Ako sa kontroluje kvalita pred dodaním?',
+      a: 'Každá doska prejde kontrolným zoznamom montáže so 100 bodmi a tlakovou skúškou 18,0 PSI počas 24 h pred balením; kusy s poklesom tlaku väčším ako 0,50 PSI/24 h sa automaticky zamietajú.',
     },
   ],
 }

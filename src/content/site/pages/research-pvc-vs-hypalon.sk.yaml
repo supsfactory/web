@@ -1,0 +1,81 @@
+meta:
+  title: 'PVC vs Hypalon — látky nafukovacích dosiek SUP | {SITE}'
+  description: 'PVC vs Hypalon pre konštrukciu nafukovacích dosiek SUP: UV odolnosť, životnosť, opraviteľnosť, hmotnosť, cena a akú látku dosky SUP skutočne používajú.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Späť na výskumy'
+
+hero:
+  tagline: 'Materiály'
+  title: 'PVC vs Hypalon — materiálový sprievodca pre nafukovacie dosky SUP'
+  subtitle: '10 min čítania'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Pre dosky SUP víťazí PVC v cene, hmotnosti, potlačiteľnosti a automatizácii RF zvárania — námorné PVC 1 680 DTEX s trojvrstvovým povlakom a UV stabilizátormi je priemyselný štandard. Hypalon/CSM odoláva slnku a chemikáliám dlhšie, ale stojí zhruba 3&ndash;5&times; viac, je ťažší a lepí sa ručne, preto je dnes na SUP zriedkavý.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>Prehľad materiálov</h2>
+
+  <h3>PVC (polyvinylchlorid)</h3>
+  <p>PVC je štandardná látka pre nafukovacie dosky SUP. Pre konštrukciu dosky sa zvyčajne vystužuje polyesterovou výstužou (1 100 – 1 680 DTEX) a povlakuje z oboch strán, potom sa fúzne zvára okolo drop-stitch jadra. Moderné formulácie námorného PVC obsahujú UV stabilizátory a zmäkčovadlá na zlepšenie ohybnosti a odolnosti voči počasiu a dosky postavené týmto spôsobom držia pracovné tlaky 12 – 15 PSI.</p>
+
+  <h3>Hypalon (CSM – chlórsulfonovaný polyetylén)</h3>
+  <p>Hypalon je syntetická gumová zlúčenina (dnes vyrábaná genericky ako CSM po tom, čo DuPont ukončil ochrannú známku Hypalon). Preslávil sa výnimočnou odolnosťou voči UV a ozónu, vďaka čomu je preferovanou látkou pre trubice profesionálnych a komerčných nafukovacích člnov, ktoré trávia dlhé obdobia na priamom slnku. Na doskách SUP sa Hypalon používa zriedka — dosky vyžadujú vysokotlaké, rozmerovo stabilné paluby, ktoré PVC a drop-stitch konštrukcia dodávajú za zlomok hmotnosti.</p>
+
+  <h2>Porovnanie vedľa seba</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Vlastnosť</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">PVC</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hypalon (CSM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">UV odolnosť</td><td class="p-3 border">Dobrá (so stabilizátormi)</td><td class="p-3 border">Vynikajúca (vstavaná)</td></tr>
+      <tr><td class="p-3 border font-medium">Odolnosť proti odieraniu</td><td class="p-3 border">Dobrá</td><td class="p-3 border">Veľmi dobrá</td></tr>
+      <tr><td class="p-3 border font-medium">Ťažná pevnosť</td><td class="p-3 border">3 000 – 5 000 N/5cm</td><td class="p-3 border">2 500 – 4 000 N/5cm</td></tr>
+      <tr><td class="p-3 border font-medium">Hmotnosť (na m&sup2;)</td><td class="p-3 border">850 – 1 200 g</td><td class="p-3 border">1 100 – 1 500 g</td></tr>
+      <tr><td class="p-3 border font-medium">Ohybnosť v zime (nízke teploty)</td><td class="p-3 border">-30&deg;C</td><td class="p-3 border">-20&deg;C</td></tr>
+      <tr><td class="p-3 border font-medium">Opraviteľnosť</td><td class="p-3 border">Jednoduchá (tepelné zváranie alebo lepidlo)</td><td class="p-3 border">Vyžaduje špeciálne CSM lepidlo</td></tr>
+      <tr><td class="p-3 border font-medium">Metóda spájania</td><td class="p-3 border">RF zváranie, zváranie horúcim vzduchom</td><td class="p-3 border">Ručné lepenie (kontaktné lepidlo)</td></tr>
+      <tr><td class="p-3 border font-medium">Cena (materiál)</td><td class="p-3 border">$8 – $15 / m&sup2;</td><td class="p-3 border">$20 – $40 / m&sup2;</td></tr>
+      <tr><td class="p-3 border font-medium">Životnosť (tropické slnko)</td><td class="p-3 border">5 – 8 rokov</td><td class="p-3 border">10 – 15 rokov</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ktorý si vybrať?</h2>
+
+  <h3>Zvoľte PVC, ak:</h3>
+  <ul>
+    <li>Staváte nafukovacie dosky SUP (PVC + drop-stitch je priemyselný štandard)</li>
+    <li>Hmotnosť dosky hrá úlohu — PVC je o 15 – 25% ľahšie</li>
+    <li>Potrebujete ohybnosť pri mrazoch pod -20&deg;C</li>
+    <li>Chcete širšiu paletu farieb a povrchových úprav</li>
+    <li>Potrebujete vysoký pracovný tlak (12 – 15 PSI) pre tuhú, stabilnú palubu</li>
+  </ul>
+
+  <h3>Zvoľte Hypalon, ak:</h3>
+  <ul>
+    <li>Produkt bude kotvený alebo uskladnený na priamom slnku roky</li>
+    <li>Pôsobíte v tropickom alebo vysoko UV prostredí bez možnosti uskladnenia</li>
+    <li>Maximálna životnosť a odolnosť prevážia hmotnosť a cenu</li>
+    <li>Staváte profesionálne alebo komerčné plavidlá, ako sú trubice člnov</li>
+    <li>Odieranie od piesku, betónu alebo móel je hlavnou obavou</li>
+  </ul>
+
+  <h2>Výrobné rozdiely</h2>
+  <p>Dosky z PVC sa vyrábajú RF (rádiofrekvenčným) zváraním alebo zváraním horúcim vzduchom, čo vytvára molekulárne spojenie medzi povlakovanými vrstvami látky. To umožňuje automatizovanú, konzistentnú výrobu s vysokou priepustnosťou a presnou pevnosťou švov na vysokotlakých doskách. Hypalon sa montuje ručným lepením kontaktným lepidlom; každý šev sa ručne vyvaľuje a lisuje, čo robí výrobu Hypalonu náročnejšou na prácu a vhodnou pre nízkotlakú konštrukciu trubíc.</p>
+
+  <h2>Odporúčanie Vatrad</h2>
+  <p>Pre nafukovacie dosky SUP ponúka moderné vysokokvalitné PVC s UV stabilizátormi najlepšiu rovnováhu ceny, hmotnosti, výkonu a životnosti. Vatrad stavia každý SUP z námorného PVC 1 680 DTEX, trojvrstvovým povlakom a drop-stitch jadrom dimenzovaným na 15 PSI — pričom každá šarža látky sa pred výrobou nezávisle testuje v našom laboratóriu PVC látok. Hypalon zostáva k dispozícii na žiadosť pre komerčné plavidlá a špeciálne aplikácie, vyrábaný oddelene v rámci našej komerčnej námornej línie.</p>
+  <p>Výber materiálu formuje cenu, hmotnosť a životnosť vašej línie - povedzte nám svoj cieľový trh a <a href="/oem-manufacturing">špecifikujeme správnu látku pre váš projekt OEM</a>, testovanú v našom <a href="/randdcenter/quality-inspection-lab">laboratóriu materiálových testov</a>.</p>
+
+cta:
+  title: 'Potrebujete pomoc s výberom materiálov?'
+  subtitle: 'Náš tím vám poradí s PVC vs Hypalon pre vašu konkrétnu aplikáciu.'
+  button_text: 'Spýtajte sa našich expertov'
+  button_link: /contact

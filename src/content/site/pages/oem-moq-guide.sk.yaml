@@ -1,0 +1,170 @@
+meta:
+  title: 'Sprievodca SUP MOQ: flexibilný branding a minimálne objednávkové množstvá'
+  description: 'Ako sa počíta MOQ nafukovacích SUP: 150 m role drop-stitch vynesú 90–100 dosiek, co-branding od 5–10 ks a transparentné poplatky za formy.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP MOQ'
+    - 'minimum order quantity inflatable SUP'
+    - 'SUP co-branding program'
+    - 'small batch SUP'
+    - 'custom paddle board MOQ'
+    - 'OEM SUP factory China'
+
+hero:
+  tagline: 'Transparentné a špecifické pre projekt'
+  title: 'Sprievodca flexibilným brandingom a výrobným MOQ'
+  subtitle: 'Pochopte fyziku surového drop-stitch materiálu, ktorá riadi výrobné série SUP — a ako funguje náš co-branding program s nízkou bariérou pre prenájomcov, kluby, rezorty a rastúce značky vodných športov. Inžiniersky navrhnuté a prevádzkované spoločnosťou Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'MOQ nie je univerzálne číslo. Každé MOQ sa potvrdzuje podľa konfigurácie projektu: tvar trupu a nástroje, farebné varianty a PVC, zložitosť grafiky, balenie a mix príslušenstva. Plne vlastná objemová výroba 90–100 ks na šaržu zo štandardnej 150 m role drop-stitch látky; malé co-branding série začínajú od 5–10 ks; a každý projekt sa delí na tri odlišné fázy — vývoj vzorky (1–2 ks), pilotná objednávka (20–50 ks) a objemová výroba (90–100+ ks). Presný výpočet pre váš mix SKU potvrdíme pred ponukou — žiadne nejasné sľuby „nízke MOQ“, žiadne skryté kompromisy.'
+  verified: 'september 2026'
+
+moq_principle:
+  tagline: Inžinierska logika
+  title: 'Prečo je štandardné objemové MOQ 90–100 ks: fyzika rolí surového materiálu'
+  subtitle: 'Veľkosti výrobných sérií nie sú ľubovoľné čísla určené predajným tímom — určuje ich dĺžka rolí surovej drop-stitch látky a fyzika prestavby liniek.'
+  body: |
+    **Základ 150-metrovej role surovej látky.** Vysokopevnostná tkaná drop-stitch látka sa vyrába a povlakuje na spojitých master roliach. Štandardná priemyselná dĺžka role jednej šarže je 150 metrov spojitého materiálu.
+
+    **Výpočet výťažnosti (90 až 100 dosiek).** Pre štandardný trup touring alebo all-around SUP (10 ft 6 in až 11 ft 6 in) plná 150 m master rola vynesie približne 90 až 100 hotových pádlových dosiek.
+
+    **Politika nulového spájania látky.** Plné role látky zaisťujú kompletnú konštrukčnú súvislosť — žiadne priečne vysokorizikové spájanie látky a rovnomerné napätie vlákien na vrchnej a spodnej strane dosky.
+
+    **Tepelná a lepidlová kalibrácia.** Automatizované linky vysokofrekvenčného zvárania horúcim vzduchom a laminácie námornými lepidlami vyžadujú 2 hodiny predohrevu, profilovania teploty a kalibrácie tlaku. Plná šarža 90–100 ks amortizuje tieto fixné náklady na nastavenie a prináša najnižšie možné náklady na kus.
+
+moq_tiers:
+  tagline: Dve cesty k vašej značke
+  title: 'Plne vlastná objemová OEM vs malé co-branding série'
+  subtitle: 'Jedna továreň, dva vstupné body: plne vlastná sériová výroba pre etablované línie a co-branding program s nízkou bariérou pre kluby, prenájomcov a rastúce značky.'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 'Plne vlastná objemová OEM — 90–100 ks na šaržu'
+      desc: 'Určené štandardnou dĺžkou 150 m role vysokokvalitnej surovej drop-stitch látky na zabezpečenie optimálneho využitia materiálu a konštrukčnej konzistencie. · 100% plné prispôsobenie: výhradný tvar trupu a vlastné Pantone farebné varianty · Grafika digitálna alebo sitotlač cez celý povrch · Vlastné značkové maloobchodné balenie, tlačené kartóny a značkové príslušenstvo · Maximálna cenová efektivita a úspory z rozsahu'
+      link: '/contact#custom-oem'
+      link_label: 'Dopytovať na objemovú OEM'
+    - icon: B
+      icon_bg: green
+      title: 'Malé co-branding série — pod 20 ks'
+      desc: 'Riešenie s nízkou bariérou postavené na našich terénom testovaných ročných produktových kolekciách pre kluby, prenájomcov a rezorty — nulový ťažký inventár. · Fixná škrupina a geometria: terénom testované tvary trupov so súladom CE / ISO 25649 · Primárny identifikátor: oficiálny branding iSupfactory v centrálnej časti · Sekundárny vlastný branding: vaše logo tlačené na nose alebo bočných límcoch · 100% 24-hodinový test tlaku a neprievzdušnosti celej série'
+      link: '/contact#cobranding'
+      link_label: 'Začať malé co-branding série'
+
+moq_fees:
+  tagline: Transparentné poplatky za sitotlač
+  title: 'Štruktúra poplatkov co-brandingu — položkovo vopred'
+  subtitle: 'Jasné, položkové ceny pre malé série sitotlače. Poplatky za formy sa účtujú raz pri prvom nastavení a pri opakovaných objednávkach s rovnakým rozmerom grafiky sa neúčtujú.'
+  headers:
+    fee: Položka poplatku
+    amount: Suma
+    detail: Detaily
+  rows:
+    - fee: 'Poplatok za formu na sitotlač (jednorazovo, logo do 30 cm)'
+      amount: '$10.00 USD'
+      detail: 'Účtuje sa raz pri prvom nastavení; pri opakovaných objednávkach s rovnakým rozmerom grafiky sa neúčtuje.'
+    - fee: 'Poplatok za formu na sitotlač (jednorazovo, logo do 50 cm)'
+      amount: '$15.00 USD'
+      detail: 'Účtuje sa raz pri prvom nastavení; pri opakovaných objednávkach s rovnakým rozmerom grafiky sa neúčtuje.'
+    - fee: 'Poplatok za továrenské zaobchádzanie a presnú tlač'
+      amount: '$1.00 USD za dosku'
+      detail: 'Pokrýva manuálne súradnicové poziciovanie, predúpravu rozpúšťadlom, prenos farby a tepelné vytvrdzovanie.'
+
+moq_stages:
+  tagline: Vzorka · Pilot · Objem
+  title: 'Tri odlišné množstvové fázy'
+  subtitle: 'Množstvá vzorky, pilotu a objemovej výroby sú odlišné. Každý projekt sa zaraďuje do troch odlišných úrovní, takže validujete skôr, než sa zavážete.'
+  steps:
+    - step: '01'
+      title: 'Vývoj vzorky (1–2 ks)'
+      desc: 'Fyzické potvrdenie tuhosti trupu, textúry EVA podložky, presnosti grafiky a osadenia príslušenstva pred akýmikoľvek finančnými záväzkami. Poplatky za vzorky sa účtujú a pripočítajú sa k vašej výrobnej objednávke po podpise zmluvy.'
+    - step: '02'
+      title: 'Pilotná objednávka (20–50 ks)'
+      desc: 'Predsezónne komerčné testovanie a regionálna validácia trhu s použitím existujúcich trupových platforiem, skladových materiálov a zjednodušeného balenia na minimalizáciu trenia pri nastavení.'
+    - step: '03'
+      title: 'Objemová výroba (90–100+ ks)'
+      desc: 'Potvrdená po zamknutí BOM, finalizácii grafiky, vlastnom balení a naplánovaných dodacích termínoch — plné 150 m role látky, vlastné Pantone látky, bespoke balenie, objemové zľavy a sledovateľnosť šarží v celom reťazci.'
+
+moq_factors:
+  tagline: Čo riadi vaše MOQ
+  title: 'Prečo je plne vlastné MOQ vždy špecifické pre projekt'
+  subtitle: 'Pri 100% bespoke výrobe sa MOQ počíta z kompletného produktového architektúry — tieto štyri zložky sa vyhodnocujú spolu pred ponukou.'
+  headers:
+    component: Zložka projektu
+    driver: Výrobný hnací faktor
+    impact: Vplyv na minimálne množstvo
+  rows:
+    - component: 'Tvar trupu a nástroje'
+      driver: 'Existujúce továrenské formy rockera vs bespoke CAD rezné matrice a nástroje na EVA tepelné lisovanie'
+      impact: 'Existujúce platformy: pilotné objednávky od 20 ks. Bespoke trupy: vyžadovaná amortizácia vyhradených nástrojov.'
+    - component: 'Farebné varianty a PVC'
+      driver: 'Jednotné štandardné skladové farby vs vlastné Pantone farbené PVC fólie'
+      impact: 'Vlastné Pantone PVC vyžaduje vyhradené chemické farbiace šarže s nezávislými surovinovými MOQ.'
+    - component: 'Značkové balenie'
+      driver: 'Generické kartóny s čiarovými kódmi vs plnefarebné 5-vrstvové maloobchodné darčekové krabice a značkové manuály'
+      impact: 'Vlastné farebné krabice majú nezávislé minimum ofsetovej tlače (zvyčajne 500+ krabíc).'
+    - component: 'Balíky príslušenstva'
+      driver: 'Štandardné hliníkové alebo nylonové pádla vs vlastne zladené karbónové pádla a značkové pumpy'
+      impact: 'Plne značkové príslušenstvo nasleduje výrobné šarže dodávateľov nižšej úrovne.'
+
+moq_downloads:
+  tagline: Oficiálne dokumenty
+  title: 'Dvojjazyčné politické súbory — stiahnite a zdieľajte'
+  subtitle: 'Oficiálne dokumenty od Qingdao Vatrad Group Co., Ltd., pripravené na priloženie k dopytom kupujúcich. Oba súbory sú dvojjazyčné (anglicky / čínsky).'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Sprievodca flexibilným brandingom a MOQ (PDF)'
+      desc: 'Oficiálny B2B sprievodca (časť I, DOC-MOQ-EXP-2026-EN, vydaný 14. augusta 2026): inžinierska logika za výťažnosťou 150 m rolí drop-stitch (90–100 dosiek), co-branding program od 5–10 ks, transparentné poplatky za sitotlač a tri výrobné fázy.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Stiahnuť sprievodcu (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Politika flexibilného brandingu a co-brandingu (PDF)'
+      desc: 'Oficiálny politický spis (časť 1, POL-MOQ-2026-V1): pravidlá malých co-branding sérií, projektovo špecifický rámec MOQ, štyri faktory riadiace minima a spoločný podpis viceprezidenta predaja, hlavného inžiniera a QA riaditeľa.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-policy.pdf'
+      link_label: 'Stiahnuť politiku (PDF)'
+
+moq_faqs:
+  tagline: Časté otázky
+  title: 'Časté otázky o MOQ'
+  items:
+    - q: 'Počíta sa MOQ podľa objednávky, modelu alebo farebného variantu?'
+      a: 'MOQ sa môže vzťahovať na model, farebný variant, verziu grafiky, konfiguráciu balenia alebo celkovú objednávku. Pretože rôzne hrúbky drop-stitch (12 cm vs 15 cm) a farby PVC pochádzajú z odlišných rolí surového materiálu, objednávka 50 dosiek rozdelených do 5 farieb vytvára 5 samostatných požiadaviek na role látky. Presný výpočet potvrdíme voči vašej SKU matici pred ponukou, aby ste mohli jasne plánovať svoj mix.'
+    - q: 'Môžem objednať vzorku pred hromadnou výrobou?'
+      a: 'Áno. Vývoj vzorky (1–2 ks) overí tuhosť trupu, textúru EVA podložky, presnosť grafiky a osadenie príslušenstva pred uvoľnením sériovej výroby. Poplatky za vzorky sa účtujú a pripočítajú sa k vašej výrobnej objednávke po podpise zmluvy.'
+    - q: 'Prečo má vlastné maloobchodné balenie nezávislé MOQ?'
+      a: 'Vlastné flexografické alebo ofsetové tlačiarenské stroje na kartóny vyžadujú minimálne výrobné nastavenie 500+ ks. Ponúkame Hybridné riešenie ukladania balenia: vyrobíme 500 vlastne tlačených kartónov, prebytok uložíme v našom čistom sklade a uvoľníme ich naprieč vašimi naplánovanými zásielkami dosiek — takže menšia objednávka dosiek sa môže dodať v plne značkovom maloobchodnom balení.'
+    - q: 'Prečo je štandardné objemové MOQ 90–100 ks?'
+      a: 'Štandardné objemové MOQ nasleduje surový materiál: 150 m master rola vysokokvalitnej drop-stitch látky vynesie približne 90–100 hotových dosiek pre štandardný trup touring alebo all-around. Spracovanie plných rolí odstraňuje spájanie látky, udržuje rovnomerné napätie vlákien a amortizuje 2-hodinovú kalibráciu zváraceckej a laminačnej linky — prináša najnižšie možné náklady na kus.'
+    - q: 'Znižuje vyššie množstvo cenu za kus?'
+      a: 'Vo väčšine projektov áno. Vyššie množstvá zlepšujú výťažnosť materiálu, rozdeľujú fixné régie nastavenia výrobných liniek na viac dosiek a znižujú náklady na balenie na kus.'
+    - q: 'Účtujú sa poplatky za co-branding formy znova pri opakovaných objednávkach?'
+      a: 'Nie. Poplatky za formy na sitotlač sa účtujú raz pri prvom nastavení a pri opakovaných objednávkach s rovnakým rozmerom grafiky sa neúčtujú. Platíte len poplatok $1.00 USD za dosku za továrenské zaobchádzanie a tlač.'
+    - q: 'Zaväzuje ma žiadosť o usmernenie MOQ k objednávke?'
+      a: 'Nie. Žiadosť o projektové usmernenie MOQ len umožňuje nášmu inžinierskemu tímu v Qingdao Vatrad Group Co., Ltd. skontrolovať váš technický brief a poradiť najefektívnejšiu výrobnú cestu. Dohoda o utajení (NDA) je k dispozícii pred zdieľaním proprietárnych technických špecifikácií alebo grafiky.'
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'
+
+cta:
+  title: 'Potrebujete usmernenie MOQ pre váš projekt SUP?'
+  subtitle: 'Zdieľajte svoj cieľový model dosky, odhadovaný rozsah prvej objednávky a požiadavky na branding. Poradíme, či je cesta vzorky, pilotu alebo objemu najvhodnejším ďalším krokom. Odoslanie dopytu vás nezaväzuje k finálnemu množstvu objednávky — diskusia o NDA je k dispozícii.'
+  actions:
+    - variant: primary
+      text: Vyžiadať projektové usmernenie MOQ
+      href: /contact#moq-guide
+    - text: Rozklad vlastného SUP MOQ a lehôt
+      href: /sup-oem-moq-lead-time
+    - text: Spustite novú značku so skúšobnou objednávkou
+      href: /new-brand-trial-order
+    - text: Overte továreň a systém kvality
+      href: /oem-trust-assurance
+    - text: Sedemfázový inšpekčný systém
+      href: /quality
+    - text: Prehľad výroby OEM a ODM
+      href: /oem-manufacturing
+    - text: Porovnanie konštrukcií SUP
+      href: /sup-construction-comparison

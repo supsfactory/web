@@ -1,0 +1,109 @@
+meta:
+  title: 'Výrobný proces — Od suroviny po SUP'
+  description: 'Od suroviny po SUP pripravený na more: každý krok výrobného procesu Vatrad pod našou kontrolou, od rezania a zvárania po testovanie.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Proces
+  title: Výrobný proces
+  subtitle: Od suroviny po SUP pripravený na more — každý krok pod našou kontrolou
+  back_label: Späť na továreň
+  back_link: /factory
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Dosky prechádzajú piatimi kontrolovanými fázami: inšpekcia materiálu (1–2 dni), automatické CNC rezanie (<5% odpadu, 2–4 hodiny na sadu), tepelné utesnenie trubíc s RF zosilnenými švami (1–2 dni na dosku), lepenie drop-stitch jadra a finálna montáž so 100% testom neprievzdušnosti a zaťaženia pred balením.'
+  verified: 'september 2026'
+
+intro: Na rozdiel od značiek, ktoré zadávajú výrobu externým továrniam, Vatrad vlastní a prevádzkuje celý svoj výrobný reťazec. Táto vertikálna integrácia nám umožňuje udržiavať prísnu kontrolu kvality v každej fáze, rýchlo reagovať na požiadavky na prispôsobenie a dodávať konzistentnú kvalitu produktu šaržu po šarži. Takto sa vo našom závode stavá doska SUP.
+
+steps:
+  - step: '01'
+    title: Príjem a inšpekcia materiálu
+    description: Každá prichádzajúca šarža PVC látky, sklenenej rohože, živice a kovania sa kontroluje voči špecifikácii. Vzorky látok sa testujú na pevnosť v ťahu, rovnomernosť hrúbky a odolnosť voči UV skôr, než sa uvoľnia do výroby. Nezhodné materiály sa karanténujú a vracajú.
+    duration: 1–2 dni
+  - step: '02'
+    title: Automatické rezanie PVC
+    description: <p>Schválené látky sa ukladajú na automatický CNC rezač a režu sa s presnosťou pod milimeter. Počítačom optimalizované rozvrhnutie umiestňuje panely tak, aby sa minimalizoval odpad — zvyčajne pod 5%. Vyrezané panely sa označia podľa modelu SUP a komory a zviažu sa na presun do zváracej dielne.</p>
+    duration: 2–4 hodiny na sadu dosky
+  - step: '03'
+    title: Tepelné utesnenie a zváranie trubíc
+    description: Panely sa pripevňujú a spájajú na tepelných utesňovacích strojoch  so zváraním horúcim vzduchom pri kontrolovaných teplotách 200–300 °C. Hlavné švy sa zosilňujú RF dielektrickým zváraním pre neprievzdušné spoje s vysokou pevnosťou. Dokončené komory sa nafúkajú na 18,0 PSI na počiatočnú skúšku neprievzdušnosti pred 24-hodinovým testom udržania tlaku.
+    duration: 1–2 dni na dosku SUP
+  - step: '04'
+    title: Lepenie drop-stitch jadra
+    description: Jadrá drop-stitch dosiek SUP sa lepia na vonkajšie PVC lamináty tepelnou lamináciou. Tisíce interných polyesterových vlákien spájajú hornú a spodnú vrstvu a vytvárajú pevnú štruktúru pri 12-15 PSI. Bočné pásky sú triple-layer fúzne zlepené pre pevnosť hrán.
+    duration: 1–2 dni na dosku
+  - step: '05'
+    title: Tlač a dekorácia SUP
+    description: Grafiky paluby dosiek SUP sa aplikujú digitálnou tlačou  pre plnofarebné dizajny v fotografickej kvalite a sieťotlačou  pre odolné logá a opakujúce sa vzory. Tlače sa vytvrdzujú a utesňujú pre odolnosť voči UV a oderu.
+    duration: 1–2 dni
+  - step: '06'
+    title: Finálna montáž a vybavenie
+    description: Ventily, D-krúžky, držiadlá, upevnenia plutiev a palubné podložky sa inštalujú na montážnej linke. Každá doska sa riadi 100-bodovým montážnym checklistom s povinným potvrdením v každej fáze.
+    duration: 1–2 dni
+  - step: '07'
+    title: Testovanie kvality a inšpekcia
+    description: 'Každá dokončená doska prechádza povinnou bránou kvality: testom udržania vzduchu v komorách, kontrolou funkcie kovania, overením momentu skrutkových spojov a kozmetickou inšpekciou. Vlastné a prototypové zostavy tiež dostávajú skúšky vo vode pokrývajúce stabilitu a ovládateľnosť.'
+    duration: 1–2 dni
+  - step: '08'
+    title: Balenie a odoslanie
+    description: Dosky sa vypustia, zložia podľa postupu, zabalia do pevných tkaných vakov alebo maloobchodných krabíc a naložia na odoslanie. Každý balík je označený modelom, sériovým číslom a cieľovou destináciou. Koordinujeme s prepravcami kontajnerové zásielky FCL a LCL do celého sveta.
+    duration: 1 deň
+
+evidence_gates:
+  tagline: Dôkazy inšpekcie
+  title: 'Každá fáza zanecháva záznam — Fotky a správy'
+  subtitle: 'Nižšie sú skutočné fotografie z inšpekcií a dokumentácie testovacích správ z našich siedmich kontrolovaných brán kvality. Každé PDF je reálny dvojjazyčný záznam, ktorý si môžete stiahnuť a auditovať — tie isté záznamy, ktoré podopierajú každú šaržu v 10-ročnom archíve sledovateľnosti ERP. Kompletný 7-stupňový priebeh nájdete na /quality.'
+  items:
+    - title: 'PPM — Plánovanie kvality projektu'
+      description: 'Predvýrobné poradie uzamyká rozsah, zlatú vzorku a Plán inšpekcie kvality pred štartom linky. Nevyriešené položky blokujú uvoľnenie výroby.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Stiahnuť QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Predvýrobné poradie preverujúce zlatú vzorku a plán inšpekcie kvality pre OEM objednávku SUP
+    - title: 'IQC — Inšpekcia vstupného materiálu'
+      description: 'Každá prichádzajúca šarža PVC, látky a kovania sa kontroluje voči schválenej špecifikácii. Nezhodné šarže sa karanténujú a zamietajú pred uvoľnením na linku.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Inšpekcia vstupného materiálu PVC látky a komponentov SUP v továrni
+    - title: 'IPQC / FAI — Kontrola v procese'
+      description: 'Prvý kus sa overuje voči uzamknutým základným líniám a každá zmena udržiava hliadkové kontroly na linke. Schválenie FAI verzovo uzamyká grafiku, rozmery a BOM.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IPQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Inšpekcia v procese a kontrola prvého kusu počas výroby SUP
+    - title: 'Testovanie nafúknutia a neprievzdušnosti'
+      description: '100% dokončených dosiek — nie vzorka — prechádza 24-hodinovým držaním tlaku pri 18,0 PSI s automatickým zamietnutím pri poklese nad 0,50 PSI. Jeden záznam na komoru.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy o neprievzdušnosti (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Testovanie nafúknutia a neprievzdušnosti komory nafukovacieho SUP
+    - title: 'FQC — Inšpekcia finálneho produktu'
+      description: 'Hotové dosky sa merajú voči toleranciám výkresov a kozmeticky klasifikujú pod D65 dennými lampami voči schválenej zlatej vzorke.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy FQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Inšpekcia finálneho produktu hotových dosiek SUP pred balením
+    - title: 'PSI — Balenie a predexpedičná inšpekcia'
+      description: 'Zabalená sada sa kontroluje na 100% voči zákazníkom schválenému BOM — sken čiarového kódu (Grade ≥ B), označenie kartónov a drop test ISTA-1A pred nakládkou.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy PSI (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Predexpedičná inšpekcia kontrolujúca zabalenú sadu SUP voči BOM
+    - title: 'Uvoľnenie zásielky a sledovateľnosť'
+      description: 'Kvalita podpisuje šaržu až vtedy, keď sú všetkých predchádzajúcich šesť brán uzavreté. Sériové čísla sa premapujú na šaržu a dokumentácia sa odovzdáva so zásielkou.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Stiahnuť správy o uvoľnení (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Podpis uvoľnenia zásielky a odovzdanie záznamu o sledovateľnosti šarže
+cta:
+  title: Pozrite naše vybavenie a stroje
+  desc: Preskúmajte priemyselné vybavenie za každou doskou SUP značky Vatrad.
+  label: Zobraziť vybavenie →
+  link: /factory/equipment

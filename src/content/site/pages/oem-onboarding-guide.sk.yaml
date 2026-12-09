@@ -1,0 +1,125 @@
+meta:
+  title: 'Sprievodca onboardingom OEM — krok za krokom od prvého kontaktu po výrobu | iSupfactory'
+  description: 'Sprievodca onboardingom OEM: NDA, posúdenie realizovateľnosti, výroba vzoriek, schválenie, predvýrobné plánovanie, kontrola kvality výroby a preprava. Krok za krokom s časovými harmonogramami.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'Onboarding kupujúceho OEM'
+  title: 'Vaša prvá objednávka SUP, krok za krokom'
+  subtitle: 'Od prvého kontaktu po dodané dosky prebieha proces onboarding OEM v iSupfactory cez sedem definovaných brán — každá s jasným harmonogramom, zdokumentovaným výstupom a kontrolným bodom go/no-go. Žiadna nejednoznačnosť, žiadne skryté kroky, žiadne prekvapenia po akonte.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektový brief
+      href: /contact#project-brief
+    - text: Porovnajte cesty OEM, ODM a súkromnej značky
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Typický onboarding OEM trvá 2–4 týždne na schválenie vzorky a 6–8 týždňov na prvú výrobnú sériu od potvrdeného PO. Začíname odoslaním projektového briefu (špecifikácie dosky, objem, požiadavky na súlad). Odpovieme do jedného pracovného dňa, ponúkneme NDA pred zdieľaním proprietárnych detailov a vyrobíme 1–2 fyzické vzorky za 7–12 dní na vašu kontrolu a schválenie. Keď je vzorka zamknutá, nasleduje plánovanie výroby a výroba s fixnými bránami kontroly kvality v každej fáze. Každý krok je zdokumentovaný a sledovateľný.'
+  verified: 'september 2026'
+
+process_steps:
+  tagline: Sedem brán
+  title: 'Priebeh onboardingu — sedem brán od briefu po dodanie'
+  subtitle: 'Každá brána má definovaný vstup, definovaný výstup a harmonogram, na ktorom sa dohodnete vopred. Nikdy nepostúpite za bránu bez výslovného podpisu.'
+  steps:
+    - step: 'Brána 1'
+      title: 'Prvotný dopyt a NDA (deň 0)'
+      desc: 'Odošlite projektový brief cez /contact s cieľovými špecifikáciami dosky, objemom objednávky, požiadavkami na súlad a harmonogramom. NDA je k dispozícii okamžite — pred zdieľaním akýchkoľvek proprietárnych technických špecifikácií alebo grafiky. Odpoveď do jedného pracovného dňa.'
+    - step: 'Brána 2'
+      title: 'Posúdenie realizovateľnosti a ponuka (dni 1–5)'
+      desc: 'Inžinierstvo skontroluje váš brief voči výrobným schopnostiam, dostupnosti materiálov a rozsahu súladu. Dostanete položkovú ponuku s výpočtom MOQ, poplatkami za vzorky (pripočítanými k výrobe) a segmentmi lehoty — nie približné rozpätie, ale harmonogram brána po bráne.'
+    - step: 'Brána 3'
+      title: 'Výroba vzoriek (dni 6–17)'
+      desc: '1–2 fyzické dosky vyrobené podľa vašej špecifikácie: tuhosť trupu, textúra EVA podložky, presnosť grafiky, osadenie príslušenstva. Na doske sa povozíte a vyhodnotíte ju, skôr než sa zaviazete k čomukoľvek ďalšiemu. Poplatky za vzorky sa pripočítajú k vašej výrobnej objednávke po podpise zmluvy.'
+    - step: 'Brána 4'
+      title: 'Kontrola a schválenie vzorky (dni 18–21)'
+      desc: 'Vzorku vyhodnotíte voči svojim špecifikáciám — jazdné vlastnosti, vernosť grafiky, balenie, príslušenstvo. Úpravy sa zachytia v revidovanom BOM a podpise grafiky. Zamknutá špecifikácia sa stáva výrobnou referenciou pre všetky následné série.'
+    - step: 'Brána 5'
+      title: 'Predvýrobné plánovanie (dni 22–28)'
+      desc: 'Nákup materiálov, nastavenie nástrojov, potvrdenie balenia a rezervácia výrobného termínu. Všetky materiály sa kontrolujú pri vstupe voči zamknutému BOM. Pred začatím výroby sa vydá výrobný harmonogram s dátumami brán kontroly kvality.'
+    - step: 'Brána 6'
+      title: 'Výroba a brány kontroly kvality (dni 29–55)'
+      desc: 'Výroba prebieha cez 7-fázový systém inšpekčných brán: vstupná inšpekcia materiálu, inšpekcia drop-stitch látky, zváranie a montáž, testovanie tlaku a neprievzdušnosti (držanie 18,0 PSI, automatické zamietnutie pri poklese nad 0,50 PSI), inštalácia EVA podložiek a príslušenstva, kontrola grafiky a brandingu, finálne balenie a dokumentácia. Každá brána má kritériá prešiel/neprešiel a záznamy sledovateľnosti.'
+    - step: 'Brána 7'
+      title: 'Preprava a posmrtná kontrola po dodaní (dni 56–63)'
+      desc: 'Exportné balenie, dokumentácia súladu (CE, ISO 9001, BSCI, REACH, RoHS) a koordinácia námornej prepravy do 50+ krajín. Kontrola po dodaní zachytáva poznatky a vylepšenia pre ďalší objednávkový cyklus.'
+
+collaboration_modes:
+  tagline: Vyberte si svoju cestu
+  title: 'Tri modely spolupráce, jeden proces onboardingu'
+  subtitle: 'Každý nový kupujúci prechádza rovnakým sedembránovým onboardingom — mení sa len rozsah inžinierskej účasti a umiestnenie vlastníctva IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Výroba OEM'
+      desc: 'Poskytujete kompletnú dizajnovú špecifikáciu — tvar trupu, konštrukciu, grafiku, príslušenstvo. Vyrábame podľa vašej špecifikácie. Všetku IP vlastníte vy. Najlepšie pre značky s existujúcou produktovou líniou a overenou geometriou dosky.'
+      link_label: 'Ako funguje OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Vývoj ODM'
+      desc: 'Poskytujete brief — cieľovú hmotnosť jazdca, spôsob použitia, cenovú hladinu — a náš inžiniersky tím vyvíja dosku z vašich požiadaviek. Adaptovaná platforma s vaším brandingom. Najlepšie pre značky vstupujúce na trh bez vlastnej dizajnérskej schopnosti.'
+      link_label: 'Ako funguje ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Súkromná značka / Co-Branding'
+      desc: 'Aplikujte svoju značku na terénom testovanú platformu — bez inžinierskej fázy. Vaše logo na nose alebo bočných límcoch už od 5–10 ks. Najlepšie pre prevádzkovateľov a distribútorov, ktorí chcú značkové dosky bez vývojového cyklu.'
+      link_label: 'Možnosti súkromnej značky'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Čo pripraviť pred svojím projektovým briefom'
+  body: |
+    Čím kompletnejší je váš brief, tým rýchlejšia a presnejšia je ponuka. Tu je, čo mať pripravené:
+
+    - **Špecifikácie dosky** — Cieľová dĺžka, šírka, hrúbka, rozsah hmotnosti jazdca a zamýšľané použitie (touring, all-around, surf, rybolov, joga atď.). Ak máte rozmery referenčnej dosky alebo konkurenčný model, zahrňte ich.
+    - **Dizajnové súbory** — Vektorová grafika (AI, SVG alebo PDF) pre grafiku dosky, logo EVA podložky a prípadný sekundárny branding. Ak grafika nie je pripravená, na prvé posúdenie realizovateľnosti stačí mood board alebo referenčné obrázky.
+    - **Objem objednávky a harmonogram** — Vaše cieľové množstvo prvej objednávky a sezónny harmonogram, ktorý musíte stihnúť. Na potvrdenie realizovateľnosti a dostupnosti termínov stačí aj hrubé rozpätie („20–50 dosiek do marca“).
+    - **Požiadavky na súlad** — Cieľové trhy (EÚ, Severná Amerika, Austrália atď.) a prípadné špecifické certifikačné alebo testovacie požiadavky nad rámec nášho štandardného rozsahu (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Rozpätie rozpočtu** — Indikatívny rozpočet na dosku alebo cieľová cena vrátane dopravy nám pomôže odporučiť správnu platformu a úroveň konštrukcie. Presné ceny sa potvrdzujú po inžinierskej kontrole — nikdy pred ňou.
+
+    Ak ešte nemáte všetko, odošlite, čo máte. Zvyšok vás provedieme.
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v továrni Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, tlakové a konštrukčné testovacie správy a logy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'
+
+faqs:
+  tagline: Časté otázky
+  title: 'Onboarding OEM — časté otázky'
+  items:
+    - q: 'Ako dlho trvá celý proces onboardingu?'
+      a: 'Schválenie vzorky zvyčajne trvá 2–4 týždne (vrátane výroby vzorky za 7–12 dní a vášho obdobia kontroly). Prvá výrobná séria trvá 6–8 týždňov od potvrdeného PO a akonty. Vlastný tvar trupu pridáva 15–20 dní vývoja formy. Každá brána má fixný harmonogram, na ktorom sa dohodnete vopred.'
+    - q: 'Musím podpísať NDA pred zdieľaním svojho dizajnu?'
+      a: 'NDA je k dispozícii okamžite na žiadosť — pred zdieľaním akýchkoľvek proprietárnych technických špecifikácií alebo grafiky. Vyrábame výhradne pod značkami našich klientov a v žiadnom trhu s nimi nekonkurujeme. Rovnaká politika platí pre 1-doskovú vzorku aj pre kontajnerový program.'
+    - q: 'Aké je minimálne množstvo pre prvú OEM sériu?'
+      a: 'Vstupný bod je stupňovitý: najprv 1–2 vzorky (hotové za 7–12 dní), skúšobná alebo pilotná objednávka 20–50 dosiek (výroba za 25–35 dní), potom štandardné objemové série 90–100+ dosiek podľa schválenej konfigurácie. Malé co-branding série začínajú od 5–10 ks, keď nie je potrebná vývojová fáza. Poplatky za vzorky sa pripočítajú k vašej výrobnej objednávke.'
+    - q: 'Ako sa rieši ochrana IP počas onboardingu?'
+      a: 'Vaše dizajny a špecifikácie sú chránené NDA podpísanou pred zdieľaním akýchkoľvek proprietárnych informácií. Všetka grafika, údaje BOM a technické súbory sa uchovávajú v systémoch s riadeným prístupom a auditnými stopami. V režime OEM vlastníte všetku IP. V režime ODM sa IP adaptovanej platformy zdieľa podľa dohody. V režime súkromnej značky IP zostáva v iSupfactory a vy licencujete aplikáciu značky.'
+    - q: 'Aké garancie kvality platia pre prvú objednávku?'
+      a: 'Každá doska — vzorka, skúšobná alebo objemová — prechádza rovnakým 7-fázovým systémom inšpekčných brán: vstupná inšpekcia materiálu, inšpekcia drop-stitch látky, zváranie a montáž, 24-hodinové testovanie tlaku a neprievzdušnosti (držanie 18,0 PSI, automatické zamietnutie pri poklese nad 0,50 PSI), inštalácia EVA podložiek a príslušenstva, kontrola grafiky a brandingu a finálne balenie a dokumentácia. Kvalita sa pre menšie objednávky nikdy neznižuje.'
+
+cta:
+  title: 'Pripravení začať svoj projekt SUP?'
+  subtitle: 'Pošlite nám svoje špecifikácie dosky, cieľový objem a harmonogram. Potvrdíme realizovateľnosť, vyrobíme vzorky a dodáme výrobný harmonogram — brána po bráne, so zdokumentovanou kontrolou kvality v každom kroku.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektový brief
+      href: /contact#project-brief
+    - text: Porovnajte OEM, ODM a súkromnú značku
+      href: /oem-odm-private-label-comparison
+    - text: Overte továreň a systém kvality
+      href: /proof-center

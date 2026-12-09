@@ -1,0 +1,82 @@
+meta:
+  title: 'Ako vybrať hrúbku SUP — inžinierska analýza'
+  description: 'Ako sa nafukovacie dosky SUP s hrúbkou 4", 5" a 6" líšia v tuhosti, hmotnosti, stabilite a držaní smeru, s odporúčaniami k hrúbke.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Späť na výskumy'
+
+hero:
+  tagline: 'Inžinierstvo'
+  title: 'Ako vybrať hrúbku SUP — inžinierska analýza'
+  subtitle: '6 min čítania'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Hrúbka vyvažuje tuhosť so stabilitou: 4\" (10 cm) je najtuhšia, najľahšia a najrýchlejšia — najlepšia pre touring a preteky; 5\" (12.7 cm) je all-around voľba pre väčšinu pádlarov; 6\" (15.2 cm) maximalizuje primárnu stabilitu pre jogu a ťažších pádlarov (100+ kg). Tenčí prierez je konštrukčne tuhší, takže doska 4\" pri 15 PSI sa ohýba menej než doska 6\" pri 25 PSI.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>Tri štandardné hrúbky</h2>
+
+  <h3>4" (10 cm) – Touring a výkon</h3>
+  <ul>
+    <li>Najvyššia tuhosť – menší ohyb pod zaťažením</li>
+    <li>Najľahšia – menej materiálu, menší objem vzduchu</li>
+    <li>Vynikajúce držanie smeru – znížené kývanie zo strany na stranu</li>
+    <li>Najrýchlejšia – znížený odpor, ľahšie kĺzanie</li>
+    <li>Najlepšia pre: Touring, preteky, fitnes pádlovanie, skúsených pádlarov</li>
+  </ul>
+
+  <h3>5" (12.7 cm) – All-around</h3>
+  <ul>
+    <li>Dobrá tuhosť – vyvážený pomer ohybu a tuhosti</li>
+    <li>Stredná hmotnosť – štandardná spotreba materiálu</li>
+    <li>Dobrá primárna + sekundárna stabilita</li>
+    <li>Najlepšia pre: Rekreačné pádlovanie, začiatočníkov, pohodové jazdenie po jazerách a riekach</li>
+  </ul>
+
+  <h3>6" (15.2 cm) – Stabilita a joga</h3>
+  <ul>
+    <li>Najvyššia primárna stabilita – obrovský vztlak</li>
+    <li>Najťažšia – viac PVC materiálu, väčší objem vzduchu</li>
+    <li>Najpomalšia – väčší odpor, ťažšie udržať kĺzanie</li>
+    <li>Najlepšia pre: Jogu/fitness, ťažších pádlarov (100+ kg), veľmi členité podmienky</li>
+  </ul>
+
+  <h2>Inžinierska analýza</h2>
+  <p>Tuchosť nafukovacieho SUP určuje vnútorný tlak vzduchu a moment zotrvačnosti prierezu dosky. Pri 20 PSI vykazuje doska 4" približne o 30% menší priehyb pod zaťažením než doska 6" s rovnakou šírkou a dĺžkou. Primárna stabilita vyplýva zo šírky ponoru a vztlaku; sekundárnu stabilitu ovplyvňuje tvar límcov a šírka dosky.</p>
+
+  <h2>Hrúbka podľa hmotnosti pádlara</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hmotnosť pádlara</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Odporúčaná hrúbka</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Pod 65 kg (143 lbs)</td><td class="p-3 border">4"</td></tr>
+      <tr><td class="p-3 border">65 – 90 kg (143 – 198 lbs)</td><td class="p-3 border">5"</td></tr>
+      <tr><td class="p-3 border">90 – 115 kg (198 – 253 lbs)</td><td class="p-3 border">5" alebo 6"</td></tr>
+      <tr><td class="p-3 border">Nad 115 kg (253 lbs)</td><td class="p-3 border">6"</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Hrúbka vs. kompromis PSI</h2>
+  <p>Bežným omylom je, že vyššie PSI môže kompenzovať nadmernú hrúbku. Pri 25 PSI vykazuje doska 6" väčší ohyb než doska 4" pri 15 PSI, pretože geometrický moment zotrvačnosti dominuje v rovnici tuhosti. Pre výkonnostne zameraných pádlarov prekonáva tenčia doska pri nižšom tlaku hrubšiu dosku pri vyššom tlaku.</p>
+
+  <h2>Ponuka Vatrad</h2>
+  <ul>
+    <li><strong>Dosky 4":</strong> Séria Cheetah Touring – 12' x 30" x 4" touring SUP pre fitnes a dlhé vzdialenosti</li>
+    <li><strong>Dosky 5":</strong> Séria Cheetah All-Round – 10'6" x 32" x 5" na rekreačné použitie</li>
+    <li><strong>Dosky 6":</strong> Séria Cheetah Ultra-Stable – 10' x 34" x 6" pre jogu, väčších pádlarov a fotografické platformy</li>
+  </ul>
+  <p>Všetky dosky používajú drop-stitch jadrá 1 680 DTEX s menovitým tlakom 15 PSI a laminátmi z PVC 1.2 mm.</p>
+  <p>Hrúbka, PSI a špecifikácia látky sú všetky konfigurovateľné pre vlastné línie — pozrite, ako <a href="/oem-manufacturing">inžinierujeme dosky pre značky OEM a súkromné značky</a>, a prejdite si konštrukciu dosiek priamo <a href="/factory">vo výrobnej hale továrne</a>.</p>
+
+cta:
+  title: 'Nie ste si istí, ktorá hrúbka je pre vás tá správá?'
+  subtitle: 'Prezrite si našu ponuku SUP alebo sa poraďte s naším tímom pre veľkosti.'
+  button_text: 'Zobraziť dosky SUP'
+  button_link: /products

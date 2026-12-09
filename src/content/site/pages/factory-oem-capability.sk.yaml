@@ -1,0 +1,74 @@
+meta:
+  title: 'Výroba OEM a súkromnej značky | {SITE}'
+  description: 'Od konceptu po výrobu: prispôsobte každý detail svojej línie nafukovacích SUP. Kompletná služba OEM/ODM pre značky pádlových dosiek so súkromnou značkou.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: Výroba OEM/ODM
+  title: Výroba OEM a súkromnej značky
+  subtitle: Od konceptu po výrobu — prispôsobte každý detail svojej línie nafukovacích SUP
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'MOQ sa potvrdzuje podľa konfigurácie projektu, nie ako pevné číslo: každý projekt prechádza fázami vzorky (1–2 ks) a pilotu (20–50 ks), pričom štandardná sériová výroba beží 90–100+ ks na šaržu z celej 150 m role drop-stitch látky. Vzorky sú hotové za 7–12 dní; štandardná výroba trvá 25–35 dní po potvrdenom PO a akonte.'
+  verified: 'september 2026'
+
+intro: Vatrad ponúka komplexné služby OEM a ODM pre značky, distribútorov a vládne inštitúcie po celom svete. S viac ako 10-ročnými vývoznými skúsenosťami a továrnou s rozlohou 12 500 m² certifikovanou podľa ISO 9001 a BSCI zabezpečujeme všetko od produktového dizajnu a vývoja foriem po plnohodnotnú výrobu, balenie a správu exportu.
+
+highlight:
+  - value: 10+
+    label: Rokov OEM skúseností
+    detail: Od roku 2012
+  - value: 50+
+    label: Vývozných krajín
+    detail: Globálny dosah
+  - value: 200+
+    label: Dodaných vlastných projektov
+    detail: Naprieč všetkými produktovými líniami
+  - value: 25–35
+    label: Štandardná dodacia lehota (dni)
+    detail: Po potvrdenom PO a akonte
+
+services:
+  - title: Produktový dizajn a inžinierstvo
+    description: Náš interný tím R&D pracuje s vašim konceptom alebo špecifikáciou a vyvíja CAD výkresy, 3D modely a prototypy. Ponúkame dizajn foriem, optimalizáciu tvaru trupu a usmernenie pri výbere materiálov.
+  - title: Vlastný branding a grafika
+    description: Plnofarebná digitálna tlač, sieťotlač, reliéfna tlač a možnosti označenia. Vyvíjame grafiky paluby špecifické pre značku, branding trubíc a maloobchodné balenie pripravené na predaj.
+  - title: Prispôsobenie materiálov a špecifikácií
+    description: Vyberte si z PVC (štandardné, ekologické, retardér horenia), Hypalon/CSM, drop-stitch a hybridných konštrukcií. Vlastné farby trubíc, gramáže látok a možnosti zosilnenia.
+  - title: Balenie a logistika
+    description: Vlastné maloobchodné balenie, krabice pre súkromnú značku, vákuové balenie, paletizácia a exportné balenie pripravované interne.
+
+moq_table:
+  - product: Nafukovacie dosky SUP
+    standard_moq: 'Vzorka 1–2 | Pilot 20–50'
+    custom_moq: 'Séria 90–100+ (na 150 m rolu)'
+    lead_time: 25–35 dní
+
+why_us:
+  - title: Vertikálna integrácia
+    description: Vlastníme svoju továreň, formy a dodávateľský reťazec — žiadni sprostredkovatelia, žiadni subdodávatelia. To nám dáva kontrolu nad kvalitou, nákladmi a dodaním.
+  - title: Duálna certifikácia
+    description: Certifikácia manažérstva kvality ISO 9001 a sociálneho súladu BSCI. Správy z auditov továrne k dispozícii na žiadosť.
+  - title: Súlad CE
+    description: Certifikácia CE sa vzťahuje na modely určené pre trhy EÚ (rozsah potvrdený podľa projektu). Vlastné modely možno certifikovať CE prostredníctvom nášho etablovaného procesu.
+  - title: MOQ špecifické pre projekt
+    description: 'MOQ sa potvrdzuje podľa konfigurácie vášho projektu — co-branding v malých sériách začína na 5–10 ks, štandardná séria beží 90–100+ ks na šaržu. Pomáhame rozvíjajúcim sa značkám štartovať bez nadmernej viazanosti zásob.'
+
+cta:
+  title: 'Umiestnite vlastnú značku na overenú dosku'
+  subtitle: 'Od kontroly špecifikácie po odoslaný kontajner — pošlite svoj brief ešte dnes a do jedného pracovného dňa dostanete podrobnú ponuku OEM. Overte továreň a jej systém kvality skôr, než sa zavážete.'
+  actions:
+    - variant: primary
+      text: Vyžiadať ponuku OEM
+      href: /contact#custom-oem
+    - text: Overiť továreň a systém kvality
+      href: /oem-trust-assurance
+    - text: Sedemstupňový inšpekčný systém
+      href: /quality
+    - text: Pozrieť výrobnú linku
+      href: /factory/process

@@ -1,0 +1,99 @@
+meta:
+  title: 'Centrum RF zvárania — dielektrické spájanie švov SUP | {SITE}'
+  description: 'Technológia rádiofrekvenčného zvárania dodávajúca súladné vzduchotesné švy dosiek SUP. Testy odierania, validácia retencie vzduchu a vlastné špecifikácie švov.'
+  dateModified: '2026-08'
+back_text: 'Späť do centra R&D'
+home_label: 'Domov'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Prevádzkujeme dielektrické RF lisy 15 kW, ktoré molekulárne spájajú PVC švy pri 200–600 °C ekvivalentoch horúceho vzduchu, a potom validujeme každý zvar: testy odierania podľa ASTM D751, držanie retencie vzduchu pri 18,0 PSI, so zdokumentovanými a sledovateľnými švmi podľa kusu.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 03'
+  title: 'Centrum RF zvárania'
+  subtitle: 'Dielektrická technológia spájania pre švy, ktoré vydržia tlak'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Proces dielektrického spájania RF zváraním Vatrad'
+
+intro: 'Nafukovacia doska SUP je spoľahlivá len natoľko, nakoľko sú spoľahlivé jej švy. Jediný slabý zvar môže ohroziť celú komoru — a pod nohami jazdca nie je zlyhanie komory nepríjemnosť; je to bezpečnostné riziko. V {SITE.name} sme investovali do dedikovaného centra rádiofrekvenčného (RF) zvárania, ktoré spája priemyselné dielektrické zváracie lisy s prísnou kontrolou procesu a povarovým testovaním. Každý šev, ktorý vyrobíme, je zdokumentovaný, sledovateľný a certifikovaný, aby spĺňal alebo prekonával požiadavky medzinárodnej normy pre nafukovacie plavidlá.'
+
+content_html: |
+  <h2>Veda za švom</h2>
+  <p>RF zváranie používa vysokofrekvenčnú elektromagnetickú energiu (zvyčajne 27.12 MHz) na budenie polárnych molekúl v látke s PVC povlakom, čím generuje teplo presne na rozhraní materiálov. Na rozdiel od zvárania horúcim vzduchom alebo horúcim klinom vytvára RF zváranie skutočné molekulárne spojenie — dve vrstvy látky sa spoja do jedného homogénneho materiálu v zóne zvaru, čím vzniká spoj rovnako pevný ako základný materiál sám.</p>
+
+  <h2>Zváracie vybavenie a kontrola procesu</h2>
+  <p>Naše zváracie centrum je vybavené:</p>
+  <table>
+    <thead><tr><th>Stroj</th><th>Výkon / kapacita</th><th>Aplikácia</th></tr></thead>
+    <tbody>
+      <tr><td>Dielektrický RF lis 1</td><td>15 kW, platňa 2000 × 600 mm</td><td>Hlavné švy dosky, spoje lícových pásov s palubou</td></tr>
+      <tr><td>Dielektrický RF lis 2</td><td>10 kW, platňa 1500 × 500 mm</td><td>Zvary predného kužeľa, záplaty držadiel, záplaty ventilov</td></tr>
+      <tr><td>CNC riadená RF zváračka</td><td>8 kW, XY stôl 2500 × 1200 mm</td><td>Zakrivené švy límcov, reliéfna práca s logami/panelmi, presná záplatová práca</td></tr>
+      <tr><td>Automatická zváračka s horúcim klinom</td><td>Premenlivá teplota, max. 1.2 m/min</td><td>Rezervná metóda pre špecialistické CSM materiály</td></tr>
+    </tbody>
+  </table>
+  <p>Každý RF lis je vybavený uzavretou reguláciou so sledovaním teploty a tlaku. Zváracie parametre — výkon, čas lisovania, čas chladenia, tlak elektródy — sa programujú podľa typu materiálu a zaznamenávajú do nášho systému riadenia výroby (MES) pre kompletnú sledovateľnosť.</p>
+
+  <h2>Testy kvality zvarov — každý šev, každá doska</h2>
+  <p>Integrita zvaru sa overuje povinným protokolom štyroch testov:</p>
+  <ol>
+    <li><strong>Vizuálna inšpekcia</strong> — 100% švov sa vizuálne kontroluje na prepálenie, nesúosovosť, znečistenie alebo neúplné spojenie. Prahová miera zamietnutia: 0,5% lineárnych metrov.</li>
+    <li><strong>Test odierania</strong> — Pás šírky 25 mm sa vyrezá zo skúšobného vzorkovníka zvareného s každou výrobnou šaržou. Minimálna sila odierania: 120 N/25 mm pre PVC 1100 dtex.</li>
+    <li><strong>Test retencie vzduchu</strong> — Každá dokončená doska sa pretlakuje na 18,0 PSI a drží 24 hodín. Pokles tlaku nesmie prekročiť 0,50 PSI.</li>
+    <li><strong>Test teplotných cyklov</strong> — Vzorkovníky cyklujú od -20 °C do +60 °C po 50 cyklov a potom sa znova testujú na odieranie. Prijateľná strata pevnosti: &lt; 10%.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Porovnanie pevnosti odierania — RF vs zváranie horúcim vzduchom (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF zvar</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Horúci vzduch</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Štandardné minimum</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">RF zváranie dôsledne dosahuje 90-95% pevnosti základného materiálu, výrazne nad minimom.</p>
+  </div>
+
+  <h2>Profesionálna odbornosť</h2>
+  <p>Náš zvárací tím vedie senior procesný inžinier s 11-ročnými skúsenosťami s dielektrickým zváraním povlakovaných textílií. Každý operátor absolvuje 6-mesačný interný certifikačný program, než môže pracovať na výrobných švoch. Recertifikácia sa vyžaduje ročne vrátane praktickej zváracej skúšky vyhodnotenej podľa nášho interného štandardu Grade-A (pevnosť odierania ≥ 160 N/25 mm).</p>
+
+  <h2>Vlastné zváracie riešenia pre unikátne požiadavky</h2>
+  <p>Chápeme, že jedna zváracia špecifikácia nesedí každej aplikácii. Naše centrum RF zvárania rutinne vyvíja vlastné konfigurácie švov pre klientov so špeciálnymi požiadavkami:</p>
+  <ul>
+    <li><strong>Viacvrstvové výstužné záplaty</strong> — pre namáhané zóny ako lícové pásy a predné uzávery vyvíjame viacpriechodové RF zvary, ktoré integrujú odolnú vonkajšiu vrstvu bez ohrozenia ohybnosti.</li>
+    <li><strong>Švy vysokotlakých dosiek</strong> — pre dosky dimenzované nad 15 PSI validujeme geometriu zvaru pri zvýšenom pracovnom tlaku a limit zdokumentujeme v testovacom reporte.</li>
+    <li><strong>Zváranie panelov so zmenou farby</strong> — dvojfarebné látkové panely (napr. oranžová paluba + šedý límec) zvárané so skrytým presahom na udržanie estetiky značky bez viditeľnej linie spoja.</li>
+  </ul>
+
+  <h2>Náš záväzok voči vám</h2>
+  <p>Každá doska, ktorú dodáme, nesie našu záruku kvality zvarov: ak akýkoľvek šev počas záručnej doby zlyhá v normálnej prevádzke, dotknutú komoru bezplatne opravíme alebo vymeníme a vykoná sa vyšetrovanie koreňovej príčiny na zabránenie opakovaniu. To nie je len záruka — je to záväzok k neustálemu zlepšovaniu poháňaný reálnymi prevádzkovými údajmi.</p>
+  <p>Keď si vyberiete {SITE.name}, vyberáte si švy, ktoré sú inžinierované, testované a zdokumentované — nie len zvarené. To je rozdiel medzi doskou, ktorá pláva, a doskou, ktorá podáva výkon.</p>
+
+cta:
+  title: 'Prediskutujte svoje zváracie požiadavky'
+  subtitle: 'Vlastné špecifikácie švov, kompatibilita materiálov alebo validácia procesu.'
+  actions:
+    - variant: primary
+      text: Kontaktujte náš zvárací tím
+      href: /contact#project-brief
+    - text: Späť do centra R&D
+      href: /randdcenter

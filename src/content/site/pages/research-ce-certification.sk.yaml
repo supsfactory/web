@@ -1,0 +1,69 @@
+meta:
+  title: 'Ako funguje certifikácia CE pre nafukovacie dosky SUP'
+  description: 'Ako funguje certifikácia CE pre nafukovacie SUP, člny a kajaky: smernice (2013/53/EU RCD, PPE 2016/425), testovanie, notifikované osoby a technické spisy.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Späť na výskumy'
+
+hero:
+  tagline: 'Súlad'
+  title: 'Ako funguje certifikácia CE pre nafukovacie SUP a kajaky'
+  subtitle: '7 min čítania'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Nafukovacie SUP spadajú pod smernicu EÚ pre rekreačné plavidlá 2013/53/EU pri dĺžke trupu nad 2.5 m, alebo pod všeobecnú smernicu o bezpečnosti produktov, ak sú menšie. Certifikácia stojí približne 13 000&ndash;31 000 EUR a trvá 8&ndash;14 týždňov pre prvý produkt: technický spis, typové skúšky notifikovanou osobou, audit továrne a potom Deklarácia súladu.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>Čo je certifikácia CE?</h2>
+  <p>Označenie CE (Conformit&eacute; Europ&eacute;enne) signalizuje, že produkt spĺňa požiadavky EÚ na zdravie, bezpečnosť a životné prostredie. Pre nafukovacie plavidlá závisí príslušný regulačný rámec od kategórie produktu.</p>
+
+  <h2>Platné smernice</h2>
+
+  <h3>Smernica pre rekreačné plavidlá (2013/53/EU)</h3>
+  <p>Primárna smernica pre väčšinu nafukovacích člnov, SUP a kajakov. Vzťahuje sa na rekreačné plavidlá s dĺžkou trupu od 2.5 m do 24 m, čiastočne dokončené člny (pre dodávky OEM) a osobné vodné skútre.</p>
+
+  <h3>Nariadenie o osobných ochranných prostriedkoch (2016/425)</h3>
+  <p>Záchrané vesty, prostriedky vztlaku a bezpečnostné vybavenie dodávané s plavidlami musia spĺňať požiadavky nariadenia PPE vrátane typového preskúmania (modul B) notifikovanou osobou a zabezpečenia kvality výroby (modul D alebo E).</p>
+
+  <h2>Proces certifikácie</h2>
+  <ol>
+    <li>Klasifikácia produktu: Určenie kategórie dizajnu plavidla (A – D podľa ISO 8666)</li>
+    <li>Platné normy: EN ISO 6185 (časti 1 – 4), EN ISO 10087 (HIN), EN ISO 14945 (výrobná štítka)</li>
+    <li>Príprava technického spisu: výkresy dizajnu, kusovník, certifikáty materiálov, posúdenie rizík</li>
+    <li>Typové skúšky: vztlak, stabilita, nosnosť, testovanie materiálov, pevnosť švov, retencia vzduchu</li>
+    <li>Kontrola výroby v továrni: audit výrobných procesov notifikovanou osobou</li>
+    <li>Deklarácia súladu: výrobca podpíše DoC a umiestni označenie CE</li>
+  </ol>
+
+  <h2>Notifikované osoby pre nafukovacie plavidlá</h2>
+  <p>Bežné NO zahŕňajú Bureau Veritas (Francúzsko), DNV GL (Nemecko), RINA (Taliansko), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Nemecko).</p>
+
+  <h2>Časová os a náklady</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Fáza</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Trvanie</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Typický náklad (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Príprava technického spisu</td><td class="p-3 border">2 – 4 týždne</td><td class="p-3 border">2 000 – 5 000</td></tr>
+      <tr><td class="p-3 border">Typové skúšky</td><td class="p-3 border">4 – 8 týždňov</td><td class="p-3 border">8 000 – 20 000</td></tr>
+      <tr><td class="p-3 border">Audit továrne</td><td class="p-3 border">1 – 2 dni (na mieste)</td><td class="p-3 border">3 000 – 6 000</td></tr>
+      <tr><td class="p-3 border">Spolu (prvý produkt)</td><td class="p-3 border">8 – 14 týždňov</td><td class="p-3 border">13 000 – 31 000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Čo to znamená pre kupujúcich</h2>
+  <p>Pri nákupe certifikovaných nafukovacích dosiek CE vždy overte, že označenie CE je na výrobnej štítke, že existuje platná DoC, že je uvedené číslo notifikovanej osoby a že manuál obsahuje bezpečnostné pokyny vo vašom miestnom jazyku. Všetky produkty Vatrad nesú certifikáciu CE s plnou sledovateľnosťou k audítorským reportom notifikovanej osoby.</p>
+  <p>Certifikácia je súčasťou každej výrobnej série v našom závode v Qingdao — pozrite <a href="/factory">pracovný postup kvality a testovania továrne</a> a to, ako podporujeme <a href="/oem-manufacturing">súlad CE pre partnerov OEM/súkromnej značky</a>.</p>
+
+cta:
+  title: 'Potrebujete podporu pri certifikácii CE?'
+  subtitle: 'Riešime certifikáciu pre partnerov OEM po celom svete.'
+  button_text: 'Začať proces certifikácie'
+  button_link: /contact

@@ -1,0 +1,115 @@
+meta:
+  title: 'Hydrodynamický testovací bazén — testovanie výkonu dosiek SUP'
+  description: 'Validujte výkon trupov dosiek SUP v našom hydrodynamickom testovacom bazéne. Ťahanie zmenšených modelov, analýza plávania a meranie odporu pre tvary dosiek.'
+  dateModified: '2026-08'
+back_text: 'Späť do centra R&D'
+home_label: 'Domov'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Tvar trupov SUP testujeme v bazéne v meradle modelu 1:3 až 1:5 — profil nosa, polomer límca, rocker a zmáčaný povrch — a meriame odpor, efektívnosť klzania a stabilitu pred prechodom na prototyp v plnej veľkosti. Týždeň v bazéne vráti výkonnostné údaje, ktoré by pri skúšaní v plnej veľkosti trvali mesiace.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 04'
+  title: 'Hydrodynamický testovací bazén'
+  subtitle: 'Validácia výkonu pred prvým prototypom v plnej veľkosti'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Vatrad hydrodynamický testovací bazén — testovanie výkonu'
+
+intro: 'Je bežnou mylnou predstavou, že hydrodynamické testovanie je vyhradené pre lode a pretekárske plavidlá. V skutočnosti výkon dosky SUP — plávajúceho trupu s dĺžkou 10 až 14 stôp — závisí od jeho podvodného tvaru rovnako ako u akéhokoľvek iného plavidla. Profil nosa, polomer límca, rocker a plocha zmáčaného povrchu majú dramatický vplyv na odpor, efektívnosť klzania a stabilitu. V spoločnosti {SITE.name} prevádzkujeme vyhradený hydrodynamický testovací bazén, ktorý nám umožňuje kvantifikovať tieto efekty v meradle modelu — skôr než zaviažeme látku a nástroje do prototypu v plnej veľkosti.'
+
+content_html: |
+  <h2>Prečo testovať dosku SUP v bazéne?</h2>
+  <p>Testovanie v meradle modelu (zvyčajne 1:3 až 1:5) nám umožňuje rýchlo a nákladovo efektívne iterovať tvary dosiek. Týždeň v bazéne môže vygenerovať rovnaké výkonnostné údaje, ktoré by si vyžadovali mesiace skúšania v plnej veľkosti — a za zlomok nákladov.</p>
+
+  <h2>Špecifikácie zariadenia</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Špecifikácia</th></tr></thead>
+    <tbody>
+      <tr><td>Rozmery bazéna</td><td>35 m (D) × 3,5 m (Š) × 1,8 m (H)</td></tr>
+      <tr><td>Ťažná kolesová kočina</td><td>Elektrická servopohonová, max. rýchlosť 12 m/s (23 kn), presnosť rýchlosti ± 0,5 %</td></tr>
+      <tr><td>Generátor vĺn</td><td>Klapkový, programovateľný pravidelný a nepravidelný morský stav, Hs až 0,3 m v meradle modelu</td></tr>
+      <tr><td>Inštrumentácia</td><td>6-komponentný dynamometer (odpor, bočná sila, moment odklonu), akcelerometre, inklinometre, sondy vĺn</td></tr>
+      <tr><td>Zbieranie údajov</td><td>Vzorkovanie 1000 Hz na kanál, zobrazovanie v reálnom čase + balík post-processing</td></tr>
+      <tr><td>Fabrikácia modelov</td><td>Interné CNC frézovanie a 3D tlač trupov modelov s LOA až 1,8 m</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Náš testovací program</h2>
+  <p>Štandardný program vývoja dosky v našom bazéne prebieha v tejto sekvencii:</p>
+  <ol>
+    <li><strong>Stavba modelu</strong> — Model v meridle 1:4 sa vyfrézuje na CNC z vysokohustotnej peny a zosklení sa pre tuhosť. Hmotnosť a ťažisko sa upravia tak, aby zodpovedali Froudovo škálovanému stavu plného zaťaženia.</li>
+    <li><strong>Meranie odporu</strong> — Model sa ťahá pri 6–10 rýchlostiach pokrývajúcich pádlovací rozsah (2–6 kn v plnej veľkosti). Celkový odpor sa meria a rozkladá na trenie a zvyškové zložky metódou ITTC-1957.</li>
+    <li><strong>Meranie trimu a ponoru</strong> — Behový trim a ponor sa zaznamenávajú pri každej rýchlosti. Cieľom je uhol trimu, ktorý minimalizuje zmáčaný povrch a zároveň drží nos nad čelnou vlnou.</li>
+    <li><strong>Prieskum prevetrania</strong> — Priečne rezy vĺn sa merajú pri dvoch rýchlostiach na posúdenie odporu vlnenia a identifikáciu interakcií tvaru nosa, ktoré dosku vo vode spomaľujú.</li>
+    <li><strong>Vlnenie (nepovinné)</strong> — Behy proti vlnám v pravidelných vlnách na meranie pridaného odporu a vertikálneho zrýchlenia v čope — údaje, ktoré stoja za návrhom nosu touring dosiek.</li>
+    <li><strong>Analýza údajov a odporúčania</strong> — Dodá sa kompletná správa s porovnávacími grafmi, krivkami odporu/rýchlosti a konkrétnymi návrhárskymi odporúčaniami pre dosku v plnej veľkosti.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Typické výsledky testov v bazéne — odpor vs rýchlosť (all-around doska 11''0, meriadlo 1:4)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Odpor modelu (N) pri Froudovo škálovaných rýchlostiach. Predikcia výkonu v plnej veľkosti sa riadi metódou predikcie výkonu ITTC-1978.</p>
+  </div>
+
+  <h2>Odborný tím</h2>
+  <p>Náš bazén prevádzkuje hydrodynamik s titulom PhD v lodnom inžinierstve a 8-ročnými skúsenosťami z ťažného bazéna významného európskeho námorného výskumného ústavu. Podporuje ho technik, ktorý pripravuje všetky modely a inštrumentáciu. Tím sa riadi Odporúčanými postupmi ITTC (International Towing Tank Conference), aby zaistil, že každý test je opakovateľný, sledovateľný a medzinárodne obhájiteľný.</p>
+
+  <h2>Testovanie v bazéne pre vývoj vlastných dosiek</h2>
+  <p>Náš bazén sa nepoužíva len pre dosky nášho návrhu — pravidelne realizujeme testovacie programy pre klientov, ktorí chcú validovať vlastný tvar dosky alebo preskúmať problém s výkonom:</p>
+  <ul>
+    <li><strong>Porovnanie tvarov</strong> — Dva alebo viac kandidátskych tvarov dosiek testovaných za identických podmienok, s objektívnym porovnaním odporu/rýchlosti/stability na podporu vášho návrhárskoho rozhodnutia.</li>
+    <li><strong>Optimalizácia límca a nosa</strong> — Variácie profilu nosa a polomeru límca možno testovať v rôznych konfiguráciách na kvantifikáciu ich prínosu k zníženiu odporu.</li>
+    <li><strong>Štúdia zaťaženia jazdcom</strong> — Údaje o odporu sa mapujú naprieč hodnoteným rozsahom hmotnosti jazdca, čo vám umožní určiť správnu dĺžku a šírku pre vášho cieľového pádlara.</li>
+  </ul>
+
+  <h2>Prečo testovať s nami?</h2>
+  <p>Nedáme vám len sadu surových čísel. Naše správy prekladajú údaje z bazéna do akčných inžinierskych odporúčaní: „Zvýšte rocker nosa o 10 mm na zníženie odporu čelnej vlny pri cestovnej rýchlosti", „Zaoblite límec v strednej stanici na zníženie zmáčaného povrchu" alebo „Presuňte stojaciu plochu o 50 mm dopredu pre zlepšený trim". Odchádzate s jasným pochopením, čo zmeniť a prečo.</p>
+  <p>Náš bazén je k dispozícii aj pre nezávislé testovanie treťou stranou na poplatkovej báze. Ak vyvíjate dosku a chcete nezaujaté, profesionálne vykonané hydrodynamické posúdenie, uvítame váš dopyt.</p>
+
+cta:
+  title: 'Rezervujte reláciu testov v bazéne'
+  subtitle: 'Či potrebujete plný vývojový program alebo jediné porovnávacie testovanie, prispôsobíme sa vášmu harmonogramu.'
+  actions:
+    - variant: primary
+      text: Kontaktujte náš tím hydrodynamiky
+      href: /contact#project-brief
+    - text: Späť do centra R&D
+      href: /randdcenter

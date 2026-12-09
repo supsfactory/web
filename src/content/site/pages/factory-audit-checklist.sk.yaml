@@ -1,0 +1,105 @@
+meta:
+  title: 'Checklist auditu továrne — čo overiť pred výberom výrobcu SUP | iSupfactory'
+  description: 'Checklist auditu továrne pre kupujúcich nafukovacích SUP: systém kvality, kapacita, sledovateľnosť materiálov, tlakové testovanie, sociálny súlad a dokumentácia.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Due diligence'
+  title: 'Checklist auditu továrne'
+  subtitle: 'Predtým, než sa zaviažete s výrobcom SUP, overte základy. Tento checklist pokrýva osem oblastí, ktoré by profesionálny kupujúci mal auditovať — od manažérstva kvality a výrobnnej kapacity po sledovateľnosť materiálov a sociálny súlad. Každú položku na tomto zozname vieme dokázať záznamami, nielen tvrdeniami.'
+
+answer:
+  label: 'Rýchla odpoveď'
+  text: 'Osem auditových oblastí, na ktorých záleží najviac: (1) Systém manažérstva kvality — certifikácia ISO 9001 a skutočné inšpekčné záznamy bránu po bráne, nielen certifikát na stene. (2) Výrobná kapacita — reálne čísla výstupu, nie menovité údaje. (3) Sledovateľnosť materiálov — vstupná inšpekcia a testovacie správy na úrovni šarží. (4) Tlakové a konštrukčné testovanie — zdokumentované protokoly udržacích skúšok. (5) Kontroly zvárania a montáže — parametre RF zvárania a inšpekcia švov. (6) Sociálny súlad — audit BSCI alebo ekvivalent. (7) Dokumentácia a sledovateľnosť — záznamy šarží, inšpekčné logy, certifikáty zhody. (8) Podpora po dodaní — záručný proces, náhradné diely, odozva komunikácie.'
+  verified: 'september 2026'
+
+audit_areas:
+  tagline: Osem auditových oblastí
+  title: 'Čo overiť — osem auditových oblastí'
+  subtitle: 'Každá oblasť zahŕňa otázky, ktoré položiť, záznamy, ktoré vyžiadať, a varovné signály, na ktoré si dať pozor.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Systém manažérstva kvality'
+      desc: 'Vyžiadajte si: certifikát ISO 9001 (akreditovaný orgán, aktuálny), harmonogram interných auditov, log CAPA (korigujúce a preventívne opatrenia), procedúry inšpekčných brán. Varovný signál: Iba certifikát, žiadne inšpekčné záznamy na úrovni brán ani proces CAPA.'
+    - icon: C
+      icon_bg: green
+      title: '2. Výrobná kapacita'
+      desc: 'Vyžiadajte si: mesačné čísla výstupu podľa typu výrobku, výrobný harmonogram ukazujúci aktuálne využitie, kapacita nástrojov (počet foriem, CNC strojov, RF zváračiek). Varovný signál: Iba menovitá kapacita, žiadne údaje o využití alebo výrobný harmonogram.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Sledovateľnosť materiálov'
+      desc: 'Vyžiadajte si: záznamy vstupnej kontroly materiálov, certifikáty dodávateľov PVC a drop-stitch, sledovateľnosť šarží od suroviny po hotovú dosku, deklarácie látok REACH/RoHS. Varovný signál: Žiadna sledovateľnosť na úrovni šarží, certifikáty materiálov nedostupné.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Tlakové a konštrukčné testovanie'
+      desc: 'Vyžiadajte si: protokol tlakovej skúšky (PSI, trvanie, kritériá pass/fail), testovacie logy za nedávne výrobné šarže, záznamy konštrukčných skúšok (pád, náraz, namáhanie bočných pásov). Varovný signál: "Iba vizuálna kontrola" alebo žiadny zdokumentovaný testovací protokol s kvantitatívnymi kritériami pass/fail.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Kontroly zvárania a montáže'
+      desc: 'Vyžiadajte si: záznamy parametrov RF zvárania (teplota, tlak, čas pridržania), kritériá inšpekcie švov a miery zamietnutia, dokumentáciu montážnej sekvencie. Varovný signál: Žiadne logy zváracích parametrov, vysoká miera zamietnutia švov bez CAPA.'
+    - icon: S
+      icon_bg: green
+      title: '6. Sociálny súlad'
+      desc: 'Vyžiadajte si: audítorskú správu BSCI alebo SMETA (aktuálnu, s plným rozsahom), záznamy o pracovnom čase a mzdách, správy z inšpekcií bezpečnosti a zdravia pri práci, dokumentáciu environmentálneho súladu. Varovný signál: Žiadny sociálny audit treťou stranou alebo audit s nevyriešenými významnými nezhodami.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentácia a sledovateľnosť'
+      desc: 'Vyžiadajte si: výrobné záznamy šarží, inšpekčné logy po bránach, certifikáty zhody, baliace listy s odkazmi na šarže, systém sledovania záručných reklamácií. Varovný signál: Žiadna dokumentácia na úrovni šarží, záručné reklamácie sa nesledujú ani neanalyzujú.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Podpora po dodaní'
+      desc: 'Vyžiadajte si: záručné podmienky a proces reklamácií, priemerný čas riešenia reklamácií, dostupnosť náhradných dielov, záväzok času odozvy na komunikáciu, proces poporiedacieho review. Varovný signál: Žiadny zdokumentovaný záručný proces, pomalá alebo nekonzistentná komunikácia po dodaní.'
+
+our_position:
+  heading: 'Naše stanovisko ku každej auditovej oblasti'
+  body: |
+    Súlad len nevyhlasujeme — poskytujeme záznamy. Tu je naše stanovisko ku každej z ôsmich auditových oblastí:
+
+    - **Manažérstvo kvality**: Certifikované ISO 9001:2015, každoročne auditované akreditovanou treťou stranou. 7-fázový systém inšpekčných brán so zdokumentovanými kritériami pass/fail na každej bráne. Log CAPA vedený a preskúmavaný štvrťročne.
+    - **Výrobná kapacita**: Ročná kapacita 120 000+ dosiek, mesačný výstup približne 10 000. Výrobný harmonogram k dispozícii na preskúmanie počas návštevy továrne. 4 automatizované výrobné linky, CNC rezanie, RF zváranie a tlakové testovacie laboratórium.
+    - **Sledovateľnosť materiálov**: Sledovateľnosť na úrovni šarží od vstupného materiálu po hotovú dosku. Certifikáty dodávateľov PVC a drop-stitch v archíve. Deklarácie látok REACH a RoHS k dispozícii po šaržiach.
+    - **Tlakové testovanie**: Udržacia skúška 18,0 PSI s automatickým zamietnutím nad poklesom 0,50 PSI za 24 hodín. Testovacie logy k dispozícii pre každú výrobnú šaržu. Konštrukčné a nárazové testovanie podľa typu konštrukcie.
+    - **Kontroly zvárania**: Parametre RF zvárania logované pri každej výrobnej sérii. Inšpekcia švov na bráne 3 so zdokumentovanými mierami zamietnutia. CAPA iniciované pri miere zamietnutia nad prahom.
+    - **Sociálny súlad**: Auditované pod BSCI. Záznamy o pracovnom čase, mzdách a bezpečnosti k dispozícii na kontrolu počas návštevy továrne.
+    - **Dokumentácia**: Výrobné záznamy šarží, inšpekčné logy po bránach, certifikáty zhody a baliace listy s odkazmi na šarže odosielané s každou objednávkou. Systém sledovania záručných reklamácií vedený.
+    - **Podpora po dodaní**: Záručné podmienky zdokumentované podľa zmluvy. Priemerné riešenie reklamácií do 14 pracovných dní. Náhradné diely k dispozícii zo skladu. Poporiedacie review ponúkané pri každej prvej objednávke.
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'ŠPECIFIKÁCIE OVERENÉ'
+  body: 'Všetky výrobné a kvalitatívne tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v továrni Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a logy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'
+
+faqs:
+  tagline: Časté otázky
+  title: 'Audit továrne — časté otázky'
+  items:
+    - q: 'Môžem navštíviť továreň kvôli auditu na mieste?'
+      a: 'Áno. Návštevy továrne sú vítané a vieme zabezpečiť štruktúrovaný audit pokrývajúci všetkých osem oblastí. Typická návšteva zahŕňa prehliadku výrobného podlažia, pozorovanie QC brán, inšpekciu skladu materiálov, preskúmanie dokumentácie a Q&A s manažérom kvality. Počítajte s celým dňom. Kontaktujte nás a naplánujeme termín.'
+    - q: 'Poskytujete audítorskú dokumentáciu pred návštevou?'
+      a: 'Áno. Pred vašou návštevou vieme zdieľať certifikát ISO 9001, správu BSCI, súhrn výrobnnej kapacity, protokol tlakovej skúšky a ukážkové inšpekčné záznamy — aby ste si mohli pripraviť cielené otázky. Kompletné záznamy šarží sú dostupné na mieste počas návštevy.'
+    - q: 'Aké inšpekcie treťou stranou používate?'
+      a: 'Pre inšpekcie a certifikácie treťou stranou spolupracujeme so SGS, Intertekom a TUV. Predexpedičná inšpekcia treťou stranou je na žiadosť k dispozícii pre akúkoľvek objednávku. Rozsah a náklady inšpekcie sa potvrdzujú vo fáze ponuky.'
+    - q: 'Ako viem, že váš systém kvality sa skutočne vymáha, nielen dokumentuje?'
+      a: 'Každá doska prechádza 7 inšpekčnými bránami s kvantitatívnymi kritériami pass/fail — nie vizuálnymi checklistmi. Údaje z tlakových skúšok, zváracie parametre a miery zamietnutia sa logujú po šaržiach a sú k dispozícii na vaše preskúmanie. CAPA sa spúšťa automaticky pri výsledkoch mimo špecifikáciu. Odporúčame vám auditovať živý proces počas návštevy továrne.'
+
+cta:
+  title: 'Naplánujte audit továrne'
+  subtitle: 'Vyžiadajte si audítorskú dokumentáciu alebo naplánujte návštevu na mieste. My poskytujeme záznamy — vy overujete proces.'
+  actions:
+    - variant: primary
+      text: Vyžiadať audítorskú dokumentáciu
+      href: /contact#project-brief
+    - text: Overiť certifikácie a systém kvality
+      href: /proof-center
+    - text: Proces OEM onboardingu
+      href: /oem-onboarding-guide

@@ -654,6 +654,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 komada', label: 'Uzorak i odobrenje (prije obveze količine)' },
     float2: { value: FACTS_LOCALE.hr.leadTime, label: 'Rok proizvodnje (nakon PO-a)' },
   },
+  sk: {
+    kicker: 'Výrobca vlastných dosiek SUP OEM / ODM — Qingdao, Čína',
+    titlePre: 'Výrobca nafukovacích dosiek SUP a',
+    titleAccent: 'továreň OEM/ODM',
+    titlePost: '',
+    sub: 'Vlastné nafukovacie pádlové dosky — inžinierstvo, prototypovanie a výroba v našej továrni v Qingdao v Číne.',
+    ctaPrimary: 'Vyžiadať OEM ponuku',
+    ctaSecondary: 'Vyvinúť váš produkt SUP',
+    ctaTertiary: 'Preskúmajte našu továreň',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Súkromná značka · Vývoj produktu · Prototypovanie · Sériová výroba',
+    stats: [
+      { value: '12 500 m²', label: 'Vlastná továreň — Qingdao, Čína' },
+      { value: '120 000+', label: 'Ročne vyrobených dosiek' },
+      { value: '50+', label: 'Krajiny, do ktorých exportujeme' },
+      { value: FACTS_LOCALE.sk.ndaWindow, label: 'Lehota odpovede na NDA' },
+    ],
+    mockupLabel: 'Významná platforma',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Vaša grafika · vaše farby · vaše balenie',
+    heroNote: 'Výroba priamo z továrne · Vývoj prototypov · Kvalitou riadená výroba · Podpora exportu',
+    float1: { value: '1–2 ks', label: 'Vzorka a schválenie (pred záväzkom množstva)' },
+    float2: { value: FACTS_LOCALE.sk.leadTime, label: 'Výrobná lehota (po PO)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -971,6 +995,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'Vaš brend, nikad naš', body: 'Proizvodimo isključivo pod brendovima naših klijenata i nikad se ne natječemo s njima ni na kojem tržištu.' },
     ],
     verifyLabel: 'Provjerite tko smo',
+    verifyHref: '/about/identity',
+  },
+  sk: {
+    kicker: 'Výrobca, nie obchodná spoločnosť',
+    title: 'Sme vlastníkmi továrne, ktorá stojí za vašou objednávkou',
+    sub: 'Obchodná spoločnosť predáva ďalej výrobu iných tovární. My prevádzkujeme závod. Medzi vašou objednávkou a výrobnou linkou nie je žiadna marža sprostredkovateľa, žiadny sklad tretej strany a žiadny sprostredkovateľ.',
+    items: [
+      { title: 'Registrovaná právna entita', body: 'Qingdao Vatrad Group Co., Ltd. je zmluvnou stranou na každej objednávke a každom exportnom dokumente.' },
+      { title: 'Jedna továreň, jeden tím', body: 'Inžinierstvo, kontrola kvality, plánovanie výroby a exportná dokumentácia sa kompletné riadia interne v závode Laixi, Qingdao.' },
+      { title: 'Vaša značka, nikdy naša', body: 'Vyrábame výhradne pod značkami našich klientov a v žiadnom trhu s nimi nekonkurujeme.' },
+    ],
+    verifyLabel: 'Overte, kto sme',
     verifyHref: '/about/identity',
   },
 }
@@ -1444,6 +1480,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'MOQ se potvrđuje nakon pregleda specifikacija, jer konstrukcija, veličina daske, struktura PVC-a, grafika, pakiranje i dodaci utječu na potrošnju materijala.',
   },
+  sk: {
+    kicker: 'Dôkazy továrne',
+    title: 'Skutočná továreň, dokumentovaná',
+    sub: 'Overiteľné čísla z nášho závodu v Qingdao v Číne — každá číslica odkazuje na stránku, kde je zdokumentovaná.',
+    cta: 'Overte túto číslicu',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Vlastný výrobný závod', href: '/factory' },
+      { value: FACTS.workers, label: 'Robotníci továrne, interní', href: '/manufacturing-capabilities' },
+      { value: '120 000+', label: 'Ročne vyrobených dosiek', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Krajiny, do ktorých exportujeme', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ & Lead Time', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kontrola kvality', href: '/quality' },
+      { label: 'Checklist auditu továrne', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ sa potvrdzuje po kontrole špecifikácií, pretože konštrukcia, veľkosť dosky, štruktúra PVC, grafika, balenie a príslušenstvo ovplyvňujú spotrebu materiálu.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -1736,6 +1790,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'Centar dokaza', body: 'Certifikati, izvješća inspekcije trećih strana, zapisi revizije i dokazi isporučenih projekata na jednom mjestu.', href: '/proof-center' },
       { title: 'Provjera tvornice', body: 'Unakrsno provjerite naše javne poslovne podatke, certifikate i smjernice za provjeru prije obveze.', href: '/verify-factory' },
       { title: 'Checklist revizije tvornice', body: 'Preuzmite checklist kupca koji se koristi pri reviziji tvornice nadvodenih SUP dasaka — objekti, oprema i proces.', href: '/factory-audit-checklist' },
+    ],
+  },
+  sk: {
+    kicker: 'Overte nás pred objednávkou',
+    title: 'Dôkazy a overenie továrne',
+    sub: 'Nezávislý dôkaz, že naše zázemie, vybavenie, systém kvality a exportné záznamy sú skutočné — prezerajte a overujte ich pred akýmkoľvek záväzkom.',
+    cta: 'Zobraziť dôkazy',
+    items: [
+      { title: 'Centrum dôkazov', body: 'Certifikáty, správy z inšpekcií tretích strán, záznamy auditov a dôkazy dodaných projektov na jednom mieste.', href: '/proof-center' },
+      { title: 'Overenie továrne', body: 'Skontrolujte naše verejné obchodné záznamy, certifikácie a usmernenie k overeniu pred záväzkom.', href: '/verify-factory' },
+      { title: 'Checklist auditu továrne', body: 'Stiahnite si checklist kupujúceho používaný pri audite továrne nafukovacích dosiek SUP — zázemie, vybavenie a proces.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -2382,6 +2447,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Výrobná značka',
+    title: 'Poháňané značkou Vatrad',
+    sub: 'iSupfactory je divíziou spoločnosti Qingdao Vatrad Group Co., Ltd. pre vývoj a výrobu produktov SUP. Náš závod s rozlohou 12 500 m² v Laixi v Qingdao vyrába nafukovacie výrobky od roku 2012, s 25+ inžiniermi v oblasti výskumu a vývoja, návrhu foriem, materiálového laboratória a výrobného inžinierstva s priemerne 7+ rokmi skúseností s výrobou nafukovacích výrobkov, v dvoch výrobných zmenách denne.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Výrobný závod Vatrad, Qingdao, Čína',
+    bullets: [
+      {
+        title: 'Závod s rozlohou 12 500 m²',
+        body: 'Interné od surového PVC po hotovú dosku, v Laixi v Qingdao.',
+      },
+      {
+        title: 'Vyrábame od roku 2012',
+        body: 'Dve výrobné zmeny denne pre SUP a nafukovacie výrobky.',
+      },
+      {
+        title: '25+ inžinierov',
+        body: 'Vo výskume a vývoji, návrhu foriem, materiálovom laboratóriu a výrobnom inžinierstve.',
+      },
+      {
+        title: 'Priemerne 7+ rokov',
+        body: 'Skúseností s výrobou nafukovacích výrobkov na jedného inžiniera.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -2412,6 +2502,7 @@ export const strip: Localized<string[]> = {
   tl: ['OEM & ODM', 'Private Label', 'Serbisyo ng Sample', 'Design & Artwork', 'QC sa bawat run', 'Export sa buong mundo'],
   el: ['OEM & ODM', 'Ιδιωτική ετικέτα', 'Υπηρεσία δειγμάτων', 'Σχεδιασμός & γραφικά', 'QC σε κάθε παρτίδα', 'Παγκόσμια εξαγωγή'],
   hr: ['OEM & ODM', 'Private label', 'Usluga uzoraka', 'Dizajn i grafika', 'QC na svakoj seriji', 'Izvoz diljem svijeta'],
+  sk: ['OEM & ODM', 'Súkromná značka', 'Služba vzoriek', 'Dizajn a grafika', 'QC pri každej sérii', 'Export do celého sveta'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -2774,6 +2865,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'izvozna tržišta diljem EU-a, SAD-a, Australije i Azije' },
       { value: '18 PSI / 24 h', label: '100% ispitivanje napuhivanja i nepropusnosti svake daske prije pakiranja' },
       { value: 'MSL Fusion', label: 'višeslojno zavarivanje fuzijom s tkanim drop-stitch konstrukcijama' },
+    ],
+  },
+  sk: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.sk.moq.standardRun}`, label: 'pre sériovú výrobu; pilotné série od 20–50 ks' },
+      { value: FACTS_LOCALE.sk.sampleTime, label: 'vzorky na váš stôl po potvrdení grafiky' },
+      { value: FACTS_LOCALE.sk.leadTime, label: 'sériová výroba po potvrdenom PO a akonte' },
+      { value: FACTS_LOCALE.sk.annualCapacity, label: 'ročná vlastná kapacita závodu v Qingdao' },
+      { value: FACTS.warehouseM2, label: 'vlastný závod, od surového PVC po hotovú dosku' },
+      { value: FACTS.workers, label: 'robotníci a inžinieri továrne na mieste' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'certifikované; materiály v súlade s REACH/RoHS' },
+      { value: FACTS.exportCountries, label: 'exportné trhy v EÚ, USA, Austrálii a Ázii' },
+      { value: '18 PSI / 24 h', label: '100% test nafúknutia a neprievzdušnosti každej dosky pred balením' },
+      { value: 'MSL Fusion', label: 'viacvrstvové fúzne zváranie s tkanými drop-stitch konštrukciami' },
     ],
   },
 }
@@ -3700,6 +3805,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Výroba OEM a ODM',
+    title: 'Dva spôsoby, ako vyrobiť váš produkt SUP',
+    sub: 'OEM, keď prinášate špecifikáciu, ODM, keď prinášate nápad — plus súkromnú značku a objemové dodávky pre značky, ktoré chcú overenú platformu.',
+    cta: 'Vyžiadať OEM ponuku',
+    items: [
+      {
+        title: 'OEM — výroba podľa vašej špecifikácie',
+        body: 'OEM (Original Equipment Manufacturing): Vyrábame podľa vašej schválenej špecifikácie — vaše výkresy, rozmery, materiály, konštrukcia a balenie. Dizajn, formy a duševné vlastníctvo vlastníte vy.',
+        short: 'Výroba podľa vašej schválenej špecifikácie',
+        buyerState: 'Už máte výkresy, špecifikácie alebo referenčnú dosku',
+        ctaLabel: 'Vyrobiť podľa vašej špecifikácie',
+      },
+      {
+        title: 'ODM — vyvíjajte dosku s naším inžinierskym tímom',
+        body: 'ODM (Original Design Manufacturing): Náš inžiniersky tím vyvíja konštrukciu dosky, štruktúru, grafiku a balenie podľa vášho briefu — či už ide o trhový koncept, výkonnostný cieľ alebo prispôsobenie overenej platformy. Dizajn navrhuje továreň; kupujúci ho schvaľuje pred výrobou.',
+        short: 'Vývoj dosky s naším inžinierskym tímom',
+        buyerState: 'Máte produktový nápad alebo trhovú pozíciu',
+        ctaLabel: 'Vyvinúť dosku z vášho briefu',
+      },
+      {
+        title: 'Súkromná značka — vaša značka na overenej platforme',
+        body: 'Súkromná značka: Vaša značka, grafika a balenie na existujúcej overenej platforme — bez vývoja foriem, bez štruktúrnych zmien. Najrýchlejšia cesta od nápadu k dodaniu.',
+        short: 'Označte overenú platformu SUP svojou grafikou',
+        buyerState: 'Potrebujete rýchlo spustiť overený produkt pod svojou značkou',
+        ctaLabel: 'Spustiť na overenej platforme',
+      },
+      {
+        title: 'Objemové dodávky — opakované objednávky a objednávky flotíl',
+        body: 'Výroba veľkých sérií pre distribútorov, prenájmových prevádzkovateľov a rezortné skupiny, so zamknutými špecifikáciami, sledovateľnosťou šarží a konzistentnou konštrukciou pri všetkých opakovaných objednávkach.',
+        short: 'Konfigurujte odolné balíky flotíl',
+        buyerState: 'Obstaráva vybavenie pre prenájom, školy alebo rezorty',
+        ctaLabel: 'Vybudujte komerčnú flotilu SUP',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -4492,6 +4633,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Výrobné schopnosti',
+    title: 'Šesť interných výrobných schopností',
+    sub: 'Každý nižšie uvedený proces prebieha interne. Nič kľúčové sa nezadáva externým dodávateľom.',
+    items: [
+      {
+        name: 'CNC rezanie',
+        body: 'Automatické CNC stroje režú PVC, Hypalon a drop-stitch látku s pozičnou presnosťou 0,1 mm, s počítačovo optimalizovaným rozložením strihov na kontrolu odpadu materiálu.',
+      },
+      {
+        name: 'RF dielektrické zváranie',
+        body: 'Zváracie lisy s výkonom 15 kW vyrábajú neprievzdušné švy. Bočné pásy sa spájajú trojvrstvovým fúznym zváraním pre pevnosť hrán a odolnosť proti nárazom.',
+      },
+      {
+        name: 'Laminácia drop-stitch jadra',
+        body: 'Tisíce interných polyesterových nití držia hornú a spodnú lamináciu paralelne a vytvárajú pevnú platformu pri 12–15 PSI. Jadrá sa laminujú až do dĺžky 14 ft.',
+      },
+      {
+        name: 'Grafika paluby',
+        body: 'Digitálna tlač v plných farbách a viacfarebná sieťotlač vyrobená zo súborov vašej značky. EVA podložky vo vašich farbách s vlastnými logami, výrezmi a textúrami.',
+      },
+      {
+        name: 'Montáž a výstroj',
+        body: 'Každá doska prechádza checklistom montáže so 100 bodmi, ktorý podpisuje vedúci linky — hardvér, D-krúžky, ventily, upevnenia leashu a montáž príslušenstva.',
+      },
+      {
+        name: 'Exportné balenie',
+        body: 'Vakuované, zabalené do škatúľ a exportne balené, s možnosťou tlačených maloobchodných kartónov.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -5281,6 +5453,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'Sljedivost serija',
         body: 'Svaka serija materijala dobiva jedinstveni ERP broj. Specifikacija materijala (BOM) svake daske povezuje se s originalnom serijom dobavljača. Zapisi se čuvaju 10 godina, prema CE 2013/53/EU.',
+      },
+    ],
+  },
+  sk: {
+    kicker: 'Kontrola kvality',
+    title: 'Ako sa overuje každá doska',
+    sub: 'Kvalita je zdokumentovaný proces, nie sľub. Tu je to, čo sa stane s vašou objednávkou pred odoslaním.',
+    steps: [
+      {
+        title: 'QC vstupných materiálov',
+        body: 'Role PVC, drop-stitch jadrá, ventily, lepidlá a hardvér sa umiestňujú do karantény, kým ich QC neschváli. Látky prechádzajú skúškami ťažnosti, šírenia trhlin a odolnosti voči UV skôr, než akákoľvek šarža vstúpi na linku.',
+      },
+      {
+        title: 'Kontrolné body počas výroby',
+        body: 'Kontrolné body QC v každej fáze výroby, s vybranými vzorkami zvárov, ktoré sa testujú na odlepovanie podľa štandardu šarže.',
+      },
+      {
+        title: 'Skúška udržania tlaku',
+        body: 'Každá komora sa nafúka na 18,0 PSI a udrží 24 hodín s nepretržitým logovaním senzorov. Každá komora s poklesom tlaku vyšším ako 0,50 PSI za 24 hodín sa zamietne a vráti na opätovnú kontrolu švov.',
+      },
+      {
+        title: 'Štruktúrne overenie',
+        body: 'Priehyb pod menovitým zaťažením, ťažná pevnosť D-krúžku (≥150 kgf na D-krúžok), odlepovanie lepenia palubnej podložky (≥3,5 N/cm) a dosadenie ventilu sa overujú podľa špecifikácie pred finálnou inšpekciou.',
+      },
+      {
+        title: 'Finálna inšpekcia',
+        body: 'Checklist so 100 bodmi na každú dosku, plus overenie rozmerov a hmotnosti oproti schválenej vzorke.',
+      },
+      {
+        title: 'Sledovateľnosť šarží',
+        body: 'Každá šarža materiálu dostáva jedinečné ERP číslo. Kusovník každej dosky sa prepojuje s pôvodnou šaržou dodávateľa. Záznamy sa uchovávajú 10 rokov podľa CE 2013/53/EU.',
       },
     ],
   },
@@ -6918,6 +7121,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Komerčné podmienky',
+    title: 'Komerčné podmienky uvedené vopred',
+    sub: 'Nižšie sú uvedené štandardné MOQ, podmienky vzorkovania, výroby a dodania. Projekty zahŕňajúce výrobu nových nástrojov, špecializované materiály, skúšky súladu alebo vlastné balenie sa cenujú samostatne.',
+    cells: [
+      {
+        label: 'Minimálne množstvo objednávky',
+        lines: [
+          'od 5–10 ks na vybraných existujúcich platformách',
+          '20–50 ks na existujúcich platformách',
+          '90–100+ ks na schválenú konfiguráciu, podľa požiadaviek na rolu materiálu a balenie',
+        ],
+      },
+      {
+        label: 'Dodacia lehota',
+        lines: [
+          '25–35 dní od potvrdeného PO a akonty',
+          'Vývoj vlastnej formy: +15–20 dní na výrobu nástrojov',
+          'Urýchlená výroba dostupná pre sezónne špičky',
+        ],
+      },
+      {
+        label: 'Vzorkovanie',
+        lines: [
+          'Prototypové vzorky sa odosielajú do 7–12 dní',
+          'Náklady na vzorku sa pripočítajú k hromadnej objednávke',
+        ],
+      },
+      {
+        label: 'Export a dokumentácia',
+        lines: [
+          'Exportná dokumentácia sa rieši interne',
+          'Exportná úroveň balenia; dostupné tlačené maloobchodné kartóny',
+        ],
+      },
+    ],
+    certs:
+      `Manažérstvo kvality ISO 9001 · certifikácia CE pre modely určené na trhy EÚ (rozsah potvrdený podľa projektu) · sociálny súlad BSCI (správa z auditu k dispozícii na žiadosť) · dokumentácia REACH a RoHS pri každej objednávke.`,
+    moqTiers: [
+      {
+        stage: 'Vzorka a schválenie',
+        quantity: '1–2 ks na schválenie',
+        purpose: 'Potvrdenie tvaru, farieb, tlače a balenia pred akoukoľvek výrobou',
+        note: '7–12 dní; fyzická doska, nie vizualizácia',
+      },
+      {
+        stage: 'Co-branding v malom množstve',
+        quantity: 'od 5–10 ks na vybraných existujúcich platformách',
+        purpose: 'Vyskúšajte dizajn na overenej platforme s dotlačou loga',
+        note: 'Najrýchlejší spôsob overenia novej grafiky',
+      },
+      {
+        stage: 'Pilotná šarža / počiatočné zásoby',
+        quantity: '20–50 ks na existujúcich platformách',
+        purpose: 'Overte trh alebo otvorte svoj obchod so skutočnými zásobami',
+        note: 'Najmenšie množstvo na existujúcich platformách',
+      },
+      {
+        stage: 'Štandardná sériová výroba',
+        quantity: '90–100+ ks na schválenú konfiguráciu, podľa požiadaviek na rolu materiálu a balenie',
+        purpose: 'Pravidelné výrobné série za najlepšiu cenu za kus',
+        note: '90–100+ ks; nový tvar vyžaduje vlastnú formu (+15–20 dní na výrobu nástrojov)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -7914,6 +8182,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Komu slúžime',
+    title: 'Stavané pre firmy, ktoré vytvárajú vlastné produkty SUP',
+    sub: 'Či už spúšťate novú značku pádlových dosiek alebo rozširujete existujúcu líniu outdoorových produktov, naše výrobné riešenia možno prispôsobiť vášmu podnikaniu.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'Značky SUP',
+        body: 'Vyvíjajte vlastné pádlové dosky, ktoré zodpovedajú pozicionovaniu vašej značky, cieľovému trhu a produktovej stratégii.',
+        points: ['Vlastné dizajny', 'Grafika značky', 'Vývoj produktu', 'Súkromná značka'],
+        cta: 'Preskúmajte vlastný SUP',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Outdoorové spoločnosti a vodné športy',
+        body: 'Rozšírte svoje produktové portfólio o prispôsobené produkty SUP navrhnuté pre váš trh.',
+        points: ['Prispôsobenie produktu', 'Viac modelov', 'Výroba OEM'],
+        cta: 'Zobraziť vlastný SUP',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Distribútori a maloobchod',
+        body: 'Vytvorte odlíšené kolekcie pádlových dosiek namiesto súťaženia s rovnakými štandardnými produktmi.',
+        points: ['Súkromná značka', 'Vlastné balenie', 'Produkty pripravené na maloobchod'],
+        cta: 'Dozvedieť sa viac',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Rezorty, kluby a organizácie',
+        body: 'Vyvíjajte produkty a vybavenie SUP prispôsobené vašemu prevádzkovému prostrediu a používateľom.',
+        points: ['Vlastné špecifikácie', 'Branding', 'Sériová výroba'],
+        cta: 'Zobraziť riešenia',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -8604,6 +8911,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'Zahtjevi proizvodnje',
         body: 'Prilagodite način proizvodnje vašeg projekta.',
         points: ['Količina', 'Specifikacija', 'Namjena'],
+      },
+    ],
+  },
+  sk: {
+    kicker: 'Schopnosť prispôsobenia',
+    title: 'Riešenia vlastných produktov SUP pre vaše podnikanie',
+    sub: 'Od programov OEM/ODM pre značky po línie súkromných značiek pre distribútorov a sourcing tímy — každá požiadavka sa zmení na vyrábateľný produkt.',
+    pillars: [
+      {
+        title: 'Dizajn dosky',
+        body: 'Definujte dosku tak, ako vyžaduje váš produkt.',
+        points: ['Tvar', 'Veľkosť', 'Hrúbka', 'Konštrukcia'],
+      },
+      {
+        title: 'Grafika a branding',
+        body: 'Umiestnite svoju identitu na každú dosku.',
+        points: ['Logo', 'Farby', 'Grafika', 'Tlač'],
+      },
+      {
+        title: 'Príslušenstvo',
+        body: 'Doplňte produkt zodpovedajúcimi dielmi.',
+        points: ['Pádlo', 'Taška', 'Plutva', 'Balenie'],
+      },
+      {
+        title: 'Požiadavky výroby',
+        body: 'Prispôsobte spôsob výroby vášho projektu.',
+        points: ['Množstvo', 'Špecifikácia', 'Použitie'],
       },
     ],
   },
@@ -9325,6 +9659,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Konfigurátor',
+    title: 'Tvorca špecifikácií',
+    sub: 'Prechádzajte celým nastavením — od tvaru dosky po kartón, v ktorom sa odosiela, každú vrstvu špecifikujete vy.',
+    scrollHint: 'Prejdite pre preskúmanie',
+    steps: [
+      {
+        title: 'Tvar a veľkosť',
+        body: 'Vyberte overenú platformu alebo zadajte vlastný obrys — dĺžka, šírka, hrúbka, profil bočnice a rocker.',
+      },
+      {
+        title: 'Konštrukcia',
+        body: 'Jednovrstvová, dvojvrstvová alebo fúzna laminácia. Počet bočných pásov a zóny zosilnenia sa určujú podľa použitia.',
+      },
+      {
+        title: 'Grafika paluby',
+        body: 'Grafika na celej palube vo vašich farbách, tlačená zo súborov vašej značky. Náš prepress tím premení hrubé koncepty na dáta pripravené na výrobu.',
+      },
+      {
+        title: 'Podložka paluby',
+        body: 'EVA vo farbách vašej značky, s vlastnými logami, vzormi drážok, výrezmi a textúrami.',
+      },
+      {
+        title: 'Príslušenstvo a balenie',
+        body: 'Pádla, pumpy, tašky, plutvy a leash — prispôsobené a zabalené do súpravy. Tlačené kartóny a maloobchodné obaly podľa vašej špecifikácie.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -9705,6 +10067,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'Ribolov' },
       { key: 'kids', label: 'Dječji' },
       { key: 'multi', label: 'Više osoba' },
+    ],
+  },
+  sk: {
+    all: 'Všetky platformy',
+    groups: [
+      { key: 'all-around', label: 'All-around' },
+      { key: 'race', label: 'Preteky' },
+      { key: 'surf', label: 'Surf' },
+      { key: 'touring', label: 'Touring' },
+      { key: 'yoga', label: 'Joga' },
+      { key: 'whitewater', label: 'Divoká voda' },
+      { key: 'fishing', label: 'Rybolov' },
+      { key: 'kids', label: 'Detské' },
+      { key: 'multi', label: 'Viacmiestne' },
     ],
   },
 }
@@ -15135,6 +15511,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Výrobné platformy',
+    title: 'SUP platformy dostupné na prispôsobenie',
+    sub: 'Každá séria je výrobná platforma — vyberte východzí bod a my prispôsobíme tvar, grafiku a špecifikácie vášmu produktu.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'All-around klasik',
+        desc: 'Náš najpopulárnejší all-around doska — stabilita širokého trupu pre začiatočníkov, obratnosť pre pokročilých a prenosnosť pre každé dobrodružstvo. Predvolený východzí bod pre väčšinu nových značiek.',
+        uses: ['Začiatočníci', 'All-Around', 'Rodina'],
+        for: ['Startupy', 'Prenájomné flotily'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Drop-stitch jadro vojenskej triedy · zosilnené bočné strany · plutvy 2+1 · kompletný balík',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Designer edícia s topografickými vlnami',
+        desc: 'Oceánske vlny premenené na topografické kontúry v Tiffany modrej, s vysokopresným mechanickým embosovaním a jednotnou sadou príslušenstva v zladených farbách.',
+        uses: ['Lifestyle', 'Pokojné vody', 'Designer'],
+        for: ['Lifestyle značky', 'Butikové cestovanie'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitálna tlač + mechanické tepelné embosovanie · zladené príslušenstvo',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'Premium edícia inšpirovaná divočinou',
+        desc: 'Surová divoká sila sa stretáva s umeleckou eleganciou — motív geparda v pastelovo ružovej, teal a koralovej farbe, vyhotovený premium viacfarebným spájaním EVA blokov, ktoré nebledne.',
+        uses: ['Lifestyle', 'Pokojné vody', 'Designer'],
+        for: ['Lifestyle značky', 'Social-first značky'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Viacfarebné spájanie EVA blokov + UV tlač · konštrukcia odolná proti delaminácii',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Edícia s medúzami',
+        desc: 'Podvodná krajina snov — živé medúzy, morské hviezdice a koralové útesy v osviežujúcej mätovo zelenej, s EVA grafikou, ktorá nebledne, a výnimočnou bočnou stabilitou pre jogu.',
+        uses: ['Joga', 'Tropické', 'Lifestyle'],
+        for: ['Joga štúdiá', 'Tropické značky'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Viacfarebné spájanie EVA blokov + UV tlač · rukoväť ukotvená na PVC trup',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Morská edícia 360°',
+        desc: 'Delfíny vo skoku a vrstvené vlny stredovekej modrej so spájaním EVA rezaného CNC na skladačku a sieťotlačou súvislej grafiky na bočniciach, ktorá obopína palubu 360°.',
+        uses: ['Morské', 'Pokojné vody', 'Designer'],
+        for: ['Morské značky', 'Rezorty'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC spájanie farebných EVA blokov + sieťotlačené bočnice · zladenie farieb PANTONE TPG',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus Series',
+        tagline: 'Wellness edícia s východným umením',
+        desc: 'Tradičné východné umenie s motívmi lotosu, koi kapra a šidielky — laserovo gravírované do protisklzovej podložky, takže sa nikdy neopotrebováva ani nebledne. Vyhotovené pre pokojné pádlovanie a jogu.',
+        uses: ['Joga', 'Meditácia', 'Pokojné vody'],
+        for: ['Joga štúdiá', 'Wellness značky'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dvojvrstvová laserovo gravírovaná EVA + gradientná UV tlač · plutvy s dynamickými farebnými blokmi',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala Series',
+        tagline: 'Tropická posvätná geometria',
+        desc: 'Tropická vitalita sa stretáva s posvätnou geometriou — ibištek, kolibríky a mandalové totemy v Tiffany modrej a koralovo oranžovej, skonštruované tak, aby zostali dokonale symetrické pri plnom tlaku.',
+        uses: ['Tropické', 'Pobrežné', 'Designer'],
+        for: ['Tropické značky', 'Cestovanie'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dvojvrstvová laserovo gravírovaná EVA + UV tlač + sieťotlačené bočnice · geometria odolná proti deformácii',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Edícia s veľrybou',
+        desc: 'Majestátny totem modrej veľryby s geometrickými kmeňovými vzormi a minimalistickými čierno-bielymi líniami vĺn — pre jazdcov, ktorí cítia hlboké spojenie s oceánom.',
+        uses: ['Oceán', 'All-Around', 'Designer'],
+        for: ['Oceánske značky', 'Outdoor značky'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitálna tlač + mechanické embosovanie · roztiahnuteľné PVC farby na logu na dne',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager Series',
+        tagline: 'Edícia s morskou korytnačkou',
+        desc: 'Pocta najväčšiemu tulákovi oceánu — geometrická grafika morskej korytnačky v hlbokej teal, tyrkysovej a koralovo oranžovej, s kompletnou zladenou sadou príslušenstva.',
+        uses: ['Touring', 'Oceán', 'All-Around'],
+        for: ['Touring značky', 'Outdoor značky'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Viacfarebné spájanie EVA blokov + UV tlač · batoh, pumpa a leash v zladených farbách',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze Series',
+        tagline: 'Edícia úteku na ostrov',
+        desc: 'Kompletné plátno ostrovných prázdnin — slnko, kokosové háje a plážové scény prelínavajúce sa z mikroilustrovaného provca do abstraktných farebných EVA blokov smerom ku korme.',
+        uses: ['Dovolenka', 'Lifestyle', 'Pobrežné'],
+        for: ['Cestovateľské značky', 'Rezorty'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitálna tlač + die-cut EVA patchwork · ilustrovaná krajina na prove',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race Series',
+        tagline: 'Pretekárska edícia s karbónovou hybridnou konštrukciou',
+        desc: 'Nafukovacia pretekárska doska elitnej triedy s karbónovou hybridnou konštrukciou a agresívnym kĺzavým rockerom — vyrobená pre pretekárske súťaže, sprintové tréningy a technické trate, kde tuhosť a rýchlosť rozhodujú o výsledku.',
+        uses: ['Preteky', 'Rýchlosť', 'Tréning'],
+        for: ['Pretekárske tímy', 'Tréneri'],
+        specs: 'Karbónová hybridná matrica · kĺzavý rocker · aerodynamický vysokorýchlostný profil',
+        artwork: 'Nafukovacia karbónová hybridná konštrukcia · výkonnostný kĺzavý rocker',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'Fishing SUP Series',
+        tagline: 'Rybolovná edícia so stabilitou katamaránu',
+        desc: 'Nafukovací SUP určený na rybolov s obojstrannou vzduchovou komorou (katamaránový štýl) pre výnimočnú sekundárnu stabilitu, úchytmi prútov, rybárskym pravítkom na palube a zosilneným úžitkovým trupom.',
+        uses: ['Rybolov', 'Stabilita', 'Úžitkové'],
+        for: ['Rybolovné značky', 'Sprievodcovia'],
+        specs: 'Obojstranná vzduchová komora · rybárske pravítko 10–80 cm · úchyty prútov',
+        artwork: 'Zosilnený úžitkový trup · kovové D-krúžky na viacerých miestach',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP Series',
+        tagline: '3-v-1 pre deti / surf / bodyboard',
+        desc: 'Ultra prenosná hybridná doska, ktorá sa mení medzi SUP pre deti, nafukovacím surfboardom a bodyboardom — s krátkym, širokým, veľmi stabilným profilom a palubou odolnou proti prepichnutiu.',
+        uses: ['Deti', 'Surf', 'Cestovanie'],
+        for: ['Detské značky', 'Rezorty'],
+        specs: 'Hybridná SUP / surf / bodyboard geometria · krátky široký trup · paluba odolná proti prepichnutiu',
+        artwork: 'Viacúčelová hybridná geometria · materiál paluby pre náročné podmienky',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — Multi-Person Team Board',
+        tagline: 'Tímová platforma pre 6–8 jazdcov',
+        desc: 'Veľkoformátová viacosobná SUP doska pre 6–8 jazdcov: trup 16,4–17 ft, šírka 59–60 palcov, hrúbka 8 palcov a nafukovanie dvoma ventilmi, s 8–12 úchytmi a plutvovým systémom 4+1.',
+        uses: ['Skupina', 'Tím', 'Rekreácia'],
+        for: ['Rezorty', 'Prenájomné flotily'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Nafukovanie dvoma ventilmi · 8–12 neoprénových úchytov · plutvový systém 4+1',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: 'Ultraširoký 120 cm rybolov na nástrahy',
+        desc: 'Ultraširoká doska na rybolov s nástrahami s šírkou 120 cm so stredovým vyrezaným priestorom a podvodným pozorovacím oknom, nosnosťou 400 kg a trupom podobným pontónu pre pevné ako skala nahadzovanie a rybolov v sede.',
+        uses: ['Rybolov', 'Úžitkové', 'Stabilita'],
+        for: ['Rybolovné značky', 'Rybári'],
+        specs: '350 × 120 × 15 cm · nosnosť 400 kg · tri-fin · pozorovacie okno',
+        artwork: 'Stredový vyrezaný priestor · priesvitné podvodné pozorovacie okno · trup podobný pontónu',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -15777,6 +16370,31 @@ export const videoShowcase: Localized<{
         { t: 'Antiklizna podloga palube' },
         { t: 'Okov i elastične sajle' },
         { t: 'Ispuhivanje, presavijanje i pakiranje' },
+      ],
+    },
+  },
+  sk: {
+    launch: {
+      badge: 'Spustenie značky',
+      title: 'Snívate o spustení vlastnej značky SUP?',
+      sub: 'Na spustenie značky SUP nepotrebujete vlastnú továreň. Sme výrobný partner za vašou líniou: špecifikácia, inžinierstvo, vzorkovanie, QC, balenie a výroba pripravená na export — všetko pod jednou zmluvou s jedným zodpovedným tímom.',
+      points: [
+        { t: 'Kompletný OEM/ODM od konceptu po výrobu', d: 'Vlastná grafika dosky, integrácia loga, palubné podložky a vlastné balenie.' },
+        { t: 'Flexibilné spustenie s nízkym MOQ', d: 'Podpora malých šarží, aby ste mohli otestovať trh bez viazania veľkého kapitálu.' },
+        { t: 'Kompletné balíky príslušenstva', d: 'Výkonné pádla, pumpy, leashe a cestovné tašky pripravené na cestu.' },
+        { t: 'Kvalita a certifikácia na podnikovej úrovni', d: 'Prísne QA/QC protokoly, tlakové skúšky a súlad s globálnymi exportnými požiadavkami.' },
+      ],
+    },
+    process: {
+      badge: 'Vnútri továrne',
+      title: 'Ako vzniká nafukovací SUP',
+      sub: 'Zaujíma vás, ako sa z mäkkej dosky stane tvrdá ako kameň? Päť krokov vnútri nášho závodu.',
+      points: [
+        { t: 'Presné rezanie a UV tlač' },
+        { t: '100% neprievzdušné tepelné zváranie' },
+        { t: 'Protisklzová palubná podložka' },
+        { t: 'Okovanie a bungee laná' },
+        { t: 'Vypustenie, zloženie a balenie' },
       ],
     },
   },
@@ -16698,6 +17316,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'Odobreni uzorak je ugovor. Svaka daska u seriji mjeri se prema njemu.',
   },
+  sk: {
+    kicker: 'Vývoj produktov SUP',
+    title: 'Od briefu po šaržu — vývoj produktu vnútri nášho závodu',
+    sub: 'Od prijatia požiadaviek po hotové výrobky — každý krok vnútri našej vlastnej továrne.',
+    steps: [
+      {
+        title: 'Prijatie požiadaviek',
+        body: 'Zbierame vašu špecifikáciu, cieľový trh, požiadavky na súlad a odhad množstva. NDA sa podpisuje pred každou výmenou súborov.',
+      },
+      {
+        title: 'Inžinierske posúdenie',
+        body: 'Typ dosky, rozmery, laminácia, materiály a okovanie sa posudzujú z hľadiska vyrábateľnosti. Dostanete písomnú správu s identifikovanými hlavnými faktormi nákladov.',
+      },
+      {
+        title: 'Príprava grafiky pred tlačou',
+        body: 'Súbory vašej značky sa konvertujú na tlačové dáta pripravené na výrobu. Farby sa zladia a skontrolujú pred tlačou.',
+      },
+      {
+        title: 'Prototyp',
+        body: 'Fyzický prototyp potvrdzuje tvar, tuhosť, hmotnosť a povrchovú úpravu. Odosiela sa do 7–12 dní.',
+      },
+      {
+        title: 'Schválenie vzorky',
+        body: 'Fyzickú vzorku schvaľujete podpisom. Do výroby nevstúpi nič, kým sa golden sample neschváli a nearchivuje ako referenčná vzorka šarže.',
+      },
+      {
+        title: 'Výroba šarže',
+        body: 'Vyrába sa v našej vlastnej továrni podľa vyššie opísaného QC procesu, so sledovateľnosťou šarže až po úroveň lotu materiálu.',
+      },
+      {
+        title: 'Dodanie pripravené na export',
+        body: 'Vakuované, v kartónoch, zdokumentované a odovzdané pripravené na export.',
+      },
+    ],
+    note: 'Schválená vzorka je zmluva. Každá doska v šarži sa meria oproti nej.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -17142,6 +17796,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'Ribolov', desc: 'Stabilne platforme s nosačima štapova i praktičnim trupom za ribolov.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'SUP za djecu', desc: 'Manje i lakše daske dizajnirane za djecu.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'Višeosobne', desc: 'Velike timske daske za 6–8 veslača.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  sk: {
+    kicker: 'Naše dosky',
+    title: 'Od produktového konceptu po SUP pripravený na výrobu',
+    sub: 'Každá kategória dosiek je výrobná platforma — vyberte svoj východzí bod a my prispôsobíme tvar, grafiku a špecifikácie vášmu produktu.',
+    viewLabel: 'Zobraziť',
+    items: [
+      { id: 'all-around', label: 'All-around', desc: 'Univerzálne SUP dosky pre jazdcov všetkých úrovní zručností.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Dosky na dlhé vzdialenosti určené na objavovanie a dobrodružstvo.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Preteky', desc: 'Výkonnostné dosky pre preteky a športové pádlovanie.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Divoká voda', desc: 'Odolné dosky skonštruované pre riečne pereje a lifestyle.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Joga', desc: 'Priestorné paluby navrhnuté pre jogu a fitness.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Surf', desc: 'Obratné dosky na chytenie vĺn a surfovanie.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Rybolov', desc: 'Stabilné platformy s držiakmi prútov a praktickým trupom na rybolov.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'SUP pre deti', desc: 'Menšie a ľahšie dosky navrhnuté pre deti.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Viacosobné', desc: 'Veľké tímové dosky pre 6–8 jazdcov.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -18039,6 +18710,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Výrobné platformy',
+    title: 'Základné platformy',
+    sub: 'Základné platformy, nie katalógové produkty. Každý rozmer, layup a grafika sa určujú podľa projektu.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Klasické rekreačné platformy pre maloobchodné línie, prenájomné flotily a outdoor programy.',
+        uses: ['Maloobchodné línie', 'Prenájomné flotily', 'Outdoor programy'],
+        cta: 'Vyžiadať túto platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Dlhšie vodné línie určené na dlhé trate, udržiavanie kurzu a expedície.',
+        uses: ['Dlhé trate', 'Udržiavanie kurzu', 'Expedície'],
+        cta: 'Vyžiadať túto platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Preteky',
+        body: 'Výkonnostné tvary pre kluby, podujatia a pretekárske tímy.',
+        uses: ['Kluby', 'Podujatia', 'Pretekárske tímy'],
+        cta: 'Vyžiadať túto platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Viacúčelové',
+        body: 'Odolné dosky na intenzívne používanie, určené pre školy, prenájomné prevádzky a inštitucionálnych kupujúcich.',
+        uses: ['Školy', 'Prenájomné prevádzky', 'Inštitucionálni kupujúci'],
+        cta: 'Vyžiadať túto platformu',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -18759,6 +19465,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Výrobné projekty',
+    title: 'Nedávna výroba',
+    sub: 'Výrobné projekty dodané z našej továrne — s číslami, o ktoré sa kupujúci skutočne zaujímajú.',
+    projects: [
+      {
+        tag: 'Sledovateľnosť šarže',
+        title: 'Uvoľnenie zásielky a predanie sledovateľnosti',
+        body: 'Každá šarža sa expeduje so svojím predaním kvality — inšpekčnými záznamami, sériovými číslami jednotlivých dosiek a podpísaným prevodom uvoľnenia, archivovanými v ERP so 10-ročnou sledovateľnosťou. Fotografia zobrazuje skutočný záznam uvoľnenia a predania sledovateľnosti v továrni.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Klubový tím',
+        title: 'Dosky klubového tímu — pretekárska platforma',
+        body: 'Pretekárska platforma s úpravami špecifikácie a klubovou grafikou uzamknutou vo fáze vzorky, pričom nástroje sa znovu použili počas dvoch sezón, takže rozširujúca objednávka presne zodpovedala pôvodnej flotile.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Rozšírenie línie značky',
+        title: 'Rozšírenie línie značky — nafukovací SUP',
+        body: 'Etablovaná značka vodných športov pridala líniu nafukovacích SUP dosiek: technická kontrola, vlastná forma, tri veľkosti a prvá výrobná séria 50 ks s porovnaním grafiky a overením neprievzdušnosti pred rozšírením — dizajny a nástroje vo vlastníctve značky.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -19323,6 +20057,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'CE certifikacija za nadvodeni SUP',
         body: 'Što CE stvarno pokriva, pet dokumenata koje treba zatražiti i kako provjeriti navodi li certifikat vaš model.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  sk: {
+    kicker: 'Sprievodcovia pre kupujúcich',
+    title: 'Výrobní sprievodcovia',
+    sub: 'Otázky, ktoré si klade každá značka SUP pred objednávkou — zodpovedané zrozumiteľným jazykom, s našimi skutočnými podmienkami.',
+    guides: [
+      {
+        title: 'Súkromná značka: kompletný sprievodca krok za krokom',
+        body: 'Od výberu továrne po výrobu — kompletná cesta v šiestich krokoch pre nové značky.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ a ceny',
+        body: 'MOQ úrovne od 1–2 vzoriek po sériové výroby 90–100+ ks, šesť hnacích síl nákladov a päť spôsobov, ako znížiť náklady bez zníženia kvality.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE certifikácia pre nafukovací SUP',
+        body: 'Čo CE skutočne pokrýva, päť dokumentov, ktoré si vyžiadať, a ako overiť, či certifikát uvádza váš model.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -20253,6 +21009,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'CE certifikacija za nadvodeni SUP',
         body: 'Što CE stvarno pokriva, pet dokumenata koje treba zatražiti i kako provjeriti navodi li certifikat vaš model.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  sk: {
+    kicker: 'Výrobní sprievodcovia',
+    title: 'Od továrne k hotovému produktu',
+    sub: 'Kompletná knižnica sourcingu — každá fáza vlastného projektu SUP s našimi skutočnými lehotami, podmienkami a dokumentáciou.',
+    guides: [
+      {
+        title: 'Ako vybrať výrobcu SUP OEM',
+        body: 'Otázky z auditu, ktoré odlišujú skutočnú továreň od obchodného sprostredkovateľa: certifikáty, QC, vzorky a vlastníctvo.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'Harmonogram vývoja produktu SUP',
+        body: 'Vzorka za 7–12 dní, výroba za 25–35 dní, výroba nástrojov ďalších 15–20 — kompletný kalendár, fáza po fáze.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Informácie, ktoré pripraviť pred objednávkou',
+        body: 'Päť detailov, ktoré umožnia továrni presnú ponuku na prvýkrát — a vyhnú sa prepracovaniu špecifikácie.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Súkromná značka: kompletný sprievodca krok za krokom',
+        body: 'Od výberu továrne po výrobu — kompletná cesta v šiestich krokoch pre nové značky.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ a ceny',
+        body: 'MOQ úrovne od 1–2 vzoriek po sériové výroby 90–100+ ks, šesť hnacích síl nákladov a päť spôsobov, ako znížiť náklady bez zníženia kvality.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE certifikácia pre nafukovací SUP',
+        body: 'Čo CE skutočne pokrýva, päť dokumentov, ktoré si vyžiadať, a ako overiť, či certifikát uvádza váš model.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -21949,6 +22742,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Časté otázky',
+    title: 'Časté otázky k výrobe',
+    sub: 'Otázky, ktoré kupujúci kladú pred odoslaním objednávky — zodpovedané s našimi skutočnými podmienkami.',
+    items: [
+      {
+        q: 'Čo vyrába iSupfactory?',
+        a: 'iSupfactory je profesionálna výrobná továreň SUP špecializovaná na vlastné nafukovacie SUP dosky a súvisiace produkty vodných športov pre globálne značky a spoločnosti — inžinierstvo, vzorkovanie a výroba v našom vlastnom závode s rozlohou 12 500 m² v Qingdao v Číne.',
+      },
+      {
+        q: 'Aký je rozdiel medzi OEM a ODM?',
+        a: `OEM: vyrábame podľa vašej schválenej špecifikácie — vaše výkresy, rozmery, materiály a balenie. Dizajn a duševné vlastníctvo vlastníte vy. ODM: náš inžiniersky tím vyvíja dosku z vášho briefu — či už ide o trhový koncept, výkonnostný cieľ alebo adaptáciu overenej platformy — a vy schvaľujete pred výrobou. Súkromná značka umiestni vašu značku na existujúcu overenú platformu bez štruktúrnych zmien. Obe cesty, OEM aj ODM, prechádzajú rovnakou továrnou, QC systémom a exportným tímom; ODM je najrýchlejšia cesta k doske pod vašou značkou, počnúc ${FACTS_LOCALE.sk.moq.standardRun} so vzorkami do ${FACTS_LOCALE.sk.sampleTime}.`,
+      },
+      {
+        q: 'Aké je vaše minimálne množstvo objednávky?',
+        a: `Co-branding v malých množstvách začína od 5–10 ks; pilotné šarže od 20–50 ks. Štandardná sériová výroba začína od ${FACTS_LOCALE.sk.moq.standardRun}. Tvary s vlastnou formou sa vyrábajú v objemovej úrovni, podľa zložitosti.`,
+      },
+      {
+        q: 'Ako dlho trvá výroba?',
+        a: '25–35 dní od potvrdeného PO a akonty. Vlastné nástroje pridávajú 15–20 dní na vývoj formy. Zrýchlená výroba je k dispozícii pre sezónne urgentné objednávky.',
+      },
+      {
+        q: 'Ako rýchlo môžem získať vzorku?',
+        a: 'Prototypové vzorky sa zvyčajne odosielajú do 7–12 dní od schválenia grafiky a špecifikácie.',
+      },
+      {
+        q: 'Aké certifikácie máte?',
+        a: 'ISO 9001 pre manažérstvo kvality, certifikácia CE pre modely určené na trhy EÚ (rozsah sa potvrdzuje podľa projektu) a platná certifikácia sociálneho súladu BSCI s audítorským hlásením dostupným na žiadosť. Dokumentácia REACH a RoHS sa dodáva s každou objednávkou.',
+      },
+      {
+        q: 'Riadite vývoznú dokumentáciu?',
+        a: 'Áno. Vývoznú dokumentáciu a exportné balenie zabezpečujeme interne a dodávame značkám vo viac ako 50 krajinách v EÚ, USA, Austrálii a Ázii.',
+      },
+      {
+        q: 'Bude sa môj dizajn ukazovať iným klientom?',
+        a: 'Nie. Grafika, nástroje a súbory špecifikácie zostávajú vaším vlastníctvom. NDA podpisujeme pred každou výmenou súborov a nikdy znova nepoužívame ani nepredávame nástroje alebo dizajny klientov.',
+      },
+      {
+        q: 'Predávate vlastnú značku SUP?',
+        a: 'Nie. Vyrábame výhradne pod značkami našich klientov. Nepredávame koncovým spotrebiteľom a v žiadnom trhu nekonkurujeme našim klientom.',
+      },
+      {
+        q: 'Môžete vyrobiť dosku rovnakú ako tú, ktorú už predávam?',
+        a: 'Áno. Pošlite fyzickú vzorku alebo kompletnú špecifikáciu a náš inžiniersky tím vráti správu o vyrobiteľnosti s materiálmi, layupom, toleranciami a faktormi nákladov.',
+      },
+      {
+        q: 'Môžete vyrobiť SUP dosky s naším logom?',
+        a: 'Áno. Vlastné brandovanie — logá, farby, grafika a povrchová grafika — sa včleňuje do dizajnu a výroby produktu podľa dohodnutých špecifikácií. Všetky súbory značky a grafiky vlastníte vy.',
+      },
+      {
+        q: 'Môžete vyvinúť úplne nový produkt SUP?',
+        a: 'Áno. Vývoj vlastného produktu začína od vašej koncepcie, náčrtov, špecifikácií alebo trhových požiadaviek. Prechádzame kontrolou špecifikácie, konštrukčným inžinierstvom, prototypovým vzorkovaním a schválením pred sériovou výrobou.',
+      },
+      {
+        q: 'Aké materiály používate pre nafukovacie SUP dosky?',
+        a: `Nafukovacie SUP dosky sa stavajú s drop-stitch konštrukciou a výberom PVC vrstiev a hustôt zodpovedajúcich cieľom hmotnosti, tuhosti a ceny, s materiálmi v súlade s REACH/RoHS a certifikáciou kvality (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Pracujete s novými alebo startup značkami SUP?',
+        a: `Áno. OEM/ODM projekty sa vyvíjajú podľa vašich požiadaviek na produkt, cieľového trhu a množstva — pilotné šarže začínajú od 20–50 ks a štandardná sériová výroba od ${FACTS_LOCALE.sk.moq.standardRun}.`,
+      },
+      {
+        q: 'Aké informácie mám poskytnúť pri dopyte OEM SUP?',
+        a: 'Najužitočnejšie informácie: typ produktu, cieľový trh, veľkosť dosky alebo špecifikácie, požadovaná konštrukcia, požiadavky na brandovanie, odhadované množstvo, požiadavky na balenie a cieľový harmonogram uvedenia na trh. Náš tím vráti inžinierske posúdenie a cenovú ponuku do jedného pracovného dňa.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -22527,6 +23387,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  sk: {
+    kicker: faq.sk.kicker,
+    title: faq.sk.title,
+    sub: faq.sk.sub,
+    items: [
+      {
+        q: 'Kto je iSupfactory?',
+        a: 'iSupfactory je výrobca SUP OEM a ODM v Qingdao v Číne, ktorý značkám, distribútorom a outdoorovým spoločnostiam poskytuje vývoj produktov, prototypovanie, výrobu, kontrolu kvality a výrobu na export.',
+      },
+      {
+        q: 'Je iSupfactory OEM výrobca?',
+        a: 'Áno. iSupfactory vyrába nafukovacie SUP dosky podľa zákazníkom schválených špecifikácií vrátane rozmerov, materiálov, konštrukcie, grafiky, príslušenstva a balenia. ODM vývoj produktov je k dispozícii aj pre značky, ktoré chcú vyvinúť SUP z briefu.',
+      },
+      faq.sk.items[1],
+      faq.sk.items[2],
+      faq.sk.items[3],
+      faq.sk.items[5],
+      {
+        q: 'Môžu kupujúci auditovať továreň alebo využiť inšpekciu tretej strany?',
+        a: 'Áno. Kupujúcich audity vítame a pravidelne spolupracujeme so SGS, TÜV, BV a Intertek. Inšpekcia tretej strany sa môže zabezpečiť v ktorejkoľvek fáze výroby — vstupný materiál, kontrola počas procesu alebo záverečná inšpekcia — a hlásenia z inšpekcie sa dodávajú na žiadosť.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -22688,6 +23571,12 @@ export const cta: Localized<CtaContent> = {
     body: 'Već imate li potpunu specifikaciju proizvoda ili još razvijate svoj koncept, naš tim može pomoći u procjeni sljedećeg koraka. Recite nam što želite izgraditi — pregledat ćemo vaše zahtjeve i razgovarati o najpraktičnijem putu od koncepta do proizvodnje.',
     button: 'Započnite svoj SUP projekt',
     note: 'Odgovor u roku od 1 radnog dana · NDA na zahtjev prije razmjene datoteka · info@isupfactory.com · +86-13305324192',
+  },
+  sk: {
+    title: 'Pripravení vyvinúť svoj produkt SUP?',
+    body: 'Či už máte kompletnú špecifikáciu produktu, alebo ešte rozvíjate svoju koncepciu, náš tím vám pomôže posúdiť ďalší krok. Povedzte nám, čo chcete vyrobiť — prejdeme vaše požiadavky a prediskutujeme najpraktickejšiu cestu od koncepcie po výrobu.',
+    button: 'Začnite svoj projekt SUP',
+    note: 'Odpoveď do 1 pracovného dňa · NDA na žiadosť pred výmenou súborov · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -23481,6 +24370,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  sk: {
+    kicker: 'Naša rola',
+    title: 'Viac než SUP továreň',
+    sub: 'Mnohí výrobcovia dokážu vyrobiť štandardnú pádlovú dosku. Naša rola je iná. iSupfactory je partner vo vývoji a výrobe vlastných produktov SUP, ktorý spoločnostiam pomáha prejsť od počiatočného nápadu k produktu pripravenému na výrobu.',
+    cards: [
+      {
+        title: 'Vývoj produktu',
+        body: 'Premeňte svoju koncepciu, náčrty, špecifikácie alebo trhové požiadavky na vyrábateľný produkt SUP.',
+      },
+      {
+        title: 'Vlastná výroba',
+        body: 'Prispôsobte konštrukciu produktu, rozmery, grafiku, farby, príslušenstvo a balenie podľa svojich požiadaviek.',
+      },
+      {
+        title: 'Vývoj prototypu',
+        body: 'Posúďte produkt pred prechodom na sériovú výrobu prostredníctvom vývoja a testovania vzoriek.',
+      },
+      {
+        title: 'Podpora výroby',
+        body: 'Po schválení dizajnu riadime prechod od prototypu k opakovateľnej sériovej výrobe.',
+      },
+      {
+        title: 'Kontrola kvality',
+        body: 'Kontroly kvality počas celej výroby pomáhajú zabezpečiť, že hotové výrobky spĺňajú dohodnuté špecifikácie.',
+      },
+      {
+        title: 'Globálne dodávky',
+        body: 'Podpora pri balení a vývoznej dokumentácii zjednodušuje proces sourcingu.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -23911,6 +24831,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'Vaše datoteke grafike, alata i specifikacije ostaju vaše vlasništvo i nikada se ne koriste ponovno, ne prodaju niti pokazuju drugom klijentu.',
+  },
+  sk: {
+    kicker: 'Kto sme',
+    title: 'Postavené SUP továrnou, nie obchodnou platformou',
+    sub: 'Sme výrobný partner, nie marketplace. Našou rolou je pomôcť zákazníkom premeniť nápady, dizajny a produktové požiadavky na vyrábateľné produkty SUP. Vaša značka je váš majetok. Váš trh riadite vy. My podporujeme realizáciu výroby.',
+    oursTitle: 'My preberieme',
+    theirsTitle: 'Vy si ponecháte',
+    rows: [
+      { ours: 'Kontrola špecifikácie a posúdenie vyrobiteľnosti', theirs: 'Názov značky, identita a pozicionovanie' },
+      { ours: 'Konštrukčné inžinierstvo, výber materiálov, vývoj foriem', theirs: 'Ceny, kanály a predaj' },
+      { ours: 'Predtlačová príprava grafiky paluby a tlačová výroba z vašich značkových súborov', theirs: 'Vlastníctvo všetkých súborov značky a grafiky' },
+      { ours: 'Prototypovanie, vzorkovanie a dokumentácia schválenia vzoriek', theirs: 'Finálne schválenie každej vzorky' },
+      { ours: 'Sériová výroba, QC počas procesu a záverečná inšpekcia', theirs: 'Váš trh, vaši zákazníci, vaše údaje' },
+      { ours: 'Certifikačná dokumentácia a exportné balenie', theirs: 'Vzťahy s koncovými zákazníkmi a popredajný servis' },
+    ],
+    footer:
+      'Vaše súbory grafiky, nástrojov a špecifikácií zostávajú vaším majetkom a nikdy sa znova nepoužívajú, nepredávajú ani neukazujú inému klientovi.',
   },
 }
 
@@ -25072,6 +26009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  sk: {
+    kicker: 'O nás',
+    title: 'O iSupfactory',
+    sub: 'Váš partner pre vlastnú výrobu SUP',
+    story: [
+      'Sme továreň nafukovacích dosiek SUP v režime OEM/ODM, ktorá roky vyrábala dosky pre značky, distribútorov a sourcing tímy po celom svete. Pri tom sme neustále stretávali ten istý typ zákazníka — značky a kupujúcich s jasnou víziou produktu, ale bez vlastného závodu na jeho výrobu.',
+      'Preto sme iSupfactory postavili presne okolo nich. Stupňovité minimálne množstvá od co-branding sérií 5–10 ks, kompletná inžinierska a dizajnová podpora a výrobný tím, ktorý vašu prvú objednávku berie rovnako vážne ako stotu. Značku prinášate vy; továreň riadime my.',
+    ],
+    values: [
+      {
+        title: 'Kvalita na prvom mieste',
+        body: 'Každá doska prechádza viacbodovým QC — materiály, zváranie, tlač, montáž a balenie sa kontrolujú v každej fáze výroby.',
+      },
+      {
+        title: 'Výrobca, nie sprostredkovateľ',
+        body: 'Dizajn, inžinierstvo foriem, prototyp, výroba a testovanie prebiehajú pod jednou strechou — bez obchodnej medzery medzi vami a závodom.',
+      },
+      {
+        title: 'Flexibilný podľa dizajnu',
+        body: 'Stupňovité MOQ, modulárne možnosti a poctivé dodacie lehoty umožňujú značkám rásť od skúšobných objednávok po veľké série.',
+      },
+    ],
+    capabilities: ['OEM / ODM / private label', 'Vlastné formy', 'Vzorková služba', 'Dizajn a grafika', 'Viacbodové QC', 'Vývozná dokumentácia'],
+    stats: [
+      { value: '90–100+ ks', label: 'Štandardné MOQ pre sériovú výrobu (podľa schválenej konfigurácie)' },
+      { value: '7–12 dní', label: 'Lehota vzorky' },
+      { value: '25–35 dní', label: 'Výrobná lehota' },
+      { value: '20–50 ks', label: 'MOQ pilotnej objednávky' },
+    ],
+    strength: [
+      {
+        title: 'Vývoj produktu',
+        body: 'Od koncepčných náčrtov po výrobné výkresy — naši inžinieri spresňujú tvar, rocker, hrúbku a drop-stitch konštrukciu, aby dosiahli cieľový výkon a cenu.',
+      },
+      {
+        title: 'OEM výroba',
+        body: 'Postavte svoju presnú špecifikáciu: materiály, farby, umiestnenie loga, príslušenstvo a balenie, v štandardných sériách 90–100+ ks podľa schválenej konfigurácie.',
+      },
+      {
+        title: 'ODM riešenia',
+        body: 'Vyjdite z našich overených interných platforiem — all-around, touring, race, joga a ďalších — a prispôsobte brandovanie, grafiku a detaily pre rýchle uvedenie na trh s minimálnym rizikom.',
+      },
+      {
+        title: 'Inžinierska podpora',
+        body: 'Inžinierstvo foriem, prototypovanie a iterácie vzoriek pod jednou strechou, s vizuálnymi návrhmi a schváleniami grafiky v každom milníku pred sériovou výrobou.',
+      },
+      {
+        title: 'Manažérstvo kvality',
+        body: 'Viacbodové QC materiálov, zvárania, tlače, montáže a balenia, plus inšpekcie vzoriek a predexpedičné inšpekcie, ktoré si môžete objednať ako tretia strana.',
+      },
+      {
+        title: 'Globálne dodanie',
+        body: 'Vývozná dokumentácia, exportné balenie a interná podpora dokumentácie pre značky v 50+ trhoch.',
+      },
+    ],
+    partnering: {
+      title: 'Partnerstvo s globálnymi spoločnosťami',
+      body: [
+        'iSupfactory spolupracuje so značkami SUP, distribútormi, rezortmi, školami a outdoorovými spoločnosťami, ktoré potrebujú spoľahlivú továreň nafukovacích pádlových dosiek — od prvej skúšobnej objednávky po programy v rozsahu kontajnerov.',
+        'Povedzte nám svoj trh a cieľovú cenu a my odpovieme s technickým listom, MOQ a dodacími lehotami pre váš konkrétny obchodný model.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -25541,6 +26541,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'VAŠ BREND',
     cta: 'Stvorite svoj dizajn',
   },
+  sk: {
+    kicker: 'Navrhnite svoj SUP',
+    title: 'Vizualizujte svoju koncepciu SUP pred výrobou',
+    sub: 'Pozrite, ako bude vaša značka vyzerať na skutočnej doske — vyberte farbu, sledujte, ako sa mockup aktualizuje naživo, a potom nám pošlite svoje logo pre kompletný dizajn.',
+    status: 'Interaktívny náhľad',
+    statusBody: 'Vyskúšajte paletu farieb teraz a potom nám pošlite svoj nápad — náš tím vytvorí bezplatný mockup vášho kompletného dizajnu.',
+    steps: [
+      { title: 'Vyberte model dosky', body: 'Od all-around platforiem po touring a joga tvary — každá s realistickými proporciami.' },
+      { title: 'Vyberte farby', body: 'Vyberte paletu svojej značky a sledujte, ako sa doska okamžite mení.' },
+      { title: 'Nahrajte logo', body: 'Umiestnite svoje logo a grafiku na palubu — upravte veľkosť a pozíciu.' },
+      { title: 'Vygenerujte mockup', body: 'Exportujte náhľad svojho vlastného SUP na zdieľanie so svojím tímom.' },
+    ],
+    mockupLabel: 'Náhľad mockupu naživo',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Krok',
+    boardLabel: 'VAŠA ZNAČKA',
+    cta: 'Vytvorte svoj dizajn',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -25754,6 +26772,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'Svaki se proizvod može prilagoditi',
     customBody: 'Ništa se ne isporučuje gotovo s police. Svaka se daska izrađuje za vas, prema vašim izborima u svakom sloju.',
     customPoints: ['Oblik i veličina', 'Boje i grafika po cijeloj dasci', 'Dizajn logotipa i EVA podloge', 'Dodaci i pakiranje'],
+  },
+  sk: {
+    kicker: 'Výrobné platformy',
+    title: 'Platformy SUP dostupné na prispôsobenie',
+    sub: 'Každý model nižšie je výrobná platforma. Vyberte si jednu ako východiskový bod a my prispôsobíme tvar, grafiku, farby a špecifikácie vášmu produktu.',
+    customTitle: 'Každý produkt možno prispôsobiť',
+    customBody: 'Nič sa neposiela hotové z police. Každá doska sa vyrába pre vás podľa vašich volieb v každej vrstve.',
+    customPoints: ['Tvar a veľkosť', 'Farby a grafika na celej doske', 'Dizajn loga a EVA podložky', 'Príslušenstvo a balenie'],
   },
 }
 
@@ -26047,6 +27073,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'Zahtjev primljen',
     successBody: 'Naš prodajni tim poslat će potpuni katalog proizvoda i MOQ listu na {email} u roku od jednog radnog dana.',
   },
+  sk: {
+    kicker: 'Katalóg produktov',
+    title: 'Získajte kompletný katalóg a MOQ tabuľku',
+    body: 'Všetkých desať platforiem so špecifikáciami, možnosťami grafiky, úrovňami MOQ, termínmi vzoriek a balením — náš predajný tím ich pošle do vašej e-mailovej schránky do jedného pracovného dňa.',
+    emailLabel: 'Pracovný e-mail',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Vyžiadať katalóg',
+    secure: 'Žiadny spam. Iba katalóg a odpovede na váš projekt.',
+    successTitle: 'Žiadosť prijatá',
+    successBody: 'Náš predajný tím pošle kompletný katalóg produktov a MOQ tabuľku na {email} do jedného pracovného dňa.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -26209,6 +27246,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'Pogledajte kako SUP proizvodi nastaju — od zahtjeva klijenta do gotovih daski.',
     note: 'Želite li da vaš projekt bude predstavljen ovdje? Započnite razgovor i dizajnirajmo ga zajedno.',
   },
+  sk: {
+    kicker: 'Vlastné projekty SUP',
+    title: 'Vlastné projekty SUP',
+    sub: 'Pozrite sa, ako vznikajú produkty SUP — od požiadaviek klienta po hotové dosky.',
+    note: 'Chcete, aby sa tu objavil váš projekt? Začnite konverzáciu a navrhnime ho spolu.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -26344,6 +27387,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'Potrebe kupaca',
     title: 'Prilagođena SUP rješenja za vaše poslovanje',
     sub: 'Bilo da vam trebaju brendirane daske za vašu organizaciju ili prilagođeni SUP proizvodi za vaše poslovanje, pomažemo pretvoriti zahtjeve u gotove proizvode.',
+  },
+  sk: {
+    kicker: 'Potreby zákazníkov',
+    title: 'Vlastné riešenia SUP pre vaše podnikanie',
+    sub: 'Či už potrebujete značkové dosky pre vašu organizáciu, alebo vlastné produkty SUP pre vaše podnikanie, pomáhame premeniť požiadavky na hotové výrobky.',
   },
 }
 
@@ -26533,6 +27581,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'Prijem zahtjeva, inženjerski pregled, uzorkovanje, proizvodnja i izvoz — svaki korak unutar našeg vlastitog pogona.',
     consultTitle: 'Započnite pregledom specifikacije',
     consultBody: 'Pošaljite nam svoju specifikaciju, referentnu dasku ili nacrte. Vraćamo procjenu proizvodivosti i ponudu — bez ikakve obveze.',
+  },
+  sk: {
+    kicker: 'Proces vývoja',
+    title: 'Od špecifikácie k hotovému produktu',
+    sub: 'Prijem požiadaviek, inžinierska kontrola, vzorkovanie, výroba a export — každý krok v našom vlastnom závode.',
+    consultTitle: 'Začnite kontrolou špecifikácie',
+    consultBody: 'Pošlite nám svoju špecifikáciu, referenčnú dosku alebo výkresy. Vrátime posúdenie vyrobiteľnosti a cenovú ponuku — bez záväzku.',
   },
 }
 
@@ -27075,6 +28130,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Serija Medusa Glow (The Jellyfish Edition)',
         sku: 'SUP-MG11',
         body: 'Žarke meduze, morske zvijezde i koraljni grebeni s EVA blokovima koji ne blijede u osvježavajućoj boji metvice. All-around trup od 11 ft za tropske i obalne pustolovine.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  sk: {
+    kicker: 'Séria Signature',
+    title: 'Dosky tematických edícií',
+    sub: 'Oceánom inšpirované tematické edície pripravené pre vašu súkromnú značku — hotové dizajny pripravené na vloženie, s UV digitálnou tlačou a mechanickým embosovaním.',
+    items: [
+      {
+        title: 'Séria Leviathan Wake (The Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Majestátny totem modrej veľryby s geometrickými a kmeňovými vzormi, doplnený minimalistickými čierno-bielymi líniami vĺn. All-around trup s dĺžkou 11 ft pre jazerá, rieky a pobrežné vody.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Séria Medusa Glow (The Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Živé medúzy, morské hviezdice a koralové útesy s nekalejúcim spájaním EVA blokov v osviežujúcej mätovo zelenej. All-around trup s dĺžkou 11 ft pre tropické a pobrežné dobrodružstvá.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

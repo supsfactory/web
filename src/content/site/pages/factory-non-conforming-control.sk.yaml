@@ -1,0 +1,242 @@
+meta:
+  title: 'Kontrola nezhodných SUP a prepracovanie | Továreň OEM | iSupfactory'
+  description: 'Kontrola nezhodných výrobkov (ISO 9001:2015 článok 8.7): karanténa NCR, riadené prepracovanie pod SRI, nezávislá reinšpekcia a sledovaná likvidácia.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Kontrola nezhodných výrobkov
+  title: Proces izolácie, prepracovania a reinšpekcie nezhodných výrobkov
+  subtitle: 'V spoločnosti QINGDAO VATRAD GROUP.,LTD. nezhodná doska nikdy neprejde ďalej. Každý výrobok alebo komponent, ktorý nezvládne definované kritériá prijatia, sa identifikuje, zaznamená do Hlásenia nezhody (NCR), označí a segreguje, posúdi sa dotknutý rozsah a dispozícia sa rozhodne na správnej úrovni autority. Povolené prepracovanie sa riadi kontrolovanými pokynmi, opravené kusy sa reinšpekujú voči pôvodným kritériám prijatia — vrátane kompletného retestovania tam, kde sa vyžaduje — a výrobok sa expeduje až po autorizovanom podpise kvality. Táto stránka predstavuje náš riadený štandard pod ISO 9001:2015 článok 8.7 a dôkazy sledovateľnosti za ním.'
+  actions:
+    - text: Stiahnuť SOP kontroly NCP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Stiahnuť certifikát šrotácie a likvidácie (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Vyžiadať kontrolu kvality
+      href: /contact
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'V spoločnosti QINGDAO VATRAD GROUP.,LTD. sa nezhodné výrobky nikdy neskrývajú, neopravujú neformálne ani neuvoľňujú bez overenia. Každá identifikovaná nezhoda sa zaznamená k dotknutému výrobku, šarži alebo komponentu a prepojí s NCR. Kus sa označí (HOLD / QUARANTINE / REJECTED), fyzicky segreguje a dotknutý rozsah sa posúdi podľa šarže, lotu materiálu, fázy procesu a revízie dokumentu. Dispozícia sa rozhoduje na úrovni autority zodpovedajúcej závažnosti vady: Drobné problémy sa podpisujú na úrovni linky, Významné problémy vyžadujú dispozíciu QC manažéra + technického inžiniera s riadeným pokynom na prepracovanie a 100% nezávislou reinšpekciou a Kritické problémy vyžadujú rozhodnutie Material Review Board s písomným ústupkom zákazníka tam, kde sa vyžaduje — inak povinná sledovaná likvidácia. Prepracované kusy sa reinšpekujú voči pôvodným kritériám prijatia, opravy neprievzdušnosti dostávajú kompletný nový cyklus tlakovej skúšky a uvoľnenie zásielky prebieha až po autorizovanom podpise kvality. Opakované alebo systémové problémy spúšťajú korigujúce opatrenie zamerané na koreňovú príčinu (CAPA).'
+  verified: 'september 2026'
+
+stats:
+  tagline: Na prvý pohľad
+  title: Kontrola nezhôd v číslach
+  stats:
+    - value: '7'
+      label: Krokov od identifikácie po korigujúce opatrenie
+    - value: '100%'
+      label: Reinšpekcia každej prepracovanej dosky nezávislou QA
+    - value: '24h'
+      label: Kompletný retest tlaku pri opravách neprievzdušnosti
+    - value: '≥ 5 rokov'
+      label: Uchovávanie dôkazov o sledovanej likvidácii (SHA-256 trezor)
+
+nc_intro:
+  tagline: Kontrola nezhodných výrobkov
+  title: Čo sa stane, keď výrobok nespĺňa kritériá
+  body: |
+    Výrobky alebo komponenty, ktoré nespĺňajú definované kritériá prijatia, sa identifikujú a kontrolujú, aby sa zabránilo neúmyselnému použitiu, ďalšiemu spracovaniu alebo expedícii. Príslušné kritériá prijatia vychádzajú zo schválenej vzorky, technickej špecifikácie, grafiky, kusovníka, požiadaviek na balenie a projektového inšpekčného plánu.
+
+    Nezhodné kusy sa vyhodnocujú na určenie dotknutého rozsahu a vhodnej dispozície. Podľa problému sa kus môže zadržať, prepracovať pod kontrolovanými pokynmi, nahradiť, zamietnuť alebo inak riešiť schváleným procesom. Prepracované alebo opravené kusy sa pred uvoľnením reinšpekujú. Uvoľnenie zásielky je povolené až po dokončení príslušných záznamov kvality a po splnení príslušných kritérií prijatia výrobkom.
+
+nc_flow:
+  tagline: Štandardný 7-krokový uzavretý okruh
+  title: Od identifikácie po korigujúce opatrenie
+  subtitle: 'Jeden riadený okruh pre každú nezhodu: identifikovať, karanténovať, posúdiť, prepracovať alebo nahradiť, reinšpekovať, uvoľniť alebo zamietnuť, zlepšiť.'
+  steps:
+    - step: '01'
+      title: Identifikovať
+      desc: 'Každá identifikovaná nezhoda sa zaznamená k dotknutému výrobku, šarži alebo komponentu a posúdi voči príslušným projektovým požiadavkám. Detekcia môže nastať pri vstupnej kontrole materiálu, kontrole počas výroby, finálnom testovaní, balení alebo inšpekcií zákazníkom/treťou stranou.'
+    - step: '02'
+      title: Karanténa
+      desc: 'Kusy sa jasne identifikujú a umiestnia do riadeného zadržania alebo karantény, aby sa zabránilo neúmyselnému použitiu, ďalšiemu spracovaniu alebo expedícii. Štítky HOLD / QUARANTINE / REJECTED nesú číslo NCR, SKU, šaržu, množstvo, popis vady a dátum.'
+    - step: '03'
+      title: Posúdenie
+      desc: 'Dotknutý rozsah a vhodná dispozícia sa vyhodnocujú: jeden kus, zmenová šarža, celá šarža alebo viac šarží — naprieč zdieľanými lotmi materiálov, revíziami grafiky, fázami procesu a revíziami dokumentov. Tam, kde sa vyžaduje, sa aplikuje dodatočné zadržanie alebo sprísnená inšpekcia.'
+    - step: '04'
+      title: Prepracovanie alebo náhrada
+      desc: 'Povolené prepracovanie sa riadi schválenými pokynmi, ktoré identifikujú dotknutý kus, metódu, materiály, inšpekčné body a požiadavky na reinšpekciu. Neschválené zmeny špecifikácie výrobku, grafiky, konfigurácie príslušenstva alebo balenia sú zakázané. Náhradné kusy vstupujú znova do príslušných inšpekčných brán.'
+    - step: '05'
+      title: Reinšpekcia
+      desc: 'Prepracované alebo opravené kusy sa reinšpekujú voči príslušným kritériám prijatia. Pôvodná zlyhaná charakteristika a všetky súvisiace charakteristiky potenciálne ovplyvnené prepracovaním sa pred uvoľnením overia — nezávislou QC a s kompletným novým 24h cyklom tlakovej skúšky pri opravách neprievzdušnosti.'
+    - step: '06'
+      title: Uvoľnenie alebo zamietnutie
+      desc: 'Výrobok sa uvoľní až po dokončení potrebnej reinšpekcie a po potvrdení zhody s príslušnými projektovými požiadavkami autorizovaným personálom kvality. Kusy, ktoré nemožno uviesť do zhody, sa zamietajú, nahrádzajú, vracajú alebo riešia dispozíciou pod riadenými procedúrami — vrátane sledovanej fyzickej likvidácie.'
+    - step: '07'
+      title: Korigujúce opatrenie
+      desc: 'Opakované, významné alebo systémové nezhody sa preskúmajú z hľadiska koreňovej príčiny a korigujúcich opatrení (CAPA). Zlepšenia môžu zahŕňať aktualizácie pracovných pokynov, kontrol materiálov, inšpekčných bodov, školení, správy dodávateľov alebo kontroly dokumentov.'
+
+nc_pillars:
+  tagline: Piliere dôvery kupujúcich
+  title: Tri kontroly, ktoré chránia vašu značku
+  subtitle: 'Proces je navhnutý okolo otázok, ktoré zahraniční kupujúci skutočne kladú: budú sa problémy skrývať, vymkne sa prepracovanie spod kontroly a budú sa opravené dosky znova overovať.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Iba kontrolované pokyny
+      desc: 'Prepracovanie prísne riadia autorizované Štandardné pokyny na prepracovanie (SRI). Neschválené poľné úpravy, menenie špecifikácií alebo modifikovanie grafiky bez písomného oprávnenia je prísne zakázané.'
+    - icon: 2
+      icon_bg: green
+      title: Nezávislá reinšpekcia
+      desc: 'Prepracované dosky podstupujú 100% reinšpekciu QA inšpektormi voči póvodným kritériám prijatia. Opravy neprievzdušnosti vyžadujú úplne nový, kompletný 24h cyklus tlakovej skúšky — nikdy čiastočnú kontrolu.'
+    - icon: 3
+      icon_bg: purple
+      title: Autorizovaný podpis a sledovateľnosť
+      desc: 'Uvoľnenie zásielky je povolené výhradne po kompletnej dokumentácii NCR a autorizovanom podpise QC, pričom stav šarže sa mení z HOLD na RELEASED. Systémové alebo opakované odchýlky automaticky spúšťajú CAPA workflow zamerané na koreňovú príčinu.'
+
+nc_photos:
+  tagline: Na podlaží továrne
+  title: Karanténa, prepracovanie a reinšpekcia v praxi
+  subtitle: Fotky z našej dielne v Qingdao ukazujú, ako sa nezhodné dosky fyzicky segregujú, prepracovávajú pod kontrolovanými pokynmi a znova overujú pred akýmkoľvek rozhodnutím o uvoľnení.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Nafúknuté nafukovacie dosky SUP v testovacej oblasti neprievzdušnosti továrne monitorované digitálnymi manometrami
+      title: Brána reinšpekcie
+      desc: 'Po prepracovaní sa každá doska vracia do QC testovacej oblasti na nezávislé znovuoverenie: nafúka sa a monitoruje digitálnymi manometrami voči projektom schváleným kritériám prijatia — nikdy čiastočná kontrola.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kontrolné listy kvality a štítky riadeného zadržania na inšpekčnej stanici továrne
+      title: Stanica zadržania a karantény
+      desc: 'Inšpekčná stanica s QC kontrolnými listami a označením stavu. Každý kus, ktorý nezvládne kritériá prijatia, dostane štítok HOLD / QUARANTINE, zaznamená sa do NCR a fyzicky segreguje — nemôže pokračovať do balenia, kým sa nevykoná autorizovaná dispozícia a povinná reinšpekcia.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: QC technik vykonáva riadené prepracovanie neprievzdušnosti na nafukovacom SUPE na rework stanici továrne
+      title: Riadená rework stanica
+      desc: 'Prepracovanie sa vykonáva na dedikovanej stanici pod schváleným pokynom SRI: vada sa označí, doska zostáva v stave HOLD a po potrebnej dobe vytvrdzovania sa vracia do testovacej oblasti na reinšpekciu voči pôvodným kritériám prijatia.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Ukážka kontrol kvality v dielni v továrni Qingdao
+      title: Ukážka QC v dielni
+      desc: 'Ukážková fotografia z dielne zachytávajúca kontroly kvality aplikované v praxi, podporujúca inšpekčné záznamy a záznamy riadenia stavu odkazované po celej tejto stránke.'
+
+nc_severity:
+  tagline: Závažnosť vád a autorita
+  title: Klasifikácia závažnosti a autorita dispozície
+  subtitle: Nie každá nezhoda sa rieši na tej istej úrovni — autorita dispozície sa škáluje podľa závažnosti vady, od podpisu na úrovni linky po Material Review Board a ústupok zákazníka.
+  headers:
+    severity: Závažnosť
+    examples: Typické príklady
+    authority: Autorita dispozície a kontrola
+    control: Podmienka uvoľnenia
+  rows:
+    - severity: 'Drobná'
+      examples: 'Záhyb na rohu kartónu, mierna nekritická nesúosovosť príslušenstva'
+      authority: 'Vedúci QC sekcie + vedúci zmeny podpis na mieste, náhrada alebo uvoľnenie'
+      control: 'Zaznamenané v NCR; bez vplyvu na funkciu výrobku alebo požiadavky zákazníka'
+    - severity: 'Významná'
+      examples: 'Pomalý únik ventilu, nesúosovosť EVA mimo tolerancie (>2 mm), chýbajúce príslušenstvo'
+      authority: 'QC manažér + technický inžinier vydajú riadený pokyn na prepracovanie (SRI)'
+      control: '100% nezávislý retest pôvodne zlyhaných a dotknutých charakteristík pred uvoľnením'
+    - severity: 'Kritická'
+      examples: 'Poškodenie drop-stitch komory, bublina alebo prasklina bočného pásu pod vysokým tlakom, preklep alebo odchýlka farby loga zákazníka'
+      authority: 'Rozhodnutie Material Review Board (MRB); písomný ústupok zákazníka tam, kde sa vyžaduje'
+      control: 'Žiadne uvoľnenie bez autorizovaného ústupku; inak povinná sledovaná fyzická likvidácia'
+
+nc_matrix:
+  tagline: Matica inžinierskych protokolov
+  title: Matica dispozícií vád SUP a reinšpekcie
+  subtitle: Štandardné inžinierske protokoly aplikované na najbežnejšie výrobné odchýlky — tie isté kvantifikované parametre, ktoré si zákazníci môžu overiť počas auditov.
+  headers:
+    defect: Kategória vady
+    protocol: Riadený protokol dispozície
+    validation: Nezávislá reinšpekcia a validácia
+  rows:
+    - defect: 'Pomalý únik ventilu'
+      protocol: 'Izolovať dosku. Demontovať jadro ventilu kalibrovaným momentovým kľúčom (25 N·m), vyčistiť vnútorné závity, vymeniť silikónové O-krúžok a dotiahnuť momentom.'
+      validation: 'Ponoriť do bublinového roztoku; znova nafúkať na 18 PSI na kompletný 24h retest poklesu tlaku (ΔP ≤ 0,05 PSI).'
+    - defect: 'Vzduchové bubliny v šve bočného pásu'
+      protocol: 'Karanténovať zmenovú šaržu. Delaminovať zónu bubliny tryskou s tepelnou asistenciou, rozpúšťadlom vyčistiť povrch, aplikovať dvojzložkové PU lepidlo pod tlakom 5 bar.'
+      validation: '100% vizuálna a hmatová inšpekcia švu; konštrukčná skúška dôkazného tlaku (18,0 PSI) plus 24h udržanie neprievzdušnosti.'
+    - defect: 'Nesúosovosť EVA podložky'
+      protocol: 'Odlúpanie s tepelnou asistenciou teplotne regulovaným nástrojom (80 °C). Znovu vyrovnať pomocou presnej akrylovej pozičnej prípravku.'
+      validation: 'Overenie tolerancie vzdialenosti (≤ ±1,5 mm), kontrola symetrie diamantového vzoru, 100% test lepenia okrajov.'
+    - defect: 'Preklep v brandingu / logu'
+      protocol: 'Okamžité zastavenie tlačovej linky. Zadržať všetky potlačené panely. Preskúmať vektorovú revíziu s klientom; nulové neschválené zmeny.'
+      validation: 'Kontrola farby spektrofotometrom (ΔE ≤ 1,5); 100% vizuálne overenie zarovnania textu voči vektorovému master PDF podpísanému klientom.'
+    - defect: 'Nesúlad balenia / chýbajúce SKU'
+      protocol: 'Karanténovať exportnú paletu. Rozbaliť a vykonať 100% položkovú kontrolu BOM (pumpa, plutva, leash, pádlo, opravná tuba).'
+      validation: 'Validácia dynamickej electronickej váhy na linke (odchýlka ±30 g); optická verifikácia 2D čiarového kódu.'
+
+nc_scrap:
+  tagline: Nulový únik na trh
+  title: Sledovaná šrotácia a likvidácia — protokol proti odklonu s nulovými vadami
+  body: |
+    Zahraniční partneri značiek potrebujú istotu, že neprešlé dosky sa nikdy nedostanú do sekundárneho maloobchodu, šedých trhov ani e-commerce kanálov. Dosky, ktoré nemožno uviesť do zhody, sa likvidujú pod sledovaným, zaznamenaným protokolom:
+
+    **1. Strihanie kovania a príslušenstva.** Pod dohľadom riaditeľa QA hydraulická nožnica odstráni všetky D-krúžky z nehrdzavejúcej ocele 316, popruhy nosných držadiel a pracky batožiny. Skupina inflatečného ventilu a základňa plutového boxu (US-Box / snap-in plutva) sa vystrihnú pri koreni dosky, čím sa odstránia všetky zachrániteľné komponenty.
+
+    **2. Zárezy drop-stitch a segmentácia bočných pásov.** Interné drop-stitch jadro sa priečne prereže cez dosku a palubu hlbokými krížovými zárezmi (≥ 50 cm na rez) a zosilnené bočné pásy sa prerežú aspoň na 4 segmenty — natrvalo sa zničí schopnosť tesnenia a vztlak.
+
+    **3. Video a foto trezor.** Likvidácia sa nahráva ako nestrihané 1080p video so zábermi zblízka na sériový čiarový kód, proces strihania, rezanie jadra a finálny odvážený šrot. Video sa hashuje (SHA-256) a archivuje na riadenom serveri ≥ 5 rokov.
+
+    **4. Certifikované zneškodnenie odpadu.** Všetky fragmenty PVC a drop-stitch sa odvážia, zaznamenajú do výstupnej knihy a prepravia výhradne kvalifikovanými partnermi na polymerový recycling — žiadny zvyšok neopúšťa prevádzku iným kanálom.
+
+    > **Záruka ochrany značky:** QINGDAO VATRAD GROUP CO., LTD. garantuje 100% likvidáciu neopraviteľných plavidiel mimo špecifikácie. Nulové továrenské sekundy ani kompromitované dosky sa nikdy nedostanú do sekundárneho maloobchodu, šedých trhov ani e-commerce kanálov. Certifikát šrotácie a likvidácie (VAT-QA-SCRAP-CERT-2026) zaznamenáva výrobok, šaržu, záver MRB, fotky svedkov a dvojitý podpis riaditeľa QA a riaditeľa závodu.
+
+nc_downloads:
+  tagline: Stiahnuteľné dokumenty QMS
+  title: Riadené dvojjazyčné dokumenty (PDF)
+  subtitle: Oficiálne dvojjazyčné dokumenty EN/ZH spoločnosti QINGDAO VATRAD GROUP.,LTD. — štruktúrované pod ISO 9001:2015 článok 8.7 a pripravené na audity zákazníkov, B2B technické whitepapery a riadenú distribúciu na podlaží továrne.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: SOP kontroly nezhodných výrobkov (PDF)
+      desc: 'Dvojjazyčné SOP založené na ISO 9001:2015 článku 8.7: 8-fázový uzavretý okruh kontroly, matica dispozícií vád SUP, dátová štruktúra NCR a záväzok kvality voči zákazníkovi.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: S
+      icon_bg: orange
+      title: Certifikát šrotácie a likvidácie (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: sledovateľnosť výrobku a šarže, záver MRB, 4-krokový protokol fyzickej likvidácie, polia fotiek svedkov a blok dvojitého podpisu.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: R
+      icon_bg: green
+      title: Riadenie riadeného prepracovania (stránka)
+      desc: 'Sprievodná stránka pre schválené metódové karty prepracovania neprievzdušnosti MC-RW-01 až MC-RW-06 a 7-krokový workflow riadeného prepracovania.'
+      link: '/factory/quality-inspection'
+      link_label: Zobraziť stránku
+    - icon: C
+      icon_bg: purple
+      title: Štandard kontroly zmien prepracovania (stránka)
+      desc: 'Formálna kontrola zmien ISO 9001 pre parametre prepracovania: ECR, klasifikácia rizika, schvaľovacia matica, validačný plán a Poisťovacie opatrenia Poka-Yoke — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Zobraziť stránku
+
+faqs:
+  tagline: Časté otázky
+  title: Časté otázky o kontrole kvality a vád pre globálnych kupujúcich
+  items:
+    - q: 'Ako garantujete, že prepracované dosky spĺňajú plné bezpečnostné normy?'
+      a: 'Každá prepracovaná doska sa považuje za nový kus a musí od nuly absolvovať presne ten istý kompletný testovací cyklus — pri opravách neprievzdušnosti kompletnú 24h tlakovú skúšku. Validáciu uvoľnenia vykonávajú nezávislí QC inšpektori, nie operátori prepracovania.'
+    - q: 'Expeduje továreň dosky s drobnými vzhľadovými odchýlkami bez nášho vedomia?'
+      a: 'Nikdy. Každá odchýlka ovplyvňujúca zákazníkom schválené zlaté vzorky, grafiku loga, farebné varianty alebo balenie vyžaduje pred uvoľnením zásielky formálnu písomnú Concession Agreement podpísanú klientom.'
+    - q: 'Čo sa stane, keď prepracovaná doska nezvládne reinšpekciu?'
+      a: 'Doska sa neuvoľní. Vracia sa na nové preskúmanie dispozície a ak ju nemožno uviesť do zhody, nahradí sa, zamietne alebo zlikviduje pod sledovaným protokolom šrotácie. Opakované zlyhanie tej istej triedy vady spúšťa CAPA zamerané na koreňovú príčinu.'
+    - q: 'Môžu sa neprešlé dosky predávať ako továrenské sekundy alebo cez iné kanály?'
+      a: 'Nie. Neopraviteľné dosky mimo špecifikácie sa fyzicky likvidujú pod sledovaným protokolom šrotácie — kovanie prestrihané, jadro a bočné pásy prerezené, video nahrané so SHA-256 hashom a archivované aspoň 5 rokov. Certifikát šrotácie a likvidácie podpisuje riaditeľ QA a riaditeľ závodu.'
+    - q: 'Ako sa posudzuje dotknutý rozsah pri nájdení vady?'
+      a: 'Rozsah sa preskúma podľa identifikácie výrobku, výrobnej šarže, šarže materiálu alebo komponentu, fázy procesu a príslušnej revízie dokumentu. Ak je zapojený ten istý lot materiálu, revízia grafiky alebo pracovisko, dotknuté výrobky sa zadržia a príslušne skontrolujú.'
+    - q: 'Potrebujete naše schválenie pred udelením ústupku?'
+      a: 'Áno. Každé prijatie pod zdokumentovaným ústupkom, ktoré ovplyvňuje požiadavky zákazníka — schválené vzorky, špecifikácia, grafika, balenie alebo kritériá prijatia — vyžaduje pred uvoľnením písomné schválenie zákazníka. Bez neho sa výrobok prepracuje podľa pôvodnej požiadavky, nahradí alebo zamietne.'
+    - q: 'Akú dokumentáciu dostaneme k nezhode?'
+      a: 'Záznam NCR pokrýva číslo NCR, fázu detekcie, výrobok/SKU, šaržu, príslušné revízie dokumentov, popis vady, zadržanie, dispozíciu, odkaz na pokyn na prepracovanie, výsledok reinšpekcie a schválenie uvoľnenia alebo uzavretia — dostupné podľa vašej projektovej dohody o kvalite.'
+
+cta:
+  title: Otázky kvality sa riešia riadeným procesom
+  desc: 'Zdieľajte svoje projektové požiadavky na kvalitu, inšpekciu alebo dokumentáciu už počas dopytu — vieme preskúmať príslušné kontrolné body pred vývojom vzoriek alebo plánovaním výroby.'
+  actions:
+    - text: Prediskutovať požiadavky na kvalitu
+      variant: primary
+      href: /contact
+    - text: Stiahnuť SOP kontroly NCP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Stiahnuť certifikát šrotácie (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

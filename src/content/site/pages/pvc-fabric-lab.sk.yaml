@@ -1,0 +1,111 @@
+meta:
+  title: 'Laboratórium PVC látok — testovanie materiálov pre dosky SUP'
+  description: 'Testovanie materiálov od vlákna po hotovú dosku: ťažná pevnosť, UV oxidácia, ohybnosť pri nízkych teplotách a odolnosť proti odieraniu pre PVC látky SUP.'
+back_text: 'Späť do centra R&D'
+home_label: 'Domov'
+
+hero:
+  tagline: 'Lab 01'
+  title: 'Laboratórium PVC látok'
+  subtitle: 'Vedecké testovanie materiálov — od vlákna po hotovú dosku'
+  image: 'https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp'
+  image_alt: 'Testovacie laboratórium PVC materiálov Vatrad'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Dosky sa stavajú z námorného PVC 1 680 DTEX s trojvrstvovým povlakom a drop-stitch jadrom dimenzovaným na 12–15 PSI. Každá príchodná šarža látky sa nezávisle testuje interne na ťažnú pevnosť (ISO 1421), retenciu po 2 000 hodinách expozície v xenónovej komore (ISO 4892), odieranie a ohybnosť pri nízkych teplotách — žiadna šarža nevojde do výroby len na základe dodávateľových technických listov.'
+  verified: 'september 2026'
+
+intro: 'Látka dosky je najkritickejší materiál nafukovacieho SUP. Musí zvládnuť stálu UV expozíciu, opakované cykly nafukovania, odieranie o móla a piesčité pristánia aj extrémne teplotné výkyvy — a pritom roky udržať konštrukčnú integritu. V {SITE.name} je naše laboratórium PVC látok venované výhradne charakterizácii, validácii a neustálemu zlepšovaniu látok, ktoré používame v každej doske, ktorú postavíme.'
+
+content_html: |
+  <h2>Základ každého nafukovacieho SUP</h2>
+  <p> Nespoliehame sa výhradne na technické listy dodávateľov. Každá šarža PVC a drop-stitch látky jadra, ktorá vstúpi do našej dielne, sa nezávisle testuje interne. To garantuje, že materiálová špecifikácia, ktorú zverejňujeme, je materiálový výkon, ktorý dostávate — šarža za šaržou, rok čo rok.</p>
+
+  <h2>Štandardizované testovacie vybavenie</h2>
+  <p>Naše laboratórium látok je vybavené priemyselnými prístrojmi zodpovedajúcimi skúšobným metódam ISO, ASTM a EN:</p>
+  <table>
+    <thead><tr><th>Vybavenie</th><th>Merané parametre</th><th>Norma</th></tr></thead>
+    <tbody>
+      <tr><td>Univerzálny ťahový tester (50 kN)</td><td>Trhacia sila, predĺženie pri trhu, šírenie trhu</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Xenónová klimatická komora</td><td>UV odolnosť (zmena farby, retencia pevnosti po 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Tester ohybu pri nízkych teplotách</td><td>Bod praskania od -30 °C do -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Taber tester odierania</td><td>Strata hmotnosti po 1000 cykloch (koleso CS-10)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Tlomer hrúbky (digitálny, rozlíšenie 0,001 mm)</td><td>Rovnomernosť naprieč šírkou role</td><td>ISO 2286-3</td></tr>
+      <tr><td>Tester hydrostatického tlaku</td><td>Odolnosť proti prenikaniu vody</td><td>ISO 811</td></tr>
+    </tbody>
+  </table>
+  <p class="text-sm text-gray-500">* Všetko vybavenie sa kalibruje ročne akreditovanými laboratóriami tretej strany.</p>
+
+  <h2>Od údajov k rozhodnutiu: typický testovací pracovný postup</h2>
+  <p>Keď dorazí nový kandidát látky, prechádza štandardizovaným sedemkrokovým kvalifikačným procesom:</p>
+  <ol>
+    <li><strong>Kontrola prijatia</strong> — vizuálna kontrola povrchových defektov, dierok a súladu rozmerov.</li>
+    <li><strong>Mapovanie hrúbky</strong> — 20-bodové meranie naprieč role; na prijatie sa vyžaduje CV &lt; 3%.</li>
+    <li><strong>Ťažné testovanie</strong> — 5 vzoriek v smere osnovy a útku. Minimum 3500 N/50 mm pre PVC 1100 dtex.</li>
+    <li><strong>UV kondicionovanie</strong> — 1000 h expozície v xenónovej komore; vyžaduje sa minimum 80% retencie pevnosti.</li>
+    <li><strong>Studený prask</strong> — 4 h pri -35 °C, potom ohyb o 180° cez 25 mm mandľu. Žiadne viditeľné praskliny.</li>
+    <li><strong>Odolnosť proti odieraniu</strong> — 1000 cyklov, strata hmotnosti ≤ 0,05 g.</li>
+    <li><strong>Schvaľovací podpis</strong> — látka sa uvoľní do výroby až po prejde všetkých siedmich braní.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Typické PVC 1100 dtex — retencia ťažnej pevnosti po UV expozícii</p>
+    <div class="flex items-end gap-3 h-40">
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
+        <span class="text-xs mt-1">0 h 100%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
+        <span class="text-xs mt-1">500 h 95%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
+        <span class="text-xs mt-1">1000 h 88%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
+        <span class="text-xs mt-1">2000 h 82%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
+        <span class="text-xs mt-1">Konkurencia ~65%</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Naša látka PVC 1100 dtex si udržiava &gt; 80% ťažnej pevnosti po 2000 h expozície v xenónovej komore, v porovnaní s typickými priemyselnými kvalitami, ktoré klesajú pod 70%.</p>
+  </div>
+
+  <h2>Náš profesionálny tím</h2>
+  <p>Laboratórium obsluhujú dvaja plnočasoví materiáloví inžinieri, každý s titulom z polymérnych vied alebo textilného inžinierstva a minimálne šesťročnou priemyselnou praxou. Podporujú ich traja technici, ktorí vykonávajú každodenné testovanie a logovanie údajov. Tím sa pravidelne zúčastňuje medzilaboratórnych round-robin skúšok organizovaných Medzinárodnou organizáciou pre normalizáciu (ISO) na validáciu presnosti našich testovacích metód.</p>
+
+  <h2>Riešime vaše najťažšie materiálové výzvy</h2>
+  <p>Každé pádlovacie prostredie je iné. Doska prevádzkovaná v tropoch čelí úplne iným UV a teplotným podmienkam než doska na nordickom jazere alebo púštnej nádrži. Naše laboratórium látok vám pomôže vybrať — alebo vyvinúť — materiálovú špecifikáciu optimalizovanú pre váš prevádzkový profil.</p>
+  <p>Nedávne vlastné riešenia zahŕňajú:</p>
+  <ul>
+    <li>Vysoko odolná PVC zmes pre prenájomnú flotilu, ktorej dosky pravidelne prichádzajú do kontaktu s piesčitými plážami a betónovými šachtami na spustenie (+40% životnosť proti odieraniu).</li>
+    <li>Nízko teplotná formulácia pre kanadský dealerský program zimného uskladnenia, testovaná do -50 °C bez krehnutia.</li>
+    <li>Farbovo stabilizovaná oranžová paluba pre tréningovú flotilu pátrania a záchrany, udržiavajúca viditeľnosť po 3 rokoch tropického slnka.</li>
+  </ul>
+  <p>Nepredávame „poličkové“ látky a nedúfame, že budú fungovať. Testujeme, validujeme a odporúčame — alebo vytvárame — riešenie šité na mieru vášmu konkrétnemu misijnému profilu. To je rozdiel {SITE.name}.</p>
+
+  <h2>Ako vám slúžime</h2>
+  <p>Keď k nám prinesiete materiálovú výzvu, môžete očakávať:</p>
+  <ol>
+    <li><strong>Konzultácia</strong> — prediskutujeme vaše prevádzkové prostredie, výkonnostné ciele a rozpočet.</li>
+    <li><strong>Návrh</strong> — vypracuje sa testovací plán s jasnými kritériami pass/fail a časovou osou.</li>
+    <li><strong>Vykonanie</strong> — naše laboratórium vykoná testy a vyprodukuje detailný report so surovými údajmi a komparatívnou analýzou.</li>
+    <li><strong>Odporúčanie</strong> — predstavíme materiálovú špecifikáciu vrátane alternatívnych možností, ak viaceré materiály spĺňajú vaše požiadavky.</li>
+    <li><strong>Follow-up</strong> — po dodaní zostávame k dispozícii na podporu pri akýchkoľvek materiálových otázkach v prevádzke.</li>
+  </ol>
+  <p>Naším cieľom nie je jednoducho predať vám dosku. Cieľom je zabezpečiť, aby doska, ktorú dostanete, spoľahlivo fungovala v podmienkach, v ktorých prevádzkujete — a to sa začína látkou.</p>
+
+cta:
+  title: 'Potrebujete vlastnú materiálovú špecifikáciu?'
+  subtitle: 'Kontaktujte náš tím materiálového inžinierstva a prediskutujte svoje požiadavky.'
+  actions:
+    - variant: primary
+      text: Kontaktujte náš laboratórny tím
+      href: /contact#project-brief
+    - text: Späť do centra R&D
+      href: /randdcenter

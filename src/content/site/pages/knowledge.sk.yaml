@@ -1,0 +1,111 @@
+meta:
+  title: 'Vedomosti — nafukovacie SUP a sprievodcovia OEM | {SITE}'
+  description: 'Báza vedomostí Vatrad: sprievodcovia o nafukovacích SUP, materiáloch pádlových dosiek, výbere dosiek a pohľady na odvetvie pre značky a profesionálov.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Centrum vedomostí'
+  title: 'Centrum vedomostí SUP'
+  subtitle: |
+    Štruktúrovaná báza vedomostí pokrývajúca technológiu nafukovacích SUP, 
+    bezpečnosť na vode, inžinierstvo dosiek a plánovanie dobrodružstiev.
+  taglineSection: 'Preskúmajte. Naučte sa. Vyraďte s istotou.'
+
+clusters:
+  tagline: 'Zoskupenia vedomostí'
+  title: 'Preskúmajte podľa témy'
+  subtitle: 'Hlboké ponory do technológií, bezpečnosti a zručností za každým produktom Vatrad.'
+  items:
+    - title: 'Sprievodcovia nákupom SUP'
+      description: 'Od výberu prvej dosky po pokročilé touring techniky —všetko o pádlovaní v stoji.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Ako si vybrať svoj prvý nafukovací SUP'
+        - 'Sprievodca veľkosťou a nosnosťou SUP'
+        - 'Najlepší SUP pre začiatočníkov, touring, jogu a preteky'
+        - 'Bežné chyby pri nákupe SUP, ktorým sa vyhnúť'
+        - 'Porovnanie nafukovacej a pevnej dosky'
+    - title: 'Inžinierstvo a technológia SUP'
+      description: 'Technické sprievodcovia o nafukovacích doskách SUP —materiály, konštrukčné metódy a výrobné procesy.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Hlboký ponor do drop-stitch technológie'
+        - 'Špecifikácie PVC vojenskej triedy'
+        - 'Fúzna laminácia vs lepenie'
+        - 'Technológia EVA peny a metódy grafiky'
+        - 'Typy ventilov SUP a systémy plutiev'
+    - title: 'Bezpečnosť a údržba SUP'
+      description: 'Základné bezpečnostné vedomosti pre každého pádlara —od výberu PFD po čítanie počasia až po starostlivosť o dosku a opravy.'
+      icon: 'tabler:shield'
+      topics:
+        - 'Checklist bezpečnosti SUP a požiadavky na PFD'
+        - 'Bezpečnosť viacerých komôr pre vzdialené vody'
+        - 'Sprievodca nafukovacím tlakom PSI SUP'
+        - 'Ukladanie dosiek a zimná starostlivosť'
+        - 'Techniky opravy nafukovacích dosiek'
+    - title: 'Zručnosti a techniky SUP'
+      description: 'Pádlovacie techniky, touring zručnosti a tréning kondície pre všetky úrovne zručností.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Pádlovacie techniky pre začiatočníkov'
+        - 'Zvládnutie zdokonaleného tempa'
+        - 'Plánovanie touringu a expedícií'
+        - 'Fitness SUP a pretekársky tréning'
+        - 'Zručnosti pre divokú vodu a rieky'
+    - title: 'Životný štýl SUP a špeciálne použitia'
+      description: 'Špecializované aktivity SUP —joga, rybolov, psy, rodiny a tipy na cestovanie.'
+      icon: 'tabler:heart'
+      topics:
+        - 'SUP joga a meditácia na vode'
+        - 'Rybolov z nafukovacieho SUP'
+        - 'Pádlovanie so psami a deťmi'
+        - 'Cestovanie so SUP letecky a autom'
+        - 'Príslušenstvo SUP a základná výbava'
+    - title: 'Porovnania SUP a referencie'
+      description: 'Porovnania vedno sebou, ktoré vám pomôžu robiť informované rozhodnutia.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP vs kajak — čo je správne pre vás?'
+        - 'Porovnanie materiálov PVC vs Hypalon'
+        - 'Bezpečnosť jednej komory vs viacerých komôr'
+        - 'Vysvetlenie materiálov dosiek SUP'
+        - 'UV tlač vs EVA bloková grafika'
+
+featured_guides:
+  tagline: 'Odporúčané sprievodcovia'
+  title: 'Najpopulárnejšie zdroje vedomostí'
+  items:
+    - title: 'Základy SUP'
+      href: '/knowledge'
+    - title: 'Nafukovací vs pevná doska'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Sprievodca bezpečnosťou na vode'
+      href: '/guides/safety-tips'
+    - title: 'Referencia materiálov'
+      href: '/knowledge'
+    - title: 'Sprievodca nákupom SUP'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'Sprievodca veľkosťami SUP'
+      href: '/size-guide'
+    - title: 'Technologické centrum SUP'
+      href: '/technology'
+    - title: 'Údržba SUP'
+      href: '/knowledge'
+    - title: 'Sprievodca touringu'
+      href: '/products/touring'
+    - title: 'Pádlovacie techniky'
+      href: '/knowledge'
+
+cta:
+  title: 'Začnite preskúmavať'
+  subtitle: 'Ponorte sa do našej bázy vedomostí a získajte informácie, ktoré potrebujete pre svoje ďalšie vodné dobrodružstvo.'
+  actions:
+    - variant: primary
+      text: 'Prezerať všetkých sprievodcov'
+      href: '/knowledge'
+    - text: 'Preskúmať graf vedomostí'
+      href: '/knowledge'

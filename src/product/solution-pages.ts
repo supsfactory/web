@@ -8955,6 +8955,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'Raspravite o svom školskom SUP programu',
     },
   ],
+  sk: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Výroba vlastných SUP',
+      metaTitle: 'Vývoj vlastných SUP | Prispôsobené riešenia pádlových dosiek',
+      metaDescription:
+        'Vyvíjajte vlastné produkty SUP so spoločnosťou iSupfactory. Podporujeme požiadavky na produkty, prispôsobenie, prototypy a výrobu pre firmy a organizácie.',
+      kicker: 'Výrobca vlastných SUP',
+      serviceType: 'Vývoj vlastných produktov SUP',
+      answer:
+        'Vyvíjame vlastné nafukovacie SUP, pevné dosky a príslušenstvo podľa vašej požiadavky — tvar, grafika, materiály a balenie — prostredníctvom inžinierstva, vzorkovania a výroby. Vlastné projekty začínajú od 90–100+ ks na rolu 150 m (objem); vzorky sa odosielajú do 7–12 dní a výroba trvá 25–35 dní po potvrdenom PO a akonte.',
+      h1: 'Vlastné produkty SUP postavené okolo vašich požiadaviek',
+      intro: [
+        'Potrebujete pádlové dosky vyrobené podľa vašej špecifikácie — tvar, grafika, materiály, balenie — a pritom sami neviesť továreň. My sme výrobný partner, ktorý preberie vašu požiadavku a vráti hotový produkt.',
+        'Každý projekt má určeného špecialistu, ktorý riadi dizajn, vzorky, výrobu a dodanie, takže vždy viete, v akej fáze je vaša objednávka.',
+      ],
+      scenario: {
+        title: 'Potrebujete dosky vyrobené podľa vašej špecifikácie',
+        body: 'Požiadavka na produkt — nie výber z katalógu. Vaše preferencie tvaru, vaša grafika, vaša úroveň kvality, vaše balenie. Konštruujeme, vzorkujeme a vyrábame na overených platformách s flexibilitou od prvej malej série.',
+      },
+      pairs: [
+        {
+          problem: 'Továrenské katalógy ponúkajú len skladové dizajny, ktoré nemôžete zmeniť.',
+          solution: 'Vyrábame vlastné dosky s vašimi tvarmi, grafikou a špecifikáciami — od prvej vzorky po plné výrobné série.',
+        },
+        {
+          problem: 'Vysoké minimálne objednávky vás viažu na zásoby ešte pred overením trhu.',
+          solution: 'Výroba vlastných dosiek v štandardných objemoch začína od 90–100+ ks na dizajn, pričom pilotné série na existujúcich platformách začínajú od 20–50 ks — prvé série teda zostávajú malé a cena za kus spravodlivá.',
+        },
+        {
+          problem: 'Nemáte na svojej strane dizajnérsky ani inžiniersky tím.',
+          solution: 'Náš interný dizajnérsky a inžiniersky tím premení nápad, skicu alebo referenčnú dosku na výkresy pripravené na výrobu.',
+        },
+        {
+          problem: 'Neznáma kvalita továrne a pomalá komunikácia.',
+          solution: 'Projektový špecialista zodpovedá za vzorky, QC milníky a termíny dodania od začiatku do konca — jeden kontaktný bod, jasné informácie.',
+        },
+      ],
+      steps: [
+        { title: 'Odošlite svoj projekt', body: 'Povedzte nám svoje požiadavky alebo zdieľajte skice a referenčné obrázky.' },
+        { title: 'Dizajn a vzorka', body: 'Vyvíjame výkresy a odosielame fyzickú vzorku do 7–12 dní.' },
+        { title: 'Schválenie a výroba', body: 'Po vašom schválení prebieha výroba 25–35 dní s viacbodovým QC.' },
+        { title: 'Dodanie a opätovná objednávka', body: 'Celosvetový export s profesionálnym balením a podpora opätovných objednávok pri konzistentnej kvalite.' },
+      ],
+      caseStudy: {
+        title: 'Rozšírenie produktovej línie outdoorovej značky',
+        body: 'Značka outdoorového vybavenia vstúpila do pádlových športov s touring doskou pod vlastnou značkou. Dosku sme vyvinuli z hrubej skice, schválenie vzorky dosiahli za 15 dní a prvú výrobnú sériu vyrobili za 25–35 dní.',
+        tags: ['Vývoj dosky', 'Grafika so značkou', 'Prvá výrobná séria'],
+      },
+      faqs: [
+        {
+          q: 'Môžete vyvinúť produkt SUP z môjho nápadu?',
+          a: 'Áno. Pomáhame vyhodnotiť vaše požiadavky a vyvinúť riešenie pripravené na výrobu — od konceptu a výkresov po fyzickú vzorku.',
+        },
+        {
+          q: 'Môžem prispôsobiť grafiku a farby SUP?',
+          a: 'Áno. Vlastnú grafiku, farby a prvky brandingu možno vyvinúť podľa požiadaviek projektu.',
+        },
+        {
+          q: 'Aká je minimálna objednávka pre výrobu vlastných SUP?',
+          a: 'Výroba v štandardných objemoch začína od 90–100+ ks na dizajn, s pilotnými sériami od 20–50 ks na existujúcich platformách. Väčšie množstvá prinášajú lepšiu cenu za kus a opätovné objednávky si uchovávajú vaše nástroje a dizajny.',
+        },
+        {
+          q: 'Čo všetko možno na doske prispôsobiť?',
+          a: 'Tvar a rozmery, konštrukciu a materiály, grafiku a logá, rozloženie EVA podložky, príslušenstvo (pádlo, pumpa, taška) a balenie.',
+        },
+        {
+          q: 'Poskytujete vzorky pred výrobou?',
+          a: 'Áno — pred každou výrobnou sériou sa vyrobí a schváli fyzická vzorka. Čas vzorkovania je zvyčajne 7–12 dní.',
+        },
+        {
+          q: 'Môžete pracovať len s mojimi značkovými podkladmi, bez plného dizajnérskeho tímu?',
+          a: 'Áno. Náš dizajnérsky tím vyvíja grafiku pripravenú na výrobu z vášho loga, farieb značky alebo hrubého konceptu.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Prediskutujte svoj projekt vlastného SUP',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Pádlové dosky so súkromnou značkou',
+      metaTitle: 'Výroba SUP so súkromnou značkou | Vlastná výroba SUP',
+      metaDescription:
+        'iSupfactory poskytuje existujúcim značkám podporu výroby SUP so súkromnou značkou a pomáha vyvíjať prispôsobené produkty SUP od špecifikácií po výrobu.',
+      kicker: 'Pádlové dosky so súkromnou značkou',
+      serviceType: 'Výroba SUP so súkromnou značkou',
+      answer:
+        'Súkromná značka umiestni vašu značku na overené SUP platformy pripravené na výrobu bez nových nástrojov. Zvoľte základný model, použite svoje logo, farby, balenie a príslušenstvo a objednávajte od 90–100+ ks na rolu 150 m (objem). Je to najrýchlejšia a najmenej riziková cesta k uvedeniu na trh; vzorky trvajú 7–12 dní a výroba 25–35 dní po PO.',
+      h1: 'Podpora výroby SUP so súkromnou značkou pre vašu značku',
+      intro: [
+        'Výroba so súkromnou značkou vám umožňuje uviesť na trh líniu pádlových dosiek pod vlastnou značkou bez investícií do nástrojov alebo továrne. Vaše logo, farby a balenie idú na platformy s overenou kvalitou a množstvá rastú s dopytom.',
+        'Pokrývame produktovú stranu, aby ste sa vy mohli sústrediť na značku: dizajn, balenie a správu opätovných objednávok preberáme my.',
+      ],
+      scenario: {
+        title: 'Máte značku — a potrebujete pod ňou produkt',
+        body: 'Identita značky bez zásob. Chcete predajnú líniu pádlových dosiek nesúcu vaše meno, v množstve zodpovedajúcom vašej fáze — od prvej validačnej šarže po opakované flotily.',
+      },
+      pairs: [
+        {
+          problem: 'Branding len na samolepke — produkt stále vyzerá genericky.',
+          solution: 'Plná integrácia značky: grafika dosky, logo, rozloženie EVA podložky, pádlo, pumpa, taška a balenie so značkou.',
+        },
+        {
+          problem: 'Prvé objednávky vás nútia kupovať stovky kusov, ktoré možno nepredáte.',
+          solution: 'Začnite pilotnou šaržou 20–50 ks na štandardnej platforme a potom prejdite na štandardnú objemovú sériu od 90–100+ ks — overte trh pred veľkými šaržami.',
+        },
+        {
+          problem: 'Rozvoj dizajnu a balenia sa zdá nedosiahnuteľný.',
+          solution: 'Náš dizajnérsky tím premení vaše značkové podklady na grafiku dosky a balenia pripravenú na výrobu.',
+        },
+        {
+          problem: 'Opätovné objednávky kolíšu v kvalite alebo dostupnosti.',
+          solution: 'Nástroje a dizajny zostávajú vaše a opätovné objednávky prebiehajú na tých istých overených platformách pri konzistentnej kvalite.',
+        },
+      ],
+      steps: [
+        { title: 'Zdieľajte svoju značku', body: 'Pošlite svoje logo, farby a prípadné existujúce značkové podklady.' },
+        { title: 'Vývoj grafiky', body: 'Navrhujeme grafiku dosky, rozloženie EVA a balenie okolo vašej značky.' },
+        { title: 'Schváľte vzorku', body: 'Fyzická vzorka potvrdí farby, povrchovú úpravu a balenie.' },
+        { title: 'Výroba a dodanie', body: 'Výroba prebieha do vášho množstva, s QC a exportom riešenými od začiatku do konca.' },
+      ],
+      caseStudy: {
+        title: 'Nová značka, prvá výrobná objednávka',
+        body: 'Športový maloobchodník uviedol na trh vlastnú líniu pádlových dosiek len z loga. Vyvinuli sme kompletnú grafiku dosky a balenia, vyrobili prvú sériu 50 ks na testovanie trhu a potom prešli na plnú výrobnú objednávku v rámci jednej sezóny.',
+        tags: ['Rozvoj značky', 'Dizajn balenia', 'Škálovaná výroba'],
+      },
+      faqs: [
+        {
+          q: 'Čo je výroba SUP so súkromnou značkou?',
+          a: 'Výroba SUP so súkromnou značkou umožňuje firmám predávať produkty SUP pod vlastnou značkou s prispôsobenými špecifikáciami a výrobnou podporou.',
+        },
+        {
+          q: 'Môžu existujúce značky vyvíjať nové produkty SUP?',
+          a: 'Áno. iSupfactory podporuje značky, ktoré sa chcú rozšíriť do produktov SUP — výber produktu, úprava špecifikácií, vlastná grafika a výroba.',
+        },
+        {
+          q: 'Čo zahŕňa program SUP so súkromnou značkou?',
+          a: 'Vaša značka na samotnej doske — grafika, logo, EVA podložka — plus prípadné pádlo, pumpa, batoh a balenie so značkou: kompletný predajný produkt pod vaším menom.',
+        },
+        {
+          q: 'Môže sa dizajn medzi objednávkami zmeniť?',
+          a: 'Áno. Keď sú značkové podklady pripravené na výrobu, opätovné objednávky môžu kedykoľvek obnoviť grafiku, farby alebo balenie.',
+        },
+        {
+          q: 'Máme len logo. Môžete nám aj tak pomôcť?',
+          a: 'Áno. Náš dizajnérsky tím vyvíja kompletnú grafiku dosky a balenia z vášho loga a farieb značky.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Prediskutujte svoj projekt súkromnej značky',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Pádlové dosky pre rezorty',
+      metaTitle: 'Vlastné vybavenie SUP pre rezorty | Dosky so značkou',
+      metaDescription:
+        'Vytvorte prispôsobené vybavenie SUP pre rezorty a hotely s doskami so značkou, príslušenstvom a výrobnou podporou od iSupfactory.',
+      kicker: 'Pádlové dosky pre rezorty',
+      serviceType: 'Vybavenie SUP pre rezorty a hotely',
+      answer:
+        'Dodávame nafukovacie SUP so značkou pre rezorty a hotely, vytvorené na každodenné používanie hosťami: drop-stitch konštrukcia na vysoký tlak, zosilnené švy a stupňovité MOQ od 20–50 pilotných kusov až po 90–100+ pri nasadení flotíl. Dosky nesú vaše logo a farby a radiíme so skladovaním, údržbou a harmonogramom opätovných objednávok.',
+      h1: 'Riešenia vlastného vybavenia SUP pre rezorty a hotely',
+      intro: [
+        'Flotily pádlových dosiek v rezortoch musia zvládnuť každodenné používanie hosťami, dať sa medzi sezónami ľahko skladovať a niesť vašu značku. Staviame odolné, hosťom prispôsobené dosky vo vašich farbách a štruktúrujeme program flotily okolo vašej prevádzky.',
+        'Množstvá odporúčame na základe vzorcov používania, nie odhadov — a programy opätovných objednávok udržiavajú flotilu čerstvú sezónu po sezóne.',
+      ],
+      scenario: {
+        title: 'Prevádzkujete vodné aktivity pre hostí',
+        body: 'Hostia očakávajú zapamätateľný zážitok na vode a vybavenie reprezentuje vaše zariadenie. Potrebujete dosky dostatočne odolné na každodenný prenájom, ľahko skladovateľné a opatrené značkou ladiacou s rezortom.',
+      },
+      pairs: [
+        {
+          problem: 'Hosťovské flotily sa pri každodennom prenájme rýchlo opotrebúvajú.',
+          solution: 'Prenájmová konštrukcia so zosilnenými bočnicami a materiálmi odolnými voči UV, vytvorená na opakované použitie.',
+        },
+        {
+          problem: 'Skladovací priestor je mimo sezóny obmedzený.',
+          solution: 'Nafukovacie možnosti vhodné na skladovanie, ktoré sa po skončení sezóny zmestia do skrine.',
+        },
+        {
+          problem: 'Vybavenie vyzerá genericky, nie ako vaše zariadenie.',
+          solution: 'Grafika na celej doske, logá a EVA branding vo farbách vášho rezortu — vrátane príslušenstva so značkou.',
+        },
+        {
+          problem: 'Nahradzovanie a obnova flotily je nekoordinovaná.',
+          solution: 'Program opätovných objednávok flotily s konzistentnou kvalitou, podporou náhradných dielov a férovým usmernením o množstvách.',
+        },
+      ],
+      steps: [
+        { title: 'Opíšte svoju prevádzku', body: 'Počet hostí, brehová línia, skladovanie a dĺžka sezóny.' },
+        { title: 'Získajte plán flotily', body: 'Odporúčame typy dosiek a množstvá na základe vzorcov používania.' },
+        { title: 'Schválenie vzorky so značkou', body: 'Vaše farby a logo potvrdené na fyzickej doske.' },
+        { title: 'Prevezmite a udržiavajte', body: 'Dodanie, náhradné diely a program opätovných objednávok pre budúce sezóny.' },
+      ],
+      caseStudy: {
+        title: 'Hosťovská flotila pobrežného rezortu',
+        body: 'Pobrežný rezort vybavil svoj plážový program 40 nafukovacími doskami so značkou vo farbách rezortu, vrátane pádel a púmp so značkou. Dosky sa mimo sezóny skladujú v jednej skrini a flotila bola po druhej sezóne obnovená pri konzistentnej kvalite.',
+        tags: ['Hosťovská flotila so značkou', 'Skladovanie nafukovacích dosiek', 'Sezónna obnova'],
+      },
+      faqs: [
+        {
+          q: 'Môžu rezorty prispôsobiť vybavenie SUP svojím logom?',
+          a: 'Áno. Rezorty môžu prispôsobiť grafiku, farby a príslušenstvo podľa požiadaviek projektu — branding celej dosky vo farbách vášho zariadenia.',
+        },
+        {
+          q: 'Môžete dodať viac kusov SUP pre prevádzku rezortu?',
+          a: 'Áno. Výrobné riešenia možno vyvinúť na základe požiadaviek flotily, od úvodnej flotily po programy sezónnej obnovy.',
+        },
+        {
+          q: 'Koľko dosiek potrebuje rezort?',
+          a: 'Väčšina rezortov začína s 20–50 doskami a škáluje podľa dopytu. Množstvá odporúčame na základe počtu vašich hostí a brehovej línie, nie odhadov.',
+        },
+        {
+          q: 'Sú nafukovacie dosky vhodné na použitie v rezortoch?',
+          a: 'Áno. Moderné nafukovacie dosky SUP sú mimoriadne odolné a oveľa ľahšie sa skladujú a prepravujú — obľúbená voľba pre rezorty s obmedzeným skladovacím priestorom.',
+        },
+        {
+          q: 'Môže flotila niesť naše logo a farby?',
+          a: 'Áno — grafika na celej doske, tlač loga, EVA branding a príslušenstvo so značkou sú všetko súčasťou programu pre rezorty.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Vyžiadajte si riešenie SUP pre rezorty',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Vlastné SUP dosky pre tímy',
+      metaTitle: 'Vlastné vybavenie SUP pre kluby a tímy',
+      metaDescription:
+        'iSupfactory poskytuje prispôsobené riešenia vybavenia SUP pre kluby, tímy a eventy vrátane grafiky, špecifikácií a výrobnej podpory.',
+      kicker: 'Vlastné SUP dosky pre tímy',
+      serviceType: 'Vybavenie SUP pre kluby a tímy',
+      answer:
+        'Kluby a tímy získavajú odolné, konzistentné flotily vo svojich farbách: umiestnenie loga, vlastné dĺžky pádel a sady príslušenstva na jednej štandardizovanej špecifikácii dosky, takže opravy a náhradné diely zostávajú jednoduché naprieč opätovnými objednávkami. MOQ začína od 90–100+ ks (objem); na prvé overenie špecifikácie sú k dispozícii pilotné série od 20–50 ks.',
+      h1: 'Vlastné vybavenie SUP pre kluby a tímy',
+      intro: [
+        'Pádlové kluby potrebujú dosky, ktoré zvládnu každodenné tréningy, vyzerajú ako tím a zostávajú konzistentné naprieč opätovnými objednávkami. Vyrábame vlastné tímové dosky s názvom a farbami vášho klubu za flotilové ceny.',
+        'Klubové programy zahŕňajú aj praktickú stránku: náhradné diely, usmernenie k opravám a podporu opätovných objednávok pri rovnakej kvalite.',
+      ],
+      scenario: {
+        title: 'Váš klub prevádzkuje tréningy a tímové aktivity',
+        body: 'Dosky členovia denne používajú a reprezentujú klub na eventoch a regatách. Chcete odolné tímové vybavenie s klubovým brandingom, a pritom sami neriadite vzťahy s továrnou.',
+      },
+      pairs: [
+        {
+          problem: 'Tréningové dosky sú vystavené náročnému opakovanému používaniu.',
+          solution: 'Zosilnená konštrukcia vytvorená na každodenné profesionálne používanie, s usmernením k opravám a podporou náhradných dielov.',
+        },
+        {
+          problem: 'Flotily pôsobia nejednotne a bez značky.',
+          solution: 'Názov klubu, farby a logo vytlačené na každej doske pre jednotnú tímovú flotilu.',
+        },
+        {
+          problem: 'Rozširovanie flotily znamená hľadanie zodpovedajúcich skladových kusov.',
+          solution: 'Opätovné objednávky prebiehajú na tých istých overených platformách, takže nové dosky ladia s existujúcimi.',
+        },
+        {
+          problem: 'Rozpočty flotíl sú napäté.',
+          solution: 'Flotilové ceny a určený kontakt pre opätovné objednávky, diely a otázky údržby.',
+        },
+      ],
+      steps: [
+        { title: 'Povedzte nám o klube', body: 'Počet členov, typy tréningov a súčasné vybavenie.' },
+        { title: 'Vyberte typy dosiek', body: 'Tréningové, začiatočnícke a tímové tvary zladené s vašim programom.' },
+        { title: 'Pridajte klubový branding', body: 'Vaše meno, farby a logo na doskách a príslušenstve.' },
+        { title: 'Objednajte a rastite', body: 'Dodávky flotily, náhradné diely a konzistentné opätovné objednávky.' },
+      ],
+      caseStudy: {
+        title: 'Obnova flotily klubu',
+        body: 'Pádlový klub si zmenil značku a obnovil flotilu 25 tréningovými doskami so značkou a náhradnými dielmi. Členovia trénujú na jednotnom vybavení a klub rozšíril flotilu v nasledujúcej sezóne identickou opätovnou objednávkou.',
+        tags: ['Klubový branding', 'Obnova flotily', 'Podpora dielov'],
+      },
+      faqs: [
+        {
+          q: 'Môžu SUP kluby prispôsobiť tímové dosky?',
+          a: 'Áno. Kluby môžu prispôsobiť grafiku, farby a konfigurácie produktov — názov klubu, farby a logo na každej doske.',
+        },
+        {
+          q: 'Môžete podporiť výrobu SUP viazanú na eventy?',
+          a: 'Áno. Plánovanie výroby možno vyvinúť podľa požiadaviek eventu, vrátane dosiek a príslušenstva v edícii eventu.',
+        },
+        {
+          q: 'Ktoré dosky sú najlepšie na klubový tréning?',
+          a: 'Stabilné, odolné dosky prispôsobené úrovni vašich členov — široké začiatočnícke tvary na výuku, touring tvary na tréning na dlhé vzdialenosti.',
+        },
+        {
+          q: 'Ponúkate flotilové ceny pre kluby?',
+          a: 'Áno — objemové ceny sa vzťahujú na klubové flotily, s určeným kontaktom pre opätovné objednávky, diely a otázky údržby.',
+        },
+        {
+          q: 'Môžu sa poškodené dosky opraviť alebo vymeniť?',
+          a: 'Poskytujeme náhradné diely, usmernenie k opravám a podporu opätovných objednávok, aby flotila zostala konzistentná.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Prediskutujte svoj klubový projekt SUP',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Školský program pádlových dosiek',
+      metaTitle: 'Školské vybavenie SUP | Vlastné pádlové dosky pre vzdelávanie',
+      metaDescription:
+        'Poskytnite bezpečné a spoľahlivé riešenia vybavenia SUP pre školy, tábory a organizácie s prispôsobenou výrobnou podporou od iSupfactory.',
+      kicker: 'Školský program pádlových dosiek',
+      serviceType: 'Vybavenie SUP pre školy a programy',
+      answer:
+        'Pre školy a vzdelávacie programy dodávame stabilné dosky vhodné pre začiatočníkov s vytlačeným bezpečnostným usmernením, polstrovanými pádlami a ochranným príslušenstvom, dimenzované podľa počtu vašich tried a skladovacích možností. Štandardná objemová šarža je 90–100+ ks na rolu 150 m s pilotnými sériami od 20–50 ks; lehoty podporujú školský obstarávací cyklus.',
+      h1: 'Bezpečné a spoľahlivé riešenia SUP pre školy a programy',
+      intro: [
+        'Školy prevádzkujú pádlové športy inak: veľké triedy, zmiešané úrovne schopností, prísne bezpečnostné požiadavky a vzdelávacie rozpočty. Náš školský program poskytuje stabilné dosky vhodné pre začiatočníkov, možnosti balíkov zodpovedajúce veľkostiam tried a usmernenie z pohľadu inštruktorov.',
+        'Hromadné dodávky a podpora opätovných objednávok udržiavajú vybavenie dostupné rok čo rok pre nové ročníky študentov.',
+      ],
+      scenario: {
+        title: 'Učíte študentov pádlovým športom',
+        body: 'Triedy sú veľké a úrovne schopností sa rôznia. Potrebujete dosky stabilné a bezpečné pre začiatočníkov, množstvá zodpovedajúce veľkostiam tried a program vybavenia, ktorý sedí do školského rozpočtu a obstarávacieho cyklu.',
+      },
+      pairs: [
+        {
+          problem: 'Študenti potrebujú na vode maximálnu stabilitu.',
+          solution: 'Široké začiatočnícke dosky s vysokým objemom a viacmiestne dosky navrhnuté tak, aby odpúšťali chyby začiatočníkom.',
+        },
+        {
+          problem: 'Veľkosti tried vyžadujú konzistentné vybavenie vo veľkom meradle.',
+          solution: 'Programové hromadné ceny pre množstvá tried, s rovnakou kvalitou na každej doske.',
+        },
+        {
+          problem: 'Inštruktori zabezpečujú bezpečnosť s obmedzenou pomocou.',
+          solution: 'Dosky prichádzajú s jasným návodom na používanie a my radiíme s množstvami a rozložením pre vašu vodnú plochu.',
+        },
+        {
+          problem: 'Vybavenie musí prežiť viacero ročníkov študentov.',
+          solution: 'Zosilnená konštrukcia plus náhradné diely a podpora opätovných objednávok pre dlhý život programu.',
+        },
+      ],
+      steps: [
+        { title: 'Zdieľajte svoj program', body: 'Veľkosti tried, vodná plocha, zostava inštruktorov a cyklus rozpočtu.' },
+        { title: 'Zostavte balík', body: 'Typy dosiek a množstvá zladené s výukou, nie s odhadmi.' },
+        { title: 'Schváľte vzorku', body: 'Overte stabilitu, konštrukciu a povrchovú úpravu na fyzickej doske.' },
+        { title: 'Dodajte a obnovujte', body: 'Hromadné dodávky, náhradné diely a opätovné objednávky pre nové ročníky.' },
+      ],
+      caseStudy: {
+        title: 'Školský program vodných športov',
+        body: 'Škola spustila voliteľný predmet pádlových športov so začiatočníckou flotilou 15 dosiek a viacmiestnymi doskami na prvé hodiny. Inštruktori hlásili rýchlejší pokrok v prvej lekcii na stabilných platformách a program obnovil vybavenie zodpovedajúcou opätovnou objednávkou v nasledujúcom roku.',
+        tags: ['Začiatočnícka flotila', 'Spustenie programu', 'Obnovovacie objednávky'],
+      },
+      faqs: [
+        {
+          q: 'Aké vybavenie SUP je vhodné pre školy?',
+          a: 'Výber vybavenia SUP závisí od veku používateľov, prostredia používania a požiadaviek programu — široké, stabilné dosky sú štandardnou voľbou na výuku.',
+        },
+        {
+          q: 'Môžu školy prispôsobiť vybavenie SUP?',
+          a: 'Áno. Školy môžu prispôsobiť grafiku, farby a balíky vybavenia podľa svojho programu.',
+        },
+        {
+          q: 'Ktoré dosky sú najlepšie na školské hodiny SUP?',
+          a: 'Široké, stabilné začiatočnícke dosky a viacmiestne dosky sú ideálne — ich objem odpúšťa chyby začiatočníkom a drží ich stabilné pod viacerými jazdcami.',
+        },
+        {
+          q: 'Môžu množstvá zodpovedať veľkostiam našich tried?',
+          a: 'Áno — programové ceny sa stavajú okolo množstiev tried a čísla odporúčame na základe vašej vodnej plochy a rotácie.',
+        },
+        {
+          q: 'Pracujete s časovými rámami školského obstarávania?',
+          a: 'Áno. Lehoty vzoriek a výroby plánujeme okolo školských rozpočtových a sezónnych cyklov.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Prediskutujte svoj školský program SUP',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

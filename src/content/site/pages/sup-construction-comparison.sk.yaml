@@ -1,0 +1,123 @@
+meta:
+  title: 'Porovnanie konštrukcií SUP — Jednovrstvové vs dvojvrstvové vs drop-stitch PVC | iSupfactory'
+  description: 'Porovnanie konštrukcií nafukovacích SUP: jednovrstvové PVC, dvojvrstvové PVC a drop-stitch jadro — tuhosť, hmotnosť, odolnosť, cena a najlepšie použitie.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Sprievodca konštrukciou'
+  title: 'Porovnanie konštrukcií SUP'
+  subtitle: 'Tri typy konštrukcie, jedna výrobná linka. Pochopte kompromisy v tuhosti, hmotnosti, odolnosti a cene medzi jednovrstvovým PVC, dvojvrstvovým PVC a doskami SUP s drop-stitch jadrom — a ktorá zodpovedá vášmu cieľovému jazdcovi a trhovej pozícii.'
+
+answer:
+  label: 'Rýchle porovnanie'
+  text: 'Jednovrstvové PVC je najľahšie a najdostupnejšie cenovo — najlepšie pre príležitostných jazdcov a cenovo citlivé trhy. Dvojvrstvové PVC pridáva druhú PVC vrstvu pre tuhosť a odolnosť pri strednej hmotnosti — priemyslový štandard pre prenájmové flotily a stredné značky. Drop-stitch jadro s PVC shellom prináša najvyššiu tuhosť a toleranciu tlaku — preferované pre výkon, surf a ťažších jazdcov. Všetky tri konštrukcie sa vyrábajú na tej istej výrobnej linke s rovnakými QC bránami; rozdiel je v materiáloch a krokoch laminácie.'
+  verified: 'september 2026'
+
+comparison_table:
+  tagline: Bok po boku
+  title: 'Porovnanie typov konštrukcie'
+  headers:
+    - 'Atribút'
+    - 'Jednovrstvové PVC'
+    - 'Dvojvrstvové PVC'
+    - 'Drop-stitch jadro + PVC shell'
+  rows:
+    - - 'Tuhosť (PSI rating)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Hmotnosť (doska 11 ft)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Odolnosť'
+      - 'Dobrá — rekreačné použitie'
+      - 'Veľmi dobrá — prenájom a komerčné použitie'
+      - 'Vynikajúca — výkon a ťažší jazdec'
+    - - 'Vrstvy konštrukcie'
+      - '1 vrstva PVC + drop-stitch jadro'
+      - '2 vrstvy PVC + drop-stitch jadro'
+      - 'Zosilnený drop-stitch + PVC shell + rubová páska'
+    - - 'Typické použitie'
+      - 'Vstupná úroveň, príležitostné, cenovo citlivé trhy'
+      - 'All-around, prenájom, kluby, stredné značky'
+      - 'Touring, surf, ťažší jazdci, prémiové značky'
+    - - 'Relatívna cena'
+      - 'Najnižšia'
+      - 'Stredná'
+      - 'Vyššia'
+    - - 'Metóda zvárania'
+      - 'RF tepelne utesnené švy'
+      - 'RF tepelne utesnené švy + laminácia'
+      - 'RF tepelne utesnené švy + zosilnené ruby'
+    - - 'Štandard tlakovej skúšky'
+      - 'Skúška udržania 18,0 PSI'
+      - 'Skúška udržania 18,0 PSI'
+      - 'Skúška udržania 18,0 PSI (dimenzované vyššie)'
+
+use_cases:
+  tagline: Ktorá konštrukcia pre ktorého kupujúceho
+  title: 'Priraďte konštrukciu k vášmu cieľovému trhu'
+  subtitle: 'Voľba konštrukcie nie je len rozhodnutie o cene — definuje zážitok jazdca, profil záručného rizika a značkové pozicionovanie, ktoré môžete udržať.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Jednovrstvové pre vstupnú úroveň a objem'
+      desc: 'Najľahšia doska na najnižšej cenovej úrovni. Ideálne pre značky cielene na prvých kupujúcich, veľkoplošný maloobchod a online marketplace, kde je cena hlavným motorom nákupu. Prijateľná tuhosť pre pádlovanie po pokojnej vode pri strednom PSI. Nižšia miera záručných reklamácií pri použití v rozsahu dimenzovaného tlaku.'
+      link_label: 'Pozrite OEM dosky vstupnej úrovne'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Dvojvrstvové pre prenájom a komerčné použitie'
+      desc: 'Ťahací kôň konštrukcie pre prenájmové flotily, kluby, rezorty a školské programy. Extra vrstva PVC odoláva nárazom, UV expozícii a dennému zaobchádzaniu, ktoré v komerčnom prostredí ničia jednovrstvové dosky. Vyššia tolerancia tlaku znamená tuhšiu jazdu pre ťažších jazdcov. Najpopulárnejšia úroveň konštrukcie globálne.'
+      link_label: 'Riešenia pre prenájom a rezorty'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-stitch jadro pre výkon'
+      desc: 'Maximálna tuhosť pre touring, surf, rybolov a aplikácie pre ťažších jazdcov. Zosilnená konštrukcia rubov a vyšší PSI rating prinášajú výkon ako na pevnej doske v prenositeľnom balení. Preferované výkonnostnými značkami a skúsenými pádlarmi. Vyššia cena materiálov, ale silnejšie pozicionovanie značky a nižšia miera záručných reklamácií na kus.'
+      link_label: 'Vývoj výkonnostnej dosky'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Kľúčové faktory nad rámec typu konštrukcie'
+  body: |
+    Typ konštrukcie je jedna premenná výkonu dosky. Tri ďalšie faktory sú rovnako dôležité alebo dôležitejšie:
+
+    - **Hustota drop-stitch** — Počet vlákien na palec určuje, ako rovnomerne si doska drží tvar pod tlakom. Používame 96 vlákien/palec ako štandard a 140 vlákien/palec pre výkonnostné zostavy. Vyššia hustota = plochšia doska = lepší klz.
+    - **Trieda a hrúbka PVC** — Nie všetko PVC je rovnaké. Kórejské importované PVC s hrúbkou 0,7 mm má vyššiu pevnosť v trhu a odolnosť voči UV než tenšie alternatívy. Triedu materiálu špecifikujeme podľa projektu.
+    - **Konštrukcia rubov** — Jednovrstvové ruby sú najčastejším miestom zlyhania na lacných doskách. Dvojvrstvové a zosilnené rubové pásky dramaticky znižujú riziko prepichnutia rubu. Všetky naše dosky používajú zosilnené ruby bez ohľadu na úroveň konštrukcie.
+
+faqs:
+  tagline: FAQ
+  title: 'Konštrukcia SUP — často kladené otázky'
+  items:
+    - q: 'Ktorý typ konštrukcie si mám vybrať pre svoju značku?'
+      a: 'Závisí od vášho cieľového trhu a cenového pozicionovania. Vstupná úroveň a veľkoplošný maloobchod: jednovrstvové. Prenájmové flotily, kluby a stredné značky: dvojvrstvové. Výkon, touring a prémiový segment: drop-stitch jadro. Väčšina značiek začína s dvojvrstvovým ako najlepším balansom ceny, odolnosti a zážitku jazdca. Odporúčame podľa vášho konkrétneho trhu počas posúdenia realizovateľnosti.'
+    - q: 'Môžem ponúkať viacero úrovní konštrukcie pod jednou značkou?'
+      a: 'Áno — mnoho značiek ponúka dve alebo tri úrovne. Všetky tri konštrukcie vyrábame na tej istej linke s rovnakými QC bránami, takže môžete miešať typy konštrukcií v rámci jednej objednávky. Tvar trupu a grafika môžu byť medzi úrovňami identické; mení sa len konštrukcia a materiály.'
+    - q: 'Aký je štandard tlakovej skúšky pre všetky konštrukcie?'
+      a: 'Každá doska bez ohľadu na typ konštrukcie prechádza skúškou udržania 18,0 PSI s automatickým zamietnutím pri poklesu tlaku nad 0,50 PSI za 24 hodín. Jednovrstvové dosky sú dimenzované na jazdný tlak 12–15 PSI, dvojvrstvové na 15–18 PSI a drop-stitch jadro na 18–25 PSI. Testovací tlak presahuje dimenzovaný tlak pre všetky typy.'
+    - q: 'Ako konštrukcia ovplyvňuje záručné reklamácie?'
+      a: 'Jednovrstvové dosky majú o niečo vyššiu mieru záručných reklamácií pri komerčnom/prenájmom použití kvôli expozícii rubov a prepichnutiam. Dvojvrstvové konštrukcie a konštrukcie s drop-stitch jadrom majú výrazne nižšiu mieru reklamácií. Počas fázy cenovej ponuky poskytujeme záručné údaje podľa úrovní z našich výrobných záznamov.'
+
+cta:
+  title: 'Potrebujete pomoc s výberom správnej konštrukcie?'
+  subtitle: 'Povedzte nám svojho cieľového jazdca, cenovú úroveň a trh — odporučíme úroveň konštrukcie a dodáme vzorkové dosky na vaše vyhodnotenie.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektový brief
+      href: /contact#project-brief
+    - text: Pozrite detaily OEM výroby
+      href: /oem-manufacturing
+    - text: Porovnajte OEM, ODM a súkromnú značku
+      href: /oem-odm-private-label-comparison

@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -522,6 +522,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18,0 PSI · držanje 24 h',
     pressureReject: 'pad tlaka >0,50 PSI/24 h (automatsko odbijanje)',
+  },
+  sk: {
+    moq: {
+      existingPlatform: '5–10 ks (iba logo na existujúcom tvare, tá istá rola materiálu)',
+      trialStandard: '20–50 ks (vlastná grafika alebo menšia zmena špecifikácie, tá istá rola materiálu)',
+      standardRun: '90–100+ ks na schválenú konfiguráciu, podľa požiadaviek na rolu materiálu a balenia',
+      customMould: '90–100+ ks (nový tvar vyžaduje vlastnú formu; výroba nástrojov pridáva 15–20 dní)',
+    },
+    leadTime: '25–35 dní',
+    leadTimeDetail: '25–35 dní od potvrdeného PO a akonty; vývoj vlastnej formy pridáva 15–20 dní na výrobu nástrojov.',
+    sampleTime: '7–12 dní',
+    annualCapacity: '120 000+ ks',
+    ndaWindow: '4 pracovné hodiny',
+    assemblyChecklist: '100',
+    pressureTest: '18,0 PSI · udržanie 24 h',
+    pressureReject: 'pokles tlaku >0,50 PSI/24 h (automatické zamietnutie)',
   },
 }
 

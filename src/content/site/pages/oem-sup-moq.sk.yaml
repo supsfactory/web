@@ -1,0 +1,66 @@
+meta:
+  title: "MOQ nafukovacích SUP — vysvetlené minimálne objednávkové množstvá"
+  description: "Jasné úrovne MOQ pre vlastnú výrobu nafukovacích SUP: 5–10 co-branding, 20–50 pilot, 90–100+ objem na rolu. Rozhodovací strom podľa úrovne prispôsobenia."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Priama odpoveď"
+    directAnswer:
+      answer: "Pilotné série na existujúcich platformách začínajú od 20–50 ks; štandardné objemové MOQ je 90–100+ ks na 150 m rolu drop-stitch (~180–220 dosiek)."
+      condition: "Konkrétne MOQ závisí od tvaru dosky, role materiálu, tlače, balenia a toho, či je potrebná nová forma."
+      value: "5–10 co-branding · 20–50 pilot · 90–100+ objem na rolu"
+      verifiedDate: "september 2026"
+      sourceType: "factory-record"
+    body: |
+      MOQ v iSupfactory je stupňovité podľa úrovne prispôsobenia, nie jedno jediné číslo.
+      Každá úroveň zodpovedá konkrétnemu výrobnému scenáru:
+
+      | Scenár | MOQ | Jednotka | Podmienka |
+      |----------|-----|------|-----------|
+      | Existujúca platforma, iba prekrytie loga | 5–10 ks | na dizajn | Rovnaký tvar, rovnaká rola materiálu, rovnaký farebný variant |
+      | Vlastná grafika / EVA / balenie na existujúcej platforme | 20–50 ks | pilotná šarža | Rovnaký tvar; nová grafika vyžaduje vizuálny dôkaz |
+      | Štandardná objemová výroba (akákoľvek platforma) | 90–100+ ks | na 150 m rolu (~180–220 dosiek) | Na rolu materiálu; viacero SKU = samostatné role |
+      | Nový tvar / vlastná forma | 90–100+ ks | výrobná séria | Nástroje formy pridávajú 15–20 dní; jednorazový poplatok za formu |
+
+  - title: "Čo sa počíta ako „rola materiálu“?"
+    body: |
+      150-metrová rola drop-stitch látky vyrobí približne 180–220 dosiek v závislosti
+      od rozmerov dosky (zvyčajne 10–11 ft). Každá odlišná SKU — to znamená iná kombinácia
+      veľkosti, farby alebo materiálovej špecifikácie — vyžaduje vlastnú rolu, a teda vlastné MOQ.
+
+      Preto sa MOQ uvádza „na 150 m rolu“ a nie „na dizajn“: dva farebné varianty
+      toho istého tvaru dosky sú dve role, dve MOQ.
+
+  - title: "Co-branding vs pilot vs objem"
+    body: |
+      **Co-branding (5–10 ks)**: Vaše logo aplikované na existujúcu platformu, ktorá sa už
+      vyrába pre inú značku. Žiadne zmeny grafiky okrem umiestnenia loga. Najrýchlejšia cesta
+      k značkovej vzorke.
+
+      **Pilotná šarža (20–50 ks)**: Vlastná grafika, dizajn EVA protišmykovej podložky alebo
+      balenie na existujúcom tvare platformy. Vyžaduje schválenie vizuálneho dôkazu pred výrobou.
+      Ideálne na testovanie nového vzhľadu na trhu.
+
+      **Objemová výroba (90–100+ ks na rolu)**: Plná výrobná séria s akoukoľvek kombináciou
+      prispôsobenia. Toto je štandardná komerčná úroveň. Každá rola materiálu vynesie ~180–220 dosiek.
+
+  - title: "MOQ pre vlastnú formu"
+    body: |
+      Keď váš dizajn vyžaduje nový tvar dosky (nielen novú grafiku na existujúcom tvare),
+      musí sa vytvoriť vyhradená forma. Táto beží na objemovej úrovni (90–100+ ks), pretože
+      investícia do formy vyžaduje výrobnú sériu na amortizáciu. Nástroje pridávajú 15–20 dní
+      k štandardnej lehote.
+
+      Vlastníctvo formy: formu vlastníte vy. Uchováva sa v našom zariadení a používa sa výhradne
+      pre vaše výrobné série.
+
+  - title: "Objednávky vzoriek"
+    body: |
+      Predvýrobné vzorky sú k dispozícii v rozsahu 1–2 dosky na potvrdenie spracovania
+      a dokončenia. Tieto sa stavajú ručne podľa vašej špecifikácie a zvyčajne trvajú 7–12 dní.
+      Náklady na vzorku sa pripočítajú k vašej prvej objemovej objednávke.
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'

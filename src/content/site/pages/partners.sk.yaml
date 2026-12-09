@@ -1,0 +1,83 @@
+meta:
+  title: 'Partneri — Distribúcia a veľkoobchod | {SITE}'
+  description: 'Výrobné partnerstvá s iSupfactory: distribúcia, veľkoobchodné dodávky, programy OEM/súkromnej značky a podpora špecifikácií pre podniky s pádlovými doskami po celom svete.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Partneri a distribúcia
+  title: 'Výrobné partnerstvá a distribúcia'
+  subtitle: "Vyrábame pre námorných distribútorov, predajcov, maloobchodné značky a organizácie vo viac ako 50 krajinách. Vy definujete produkt — my ho navrhneme, vzorkujeme a vyrobíme pod vašou značkou."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Globálna sieť partnerov a distribútorov Vatrad
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Partnerské podmienky začínajú vzorkou (1–2 ks) a pilotnými šaržami (20–50 ks, vzorky do 7–12 dní), potom sa škálujú na štandardné OEM série 90–100+ ks na šaržu z plnej 150 m role drop-stitch látky, alebo investujete do vlastných foriem pre produkty so súkromnou značkou. MOQ sa potvrdzuje podľa konfigurácie projektu. Distribučné programy zahŕňajú exkluzívne územia, veľkoobchodné ceny priamo z továrne a 45–60-dňové platobné podmienky, dodanie FOB Qingdao alebo CIF.'
+  verified: 'september 2026'
+content_programs:
+  tagline: Partnerské programy
+  title: 'Partnerské modely postavené na výrobe'
+  subtitle: 'Či ste distribútor, predajca alebo značkový partner, program je postavený okolo vašich požiadaviek na produkt a výrobného plánu.'
+  columns: 3
+  items:
+    - title: 'Distribútorský program'
+      description: 'Distribučné zmluvy s priamym prístupom do továrne, podporou špecifikácií a konzistentnou kvalitou opakovaných objednávok naprieč územiami. Minimálny záväzok podľa veľkosti územia.'
+      icon: tabler:world
+    - title: 'Program pre predajcov'
+      description: 'Produktové špecifikácie, schvaľovanie vzoriek, záručná podpora a spoľahlivé opakované objednávky pre kamenné predajne a e-shopy.'
+      icon: tabler:building-store
+    - title: 'Partnerstvo OEM/ODM'
+      description: 'Kompletná výroba OEM a ODM s vlastným brandingom, balením a produktovými špecifikáciami. Od konceptu po kontajner.'
+      icon: tabler:certificate
+    - title: 'Značkové partnerstvo'
+      description: 'Súkromná značka a vývoj modelov pre etablované značky v oblasti námorných a outdoorových aktivít.'
+      icon: tabler:stars
+    - title: 'Vládne a inštitucionálne'
+      description: 'Programy preferovaného dodávateľa pre vládne agentúry, pobrežné stráže, armádu a humanitárne organizácie. Dokumentácia pripravená na tendre.'
+      icon: tabler:building-community
+    - title: 'Partner pre rezorty a prenájom'
+      description: 'Ceny pre flotily, konzistentná kvalita a vlastný branding pre rezorty, potápačské centrá a prenájomné prevádzky po celom svete.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Prečo partnerstvo s nami
+  title: 'Prečo si partneri vyberajú Vatrad'
+  subtitle: 'Naši partneri pracujú so skutočnými výrobnými schopnosťami, konzistentnou kvalitou a pohotovou inžinierskou podporou.'
+  list:
+    - 'Priamy prístup do továrne: Pracujte priamo s naším výrobným tímom — žiadni sprostredkovatelia. Rýchlejšie reakcie, plný prehľad o výrobe a inžinierske odpovede od ľudí, ktorí dosky stavajú.'
+    - 'Pripravené na prispôsobenie: Dajte svojim produktom vlastné farby, logá, balenie a špecifikácie. MOQ sa potvrdzuje podľa konfigurácie projektu — fázy vzorky, pilotu a série.'
+    - 'Zaručená kvalita: Certifikovaná výroba ISO 9001 so súladom CE, BSCI a REACH. Každý produkt sa pred odoslaním testuje na tlak.'
+    - 'Globálna logistika: Preprava z Qingdau v Číne s možnosťami FOB, CIF a DDP. Americký sklad v Montclair, CA pre distribúciu v Severnej Amerike.'
+    - 'Technická dokumentácia: Produktové katalógy, fotografie a technická dokumentácia na podporu rozhodnutí o špecifikácii a opakovaných objednávkach.'
+    - 'Podpora špecifikácií a QC: Vzorkovanie pred sériovou výrobou, technická podpora pre vašich zákazníkov a koordinácia záručného servisu.'
+content_process:
+  tagline: Ako sa stať partnerom
+  title: 'Partnerský proces'
+  subtitle: 'Priamy proces — od žiadosti po vašu prvú výrobnú sériu.'
+  items:
+    - title: 'Krok 1: Podajte žiadosť'
+      description: 'Vyplňte náš partnerský formulár s profilom vašej spoločnosti, cieľovým trhom a produktovými záujmami.'
+    - title: 'Krok 2: Preverenie kvalifikácie'
+      description: 'Náš tím skontroluje vašu žiadosť a kontaktuje vás do 3 pracovných dní na prediskutovanie požiadaviek.'
+    - title: 'Krok 3: Zmluva a nastavenie'
+      description: 'Podpíšte partnerskú zmluvu, nastavte si účet a dostanete produktové vzorky, špecifikácie a dohodnuté podmienky.'
+    - title: 'Krok 4: Vzorkovanie a výroba'
+      description: 'Schváľte fyzické vzorky, potvrďte špecifikácie a MOQ a výroba sa rozbehne pod vašou značkou.'
+cta:
+  title: 'Prediskutovať partnerstvo'
+  subtitle: 'Pošlite nám svoje požiadavky a náš tím odpovie do 3 pracovných dní.'
+  actions:
+    - variant: primary
+      text: Poslať požiadavky
+      href: /contact
+    - text: Zobraziť naše produkty
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Čítajte ďalej:</strong> partnerské programy zdieľajú jeden <a href="/oem-manufacturing">výrobný motor OEM/ODM</a> — podmienky, skúšobné MOQ a prispôsobenie sa definujú tam — a celá výroba prebieha v <a href="/factory">továrni s rozlohou 12 500 m&sup2;</a>.</p>
+  </div>

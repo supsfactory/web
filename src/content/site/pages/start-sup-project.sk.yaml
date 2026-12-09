@@ -1,0 +1,114 @@
+meta:
+  title: 'Začnite svoj projekt SUP — Od briefu po dodané dosky | iSupfactory'
+  description: 'Začnite svoj projekt vlastného SUP: odošlite brief, získajte ochranu NDA, dostante vzorky za 7–12 dní, schváľte a prejdite do výroby. Krok za krokom s časovými harmonogrammi.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Začnite tu'
+  title: 'Začnite svoj projekt SUP'
+  subtitle: 'Či spúšťate novú značku, rozširujete produktovú líniu alebo zabezpečujete sourcing značkových dosiek pre svoju prevádzku — každý projekt začína rovnako: projektový brief, NDA, vzorka a jasná cesta do výroby. Tu je to, čo sa stane po kliknutí na "Start".'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektový brief
+      href: /contact#project-brief
+    - text: Pozrite, ako proces funguje
+      href: /how-it-works
+
+answer:
+  label: 'Čo bude nasledovať'
+  text: 'Po odoslaní projektového briefu dostanete odpoveď do jedného pracovného dňa. NDA je k dispozícii pred zdieľaním akýchkoľvek proprietárnych detailov. Inžinierstvo skontroluje váš brief a vráti rozpísanú cenovú ponuku s MOQ, poplatkami za vzorky a harmonogramom po bránach — zvyčajne 7–12 dní pre vzorky a 6–8 týždňov pre prvú výrobu od potvrdeného PO. Poplatky za vzorky sa pripočítajú k vašej výrobnej objednávke. Žiadny záväzok, kým nepodpíšete.'
+  verified: 'september 2026'
+
+process_steps:
+  tagline: Proces
+  title: 'Od briefu po dodané dosky — päť krokov'
+  subtitle: 'Každý krok má definovaný časový harmonogram, zdokumentovaný výstup a kontrolný bod go/no-go. Pokračujete, až keď ste pripravení.'
+  steps:
+    - step: 'Krok 1'
+      title: 'Odošlite svoj projektový brief'
+      desc: 'Povedzte nám o svojej doske — cieľové špecifikácie, objem, požiadavky na súlad a časový rámec. Brief zaberie 5–10 minút. Ak si nie ste istí každým detailom, zdieľajte, čo máte, a zvyšok nás usmerníme. NDA je k dispozícii pred zdieľaním proprietárnych dizajnov.'
+    - step: 'Krok 2'
+      title: 'NDA a posúdenie realizovateľnosti (1–5 dní)'
+      desc: 'Podpíšeme NDA na žiadosť, potom inžinierstvo skontroluje váš brief voči výrobným schopnostiam, dostupnosti materiálov a rozsahu súladu. Dostanete rozpísanú cenovú ponuku s výpočtom MOQ, poplatkami za vzorky a harmonogramom po bránach.'
+    - step: 'Krok 3'
+      title: 'Vzorka a schválenie (7–21 dní)'
+      desc: '1–2 fyzické dosky vyrobené podľa vašej špecifikácie. Otestujete a vyhodnotíte — tuhosť trupu, presnosť grafiky, montáž príslušenstva. Úpravy sa zachytia v revidovanom BOM. Zamknutá vzorka sa stáva výrobnou referenciou. Poplatky za vzorky sa pripočítajú k výrobe.'
+    - step: 'Krok 4'
+      title: 'Plánovanie pred výrobou (7 dní)'
+      desc: 'Obstarávanie materiálov, príprava nástrojov, potvrdenie balenia a rezervácia výrobného slotu. Všetky materiály prechádzajú vstupnou kontrolou voči zamknutému BOM. Výrobný harmonogram s dátumami QC brán sa vydá pred začatím výroby.'
+    - step: 'Krok 5'
+      title: 'Výroba, QC a odoslanie (4–6 týždňov)'
+      desc: 'Výroba prebieha cez 7-etapový systém inšpekčných brán s kritériami prechod/neprechod na každej bráne. Exportné balenie, dokumentácia súladu a koordinácia námornej prepravy do 50+ krajín. Posúdenie po dodaní zachytáva vylepšenia pre ďalšiu objednávku.'
+
+collaboration_types:
+  tagline: Vyberte svoju cestu
+  title: 'Tri spôsoby spolupráce s iSupfactory'
+  subtitle: 'Každý projekt prechádza rovnakým procesom — mení sa rozsah inžinierstva a to, kde leží vlastníctvo IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Výroba OEM'
+      desc: 'Dizajn poskytujete vy. My vyrábame podľa vašej špecifikácie. Všetku IP vlastníte vy. Najlepšie pre značky s overenou geometriou dosky.'
+      link_label: 'Pozrite detaily OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Vývoj ODM'
+      desc: 'Brief poskytujete vy. My vyvíjame dosku. Upravená platforma s vaším brandingom. Najlepšie pre značky vstupujúce na trh bez vlastného dizajnu.'
+      link_label: 'Pozrite detaily ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Súkromná značka / co-branding'
+      desc: 'Vaša značka na overenej platforme. Žiadna fáza inžinierstva. Už od 5–10 ks. Najlepšie pre prevádzkovateľov a distribútorov.'
+      link_label: 'Pozrite možnosti súkromnej značky'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Čo si pripraviť pred briefom'
+  body: |
+    Kompletný brief proces urýchli. Tu je to, čo pomáha:
+
+    - **Špecifikácie dosky** — Cieľová dĺžka, šírka, hrúbka, hmotnosť jazdca, použitie. Užitočné sú rozmery referenčnej dosky alebo modely konkurencie.
+    - **Dizajnové súbory** — Vektorová grafika (AI, SVG, PDF) pre grafiku a logá. Ak nie sú hotové, náladové dosky alebo referenčné obrázky stačia na úvodné posúdenie realizovateľnosti.
+    - **Objem a časový rámec** — Cieľové množstvo a sezónny harmonogram. Aj hrubý rozsah ("20–50 dosiek do marca") stačí na začiatok.
+    - **Požiadavky na súlad** — Cieľové trhy a prípadné špecifické certifikáčné požiadavky nad rámec CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Rozpätie rozpočtu** — Indikatívny rozpočet na dosku alebo cieľové náklady v mieste dodania nám pomáhajú odporučiť správnu platformu.
+
+    **Nemáte pripravené všetko?** Odošlite, čo máte. Zvyšok nás usmerníme.
+
+faqs:
+  tagline: FAQ
+  title: 'Zahájenie projektu SUP — často kladené otázky'
+  items:
+    - q: 'Aké je minimálne množstvo na začiatok?'
+      a: 'Vstupný bod je stupňový: najprv 1–2 vzorky (7–12 dní), skúšobná objednávka 20–50 dosiek (25–35 dní), potom štandardné série 90–100+ dosiek podľa schválenej konfigurácie. Co-branding so súkromnou značkou začína od 5–10 ks bez fázy vývoja.'
+    - q: 'Ako dlho trvá získanie vzoriek?'
+      a: 'Fyzické vzorky sa vyrábajú 7–12 dní od potvrdenej špecifikácie a akonty. Na existujúcich platformách trupu trvá celý cyklus od briefu po dodanú skúšobnú objednávku zvyčajne 8–12 týždňov. Unikátny trup pridáva 15–20 dní vývoja formy.'
+    - q: 'Je môj dizajn chránený?'
+      a: 'Áno. NDA je k dispozícii okamžite — pred zdieľaním akýchkoľvek proprietárnych informácií. Vyrábame výhradne pod značkami našich klientov a nikdy s nimi nekonkurujeme. Všetky technické súbory sa uchovávajú v systémoch s riadeným prístupom a auditnými stopami.'
+    - q: 'O čo žiada formulár projektového briefu?'
+      a: 'Brief žiada typ vášho podnikania, názov spoločnosti, cieľové špecifikácie dosky, rozsah množstva objednávky, časový rámec a prípadné požiadavky na súlad. Zaberie približne 5–10 minút. Môžete priložiť dizajnové súbory (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) do 10 MB. Ak si nie ste istí niektorým poľom, preskočte ho — ozveme sa.'
+    - q: 'Čo sa stane po odoslaní briefu?'
+      a: 'Odpoveď dostanete do jedného pracovného dňa. Inžinierstvo skontroluje váš brief a vráti rozpísanú cenovú ponuku s MOQ, poplatkami za vzorky a harmonogramom po bránach. Žiadny záväzok sa nevyžaduje, kým si zmluvu neprejdete a nepodpíšete. Poplatky za vzorky sa pripočítajú k vašej výrobnej objednávke.'
+
+cta:
+  title: 'Pripravení začať?'
+  subtitle: 'Odošlite svoj projektový brief — špecifikácie dosky, objem a časový rámec — a my potvrdíme realizovateľnosť, vyrobíme vzorky a dodáme výrobný harmonogram so zdokumentovaným QC v každom kroku.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektový brief
+      href: /contact#project-brief
+    - text: Prečítajte si kompletný sprievodcu onboardingom
+      href: /oem-onboarding-guide
+    - text: Overte továreň a systém kvality
+      href: /proof-center

@@ -1,0 +1,166 @@
+meta:
+  title: 'Dôvera OEM a záruky továrne — overte našu továreň pred objednávkou'
+  description: 'Ako kupujúci overujú iSupfactory pred objednávkou: oficiálna registrácia, audity továrne, inžinieri pod NDA a inšpekcie treťou stranou (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Výroba, ktorú možno overiť'
+  title: 'Dôvera OEM a záruky továrne'
+  subtitle: 'Každé tvrdenie na tomto webe možno overiť: oficiálna registrácia spoločnosti, fyzická továreň 12 500 m², ktorú môžete navštíviť alebo auditovať, skutoční inžinieri pod NDA, dokumenty QMS na stiahnutie a testovacie údaje zaznamenávané podľa sériového čísla. Inžiniersky navrhnuté a prevádzkované spoločnosťou Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Dôvera nie je sľub —je to dokumentácia. Sme registrovaná čínska výrobná entita (Qingdao Vatrad Group Co., Ltd.) s fyzickým závodom 12 500 m² v Qingdao, 350+ pracovníkmi a ročnou kapacitou 120 000+ dosiek. Môžete overiť registráciu, auditovať továreň, preskúmať SOP systému QMS, stiahnuť ukážky záznamov kvality, naplánovať inšpekcie treťou stranou (SGS, TÜV, BV alebo Intertek) a dať si podpísať NDA do 4 pracovných hodín. Každá doska sa testuje na 18,0 PSI 24 hodín s automatickým zamietnutím pri poklese nad 0,50 PSI a každá šarža udržiava 10-ročnú sledovateľnosť v ERP. Ak tvrdenie nemožno zdokumentovať, neuvádzame ho.'
+  verified: 'september 2026'
+
+trust_stats:
+  - value: '12 500 m²'
+    label: Výrobná plocha
+    detail: 4 specializované dielne, otvorené pre audity
+  - value: '350+'
+    label: Pracovníci na mieste
+    detail: 25+ inžinierov v R&D, materiáloch a kontrole kvality
+  - value: '120 000+'
+    label: Dosiek vyrobených ročne
+    detail: 10 000 dosiek mesačne na 4 automatizovaných linkách
+  - value: '4 hodiny'
+    label: Odozva na NDA
+    detail: Štandardná NDA podpísaná do 4 pracovných hodín
+  - value: '7-fázový'
+    label: Systém brán kvality
+    detail: Uzol 01—7, zaznamenávaný podľa sériového čísla
+  - value: '18,0 PSI'
+    label: 100% tlakový test
+    detail: 24h držanie, automatické zamietnutie pri poklese nad 0,50 PSI
+
+role_boundary:
+  tagline: 'Čo sme —a čo nie'
+  title: 'Továreň, ktorú možno overiť, nikdy tvrdenie, ktoré musíte prijať na vieru'
+  subtitle: 'Rozdiel v overiteľnosti medzi továrnou a obchodným pultom je jednoduchý: za každým tvrdením stojí dokument, človek alebo stroj.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Čo sme —overiteľný výrobca'
+      desc: '· Registrovaná právna entita: Qingdao Vatrad Group Co., Ltd. —registračné detaily zdieľané pod NDA alebo počas auditu · Fyzická továreň: 12 500 m² v Hospodárskej rozvojovej zóne Laixi v Qingdao, so 4 specializovanými dielňami, 350+ pracovníkmi a 4 automatizovanými linkami · Výrobný tím: ľudia, ktorí odpovedajú na vaše otázky, sú ľudia, ktorí stavajú vaše dosky · Skutočné dokumenty: SOP systému QMS, inšpekčné štandardy a anonymizované záznamy kvality k dispozícii na stiahnutie · Nezávislé overenie vítané: inšpekcie SGS, TÜV, BV alebo Intertek podľa vášho výberu, podľa ISO 2859-1 Level II'
+      link: '/factory'
+      link_label: 'Navštívte stránku továrne'
+    - icon: B
+      icon_bg: green
+      title: 'Čo nie sme —profil obchodného pultu'
+      desc: '· Žiadna obchodná spoločnosť: vašu objednávku nepreposielame tretej továrni ani nepridávame marže sprostredkovateľov · Žiadna vlastná značka na vašich doskách: značku, trh a zákazníka vlastníte vy · Žiadne vágne minimá: MOQ sa počíta z fyziky rolí surového materiálu a potvrdzuje podľa projektu · Žiadne certifikáty „len na žiadosť“: zoznam je zverejnený a audítorské záznamy možno preskúmať · Žiadne len ústne tvrdenia: testovací tlak, prahy a sledovateľnosť šarží sú zdokumentované podľa sériového čísla'
+      link: '/oem-moq-guide'
+      link_label: 'Pozrite transparentného sprievodcu MOQ'
+
+trust_steps:
+  tagline: 'Skutočná prípadová štúdia'
+  title: 'Ako severoeurópska prenájomová flotila nás overovala pred objednávkou'
+  subtitle: 'Sedem overovacích krokov, ktoré dokončil komerčný prenájomca pred zadanim flotilovej objednávky 90–100+ ks —rovnaký checklist je otvorený pre vás.'
+  steps:
+    - step: '01'
+      title: 'Overenie oficiálnej entity'
+      desc: 'Kupujúci vyžiadal čínsku obchodnú registráciu a vývoznú obchodnú licenciu. Právna entita za iSupfactory je Qingdao Vatrad Group Co., Ltd., výrobca registrovaný od roku 2012 v Qingdao v provincii Shandong —overený cez národný register pod NDA.'
+    - step: '02'
+      title: 'Fyzická továreň a audit na mieste'
+      desc: 'Audit továrne (osobne a prostredníctvom video prehliadky) potvrdil závod 12 500 m²: štyri specializované dielne, 350+ pracovníkov, štyri automatizované linky a mesačná produkcia asi 10 000 dosiek. Správa z auditu je uložená so zmluvnými záznamami.'
+    - step: '03'
+      title: 'Ľudia: skutoční inžinieri, nie predajné skripty'
+      desc: 'Kupujúci hovoril priamo s inžinierskym tímom —návrh trupov, materiálové laboratórium a kontrola kvality. Projektová špecifikácia a NDA si vymenili do 4 pracovných hodín a inžinierska kontrola sa vrátila do jedného pracovného dňa.'
+    - step: '04'
+      title: 'Papier: QMS, certifikáty a inšpekcia treťou stranou'
+      desc: 'Preskúmali sa dokumentácia súladu ISO 9001:2015, ISO 25649 a CE, záznamy BSCI/REACH/RoHS a SOP systému QMS. Kupujúci naplánoval predexpedičnú inšpekciu SGS podľa ISO 2859-1 Level II na prvú objemovú objednávku —a dostal Certifikát o zhode pre každú šaržu.'
+    - step: '05'
+      title: 'Údaje: testovacie záznamy podľa sériového čísla'
+      desc: 'Kupujúci auditoval skutočné testovacie záznamy: každá komora testovaná na 18,0 PSI 24 hodín s automatickým zamietnutím pri poklese tlaku nad 0,50 PSI, 100-bodové montážne checklisty a 10-ročná sledovateľnosť šarží v ERP. Ukážkové záznamy QC boli poskytnuté pred objednávkou.'
+    - step: '06'
+      title: 'Zmluvná ochrana'
+      desc: 'Objednávková zmluva pokryla licenciu značky, dohodnuté obdobie územnej exkluzivity, vlastníctvo formy a podmienky odkúpenia a definovala údaje a záznamy, ktoré sa prenášajú s nástrojmi. Kupujúci schválil formu v továrni pred výrobou.'
+    - step: '07'
+      title: 'Prebiehajúce governance'
+      desc: 'Kvartálne obchodné rozhovory s viceprezidentom predaja a hlavným inžinierom, rezervované právo auditovať počas výroby a eskalačná cesta k QA riaditeľovi pre akýkoľvek spor o kvalite. Dohoda bola spoločne podpísaná viceprezidentom predaja, hlavným inžinierom a QA riaditeľom.'
+
+trust_faqs:
+  tagline: 'Časté otázky'
+  title: '12 otázok, ktoré kupujúci kladú pred objednávkou'
+  items:
+    - q: 'Je iSupfactory skutočne továreň, alebo obchodná spoločnosť?'
+      a: 'iSupfactory je divízia Qingdao Vatrad Group Co., Ltd. pre vývoj a výrobu produktov SUP. Závod 12 500 m² v Qingdao prevádzkujeme sami —dizajn, rezanie, zváranie, montáž a testovanie prebiehajú v jednom zariadení. Žiadne presmerovania cez obchodnú spoločnosť: ľudia, ktorí odpovedajú na vaše otázky, sú ľudia, ktorí stavajú vaše dosky.'
+    - q: 'S kým presne budem počas projektu komunikovať?'
+      a: 'S určeným projektovým inžinierom a určeným QC kontaktom, plus vedúcimi oddelení, ktorí podpisujú vaše dokumenty. Môžete si vyžiadať priamy rozhovor s hlavným inžinierom, QA riaditeľom alebo riaditeľom továrne —pred aj po objednávke. Medzi vami a ľuďmi, ktorí vykonávajú prácu, nie je žiadna vrstva account manažérov.'
+    - q: 'Môžem navštíviť alebo auditovať továreň?'
+      a: 'Áno. Zabezpečujeme návštevy továrne v Hospodárskej rozvojovej zóne Laixi v Qingdao a podporujeme vzdialené audity so živými video prehliadkami. Audity možno zabezpečiť nezávisle (vlastný inšpektor alebo tretia strana ako SGS, TÜV, BV alebo Intertek) a harmonogram auditu možno zapísať do zmluvy.'
+    - q: 'Podpíšete NDA predtým, než zdieľam svoj dizajn?'
+      a: 'Áno. Našu štandardnú NDA podpisujeme do 4 pracovných hodín od vašej žiadosti, pred zdieľaním akejkoľvek proprietárnej špecifikácie, grafiky alebo technického súboru. K dispozícii sú dvojjazyčné verzie (anglicky/čínsky) a dokument proti podpisuje riaditeľ továrne.'
+    - q: 'Ako viem, že vaše tvrdenia o kvalite sú reálne?'
+      a: 'Za každým tvrdením na tomto webe je dokument: SOP systému QMS a inšpekčné štandardy sú stiahnuteľné, anonymizované ukážky záznamov kvality sú zverejnené a testovacie údaje sa zaznamenávajú podľa sériového čísla s 10-ročnou sledovateľnosťou šarží v ERP. Môžete si tiež naplánovať predexpedičnú inšpekciu treťou stranou podľa vlastného výberu.'
+    - q: 'Čo ak mi dosky prídu s vadami?'
+      a: 'Každá doska sa testuje pred balením a záznamy na úrovni šarží umožňujú sledovanie koreňovej príčiny podľa sériového čísla. Zmluva definuje povinnosti inšpekcie, výmeny a prepracovania a QA riaditeľ podpisuje uvoľnenie šarže. Prepracované dosky sa kompletne pretestujú —nikdy čiastočne.'
+    - q: 'Môžete skutočne testovať 100 % dosiek pred odoslaním?'
+      a: 'Áno —a záznamy to dokazujú. Každá komora sa nafúka na 18,0 PSI a udrží 24 hodín s nepretržitým logovaním senzorov; komora s poklesom tlaku vyšším než 0,50 PSI za 24 hodín sa automaticky zamietne a skontroluje znova. Testovacie záznamy sú prepojené s každým sériovým číslom a sú súčasťou dokumentácie šarže.'
+    - q: 'Aké certifikácie skutočne máte?'
+      a: 'ISO 9001:2015 manažérstvo kvality, ISO 25649 a súlad CE pre nafukovacie produkty SUP, plus súlad BSCI, REACH a RoHS pre zariadenie a materiály. Čísla certifikátov a audítorské záznamy poskytujeme na žiadosť alebo počas auditu —zoznam je zverejnený, nie „dostupný len na žiadosť“.'
+    - q: 'Je moja značka bezpečná —dizajn, formy a trh?'
+      a: 'Áno. Vašu značku, dizajny a nástroje chráni NDA, podmienky licencie značky a klauzuly o vlastníctve alebo odkúpení foriem zapísané v zmluve. Nástroje sa uchovávajú pre značku a sú prenositeľné. Podmienky územia a exkluzivity sa dohodnú písomne pred začatím výroby.'
+    - q: 'Aké je vaše skutočné MOQ?'
+      a: 'MOQ je špecifické pre projekt a vysvetlené v našom sprievodcovi MOQ: vzorky 1–2 ks, co-branding malé série 5–10 ks, pilotné šarže 20–50 ks a štandardný objem 90–100+ ks na 150 m rolu (asi 180–220 dosiek). Dizajny s vlastnou formou sa vyrábajú na objemovej úrovni. Výpočet sa potvrdí pred cenovou ponukou —žiadne vágne čísla „nízke MOQ“.'
+    - q: 'Čo ak sa výroba mešká?'
+      a: 'Lehota sa potvrdzuje po kontrole špecifikácie, grafiky a balenia —nikdy sa nesľubuje vopred. Zmluva pokrýva plánovanie, oznamovanie meškania a cestu riešenia a kvartálny obchodný rozhovor sleduje výkonnosť dodania podľa dohodnutého kalendára.'
+    - q: 'Kto podpisuje zmluvné dokumenty na vašej strane?'
+      a: 'Objednávky a zmluvy spoločne podpisujú viceprezident predaja, hlavný inžinier a QA riaditeľ —tri osoby zodpovedné za komerčné podmienky, technické vykonanie a uvoľnenie kvality. Podpísané dokumenty dostanete so zmluvnými záznamami.'
+
+governance:
+  tagline: 'Štruktúra zodpovednosti'
+  title: 'Menovaní signatári a rezervované práva'
+  subtitle: 'Každý záväzok je viazaný na menovanú rolu —nie na predajné oddelenie.'
+  body: |
+    **Spoločný podpis.** Objednávky, plány kvality a riešenia sporov podpisujú tri roly: viceprezident predaja (komerčné podmienky), hlavný inžinier (technické vykonanie) a QA riaditeľ (uvoľnenie kvality). Dvojjazyčné SOP sú verzované a nesú rovnakú štruktúru podpisov.
+
+    **Rezervované práva.** Kupujúci si zachováva právo auditovať výrobu, preskúmavať testovacie záznamy a zadržať uvoľnenie šarže do podpisu inšpekcie. Prepracovanie prebieha len pod schváleným záznamom zmien a uvoľnenie validuje nezávislá kontrola kvality —nikdy operátori prepracovania.
+
+    **Záznamy, ktoré sa prenášajú.** Testovacie logy šarží, certifikáty o zhode a inšpekčné správy sa dodávajú s každou zásielkou a sledovateľnosť šarží v ERP sa uchováva 10 rokov. Záznamy nástrojov a výkresy foriem sa prenášajú s nástrojmi, keď to zmluva ustanovuje.
+
+trust_downloads:
+  tagline: 'Oficiálne dokumenty'
+  title: 'Overovacie dokumenty —stiahnite a zdieľajte'
+  subtitle: 'Oficiálne dokumenty od Qingdao Vatrad Group Co., Ltd., pripravené na priloženie k vášmu súboru due diligence dodávateľa.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Sprievodca dôvery OEM kupujúceho a zárukami továrne (PDF)'
+      desc: 'Oficiálny B2B sprievodca (časť II, DOC-ENG-2026-EN): overenie továrne krok za krokom —registrácia entity, fyzický audit, skutoční inžinieri, dokumenty QMS, inšpekcia treťou stranou, zmluvná ochrana a podpisy governance.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'Stiahnuť sprievodcu (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Sprievodca flexibilným brandingom a MOQ (PDF)'
+      desc: 'Oficiálny B2B sprievodca (časť I, DOC-MOQ-EXP-2026-EN): inžinierska logika za výťažnosťou 150 m rolí drop-stitch (90–100 dosiek), co-branding od 5–10 ks, pilotné šarže 20–50 ks a tri výrobné fázy.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Stiahnuť sprievodcu MOQ (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Systém kvality za týmito tvrdeniami'
+      desc: 'Jedna stránka, ktorá všetko spája: 7-fázový systém inšpekčných brán, štyri štandardy, ktoré ho riadia, a register dokumentov 00–15 so každým SOP a správou na stiahnutie — QIP, inšpekčné štandardy, spis sledovateľnosti, SOP pre NCP a prepracovanie.'
+      link: '/quality'
+      link_label: 'Preskúmajte systém kvality'
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'
+
+cta:
+  title: 'Začnite overením —potom budeme hovoriť o špecifikáciách'
+  subtitle: 'Pošlite svoju žiadosť o NDA, vyžiadajte si registračný balík alebo rezervujte termín auditu. Overenie príde prvé; rozhovor o objednávke nasleduje. Odoslanie dopytu vás nezaväzuje k objednávke.'
+  button_text: 'Vyžiadať overovací balík'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Checklist auditu továrne
+      href: /factory-audit-checklist
+    - text: Identita značky
+      href: /about/identity

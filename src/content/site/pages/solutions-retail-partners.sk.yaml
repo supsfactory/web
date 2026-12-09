@@ -1,0 +1,103 @@
+meta:
+  title: 'Výroba vlastných a private label SUP pre maloobchod | {SITE}'
+  description: 'Výroba vlastných a private label SUP pre maloobchodné značky: špecifikácie dosiek, značková grafika, nízke skúšobné MOQ a továrenské QC — od vzorky po veľkosériovú výrobu.'
+
+hero:
+  tagline: Maloobchodné značky
+  title: 'Výroba vlastných SUP pre maloobchodné značky'
+  subtitle: 'Maloobchodné značky spúšťajú vlastnú líniu pádlových dosiek s našou továrnou: špecifikácie dosiek vyvinuté z vašich požiadaviek, vaša značka na produkte a výrobné QC riešené komplexne od začiatku do konca.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Dosky Vatrad SUP vyrobené pre maloobchodnú značku
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'MOQ sa potvrdzuje podľa konfigurácie projektu: maloobchodné značky začínajú vzorkou (1–2 ks) alebo pilotnou šaržou (20–50 ks, vzorky za 7–12 dní), škálujú na štandardnú OEM výrobu 90–100+ ks na dizajn (25–35 dní po PO a akonte) alebo investujú do vlastnej formy pre plne unikátne línie (nástroje pridávajú 15–20 dní). Každá doska je pred odoslaním tlakovo testovaná, s podmienkami FOB, CIF alebo DDP z Qingdaja.'
+  verified: 'september 2026'
+
+margin_section:
+  title: 'Výrobné etapy pre maloobchodné značky'
+  subtitle: 'Začnite vzorkou, pilotom na validáciu, škálujte na štandardnú výrobu alebo investujte do vlastnej formy — MOQ a výrobné lehoty určuje výrobná cesta, nie hádanie.'
+  items:
+    - tier: 'Fáza vzorky'
+      moq: '1–2 ks'
+      margin_note: 'Výrobná lehota vzorky 7–12 dní'
+      features:
+        - 'Vývoj grafiky z vašich značkových assetov'
+        - 'Fyzická vzorka na schválenie'
+        - 'QC štandardnej platformy'
+    - tier: 'Pilotná fáza'
+      moq: '20–50 ks'
+      margin_note: 'Validácia na trhu na skladových platformách'
+      features:
+        - 'Grafika celej dosky, logo a rozloženie EVA'
+        - 'Opakované objednávky na tých istých overených platformách'
+        - 'Exportná dokumentácia zahrnutá'
+    - tier: 'Vlastná forma'
+      moq: 'Potvrdené podľa konfigurácie projektu'
+      margin_note: 'Nástroje pridávajú 15–20 dní'
+      features:
+        - 'Nový tvar dosky a vývoj formy'
+        - 'Plná kontrola nad špecifikáciou'
+        - 'Prioritná výrobná alokácia'
+
+product_line:
+  title: Kompletná produktová línia
+  subtitle: 'Výrobná platforma pre každý segment vo vašom obchode.'
+  items:
+    - name: Séria All-Round
+      description: 'Univerzálny tvar — najbežnejšia východisková platforma'
+    - name: Séria Touring
+      description: 'Výtlakový trup pre dlhé pádlovanie'
+    - name: Séria Yoga
+      description: 'Široká, stabilná platforma pre wellness segment'
+    - name: Séria Kids
+      description: 'Krátké, ľahké dosky pre mladších pádlarov'
+    - name: Séria Racing
+      description: 'Rýchle trupy pre nadšených pádlarov'
+    - name: Príslušenstvo
+      description: 'Pádla, vesty, pumpy a vaky na doplnenie línie'
+
+catalog:
+  title: Zdroje pre maloobchodných partnerov
+  subtitle: 'Špecifikácie, detaily objednávania a produktová dokumentácia.'
+  items:
+    - name: 'Produktový katalóg 2026'
+      desc: 'Kompletná ponuka so špecifikáciami a informáciami k objednávaniu'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Sprievodca pre maloobchodných partnerov'
+      desc: 'Sprievodca špecifikáciami, proces objednávania a štandardy QC'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Produktové a technické assety'
+      desc: 'Produktové fotky vo vysokom rozlíšení, lifestyle obrázky a technická dokumentácia'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Výrobná podpora
+  subtitle: 'Čo váš výrobný partner poskytuje okolo objednávky.'
+  items:
+    - 'Fyzická vzorka pred veľkosériovou výrobou'
+    - 'Tolerancie a QC: každá doska tlakovo testovaná pred odoslaním'
+    - 'Podpora špecifikácií — tvary, grafika, rozloženie EVA, príslušenstvo'
+    - 'Výrobná lehota veľkej série 25–35 dní po potvrdenom PO'
+    - 'Náhradné diely a sprievodca opravami pre vašich zákazníkov'
+    - 'Export a dokumentácia: FOB/CIF/DDP z Qingdaja'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Čítajte ďalej:</strong> pozrite kompletný <a href="/oem-manufacturing">výrobný program OEM/ODM</a> — MOQ potvrdené podľa projektu vo fázach vzorky, pilotu a série, private-label branding a súlad CE — alebo si prečítajte <a href="/oem-moq-guide">sprievodcu MOQ a flexibilným brandingom</a>, alebo si prehliadnite <a href="/factory">továreň</a> a pozrite, ako beží maloobchodne-ready QC.</p>
+  </div>
+
+cta:
+  title: 'Preberáme vašu maloobchodnú produktovú líniu'
+  subtitle: 'Pošlite nám svoje požiadavky — náš tím odpovie do 1 pracovného dňa.'
+  actions:
+    - text: 'Poslať svoje požiadavky'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Pozrieť produktové platformy'
+      href: '/products'
+      variant: 'secondary'

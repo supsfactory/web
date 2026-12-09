@@ -1,0 +1,131 @@
+meta:
+  title: 'Centrum R&D — inžinierstvo nafukovacích SUP | {SITE}'
+  description: 'Výskum a vývoj — testovanie PVC látok, inžinierstvo trupov, RF zváranie, hydrodynamické testovanie a kontrola kvality. Vlastné R&D služby k dispozícii.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Centrum R&D
+  title: Centrum R & D
+  subtitle: Zamerané na pokrok
+
+intro:
+  - Centrum výskumu a vývoja (R&D) spoločnosti Vatrad je hnacou silou našej misie revolucionizovať vybavenie pre vodné športy. Užívateľom vodných športov po celom svete umožňujeme bezpečnejšie, pohodlnejšie a príjemnejšie produkty prostredníctvom neustálej inovácie v nafukovacích pádlových doskách (SUP) a člnoch. Náš dedikovaný tím inžinierov, dizajnérov a vášnivých expertov na vodné športy formuje budúcnosť odvetvia a konzistentne zvyšuje latku kvality, výkonu a udržateľnosti.
+  - Naše R&D zariadenie spája pod jednou strechou materiálových vedcov, námorných konšuktérov a výrobných inžinierov. Od formulácie látok a simulácie trupov po vývoj zváracích procesov a rozsiahle námorné skúšky je každá fáza vývoja produktu riadená údajmi a validovaná testovaním.
+
+mission:
+  tagline: Naša misia
+  title: Inovujeme budúcnosť vodných športov
+  pillars:
+    - icon: lightning
+      title: Technológický pokrok
+      desc: Priekopnícke nové materiály, dizajny a výrobné postupy pre vynikajúci výkon a životnosť produktov.
+    - icon: design
+      title: Dizajn zameraný na používateľa
+      desc: Hlboké pochopenie a prekročenie potrieb používateľov prostredníctvom ergonomického a intuitívneho produktového dizajnu.
+    - icon: globe
+      title: Udržateľné postupy
+      desc: Minimalizácia našej environmentálnej stopy používaním ekologických materiálov a procesov.
+    - icon: shield
+      title: Neústupná bezpečnosť
+      desc: Zabezpečenie najvyšších bezpečnostných štandardov dôkladným testovaním a certifikáciou.
+
+pillars:
+  - title: Technológický pokrok
+    desc: Priekopnícke nové materiály, dizajny a výrobné postupy pre vynikajúci výkon a životnosť produktov.
+    icon: tech
+  - title: Pokročilé materiály
+    desc: Skúmanie špičkových PVC, Hypalonu, kompozitov a udržateľných alternatív pre zlepšené vlastnosti produktov.
+    icon: materials
+  - title: Udržateľnosť
+    desc: 'Základný záväzok: Sme oddaní environmentálnej zodpovednosti prostredníctvom udržateľnej výroby a recyklovateľných materiálov.'
+    icon: sustainability
+
+capabilities:
+  tagline: Schopnosti
+  title: Schopnosti R&D
+  subtitle: 'Štyri základné disciplíny, ktoré nám dávajú kompletnú kontrolu nad vývojom produktu —od výskumu surovín po finálnu certifikáciu.'
+  groups:
+    - title: Materiálové vedy a technológie látok
+      items:
+        - Analýza a optimalizácia formulácií PVC a Hypalonu
+        - Vývoj aditív pre UV stabilizáciu, retardéry horenia a antimikrobiálnu ochranu
+        - Vrstvenie viacvrstvových látok a inžinierstvo adhézie
+        - Testovanie zrýchleného starnutia (UV, tepelné, vlhkosť, soľná hmla)
+    - title: Inžinierstvo trupov a hydrodynamika
+      items:
+        - Parametrický 3D dizajn trupu a CFD optimalizácia
+        - Analýza konečných prvkov pre konštrukčné a nárazové zaťaženia
+        - Testovanie vlekových tankov na zmenšených modeloch a validácia výkonu
+        - Vývoj vlastných trupov pre špeciálne misijné profily
+    - title: Technológia zvárania a spájania
+      items:
+        - Vývoj a optimalizácia procesu RF dielektrického zvárania
+        - Metódy zvárania horúcim vzduchom, horúcim klinom a ultrazvukom
+        - Lepenie adhezívami a kvalifikácia švových pások
+        - Modelovanie pevnosti zvarov a predikcia životnosti
+    - title: Testovanie, certifikácia a súlad
+      items:
+        - Manažérstvo kvality a testovanie súladu CE
+        - Nezávislé testovanie treťou stranou a podpora certifikácie
+        - Vývoj vlastných testovacích protokolov pre kvalifikáciu obstarávania
+        - Analýza porúch v prevádzke a vyšetrovanie koreňových príčin
+
+rd_numbers:
+  tagline: Inovácie
+  title: R&D v číslach
+  stats:
+    - value: '14'
+      label: R&D inžinieri a vedci
+    - value: '8'
+      label: Aktívne patenty a prihlášky
+    - value: '6'
+      label: Špecializované laboratóriá
+    - value: 12 rokov
+      label: Priemerná skúsenosť tímu
+
+rd_services:
+  tagline: Vlastné R&D
+  title: R&D služby pre partnerov
+  services:
+    - title: Vývoj vlastných materiálov
+      desc: Vyvíjame vlastné formulácie látok, vrstvy laminátov a lepidlové systémy šité na mieru vášmu prevádzkovému prostrediu a výkonnostným cieľom.
+    - title: Produktové inžinierstvo OEM / ODM
+      desc: Vyvíjame vlastné formulácie látok, vrstvy laminátov a lepidlové systémy šité na mieru vášmu prevádzkovému prostrediu a výkonnostným cieľom.
+    - title: Testovanie a certifikácia treťou stranou
+      desc: Využite naše testovacie zariadenia v súlade s ISO na nezávislé testovanie materiálov, validáciu produktov a podporu certifikácie.
+  cta: Prediskutovať vaše R&D požiadavky →
+  cta_link: /contact
+
+vision:
+  tagline: Naša vízia
+  title: Formujeme budúcnosť vodných športov
+  body: Vatrad sa usiluje viesť odvetvie nafukovacích člnov a SUP prostredníctvom neustálych inovácií, neochvejnej kvality a pevného záväzku k bezpečnosti a udržateľnosti —a v konečnom dôsledku obohatiť zážitky milovníkov vodných športov po celom svete. Centrum R&D Vatrad je miesto, kde sa vášeň stretáva s inováciou a kde sa stanovujú nové štandardy pre odvetvie vodných športov.
+
+labs_section:
+  tagline: Laboratóriá
+  title: Naše laboratóriá
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: Laboratórium PVC látok
+      description: Nepretržitý výskum a testovanie trubkových látok PVC a Hypalonu na ťažnú pevnosť, UV odolnosť, odieranie a ohybnosť pri nízkych teplotách pre zabezpečenie dlhodobej spoľahlivosti v námorných prostrediach.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Štúdio inžinierstva trupov
+      description: CAD dizajn a analýza konečných prvkov trupov z HDPE, hliníka a fiberglassu. Každý trup sa digitálne simuluje na rozloženie napätia a odolnosť voči nárazom pred stavbou prvého prototypu.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: Centrum RF zvárania
+      description: Dedikované zariadenie rádiofrekvenčného zvárania s presnou reguláciou teploty a tlaku, produkujúce vysokopevné, vzduchotesné švy spĺňajúce štandardy námorného priemyslu pre nafukovacie plavidlá.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hydrodynamický testovací tank
+      description: Testovanie zmenšených modelov v našom internom testovacom tanku na optimalizáciu tvaru trupu, výkonu v plávaní, stability a energetickej efektívnosti v rade zaťažení a morských podmienok.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Prototypová dielňa
+      description: Zariadenie pre prototypovanie a vybavovanie v plnom meradle, kde sa nové modely stavajú, vybavujú a skúšajú na mori. Každý prototyp prechádza minimálne 20-hodinovým testovacím programom vo vode pred schválením výroby.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Laboratórium kvality a inšpekcie
+      description: Dedikované laboratórium zabezpečenia kvality vykonávajúce ťažné testy, cykly retencie vzduchu, testy odierania švov a certifikáciu materiálov, aby sa zabezpečilo, že každý čln opúšťajúci dielňu spĺňa naše zverejnené špecifikácie.
+      href: /randdcenter/quality-inspection-lab

@@ -16692,6 +16692,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['Yoga konfiguracija', 'Potpuna pokrivenost palube', 'Flota programa'],
     },
   ],
+  sk: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Prevádzkovatelia prenájomových flotíl',
+      region: 'Stredozemné more — Španielsko, Taliansko, Grécko',
+      productCategory: 'Nafukovací SUP pre komerčný prenájom (10′6″ + 11′0″)',
+      projectStage: 'Evaluácia flotily → Schválenie vzorky → Fázované dodanie v 3 šaržach',
+      manufacturingScope: 'Špecifikácia flotily, zosilnená konštrukcia, fázovaná výroba, dodávky náhradných dielov',
+      keyRequirements: 'Odolné prenájomové dosky, fázované dodanie po staniciach, nižšia miera predčasných výmen',
+      qualityFocus: 'Zosilnená konštrukcia, neprievzdušnosť, grafika flotily, kompletnosť sady',
+      navLabel: 'Pobrežná prenájomová flotila',
+      metaTitle: 'Pobrežná prenájomová flotila | 320 dosiek za 120 dní — iSupfactory',
+      metaDescription:
+        'Ako prevádzkovateľ prenájmov na Stredozemnom mori vybudoval pobrežnú flotilu z 320 dosiek v Španielsku, Taliansku a Grécku — tri fázované šarže za 120 dní, s odhadovaným znížením predčasných výmen o 20–25%.',
+      kicker: 'Pobrežný prenájomový projekt',
+      h1: 'Ako prevádzkovateľ prenájmov na Stredozemnom mori vybudoval pobrežnú flotilu z 320 dosiek za 120 dní',
+      intro: [
+        'Pobrežný prevádzkovateľ prenájmov so stanicami v Španielsku, Taliansku a Grécku potreboval odolnú flotilu pre letnú sezónu s vysokou rotáciou — dodanú v troch šaržiach, načas k otvoreniu každej stanice.',
+      ],
+      industry: 'Prevádzkovatelia prenájomových flotíl',
+      requirement: '320 prenájomových dosiek v dvoch veľkostiach — 10′6″ a 11′0″ — pre pobrežné stanice v troch krajinách, dodaných v troch fázovaných šaržiach do 120 dní.',
+      challenge:
+        'Denná prenájomová rotácia rýchlo opotrebuje dosky a miera predčasných výmen prevádzkovateľa sa pohybovala okolo 20–25%. Stanice sa otvárali v rôznych dátumoch v troch krajinách, takže jediné hromadné dodanie by nefungovalo — ani flotila v jednej veľkosti.',
+      solution:
+        'Dve odolné prenájomové platformy vo veľkostiach, ktoré pokrývajú väčšinu prenájomcov, zosilnená konštrukcia pre intenzívne používanie pri vysokej rotácii a tri výrobné šarže naplánované tak, aby dorazili k otvoreniu každej stanice — s balíkmi náhradných dielov a pokynmi na opravy pre každú stanicu.',
+      product: 'Nafukovací SUP pre komerčný prenájom — platformy 10′6″ a 11′0″ so zosilnenými límcami a UV-stabilnými materiálmi, sady pre každú stanicu.',
+      process: [
+        { title: 'Evaluácia flotily', body: 'Otvorenia staníc a objemy rotácie určili dve veľkosti a rozdelenie šarží.' },
+        { title: 'Výber dosiek', body: 'Prenájomové platformy 10′6″ a 11′0″ zvolené pre pokrytie prenájomcov a odolnosť.' },
+        { title: 'Fázovaná výroba', body: 'Tri šarže naplánované podľa dátumu otvorenia každej stanice.' },
+        { title: 'Dodanie a podpora', body: 'Flotila odoslaná po šaržiach s balíkmi dielov a pokynmi na opravy pre každú stanicu.' },
+      ],
+      result:
+        'Všetky tri šarže dorazili do 120 dní, načas k otvoreniu každej stanice. Od zosilnených platforiem sa očakáva zníženie miery predčasných výmen o odhadovaných 20–25%, pričom balíky dielov pokrývajú terénne opravy medzi sezónami.',
+      outcome: '320 dosiek · 120 dní · 3 šarže · odhad. −20–25% predčasných výmen.',
+      metrics: [
+        { value: '320', label: 'dosiek v dvoch veľkostiach' },
+        { value: '120', label: 'dní od objednávky po poslednú šaržu' },
+        { value: '3', label: 'fázované dodania, jedno na otvorenie každej stanice' },
+        { value: '−20–25%', label: 'odhadovaná miera predčasných výmen' },
+      ],
+      takeaways: [
+        'Fázované šarže umožňujú, aby flotila dorazila presne v čase otvorenia každej stanice — žiadne nevyužité zásoby, žiadne oneskorené začatie.',
+        'Dve veľkosti (10′6″ a 11′0″) pokryli väčšinu prenájomcov bez fragmentácie flotily.',
+        'Číslo predčasných výmen posúva zosilnená konštrukcia, nie sama cena.',
+        'Balíky dielov pre každú stanicu udržali dosky v prevádzke medzi celými sezónami.',
+      ],
+      customizations: [
+        'Prenájomové platformy 10′6″ a 11′0″ prispôsobené profilom prenájomcov',
+        'Zosilnené límce a UV-stabilné materiály pre použitie pri vysokej rotácii',
+        'Grafika flotily a číslovanie pre každú stanicu',
+        'Výrobný harmonogram v troch šaržiach zladený s otvoreniami staníc',
+        'Balíky náhradných dielov a pokyny na opravy pre každú stanicu',
+        'Balenie pre oddelené lokality a overenie dodania po šaržiach',
+      ],
+      inspectionFocus: [
+        'Overenie zosilnenej konštrukcie každej dosky',
+        'Nafúknutie a neprievzdušnosť každej dosky',
+        'Presnosť grafiky flotily a číslovania staníc',
+        'Kompletnosť príslušenstva a balíkov dielov pre každú stanicu',
+        'Kontroly balenia pre dodanie na oddelené lokality vo viacerých šaržiach',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno prevádzkovateľa a polohy staníc nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Fázované dodanie flotily', 'Konštrukcia pre komerčný prenájom', 'Nižšia miera výmen'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Distribútori a veľkoobchodníci',
+      region: 'Európa',
+      productCategory: 'Nafukovací SUP so súkromnou značkou (2 SKU)',
+      projectStage: 'Plánovanie sortimentu → Schválenie vzorky → Objemové dodanie za 90 dní',
+      manufacturingScope: 'Branding súkromnej značky, maloobchodné balenie, objemová výroba, podpora pri opakovanej objednávke',
+      keyRequirements: 'Dva na trhu overené SKU pod vlastnou značkou distribútora, maloobchodné balenie pre EÚ, zosúladenie s dátumom sezóny',
+      qualityFocus: 'Presnosť grafiky, čiarový kód a etiketa podľa trhu, kompletnosť sady, neprievzdušnosť',
+      navLabel: 'Súkromná značka pre distribútora',
+      metaTitle: 'Súkromná značka pre distribútora v EÚ | 1 200 dosiek za 90 dní — iSupfactory',
+      metaDescription:
+        'Ako európsky distributor uviedol na trh rad nafukovacích dosiek SUP so súkromnou značkou s 1 200 dosiek za 90 dní — dve SKU, maloobchodné balenie pre EÚ a opakovaná objednávka v Q4 na rovnakej zamknutej špecifikácii.',
+      kicker: 'Projekt súkromnej značky',
+      h1: 'Ako európsky distributor uviedol za 90 dní na trh rad dosiek SUP so súkromnou značkou s 1 200 dosiek',
+      intro: [
+        'Európsky distributor chcel na letnú sezónu vlastný značkovaný rad dosiek SUP na poličkách — dva na trhu overené SKU, kompletné maloobchodné balenie a žiadne vlastné vzťahy s továrňami.',
+      ],
+      industry: 'Distribútori a veľkoobchodníci',
+      requirement: '1 200 značkovaných dosiek v dvoch SKU — 10′6″ all-around a 12′6″ touring — s maloobchodným balením pre EÚ, dodaných za 90 dní.',
+      challenge:
+        'Letné okno na poličke je pevne dané, takže všetkých 1 200 dosiek aj ich balenie muselo doraziť spolu a načas. Balenie súkromnej značky — čiarové kódy, etikety, manuály — muselo zodpovedať maloobchodným požiadavkám EÚ a distribútor nemal žiadne skúsenosti s výrobou SUP.',
+      solution:
+        'Dve na trhu overené platformy zvolené do maloobchodného sortimentu, kompletná grafika a maloobchodné balenie súkromnej značky riešené v jednom programe a výroba naplánovaná tak, aby sa obe SKU odoslali spolu v rámci 90-dňového okna — so špecifikáciou zamknutou pre čistú opakovanú objednávku.',
+      product: 'Nafukovací SUP so súkromnou značkou — 10′6″ all-around a 12′6″ touring so značkovaným pádlom, pumpou, ruksakom a tlačenými maloobchodnými kartónmi.',
+      process: [
+        { title: 'Plánovanie sortimentu', body: 'Zvolené dve SKU — 10′6″ all-around a 12′6″ touring — pre pokrytie maloobchodu.' },
+        { title: 'Schválenie vzorky', body: 'Grafika, balenie a povrchová úprava potvrdené na fyzických doskách.' },
+        { title: 'Výroba za 90 dní', body: 'Objem naplánovaný tak, aby sa obe SKU odoslali spolu v sezónnom okne.' },
+        { title: 'Opakovaná objednávka v Q4', body: 'Opakovaná objednávka zadaná na rovnakej zamknutej špecifikácii.' },
+      ],
+      result:
+        'Všetkých 1 200 dosiek s kompletným maloobchodným balením bolo odoslaných do 90 dní, načas na letné okno na poličkách. Rad sa predal a distribútor sa v Q4 vrátil s opakovanou objednávkou na rovnakej zamknutej špecifikácii.',
+      outcome: '1 200 dosiek · 90 dní · 2 SKU · opakovaná objednávka v Q4.',
+      metrics: [
+        { value: '1 200', label: 'dosiek v jednom uvedení na trh' },
+        { value: '90', label: 'dní do kompletného dodania' },
+        { value: '2', label: 'maloobchodné SKU, obe načas do okna' },
+        { value: 'Q4', label: 'opakovaná objednávka na rovnakej špecifikácii' },
+      ],
+      takeaways: [
+        'Začatie s dvomi overenými SKU udržuje riziko zásob nízke a napriek tomu napĺňa maloobchodný sortiment.',
+        'Jeden program pokrývajúci dosky, príslušenstvo a balenie odstraňuje častý bod zlyhania pri uvedení na trh.',
+        'Pevný dátum sezóny diktuje harmonogram — plánovanie výroby s ním musí zaobchádzať ako s nedotknuteľným.',
+        'Zamknutie špecifikácie pri uvedení na trh robí opakované objednávky čisté a konzistentné.',
+      ],
+      customizations: [
+        'Platformy 10′6″ all-around a 12′6″ touring pre maloobchodný sortiment',
+        'Grafika paluby, dna a balenia súkromnej značky',
+        'Značkované pádlo, pumpa a ruksak pre každé SKU',
+        'Tlačené maloobchodné kartóny, čiarové kódy, etikety a používateľský manuál pre maloobchod EÚ',
+        'BOM a špecifikácia zamknuté pre konzistenciu opakovaných objednávok',
+        'Dodanie po šaržiach zladené s maloobchodným oknom uvedenia na trh',
+      ],
+      inspectionFocus: [
+        'Presnosť grafiky voči schváleným súborom súkromnej značky',
+        'Overenie čiarového kódu, etikety a manuálu podľa trhu',
+        'Kompletnosť sady pre každé SKU v celej sérii 1 200 dosiek',
+        'Priebežné kontroly neprievzdušnosti počas výroby',
+        'Overenie kartónov a balenia pre každé SKU',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno distribútora a jeho maloobchodní zákazníci nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Súkromná značka', 'Maloobchodný sortiment s 2 SKU', 'Dodanie v okne sezóny'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Rezorty a hotelierstvo',
+      region: 'Európa / Severná Amerika',
+      productCategory: 'Nafukovací SUP all-around',
+      projectStage: 'Schválenie vzorky → Objemová výroba → Obnova flotily',
+      manufacturingScope: 'Grafika, príslušenstvo, balenie a výroba flotily',
+      keyRequirements: 'Odolnosť pre prenájom, kompaktné skladovanie, úplný branding objektu',
+      qualityFocus: 'Neprievzdušnosť, presnosť grafiky, kompletnosť príslušenstva, označenie kartónov',
+      navLabel: 'Flotila SUP luxusného rezortu',
+      metaTitle: 'Flotila SUP luxusného rezortu | 100 značkovaných dosiek — iSupfactory',
+      metaDescription:
+        'Ako luxusný rezort vybavil svoj plážový program 100 značkovanými doskami SUP — vlastná grafika, konštrukcia pre komerčný prenájom a sezónna správa flotily.',
+      kicker: 'Projekt rezortu',
+      h1: 'Ako luxusný rezort štandardizoval značkovanú flotilu SUP zo 100 dosiek',
+      intro: [
+        'Luxusný rezort chcel, aby jeho plážový program pôsobil ako súčasť objektu — značkované dosky vo farebnej palete rezortu, dostatočne odolné na denné používanie hosťami a ľahko skladovateľné medzi sezónami.',
+      ],
+      industry: 'Rezorty a hotelierstvo',
+      requirement: '100 značkovaných dosiek SUP na prenájom pre hostí, vo farebnej palete objektu.',
+      challenge:
+        'Denné používanie pri prenájme rýchlo opotrebuje generické flotily a skladovacie priestory mimo sezóny sú obmedzené. Rezort potreboval dosky, ktoré zvládnu intenzívne používanie, skladujú sa kompaktne a nesú úplný branding objektu.',
+      solution:
+        'Nafukovacia konštrukcia pre komerčný prenájom so zosilnenými límcami a UV-odolnými materiálmi, grafika celej dosky vo farbách rezortu a značkované pádla a pumpy ako súčasť balenia flotily.',
+      product: 'Vlastný nafukovací SUP — platforma 11′ all-around, značkovaná grafika paluby a príslušenstvo.',
+      process: [
+        { title: 'Konzultácia flotily', body: 'Objem hostí, pobrežie a dĺžka sezóny určili veľkosť flotily a mix dosiek.' },
+        { title: 'Značkovaná vzorka', body: 'Farby a logo schválené na fyzickej doske pred výrobou.' },
+        { title: 'Výroba a QC', body: 'Vyrobených 100 dosiek s viacbodovým QC počas celej série.' },
+        { title: 'Dodanie a obnova', body: 'Sezónne dodanie, náhradné diely a program obnovy pre ďalšie sezóny.' },
+      ],
+      result:
+        'Flotila bola spustená načas na sezónu, dosky sa mimo sezóny skladujú v jednej miestnosti a spätná väzba hostí na značkované vybavenie viedla nasledujúci rok k rozšíreniu flotily.',
+      outcome: 'Sezóna spustená načas, 100% značkovaná flotila, rozšírenie v ďalšej sezóne.',
+      customizations: [
+        'Platforma, veľkosť a konštrukcia dosky zvolené pre denné prenájomové používanie',
+        'Grafika paluby celej dosky vo farebnej palete objektu',
+        'Branding límca a umiestnenie loga schválené na fyzickej vzorke',
+        'Značkované pádlo, pumpa a sada príslušenstva pre každú dosku',
+        'Číslovanie flotily a farebné kódovanie v celej sérii',
+        'Konfigurácia kompaktného skladovania a rozsah sezónnej obnovy',
+      ],
+      inspectionFocus: [
+        'Nafúknutie a neprievzdušnosť každej dosky',
+        'Stav ventilov a zosilnených límcov',
+        'Presnosť grafiky a súlad farieb so schválenou vzorkou',
+        'Kompletnosť príslušenstva a sady pre každú dosku',
+        'Označenie kartónov a etikety flotily pred uvoľnením zásielky',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno rezortu a značkové aktíva nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Značkovaná flotila pre hostí', 'Konštrukcia pre komerčný prenájom', 'Sezónna obnova'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Maloobchodné a outdoorové značky',
+      region: 'Európa',
+      productCategory: 'Nafukovací SUP all-around (súkromná značka)',
+      projectStage: 'Schválenie vzorky → Overovacia séria → Škálovanie',
+      manufacturingScope: 'Grafika produktu a balenia, vzorkovanie, výroba, uchovanie nástrojov',
+      keyRequirements: 'Predajný rad bez vlastného dizajnu SUP alebo vlastnej výroby',
+      qualityFocus: 'Riadenie verzií grafiky, presnosť balenia, kompletnosť sady',
+      navLabel: 'Uvedenie radu pod súkromnou značkou na trh',
+      metaTitle: 'Uvedenie SUP so súkromnou značkou na trh | Rozšírenie značky — iSupfactory',
+      metaDescription:
+        'Ako existujúca outdoorová značka vstúpila do kategórie SUP s produktovým radom pod súkromnou značkou — od loga po prvý kontajner, so škálovateľným MOQ.',
+      kicker: 'Projekt súkromnej značky',
+      h1: 'Ako outdoorová značka uviedla na trh rad dosiek SUP pod súkromnou značkou od loga po prvý kontajner',
+      intro: [
+        'Športový maloobchodník s etablovanou značkou sa chcel rozšíriť do pádlových športov bez budovania vzťahov s továrňami — predajný rad dosiek SUP pod vlastným menom.',
+      ],
+      industry: 'Maloobchodné a outdoorové značky',
+      requirement: 'Rad dosiek SUP pod súkromnou značkou — logo, farby a balenie na overených platformách, prvá séria 50 ks.',
+      challenge:
+        'Žiadny vlastný tím dizajnérov SUP, žiadne skúsenosti s výrobou a prvá objednávka dostatočne malá na otestovanie trhu pred škálovaním.',
+      solution:
+        'Kompletná grafika produktu a balenia vyvinutá zo značkových aktív, overovacia séria 50 ks a následné škálovanie na rovnakých overených platformách s nástrojmi uchovanými pre značku.',
+      product: 'Nafukovací SUP so súkromnou značkou — značkovaná paluba, pádlo, pumpa, ruksak a tlačené kartóny.',
+      process: [
+        { title: 'Prijatie značky', body: 'Logo, farby a smernice značky premenené na grafiku dosky a balenia.' },
+        { title: 'Schválenie vzorky', body: 'Fyzická vzorka potvrdila povrchovú úpravu, farby a balenie.' },
+        { title: 'Overovacia séria', body: 'Prvá séria 50 ks sa predala pred škálovaním.' },
+        { title: 'Škálovanie', body: 'Výroba objednávok v kontajnerových množstvách pri konzistentnej kvalite, dizajny vo vlastníctve značky.' },
+      ],
+      result:
+        'Rad predal svoju overovaciu sériu v rámci jednej sezóny a škáloval sa na objednávku v kontajnerovom množstve — so značkou ako vlastníkom všetkých dizajnov a nástrojov.',
+      outcome: 'Overené v jednej sezóne, škálované na objednávky v kontajnerových množstvách.',
+      customizations: [
+        'Platformy, veľkosti a farby dosiek namapované na rad značky',
+        'Grafika paluby, dna a balenia postavená zo značkových aktív',
+        'Značkované pádlo, pumpa, ruksak a sada príslušenstva',
+        'Tlačené maloobchodné kartóny a rozloženie etikiet',
+        'Verzia čiarového kódu a používateľského manuálu pre cieľový trh',
+        'Vlastníctvo nástrojov a grafiky ponechané značke',
+      ],
+      inspectionFocus: [
+        'Súlad verzie grafiky so schválenými súbormi',
+        'Presnosť farieb a povrchovej úpravy na fyzickej vzorke',
+        'Overenie balenia, čiarového kódu a manuálu',
+        'Kompletnosť sady v celej overovacej sérii',
+        'Priebežné kontroly neprievzdušnosti počas výroby',
+      ],
+      confidentiality:
+        'Na základe dohody sa názov značky a obchodné detaily nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Rozšírenie značky', 'Dizajn balenia', 'Škálovateľné MOQ'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Pádlové kluby a tímy',
+      region: 'Severná Amerika',
+      productCategory: 'Tréningový nafukovací SUP',
+      projectStage: 'Schválenie vzorky → Výroba flotily → Opakovaná objednávka na rozšírenie',
+      manufacturingScope: 'Branding klubu, výroba flotily, podpora náhradných dielov',
+      keyRequirements: 'Jednotný tímový vzhľad, tesný rozpočet, identické budúce rozšírenie',
+      qualityFocus: 'Presnosť grafiky, neprievzdušnosť, kompletnosť sady, konzistencia opakovaných objednávok',
+      navLabel: 'Tímové dosky klubu',
+      metaTitle: 'Tímové dosky SUP klubu | Obnova značkovanej flotily — iSupfactory',
+      metaDescription:
+        'Ako pádlový klub rebrandoval a obnovil svoju flotilu 25 značkovanými tréningovými doskami — tímová grafika, podpora dielov a konzistentné opakované objednávky.',
+      kicker: 'Projekt klubu',
+      h1: 'Ako pádlový klub rebrandoval tréningovú flotilu z 25 dosiek',
+      intro: [
+        'Pádlový klub prešiel rebrandingom a potreboval, aby mu vybavenie zodpovedalo — jednotná tímová flotila na tréningy a regaty, bez nezhodných zásob.',
+      ],
+      industry: 'Pádlové kluby a tímy',
+      requirement: '25 značkovaných tréningových dosiek s menom klubu, farbami a logom, plus náhradné diely.',
+      challenge:
+        'Existujúca flotila bola nezhodná a neznačkovaná; rozpočty boli tesné a budúce rozšírenie vyžadovalo identické zodpovedajúce zásoby.',
+      solution:
+        'Branding klubu na každej doske, flotilové ceny za daný objem a náhradné diely a pokyny na opravy na predĺženie životnosti dosiek.',
+      product: 'Vlastný tímový SUP — tréningový tvar s grafikou klubu, plus náhradné plutvy a opravné sady.',
+      process: [
+        { title: 'Prijatie klubu', body: 'Členstvo, typy tréningov a súčasné vybavenie preskúmané.' },
+        { title: 'Výber dosiek', body: 'Tréningové a začiatočnícke tvary prispôsobené programu klubu.' },
+        { title: 'Branding', body: 'Meno klubu, farby a logo vytlačené na celej flotile.' },
+        { title: 'Dodanie a rast', body: 'Flotila dodaná s dielmi; identická opakovaná objednávka na rozšírenie.' },
+      ],
+      result:
+        'Členovia trénujú na zodpovedajúcom značkovanom vybavení a klub rozšíril flotilu v nasledujúcej sezóne identickou opakovanou objednávkou v rovnakej kvalite.',
+      outcome: 'Jednotná flotila, identická opakovaná objednávka na rozšírenie.',
+      customizations: [
+        'Tréningové a začiatočnícke platformy prispôsobené programu klubu',
+        'Meno klubu, farby a logo vytlačené na celej flotile',
+        'Číslovanie dosiek a zoskupovanie podľa veľkosti podľa tréningových skupín',
+        'Náhradné plutvy a opravné sady ako príslušenstvo flotily',
+        'Špecifikácia opakovanej objednávky zamknutá pre identické budúce rozšírenie',
+      ],
+      inspectionFocus: [
+        'Presnosť grafiky mena klubu, farieb a loga',
+        'Overenie nafúknutia a neprievzdušnosti',
+        'Kompletnosť príslušenstva a opravných sád',
+        'Konzistencia farieb v celej sérii 25 dosiek',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno klubu a lokalita nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Branding klubu', 'Flotilové ceny', 'Podpora dielov'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Vzdelávanie a mládežnícke programy',
+      region: 'Európa',
+      productCategory: 'Nafukovací SUP pre začiatočníkov a viac osôb',
+      projectStage: 'Preskúmanie programu → Schválenie vzorky → Dodanie flotily',
+      manufacturingScope: 'Dizajn súpravy, výroba, náhradné diely a podpora obnovy',
+      keyRequirements: 'Vybavenie s bezpečnosťou na prvom mieste, množstvá podľa veľkosti tried, správa s obmedzeným personálom',
+      qualityFocus: 'Stabilita, neprievzdušnosť, kompletnosť príslušenstva, pokyny na používanie',
+      navLabel: 'Flotila školského programu',
+      metaTitle: 'Školský program SUP | Flotila pre začiatočníkov — iSupfactory',
+      metaDescription:
+        'Ako škola spustila voliteľný predmet pádlových športov so začiatočníckou flotilou 15 dosiek a doskami pre viac osôb — vybavenie s bezpečnosťou na prvom mieste pre výučbu.',
+      kicker: 'Školský projekt',
+      h1: 'Ako škola spustila začiatočnícku flotilu z 15 dosiek na výučbu pádlových športov',
+      intro: [
+        'Škola zavádzajúca voliteľný predmet pádlových športov potrebovala vybavenie, ktoré je stabilné a bezpečné pre začiatočníkov, dimenzované podľa tried a ľahko zvládnuteľné s obmedzeným personálom.',
+      ],
+      industry: 'Vzdelávanie a mládežnícke programy',
+      requirement: 'Začiatočnícka flotila pre veľkosti tried, vrátane dosiek pre viac osôb na prvé lekcie.',
+      challenge:
+        'Zmiešané úrovne schopností, prísne bezpečnostné požiadavky, školské obstarávacie cykly a rozpočet, ktorý musí pokryť budúce ročníky.',
+      solution:
+        'Široké začiatočnícke dosky s veľkým objemom a dosky pre viac osôb, programové ceny prispôsobené množstvám tried a jasné pokyny na používanie pre inštruktorov.',
+      product: 'Začiatočnícka flotila SUP — stabilné platformy so zosilnenou konštrukciou pre dlhú životnosť programu.',
+      process: [
+        { title: 'Preskúmanie programu', body: 'Veľkosti tried, vodná plocha a obsadenie inštruktorov určili súpravu.' },
+        { title: 'Skladba súpravy', body: 'Typy a množstvá dosiek prispôsobené výučbe.' },
+        { title: 'Schválenie vzorky', body: 'Stabilita a konštrukcia overené na fyzickej doske.' },
+        { title: 'Dodanie a obnova', body: 'Hromadná dodávka, náhradné diely a opakované objednávky pre nové ročníky.' },
+      ],
+      result:
+        'Inštruktori hlásili rýchlejší pokrok v prvých lekciách na stabilných platformách a program obnovil vybavenie zodpovedajúcou opakovanou objednávkou v nasledujúcom roku.',
+      outcome: 'Rýchlejšia krivka učenia, obnovené vybavenie v nasledujúcom roku.',
+      customizations: [
+        'Široké začiatočnícke platformy s veľkým objemom na prvé lekcie',
+        'Dosky pre viac osôb zahrnuté na skupinové lekcie',
+        'Veľkosť a množstvo dosiek prispôsobené veľkostiam tried',
+        'Jasné pokyny na používanie a výučbové etikety',
+        'Zosilnená konštrukcia pre dlhú životnosť programu',
+        'Špecifikácia hromadnej dodávky a obnovnej opakovanej objednávky',
+      ],
+      inspectionFocus: [
+        'Overenie stability a konfigurácie paluby',
+        'Nafúknutie a neprievzdušnosť každej dosky',
+        'Kompletnosť príslušenstva pre každú dosku a triednu sadu',
+        'Presnosť pokynov na používanie a označenia',
+        'Označenie kartónov a kontroly balenia triednych sád',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno školy a región nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Začiatočnícka flotila', 'Spustenie programu', 'Objednávky obnovy'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Distribútori a veľkoobchodníci',
+      region: 'Dve exportné regióny',
+      productCategory: 'Nafukovací SUP strednej triedy (6 SKU)',
+      projectStage: 'Plánovanie sortimentu → Schválenie vzorky → Dodávka na viac trhov',
+      manufacturingScope: 'Dosky, príslušenstvo a maloobchodné balenie v jednom programe',
+      keyRequirements: 'Jeden garant kvality, konzistentný branding, znížené zásoby na jedno SKU',
+      qualityFocus: 'Neprievzdušnosť, presnosť grafiky, presnosť čiarových kódov a etikiet, súlad BOM',
+      navLabel: 'Rozšírenie radu distribútora',
+      metaTitle: 'Rozšírenie radu SUP distribútora | Program 6 SKU — iSupfactory',
+      metaDescription:
+        'Ako distribútor vodných športov pridal kompletný rad SUP strednej triedy v šiestich SKU — jedna továreň, jeden program, export na viac trhov.',
+      kicker: 'Projekt distribútora',
+      h1: 'Ako distribútor uviedol rad SUP so 6 SKU na dvoch trhoch',
+      intro: [
+        'Distribútor vodných športov s kajakmi a príslušenstvom v ponuke chcel vlastný rad nafukovacích dosiek SUP — bez fragmentácie dodávok medzi viacerými továrňami na dosky, pádla a pumpy.',
+      ],
+      industry: 'Distribútori a veľkoobchodníci',
+      requirement: 'Rad SUP strednej triedy so šiestimi SKU (10′6″ až 12′6″ plus sady príslušenstva), s exportom do dvoch regiónov.',
+      challenge:
+        'Oddelené továrne na dosky, pádla a pumpy znamenali nekonzistentný branding, tri oddelené dodacie body a žiadneho jediného garanta kvality pre záručné reklamácie.',
+      solution:
+        'Jeden program pokrývajúci dosky, príslušenstvo a maloobchodné balenie; spoločné sady príslušenstva na zníženie zásob na jedno SKU; a dodacie možnosti prispôsobené nastaveniu každého trhu.',
+      product: 'Šesť značkovaných maloobchodných SKU — nafukovacie platformy SUP s kompletnými sadami v tlačených kartónoch s priehradkami.',
+      process: [
+        { title: 'Plánovanie sortimentu', body: 'Medzery na trhu a cenové hladiny určili šesť SKU a obsah balíkov.' },
+        { title: 'Jednotný branding', body: 'Jeden dizajnový systém použitý na dosky, pádla, pumpy a kartóny.' },
+        { title: 'Programové ceny', body: 'Objemové ceny v rámci celého programu, nie za jedno SKU.' },
+        { title: 'Dodávka na rozdelené trhy', body: 'Štandardné vývozné podmienky pre domáci región, podmienky s plnou službou pre druhý trh.' },
+      ],
+      result:
+        'Rad bol uvedený na oba trhy v jednej sezóne; spoločné sady príslušenstva znížili dovážané zásoby a záručné problémy sa riešili cez jediný kontakt na továrňu.',
+      outcome: 'Uvedenie na viac trhov v jednej sezóne, nižšie dovážané zásoby, jediný záručný kontakt.',
+      customizations: [
+        'Šesť SKU od 10′6″ do 12′6″ plus balíky sád príslušenstva',
+        'Jeden dizajnový systém použitý na dosky, pádla, pumpy a kartóny',
+        'Spoločné sady príslušenstva na zníženie zásob na jedno SKU',
+        'Kompletné sady s priehradkami v tlačených maloobchodných kartónoch',
+        'Verzie čiarových kódov, etikiet a manuálov podľa cieľového trhu',
+        'Dodacie podmienky a nastavenie balenia prispôsobené každému trhu',
+      ],
+      inspectionFocus: [
+        'Súlad BOM s konfiguráciou každého SKU',
+        'Presnosť grafiky a brandingu v rámci šiestich SKU',
+        'Presnosť čiarových kódov a etikiet podľa trhu',
+        'Kompletnosť sád príslušenstva a balenie s priehradkami',
+        'Overenie neprievzdušnosti v celej sérii',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno distribútora a zoznam zákazníkov nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Program s viacerými SKU', 'Kompletné maloobchodné sady'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Startup značky SUP',
+      region: 'Severná Amerika',
+      productCategory: 'Nafukovací SUP all-around ODM',
+      projectStage: 'Koncept → Skúšobná séria → Objednávka na uvedenie na trh',
+      manufacturingScope: 'Vývoj ODM, grafika, balenie, výroba',
+      keyRequirements: 'Prvá séria s nízkym MOQ, zosúladenie s dátumom uvedenia na trh, nástroje uchované pre značku',
+      qualityFocus: 'Neprievzdušnosť, presnosť grafiky, overenie balenia',
+      navLabel: 'Uvedenie startup značky 0→1 na trh',
+      metaTitle: 'Uvedenie startup značky SUP na trh | Od konceptu po prvú šaržu — iSupfactory',
+      metaDescription:
+        'Ako startup SUP prešiel od konceptu k vypredanej prvej šarži — vývoj ODM, skúšobná séria 10 ks a následne značkovaná objednávka na uvedenie na trh v objeme 200 ks.',
+      kicker: 'Startup projekt',
+      h1: 'Od konceptu po vypredané uvedenie na trh so 200 doskami pre startup značku SUP',
+      intro: [
+        'Dvaja zakladatelia s publikom, ale bez továrne, chceli predávať vlastný SUP — doska ODM vyvinutá podľa ich špecifikácie, s objednávkou veľkosti uvedenia na trh, ktorá by ich nepotopila.',
+      ],
+      industry: 'Startup značky SUP',
+      requirement: 'Vývoj ODM pri nízkom MOQ: skúšobná séria 10 ks na overenie a následne 200 ks na uvedenie na trh.',
+      challenge:
+        'Žiadny dizajnérsky tím, žiadne skúsenosti s dovozom a prvá objednávka príliš malá pre väčšinu tovární — plus dátum uvedenia viazaný na sezónu severnej pologule.',
+      solution:
+        'Vývoj ODM z ich konceptu na overenej platforme, skúšobná séria 10 ks pokrývajúca vzorky a overenie dodávok a následne značkovaná objednávka na uvedenie na trh v objeme 200 ks s nástrojmi uchovanými pre značku.',
+      product: 'Značkovaný nafukovací SUP ODM — vlastná grafika paluby, balenie a veľkosti kartónov pripravené na maloobchod.',
+      process: [
+        { title: 'Konceptový hovor', body: 'Cieľový jazdec, cenová hladina a dátum uvedenia určili základnú platformu.' },
+        { title: 'Skúšobná séria', body: '10 ks dokázalo produkt a balenie od začiatku do konca.' },
+        { title: 'Objednávka na uvedenie na trh', body: 'Vyprodukovaných 200 ks s overenou grafikou a špecifikáciou kartónov.' },
+        { title: 'Cesta škálovania', body: 'Nástroje uchované pre značku; opakované objednávky za zlepšených cien.' },
+      ],
+      result:
+        'Prvá šarža sa vypredala v priebehu niekoľkých týždňov od začiatku sezóny; spätná väzba zo skúšobnej série odstránila problém s balením skôr, než išla veľká objednávka do výroby.',
+      outcome: 'Vypredaná šarža uvedenia, balenie opravené pred škálovaním, cesta opakovanej objednávky pripravená.',
+      customizations: [
+        'Doska ODM vyvinutá z konceptu značky na overenej platforme',
+        'Vlastná grafika paluby a balenie značky',
+        'Veľkosti kartónov pripravené na maloobchod pre objednávku uvedenia',
+        'Sada príslušenstva a konfigurácia súpravy prispôsobené cieľovému jazdcovi',
+        'Nástroje a grafika uchované pre značku',
+        'Výrobný harmonogram zosúladený s dátumom uvedenia na trh',
+      ],
+      inspectionFocus: [
+        'Presnosť grafiky voči schváleným súborom',
+        'Overenie neprievzdušnosti skúšobnej série a objednávky uvedenia',
+        'Overenie balenia a kartónov — vrátane opravy zo skúšobnej série',
+        'Kompletnosť príslušenstva a súpravy',
+      ],
+      confidentiality:
+        'Na základe dohody sa názov značky a detaily uvedenia na trh nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Vývoj ODM', 'Skúšobná séria s nízkym MOQ', 'Plánovanie podľa dátumu sezóny'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Prevádzkovatelia prenájomových flotíl',
+      region: 'Severná Amerika',
+      productCategory: 'Nafukovací SUP all-around pre komerčný prenájom',
+      projectStage: 'Audit flotily → Jednotná výroba → Sezónna obnova',
+      manufacturingScope: 'Špecifikácia flotily, výroba, balíky dielov, program obnovy',
+      keyRequirements: 'Jedna jednotná doska na všetkých lokalitách, odolnosť voči náročnému prenájmu',
+      qualityFocus: 'Overenie zosilnenej konštrukcie, neprievzdušnosť, kompletnosť sady',
+      navLabel: 'Prenájomová flotila na viacerých lokalitách',
+      metaTitle: 'Rozšírenie prenájomovej flotily | 200 dosiek, 3 lokality — iSupfactory',
+      metaDescription:
+        'Ako prevádzkovateľ prenájmov s viacerými lokalitami nahradil zmiešané zásoby 200 jednotnými doskami na troch lokalitách — flotilové ceny, sezónna obnova a dodávky dielov.',
+      kicker: 'Prenájomový projekt',
+      h1: 'Štandardizácia prenájomovej flotily z 200 dosiek na troch lokalitách pre prevádzkovateľa flotily',
+      intro: [
+        'Prevádzkovateľ prenájmov s tromi lokalitami pri vode potreboval jednu jednotnú flotilu namiesto zmiešaných zásob — rovnaká doska na každej lokalite, s cenami za objem flotily.',
+      ],
+      industry: 'Prevádzkovatelia prenájomových flotíl',
+      requirement: '200 dosiek pre komerčný prenájom na troch lokalitách, so sezónnou obnovou a dielmi opraviteľnými v teréne.',
+      challenge:
+        'Zmiešané staršie zásoby komplikovali opravy a ceny; náročné zaobchádzanie pri prenájme vyžaduje zosilnenú konštrukciu a skladovanie mimo sezóny je rozdelené medzi tri lokality.',
+      solution:
+        'Jedna platforma pre komerčný prenájom na všetkých lokalitách so zosilnenými límcami a UV-stabilnými materiálmi, ceny na úrovni flotily za objem 200 dosiek a balík dielov s pokynmi na opravy pre každú lokalitu.',
+      product: 'Nafukovací SUP pre komerčný prenájom — platforma 11′ all-around so zosilnenou konštrukciou a opravnými sadami.',
+      process: [
+        { title: 'Audit flotily', body: 'Objemy lokalít a grafy využitia určili rozdelenie medzi lokality.' },
+        { title: 'Jednotná špecifikácia', body: 'Jedna doska všade — jednoduchšie opravy, ceny a zaškoľovanie.' },
+        { title: 'Flotilové ceny', body: 'Objemová zľava v rámci spojenej objednávky 200 dosiek.' },
+        { title: 'Diel a obnova', body: 'Balíky dielov pre každú lokalitu plus definovaný cyklus sezónnej výmeny.' },
+      ],
+      result:
+        'Jednotná flotila znížila zmätok pri opravách na jednotlivých lokalitách, spojené objednávanie odomklo flotilové ceny a program 200 dosiek sa stal základňou pre sezónnu obnovu.',
+      outcome: 'Jednotná prevádzka, nižšie náklady na kus, opakovateľný sezónny cyklus.',
+      customizations: [
+        'Jedna platforma pre komerčný prenájom na všetkých troch lokalitách',
+        'Zosilnené límce a UV-stabilné materiály pre náročné zaobchádzanie pri prenájme',
+        'Rozdelenie medzi lokality a číslovanie flotily podľa lokality',
+        'Balíky dielov s pokynmi na opravy pre každú lokalitu',
+        'Definovaný cyklus sezónnej výmeny',
+      ],
+      inspectionFocus: [
+        'Overenie zosilnenej konštrukcie každej dosky',
+        'Nafúknutie a neprievzdušnosť každej dosky',
+        'Kompletnosť príslušenstva a opravných sád pre každú lokalitu',
+        'Presnosť číslovania flotily a označenia lokalít',
+        'Kontroly balenia pre dodanie na oddelené lokality',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno prevádzkovateľa a lokality nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Flotila na viacerých lokalitách', 'Konštrukcia pre komerčný prenájom', 'Sezónna obnova'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Distribútori outdooru a vodných športov',
+      region: 'Európa',
+      productCategory: 'Nafukovací SUP touring',
+      projectStage: 'Produktový brief → Schválenie vzorky → Objemová výroba',
+      manufacturingScope: 'Preskúmanie platformy, grafika, konfigurácia príslušenstva, maloobchodné balenie a výroba',
+      keyRequirements: 'Výkonnosť touring, grafika špecifická pre projekt, kompletná maloobchodná sada',
+      qualityFocus: 'Neprievzdušnosť, presnosť grafiky, kompletnosť príslušenstva, označenie kartónov',
+      navLabel: 'Rad SUP touring',
+      metaTitle: 'Vývoj radu SUP touring | Distribútor outdooru — iSupfactory',
+      metaDescription:
+        'Ako iSupfactory podporil rad SUP touring pre európskeho distribútora outdooru — preskúmanie platformy, grafika špecifická pre projekt, konfigurácia príslušenstva a maloobchodné balenie.',
+      kicker: 'Projekt touring',
+      h1: 'Vývoj radu SUP touring pre európskeho distribútora outdooru',
+      intro: [
+        'Projekt vlastného nafukovacieho SUP pokrývajúci preskúmanie platformy, grafiku špecifickú pre projekt, konfiguráciu príslušenstva, maloobchodné balenie a plánovanie kvality — od schválenia vzorky po prípravu zásielky.',
+      ],
+      industry: 'Distribútori a veľkoobchodníci',
+      requirement: 'Rad SUP touring s grafikou špecifickou pre projekt, konfiguráciou príslušenstva a maloobchodným balením, kontrolovaný od schválenia vzorky po zásielku.',
+      challenge:
+        'Pádlaři na touring očakávajú stabilitu pri rýchlosti a predvídateľný kĺzavý pohyb, preto sa platforma, rozmery a objem museli preskúmať pred výrobou. Grafika musela fungovať okolo límcov, EVA a pozícií ventilov a každá maloobchodná sada musela doraziť kompletná v celom rade.',
+      solution:
+        'Preskúmanie platformy a rozmerov pre výkonnosť touring, grafika špecifická pre projekt zosúladená s prvkami dosky, konfigurácia príslušenstva pokrývajúca pádlo, leash a tašku, plánovanie maloobchodného balenia a kontrolovaná objemová výroba s definovanými kontrolnými bodmi kvality.',
+      product: 'Rad nafukovacích dosiek SUP touring — výkonnostná platforma s vlastnou grafikou, kompletnou sadou príslušenstva a balením pripraveným na maloobchod.',
+      process: [
+        { title: 'Preskúmanie platformy', body: 'Rozmery, objem a profil límcov touring prispôsobené cieľovému jazdcovi a trhu.' },
+        { title: 'Špecifikácia a grafika', body: 'Pripravená technická špecifikácia, zosúladenie grafiky a BOM na schválenie zákazníkom.' },
+        { title: 'Schválenie vzorky', body: 'Konštrukcia, grafika a sada potvrdené na fyzickej doske.' },
+        { title: 'Výroba a inšpekcia', body: 'Objemová výroba s kontrolnými bodmi kvality, overením balenia a uvoľnením zásielky.' },
+      ],
+      result:
+        'Rad prešiel od schválenia vzorky po prípravu zásielky pod kontrolovanou dokumentáciou produktu, grafiky, BOM a balenia — schválená vzorka slúžila ako referencia pre výrobu a záverečnú inšpekciu.',
+      outcome: 'Kontrolovaná cesta od vzorky po výrobu; grafika a balenie zamknuté pred výrobou.',
+      customizations: [
+        'Konfigurácia platformy, rozmerov a objemu touring',
+        'Grafika vrchu, dna a límcov špecifická pre projekt',
+        'Rozloženie EVA podložky a konfigurácia farieb',
+        'Systém plutiev, rozloženie bungee a sada príslušenstva',
+        'Značkovaná taška, verzia používateľského manuálu a maloobchodné balenie',
+        'Označenie kartónov a požiadavky na čiarové kódy pre cieľový trh',
+      ],
+      inspectionFocus: [
+        'Overenie nafúknutia a neprievzdušnosti',
+        'Inšpekcia ventilov, límcov a švov',
+        'Presnosť grafiky voči schváleným súborom',
+        'Kompletnosť príslušenstva a sady',
+        'Overenie maloobchodného balenia, čiarového kódu a označenia kartónov',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno distribútora a zoznam zákazníkov nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Rad SUP touring', 'Vlastná grafika', 'Maloobchodné balenie'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Outdooroví maloobchodníci',
+      region: 'Severná Amerika',
+      productCategory: 'Nafukovací SUP na rybolov',
+      projectStage: 'Preskúmanie konceptu → Schválenie vzorky → Výroba programu',
+      manufacturingScope: 'Konfigurácia platformy, rozloženie príslušenstva, balenie a výroba',
+      keyRequirements: 'Integrácia rybolovného príslušenstva, stabilná platforma, organizovaný balík',
+      qualityFocus: 'Neprievzdušnosť, ukotvenie príslušenstva, presnosť grafiky, kompletnosť balíka',
+      navLabel: 'Program SUP na rybolov',
+      metaTitle: 'Vývoj SUP na rybolov | Rozloženie príslušenstva a balík — iSupfactory',
+      metaDescription:
+        'Ako iSupfactory vyvinul konfiguráciu SUP na rybolov pre outdoorového maloobchodníka — rozloženie príslušenstva, organizovaný balík a balenie pripravené na maloobchod v jednom kontrolovanom programe.',
+      kicker: 'Rybolovný projekt',
+      h1: 'Vývoj SUP na rybolov pre outdoorového maloobchodníka — rozloženie príslušenstva a konfigurácia balíka',
+      intro: [
+        'Projekt SUP špecifický pre rybolov: stabilná platforma nakonfigurovaná s rybolovnými zónami príslušenstva, organizovaný balík a balenie pripravené na maloobchod — od preskúmania konceptu po výrobu programu.',
+      ],
+      industry: 'Maloobchodné a outdoorové značky',
+      requirement: 'Konfigurácia SUP na rybolov s ukotvením príslušenstva, organizovaným balíkom a maloobchodným balením, od preskúmania konceptu po výrobu programu.',
+      challenge:
+        'Rybolovné dosky potrebujú ukotvenie príslušenstva — držiaky prútov, D-krúžky a zóny na debničky — bez ohrozenia stability. Balík sa musel na doske udržať organizovaný a balenie muselo kategóriu jasne prezentovať v maloobchode.',
+      solution:
+        'Široká, stabilná platforma s definovanými zónami príslušenstva, pozicionovanie D-krúžkov a bungee pre rybolovné vybavenie, organizovaný balík s opravnou sadou a maloobchodné balenie vyvinuté v jednom kontrolovanom programe.',
+      product: 'Nafukovací SUP na rybolov — stabilná platforma s rybolovnými zónami príslušenstva, organizovaným balíkom a balením pripraveným na maloobchod.',
+      process: [
+        { title: 'Preskúmanie konceptu', body: 'Cieľové použitie, prepravované vybavenie a štruktúra balíka určili konfiguráciu.' },
+        { title: 'Rozloženie príslušenstva', body: 'D-krúžky, bungee a úložné zóny umiestnené na palube.' },
+        { title: 'Schválenie vzorky', body: 'Stabilita a ukotvenie príslušenstva overené na fyzickej doske.' },
+        { title: 'Výroba programu', body: 'Definované kontrolné body kvality, overenie balíka a uvoľnenie zásielky.' },
+      ],
+      result:
+        'Konfigurácia bola potvrdená na schválenej vzorke — ukotvenie príslušenstva, štruktúra balíka a balenie boli zosúladené pred výrobou — a program bol odoslaný s overenými sadami.',
+      outcome: 'Rozloženie príslušenstva a balík zamknuté vo fáze vzorky; odoslané overené sady.',
+      customizations: [
+        'Stabilná široká platforma s rybolovnými zónami príslušenstva',
+        'Pozicionovanie držiakov prútov, D-krúžkov a bungee',
+        'Rozloženie paluby na umiestnenie debničiek a rybolovného náradia',
+        'Výber pádla, plutví a leash na rybolov',
+        'Organizovaný balík príslušenstva a opravná sada',
+        'Maloobchodné balenie pre kategóriu SUP na rybolov',
+        'Čiarový kód a označenie kartónov pre cieľový trh',
+      ],
+      inspectionFocus: [
+        'Overenie ukotvenia príslušenstva a umiestnenia D-krúžkov',
+        'Overenie nafúknutia a neprievzdušnosti',
+        'Presnosť grafiky a rozloženia paluby',
+        'Kompletnosť balíka a konfigurácia príslušenstva',
+        'Overenie maloobchodného balenia a označenia kartónov',
+      ],
+      confidentiality:
+        'Na základe dohody sa meno maloobchodníka a detaily predajného kanála nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Konfigurácia na rybolov', 'Rozloženie príslušenstva', 'Organizácia balíka'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Školy a programy vodných športov',
+      region: 'Európa',
+      productCategory: 'Nafukovací SUP na jogu',
+      projectStage: 'Preskúmanie programu → Schválenie vzorky → Dodanie flotily',
+      manufacturingScope: 'Konfigurácia stabilnej platformy, pokrytie paluby, výroba a balenie programu',
+      keyRequirements: 'Stabilita pre skupinový tréning, úplné EVA pokrytie paluby, konzistentná flotila',
+      qualityFocus: 'Pokrytie paluby, neprievzdušnosť, presnosť grafiky, kompletnosť sady',
+      navLabel: 'Program SUP na jogu',
+      metaTitle: 'Vývoj SUP na jogu | Tréningový program — iSupfactory',
+      metaDescription:
+        'Ako iSupfactory vyvinul stabilnú konfiguráciu SUP na jogu pre tréningový program vodných športov — úplné pokrytie paluby a konzistentná flotila programu.',
+      kicker: 'Projekt jogy',
+      h1: 'Vývoj stabilnej konfigurácie SUP na jogu pre tréningový program vodných športov',
+      intro: [
+        'Konfigurácia SUP na jogu pre tréningový program: široká platforma s veľkým objemom a úplným EVA pokrytím paluby, vyrobená ako konzistentná flotila pre skupinový tréning.',
+      ],
+      industry: 'Vzdelávanie a mládežnícke programy',
+      requirement: 'Stabilná konfigurácia SUP na jogu s úplným pokrytím paluby pre skupinový tréning, v množstvách programu.',
+      challenge:
+        'Jogové cvičenie vyžaduje širokú platformu s veľkým objemom, ktorá zostáva vo vode skalopevná. Skupiny potrebujú konzistentné dosky a inštruktori jasné pokyny a zvládnuteľné skladovanie medzi tréningami.',
+      solution:
+        'Široká platforma s veľkým objemom a úplným EVA pokrytím paluby, konzistentná konfigurácia flotily v celom programe a zahrnuté pokyny pre inštruktorov a etikety programu.',
+      product: 'Nafukovací SUP na jogu — stabilná platforma s úplným pokrytím podložky paluby a konzistentnou flotilou programu.',
+      process: [
+        { title: 'Preskúmanie programu', body: 'Štýl cvičenia, veľkosť skupiny a skladovanie určili konfiguráciu.' },
+        { title: 'Konfigurácia', body: 'Platforma, pokrytie paluby a povrchová úprava nastavené v celej flotile.' },
+        { title: 'Schválenie vzorky', body: 'Stabilita a pokrytie paluby overené na fyzickej doske.' },
+        { title: 'Dodanie flotily', body: 'Množstvá programu vyrobené s overením sady a balenia.' },
+      ],
+      result:
+        'Flotila bola odoslaná ako jedna konzistentná konfigurácia — každá doska zodpovedá schválenej vzorke v stabilite, pokrytí paluby a povrchovej úprave — so zahrnutými pokynmi pre inštruktorov.',
+      outcome: 'Konzistentná flotila zodpovedajúca schválenej vzorke; balenie programu overené.',
+      customizations: [
+        'Široká platforma s veľkým objemom pre stabilitu v stoji',
+        'Úplné EVA pokrytie paluby na použiteľnej ploche',
+        'Rozloženie paluby a pozicionovanie pások na cvičenie',
+        'Konzistentná farba a povrchová úprava v celej flotile',
+        'Pokyny pre inštruktorov a etikety programu',
+        'Konfigurácia skladovania a balenia programu',
+      ],
+      inspectionFocus: [
+        'Inšpekcia pokrytia paluby a priľnavosti EVA',
+        'Overenie nafúknutia a neprievzdušnosti',
+        'Overenie stability na schválenej vzorke',
+        'Konzistencia grafiky a povrchovej úpravy v celej sérii',
+        'Kompletnosť sady a kontroly balenia programu',
+      ],
+      confidentiality:
+        'Na základe dohody sa názov programu a lokalita nezverejňujú. Tento projekt sa prezentuje anonymne na ochranu obchodného tajomstva.',
+      tags: ['Konfigurácia na jogu', 'Úplné pokrytie paluby', 'Flotila programu'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -16854,6 +17513,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'Stvarni SUP proizvodni projekti: kako su odmarališta, brendovi, klubovi i škole uz iSupfactory pretvorili zahtjeve proizvoda u gotove daske za veslanje.',
     h1: 'Projekti — Kako razvijamo SUP proizvode s klijentima',
+  },
+  sk: {
+    metaTitle: 'Projekty vývoja SUP a prípadové štúdie | iSupfactory',
+    metaDescription:
+      'Skutočné výrobné projekty SUP: ako rezorty, značky, kluby a školy premenili produktové požiadavky na hotové pádlové dosky s iSupfactory.',
+    h1: 'Projekty — ako vyvíjame produkty SUP s klientmi',
   },
 }
 

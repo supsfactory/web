@@ -1,0 +1,169 @@
+meta:
+  title: 'Centrum dôkazov —dôkazy za každým výrobným tvrdením'
+  description: 'Priečinok dôkazov za tvrdeniami iSupfactory: vzťahy entít, certifikáty s rozsahom, zoznam vybavenia, sledovateľnosť šarží a inšpekčná dokumentácia.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Centrum dôkazov továrne'
+  title: 'Centrum dôkazov —všetko, čo tvrdíme, tu archivované'
+  subtitle: 'Jedna stránka, ktorá mapuje každé tvrdenie na tomto webe k jeho dôkazu: registrovaná entita za továrňou, certifikáty s rozsahom, stroje, ktoré vykonávajú prácu, a záznamy šarží, ktoré prežijú každú výrobnú sériu.'
+  actions:
+    - { variant: primary, text: 'Vyžiadať overovací balík', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Preskúmať systém kvality', href: '/quality' }
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Reťazec tvrdenie–dôkaz je: každé vyhlásenie na tomto webe podkladá registrácia, certifikát, stroj, dokument alebo záznam zo skúšky — a každý z nich možno skontrolovať. iSupfactory je divízia vývoja a výroby produktov SUP spoločnosti Qingdao Vatrad Group Co., Ltd. (registrovaná v Qingdao od roku 2012). Závod s rozlohou 12 500 m² drží ISO 9001:2015 pre manažérstvo kvality, súlad ISO 25649, dokumentáciu súladu CE, sociálny súlad BSCI (audítorský report na žiadosť) a dokumentáciu materiálov REACH/RoHS k objednávke. Každá nafukovacia komora sa testuje na 18,0 PSI počas 24 hodín s automatickým zamietnutím pri poklese nad 0,50 PSI a záznamy šarží sa uchovávajú pod 10-ročnou sledovateľnosťou v ERP. Papierová stopa je zverejnená alebo zdieľateľná a samotná továreň je otvorená auditom.'
+  verified: 'september 2026'
+
+entities:
+  tagline: 'Kto stojí za továrnou'
+  title: 'Jedna výrobná operácia, jedna právna entita'
+  subtitle: 'Predajná strana, výrobná divízia aj právna entita smerujú do jednej operácie, ktorú možno overiť od webu po obchodný register.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — verejný web'
+      desc: 'Produktová línia SUP OEM/ODM a súkromnej značky s verejnou dokumentáciou: katalóg, sprievodca MOQ, stránky systému kvality a prípadové štúdie. Názov, s ktorým vyjednávate, je názov, ktorý kontrolujete.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Stránka entity webu'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — výrobná divízia'
+      desc: 'Výrobná divízia námorných výrobkov za týmto závodom: dosky SUP, nafukovacie člny a RIB vyrábané v tom istom zariadení v Qingdao. Produktová a kvalitná dokumentácia sa vydáva pod týmto menom.'
+      link: '/factory'
+      link_label: 'Preskúmať továreň'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — právna entita'
+      desc: 'Registrovaný výrobca (od roku 2012) prevádzkujúci závod s rozlohou 12 500 m² v Hospodárskej rozvojovej zóne Laixi v Qingdao. Registračné údaje, vývozná obchodná licencia a audítorské záznamy sa zdieľajú pod NDA alebo počas auditu.'
+      link: '/oem-trust-assurance'
+      link_label: 'Pozrite si prípadovú štúdiu overenia'
+
+proof_stats:
+  - value: '12 500 m²'
+    label: 'Jedna výrobná hala'
+    detail: '4 špecializované dielne, otvorené auditom'
+  - value: '350+'
+    label: 'Pracovníci na mieste'
+    detail: '25+ inžinierov vo vývoji, materiáloch a QC'
+  - value: '120 000+'
+    label: 'Dosiek ročne'
+    detail: '~10 000 dosiek/mesiac na 4 automatizovaných linkách'
+  - value: '50+'
+    label: 'Obslúžené krajiny'
+    detail: 'Európa, Amerika, APAC, Blízky východ'
+  - value: '7-fázový'
+    label: 'Systém inšpekčných braní'
+    detail: 'Uzly 01–07, zaznamenané podľa sériového čísla'
+  - value: '10 rokov'
+    label: 'Sledovateľnosť šarží v ERP'
+    detail: 'Záznamy šarží uchovávané a prepojené podľa šarže'
+
+certifications:
+  tagline: 'Certifikáty a rozsah'
+  title: 'Čo držíme, čo pokrýva, ako sa overuje'
+  subtitle: 'Zverejnený zoznam —nikdy „iba na žiadosť“. Čísla certifikátov a audítorské záznamy sa poskytujú na žiadosť alebo počas auditu.'
+  headers:
+    certificate: 'Certifikát / norma'
+    scope: 'Pokrytie'
+    verify: 'Ako overiť'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Manažérstvo kvality pre dizajn a výrobu SUP'
+      verify: 'Číslo certifikátu a audítorské záznamy na žiadosť alebo počas auditu'
+    - certificate: 'ISO 25649'
+      scope: 'Bezpečnosť a konštrukčný súlad nafukovacích plavidiel (Európa)'
+      verify: 'Dokumentácia súladu podľa produktovej rodiny'
+    - certificate: 'CE'
+      scope: 'Súlad EÚ pre nafukovacie produkty SUP'
+      verify: 'Dokumentácia CE dodávaná s objednávkami'
+    - certificate: 'BSCI'
+      scope: 'Sociálny súlad pre zariadenie a pracovnú silu'
+      verify: 'Audítorský report k dispozícii na žiadosť'
+    - certificate: 'REACH & RoHS'
+      scope: 'Obmedzené látky a dokumentácia materiálov'
+      verify: 'Dokumentácia materiálov ku každej objednávke'
+    - certificate: 'Inšpekcia treťou stranou (opcia)'
+      scope: 'Predexpedičná inšpekcia SGS, TÜV, BV alebo Intertek'
+      verify: 'ISO 2859-1 Level II, naplánovaná podľa vášho výberu'
+
+evidence_gates:
+  tagline: 'Kde dôkazy žijú'
+  title: 'Priečinky dôkazov —otvorené na inšpekciu'
+  subtitle: 'Každý priečinok je živá stránka, ktorú si môžete pozrieť teraz, plus súbory, ktoré cestujú s vašou objednávkou.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Zoznam vybavenia a strojov'
+      desc: 'Rezanie, zváranie, laminácia, tlač a montáž plus QC laboratórium — stroje s názvami, špecifikáciami a tým, čo každý robí. Vyžiadajte si živú prehliadku.'
+      link: '/factory/equipment'
+      link_label: 'Otvoriť zoznam vybavenia'
+    - icon: P
+      icon_bg: green
+      title: 'Fotografie a reporty inšpekčných braní'
+      desc: 'Sedem inšpekčných braní s fotografiami z výrobnej haly a odkazmi na dvojjazyčné reporty — čo sa kontroluje, akou metódou, podľa akého kritéria, kde sa zaznamenáva.'
+      link: '/factory/process'
+      link_label: 'Otvoriť inšpekčné brány'
+    - icon: Q
+      icon_bg: orange
+      title: 'QC laboratórium a testovacie postupy'
+      desc: 'Univerzálny ťahový tester (ASTM D751), tester odierania švov (ISO 6185), zariadenia na retenciu vzduchu a xenónová klimatická komora — stroje, ktoré overujú látky a komory.'
+      link: '/factory/quality-lab'
+      link_label: 'Otvoriť laboratórium'
+    - icon: T
+      icon_bg: purple
+      title: 'Vzorka sledovateľnosti a karanténa'
+      desc: 'Doslovný reťazec od surovej role po odoslanú dosku, 7-krokový karanténny tok pre nezhodné zásoby a matica defektov, ktorá riadi dispozície.'
+      link: '/factory/quality-inspection'
+      link_label: 'Otvoriť súbor sledovateľnosti'
+
+traceability:
+  tagline: 'Šarža sledovaná od role po dosku'
+  title: 'Ako v skutočnosti vyzerá sledovateľnosť'
+  body: |
+    Každá šarža dostáva **10-ročný ERP kód šarže**. Reťazec zaznamenaný pod jednou šaržou:
+
+    - **Príchodná rola** — certifikát materiálu, číslo role, testovaná šarža látky (ťah, trh, šev)
+    - **Rezanie** — CNC rozstrihovacie zadanie vs. dizajnový súbor, percento odpadu zaznamenané
+    - **Zváranie a laminácia** — linka, operátor, parametre stroja podľa komory
+    - **Montáž** — sériové číslo dosky, typ ventilu, šarža palubnej podložky
+    - **Test** — 18,0 PSI × 24 h držanie každej komory, automatické zamietnutie pri poklese nad 0,50 PSI
+    - **Uvoľnenie** — 100-bodový checklist každej dosky, podpis QA riaditeľa každej šarže
+    - **Ďalej** — Certifikát súladu so zásielkou; právo na audit vyhradená v zmluve
+
+    Vyžiadajte si vzorový QC záznam pred prvou objednávkou — je to ten istý formát, ktorý dostanete so zásielkou.
+
+faqs:
+  tagline: 'Časté otázky'
+  title: 'Otázky kupujúcich k dôkazom'
+  items:
+    - q: 'Je táto stránka iba na overenie a nenahrádza due diligence?'
+      a: 'Správne — táto stránka ukazuje, kde možno každé tvrdenie overiť: registrácia entity, certifikáty, stroje, záznamy a závod otvorený auditom. Vaše obvyklé kroky due diligence (kontrola registrácie, audit, inšpekcia treťou stranou) naďalej platia a sú vítané.'
+    - q: 'Ktorá entita sa má objaviť na mojej objednávkovej dokumentácii?'
+      a: 'Objednávky sa uzatvárajú so Qingdao Vatrad Group Co., Ltd., vystupujúcou ako Vatrad (výrobná divízia), pričom iSupfactory je produktová línia SUP. Zmluvné dokumenty podpisujú viceprezident predaja, hlavný inžinier a QA riaditeľ.'
+    - q: 'Môžem získať kópie certifikátov pred objednávkou?'
+      a: 'Áno — čísla certifikátov a audítorské záznamy sa poskytujú na žiadosť alebo počas auditu. Zoznam je zverejnený, nikdy „iba na žiadosť“.'
+    - q: 'Ako si sám overím záznamy zo skúšok šarží?'
+      a: 'Každá komora sa testuje na 18,0 PSI počas 24 hodín s automatickým zamietnutím pri poklese nad 0,50 PSI; testovacie logy sa viažu na sériové čísla a odosielajú sa s Certifikátom súladu k každej šarži. Predexpedičnú inšpekciu SGS, TÜV, BV alebo Intertek podľa ISO 2859-1 Level II možno naplánovať podľa vášho výberu.'
+    - q: 'Pokrývajú certifikáty aj príslušenstvo?'
+      a: 'Dokumentácia materiálov REACH/RoHS sa vzťahuje na dosky a príslušenstvo dodané v tej istej objednávke a QC checklisty pokrývajú kompletnú sadu — dosku, pádlo, pumpu, bezpečnostný popruh a vak.'
+    - q: 'Čo sa stane s dôkazmi po objednávke?'
+      a: 'Sledovateľnosť šarží v ERP sa uchováva 10 rokov. SOP systému QMS a inšpekčné štandardy zostávajú stiahnuteľné a kupujúci si podľa zmluvy vyhradzuje právo na audit počas výroby.'
+
+cta:
+  title: 'Najprv overte —potom sa rozprávajme o špecifikáciách'
+  subtitle: 'Vyžiadajte si registračný balík, kópie certifikátov alebo termín auditu. Overenie príde prvé; rozhovor o objednávke nasleduje. Odoslanie dopytu vás nezaväzuje k objednávke.'
+  button_text: 'Vyžiadať overovací balík'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Identita značky
+      href: /about/identity
+    - text: Checklist auditu továrne
+      href: /factory-audit-checklist

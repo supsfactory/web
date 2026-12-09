@@ -1,0 +1,45 @@
+meta:
+  title: 'Technológia — Drop stitch a námorné PVC | {SITE}'
+  description: 'Technológie Vatrad: drop stitch konštrukcia, námorné PVC, dvojvrstvové zostavy a vysoký tlak. Inovácie od profesionálneho výrobcu nafukovacích SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Technológia
+  title: Stavané pre výkon
+  subtitle: Každý nafukovací SUP Vatrad je konštruovaný s drop-stitch konštrukciou a námorným PVC —presné materiály a výrobné metódy testované pre náročné námorné prostredie.
+
+sections:
+  - title: Drop-stitch jadro
+    description: Tisíce interných polyesterových vlákien spája hornú a spodnú vrstvu a vytvára tuhú štruktúru pri 12-15 PSI. Je to rovnaká technológia, aká sa používa v profesionálnych pádlových doskách a pretekárskych nafukovacích SUP.
+    imageAlt: Diagram drop-stitch jadra
+  - title: Námorné PVC
+    description: Viacvrstvová laminovaná PVC látka určená pre námorné prostredie. Každá vrstva je fusion-zvarovaná, nie lepená, čo vylučuje riziko delaminácie. Testovaná na odolnosť voči UV, korózii od slanej vody a oteru.
+    imageAlt: Vrstva PVC
+  - title: PVC vojenskej triedy
+    description: Používané na všetkých modeloch SUP — prémiové PVC poskytuje vynikajúcu odolnosť voči UV a chemikáliám. Zachováva pružnosť pri extrémnych teplotách a odoláva degradácii.
+    imageAlt: PVC
+  - title: Nafukovacie dno Air Deck
+    description: Vysokotlaková nafukovacia drop-stitch konštrukcia poskytujúca výnimočnú tuhosť pre státie, rybolov a jogu. Znižuje čas prípravy, celkovú hmotnosť a skladovací objem.
+    imageAlt: Air Deck
+
+related:
+  title: Súvisiace
+  links:
+    - text: Výskumno-vývojové centrum
+      url: /randdcenter
+    - text: Testovanie kvality
+      url: /quality
+    - text: Bezpečnostné normy
+      url: /quality
+    - text: Záruka
+      url: /warranty
+    - text: Turizmus a rekreácia
+      url: /tourism-recreation
+    - text: Sprievodcovia
+      url: /knowledge
+    - text: Produkty
+      url: /products

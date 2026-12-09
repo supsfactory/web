@@ -1,0 +1,52 @@
+meta:
+  title: "Certifikácia nafukovacích SUP — CE, REACH, RoHS a sprievodca súladom"
+  description: "Rozsah certifikácie pre výrobu nafukovacích SUP: CE (modely pre EÚ), BSCI, ISO 9001, REACH, RoHS. Čísla certifikátov k dispozícii podľa projektu na žiadosť."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Priama odpoveď"
+    directAnswer:
+      answer: "iSupfactory drží certifikácie BSCI, ISO 9001, ISO 25649, CE, REACH a RoHS. CE sa vzťahuje na modely určené pre trhy EÚ — nie univerzálne na „všetky produkty“."
+      condition: "Rozsah certifikácie sa líši podľa cieľového trhu a konfigurácie produktu. Čísla certifikátov, platnosť a vydávajúce orgány sú k dispozícii podľa projektu na žiadosť."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "september 2026"
+      sourceType: "certificate"
+    body: |
+      Certifikácia je kľúčovým obstarávacím záujmom a musí sa uvádzať presne.
+      Všeobecné tvrdenia ako „CE na všetkých produktoch“ môžu vytvoriť problémy
+      s dôverou, ak kupujúci neskôr zistí, že rozsah je užší, než očakával.
+
+  - title: "Detaily certifikácií"
+    body: |
+      | Certifikácia | Rozsah | Orgán | Vzťahuje sa na |
+      |---------------|-------|-----------|------------|
+      | BSCI | Audit sociálnej zodpovednosti | amfori BSCI | Výrobné zariadenie |
+      | ISO 9001 | Systém manažérstva kvality | Certifikačný orgán (k dispozícii na žiadosť) | Výrobné zariadenie |
+      | ISO 25649 | Bezpečnosť nafukovacích plavidiel | ISO | Príslušné modely SUP podľa trhu |
+      | CE | Súlad s trhom EÚ (EN ISO 6185 / 10087 / 10240) | Notifikovaný orgán EÚ | Modely určené pre trh EÚ |
+      | REACH | Chemická bezpečnosť EÚ | ECHA | Materiály použité vo výrobe |
+      | RoHS | Obmedzenie nebezpečných látok | Smernica EÚ | Elektronické príslušenstvo (pumpy) |
+
+  - title: "Dôležité poznámky k rozsahu"
+    body: |
+      - **CE** sa vzťahuje na modely konfigurované na predaj na trhu EÚ. Doska vyrobená pre
+        distribúciu v USA alebo Austrálii nenesie označenie CE, pokiaľ nie je výslovne požadované.
+      - **ISO 9001** pokrýva systém manažérstva kvality výrobného zariadenia, nie certifikáciu
+        jednotlivých produktov.
+      - Súlad s **REACH** pokrýva materiály použité vo výrobe — dokumentácia je k dispozícii
+        pre dovozcov, ktorí musia registrovať látky.
+      - Čísla certifikátov, dátumy platnosti a vydávajúce orgány sú k dispozícii podľa projektu
+        na žiadosť. Čísla certifikátov verejne nezverejňujeme z bezpečnostných dôvodov.
+      - Inšpekcia treťou stranou je k dispozícii prostredníctvom SGS, TÜV, BV alebo Intertek pre akúkoľvek zásielku.
+
+  - title: "Ako vyžiadať certifikátne dokumenty"
+    body: |
+      Počas procesu dopytu uveďte svoje cieľové trhy a my potvrdíme, ktoré
+      certifikácie sa vzťahujú na vašu konkrétnu konfiguráciu produktu. Kópie certifikátov
+      (so zastretými komerčnými detailmi, ak je to potrebné) sa poskytujú ako súčasť
+        projektovej dokumentácie.
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'

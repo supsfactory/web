@@ -6003,6 +6003,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  sk: [
+    {
+      slug: 'all-around',
+      navLabel: 'Platformy All-Around',
+      metaTitle: 'Vlastné all-around dosky SUP — výrobca nafukovacích dosiek OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie all-around dosky SUP vyrábané pod vašou značkou — stabilita širokého trupu, OEM/ODM objem od 90–100+ ks, vzorky do 7–12 dní. Priamo z továrne v Qingdao v Číne.',
+      kicker: 'Séria · All-Around',
+      h1: 'Vlastné all-around dosky SUP — predvolená východisková platforma pre nové značky',
+      intro: [
+        'All-around doska je pracovný kôň kategórie SUP: dostatočne široká, aby sa na nej začiatočníci cítili stabilne, dostatočne obratná, aby si udržala záujem pokročilejších jazdcov, a dostatočne ľahká na prenos kamkoľvek. Väčšina nových značiek a väčšina prenájmových flotíl začína práve tu.',
+        'Vyrábame all-around platformy pod vašou značkou od 90–100+ ks z roly 150 m (objem), s pilotnými sériami od 20–50 ks. Tvar, bočnice, layup, farby, grafika na celej doske a balenie sa špecifikujú podľa projektu.',
+      ],
+      faqs: [
+        {
+          q: 'Môžem si prispôsobiť all-around dosku SUP pre svoju značku?',
+          a: 'Áno. Každá all-around platforma je výrobný základ — určujete rozmery (zvyčajne 10′6″ až 11′6″), šírku, hrúbku, layup (jednovrstvný/dvojvrstvný alebo fusion), konfiguráciu bočníc, EVA podložku, grafiku na celej doske a balenie. Tvary s vlastnou formou začínajú od 90–100+ ks na tvar; štandardná objemová výroba od 90–100+ ks z roly 150 m.',
+        },
+        {
+          q: 'Aké je MOQ pre all-around dosky SUP?',
+          a: 'Štandardné objemové šarže začínajú od 90–100+ ks z roly 150 m; pilotné série na štandardných platformách začínajú od 20–50 ks; výroba s plne vlastnou formou od 90–100+ ks na tvar. Vzorky sa odosielajú do 7–12 dní a sériová výroba trvá 25–35 dní po potvrdenom PO a akonte.',
+        },
+        {
+          q: 'Čo obsahuje balenie pripravené na maloobchod?',
+          a: 'Kompletný balík: nafukovacia doska s drop-stitch jadrom, nastaviteľné pádlo, ručná pumpa (alebo elektrická dvojstupňová), opravná súprava, batoh na prenos a tlačený kartón. Príslušenstvo možno vymeniť alebo vylepšiť podľa vášho cieľového trhu.',
+        },
+        {
+          q: 'Akú tvrdosť EVA paluby vyrábate?',
+          a: 'Protisklzové podložky paluby sa pohybujú v rozsahu 45–55 Shore C — stredne mäkké, s istým záberom pod nohami, bez tvrdnutia na slnku. Hrúbka, drážky, výrezy a umiestnenie loga sa špecifikujú podľa projektu.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Platformy Race',
+      metaTitle: 'Vlastné pretekárske dosky SUP — nafukovacie pretekárske platformy OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie pretekárske dosky SUP pre kluby, podujatia a značky — pretekárske trupy z drop-stitchu, OEM objem od 90–100+ ks, výroba s certifikáciou CE. Priamo z továrne.',
+      kicker: 'Séria · Race',
+      h1: 'Vlastné pretekárske dosky SUP — pretekárske trupy vyrobené pre vašu značku',
+      intro: [
+        'Pretekárske dosky vymieňajú stabilitu za rýchlosť: dlhšie, užšie profily s vyladenými tvarmi provy a nízkym rockerom, postavené pre displacement pádlovanie. Nafukovacie verzie dosahujú pretekársky výkon tvrdých dosiek v prenosnej platforme.',
+        'Vyrábame pretekárske platformy pre značky, kluby a organizátorov podujatí s presnými drop-stitch jadrami, pretekárskymi layupmi a na rýchlosť zameranými tvarmi trupov — štatisticky testované v našom hydrodynamickom testovacom bazéne.',
+      ],
+      faqs: [
+        {
+          q: 'Aké rozmery pretekárskych dosiek SUP môžete vyrobiť?',
+          a: 'Typické pretekárske platformy sa pohybujú od 12′6″ × 28″ pre pretekárske triedy 12′6 po 14′ × 23″–25″ pre unlimited/Touring pretekárske formáty. Šírka, rocker a profily provy sa špecifikujú pre cieľovú skupinu pretekárov a overujú sa na fyzickej vzorke.',
+        },
+        {
+          q: 'Vyžadujú pretekárske dosky špeciálnu konštrukciu?',
+          a: 'Áno — pretekárske dosky používajú ľahšie, husto tkané drop-stitch jadro s vyšším tlakom (18–20 PSI) a tuhšou výztužou bočníc, aby si trup udržal tvar pri vysokej rýchlosti. Výber layupu (jednovrstvný verzus dvojvrstvný) vyvažuje hmotnosť a tuhosť, čo spolu s vami špecifikujeme podľa projektu.',
+        },
+        {
+          q: 'Môžu kluby objednať pretekárske dosky pre svoj tím?',
+          a: 'Áno. Klubové a tímové programy objednávajú od 90–100+ ks (objem) s klubovou grafikou a môžu v jednej objednávke kombinovať pretekárske a tréningové platformy. Na spojené objemy sa vzťahujú flotilové ceny.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Platformy Surf',
+      metaTitle: 'Vlastné surf dosky SUP — nafukovacie hybridné surf platformy OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie surf dosky SUP — hybridné surf profily so zaoblenými bočnicami a zdvihnutým rockerom, vyrábané pod vašou značkou od 90–100+ ks v Qingdao v Číne.',
+      kicker: 'Séria · Surf',
+      h1: 'Vlastné surf dosky SUP — hybridné surf platformy na jazdenie na vlnách',
+      intro: [
+        'Surf dosky SUP prinášajú výkon na vlnách do prenosnej platformy: kratšie dĺžky, vyšší rocker, zaoblené bočnice a konkávne provy, ktoré držia líniu na líci vlny. Nafukovacie surf tvary sú najzhovievavejší spôsob, ako sa zoznámiť so surf pádlovaním.',
+        'Vyrábame surf platformy pod vašou značkou s tvarovaním a konštrukčnými detailmi špecifickými pre vlny — od kompletných balíkov v štýle soft-top po výkonnostné layupy.',
+      ],
+      faqs: [
+        {
+          q: 'Aké veľkosti surf dosiek SUP sú k dispozícii?',
+          a: 'Bežné surf platformy sa pohybujú od 8′6″ do 10′6″ so šírkami okolo 30″–34″. Dĺžka, rocker a profil bočníc sa špecifikujú podľa hmotnosti jazdca a typu vlny a pred výrobou sa overujú na fyzickej vzorke.',
+        },
+        {
+          q: 'Sú nafukovacie surf dosky dostatočne odolné na prenájom?',
+          a: 'S výztuženými bočnicami a PVC odolným voči UV zvládajú naše surf platformy prenájom a výučbu v surf školách. Prenájmové flotily zvyčajne kombinujú all-around a surf tvary — na zmiešaný objem sa vzťahujú flotilové ceny.',
+        },
+        {
+          q: 'Môžete zosúladiť grafiku našej značky na surf doskách?',
+          a: 'Áno. Grafika na celej palube, grafika spodku, protisklzové EVA podložky a balenie sa vyrábajú z vašej grafiky alebo ich z podkladov vašej značky vyvíja náš dizajnérsky tím.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Platformy Touring',
+      metaTitle: 'Vlastné touring dosky SUP — platformy na dlhé vzdialenosti OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie touring dosky SUP na dlhé pádlovanie — displacement trupy 12′6″+, schopnosť viacdňových výletov, OEM objem od 90–100+ ks, priamo z továrne.',
+      kicker: 'Séria · Touring',
+      h1: 'Vlastné touring dosky SUP — postavené na vzdialenosť, prenos bremena a zdolávanie kilometrov',
+      intro: [
+        'Touring dosky sú dlhé a efektívne: špicatá prova pre kĺzanie, mierny objem pre stabilitu na otvorenej vode a dostatočná dĺžka trupu na prenos výbavy pri viacdňových výletoch. Sú platformou voľby pre pádlovačov na dlhé trate a organizátorov expedícií.',
+        'Vyrábame touring platformy pod vašou značkou s displacement tvarovaním, upevňovacími bodmi a palubným priestorom pre náklad a s ekosystémami príslušenstva kompatibilnými s karbónom (bungee, D-krúžky, držiaky).',
+      ],
+      faqs: [
+        {
+          q: 'Aké veľkosti touring dosiek SUP vyrábate?',
+          a: 'Touring platformy sa zvyčajne pohybujú od 12′6″ do 14′ so šírkami 28″–32″. Dlhšie 14′ trupy uprednostňujú kĺzanie; širšie verzie pridávajú stabilitu pre náklad. Špecifikácie sa pred sériovou výrobou potvrdzujú fyzickou vzorkou.',
+        },
+        {
+          q: 'Prichádzajú touring dosky s možnosťami pre náklad a upevnenie?',
+          a: 'Áno — bungee siete na náklad, mriežky D-krúžkov, držiaky prútov a lištové systémy pre príslušenstvo sa špecifikujú podľa projektu. Touring balíky zvyčajne spájajú dosky s vreckami v štýle batoha a vysokotlakovými pumpami.',
+        },
+        {
+          q: 'Dodávate touring dosky organizátorom výletov a prevádzkovateľom prenájmu?',
+          a: 'Áno. Organizátori výletov a prevádzkovatelia môžu viesť vyčlenené touring flotily od 20–50 ks (pilot) s flotilovými cenami, náhradnými dielmi a definovaným cyklom sezónneho obnovovania.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Platformy Yoga',
+      metaTitle: 'Vlastné yoga dosky SUP — široké stabilné platformy OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie yoga dosky SUP — mimoriadne široké stabilné platformy s mäkkými palubami pre štúdiá, rezorty a inštruktorov. OEM objem od 90–100+ ks, priamo z továrne.',
+      kicker: 'Séria · Yoga',
+      h1: 'Vlastné yoga dosky SUP — mimoriadne široké platformy na cvičenie na vode',
+      intro: [
+        'Yoga dosky sú postavené pre pokoj: extra šírka a objem pre stabilnú platformu, nadýchané mäkké povrchy pre ruky a nohy a nízke profily, ktoré držia dosku blízko pri vode. Slúžia štúdiám, rezortom a inštruktorom, ktorí vedú programy jogy na vode.',
+        'Vyrábame yoga platformy pod vašou značkou s najširšími stabilnými profilmi, prémiovými EVA palubami a možnosťami v rozsahu programov pre štúdiá a flotily rezortov.',
+      ],
+      faqs: [
+        {
+          q: 'Čo robí dosku SUP dobrou pre jogu?',
+          a: 'Predovšetkým stabilita: extra šírka (33″–36″) a objem držia dosku rovnú a pevnú. EVA paluba príjemná na dotyk chráni ruky, kolená a nohy a nízky profil bočníc znižuje kývanie pri nastupovaní a vystupovaní.',
+        },
+        {
+          q: 'Môžu rezorty objednať yoga dosky ako súčasť flotily?',
+          a: 'Áno. Rezorty zvyčajne kombinujú yoga platformy s all-around doskami pre hostí. Spojené objemy flotily spĺňajú podmienky flotilových cien a značková grafika v palete objektu sa vzťahuje na celú objednávku.',
+        },
+        {
+          q: 'Obsahujú yoga dosky kompletné balíky?',
+          a: 'Áno — nafukovacia doska, pádlo, pumpa, batoh a opravná súprava, alebo zjednodušená súprava na uskladnenie na mieste (doska + pádlo + elektrická pumpa), podľa potrieb vášho programu.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Platformy Whitewater',
+      metaTitle: 'Vlastné whitewater dosky SUP — riečne platformy a bystriny OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie whitewater dosky SUP pre rieky a bystriny — krátke obratné trupy so zosilnenou konštrukciou odolnou voči nárazom. OEM objem od 90–100+ ks v Qingdao v Číne.',
+      kicker: 'Séria · Whitewater',
+      h1: 'Vlastné whitewater dosky SUP — riečne trupy postavené na zvládanie nárazov',
+      intro: [
+        'Whitewater dosky sú krátke, široké a odolné: obratné trupy, ktoré sa otočia na požiadanie, vysoká odolnosť bočníc voči nárazom a heavy-duty konštrukcia pre plytké riečne korytá a kamenné vstupy do vody.',
+        'Vyrábame whitewater platformy pod vašou značkou so zosilnenými švami, bočnicami odolnými voči nárazom a tvarmi špecifickými pre rieky — postavené pre školy, sprievodcov a riečnych organizátorov výletov, ktorí denne vedú lekcie a túry.',
+      ],
+      faqs: [
+        {
+          q: 'Akú konštrukciu whitewater dosky potrebujú?',
+          a: 'Zosilnené bočnice a konštrukcia s prekrytými švami absorbujú nárazy do bočníc; hrubé PVC a viacvrstvné layupy odolávajú prepichnutiu od riečnych koryt. Dvojkomorové dizajny pridávajú rezervu vztlaku pre odľahlé rieky.',
+        },
+        {
+          q: 'Dodávate riečnym organizátorom výletov a školám sprievodcov?',
+          a: 'Áno. Organizátori výletov a školy sprievodcov prevádzkujú whitewater flotily od 20–50 ks (pilot) s flotilovými cenami, heavy-duty opravnými súpravami a náhradnými komponentmi plutiev a ventilov — typické pre riečne programy s intenzívnym využívaním.',
+        },
+        {
+          q: 'Môžu whitewater dosky niesť grafiku značky?',
+          a: 'Áno — grafika na celej doske, umiestnenie loga a tímové farby sa vyrábajú z vašej grafiky. Vrstvy potlače odolné voči trhaniu udržia branding nedotknutý aj pri náročnom používaní.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Platformy Fishing',
+      metaTitle: 'Vlastné fishing dosky SUP — OEM a súkromná značka | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie fishing dosky SUP so stabilitou, nosnosťou a držiakmi príslušenstva — objem OEM/súkromnej značky od 90–100+ ks, priamo z továrne v Qingdao v Číne.',
+      kicker: 'Séria · Fishing',
+      h1: 'Vlastné fishing dosky SUP — postavené s rybármi na mysli',
+      intro: [
+        'Fishing dosky sú stabilné platformy na nahadzovanie: široké a objemné, aby uniesli rybára aj výbavu, s montážnymi systémami pre držiaky prútov, chladničky a rybársky materiál a s tichou konštrukciou pre utajené priblíženie.',
+        'Vyrábame fishing platformy pod vašou značkou s funkciami prispôsobenými ryárom, špecifikovanými podľa projektu — od víkendových balíkov po kompletné turnajové zostavy.',
+      ],
+      faqs: [
+        {
+          q: 'Aké funkcie fishing dosiek SUP možno špecifikovať?',
+          a: 'Montážne mriežky pre držiaky prútov a príslušenstvo, lišty na výbavu, popruhy na chladničky, kotviace body a dosky s vysokou nosnosťou až do 500 lbs pre rybára a výbavu. Balíky môžu obsahovať pádla, pumpy a vrecká s označením vašej značky.',
+        },
+        {
+          q: 'Aké je MOQ pre OEM objednávky fishing dosiek SUP?',
+          a: 'Štandardné objemové šarže začínajú od 90–100+ ks z roly 150 m; pilotné série od 20–50 ks na štandardných platformách; výroba s vlastnými nástrojmi od 90–100+ ks na tvar. Vzorky sa odosielajú do 7–12 dní; výroba trvá 25–35 dní po potvrdenom PO a akonte.',
+        },
+        {
+          q: 'Vyrábate fishing dosky pre prenájom a sprievodcovské prevádzky?',
+          a: 'Áno. Sprievodcovské a prenájmové prevádzky vedú fishing flotily s flotilovými cenami, náhradnými dielmi a opravnými súpravami dimenzovanými na programy každodenného používania.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Platformy Kids',
+      metaTitle: 'Vlastné kids dosky SUP — malé ľahké platformy OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie kids dosky SUP — kratšie, ľahšie platformy s palubami vhodnými pre deti, navrhnuté pre bezpečie a zábavu. OEM objem od 90–100+ ks, priamo z továrne.',
+      kicker: 'Séria · Kids',
+      h1: 'Vlastné kids dosky SUP — malé, ľahké a postavené pre prvé zábery pádlom',
+      intro: [
+        'Kids dosky sú dimenzované pre mladých jazdcov: kratšie trupy, menšia hmotnosť, užšie šírky prispôsobené malým telám a mäkké paluby, ktoré odpúšťajú pády. Sú vstupným bodom pre rodinné značky, školy a prenájmové flotily obsluhujúce deti.',
+        'Vyrábame kids platformy pod vašou značkou v štandardných a junior veľkostiach, s rodinne prívetivými možnosťami balení.',
+      ],
+      faqs: [
+        {
+          q: 'V akých veľkostiach prichádzajú kids dosky SUP?',
+          a: 'Typické kids platformy sa pohybujú od 7′ do 9′6″ so šírkami od 26″ do 30″ a hmotnosťou okolo 7–9 kg (15–20 lbs). Veľkosť sa prispôsobuje veku a hmotnosti jazdca a pred výrobou sa overuje na fyzickej vzorke.',
+        },
+        {
+          q: 'Dodávate školám a mládežníckym programom?',
+          a: 'Áno — naše kids platformy sú bežnou súčasťou flotíl škôl a mládežníckych programov; objednávajú sa spolu s juniorskými pádlami a príslušenstvom pre začiatočníkov s programovými cenami.',
+        },
+        {
+          q: 'Môžu kids dosky niesť grafiku značky a postavičiek?',
+          a: 'Áno. Farebné prevedenia celej dosky, grafika postavičiek a umiestnenie loga sa vyvíjajú z vašej grafiky alebo zo smerovania vašej značky — potlačené rovnakými vrstvami odolnými voči trhaniu ako dosky pre dospelých.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Platformy Multi-Person',
+      metaTitle: 'Vlastné multi-person dosky SUP — tandemové a rodinné OEM | iSupfactory',
+      metaDescription:
+        'Vlastné nafukovacie multi-person dosky SUP pre rodinnú rekreáciu a skupinové lekcie — tandemové, yard a party platformy. OEM objem od 90–100+ ks, priamo z továrne.',
+      kicker: 'Séria · Multi-Person',
+      h1: 'Vlastné multi-person dosky SUP — tandemy, yard a party platformy',
+      intro: [
+        'Multi-person dosky otvárajú SUP skupinám: tandemy s extra pozíciami pre pádlovanie, yard dosky na oddych a party platformy, ktoré unesú viac jazdcov. Ukotvujú prenájmové príjmy v rezortoch, na plážach a v jazerných prevádzkach.',
+        'Vyrábame multi-person platformy pod vašou značkou s profilmi stability a objemu, ktoré každý scenár použitia vyžaduje.',
+      ],
+      faqs: [
+        {
+          q: 'Aké typy multi-person dosiek vyrábate?',
+          a: 'Tandemy (dvaja pádlujúci, ~13′–14′), yard dosky (krátke, široké platformy na oddych) a party platformy s vysokým objemom pre 3–6 jazdcov. Každý typ sa špecifikuje podľa kapacity, hmotnosti a zamýšľaného použitia.',
+        },
+        {
+          q: 'Sú multi-person dosky dobrou prenájmovou investíciou?',
+          a: 'Áno — dosahujú prémiové hodinové sadzby pri nižších nákladoch na vybavenie na jazdca a držia skupiny pokope namiesto toho, aby ich rozdeľovali na jednotlivé dosky. Prenájmoví prevádzkovatelia zvyčajne spájajú multi-person dosky s all-around flotilami.',
+        },
+        {
+          q: 'Aká je nosnosť party platformy?',
+          a: 'Nosnosť závisí od rozmerov a objemu: typické yard a party platformy unesú 400–700 lbs a prepravia 3–6 jazdcov v závislosti od veľkosti a konfigurácie. Špecifikácie sa potvrdzujú na fyzickej vzorke pred objemovou výrobou.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

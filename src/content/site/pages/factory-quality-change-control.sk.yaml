@@ -1,0 +1,349 @@
+meta:
+  title: 'Kontrola zmien a validácia parametrov prepracovania | iSupfactory'
+  description: 'Kontrola zmien parametrov prepracovania podľa ISO 9001: ECR, klasifikácia rizík, schvaľovacia matica, validácia a reinšpekcia pri výrobe SUP.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Kontrola zmien parametrov prepracovania
+  title: Štandard kontroly zmien a validácie parametrov procesu prepracovania
+  subtitle: 'V spoločnosti QINGDAO VATRAD GROUP.,LTD. nesmie žiadny operátor, vedúci zmeny ani jediné oddelenie zmeniť schválený parameter prepracovania ad hoc. Každá navrhovaná zmena schválených materiálov prepracovania, procesných podmienok, nástrojov, testovacích metód, inšpekčných kritérií alebo oprávnených osôb sa riadi zdokumentovanou kontrolou zmien — žiadosť o technickú zmenu (Engineering Change Request), posúdenie vplyvu a rizík, multifunkčné schválenie, plán validácie, kontrolovaná implementácia, reinšpekcia a preskúmanie efektívnosti, potom uzavretie a uchovávanie záznamov. Táto stránka predstavuje náš kontrolovaný štandard QMS-SOP-QC-CC-001 (Rev 2.0, založený na ISO 9001:2015) a technické dôkazy, ktoré ho podopierajú.'
+  actions:
+    - text: Stiahnuť SOP kontroly zmien (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Stiahnuť prílohu vykonávania A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Vyžiadať preskúmanie kvality
+      href: /contact
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Zmeny parametrov prepracovania sa v spoločnosti QINGDAO VATRAD GROUP.,LTD. nikdy nerozhodujú ústne ani spätne. Každá navrhovaná zmena schválených materiálov prepracovania, procesných podmienok, vybavenia, testovacích metód, inšpekčných kritérií alebo oprávnených osôb musí pred implementáciou prejsť formálnou kontrolou zmien: zdokumentovaná žiadosť o technickú zmenu (ECR), posúdenie vplyvu a rizík, multifunkčné preskúmanie technológiou, kvalitou, výrobou, obstarávaním a projektom, schválenie na úrovni určenej našou schvaľovacou maticou, schválený plán validácie pre zmeny s vysokým rizikom, kontrolovaná pilotná implementácia, reinšpekcia a preskúmanie efektívnosti a uzavretie až po revízii dokumentov a zaškolení. Každá zmena ovplyvňujúca zákazníkom schválené špecifikácie, vzorky, BOM, grafiku alebo kritériá prijatia navyše vyžaduje písomné schválenie zákazníka.'
+  verified: 'september 2026'
+
+stats:
+  tagline: Na prvý pohľad
+  title: Kontrola zmien v číslach
+  stats:
+    - value: '9'
+      label: Krokov uzavretej slučky kontroly zmien
+    - value: '6'
+      label: Kategórií zmien vyžadujúcich formálnu kontrolu zmien
+    - value: '4'
+      label: Jadrových procesov prepracovania s kvantifikovanými parametrami
+    - value: '≥ 5'
+      label: Vzorkových dosiek + 2 nezávislé QC pre validáciu vysokého rizika
+
+
+cc_intro:
+  tagline: Rozsah a politika
+  title: Jadrové zásady riadenia
+  body: |
+    **Dokument:** QMS-SOP-QC-CC-001 — *Štandard kontroly zmien parametrov procesu prepracovania* (Rev 2.0, oficiálne vydanie). **Výrobca:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Odkaz na štandard:** ISO 9001:2015 Systémy manažérstva kvality.
+
+    - **Žiadne nekontrolované zmeny.** Zmeny parametrov prepracovania musia prechádzať formálnou kontrolou zmien. Operátorom na mieste, vedúcim zmien ani jedinému oddeleniu nie je nikdy dovolené modifikovať schválené parametre prepracovania ústnou dohodou alebo ručným zápisom do záznamu o prepracovaní.
+    - **Pokrytie všetkých prvkov.** Kontrolovaný rozsah pokrýva neprievzdušnosť, sedlá ventilov, bočné pásky, lepenie švov, tepelné vytvrdzovanie horúcim vzduchom a testy udržania tlaku — každý parameter, ktorý môže ovplyvniť utesnenie, štrukturálnu životnosť, vzhľad, prijatie zákazníkom alebo sledovateľnosť.
+    - **Schválenie zákazníka ako posledná hranica.** Každá zmena, ktorá posúva produkt od zákazníkom schválenej vzorky, technickej špecifikácie, BOM, grafiky, požiadavky na balenie alebo kritérií prijatia, sa implementuje výhradne s písomným schválením zákazníka. Bez neho sa doska prepracuje podľa pôvodnej požiadavky, vymení alebo zamietne — nikdy ju samotná továreň „nezmierni".
+
+cc_scope:
+  tagline: Klasifikácia rizík
+  title: Rozsah zmien a klasifikácia rizík
+  subtitle: Ktorákoľvek z nasledujúcich situácií spúšťa formálnu kontrolu zmien — nikdy sa nerieši len poznámkou v zázname o prepracovaní. Úroveň rizika určuje, kto schvaľuje a koľko validácie sa vyžaduje.
+  headers:
+    category: Kategória zmeny
+    examples: Typické príklady
+    risk: Riziko
+    requirements: Požiadavky na kontrolu a schválenie
+  rows:
+    - category: 'Materiály prepracovania'
+      examples: 'Zmena lepidla, čistiaceho prostriedku, materiálu záplaty, tesnenia ventilu, primeru alebo dodávateľa'
+      risk: 'Vysoké'
+      requirements: 'Preskúmanie naprieč oddeleniami + validácia kompatibility materiálu a udržania tlaku + potvrdenie zákazníkom tam, kde je to relevantné'
+    - category: 'Procesné podmienky'
+      examples: 'Príprava povrchu, teplota/vlhkosť tepelného vytvrdzovania horúcim vzduchom, prítlak upínacích zverákov, doba držania'
+      risk: 'Vysoké'
+      requirements: 'Schválenie technológiou a kvalitou s validáciou definovaného okna teploty a vlhkosti'
+    - category: 'Nástroje a meradlá'
+      examples: 'Tlakomery, detektory netesností, teplovzdušné pištole, nástroje na ventily, testovací softvér'
+      risk: 'Stredné/vysoké'
+      requirements: 'Kontrola platnosti kalibrácie + posúdenie vhodnosti vybavenia'
+    - category: 'Rozsah vady'
+      examples: 'Rozšírenie oblasti prepracovania; povrchová mikronetesnosť prerastajúca do kritických zón bočíc, švov alebo sedla ventilu'
+      risk: 'Vysoké'
+      requirements: 'Štrukturálne nosné povrchy: povinné zastavenie a opätovné posúdenie'
+    - category: 'Inšpekčné metódy'
+      examples: 'Metóda detekcie netesností, testovací tlak (18,0 PSI), doba držania (24 h)'
+      risk: 'Vysoké'
+      requirements: 'Schválenie kvalitou + potvrdenie technickej dohody so zákazníkom'
+    - category: 'Dokumentácia a oprávnenia'
+      examples: 'Pokyny na prepracovanie, inšpekčné hárky, logika dispozície NCR, kvalifikácia operátora'
+      risk: 'Stredné'
+      requirements: 'Revízia kontrolovaného dokumentu (Rev A → Rev B) + záznamy o zaškolení'
+
+cc_containment:
+  tagline: Pravidlo tvrdého zastavenia
+  title: Okamžitá kontencia pri zhoršení podmienok
+  body: |
+    > „Existujúca metóda prepracovania sa podrobí preskúmaniu a nesmie sa aplikovať na ďalší ovplyvnený produkt, kým sa zmena neposúdi a neautorizuje, pokiaľ Quality a Engineering neschvália zdokumentovanú dočasnú odchýlku."
+
+    Aktuálna metóda prepracovania sa musí okamžite pozastaviť, keď reinšpekcia prepracovania opakovane zlyháva, keď vada zasahuje štrukturálne nosné zóny ( základňa ventilu, bočné pásky, švy, tlakové oblasti nosu/chvostu), keď náhradný materiál ešte nie je validovaný alebo keď súčasné parametre odporujú zákazníkom schválenej špecifikácii.
+
+    Dočasné odchýlky sa nikdy nestávajú trvalou praxou: každá nesie definované okno platnosti, príslušný rozsah šarží, limit množstva, požiadavky na validáciu a mechanizmus automatického vypršania. Ústna výnimka nie je výnimkou — ak nie je zdokumentovaná s dátumom vypršania, neexistuje.
+
+cc_flow:
+  tagline: Štandardná 9-kroková uzavretá slučka
+  title: Od žiadosti o zmenu po uzavretie a archiváciu
+  subtitle: 'Jedna zdokumentovaná slučka pre každú zmenu parametra: navrhnúť, preveriť, posúdiť, schváliť, validovať, pilotne overiť, verifikovať, revidovať, uzavrieť.'
+  steps:
+    - step: '01'
+      title: Žiadosť o zmenu (ECR)
+      desc: 'Ktorékoľvek oddelenie môže podať žiadosť, ale sponzoruje ju vedenie technológie, kvality alebo výroby. ECR odpovedá, prečo sa zmena navrhuje, čo sa mení, čo ovplyvňuje a ako sa overí — s číslom kontroly zmien, súvisiacim NCR/CAPA, súčasným vs. navrhovaným parametrom, ovplyvnenými šaržami a klasifikáciou dočasná/trvalá.'
+    - step: '02'
+      title: Počiatočné preskúmanie a kontencia
+      desc: 'Žiadosť sa najprv preskúma z hľadiska okamžitej kontencie: musí sa súčasná metóda teraz zastaviť? Ak sa dovolí dočasná odchýlka, je ohraničená oknom platnosti, rozsahom šarží, limitom množstva a automatickým vypršaním.'
+    - step: '03'
+      title: Posúdenie vplyvu a rizík
+      desc: 'Technológia, kvalita, výroba, obstarávanie/dodávateľský reťazec a projekt posudzujú výkonnosť produktu, kritériá prijatia, kompatibilitu materiálov, vzhľad, schopnosť procesu, vybavenie a meradlá, kvalifikáciu osôb, požiadavky zákazníka, súlad a rozsah sledovateľnosti.'
+    - step: '04'
+      title: Spoločné preskúmanie a schválenie
+      desc: 'Schválenie sa riadi pevnou schvaľovacou maticou — nie tým, „kto kričí nahlasnejšie". Zmeny s vysokým rizikom vyžadujú schválenie naprieč oddeleniami a tam, kde je to potrebné, písomné schválenie zákazníkom pred akoukoľvek skúškou.'
+    - step: '05'
+      title: Plán validácie
+      desc: 'Pre zmeny s vysokým rizikom sa pred rutinnou aplikáciou vyžaduje schválený plán validácie: reprezentatívne vzorkové dosky, súčasná vs. navrhovaná metóda, testovacie metódy, kritériá prijatia, inšpekčné etapy, zodpovedné osoby a harmonogram.'
+    - step: '06'
+      title: Kontrolovaný pilot a implementácia
+      desc: 'Nové dokumenty sa vydajú a zastarané verzie sa stiahnu a označia OBSOLETE; nové materiály a meradlá sa overia a skalibrujú; operátori sa zaškolia a kvalifikujú; prvá šarža beží pod sprísnenou inšpekciou s jasnou identifikáciou stavu.'
+    - step: '07'
+      title: Reinšpekcia a preskúmanie efektívnosti
+      desc: 'Miera prepracovania na prvý priechod, miera úspešnosti reinšpekcie, miera recidívy a prijateľnosť vzhľadu sa merajú a preskúmajú skôr, než možno zmenu považovať za efektívnu — jedna opravená doska sa nikdy nepovažuje za validáciu procesu.'
+    - step: '08'
+      title: Revízia dokumentov a zaškolenie
+      desc: 'Pracovné pokyny, inšpekčné hárky, možnosti dispozície NCR, parametrické karty a školiace materiály sa aktualizujú na novú revíziu so zaznamenaným praktickým zaškolením a kvalifikáciou operátorov.'
+    - step: '09'
+      title: Uzavretie a uchovávanie záznamov
+      desc: 'Zmena sa uzavrie až po preskúmaní a schválení dôkazov validácie, aktualizácií dokumentov, záznamov o zaškolení a efektívnosti implementácie. Ak sa nedosiahne zamýšľaný výsledok, zmena sa reviduje, predĺži, pozastaví alebo stiahne.'
+
+cc_approval:
+  tagline: Schvaľovacia matica
+  title: Matica oprávnení naprieč oddeleniami
+  subtitle: 'Pevná tabuľka oprávnení zabraňuje ad hoc rozhodovaniu: každý typ zmeny má svojich vyžadovaných schvaľovateľov, od vysvetlenia na úrovni dokumentu až po potvrdenie zákazníkom.'
+  headers:
+    change: Obsah zmeny
+    engineering: Technológia
+    quality: Kvalita
+    production: Výroba
+    procurement: Obstarávanie
+    project: Projekt / Predaj
+    customer: Zákazník
+  rows:
+    - change: 'Vysvetlenie znenia dokumentu (bez vplyvu na parameter)'
+      engineering: Preskúma
+      quality: 'Schváli'
+      production: Informovať
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Úprava poradia operácií prepracovania'
+      engineering: 'Schváli'
+      quality: 'Schváli'
+      production: Spolupodpíše
+      procurement: '—'
+      project: Informovať
+      customer: Podľa potreby
+    - change: 'Kvalifikácia nového operátora prepracovania'
+      engineering: Preskúma
+      quality: 'Schváli'
+      production: 'Schváli'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Zmena nástrojov / testovacieho vybavenia'
+      engineering: 'Schváli'
+      quality: 'Schváli'
+      production: Spolupodpíše
+      procurement: Podľa potreby
+      project: '—'
+      customer: Podľa potreby
+    - change: 'Náhradný materiál / dodávateľ prepracovania'
+      engineering: 'Schváli'
+      quality: 'Schváli'
+      production: Spolupodpíše
+      procurement: Spolupodpíše
+      project: Informovať
+      customer: Môže byť vyžadované
+    - change: 'Zmena parametra tlaku / držania / vytvrdzovania'
+      engineering: 'Schváli'
+      quality: 'Schváli'
+      production: Spolupodpíše
+      procurement: '—'
+      project: Informovať
+      customer: Keď projekt vyžaduje
+    - change: 'Zmena metódy prepracovania bočíc / švov / sedla ventilu'
+      engineering: 'Schváli'
+      quality: 'Schváli'
+      production: Spolupodpíše
+      procurement: Podľa potreby
+      project: Informovať
+      customer: Zvyčajne odporúčané
+    - change: 'Zmena špecifikácie zákazníka, schvaľovacej vzorky alebo kritérií prijatia'
+      engineering: 'Schváli'
+      quality: 'Schváli'
+      production: Spolupodpíše
+      procurement: '—'
+      project: Spolupodpíše
+      customer: 'Písomné schválenie povinné'
+
+cc_validation:
+  tagline: Technická validácia
+  title: Protokol validácie a prijatia — dôkazy namiesto vyhlásení
+  body: |
+    Nejasné znenie prijatia ako *„opravená doska musí byť dobrá"* sa neakceptuje. Kontrolované znenie znie:
+
+    > „Prepracovaná vzorka spĺňa tie isté príslušné kritériá neprievzdušnosti, vizuálneho spracovania, funkcie ventilu a špecifické kritériá prijatia projektu ako zodpovedajúca doska, pokiaľ zákazníkom schválená odchýlka výslovne nedefinuje alternatívne kritérium."
+
+    Dôkazy validácie sú kvantitatívne a technický základ pre prepracovanie neprievzdušnosti zahŕňa:
+
+    - **Odstránenie netesnosti a udržanie tlaku.** Pôvodná netesnosť je odstránená bez pretrvávajúcich bublín v detekcii mydlovou vodou; doska udrží štandardný testovací tlak 18,0 PSI počas 24 hodín s čistým poklesom tlaku ΔP ≤ 0,2 PSI po kompenzácii teploty/vlhkosti — prísnejší základ validácie prepracovania, odlišný od prahu automatického zamietnutia 0,50 PSI aplikovaného pri finálnom prijatí na výrobnej linke.
+    - **Funkcia ventilu.** Moment jadra ventilu spĺňa špecifikáciu 15–20 N·m, bez mikronetesnosti na tesnení pri vysokotlakom nafúknutí a dynamickom stlačení.
+    - **Lepenie švov a životnosť.** Okraje lepenia nevykazujú zdvíhanie, belenie ani delamináciu; po cykloch teplovlhkostného starnutia vrstva lepidla nevykazuje zmäkčenie alebo krehké praskanie.
+    - **Vzhľad a spracovanie.** Bez stekania lepidla, bez poškodenia EVA, bez deformácie dosky a bez posunutia loga alebo škrabancov potlačenej plochy.
+
+cc_engineering:
+  tagline: Matica technického vykonávania
+  title: Kvantifikované parametre štyroch jadrových procesov prepracovania
+  subtitle: 'Každý kontrolovaný proces prepracovania nesie definované parametre, metodiku a kritériá prijatia — tie isté čísla, ktorými sa riadia naši operátori a ktoré môžu naši zákazníci overiť počas auditov.'
+  headers:
+    process: Proces prepracovania
+    parameters: Kontrolované parametre
+    methodology: Testovacia metodika
+    acceptance: Kritériá prijatia
+  rows:
+    - process: 'Oprava dierky / mikronetesnosti záplatou'
+      parameters: 'Rozpúšťadlové čistenie a sušenie 3–5 min; aktivácia horúcim vzduchom 60 °C ± 5 °C; lisovací valec ≥ 0,4 MPa'
+      methodology: 'Nafúkať na 18 PSI; úplné ponorenie do vody alebo aplikácia mydla; pozorovanie 10 minút'
+      acceptance: 'Nulová emisia bublín; odlúpenie hrany 180° bez zdvíhania a bez stekania lepidla'
+    - process: 'Opätovné lepenie bočného pásu / švu'
+      parameters: 'Pomer dvojzložkového lepidla striktne kontrolovaný; prostredie 22–28 °C, ≤ 65% RH; upínací zverák ≥ 4 h'
+      methodology: 'Pretlakový test 22 PSI počas 2 h; potom pečenie v teplej komore 50 °C 6 h a 2 h odpočinku pri izbovej teplote'
+      acceptance: 'Nulové oddelenie, nulové praskanie; čistý pokles tlaku ΔP ≤ 0,1 PSI; vrstva lepidla bez belenia alebo krehnutia'
+    - process: 'Uvoľnenie základne ventilu / mikronetesnosť'
+      parameters: 'Moment špecializovaného kľúča 18–20 N·m; tesniaca podložka rovná bez deformácie; potvrdená čistota závitu'
+      methodology: 'Nafúkať na 15 PSI; 20 cyklov nafúknutia/vypustenia; pozorovanie pod vodou'
+      acceptance: 'Nulové bubliny na jadre ventilu a obvode základne; moment po cyklovaní ≥ 16 N·m'
+    - process: 'Finálny 24-hodinový test udržania tlaku'
+      parameters: 'Referenčné nafúknutie 18,0 PSI; digitálny merač Class 1,0 / ±0,5%; teplota a vlhkosť okolia zaznamenané a kompenzované'
+      methodology: 'Digitálny záznamník tlaku; spojitá 24-hodinová tlaková krivka'
+      acceptance: 'Čistý pokles tlaku ΔP ≤ 0,20 PSI / 24 h po kompenzácii; bez vyduvania alebo deformácie dosky'
+
+cc_photos:
+  tagline: Na podlahe továrne
+  title: Prestavať, pretestovať, uvoľniť — zdokumentované v každom kroku
+  subtitle: Fotografie z našej dielne v Qingdao ukazujú každý kontrolovaný proces prepracovania s jeho kalibrovanými meradlami, definovanými parametrami a záznamami na mieste — tie isté dôkazy, o ktoré sa môžu inšpektori kedykoľvek požiadať.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Technik opravujúci dierku mikronetesnosti na nafukovacom SUP teplovzdušnou pištoľou a lisovacím valcom
+      title: Oprava dierky
+      desc: 'Technik ošetruje označenú mikronetesnosť teplovzdušnou pištoľou nastavenou na špecifikáciu 60 °C a lisovacím valcom; mydlová voda potvrdzuje polohu netesnosti a QC podpísaný tiket ECR na stole ukazuje bránu kontroly zmien (Poka-Yoke #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Technik aplikujúci dvojzložkové PU lepidlo na bočný šv presnou kefou v kontrolovanom klíme
+      title: Lepenie bočného švu
+      desc: 'Dvojzložkové PU lepidlo sa aplikuje na bočný šv presnou kefou, kým je doska držaná v upínacom zveráku; miestny teplomer/vlhkomer ukazuje kontrolované okno 24 °C / 55% RH.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Digitálny momentový kľúč nastavený na 19 N·m uťahujúci jadro ventilu proti drop-stitch materiálu
+      title: Integrita základne ventilu
+      desc: 'Digitálny momentový kľúč nastavený na špecifikáciu 19 N·m vykonáva finálne dotiahnutie jadra ventilu a utesňuje základňu proti drop-stitch materiálu — merač nesie zelenú nálepku CALIBRATED.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Hotové nafukovacie dosky SUP pripojené k digitálnym záznamníkom tlaku v oblasti finálneho testu udržania tlaku
+      title: Finálne testovanie udržania tlaku
+      desc: 'Hotové dosky sú pripojené k vysokopresným digitálnym záznamníkom tlaku; referenčný merač ukazuje hodnotu 18,00 PSI a všetky testovacie údaje sa automaticky nahrávajú a prepájajú so systémom zmluvnej sledovateľnosti.'
+
+cc_pokayoke:
+  tagline: Proti chybovým poistkám
+  title: 'Poka-Yoke: tvrdé blokády, ktoré zastavia nekontrolovanú zmenu'
+  subtitle: Štandard sa presadzuje nielen postupmi, ale aj fyzickými a systémovými blokádami, ktoré znemožňujú vykonať nekontrolované zmeny.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Brána ECR na odomknutie nástrojov
+      desc: 'Stanovištia prepracovania čítajú QA podpísaný čiarový kód ECR pred odomknutím pneumatických ventilov a miešačov lepidla. Žiadny schválený záznam kontroly zmien, žiadne dodanie — spätné potvrdenie („najprv zmeniť, podpísať neskôr") je fyzicky zablokované.'
+    - icon: 2
+      icon_bg: green
+      title: Automatické vypršanie dočasnej odchýlky
+      desc: 'Dočasné odchýlky sú v systéme tvrdo limitované (napríklad maximum 50 dosiek alebo 7 kalendárnych dní). Dosiahnutie limitu zamkne šaržu a zablokuje tlač štítku priechodnosti zásielky, kým sa zmena formálne neposúdi.'
+    - icon: 3
+      icon_bg: purple
+      title: Minimálne dôkazy validácie
+      desc: 'Zmeny s vysokým rizikom vyžadujú minimálne 5 reprezentatívnych vzorkových dosiek pokrývajúcich horné a dolné medze tolerancií, kompletne inšpektovaných 2 nezávislými QC inšpektormi, skôr než možno vydať správu o validácii — jedna opravená doska sa nikdy nepovažuje za validáciu procesu.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontrola dokumentov 1-In-1-Out
+      desc: 'Zastarané karty pracoviska sa fyzicky pozbierajú a zrušia (prepichnuté) skôr, než sa vydá nová karta opatrená kontrolovanou červenou pečaťou — stará a nová verzia sa nikdy nedelia o jedno pracovisko.'
+
+cc_downloads:
+  tagline: Stiahnuteľné dokumenty QMS
+  title: Kontrolované dvojjazyčné dokumenty (PDF)
+  subtitle: Oficiálne dvojjazyčné dokumenty EN/ZH spoločnosti QINGDAO VATRAD GROUP.,LTD. — pripravené na audity zákazníkov, B2B technické biele knihy a kontrolovanú distribúciu na pracoviskách.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: SOP kontroly zmien prepracovania (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: tabuľka klasifikácie zmien, matica oprávnení naprieč oddeleniami, parametre technickej validácie, červené línie kontencie a podpisové bloky kvality.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: A
+      icon_bg: green
+      title: Príloha vykonávania A (PDF)
+      desc: 'Dátová schéma ECR, kvantifikovaná matica technického vykonávania štyroch jadrových procesov prepracovania, logika blokád Poka-Yoke a trojstranný podpisový blok uvoľnenia.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: R
+      icon_bg: purple
+      title: Riadenie kontrolovaného prepracovania (Stránka)
+      desc: 'Sprievodná stránka systému prepracovania neprievzdušnosti: klasifikácia chýb A–G, schválené karty metód MC-RW-01 až MC-RW-06 a 7-krokový kontrolovaný pracovný postup prepracovania.'
+      link: '/factory/quality-inspection'
+      link_label: Zobraziť stránku
+    - icon: N
+      icon_bg: orange
+      title: Kontrola nezhodných produktov (Stránka)
+      desc: 'ISO 9001:2015 článok 8.7 kontrola nezhodných výstupov: registrácia NCR, karanténa, oprávnenie dispozície podľa závažnosti, kontrolované prepracovanie pod pokynmi SRI, nezávislá reinšpekcia a protokol sledovaného zničenia.'
+      link: '/factory/non-conforming-control'
+      link_label: Zobraziť stránku
+
+faqs:
+  tagline: FAQ
+  title: Časté otázky o kontrole zmien prepracovania
+  items:
+    - q: 'Môže továreň zmeniť parametre prepracovania bez nášho vedomia?'
+      a: 'Nie. Každá navrhovaná zmena schválených materiálov prepracovania, procesných podmienok, nástrojov, testovacích metód, inšpekčných kritérií alebo oprávnených osôb musí najprv prejsť zdokumentovanou kontrolou zmien. Zmeny ovplyvňujúce zákazníkom schválené špecifikácie, vzorky, BOM, grafiku alebo kritériá prijatia vyžadujú písomné schválenie zákazníka.'
+    - q: 'Čo sa považuje za zmenu s vysokým rizikom?'
+      a: 'Zmeny materiálov alebo dodávateľov prepracovania, podmienok tlaku/džania/vytvrdzovania, metód prepracovania ventilov/bočíc/švov, inšpekčných alebo prijímacích kritérií a rozšírenie rozsahu vady do štrukturálnych zón sa klasifikujú ako vysokorizikové. Vyžadujú preskúmanie naprieč oddeleniami, schválený plán validácie a kontrolovanú pilotnú implementáciu pred rutinným použitím.'
+    - q: 'Možno dočasnú odchýlku používať neurčito dlho?'
+      a: 'Nie. Každá dočasná odchýlka nesie definované okno platnosti, rozsah šarží, limit množstva a požiadavky na validáciu s automatickým vypršaním. Dosiahnutie limitu zamkne šaržu a zablokuje tlač štítku priechodnosti, kým sa zmena formálne neposúdi.'
+    - q: 'Ako sa dokáže, že zmenená metóda funguje, pred plným použitím?'
+      a: 'Zmeny s vysokým rizikom vyžadujú plán validácie: minimálne 5 reprezentatívnych vzorkových dosiek pokrývajúcich medze tolerancií, testovaných 2 nezávislými QC inšpektormi voči kvantifikovaným kritériám prijatia (odstránenie netesností, udržanie tlaku, funkcia ventilu, životnosť švu, vzhľad). Schválenie validovať nie je schválenie aplikovať.'
+    - q: 'Musíme schváliť každú zmenu?'
+      a: 'Nie každú zmenu, ale každá zmena, ktorá posúva produkt od zákazníkom schválenej vzorky, technickej špecifikácie, BOM, grafiky, balenia alebo kritérií prijatia, sa implementuje výhradne s písomným schválením zákazníka. Bez neho sa dosky prepracúvajú podľa pôvodnej požiadavky, vymieňajú alebo zamietajú.'
+    - q: 'Čo sa stane so starými dokumentmi, keď sa zmena schváli?'
+      a: 'Staré pracovné pokyny, parametrické karty a inšpekčné hárky sa fyzicky pozbierajú a zrušia (1-in-1-out), označia sa OBSOLETE a nahradia sa novou kontrolovanou revíziou po zaškolení. Stará a nová verzia sa nikdy nedelia o jedno pracovisko.'
+    - q: 'Ako dlho sa uchovávajú záznamy kontroly zmien?'
+      a: 'Záznamy o uzavretí — dôkazy validácie, revízie dokumentov, záznamy o zaškolení a preskúmania efektívnosti — sa uchovávajú podľa našej politiky uchovávania záznamov (minimálne 3 roky pre záznamy o uzavretí), aby každá zmena zostala sledovateľná pre audity a preskúmania sledovateľnosti.'
+
+cta:
+  title: Potrebujete dokumenty kontroly zmien pre váš audit?
+  desc: 'Stiahnite si dvojjazyčnú SOP kontroly zmien a prílohu vykonávania alebo vyžiadajte anonymizovanú ukážku našej šablóny ECR a plánu validácie pre váš projekt OEM/ODM.'
+  actions:
+    - text: Vyžiadať preskúmanie kvality
+      variant: primary
+      href: /contact
+    - text: Stiahnuť SOP kontroly zmien (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Stiahnuť prílohu vykonávania A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

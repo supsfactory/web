@@ -1,0 +1,94 @@
+meta:
+  title: 'Inžinierstvo trupov SUP — návrh dosiek CAD a FEA'
+  description: 'Inžinierske štúdio dosiek SUP: návrh dosiek v CAD, analýza metódou konečných prvkov (FEA) drop-stitch konštrukcií a vlastné tvary trupov pre projekty OEM.'
+back_text: 'Späť do centra R&D'
+home_label: 'Domov'
+
+hero:
+  tagline: 'Lab 02'
+  title: 'Inžinierske štúdio dosiek'
+  subtitle: 'Digitálna simulácia, konštrukčná inteligencia, vlastný návrh dosiek'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatrad SUP inžinierske štúdio dosiek — CAD pracovná stanica návrhu'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Vlastné dosky SUP sa navrhujú interne s 3D povrchovým modelovaním v SolidWorks, ANSYS FEA a CFD — každá doska sa simuluje pre rozloženie napätia a tuhosť paluby s povinným bezpečnostným faktorom ≥ 2,5 pred prototypovaním. Vlastný tvar trvá 7–12 dní do prototypu; plná vlastná výroba nástrojov formy pridáva 15–20 dní k 25–35-dňovej výrobnej lehote, pričom MOQ sa potvrdzuje podľa konfigurácie projektu (pozrite nášho sprievodcu MOQ).'
+  verified: 'september 2026'
+
+intro: 'Tvar dosky SUP — jej rocker, profil límca, objem nosa a chvosta — určuje, ako sa pádluje, otáča a drží smer. V spoločnosti {SITE.name} naše inžinierske štúdio dosiek kombinuje CAD povrchové modelovanie, analýzu metódou konečných prvkov (FEA) drop-stitch konštrukcií a výrobné skúsenosti, aby dodalo dosky optimalizované pre zamýšľané použitie: all-around stabilitu, touring klzanie alebo surfový výkon. Každá vlastná doska začína od vašej špecifikácie, nie od generického tvaru z katalógu.'
+
+content_html: |
+  <h2>Tam, kde sa sila stretáva s hydrodynamikou</h2>
+  <p>Nafukovacia doska SUP je drop-stitch konštrukcia: tisíce polyesterových vlákien spájajú vrchnú a spodnú PVC kožu a držia palubu rovnú pri 12–15 PSI, zatiaľ čo geometria límca a nosa riadi, ako doska interaguje s vodou. Navrhujeme 3D tvar, simulujeme nafúkanú konštrukciu a výsledok validujeme interne, skôr než sa prereže jediná vzorka.</p>
+
+  <h2>Návrhové nástroje a štandardy</h2>
+  <p>Naše digitálne inžinierske prostredie zahŕňa:</p>
+  <table>
+    <thead><tr><th>Schopnosť</th><th>Softvér / Nástroj</th><th>Aplikácia</th></tr></thead>
+    <tbody>
+      <tr><td>3D parametrické modelovanie</td><td>SolidWorks Professional</td><td>Povrch dosky, línia rockera, profil límca, integrácia rukoväte a plutvy</td></tr>
+      <tr><td>Analýza konečných prvkov</td><td>ANSYS Mechanical</td><td>Mapovanie napätia drop-stitch jadra, tuhosť paluby pod zaťažením, zosilnenie bodu rukoväte</td></tr>
+      <tr><td>Výpočtová dynamika tekutín</td><td>Ansys Fluent</td><td>Predikcia hydrodynamického odporu, optimalizácia trimu pri plávaní</td></tr>
+      <tr><td>Inžinierstvo laminácie</td><td>ESAComp</td><td>Vrstvenie PVC, výber gramáže látky, odhad hmotnosti</td></tr>
+      <tr><td>Kontrola povrchu formy</td><td>Moldex3D</td><td>Kontrola geometrie zváracieho nástroja pre RF zváranie</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Náš inžiniersky pracovný postup</h2>
+  <p>Každý návrh dosky, či už ide o štandardný model alebo plne vlastný projekt, prechádza dôsledným päťfázovým procesom:</p>
+  <ol>
+    <li><strong>Koncept a zhromažďovanie požiadaviek</strong> — Definujeme rozsah hmotnosti jazdca, zamýšľané použitie (all-around, touring, surf, joga, prenájom flotily), ciele dĺžky, šírky a hrúbky a prípadné špeciálne funkcie (nákladné systémy, palubné podložky, upevňovacie body).</li>
+    <li><strong>3D povrchové modelovanie a výpočet objemu</strong> — Forma dosky sa modeluje v SolidWorks a kontroluje sa pre rozloženie objemu, výtlak a stabilitu voči cieľovej hmotnosti jazdca.</li>
+    <li><strong>Konštrukčná FEA</strong> — Nafúkaná doska sa analyzuje pod stojacim zaťažením, statickým (jazdec v strede, 100 kg) a dynamickým (náraz vlny na límec). Kontúry napätia sa kontrolujú; bezpečnostný faktor ≥ 2,5 je povinný.</li>
+    <li><strong>CFD optimalizácia odporu</strong> — Trup sa simuluje pri troch stavoch zaťaženia a piatich rýchlostiach. Zmáčaný povrch, uhol trimu a zvyškový odpor sa iteratívne znižujú.</li>
+    <li><strong>Kontrola návrhu a uvoľnenie</strong> — Kompletný inžiniersky balík (3D model, FEA správa, CFD správa, odhad hmotnosti, rozstrih panelov) skontroluje náš hlavný inžinier pred uvoľnením do prototypovej dielne.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Výsledky FEA — all-around doska 11''0 (šírka 32'', hrúbka 6'')</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2,8 : 1</span>
+        <span class="text-gray-500">Bezpečnostný faktor pri stojacom zaťažení 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Priehyb paluby pri 15 PSI bez zaťaženia</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3,2 mm</span>
+        <span class="text-gray-500">Maximálny ohyb paluby pod jazdcom 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Analytický tlak — pracovná hodnotenie platformy</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Prispôsobenie: vaša doska, vaše pravidlá</h2>
+  <p>Žiadne dve značky nemajú identické požiadavky. Prenájmová flotila potrebuje širokú, stabilnú all-around dosku so zosilnenými límcami; touring značka potrebuje dlhší vytlakový nos s upevnením nákladu; surfová línia potrebuje zúžený chvost a profil rockera. Vašu líniu netlačíme do existujúcich tvarov — navrhujeme od vašej špecifikácie nahor.</p>
+  <p>Príklady nedávnych vlastných inžinierskych projektov dosiek:</p>
+  <ul>
+    <li>Touring SUP 14'' pre endurance pádlovú značku s vytlakovým nosom a zapustenou nákladnou palubou (+15% dĺžky ponoru pre klzanie).</li>
+    <li>Široká all-around doska 10'6'' pre rezortnú flotilu s dvojvrstvovými bočnými límcami a nosnosťou 220 lb.</li>
+    <li>Surf SUP 9'' so zúženým chvostom a progresívnym rockerom, vyvinutý pre špecializovanú surfovú školu.</li>
+  </ul>
+
+  <h2>Naši inžinieri</h2>
+  <p>Štúdio vedie hlavný produktový inžinier s 14 rokmi skúseností v návrhu nafukovacích výrobkov, podporovaný dvomi mechanickými inžiniermi špecializovanými na FEA a CFD. Všetci traja majú vysokú inžiniersky stupeň vzdelania z medzinárodne uznávaných univerzít a tím pracuje priamo s našou výrobnou halou, aby zaistil, že každý návrh je vyrobiteľný v kontajnerovom meradle.</p>
+
+  <h2>Spolupracujte s nami na vašej ďalšej doske</h2>
+  <p>Od prvej náčrtu konceptu po finálnu správu o napätí je naše inžinierske štúdio dosiek vaším partnerom pri tvorbe dosky, ktorá nie je len postavená — ale zostrojená. Simulačné hodiny investujeme vopred, aby každý zvar, každá vrstva laminátu a každá krivka límca mala svoj dôvod.</p>
+  <p>Či potrebujete menšiu úpravu existujúceho modelu alebo úplne nový návrh od nuly, sme pripravení prediskutovať vaše požiadavky.</p>
+
+cta:
+  title: 'Začnite konzultáciu k návrhu vašej dosky'
+  subtitle: 'Povedzte nám o svojich cieľových jazdcoch a použití a my navrhneme inžiniersku cestu.'
+  actions:
+    - variant: primary
+      text: Kontaktujte náš inžiniersky tím
+      href: /contact#project-brief
+    - text: Späť do centra R&D
+      href: /randdcenter

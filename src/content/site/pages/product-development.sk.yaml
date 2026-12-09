@@ -1,0 +1,108 @@
+meta:
+  title: 'Vývoj produktu SUP — vlastný dizajn, prototyp a výroba'
+  description: 'Vývoj produktu SUP od konceptu po kontajner: špecifikácia, inžinierstvo, prototypovanie, testovanie, nástroje a sériová výroba v dedikovanej továrni SUP.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Vývoj produktu
+  title: 'Vývoj vlastného produktu SUP, od konceptu po kontajner'
+  subtitle: 'Šesť fáz premení váš produktový nápad na dosky SUP pripravené na výrobu — špecifikácia, inžinierstvo, prototypovanie, testovanie, nástroje a sériová výroba, všetko v jednej továrni s jedným zodpovedným systémom kvality.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Vývoj produktu SUP v iSupfactory prebieha v šiestich fázach — produktová špecifikácia, konštrukčné inžinierstvo, prototypové vzorkovanie, testovanie a validácia, vlastné nástroje a sériová výroba. Prvá fyzická vzorka sa odosiela 7–12 dní po schválení špecifikácie; výroba trvá 25–35 dní po potvrdenom PO a akonte; vývoj novej formy pridáva 15–20 dní.'
+  verified: 'september 2026'
+
+stages:
+  title: 'Šesť fáz vývoja produktu SUP'
+  subtitle: 'Každá fáza má jasný výstup, takže vždy viete, kde váš projekt stojí — a čo príde ďalej.'
+  items:
+    - title: '1. Nápad a produktová špecifikácia'
+      description: 'Geometria dosky, rozsah hmotnosti jazdca, objem, cieľová konštrukcia a sada príslušenstva. Referenčná doska, náčrt alebo špecifikácia konkurencie stačí na začiatok.'
+      icon: 'tabler:bulb'
+    - title: '2. Inžinierstvo a 3D dizajn'
+      description: 'Konštrukčné inžinierstvo, výber hrúbky drop-stitch a kvality PVC plus kontrola vyrobiteľnosti a cenová ponuka — vrátená do jedného pracovného dňa.'
+      icon: 'tabler:blueprint'
+    - title: '3. Prototypové vzorkovanie'
+      description: 'Vašu prvú fyzickú vzorku odosielame do 7–12 dní, zdokumentovanú so schvaľovacím listom pokrývajúcim konštrukciu, tlačové farby a výsledky tlakových skúšok.'
+      icon: 'tabler:tools'
+    - title: '4. Testovanie a validácia'
+      description: 'Držanie tlaku, pevnosť švov a kontrola rozmerov oproti schválenej vzorke, s pripravenou dokumentáciou CE a REACH pre vaše cieľové trhy.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Nástroje a sériová výroba'
+      description: 'Vývoj vlastnej formy za 15–20 dní, ak je potrebná; výroba trvá 25–35 dní s medzioperáčnymi QC kontrolnými bodmi a sledovateľnosťou šarží.'
+      icon: 'tabler:settings'
+    - title: '6. Dodanie a škálovanie'
+      description: 'Logistika FOB, CIF alebo DDP do viac než 50 krajín — a potom opakované objednávky na vašej etablovanej linke so stabilnými lehotami a schválenou grafikou v archíve.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Prečo vývoj v továrni prekonáva sprostredkovaný projekt'
+  subtitle: 'Vývoj priamo vo výrobnom závode mení to, čo v každej fáze dostanete.'
+  items:
+    - title: Žiadne medzery pri predaní dizajnu
+      description: 'Inžiniersky a konštrukčný tím pracuje na tej istej hale ako zváracia linka — zmena výkresu ide do výroby v ten istý týždeň, nie po obchodnom kole cez sprostredkovateľa.'
+      icon: 'tabler:handshake'
+    - title: Vzorky zodpovedajúce výrobe
+      description: 'Vzorkovacia séria a výrobná séria zdieľajú rovnaké stroje, materiály a QC stanice, takže schválená vzorka je presne to, čo v rozsahu kontajnera skutočne dostanete.'
+      icon: 'tabler:stack-2'
+    - title: Inžinierstvo, ktoré nič nepredáva
+      description: 'Rozhodnutia sa robia podľa cieľovej ceny, hmotnosti a odolnosti — nie podľa marží za doplnkový predaj, pretože toto je továreň a jediný príjem je výroba.'
+      icon: 'tabler:scale'
+    - title: Dôvernosť ako trvalá zmluva
+      description: 'NDA sa podpisuje pred akoukoľvek výmenou súborov a vaša grafika, nástroje a špecifikácie zostávajú vaším majetkom — nikdy sa znovu nepoužijú, nepredajú ani neprezrú inému klientovi.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Sprievodcovia pre kupujúcich"
+  title: 'Kompletná knižnica sourcingu'
+  subtitle: 'Každá fáza vlastného projektu SUP, vysvetlená s našimi reálnymi lehotami, podmienkami a dokumentáciou.'
+  items:
+    - title: 'Súkromná značka: Kompletný sprievodca krok za krokom'
+      body: 'Od výberu továrne po dodaný kontajner — celá šesťkroková cesta pre nové značky.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Ako si vybrať výrobcu SUP OEM'
+      body: 'Auditné otázky, ktoré odlišujú skutočnú továreň od obchodníka: certifikácie, QC, vzorky a vlastníctvo.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'Časová os vývoja produktu SUP'
+      body: 'Vzorka za 7–12 dní, výroba za 25–35 dní, nástroje plus 15–20 — kompletný kalendár, fáza po fáze.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Informácie na prípravu pred objednávkou'
+      body: 'Päť detailov, ktoré umožnia továrni spočítať presnú ponuku na prvý pokus — a vyhnúť sa prepracovaniu špecifikácie.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'MOQ a ceny SUP OEM'
+      body: 'Úrovne MOQ naprieč fázami vzorky (1–2), pilotu (20–50) a série (90–100+ na 150 m role), šesť náklady ovplyvňujúcich faktorov a päť spôsobov, ako znížiť cestu bez zníženia kvality.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'Certifikácia CE pre nafukovací SUP'
+      body: 'Čo CE skutočne pokrýva, päť dokumentov, ktoré si vyžadovať, a ako overiť, že certifikát uvádza váš model.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Preprava: FOB vs CIF vs DDP'
+      body: 'Čo pokrýva a stojí každý incoterm, 4–6-týždňová časová os námornej prepravy a ktorý termín vyhovuje vášmu podnikaniu.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: Časté otázky
+  title: 'Najčastejšie otázky k vývoju SUP'
+  questions:
+    - q: Môžete vyvinúť produkt SUP z nápadu?
+      a: 'Áno. Podporujeme celú cestu od produktovej špecifikácie a inžinierstva cez vývoj prototypu, prispôsobenie a sériovú výrobu podľa vašich požiadaviek. Náčrt, referenčná doska alebo dokonca špecifikácia konkurencie stačia na začatie inžinierskej kontroly.'
+    - q: Koľko stojí vývoj produktu SUP?
+      a: 'Kontrola špecifikácie a inžinierske posúdenie sú bezplatné a vrátené do jedného pracovného dňa. Prototypové vzorkovanie sa cení podľa projektu po fixácii špecifikácie; výrobné ceny závisia od materiálov, množstva a toho, či sú potrebné vlastné nástroje.'
+    - q: Ako dlho trvá vývoj produktu SUP?
+      a: 'Prvá vzorka sa odosiela 7–12 dní po schválení špecifikácie, s 3–7 dňami na každé kolo revízií. Výroba trvá 25–35 dní po PO a akonte. Vývoj vlastnej formy pridáva 15–20 dní na začiatok a námorná preprava pridáva 4–6 týždňov do väčšiny destinácií.'
+    - q: Čo je skôr — vzorka alebo výroba?
+      a: 'Vždy vzorka. Fyzický prototyp sa vyrobí, zmeria a schváli podľa špecifikácie pred začatím akejkoľvek výroby. Sériovú výrobu na neschválených dizajnoch neriadime.'
+    - q: Podpisujete NDA na vývoj produktu?
+      a: 'Áno. NDA sa podpisuje pred akoukoľvek výmenou súborov a vaše dizajny, grafika a nástroje zostávajú počas celého vývoja a výroby vaším majetkom.'
+    - q: Môžete chrániť môj dizajn a špecifikácie SUP?
+      a: 'Zákaznícke dizajny, špecifikácie a produktové koncepcie sa počas vývoja a výroby zaobchádzajú dôverne. Vaše súbory nástrojov sa nikdy znovu nepoužijú, nepredajú ani neprezradia inému klientovi.'
+
+cta:
+  title: 'Začnite svoj produktový projekt SUP'
+  subtitle: 'Pošlite náčrt, referenčnú dosku alebo špecifikáciu — inžinierska kontrola a cenová ponuka do jedného pracovného dňa.'

@@ -1,0 +1,85 @@
+meta:
+  title: 'Sprievodca veľkosťami a špecifikáciami SUP — nafukovacie pádlové dosky | {SITE}'
+  description: 'Rozmery, nosnosti a odporúčané použitia každej dosky Vatrad. Nájdite správnu veľkosť nafukovacieho SUP pre vaše potreby.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Sprievodca veľkosťami a špecifikáciami
+  subtitle: Rozmery, nosnosti a odporúčané použitia každého produktu Vatrad.
+
+categories:
+  inflatable: Nafukovacie SUP navrhnuté pre prenosnosť bez obetovania výkonu. Priraďte správnu veľkosť k svojej hmotnosti a štýlu pádlovania.
+  sup: Pádlové dosky na státie pre touring, jogu, fitness a rekreačné pádlovanie. Vyberte podľa dĺžky a hmotnosti jazdca.
+  accessory: Príslušenstvo a bezpečnostné vybavenie dopĺňajúce vašu dosku SUP. Univerzálne veľkosti s viacerými možnosťami.
+
+table:
+  headers:
+    product: Produkt
+    length: Dĺžka
+    width: Šírka
+    weight: Hmotnosť
+    max_load: Max. zaťaženie
+    best_for: Najlepšie pre
+  rows:
+    - product: 'All-around SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8.6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Začiatočníci, rekreácia, rodinné pádlovanie po jazerách a pokojných riekach
+    - product: 'All-around SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8.2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Ľahší jazdci, joga a všeobecná rekreácia
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10.4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Pádlovanie na dlhé vzdialenosti, rýchlosť a pobrežný touring
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11.8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Preteky a expedície na dlhé vzdialenosti
+    - product: 'Surf SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7.7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Jazdenie na vlnách a obratné surfovanie
+    - product: 'Joga / fitness SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Joga, fitness a stabilná rekreácia
+
+how_to_choose:
+  title: Ako vybrať správnu veľkosť
+  cards:
+    - title: Dosky SUP
+      description: Vyberte dĺžku podľa svojej hmotnosti a zamýšľaného použitia. Širšie dosky (32"+) ponúkajú väčšiu stabilitu. Dlhšie dosky (11-12 ft) lepšie držia smer pri touringu. Ťažší pádlari potrebujú dosky s vyšším objemom.
+    - title: Touring SUP
+      description: Dlhšie dosky (11–12 ft) sú najlepšie na prekonávanie vzdialeností a touring. Širšie dosky (32"+) ponúkajú väčšiu stabilitu. Skontrolujte nosnosť pre celkové zaťaženie vrátane výstroja.
+    - title: All-around SUP
+      description: Vyberte dĺžku podľa hmotnosti jazdca a zamýšľaného použitia. All-around dosky sa hodia na rekreáciu, fitness a jogu. Menšie dosky sú obratnejšie.
+
+cta:
+  title: 'Prezrite dosky podľa veľkosti alebo sa porozprávajte s inžinierom'
+  subtitle: 'Porovnajte modely touring, all-around a joga v našom produktovej ponuke — alebo pošlite zloženie svojich jazdcov a my odporučíme správne veľkosti pre váš projekt.'
+  actions:
+    - variant: primary
+      text: Prezrieť produkty SUP
+      href: /products
+    - text: Viac vedomostí o pádlovaní
+      href: /knowledge
+    - text: Ako sa stavajú dosky
+      href: /factory/process

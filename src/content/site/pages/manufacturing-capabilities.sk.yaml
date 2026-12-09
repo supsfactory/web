@@ -1,0 +1,125 @@
+meta:
+  title: 'Výrobné schopnosti SUP | Továreň nafukovacích pádlových dosiek'
+  description: 'Výrobné schopnosti SUP v Qingdao: interné inžinierstvo trupov (0,1 mm), spracovanie drop-stitch, RF zváranie, tlač, formovanie, 100-bodová kontrola kvality a 120 000+ dosiek ročne.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Výrobné schopnosti
+  title: 'Výrobné schopnosti SUP'
+  subtitle: 'Každý proces — inžinierstvo trupov, spracovanie drop-stitch jadra, RF zváranie, tlač, výroba foriem, montáž, testovanie a balenie — prebieha interne v našom závode v Qingdao s rozlohou 12 500 m², takže jeden zodpovedný tím prevedie váš projekt od prvej kresby po odoslaný kontajner.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Výroba SUP je plne interná v našom závode v Qingdao: návrh trupov a dimenzionálne inžinierstvo s presnosťou CNC 0,1 mm; spracovanie drop-stitch materiálu a RF zváranie na 4 automatizovaných linkách; tlač grafiky; vyrezávanie EVA podložiek; výroba vlastných foriem (+15–20 dní pre nové tvary); montáž podľa 100-bodového checklistu; a 24-hodinová tlaková skúška pri 18,0 PSI s automatickým zamietnutím pri poklese nad 0,50 PSI. Ročná kapacita je 120 000+ dosiek (~10 000 mesačne) z 4 specializovaných dielní s 350+ pracovníkmi, dodávaných do 50+ krajín pod vašou značkou.'
+  verified: 'september 2026'
+
+capabilities:
+  tagline: Interné schopnosti
+  title: 'Skupiny schopností, každá vykonávaná interne'
+  subtitle: 'Každú schopnosť nižšie vykonáva továreň interne, čo skracuje lehoty, viaže kontrolu kvality do každého kroku a drží vašu špecifikáciu na jednom mieste.'
+  groups:
+    - title: Návrh a inžinierstvo
+      items:
+        - 'Návrh trupov a dimenzionálne inžinierstvo'
+        - 'Presnosť CNC 0,1 mm'
+        - 'Návrh vlastných foriem a nástrojov'
+        - 'Balenie a maloobchodná grafika'
+    - title: Výroba
+      items:
+        - 'Spracovanie drop-stitch jadra'
+        - 'RF zváranie 15 kW (4 automatizované linky)'
+        - 'Tlač grafiky a grafické podklady'
+        - 'Vyrezávanie EVA podložiek'
+        - 'Montáž a dokončenie dosiek'
+        - 'Kompletácia príslušenstva'
+    - title: Kvalita a súlad
+      items:
+        - '100-bodový montážny checklist'
+        - '18,0 PSI · 24-hodinové držanie tlaku'
+        - 'Vzorkovanie ISO 2859-1 Level II'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10-ročná sledovateľnosť šarží'
+    - title: Služby a logistika
+      items:
+        - 'Prototypové vzorky za 7–12 dní'
+        - 'Výroba za 25–35 dní'
+        - 'Vlastné formy za +15–20 dní'
+        - 'FOB Qingdao · CIF · DDP do 50+ krajín'
+
+table:
+  headers:
+    capability: Schopnosť
+    in_house: Interné
+    standard: Čo štandard zahŕňa
+  rows:
+    - capability: 'Návrh trupov a dimenzionálne inžinierstvo'
+      in_house: 'Áno — interný inžiniersky tím'
+      standard: 'Inžiniersky navrhnuté a validované pred výrobou nástrojov; presnosť CNC 0,1 mm pre formy a rezanie'
+    - capability: 'Spracovanie drop-stitch materiálu'
+      in_house: 'Áno — interná výroba jadra'
+      standard: 'Rozsah hustoty drop-stitch 12–15 PSI, vnorenie optimalizované podľa veľkosti dosky'
+    - capability: 'RF zváranie a konštrukcia švov'
+      in_house: 'Áno — interné'
+      standard: 'Kapacita RF zvárania 15 kW na 4 automatizovaných výrobných linkách'
+    - capability: 'Tlač grafiky a grafické podklady'
+      in_house: 'Áno — interný návrh a tlač'
+      standard: 'Neobmedzené palety, grafika cez celý povrch, podpora grafiky od továrenského tímu'
+    - capability: 'Vyrezávanie EVA protišmykových podložiek'
+      in_house: 'Áno — interné'
+      standard: 'Špecifikácia podložiek 45–55 Shore C, vlastne rezané paluby a logá'
+    - capability: 'Vlastné formy a nástroje'
+      in_house: 'Áno — interná dieľňa foriem'
+      standard: 'Výroba nástrojov pre nový tvar pridáva 15–20 dní; formy zostávajú vo vlastníctve továrne, pokiaľ sa nedohodne inak'
+    - capability: 'Montáž a dokončenie dosiek'
+      in_house: 'Áno — interné'
+      standard: '100-bodový montážny checklist; rukoväte, D-krúžky a príslušenstvo osadené podľa špecifikácie'
+    - capability: 'Tlakové skúšky a skúšky zaťaženia'
+      in_house: 'Áno — interný testovací stend'
+      standard: '24-hodinové držanie tlaku pri 18,0 PSI, automatické zamietnutie pri poklese nad 0,50 PSI'
+    - capability: 'Finálna inšpekcia a sledovateľnosť'
+      in_house: 'Áno — interný tím kontroly kvality'
+      standard: 'Vzorkovanie ISO 2859-1 Level II; 10-ročná sledovateľnosť šarží v ERP podľa sériového čísla'
+    - capability: 'Balenie a export'
+      in_house: 'Interná kompletácia + certifikovaná logistika'
+      standard: 'Maloobchodné krabice, morské exportné balenie a sériové štítky pod vašou značkou'
+
+faq_section:
+  tagline: Časté otázky
+  title: Otázky k výrobným schopnostiam SUP
+  questions:
+    - q: Ktoré výrobné procesy sú interné?
+      a: 'Všetky základné procesy sú interné: inžinierstvo trupov, spracovanie drop-stitch jadra, RF zváranie, tlač, vyrezávanie EVA, montáž, testovanie a balenie. Príslušenstvo a niektoré suroviny pochádzajú od certifikovaných dodávateľov; finálna kompletácia prebieha interne pre plnú sledovateľnosť.'
+    - q: Aká je vaša výrobná kapacita?
+      a: '120 000+ dosiek ročne (približne 10 000 mesačne) na 4 automatizovaných linkách a v 4 specializovaných dielňach v závode s rozlohou 12 500 m² s 350+ pracovníkmi.'
+    - q: Aké MOQ sa vzťahuje na tieto schopnosti?
+      a: 'Štandardná sériová výroba 90–100+ ks podľa schválenej konfigurácie (jedna 150 m rola drop-stitch látky); pilotné série od 20–50 ks na existujúcich platformách; objednávky len s logom od 5–10 ks.'
+    - q: Aké lehoty máme plánovať?
+      a: 'Prototypové vzorky za 7–12 dní; výroba 25–35 dní po potvrdenom PO a akonte; vývoj vlastnej formy pridáva 15–20 dní na výrobu nástrojov.'
+    - q: Ako sa schopnosti premietaajú do kvality?
+      a: 'Každý proces napája 7-fázový systém kvality: 100-bodový montážny checklist, 24-hodinové držanie tlaku pri 18,0 PSI s automatickým zamietnutím pri poklese nad 0,50 PSI, vzorkovanie ISO 2859-1 Level II a 10-ročná sledovateľnosť šarží v ERP.'
+
+cta:
+  title: 'Pozrite, ktoré schopnosti sú vhodné pre váš projekt'
+  subtitle: 'Pošlite svoj produktový brief — inžinierska kontrola a ponuka prispôsobená schopnostiam do jedného pracovného dňa.'
+  actions:
+    - variant: primary
+      text: Vyžiadať výrobnú ponuku
+      href: /contact#custom-oem
+    - text: Prejdite sa továreňou
+      href: /factory
+    - text: Výrobný proces továrne
+      href: /factory/process
+    - text: Kapacita a lehoty továrne
+      href: /factory/capacity
+    - text: Kvalita a testovanie
+      href: /quality
+    - text: Centrum dôkazov — dôkazy továrne
+      href: /proof-center
+    - text: Výroba OEM a ODM
+      href: /oem-manufacturing

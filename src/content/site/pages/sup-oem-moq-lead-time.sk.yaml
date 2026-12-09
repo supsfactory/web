@@ -1,0 +1,219 @@
+meta:
+  title: 'Vlastné SUP MOQ a lehota: Od 1 vzorky po série v rozsahu kontajnera'
+  description: 'Úrovne MOQ a lehôt vlastných SUP: vzorky za 7–12 dní, pilotné objednávky 20–50 dosiek, štandardný objem 90–100+ na 150 m rolu, výroba za 25–35 dní.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'Vlastné SUP MOQ a lehota'
+  title: 'Od 1 vzorky po série v rozsahu kontajnera — MOQ a lehota vysvetlené'
+  subtitle: 'Zrozumiteľné rozdelenie úrovní množstiev objednávok a výrobných lehôt pre vlastné nafukovacie SUP: čo môžete objednať v každej fáze, ako dlho každá fáza reálne trvá a ako sa vzorka, pilot a objednávka v objeme zmestia do jedného projektu. Navrhnuté a prevádzkované spoločnosťou Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Získať rozdelenie MOQ a lehôt projektu
+      href: /contact#moq-guide
+    - text: Sprievodca MOQ a flexibilným brandingom
+      href: /oem-moq-guide
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'MOQ a lehota sú špecifické pre projekt, ale rámec je pevný. Každý projekt vlastného SUP prechádza rovnakými stupňovými fázami: vývoj vzoriek (1–2 dosky, hotové za 7–12 dní), skúšobné a pilotné objednávky (20–50 dosiek) a štandardné série (90–100+ dosiek na 150 m rolu drop-stitch látky). Výrobná lehota je 25–35 dní od potvrdeného PO a akonty; ak váš projekt potrebuje unikátny trup, vývoj formy pridáva 15–20 dní pred začatím výroby. Typický prvý projekt teda vyzerá takto: vzorky približne za 1–2 týždne, pilotné dosky za 4–6 týždňov a prvá plná séria sa odosiela približne 6–8 týždňov po potvrdení objednávky.'
+  verified: 'september 2026'
+
+moq_lead_table:
+  tagline: Rámec
+  title: 'Úrovne MOQ a lehôt vlastných SUP na prvý pohľad'
+  subtitle: 'Každá fáza validuje ďalšiu. Nikdy neskočíte priamo od výkresu ku kontajneru — v každej úrovni potvrdíte trup, grafiku a balenie, než sa zaviažete k viacerým doskám.'
+  headers:
+    stage: Fáza objednávky
+    quantity: Typické množstvo
+    lead_time: Lehota
+    best_for: Najlepšie pre
+  rows:
+    - stage: 'Vývoj vzoriek'
+      quantity: '1–2 dosky'
+      lead_time: '7–12 dní'
+      best_for: 'Validácia tuhosti trupu, textúry EVA protisklznej podložky, presnosti grafiky a montáže príslušenstva. Poplatky za vzorky sa účtujú a pripočítavajú k vašej výrobnej objednávke po podpise zmluvy.'
+    - stage: 'Skúšobná / pilotná objednávka'
+      quantity: '20–50 dosiek'
+      lead_time: '25–35 dní'
+      best_for: 'Komerčné testovanie pred sezónou, validácia trhu a prvý predaj pomocou existujúcich platforiem trupu, skladových materiálov a zjednodušeného balenia.'
+    - stage: 'Štandardná séria'
+      quantity: '90–100+ dosiek na 150 m rolu'
+      lead_time: '25–35 dní'
+      best_for: 'Plná výrobná efektivita na kompletných 150 m roliach látky — nulové spájanie látky, rovnomerné napätie vlákien a amortizácia prípravy linky. Tvary s vlastnou formou bežia v tejto úrovni.'
+    - stage: 'Veľkorozsahový program'
+      quantity: '300+ dosiek'
+      lead_time: '25–35 dní na šaržu, rozložené odosielania'
+      best_for: 'Programy v rozsahu kontajnerov a sezónne flotily, naplánované cez viacero výrobných šarží, aby váš sklad a cash flow zostali zvládnuteľné.'
+
+moq_drivers:
+  tagline: Čo ovplyvňuje vaše MOQ
+  title: 'Šesť faktorov, ktoré určujú vaše minimálne množstvo'
+  subtitle: 'MOQ nie je náhodné číslo, ktoré si vyberie predajný tím. Počíta sa z kompletnej architektúry produktu — tieto zložky sa vyhodnocujú spolu pred cenovou ponukou.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Tvar trupu a nástroje'
+      desc: 'Existujúce továrenské formy rockerov umožňujú pilotné objednávky od 20 dosiek. Unikátny trup potrebuje vyhradené CAD rezačné nože a nástroje na EVA tepelné lisovanie a vývoj nástrojov pridáva do harmonogramu 15–20 dní.'
+    - icon: C
+      icon_bg: green
+      title: 'Farebné varianty a PVC'
+      desc: 'Štandardné skladové farby bežia v pilotných množstvách, zatiaľ čo proprietárne PVC listy farbené na Pantone vyžadujú vyhradené chemické farbiace série s vlastnými minimálnymi množstvami surovín.'
+    - icon: A
+      icon_bg: purple
+      title: 'Grafika a pokrytie tlače'
+      desc: 'Logo na nose možno sietotlačiť v malých sériách, zatiaľ čo celoplošná alebo viacpanelová grafika potrebuje prípravu digitálnej tlače a testovanie pokrytia, čo zvyšuje praktickú veľkosť šarže.'
+    - icon: B
+      icon_bg: orange
+      title: 'Značkové balenie'
+      desc: 'Vlastné 5vrstvové maloobchodné darčekové krabice majú vlastné minimum ofsetovej tlače. Objednajte menej krabíc a my prebytok uložíme a uvoľníme postupne v rámci vašich naplánovaných odosielaní.'
+    - icon: G
+      icon_bg: blue
+      title: 'Balíčky príslušenstva'
+      desc: 'Štandardné hliníkové alebo nylonové pádla, pumpy a vaky sledujú menšie šarže dodávateľov. Plne značkové karbónové pádla a vlastné pumpy majú vlastné výrobné minimá.'
+    - icon: S
+      icon_bg: green
+      title: 'Sezónne a platobné plánovanie'
+      desc: 'Objednávky zadané v predsezónnom okne získavajú potvrdené výrobné sloty. Rozložené harmonogramy odosielania pre programy 300+ dosiek sa potvrdzujú v zmluve, nie po výrobe.'
+
+moq_timeline:
+  tagline: Kompletný časový harmonogram
+  title: 'Od produktového briefu po odoslané dosky: deň po dni'
+  subtitle: 'Kompletný harmonogram typického programu vlastného SUP. Existujúce platformy trupu sa stlačia do ľavej strany tohto časového pásma; unikátny trup pridáva fázu vývoja formy.'
+  steps:
+    - step: 'Deň 0'
+      title: 'Odošlite svoj produktový brief'
+      desc: 'Model dosky, cieľové množstvo, farebné varianty, grafika a požiadavky na balenie. Technická kontrola sa dokončí do jedného pracovného dňa.'
+    - step: 'Dni 1–2'
+      title: 'Technická kontrola a realizovateľnosť'
+      desc: 'Náš inžiniersky tím skontroluje geometriu trupu, materiály a cestu súladu a potvrdí, či projekt sedí na existujúce platformy, alebo potrebuje nové nástroje.'
+    - step: 'Dni 3–7'
+      title: 'Špecifikácia a rozpísaná cenová ponuka'
+      desc: 'Dostanete kompletnú špecifikáciu s výpočtom MOQ, segmentmi lehôt a rozpísanými nákladmi — vrátane prípadných poplatkov za formy — bez akéhokoľvek záväzku.'
+    - step: 'Dni 7–12'
+      title: 'Vývoj vzoriek (1–2 dosky)'
+      desc: 'Fyzická vzorka sa postaví a otestuje: tuhosť trupu, textúra EVA protisklznej podložky, presnosť grafiky a montáž príslušenstva. Poplatky za vzorky sa pripočítajú k výrobnej objednávke po podpise.'
+    - step: '+15–20 dní'
+      title: 'Vývoj vlastnej formy (len unikátne trupy)'
+      desc: 'Iba pre projekty s novým tvarom trupu: CNC rezačné nože, nástroje na EVA tepelné lisovanie a skúšky foriem sa dokončia pred začatím sériovej výroby.'
+    - step: '25–35 dní'
+      title: 'Výroba po potvrdenom PO a akonte'
+      desc: 'Kompletné 150 m role látky, Pantone materiály, značkové balenie a 100-bodová montáž. Každá doska prechádza 24-hodinovým testom tlaku a neprievzdušnosti.'
+    - step: '300+ dosiek'
+      title: 'Rozložené plánovanie odosielania'
+      desc: 'Veľké programy sa odosielajú v naplánovaných šaržiach podľa sezónneho predaja, kapacity skladu a platobných milníkov.'
+    - step: 'Deň 0–90'
+      title: 'Typický horizont prvej objednávky'
+      desc: 'Od briefu po dodanú prvú sériu: približne 6–8 týždňov na existujúcich platformách, 8–12 týždňov vrátane vlastnej formy. Viacrolové a kontajnerové programy to zámerným spôsobom presahujú.'
+
+expedite:
+  tagline: Udržať harmonogram krátky
+  title: 'Čo drží lehotu krátku'
+  subtitle: 'Tri páky vám umožňujú stlačiť časový harmonogram bez zmeny základov fyziky rolí.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Vzorky sú rýchle v základe'
+      desc: 'Vývoj vzoriek trvá 7–12 dní pri každom projekte. Využite kolo vzoriek na zamknutie špecifikácie, aby výroba nikdy nečakala na oneskorené rozhodnutia o grafike.'
+    - icon: P
+      icon_bg: green
+      title: 'Výrobné sloty sa potvrdzujú vopred'
+      desc: 'Predsezónne objednávky si zamykajú potvrdené výrobné sloty. To, že viacero klientov rezervuje ten istý slot, je presne dôvod, prečo skoršie akonty dostávajú skoršie linky.'
+    - icon: T
+      icon_bg: purple
+      title: 'Priehľadné etapové brány'
+      desc: 'Každá brána — schválenie vzorky, zamknutie BOM, zamknutie grafiky, PO a akonta — sa dohodne v zmluve s dátumom. Vždy viete, v ktorý deň sa hodiny reštartujú.'
+
+scenarios:
+  tagline: Tri realistické vstupné body
+  title: 'Ktorá cesta sedí na váš projekt?'
+  subtitle: 'Rovnaká továreň, tri rôzne cesty dnu. Vyberte scenár najbližší vašej situácii a použite ho, keď nás kontaktujete.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Značka v štarte: Validujte pred záväzkom'
+      desc: 'Objednajte najprv 1–2 vzorky (7–12 dní), otestujte kvalitu jazdy a fotografovanie, potom zadajte skúšobnú objednávku 20–50 dosiek na test predaja pred akoukoľvek plnou sériou. Celková expozícia prvej sezóny zostane pod 50 dosiek.'
+    - icon: B
+      icon_bg: blue
+      title: 'Rezort alebo prenájomca: Pilot, potom škálovanie'
+      desc: 'Pilotná objednávka 20–50 dosiek so zjednodušeným balením vás prenesie cez predsezónne obdobie. Keď sa vrátia údaje o využití, prejdite na štandardné série 90–100+ dosiek so značkovým balením.'
+    - icon: C
+      icon_bg: green
+      title: 'Etablovaná značka: Plne vlastné kontajnerové programy'
+      desc: 'Etablované značky objednávajú 90–100+ dosiek na 150 m rolu s unikátnymi trupmi a celoplošným brandingom. Nástroje vlastných foriem pridávajú 15–20 dní; programy 300+ dosiek sa odosielajú v rozložených harmonogramoch.'
+
+moq_quality:
+  tagline: QC a súlad
+  title: 'Rovnaký systém kvality pri každej veľkosti objednávky'
+  subtitle: 'Jednodosková vzorka aj program 300+ dosiek prechádzajú rovnakými bránami kvality a rovnakou dokumentáciou súladu. "Nízke MOQ" nikdy neznamená "nízky štandard".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Dokumenty súladu v každej mierke'
+      desc: 'Dokumentácia certifikácií CE, ISO 9001, BSCI, REACH a RoHS sa poskytuje s každou objednávkou — vrátane jednotlivých vzoriek — s číslami certifikátov na žiadosť.'
+    - icon: A
+      icon_bg: green
+      title: '100-bodový montážny checklist'
+      desc: 'Každá doska prechádza rovnakým 100-bodovým montážnym checklistom bez ohľadu na veľkosť šarže: materiály, zváranie, ventily, ruby, plutvy a montáž príslušenstva sa kontrolujú bod po bode.'
+    - icon: P
+      icon_bg: purple
+      title: '24-hodinové testovanie tlaku a neprievzdušnosti'
+      desc: 'Každá doska sa nafúka na 18,0 PSI a udrží 24 hodín. Pokles tlaku nad 0,50 PSI spustí automatické zamietnutie — rovnaká brána pre vzorku aj kontajner.'
+    - icon: R
+      icon_bg: orange
+      title: 'Overenie RF zvárania a fúzie rubov'
+      desc: 'Trojvrstvová fúzia rubových páskov a švy RF zvárania sa vizuálne a dimenzionálne overujú voči schválenej vzorke pred každou výrobnou sériou.'
+    - icon: B
+      icon_bg: blue
+      title: 'Sledovateľnosť šarží v ERP (10 rokov)'
+      desc: 'Každá doska nesie výrobné záznamy so sériovým číslom — materiály, operátori, testy a výsledky inšpekcií — uchovávané 10 rokov a dostupné na audit.'
+    - icon: I
+      icon_bg: green
+      title: 'Pripravenosť na inšpekciu treťou stranou'
+      desc: 'Sériová výroba je pripravená na inšpekciu treťou stranou v ktorejkoľvek fáze. Väčšina klientov tiež používa náš 7-etapový inšpekčný systém alebo inšpekciu pred odoslaním pri objemových programoch.'
+
+moq_faqs:
+  tagline: FAQ
+  title: 'Časté otázky o MOQ a lehotách'
+  items:
+    - q: 'Aké je minimálne množstvo objednávky pre vlastný SUP?'
+      a: 'Závisí od fázy vášho projektu: vzorky sú 1–2 dosky, co-branding v malom objeme začína od 5–10 ks, skúšobné a pilotné objednávky bežia 20–50 dosiek a štandardná sériová výroba beží 90–100+ dosiek na 150 m rolu drop-stitch látky. Tvary s vlastnou formou bežia v objemovej úrovni. Presný výpočet pre vašu konfiguráciu potvrdíme pred cenovou ponukou.'
+    - q: 'Ako dlho trvá vzorka nafukovacieho SUP?'
+      a: 'Vývoj vzoriek trvá 7–12 dní. Vzorka overuje tuhosť trupu, textúru EVA protisklznej podložky, presnosť grafiky a montáž príslušenstva. Poplatky za vzorky sa účtujú a pripočítavajú k vašej výrobnej objednávke po podpise zmluvy.'
+    - q: 'Ako dlho trvá výroba po potvrdení objednávky?'
+      a: 'Výrobná lehota je 25–35 dní od potvrdeného PO a akonty. Ak váš projekt zahŕňa unikátny trup, vývoj vlastnej formy pridáva 15–20 dní nástrojov pred začatím výroby.'
+    - q: 'Počíta sa MOQ na objednávku, na model alebo na farebný variant?'
+      a: 'MOQ sa môže vzťahovať na model, farebný variant, verziu grafiky, konfiguráciu balenia alebo celkovú objednávku. Pretože rôzne hrúbky drop-stitch a farby PVC pochádzajú z odlišných rolí surovín, objednávka 50 dosiek rozdelených do 5 farieb vytvára 5 samostatných požiadaviek na role látky. Výpočet potvrdíme voči vašej SKU matrici.'
+    - q: 'Môžem začať len s 1–2 doskami na otestovanie trhu?'
+      a: 'Áno. Objednávka vzoriek 1–2 dosky je najlacnejšia možná validácia: tuhosť trupu, grafika a montáž príslušenstva sa potvrdia pred akýmikoľvek finančnými záväzkami k sérii. Odtiaľ prejdete na skúšobnú objednávku 20–50 dosiek na komerčnú validáciu.'
+    - q: 'Môže sa program 300+ dosiek odoslať vo viacerých šaržiach?'
+      a: 'Áno. Veľkorozsahové programy možno naplánovať ako rozložené odosielania naprieč výrobnými šaržami, takže sezónne flotily prídu, keď sú potrebné, a cash flow a skladový priestor zostanú zvládnuteľné. Harmonogramy sa potvrdzujú v zmluve, nie po výrobe.'
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené: september 2026.'
+
+cta:
+  title: 'Získať MOQ a lehoty pre váš projekt?'
+  subtitle: 'Pošlite nám model dosky, cieľové množstvo prvej sezóny a požiadavky na branding. Náš inžiniersky tím potvrdí, či sedí cesta vzorky, skúšobnej objednávky alebo objemu — s presným výpočtom MOQ a harmonogramom deň po dni. Odoslanie dopytu vás nezaväzuje k objednávke.'
+  actions:
+    - variant: primary
+      text: Vyžiadať rozdelenie MOQ a lehôt
+      href: /contact#moq-guide
+    - text: Zmerajte voči sprievodcovi flexibilným brandingom
+      href: /oem-moq-guide
+    - text: Spustite novú značku so skúšobnou objednávkou s nízkym MOQ
+      href: /new-brand-trial-order
+    - text: Overte továreň a systém kvality
+      href: /oem-trust-assurance

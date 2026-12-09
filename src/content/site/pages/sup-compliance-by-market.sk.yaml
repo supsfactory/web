@@ -1,0 +1,100 @@
+meta:
+  title: 'Súlad SUP podľa trhov — Požiadavky CE, REACH, RoHS, BSCI, ISO 9001 | iSupfactory'
+  description: 'Sprievodca súladom pre nafukovacie dosky SUP podľa trhov: CE (EÚ), CPSIA (USA), AS/NZS (AU), ISO 9001, BSCI, REACH a RoHS — rozsah a dokumenty podľa trhu.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Sprievodca súladom'
+  title: 'Súlad SUP podľa trhov'
+  subtitle: 'Každý cieľový trh má odlišné požiadavky na certifikáciu, označovanie a dokumentáciu. Tento sprievodca mapuje prostredie súladu pre nafukovacie dosky SUP v hlavných trhoch — EÚ, Severná Amerika, Austrália a ďalšie — aby ste mohli špecifikovať správny rozsah už pri cenovej ponuke, nie po výrobe.'
+
+answer:
+  label: 'Rýchla odpoveď'
+  text: 'Pre EÚ: označenie CE je povinné pre dosky predávané v Európskom hospodárskom priestore — modely určené pre trhy EÚ certifikujeme, rozsah sa potvrdzuje podľa projektu. Pre USA: uplatňujú sa CPSIA a nariadenia o VOC na úrovni štátov. Pre Austráliu: súlad AS/NZS 1586. Všetky trhy: ISO 9001 (továreň), BSCI (sociálny audit), REACH a RoHS (materiály) sú štandardom našej výroby bez ohľadu na destináciu. Rozsah súladu a náklady sú rozpísané vo vašej cenovej ponuke — žiadne prekvapenia po výrobe.'
+  verified: 'september 2026'
+
+market_cards:
+  tagline: Požiadavky podľa regiónu
+  title: 'Požiadavky na súlad podľa cieľového trhu'
+  subtitle: 'Rozsah certifikácie sa potvrdzuje podľa projektu počas posúdenia realizovateľnosti. Nasleduje prehľad typických požiadaviek podľa trhov.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Európska únia'
+      desc: 'Označenie CE povinné. REACH (chemická bezpečnosť), RoHS (obmedzené látky), certifikácia továrne ISO 9001. Testovanie špecifické pre produkt podľa smernice pre PPE alebo rekreačné plavidlá, ak sa uplatňuje. Označovanie v úradnom jazyku krajiny určenia. Sociálny audit BSCI k dispozícii.'
+    - icon: US
+      icon_bg: green
+      title: 'Spojené štáty'
+      desc: 'Súlad s CPSIA (bezpečnosť spotrebiteľských produktov). Kalifornský Prop 65 a nariadenia o VOC na úrovni štátov pre emisie PVC a lepidiel. Žiadny federálny ekvivalent CE. Testovanie ASTM k dispozícii na žiadosť. Označovacie požiadavky FTC pre krajinu pôvodu a obsah materiálov.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Austrália a Nový Zéland'
+      desc: 'AS/NZS 1586 pre nafukovacie plavidlá. Záruky Australian Consumer Law. Dovážacia dokumentácia a posúdenie zhody podľa požiadaviek Australian Border Force. Dokumentácia chemickej bezpečnosti zodpovedajúca REACH. Sociálny audit BSCI k dispozícii.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Globálne / viactrhové'
+      desc: 'Certifikácia továrne ISO 9001:2015 (auditovaná ročne). Sociálny audit súladu BSCI. Súlad materiálov REACH a RoHS v celej výrobe bez ohľadu na destináciu. Sledovateľnosť na úrovni šarží a testovacie správy k dispozícii pre akýkoľvek trh. Vlastný rozsah certifikácie potvrdený podľa projektu.'
+
+certifications_detail:
+  heading: 'Náš rozsah certifikácií'
+  body: |
+    Nasledujúce certifikácie držíme alebo sú k dispozícii v našej výrobe. Konkrétny rozsah certifikácie pre váš projekt sa potvrdzuje počas posúdenia realizovateľnosti a rozpisuje vo vašej cenovej ponuke.
+
+    - **ISO 9001:2015** — Systém manažérstva kvality továrne, ročne auditovaný akreditovanou treťou stranou. Pokrýva celý výrobný proces od vstupnej kontroly materiálov po záverečné balenie.
+    - **Označenie CE** — Aplikuje sa na modely určené pre trhy EÚ. Testovanie a dokumentácia podľa príslušnej smernice EÚ. Rozsah potvrdený podľa projektu — nie všetky modely vyžadujú rovnaký rozsah CE.
+    - **BSCI** — Audit Business Social Compliance Initiative. Pokrýva pracovné práva, bezpečnosť na pracovisku, environmentálny súlad a obchodnú etiku. K dispozícii pre všetky trhy.
+    - **REACH** — Nariadenie EÚ o chemickej bezpečnosti. Všetky materiály PVC, lepidlá a nátery sú v súlade s REACH. Dokumentácia látok a testovacie správy k dispozícii podľa šarží.
+    - **RoHS** — Smernica obmedzenia nebezpečných látok. Všetky elektronické príslušenstvá (pumpy s motormi, LED príslušenstvo) sú v súlade s RoHS. Materiály dosiek sú inherentne v súlade.
+
+compliance_process:
+  tagline: Ako funguje súlad vo vašej objednávke
+  title: 'Súlad v procese onboardingu'
+  subtitle: 'Súlad nie je doplnok — je integrovaný do každej brány procesu onboardingu.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Brána 1: Potvrdenie rozsahu'
+      desc: 'Pri dopyte špecifikujete cieľové trhy. My potvrdíme, ktoré certifikácie, testy a dokumentácia sa vzťahujú na váš konkrétny produkt a destináciu. Rozsah súladu a prípadné náklady sú rozpísané v cenovej ponuke.'
+    - icon: 2
+      icon_bg: green
+      title: 'Brána 3: Certifikácia vzorky'
+      desc: 'Vzorky sa vyrábajú podľa potvrdeného rozsahu súladu. Ak je potrebné testovanie v laboratóriu tretej strany (CE, CPSIA, AS/NZS), koordinujeme testovanie cez akreditované laboratóriá. Testovacie správy sa dodávajú so vzorkou.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Brána 7: Balík dokumentácie'
+      desc: 'Každá výrobná objednávka sa odosiela s balíkom dokumentácie súladu: certifikáty zhody, testovacie správy, záznamy sledovateľnosti šarží, bezpečnostné listy materiálov a súlad označovania. Dokumentácia je špecifická pre trh.'
+
+faqs:
+  tagline: FAQ
+  title: 'Súlad SUP — často kladené otázky'
+  items:
+    - q: 'Potrebujú všetky dosky SUP označenie CE?'
+      a: 'Označenie CE je potrebné len pre dosky predávané v Európskom hospodárskom priestore. Modely určené pre trhy EÚ certifikujeme s rozsahom potvrdeným podľa projektu. Dosky odosielané na trhy mimo EÚ nenesú označenie CE, pokiale o to výslovne nepožiadate.'
+    - q: 'Sú vaše materiály v súlade s REACH a RoHS?'
+      a: 'Áno. Všetky materiály PVC, lepidlá a nátery sú v súlade s REACH. Všetky elektronické príslušenstvá (pumpy s motormi, LED príslušenstvo) sú v súlade s RoHS. Konštrukčné materiály dosiek sú inherentne v súlade s RoHS. Dokumentácia látok a testovacie správy sú k dispozícii podľa šarží na žiadosť.'
+    - q: 'Zvládnete certifikáciu pre trh, ktorý tu nie je uvedený?'
+      a: 'Áno. Dodali sme do viac než 50 krajín a vieme koordinovať certifikáciu a dokumentáciu pre väčšinu trhov. Povedzte nám krajinu určenia počas dopytu a potvrdíme konkrétny rozsah súladu a prípadné ďalšie testovanie alebo dokumentáciu.'
+    - q: 'Ako sa riešia náklady na súlad?'
+      a: 'Rozsah súladu a prípadné súvisiace náklady (laboratórne testovanie treťou stranou, poplatky za certifikáciu) sa rozpisujú vo vašej cenovej ponuke počas posúdenia realizovateľnosti. Žiadne poplatky za súlad po výrobe. Štandardné certifikácie (ISO 9001, BSCI) sú na úrovni továrne a nepridávajú náklady na kus.'
+
+cta:
+  title: 'Špecifikujte svoje požiadavky na súlad'
+  subtitle: 'Povedzte nám svoje cieľové trhy a potvrdíme rozsah certifikácie, požiadavky na testovanie a balík dokumentácie — rozpísané vo vašej cenovej ponuke.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektový brief
+      href: /contact#project-brief
+    - text: Overte certifikácie a systém kvality
+      href: /proof-center
+    - text: Proces OEM onboardingu
+      href: /oem-onboarding-guide

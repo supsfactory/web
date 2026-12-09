@@ -1,0 +1,477 @@
+meta:
+  title: 'Štandardy kontroly kvality vlastných SUP | Továreň OEM | iSupfactory'
+  description: 'Výroba nafukovacích SUP OEM: inšpekcia materiálov, výroby, testovania, balenia a sledovateľnosti s kontrolou prepracovania neprievzdušnosti podľa ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Inšpekcia a zabezpečenie kvality
+  title: Kontrola kvality vlastných nafukovacích dosiek SUP
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. aplikuje projektovo špecifické inšpekčné kritériá v celej príprave materiálov, konštrukcii dosiek, finálnom teste nafúknutia, balení a uvoľnení zásielky. Požiadavky na kvalitu sa riadia dynamicky na základe schválenej vzorky, technickej špecifikácie, grafického podkladu, kusovníka (BOM) a dohodnutých štandardov balenia pre každú objednávku OEM/ODM.'
+  actions:
+    - text: Stiahnuť balík zabezpečenia kvality
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Stiahnuť ukážkový balík kvality (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Vyžiadať informácie o kvalite OEM
+      href: /contact
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'QINGDAO VATRAD GROUP.,LTD. kontroluje kvalitu nafukovacích SUP prostredníctvom 4-stupňového systému verifikácie: kontrola vstupného materiálu (IQC), kontrola kvality v procese (IPQC), finálne testovanie dosiek a verifikácia nafúknutia (FQC) a balenie a predexpedičné uvoľnenie (OQC). Každá objednávka sa inšpektuje voči schválenej vzorke, technickej špecifikácii, grafickému podkladu, BOM a štandardom balenia, s verifikáciou neprievzdušnosti, vizuálnymi a rozmerovými kontrolami, potvrdením príslušenstva a sledovateľnosťou šarží. Položky, ktoré nespĺňajú kritériá prijatia, sa umiestnia do kontrolovaného zadržania alebo karantény, prepracovávajú sa len podľa schválených pokynov a pred autorizovaným uvoľnením sa reinšpektujú.'
+  verified: 'september 2026'
+
+intro: 'Náš systém kvality je postavený pre projekty OEM/ODM: inšpekčné kritériá sa definujú na objednávku, zdokumentujú a výrobné aj kvalitné tímy sa nimi riadia od vstupného materiálu po balenie. To drží očakávania kvality v súlade medzi továrnou a vašou značkou od prvej vzorky po plné kontajnerové zásielky.'
+
+scope_note:
+  tagline: Rozsah
+  title: Projektovo špecifické inšpekčné kritériá
+  body: |
+    Špecifikácie kvality sa môžu líšiť v závislosti od konštrukcie dosky (napr. jednovrstvá/dvojvrstvá, tkaný drop-stitch, fúzované bočné pásy), zamýšľaného použitia, regulácií cieľového trhu a zákazníkom schválených parametrov. Finálne autorizácia uvoľnenia sa prísne zakladá na zdokumentovaných inšpekčných kritériách dohodnutých pre objednávku.
+
+stages:
+  tagline: Rámec kvality
+  title: Náš 4-stupňový systém verifikácie kvality
+  subtitle: Kompletná QC slučka od príchodu suroviny po uvoľnenie zásielky.
+  steps:
+    - title: '1. Kontrola vstupného materiálu (IQC)'
+      desc: 'Hlavné materiály a nakupované komponenty sa kontrolujú voči schváleným špecifikáciám a referenčným vzorkám pred vstupom na výrobnú linku. Drop-stitch a PVC sa overujú na identifikáciu materiálu, šaržu dodávateľa, hmotnosť/hustotu, hrúbku, súhlas farby so schválenými vzorkami a povrchové vady. EVA protisklzové podložky sa kontrolujú na vzor, farbu, hrúbku, presnosť rezania a kompatibilitu lepidla. Ventily a kovanie prechádzajú testami funkčnosti, závitu, integrity tesnenia a uloženia. Príslušenstvo a balenie (pumpy, pádla, plutvy, popruhy, vaky, kartóny) sa porovnávajú na množstvo, farbu, branding, presnosť čiarového kódu a verziu grafiky voči schválenému BOM.'
+    - title: '2. Kontrola kvality v procese (IPQC)'
+      desc: 'Kritické výrobné kroky sa inšpektujú, aby sa nezhody zachytili skôr, než sa dosky presunú na ďalšie pracoviská. Rezanie a tlač sa overujú na rozmery panelov, rozloženie grafiky, zrkadlovú orientáciu a čistotu hrán voči schváleným technickým výkresom. Montáž dosky a lepenie bočných pásov sa kontrolujú na symetriu obrysu, spojitosť presahu švov a odstránenie dutín alebo vzduchových vreciek pozdĺž namáhaných oblastí. Upevnenie ventilov a príslušenstva, grafika a branding sa overujú na polohu, orientáciu, pokrytie lepidlom, pravopis loga a verziu grafiky.'
+    - title: '3. Finálne testovanie dosiek a verifikácia nafúknutia (FQC)'
+      desc: 'Dokončené dosky prechádzajú povinným fyzikálnym a štrukturálnym testovaním pred schválením balenia. Dosky sa nafúkajú na projektom schválený inšpekčný tlak a držia sa na overenie štrukturálnej tuhosti a stability tlaku. Skeny neprievzdušnosti pokrývajú telo ventilu, bočné švy, kužele nosu/chvostu a namáhané spoje pomocou kalibrovaných metód detekcie netesností (monitorovanie poklesu tlaku alebo bublinkový test). Kozmetická a rozmerová inšpekcia overuje rozmery, profil rockeru a zarovnanie EVA podložky (tolerancia ±2 mm) pod denným štandardným osvetlením.'
+    - title: '4. Balenie a predexpedičné uvoľnenie (OQC)'
+      desc: 'Komplexná predexpedičná verifikácia zaisťuje nulovú nesúladnosť v konfigurácii SKU alebo prepravných označeniach. Kontrola kompletnosti sady porovnáva dosku, plutvu, popruh, pádlo, pumpu, vak, opravnú sadu a používateľský manuál voči BOM objednávky. Kontroly balenia a čiarového kódu overujú označenia kartónov, SKU štítky, čitateľnosť čiarového kódu, jazyk manuálu a štrukturálnu integritu kartónu. Objednávky sa uvoľňujú až po podpísaní finálneho auditu balenia oprávneným personálom kvality.'
+
+inspection_points:
+  tagline: Pokrytie inšpekcie
+  title: Kľúové kontrolné body inšpekcie
+  subtitle: Každý kontrolný bod sa vykonáva voči zdokumentovaným kritériám prijatia dohodnutým na objednávku.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Verifikácia neprievzdušnosti
+      desc: 'Dokončené dosky sa nafúkajú na schválený inšpekčný tlak a kontrolujú sa na udržanie tlaku, stav základne ventilu, bočné švy, oblasti nosu a chvostu a namáhané miesta. Tam, kde to inšpekčný postup vyžaduje, sa podozrivé oblasti netesností preskúmajú schválenými metódami detekcie netesností.'
+    - icon: B
+      icon_bg: green
+      title: Vizuálna a rozmerová inšpekcia
+      desc: 'Dosky sa inšpektujú pod vhodným osvetlením na stav povrchu materiálu, tlačové vady, farebné odchýlky, zarovnanie EVA, vrásky, škrabance, znečistenie a vzhľad lepenia. Kľúčové rozmery a polohy príslušenstva sa overujú voči schváleným výkresom alebo špecifikáciám.'
+    - icon: C
+      icon_bg: purple
+      title: Verifikácia príslušenstva a balenia
+      desc: 'Kompletná konfigurácia produktu sa pred odoslaním overuje: model dosky, systém plutví, pádlo, pumpa, popruh, prepravný vak, opravná sada, používateľský manuál a zákazníkom špecifické príslušenstvo — každá položka porovnaná so schválenou vzorkou, výkresmi a BOM.'
+    - icon: D
+      icon_bg: orange
+      title: Balenie a uvoľnenie zásielky
+      desc: 'Zabalené kusy sa kontrolujú na konfiguráciu SKU, kompletnosť príslušenstva, produktové štítky, informácie čiarového kódu, verziu inštalačného manuálu, označenie kartónu, množstvo v balení a stav kartónu. Uvoľnenie zásielky sa autorizuje až po dokončení všetkých inšpekčných a baliacich požiadaviek.'
+
+traceability_intro:
+  tagline: Sledovateľnosť šarží
+  title: Systém sledovateľnosti na úrovni projektu a šarží
+  body: |
+    Každá objednávka vlastného SUP sa riadi pod jednotným projektovým kódom, ktorý prepája technické špecifikácie, schválený BOM, revízie grafiky, čísla šarží materiálov, baliace referencie a inšpekčné záznamy. Výrobné a inšpekčné záznamy sa udržiavajú podľa príslušného projektu a výrobnej šarže a každú šaržu možno spätne prepojiť so schválenou produktovou špecifikáciou, BOM, grafikou a baliacimi referenciami.
+
+    To podporuje efektívne preskúmanie konfigurácie produktu, stavu inšpekcie a ovplyvneného rozsahu, ak sa identifikuje problém kvality — od hotového produktu späť k zdrojovým záznamom pomocou identifikácie dosky alebo kartónu.
+
+traceability_chain:
+  tagline: Reťazec sledovateľnosti
+  title: Od projektového kódu po uvoľnenie zásielky
+  subtitle: Jedna reťaz kontrolovaných referencií od potvrdenia objednávky po autorizované odoslanie.
+  steps:
+    - step: '01'
+      title: Projektový kód
+      desc: Jednotná projektová referencia, ktorá prepája každý kontrolovaný dokument s objednávkou.
+    - step: '02'
+      title: Revízie dokumentov
+      desc: Aktuálne úrovne revízií špecifikácie, BOM, grafiky a balenia — pre výrobu platia len schválené verzie.
+    - step: '03'
+      title: Šarže a materiály
+      desc: Šarže materiálov a komponentov zaznamenané voči výrobnej šarži.
+    - step: '04'
+      title: Inšpekčné záznamy
+      desc: Výsledky inšpekcie IQC, v procese, neprievzdušnosti, finálnej a baliacej inšpekcie na šaržu.
+    - step: '05'
+      title: Balenie a uvoľnenie
+      desc: Baliaca šarža, stav uzavretia NCR a autorizované zhrnutie uvoľnenia zásielky.
+
+traceability_sample:
+  tagline: Anonymizovaná ukážka
+  title: Záznam kontroly sledovateľnosti (Demo)
+  body: |
+    Demonštračné hodnoty sú zobrazené len na ilustráciu — mená zákazníkov, čísla PO, vlastná grafika, údaje dodávateľov a komerčné informácie sú odstránené na ochranu dôvernosti.
+
+    - **Výrobca:** QINGDAO VATRAD GROUP, LTD.
+    - **Projektový kód:** DEMO-SUP-2026-01
+    - **Referencia SKU:** DEMO-TR-126
+    - **Výrobná šarža:** BATCH-AUG-01
+    - **Revízia špecifikácie / BOM / grafiky:** Rev B / Rev C / Rev B
+    - **Záznam neprievzdušnosti:** PASS — uchovávaný na šaržu
+    - **Stav inšpekcie:** PASS
+    - **Stav zásielky:** RELEASED
+
+quarantine_intro:
+  tagline: Kontrola nezhôd
+  title: Kontrola nezhodných produktov a karanténa
+  body: |
+    Produkty alebo komponenty, ktoré nespĺňajú definované kritériá prijatia, sa jasne identifikujú a umiestnia do kontrolovaného zadržania alebo karantény. Nemôžu postúpiť na ďalšiu výrobnú etapu, do balenia ani do zásielky, kým sa nedokončí autorizovaná dispozícia. Prepracovanie sa vykonáva podľa schválených pokynov a prepojuje sa s príslušným záznamom nezhody; prepracované položky sa pred uvoľnením kvalitou reinšpektujú voči príslušným projektovým požiadavkám.
+
+quarantine_flow:
+  tagline: 7-krokový kontrolný priebeh
+  title: Čo sa stane, keď sa nájde nezhoda
+  subtitle: Identifikovať, kontrolovať, opraviť, verifikovať — potom uvoľniť alebo zamietnuť. Nezhodný produkt sa nikdy nevráti nekontrolovane do výroby alebo balenia.
+  steps:
+    - step: '01'
+      title: Identifikovať
+      desc: Nezhoda sa zaznamená voči ovplyvnenému produktu, SKU, šarži alebo etape procesu.
+    - step: '02'
+      title: Označiť
+      desc: Ovplyvnené položky sa jasne identifikujú kontrolovanými stavovými štítkami — HOLD, QUARANTINE alebo REJECTED.
+    - step: '03'
+      title: Karanténa
+      desc: Položky sa oddelia v fyzicky kontrolovanej karanténnej oblasti alebo systémovo skontrolujú, aby sa zabránilo neúmyselnému použitiu alebo odoslaniu.
+    - step: '04'
+      title: Posúdiť rozsah
+      desc: Ovplyvnený rozsah sa preskúma podľa šarže, etapy procesu, šarže materiálu a revízie dokumentu.
+    - step: '05'
+      title: Prepracovať / Vymeniť
+      desc: Oprava sa povoľuje len prostredníctvom schválenej dispozície a kontrolovaného pracovného pokynu.
+    - step: '06'
+      title: Reinšpektovať
+      desc: Opravené položky sa pred uvoľnením reinšpektujú voči príslušným kritériám prijatia.
+    - step: '07'
+      title: Uvoľniť alebo zamietnuť
+      desc: Do balenia alebo uvoľnenia zásielky postupuje len autorizovaný zodpovedajúci produkt.
+
+quarantine_evidence:
+  tagline: Na podlahe továrne
+  title: Kontrolované testovanie a karanténa v praxi
+  subtitle: Fotografie z našej dielne v Qingdao ukazujú, ako sa kontrola stavu a inšpekčné záznamy aplikujú na mieste.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Nafúknuté nafukovacie dosky SUP v továrenskej oblasti testovania neprievzdušnosti monitorovanej digitálnym tlakomerom
+      title: Oblastosť testovania neprievzdušnosti
+      desc: 'Nafúknuté dosky držané v QC testovacej oblasti pod priemyselným osvetlením, s digitálnymi tlakomermi monitorujúcimi schválený test udržania vzduchu na základni ventilu, bočných švoch, nose a chvoste a namáhaných miestach. Záznamy sa uchovávajú na šaržu a prepojujú s finálnou inšpekciou.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kontrolné hárky kvality a kontrolované stavové štítky zadržania na továrenskej inšpekčnej stanici
+      title: Stanica zadržania a karantény
+      desc: 'Inšpekčná stanica s QC kontrolnými hárkami a stavovým označovaním. Každá položka, ktorá nespĺňa kritériá prijatia, sa označí, zapíše a presunie do karantény — nemôže postúpiť do balenia, kým sa nedokončí autorizovaná dispozícia a povinná reinšpekcia.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: QC technik vykonávajúci kontrolované prepracovanie neprievzdušnosti nafukovacieho SUP na továrenskej stanici prepracovania
+      title: Stanica kontrolovaného prepracovania
+      desc: 'Prepracovanie neprievzdušnosti sa vykonáva na vyhradenej stanici podľa schválenej karty metódy: vada sa označí, doska zostáva na HOLD a po požadovanej dobe vytvrdzovania sa vracia do testovacej oblasti na reinšpekciu voči pôvodným kritériám prijatia.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Demonštrácia kontrolovanej karanténnej segregácie v dielni v Qingdao
+      title: Demonštrácia karanténnej oblasti
+      desc: 'Demonštračná fotografia z dielne ukazujúca, ako funguje kontrolovaná karanténna segregácia na mieste: segregované kusy zostávajú pod kontrolou stavu, kým sa nedokončí autorizovaná dispozícia.'
+
+rework_intro:
+  tagline: Riadenie prepracovania
+  title: Kontrolovaná nezhoda neprievzdušnosti a riadenie prepracovania
+  body: |
+    V spoločnosti QINGDAO VATRAD GROUP.,LTD. sa prepracovanie prísne definuje ako obnovenie nezhodného kusu do plnej zhody s pôvodnou technickou špecifikáciou — nie ako rýchla oprava. Každá doska identifikovaná s nezhodou neprievzdušnosti sa umiestni do kontrolovaného zadržania a prepojí so Správou o nezhode (NCR) pred ďalším spracovaním; zdroj netesnosti sa lokalizuje a zaznamená schválenou diagnostickou metódou.
+
+    Prepracovanie môže pokračovať len vtedy, keď je vada v rámci schváleného rozsahu prepracovania a je k dispozícii autorizovaná metóda. Pokyn prepracovania identifikuje produkt, šaržu, polohu vady, schválený materiál, metódu, požadované podmienky a rozsah reinšpekcie. Po požadovanej dobe vytvrdzovania alebo stabilizácie sa doska reinšpektuje voči tým istých príslušných kritériách prijatia ako zodpovedajúca doska — prepracovanie nikdy neznižuje štandard prijatia. Zlyhanie reinšpekcie vyžaduje obnovenú technickú a kvalitatívnu dispozíciu; opakované prepracovanie nie je povolené bez zdokumentovaného schválenia.
+
+rework_decision:
+  tagline: Interaktívny priebeh
+  title: Priebeh rozhodovania o prepracovaní — kliknite na ľubovoľný uzol
+  subtitle: Sledujte, ako sa nezhoda neprievzdušnosti rieši od detekcie po uvoľnenie alebo šrot. Kliknite na uzol pre rozbalenie požiadaviek kontroly v danom kroku.
+  nodes:
+    - id: detect
+      type: start
+      label: Detekovaná netesnosť
+      detail: 'Nezhoda neprievzdušnosti sa identifikuje počas inšpekcie — zlyhanie udržania tlaku, viditeľná netesnosť alebo súvisiaca vada vzduchového systému.'
+    - id: hold
+      type: step
+      label: Zastavenie linky · Štítok HOLD · NCR
+      detail: 'Spracovanie sa zastaví. Zaznamená sa ID dosky, produktový kód, šarža, pracovisko, dátum a inšpektor; pripojí sa štítok HOLD / QUARANTINE a otvorí sa NCR voči príslušnej revízii špecifikácie.'
+    - id: locate
+      type: step
+      label: Lokalizácia zdroja netesnosti
+      detail: 'Doska sa nafúka na projektom schválený diagnostický tlak a zdroj sa lokalizuje schválenou metódou — udržanie tlaku, kalibrovaný bublinkový test, akustické alebo detekčné vybavenie netesností.'
+    - id: classify
+      type: step
+      label: Klasifikácia vady (A–G)
+      detail: 'Vada sa klasifikuje podľa schvaľovacej matice: A rozhranie ventilu, B šv základne ventilu, C povrchová dierka, D miestny šv bočnice, E veľké zlyhanie bočnice, F opakujúca sa netesnosť, G štrukturálne poškodenie.'
+    - id: authorize
+      type: decision
+      label: Prepracovanie autorizované?
+      yes: rework
+      no: escalate
+      detail: 'QC potvrdí kategóriu vady a Technológia posúdi, či možno dosku obnoviť do pôvodnej špecifikácie. Autorizácia zaznamenáva kartu metódy, materiály, podmienky a rozsah reinšpekcie — alebo smeruje na výmenu, zamietnutie, šrot alebo ústupok zákazníka.'
+    - id: rework
+      type: step
+      label: Kontrolované prepracovanie
+      detail: 'Vykonáva sa len v rámci schváleného ohraničenia vady pomocou schválenej karty metódy, šarže materiálu a nástrojov — nikdy nemení rozmery, konštrukciu, grafiku, príslušenstvo ani požiadavky na balenie.'
+    - id: cure
+      type: step
+      label: Vytvrdzovanie a stabilizácia
+      detail: 'Doska zostáva na HOLD počas doby vytvrdzovania a stabilizácie definovanej schváleným materiálom a procesným pokynom, potom dostáva vizuálnu predkontrolu a kontrolu spracovania.'
+    - id: reinspect
+      type: decision
+      label: Reinšpekcia úspešná?
+      yes: release
+      no: escalate
+      detail: 'Doska sa nafúka na projektom schválený reinšpekčný tlak a pôvodné zlyhanie plus všetky potenciálne ovplyvnené charakteristiky sa overujú znova — poloha netesnosti, ventil, bočnice, švy, namáhané oblasti, príslušenstvo a vzhľad. Prepracovanie nikdy neznižuje štandard prijatia.'
+    - id: release
+      type: release
+      label: Uvoľnenie kvalitou
+      detail: 'Kvalita preskúma uzavreté NCR, záznam prepracovania a výsledok reinšpekcie a autorizuje uvoľnenie. Žiadna prepracovaná doska sa nebalí ani neodosiela bez autorizovaného uvoľnenia kvalitou.'
+    - id: escalate
+      type: escalate
+      label: Eskalácia — Výmena / Šrot / Ústupok
+      detail: 'Žiadne opakované prepracovanie bez zdokumentovaného schválenia. Doska sa smeruje na výmenu, zamietnutie, šrot alebo písomný ústupok zákazníka tam, kde nemožno obnoviť pôvodnú špecifikáciu.'
+
+defect_matrix:
+  tagline: Klasifikácia vád
+  title: Klasifikácia vád neprievzdušnosti a schvaľovacia matica
+  subtitle: Každá netesnosť sa neprepracováva — každá vada sa klasifikuje a jej dispozícia sa schvaľuje na správnej úrovni, od QC inšpektora až po riaditeľa závodu.
+  headers:
+    category: Kategória vady
+    area: Typická oblasť
+    eligibility: Spôsobilosť prepracovania
+    approval: Vyžadované schválenie
+  rows:
+    - category: 'Trieda A — Rozhranie ventilu'
+      area: 'Jadro ventilu, tesnenie uzáveru, podložka, rozhranie pumpy'
+      eligibility: 'Štandardné prepracovanie autorizované'
+      approval: 'QC inšpektor'
+    - category: 'Trieda B — Šv základne ventilu'
+      area: 'Mikronetesnosť pozdĺž okraja ventilu'
+      eligibility: 'Vyhodnotené prepracovanie podľa schválenej karty metódy'
+      approval: 'QC + Technológia'
+    - category: 'Trieda C — Povrchová dierka'
+      area: 'Miestna mikro dierka na nenamáhanom povrchu'
+      eligibility: 'Autorizované len v súlade so špecifikáciami klienta'
+      approval: 'QC + Technológia'
+    - category: 'Trieda D — Miestny šv bočnice'
+      area: 'Miestna netesnosť presahu na bočnom pásu'
+      eligibility: 'Vysoké riziko; vyžaduje sa prísna technická dispozícia'
+      approval: 'Technológia + Vedúci QA'
+    - category: 'Trieda E — Veľké zlyhanie bočnice'
+      area: 'Spojité zlyhanie švu v namáhaných zónach'
+      eligibility: 'Štandardné prepracovanie neautorizované — výmena alebo preskúmanie koreňovej príčiny'
+      approval: 'Vedúci QA + Ústupok zákazníka'
+    - category: 'Trieda F — Opakujúca sa netesnosť'
+      area: 'Nelokalizovateľná netesnosť alebo zlyhanie retestu'
+      eligibility: 'Žiadne opakované prepracovanie; výmena, šrot alebo technická analýza koreňovej príčiny'
+      approval: 'Vedúci QA / Technológia'
+    - category: 'Trieda G — Štrukturálne poškodenie'
+      area: 'Poškodenie materiálu, delaminácia, deformácia dosky'
+      eligibility: 'Uvoľnenie prepracovaním neautorizované — výmena, šrot alebo písomný ústupok zákazníka'
+      approval: 'Manažér kvality + Schválenie zákazníka'
+
+rework_flow:
+  tagline: 7-kroková uzavretá slučka
+  title: Kontrolovaný pracovný postup prepracovania — Od detekcie po uvoľnenie alebo šrot
+  subtitle: 'Každé prepracovanie neprievzdušnosti sleduje rovnakú kontrolovanú slučku: detekovať, karanténa, diagnostikovať, autorizovať, prepracovať, reinšpektovať, uvoľniť.'
+  steps:
+    - step: '01'
+      title: Detekcia, zastavenie linky a karanténa
+      desc: 'Spracovanie ovplyvnenej dosky sa okamžite zastaví. Zaznamená sa ID dosky, produktový kód, šarža, pracovisko, dátum a inšpektor, pripojí sa štítok HOLD / QUARANTINE a otvorí sa NCR voči príslušnej revízii špecifikácie.'
+    - step: '02'
+      title: Systematická diagnostika netesnosti
+      desc: 'Doska sa nafúka na projektom schválený diagnostický tlak a zdroj netesnosti sa lokalizuje schválenou metódou — udržanie tlaku, kalibrovaný bublinkový test, akustické alebo detekčné vybavenie netesností. Podozrivá poloha sa označí bez poškodenia dosky.'
+    - step: '03'
+      title: Technická dispozícia a autorizácia
+      desc: 'QC potvrdí kategóriu vady a Technológia posúdi, či možno dosku obnoviť do pôvodnej špecifikácie. Autorizácia prepracovania s odkazom na NCR zaznamenáva schválenú metódu, materiály, podmienky a rozsah reinšpekcie — alebo priraďuje výmenu, zamietnutie, šrot alebo ústupok zákazníka.'
+    - step: '04'
+      title: Vykonanie kontrolovaného prepracovania
+      desc: 'Prepracovanie sa vykonáva len v rámci schváleného ohraničenia vady, pomocou schválenej karty metódy, šarže materiálu a nástrojov. Rozmery dosky, konštrukcia, grafika, konfigurácia príslušenstva a požiadavky na balenie sa nikdy nemenia.'
+    - step: '05'
+      title: Stabilizácia vytvrdzovania a predkontrola
+      desc: 'Prepracovaná doska zostáva v stave HOLD počas doby vytvrdzovania a stabilizácie definovanej schváleným materiálom a procesným pokynom, potom dostáva vizuálnu predkontrolu a kontrolu spracovania pred reinšpekciou.'
+    - step: '06'
+      title: Reinšpekcia a dôkazové testovanie
+      desc: 'Doska sa nafúka na projektom schválený reinšpekčný tlak a pôvodné zlyhanie plus všetky potenciálne ovplyvnené charakteristiky sa overujú znova: poloha netesnosti a okolie, ventil, bočnice, švy, namáhané oblasti, príslušenstvo a vzhľad. Prepracovanie nikdy neznižuje štandard prijatia.'
+    - step: '07'
+      title: Uvoľnenie QA alebo finálna dispozícia
+      desc: 'Kvalita preskúma dokončené NCR, záznam prepracovania a výsledok reinšpekcie, potom autorizuje uvoľnenie — alebo eskaluje na výmenu, zamietnutie, šrot alebo ústupok zákazníka. Žiadna prepracovaná doska sa nebalí ani neodosiela bez autorizovaného uvoľnenia kvalitou.'
+
+quality_safeguards:
+  tagline: Poistky kvality
+  title: Proti chybové pravidlá, ktoré chránia vašu značku
+  subtitle: Tvrdé kontroly, ktoré bránia nekontrolovaným opravným slučkám — jedno zdokumentované prepracovanie na vadu, prahy výstrah na úrovni šarží, kalibrované prístroje a kontrolované testovacie podmienky.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Jedno prepracovanie na vadu
+      desc: 'Jedno miesto možno prepracovať raz pod autorizovaným pokynom. Ak reinšpekcia stále zlyháva, doska sa eskaluje na výmenu, zamietnutie, šrot alebo ústupok zákazníka — opakované prepracovanie bez zdokumentovaného schválenia nie je povolené.'
+    - icon: 2
+      icon_bg: green
+      title: Výstraha šarže a zastavenie linky
+      desc: 'Keď nezhoda vo výrobnej šarži prekročí technicky stanovený prah, linka sa zastaví a Technológia preskúma príčinu — šarža materiálu, procesné podmienky a záznamy — skôr, než sa výroba obnoví.'
+    - icon: 3
+      icon_bg: purple
+      title: Kalibrované prístroje
+      desc: 'Tlakomery, digitálne manometre a časovače použité na testovanie neprievzdušnosti sú kontrolované a kalibrované externými laboratóriami v rámci ich platnosti, so stavom kalibrácie viditeľným v inšpekčnej oblasti.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontrolované testovacie podmienky
+      desc: 'Oblasti testovania neprievzdušnosti a vytvrdzovania sa udržiavajú v kontrolovanom prostredí, aby výsledky neovplyvňovali teplotné výkyvy medzi dňom a nocou.'
+
+rework_boundaries:
+  tagline: Rozsah a hranice
+  title: Čo tento systém nepokrýva
+  body: |
+    Systém kontroly prepracovania sa vzťahuje na dokončené alebo rozpracované nafukovacie dosky SUP identifikované s únikom vzduchu, zlyhaním udržania tlaku alebo súvisiacimi vadami vzduchového systému pred uvoľnením zásielky. Neautorizuje zmeny schválenej konštrukcie, materiálov, grafiky, konfigurácie produktu ani požiadaviek zákazníka a nepokrýva:
+
+    - Produkty už odoslané alebo v kanáloch zákazníka.
+    - Štrukturálne poškodenie alebo deformáciu dosky neposúdené Technológiou.
+    - Rozsiahle zlyhanie bočníc alebo švov, poškodenie materiálu jadra alebo vady, ktoré môžu ovplyvniť bezpečnosť.
+    - Projekty, kde prepracovanie nie je povolené: zákazníkom schválené vzorky, certifikačné alebo testovacie kusy.
+    - Projekty s proprietárnymi procesmi zákazníka, špeciálnymi materiálmi alebo špeciálnymi požiadavkami na opravu.
+    - Opakujúcu sa netesnosť, ktorú nemožno lokalizovať, alebo dosky, ktoré zlyhajú znova po prepracovaní.
+
+    Akákoľvek odchýlka od špecifikácií zákazníka vyžaduje zdokumentované technické preskúmanie a tam, kde je to relevantné, písomné schválenie zákazníka. Dosky, ktoré nemožno obnoviť do pôvodnej špecifikácie, sa uvoľňujú len pod výslovným ústupkom zákazníka — nikdy len rozhodnutím výroby.
+
+method_cards:
+  tagline: Systém kariet metód
+  title: Index kariet kontrolovaných metód prepracovania
+  subtitle: 'Všeobecný pokyn riadi proces; karty metód riadia operáciu. Pokyn prepracovania (WI-QC-AT-001) odkazuje na karty metód MC-RW-01 až MC-RW-06 plus MC-RW-00 pre povinný šrot a zamietnutie.'
+  headers:
+    code: Karta metódy
+    defect: Trieda vady
+    scope: Rozsah aplikácie
+    controls: Kľúčové technické kontroly
+    approval: Oprávnenie podpisu
+  rows:
+    - code: MC-RW-01
+      defect: Trieda A (Rozhranie ventilu)
+      scope: 'Servis jadra ventilu, čistenie tesnenia a opätovná montáž'
+      controls: 'Kalibrovaný momentový kľúč, čisté sedlo podložky, bez poškodenia závitov ventilu'
+      approval: 'QC inšpektor'
+    - code: MC-RW-02
+      defect: Trieda B (Okolie ventilu)
+      scope: 'Utesnenie príchytnej dosky základne ventilu a kontrolované upnutie'
+      controls: 'Kontrolovaná príprava povrchu, schválený lepiaci materiál, kruhová tlaková príprava'
+      approval: 'QC + Technológia'
+    - code: MC-RW-03
+      defect: Trieda C (Povrchová mikronetesnosť)
+      scope: 'Utesnenie neštrukturálnej dierky'
+      controls: 'Dvojzložkové schválené lepidlo, bez stekania do grafiky alebo EVA'
+      approval: 'QC + Technológia'
+    - code: MC-RW-04
+      defect: Trieda D (Miestny šv bočnice)
+      scope: 'Opätovné lepenie miestneho presahu bočného pásu'
+      controls: 'Teplotne riadená tepelná aktivácia, lisovací valec, príprava proti zvinovaniu'
+      approval: 'Technológia + Vedúci QA'
+    - code: MC-RW-05
+      defect: Trieda B/C (Okolie príslušenstva)
+      scope: 'Utesnenie záplaty plutvovej skrinky a montážnej základne príslušenstva'
+      controls: 'Povrchový adhézny promóter, profilovaný upínací blok, definovaná doba držania'
+      approval: 'QC + Technológia'
+    - code: MC-RW-06
+      defect: Trieda D (Šv nosu/chvostu)
+      scope: 'Zásah do namáhaného švu zakrivenia'
+      controls: 'Vysokosmykový schválený lepiaci materiál, predĺžená doba vytvrdzovania pred retestom'
+      approval: 'Hlavný inžinier'
+    - code: MC-RW-00
+      defect: Trieda E/F/G (Kritické / Pretrhnutie)
+      scope: 'Povinný šrot a fyzické zničenie'
+      controls: 'Fyzické odrezanie na zabránenie zamiešaniu, záznam šrotu, preskúmanie koreňovej príčiny naprieč oddeleniami'
+      approval: 'Riaditeľ závodu'
+
+inspector_friendly:
+  tagline: Inšpekcia treťou stranou
+  title: Protokol priateľský pre inšpektorov
+  body: |
+    Poskytujeme vyhradenú inšpekčnú oblasť s kalibrovanými tlakomermi, štandardizovanými svetelnými stolmi na kontroly švov a grafiky a predvyplnenými inšpekčnými briefmi, aby agentúry tretej strany (SGS, BV, Intertek, QIMA) mohli efektívne dokončiť predexpedičnú inšpekciu — šetrí to vaše inšpekčné náklady.
+
+    Každý brief zhrňuje príslušné revízie dokumentov, referenciu schválenej vzorky, kritické kontroly kvality, dohodnutú úroveň vzorkovania, funkčné testy a požiadavky na balenie a čiarové kódy pre PO. Špecifikované množstvá, kvalita, balenie a základné bezpečnostné položky sa overujú voči schváleným projektovým referenciám — žiadne hľadanie dokumentov na poslednú chvíľu na mieste.
+
+document_pack:
+  tagline: Balík dokumentácie kvality
+  title: Stiahnite si ukážkový balík kvality a šablóny protokolov
+  subtitle: 'Štandardné kontrolované šablóny používané pre projekty OEM/ODM — štruktúrované ako register dokumentácie 00–15 (projektový index, schválená špecifikácia, BOM, referencie grafiky a balenia, QIP, inšpekčné záznamy, NCR, kontrola zmien, brief tretej strany, zhrnutie uvoľnenia).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Balík dokumentácie kvality (PDF)
+      desc: 'Kompletná kontrolovaná štruktúra dokumentov 00–15: projektový index, špecifikácia, BOM, referencie grafiky a balenia, Plán inšpekcie kvality (QIP), inšpekčné záznamy, NCR, kontrola zmien, briefing tretej strany a zhrnutie predexpedičného uvoľnenia.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: T
+      icon_bg: green
+      title: Brief inšpekcie tretej strany (PDF)
+      desc: 'Jednostranový brief pre inšpektorov SGS / BV / Intertek / QIMA: množstvo objednávky, úroveň vzorkovania AQL, príslušné revízie a kritické kontroly kvality vrátane verifikácie záznamu neprievzdušnosti, testovania udržania tlaku, kompletnosti sady, skenu čiarového kódu a drop testu kartónu.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: C
+      icon_bg: purple
+      title: Protokol kontroly zmien (PDF)
+      desc: 'Log kontroly zmien pokrývajúci grafiku, zákazníkom schválený BOM a revízie označenia kartónov — so zhrnutím zmeny, dôvodom, posúdením vplyvu, stavom schválenia zákazníkom, účinnou šaržou a stiahnutím zastaraných dokumentov.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: R
+      icon_bg: orange
+      title: Zhrnutie predexpedičného uvoľnenia (PDF)
+      desc: 'Jednostranové podpísanie uvoľnenia: verifikácia brán kvality (IQC, IPQC, neprievzdušnosť, finálna inšpekcia, balenie), stav otvorených NCR a autorizované rozhodnutie o uvoľnení podpísané kvalitou a prevádzkou.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: W
+      icon_bg: blue
+      title: Pokyn prepracovania neprievzdušnosti (PDF)
+      desc: 'Kontrolovaný pracovný pokyn WI-QC-AT-001 Rev A: rozsah a hranice, klasifikácia vád, NCR a autorizácia prepracovania, kontrolované vykonanie, vytvrdzovanie, reinšpekcia a uvoľnenie pre nafukovacie dosky SUP.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: M
+      icon_bg: green
+      title: Index kariet metód (PDF)
+      desc: 'Kontrolovaný dokument SOP-QC-AT-IDX-001 Rev A: číslovaný systém kariet metód MC-RW-01 až MC-RW-06 plus MC-RW-00 pre šrot a zamietnutie, prepojený s pokynom prepracovania neprievzdušnosti.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Stiahnuť PDF
+    - icon: V
+      icon_bg: orange
+      title: Štandard kontroly zmien prepracovania (Stránka)
+      desc: 'Formálna kontrola zmien ISO 9001 pre parametre prepracovania: ECR, klasifikácia rizík, matica schvaľovania naprieč oddeleniami, 9-kroková uzavretá slučka, kvantifikovaná technická validácia a poistky Poka-Yoke — s dvojjazyčnou SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Zobraziť stránku
+    - icon: N
+      icon_bg: blue
+      title: Kontrola nezhodných produktov (Stránka)
+      desc: 'ISO 9001:2015 článok 8.7 kontrola nezhodných výstupov: registrácia NCR, karanténa, oprávnenie dispozície podľa závažnosti, kontrolované prepracovanie pod SRI, nezávislá reinšpekcia a sledované zničenie uložené pod SHA-256 — s dvojjazyčnou SOP a stiahnutiami šrotového certifikátu.'
+      link: '/factory/non-conforming-control'
+      link_label: Zobraziť stránku
+
+faqs:
+  tagline: FAQ
+  title: Časté otázky o kontrole kvality SUP
+  items:
+    - q: 'Ako QINGDAO VATRAD GROUP.,LTD. kontroluje kvalitu nafukovacích dosiek SUP?'
+      a: 'Kvalita sa kontroluje prostredníctvom inšpekcie vstupného materiálu, kontrolných bodov výrobného procesu, verifikácie finálneho produktu, inšpekcie balenia a sledovateľnosti výroby — každá sa vykonáva voči projektom schváleným vzorkám, špecifikáciám a inšpekčným kritériám.'
+    - q: 'Aké inšpekcie kvality sa vykonávajú počas výroby SUP?'
+      a: 'Inšpekcie zahŕňajú verifikáciu materiálov, kontroly rezania a tlače, inšpekciu konštrukcie dosky, verifikáciu inštalácie ventilov, inšpekciu príslušenstva, testovanie neprievzdušnosti, inšpekciu vzhľadu a verifikáciu balenia.'
+    - q: 'Môžu zákazníci OEM vyžiadať inšpekčné záznamy SUP?'
+      a: 'Áno. Inšpekčné záznamy a dokumentácia kvality možno poskytnúť podľa požiadaviek projektu a kvalitatívnych dohôd so zákazníkom vrátane správ predexpedičnej inšpekcie vzoriek.'
+    - q: 'Ako továreň zaisťuje konzistentnosť OEM výroby?'
+      a: 'Konzistentnosť výroby sa udržiava prostredníctvom schválených vzoriek, technických špecifikácií, výrobných kontrolných bodov, inšpekčných postupov a zdokumentovaných procesov kontroly kvality prepojených s každou objednávkou.'
+    - q: 'Môžem zabezpečiť inšpekciu treťou stranou od SGS, BV, Intertek alebo QIMA?'
+      a: 'Áno. Hosťujeme inšpektorov tretej strany s vyhradenou inšpekčnou oblasťou, kalibrovanými tlakomermi, predvyplnenými inšpekčnými briefmi a prístupnými záznamami. Zdieľajte svoju špecifikáciu, schválenú vzorku, grafiku, požiadavky na balenie a kritériá vád — alebo použite našu šablónu Briefu inšpekcie tretej strany.'
+    - q: 'Ako sa riešia zmeny grafiky, BOM alebo balenia počas výroby?'
+      a: 'Zmeny sa zaznamenávajú do nášho Logu kontroly zmien s ovplyvnenou revíziou dokumentu, zhrnutím zmeny, dôvodom, posúdením vplyvu, stavom schválenia zákazníkom a účinnou šaržou. Zastarané verzie sa stiahnu, takže výroba a inšpekcia vždy používajú aktuálne schválené dokumenty.'
+    - q: 'Podporuje továreň prispôsobené projekty nafukovacích SUP?'
+      a: 'Áno. Prispôsobené projekty nafukovacích SUP OEM/ODM sú podporované na základe špecifikácií zákazníka, požiadaviek na grafiku, konfigurácií príslušenstva a potrieb balenia, s projektovo špecifickými inšpekčnými kritériami dohodnutými pred výrobou.'
+    - q: 'Môže sa netesniaca doska SUP prepracovať v továrni?'
+      a: 'Áno — za kontrolovaných podmienok. Doska sa umiestni na HOLD a prepojí s NCR, netesnosť sa lokalizuje schválenou diagnostickou metódou a prepracovanie pokračuje až po autorizácii QC/Technológie a len v rámci tried vád schválených na prepracovanie. Doska sa potom pred uvoľnením reinšpektuje voči tým istým kritériám prijatia ako zodpovedajúca doska.'
+    - q: 'Koľkokrát môže továreň dosku prepracovať?'
+      a: 'Jedno miesto možno prepracovať raz pod autorizovaným pokynom. Ak reinšpekcia stále zlyháva, doska sa eskaluje na výmenu, zamietnutie, šrot alebo ústupok zákazníka — opakované prepracovanie bez zdokumentovaného schválenia nie je povolené.'
+
+cta:
+  title: Potrebujete kompletnú ukážku projektového balíka kvality?
+  desc: 'Vyžiadajte si anonymizovaný Podporný balík inšpekcie tretej strany a Plán inšpekcie kvality (QIP) pre váš projekt OEM/ODM — alebo si stiahnite ukážkové šablóny na preskúmanie štruktúry dokumentácie, ktorú môžete pri svojej objednávke očakávať.'
+  actions:
+    - text: Vyžiadať preskúmanie kvality
+      variant: primary
+      href: /contact
+    - text: Stiahnuť ukážkový balík kvality (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Stiahnuť QC protokol a PSI checklist
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

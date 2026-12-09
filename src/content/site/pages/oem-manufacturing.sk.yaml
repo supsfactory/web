@@ -1,0 +1,164 @@
+meta:
+  title: 'Výrobca nafukovacích SUP OEM | vlastná výroba pádlových dosiek'
+  description: 'Továreň nafukovacích SUP OEM: vyrobíme váš existujúci dizajn — inžinierska kontrola, vzorky za 7–12 dní, výroba za 25–35 dní, súlad CE/ISO/BSCI.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP OEM manufacturer'
+    - 'OEM inflatable SUP'
+    - 'custom SUP production'
+    - 'SUP factory in China'
+    - 'custom paddle board factory'
+
+hero:
+  tagline: Výroba OEM
+  title: 'Vlastná výroba SUP OEM — vaša špecifikácia, naša továreň'
+  subtitle: 'Vy prinášate dizajn, výkres alebo otestovanú platformu — my ju vyrobíme v kontajnerovom meradle. Inžinierska kontrola do jedného pracovného dňa, vzorky za 7–12 dní, výroba trvá 25–35 dní po potvrdenom PO a akonte, odoslané pod vašou značkou.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Výroba OEM prebieha podľa vašej špecifikácie. MOQ sa potvrdzuje podľa konfigurácie projektu, nie pevným číslom: štandardná objemová výroba 90–100 ks na šaržu z 150 m role drop-stitch látky, pilotné série začínajú od 20–50 ks na existujúcich platformách a každý projekt prechádza vzorkou (1–2 ks) pred objemom. Vzorky sa odosielajú za 7–12 dní; výroba trvá 25–35 dní po potvrdenom PO a akonte, plus 15–20 dní, keď sú potrebné nové nástroje.'
+  verified: 'september 2026'
+
+features:
+  title: Schopnosti OEM
+  subtitle: 'Všetko potrebné na premenu vašej existujúcej špecifikácie, výkresu alebo platformy na odoslaný kontajner.'
+  items:
+    - title: Výroba podľa vašej špecifikácie
+      description: 'Vaše výkresy, rozmery, triedy materiálov a grafika sa vykonajú tak, ako boli dodané — naši inžinieri skontrolujú špecifikáciu na vyrobiteľnosť pred cenovou ponukou.'
+      icon: 'tabler:file-check'
+    - title: Adaptácia platformy
+      description: 'Overené výrobné platformy možno prispôsobiť vašimi zmenami tvaru, špecifikáciou límca, rozložením ventilov a príslušenstvom — bez plného vývoja foriem.'
+      icon: 'tabler:arrows-diff'
+    - title: Vlastné formy
+      description: 'Nové tvary dosiek z vašich výkresov alebo CAD — interný návrh a inžinierstvo foriem. Nástroje pridávajú 15–20 dní do lehoty vášho projektu.'
+      icon: 'tabler:shapes'
+    - title: Prototyp a vzorka
+      description: 'Fyzická vzorka sa vyrobí a schváli pred akoukoľvek objemovou sériou, zvyčajne do 7–12 dní, so skúškami na vode pre nové tvary.'
+      icon: 'tabler:tools'
+    - title: Výroba v kontajnerovom meradle
+      description: 'Štandardné objemové šarže 90–100 ks na dizajn (jedna plná 150 m rola látky), pilotné série od 20–50 ks, lehota 25–35 dní po potvrdenom PO.'
+      icon: 'tabler:package'
+    - title: Súlad CE a trhov
+      description: 'Dokumentácia súladu CE k dispozícii pre príslušné konfigurácie pre trh EÚ — rozsah potvrdený podľa projektu. Dokumentácia ISO 9001, BSCI, REACH a RoHS pripravená pre každý trh, do ktorého expedujete.'
+      icon: 'tabler:certificate'
+    - title: Inšpekcia a sledovateľnosť
+      description: '24-hodinová tlaková skúška pri 18,0 PSI s automatickým zamietnutím pri poklese nad 0,50 PSI, 100-bodový montážny checklist a 10-ročná sledovateľnosť šarží v ERP.'
+      icon: 'tabler:shield-check'
+    - title: Globálna logistika
+      description: 'FOB Qingdao, CIF a DDP do viac než 50 krajín, s exportným balením a colným vybavením zabezpečeným naším logistickým tímom.'
+      icon: 'tabler:world'
+
+customization:
+  tagline: Postavené podľa vašej špecifikácie
+  title: Špecifikačné body OEM
+  subtitle: 'Toto sú špecifikačné body, ktoré ovládate v projekte OEM — váš špecifikačný dokument je výrobnou zmluvou:'
+  items:
+    - 'Rozmery dosky — dĺžka, šírka, hrúbka, rocker a objem podľa vašich výkresov alebo cieľových jazdcov'
+    - 'Materiálová konštrukcia — počet a trieda vrstiev PVC, hustota drop-stitch, výstuže a zosilnenie límcov'
+    - 'Grafika a farby — vaša grafika s neobmedzenými paletami alebo podpora nášho interného dizajnérskeho tímu'
+    - 'EVA protišmyková podložka — vlastne rezané palubné podložky, logá a farby paluby na každej doske'
+    - 'Rukoväte a D-krúžky — umiestnenie, počet a špecifikácia kovania podľa vášho použitia'
+    - 'Systémy plutiev — jednoplutvové, dvojplutvové alebo trojplutvové konfigurácie a plutvové boxy podľa vašej špecifikácie'
+    - 'Pádla, pumpy, postroje a príslušenstvo — váš balík, váš branding'
+    - 'Balenie a maloobchodná prezentácia — maloobchodné krabice, morské prepravné balenie a predajné displeje pod vašou značkou'
+    - 'Štítky a označenia súladu — sériové štítky, logá a dokumentácia podľa trhu pripravená pre váš exportný región'
+
+faq_section:
+  tagline: Časté otázky
+  title: Otázky k výrobe OEM
+  questions:
+    - q: Ako začnem projekt OEM s vlastným dizajnom?
+      a: 'Pošlite svoje výkresy, referenčnú dosku alebo písomnú špecifikáciu. Naša inžinierska kontrola potvrdí vyrobiteľnosť a vráti cenovú ponuku do jedného pracovného dňa — je to náš štandardný záväzok a NDA sa podpíše pred akoukoľvek výmenou súborov, keď je potrebná.'
+    - q: Aké je MOQ pre nafukovací SUP OEM?
+      a: 'MOQ sa potvrdzuje podľa konfigurácie projektu — trup a nástroje, farebné varianty a PVC, grafika, balenie a príslušenstvo. Štandardná objemová výroba 90–100 ks na šaržu (jedna 150 m rola drop-stitch), pilotné série začínajú od 20–50 ks na existujúcich platformách. Kompletnú logiku výpočtu si prečítajte v našom sprievodcovi MOQ a flexibilným brandingom.'
+    - q: Aká je typická lehota pre objednávku OEM?
+      a: 'Výroba trvá 25–35 dní od potvrdeného PO a akonty. Vývoj vlastnej formy pridáva 15–20 dní na nástroje. Prototypové vzorky sa zvyčajne odosielajú do 7–12 dní.'
+    - q: Môžete vyrábať len z mojich existujúcich výkresov?
+      a: 'Áno. OEM stavia z vašej špecifikácie tak, ako je — dizajn vlastníte vy. Naši inžinieri skontrolujú výkresy na výrobnú realizovateľnosť, upozornia na konflikty špecifikácie pred začatím výroby nástrojov alebo rezania a schválená vzorka sa stane výrobnou referenciou.'
+    - q: Poskytujete vzorky pred výrobou?
+      a: 'Áno. Fyzická vzorka sa vyrobí a schváli pred akoukoľvek výrobnou sériou, zvyčajne do 7–12 dní, a je referenciou pre všetky následné kontroly kvality.'
+    - q: Aké certifikácie má továreň?
+      a: 'ISO 9001:2015 manažérstvo kvality (celý závod), BSCI sociálny súlad (audit zariadenia amfori), dokumentácia súladu CE pre príslušné konfigurácie pre trh EÚ (rozsah potvrdený podľa projektu), REACH (materiály) a RoHS (elektronické príslušenstvo). Kompletná dokumentácia súladu sa poskytuje s každou OEM zásielkou, pripravená pre vaše cieľové trhy.'
+    - q: Ako sa kontroluje kvalita pri výrobe OEM?
+      a: 'Výroba prebieha pod viacbodovou kontrolou kvality — vstupný materiál, kontrola počas výroby a finálna inšpekcia — s 24-hodinovou tlakovou skúškou pri 18,0 PSI (automatické zamietnutie pri poklese nad 0,50 PSI), 100-bodovým montážnym checklistom a 10-ročnou sledovateľnosťou šarží v ERP podľa sériového čísla.'
+    - q: Aké sú vaše dodacie podmienky?
+      a: 'FOB Qingdao, CIF významné svetové prístavy alebo DDP pre kvalifikovaných partnerov. Expedujeme do 50+ krajín naprieč trhmi EÚ, USA, Austrálie a Ázie.'
+
+process:
+  title: Proces OEM — od špecifikácie po odoslaný kontajner
+  subtitle: 'Sedem kontrolovaných fáz vedených jedným továrenským tímom, takže každý krok od vašej prvej špecifikácie po zabalený kontajner zostáva zdokumentovaný a v harmonograme.'
+  steps:
+    - phase: '01'
+      title: Kontrola špecifikácie a ponuka
+      period: 1 pracovný deň
+      items:
+        - 'Zdieľajte svoje výkresy, špecifikáciu alebo referenčné dosky — naši inžinieri skontrolujú vyrobiteľnosť.'
+        - 'Do jedného pracovného dňa dostanete detailnú ponuku a projektový plán.'
+    - phase: '02'
+      title: Inžinierske potvrdenie
+      period: Týždeň 1
+      items:
+        - 'Rozmery trupu, trieda drop-stitch, špecifikácie PVC a konštrukcia límca sa potvrdia voči vášmu dokumentu.'
+        - 'Rozhodnutia o forme alebo platforme sa uzamknú — výroba vlastných foriem tu začína, keď je potrebná.'
+    - phase: '03'
+      title: Prototyp a vzorka
+      period: 7–12 dní
+      items:
+        - 'Fyzická vzorka sa vyrobí a pošle na vašu kontrolu — pre nové tvary vrátane skúšok na vode.'
+        - 'Vzorka (1–2 ks) validuje vašu špecifikáciu pred akýmikoľvek objemovými záväzkami.'
+    - phase: '04'
+      title: Testovanie a validácia
+      period: Paralelne
+      items:
+        - 'Kontroly udržania vzduchu, držania tlaku, pevnosti švov, zaťaženia a UV na každej výrobnej linke.'
+        - 'Dokumentácia CE, ISO 9001, BSCI, REACH a RoHS pripravená pre vaše exportné trhy.'
+    - phase: '05'
+      title: Schválenie a potvrdenie
+      period: Po podpise vzorky
+      items:
+        - 'Schvaľujete vzorku a grafiku; PO a akonta uzamykajú výrobný termín.'
+        - 'Predvýrobný plán potvrdzuje dátumy, množstvá, balenie a nakladací prístav.'
+    - phase: '06'
+      title: Výroba
+      period: 25–35 dní
+      items:
+        - 'Výroba prebieha pod viacbodovou kontrolou kvality — vstupný materiál, kontrola počas výroby a finálna inšpekcia.'
+        - 'Od pilotných objednávok (20–50 ks) na existujúcich platformách až po plné 150 m rolové šarže (90–100+ ks) pre štandardnú objemovú výrobu.'
+    - phase: '07'
+      title: Balenie a odoslanie
+      period: 1 deň + preprava
+      items:
+        - 'Exportné balenie so sériovými štítkami modelu, potom FOB Qingdao, CIF alebo DDP do 50+ krajín.'
+        - 'Colná dokumentácia, sledovanie a podpora opakovaných objednávok zahrnuté v každej fáze.'
+
+geo:
+  tagline: S kým pracujeme
+  title: Partneri OEM naprieč odvetvím SUP
+  sentence: 'Každý projekt OEM v iSupfactory sa spája s tímom, ktorý už staval dosky pre rovnaký typ podnikania — tu je, komu slúžime.'
+  audiences:
+    - 'Značky SUP'
+    - 'Outdoorové a vodné športy'
+    - 'Distribútori a maloobchod'
+    - 'Rezorty, kluby a organizácie'
+
+cta:
+  title: 'Pripravení rozbehnúť svoju líniu SUP?'
+  subtitle: 'Do jedného pracovného dňa dostanete detailnú ponuku OEM — pošlite svoju špecifikáciu alebo výkresy.'
+  actions:
+    - variant: primary
+      text: Vyžiadať ponuku OEM
+      href: /contact#custom-oem
+    - text: Overte továreň a systém kvality
+      href: /oem-trust-assurance
+    - text: Sedemfázový inšpekčný systém
+      href: /quality
+    - text: Sprievodca MOQ a flexibilným brandingom
+      href: /oem-moq-guide
+    - text: Rozklad vlastného SUP MOQ a lehôt
+      href: /sup-oem-moq-lead-time
+    - text: Spustite novú značku so skúšobnou objednávkou
+      href: /new-brand-trial-order
+    - text: Porovnanie konštrukcií SUP
+      href: /sup-construction-comparison
+    - text: Súlad SUP podľa trhov
+      href: /sup-compliance-by-market

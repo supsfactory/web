@@ -1,0 +1,135 @@
+meta:
+  title: 'Súkromná značka a veľkoobchodná distribúcia pre distribútorov | {SITE}'
+  description: 'Programy súkromnej značky a veľkoobchodnej distribúcie priamo z továrne pre distribútorov a maloobchod: exkluzívne územia, výroba SUP white-label a dedikovaná správa účtu.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Distribútori a súkromná značka
+  title: 'Programy priamo z továrne pre distribútorov a značky'
+  subtitle: 'Veľkoobchodné programy a programy súkromnej značky od výrobného závodu nafukovacích SUP. Nakupujte za ceny priamo z továrne, budujte sortiment pod vlastnou značkou a expedujte do exkluzívnych území vo viac než 50 krajinách.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Výrobné a expedičné operácie iSupfactory
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Distribútori a značky pracujú priamo s továrňou: dosky SUP white-label vyrábané pod vašou značkou, veľkoobchodné ceny priamo z továrne, exkluzívne územie podľa programu, 3–8 SKU na otvorenie a 45–60-dňové platobné podmienky (všetko podlieha obchodnej zmluve), so 100% tlakovo testovanými zásobami pred expedíciou. Minimálne otváracie objemy a prepravné podmienky sa dohodnú podľa územia, expedícia FOB Qingdao alebo CIF.'
+  verified: 'september 2026'
+
+intro:
+  tagline: O programe
+  title: 'Distribúcia súkromnej značky postavená na výrobnej kapacite'
+  body: |
+    iSupfactory navrhuje, vyrába a testuje na kvalitu každý nafukovací SUP, kajak a príslušenstvo vo vlastnom závode v Laixi v Qingdao. Zmluva o súkromnej značke s nami znamená, že zdroj dodávok je zabudovaný do vašej značky: dostávate dosky vyrobené pod vaším menom v továrni, nie predávané zásoby iného distribútora.
+
+    Pretože výrobu plánujeme podľa prognóz našich klientov, vieme naplánovať veľké série na začiatok sezóny severnej pologule, stabilizovať prepravné náklady doprednými objednávkami a uvoľniť pracovný kapitál transparentnými veľkoobchodnými podmienkami a dohodnutými platobnými kalendármi. Inžinierstvo, vzorkovanie, QC a vývozná dokumentácia sa riešia interne — v reťazci nie je žiadny sprostredkovateľ ani obchodný intermediár.
+
+    Tento program je jedným z dvoch spôsobov spolupráce s továrňou. Ak nesiete vlastnú veľkoobchodnú značku a chcete, aby sa pre vás vyrábala, táto stránka je pre vás. Rezorty, tréningové školy a prenájomné flotily nakupujúce priamo pre vlastnú potrebu by si mali pozrieť radšej výrobné programy OEM/ODM a programy pre flotily.
+
+wholesale_pricing:
+  tagline: Prečo sa pridať
+  title: 'Čo distribútori dostávajú'
+  subtitle: 'Všetko, čo potrebujete na spustenie značkového sortimentu na vašom trhu.'
+  intro: 'Distribuční partneri dostávajú rovnakú továrenskú kvalitu a inžiniersku hĺbku, akú dodávame značkám OEM/ODM, zabalené pre veľkoobchodný kanál pod vlastnou značkou. Podmienky programu — exkluzivita územia, otvárací rozsah SKU a platobné podmienky — sa potvrdzujú podľa programu v obchodnej zmluve.'
+  stats:
+    - value: '50+'
+      label: 'Krajiny expedície'
+    - value: '1'
+      label: 'Dedikovaný manažér účtu'
+    - value: '45–60'
+      label: 'Dňové platobné podmienky'
+    - value: '120 000+'
+      label: 'Dosiek ročnej kapacity'
+    - value: '3–8'
+      label: 'SKU na otvorenie programu'
+    - value: '100%'
+      label: 'Testované v továrni pred expedíciou'
+
+steps:
+  tagline: Ako to funguje
+  title: 'Cesta od žiadosti po prvý kontajner'
+  subtitle: 'Jasný viacfázový onboardingový proces, aby váš značkový program stihol expedíciu načas v prvej sezóne.'
+  steps:
+    - step: 1
+      title: Žiadosť
+      desc: 'Odošlite distribučnú žiadosť s profilom vašej spoločnosti, súčasným veľkoobchodným obratom a územím.'
+    - step: 2
+      title: Mapovanie územia
+      desc: 'Potvrdíme, ktoré krajiny alebo regióny pokryje váš značkový program a či je územie exkluzívne.'
+    - step: 3
+      title: Plán sortimentu a značky
+      desc: 'Vyberte základné modely z výrobného katalógu, zamrazte špecifikácie a dokončite značkovú grafiku pre výrobu.'
+    - step: 4
+      title: Schválenie vzoriek a kvality
+      desc: 'Objednajte certifikačné vzorky na otestovanie kvality, balenia a drop-ship manipulácie. Vzorky sa schvaľujú pred začatím sériovej výroby.'
+    - step: 5
+      title: Sezónne dopĺňanie
+      desc: 'Váš manažér účtu naplánuje výrobu a dopĺňanie podľa vašej prognózy a kalendára sezóny.'
+
+benefits:
+  title: Čo distribútori dostávajú
+  subtitle: 'Všetko, čo potrebujete na úspech na vašom trhu.'
+  items:
+    - 'Súkromná značka pod vašou vlastnou značkou (OEM white-label)'
+    - 'Exkluzívne práva na územie (podľa obchodnej zmluvy)'
+    - 'Výrobný katalóg: SUP, príslušenstvo, diely'
+    - 'Konkurencieschopné ceny priamo z továrne'
+    - 'Marketingové a predajné materiály (preložené)'
+    - 'Tréningový program (produkt, predaj, údržba)'
+    - 'Podpora na veľtrhoch'
+    - 'Program schvaľovania vzoriek a predvýroby'
+    - 'Drop-ship schopnosť'
+    - 'Dedikovaný manažér distribučného účtu'
+    - '45-60-dňové platobné podmienky (podliehajú obchodnej zmluve)'
+
+coverage:
+  title: Súčasná distribúcia
+  subtitle: 'iSupfactory momentálne expeduje priamo do týchto trhov.'
+  regions:
+    - name: Európa
+      countries: 'Francúzsko, Nemecko, UK, Španielsko, Taliansko, Holandsko, Švédsko, Nórsko, Poľsko, Grécko'
+    - name: Ázia
+      countries: 'Japonsko, Južná Kórea, Čína, Thajsko, Singapur'
+    - name: Blízky východ
+      countries: 'UAE, Saudská Arábia'
+    - name: Amerika
+      countries: 'USA, Kanada, Brazília, Mexiko'
+    - name: Oceánia
+      countries: 'Austrália, Nový Zéland'
+    - name: Afrika
+      countries: 'Južná Afrika, Maroko'
+
+faqs:
+  tagline: Časté otázky distribútorov
+  title: 'Veľkoobchodný distribučný program — najčastejšie otázky'
+  items:
+    - q: 'Aké je minimálne množstvo objednávky pre nového distribútora?'
+      a: 'Noví distribuční partneri zvyčajne otvárajú objednávkou vzoriek a predvýrobného schválenia, po ktorej nasleduje prvý kontajner naplánovaný na ich sezónu. Presné minimá závisia od veľkosti územia a zvoleného sortimentu; váš manažér účtu potvrdí otvárací objem počas plánovania sortimentu a značky.'
+    - q: 'Môžeme predávať dosky pod vlastnou značkou?'
+      a: 'Áno. Súkromná značka je tu štandardným modelom: dosky sa vyrábajú pod vašou značkou s vašou grafikou, balením a špecifikáciami. iSupfactory vyrába výhradne pre svojich klientov a v žiadnom trhu s nimi nekonkuruje.'
+    - q: 'Sú územia exkluzívne?'
+      a: 'Áno. Distribučné programy sú postavené na exkluzívnych územiach — každý veľkoobchodný partner pokrýva definovanú krajinu alebo región a dostáva ceny a programovú podporu pre ten trh, ako je ustanovené v obchodnej zmluve.'
+    - q: 'Podporujete drop-shipping?'
+      a: 'Drop-ship schopnosť je súčasťou programu. Vzorky, balenie a manipulácia sa validujú počas fázy schvaľovania vzoriek, takže drop-ship objednávky fungujú bez problémov od prvého dňa.'
+    - q: 'Ktoré modely si môžeme objednať?'
+      a: 'Výrobný katalóg pokrýva nafukovacie dosky SUP v all-around, touring a surf tvaroch, nafukovacie kajaky, pumpy, pádla, záchranné vesty a príslušenstvo na starostlivosť, plus vlastné tvary vyvinuté s naším inžinierskym tímom. Väčšina partnerov otvára s 4–8 najpredávanejšími SKU a rozširuje sa v ďalších sezónach.'
+    - q: 'Ako sa objednávky expedujú?'
+      a: 'Objednávky opúšťajú továreň podľa naplánovaných plavieb, pričom dopredné objednávanie je k dispozícii na stabilizáciu prepravných nákladov. Váš dedikovaný manažér účtu plánuje výrobu a expedíciu podľa vašej prognózy a kalendára sezóny.'
+    - q: 'Ako sa môžem prihlásiť?'
+      a: 'Použite žiadosť na tejto stránke alebo nás kontaktujte priamo. Žiadosti kontroluje distribučný tím a my odpovieme s ďalšími krokmi vrátane mapovania územia a návrhu zmluvy do niekoľkých pracovných dní.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Čítajte ďalej:</strong> distribuční partneri nosia dosky vyrobené pre nich pod ich vlastnou značkou — prezrite si <a href="/oem-manufacturing">výrobný program OEM/súkromnej značky</a> a <a href="/factory">proces kvality v továrni</a>, aby ste produkt vedeli pozicionovať s istotou.</p>
+  </div>
+
+cta:
+  title: 'Pripravení spustiť svoj značkový sortiment?'
+  subtitle: 'Žiadajte o distribučný program alebo prezrite výrobný katalóg.'
+  actions:
+    - text: 'Žiadať o distribučný program'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Prezrieť výrobný katalóg'
+      href: '/products'
+      variant: 'secondary'

@@ -1,0 +1,128 @@
+meta:
+  title: 'Výroba SUP OEM vs ODM vs súkromná značka — porovnávací sprievodca'
+  description: 'Porovnanie výroby SUP OEM vs ODM vs súkromná značka: definície, vlastníctvo, vstupné body MOQ, lehoty, nástroje, pravidlá IP a najvhodnejšie scenáre.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Vyberte si svoju cestu spolupráce'
+  title: 'OEM vs ODM vs súkromná značka — ktorý model sa hodí na váš projekt?'
+  subtitle: 'Tri spôsoby spolupráce s továrnou SUP, každý s odlišnými kompromismi v vlastníctve, investícii a rýchlosti. Tento sprievodca vysvetľuje rozdiely, aby ste si pred prvým dopytom vybrali správnu cestu.'
+
+answer:
+  label: 'Rýchle porovnanie'
+  text: 'OEM: dizajn a špecifikáciu vlastníte vy — my vyrábame podľa vašich výkresov. ODM: náš inžiniersky tím vyvíja dosku z vášho briefu — vy schvaľujete pred výrobou. Súkromná značka: vaša značka na overenej existujúcej platforme bez konštrukčných zmien — najrýchlejšia cesta na trh. Všetky tri cesty prechádzajú cez rovnaký závod, systém kontroly kvality a exportný tím v Qingdao v Číne.'
+  verified: 'september 2026'
+
+comparison_table:
+  tagline: 'Vedno sebou'
+  title: 'Porovnanie OEM / ODM / súkromnej značky'
+  subtitle: 'Kľúčové rozdiely v vlastníctve dizajnu, MOQ, nástrojoch, lehotách a duševnom vlastníctve.'
+  headers:
+    dimension: Rozmer
+    oem: Výroba OEM
+    odm: Vývoj ODM
+    pl: Súkromná značka
+  rows:
+    - dimension: 'Kto navrhuje dosku?'
+      oem: 'Vy poskytujete špecifikáciu, výkresy alebo referenčnú dosku'
+      odm: 'Továrenský inžiniersky tím vyvíja z vášho briefu'
+      pl: 'Existujúca továrenská platforma — nie je potrebný žiadny návrh'
+    - dimension: 'Vlastníctvo dizajnu a IP'
+      oem: 'Vlastníte všetky dizajny, formy a duševné vlastníctvo'
+      odm: 'Vlastníte finálny schválený dizajn; továreň drží IP vývojového procesu'
+      pl: 'Továreň vlastní dizajn platformy; vy vlastníte svoju značku a grafiku'
+    - dimension: 'Forma / nástroje'
+      oem: 'Pre nové tvary potrebná vlastná forma — jednorazový poplatok za nástroje, 15–20 extra dní'
+      odm: 'Môže vyžadovať vlastnú formu podľa špecifikácie — rovnaká časová os nástrojov'
+      pl: 'Žiadna nová forma — používajú sa existujúce nástroje platformy'
+    - dimension: 'Minimálne objednávkové množstvo'
+      oem: '90–100+ ks podľa schválenej konfigurácie'
+      odm: '90–100+ ks podľa schválenej konfigurácie; pilotné šarže od 20–50'
+      pl: '5–10 ks (co-branding) alebo 20–50 (pilotná šarža na existujúcej platforme)'
+    - dimension: 'Typická lehota'
+      oem: '25–35 dní + 15–20 dní nástroje, ak je nová forma'
+      odm: '25–35 dní + čas iteračného vývoja (líši sa podľa zložitosti)'
+      pl: '25–35 dní (bez meškania na nástroje)'
+    - dimension: 'Úroveň prispôsobenia'
+      oem: 'Plná — tvar, konštrukcia, materiály, grafika, balenie'
+      odm: 'Plná — továreň navrhuje, vy schvaľujete každý prvok'
+      pl: 'Iba grafika a balenie — žiadne konštrukčné zmeny'
+    - dimension: 'Proces vzoriek'
+      oem: '1–2 prototypové vzorky za 7–12 dní po schválení špecifikácie'
+      odm: '1–2 prototypové vzorky za 7–12 dní po schválení dizajnu'
+      pl: '1–2 vzorky za 7–12 dní — platforma už je validovaná'
+    - dimension: 'Najlepšie pre'
+      oem: 'Kupujúcich s existujúcimi dizajnmi, referenčnými doskami alebo detailnými špecifikáciami'
+      odm: 'Kupujúcich s produktovými nápadmi alebo trhovými požiadavkami bez detailnej špecifikácie'
+      pl: 'Kupujúcich, ktorí potrebujú rýchlo značkové dosky bez vývoja produktu'
+
+scenario_cards:
+  tagline: 'Kedy zvoliť ktorú cestu'
+  title: 'Scenáre z praxe'
+  subtitle: 'Bežné situácie kupujúcich a odporúčaný model spolupráce.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Máte kompletné špecifikácie a vlastníte dizajn'
+      desc: 'Máte CAD výkresy, referenčnú dosku alebo detailný špecifikačný list s rozmermi, materiálmi, konštrukciou a požiadavkami na balenie. Zvoľte OEM — vyrábame presne podľa vašej špecifikácie.'
+      link: '/factory/oem-capability'
+      link_label: 'Detaily výroby OEM'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Máte produktový koncept, ale bez inžinierskej špecifikácie'
+      desc: 'Poznáte cieľový trh, cenovú hladinu a výkonnostné požiadavky, ale potrebujete inžiniersku podporu na vývoj dosky. Zvoľte ODM — náš tím vyvíja z vášho briefu, vy schvaľujete pred výrobou.'
+      link: '/odm-manufacturing'
+      link_label: 'Detaily vývoja ODM'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Potrebujete rýchlo značkové dosky, bez vývoja produktu'
+      desc: 'Ste distribútor, rezort alebo prenájomca, ktorý chce svoje logo na kvalitných doskách bez investície do vývoja produktu. Zvoľte súkromnú značku — najrýchlejšia cesta od konceptu k dodaniu.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Detaily súkromnej značky'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Prevádzkujete rezort, klub alebo prenájomovú flotilu'
+      desc: 'Potrebujete odolné balíky SUP na vysokofrekvenčné používanie s konzistenciou šarží, náhradnými dielmi a správou farieb naprieč opakovanými objednávkami. Zvoľte náš Komerčný flotilový program.'
+      link: '/solutions/resort-sup'
+      link_label: 'Detaily komerčnej flotily'
+
+ip_rules:
+  tagline: 'Ochrana duševného vlastníctva'
+  title: 'Ako chránime vaše dizajny a značku'
+  subtitle: 'Nezávisle od modelu spolupráce zostáva vaša grafika, nástroje a špecifikačné súbory vašim majetkom.'
+  body: |
+    **NDA pred výmenou súborov.** Dohodu o utajení podpisujeme pred akoukoľvek výmenou technických súborov — štandardný čas odozvy je do 4 pracovných hodín.
+
+    **Žiadne opakované použitie dizajnu.** Vaša grafika, nástroje a špecifikačné súbory sa nikdy nezdieľajú ani nepredávajú iným klientom. OEM formy sú výhradne vaše. ODM dizajny schvaľujete vy pred výrobou. Platformy súkromnej značky sú zdieľané konštrukcie, ale vaša grafika a branding sú výhradné.
+
+    **Iba B2B.** Vyrábame výhradne pod značkami našich klientov. Nepredávame koncovým spotrebiteľom a v žiadnom trhu s našimi klientami nekonkurujeme.
+
+    **Vlastníctvo foriem.** Vlastné formy zaplatené kupujúcim patria kupujúcemu. Uchovávame a udržiavame ich, ale bez písomného oprávnenia ich nemôžeme použiť pre iných klientov.
+
+faqs:
+  tagline: 'Časté otázky'
+  title: 'Bežné otázky o OEM, ODM a súkromnej značke'
+  items:
+    - q: 'Môžem neskôr prejsť zo súkromnej značky na OEM?'
+      a: 'Áno. Mnohí klienti začínajú so súkromnou značkou alebo pilotnou šaržou na validáciu trhu a potom investujú do vlastných nástrojov pre plný OEM program, keď je dopyt preukázaný. Rovnaký závod a systém kontroly kvality podporuje obe cesty.'
+    - q: 'Znamená ODM, že továreň vlastní moju značku?'
+      a: 'Nie. Pri ODM vlastníte svoju značku, grafiku a balenie. Továreň vyvíja konštrukciu dosky z vášho briefu a vy dizajn schvaľujete pred výrobou. Továreň si ponecháva IP vývojového procesu, ale schválená produktová špecifikácia je vaša.'
+    - q: 'Je súkromná značka nižšej kvality než OEM?'
+      a: 'Nie. Všetky tri cesty prechádzajú cez rovnaký závod, rovnaký systém kontroly kvality a rovnaký exportný tím. Dosky so súkromnou značkou sú postavené na overených, validovaných platformách s plným 18 PSI / 24h tlakovým testovaním a rovnakým 100-bodovým montážnym checklistom.'
+    - q: 'Čo ak si nie som istý, ktorý model zvoliť?'
+      a: 'Kontaktujte nás so svojou situáciou — náš inžiniersky tím odporučí najpraktickejšiu cestu na základe vašich produktových požiadaviek, časového harmonogramu a objemových cieľov. Pred kontrolou špecifikácie nie je potrebný žiadny záväzok.'
+    - q: 'Môžem získať vzorky pred záväzkom k akémukoľvek modelu?'
+      a: 'Áno. 1–2 prototypové vzorky sa odosielajú za 7–12 dní. Náklady na vzorku sa pripočítajú k vašej hromadnej objednávke. To vám umožní vyhodnotiť konštrukciu a kvalitu pred akýmikoľvek objemovými záväzkami.'
+
+cta:
+  title: 'Pripravení prediskutovať svoj projekt SUP?'
+  subtitle: 'Povedzte nám o svojich produktových požiadavkách, trhu a objemových cieľoch — odporučíme najpraktickejšiu cestu spolupráce.'
+  button: 'Začnite svoj projekt SUP'
+  note: 'Odpoveď do 1 pracovného dňa · NDA k dispozícii pred výmenou súborov'

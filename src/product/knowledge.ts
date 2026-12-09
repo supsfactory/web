@@ -3119,6 +3119,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  sk: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Ako sa vyvíjajú vlastné dosky SUP',
+      metaTitle: 'Ako sa vyvíjajú vlastné dosky SUP | iSupfactory',
+      metaDescription:
+        'Ako sa vlastný SUP dostáva od nápadu do továrne: špecifikácia, dizajn, prototypovanie, vzorkovanie a výroba — vysvetlené krok po kroku.',
+      kicker: 'Vedomosti',
+      h1: 'Ako sa vyvíjajú vlastné dosky SUP',
+      intro:
+        'Predtým, než sa vlastná pádlová doska odošle vašim zákazníkom, prejde definovanou vývojovou cestou. Poznanie každej etapy vám pomôže správne zadať požiadavky továrni, stanoviť realistické časové rámce a vyhnúť sa klasickým chybám, ktoré robia kupujúci pri prvej objednávke.',
+      sections: [
+        {
+          title: 'Krok 1: Definujte požiadavku',
+          body: [
+            'Každý vývojový projekt začína prípadom použitia: kto na doske jazdí, kde a ako často. Doska pre prenájomnú flotilu sa odlišuje od dosky pre uvedenie značky na trh alebo školskej dosky — stabilita, odolnosť a cieľové náklady sa menia podľa odpovede.',
+            'Zapíšte si množstvo, cieľovú cenu a povinné funkcie ešte pred kontaktovaním továrne. Jasné požiadavky prinášajú lepšie prvé ponuky a kratší back-and-forth.',
+          ],
+        },
+        {
+          title: 'Krok 2: Upevnite špecifikáciu',
+          body: [
+            'Špecifikácia premieta požiadavku do merateľných hodnôt: dĺžka, šírka, hrúbka, objem, materiály (hustota drop-stitch, gramáž látky), konfigurácia plutiev, limit hmotnosti a balenie.',
+            'Je to dokument, proti ktorému obe strany tvoria ponuky. Zmeny v neskorších fázach sú pomalšie a drahšie — zamrznutá špecifikácia je najlacnejšia vec, ktorú máte pod kontrolou.',
+          ],
+        },
+        {
+          title: 'Krok 3: Dizajn a grafika',
+          body: [
+            'Po upevnení špecifikácie začína dizajnérska práca: úpravy tvaru, farebné kombinácie, umiestnenie loga, grafika palubnej podložky a zladené príslušenstvo (leash, pádlo, plutva, vak).',
+            'Výrobcovia dokážu vytvoriť digitálne mockupy, aby ste schválili vzhľad ešte pred vyrobením akejkoľvek fyzickej vzorky — lacnejšie a rýchlejšie než opakované úpravy na skutočnom produkte.',
+          ],
+        },
+        {
+          title: 'Krok 4: Prototyp a vzorka',
+          body: [
+            'Vzorka je prvý fyzický dôkaz. Pre nafukovacie dosky to znamená ručne vyrobenú dosku alebo dosku z pilotnej série, na ktorej môžete jazdiť a testovať ju voči špecifikácii.',
+            'Testujte vzorku tak, ako ju bude používať váš koncový používateľ: stabilita, tuhosť, držanie smeru, hmotnosť a ako odoláva grafika. Jedno dôkladné kolo vzoriek zvyčajne odhalí väčšinu problémov ešte pred výrobou.',
+          ],
+        },
+        {
+          title: 'Krok 5: Výroba a dodanie',
+          body: [
+            'Po schválení vzorky prebieha výroba v sériách s kontrolnými bodmi QC. Inšpekcia v továrni pred odoslaním — fotografie, videá alebo inšpekcia treťou stranou — chráni šaržu, ktorú dostanete.',
+            'Dobrý projektový harmonogram sa počíta spätne od vášho dátumu uvedenia na trh, nie dopredu od objednávky.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Konštrukcia nafukovacích SUP vysvetlená',
+      metaTitle: 'Konštrukcia nafukovacích SUP: materiály a vrstvy | iSupfactory',
+      metaDescription:
+        'Z čoho je nafukovací SUP vyrobený — vrstvy PVC, drop-stitch látka, bočnice a ukazovatele kvality — aby ste pre svoj projekt špecifikovali lepšie dosky.',
+      kicker: 'Vedomosti',
+      h1: 'Konštrukcia nafukovacích SUP vysvetlená',
+      intro:
+        'Väčšina dnešných projektov vlastných SUP tvoria nafukovacie dosky. Sú ľahšie, jednoduchšie sa skladujú a prepravujú a sú zhovievavejšie voči začiatočníkom. Tento sprievodca vysvetľuje konštrukciu, aby ste kvalitu vedeli špecifikovať s istotou.',
+      sections: [
+        {
+          title: 'Jadro: drop-stitch látka',
+          body: [
+            'Nafukovacia doska je postavená okolo drop-stitch látky: tisíce polyesterových vlákien spája hornú a spodnú vrstvu PVC. Po nafúknutí tieto vlákna udržiavajú dosku v pevnej hrúbke — práve to dáva iSUP jeho tvar a tuhosť.',
+            'Vyššia hustota vlákien (stehov na štvorcový palec) znamená tuhšiu a stabilnejšiu dosku pri rovnakom tlaku. Rozpočtové dosky používajú nižšie hustoty, prémiové vyššie.',
+          ],
+        },
+        {
+          title: 'Vrstvy PVC a bočnice',
+          body: [
+            'Látka je uložená medzi vrstvami PVC, ktoré ju chránia pred odieraním, UV žiarením a nárazmi. Ťažšie PVC (viac mil alebo mm) lepšie odoláva prederaveniu, ale pridáva hmotnosť.',
+            'Bočnice — hrany dosky — pohlcujú najviac nárazov pri každodennom používaní. Dvoj- alebo trojvrstvová konštrukcia bočníc je silným ukazovateľom odolnosti a vhodnosti na prenájom.',
+          ],
+        },
+        {
+          title: 'Čo pridáva hmotnosť a čo pevnosť',
+          body: [
+            'Hmotnosť je kompromis: hrubšie PVC zvyšuje odolnosť aj hmotnosť; ľahšie vrstvenie vyhovuje jazdcom, ktorí prenášajú svoje dosky na dlhé vzdialenosti. Toto je jeden z najjasnejších spôsobov, akým sa vlastná špecifikácia prispôsobuje realite kupujúceho.',
+            'Ukazovatele kvality, o ktoré sa oplatí pýtať: nominálny tlak nafúknutia, prevedenie švov, typ ventilu a hustota drop-stitch. Renomované továrne tieto čísla zverejňujú.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Ako organizácie vyberajú vybavenie SUP',
+      metaTitle: 'Ako rezorty, kluby a školy vyberajú vybavenie SUP',
+      metaDescription:
+        'Ako rezorty, kluby a školy vyberajú vybavenie SUP: veľkosť flotily, typy dosiek, odolnosť, skladovanie a rozpočtovanie pre dlhodobý program.',
+      kicker: 'Vedomosti',
+      h1: 'Ako organizácie vyberajú vybavenie SUP',
+      intro:
+        'Rezorty, kluby a školy nakupujú inak ako spotrebiteľské značky: vybavenie musí zvládnuť každodenné používanie, obslúžiť rôzne úrovne zručností a zmestiť sa do rozpočtu programu. Tento rámec pokrýva rozhodnutia, na ktorých skutočne záleží.',
+      sections: [
+        {
+          title: 'Určite veľkosť flotily podľa používania',
+          body: [
+            'Spočítajte, koľko jazdcov bude súčasne na vode, nie koľko máte hostí. Rezort, ktorý požičiava v rotácii, potrebuje menej dosiek než škola vedúca súčasné hodiny — a viac náhradných.',
+            'Dobré pravidlo: jedna doska na jedného súčasného jazdca plus 10–15 % rezervnej kapacity na údržbu a rast.',
+          ],
+        },
+        {
+          title: 'Zladte typy dosiek s úrovňami zručností',
+          body: [
+            'Začiatočníkom prospejú širšie a objemnejšie dosky, ktoré pôsobia stabilne; skúsení jazdci uprednostňujú užšie dosky, ktoré sa rýchlejšie pádlujú. Zmiešaná flotila — prevažne priateľská začiatočníkom s niekoľkými výkonnostnými doskami — vyhovuje väčšine programov.',
+            'Dosky pre viac osôb si zaslúžia svoje miesto v školách a skupinových zážitkoch: inštruktorom umožňujú výučbu a v rotácii hodín môžu nahradiť niekoľko jednotlivých dosiek.',
+          ],
+        },
+        {
+          title: 'Odolnosť je rozpočtové rozhodnutie',
+          body: [
+            'Konštrukcia v prenájomnej triede stojí viac vopred a šetrí peniaze počas dvoch až troch sezón. Pýtajte sa na zosilnenie bočníc, hrúbku PVC a záruku, ktorú továreň pri objednávkach flotíl poskytuje.',
+            'Naplánujte aj skladovanie a nafúknutie: kompresory, stojany a rutiny balenia určujú, koľko každodennej práce program vyžaduje. Dodávatelia zameraní na flotily to zahrnú do balíka.',
+          ],
+        },
+        {
+          title: 'Naplánujte program, nielen objednávku',
+          body: [
+            'Najlepšie objednávky vybavenia sú súčasťou plánu programu: zaškolenie inštruktorov, rutiny údržby a cyklus výmeny opotrebovaných dosiek. Organizácie, ktoré plánujú program, obnovujú vybavenie podľa harmonogramu; tie, ktoré neplánujú, kupujú núdzové náhrady za plnú cenu.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -3281,5 +3405,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'Praktični vodiči o razvoju prilagođenih SUP proizvoda, konstrukciji nadvodenih daski i odabiru SUP opreme za odmarališta, klubove i škole.',
     h1: 'Centar znanja — razvoj proizvoda, objašnjeno',
+  },
+  sk: {
+    metaTitle: 'Centrum vedomostí: sprievodcovia vývojom produktov SUP | iSupfactory',
+    metaDescription:
+      'Praktickí sprievodcovia vývojom vlastných produktov SUP, konštrukciou nafukovacích dosiek a výberom vybavenia SUP pre rezorty, kluby a školy.',
+    h1: 'Centrum vedomostí — vývoj produktov, vysvetlené',
   },
 }

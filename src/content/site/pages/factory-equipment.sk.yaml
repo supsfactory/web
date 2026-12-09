@@ -1,0 +1,93 @@
+meta:
+  title: 'Vybavenie továrne — rezanie, zváranie a tlač'
+  description: 'Priemyselné výrobné vybavenie Vatrad: rezanie PVC, RF zváranie, digitálna tlač, montáž a testovanie nafukovacích dosiek SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Vybavenie
+  title: Výrobné vybavenie a stroje
+  subtitle: Priemyselné vybavenie naprieč rezaním, zváraním, tlačou a montážou
+  back_label: Späť na továreň
+  back_link: /factory
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Naša továreň s rozlohou 12 500 m² prevádzkuje CNC riadené automatické rezanie (presnosť 0,1 mm, odpad pod 5 %), horúcovzdušné zváranie pri 200–600 °C plus 15 kW RF dielektrické zváranie pre hlavné švy, laminátové lisy na drop-stitch jadrá do 14 ft a QC laboratórium, ktoré tlakovo testuje každú komoru, kontroluje ťah podľa ASTM D751 a overuje odlupovanie švov podľa ISO 6185.'
+  verified: 'september 2026'
+
+categories:
+  - title: Rezanie a príprava materiálu
+    items:
+      - name: Automatický rezač PVC
+        spec: CNC riadenie, 6,5 m × 2,5 m, presnosť 0,1 mm
+        desc: Počítačom riadený automatický rezač na látky PVC, Hypalon a drop-stitch. Softvér na rozkroj optimalizuje využitie materiálu na odpad pod 5 %.
+      - name: Rozprestierač látky
+        spec: Maximálna šírka 3 m, napäťovo riadené podávanie
+        desc: Ukladá látku v jednej alebo viacerých vrstvách s riadeným napätím, aby sa pred rezaním zabránilo deformácii.
+
+  - title: Zváranie a spájanie tubusov
+    items:
+      - name: Zváračka tepelným tesnením
+        spec: Horúcovzdušné zváranie, premenlivých 200–600 °C, 0,5–5 m/min
+        desc: Horúcovzdušná zváračka na spájanie a zváranie švov tubusov z PVC a Hypalonu. Používa sa na fixovanie, tesnenie a spájanie komôr tubusov a spojov plavákov.
+      - name: Dielektrická RF lisa
+        spec: 15 kW, platňa 2000 × 600 mm
+        desc: Vysokofrekvenčná zváracia lisa na hlavné pozdĺžne švy, spoje zrkadla s tubusom a výrobu veľkých komôr.
+      - name: CNC riadená RF zváračka
+        spec: 8 kW, XY stôl 2500 × 1200 mm
+        desc: Programovateľné zváranie zakrivených švov pre zložité geometrie, embosovanie log a precíznu záplatovú prácu.
+
+  - title: Výroba dosiek SUP
+    items:
+      - name: Laminátová lis na drop-stitch jadrá
+        spec: Veľkoformátový lis na jadrá dosiek do 14 ft LOA
+        desc: Precízna laminácia drop-stitch jadier na vonkajšie PVC lamináty. Každá vrstva sa lisuje pod tlakom pre konzistentnú kvalitu a pevnosť.
+      - name: CNC fréza (5-osová)
+        spec: Pracovný priestor 3 m × 2 m × 1 m, vodou chladené vreteno
+        desc: Obrábanie plutových boxov, výrezov držadiel a vlastných komponentov dosiek.
+
+  - title: Tlač a dekorácia SUP
+    items:
+      - name: Digitálna tlačiareň
+        spec: Vysokorozlišovací inkjet, šírka tlače až 2 m
+        desc: Priama digitálna tlač na látku pre celofarebnú grafiku palúb SUP. Tlačí vlastné vzory, prechody a fotokvalitné obrázky vodou riediteľnými atramentami odolnými voči UV.
+      - name: Sieťotlačový stroj
+        spec: Manuálny a poloautomat, viacfarebná registrácia
+        desc: Sieťotlač log na doskách SUP, značiek a opakujúcich sa vzorov. Poskytuje odolné, krycie odtlačky s živou sýtosťou farieb.
+
+  - title: Montáž a výstroj
+    items:
+      - name: Montážna stanica dosiek
+        spec: Modulárne nastaviteľná, viacstanicové usporiadanie
+        desc: Montáž plutových boxov, držadiel, D-krúžkov, ventilov a palubných podložiek na dosky SUP.
+      - name: Lis na inštaláciu ventilov
+        spec: Pneumatický, nastaviteľný tlak
+        desc: Precízna inštalácia a tesnenie ventilov Halkey-Roberts a Leafield.
+      - name: Laminátor palubných podložiek
+        spec: 3 m × 1,5 m, teplotne riadený
+        desc: Tepelná laminácia EVA penových palubných podložiek na vrchné strany dosiek SUP s konzistentnou pevnosťou spoja.
+
+  - title: Testovanie a kontrola kvality
+    items:
+      - name: Univerzálny ťahový tester
+        spec: 50 kN, / ASTM D751
+        desc: Testovanie sily pri pretrhnutí, predĺženia pri pretrhnutí a šírenia trhliny pre šarže látok.
+      - name: Testovacie zariadenie na udržanie vzduchu
+        spec: Programovateľné, 30-minútové udržanie tlaku
+        desc: Automatizovaný test udržania tlaku pre každú komoru tubusu pred montážou.
+      - name: Tester odlupovania švov
+        spec: Motorizované odlupovanie 180° pri 100 mm/min
+        desc: Testovanie pevnosti odlupovania zváraných a lepených švov podľa ISO 6185.
+      - name: Xenónová klimatická komora
+        spec: Expozícia 2000 h
+        desc: Testovanie odolnosti voči UV pre zmenu farby a udržanie pevnosti.
+
+cta:
+  title: Zaujíma vás prehliadka továrne?
+  desc: Návštevy našej prevádzky v Qingdao sú vítané. Pozrite si naše vybavenie a procesy na vlastné oči.
+  label: Naplánovať návštevu →
+  link: /contact

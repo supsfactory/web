@@ -1,0 +1,102 @@
+meta:
+  title: 'Prototypová dielňa SUP — stavba vzorkových dosiek'
+  description: 'Od CAD po otestovanú vzorkovú dosku do 7–12 dní. Naša prototypová dielňa stavia, testuje a validuje vlastné vzorky SUP. Začnite svoj prototypový projekt ešte dnes.'
+  dateModified: '2026-08'
+back_text: 'Späť do centra R&D'
+home_label: 'Domov'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Premeníme CAD model na jazditeľnú, otestovanú vzorkovú dosku do 7–12 dní: prototypovanie nafukovacích dosiek, jazdy v čope na vode, iterácie límcov a prednej časti a potom záväzok výrobných nástrojov. Kompletné vlastné formy si vyžadujú 15–20 dní výroby nástrojov navyše k štandardnej 25–35-dňovej lehote sériovej výroby.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Prototypová dielňa'
+  subtitle: 'Od CAD modelu po otestovanú vzorkovú dosku — postavená, vybavená a overená'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Výroba dosiek SUP v prototypovej dielni Vatrad'
+
+intro: 'CAD model, nech je akokoľvek detailný, neodhalí, ako sa bude doska skutočne cítiť, kým sa nenafúka, nestúpne sa na ňu a nepádluje sa. Preto je naša prototypová dielňa navrhnutá tak, aby preložila inžinierske údaje do fyzickej, jazditeľnej dosky čo najrýchlejšie a najpresnejšie. Každý nový model {SITE.name} — a každá významná vlastná stavba — prechádza touto dielňou pred záväzkom výrobných nástrojov.'
+
+content_html: |
+  <h2>Kde sa dizajn stáva realitou</h2>
+  <p>Dielňa je vybavená na súčasnú výrobu panelov, drop-stitch jadier a límcov. Tento paralelný pracovný postup skracuje lehotu prototypu na 7–12 dní od uvoľnenia z inžinierstva. Keď vaša aplikácia vyžaduje špecializované riešenie, dokážeme prejsť od konceptu k validácii na vode do troch týždňov.</p>
+
+  <h2>Možnosti dielne</h2>
+  <table>
+    <thead><tr><th>Pracovisko</th><th>Vybavenie</th><th>Účel</th></tr></thead>
+    <tbody>
+      <tr><td>Rezanie panelov</td><td>CNC rezačka látok, nesting softvér, knižnica strihov panelov</td><td>Presné rezanie panelov paluby, trupu a límcov pre akúkoľvek veľkosť dosky</td></tr>
+      <tr><td>Montáž jadra</td><td>Laminačný stôl drop-stitch jadra, valce na nanášanie lepidla</td><td>Spojenie drop-stitch jadra medzi PVC vrstvami s rovnomerným pokrytím lepidlom</td></tr>
+      <tr><td>Zváranie</td><td>RF zvárací lis, stanica predbežného spojovania horúcim vzduchom, skúšobné zariadenie na nafukovanie</td><td>Zváranie švov celorozmerových zostáv dosiek s ventilmi, držadlami a finovými boxmi</td></tr>
+      <tr><td>Vybavovanie a dokončovanie</td><td>Aplikátor palubných podložiek, laminačný stôl grafiky, stôl na kovania</td><td>Kompletné vybavenie: palubné podložky, logá, montáž držadla, upevnenie popruhu, finové boxy</td></tr>
+      <tr><td>Meracia zátoka</td><td>Tlakomery, dátový logger, zariadenie na meranie ohybu</td><td>Testovanie vzoriek: cykly nafukovania, priehyb paluby, meranie retencie vzduchu</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Cesta prototypu — krok za krokom</h2>
+  <ol>
+    <li><strong>Prevratenie z inžinierstva</strong> — Dizajnový balík (3D model, FEA report, kusovník, rozstreh panelov) formálne skontroluje vedúci dielne a projektový inžinier. Akékoľvek výrobné obavy sa označia a vyriešia pred začatím rezania.</li>
+    <li><strong>Výroba panelov</strong> — Doska sa stavia podľa inžinierskej špecifikácie. Panely sa rezajú na CNC, drop-stitch jadro sa laminuje medzi PVC vrstvy a paluba s trupom sa montujú so schváleným materiálovým radom.</li>
+    <li><strong>Zváranie</strong> — Panely sa zvária RF zváraním do plného tvaru dosky. Komora sa nafúka na skúšobný tlak a nechá 24 h na počiatočnú stabilizáciu.</li>
+    <li><strong>Montáž a dokončovanie</strong> — Palubná podložka, grafika, držadlo, upevnenie popruhu a finové boxy sa namontujú. Všetky kovania sa nainštalujú a overia proti špecifikácii.</li>
+    <li><strong>Statické skúšky</strong> — Predtým, než sa doska dotkne vody, prejde: cyklami nafukovania, skúškou držania vzduchu, meraním priehybu paluby pri menovitom tlaku a kontrolou momentov kovaní.</li>
+    <li><strong>Testovací program na vode</strong> — 10 hodín testovania vo vode, podrobne nižšie.</li>
+    <li><strong>Revízia prototypu</strong> — Koná sa formálne schvaľovacie stretnutie s tímami inžinierstva, výroby a kvality. Všetky potrebné zmeny dizajnu sa zdokumentujú a zapracujú do výrobného uvoľnenia.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10-hodinový testovací program na vode — harmonogram skúšok</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Kontrola stability — rovnováha v stoji v pokoji, tolerancia bočného zaťaženia</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Pádlovacia skúška — kĺzanie, držanie smeru a otáčanie pri 3 rýchlostiach; komfort pádlovania</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Test zaťaženia jazdcom — stabilita a ohyb pri jazdcoch 60 / 80 / 100 / 120 kg</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Test v čope — opakované prejazdy čopom za člnom; striekanie vody z predku, priehyb límcov</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Vytrvalostná jazda — súvislé pádlovanie s periodickými kontrolami tlaku; logovanie retencie vzduchu</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Záverečná inšpekcia — popriemna inšpekcia švov, kovaní a grafiky; zdokumentovanie zistení</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Vlastné prototypovanie pre unikátne aplikácie</h2>
+  <p>Prototypová dielňa je miesto, kde riešime problémy, ktoré štandardné výrobné dosky nedokážu pokryť. Nedávne príklady:</p>
+  <ul>
+    <li>14'' touring doska pre európsku značku vytrvalostného pádlovania, s zapustenou nákladnou palubou a zosilneným predkom — sprototypovaná, vybavená a otestovaná v našom zariadení.</li>
+    <li>10'6'' joga doska s celoplošnou protišmykovou palubou a extra hrúbkou pre tuhosť, validovaná počas 4-týždňovej skúšky prenájomnej sezóny.</li>
+    <li>Doska flotily vo white-label prevedení s vlastnou grafikou paluby a dvojitými držadlami, kde prototyp slúžil na validáciu farby, umiestnenia loga a balenia predtým, než sa klient zaviazal ku kontajneru.</li>
+  </ul>
+
+  <h2>Náš prototypový tím</h2>
+  <p>Dielňu obsluhuje osem viaczručných výrobných technikov, každý zaškolený aspoň v dvoch z troch základných disciplín (rezanie, zváranie, vybavovanie). Vedúci tímu je majster remesla s 16-ročnými skúsenosťami od vlastných jednorazových stavieb po výrobné série. Každý prototyp dostáva dedikovaného projektového inžiniera, ktorý je jediným kontaktným bodom pre klienta počas celého procesu stavby a testovania.</p>
+
+  <h2>Účasť klienta</h2>
+  <p>Aktívne povzbudzujeme našich klientov, aby sa zúčastnili kľúčových milníkov počas stavby prototypu — najmä počiatočnej kontroly výbavy a testu na vode. Vaša prevádzková spätná väzba v týchto fázach je neoceniteľná pri doladení dosky pred vstupom do výroby. Nestaviame vo vákuu; staviame v partnerstve s vami.</p>
+  <p>Testovací program na vode je tiež príležitosťou pre váš tím spoznať ovládanie dosky a požiadavky na údržbu, čo zaisťuje plynulý prechod do výroby po dodaní finálnych dosiek.</p>
+
+cta:
+  title: 'Začnite svoj prototypový projekt'
+  subtitle: 'Povedzte nám o doske, ktorú potrebujete, a my navrhneme plán vývoja prototypu.'
+  actions:
+    - variant: primary
+      text: Kontaktujte náš prototypový tím
+      href: /contact#project-brief
+    - text: Späť do centra R&D
+      href: /randdcenter

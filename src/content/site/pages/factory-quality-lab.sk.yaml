@@ -1,0 +1,129 @@
+meta:
+  title: 'Laboratórium kvality — Testovanie a zabezpečenie kvality | {SITE}'
+  description: 'Nezávislé laboratórium kvality s procesmi ISO 9001 vo Vatrad: každý kus testovaný pred odoslaním na zaručenie kvality nafukovacích dosiek SUP.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: Laboratórium kontroly kvality
+  title: Testovacie laboratórium a zabezpečenie kvality
+  subtitle: Nezávislé laboratórium kvality s procesmi ISO 9001 — každý kus testovaný pred odoslaním
+
+answer:
+  label: 'Priama odpoveď'
+  text: '100% kusov sa testuje na tlak 18,0 PSI počas 24 hodín s automatickým zamietnutím pri poklese tlaku nad 0,50 PSI. Šarže surovej látky sa overujú podľa ASTM D751 a ISO 4674 a odlúpacie testy zvarov bežia každých 50 kusov s finálnym vzorkovaním AQL 2.5 podľa ISO 2859.'
+  verified: 'september 2026'
+
+intro: Vatrad prevádzkuje vyhradené laboratórium kontroly kvality, ktoré pracuje nezávisle od výroby. Každá šarža suroviny a každá dokončená doska SUP prechádza zdokumentovanými inšpekčnými protokolmi pred uvoľnením. Náš tím QC podáva správy priamo manažmentu, čo zaisťuje nestranné rozhodnutia o kvalite.
+
+highlights:
+  - value: 100%
+    label: Kusov testovaných na tlak
+    detail: Každá komora, každá doska
+  - value: 24 h
+    label: Trvanie testu udržania vzduchu
+    detail: Pri menovitom tlaku 18,0 PSI
+  - value: '&lt;5%'
+    label: Maximálny povolený pokles tlaku
+    detail: Za 24-hodinové držanie
+  - value: AQL 2.5
+    label: Prah väčších vád
+    detail: Podľa vzorkovania ISO 2859
+
+test_procedures:
+  - title: Inšpekcia surovín
+    description: Každá prichádzajúca šarža PVC, Hypalonu, drop-stitch látky a kovania sa testuje pred prijatím. Overuje sa pevnosť v ťahu (ASTM D751), odolnosť voči trhaniu (ISO 4674) a odolnosť voči UV. Nezhodné materiály sa karanténujú a vracajú.
+    standards:
+      - ASTM D751 (ťah)
+      - ISO 4674 (trhanie)
+      - ISO 4892 (UV)
+  - title: Kontrolné body QC v procese
+    description: Výrobní operátori vykonávajú sebakontrolu v každej etape. QC audítori vykonávajú náhodné vzorkovanie počas celej zmeny. Odlúpacie testy zvarov sa vykonávajú každých 50 kusov. Rozmerové kontroly prebiehajú na každom 20. paneli.
+    standards:
+      - ASTM D751 (odlupovanie)
+      - Interný 100-bodový checklist
+      - Vzorkovanie ISO 2859
+  - title: 48-hodinový test udržania vzduchu
+    description: Každá komora trubice sa nafúka na 18,0 PSI a drží 24 hodín. Tlakové senzory zaznamenávajú spojito s teplotnou kompenzáciou. Každá komora s poklesom tlaku nad 0,50 PSI spustí automatickú reinšpekciu šarže.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: Testovanie zaťaženia a vyváženia
+    description: Dokončené dosky sa testujú pri maximálnej menovitej kapacite na stabilitu, voľnú palubu a ovládateľnosť. Každá doska podstúpi vodné testovanie pred schválením finálnej inšpekcie.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: Univerzálny testovací stroj (ťah)
+    spec: 5 kN, v súlade s ASTM D751
+  - name: Tester poklesu tlaku
+    spec: Viackanálový, 0–50 psi, logovanie údajov
+  - name: UV klimatická komora
+    spec: ISO 4892, cykly 1 000 h
+  - name: Meradlo hrúbky (digitálne)
+    spec: Rozlíšenie 0,01 mm
+  - name: Odlúpací tester (zvar)
+    spec: Motorizovaný, kapacita 50 N
+  - name: Teplotná komora
+    spec: -40 °C až +100 °C
+  - name: Nádrž na detekciu netesností
+    spec: 6 m × 2 m, s osvetlením
+
+lab_evidence:
+  tagline: Dokumentácie testovacích správ
+  title: 'Stiahnite si skutočné laboratórne testovacie správy'
+  subtitle: 'Tie isté dvojjazyčné kontrolované záznamy, ku ktorým uzatvára náš tím kvality — štruktúra, metódy, kritériá a výsledky, s odstránenými dôvernými poľami. Každá dokumentácia sa mapuje na jednu zo siedmich inšpekčných brán.'
+  items:
+    - title: 'IQC — Správy o vstupnom materiáli'
+      description: 'Verifikácia látky, PVC role, ventilu a komponentov voči schválenej špecifikácii.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IQC (PDF)'
+    - title: 'IPQC — Správy z procesu a prvého kusu'
+      description: 'Záznamy inšpekcie prvého kusu a inšpekcie v procese voči uzamknutej revízii.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IPQC (PDF)'
+    - title: 'Neprievzdušnosť — Záznamy tlaku a netesností'
+      description: '100% detekcia netesností švov, integrita ventilu a 24-hodinová verifikácia udržania tlaku.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy o neprievzdušnosti (PDF)'
+    - title: 'FQC — Testovacie správy finálnej dosky'
+      description: 'Finálna inšpekcia voči schválenej vzorke — rozmery, vzhľad a plutvová skrinka.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy FQC (PDF)'
+    - title: 'PSI — Správy z balenia a predexpedície'
+      description: 'Kompletnosť sady, trieda čiarového kódu, označenia kartónov a záznamy bezpečnosti pádu.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy PSI (PDF)'
+    - title: 'Uvoľnenie zásielky a dokumentácia sledovateľnosti'
+      description: 'Autorizácia uvoľnenia a sledovateľnosť šarží namapované na špecifikáciu, grafiku a BOM.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Stiahnuť správy o uvoľnení (PDF)'
+    - title: 'Kompletná dokumentácia kvality'
+      description: 'Jeden balík pokrývajúci celý systém dokumentácie — QIP, záznamy brán, sledovateľnosť a kontrola NCR.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Stiahnuť balík dokumentácie (PDF)'
+
+cta:
+  title: 'Auditujte laboratórium za vašou objednávkou'
+  subtitle: 'Laboratórium pracuje nezávisle od výroby a podáva správy priamo manažmentu. Preskúmajte testovacie správy, navštívte inšpekčné štandardy alebo vyžiadajte živú prehliadku laboratória počas plánovania výroby.'
+  actions:
+    - variant: primary
+      text: Vyžiadať projektové preskúmanie kvality
+      href: /contact#quality-inquiry
+    - text: Sedemstupňový inšpekčný systém
+      href: /quality
+    - text: Inšpekčné štandardy a stiahnutia QMS
+      href: /factory/quality-inspection
+    - text: Navštíviť testovacie laboratórium materiálov R&D
+      href: /randdcenter/quality-inspection-lab

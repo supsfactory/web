@@ -1,0 +1,79 @@
+meta:
+  title: 'Ako funguje drop stitch — tuhé jadrá nafukovacích SUP'
+  description: 'Ako drop stitch mení ohybné PVC na tuhé, vysokotlaké jadro SUP (15-20 PSI): konštrukcia, materiály, ukazovatele kvality a aplikácie.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Späť na výskumy'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Drop-stitch je látka, ktorej stĺpiky polyesterových vlákien držia hornú a spodnú PVC vrstvu v pevnej vzdialenosti, takže tlak vzduchu premení dosku na tuhú konštrukciu. Jadrá Vatrad: 1 680 DTEX, 2 vlákna na štvorcový palec, vonkajší laminát z PVC 1.2 mm, dimenzované na 15 PSI, validované 24-hodinovým testom držania pri 18,0 PSI.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Technológia'
+  title: 'Ako funguje drop stitch — inžinierstvo za nafukovacími tuhými jadrami'
+  subtitle: '8 min čítania'
+
+content_html: |
+  <h2>Čo je drop stitch?</h2>
+  <p>Drop stitch (nazývaný aj „drop-stitch látka" alebo „drop-stitch jadro") je konštrukčná metóda, pri ktorej tisíce jednotlivých polyesterových vlákien spájajú hornú a spodnú vrstvu látkového plášťa. Keď sa plášť nafúka, tieto vlákna fungujú ako vnútorné ťahové prvky — bránia hornému a spodnému panelu vydúvať sa do guľatého tvaru a nútia panel zostať plochý a tuhý.</p>
+  <p>Výsledkom je ľahká, prenosná konštrukcia, ktorá znesie 15 – 20 PSI vnútorného tlaku — porovnateľná s tuhosťou dosky s pevným trupom, ale plne vypustiteľná na uskladnenie a prepravu.</p>
+
+  <h2>Ako to funguje: fyzika</h2>
+  <p>V konvenčnej nafukovacej konštrukcii (ako balón alebo vzduchový matrac) tlačí vnútorný tlak vzduchu rovnako do všetkých strán. Bez vnútornej opory sa konštrukcia stane valcovou alebo guľovou. Drop stitch to rieši zavedením ťahovej výstuže:</p>
+  <ul>
+    <li>Tisíce vlákien spájajú hornú a spodnú vrstvu látky</li>
+    <li>Pri nafúknutí sa tlak vzduchu snaží roztlačiť hornú a spodnú vrstvu od seba</li>
+    <li>Vlákna tomuto oddeleniu odolávajú a prenášajú zaťaženie do ťahu pozdĺž osi vlákna</li>
+    <li>Výsledkom je plochý, tuhý panel, ktorý odoláva ohybu</li>
+  </ul>
+
+  <h2>Proces výroby</h2>
+  <ol>
+    <li><strong>Tkanie:</strong> Polyesterové vlákna sa súčasne tkajú do dvoch samostatných vrstiev základnej látky (zvyčajne 1 100 DTEX alebo 1 680 DTEX polyester s PVC povlakom). Vlákna sa medzi vrstvami tkajú v slučkách pod uhlom 90&deg;.</li>
+    <li><strong>Povlak:</strong> Tkaná základná látka sa potiahne PVC (alebo občas TPU) procesom nôžového povlakovania alebo kalendrovania. To utesní vlákna a vytvorí vzduchotesnú membránu.</li>
+    <li><strong>Spojenie vrstiev:</strong> Drop-stitch jadro sa spojí s vonkajšími laminátovými vrstvami (zvyčajne 0.9 mm alebo 1.2 mm PVC) tepelnou lamináciou alebo lepidlom.</li>
+    <li><strong>Zváranie:</strong> Lícové pásy sa pozdĺž hrán zvária zváraním horúcim vzduchom, RF zváraním alebo vysokofrekvenčným zváraním, čím vzniknú bočné steny dosky.</li>
+    <li><strong>Inštalácia ventilov:</strong> Nainštalujú sa Boston ventily alebo Halkey-Roberts ventily, zvyčajne s ventilom odporu tlaku, ktorý zabraňuje prenafúknutiu dosky.</li>
+  </ol>
+
+  <h2>Kľúčové ukazovatele kvality</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parameter</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Vstupná úroveň</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Hustota vlákien</td><td class="p-3 border">1 vlákno / sq in</td><td class="p-3 border">2 vlákna / sq in</td></tr>
+      <tr><td class="p-3 border">Základná látka</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">Maximálny tlak</td><td class="p-3 border">12 – 15 PSI</td><td class="p-3 border">18 – 22 PSI</td></tr>
+      <tr><td class="p-3 border">Hrúbka PVC</td><td class="p-3 border">0.6 – 0.9 mm</td><td class="p-3 border">1.0 – 1.2 mm</td></tr>
+      <tr><td class="p-3 border">Konštrukcia límcov</td><td class="p-3 border">Preložené a lepené</td><td class="p-3 border">Zvarené a fúzne spojené</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Aplikácie</h2>
+  <ul>
+    <li><strong>Dosky SUP:</strong> hrúbka 4" – 6", 15 – 20 PSI, 1 – 2 vlákna/sq in</li>
+    <li><strong>Kajaky:</strong> Drop-stitch dno + nafukovacie bočné komory, dno na 10 – 15 PSI</li>
+    <li><strong>RIB dná:</strong> Drop-stitch dná pre ľahké, baliteľné RIB tender člny, 12 – 18 PSI</li>
+    <li><strong>Ochranné odrazníky člnov:</strong> Nízkotlakový drop stitch pre tvarované odrazníky s plochými stranami</li>
+  </ul>
+
+  <h2>Drop stitch vs. Air Deck (jadro z fiberglassu alebo dreva)</h2>
+  <p>Dosky s pevným trupom používajú jadrá z EPS peny zosilnené fiberglassom alebo drevenými pozdĺžnikmi. Sú ľahšie, tuhšie a reagujúcejšie — ale nemožno ich vypustiť. Drop stitch vymieňa časť tuhosti za plnú prenosnosť. Pre väčšinu rekreačných používateľov sú moderné drop-stitch SUP pri 20 PSI v tuhosti nerozoznateľné od vstupnej úrovne dosiek s pevným trupom.</p>
+
+  <h2>Ako Vatrad používa drop stitch</h2>
+  <p>Vatrad používa drop-stitch jadro 1 680 DTEX v celej svojej SUP ponuke, s 2 vláknami na štvorcový palec a vonkajším laminátom z PVC 1.2 mm. Dosky sú dimenzované na 15 PSI a pred odoslaním prechádzajú 24-hodinovým testom držania tlaku pri 18,0 PSI. Lícové pásy sú zvarené horúcim vzduchom s trojvrstvovou fúziou a ventily odporu tlaku sú štandardom naprieč všetkými modelmi.</p>
+  <p>Drop-stitch je chrbtica našej výroby SUP — pozrite <a href="/technology/drop-stitch-core">stránku technológie drop-stitch jadra</a> a to, ako sa jadro spája na <a href="/factory">výrobnej linke továrne</a>.</p>
+
+cta:
+  title: 'Chcete sa o drop stitch dozvedieť viac?'
+  subtitle: 'Kontaktujte nás pre technické špecifikácie a dopyty OEM.'
+  button_text: 'Kontaktovať predaj'
+  button_link: /contact

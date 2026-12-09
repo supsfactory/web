@@ -1,0 +1,81 @@
+meta:
+  title: 'Dodávateľ prenájmu SUP a riešenia pre flotily'
+  description: 'Komerčné SUP dosky konštruované pre denný prenájom: UV odolné PVC, zosilnené švy a rýchloschnúce materiály pre vysoko vytúžené prenájomné flotily.'
+
+hero:
+  tagline: Prevádzkovatelia prenájmu
+  title: 'SUP dosky konštruované pre prenájomné flotily'
+  subtitle: 'Špecifikujte flotilu, ktorá zvládne denný prenájom: vysoko vytúžené dosky s UV odolným PVC, zosilnenými švami a rýchloschnúcimi materiálmi — konštruované na 365 dní používania ročne.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: SUP dosky pripravené na denný prenájom
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Dosky pre prenájomné flotily sa vyrábajú z UV odolného námorného PVC, so švmi 3× pevnejšími než štandardná konštrukcia a drop-stitch jadrami dimenzovanými na 15 PSI — testované na 500+ prenájomných cyklov. MOQ sa potvrdzuje podľa konfigurácie projektu: vzorka (1–2 ks), pilot (20–50 ks) a štandardný objem (90–100+ ks na šaržu z 150 m role); výroba trvá 25–35 dní po PO a akonte, s podmienkami FOB, CIF alebo DDP.'
+  verified: 'september 2026'
+
+features:
+  title: Vybudované pre náročný prenájom
+  subtitle: 'Každá doska je konštruovaná na 500+ prenájomných cyklov s minimálnou údržbou.'
+  items:
+    - title: '500+ prenájomných cyklov'
+      description: 'Testované, aby zvládli denné používanie v slanej vode, slnku a piesku.'
+      icon: 'tabler:shield-check'
+    - title: 'UV odolná tkanina'
+      description: 'Bez vyblednutia alebo degradácie po 1 roku skladovania vonku.'
+      icon: 'tabler:sun'
+    - title: 'Zosilnené švy'
+      description: 'Konštrukcia so zosilnenými švmi navrhnutá pre dennú prenájomnú rotáciu a opakované nafukovanie.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Rýchloschnúce materiály'
+      description: 'Rýchloschnúce materiály udržujú dosky pripravené na ďalší prenájom medzi sessionami.'
+      icon: 'tabler:droplet'
+    - title: 'Skladovateľnosť do stohu'
+      description: 'Priestor šetriaci dizajn na skladovanie do stohu — v rovnakej skladovacej ploche umiestnite viac dosiek.'
+      icon: 'tabler:stack'
+    - title: 'Farebne odlíšené veľkosti'
+      description: 'Personál okamžite siahne po správnej doske vďaka farebne odlíšeným veľkostiam.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Metriky prevádzky
+  stats:
+    - title: Výrobná plocha
+      amount: '12 500 m²'
+    - title: Tlaková skúška
+      amount: '18 PSI / 24h'
+    - title: Montážny checklist
+      amount: '100 bodov'
+    - title: Odoslanie dielov
+      amount: '48h'
+
+fleet_guide:
+  title: Sprievodca veľkosťou flotily
+  subtitle: 'Odhadnite, koľko dosiek vaša prevádzka potrebuje podľa dennej prenájomnej rotácie.'
+  tiers:
+    - label: Malý kiosk
+      boards: '15-20'
+      note: 'Až 2–3 rotácie dosky denne v sezóne'
+    - label: Stredná prevádzka
+      boards: '30-50'
+      note: 'Viaceré štartovacie miesta alebo vysoký víkendový ruch'
+    - label: Veľký plážový prenájom
+      boards: '50-100'
+      note: 'Plnohodnotné prenájomné flotily na viacerých plážových staniciach'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Čítajte ďalej:</strong> prenájomné dosky začínajú od vašej špecifikácie — pozrite náš <a href="/oem-manufacturing">OEM/ODM program</a> pre customizáciu, nízke skúšobné MOQ a flotilové ceny. Každá doska prejde 12 500 m&sup2; <a href="/factory">výrobnou linkou</a> a pred odoslaním je 100% tlakovo testovaná.</p>
+  </div>
+
+cta:
+  title: 'Špecifikujte svoju prenájomnú flotilu'
+  subtitle: 'Pošlite nám požiadavky na flotilu alebo porovnajte platformy dosiek pre vašu prevádzku.'
+  actions:
+    - text: 'Poslať požiadavky na flotilu'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Porovnať platformy dosiek'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

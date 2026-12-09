@@ -1,0 +1,103 @@
+meta:
+  title: 'Sprievodca kupujúceho OEM: Sourcing dosiek SUP z Ázie | iSupfactory'
+  description: 'Sourcing nafukovacích dosiek SUP z Ázie: checklist auditu továrne, QC protokoly, súlad, vyjednávanie MOQ, prepravné podmienky a úskalia.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Späť na výskumy'
+
+hero:
+  tagline: 'Sourcing'
+  title: 'Sprievodca kupujúceho OEM — sourcing nafukovacích dosiek SUP z Ázie'
+  subtitle: '12 min čítania'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Minimálne objednávkové množstvo sa potvrdzuje podľa konfigurácie projektu a nie pevným číslom: vývoj vzorky (1–2 ks) validuje stavbu, pilotné objednávky (20–50 ks) testujú trh na existujúcich platformách, štandardná sériová výroba beží 90–100+ ks na šaržu z plnej 150 m role drop-stitch látky a malošaržový co-branding začína na 5–10 ks. Vzorky sa odosielajú do 7–12 dní; sériová výroba trvá 25–35 dní po potvrdenom PO a akonte, plus 15–20 dní, ak sú potrebné nové nástroje.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>1. Predkvalifikácia: Na čo sa pri továrni pozerať</h2>
+
+  <h3>Certifikáty súladu</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Systém manažérstva kvality</li>
+    <li><strong>Certifikácia CE</strong> – Overte číslo notifikovanej osoby</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Audity sociálneho súladu</li>
+    <li><strong>REACH / RoHS</strong> – Deklarácie súladu materiálov</li>
+  </ul>
+
+  <h3>Výrobné schopnosti</h3>
+  <ul>
+    <li>Tkanie drop-stitch jadra interne vs. externe</li>
+    <li>Linka PVC povlakovania / laminácie</li>
+    <li>RF zváranie a zváranie horúcim vzduchom</li>
+    <li>Interná výroba foriem (CNC obrábanie)</li>
+    <li>Testovacie laboratórium (tlakové skúšky, UV starnutie, ťažné testy)</li>
+  </ul>
+
+  <h3>Overenie skúseností</h3>
+  <ul>
+    <li>Roky vo výrobe nafukovacích plavidiel (minimum 5+ rokov)</li>
+    <li>Počet inžinierov v tíme</li>
+    <li>Existujúci klienti OEM/ODM (vyžiadajte si referencie)</li>
+    <li>Exportné destinácie – už expedujú do vášho cieľového trhu?</li>
+  </ul>
+
+  <h2>2. Protokoly kontroly kvality</h2>
+  <p>Príchodná QC materiálu: ťažná pevnosť (ASTM D751 alebo ISO 1421), odolnosť proti trhu (ASTM D2261 alebo ISO 4674), pevnosť adhézie, kontrolné vzorky UV starnutia.</p>
+  <p>Medzioperáčná QC: monitoring pevnosti švov každých 50 ks, overenie momentu ventilov, kontroly hustoty drop-stitch vlákien, rozmerové kontroly podľa CAD výkresov.</p>
+  <p>Finálna inšpekcia: 100% test držania nafúknutia (24 hodín, max. pokles 0,50 PSI), vizuálna inšpekcia, test funkcie ventilov, náhodné testovanie vzoriek (AQL 2.5 alebo 4.0 podľa ISO 2859).</p>
+
+  <h2>3. Checklist dokumentácie súladu</h2>
+  <ul>
+    <li>Deklarácia súladu (DoC) odkazujúca na správnu smernicu EÚ</li>
+    <li>Certifikát CE od notifikovanej osoby</li>
+    <li>Testovací report z akreditovaného laboratória</li>
+    <li>Bezpečnostné listy materiálov (MSDS)</li>
+    <li>Deklarácia súladu REACH</li>
+    <li>Kusovník so sledovateľnosťou dodávateľov</li>
+    <li>Report z inšpekcie továrne</li>
+  </ul>
+
+  <h2>4. Vyjednávanie MOQ</h2>
+  <p>MOQ nafukovacích dosiek SUP určuje výrobná cesta a konfigurácia projektu, nie hádanie. Všetky projekty OEM/ODM Vatrad sledujú tri odlišné množstevné fázy — vzorka, pilot a séria — a kompletná logika výpočtu je vysvetlená v našom <a href="/oem-moq-guide">sprievodcovi MOQ a flexibilným brandingom</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Výrobná cesta</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Časová os</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Vývoj vzorky (podľa dizajnu)</td><td class="p-3 border">1 – 2 ks</td><td class="p-3 border">Vzorky do 7 – 12 dní</td></tr>
+      <tr><td class="p-3 border font-medium">Pilotná objednávka (existujúce platformy)</td><td class="p-3 border">20 – 50 ks</td><td class="p-3 border">Validácia trhu so skladovými materiálmi</td></tr>
+      <tr><td class="p-3 border font-medium">Štandardná sériová šarža (podľa dizajnu)</td><td class="p-3 border">90 – 100+ ks</td><td class="p-3 border">25 – 35 dní po PO a akonte</td></tr>
+      <tr><td class="p-3 border font-medium">Úplne vlastná forma / súkromná značka</td><td class="p-3 border">Potvrdené podľa konfigurácie projektu</td><td class="p-3 border">Pridáva 15 – 20 dní na nástroje</td></tr>
+    </tbody>
+  </table>
+  <p>Množstvá výroby vzorky, pilotu a série sú odlišné: vývoj vzorky (1–2 ks) validuje stavbu, pilotné objednávky (20–50 ks) testujú trh na existujúcich platformách a štandardná sériová výroba beží 90–100+ ks na šaržu z plnej 150 m role drop-stitch látky — s objemovými cenovými úrovňami rastúcimi s veľkosťou objednávky. Získajte výpočet MOQ, lehotu a platobné podmienky pre vašu konkrétnu dosku písomne, než sa zavážete dodávateľovi.</p>
+
+  <h2>5. Logistika a preprava</h2>
+  <p>Bežné Incoterms: <strong>FOB</strong> (Továreň doručí na odchodový prístav – najbežnejšie), <strong>EXW</strong> (Kupujúci zabezpečuje celú prepravu od brány továrne), <strong>CIF</strong> (Továreň platí prepravu a poistenie do cieľového prístavu).</p>
+  <p>Nafukovacie produkty sú nízke hmotnosti a vysokého objemu – objemová hmotnosť (DIM) často určuje cenu prepravy. Vyžiadajte si vypackované balenie vo vákuu, ktoré zníži objem o 50–60%. Námorná preprava z Číny do EÚ zvyčajne trvá 25–35 dní a 7–12 dní na západné pobrežie USA — navrch k 25–35-dňovej výrobnej lehote.</p>
+
+  <h2>6. Bežné úskalia</h2>
+  <ul>
+    <li><strong>Žiadny audit továrne:</strong> Vždy vykonajte alebo objednajte audit treťou stranou (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Iba ústne špecifikácie:</strong> Detailný technický špecifikačný list podpísaný oboma stranami</li>
+    <li><strong>Preskočenie schválenia vzorky:</strong> Písomné schválenie vzoriek pred sériovou výrobou</li>
+    <li><strong>Žiadna QC počas výroby:</strong> Inšpekcia treťou stranou počas výroby (DUPRO) a pred odoslaním (PSI)</li>
+    <li><strong>Ignorovanie súladu:</strong> Overte označenie CE (smernica 2013/53/EU) a dokumentáciu špecifickú pre trh pred výrobou</li>
+  </ul>
+
+  <h2>7. Prečo Vatrad</h2>
+  <p>Vatrad vyrába nafukovacie dosky SUP OEM/ODM od roku 2012. So zariadením s rozlohou 12 500 m&sup2; certifikovaným ISO 9001, 25+ inžiniermi a certifikáciou CE pre modely smerujúce na trhy EÚ (rozsah potvrdený podľa projektu) spĺňame každé kritérium v tomto sprievodcovi. Novým partnerom ponúkame skúšobné MOQ a kompletné balíky dokumentácie súladu.</p>
+  <p>Prezrite si naše <a href="/oem-manufacturing">služby výroby nafukovacích SUP OEM/ODM</a> alebo si prejdite <a href="/factory">výrobnú halu s rozlohou 12 500 m&sup2;</a> a pozrite vybavenie a QC procesy za každým krokom vyššie.</p>
+
+cta:
+  title: 'Pripravení začať so sourcingom?'
+  subtitle: 'Kontaktujte náš tím OEM a prediskutujte požiadavky vášho projektu.'
+  button_text: 'Vyžiadať ponuku'
+  button_link: /contact

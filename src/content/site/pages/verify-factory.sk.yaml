@@ -1,0 +1,81 @@
+meta:
+  title: 'Overte našu továreň SUP | Návšteva, audit a inšpekcia v Qingdao'
+  description: 'Ako overiť továreň SUP pred záväzkom: naplánujte návštevu továrne, vykonajte audit alebo inšpekciu treťou stranou a preskúmajte záznamy QC, sledovateľnosť šarží a certifikácie v Qingdao v Číne.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'verify SUP factory'
+    - 'SUP factory visit Qingdao'
+    - 'SUP factory audit'
+    - 'third-party SUP inspection'
+    - 'inflatable paddle board factory verification'
+
+hero:
+  tagline: Overenie továrne
+  title: 'Overte továreň SUP pred záväzkom'
+  subtitle: 'Továrni by ste nemali veriť naslepo. Naplánujte návštevu, vykonajte nezávislý audit alebo inšpekciu a preskúmajte certifikáty, záznamy QC a sledovateľnosť šarží pred prvou objednávkou — všetko je otvorené pre vážnych kupujúcich.'
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Závod iSupfactory je zariadenie s rozlohou 12 500 m² v Qingdao v čínskej provincii Shandong s viac než 350 pracovníkmi, 4 automatizovanými výrobnými linkami a 4 špecializovanými dielňami. Kupujúci ho môžu overiť štyrmi spôsobmi: návštevou závodu po celý rok, spoluorganizovaním alebo vyžiadaním auditov (BSCI, ISO 9001), inšpekciou treťou stranou (SGS, TÜV, BV, Intertek; vzorkovanie podľa ISO 2859-1 Level II) alebo preskúmaním zdokumentovaných dôkazov — certifikátov, 100-bodových montážnych checklistov, správ z 24-hodinových tlakových skúšok pri 18,0 PSI a 10-ročnej sledovateľnosti šarží v ERP podľa sériového štítka.'
+  verified: 'september 2026'
+
+features:
+  title: Spôsoby overenia továrne
+  subtitle: 'Štyri cesty overenia, každú zabezpečí váš projektový špecialista — vyberte jednu alebo ich skombinujte.'
+  items:
+    - title: Naplánujte návštevu továrne
+      description: 'Hostíme návštevy kupujúcich v Qingdao po celý rok, s odvozom z letiska a prehliadkou výrobných priestorov podľa vašich termínov. NDA je vítaná kedykoľvek.'
+      icon: 'tabler:map-pin'
+    - title: Audit treťou stranou
+      description: 'Správy z auditov BSCI a ISO 9001 sú k dispozícii na žiadosť a spoluorganizované audity sú vítané, aby ste mohli prejsť výrobu s audítorom.'
+      icon: 'tabler:clipboard-check'
+    - title: Nezávislá inšpekcia
+      description: 'Inšpekcia pred odoslaním alebo počas výroby so SGS, TÜV, BV alebo Intertek podľa vzorkovania ISO 2859-1 Level II — na vaše náklady, zabezpečená nami, reportovaná priamo vám.'
+      icon: 'tabler:zoom-check'
+    - title: Kontrola dokumentácie
+      description: 'Kópie certifikátov, záznamy vstupnej/medzioperačnej/záverečnej kontroly, správy z tlakových skúšok a súbory sledovateľnosti šarží zdieľané pred vaším záväzkom.'
+      icon: 'tabler:file-search'
+    - title: Živá video prehliadka
+      description: 'Nemôžete ešte cestovať? Prejdeme výrobnú halu na živom hovore — spracovanie drop-stitch, zváranie, tlač, montáž, testovanie a balenie — skôr než zadáte objednávku.'
+      icon: 'tabler:device-camera-phone'
+
+faq_section:
+  tagline: Otázky overenia
+  title: Otázky a odpovede k overeniu a inšpekcii továrne
+  questions:
+    - q: Kde je továreň?
+      a: 'Závod je v Qingdao v čínskej provincii Shandong — zariadenie s rozlohou 12 500 m² s viac než 350 pracovníkmi, 4 automatizovanými linkami a 4 špecializovanými dielňami. Adresa a mapa sa zdieľajú s overenými kupujúcimi pri plánovaní návštevy a adresa odberu sa objavuje v zmluvách, audite BSCI a vývoznej dokumentácii.'
+    - q: Čo továreň vyrába?
+      a: 'Nafukovacie dosky SUP — od inžinierstva trupu a spracovania drop-stitch jadra po grafiku, montáž, testovanie a exportné balenie. Všetky kľúčové procesy SUP prebiehajú pod jednou strechou.'
+    - q: Ktoré procesy sa vykonávajú interne?
+      a: 'Dizajn trupu, dimenzionálne inžinierstvo, spracovanie drop-stitch jadra, RF zváranie, tlač grafiky, výsekovanie EVA podložiek, nástroje pre vlastné formy, montáž, testovanie a balenie sú všetky interne. Príslušenstvo a niektoré suroviny pochádzajú od certifikovaných dodávateľov a kompletujú sa interne kvôli sledovateľnosti.'
+    - q: Môžu kupujúci navštíviť továreň?
+      a: 'Áno. Návštevy kupujúcich hostíme v Qingdao po celý rok. Odvoz z medzinárodného letiska Qingdao Jiaodong a kompletnú prehliadku výrobných priestorov zabezpečí váš projektový špecialista.'
+    - q: Môžu kupujúci zabezpečiť inšpekciu treťou stranou?
+      a: 'Áno. Inšpekcie SGS, TÜV, BV a Intertek sú vítané pred výrobou alebo počas nej. Inšpekcia pred odoslaním používa vzorkovanie podľa ISO 2859-1 Level II a správa sa vám posiela priamo od inšpekčného orgánu.'
+    - q: Môžu kupujúci vyžiadať dokumentáciu QC?
+      a: 'Áno. Kópie certifikátov, záznamy vstupnej/medzioperačnej/záverečnej kontroly, správy z 24-hodinových tlakových skúšok pri 18,0 PSI a 100-bodový montážny checklist sa vydávajú podľa šarže na žiadosť.'
+    - q: Ako sa spravuje sledovateľnosť šarží?
+      a: 'Každá doska nesie sériový štítok. Šarže sa zaznamenávajú v 10-ročnom ERP zázname, ktorý prepojuje rolu látky, materiály, dátum výroby, operátorov a výsledky testov s každým sériovým číslom.'
+    - q: Ako sa používa schválená vzorka?
+      a: 'Schválená vzorka sa stáva výrobnou referenciou. Materiály, rozmery, grafika, príslušenstvo a úprava sa na každej QC bráne porovnávajú s ňou, takže výroba zodpovedá tomu, čo ste schválili.'
+    - q: Ako sa kontroluje kvalita výroby?
+      a: 'Sedemetapový systém kvality (uzly 01–07) obsahuje vstupnú kontrolu materiálov, kontroly počas výroby a záverečné inšpekčné brány, s 24-hodinovými tlakovými skúškami pri 18,0 PSI (automatické zamietnutie pri poklese nad 0,50 PSI) a uvoľnením na konci linky podľa vzorkovania ISO 2859-1 Level II.'
+
+cta:
+  title: 'Najprv overte, potom sa zaviažte'
+  subtitle: 'Rezervujte prehliadku závodu alebo vyžiadajte overovacie dokumenty — projektový špecialista odpovie do jedného pracovného dňa.'
+  actions:
+    - variant: primary
+      text: Naplánujte overovací hovor k továrni
+      href: /contact
+    - text: Centrum dôkazov — dôkazy továrne
+      href: /proof-center
+    - text: Checklist auditu továrne
+      href: /factory-audit-checklist
+    - text: Dôvera OEM a záruky továrne
+      href: /oem-trust-assurance
+    - text: Kvalita a skúšky
+      href: /quality
+    - text: Továreň a výroba
+      href: /factory

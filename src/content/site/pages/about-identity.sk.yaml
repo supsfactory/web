@@ -1,0 +1,91 @@
+meta:
+  title: 'O iSupfactory — Identita značky, výrobná divízia skupiny Qingdao Vatrad Group | iSupfactory'
+  description: 'Identita značky iSupfactory: výrobná divízia nafukovacích SUP a námorných nafukovacích výrobkov. Lokalita továrne, právna entita, certifikácie a pozicionovanie značky.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'iSupfactory identity'
+    - 'Qingdao Vatrad Group'
+    - 'Vatrad SUP manufacturer'
+    - 'SUP factory Laixi Qingdao'
+    - 'inflatable SUP manufacturer China'
+    - 'OEM SUP factory identity'
+
+hero:
+  tagline: 'Identita značky'
+  title: 'Kto je iSupfactory?'
+  subtitle: 'iSupfactory je výrobná značka orientovaná na kupujúcich spoločnosti Vatrad, námorná výrobná divízia spoločnosti Qingdao Vatrad Group Co., Ltd. — výrobca nafukovacích SUP a námorných nafukovacích výrobkov v Laixi v Qingdao v Číne. Vyrábame výhradne pod značkami našich klientov a v žiadnom trhu s nimi nekonkurujeme.'
+
+answer:
+  label: 'Stručne'
+  text: 'Právna entita: Qingdao Vatrad Group Co., Ltd. Výrobná divízia: Vatrad (značka iSupfactory). Továreň: Laixi, Qingdao, Shandong, Čína. Rozsah: OEM, ODM a výroba so súkromnou značkou nafukovacích dosiek SUP, pádiel a námorných nafukovacích výrobkov. Certifikácie: ISO 9001:2015, CE (modely určené pre EÚ), BSCI, REACH, RoHS. Nepredávame pod vlastnou značkou — každá doska, ktorú vyrobíme, nesie značku kupujúceho.'
+  verified: 'september 2026'
+
+identity_detail:
+  tagline: Právne a organizačné
+  title: 'Právna entita a štruktúra'
+  subtitle: 'Plná transparentnosť v korporátnej štruktúre, rozsahu výroby a certifikáciách.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: L
+      icon_bg: blue
+      title: 'Právna entita'
+      desc: 'Qingdao Vatrad Group Co., Ltd. — zmluvná entita pre všetky výrobné zmluvy, objednávky a vývoznú dokumentáciu. Registrovaná v Qingdao v Shandongu v Číne.'
+    - icon: M
+      icon_bg: green
+      title: 'Výrobná divízia'
+      desc: 'Vatrad pôsobí ako námorná výrobná divízia pod Qingdao Vatrad Group. iSupfactory je značka orientovaná na kupujúcich, používaná pre medzinárodné výrobné služby OEM, ODM a súkromnej značky.'
+    - icon: F
+      icon_bg: purple
+      title: 'Lokalita továrne'
+      desc: 'Laixi, Qingdao, Shandong, Čína. Výrobné zázemie s celkovou rozlohou 12 500 m² vrátane viac ako 10 000 m² výrobných plôch, so 4 výrobnými linkami, CNC rezaním, RF zváraním, tlakovou testovacou laboratóriou a skladom materiálu. 120 km od prístavu Qingdao.'
+
+manufacturing_scope:
+  heading: 'Rozsah výroby'
+  body: |
+    Náš rozsah výroby pokrýva celý výrobný reťazec pre nafukovacie SUP a námorné výrobky — od vstupnej kontroly surovín po finálne balenie a vývoznú dokumentáciu.
+
+    - **Produktové kategórie**: Nafukovacie dosky SUP (all-around, touring, surf, rybárske, jogové, pretekárske), nafukovacie kajaky, nafukovacie člny, pádla, pumpy a príslušenstvo.
+    - **Typy konštrukcie**: Jednovrstvé PVC, dvojvrstvé PVC, drop-stitch jadro s PVC plášťom. Vlastné konštrukčné špecifikácie podľa projektu.
+    - **Modely spolupráce**: OEM (dizajn vlastnený kupujúcim), ODM (vyvinuté v továrni podľa briefu kupujúceho), súkromná značka/co-branding (značka aplikovaná na overené platformy).
+    - **Certifikácie**: ISO 9001:2015 (manažérstvo kvality továrne), CE (modely určené pre EÚ, rozsah podľa projektu), BSCI (sociálny súlad), REACH (chemická bezpečnosť), RoHS (obmedzené látky).
+    - **Výrobná kapacita**: 120 000+ dosiek ročne, približne 10 000 ks mesačného výstupu na 4 automatizovaných linkách. Zväčšenie kapacity možné s predstihovým plánovaním.
+
+brand_positioning:
+  heading: 'Pozicionovanie značky'
+  body: |
+    iSupfactory zaujíma špecifickú pozíciu na trhu — nie sme značka, sme výrobca. Toto rozlíšenie formuje každý aspekt nášho pôsobenia:
+
+    - **Nikdy nepredávame pod vlastnou značkou.** Každá doska, ktorú vyrobíme, nesie značku kupujúceho. V žiadnom trhu a v žiadnom kanáli nekonkurujeme našim klientom. Táto politika je nepodpateľná.
+    - **Nie sme obchodná spoločnosť.** Továreň prevádzkujeme sami. Kontrola kvality, inžinierstvo, výrobné plánovanie a vývozná dokumentácia sa riadia interne. Medzi vašou objednávkou a výrobnou halou nie sú žiadni sprostredkovatelia.
+    - **Špecializujeme sa na nafukovacie výrobky.** To nie je vedľajšia činnosť ani jedna produktová kategória medzi mnohými. Nafukovacie SUP a námorné výrobky sú našou hlavnou kompetenciou. Každý stroj, každý proces a každá QC brána je optimalizovaná pre túto produktovú kategóriu.
+    - **Obsluhujeme profesionálnych kupujúcich.** Našimi klientmi sú značky, distribútori, prevádzkovatelia rezortov, kluby a školy — nie jednotliví spotrebitelia. Naše ceny, štruktúra MOQ, dokumentácia a komunikácia sú navrhnuté pre B2B vzťahy.
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'ŠPECIFIKÁCIE OVERENÉ'
+  body: 'Všetky organizačné a výrobné tvrdenia na tejto stránke sú overiteľné. Certifikát ISO 9001, správa BSCI, obchodná licencia a registračné dokumenty továrne sú k dispozícii na žiadosť. Návštevy továrne sú vítané. Špecifikácie naposledy overené v septembri 2026.'
+
+faqs:
+  tagline: Časté otázky
+  title: 'Identita značky — časté otázky'
+  items:
+    - q: 'Je iSupfactory samostatná spoločnosť oddelená od Qingdao Vatrad Group?'
+      a: 'Nie. iSupfactory je značka orientovaná na kupujúcich spoločnosti Vatrad, ktorá je námornou výrobnou divíziou spoločnosti Qingdao Vatrad Group Co., Ltd. Právnou zmluvnou entitou pre všetky objednávky je Qingdao Vatrad Group Co., Ltd. Továreň, tím a systém kvality sú jedna operácia.'
+    - q: 'Predávate dosky pod vlastnou značkou?'
+      a: 'Nie. Vyrábame výhradne pod značkami našich klientov a v žiadnom trhu s nimi nekonkurujeme. Toto je základná politika — nie dočasné postavenie. Ak na trhu nájdete dosku so značkou iSupfactory, nie je z našej továrne.'
+    - q: 'Môžem navštíviť továreň?'
+      a: 'Áno. Návštevy továrne sú vítané a vieme zabezpečiť štruktúrovaný audit pokrývajúci celý výrobný proces, QC brány, sklad materiálu a kontrolu dokumentácie. Kontaktujte nás a naplánujeme návštevu.'
+    - q: 'Aký je vzťah medzi Vatrad a iSupfactory?'
+      a: 'Vatrad je názov výrobnej divízie v rámci Qingdao Vatrad Group. iSupfactory je medzinárodná značka orientovaná na kupujúcich, používaná pre výrobné služby OEM, ODM a súkromnej značky. Odkazujú na tú istú operáciu — námornú výrobnú divíziu v Laixi v Qingdao.'
+
+cta:
+  title: 'Pripravení overiť našu továreň?'
+  subtitle: 'Vyžiadajte si dokumentáciu, naplánujte návštevu továrne alebo začnite svoj projektový brief. Plná transparentnosť, bez výnimiek.'
+  actions:
+    - variant: primary
+      text: Vyžiadať dokumentáciu
+      href: /contact#project-brief
+    - text: Overiť certifikácie a systém kvality
+      href: /proof-center
+    - text: Proces OEM onboardingu
+      href: /oem-onboarding-guide

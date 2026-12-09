@@ -1,0 +1,347 @@
+meta:
+  title: 'Továreň a výroba — Nafukovacie SUP OEM'
+  description: 'Prehliadka továrne Vatrad: závod s rozlohou 12 500 m² s rezaním, RF zváraním, tlačou, montážou a laboratóriom kvality pre výrobu nafukovacích SUP OEM/ODM.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Továreň
+  title: Továreň a výroba
+  subtitle: Továreň SUP s rozlohou 12 500 m2 v Qingdao v Číne — výroba vlastných SUP od surového PVC materiálu po hotovú nafukovaciu pádlovú dosku
+
+answer:
+  label: 'Priama odpoveď'
+  text: 'Certifikovaná továreň nafukovacích SUP v Qingdao v Číne: ISO 9001, ISO 25649, BSCI, CE, REACH a RoHS. Závod s rozlohou 12 500 m² v 4 špecializovaných dielňach, 350+ pracovníkov, 120 000+ vyrobených dosiek ročne (10 000 dosiek/mesiac na 4 automatizovaných linkách). Každá doska sa testuje na tlak 18,0 PSI počas 24 hodín, prechádza 100-bodovým montážnym checklistom a nesie 10-ročnú sledovateľnosť materiálov.'
+  verified: 'september 2026'
+
+intro:
+  - Ako výrobná divízia spoločnosti **Qingdao Vatrad Group Co., Ltd.** kontroluje Vatrad každú etapu výroby nafukovacích SUP — od príchodu surových PVC materiálov po finálnu predexpedičnú inšpekciu hotovej pádlovej dosky. Náš výrobný areál v Hospodárskej rozvojovej zóne Qingdao zaberá 12 500 štvorcových metrov a obsahuje vyhradené dielne na rezanie PVC, lepenie drop-stitch jadier, digitálnu tlač SUP, finálnu montáž a testovanie kvality.
+  - Integráciou dizajnu, inžinierstva, prototypovania, výroby a testovania pod jednou strechou odstraňujeme neefektívnosť kontraktnej výroby a udržiavame priamu kontrolu nad kvalitou spracovania, výberom materiálov a dodacími termínmi. Každý SUP, ktorý opustí našu dielňu, postavili naši ľudia, na našom vybavení, podľa našich štandardov.
+
+stats:
+  - value: 12 500 m2
+    label: Výrobná plocha
+  - value: 350+
+    label: Kvalifikovaných pracovníkov
+  - value: 120 000+
+    label: Ročne vyrobených SUP
+  - value: ISO 9001
+    label: Certifikácia kvality
+
+intelligence_tagline: Inteligencia továrne
+intelligence_title: Preskúmajte naše výrobné schopnosti
+
+intelligence_cards:
+  - title: Výrobná kapacita
+    icon: C
+    icon_bg: blue
+    desc: 'Závod s rozlohou 12 500 m² produkujúci 120 000+ SUP/rok naprieč líniami dosiek SUP a bezpečnostného vybavenia. 350+ pracovníkov, 2 zmeny.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: vzorka 1–2 / pilot 20–50 / séria 90–100+'
+      - label: Lehota
+        value: '25–35 dní'
+    link: /factory/capacity
+    link_label: Kompletné detaily kapacity →
+  - title: Laboratórium kvality a testovanie
+    icon: Q
+    icon_bg: green
+    desc: 'Nezávislé QC laboratórium so 4 testovacími fázami: inšpekcia surovín (ťah, trhanie, UV), 24-hodinové držanie tlaku pri 18,0 PSI, odlúpací test švov a verifikácia ohybovej tuhosti každej dosky.'
+    metrics:
+      - label: Vybavenie laboratória
+        value: 'Ťahový tester, teplotná komora, nádrž na netesnosti'
+      - label: Štandardy
+        value: 'QMS: ISO 9001; Trh: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Postupy a vybavenie laboratória →'
+  - title: Schopnosti OEM/ODM
+    icon: O
+    icon_bg: purple
+    desc: 'Komplexné služby OEM/ODM: dizajn vlastných foriem, balenie so súkromnou značkou, vlastné farby dosiek, grafika paluby (digitálna tlač a sieťotlač) a exportné balenie.'
+    metrics:
+      - label: Certifikácie
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Vývozné trhy
+        value: '50+ krajín'
+    link: /factory/oem-capability
+    link_label: 'Kompletné služby OEM →'
+  - title: Štandardy inšpekcie kvality
+    icon: I
+    icon_bg: orange
+    desc: 'Projektovo špecifické inšpekčné kritériá kvality naprieč IQC, IPQC, FQC a OQC: verifikácia neprievzdušnosti, vizuálne a rozmerové kontroly, potvrdenie príslušenstva, sledovateľnosť šarží a podpis predexpedičného uvoľnenia — plus kontrolovaná nezhoda neprievzdušnosti a riadenie prepracovania.'
+    metrics:
+      - label: Pokrytie
+        value: 'Materiály → finálne balenie'
+      - label: Na stiahnutie
+        value: 'QC protokol, PSI správa a dokumenty prepracovania (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Inšpekčné štandardy a stiahnutia →'
+  - title: Štandard kontroly zmien prepracovania
+    icon: C
+    icon_bg: blue
+    desc: 'Formálna kontrola zmien ISO 9001 pre parametre prepracovania: ECR, klasifikácia rizík, matica schvaľovania naprieč oddeleniami, 9-kroková uzavretá slučka, kvantifikovaná technická validácia (18,0 PSI, 24 h držanie, ΔP ≤ 0,2 PSI) a poistky Poka-Yoke — s dvojjazyčnou SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokument
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Na stiahnutie
+        value: 'SOP kontroly zmien a príloha vykonávania (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Štandard kontroly zmien a stiahnutia →'
+  - title: Kontrola nezhodných produktov
+    icon: N
+    icon_bg: purple
+    desc: 'ISO 9001:2015 článok 8.7 kontrola nezhodných výstupov: registrácia NCR, karanténa a zadržanie, dispozícia podľa závažnosti (podpis linky / QC manažér + technický inžinier / MRB), kontrolované prepracovanie pod pokynmi SRI, nezávislá 100% reinšpekcia a sledované zničenie — video šrotu uložené pod SHA-256.'
+    metrics:
+      - label: Štandard
+        value: 'ISO 9001:2015 článok 8.7'
+      - label: Šrotový certifikát
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Kontrola nezhôd a stiahnutia →'
+  - title: 7-stupňový priebeh kontroly kvality
+    icon: Q
+    icon_bg: green
+    desc: 'Kompletný projektový priebeh kontroly kvality brána po bráne: Plánovanie kvality (PPM) → Inšpekcia vstupného materiálu → Kontrola v procese a prvý kus → Nafúknutie a neprievzdušnosť → Finálna inšpekcia → Balenie a PSI → Uvoľnenie zásielky a sledovateľnosť. Každá brána ukazuje, čo sa kontroluje, ako sa posudzuje a ktorá dvojjazyčná správa vzniká.'
+    metrics:
+      - label: Brány
+        value: '01 → 07'
+      - label: Na stiahnutie
+        value: 'Dokumentácie správ na bránu (PDF)'
+    link: /quality
+    link_label: 'Preskúmať 7-stupňový priebeh →'
+
+workshops_section:
+  tagline: Dielne
+  title: Výrobné dielne
+  workshops:
+    - title: Rezanie PVC a príprava materiálu
+      description: Automatické CNC rezačky spracúvajú PVC, Hypalon a drop-stitch látky s presnosťou pod milimeter. Počítačom optimalizované rozvrhnutie minimalizuje odpad materiálu a zaisťuje, že každý panel spĺňa rozmerovú špecifikáciu pred zváraním.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: CNC rezačka PVC pripravujúca panely látky nafukovacieho SUP v továrni Qingdao
+    - title: Zváranie trubíc a tepelné utesnenie
+      description: Vyhradená zváracia dielňa s tepelnými utesňovacími strojmi  a RF dielektrickými lismi. Teplovzdušné utesňovače lepia a spájajú komory PVC trubíc, zatiaľ čo RF zvary vytvárajú vysokopevnostné neprievzdušné švy, ktoré prekračujú požiadavky.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: RF zvárací stroj utesňujúci komory trubíc nafukovacej loďky v továrni Qingdao
+    - title: Lepenie drop-stitch jadra
+      description: Jadrá drop-stitch dosiek SUP sa lepia na vonkajšie PVC lamináty tepelnou lamináciou. Tisíce interných polyesterových vlákien spájajú hornú a spodnú vrstvu a vytvárajú pevnú štruktúru pri 12-15 PSI. Bočné pásky sú triple-layer fúzne zlepené pre pevnosť hrán.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Výrobná linka nafukovacích SUP so zariadením na lepenie drop-stitch jadier v továrni Qingdao
+    - title: Tlač a dekorácia SUP
+      description: Dosky SUP sa dekorujú digitálnou tlačou  pre plnofarebnú grafiku a sieťotlačou  pre logá a opakujúce sa vzory. Digitálne tlačiarne produkujú dizajny paluby v fotografickej kvalite, zatiaľ čo sieťotlač dodáva odolné, výrazné značkové prvky.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Interiér výrobného oddelenia v továrni nafukovacích SUP v Qingdao
+    - title: Finálna montáž a vybavenie
+      description: Montážna linka, kde sa na každú dosku SUP inštalujú ventily, D-krúžky, držiadla, upevnenia plutví a palubné podložky. Každá doska sa riadi 100-bodovým montážnym checklistom potvrdeným vedúcim tímu.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Výrobné oddelenie s montážnymi pracoviskami v továrni Qingdao
+    - title: Testovanie kvality a inšpekcia
+      description: Každá dokončená doska podstupuje povinné testovanie udržania vzduchu, verifikáciu odlúpania švov a kompletnú kontrolu systémov pred odoslaním. Naše laboratórium kvality pracuje nezávisle od výroby a podáva správy priamo manažmentu.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Tlakové testovanie nafukovacieho SUP na udržanie vzduchu pred odoslaním v továrni Qingdao
+
+equipment_section:
+  tagline: Vybavenie
+  title: Kľúčové výrobné vybavenie
+  view_full: Zobraziť kompletný zoznam vybavenia →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automatická CNC rezačka PVC
+      spec: CNC riadená, presnosť 0,1 mm
+    - name: Tepelný utesňovací stroj
+      spec: Horúci vzduch, 200 °C–300 °C, na lepenie trubíc
+    - name: RF dielektrický zvárací lis
+      spec: 15 kW, zváranie neprievzdušných švov
+    - name: Laminacný lis drop-stitch jadier
+      spec: Jadrá SUP do dĺžky 14 ft
+    - name: Digitálna tlačiareň
+      spec: Plnofarebná grafika paluby SUP
+    - name: Sieťotlačový stroj
+      spec: Viacfarebná tlač log
+
+qc_section:
+  tagline: Kontrola kvality
+  title: Proces testovania a zabezpečenia kvality
+  subtitle: Každá doska podstupuje povinné testovanie pred odoslaním. Naše laboratórium kvality pracuje nezávisle od výroby a podáva správy priamo manažmentu.
+  steps:
+    - step: '1'
+      title: Inšpekcia surovín
+      desc: PVC, Hypalon a drop-stitch látky podstupujú ťahové testovanie (), šírenie trhania a verifikáciu odolnosti voči UV skôr, než ktorákoľvek šarža vstúpi do výroby.
+    - step: '2'
+      title: 24-hodinový test udržania vzduchu
+      desc: Každá komora trubice sa nafúka na 18,0 PSI a drží 24 hodín. Pokles tlaku nad 0,50 PSI spustí automatické zamietnutie a reinšpekciu švu.
+    - step: '3'
+      title: Testovanie zaťaženia a vyváženia
+      desc: Dokončené dosky sa nafúkajú na menovitý tlak a kontrolujú sa na symetrické nadmutie, tuhosť pri 15 PSI a stabilitu pod zaťažením. Každá doska sa pred finálnou inšpekciou testuje vo vode v našom testovacom bazéne.
+
+oem_section:
+  tagline: Projekty OEM
+  title: Prípadové štúdie partnerstiev značiek a OEM
+  subtitle: Od konceptu po výrobu — ako pomáhame globálnym značkám spúšťať a škálovať ich línie nafukovacích SUP.
+  cases:
+    - challenge: Európsky outdoorový maloobchodník potreboval líniu SUP so súkromnou značkou s unikátnou grafikou paluby, ekologickým PVC a maloobchodným balením — všetko dodané za 60 dní.
+      solution: Vyvinuli sme vlastné súbory digitálnej tlače, sourcing REACH-compliant PVC a skomprimovali vzorkovanie z 3 kôl na 1 umiestnením dizajnového tímu priamo v našej továrni v Qingdao.
+      result: Výroba 25–35 dní od podpísaného PO s prvým dodaním v rámci 60-dňového okna uvedenia na trh. 2 400 ks v 4 SKU. Opakovaná objednávka bola podaná pred plným dodaním prvej šarže.
+      disclaimer: 'Anonymizované zhrnutie projektu — typ a rozsah projektu sú reprezentatívne; konkrétne výsledky nie sú nezávisle overiteľné.'
+    - challenge: Americký startup vodných športov potreboval výkonnostný drop-stitch SUP s vlastným tvarom, co-branded balením a certifikáciou BSCI pre umiestnenie v maloobchode.
+      solution: Adaptovali sme existujúcu SUP formu s upraveným obrysom, vyvinuli grafiku co-branded balenia a poskytli kompletnú auditovú dokumentáciu BSCI.
+      result: Úspešne umiestnené v kľúčových amerických outdoorových maloobchodoch so silným rozbehom — viac ako 5 000 predaných ks v 1. roku a 98% miera predaja.
+      disclaimer: 'Anonymizované zhrnutie projektu — typ a rozsah projektu sú reprezentatívne; konkrétne výsledky nie sú nezávisle overiteľné.'
+    - challenge: Austrálsky distribútor vyžadoval rozsah SUP s certifikáciou CE s vlastnými farbami a súlad s austrálskymi normami.
+      solution: Vyrobili sme predvýrobné vzorky s 4 farebnými variantmi a koordinovali testovanie súladu treťou stranou.
+      result: Rozsah 3 modelov SUP spustený na trhu AU/NZ. Následne výhra verejnej súťaže na 12 hliadkových SUP.
+      disclaimer: 'Anonymizované zhrnutie projektu — typ a rozsah projektu sú reprezentatívne; konkrétne výsledky nie sú nezávisle overiteľné.'
+
+faq_section:
+  tagline: FAQ
+  title: Časté otázky B2B a OEM
+  questions:
+    - q: Aké je minimálne objednávkové množstvo (MOQ) pre nafukovacie dosky SUP OEM?
+      a: 'MOQ sa potvrdzuje podľa konfigurácie projektu, nie ako pevné číslo — trup a nástroje, farebné varianty a PVC, grafika, balenie a príslušenstvo. Štandardná sériová výroba beží 90–100+ ks na šaržu z celej 150 m role drop-stitch, co-branding v malých sériách začína na 5–10 ks a každý projekt prechádza fázami vzorky (1–2 ks) a pilotu (20–50 ks). Kompletnú logiku výpočtu nájdete v našom sprievodcovi MOQ a flexibilnom brandingu.'
+    - q: Má Vatrad certifikáciu BSCI?
+      a: Áno. Naša továreň udržiava platnú certifikáciu sociálneho súladu BSCI (auditorská správa k dispozícii na žiadosť). Ďalej držíme ISO 9001 pre manažérstvo kvality. Certifikácia CE sa vzťahuje na modely určené pre trhy EÚ; rozsah sa potvrdzuje podľa projektu. Dokumentácia súladu REACH a RoHS sa poskytuje s každou objednávkou OEM.
+    - q: Aká je typická dodacia lehota objednávky OEM?
+      a: Štandardná dodacia lehota je 25–35 dní od potvrdeného PO a akonty pre hromadnú výrobu OEM. Vývoj vlastnej formy pridáva 15–20 dní na nástroje. Zrýchlená výroba je k dispozícii pre naliehavé objednávky a sezónne špičky. Prototypové vzorky sú zvyčajne hotové do 7–12 dní.
+    - q: Zabezpečujete vývoznú dokumentáciu?
+      a: Áno. Náš tím riadi vývoznú dokumentáciu a colné vybavenie interne a dodávame do 50+ krajín naprieč trhmi EÚ, USA, AU a Ázie.
+
+b2b_moq: 'MOQ potvrdené podľa konfigurácie projektu: vzorka 1–2, pilot 20–50, séria 90–100+ (na 150 m rolu); co-branding v malých sériách od 5–10 ks.'
+
+production_flow:
+  tagline: Výrobný priebeh
+  title: Od materiálu po hotovú dosku
+  subtitle: Každá doska prechádza 6 výrobnými fázami s QC kontrolnými bodmi v každom kroku. Žiadne skratky, žiadne vynechané inšpekcie.
+  stages:
+    - stage: '01'
+      title: Príjem materiálu a vstupná QC
+      description: 'Všetky vstupné materiály sa zaznamenávajú podľa čísla šarže/lotu v našom ERP systéme. Role PVC látky, drop-stitch jadrá, ventily, lepidlá a kovanie sú v karanténe až do potvrdenia QC.'
+      qc_check: 'Pevnosť v ťahu (ASTM D751), odolnosť voči trhaniu (ISO 4674), meradlo hrúbky, viskozita lepidla, sken vizuálnych vád'
+      qc_threshold: '100% šarží testovaných. Zamietnuť, ak ťah < 90% špecifikácie, trhanie < minimálnej špecifikácie alebo akákoľvek vizuálna vada'
+      responsibility: Vstupný QC tím (3 inšpektori)
+    - stage: '02'
+      title: CNC rezanie a príprava materiálu
+      description: 'Počítačom optimalizované rozvrhnutie ukladá panely na PVC materiál na minimalizáciu odpadu. Automatické CNC rezačky udržiavajú polohovú presnosť 0,1 mm.'
+      qc_check: 'Rozmerová kontrola voči CAD DXF súborom, inšpekcia kvality hrán, verifikácia počtu panelov'
+      qc_threshold: 'Každý 20. panel meraný. Tolerancia ±0,5 mm. Zamietnuť šaržu, ak >2% mimo tolerancie'
+      responsibility: Vedúci rezacej dielne
+    - stage: '03'
+      title: Zváranie a lepenie drop-stitch
+      description: 'Drop-stitch jadrá sa lepia na vonkajšie PVC lamináty tepelnou lamináciou. Komory trubíc sa zvarujú RF alebo teplovzdušným zváraním. Bočné pásky sú triple-layer fúzne zlepené.'
+      qc_check: 'Odlúpací test každých 50 ks (ASTM D751), meranie šírky zvaru, preskúmanie logu teploty horúceho vzduchu, vizuálna inšpekcia švov pod protisvetlom'
+      qc_threshold: 'Minimálna odlupovacia pevnosť 8 N/cm. Tolerancia šírky zvaru ±1 mm. Akýkoľvek viditeľný kanálik = zamietnutie'
+      responsibility: Zváracia QC (2 inšpektori na zmenu)
+    - stage: '04'
+      title: Montáž a vystrojenie
+      description: 'Dosky prechádzajú na finálnu montáž, kde sa spájajú všetky komponenty: panely paluby a trupu zlúčené, ventily inštalované, D-krúžky, držiadla, upevnenia plutví a upevnenie prepravného vaku. Každý kus sa riadi 100-bodovým montážnym checklistom.'
+      qc_check: 'Potvrdenie 100-bodového checklistu na kus, test funkcie ventilu (10 cyklov otvorenia/uzavretia), verifikácia momentu kovania, vizuálna inšpekcia'
+      qc_threshold: 'Politika nulových vád na bezpečnostne kritických položkách (ventily, D-krúžky, držiadla). Menšie kozmetické: AQL 2.5 (ISO 2859)'
+      responsibility: Vedúci montážneho tímu + QC linky
+    - stage: '05'
+      title: Tlakové testovanie a zadržanie kvality
+      description: 'Každá komora sa nafúka na 18,0 PSI (pre SUP s menovitým tlakom 12–15 PSI) a drží 24 hodín. Tlakové senzory zaznamenávajú spojito. Komory s poklesom tlaku nad 0,50 PSI sa zamietajú a posielajú na reinšpekciu švu.'
+      qc_check: 'Log 24-hodinového držania tlaku, kalibrácia senzorov overovaná denne, teplotne kompenzované čítanie tlaku, retest švu po oprave'
+      qc_threshold: 'Maximálne 0,50 PSI poklesu tlaku za 24 h pri stabilnej teplote. Každá komora nad touto hranicou = 100% retest celej výrobnej šarže'
+      responsibility: Laboratórium kvality (nezávislé od výroby, podáva správy manažmentu)
+    - stage: '06'
+      title: Finálna inšpekcia a balenie
+      description: 'Finálna vizuálna a funkčná inšpekcia. Povrchové vady, konzistentnosť farieb, verifikácia štítku/BIN, integrita balenia a kompletnosť príslušenstva. Kusy sa vákuovo zabalia, zoškatulia a paletizujú na nakládku do kontajnera.'
+      qc_check: 'Kompletná vizuálna inšpekcia, checklist príslušenstva na SKU, drop test balenia (1 m, náhodná vzorka), verifikácia skenu štítku/čiarového kódu'
+      qc_threshold: 'AQL 2.5 pre väčšie vady, AQL 4.0 pre menšie. Nulová tolerancia na bezpečnostné vady. 100% kusov vizuálne inšpektovaných'
+      responsibility: Finálny QC tím (4 inšpektori) + vedúci baliaceho tímu
+
+workforce:
+  tagline: Naši ľudia
+  title: Pracovná sila a odbornosť
+  engineers: 25+
+  engineers_detail: 'Inžinieri naprieč R&D, dizajnom foriem, materiálovým laboratóriom a výrobným inžinierstvom. Priemerne 7+ rokov vo výrobe nafukovacích výrobkov.'
+  shift_pattern: '2 zmeny/deň (07:00–15:30, 15:30–00:00). Voliteľná nočná zmena pre naliehavé objednávky.'
+  training: 'Mesačné QC školenia, kvartálne bezpečnostné cvičenia, ročné hodnotenie zručností. Noví zamestnanci absolvujú 40-hodinové zaškolenie pred prácou na výrobnej linke.'
+  departments:
+    - name: R&D a inžinierstvo
+      count: 25+
+      role: Produktový dizajn, inžinierstvo foriem, materiálové laboratórium
+    - name: Rezanie a príprava materiálu
+      count: 15
+      role: CNC rezanie, príprava panelov, manipulácia s materiálom
+    - name: Zváranie a laminácia
+      count: 40
+      role: RF zváranie, teplovzdušné zváranie, lepenie drop-stitch
+    - name: Lepenie jadier SUP
+      count: 30
+      role: Drop-stitch laminácia, tepelné lepenie, fúzia bočných pásov
+    - name: Montáž a vystrojenie
+      count: 35
+      role: Finálna montáž, inštalácia kovania, kontrola systémov
+    - name: Kontrola kvality
+      count: 12
+      role: Vstupná QC, QC v procese, finálna inšpekcia, laboratórne testovanie
+    - name: Logistika a balenie
+      count: 20
+      role: Balenie, nakládka kontajnerov, vývozná dokumentácia
+    - name: Manažment a administratíva
+      count: 15
+      role: Predaj, obstarávanie, HR, financie, súlad
+
+material_traceability:
+  tagline: Sledovateľnosť
+  title: Sledovanie materiálov a kontrola šarží
+  description: Každá šarža suroviny dostáva jedinečné číslo lotu v našom ERP systéme. Od príchodu cez výrobu po hotový produkt sa kusovník každej dosky spája späť s pôvodnou šaržou dodávateľa. To umožňuje plnú upstreamovú sledovateľnosť pre akýkoľvek dotaz na kvalitu alebo súlad.
+  system: Vlastné ERP (interný systém Qingdao Vatrad Group) + fyzické štítky šarží na každý pracovný príkaz
+  coverage: 100% výrobných materiálov — PVC, Hypalon, drop-stitch látka, lepidlá, ventily, kovanie, balenie
+  records_retained: 10 rokov (podľa požiadavky CE 2013/53/EU)
+  suppliers:
+    - material: Morské triedy PVC
+      source: Čínski a kórejskí dodávatelia
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japonský dodávateľ
+      certified: ISO 9001, REACH
+    - material: Drop-stitch látka
+      source: Interné tkanie + externý partner
+      certified: Interná QC + ISO 9001 dodávateľa
+    - material: Ventily a kovanie
+      source: Čínski dodávatelia OEM
+      certified: ISO 9001, certifikáty materiálov na šaržu
+
+qc_dashboard:
+  tagline: QC v číslach
+  title: Metriky kontroly kvality
+  subtitle: Skutočné údaje o úspešnosti/zlyhaní z našej výrobnej linky. Naše laboratórium kvality pracuje nezávisle od výroby a podáva správy priamo manažmentu.
+  stats:
+    - value: 100%
+      label: Kusov testovaných na tlak
+      detail: Každá doska, každá komora, každá šarža
+    - value: '<5%'
+      label: Maximálny prípustný pokles tlaku
+      detail: Za 24 h pri 18,0 PSI
+    - value: AQL 2.5
+      label: Prah väčších vád
+      detail: Podľa štandardu vzorkovania ISO 2859
+    - value: 24h
+      label: Trvanie držania tlaku
+      detail: Každá doska, každá komora
+    - value: 18 PSI
+      label: Testovací tlak vs. menovitý
+      detail: Bezpečnostná rezerva na každej komore
+    - value: 0%
+      label: Tolerancia na bezpečnostné vady
+      detail: Ventily, D-krúžky, švy, vztlak
+
+process_cta:
+  title: Pozrite si náš výrobný proces
+  desc: Sledujte SUP každou fázou výroby — od surového materiálu po dosku pripravenú na more.
+  label: Zobraziť výrobný proces →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'Dôkazy továrne — overené'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, QC inšpekčné záznamy, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'
+
+cta:
+  title: 'Preskúmajte našu továreň'
+  actions:
+    - text: Checklist auditu továrne
+      href: /factory-audit-checklist

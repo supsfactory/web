@@ -1,0 +1,513 @@
+meta:
+  title: 'Kontrola kvality vlastných SUP: 7-fázová inšpekcia | iSupfactory'
+  description: 'Ako sa kontroluje každá objednávka vlastných SUP: 7 inšpekčných brán od plánovania pred výrobou po uvoľnenie zásielky, so stiahnuteľnými dvojjazyčnými správami.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Kontrola kvality pre vlastné projekty
+  title: 'Kontrola kvality pre vlastné projekty nafukovacích SUP'
+  subtitle: 'Kvalita sa overuje voči schválenej vzorke, technickej špecifikácii, grafike, kusovníku a požiadavkám na balenie pre každý projekt — nie voči všeobecnému tvrdeniu. Od vstupných materiálov po uvoľnenie zásielky je náš inšpekčný proces štruktúrovaný tak, aby overoval zhodu výrobku na definovaných výrobných fázach. Poháňané skupinou QINGDAO VATRAD GROUP — továrnou nafukovacích SUP s rozlohou 12 500 m², ktorá stojí za Vatrad.'
+stats:
+  - value: 100%
+    label: Testované ks pri tlakovej skúške
+  - value: '7'
+    label: Kontrolných inšpekčných brán
+  - value: 18,0 PSI
+    label: 24-hodinové udržanie tlaku
+  - value: ISO 9001
+    label: Certifikovaná kvalita
+quality_basis:
+  tagline: Základ kvality
+  title: 'Čo definuje prijatie výrobku'
+  subtitle: 'Kritériá finálneho prijatia sa stanovujú pred uvoľnením výroby. Tieto riadené projektové dokumenty definujú, čo sa má vyrobiť, ako sa overujú kľúčové detaily a čo sa musí skontrolovať pred odoslaním — schválené s kupujúcim a zamknuté v Pláne kontroly kvality (QIP). Každá žiadosť o zmenu prechádza zdokumentovanou kontrolou zmien, nikdy nie potichu linkou.'
+  items:
+    - title: 'Schválená vzorka'
+      description: 'Fyzická referenčná doska podpísaná kupujúcim. Každá hotová doska sa s ňou porovnáva na rozmery, profil, tuhosť a povrchovú úpravu.'
+      icon: tabler:medal
+    - title: 'Technická špecifikácia'
+      description: 'Materiály, konštrukcia a výkresy rozmerov zamknuté na číslo revízie. FAI overuje prvý kus presne voči tejto revízii.'
+      icon: tabler:file-check
+    - title: 'Schválená grafika'
+      description: 'Grafika, tlačové farby a umiestnenie schválené a verziovo zamknuté pred rezaním, takže každá paluba odchádza vo vzhľade, ktorý značka schválila.'
+      icon: tabler:palette
+    - title: 'Kupujúcim schválený BOM'
+      description: 'Kusovník — doska, pádlo, pumpa, leash, taška, manuál — potvrdený kupujúcim. PSI kontroluje 100% kompletnosť sady voči tomuto BOM.'
+      icon: tabler:list-checks
+    - title: 'Požiadavky na balenie a označovanie'
+      description: 'Konštrukcia kartónov, označenie, čiarové kódy, obsah štítkov a prepravné značky fixované písomne. Čitateľnosť čiarových kódov a presnosť označenia sa overujú pri PSI.'
+      icon: tabler:package
+tests:
+  - title: Tlakové testovanie
+    description: Nafukovacie komory sa vystavujú tlakom presahujúcim odporúčané prevádzkové limity po dlhé obdobia. To overuje neprievzdušnosť a štrukturálnu integritu materiálu a švov a zaisťuje, že výrobok zvládne zamýšľané použitie aj prípadné prefúknutie bez poruchy alebo únikov.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Komora nafukovacieho SUP počas tlakovej skúšky na overenie neprievzdušnosti
+  - title: Nárazové testovanie
+    description: Výrobky sa vystavujú kontrolovaným nárazom rôznych závaží a uhlov. To posudzuje odolnosť materiálu proti prepichnutiu, trhlinám a poškodeniu pri kolíziách s prekážkami vo vode a dokazuje odolnosť a životnosť.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Nárazové testovacie zariadenie posudzuje odolnosť materiálu nafukovacej loďky proti prepichnutiu
+  - title: Testovanie odolnosti voči UV
+    description: Vzorky materiálu sa vystavujú zrýchlenému UV žiareniu na overenie, že zožltnú, nepopraskajú ani nestratia pevnosť. Každá šarža PVC sa pred použitím vo výrobe kontroluje na degradáciu slnečným žiarením.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: Vzorky PVC materiálu pod zrýchleným UV žiarením pri testovaní odolnosti
+  - title: Testovanie odolnosti voči oteru
+    description: Vzorky materiálu sa trenú o abrazívne povrchy stanovený počet cyklov pod kontrolovaným tlakom. To meria schopnosť materiálu odolať opotrebeniu opakovaným používaním, kontaktom s pieskom, kameňmi alebo inými povrchmi a zaisťuje dlhodobú odolnosť.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Tester oteru trením vzorku PVC látky na meranie odolnosti voči opotrebeniu
+  - title: Testovanie výkonu pri nízkych teplotách
+    description: Výrobky sa testujú v studenom prostredí na posúdenie funkčnosti a odolnosti v rôznych teplotných podmienkach, čo zabraňuje stvrdnutiu alebo praskaniu v studenejšej vode. Nevyhnutné pre loďky určené na zimné alebo vysokozemepisné použitie.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Nafukovací výrobok v chladnej komore pri testovaní výkonu pri nízkych teplotách
+  - title: Testovanie vztlaku a nosnosti
+    description: Výrobky sa testujú s rôznymi závažiami na určenie maximálnej nosnosti a zabezpečenie bezpečného nesenia používateľov a výbavy. Menovitá nosnosť každého modelu sa overuje pred uvoľnením.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Test vztlaku a nosnosti so závažiami na nafukovacom plavidle
+  - title: Testovanie manévrovateľnosti
+    description: Výrobky sa testujú na odozvu na pádlovanie alebo motory, pričom sa vyhodnocuje ráz otáčania a ľahkosť ovládania. Vodné skúšky overujú, že reálne správanie zodpovedá návrhovým špecifikáciám.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: Testovanie manévrovateľnosti na vode trupov nafukovacích SUP a loďiek
+  - title: Testovanie vodotesnosti
+    description: Kompletne zostavené výrobky sa ponárajú alebo vystavujú postreku vodou na kontrolu únikov cez švy, ventily alebo materiály. Každá loďka prechádza povinnou kontrolou vodotesnosti pred odoslaním.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Ponorný test vodotesnosti kontrolujúci švy a ventily na úniky
+qc_flow:
+  tagline: 7-fázový inšpekčný tok
+  title: 'Sedem riadených brán kvality od začiatku do konca'
+  subtitle: 'Každá brán nižšie je definovaná v projektovom Pláne kontroly kvality so svojím inšpekčným objektom, metódou, kritériami prijatia a výstupným záznamom. Dvojjazyčné sprievody správ sú skutočné riadené záznamy — otvorte ktorýkoľvek z nich a uvidíte reálnu štruktúru.'
+  obj_label: Inšpekčný objekt
+  method_label: Inšpekčná metóda
+  criteria_label: Kritériá prijatia
+  record_label: Výstupný záznam
+  stages:
+    - stage: STAGE 01
+      title: 'Plánovanie kvality projektu (PPM)'
+      summary: 'Porada pred výrobou zamkne rozsah, základné línie a inšpekčný plán pred štartom linky.'
+      checks:
+        - 'Názov výrobku, interný kód, SKU zákazníka, číslo objednávky a definícia šarže sa zaznamenajú.'
+        - 'Typ dosky, drop-stitch jadro, materiály, bočné pásy, EVA, ventily a systém plutiev sa špecifikujú.'
+        - 'Názov grafického súboru, verzia, farby, pozícia loga a tlačová plocha sa zamknú a schvália.'
+        - 'BOM — každá položka na sadu s množstvom, farbou, číslom dielu a pravidlami substitúcie — je schválený zákazníkom.'
+        - 'Balenie, označovanie, čiarové kódy, jazyk manuálov a opatrenia inšpekcie treťou stranou sa fixujú písomne.'
+      object: 'Rozsah projektu vs. požiadavky zákazníka — materiály, rozmery, grafika, balenie, cieľový trh a príslušné normy.'
+      method: 'Porada pred výrobou s predajom, inžinierstvom a QC; podpis zlatej vzorky; vydanie Plánu kontroly kvality (QIP) pre objednávku.'
+      criteria: 'Všetkých päť základných línií schválených a zamknutých pred štartom sériovej výroby. Neriešené položky blokujú uvoľnenie výroby.'
+      record: 'QIP + zápis z PPM, záznamy o schválenej vzorke.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Porada pred výrobou preskúmava zlatú vzorku a plán kontroly kvality pre objednávku OEM SUP
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Stiahnuť QIP (PDF)'
+    - stage: STAGE 02
+      title: 'Vstupná kontrola materiálu (IQC)'
+      summary: 'Surové materiály sa overujú voči schválenej špecifikácii dodávateľa ešte pred vstupom do výroby.'
+      checks:
+        - 'Drop-stitch látka, PVC role, bočný materiál a EVA palubné podložky sa kontrolujú voči schválenej vzorke — farba, hrúbka, gramáž a povrchové vady.'
+        - 'Ventily, plutové boxy, D-krúžky, držiadly a kovanie sa kontrolujú na typ, veľkosť, povrchovú úpravu, hrdzu a správnu funkciu.'
+        - 'Pumpy, pádla, leash, tašky a opravné sady sa overujú na model, farbu a projektovú konfiguráciu.'
+        - 'Certifikáty dodávateľov (COA), deklarácie materiálov a dokumenty súladu REACH/RoHS sa kontrolujú po šaržiach.'
+        - 'Nezhodné šarže sa dávajú do karantény a vracajú ešte predtým, než sa akýkoľvek materiál dostane na linku.'
+      object: 'Drop-stitch látka, PVC role, ventily, plutvy, príslušenstvo a baliace materiály voči schválenej špecifikácii a testovacím certifikátom dodávateľa.'
+      method: 'Vizuálne, rozmerové a hmotnostné kontroly; vzorkovanie šarží podľa AQL; kontrola certifikátov materiálov; vymáhanie zoznamu schválených dodávateľov.'
+      criteria: 'Zodpovedá schválenej špecifikácii a certifikátom. Nezhodné šarže sa dávajú do karantény a zamietajú pred uvoľnením na linku.'
+      record: 'Testovacie správy IQC s odkazmi na šarže a dispozíciami.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Vstupná kontrola materiálu PVC látky a komponentov SUP v továrni
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IQC (PDF)'
+    - stage: STAGE 03
+      title: 'Kontrola počas výroby a prvý kus (IPQC / FAI)'
+      summary: 'Konštrukčné metódy a kontrolné body sa volia podľa schválenej platformy dosky a konfigurácie projektu. Prvý kus sa kontroluje voči zamknutým základným líniám; každá zmena udržuje hliadkové kontroly na linke.'
+      checks:
+        - 'Prvý kus overený voči schválenej vzorke, technickému výkresu, BOM, grafike a baliacim súborom pred štartom sériovej výroby.'
+        - 'Rozmery dosky, obrys a symetria sa merajú; smer, pozícia, farby a revízia farby tlače a loga sa potvrdzujú.'
+        - 'Spojitosť švov a bočných pásov sa kontroluje na medzery, delamináciu, vrásky, znečistenie alebo nesúosovosť na linke.'
+        - 'Inštalácia ventilov, D-krúžkov, držadiel a plutových boxov sa kontroluje na pozíciu, množstvo a sedenie voči kupujúcim schválenému BOM.'
+        - 'Schválenie FAI verziovo zamkne grafiku, rozmery a BOM; odchýlky smerujú do toku rozhodnutí o prepracovaní — nikdy nie do záplatovania na linke.'
+      object: 'Prvý kus a zostavy počas výroby — švy, bočné pásy, plutový box, základňa ventilu, pozícia grafiky, utiahnutie kovania.'
+      method: 'Inšpekcia prvého kusu na prvej jednotke; hliadkové kontroly na zmenu; pevnosť zvárov a súosovosť švov overované priamo na linke.'
+      criteria: 'Schválenie FAI verziovo zamkne grafiku, rozmery a BOM. Odchýlky smerujú do toku rozhodnutí o prepracovaní — nikdy nie do záplatovania na linke.'
+      record: 'Záznam FAI, hliadkové logy zmien, poznámky k prepracovaniu a dispozíciám.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Kontrola počas výroby a kontrola prvého kusu počas výroby SUP
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IPQC (PDF)'
+    - stage: STAGE 04
+      title: 'Testovanie nafúknutia a neprievzdušnosti'
+      summary: 'Každá dokončená doska podstúpi overenie nafúknutia a neprievzdušnosti pred balením — 100 % ks, nie vzorka.'
+      checks:
+        - 'Povrch dosky, bočné pásy a oblasť ventilu sa kontrolujú na dierky, praskliny, abnormálne záhyby alebo delamináciu pred nafúknutím.'
+        - 'Komory sa nafúkajú kalibrovaným digitálnym manometrom na projektový skúšobný tlak a počiatočné meranie sa zamkne.'
+        - 'Jadro ventilu, základňa ventilu a švy bočných pásov sa kontrolujú po celom obvode — nos, chvost a zakrivené oblasti.'
+        - '24-hodinové udržanie tlaku so súvislým logovaním; automatické zamietnutie nad povoleným poklesom tlaku.'
+        - 'Neprešlé dosky sa dávajú do karantény, prepracovávajú pod pokynom a kompletne pretestujú — nielen sa znovu skontrolujú v bode opravy.'
+      object: '100 % nafúkaných komôr — detekcia únikov po celom šve, integrita ventilov a udržanie poklesu tlaku.'
+      method: 'Detekcia únikov po celom šve nasledovaná 24-hodinovým udržaním tlaku pri 18,0 PSI; automatické zamietnutie nad poklesom 0,50 PSI.'
+      criteria: 'Nulové body úniku a pokles tlaku do 0,50 PSI na komoru; neprešlé ks sa dávajú do karantény a prepracujú alebo šrotujú.'
+      record: 'Správy z testov neprievzdušnosti, jedna na komoru, prepojené so šaržou.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Testovanie nafúknutia a neprievzdušnosti komory nafukovacieho SUP
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy o neprievzdušnosti (PDF)'
+    - stage: STAGE 05
+      title: 'Finálna inšpekcia výrobku (FQC)'
+      summary: 'Hotové dosky sa merajú a povrchovo klasifikujú voči schválenej zlatej vzorke.'
+      checks:
+        - 'Kľúčové rozmery — dĺžka, šírka a hrúbka — sa merajú pri pracovnom tlaku voči toleranciám výkresu.'
+        - 'Obrys dosky, rocker a symetria sa overujú; žiadne abnormálne skrútenie, krútenie alebo deformácia po nafúkaní.'
+        - 'Vzhľad sa klasifikuje pod D65 dennými lampami: škrabance, škvrny, stopy lepidla, bubliny, vrásky, odchýlka farby.'
+        - 'Funkčné kontroly: otvorenie/zatvorenie ventilu a sedenie uzáveru, vloženie a uzamknutie plutvy, D-krúžky, držiadly a funkcia pádla.'
+        - 'Konfigurácia overená voči kupujúcim schválenému BOM a SKU — príslušenstvo, štítky, čiarové kódy a sériové čísla.'
+      object: 'Hotová doska vs. zlatá vzorka — rozmery, rocker, profil, vzhľad, osadenie plutového boxu a kompletnosť príslušenstva.'
+      method: 'Rozmerové overenie voči toleranciám výkresu; vzhľad klasifikovaný pod D65 dennými lampami; testy sedenia plutového boxu a kovania.'
+      criteria: 'Rozmery v tolerancii (napr. 3508 × 814 × 150.3 mm), klasifikácia vzhľadu podľa schválenej vzorky, všetko príslušenstvo prítomné.'
+      record: 'Správy FQC s podpisom inšpektora a dispozíciou.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Finálna inšpekcia hotových dosiek SUP pred balením
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy FQC (PDF)'
+    - stage: STAGE 06
+      title: 'Balenie a predexpedičná inšpekcia (PSI)'
+      summary: 'Zabalená sada sa kontroluje na kompletnosť, presnosť označenia a pripravenosť na odoslanie.'
+      checks:
+        - '100 % kompletnosť sady vs. BOM: doska, pádlo, pumpa, leash, taška, opravná sada a manuál — po jednej sade.'
+        - 'Krehké časti chránené (tašky na pumpu a list), doska zložená podľa baliaceho SOP, príslušenstvo zodpovedá modelu a farbe.'
+        - 'Grafika kartónu, značka, varovania a jazykové verzie overené voči schválenej revízii grafiky.'
+        - 'Typ, číslo, pozícia a skenovateľnosť čiarového kódu overené; prepravné značky, SKU, PO, číslo kartónu a množstvo správne.'
+        - 'Veľkosť kartónu, hrubá/čistá hmotnosť a vnútorné balenie zodpovedajú baliacej špecifikácii; výsledok pádového testu sa zaznamená, ak sa vyžaduje.'
+      object: 'Zabalená sada — doska, pádlo, pumpa, leash, taška, manuál — voči kupujúcim schválenému BOM a baliacej špecifikácii.'
+      method: '100 % kompletnosť sady vs. BOM; sken čiarového kódu (známka ≥ B); presnosť označenia kartónov; pádový test ISTA-1A na zabalených kartónoch.'
+      criteria: '100 % zhoda sady s BOM, čitateľné čiarové kódy, správne označenie a bezpečné balenie proti pádu pred nakládkou.'
+      record: 'Checklisty PSI a baliace záznamy na kartón.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Predexpedičná inšpekcia kontroluje zabalenú sadu SUP voči BOM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy PSI (PDF)'
+    - stage: STAGE 07
+      title: 'Uvoľnenie zásielky a sledovateľnosť'
+      summary: 'Kvalita podpíše šaržu až vtedy, keď sú všetkých šesť predchádzajúcich brán uzavretých a každý záznam kompletný.'
+      checks:
+        - 'Výrobná šarža, číslo objednávky, SKU, množstvo a počet kartónov zodpovedajú baliacemu listu a komerčnej faktúre.'
+        - 'Špecifikácia, BOM, grafika a baliace súbory sú všetky na aktuálnej schválenej revízii.'
+        - 'Záznamy IQC, FAI, kontrol počas výroby, neprievzdušnosti, FQC a PSI sú kompletné pre uvoľňovanú šaržu.'
+        - 'Všetky nezhody sú vyriešené, prepracované, reinšpekované a uzavreté — žiadne otvorené položky pri uvoľnení.'
+        - 'Polia sledovateľnosti zaznamenané na šaržu: kód projektu, PO, SKU, revízie grafiky/BOM/balenia, dátum výroby, inšpektor a čísla záznamov.'
+      object: 'Autorizácia uvoľnenia šarže — všetky brány uzavreté, záznamy kompletné, sériové čísla namapované na šaržu.'
+      method: 'Revízne preskúmanie všetkých šiestich predchádzajúcich záznamov kvalitou; zostavenie sprievodu sledovateľnosti šarže; záznamy odovzdané so zásielkou.'
+      criteria: 'Všetky brány schválené QA; záznamy šarže a sprievod sledovateľnosti odovzdané kupujúcemu alebo uchovávané pod NDA na žiadosť.'
+      record: 'Autorizácia uvoľnenia zásielky a sprievod sledovateľnosti šarže.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Podpis uvoľnenia zásielky a odovzdanie záznamu sledovateľnosti šarže
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Stiahnuť správy o uvoľnení (PDF)'
+system_map:
+  tagline: Systém kvality
+  title: 'Jeden systém, štyri riadené štandardy'
+  subtitle: 'Sedem brán vyššie beží na štyroch zdokumentovaných štandardoch, každý z nich publikovaný ako riadená procedúra, ktorú si môžete stiahnuť a auditovať. Spolu tvoria QMS za každou objednávkou OEM/ODM — inšpekčné kritériá, kontrola zmien, nezhody a laboratórne testovanie.'
+  items:
+    - title: 'Inšpekčné a uvoľňovacie štandardy'
+      description: 'Projektový QIP riadi každú bránu: inšpekčný objekt, metóda, kritériá prijatia a výstupný záznam na objednávku. Zahŕňa 4-fázový QC rámec, reťazec sledovateľnosti, tok karantény, maticu vád a dokumentačný register 00–15.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Inšpekčné štandardy a stiahnutia QMS'
+    - title: 'Kontrola zmien prepracovania'
+      description: 'Žiadna zmena parametrov prepracovania bez zdokumentovanej kontroly: zadržanie, klasifikácia rizika, 9-krokový okruh zmien, schvaľovacia matica a validácia. Každá zmena schválených špecifikácií, vzoriek, BOM alebo kritérií prijatia vyžaduje písomné schválenie zákazníka.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Štandard kontroly zmien'
+    - title: 'Kontrola nezhodných výrobkov'
+      description: 'Uzavretý 7-krokový okruh pod ustanovením ISO 9001:2015 článok 8.7: identifikovať, karanténovať, dispozícia podľa NCR, prepracovať alebo zamietnuť, reinšpekovať, uvoľniť, korigovať. Zahŕňa autoritu podľa závažnosti, maticu dispozícií vád SUP a sledovanú likvidáciu.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Štandard kontroly nezhodných výrobkov'
+    - title: 'Laboratórne testovanie a vybavenie'
+      description: 'Laboratórium kvality pracuje nezávisle od výroby: ťahové skúšky, tlakový pokles, UV starnutie, odlupovanie zvárov, detekcia únikov a teplotné komory — s kalibráciou a testovacími procedúrami za našimi zverejnenými tvrdeniami.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Laboratórium kvality a testovacie vybavenie'
+    - title: 'Testovacie laboratórium materiálov (R&D)'
+      description: 'R&D centrum vykonáva nezávislé testovanie materiálov pre zloženia PVC/Hypalon, zrýchlené starnutie a podporu certifikácie, ktoré napája štandardy používané vo výrobe.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'Testovacie laboratórium materiálov R&D'
+intelligence_cards:
+  tagline: Dokumentácia a sledovateľnosť
+  title: 'Záznamy kvality podporujúce sledovateľnosť projektu'
+  subtitle: 'Inšpekčné záznamy sa uchovávajú po výrobných šaržách a prepojujú s príslušnou projektovou dokumentáciou — revízia špecifikácie, revízia grafiky, BOM a požiadavky na balenie. Na ochranu dôvernosti zákazníkov sú vzorky na tejto stránke anonymizované: zobrazené sú len štrukturálne polia (kód projektu, výrobok/SKU, šarža, inšpekčná fáza, inšpekčná položka, kritériá prijatia, výsledok, inšpektor, dátum a stav uvoľnenia).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Záznam vstupnej kontroly materiálu
+      desc: 'Dokazuje, že surové materiály, drop-stitch látky, PVC role a komponenty sa overujú voči schválenej špecifikácii pred uvoľnením do výroby.'
+      metrics:
+        - { label: Fáza, value: '02 · IQC' }
+        - { label: Odkaz na šaržu, value: 'LOT-DEMO-DS-0814' }
+        - { label: Výsledok, value: 'Pass · Schválené do výroby' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Zobraziť anonymizovanú vzorku (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: Záznam inšpekcie prvého kusu (FAI)
+      desc: 'Demonštruje verziové zamknutie (grafika, rozmery, špecifikácie BOM) pred vstupom do plnej sériovej výroby.'
+      metrics:
+        - { label: Fáza, value: '03 · IPQC' }
+        - { label: Kód vzorky, value: 'SN-DEMO-FAI-001' }
+        - { label: Výsledok, value: 'Pass · FAI schválené' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Zobraziť anonymizovanú vzorku (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Záznam testu nafúknutia a neprievzdušnosti
+      desc: 'Overuje 100 % detekciu únikov po celom šve, integritu ventilov a udržanie poklesu tlaku podľa projektového plánu kvality.'
+      metrics:
+        - { label: Fáza, value: '04 · Neprievzdušnosť' }
+        - { label: Testovacia podmienka, value: 'Podľa projektového plánu (18,0 PSI)' }
+        - { label: Výsledok, value: 'Pass · Schválené do finálnej inšpekcie' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Zobraziť anonymizovanú vzorku (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Správa z finálnej inšpekcie výrobku
+      desc: 'Validuje hotovú dosku voči schválenej vzorke na rozmery, rocker, vzhľad (svetlo D65) a osadenie plutového boxu.'
+      metrics:
+        - { label: Fáza, value: '05 · FQC' }
+        - { label: Rozmer, value: '3508 × 814 × 150.3 mm' }
+        - { label: Výsledok, value: 'Pass · Schválené na balenie' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Zobraziť anonymizovanú vzorku (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Checklist balenia a predexpedičná kontrola
+      desc: 'Zaisťuje 100 % kompletnosť sady, čitateľnosť čiarového kódu (známka ≥ B), presnosť označenia kartónov a bezpečnosť proti pádu ISTA-1A.'
+      metrics:
+        - { label: Fáza, value: '06 · PSI' }
+        - { label: Sada, value: '100 % zhoda s BOM' }
+        - { label: Výsledok, value: 'Pass · Schválené na odoslanie' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Zobraziť anonymizovanú vzorku (PDF)'
+doc_register:
+  tagline: Register riadených dokumentov
+  title: 'Každý dokument za zásielkou, v zozname'
+  subtitle: 'Každá objednávka generuje štruktúrovaný dokumentačný register 00–15 — projektový index, schválená špecifikácia, BOM, odkazy na grafiku a balenie, QIP, inšpekčné záznamy, NCR, kontrola zmien, brief tretej strany a súhrn uvoľnenia. Stiahnite si verejné dokumenty a uvidíte presnú štruktúru a kritériá, voči ktorým kontrolujeme.'
+  items:
+    - title: '00 · Plán kontroly kvality projektu (QIP)'
+      description: 'Zmluva za kvalitu na objednávku: brány, inšpekčný rozsah, metódy, kritériá prijatia a záznamy, ktoré dostanete.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Stiahnuť QIP (PDF)'
+    - title: '01 · Štandardy kontroly kvality'
+      description: 'Kompletný inšpekčný a záručný štandard aplikovaný na objednávky vlastných nafukovacích SUP.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'Stiahnuť štandardy (PDF)'
+    - title: '02 · Balík dokumentácie kvality'
+      description: 'Kompletná štruktúra dokumentov, ktoré projekt dostáva, v jednom prehľadovom balíku.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'Stiahnuť balík (PDF)'
+    - title: '03 · Testovacie správy IQC'
+      description: 'Správy vstupnej kontroly materiálu — látka, PVC role, ventily a komponenty.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IQC (PDF)'
+    - title: '04 · Testovacie správy IPQC'
+      description: 'Správy z inšpekcií počas výroby a prvého kusu voči zamknutej revízii.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy IPQC (PDF)'
+    - title: '05 · Správy z testov neprievzdušnosti'
+      description: '100 % detekcia únikov švov, integrita ventilov a záznamy udržania tlaku.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy o neprievzdušnosti (PDF)'
+    - title: '06 · Testovacie správy FQC'
+      description: 'Finálna inšpekcia dosky voči schválenej vzorke — rozmery, vzhľad, plutový box.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy FQC (PDF)'
+    - title: '07 · Testovacie správy PSI'
+      description: 'Balenie a predexpedičná inšpekcia — 100 % kompletnosť sady, známka čiarového kódu, bezpečnosť proti pádu.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Stiahnuť správy PSI (PDF)'
+    - title: '08 · Správy o uvoľnení zásielky'
+      description: 'Autorizácia uvoľnenia podpísaná po uzavretí všetkých brán, so sprievodom šarže.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Stiahnuť správy o uvoľnení (PDF)'
+    - title: '09 · Sprievod sledovateľnosti a NCR'
+      description: 'Sledovateľnosť šarží namapovaná na špecifikáciu/grafiku/BOM plus záznamy kontroly nezhôd.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Stiahnuť sprievod (PDF)'
+    - title: '10 · SOP kontroly NCP (ISO 8.7)'
+      description: 'Riadená procedúra pre karanténu, dispozíciu, prepracovanie a uvoľnenie nezhodných výrobkov.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'Stiahnuť SOP (PDF)'
+    - title: '11 · SOP kontroly zmien prepracovania + príloha'
+      description: 'Procedúra kontroly zmien a jej vykonávacia príloha — zadržanie, schválenie a validácia.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Stiahnuť SOP (PDF)'
+    - title: '12 · Súhrn predexpedičného uvoľnenia'
+      description: 'Dvojjazyčný súhrn uvoľnenia, s ktorým každá šarža odchádza, spájajúci register dokopy.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'Stiahnuť súhrn (PDF)'
+    - title: '13 · Šablóna briefu inšpekcie tretej strany'
+      description: 'Šablóna briefu, ktorú inšpektori používajú na oznámenie, naplánovanie a reportovanie predexpedičnej inšpekcie.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Stiahnuť šablónu (PDF)'
+    - title: '14 · Checklist PSI'
+      description: 'Predexpedičný checklist používaný na linke — kompletnosť sady, známka čiarového kódu, označenie a bezpečnosť proti pádu.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Stiahnuť checklist (PDF)'
+    - title: '15 · Sprievodca realizovateľnosťou a kvalitou OEM projektu'
+      description: 'Ako sa projekt presúva od dopytu po schválenú zlatú vzorku — inžinierske a kvalitatívne kroky pred sériovou výrobou.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Stiahnuť sprievodcu (PDF)'
+traceability:
+  tagline: Sledovateľnosť na úrovni šarží
+  title: 'Štyri otázky, na ktoré odpovedá každá šarža'
+  subtitle: 'Záznamy kvality sa uchovávajú po výrobných šaržách a prepojujú s príslušnou špecifikáciou výrobku, grafikou, BOM a požiadavkami na balenie. To podporuje vyšetrovanie a riadené konanie pri identifikovaní problému kvality. Počas auditu kupujúcim náš tím kvality odpovedá na tieto štyri otázky priamo na linke — každá odpoveď smeruje k riadenému záznamu.'
+  items:
+    - title: 'Čo bolo vyrobené?'
+      description: 'Výrobok, model, konfigurácia a revízia sú previazané s číslom objednávky a schválenou revíziou špecifikácie.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Zobraziť sprievod sledovateľnosti (PDF)'
+    - title: 'Ktoré materiály vošli do výroby?'
+      description: 'Každá šarža materiálu vstupujúca do výroby je zaznamenaná s dodávateľom, certifikátom a dispozíciou IQC.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Zobraziť sprievod sledovateľnosti (PDF)'
+    - title: 'Kto inšpektil a kedy?'
+      description: 'Každý záznam nesie rolu inšpektora, dátum, použité nástroje a výsledok — žiadne anonymné podpisy.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Zobraziť sprievod sledovateľnosti (PDF)'
+    - title: 'Ako bola šarža uvoľnená?'
+      description: 'Uvoľnenie autorizuje len kvalita po uzavretí všetkých brán; dispozícia je zdokumentovaná v zázname.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Zobraziť sprievod sledovateľnosti (PDF)'
+non_conformance:
+  tagline: Kontrola nezhodných výrobkov
+  title: 'Pri nájdení vady: zadržať, rozhodnúť, zdokumentovať'
+  subtitle: 'Výrobky alebo komponenty, ktoré nespĺňajú definované kritériá prijatia, sa identifikujú a umiestnia pod riadené zadržanie. Prepracovanie alebo náhrada je povolená len prostredníctvom príslušnej procedúry kvality, nasledovaná reinšpekciou pred autorizovaným uvoľnením.'
+  items:
+    - title: 'Detekcia a segregácia'
+      description: 'Neprešlé ks dostanú červenú visačku a presunú sa na karanténnu stanicu — žiadne ďalšie spracovanie ani balenie pred dispozíciou.'
+      icon: tabler:alert-triangle
+    - title: 'Dispozícia podľa NCR'
+      description: 'Kvalita vystaví Hlásenie nezhody (NCR) a smeruje kus na prepracovanie, reinšpekciu, zamietnutie alebo šrotáciu podľa matice dispozícií.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Štandard kontroly nezhodných výrobkov'
+    - title: 'Overenie a uvoľnenie'
+      description: 'Prepracované ks sa reinšpekujú voči tým istým kritériám; NCR sa uzatvára až po úspešnom preverení.'
+      icon: tabler:shield-check
+    - title: 'Kontrola šrotácie'
+      description: 'Zšrotovaný materiál sa likviduje s podpísaným šrotovým certifikátom, takže sa už nikdy nemôže vrátiť do skladu ani na trh.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Certifikát šrotácie a likvidácie (PDF)'
+    - title: 'Spätná väzba koreňovej príčiny'
+      description: 'Opakované vady spúšťajú korigujúce opatrenie so zodpovedným procesom alebo dodávateľom — uzavretý okruh, nie papierovanie.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'SOP kontroly zmien prepracovania (PDF)'
+third_party:
+  tagline: Podpora inšpekcií určených kupujúcim a nezávislých
+  title: 'Váš inšpektor je na linke vítaný'
+  subtitle: 'Inšpekciu treťou stranou určenú kupujúcim alebo nezávislú (SGS, TÜV, Bureau Veritas, colní agenti) možno prediskutovať pred uvoľnením výroby. Rozsah inšpekcie, úroveň vzorkovania, kritériá prijatia, časovanie a požiadavky na reportovanie by mali byť potvrdené pred začiatkom výroby. Tam, kde je to relevantné, koordinujeme prístup k príslušným fázam výroby, finálnej inšpekcie a balenia v súlade s dohodnutým inšpekčným plánom.'
+  items:
+    - title: 'Plánovanie inšpekcií'
+      description: 'Interné alebo inšpekcie treťou stranou možno dohodnúť na ktorejkoľvek zo siedmich brán, s vaším inšpekčným plánom aplikovaným ako základom prijatia.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Inšpekčné štandardy a stiahnutia QMS'
+    - title: 'Šablóna predexpedičného briefu'
+      description: 'Šablóna briefu, ktorú inšpektori používajú na oznámenie, naplánovanie a reportovanie predexpedičnej inšpekcie v našej prevádzke.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Stiahnuť šablónu briefu (PDF)'
+    - title: 'Checklist PSI'
+      description: 'Predexpedičný checklist používaný na linke — kompletnosť sady, známka čiarového kódu, označenie a bezpečnosť proti pádu.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Stiahnuť checklist PSI (PDF)'
+    - title: 'Kompletný balík dokumentácie kvality'
+      description: 'Jeden sprievod pokrývajúci kompletný dokumentačný systém — QIP, záznamy brán, sledovateľnosť a kontrolu NCR.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Stiahnuť balík dokumentácie (PDF)'
+    - title: 'Sprievodca realizovateľnosťou a kvalitou OEM projektu'
+      description: 'Ako sa projekt presúva od dopytu po schválenú zlatú vzorku — inžinierske a kvalitatívne kroky pred sériovou výrobou.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Stiahnuť projektového sprievodcu (PDF)'
+content_certifications:
+  tagline: Certifikácie a normy
+  title: 'Certifikovaná kvalita, globálne uznaná'
+  subtitle: 'Certifikácie sú len také hodnotné, aké je ich pokrytie. Nižšie je rozsah certifikácie, držiteľ certifikátu a spôsob, ako dokumenty overiť alebo vyžiadať pre váš projekt.'
+  items:
+    - title: 'Označenie CE'
+      description: 'Dokumentácia zhody CE je k dispozícii pre príslušné konfigurácie trhu EÚ podľa smernice 2013/53/EU (rekreačné plavidlá); rozsah sa potvrdzuje podľa projektu. Čísla certifikátov a testovacie správy k dispozícii na žiadosť.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Systém manažérstva kvality certifikovaný podľa ISO 9001:2015, pokrývajúci návrh, výrobu a distribúciu nafukovacích plavidiel a námorného vybavenia. Rozsah certifikácie a audítorská správa k dispozícii na žiadosť.'
+      icon: tabler:clipboard-check
+    - title: 'Sociálny súlad BSCI'
+      description: 'Auditované pod BSCI (Business Social Compliance Initiative), pokrývajúce pracovné podmienky a súlad továrne. Audítorská správa k dispozícii na žiadosť.'
+      icon: tabler:heart-handshake
+    - title: 'Súlad materiálov REACH'
+      description: 'Materiály spĺňajú nariadenie EÚ REACH pre chemickú bezpečnosť. Deklarácie materiálov sa priložia k výrobnej dokumentácii pri každej zásielke.'
+      icon: tabler:flask
+    - title: 'Súlad RoHS'
+      description: 'Súlad obmedzených nebezpečných látok zdokumentovaný podľa RoHS pre príslušné komponenty a materiály.'
+      icon: tabler:flame
+    - title: 'Testovanie materiálov'
+      description: 'Látky sa testujú na ťahovú pevnosť, odolnosť proti trhaniu, UV degradáciu a výkon pri studenom prasknutí. Každá výrobná šarža sa vzorkuje a overuje podľa zverejneného testovacieho protokolu.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: Časté otázky
+  title: Časté otázky o našom systéme kvality
+  items:
+    - q: 'Môžem stiahnuť skutočné inšpekčné správy?'
+      a: 'Áno. Sedem dvojjazyčných sprievodov správ na tejto stránke — QIP, IQC, IPQC/FAI, neprievzdušnosť, FQC, PSI a uvoľnenie zásielky — sú skutočné riadené záznamy s odstránenými dôvernými poľami. Ukazujú presnú štruktúru, metódy a kritériá prijatia použité na každej objednávke.'
+    - q: 'Ako sa sedem brán mapuje na môj projekt?'
+      a: 'Každý projekt dostane Plán kontroly kvality (QIP), ktorý definuje brány použiteľné pre váš výrobok a trh, inšpekčný rozsah na každej bráne a záznamy, ktoré dostanete. Stiahnite si ukážku QIP na tejto stránke a uvidíte štruktúru.'
+    - q: 'Sú tieto ukážky inšpekčných záznamov reálne?'
+      a: 'Áno. Ukážky sledujú našu skutočnú štruktúru riadených záznamov — hlavička dokumentu, inšpekčný checklist, kritériá prijatia, metóda, výsledky, rola inšpektora a dispozícia uvoľnenia. Všetky identifikačné hodnoty sú nahradené demonštračnými hodnotami (kódy DEMO-*), takže nie sú odhalené žiadne údaje o zákazníkoch, grafike, objednávkach ani cenách.'
+    - q: 'Prečo sú ukážky anonymizované?'
+      a: 'Dôvernosť kupujúcich je na prvom mieste. Mená zákazníkov, grafika, detaily objednávok, informácie o dodávateľoch a ceny sú chránené konštrukčne. Anonymizácia umožňuje každému potenciálnemu kupujúcemu overiť našu štruktúru záznamov a sledovateľnosť bez odhalenia podnikania iného klienta.'
+    - q: 'Môžeme dostať kompletné inšpekčné správy pre náš projekt?'
+      a: 'Áno. Pre schválené projekty zdieľame dokumentáciu kvality príslušnú k vašej objednávke — plán kontroly kvality, správy z vstupnej kontroly, kontroly počas výroby, neprievzdušnosti, finálnej a baliacej inšpekcie a autorizácia uvoľnenia zásielky — prepojené so sledovateľnosťou vašej šarže. Citlivé komerčné údaje zostávajú pod NDA podľa dohody.'
+    - q: 'Čo obsahuje inšpekčný záznam na úrovni šarže?'
+      a: 'Každý záznam prepája výrobnú šaržu s príslušnou revíziou špecifikácie alebo výkresu, zaznamenáva každú inšpekčnú položku voči jej kritériám prijatia s použitou metódou a nástrojom a uzatvára sa rolou inšpektora, stavom výsledku a dispozíciou uvoľnenia podpísanou kvalitou.'
+evidence_review:
+  tagline: 'Dôkazy a overenie'
+  title: 'OVERENÉ ŠPECIFIKÁCIE'
+  body: 'Všetky výrobné tvrdenia na tejto stránke overuje náš tím výrobného inžinierstva v závode Laixi v Qingdao. Certifikáty, záznamy QC inšpekcií, správy z tlakových a konštrukčných skúšok a záznamy sledovateľnosti šarží sú k dispozícii na žiadosť. Špecifikácie naposledy overené v septembri 2026.'
+
+cta:
+  title: 'Potrebujete požiadavky na kvalitu pre váš projekt SUP?'
+  subtitle: 'Zdieľajte svoju produktovú kategóriu, cieľový trh, odhadované množstvo a prípadné požiadavky na inšpekciu, dokumentáciu alebo balenie. Preskúmame príslušné projektové vstupy a poradiáme ďalší krok pre vývoj vzoriek alebo plánovanie výroby. Diskusia o NDA je k dispozícii pred zdieľaním nezverejnených špecifikácií, grafiky alebo požiadaviek na kvalitu.'
+  actions:
+    - variant: primary
+      text: Vyžiadať projektovú kontrolu kvality
+      href: /contact#quality-inquiry
+    - text: Navštívte naše testovacie laboratórium kvality
+      href: /randdcenter/quality-inspection-lab
+    - text: Inšpekčné štandardy a stiahnutia QMS
+      href: /factory/quality-inspection
+    - text: Štandard kontroly nezhodných výrobkov
+      href: /factory/non-conforming-control

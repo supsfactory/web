@@ -6426,7 +6426,274 @@ export const GUIDES_HR: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR }
+export const GUIDES_SK: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Ako si vybrať svoj SUP',
+    intro: [
+      'Výber vašej prvej nafukovacej SUP dosky sa nakoniec redukuje na veľkosť dosky, šírku, konštrukciu a obsah balenia. Tu je to, na čom záleží — v jednoduchom jazyku.',
+    ],
+    sections: [
+      {
+        title: 'Dĺžka a objem',
+        body: 'Dlhšie dosky (11–12 ft) sa po jednom pádle kĺžu ďalej a lepšie držia smer — ideálne na touring a pádlovanie na dlhé vzdialenosti. Kratšie dosky sa ľahšie otáčajú. Pre väčšinu jazdcov je all-around doska 10′6″–11′0″ zlatou strednou cestou.',
+      },
+      {
+        title: 'Šírka a stabilita',
+        body: 'Nič neovplyvňuje stabilitu viac než šírka. Paluba s rozmerom 32 palcov je pre začiatočníkov odpúšťajúca a dostatočne stabilná na jogu; 30-palcové dosky vyhovujú ľahším alebo skúsenejším pádlarom, ktorí chcú rýchlosť a obratnosť.',
+      },
+      {
+        title: 'Kvalita konštrukcie',
+        body: 'Hľadajte military-grade drop-stitch PVC jadro s nominálnym tlakom aspoň 15 PSI, dvojvrstvovú PVC lamináciu a zosilnené bočné pásy. Práve tie určujú, aká bude doska tuhá a ako dlho vydrží pri každodennom používaní.',
+      },
+      {
+        title: 'Čo by malo byť v balení',
+        body: 'Kompletné balenie šetrí peniaze aj starosti: doska, trojdielne nastaviteľné pádlo, obojstranná pumpa s manometrom, špirálové bezpečnostné lano, plutvy, cestovný batoh a opravná sada.',
+      },
+    ],
+    faqs: [
+      { q: 'Akú veľkosť SUP dosky potrebujem?', a: 'Väčšina začiatočníkov si vyberie all-around dosku okolo 11′0″ × 32″ × 6″ — stabilnú, univerzálnu a ľahko prenosnú. Ťažší jazdci alebo pádlari, ktorí chcú pádlovať na dlhé vzdialenosti, by mali siahnuť po väčšej doske.' },
+      { q: 'Je nafukovací SUP taký tuhý ako tvrdá doska?', a: 'Moderná drop-stitch nafukovacia doska pri tlaku 15–20 PSI sa tuhosťou blíži k vstupnej tvrdej doske, s výhodou, že sa zmestí do batohu.' },
+    ],
+    related: [
+      { label: 'Prezrite naše SUP platformy', href: '/sk/products' },
+      { label: 'Nafukovací vs tvrdá doska', href: '/sk/inflatable-vs-hardboard' },
+      { label: 'OEM výroba', href: '/sk/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Sprievodca pádlovaním pre začiatočníkov',
+    intro: [
+      'Všetko, čo potrebujete na vaše prvé jazdy na vode: nahustenie, prvé postavenie sa, základný ťah a ako zostať v bezpečí, kým nabierate sebadôveru.',
+    ],
+    sections: [
+      {
+        title: 'Hustite podľa špecifikácie, nie podľa pocitu',
+        body: 'Nahustite dosku na nominálny tlak (zvyčajne 15 PSI) pomocou manometra na pumpe. Doska pri 10 PSI pôsobí na tráve dobre, ale na vode sa zle ohýba. V teplých dňoch tlak skontrolujte — slnce zohrieva vzduch v doske a tlak stúpa.',
+      },
+      {
+        title: 'Prvé kroky na doske',
+        body: 'Vyplávajte z pláže alebo z plytkej vody, najprv kľačte a potom sa postavte nohu za nohou pozdĺž stredovej línie. Nohy držte na šírku ramien, kolená mierne pokrčené a pozerajte sa na obzor — doska nasleduje váš pohľad.',
+      },
+      {
+        title: 'Základný ťah',
+        body: 'S pádlom sa natiahnite dopredu, list úplne ponorte a ťahajte ho pozdĺž dosky pri otáčaní trupu. Strany meňte každých niekoľko ťahov, aby ste išli rovno; na otočenie použite niekoľko oblúkových ťahov na jednej strane.',
+      },
+      {
+        title: 'Najprv si natrénujte pád',
+        body: 'Pád do vody je súčasťou učenia. V plytkej vode si natrénujte opätovné nasadnutie: doplávajte k stredovému držiadlu, nohy vystúpte k hladine a jedným pohybom sa vytiahnite na dosku.',
+      },
+    ],
+    faqs: [
+      { q: 'Ako dlho trvá naučiť sa SUP?', a: 'Väčšina ľudí zvládne pohodlné pádlovanie na pokojnej vode už počas svojej prvej hodinovej jazdy. Sebadôvera v otáčaní, vetre a na dlhé vzdialenosti sa buduje počas niekoľkých jázd.' },
+      { q: 'Musím byť vo forme?', a: 'Nie — SUP je veľmi prístupný. Pravidelným pádlovaním prirodzene rozvíjate rovnováhu, silu stredného tela a vytrvalosť.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Nafukovacia vs tvrdá doska',
+    intro: [
+      'Obe rodiny konštrukcie vyhrávajú v rôznych scenároch. Toto je úprimné porovnanie pre rekreačných pádlarov, kluby a prevádzkovateľov prenájmu.',
+    ],
+    sections: [
+      {
+        title: 'Prenosnosť a uskladnenie',
+        body: 'Nafukovacie dosky sa po vypustení vzduchu zbalia do batohu, ktorý sa zmestí do batožinového priestoru auta, karavanu alebo skrine v byte — a sú štandardnou voľbou na cestovanie. Tvrdé dosky vyžadujú strešné nosiče, priestor na uskladnenie a opatrnejšiu manipuláciu.',
+      },
+      {
+        title: 'Tuhosť a výkon',
+        body: 'Prémiové tvrdé dosky sú tuhšie a reagujúcejšie na úrovni vysokého výkonu. Pri rekreačných rýchlostiach dosahuje dobre vyrobená drop-stitch nafukovacia doska pri 15–20 PSI porovnateľný výkon za zlomok nákladov na uskladnenie.',
+      },
+      {
+        title: 'Odolnosť',
+        body: 'Nafukovacie PVC dosky znášajú škrabance od mól a nárazy na brehu, ktoré by tvrdú dosku poškodili — kľúčový dôvod, prečo prenájmové flotily a rezorty volia nafukovacie dosky na každodenné používanie hostí.',
+      },
+      {
+        title: 'Celkové náklady na vlastníctvo',
+        body: 'Nafukovacie dosky sú lacnejšie na prepravu, uskladnenie a údržbu a zvládnu hrubšiu manipuláciu. Pre väčšinu používateľov a väčšinu flotíl je nafukovacia doska lepšou celkovou hodnotou.',
+      },
+    ],
+    faqs: [
+      { q: 'Čo je lepšie pre začiatočníkov?', a: 'Nafukovacie dosky — sú stabilné, odpúšťajú chyby, ľahko sa skladujú a sú dostatočne odolné na škrabance, ktoré začiatočníci spôsobujú.' },
+      { q: 'Môže byť nafukovací SUP taký rýchly ako tvrdá doska?', a: 'Pri rekreačných rýchlostiach je rozdiel malý. Tvrdé dosky jasne vyhrávajú len v pretekách a scenároch najvyššej výkonnosti.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Tipy pre bezpečnosť na vode',
+    intro: [
+      'Bezpečná jazda je príjemná jazda. Tieto základy platia rovnako pre jazerá, rieky a pádlovanie pozdĺž pobrežia.',
+    ],
+    sections: [
+      {
+        title: 'Skontrolujte vietor a predpoveď',
+        body: 'Vietor smerujúci od brehu je klasická SUP pasca: odnáša vás od pobrežia rýchlejšie, než dokážete dopádlovať späť. Skontrolujte predpoveď a keď máte pochybnosti, zostaňte v chránených vodách.',
+      },
+      {
+        title: 'Vždy noste bezpečnostné lano',
+        body: 'Špirálové bezpečnostné lano drží dosku v dosahu, ak spadnete — doska je váš plávaciaci prostriedok. Vyberte si lano podľa podmienok: špirálové na pokojnú vodu, rovné na surf.',
+      },
+      {
+        title: 'PFD a osobná bezpečnosť',
+        body: 'Noste záchrannú vestu, keď to odporúčajú podmienky alebo keď to vyžadujú predpisy. Majte pri sebe píšťalu, povedzte niekomu svoju trasu a čas návratu a zvážte telefón vo vodotesnom puzdre.',
+      },
+      {
+        title: 'Poznajte svoje limity',
+        body: 'Skúsenosti zbierajte na pokojnej vode ešte pred vetrom alebo prúdom. Rešpektujte studenú vodu — rýchlo oberá o sily. A nikdy nepádlovajte sami v odľahlých alebo otvorených vodných oblastiach bez plánu.',
+      },
+    ],
+    faqs: [
+      { q: 'Potrebujem na SUP záchrannú vestu?', a: 'Požiadavky sa líšia podľa krajiny a vodnej cesty. Aj tam, kde je nepovinná, je bezpečnostné lano plus záchranná vesta zodpovedným základom a deti by mali vždy nosiť správne nasadený PFD.' },
+      { q: 'Je bezpečné pádlovať na SUP na jazere?', a: 'Áno — pokojné jazerá sú ideálne na učenie. Skontrolujte smer vetra, zostaňte viditeľní pre lodnú dopravu a vyhýbajte sa rušným lodným trasám.' },
+    ],
+    related: [
+      { label: 'Bezpečnostné vybavenie na našich platformách', href: '/sk/products' },
+      { label: 'Kontrola kvality v továrni', href: '/sk/quality' },
+      { label: 'Vyberte si svoju prvú dosku', href: '/sk/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Ako vybrať OEM továreň na vlastné SUP dosky',
+    intro: [
+      'Nákup nafukovacích pádlových dosiek pod vlastnou značkou sa nakoniec redukuje na jedno rozhodnutie: ktorej továrni dôveríte svoju prvú šaržu. Takto posúdite výrobcu vlastných SUP dosiek predtým, než odošlete PO.',
+    ],
+    sections: [
+      {
+        title: 'Začnite skúšobnou objednávkou, nie diskusiou o MOQ',
+        body: 'Továreň, ktorá hovorí len o minimách, je znakom obchodného podniku, nie výrobného závodu. Skutoční výrobcovia ponúkajú stupňovité minimá — co-branding série od 5–10 ks, pilotné série od 20–50 ks, štandardné objemové série 90–100+ ks na role látky 150 m a projekty s úplne vlastnou formou na objemovej úrovni. Najprv objednajte malú sériu: otestuje komunikáciu, disciplínu v špecifikáciách a kvalitu vzorky bez toho, aby ste riskovali celý štart.',
+      },
+      {
+        title: 'Overte, čo sa reálne robí vo vlastných priestoroch',
+        body: 'Výroba drop-stitch SUP dosiek má štyri kľúčové etapy: laminácia materiálov, zváranie, tlač a montáž. Skutočná továreň zvláda všetky pod jednou strechou a umožní vám audit výrobného závodu. Ak vám predajca nemôže ukázať výrobnú linku, pravdepodobne kupujete cez sprostredkovateľa bez kontroly nad kvalitou ani lehotou dodania.',
+      },
+      {
+        title: 'Vzorky sa musia zhodovať so sériovou výrobou',
+        body: 'Ručne dokončenú vzorku je ľahké vyrobiť; konzistentná sériová výroba je ťažká. Spýtajte sa, ako továreň kontroluje opakovateľnosť: záznamy o šaržiach materiálov, parametre zvárania a QC checklist, ktorý beží na každej jednej doske — nielen na tej, ktorú schvaľujete.',
+      },
+      {
+        title: 'Poznajte svoje náklady pred PO',
+        body: 'Získajte kompletný prehľad nákladov písomne: jednotková cena podľa množstva, náklady na nástroje alebo formu, ak chcete nový tvar, grafika a príprava tlače a balenie.',
+      },
+      {
+        title: 'Žiadajte inšpekciu treťou stranou',
+        body: 'Renomované OEM SUP továrne radi prijímajú predexpedičné inšpekcie — mnohé značky objednávajú QC vizítu tretej strany na každý kontajner. Potvrďte, že továreň dokáže zabezpečiť inšpekcie vzoriek a výrobných šarží a že zamietnuté kusy (napríklad dosky, ktoré stratia viac než 5% tlaku) sa zo šarže vylúčia.',
+      },
+      {
+        title: 'Dodacie lehoty, ktoré držia',
+        body: 'Pri nafukovacích SUP očakávajte vzorky do 7–12 dní a výrobu šarže do 25–35 dní po potvrdenom PO a akonte, plus čas na výrobu nástrojov, keď objednávate novú formu. Továreň, ktorá udáva dramaticky kratšie lehoty než všetci ostatní, cituje z brožúry, nie z výrobného harmonogramu.',
+      },
+    ],
+    faqs: [
+      { q: 'Aké je minimálne množstvo objednávky pre vlastné SUP dosky?', a: 'Stupňovité minimá sú štandardom: 1–2 ks na vzorky, 5–10 ks na co-branding, 20–50 ks na pilotnú sériu a 90–100+ ks na role látky 150 m pre štandardný objem; projekty s úplne vlastnou formou sa vyrábajú na objemovej úrovni.' },
+      { q: 'Môžem vidieť vzorku pred sériovou výrobou?', a: 'Áno — vzorky sú hotové do 7–12 dní. Väčšina tovární pripočíta náklady na vzorku a formu k vašej prvej výrobnej objednávke, keď ju potvrdíte.' },
+      { q: 'Ako overím, že SUP továreň je skutočná?', a: 'Vyžiadajte si živú video prehliadku výrobného závodu, overte fungujúcu adresu závodu v Qingdao alebo inom výrobnom centre a vyžiadajte si dokumentáciu o predchádzajúcich exportných objednávkach. Skúšobné objednávky sú konečným dôkazom.' },
+      { q: 'Čo by mala ponuka SUP továrne obsahovať?', a: 'Jednotkovú cenu za dosku, náklady na nástroje alebo formu, prípravu grafiky, balenie, QC a inšpekčné podmienky a platobné podmienky.' },
+    ],
+    related: [
+      { label: 'Naša OEM / ODM výroba', href: '/sk/oem-manufacturing' },
+      { label: 'Proces vývoja SUP produktu', href: '/sk/product-development' },
+      { label: 'Kapacita a závod továrne', href: '/sk/factory' },
+      { label: 'Ako kontrolujeme kvalitu — 7 inšpekčných brán', href: '/sk/quality' },
+      { label: 'Sprievodca MOQ a flexibilným brandingu (PDF)', href: '/sk/oem-moq-guide' },
+      { label: 'Overte si nás: dôvera a záruky továrne', href: '/sk/oem-trust-assurance' },
+      { label: 'Začnite vlastný projekt SUP', href: '/sk/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Súkromná značka SUP: čo od továrne skutočne dostanete',
+    intro: [
+      'Súkromná značka je najrýchlejšia cesta k spusteniu SUP značky: vaše logo na overenej platforme, bez nákladov a rizika dizajnovania dosky od nuly. Toto všetko zahŕňa spolupráca s výrobcom vlastných SUP dosiek.',
+    ],
+    sections: [
+      {
+        title: 'Súkromná značka znamená overené platformy',
+        body: 'Vychádzate z platforiem, ktoré továreň už vyrába a testuje — all-around, touring, joga, preteky a ďalšie. Továreň prispôsobuje branding, grafiku a finálnu úpravu, čo drží náklady nízko a dodacie lehoty krátke. Minimá sú stupňovité: co-branding od 5–10 ks, pilotné série od 20–50 ks a 90–100+ ks na role látky 150 m pre štandardný objem súkromnej značky.',
+      },
+      {
+        title: 'Branding nekončí pri logu',
+        body: 'Súkromná značka pokrýva tlač vášho loga (digitálnu alebo sieťotlač), vlastné farebné schémy, EVA protisklzné podložky vyrezané podľa tvaru s vaším logom, branding príslušenstva (pádlo, pumpa, bezpečnostné lano), dizajn maloobchodnej krabice a dokonca aj displeje v mieste predaja. Pošlite svoju grafiku a továreň pred výrobou vyhotoví vizuálny návrh.',
+      },
+      {
+        title: 'Čo pre vás zabezpečuje továreň',
+        body: 'Plnohodnotná SUP továreň riadi prípravu grafiky, sourcing materiálov, výrobu vzoriek, 100-bodový QC checklist montáže, tlakové testovanie a exportnú dokumentáciu (faktúra, packing list, certifikát o pôvode). Vy kontrolujete návrhy a schvaľujete vzorku — továreň riadi všetko ostatné.',
+      },
+      {
+        title: 'Čo je vaše: značka, trh, zákazník',
+        body: 'V dohode o súkromnej značke továreň vyrába dosky a značka patrí vám. Renomovaní výrobcovia nepredávajú vlastné dosky v maloobchode na vašom trhu ani nepredávajú váš vlastný dizajn iným. Spýtajte sa na výhradnosť trhu vo svojej ponuke.',
+      },
+      {
+        title: 'Náklady: vzorka, forma, príprava grafiky',
+        body: 'Očakávajte tri typy poplatkov: poplatky za vzorky (výroba do 7–12 dní), náklady na nástroje, keď je potrebná nová forma (minimum na objemovej úrovni) a príprava grafiky na tlač. Väčšina tovární pripočíta náklady na vzorku a formu k prvej výrobnej objednávke.',
+      },
+      {
+        title: 'Od PO po hotovú šaržu',
+        body: 'Typický priebeh súkromnej značky: akonta 30% štartuje výrobu, výroba šarže sa dokončí do 25–35 dní po potvrdenom PO a akonte a zvyšok sa uhradí proti schválenej šarži. V prvej objednávke počítajte s rozpočtom na celú šaržu.',
+      },
+    ],
+    faqs: [
+      { q: 'Aké je minimálne množstvo objednávky pre SUP dosky vlastnej značky?', a: 'Co-branding série od 5–10 ks, pilotné série od 20–50 ks a štandardný objem súkromnej značky 90–100+ ks na role látky 150 m; projekty s úplne vlastnou formou sa vyrábajú na objemovej úrovni.' },
+      { q: 'Môžem poslať vlastné logo a grafiku?', a: 'Áno — pošlite svoje logo a grafiku; továreň pred výrobou vyhotoví vizuálny návrh, aby ste schválili farby, umiestnenie a finálnu úpravu.' },
+      { q: 'Je môj vlastný SUP dizajn výhradný pre moju značku?', a: 'Áno, pri štandardných podmienkach súkromnej značky. Vyžiadajte si doložku o výhradnosti v kúpnej zmluve; továrne ako naša váš dizajn s vašou značkou ďalej nepredávajú.' },
+      { q: 'Ako dlho trvá objednávka SUP vlastnej značky?', a: 'Vzorky sa odosielajú do 7–12 dní; výroba šarže sa dokončí do 25–35 dní po potvrdenom PO a akonte. Na prvú kompletnú šaržu počítajte 8–12 týždňov.' },
+    ],
+    related: [
+      { label: 'Riešenia SUP vlastnej značky', href: '/sk/solutions/private-label-sup' },
+      { label: 'Prezrite overené platformy', href: '/sk/products/all-around' },
+      { label: 'OEM / ODM výroba', href: '/sk/oem-manufacturing' },
+      { label: 'Začnite vlastný projekt SUP', href: '/sk/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'Nákup SUP flotíl pre prenájom, rezorty a kluby',
+    intro: [
+      'Kupujúci flotíl potrebujú iné odpovede než koncoví používatelia: odolnosť na jednu jazdu, štandardizované náhradné diely, množstvá na objemovej úrovni a dodávateľa, ktorý dodáva sezónu za sezónou. Toto si naplánujte pred objednávkou prvej flotily.',
+    ],
+    sections: [
+      {
+        title: 'Štandardizujte na jednu alebo dve špecifikácie',
+        body: 'Prevádzka flotily stojí na štandardizácii: jedna veľkosť dosky (zvyčajne 10′6″–11′0″ × 32″) pre väčšinu hostí, jeden odolný balík, jedna sada náhradných dielov. To zjednodušuje opravy, školenie personálu, uskladnenie a opakované objednávky. Odolajte pokušeniu kúpiť desať rôznych modelov.',
+      },
+      {
+        title: 'Dosky na náročné použitie sú iný produkt',
+        body: 'Prenájmová doska zvláda za sezónu desiatky jázd. Špecifikujte hrubšie vrstvy PVC, zosilnené bočné pásy a príslušenstvo na ťažšie použitie v porovnaní s maloobchodnými doskami. Spýtajte sa továrne, ako sa flotilová špecifikácia líši od spotrebiteľskej verzie — skutočné závody majú obe.',
+      },
+      {
+        title: 'Prispôsobte množstvá dopytu',
+        body: 'Veľkosť flotily vypočítajte podľa dennej rotácie a dĺžky sezóny: 20–30 dosiek obslúži malý stánok, 100+ rušný rezort alebo klub. Vyžiadajte si od továrne usmernenie o množstvách prispôsobené vzoru vášho dopytu.',
+      },
+      {
+        title: 'Kúpte náhradné diely spolu s flotilou',
+        body: 'Objednajte náhradné ventily, opravné sady, pumpy, bezpečnostné laná a pádla v rovnakom PO — teraz stoja málo za kus a v strede sezóny sa ťažko získavajú. Vyžiadajte si od továrne odporúčaný pomer náhradných dielov (zvyčajne 5–10% veľkosti flotily na spotrebný materiál).',
+      },
+      {
+        title: 'Objednávajte pred sezónou, nie počas nej',
+        body: 'Výroba trvá 25–35 dní po potvrdenom PO a akonte. Aby ste mali na jar dosky na pláži, potvrďte objednávky neskorou jeseňou, aby výroba stihla pred sezónou.',
+      },
+      {
+        title: 'Označte flotilu značou pre hodnotu pri predaji',
+        body: 'Dosky flotily môžu niesť vaše logo, systém číslovania prenájmov a farebné označenie podľa veľkosti. Sieťotlač log na sériách 200+ ks je výhodná a flotila so značkou zároveň funguje ako marketing na vode.',
+      },
+    ],
+    faqs: [
+      { q: 'Ktorý SUP je najlepší pre prenájmovú flotilu?', a: 'All-around doska 10′6″–11′0″ × 32″ so zosilnenou konštrukciou je štandardom odvetvia — stabilná pre začiatočníkov, odolná na každodenné použitie a ľahko servisovateľná.' },
+      { q: 'Koľko dosiek potrebuje prenájmová prevádzka?', a: 'Plánujte 20–30 dosiek pre malý stánok, so škálovaním podľa rotácie: 100+ ks pre rušné rezorty a kluby. Náhradné diely by mali tvoriť 5–10% veľkosti flotily.' },
+      { q: 'Môžu dosky flotily niesť naše logo?', a: 'Áno — sieťotlač log, číslovanie prenájmov a farebne označené paluby podľa veľkosti sú štandardné úpravy, obzvlášť výhodné od 200 ks.' },
+      { q: 'Ako dlho trvá objednávka flotily?', a: 'Vzorky do 7–12 dní, výroba do 25–35 dní po potvrdenom PO a akonte — preto podajte flotilové objednávky dostatočne skoro pred začiatkom sezóny.' },
+    ],
+    related: [
+      { label: 'Riešenia pre rezorty a kluby', href: '/sk/solutions/resort-sup' },
+      { label: 'Prípadová štúdia prenájmovej flotily', href: '/sk/projects/rental-fleet-multi-site' },
+      { label: 'Platformy vhodné pre flotily', href: '/sk/products/all-around' },
+      { label: 'Porozprávajte sa s projektovým špecialistom', href: '/sk/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -7460,6 +7727,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'Kupnja SUP flota za iznajmljivanje, odmarališta i klubove',
       intro:
         'Kupci flota trebaju drugačije odgovore od krajnjih korisnika: trajnost po sesiji, standardizirane rezervne dijelove, količine na razini volumena i dobavljača koji isporučuje sezonu za sezonom. Ovo isplanirajte prije narudžbe prve flote.',
+    },
+  ],
+  sk: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Ako si vybrať svoj SUP',
+      intro:
+        'Výber vašej prvej nafukovacej SUP dosky sa nakoniec redukuje na veľkosť dosky, šírku, konštrukciu a obsah balenia. Tu je to, na čom záleží — v jednoduchom jazyku.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Sprievodca pádlovaním pre začiatočníkov',
+      intro:
+        'Všetko, čo potrebujete na vaše prvé jazdy na vode: nahustenie, prvé postavenie sa, základný ťah a ako zostať v bezpečí, kým nabierate sebadôveru.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Nafukovacia vs tvrdá doska',
+      intro:
+        'Obe rodiny konštrukcie vyhrávajú v rôznych scenároch. Toto je úprimné porovnanie pre rekreačných pádlarov, kluby a prevádzkovateľov prenájmu.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Tipy pre bezpečnosť na vode',
+      intro:
+        'Bezpečná jazda je príjemná jazda. Tieto základy platia rovnako pre jazerá, rieky a pádlovanie pozdĺž pobrežia.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Ako vybrať OEM továreň na vlastné SUP dosky',
+      intro:
+        'Nákup nafukovacích pádlových dosiek pod vlastnou značkou sa nakoniec redukuje na jedno rozhodnutie: ktorej továrni dôveriete svoju prvú šaržu. Takto posúdite výrobcu vlastných SUP dosiek predtým, než odošlete PO.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Súkromná značka SUP: čo od továrne skutočne dostanete',
+      intro:
+        'Súkromná značka je najrýchlejšia cesta k spusteniu SUP značky: vaše logo na overenej platforme, bez nákladov a rizika dizajnovania dosky od nuly. Toto všetko zahŕňa spolupráca s výrobcom vlastných SUP dosiek.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'Nákup SUP flotíl pre prenájom, rezorty a kluby',
+      intro:
+        'Kupujúci flotíl potrebujú iné odpovede než koncoví používatelia: odolnosť na jednu jazdu, štandardizované náhradné diely, množstvá na objemovej úrovni a dodávateľa, ktorý dodáva sezónu za sezónou. Toto si naplánujte pred objednávkou prvej flotily.',
     },
   ],
 }

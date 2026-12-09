@@ -1,0 +1,100 @@
+meta:
+  title: 'O Vatrad — námorná výrobná divízia'
+  description: 'Vatrad je námorná výrobná divízia spoločnosti Qingdao Vatrad Group, založená v roku 2012 v Qingdao v Číne — továreň, ktorá stojí za každým vlastným projektom iSupfactory.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: O Vatrad
+  title: 'Vatrad — námorná výrobná divízia za {SITE}'
+  subtitle: 'Založená v roku 2012 v Qingdao v Číne, spoločnosť Vatrad vyrába nafukovacie plavidlá a dosky SUP za vlastnými projektmi iSupfactory — továreň s rozlohou 12 500 m², 350+ pracovníkmi a ročnou kapacitou 120 000+ ks.'
+  actions:
+    - text: 'Začať vlastný projekt'
+      href: /contact
+      variant: primary
+    - text: 'Pozrieť továreň'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> je námorná výrobná divízia spoločnosti <strong>Qingdao Vatrad Group Co., Ltd.</strong> so sídlom v Hospodárskej rozvojovej zóne Laixi v Qingdao v Shandongu v Číne. Spoločnosť bola založená v roku 2012 ako špecializovaná dielňa pre vodné plavidlá zameraná na námorné remeslo a vyrástla na certifikovanú továreň obsluhujúcu OEM a ODM klientov vo viac než 50 krajinách.</p>
+  <p>iSupfactory je B2B divízia vlastného vývoja továrne Vatrad. Každý projekt iSupfactory — od prvej vzorky či malej co-branding série po kompletnú produktovú líniu so súkromnou značkou — sa vyrába v tej istej prevádzke, tými istými tímami a pod tým istým systémom kvality, ktorý je tu opísaný.</p>
+  <p>Továreň zaberá 12 500 m² s dedikovanými dielňami na rezanie PVC, montáž drop-stitch jadra, vysokofrekvenčné zváranie, montáž dosiek a testovacou oblasťou na kontroly neprievzdušnosti, udržania tlaku a pevnosti švov. Výrobná kapacita presahuje 120 000 nafukovacích kusov ročne a prevádzka funguje pod manažérstvom kvality ISO 9001 so súladom CE, BSCI, REACH a USCG pre exportované výrobky.</p>
+  <p>Viac než 350 kvalifikovaných pracovníkov a 14+ R&D inžinierov podporuje dve oblasti práce, ktoré sú dôležité pre značky SUP: inžinierstvo (návrh trupu, výber materiálov, prototypovanie) a výrobu (aplikácia grafiky, montáž, inšpekcia, exportné balenie). Interné R&D centrum s laboratóriom PVC látky a testovacou nádržou zabezpečuje vlastné formy a validáciu konštrukcie pred začiatkom sériovej výroby.</p>
+stats:
+  title: Vatrad v číslach
+  stats:
+    - title: Založená
+      amount: 2012
+    - title: Prevádzka
+      amount: '12 500 m²'
+    - title: Obslúžené krajiny
+      amount: '50+'
+    - title: Ročná kapacita
+      amount: '120 000+ ks'
+    - title: Zamestnanci
+      amount: '350+'
+    - title: R&D inžinieri
+      amount: '14+'
+values_section:
+  title: Ako továreň pracuje so značkami
+  subtitle: 'Tri princípy, ktoré formujú každý projekt vyrobený v továrni Vatrad.'
+  columns: 3
+  items:
+    - title: Inžinierstvo pred výrobou
+      description: 'Každý projekt začína požiadavkami, výkresmi a fyzickou vzorkou — tvar trupu, trieda drop-stitch, umiestnenie grafiky a balenie sa validujú pred každou výrobou, nie zisťujú až na linke.'
+      icon: 'tabler:settings'
+    - title: Jeden tím, jedna prevádzka
+      description: 'Dizajn, rezanie, zváranie, montáž a testovanie prebiehajú v jednej prevádzke s rozlohou 12 500 m². Žiadne sprostredkovateľské obchodné spoločnosti: ľudia, ktorí odpovedajú na vaše otázky, sú ľudia, ktorí stavajú vaše dosky.'
+      icon: 'tabler:building-factory-2'
+    - title: Najprv malé série
+      description: 'Malé co-branding série začínajú od 5–10 ks a štandardná objemová výroba je 90–100+ ks na šaržu (jedna 150 m rola drop-stitch), takže značky validujú trh pred škálovaním — s nástrojmi a grafikou uchovanými pre opakované objednávky.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Čo továreň dodáva
+  subtitle: 'Výrobné služby dostupné pre klientov iSupfactory.'
+  columns: 2
+  items:
+    - title: Vlastný vývoj SUP
+      description: 'Posúdenie požiadaviek, špecifikácia, výber materiálov, grafika, prototypovanie, schválenie vzorky a výroba vlastných nafukovacích produktov SUP.'
+      icon: 'tabler:bulb'
+    - title: Výroba so súkromnou značkou
+      description: 'Vaše logo, farby a balenie na overených komerčných platformách — doska, palubná podložka, príslušenstvo aj kartóny nesú vašu identitu, bez značenia továrne.'
+      icon: 'tabler:tag'
+    - title: Výroba OEM / ODM
+      description: 'Kompletná výroba nafukovacích SUP OEM a ODM podľa výkresov klienta alebo spoluvyvinutých dizajnov, vrátane vlastných foriem pre nové tvary dosiek.'
+      icon: 'tabler:package'
+    - title: Dodávky flotíl
+      description: 'Značkové flotily dosiek pre rezorty, kluby, školy a prenájomcov s prislúchajúcim príslušenstvom a výrobnými sériami prispôsobenými flotilám.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Certifikácia a súlad
+  subtitle: 'Továreň expeduje do EÚ, USA a ázijsko-pacifického regiónu pod zdokumentovaným systémom súladu.'
+  columns: 2
+  items:
+    - title: Certifikácia CE
+      description: 'Produktové línie nafukovacích SUP a plavidiel spĺňajú smernice EÚ o bezpečnosti, s dokumentáciou poskytovanou pre každý trh.'
+      icon: 'tabler:certificate'
+    - title: Systém kvality ISO 9001
+      description: 'Výrobná prevádzka funguje pod systémom manažérstva kvality ISO 9001 pokrývajúcim vstupnú kontrolu materiálu, kontrolu počas výroby a finálnu inšpekciu.'
+      icon: 'tabler:badge-check'
+    - title: Sociálny súlad BSCI
+      description: 'Sociálna zodpovednosť auditovaná pod BSCI, pokrývajúca pracovné podmienky a súlad továrne.'
+      icon: 'tabler:shield-check'
+    - title: Súlad materiálov REACH
+      description: 'Materiály spĺňajú nariadenie EÚ REACH pre chemickú bezpečnosť.'
+      icon: 'tabler:flask'
+    - title: Schválenie USCG
+      description: 'Výroba schválená US Coast Guard pre produktové línie nafukovacích plavidiel.'
+      icon: 'tabler:anchor'
+    - title: Testovanie výrobkov
+      description: 'Testovanie vztlaku, nosnosti, pevnosti švov, odolnosti voči UV, odolnosti voči oteru a udržania tlaku na každej výrobnej linke.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Vybudujte svoj projekt SUP s továrnou Vatrad'
+  subtitle: 'Pošlite nám svoje požiadavky — typ dosky, veľkosť, množstvo a grafiku — a do jedného pracovného dňa dostanete detailnú ponuku.'
+  actions:
+    - text: Identita značky
+      href: /about/identity
