@@ -1,0 +1,128 @@
+meta:
+  title: 'Proizvodnja SUP OEM proti ODM proti Private Label — primerjalni vodnik'
+  description: 'Primerjava proizvodnje SUP OEM, ODM in private label: definicije, lastništvo, vstopne točke MOQ, roki, orodja, pravila IP in najbolj primereni scenariji.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Izberite svojo pot sodelovanja'
+  title: 'OEM proti ODM proti Private Label — kateri model ustreza vašemu projektu?'
+  subtitle: 'Trije načini sodelovanja s tovarno SUP, vsak z drugačnimi razmerji lastništva, investicije in hitrosti. Ta vodnik razlaga razlike, da izberete pravo pot pred svojim prvim povpraševanjem.'
+
+answer:
+  label: 'Hitra primerjava'
+  text: 'OEM: oblikovanje in specifikacija sta vaša — mi izdelujemo po vaših risbah. ODM: naša inženirska ekipa razvije desko iz vašega predloga — vi odobrite pred proizvodnjo. Private Label: vaša znamka na preizkušeni obstoječi platformi brez strukturnih sprememb — najhitrejša pot na trg. Vse tri poti potekajo skozi isti obrat, sistem QC in izvozno ekipo v Qingdaju na Kitajskem.'
+  verified: 'september 2026'
+
+comparison_table:
+  tagline: 'Druga ob drugi'
+  title: 'Primerjava OEM / ODM / Private Label'
+  subtitle: 'Ključne razlike glede lastništva oblikovanja, MOQ, orodij, roka in intelektualne lastnine.'
+  headers:
+    dimension: Dimenzija
+    oem: Proizvodnja OEM
+    odm: Razvoj ODM
+    pl: Private Label
+  rows:
+    - dimension: 'Kdo oblikuje desko?'
+      oem: 'Vi posredujete specifikacijo, risbe ali referenčno desko'
+      odm: 'Tovarniška inženirska ekipa razvije iz vašega predloga'
+      pl: 'Obstoječa tovarniška platforma — oblikovanje ni potrebno'
+    - dimension: 'Lastništvo oblikovanja in IP'
+      oem: 'Vi ste lastnik vseh oblikovanj, kalupov in intelektualne lastnine'
+      odm: 'Vi ste lastnik končnega odobrenega oblikovanja; tovarna hrani IP razvojnega procesa'
+      pl: 'Tovarna je lastnik oblikovanja platforme; vi ste lastnik svoje znamke in grafik'
+    - dimension: 'Kalup / orodja'
+      oem: 'Za nove oblike je potreben kalup po meri — enkratni strošek orodij, 15–20 dodatnih dni'
+      odm: 'Odvisno od specifikacije je lahko potreben kalup po meri — ista časovnica orodij'
+      pl: 'Brez novih kalupov — uporabljena obstoječa orodja platforme'
+    - dimension: 'Minimalna količina naročila'
+      oem: '90–100+ kosov na odobreno konfiguracijo'
+      odm: '90–100+ kosov na odobreno konfiguracijo; pilotne serije od 20–50'
+      pl: '5–10 kosov (skupno znamčenje) ali 20–50 (pilotna serija na obstoječi platformi)'
+    - dimension: 'Tipični rok'
+      oem: '25–35 dni + 15–20 dni orodij, če je nov kalup'
+      odm: '25–35 dni + čas razvojnih ponovitev (odvisno od zapletenosti)'
+      pl: '25–35 dni (brez zamuda zaradi orodij)'
+    - dimension: 'Raven prilagoditve'
+      oem: 'Popolna — oblika, konstrukcija, materiali, grafike, pakiranje'
+      odm: 'Popolna — tovarna predlaga, vi odobrite vsak element'
+      pl: 'Samo grafike in pakiranje — brez strukturnih sprememb'
+    - dimension: 'Proces vzorca'
+      oem: '1–2 prototipna vzorca v 7–12 dneh po odobritvi specifikacije'
+      odm: '1–2 prototipna vzorca v 7–12 dneh po odobritvi oblikovanja'
+      pl: '1–2 vzorca v 7–12 dneh — platforma že preverjena'
+    - dimension: 'Najboljše za'
+      oem: 'Kupce z obstoječimi oblikovanji, referenčnimi deskami ali podrobnimi specifikacijami'
+      odm: 'Kupce z idejami izdelkov ali tržnimi zahtevami, vendar brez podrobne specifikacije'
+      pl: 'Kupce, ki potrebujejo znamčne deske hitro in brez razvoja izdelka'
+
+scenario_cards:
+  tagline: 'Kdaj izbrati katero pot'
+  title: 'Scenariji iz prakse'
+  subtitle: 'Pogoste situacije kupcev in priporočeni model sodelovanja.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Imate popolne specifikacije in ste lastnik oblikovanja'
+      desc: 'Imate risbe CAD, referenčno desko ali podroben specifikacijski list z dimenzijami, materiali, konstrukcijo in zahtevami pakiranja. Izberite OEM — izdelujemo točno po vaši specifikaciji.'
+      link: '/factory/oem-capability'
+      link_label: 'Podrobnosti proizvodnje OEM'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Imate koncept izdelka, a brez inženirske specifikacije'
+      desc: 'Poznate ciljni trg, cenovni razred in zahteve zmogljivosti, potrebujete pa inženirsko podporo za razvoj deske. Izberite ODM — naša ekipa razvije iz vašega predloga, vi odobrite pred proizvodnjo.'
+      link: '/odm-manufacturing'
+      link_label: 'Podrobnosti razvoja ODM'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Potrebujete znamčne deske hitro, brez razvoja izdelka'
+      desc: 'Ste distributer, letovišče ali ponudnik najema in želite svoj logotip na kakovostnih deskah brez naložbe v razvoj izdelka. Izberite Private Label — najhitrejša pot od koncepta do dostave.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Podrobnosti Private Label'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Upravljate letovišče, klub ali najemno floto'
+      desc: 'Potrebujete trajne pakete SUP za pogosto uporabo z doslednostjo serij, rezervnimi deli in upravljanjem barv med ponovnimi naročili. Izberite naš program poslovne flote.'
+      link: '/solutions/resort-sup'
+      link_label: 'Podrobnosti poslovne flote'
+
+ip_rules:
+  tagline: 'Zaščita intelektualne lastnine'
+  title: 'Kako varujemo vaša oblikovanja in znamko'
+  subtitle: 'Ne glede na model sodelovanja vaše grafike, orodja in specifikacijske datoteke ostanejo vaša lastnina.'
+  body: |
+    **NDA pred izmenjavo datotek.** Sporazum o nerazkrivanju podpišemo pred vsako izmenjavo tehničnih datotek — standardni odzivni čas je v 4 delovnih urah.
+
+    **Brez ponovne uporabe oblikovanja.** Vaših grafik, orodij in specifikacijskih datotek nikoli ne delimo z drugimi strankami in jih ne prodajamo naprej. Kalupi OEM so izključno vaši. Oblikovanja ODM odobrite vi pred proizvodnjo. Platforme Private Label so deljene strukture, vaše grafike in znamčenje pa so izključni.
+
+    **Samo B2B.** Izdelujemo izključno pod znamkami naših strank. Končnim potrošnikom ne prodajamo in svojim strankam ne konkuriramo na nobenem trgu.
+
+    **Lastništvo kalupov.** Kalupi po meri, ki jih plača kupec, so last kupca. Jih shranjujemo in vzdržujemo, brez pisnega pooblastila pa jih ne moremo uporabljati za druge stranke.
+
+faqs:
+  tagline: 'Pogosta vprašanja'
+  title: 'Pogosta vprašanja o OEM, ODM in Private Label'
+  items:
+    - q: 'Ali lahko pozneje preidem s private label na OEM?'
+      a: 'Da. Številne stranke začnejo s serijo private label ali pilotno serijo za preverjanje trga, nato pa v celoten program OEM vložijo v orodja po meri, ko je povpraševanje dokazano. Isti obrat in sistem QC podpirata obe poti.'
+    - q: 'Ali ODM pomeni, da je tovarna lastnik moje znamke?'
+      a: 'Ne. Pri ODM ste vi lastnik svoje znamke, grafik in pakiranja. Tovarna razvije strukturo deske iz vašega predloga, oblikovanje pa odobrite pred proizvodnjo. Tovarna obdrži IP razvojnega procesa, odobrena specifikacija izdelka pa je vaša.'
+    - q: 'Je private label slabše kakovosti kot OEM?'
+      a: 'Ne. Vse tri poti potekajo skozi isti obrat, isti sistem QC in isto izvozno ekipo. Deske private label so zgrajene na preizkušenih, validiranih platformah s polnim preskušanjem tlaka 18 PSI / 24 h in istim 100-točkovnim checklistom sestavljanja.'
+    - q: 'Kaj, če nisem prepričan, kateri model izbrati?'
+      a: 'Stopite v stik z nami in opišite svojo situacijo — naša inženirska ekipa bo priporočila najbolj praktično pot glede na vaše zahteve izdelka, časovnico in cilje količine. Pred pregledom specifikacije ni potrebna zavezanost.'
+    - q: 'Ali lahko dobim vzorce, preden se odločim za model?'
+      a: 'Da. 1–2 prototipna vzorca se odpošljeta v 7–12 dneh. Strošek vzorca se upošteva z vašim večjim naročilom. Tako ocenite konstrukcijo in kakovost pred vsako zavezanostjo do količine.'
+
+cta:
+  title: 'Pripravljeni razpravljati o svojem projektu SUP?'
+  subtitle: 'Povejte nam o svojih zahtevah izdelka, trgu in ciljih količine — priporočili bomo najbolj praktično pot sodelovanja.'
+  button: 'Začnite svoj projekt SUP'
+  note: 'Odgovor v 1 delovnem dnevu · NDA na voljo pred izmenjavo datotek'

@@ -6501,6 +6501,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  sl: [
+    {
+      slug: 'all-around',
+      navLabel: 'Platforme All-Around',
+      metaTitle: 'Deske SUP all-around po meri — proizvajalec napihljivih desk OEM | iSupfactory',
+      metaDescription:
+        'Napihljive deske SUP all-around po meri, izdelane pod vašo znamko — stabilnost širokega trupa, obseg OEM/ODM od 90–100+ kosov, vzorci v 7–12 dneh. Neposredno iz tovarne v Qingdaju na Kitajskem.',
+      kicker: 'Serija · All-Around',
+      h1: 'Deske SUP all-around po meri — privzeta začetna platforma za nove znamke',
+      intro: [
+        'Deska all-around je delavni konj kategorije SUP: dovolj široka, da se začetniki počutijo stabilno, dovolj okretna, da ohrani zanimanje naprednejših, in dovolj lahka, da jo nosite kamor koli. Večina novih znamk in večina najemnih flot začne prav tu.',
+        'Izdelujemo platforme all-around pod vašo znamko od 90–100+ kosov na zvitek materiala 150 m (obseg), s pilotnimi serijami od 20–50 kosov. Obliko, robove, layup, barve, grafike po celotni deski in embalažo določimo po projektih.',
+      ],
+      faqs: [
+        {
+          q: 'Ali lahko prilagodim desko SUP all-around za svojo znamko?',
+          a: 'Da. Vsaka platforma all-around je proizvodna osnova — vi določite mere (običajno 10′6″ do 11′6″), širino, debelino, layup (enoslojni/dvoslojni ali fusion), konfiguracijo robov, EVA podlogo, grafike po celotni deski in embalažo. Oblike s kalupom po meri se začnejo od 90–100+ kosov na obliko; standardna serijska proizvodnja od 90–100+ kosov na zvitek materiala 150 m.',
+        },
+        {
+          q: 'Kakšen je MOQ za deske SUP all-around?',
+          a: 'Standardne serijske serije se začnejo od 90–100+ kosov na zvitek materiala 150 m; pilotne serije na standardnih platformah od 20–50 kosov; proizvodnja s kalupom popolnoma po meri od 90–100+ kosov na obliko. Vzorci se odpošljejo v 7–12 dneh, serijska proizvodnja pa traja 25–35 dni po potrjenem PO in akontaciji.',
+        },
+        {
+          q: 'Kaj vsebuje paket, pripravljen za maloprodajo?',
+          a: 'Popoln paket: napihljiva deska z jedrom drop-stitch, nastavljivo veslo, ročna črpalka (ali električna dvostopenjska), komplet za popravilo, nahrbtnik za prenašanje in tiskana kartonska škatla. Dodatki se lahko zamenjajo ali nadgradijo glede na vaš ciljni trg.',
+        },
+        {
+          q: 'Kakšno trdoto EVA palube izdelujete?',
+          a: 'Protizdrsne podloge na palubi so v območju 45–55 Shore C — srednje mehke, z dobrim oprijemom pod stopali, brez utrjevanja na soncu. Debelino, kanale, izreze in postavitev logotipa določimo po projektih.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Tekmovalne platforme',
+      metaTitle: 'Tekmovalne deske SUP po meri — napihljive tekmovalne platforme OEM | iSupfactory',
+      metaDescription:
+        'Napihljive tekmovalne deske SUP po meri za klube, dogodke in znamke — tekmovalni trupi iz drop-stitch, obseg OEM od 90–100+ kosov, proizvodnja s certifikacijo CE. Neposredno iz tovarne.',
+      kicker: 'Serija · Race',
+      h1: 'Tekmovalne deske SUP po meri — tekmovalni trupi, izdelani za vašo znamko',
+      intro: [
+        'Tekmovalne deske zamenjajo stabilnost za hitrost: daljši, ožji profili z dodelanimi oblikami premca in nizkim rockerjem, ustvarjeni za displacement veslanje. Napihljive različice dosegajo zmogljivost trdnih tekmovalnih desk v prenosni platformi.',
+        'Izdelujemo tekmovalne platforme za znamke, klube in organizatorje dogodkov z natančnimi jedri drop-stitch, tekmovalnimi layup oblikami in na hitrost usmerjenimi trupi — statistično preizkušeni v našem hidrodinamičnem testnem bazenu.',
+      ],
+      faqs: [
+        {
+          q: 'Katere mere tekmovalnih desk SUP lahko izdelujete?',
+          a: 'Tipične tekmovalne platforme segajo od 12′6″ × 28″ za tekmovalne razrede 12′6 do 14′ × 23″–25″ za unlimited/Touring tekmovalne formate. Širina, rocker in profili premca se določijo glede na ciljno skupino tekmovalcev in se preverijo na fizičnem vzorcu.',
+        },
+        {
+          q: 'Ali tekmovalne deske zahtevajo posebno konstrukcijo?',
+          a: 'Da — tekmovalne deske uporabljajo lažje, gosto tkano jedro drop-stitch z višjim tlakom (18–20 PSI) in tršo ojačitvijo robov, da obdržijo obliko trupa pri visoki hitrosti. Izbira layup (enoslojni proti dvoslojnemu) primerja težo s togostjo, kar z vami določimo po projektih.',
+        },
+        {
+          q: 'Ali lahko klubi naročijo tekmovalne deske za svojo ekipo?',
+          a: 'Da. Klubski in ekipni programi naročajo od 90–100+ kosov (obseg) s klubskimi grafikami in lahko kombinirajo tekmovalne in trenažne platforme v enem naročilu. Za skupne količine veljajo flotne cene.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Surf platforme',
+      metaTitle: 'Surf deske SUP po meri — napihljive hibridne surf platforme OEM | iSupfactory',
+      metaDescription:
+        'Napihljive surf deske SUP po meri — hibridni surf profili z zaobljenimi robovi in povišanim rockerjem, izdelani pod vašo znamko od 90–100+ kosov v Qingdaju na Kitajskem.',
+      kicker: 'Serija · Surf',
+      h1: 'Surf deske SUP po meri — hibridne surf platforme za vožnjo na valovih',
+      intro: [
+        'Surf deske SUP prinašajo zmogljivost valov v prenosno platformo: krajše dolžine, višji rocker, zaobljeni robovi in concave premci, ki držijo linijo po obrazu vala. Napihljive surf oblike so najdostopnejši način za začetek surf veslanja.',
+        'Izdelujemo surf platforme pod vašo znamko z oblikovanjem in konstrukcijskimi podrobnostmi, prilagojenimi valovom — od popolnih paketov v stilu soft-top do performance layup oblik.',
+      ],
+      faqs: [
+        {
+          q: 'Katere mere surf desk SUP so na voljo?',
+          a: 'Pogoste surf platforme segajo od 8′6″ do 10′6″ s širinami okoli 30″–34″. Dolžina, rocker in profil robov se določijo glede na težo veslača in vrsto valov ter se pred proizvodnjo preverijo na fizičnem vzorcu.',
+        },
+        {
+          q: 'Ali so napihljive surf deske dovolj trajne za najem?',
+          a: 'Z ojačanimi robovi in UV-odpornim PVC naše surf platforme prenesejo najem in šolsko uporabo v surf šolah. Najemne flote običajno kombinirajo oblike all-around in surf — za mešano količino veljajo flotne cene.',
+        },
+        {
+          q: 'Ali lahko uskladite grafike naše znamke na surf deskah?',
+          a: 'Da. Celopalubne grafike, grafika po dnu deske, EVA protizdrsne podloge in embalaža se izdelajo iz vaše grafike ali jih naš oblikovalski tim razvije iz sredstev vaše znamke.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Touring platforme',
+      metaTitle: 'Touring deske SUP po meri — platforme za dolge razdalje OEM | iSupfactory',
+      metaDescription:
+        'Napihljive touring deske SUP po meri za veslanje na dolge razdalje — displacement trupi 12′6″+, možnost večdnevnih potovanj, obseg OEM od 90–100+ kosov, neposredno iz tovarne.',
+      kicker: 'Serija · Touring',
+      h1: 'Touring deske SUP po meri — ustvarjene za razdaljo, prevoz tovora in prevožene kilometre',
+      intro: [
+        'Touring deske so dolge in učinkovite: zašiljeni premci za drsenje, zmerna prostornina za stabilnost na odprti vodi in dovolj dolg trup za prenos opreme na večdnevnih potovanjih. To je priljubljena platforma veslačev na dolge razdalje in organizatorjev ekspedicij.',
+        'Izdelujemo touring platforme pod vašo znamko z displacement oblikovanjem, pritrjevalnimi točkami in palubnim prostorom za tovor ter ekosistemi dodatkov, združljivimi s karbonom (bungee, D-prstani, pritrditve).',
+      ],
+      faqs: [
+        {
+          q: 'Katere mere touring desk SUP izdelujete?',
+          a: 'Touring platforme običajno segajo od 12′6″ do 14′ s širinami 28″–32″. Daljši trupi 14′ dajejo prednost drsenju; širše različice dodajajo stabilnost za tovor. Specifikacije se pred serijsko proizvodnjo potrdijo s fizičnim vzorcem.',
+        },
+        {
+          q: 'Ali prihajajo touring deske z možnostmi za tovor in pritrditev?',
+          a: 'Da — bungee mreže za tovor, rešetke D-prstanov, držala za palice in sistemi vodil za dodatke se določijo po projektih. Touring paketi običajno kombinirajo deske z nahrbtnimi torbami in črpalkami za visok tlak.',
+        },
+        {
+          q: 'Ali dobavljate touring deske organizatorjem tur in najemnim operaterjem?',
+          a: 'Da. Organizatorji tur in najemni operaterji lahko vzdržujejo specializirane touring flote od 20–50 kosov (pilot) s flotnimi cenami, rezervnimi deli in definiranim sezonskim ciklom obnove.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Yoga platforme',
+      metaTitle: 'Yoga deske SUP po meri — široke stabilne platforme OEM | iSupfactory',
+      metaDescription:
+        'Napihljive yoga deske SUP po meri — izjemno široke stabilne platforme z mehkimi palubami za studie, letovišča in inštruktorje. Obseg OEM od 90–100+ kosov, neposredno iz tovarne.',
+      kicker: 'Serija · Yoga',
+      h1: 'Yoga deske SUP po meri — izjemno široke platforme za vadbo na vodi',
+      intro: [
+        'Yoga deske so ustvarjene za mirnost: dodatna širina in prostornina za stabilno platformo, mehke površine za roke in stopala ter nizki profili, ki držijo desko blizu vode. Služijo studiem, letoviščem in inštruktorjem, ki vodijo programe joge na vodi.',
+        'Izdelujemo yoga platforme pod vašo znamko z najširšimi stabilnimi profili, premium EVA palubami in možnostmi v obsegu programa za studie in letoviščne flote.',
+      ],
+      faqs: [
+        {
+          q: 'Kaj naredi desko SUP primerno za jogo?',
+          a: 'Najprej stabilnost: dodatna širina (33″–36″) in prostornina držita desko ravno in stabilno. Mehka na dotik EVA paluba varuje roke, kolena in stopala, nizek profil robov pa zmanjšuje nihanje ob vstopanju in izstopanju.',
+        },
+        {
+          q: 'Ali lahko letovišča naročijo yoga deske kot del flote?',
+          a: 'Da. Letovišča običajno kombinirajo yoga platforme z deskami all-around za goste. Skupne količine flote izpolnjujejo pogoje za flotne cene, grafike znamke v paleti objekta pa je mogoče uporabiti za celotno naročilo.',
+        },
+        {
+          q: 'Ali yoga deske vključujejo popolne pakete?',
+          a: 'Da — napihljiva deska, veslo, črpalka, nahrbtnik in komplet za popravilo ali poenostavljen komplet za shranjevanje na lokaciji (deska + veslo + električna črpalka), glede na potrebe vašega programa.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Whitewater platforme',
+      metaTitle: 'Whitewater deske SUP po meri — rečne platforme in brzice OEM | iSupfactory',
+      metaDescription:
+        'Napihljive whitewater deske SUP po meri za reke in brzice — kratki okretni trupi z ojačano konstrukcijo, odporno na udarce. Obseg OEM od 90–100+ kosov v Qingdaju na Kitajskem.',
+      kicker: 'Serija · Whitewater',
+      h1: 'Whitewater deske SUP po meri — rečni trupi, odporni na udarce',
+      intro: [
+        'Whitewater deske so kratke, široke in trpežne: okretni trupi, ki se obrnejo na željo, visoka odpornost robov na udarce in heavy-duty konstrukcija za plitva rečna korita in skalnata vstopna mesta v vodo.',
+        'Izdelujemo whitewater platforme pod vašo znamko z ojačanimi šivi, na udarce odpornimi robovi in rečno specifičnimi oblikami — ustvarjene za šole, vodnike in rečne organizatorje tur, ki izvajajo vsakodnevne tečaje in izlete.',
+      ],
+      faqs: [
+        {
+          q: 'Kakšna konstrukcija je potrebna za whitewater deske?',
+          a: 'Ojačani robovi in konstrukcija s prekrivajočimi šivi prevzemajo udarce po robovih; debel PVC in večslojne layup oblike prenesejo predrtja od rečnih korit. Dvokomorni dizajni dodajajo rezervno plovnost za odmaknjene reke.',
+        },
+        {
+          q: 'Ali dobavljate rečnim organizatorjem tur in šolam za vodnike?',
+          a: 'Da. Organizatorji tur in šole za vodnike vzdržujejo whitewater flote od 20–50 kosov (pilot) s flotnimi cenami, heavy-duty kompletom za popravilo in rezervnimi komponentami za plavuti in ventile — tipično za rečne programe z intenzivno uporabo.',
+        },
+        {
+          q: 'Ali lahko whitewater deske nosijo grafike znamke?',
+          a: 'Da — grafike po celotni deski, postavitev logotipa in ekipne barve se izdelajo iz vaše grafike. Odporni na trganje sloji tiska ohranjajo označevanje znamke nedotaknjeno pri intenzivni uporabi.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Ribolovne platforme',
+      metaTitle: 'Ribolovne deske SUP po meri — OEM in zasebna znamka | iSupfactory',
+      metaDescription:
+        'Napihljive ribolovne deske SUP po meri s stabilnostjo, nosilnostjo in držali za dodatke — obseg OEM/zasebna znamka od 90–100+ kosov, neposredno iz tovarne v Qingdaju na Kitajskem.',
+      kicker: 'Serija · Fishing',
+      h1: 'Ribolovne deske SUP po meri — ustvarjene z mislijo na ribiče',
+      intro: [
+        'Ribolovne deske so stabilne platforme za metanje: široke in prostorne, da sprejmejo ribiča in opremo, z montažnimi sistemi za držala palic, hladilne torbe in opremo ter tiho konstrukcijo za neopazno približevanje.',
+        'Izdelujemo ribolovne platforme pod vašo znamko z ribiško specifičnimi funkcijami, določenimi po projektih — od vikend paketov do popolnih tekmovalnih konfiguracij.',
+      ],
+      faqs: [
+        {
+          q: 'Katere funkcije ribolovnih desk SUP je mogoče določiti?',
+          a: 'Montažne rešetke za držala palic in dodatkov, vodila za opremo, trakove za hladilne torbe, sidrne točke in deske z visoko nosilnostjo do 500 lbs za ribiča in opremo. Paketi lahko vključujejo vesla, črpalke in torbe z oznako vaše znamke.',
+        },
+        {
+          q: 'Kakšen je MOQ za OEM naročila ribolovnih desk SUP?',
+          a: 'Standardne serijske serije se začnejo od 90–100+ kosov na zvitek materiala 150 m; pilotne serije od 20–50 kosov na standardnih platformah; proizvodnja z orodji po meri od 90–100+ kosov na obliko. Vzorci se odpošljejo v 7–12 dneh; proizvodnja traja 25–35 dni po potrjenem PO in akontaciji.',
+        },
+        {
+          q: 'Ali izdelujete ribolovne deske za najem in operacije z vodniki?',
+          a: 'Da. Operacije z vodniki in najemni operaterji vzdržujejo ribolovne flote s flotnimi cenami, rezervnimi deli in kompletom za popravilo, dimenzioniranim za programe z vsakodnevno uporabo.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Otroške platforme',
+      metaTitle: 'Otroške deske SUP po meri — majhne lahke platforme OEM | iSupfactory',
+      metaDescription:
+        'Napihljive otroške deske SUP po meri — krajše, lažje platforme s palubami, primernimi za otroke, zasnovane za varnost in zabavo. Obseg OEM od 90–100+ kosov, neposredno iz tovarne.',
+      kicker: 'Serija · Kids',
+      h1: 'Otroške deske SUP po meri — majhne, lahke in ustvarjene za prve zavesljaje',
+      intro: [
+        'Otroške deske so po razmerjih prilagojene mladim veslačem: krajši trupi, nižja teža, ožje širine, prilagojene majhnim telesom, in mehke palube, ki odpuščajo padce. To je vstopna točka za družinske znamke, šole in najemne flote, ki oskrbujejo otroke.',
+        'Izdelujemo otroške platforme pod vašo znamko v standardnih in mladinskih velikostih, z družinsko prijaznimi možnostmi pakiranja.',
+      ],
+      faqs: [
+        {
+          q: 'V katerih velikostih prihajajo otroške deske SUP?',
+          a: 'Tipične otroške platforme segajo od 7′ do 9′6″ s širinami od 26″ do 30″ in težo okoli 7–9 kg (15–20 lbs). Velikost se prilagodi starosti in teži veslača ter se pred proizvodnjo preveri na fizičnem vzorcu.',
+        },
+        {
+          q: 'Ali dobavljate šolam in mladinskim programom?',
+          a: 'Da — naše otroške platforme so običajen del flot šol in mladinskih programov; naročajo se skupaj z mladinskimi vesli in dodatki za začetnike s programskimi cenami.',
+        },
+        {
+          q: 'Ali lahko otroške deske nosijo grafike znamke in junakov?',
+          a: 'Da. Barvne rešitve po celotni deski, grafike z junaki in postavitev logotipa se razvijejo iz vaše grafike ali smernic znamke — natisnjene z enakimi odpornimi na trganje sloji kot deske za odrasle.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Večosebne platforme',
+      metaTitle: 'Večosebne deske SUP po meri — tandemske in družinske OEM | iSupfactory',
+      metaDescription:
+        'Napihljive večosebne deske SUP po meri za družinsko rekreacijo in skupinske vadbe — tandemske, yard in party platforme. Obseg OEM od 90–100+ kosov, neposredno iz tovarne.',
+      kicker: 'Serija · Multi-Person',
+      h1: 'Večosebne deske SUP po meri — tandemi, yard in party platforme',
+      intro: [
+        'Večosebne deske odpirajo SUP skupinam: tandemi z dodatnimi veslaškimi mesti, yard deske za sprostitev in party platforme, ki sprejmejo več veslačev. Zagotavljajo stalne najemne prihodke v letoviščih, na plažah in v jezerskih operacijah.',
+        'Izdelujemo večosebne platforme pod vašo znamko s profili stabilnosti in prostornine, ki jih posamezen scenarij uporabe zahteva.',
+      ],
+      faqs: [
+        {
+          q: 'Katere vrste večosebnih desk izdelujete?',
+          a: 'Tandemi (dva veslača, ~13′–14′), yard deske (kratke, široke platforme za sprostitev) in party platforme z visoko prostornino za 3–6 veslačev. Vsaka vrsta se določi glede na kapaciteto, težo in predvideno uporabo.',
+        },
+        {
+          q: 'Ali so večosebne deske dobra naložba za najem?',
+          a: 'Da — dosegajo premium urne postavke pri nižjih stroških opreme na veslača in držijo skupine skupaj, namesto da bi jih razdelile na posamezne deske. Najemni operaterji običajno kombinirajo večosebne deske s flotami all-around.',
+        },
+        {
+          q: 'Kakšna je nosilnost party platforme?',
+          a: 'Nosilnost je odvisna od mer in prostornine: tipične yard in party platforme prenesejo 400–700 lbs in sprejmejo 3–6 veslačev glede na velikost in konfiguracijo. Specifikacije se pred serijsko proizvodnjo potrdijo na fizičnem vzorcu.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

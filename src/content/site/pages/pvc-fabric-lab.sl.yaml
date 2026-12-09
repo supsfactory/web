@@ -1,0 +1,111 @@
+meta:
+  title: 'Laboratorij za PVC tkanine — preskušanje materialov za deske SUP'
+  description: 'Preskušanje materialov od vlakna do končne deske: natezna trdnost, UV odpornost, prožnost pri nizkih temperaturah in odpornost proti obrabi za PVC tkanine SUP.'
+  back_text: 'Nazaj v center R&D'
+  home_label: 'Domov'
+
+hero:
+  tagline: 'Lab 01'
+  title: 'Laboratorij za PVC tkanine'
+  subtitle: 'Znanstveno preskušanje materialov — od vlakna do končne deske'
+  image: 'https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp'
+  image_alt: 'Laboratorij za preskušanje materialov PVC tkanin Vatrad'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Deske so zgrajene iz pomorskega PVC 1 680 DTEX s trislojnim prevlekom in jedrom drop-stitch, ocenjenim na 12–15 PSI. Vsak dohodni zvitek tkanine samostojno preskusimo v lastnem laboratoriju za natezno trdnost (ISO 1421), ohranitev po 2 000 urah izpostavitve ksenonski svetilki (ISO 4892), odpornost proti obrabi in prožnost pri nizkih temperaturah — nobena serija ne vstopi v proizvodnjo zgolj na podlagi podatkovnih listov dobavitelja.'
+  verified: 'september 2026'
+
+intro: 'Tkanina deske je najkritičnejši material napihljivega SUP. Prenesti mora stalno izpostavljenost UV sevanju, ponavljajoče cikle napihovanja, obrabo ob pomolih in peščenih pristankih ter skrajne temperaturna nihanja — in pri tem leta ohranjati strukturno celovitost. Pri {SITE.name} je naš laboratorij za PVC tkanine izključno posvečen karakterizaciji, validaciji in nenehnemu izboljševanju tkanin, ki jih uporabljamo v vsaki deski, ki jo izdelamo.'
+
+content_html: |
+  <h2>Temelj vsakega napihljivega SUP</h2>
+  <p>Ne zanašamo se zgolj na podatkovne liste dobaviteljev. Vsako serijo PVC in tkanine jedra drop-stitch, ki vstopi v našo delavnico, samostojno preskusimo v lastnem laboratoriju. To zagotavlja, da je specifikacija materiala, ki jo objavimo, dejansko učinkovitost materiala, ki jo prejmete — serija za serijo, leto za letom.</p>
+
+  <h2>Standardizirana preskusna oprema</h2>
+  <p>Naš laboratorij za tkanine je opremljen z instrumenti industrijske ravni, ki ustrezajo preskusnim metodam ISO, ASTM in EN:</p>
+  <table>
+    <thead><tr><th>Oprema</th><th>Izmerjeni parametri</th><th>Standard</th></tr></thead>
+    <tbody>
+      <tr><td>Univerzalni preizkuševalnik natezne trdnosti (50 kN)</td><td>Pretrgalna sila, raztezek pri pretrgu, širjenje trganja</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Ksenonska komora za weathering</td><td>UV odpornost (sprememba barve, ohranitev trdnosti po 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Preizkuševalnik upogiba pri nizkih temperaturah</td><td>Točka razpok pri -30 °C do -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Taber preizkuševalnik obrabe</td><td>Izguba mase po 1000 ciklih (kolo CS-10)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Debelinomer (digitalni, ločljivost 0,001 mm)</td><td>Enakomernost po širini zvitka</td><td>ISO 2286-3</td></tr>
+      <tr><td>Preizkuševalnik vodnega stolpca</td><td>Odpornost proti prodiranju vode</td><td>ISO 811</td></tr>
+    </tbody>
+  </table>
+  <p class="text-sm text-gray-500">* Vso opremo letno kalibrirajo akreditirani laboratoriji tretjih oseb.</p>
+
+  <h2>Od podatkov do odločitve: tipičen potek preskušanja</h2>
+  <p>Ko prispe nov kandidat za tkanino, sledi standardiziranemu sedemstopenjskemu postopku kvalifikacije:</p>
+  <ol>
+    <li><strong>Inšpekcija ob prevzemu</strong> — vizualni pregled površinskih napak, prepovedov in skladnosti z dimenzijami.</li>
+    <li><strong>Kartiranje debeline</strong> — 20-točkovno merjenje po zvitku; za sprejem je zahtevan CV &lt; 3%.</li>
+    <li><strong>Natezno preskušanje</strong> — 5 vzorcev v osnovni in potni smeri. Najmanj 3500 N/50 mm za PVC 1100 dtex.</li>
+    <li><strong>UV kondicioniranje</strong> — 1000 h izpostavitve v ksenonski komori; zahtevana ohranitev trdnosti najmanj 80%.</li>
+    <li><strong>Hladna razpoka</strong> — 4 h pri -35 °C, nato upogib 180° prek 25 mm konusa. Brez vidnih razpok.</li>
+    <li><strong>Odpornost proti obrabi</strong> — 1000 ciklov, izguba mase ≤ 0,05 g.</li>
+    <li><strong>Odobritev</strong> — tkanina se sprosti v proizvodnjo šele, ko so presežena vsa sedem vrat.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tipični PVC 1100 dtex — ohranitev natezne trdnosti po izpostavitvi UV</p>
+    <div class="flex items-end gap-3 h-40">
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
+        <span class="text-xs mt-1">0 h 100%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
+        <span class="text-xs mt-1">500 h 95%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
+        <span class="text-xs mt-1">1000 h 88%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
+        <span class="text-xs mt-1">2000 h 82%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
+        <span class="text-xs mt-1">Konkurenca ~65%</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Naša tkanina PVC 1100 dtex po 2000 h izpostavitve ksenonski svetilki obdrži &gt; 80% natezne trdnosti, v primerjavi s tipičnimi industrijskimi razredi, ki padejo pod 70%.</p>
+  </div>
+
+  <h2>Naš profesionalni tim</h2>
+  <p>V laboratoriju sta zaposlena dva polnozaposlena inženirja materialov, vsak s diplomo iz polimernih znanosti ali tekstilnega inženirstva in vsaj šestimi leti industrijskih izkušenj. Podpira jih trije tehniki, ki izvajajo vsakodnevno preskušanje in beleženje podatkov. Tim redno sodeluje v medlaboratorijskih primerjalnih preskusih, ki jih organizira Mednarodna organizacija za standardizacijo (ISO), za validacijo natančnosti naših preskusnih metod.</p>
+
+  <h2>Reševanje vaših najzahtevnejših izzivov materialov</h2>
+  <p>Vsako veslaško okolje je drugačno. Deska, ki deluje v tropih, se sooča z povsem drugačnimi razmerami UV in temperatur kot deska na nordijskem jezeru ali puščavskem vodovju. Naš laboratorij za tkanine vam pomaga izbrati — ali razviti — specifikacijo tkanine, optimizirano za vaš operativni profil.</p>
+  <p>Nedavne rešitve po meri:</p>
+  <ul>
+    <li>Mešanica PVC z visoko odpornostjo proti obrabi za najemno floto, katere deske redno dotikajo peščene plaže in betonske spustne rampe (+40% življenjske dobe glede na obrabo).</li>
+    <li>Formulacija za nizke temperature za kanadski program zimskega shranjevanja pri trgovcu, preskušena do -50 °C brez krhkosti.</li>
+    <li>Barvno stabilizirana oranžna paluba za floto za usposabljanje iskanja in reševanja, ki ohranja vidnost po 3 letih izpostavitve tropskemu soncu.</li>
+  </ul>
+  <p>Ne prodajamo tkanin „iz police" in ne upamo, da bodo delovale. Preskušamo, validiramo in priporočamo — ali ustvarimo — rešitev, prilagojeno vašemu specifičnemu profilu poslanstva. To je razlika {SITE.name}.</p>
+
+  <h2>Kako vam služimo</h2>
+  <p>Ko nam prinesete izziv materiala, lahko pričakujete naslednje:</p>
+  <ol>
+    <li><strong>Svetovanje</strong> — pogovorimo se o vašem obratovalnem okolju, ciljih učinkovitosti in proračunu.</li>
+    <li><strong>Predlog</strong> — pripravi se načrt preskusov z jasnimi kriteriji uspeha/neuspeha in časovnico.</li>
+    <li><strong>Izvedba</strong> — naš laboratorij izvede preskuse in izdela podrobno poročilo s surovimi podatki in primerjalno analizo.</li>
+    <li><strong>Priporočilo</strong> — predstavimo specifikacijo tkanine, vključno z alternativnimi možnostmi, če več materialov izpolnjuje vaše zahteve.</li>
+    <li><strong>Spremljanje</strong> — po dostavi ostajamo na voljo za podporo pri morebitnih vprašanjih o materialih v uporabi.</li>
+  </ol>
+  <p>Naš cilj ni preprosto prodati vam desko. Cilj je zagotoviti, da se deska, ki jo prejmete, zanesljivo obnese v razmerah, v katerih operirate — in to se začne pri tkanini.</p>
+
+cta:
+  title: 'Potrebujete specifikacijo tkanine po meri?'
+  subtitle: 'Stopite v stik z našim timom inženirjev materialov in se pogovorite o svojih zahtevah.'
+  actions:
+    - variant: primary
+      text: Stopite v stik z našim laboratorijskim timom
+      href: /contact#project-brief
+    - text: Nazaj v center R&D
+      href: /randdcenter

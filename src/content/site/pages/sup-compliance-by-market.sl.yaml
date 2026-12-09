@@ -1,0 +1,100 @@
+meta:
+  title: 'Skladnost SUP po trgih — zahteve CE, REACH, RoHS, BSCI, ISO 9001 | iSupfactory'
+  description: 'Vodnik po skladnosti napihljivih SUP desk po trgih: CE (EU), CPSIA (ZDA), AS/NZS (AU), ISO 9001, BSCI, REACH in RoHS — obseg in dokumentacija po trgu.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Vodnik po skladnosti'
+  title: 'Skladnost SUP po trgih'
+  subtitle: 'Vsak ciljni trg ima svoje zahteve glede certifikacije, označevanja in dokumentacije. Ta vodnik prikazuje pokrajino skladnosti za napihljive SUP deske po glavnih trgih — EU, Severna Amerika, Avstralija in širše — da lahko pravilen obseg določite že ob ponudbi in ne po proizvodnji.'
+
+answer:
+  label: 'Hiter odgovor'
+  text: 'Za EU: oznaka CE je obvezna za deske, ki se prodajajo v Evropskem gospodarskem prostoru — modele za trge EU certificiramo, obseg se potrdi po projektu. Za ZDA: veljata CPSIA in državne uredbe o hlapnih organskih spojinah (VOC) na ravni zveznih držav. Za Avstralijo: skladnost AS/NZS 1586. Vsi trgi: ISO 9001 (tovarna), BSCI (socialna revizija), REACH in RoHS (materiali) so standard naše proizvodnje ne glede na cilj. Obseg skladnosti in stroški so v vaši ponudbi navedeni po postavkah — brez presenečenj po proizvodnji.'
+  verified: 'september 2026'
+
+market_cards:
+  tagline: Zahteve po regijah
+  title: 'Zahteve skladnosti po ciljnem trgu'
+  subtitle: 'Obseg certifikacije se potrdi po projektu med pregledom izvedljivosti. Spodaj so prikazane običajne zahteve po trgih.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Evropska unija'
+      desc: 'Oznaka CE obvezna. REACH (kemijska varnost), RoHS (omejene snovi), tovarniška certifikacija ISO 9001. Preizkušanje izdelkov po direktivi za osebno zaščitno opremo ali rekreacijske plovila, kjer je primerno. Označevanje v uradnem jeziku ciljne države. Socialna revizija BSCI na voljo.'
+    - icon: US
+      icon_bg: green
+      title: 'Združene države Amerike'
+      desc: 'Skladnost s CPSIA (varnost potrošniških izdelkov). Kalifornijski Prop 65 in zvezdne uredbe o VOC za emisije PVC in lepil. Ni zveznega ekvivalenta CE. Preizkušanje ASTM na željo. Zahteve FTC za označevanje porekla in vsebine materialov.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Avstralija in Nova Zelandija'
+      desc: 'AS/NZS 1586 za napihljiva plovila. Zagotovila Australian Consumer Law. Uvozna dokumentacija in ocena skladnosti po zahtevah Australian Border Force. Dokumentacija o kemijski varnosti, enakovredna REACH. Socialna revizija BSCI na voljo.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Globalno / več trgov'
+      desc: 'Tovarniška certifikacija ISO 9001:2015 (letna revizija). Socialna revizija skladnosti BSCI. Skladnost materialov REACH in RoHS v celotni proizvodnji ne glede na cilj. Sledljivost na ravni serije in poročila o preizkusih za kateri koli trg. Obseg certifikacije po meri se potrdi po projektu.'
+
+certifications_detail:
+  heading: 'Naš obseg certifikacij'
+  body: |
+    Naslednje certifikacije imamo ali so na voljo v naši proizvodnji. Specifičen obseg certifikacije za vaš projekt se potrdi med pregledom izvedljivosti in se v vaši ponudbi navede po postavkah.
+
+    - **ISO 9001:2015** — Tovarniški sistem upravljanja kakovosti, vsako leto revidiran s strani akreditirane tretje osebe. Pokriva celoten proizvodni proces od pregleda vhodnih materialov do končne embalaže.
+    - **Oznaka CE** — Se uporablja za modele, namenjene trgom EU. Preizkušanje in dokumentacija po veljavni direktivi EU. Obseg se potrdi po projektu — vsi modeli ne zahtevajo enakega obsega CE.
+    - **BSCI** — Revizija Business Social Compliance Initiative. Pokriva delavske pravice, varnost pri delu, okoljsko skladnost in poslovno etiko. Na voljo za vse trge.
+    - **REACH** — Uredba EU o kemijski varnosti. Vsi materiali PVC, lepila in premazi so skladni z REACH. Dokumentacija o snoveh in poročila o preizkusih so na voljo po serijah.
+    - **RoHS** — Direktiva o omejitvi nevarnih snovi. Vsi elektronski dodatki (črpalke z motorji, dodatki LED) so skladni z RoHS. Materiali desk so skladni sami po sebi.
+
+compliance_process:
+  tagline: Kako skladnost deluje v vašem naročilu
+  title: 'Skladnost v poteku uvajanja'
+  subtitle: 'Skladnost ni dodatek — vključena je v vsako kontrolno točko uvajalnega postopka.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Točka 1: potrditev obsega'
+      desc: 'Ob povpraševanju navedete ciljne trge. Mi potrdimo, katere certifikacije, preizkuse in dokumentacije veljajo za vaš izdelek in cilj. Obseg skladnosti in morebitni stroški so v ponudbi navedeni po postavkah.'
+    - icon: 2
+      icon_bg: green
+      title: 'Točka 3: certificiranje vzorca'
+      desc: 'Vzorci se izdelajo po potrjenem obsegu skladnosti. Če je potrebno preizkušanje v tretji laboratoriji (CE, CPSIA, AS/NZS), koordiniramo preizkušanje prek akreditiranih laboratorijev. Poročila o preizkusih se dostavijo z vzorcem.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Točka 7: dokumentacijski paket'
+      desc: 'Vsako proizvodno naročilo se odpošlje z dokumentacijskim paketom skladnosti: potrdila o skladnosti, poročila o preizkusih, zapisi o sledljivosti serij, varnostni listi materialov in skladnost označevanja. Dokumentacija je prilagojena trgu.'
+
+faqs:
+  tagline: Pogosta vprašanja
+  title: 'Skladnost SUP — pogosto zastavljena vprašanja'
+  items:
+    - q: 'Ali vse SUP deske potrebujejo oznako CE?'
+      a: 'Oznaka CE je obvezna le za deske, ki se prodajajo v Evropskem gospodarskem prostoru. Modele za trge EU certificiramo z obsegom, potrjenim po projektu. Deske, odposlane na trge izven EU, ne nosijo oznake CE, razen če to posebej zahtevate.'
+    - q: 'Ali so vaši materiali skladni z REACH in RoHS?'
+      a: 'Da. Vsi materiali PVC, lepila in premazi so skladni z REACH. Vsi elektronski dodatki (črpalke z motorji, dodatki LED) so skladni z RoHS. Materiali konstrukcije desk so skladni z RoHS sami po sebi. Dokumentacija o snoveh in poročila o preizkusih so na voljo po serijah na željo.'
+    - q: 'Ali lahko uredite certifikacijo za trg, ki tu ni naveden?'
+      a: 'Da. Odposlali smo v 50+ držav in lahko koordiniramo certifikacijo in dokumentacijo za večino trgov. Med povpraševanjem nam povejte svojo ciljno državo in potrdili bomo specifičen obseg skladnosti ter morebitno dodatno preizkušanje ali dokumentacijo.'
+    - q: 'Kako se obravnavajo stroški skladnosti?'
+      a: 'Obseg skladnosti in morebitni povezani stroški (preizkušanje v tretji laboratoriji, certifikacijske pristrebine) so med pregledom izvedljivosti navedeni po postavkah v vaši ponudbi. Brez stroškov skladnosti po proizvodnji. Standardne certifikacije (ISO 9001, BSCI) so na ravni tovarne in ne dodajajo stroška na kos.'
+
+cta:
+  title: 'Navedite svoje zahteve skladnosti'
+  subtitle: 'Povejte nam svoje ciljne trge in potrdili bomo obseg certifikacije, zahteve preizkušanja in dokumentacijski paket — po postavkah v vaši ponudbi.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektni brief
+      href: /contact#project-brief
+    - text: Preverite certifikate in sistem kakovosti
+      href: /proof-center
+    - text: Postopek uvajanja OEM
+      href: /oem-onboarding-guide

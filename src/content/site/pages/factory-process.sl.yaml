@@ -1,0 +1,109 @@
+meta:
+  title: 'Proizvodni postopek — od surovine do SUP'
+  description: 'Od surovine do SUP, pripravljenega za morje: vsak korak Vatradovega proizvodnega postopka pod našim nadzorom, od rezanja in varjenja do preizkušanja.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Postopek
+  title: Proizvodni postopek
+  subtitle: Od surovine do SUP, pripravljenega za morje — vsak korak pod našim nadzorom
+  back_label: Nazaj na tovarno
+  back_link: /factory
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Deske gredo skozi pet nadzorovanih stopenj: pregled materiala (1–2 dneva), samodejno CNC rezanje (<5 % odpada, 2–4 ure na komplet), toplotno spajkanje cevi z RF-ojačanimi šivi (1–2 dneva na desko), spajkanje jedra iz drop-stitch materiala in končna sestava s 100-odstotnim preizkusom zadrževanja zraka in obremenitve pred pakiranjem.'
+  verified: 'september 2026'
+
+intro: Za razliko od znamk, ki proizvodnjo oddajajo tretjim tovarnam, Vatrad poseduje in upravlja celotno proizvodno verigo. Ta vertikalna integracija nam omogoča strogo kontrolo kakovosti na vsaki stopnji, hiter odziv na zahteve po meri in dosledno kakovost izdelka od serije do serije. Takole nastane deska SUP v našem obratu.
+
+steps:
+  - step: '01'
+    title: Prevzem in pregled materiala
+    description: Vsako dohodno serijo PVC tkanine, steklenih vlaken, smole in okovja pregledamo v primerjavi s specifikacijo. Vzorci tkanin se pred sprostitvijo v proizvodnjo preizkusijo za natezno trdnost, enakomernost debeline in odpornost proti UV. Neustrezni materiali se premestijo v karanteno in vrnejo.
+    duration: 1–2 dneva
+  - step: '02'
+    title: Samodejno rezanje PVC
+    description: <p>Odobrene tkanine se položijo na samodejni CNC rezalni stroj in razrežejo z natančnostjo pod milimetrom. Računalniško optimizirana razporeditev postavlja ploskve tako, da se odpadek zmanjša — običajno pod 5 %. Izrezane ploskve se označijo po modelu SUP in komori ter povežejo v svežnje za prenos v varilno delavnico.</p>
+    duration: 2–4 ure na komplet deske
+  - step: '03'
+    title: Toplotno spajkanje in varjenje cevi
+    description: Ploskve se začasno pritrdijo in spojijo s toplotnimi spajkalnimi stroji z varjenjem z vročim zrakom pri nadzorovanih temperaturah 200–300 °C. Glavni šivi se ojačajo z RF dielektričnim varjenjem za zrakotesne, visokotrdne spoje. Dokončane komore se napihnejo na 18,0 PSI za začetni preizkus zrakotesnosti pred 24-urnim preizkusom zadrževanja.
+    duration: 1–2 dneva na desko SUP
+  - step: '04'
+    title: Spajkanje jedra iz drop-stitch materiala
+    description: Jedra desk SUP iz drop-stitch materiala se spojijo z zunanjimi PVC laminati s toplotno laminacijo. Tisoče notranjih poliestrskih niti povezuje zgornjo in spodnjo plast in ustvarja togo strukturo pri 12–15 PSI. Robni trakovi se troplastno spojijo z zlivanjem za trdnost robov.
+    duration: 1–2 dneva na desko
+  - step: '05'
+    title: Tiskanje in dekoriranje SUP
+    description: Grafike palub desk SUP se nanesejo z digitalnim tiskom za polnobarvne fotografije kakovostne oblike in s sitotiskom za trajne logotipe in ponavljajoče se vzorce. Tiski se utrdijo in zapečatijo za odpornost proti UV in obrabi.
+    duration: 1–2 dneva
+  - step: '06'
+    title: Končna sestava in vgradnja
+    description: Ventili, D-obročki, ročaji, nosilci plavuti in palubne blazinice se vgradijo na sestavljalni liniji. Vsaka deska sledi 100-točkovnemu sestavnemu kontrolnemu seznamu z obveznim podpisom na vsaki stopnji.
+    duration: 1–2 dneva
+  - step: '07'
+    title: Preizkušanje in inšpekcija kakovosti
+    description: 'Vsaka dokončana deska gre skozi obvezna vrata kakovosti: preizkus zadrževanja zraka v komori, preveritev delovanja okovja, preveritev navora pritrjevalcev in kozmetični pregled. Izdelave po meri in prototipi prejmejo tudi preizkuse v vodi, ki zajemajo stabilnost in upravljanje.'
+    duration: 1–2 dneva
+  - step: '08'
+    title: Pakiranje in odprema
+    description: Deske se izpnejo, zložijo po postopku, zapakirajo v robustne tkane vreče ali maloprodajne škatle in naložijo za odpremo. Vsak paket je označen z modelom, serijsko številko in ciljem. Za pošiljke FCL in LCL po vsem svetu usklajujemo s špediterji.
+    duration: 1 dan
+
+evidence_gates:
+  tagline: Dokazi inšpekcije
+  title: 'Vsaka stopnja pusti sled — fotografije in poročila'
+  subtitle: 'Spodaj so dejanske fotografije inšpekcij in zbirke testnih poročil iz naših sedmih nadzorovanih vrat kakovosti. Vsak PDF je pristen dvojezični zapis, ki ga lahko prenesete in revidirate — isti zapisi, ki podpirajo vsako serijo v 10-letnem arhivu sledljivosti ERP. Celoten 7-stopenjski potek si oglejte na /quality.'
+  items:
+    - title: 'PPM — načrtovanje kakovosti projekta'
+      description: 'Sestanek pred proizvodnjo zaklene obseg, golden sample in načrt inšpekcije kakovosti, preden se linija zažene. Nerazrešene postavke blokirajo sprostitev proizvodnje.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Prenesi QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Sestanek pred proizvodnjo s pregledom golden sample in načrta inšpekcije kakovosti za naročilo OEM SUP
+    - title: 'IQC — pregled dohodnega materiala'
+      description: 'Vsaka dohodna serija PVC, tkanin in okovja se preveri proti odobreni specifikaciji. Neustrezne serije se pred sprostitvijo na linijo premestijo v karanteno in zavrnejo.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila IQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Pregled dohodnega materiala PVC tkanine in komponent SUP v tovarni
+    - title: 'IPQC / FAI — nadzor med proizvodnjo'
+      description: 'Prvi izdelek se preveri proti zaklenjenim izhodiščem in vsaka izmena ohranja patruljne preglede na liniji. Odobritev FAI zaklene različico grafike, dimenzij in kosovnice.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila IPQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Inšpekcija med proizvodnjo in preveritev prvega izdelka med proizvodnjo SUP
+    - title: 'Napihljanje in preizkus zrakotesnosti'
+      description: '100 % dokončanih desk — ne vzorec — prejme 24-urno držanje pritiska pri 18,0 PSI s samodejno zavrnitvijo nad padcem 0,50 PSI. En zapis na komoro.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila o zrakotesnosti (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Napihljanje in preizkus zrakotesnosti komore napihljive deske SUP
+    - title: 'FQC — pregled končnega izdelka'
+      description: 'Dokončane deske se izmerijo proti tolerancam risbe in kozmetično ocenijo pod D65 dnevno svetilko v primerjavi z odobrenim golden sample.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila FQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Pregled končnega izdelka dokončanih desk SUP pred pakiranjem
+    - title: 'PSI — pakiranje in pregled pred odpremo'
+      description: 'Pakirani komplet se preveri 100-odstotno proti stranki odobreni kosovnici — optično branje črtne kode (razred ≥ B), oznake kartonov in preizkus padca ISTA-1A pred nalaganjem.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila PSI (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Pregled pred odpremo s preveritvijo pakiranega kompleta SUP proti kosovnici
+    - title: 'Sprostitev odpreme in sledljivost'
+      description: 'Kakovost podpiše serijo šele, ko so vsa prejšnja šest vrata zaprta. Serijske številke se preslikajo na serijo, zbirka dokumentov pa se predá skupaj s pošiljko.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Prenesi poročila o sprostitvi (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Podpis sprostitve odpreme in predaja zapisa o sledljivosti serije
+cta:
+  title: Oglejte si našo opremo in stroje
+  desc: Raziščite industrijsko opremo, ki stoji za vsako desko SUP Vatrad.
+  label: Oglejte si opremo →
+  link: /factory/equipment

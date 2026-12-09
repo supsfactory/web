@@ -1,0 +1,14 @@
+meta:
+  title: 'Novice — posodobitve proizvajalca SUP in pomorstva | {SITE}'
+  description: 'Najnovejše novice od Vatrad: posodobitve tovarne, novi modeli napihljivih SUP, certifikati in obvestila pomorske industrije.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Novice
+  subtitle: Najnovejše od Vatrad — predstavitve izdelkov, posodobitve podjetja, vodniki in zgodbe z vode
+news_list:
+  limit: 100

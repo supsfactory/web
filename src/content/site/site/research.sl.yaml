@@ -1,0 +1,49 @@
+badge: Najnovejše raziskave
+heading: Center znanja
+description: Poglobljene tehnične raziskave materialov SUP in napihljivih plovil, konstrukcije, varnostnih standardov in proizvodnje
+topics:
+  - slug: drop-stitch-technology
+    category: Tehnologija
+    readTime: 8 min branja
+  - slug: pvc-vs-hypalon
+    category: Materiali
+    readTime: 10 min branja
+  - slug: ce-certification-guide
+    category: Skladnost
+    readTime: 7 min branja
+  - slug: sup-thickness-guide
+    category: Inženiring
+    readTime: 6 min branja
+  - slug: oem-buyer-guide
+    category: Sourcing
+    readTime: 12 min branja
+  - slug: sup-manufacturing-process
+    category: Proizvodnja
+    readTime: 10 min branja
+  - slug: eva-foam-technology
+    category: Materiali
+    readTime: 7 min branja
+  - slug: uv-printing-vs-eva-block
+    category: Tehnologija
+    readTime: 6 min branja
+  - slug: fusion-lamination-vs-glue
+    category: Proizvodnja
+    readTime: 8 min branja
+  - slug: sup-valve-types
+    category: Inženiring
+    readTime: 6 min branja
+  - slug: fin-systems-guide
+    category: Inženiring
+    readTime: 7 min branja
+  - slug: board-hull-design
+    category: Inženiring
+    readTime: 9 min branja
+  - slug: quality-testing-standards
+    category: Skladnost
+    readTime: 8 min branja
+  - slug: sup-paddle-technology
+    category: Oprema
+    readTime: 7 min branja
+  - slug: military-grade-pvc-specs
+    category: Materiali
+    readTime: 8 min branja

@@ -1,0 +1,113 @@
+meta:
+  title: 'Garancija proizvodnje OEM in zagotavljanje kakovosti izdelkov | {SITE}'
+  description: 'Pogoji tovarniške garancije OEM za napihljive SUP in pomorske izdelke iSupfactory: pokrite napake, trajanje, dokumentirani zapisi serij in obravnavanje zahtevkov.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'Garancija OEM'
+headline: 'Garancija proizvodnje OEM in zagotavljanje kakovosti izdelkov'
+subtitle: 'Vsaka deska, ki jo izdelamo, je zgrajena glede na odobreni vzorec in dokumentirane zapise serij. Ta garancija določa, kaj zagotavljamo na izdelkih, ki jih izdelujemo pod vašo blagovno znamko, in kako se zahtevki presojajo glede na te zapise.'
+seo:
+  headline: 'Garancija proizvodnje OEM in zagotavljanje kakovosti izdelkov | iSupfactory'
+  description: 'Proizvodna garancija na napihljive SUP deske in druge pomorske izdelke iSupfactory: 5-letno kritje glavne tkanine tub, šivov in strukturne celovitosti drop-stitch jedra ter ventilov za napihovanje in tovarniško vgrajenih dodatkov.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    Ta proizvodna garancija velja za napihljive SUP deske, kajake in napihljive pomorske izdelke, ki jih izdeluje iSupfactory — pomorska proizvodna divizija podjetja Qingdao Vatrad Group Co., Ltd. — v programih OEM, ODM in private label. Datum začetka veljavnosti je preverljiv datum proizvodnje ali odpošiljanja serije, dogovorjen v naročilu. Kupec (lastnik blagovne znamke) določa garancijsko politiko za končne uporabnike na svojem trgu; ta garancija je zagotovilo tovarne za blago, kot je izdelano.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Obseg in trajanje proizvodne garancije</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 let</h3>
+        <p class="text-sm text-gray-600 mt-1">Celovitost glavne tkanine tub (CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 let</h3>
+        <p class="text-sm text-gray-600 mt-1">Strukturna celovitost trupa iz steklenih vlaken (kjer je primerno)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 let</h3>
+        <p class="text-sm text-gray-600 mt-1">Zmožnost zadrževanja zraka šivov napihljivih tub</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 let</h3>
+        <p class="text-sm text-gray-600 mt-1">Delovanje ventilov za napihovanje</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 leto</h3>
+        <p class="text-sm text-gray-600 mt-1">Tovarniško vgrajeni dodatki in pomožni okovi</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 leto*</h3>
+        <p class="text-sm text-gray-600 mt-1">Komercialna, najemna ali flota uporaba — vse komponente</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Komercialna, vladna, čarter, najemna ali izobraževalna uporaba skrajša garancijo na 1 leto. Uporaba v dirkah ali tekmovanjih garancijo popolnoma razveljavi, razen če je dirkalna konfiguracija izrecno pokrita v kupčeni pogodbi.</p>
+  </div>
+
+  <h2>Kaj je pokrito</h2>
+  <h3>Glavna tkanina tub (5 let)</h3>
+  <p>Tovarna jamči glavno tkanino tub proti poslabšanju poroznosti, ki bistveno ogrozi zmožnost izdelka, da ohranja obratovalni tlak. To velja za s CSM (Hypalon) prevlečeno tkanino in vse druge tkanine tub, uporabljene pri izdelavi.</p>
+
+  <h3>Strukturna celovitost trupa iz steklenih vlaken (5 let)</h3>
+  <p>Za izdelke s trupom iz ojačanega plastičnega kompozita s steklenimi vlakni (FRP) je temeljna kompozitna struktura zajamčena proti strukturni okvari zaradi napak v materialih ali izdelavi.</p>
+
+  <h3>Zmožnost zadrževanja zraka šivov napihljivih tub (5 let)</h3>
+  <p>Šivi napihljivih tub, spojeni med izdelavo, so zajamčeni proti proizvodnim napakam, ki povzročijo obsežno uhajanje zraka skozi šiv. Občasna inšpekcija in vzdrževanje ustreznih tlakov napihovanja sta pogoja kritja.</p>
+
+  <h3>Delovanje ventilov za napihovanje (5 let)</h3>
+  <p>Ventili za zrak, prvotno vgrajeni med proizvodnjo, so zajamčeni proti proizvodnim napakam v materialih ali izdelavi, ki preprečujejo, da ventil zadržuje zrak, kot je zasnovano.</p>
+
+  <h3>Tovarniško vgrajeni dodatki (1 leto)</h3>
+  <p>Komponente in okovi, vgrajeni v tovarni, so zajamčeni proti napakam v materialu in izdelavi za eno leto. To ne vključuje izdelkov tretjih oseb, ki so pokriti le z garancijami svojih proizvajalcev.</p>
+
+  <h2>Kaj ni pokrito</h2>
+  <ul>
+    <li>Kozmetične napake, vključno z razbarvanjem, madeži, bledenjem, kredenjem ali kakršno koli spremembo videza</li>
+    <li>Prebodi, zareze, strgi, raztrganine ali druga fizična poškodba</li>
+    <li>Lasaste razpoke, razpoke, obraba, odrgnine ali poslabšanje zaradi trenja ali stika</li>
+    <li>Razgradnja zaradi izpostavljenosti svetlobi UV, vremenskim vplivom ali atmosferskim razmeram</li>
+    <li>Škoda zaradi stika z gorivi, topili, kislinami, alkalijami ali kemikalijami</li>
+    <li>Škoda zaradi malomarnosti, nepravilne uporabe, zlorabe, nesreče ali običajne obrabe</li>
+    <li>Težave s površino gelcoata ali barve (mehurjanje, lasaste razpoke, razbarvanje, bledenje)</li>
+    <li>Škoda zaradi udarca, obremenitve, nepravilne podpore ali prevoza s prikolico</li>
+    <li>Škoda zaradi nepravilnega napihovanja/izpuščanja ali uporabe neodobrenih naprav za napihovanje</li>
+    <li>Oprema, komponente ali sistemi tretjih oseb (pokriti s strani njihovih proizvajalcev)</li>
+  </ul>
+
+  <h2>Obveznost in rešitev proizvajalca</h2>
+  <p>Edina in izključna obveznost tovarne je popravilo ali zamenjava, po njeni izbiri, vsake komponente, za katero se ugotovi, da je defektna v materialih ali izdelavi in pokrita s to garancijo. Popravila ali zamenjave izvaja tovarna ali njena imenovana pooblaščena servisna naprava. Za popravljene ali zamenjane komponente velja garancija le za ne pretečen del prvotnega garancijskega obdobja.</p>
+
+  <h2>Pogoji garancije</h2>
+  <ul>
+    <li><strong>Referenca serije:</strong> Zahtevki morajo navajati naročilo, številko serije ali serijski obseg, da lahko tovarna pripravi ustrezne zapise inšpekcije.</li>
+    <li><strong>Izhodišče specifikacije:</strong> Zahtevki se ovrednotijo glede na odobreni vzorec, tehnično specifikacijo, grafiko in BOM, zamrznjene za serijo — enaka izhodišča, uporabljena pri proizvodnji.</li>
+    <li><strong>Vzdrževanje:</strong> Izdelek je treba vzdrževati v skladu z objavljenimi smernicami za nego, vključno z občasno inšpekcijo in vzdrževanjem ustreznih tlakov napihovanja.</li>
+    <li><strong>Sodelovanje:</strong> Prijavitelj mora s tovarno popolno in pravočasno sodelovati pri vseh zadevah glede garancijskih zahtevkov, vključno z inšpekcijo prizadetih enot.</li>
+    <li><strong>Garancijska politika kupca:</strong> Kupec kot lastnik blagovne znamke določa program garancije za končne uporabnike na svojem trgu. Ta proizvodna garancija je tisto, kar tovarna dolguje za blago, kot je izdelano.</li>
+  </ul>
+
+  <h2>Komercialna uporaba</h2>
+  <p>Če se izdelek uporablja za komercialne, vladne, neprofitne, čarter, najemne, izobraževalne ali kakršen koli namen, ki ni zasebna rekreacija, se garancijsko obdobje za vse komponente skrajša na eno (1) leto od dneva začetka veljavnosti. Uporaba v dirkah, hitrostnih ali vzdržljivostnih tekmovanjih garancijo popolnoma razveljavi, razen če je dirkalna konfiguracija izrecno pokrita v kupčeni pogodbi.</p>
+
+  <h2>Kako oddati garancijski zahtevek</h2>
+  <p>Stopite v stik z iSupfactory s sklicem na naročilo ali serijo in podrobnim opisom težave, vključno s serijskimi številkami desk, kjer so na voljo. Tovarna bo zahtevek pregledala glede na zapise serije in posredovala navodila za inšpekcijo in servis.</p>
+  <p>Za povpraševanja o garancijskem servisu nas kontaktirajte prek naše <a href="/contact" class="text-sky-600 underline">kontaktne strani</a> s številko naročila in podrobnostmi o izdelku.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">Podprto z dokumentiranim sistemom kakovosti</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">Vsaka deska je pred pakiranjem preizkušena — <a href="/factory/quality-inspection" class="text-sky-600 underline">sedemstopnična inšpekcijska vrata</a> zapisujejo rezultate po serijski številki, serije pa ohranjajo 10-letno sledljivost v ERP. Garancijski zahtevki se presojajo glede na te zapise serij, ne po ugibanjih. Oglejte si <a href="/quality" class="text-sky-600 underline">celoten sistem kakovosti</a> in prenesite dejanska <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">poročila končne inšpekcije</a>.</p>
+  </div>
+
+  <h2>Izdelki tretjih oseb</h2>
+  <p>Oprema, komponente ali sistemi, ki jih izdelujejo tretje osebe (tudi če jih vgradi tovarna), so izključno pokriti z morebitno garancijo njihovega proizvajalca. Tovarna izrecno zavrača vsakršno garancijsko odgovornost za takšne izdelke tretjih oseb.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    Ta garancijska izjava je povzetek pogojev tovarniške proizvodne garancije za programe OEM, ODM in private label. Vsi garancijski pogoji in določila ureja celotna kupčena pogodba. Specifikacije se lahko spremenijo brez obvestila. iSupfactory je proizvodna divizija podjetja Qingdao Vatrad Group.
+  </p>

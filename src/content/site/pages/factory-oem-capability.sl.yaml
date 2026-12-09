@@ -1,0 +1,74 @@
+meta:
+  title: 'Proizvodnja OEM in zasebnih znamk (private label) | {SITE}'
+  description: 'Od koncepta do proizvodnje: prilagodite vsako podrobnost svoje linije napihljivih SUP. Celotna storitev OEM/ODM za znamke veslaških desk zasebnih znamk.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: Proizvodnja OEM/ODM
+  title: Proizvodnja OEM in zasebnih znamk (private label)
+  subtitle: Od koncepta do proizvodnje — prilagodite vsako podrobnost svoje linije napihljivih SUP
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'MOQ se potrdi glede na projektno konfiguracijo in ne kot fiksna številka: vsak projekt preide skozi stopnji vzorca (1–2 kosa) in pilotne serije (20–50 kosov), standardna serijska proizvodnja pa obsega 90–100+ kosov na serijo iz polnega zvotka drop-stitch materiala dolgega 150 m. Vzorci so pripravljeni v 7–12 dneh; standardna proizvodnja traja 25–35 dni po potrjenem PO in pologu.'
+  verified: 'september 2026'
+
+intro: Vatrad ponuja celovite storitve OEM in ODM za znamke, distributerje in vladne organizacije po vsem svetu. Z več kot 10 leti izvoznih izkušenj in tovarno s površino 12 500 m², certificirano po ISO 9001 in BSCI, pokrivamo vse od oblikovanja izdelka in razvoja kalupov do serijske proizvodnje, pakiranja in upravljanja izvoza.
+
+highlight:
+  - value: 10+
+    label: Let izkušenj z OEM
+    detail: Od leta 2012
+  - value: 50+
+    label: Izvozne države
+    detail: Globalni doseg
+  - value: 200+
+    label: Oddanih projektov po meri
+    detail: Čez vse linije izdelkov
+  - value: 25–35
+    label: Standardni rok (dni)
+    detail: Po potrjenem PO in pologu
+
+services:
+  - title: Oblikovanje izdelkov in inženiring
+    description: Naša lastna ekipa za razvoj in raziskave dela z vašim konceptom ali specifikacijo in razvija risbe CAD, 3D-modele in prototipe. Ponujamo oblikovanje kalupov, optimizacijo oblike trupa in svetovanje pri izbiri materialov.
+  - title: Znamčenje in grafike po meri
+    description: Polnobarvni digitalni tisk, sitotisk, relieften tisk in možnosti etiket. Razvijamo znamčne grafike palub, znamčenje cevi in maloprodajno pripravljeno pakiranje.
+  - title: Prilagoditev materialov in specifikacij
+    description: Izbirajte med PVC (standardni, okolju prijazen, negorljiv), Hypalon/CSM, drop-stitch in hibridnimi konstrukcijami. Barve cevi po meri, teže tkanin in možnosti ojačitve.
+  - title: Pakiranje in logistika
+    description: Pakiranje za maloprodajo po meri, škatle zasebnih znamk, vakuumsko pakiranje, paletiziranje in izvozno pakiranje, pripravljeno interno.
+
+moq_table:
+  - product: Napihljive deske SUP
+    standard_moq: 'Vzorec 1–2 | Pilot 20–50'
+    custom_moq: 'Serijska proizvodnja 90–100+ (na zvitek 150 m)'
+    lead_time: 25–35 dni
+
+why_us:
+  - title: Vertikalna integracija
+    description: Lastniki smo svoje tovarne, kalupov in oskrbovalne verige — brez posrednikov, brez podizvajalcev. To nam daje nadzor nad kakovostjo, stroški in dobavo.
+  - title: Dvojna certifikacija
+    description: Upravljanje kakovosti ISO 9001 in certifikacija družbene skladnosti BSCI. Poročila o reviziji tovarne so na voljo na zahtevo.
+  - title: Skladnost CE
+    description: Certifikacija CE velja za modele, namenjene trgovi EU (obseg se potrdi po projektu). Modele po meri je mogoče certificirati po CE skozi naš uveljavljeni postopek.
+  - title: Projektno določen MOQ
+    description: 'MOQ se potrdi glede na vašo projektno konfiguracijo — majhne skupne serije co-branding se začnejo pri 5–10 kosih, standardna serijska proizvodnja pa obsega 90–100+ kosov na serijo. Nastajajočim znamkam pomagamo zagnati brez prevelike zaloge.'
+
+cta:
+  title: 'Postavite svojo znamko na preizkušeno desko'
+  subtitle: 'Od pregleda specifikacije do odposlanega kontejnerja — pošljite svoj predlog danes in prejmite podrobno ponudbo OEM v enem delovnem dnevu. Preverite tovarno in njen sistem kakovosti, preden se zavežete.'
+  actions:
+    - variant: primary
+      text: Zahtevajte ponudbo OEM
+      href: /contact#custom-oem
+    - text: Preverite tovarno in sistem kakovosti
+      href: /oem-trust-assurance
+    - text: 7-stopenjski inšpekcijski sistem
+      href: /quality
+    - text: Poglejte proizvodno linijo
+      href: /factory/process

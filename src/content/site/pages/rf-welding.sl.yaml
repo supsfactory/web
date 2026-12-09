@@ -1,0 +1,99 @@
+meta:
+  title: 'Center RF varjenja — dielektrično spajanje šivov SUP | {SITE}'
+  description: 'Tehnologija varjenja z radijsko frekvenco za skladne, zrakotesne šive desk SUP. Preskušanje luščenja, validacija zadrževanja zraka in specifikacije šivov po meri.'
+  dateModified: '2026-08'
+back_text: 'Nazaj v center R&D'
+home_label: 'Domov'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Poganjamo dielektrične RF presse 15 kW, ki molekularno spajajo šive PVC pri 200–600 °C ekvivalentih vročega zraka, nato validiramo vsak var: preskusi luščenja po ASTM D751, držanje zraka na 18,0 PSI, šivi pa so dokumentirani in sledljivi po enoti.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 03'
+  title: 'Center RF varjenja'
+  subtitle: 'Dielektrična tehnologija spajanja za varovi, ki držijo pod tlakom'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Postopek dielektričnega spajanja z RF varjenjem pri Vatradu'
+
+intro: 'Napihljiva deska SUP je le tako zanesljiva, kot so njeni šivi. En sam šibek var lahko ogrozi celotno komoro — pod stopalom odpoved komore ni nevšečnost; je varnostna nevarnost. Pri {SITE.name} smo investirali v namenski center varjenja z radijsko frekvenco (RF), ki združuje dielektrične varilne presse industrijske ravni s strogim nadzorom procesov in preskušanjem po varjenju. Vsak šiv, ki ga proizvedemo, je dokumentiran, sledljiv in certificiran, da izpolnjuje ali prekaša zahteve mednarodnega standarda za napihljiva plovila.'
+
+content_html: |
+  <h2>Znanost za šivom</h2>
+  <p>Varjenje RF uporablja visokofrekvenčno elektromagnetno energijo (običajno 27,12 MHz) za vzbujanje polarnih molekul v tkanini s prevleko PVC, s čimer ustvarja toploto natančno na stiku materialov. Za razliko od varjenja z vročim zrakom ali vročim klinom varjenje RF ustvari pravo molekularno vez — plasti tkanine se stopita v enoten material v območju vara in nastane spoj, ki je tako trden kot osnovni material sam.</p>
+
+  <h2>Varilna oprema in nadzor procesov</h2>
+  <p>Naš varilni center je opremljen z:</p>
+  <table>
+    <thead><tr><th>Stroj</th><th>Moč / zmogljivost</th><th>Aplikacija</th></tr></thead>
+    <tbody>
+      <tr><td>Dielektrični RF press 1</td><td>15 kW, plošča 2000 × 600 mm</td><td>Glavni šivi deske, spoji robnega traku s palubo</td></tr>
+      <tr><td>Dielektrični RF press 2</td><td>10 kW, plošča 1500 × 500 mm</td><td>Vari stožca premca, krpati ročaja, krpati ventilov</td></tr>
+      <tr><td>RF varilnik z nadzorom CNC</td><td>8 kW, XY miza 2500 × 1200 mm</td><td>Ukrivljeni šivi robov, reliefni logotipi/paneli, natančno krpanje</td></tr>
+      <tr><td>Samodejni varilnik z vročim klinom</td><td>Spremenljiva temperatura, največ 1,2 m/min</td><td>Rezervna metoda za specialne materiale CSM</td></tr>
+    </tbody>
+  </table>
+  <p>Vsak RF press je opremljen z zaprtoloopnim spremljanjem temperature in tlaka. Parametri varjenja — moč, čas pritiska, čas hlajenja, tlak elektrode — se programirajo po vrsti materiala in zapisujejo v naš sistem izvajanja proizvodnje (MES) za popolno sledljivost.</p>
+
+  <h2>Preskusi kakovosti varov — vsak šiv, vsaka deska</h2>
+  <p>Celovitost vara se preveri z obveznim protokolom štirih preskusov:</p>
+  <ol>
+    <li><strong>Vizualna inšpekcija</strong> — 100% šivov se vizualno inšpicira za pregor, nepravilno poravnavo, onesnaženje ali nepopolno zlitje. Prag stopnje zavrnitev: 0,5% linearnih metrov.</li>
+    <li><strong>Preskus luščenja</strong> — Trak širine 25 mm se izreže iz preskusnega vzorca, zvarjenega z vsako proizvodno serijo. Najmanjša sila luščenja: 120 N/25 mm za PVC 1100 dtex.</li>
+    <li><strong>Preskus zadrževanja zraka</strong> — Vsaka končana deska se napolni na 18,0 PSI in zadrži 24 ur. Padec tlaka ne sme preseči 0,50 PSI.</li>
+    <li><strong>Preskus temperaturnih ciklov</strong> — Vzorčni preskusni trakovi se ciklirajo od -20 °C do +60 °C 50 ciklov, nato se znova preskusi luščenje. Sprejemljiva izguba trdnosti: &lt; 10%.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Primerjava trdnosti luščenja — RF proti varjenju z vročim zrakom (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Var RF</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Vroč zrak</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Standardni minimum</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Varjenje RF dosledno dosega 90-95% trdnosti osnovnega materiala, precej nad minimumom.</p>
+  </div>
+
+  <h2>Profesionalno znanje</h2>
+  <p>Naš varilni tim vodi višji inženir procesov z 11 leti izkušenj z dielektričnim varjenjem prevlečenih tekstilij. Vsak operater pred delom na proizvodnih šivih opravi 6-mesečni interni program certificiranja. Ponovna certifikacija je potrebna letno, vključno s praktičnim preskusom varjenja, ocenjenim po našem internem standardu razreda A (trdnost luščenja ≥ 160 N/25 mm).</p>
+
+  <h2>Rešitve varjenja po meri za edinstvene zahteve</h2>
+  <p>Razumemo, da ena specifikacija varjenja ne ustreza vsaki aplikaciji. Naš center RF varjenja rutinsko razvija konfiguracije šivov po meri za stranke s posebnimi zahtevami:</p>
+  <ul>
+    <li><strong>Večslojne ojačitvene krpe</strong> — za močno obremenjena območja, kot so robni trakovi in kapice premca, razvijamo večprehodne varove RF, ki vključijo obrabi odporno zunanjo plast brez ogrožanja prožnosti.</li>
+    <li><strong>Šivi desk za visok tlak</strong> — za deske, ocenjene nad 15 PSI, validiramo geometrijo vara pri povišanem delovnem tlaku in mejo dokumentiramo v preskusnem poročilu.</li>
+    <li><strong>Varjenje panelov s spremembo barve</strong> — dvobarvni paneli tkanine (npr. oranžna paluba + sivi rob) zvarjeni s skritim preklopom za ohranjanje estetike znamke brez vidne črte spoja.</li>
+  </ul>
+
+  <h2>Naša zaveza vam</h2>
+  <p>Vsaka deska, ki jo dobavimo, nosi našo garancijo kakovosti varov: če kateri koli šiv v garancijskem obdobju odpove pri normalni uporabi, prizadeto komoro brezplačno popravimo ali zamenjamo, izvede pa se tudi preiskava korenskega vzroka za preprečitev ponavljanja. To ni zgolj garancija — to je zaveza nenehnemu izboljševanju, ki ga poganjajo operativni podatki iz resničnega sveta.</p>
+  <p>Ko izberete {SITE.name}, izberete šive, ki so inženirsko zasnovani, preskušeni in dokumentirani — ne le zvarjeni. To je razlika med desko, ki plava, in desko, ki se odlično obnese.</p>
+
+cta:
+  title: 'Pogovorite se o svojih zahtevah varjenja'
+  subtitle: 'Specifikacije šivov po meri, združljivost materialov ali validacija procesa.'
+  actions:
+    - variant: primary
+      text: Stopite v stik z našim varilnim timom
+      href: /contact#project-brief
+    - text: Nazaj v center R&D
+      href: /randdcenter

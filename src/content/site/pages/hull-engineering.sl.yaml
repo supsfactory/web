@@ -1,0 +1,94 @@
+meta:
+  title: 'Inženiring trupa SUP — oblikovanje desk s CAD in FEA'
+  description: 'Inženirski studio desk SUP: oblikovanje desk s CAD, analiza končnih elementov (FEA) struktur drop-stitch in trupi po meri za projekte OEM.'
+  back_text: 'Nazaj v center R&D'
+  home_label: 'Domov'
+
+hero:
+  tagline: 'Laboratorij 02'
+  title: 'Inženirski studio za deske'
+  subtitle: 'Digitalna simulacija, strukturna inteligenca, oblikovanje desk po meri'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatrad CAD delovna postaja za inženirsko oblikovanje desk SUP'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Deske SUP po meri oblikujemo interno s 3D oblikovanjem površin v SolidWorks, ANSYS FEA in CFD — vsaka deska se pred izdelavo prototipa simulira za porazdelitev napetosti in togost palube z obveznim varnostnim faktorjem ≥ 2,5. Prototip oblike po meri traja 7–12 dni; polno orodjarstvo kalupa po meri doda 15–20 dni k 25–35-dnevnemu rok proizvodnje, MOQ pa se potrdi glede na projektno konfiguracijo (glejte naš vodnik MOQ).'
+  verified: 'september 2026'
+
+intro: 'Oblika deske SUP — njen rocker, profil robov, volumen nosu in repa — določa, kako vesla, se obrača in drži smer. Pri {SITE.name} naš inženirski studio za deske združuje oblikovanje površin s CAD, analizo končnih elementov (FEA) struktur drop-stitch in proizvodne izkušnje za izdelavo desk, optimiranih za predvideno uporabo: vsestransko stabilnost, drsenje za turizem ali surferske zmogljivosti. Vsaka deska po meri začne z vašo specifikacijo, ne z generično obliko iz kataloga.'
+
+content_html: |
+  <h2>Kjer se trdnost sreča z hidrodinamiko</h2>
+  <p>Napihljiva deska SUP je struktura drop-stitch: tisoče poliestrskih niti povezuje zgornjo in spodnjo PVC kožo, paluba ostane ravna pri 12–15 PSI, geometrija robov in nosu pa nadzoruje, kako deska sodeluje z vodo. Oblikujemo 3D obliko, simuliramo napihnjeno strukturo in rezultat validiramo interno, preden se prereže prvi vzorec.</p>
+
+  <h2>Orodja in standardi oblikovanja</h2>
+  <p>Naše digitalno inženirsko okolje vključuje:</p>
+  <table>
+    <thead><tr><th>Zmožnost</th><th>Programska oprema / orodje</th><th>Uporaba</th></tr></thead>
+    <tbody>
+      <tr><td>3D parametrično modeliranje</td><td>SolidWorks Professional</td><td>Površina deske, linija rockerja, profil robov, vgradnja ročaja in plavuti</td></tr>
+      <tr><td>Analiza končnih elementov</td><td>ANSYS Mechanical</td><td>Preslikava napetosti jedra drop-stitch, togost palube pod obremenitvijo, ojačitev točke ročaja</td></tr>
+      <tr><td>Računalniška dinamika tekočin</td><td>Ansys Fluent</td><td>Napoved hidrodinamičnega upora, optimizacija trimanja pri jahanju na vodi</td></tr>
+      <tr><td>Inženiring laminacije</td><td>ESAComp</td><td>Nalaganje plasti PVC, izbira teže tkanine, ocena teže</td></tr>
+      <tr><td>Pregled površine kalupa</td><td>Moldex3D</td><td>Pregled geometrije varilnega orodja za RF varjenje</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Naš inženirski potek dela</h2>
+  <p>Vsako oblikovanje deske, naj bo standardni model ali povsem projekt po meri, sledi strogemu petstopenjskemu postopku:</p>
+  <ol>
+    <li><strong>Koncept in zbiranje zahtev</strong> — Določimo območje teže voznika, predvideno uporabo (vsestranska, turistična, surf, joga, najemna flota), cilje dolžine, širine in debeline ter morebitne posebne funkcije (tovorni sistemi, palubne blazinice, pritrdilne točke).</li>
+    <li><strong>3D oblikovanje površin in izračun volumna</strong> — Oblika deske se modelira v SolidWorks in preveri za porazdelitev volumna, izpodrinjenost in stabilnost glede na ciljno težo voznika.</li>
+    <li><strong>Strukturna FEA</strong> — Napihnjena deska se analizira pod stoječo obremenitvijo, statično (voznik v sredini, 100 kg) in dinamično (udar vala na rob). Pregledajo se konture napetosti; varnostni faktor ≥ 2,5 je obvezen.</li>
+    <li><strong>CFD optimizacija upora</strong> — Trup se simulira pri treh obremenitvenih pogojih in petih hitrostih. Omakana površina, kot trimanja in preostali upor se iterativno zmanjšujejo.</li>
+    <li><strong>Pregled oblikovanja in sprostitev</strong> — Celoten inženirski paket (3D-model, poročilo FEA, poročilo CFD, ocena teže, načrt razporeditve ploskev) pred sprostitvijo v prototipno delavnico pregleda naš višji inženir.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Rezultati FEA — vsestranska deska 11''0 (širina 32'', debelina 6'')</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2,8 : 1</span>
+        <span class="text-gray-500">Varnostni faktor pri stoječi obremenitvi 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Odmik palube pri 15 PSI brez obremenitve</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3,2 mm</span>
+        <span class="text-gray-500">Največji upogib palube pri vozniku 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Analizni pritisk — delovna ocena platforme</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Prilagoditev: vaša deska, vaša pravila</h2>
+  <p>Nobeni dve znamki nimata enakih zahtev. Najemna flota potrebuje široko, stabilno vsestransko desko z ojačanimi robovi; turistična znamka potrebuje daljši izpodrinjeni nos s pritrdilnimi točkami za tovor; surferska linija potrebuje zajet rep in profil rockerja. Vaše palete ne silimo v vnaprej obstoječe oblike — oblikujemo iz vaše specifikacije navzgor.</p>
+  <p>Primeri nedavnih inženirskih projektov desk po meri:</p>
+  <ul>
+    <li>Turistični SUP 14'' za znamko vzdržljivostnega veslanja, z izpodrinjenim nosom in vdolbljeno tovorno palubo (+15 % dolžine vodne linije za drsenje).</li>
+    <li>Široka vsestranska deska 10'6'' za hotelsko floto, z dvoslojnimi stranskimi robovi in nazivno nosilnostjo 220 funtov.</li>
+    <li>Surf SUP 9'' z zajetim repom in progresivnim rockerjem, razvit za namensko surfersko šolo.</li>
+  </ul>
+
+  <h2>Naši inženirji</h2>
+  <p>Studio vodi višji inženir izdelkov z 14 leti izkušenj v oblikovanju napihljivih izdelkov, podpirata pa ga dva strojna inženirja, specializirana za FEA in CFD. Vsi trije imajo napredne inženijske stopnje z mednarodno priznanih univerz, ekipa pa neposredno sodeluje z našim proizvodnim podom, da je vsaka zasnova izdeljiva v merilu kontejnerjev.</p>
+
+  <h2>Sodelujte z nami pri svoji naslednji deski</h2>
+  <p>Od prve skice koncepta do končnega poročila o napetostih je naš inženirski studio za deske vaš partner pri ustvarjanju deske, ki ni le zgrajena — ampak inženirsko oblikovana. Simulacijske ure vložimo vnaprej, tako da ima vsak var, vsaka plast laminata in vsak lok roba svoj razlog.</p>
+  <p>Ne glede na to, ali potrebujete manjšo spremembo obstoječega modela ali povsem novo oblikovanje s čiste lista, smo pripravljeni razpravljati o vaših zahtevah.</p>
+
+cta:
+  title: 'Začnite svetovanje za oblikovanje svoje deske'
+  subtitle: 'Povejte nam o svojih ciljnih voznikih in primeru uporabe, predlagali pa vam bomo inženirsko pot.'
+  actions:
+    - variant: primary
+      text: Stopite v stik z našo inženirsko ekipo
+      href: /contact#project-brief
+    - text: Nazaj v center R&D
+      href: /randdcenter

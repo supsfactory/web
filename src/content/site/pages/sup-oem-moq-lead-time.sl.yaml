@@ -1,0 +1,219 @@
+meta:
+  title: 'MOQ in rok dobave SUP po meri: od 1 vzorca do serij v obsegu kontejnerja'
+  description: 'Ravni MOQ in rokov dobave SUP po meri: vzorci v 7–12 dneh, poskusna naročila 20–50 desk, standardna količina 90–100+ na zvitek 150 m, proizvodnja v 25–35 dneh.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'MOQ in rok dobave SUP po meri'
+  title: 'Od 1 vzorca do serij v obsegu kontejnerja — MOQ in rok dobave, razloženo'
+  subtitle: 'Razlaga v enostavnem jeziku o ravneh količin naročila in rokovih proizvodnje za napihljive SUP po meri: kaj lahko naročite v vsaki stopnji, kako dolgo vsaka stopnja dejansko traja in kako vzorec, poskusno in serijsko naročilo sestavljajo en sam projekt. Konstruirano in vodeno s strani Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Pridobite razčlenitev MOQ in rokov za svoj projekt
+      href: /contact#moq-guide
+    - text: Vodnik za MOQ in prilagodljivo blagovno znamko
+      href: /oem-moq-guide
+
+answer:
+  label: 'Neposreden odgovor'
+  text: 'MOQ in rok dobave sta odvisna od projekta, vendar je okvir fiksen. Vsak projekt SUP po meri poteka skozi enake stopnjevane ravni: razvoj vzorca (1–2 deski, pripravljeni v 7–12 dneh), poskusna in pilotna naročila (20–50 desk) in standardne serijske proizvodnje (90–100+ desk na 150 m zvitek drop-stitch tkanine). Rok proizvodnje je 25–35 dni od potrjenega PO in akontacije; če vaš projekt potrebuje trup po meri, razvoj kalupa doda 15–20 dni pred začetkom proizvodnje. Tipičen prvi projekt torej izgleda takole: vzorci v približno 1–2 tednih, poskusne deske v 4–6 tednih in prva polna serija odpošljena približno 6–8 tednov po potrditvi naročila.'
+  verified: 'september 2026'
+
+moq_lead_table:
+  tagline: Okvir
+  title: 'Ravni MOQ in rokov dobave SUP po meri na prvi pogled'
+  subtitle: 'Vsaka stopnja potrdi naslednjo. Nikoli ne skočite neposredno iz risbe v kontejner — na vsaki ravni potrdite trup, grafiko in embalažo, preden se zavežete za več desk.'
+  headers:
+    stage: Stopnja naročila
+    quantity: Tipična količina
+    lead_time: Rok dobave
+    best_for: Najboljše za
+  rows:
+    - stage: 'Razvoj vzorca'
+      quantity: '1–2 deski'
+      lead_time: '7–12 dni'
+      best_for: 'Preverjanje togosti trupa, teksture EVA opore za stopala, natančnosti grafike in prileganja dodatkov. Stroški vzorca veljajo in se vam ob podpisu pogodbe prištejejo k proizvodnemu naročilu.'
+    - stage: 'Poskusno / pilotno naročilo'
+      quantity: '20–50 desk'
+      lead_time: '25–35 dni'
+      best_for: 'Komercialno preizkušanje pred sezono, preverjanje trga in prva prodaja z obstoječimi platformami trupov, materiali iz zaloge in poenostavljeno embalažo.'
+    - stage: 'Standardna serijska proizvodnja'
+      quantity: '90–100+ desk na zvitek 150 m'
+      lead_time: '25–35 dni'
+      best_for: 'Polna proizvodna učinkovitost na celih zvitkih tkanine 150 m — brez spajanja tkanine, enakomerna napetost vlaken in amortizirana priprava linije. Oblike s kalupom po meri tečejo na tej ravni.'
+    - stage: 'Obsežen program'
+      quantity: '300+ desk'
+      lead_time: '25–35 dni na serijo, zamaknjene odpošiljke'
+      best_for: 'Programi v obsegu kontejnerjev in sezonske flote, razporejeni po več proizvodnih serijah, da ostajata vaše skladišče in denarni tok obvladljiva.'
+
+moq_drivers:
+  tagline: Kaj poganja vaš MOQ
+  title: 'Šest dejavnikov, ki odločajo o vaši minimalni količini'
+  subtitle: 'MOQ ni naključno število, ki ga izbere prodajna ekipa. Izračuna se iz celotne arhitekture izdelka — te komponente se ovrednotijo skupaj pred ponudbo.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Oblika trupa in orodje'
+      desc: 'Obstoječi tovarniški kalupi rockera omogočajo poskusna naročila od 20 desk. Trup po meri potrebuje lastne rezalne matrice CAD in orodje za vroče stiskanje EVA, razvoj orodja pa doda 15–20 dni urniku.'
+    - icon: C
+      icon_bg: green
+      title: 'Barvne kombinacije in PVC'
+      desc: 'Standardne barve iz zaloge tečejo v poskusnih količinah, lastnimi barvami Pantone barvani listi PVC pa zahtevajo lastne kemične barvalne serije s svojimi minimalnimi količinami surovin.'
+    - icon: A
+      icon_bg: purple
+      title: 'Grafika in pokritost tiska'
+      desc: 'Logotip na nosu je mogoče sitotiskati v majhnih serijah, medtem ko celopovršinska ali večpanelna grafika potrebuje pripravo digitalnega tiska in preizkušanje pokritosti, kar dviguje praktično velikost serije.'
+    - icon: B
+      icon_bg: orange
+      title: 'Embalaža z znamko'
+      desc: 'Darilne škatle po meri iz petih slojev imajo lastno minimalno naklado ofsetnega tiska. Če naročite manj škatel, odvečne shranimo in jih sproščamo po vaših načrtovanih odpošiljkih.'
+    - icon: G
+      icon_bg: blue
+      title: 'Paketi dodatkov'
+      desc: 'Standardna aluminijasta ali najlonska vesla, črpalke in torbe sledijo serijam dobaviteljev na nižjih ravneh. Popolnoma označena karbonska vesla in črpalke po meri sledijo svojim proizvodnim minimumom.'
+    - icon: S
+      icon_bg: green
+      title: 'Sezona in razporejanje plačil'
+      desc: 'Naročila, oddana v predsezonskem oknu, dobijo potrjene proizvodne termine. Zamaknjeni razporedi odpošiljk za programe 300+ desk se potrdijo ob pogodbi, ne po proizvodnji.'
+
+moq_timeline:
+  tagline: Celotna časovnica
+  title: 'Od produktnega briefa do odpošiljenih desk: dan za dnem'
+  subtitle: 'Celoten urnik za tipičen program SUP po meri. Obstoječe platforme trupov se stisnejo v levo stran te časovnice; trup po meri doda stopnjo razvoja kalupa.'
+  steps:
+    - step: 'Dan 0'
+      title: 'Pošljite svoj produktni brief'
+      desc: 'Model deske, ciljna količina, barvne kombinacije, grafika in zahteve embalaže. Inženirski pregled je zaključen v enem delovnem dnevu.'
+    - step: 'Dni 1–2'
+      title: 'Inženirski pregled in izvedljivost'
+      desc: 'Naša inženirska ekipa preveri geometrijo trupa, materiale in pot skladnosti ter potrdi, ali projekt ustreza obstoječim platformam ali potrebuje novo orodje.'
+    - step: 'Dni 3–7'
+      title: 'Specifikacija in ponudba po postavkah'
+      desc: 'Prejmete celotno specifikacijo z izračunom MOQ, odseki rokov dobave in stroški po postavkah — vključno z morebitnimi stroški kalupa — pred kakršno koli zavezanostjo.'
+    - step: 'Dni 7–12'
+      title: 'Razvoj vzorca (1–2 deski)'
+      desc: 'Fizični vzorec izdelan in preizkušen: togost trupa, tekstura EVA opore za stopala, natančnost grafike in prileganje dodatkov. Stroški vzorca se ob podpisu prištejejo k proizvodnemu naročilu.'
+    - step: '+15–20 dni'
+      title: 'Razvoj kalupa po meri (samo trupi po meri)'
+      desc: 'Samo za projekte z novo obliko trupa: rezalne matrice CNC, orodje za vroče stiskanje EVA in preizkusi kalupa se zaključijo, preden se lahko začne serijska proizvodnja.'
+    - step: '25–35 dni'
+      title: 'Proizvodnja po potrjenem PO in akontaciji'
+      desc: 'Celi zvitki tkanine 150 m, materiali Pantone, embalaža z znamko in 100-točkovna sestava. Vsaka deska gre skozi 24-urno preskušanje tlaka in zračne tesnosti.'
+    - step: '300+ desk'
+      title: 'Zamaknjeni razpored odpošiljk'
+      desc: 'Veliki programi se odpošiljajo po načrtovanih serijah, skladno s sezonsko prodajo, zmogljivostjo skladišča in mejniki plačil.'
+    - step: 'Dan 0–90'
+      title: 'Tipični obseg prvega naročila'
+      desc: 'Od briefa do dostavljene prve serije: približno 6–8 tednov z obstoječimi platformami, 8–12 tednov vključno s kalupom po meri. Večzvitkovni in kontejnerski programi se po zasnovi še podaljšajo.'
+
+expedite:
+  tagline: Ohranite kratek urnik
+  title: 'Kaj ohranja kratek rok dobave'
+  subtitle: 'Tri ročice vam omogočajo stisniti časovnico, ne da bi spremenili osnove fizike zvitkov.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Vzorci so privzeto hitri'
+      desc: 'Razvoj vzorca traja 7–12 dni pri vsakem projektu. Uporabite krog vzorca za zamrznitev specifikacije, da proizvodnja nikoli ne čaka na zamudne odločitve o grafiki.'
+    - icon: P
+      icon_bg: green
+      title: 'Proizvodni termini so potrjeni vnaprej'
+      desc: 'Predsezonska naročila zaklenejo potrjene proizvodne termine. To, da več strank rezervira isti termin, je ravno razlog, da prejšnje akontacije dobijo prejšnje linije.'
+    - icon: T
+      icon_bg: purple
+      title: 'Pregledne kontrolne točke'
+      desc: 'Vsaka točka — odobritev vzorca, zamrznitev BOM, zamrznitev grafike, PO in akontacija — se dogovori ob pogodbi z datumom. Vedno veste, kateri dan se ura znova zažene.'
+
+scenarios:
+  tagline: Trije realistični vstopi
+  title: 'Katera pot ustreza vašemu projektu?'
+  subtitle: 'Ista tovarna, trije različni vhodi. Izberite scenarij, najbližji vašemu položaju, in ga uporabite, ko nas kontaktirate.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Startup znamka: preverite, preden se zavežete'
+      desc: 'Najprej naročite 1–2 vzorca (7–12 dni), preizkusite kakovost vožnje in fotografiranje, nato oddajte poskusno naročilo 20–50 desk za preizkus prodaje pred polno serijo. Skupna izpostavljenost prve sezone ostane pod 50 deskami.'
+    - icon: B
+      icon_bg: blue
+      title: 'Operater letovišča ali najema: pilot, nato povečava'
+      desc: 'Poskusno naročilo 20–50 desk s poenostavljeno embalažo vas prenese skozi predsezono. Ko se vrnejo podatki o izrabi, povečajte v standardne serije 90–100+ desk z embalažo z znamko.'
+    - icon: C
+      icon_bg: green
+      title: 'Uveljavljena znamka: popolnoma kontejnerski programi po meri'
+      desc: 'Obstoječe znamke naročajo 90–100+ desk na zvitek 150 m s trupi po meri in celopovršinskim označevanjem. Orodje za kalup po meri doda 15–20 dni; programi 300+ desk se odpošiljajo po zamaknjenih razporedih.'
+
+moq_quality:
+  tagline: QC in skladnost
+  title: 'Isti sistem kakovosti pri vsaki velikosti naročila'
+  subtitle: 'Vzorec ene deske in program 300+ desk gresta skozi ista vrata kakovosti in isto dokumentacijo skladnosti. "Nizek MOQ" nikoli ne pomeni "nizek standard".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Dokumenti skladnosti v vsakem obsegu'
+      desc: 'Dokumentacija certifikacij CE, ISO 9001, BSCI, REACH in RoHS je priložena vsakemu naročilu — vključno z posameznimi vzorci — številke certifikatov pa na željo.'
+    - icon: A
+      icon_bg: green
+      title: '100-točkovni checklist sestave'
+      desc: 'Vsaka deska opravi isti 100-točkovni checklist sestave ne glede na velikost serije: materiali, varjenje, ventili, robovi, plavutke in prileganje dodatkov, preverjeno vrstico za vrstico.'
+    - icon: P
+      icon_bg: purple
+      title: '24-urno preskušanje tlaka in zračne tesnosti'
+      desc: 'Vsaka deska se napihne na 18,0 PSI in zdrži 24 ur. Padec tlaka nad 0,50 PSI sproži samodejno zavrnitev — isto vrata za vzorec in kontejner.'
+    - icon: R
+      icon_bg: orange
+      title: 'Preverjanje RF varjenja in fuzije robov'
+      desc: 'Fuzija trislojnega banda robov in šivi RF varjenja se pred začetkom vsake proizvodnje vizualno in dimenzijsko preverijo glede na odobreni vzorec.'
+    - icon: B
+      icon_bg: blue
+      title: 'Sledljivost serij v ERP (10 let)'
+      desc: 'Vsaka deska nosi proizvodne zapise s serijskimi številkami — materiali, operaterji, preizkusi in rezultati inšpekcije — hranjene 10 let in na voljo za revizijo.'
+    - icon: I
+      icon_bg: green
+      title: 'Pripravljeno na inšpekcijo tretje osebe'
+      desc: 'Serijska proizvodnja je v vsaki stopnji pripravljena na inšpekcijo tretje osebe. Večina strank pri obsežnih programih uporablja tudi naš sedemstopnični sistem inšpekcije ali predodpošiljno inšpekcijo.'
+
+moq_faqs:
+  tagline: Pogosta vprašanja
+  title: 'Pogosta vprašanja o MOQ in roku dobave'
+  items:
+    - q: 'Kakšna je minimalna količina naročila za SUP po meri?'
+      a: 'Odvisno od stopnje vašega projekta: vzorci so 1–2 deski, co-branding majhnih količin se začne pri 5–10 kosih, poskusna in pilotna naročila obsegajo 20–50 desk, standardna serijska proizvodnja pa 90–100+ desk na 150 m zvitek drop-stitch tkanine. Oblike s kalupom po meri tečejo na ravni serijske proizvodnje. Točen izračun za vašo konfiguracijo potrdimo pred ponudbo.'
+    - q: 'Kako dolgo traja vzorec napihljivega SUP?'
+      a: 'Razvoj vzorca traja 7–12 dni. Vzorec preveri togost trupa, teksturo EVA opore za stopala, natančnost grafike in prileganje dodatkov. Stroški vzorca veljajo in se vam ob podpisu pogodbe prištejejo k proizvodnemu naročilu.'
+    - q: 'Kako dolgo traja proizvodnja, ko potrdim naročilo?'
+      a: 'Rok proizvodnje je 25–35 dni od potrjenega PO in akontacije. Če vaš projekt vključuje trup po meri, razvoj kalupa po meri doda 15–20 dni izdelave orodja pred začetkom proizvodnje.'
+    - q: 'Ali se MOQ izračuna na naročilo, na model ali na barvno kombinacijo?'
+      a: 'MOQ lahko velja na model, barvno kombinacijo, različico grafike, konfiguracijo embalaže ali skupno naročilo. Ker izhajajo različne debeline drop-stitch in barve PVC iz ločenih zvitkov surovin, ustvari naročilo 50 desk v 5 barvah 5 ločenih zahtev po zvitkih tkanine. Izračun potrdimo glede na vašo matriko SKU.'
+    - q: 'Ali lahko začnem samo z 1–2 deskama za preizkus trga?'
+      a: 'Da. Vzorčno naročilo 1–2 desk je najcenejša možna preveritev: togost trupa, grafika in prileganje dodatkov se potrdijo pred kakršno koli finančno zavezanostjo seriji. Od tam stopite na poskusno naročilo 20–50 desk za komercialno preveritev.'
+    - q: 'Ali se lahko program 300+ desk odpošlje v več serijah?'
+      a: 'Da. Obsežni programi se lahko načrtujejo kot zamaknjene odpošiljke po proizvodnih serijah, tako da sezonske flote prispejo, ko jih potrebujete, denarni tok in skladiščni prostor pa ostanejo obvladljivi. Razporedi se potrdijo ob pogodbi, ne po proizvodnji.'
+
+evidence_review:
+  tagline: 'Dokazi in preverjanje'
+  title: 'PREVERJENE SPECIFIKACIJE'
+  body: 'Vse proizvodne trditve na tej strani preverja naša inženirska ekipa proizvodnje v obratu Laixi, Qingdao. Certifikati, zapisi QC inšpekcije, poročila o preskusih tlaka in strukture ter zapisi o sledljivosti serij so na voljo na željo. Specifikacije nazadnje preverjene septembra 2026.'
+
+cta:
+  title: 'Želite MOQ in rok dobave za svoj projekt?'
+  subtitle: 'Pošljite nam svoj model deske, ciljno količino prve sezone in zahteve označevanja. Naša inženirska ekipa bo potrdila, ali ustreza pot vzorca, poskusnega ali serijskega naročila — z točnim izračunom MOQ in urnikom dan za dnem. Oddaja povpraševanja vas ne zavezuje k naročilu.'
+  actions:
+    - variant: primary
+      text: Zahtevajte razčlenitev MOQ in rokov
+      href: /contact#moq-guide
+    - text: Merite ob vodniku za prilagodljivo blagovno znamko
+      href: /oem-moq-guide
+    - text: Zaželite novo blagovno znamko s poskusnim naročilom z nizkim MOQ
+      href: /new-brand-trial-order
+    - text: Preverite tovarno in sistem kakovosti
+      href: /oem-trust-assurance

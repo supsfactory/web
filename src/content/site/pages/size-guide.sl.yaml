@@ -1,0 +1,85 @@
+meta:
+  title: 'Vodnik po velikostih in specifikacijah SUP — napihljive veslaške deske | {SITE}'
+  description: 'Dimenzije, nosilnosti in priporočene uporabe za vsako desko Vatrad. Poiščite pravo velikost napihljivega SUP za svoje potrebe.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Vodnik po velikostih in specifikacijah
+  subtitle: Dimenzije, nosilnosti in priporočene uporabe za vsak izdelek Vatrad.
+
+categories:
+  inflatable: Napihljivi SUP, zasnovani za prenosljivost brez žrtvovanja zmogljivosti. Ujemite pravo velikost s svojo težo in slogom veslanja.
+  sup: Veslaške deske za touring, jogo, fitnes in rekreativno veslanje. Izberite glede na dolžino in težo veslača.
+  accessory: Dodatki in varnostna oprema za dopolnitev vaše deske SUP. Univerzalne velikosti z več možnostmi.
+
+table:
+  headers:
+    product: Izdelek
+    length: Dolžina
+    width: Širina
+    weight: Teža
+    max_load: Največja obremenitev
+    best_for: Najboljše za
+  rows:
+    - product: 'Vsestranski SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 funtov (8,6 kg)
+      max_load: 100 kg (220 funtov)
+      best_for: Začetniki, rekreacija, družinsko veslanje na jezerih in mirnih rekah
+    - product: 'Vsestranski SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 funtov (8,2 kg)
+      max_load: 90 kg (200 funtov)
+      best_for: Lažji veslači, joga in splošna rekreacija
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 funtov (10,4 kg)
+      max_load: 118 kg (260 funtov)
+      best_for: Dolge razdalje, hitrost in obalni touring
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 funtov (11,8 kg)
+      max_load: 125 kg (275 funtov)
+      best_for: Tekmovanja in dolge ekspedicijske vožnje
+    - product: 'Surf SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 funtov (7,7 kg)
+      max_load: 82 kg (180 funtov)
+      best_for: Jahanje valov in vodljivo surfanje
+    - product: 'SUP za jogo / fitnes (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 funtov (10 kg)
+      max_load: 109 kg (240 funtov)
+      best_for: Joga, fitnes in stabilna rekreacija
+
+how_to_choose:
+  title: Kako izbrati pravo velikost
+  cards:
+    - title: Deske SUP
+      description: Izberite dolžino glede na svojo težo in predvideno uporabo. Širše deske (32"+) ponujajo več stabilnosti. Daljše deske (11-12 ft) se bolje držijo smeri za touring. Težji veslači potrebujejo deske z večjim volumnom.
+    - title: Touring SUP
+      description: Daljše deske (11–12 ft) so najboljše za pokrivanje razdalj in touring. Širše deske (32"+) ponujajo več stabilnosti. Preverite nosilnost za skupno obremenitev vključno z opremo.
+    - title: Vsestranski SUP
+      description: Izberite dolžino glede na težo veslača in predvideno uporabo. Vsestranske deske delujejo za rekreacijo, fitnes in jogo. Manjše deske so bolj vodljive.
+
+cta:
+  title: 'Brskajte po deskah glede na velikost ali se pogovorite z inženirjem'
+  subtitle: 'Primerjajte modele touring, vsestranske in joga v naši ponudbi izdelkov — ali pošljite svojo sestavo veslačev in priporočili bomo prave velikosti za vaš projekt.'
+  actions:
+    - variant: primary
+      text: Brskaj po izdelkih SUP
+      href: /products
+    - text: Več znanja o veslanju
+      href: /knowledge
+    - text: Kako so deske zgrajene
+      href: /factory/process

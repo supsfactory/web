@@ -1,0 +1,166 @@
+meta:
+  title: 'Zaupanje OEM in tovarniška zagotovila — preverite našo tovarno pred naročilom'
+  description: 'Kako kupci preverijo iSupfactory pred naročilom: uradna registracija, revizije tovarne, inženirji pod NDA in inšpekcije tretjih oseb (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Proizvodnja, ki jo lahko preverite'
+  title: 'Zaupanje OEM in tovarniška zagotovila'
+  subtitle: 'Vsako trditev na tem spletišču je mogoče preveriti: uradna registracija podjetja, fizična tovarna s površino 12 500 m², ki jo lahko obiščete ali revidirate, pravi inženirji pod NDA, dokumenti QMS za prenos in preskusni podatki, zabeleženi po serijski številki. Inženirsko obdelano in upravljano s strani Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Zaupanje ni obljuba — je dokumentacija. Smo registrirana kitajska proizvodna pravna oseba (Qingdao Vatrad Group Co., Ltd.) s fizičnim obratom s površino 12 500 m² v Qingdaju, 350+ delavci in letno zmogljivostjo 120 000+ desk. Preverite lahko registracijo, revidirate tovarno, pregledate SOP-je QMS, prenesete vzorce zapisov o kakovosti, razporedite inšpekcije tretjih oseb (SGS, TÜV, BV ali Intertek) in dobite podpisano NDA v 4 delovnih urah. Vsaka deska se preskusi na 18,0 PSI 24 ur s samodejno zavrnitvijo nad padcem 0,50 PSI, vsaka serija pa ohranja 10-letno sledljivost v ERP. Če trditve ni mogoče dokumentirati, je ne izrekamo.'
+  verified: 'september 2026'
+
+trust_stats:
+  - value: '12 500 m²'
+    label: Tovarniška hala
+    detail: 4 specializirane delavnice, odprte za revizije
+  - value: '350+'
+    label: Delavcev na lokaciji
+    detail: 25+ inženirjev na področjih R&D, materialov in QC
+  - value: '120 000+'
+    label: Desk proizvedenih letno
+    detail: 10 000 desk/mesec na 4 avtomatiziranih linijah
+  - value: '4 ure'
+    label: Čas podpisa NDA
+    detail: Standardna NDA podpisana v 4 delovnih urah
+  - value: '7 stopenj'
+    label: Sistem kakovostnih vrat
+    detail: Vozlišče 01–7, zabeleženo po serijski številki
+  - value: '18,0 PSI'
+    label: '100 % preskus tlaka'
+    detail: 24-urno zadrževanje, samodejna zavrnitev nad padcem 0,50 PSI
+
+role_boundary:
+  tagline: 'Kaj smo — in česar nismo'
+  title: 'Tovarna, ki jo lahko preverite, nikoli trditev, ki ji morate verjeti'
+  subtitle: 'Razlika pri preverjanju med tovarno in trgovsko mizo je preprosta: za vsako trditvijo stoji dokument, oseba ali stroj.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Kaj smo — preverljiv proizvajalec'
+      desc: '· Registrirana pravna oseba: Qingdao Vatrad Group Co., Ltd. — podatki o registraciji se posredujejo pod NDA ali med revizijo · Fizična tovarna: 12 500 m² v Gospodarski razvojni coni Laixi v Qingdaju s 4 specializiranimi delavnicami, 350+ delavci in 4 avtomatiziranimi linijami · Proizvodna ekipa: ljudje, ki odgovarjajo na vaša vprašanja, so ljudje, ki izdelujejo vaše deske · Pravi dokumenti: SOP-ji QMS, standardi inšpekcije in anonimizirani vzorci zapisov o kakovosti so na voljo za prenos · Neodvisno preverjanje dobrodošlo: inšpekcije SGS, TÜV, BV ali Intertek po vaši izbiri, po ISO 2859-1 raven II'
+      link: '/factory'
+      link_label: 'Obiščite stran tovarne'
+    - icon: B
+      icon_bg: green
+      title: 'Česar nismo — profil trgovske mize'
+      desc: '· Brez trgovalskega podjetja: vašega naročila ne posredujemo tretji tovarni in ne dodajamo marž posrednika · Brez lastne znamke na vaših deskah: znamka, trg in stranka so vaši · Brez meglenih minimumov: MOQ se izračuna iz fizike zvitkov surovih materialov in potrdi po projektih · Brez certifikatov »samo na zahtevo«: seznam je objavljen, zapise revizij pa je mogoče pregledati · Brez samo besednih trditev: preskusni tlak, pragi in sledljivost serij so dokumentirani po serijski številki'
+      link: '/oem-moq-guide'
+      link_label: 'Poglejte pregledni vodnik MOQ'
+
+trust_steps:
+  tagline: 'Realen primer iz prakse'
+  title: 'Kako je severnoevropska najemna flota preverila nas pred naročilom'
+  subtitle: 'Sedem korakov preverjanja, ki jih je poslovni ponudnik najema opravil pred naročilom flote 90–100+ kosov — isti checklist je odprt za vas.'
+  steps:
+    - step: '01'
+      title: 'Preverjanje uradne pravne osebe'
+      desc: 'Kupec je zahteval kitajsko poslovno registracijo in licenco za izvozno trgovino. Pravna oseba za iSupfactory je Qingdao Vatrad Group Co., Ltd., proizvajalec, registriran od leta 2012 v Qingdaju v provinci Shandong — preverjeno prek nacionalnega registra pod NDA.'
+    - step: '02'
+      title: 'Fizična tovarna in revizija lokacije'
+      desc: 'Revizija tovarne (osebno in s prehodom po videu) je potrdila obrat s površino 12 500 m²: štiri specializirane delavnice, 350+ delavcev, štiri avtomatizirane linije in mesečna proizvodnja približno 10 000 desk. Poročilo revizije je vloženo med pogodbene evidence.'
+    - step: '03'
+      title: 'Ljudje: pravi inženirji, ne prodajni skripti'
+      desc: 'Kupec se je pogovarjal neposredno z inženirsko ekipo — oblikovanje trupov, materialni laboratorij in QC. Projektna specifikacija in NDA sta bili izmenjani v 4 delovnih urah, inženirski pregled pa se je vrnil v enem delovnem dnevu.'
+    - step: '04'
+      title: 'Papirji: QMS, certifikati in inšpekcija tretje osebe'
+      desc: 'Pregledani so bili ISO 9001:2015, dokumentacija o skladnosti ISO 25649 in CE, zapisi BSCI/REACH/RoHS in SOP-ji QMS. Kupec je razporedil predodpošiljno inšpekcijo SGS po ISO 2859-1 raven II pri prvem serijskem naročilu — in prejel certifikat o skladnosti za vsako serijo.'
+    - step: '05'
+      title: 'Podatki: preskusni zapisi po serijski številki'
+      desc: 'Kupec je revidiral dejanske preskusne zapise: vsaka komora preskušena na 18,0 PSI 24 ur s samodejno zavrnitvijo nad padcem tlaka 0,50 PSI, 100-točkovni checklisti sestavljanja in 10-letna sledljivost serij v ERP. Vzorčni zapisi QC so bili posredovani pred naročilom.'
+    - step: '06'
+      title: 'Pogodbeno varstvo'
+      desc: 'Naročilna pogodba je pokrivala licenco znamke, dogovorejeno obdobje ozemeljske ekskluzivnosti, lastništvo kalupa in pogoje odkupa ter določala podatke in evidence, ki se prenesejo z orodji. Kupec je kalup odobril v tovarni pred proizvodnjo.'
+    - step: '07'
+      title: 'Tekoče upravljanje'
+      desc: 'Četrtletni poslovni pregledi s podpredsednikom prodaje in glavnim inženirjem, pridržana pravica do revizije med proizvodnjo in pot eskalacije k direktorju QA za vsak spor o kakovosti. Sporazum sta skupaj podpisala podpredsednik prodaje, glavni inženir in direktor QA.'
+
+trust_faqs:
+  tagline: 'Pogosta vprašanja'
+  title: '12 skrbi, ki jih kupci izrazijo pred naročilom'
+  items:
+    - q: 'Je iSupfactory res tovarna ali trgovsko podjetje?'
+      a: 'iSupfactory je divizija za razvoj in proizvodnjo izdelkov SUP družbe Qingdao Vatrad Group Co., Ltd. Obrat s površino 12 500 m² v Qingdaju upravljamo sami — oblikovanje, rezanje, varjenje, sestavljanje in preskušanje potekajo v enem objektu. Ni posredovanj trgovskega podjetja: ljudje, ki odgovarjajo na vaša vprašanja, so ljudje, ki izdelujejo vaše deske.'
+    - q: 'S kom natanko bom imel opravka med svojim projektom?'
+      a: 'Z imenovanim projektnim inženirjem in imenovanim QC stikom ter z vodjami oddelkov, ki podpisujejo vaše dokumente. Zahtevate lahko neposreden pogovor z glavnim inženirjem, direktorjem QA ali direktorjem tovarne — pred in po naročilu. Med vami in ljudmi, ki opravljajo delo, ni plasti upraviteljev računov.'
+    - q: 'Ali lahko obiščem ali revidiram tovarno?'
+      a: 'Da. Organiziramo obiske tovarne v Gospodarski razvojni coni Laixi v Qingdaju in podpiramo oddaljene revizije z živimi prehodi po videu. Revizije so lahko neodvisne (vaš inšpektor ali tretja oseba, kot so SGS, TÜV, BV ali Intertek), urnik revizije pa je mogoče zapisati v pogodbo.'
+    - q: 'Ali boste podpisali NDA, preden delim svoje oblikovanje?'
+      a: 'Da. Naša standardna NDA se podpiše v 4 delovnih urah od vaše zahteve, pred deljenjem kakršne koli lastniške specifikacije, grafike ali tehnične datoteke. Na voljo so dvojezične različice (angleščina/kitajščina), dokument pa podpiše tudi direktor tovarne.'
+    - q: 'Od kod vem, da so vaše trditve o kakovosti resnične?'
+      a: 'Za vsako trditev na tem spletišču obstaja dokument: SOP-ji QMS in standardi inšpekcije so dostopni za prenos, objavljeni so anonimizirani vzorci zapisov o kakovosti, preskusni podatki pa se beležijo po serijski številki z 10-letno sledljivostjo serij v ERP. Prav tako lahko razporedite predodpošiljno inšpekcijo tretje osebe po svoji izbiri.'
+    - q: 'Kaj se zgodi, če moje deske prispejo z napakami?'
+      a: 'Vsaka deska se preskusi pred pakiranjem, zapisi serije omogočajo sledenje korenskemu vzroku po serijski številki. Pogodba določa obveznosti inšpekcije, zamenjave in predelave, direktor QA pa podpisno sprosti serijo. Predelane deske se v celoti znova preskusijo — nikoli le delno.'
+    - q: 'Ali res lahko preskusite 100 % desk pred odpošiljanjem?'
+      a: 'Da — in zapisi to dokazujejo. Vsaka komora se napihne na 18,0 PSI in se zadrži 24 ur z neprekinjenim beleženjem senzorjev; vsaka komora, ki v 24 urah preseže padec tlaka 0,50 PSI, se samodejno zavrne in znova inšpicira. Preskusni zapisi so povezani z vsako serijsko številko in del dokumentacije serije.'
+    - q: 'Katere certifikate dejansko imate?'
+      a: 'ISO 9001:2015 upravljanje kakovosti, ISO 25649 in skladnost CE za izdelke napihljivih SUP ter skladnost BSCI, REACH in RoHS za objekt in materiale. Številke certifikatov in zapisi revizij se posredujejo na zahtevo ali med revizijo — seznam je objavljen in ni »na voljo samo na zahtevo«.'
+    - q: 'Bo moja znamka varna — oblikovanje, kalupi in trg?'
+      a: 'Da. Vaša znamka, oblikovanja in orodja so zaščiteni z NDA, pogoji licence znamke in klavzulami o lastništvu ali odkupu kalupov, zapisanimi v pogodbo. Orodja se hranijo za znamko in so prenosljiva. Pogoji ozemlja in ekskluzivnosti se dogovorijo pisno pred proizvodnjo.'
+    - q: 'Kakšen je vaš pravi MOQ?'
+      a: 'MOQ je specifičen za projekt in razložen v našem vodniku MOQ: vzorci 1–2 kosa, skupno znamčenje majhnih količin 5–10 kosov, pilotne serije 20–50 kosov in standardna količina 90–100+ kosov na 150 m zvitek (približno 180–220 desk). Oblike s kalupi po meri potekajo na serijski ravni. Izračun se potrdi pred ponudbo — brez meglenih številk »nizek MOQ«.'
+    - q: 'Kaj se zgodi, če proizvodnja zamudi?'
+      a: 'Rok dobave se potrdi po pregledu specifikacije, grafik in pakiranja — nikoli se ne obljubi vnaprej. Pogodba pokriva načrtovanje, obveščanje o zamudah in pot reševanja, četrtletni poslovni pregled pa spremlja učinkovitost dobav glede na dogovorjeni koledar.'
+    - q: 'Kdo podpisuje pogodbene dokumente na vaši strani?'
+      a: 'Naročila in sporazume skupaj podpišejo podpredsednik prodaje, glavni inženir in direktor QA — trije odgovorni za poslovne pogoje, inženirsko izvedbo in sprostitev kakovosti. Podpisane dokumente prejmete s pogodbenimi evidencami.'
+
+governance:
+  tagline: 'Struktura odgovornosti'
+  title: 'Imenovani podpisniki in pridržane pravice'
+  subtitle: 'Vsaka zaveza je vezana na imenovano vlogo — ne na prodajni oddelek.'
+  body: |
+    **Skupni podpis.** Naročila, načrti kakovosti in reševanje sporov podpisujejo trije: podpredsednik prodaje (poslovni pogoji), glavni inženir (inženirska izvedba) in direktor QA (sprostitev kakovosti). Dvojezični SOP-ji so pod nadzorom različic in nosijo enako strukturo podpisov.
+
+    **Pridržane pravice.** Kupec ohranja pravico do revizije proizvodnje, pregleda preskusnih zapisov in zadržanja sprostitve serije do podpisa inšpekcije. Predelava poteka le pod odobrenim zapisom spremembe, sprostitev pa validira neodvisni QC — nikoli operaterji predelave.
+
+    **Evidence, ki se prenesejo.** Preskusni zapisi serij, certifikati o skladnosti in inšpekcijska poročila se dostavijo s vsako pošiljko, sledljivost serij v ERP pa se hrani 10 let. Evidence orodij in risbe kalupov se prenesejo z orodji, ko tako določa pogodba.
+
+trust_downloads:
+  tagline: 'Uradni dokumenti'
+  title: 'Dokumenti za preverjanje — prenesite in delite'
+  subtitle: 'Uradni dokumenti Qingdao Vatrad Group Co., Ltd., pripravljeni za prilogo k vaši mapi skrbne preverbe dobavitelja.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Vodnik zaupanja kupcev OEM in tovarniških zagotovil (PDF)'
+      desc: 'Uradni B2B vodnik (II. del, DOC-ENG-2026-EN): preverjanje tovarne korak za korakom — registracija pravne osebe, fizična revizija, pravi inženirji, dokumenti QMS, inšpekcija tretje osebe, pogodbeno varstvo in podpisi upravljanja.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'Prenesi vodnik (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Vodnik za prilagodljivo znamčenje in MOQ (PDF)'
+      desc: 'Uradni B2B vodnik (I. del, DOC-MOQ-EXP-2026-EN): inženirska logika za pridelke 150 m drop-stitch zvitkov (90–100 desk), skupno znamčenje od 5–10 kosov, pilotne serije 20–50 kosov in tri proizvodne stopnje.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Prenesi vodnik MOQ (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Sistem kakovosti za temi trditvami'
+      desc: 'Ena stran, ki vse povezuje: 7-stopenjski sistem inšpekcijskih vrat, štirje standardi, ki ga urejajo, in register dokumentov 00–15 z vsakim SOP-jem in poročilom, ki ga lahko prenesete — QIP, standardi inšpekcije, mapa sledljivosti, SOP-ji NCP in predelave.'
+      link: '/quality'
+      link_label: 'Raziščite sistem kakovosti'
+
+evidence_review:
+  tagline: 'Dokazi in preverjanje'
+  title: 'PREVERJENE SPECIFIKACIJE'
+  body: 'Vse proizvodne trditve na tej strani preverja naša ekipa proizvodnega inženirstva v obratu Laixi v Qingdaju. Certifikati, zapisi QC inšpekcij, poročila o preskusih tlaka in konstrukcije ter zapisi sledljivosti serij so na voljo na zahtevo. Specifikacije so bile nazadnje preverjene septembra 2026.'
+
+cta:
+  title: 'Začnite s preverjanjem — nato govoriva o specifikacijah'
+  subtitle: 'Pošljite zahtevo po NDA, zaprosite za registracijski paket ali rezervirajte termin revizije. Najprej preverjanje, pogovor o naročilu sledi. Oddaja povpraševanja vas ne zavezuje do naročila.'
+  button_text: 'Zahtevajte paket za preverjanje'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Checklist revizije tovarne
+      href: /factory-audit-checklist
+    - text: Identiteta znamke
+      href: /about/identity

@@ -9697,6 +9697,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'Обсъдете вашата училищна SUP програма',
     },
   ],
+  sl: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Proizvodnja SUP po meri',
+      metaTitle: 'Razvoj SUP po meri | Rešitve veslaških desk po meri',
+      metaDescription:
+        'Razvijajte izdelke SUP po meri z iSupfactory. Podpiramo zahteve izdelkov, prilagoditve, prototipe in proizvodnjo za podjetja in organizacije.',
+      kicker: 'Proizvajalec SUP po meri',
+      serviceType: 'Razvoj izdelkov SUP po meri',
+      answer:
+        'Razvijamo napihljive deske SUP po meri, trde deske in dodatke glede na vaše zahteve — oblika, grafike, materiali in embalaža — z inženiringom, vzorčenjem in proizvodnjo. Projekti po meri se začnejo pri 90–100+ kosov na zvitek materiala 150 m (prostornina); vzorci so pripravljeni v 7–12 dneh, proizvodnja pa traja 25–35 dni po potrjenem PO in akontaciji.',
+      h1: 'Izdelki SUP po meri, zgrajeni okoli vaših zahtev',
+      intro: [
+        'Potrebujete veslaške deske, izdelane po vaši specifikaciji — oblika, grafike, materiali, embalaža — ne da bi sami upravljali tovarno. Mi smo proizvodni partner, ki prevzame vaše zahteve in vrne izdelek, pripravljen za odpošiljanje.',
+        'Vsak projekt vodi določen projektni specialist, ki upravlja oblikovanje, vzorce, proizvodnjo in dostavo, tako da vedno veste, v kateri fazi je vaše naročilo.',
+      ],
+      scenario: {
+        title: 'Potrebujete deske, izdelane po vaši specifikaciji',
+        body: 'Zahteva po izdelku — ne izbira iz kataloga. Vaše želje glede oblike, vaše grafike, vaša raven kakovosti, vaša embalaža. Oblikujemo, izdelujemo vzorce in proizvajamo na preizkušenih platformah, s prilagodljivostjo že od prve majhne serije.',
+      },
+      pairs: [
+        {
+          problem: 'Tovarniški katalogi ponujajo le skladiščne modele, ki jih ne morete spremeniti.',
+          solution: 'Izdelujemo deske po meri z vašimi oblikami, grafikami in specifikacijami — od prvega vzorca do polnih proizvodnih serij.',
+        },
+        {
+          problem: 'Visoke minimalne količine vas vežejo na blago, preden je trg potrjen.',
+          solution: 'Proizvodnja po meri se začne pri 90–100+ kosov na obliko, pilotne serije na obstoječih platformah pa pri 20–50 kosov, tako da prve serije ostanejo majhne, cena na kos pa poštena.',
+        },
+        {
+          problem: 'Nimate lastne oblikovalske ali inženirske ekipe.',
+          solution: 'Naša notranja oblikovalska in inženirska ekipa spremeni idejo, skico ali referenčno desko v risbe, pripravljene za proizvodnjo.',
+        },
+        {
+          problem: 'Neznana kakovost tovarne in počasna komunikacija.',
+          solution: 'Projektni specialist odgovarja za vzorce, QC kontrole in rok dobave od začetka do konca — ena kontaktna točka, jasne posodobitve.',
+        },
+      ],
+      steps: [
+        { title: 'Pošljite svoj projekt', body: 'Povejte nam svoje zahteve ali delite skice in referenčne slike.' },
+        { title: 'Oblikovanje in vzorec', body: 'Razvijemo risbe in pošljemo fizični vzorec v 7–12 dneh.' },
+        { title: 'Odobritev in proizvodnja', body: 'Po vaši odobritvi proizvodnja traja 25–35 dni s QC na več kontrolnih točkah.' },
+        { title: 'Dostava in ponovna naročila', body: 'Globalni izvoz s profesionalno embalažo plus podpora ponovnih naročil pri dosledni kakovosti.' },
+      ],
+      caseStudy: {
+        title: 'Širitev linije izdelkov znamke za dejavnosti na prostem',
+        body: 'Znamka opreme za dejavnosti na prostem je vstopila v veslaške športe z desko touring z lastno znamko. Desko smo razvili iz grobe skice, dosegli odobritev vzorca v 15 dneh in izdelali prvo proizvodno serijo v 25–35 dneh.',
+        tags: ['Razvoj deske', 'Grafika z znamko', 'Prva proizvodna serija'],
+      },
+      faqs: [
+        {
+          q: 'Ali lahko razvijete izdelek SUP iz moje ideje?',
+          a: 'Da. Pomagamo vam oceniti zahteve in razviti rešitev, pripravljeno za proizvodnjo — od koncepta in risb do fizičnega vzorca.',
+        },
+        {
+          q: 'Ali lahko prilagodim grafike in barve SUP?',
+          a: 'Da. Grafike po meri, barve in elementi znamke se lahko razvijejo glede na zahteve projekta.',
+        },
+        {
+          q: 'Kakšna je minimalna količina za proizvodnjo SUP po meri?',
+          a: 'Proizvodnja po meri se začne pri 90–100+ kosov na obliko, s pilotnimi serijami od 20–50 kosov na obstoječih platformah. Večje količine odklenejo boljšo ceno na kos, ponovna naročila pa ohranijo vaša orodja in oblikovanja.',
+        },
+        {
+          q: 'Kaj vse je mogoče prilagoditi na deski?',
+          a: 'Oblika in mere, konstrukcija in materiali, grafike in logotip, postavitev EVA podloge, dodatki (veslo, črpalka, torba) in embalaža.',
+        },
+        {
+          q: 'Ali pred proizvodnjo zagotovite vzorce?',
+          a: 'Da — fizični vzorec se izdela in odobri pred vsako proizvodno serijo. Rok za vzorec je običajno 7–12 dni.',
+        },
+        {
+          q: 'Ali lahko delate samo z mojim gradivom znamke, brez cele oblikovalske ekipe?',
+          a: 'Da. Naša oblikovalska ekipa iz vašega logotipa, barv znamke ali grobe predstave razvije grafiko, pripravljeno za proizvodnjo.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Pogovorite se o svojem projektu SUP po meri',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Veslaške deske pod zasebno znamko',
+      metaTitle: 'Proizvodnja SUP pod zasebno znamko | Proizvodnja SUP po meri',
+      metaDescription:
+        'iSupfactory obstoječim znamkam nudi podporo proizvodnje SUP pod zasebno znamko in pomaga razvijati izdelke SUP po meri — od specifikacij do proizvodnje.',
+      kicker: 'Veslaške deske pod zasebno znamko',
+      serviceType: 'Proizvodnja SUP pod zasebno znamko',
+      answer:
+        'Zasebna znamka postavi vašo znamko na preizkušene, proizvodnji pripravljene platforme SUP brez novih orodij. Izberite osnovni model, dodajte svoj logotip, barve, embalažo in dodatke ter naročite od 90–100+ kosov na zvitek materiala 150 m (prostornina). To je najhitrejša in najmanj tvegana pot na trg; vzorci so pripravljeni v 7–12 dneh, proizvodnja pa v 25–35 dneh po PO.',
+      h1: 'Podpora proizvodnje SUP pod zasebno znamko za vašo znamko',
+      intro: [
+        'Proizvodnja pod zasebno znamko vam omogoča zagon linije veslaških desk pod lastno znamko brez naložb v orodja ali tovarno. Vaš logotip, barve in embalaža gredo na platforme s preverjeno kakovostjo, količine pa rastejo skupaj s povpraševanjem.',
+        'Mi prevzamemo stran izdelka, da se vi osredotočite na znamko: oblikovanje, embalaža in upravljanje ponovnih naročil se obravnavajo pri nas.',
+      ],
+      scenario: {
+        title: 'Imate znamko — in potrebujete izdelek pod njo',
+        body: 'Identiteta znamke brez izdelkov. Želite prodajno linijo veslaških desk, ki nosi vaše ime, v količini, ki ustreza vaši fazi — od prve serije za potrditev trga do ponovnih naročil celotnih flot.',
+      },
+      pairs: [
+        {
+          problem: 'Znamka le na nalepki — izdelek še vedno izgleda generično.',
+          solution: 'Popolna integracija znamke: grafika deske, logotip, postavitev EVA podloge, veslo, črpalka, torba in embalaža z vašo znamko.',
+        },
+        {
+          problem: 'Prva naročila vas silijo v nakup sto kosov, ki jih morda ne boste prodali.',
+          solution: 'Začnite s pilotno serijo 20–50 kosov na standardni platformi, nato povečajte na standardno naročilo 90–100+ kosov — potrdite trg pred velikimi serijami.',
+        },
+        {
+          problem: 'Razvoj oblikovanja in embalaže se zdi nedosegljiv.',
+          solution: 'Naša oblikovalska ekipa spremeni vaše gradivo znamke v grafiko deske in embalažo, pripravljeno za proizvodnjo.',
+        },
+        {
+          problem: 'Ponovna naročila nihajo v kakovosti ali razpoložljivosti.',
+          solution: 'Orodja in oblikovanja ostanejo vaša, ponovna naročila pa se izvajajo na istih preizkušenih platformah pri dosledni kakovosti.',
+        },
+      ],
+      steps: [
+        { title: 'Delite svojo znamko', body: 'Pošljite svoj logotip, barve in morebitno obstoječe gradivo znamke.' },
+        { title: 'Razvoj grafike', body: 'Grafiko deske, postavitev EVA podloge in embalažo oblikujemo okoli vaše znamke.' },
+        { title: 'Odobrite vzorec', body: 'Fizični vzorec potrdi barve, obdelavo in embalažo.' },
+        { title: 'Proizvodnja in dostava', body: 'Proizvodnja po vaši količini, QC in izvoz pa uredimo od začetka do konca.' },
+      ],
+      caseStudy: {
+        title: 'Nova znamka, prvo proizvodno naročilo',
+        body: 'Športni trgovec je zagnal lastno linijo veslaških desk iz samega logotipa. Razvili smo celotno grafiko deske in embalažo, izdelali prvo serijo 50 kosov za preizkus trga in nato v eni sezoni povečali na polno proizvodno naročilo.',
+        tags: ['Razvoj znamke', 'Oblikovanje embalaže', 'Povečana proizvodnja'],
+      },
+      faqs: [
+        {
+          q: 'Kaj je proizvodnja SUP pod zasebno znamko?',
+          a: 'Proizvodnja SUP pod zasebno znamko podjetjem omogoča prodajo izdelkov SUP pod lastno znamko s prilagojenimi specifikacijami in proizvodno podporo.',
+        },
+        {
+          q: 'Ali lahko obstoječe znamke razvijajo nove izdelke SUP?',
+          a: 'Da. iSupfactory podpira znamke, ki se želijo razširiti na izdelke SUP — izbira izdelka, prilagoditev specifikacij, grafike po meri in proizvodnja.',
+        },
+        {
+          q: 'Kaj vključuje program SUP pod zasebno znamko?',
+          a: 'Vaša znamka na sami deski — grafike, logotip, EVA podloga — po želji pa še veslo, črpalka, nahrbtnik in embalaža z znamko: celoten prodajni izdelek pod vašim imenom.',
+        },
+        {
+          q: 'Ali se oblikovanje lahko spreminja med naročili?',
+          a: 'Da. Ko je gradivo znamke pripravljeno za proizvodnjo, lahko ponovna naročila kadar koli osvežijo grafike, barve ali embalažo.',
+        },
+        {
+          q: 'Imamo samo logotip. Ali lahko vseeno pomagate?',
+          a: 'Da. Naša oblikovalska ekipa iz vašega logotipa in barv znamke razvije celotno grafiko deske in embalažo.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Pogovorite se o svojem projektu zasebne znamke',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Veslaške deske za letovišča',
+      metaTitle: 'Oprema SUP po meri za letovišča | Deske z znamko',
+      metaDescription:
+        'Ustvarite opremo SUP po meri za letovišča in hotele z deskami z znamko, dodatki in proizvodno podporo iSupfactory.',
+      kicker: 'Veslaške deske za letovišča',
+      serviceType: 'Oprema SUP za letovišča in hotele',
+      answer:
+        'Dobavljamo napihljive deske SUP z znamko za letovišča in hotele, zgrajene za vsakodnevno uporabo gostov: drop-stitch konstrukcija za visok tlak, ojačani šivi in stopnjevani MOQ od 20–50 kosov pilotne serije do 90–100+ kosov za uvajanje celotnih flot. Deske nosijo vaš logotip in barve, mi pa svetujemo o shranjevanju, vzdrževanju in načrtovanju ponovnih naročil.',
+      h1: 'Rešitve opreme SUP po meri za letovišča in hotele',
+      intro: [
+        'Flote veslaških desk v letoviščih morajo prenesti vsakodnevno uporabo gostov, se med sezunami enostavno shraniti in nositi vašo znamko. Gradimo vzdržljive, gostom prijazne deske v vaših barvah in program flote oblikujemo okoli vašega poslovanja.',
+        'Količine priporočamo na podlagi vzorcev uporabe, ne ugibanj — programi ponovnih naročil pa floto ohranjajo svežo sezono za sezono.',
+      ],
+      scenario: {
+        title: 'Upravljate vodne dejavnosti za goste',
+        body: 'Gosti pričakujejo nepozabno doživetje na vodi, oprema pa predstavlja vaš objekt. Potrebujete deske, dovolj vzdržljive za vsakodnevni najem, enostavne za shranjevanje in z znamko, usklajeno z letoviščem.',
+      },
+      pairs: [
+        {
+          problem: 'Flote za goste se pri vsakodnevnem najemu hitro obrabijo.',
+          solution: 'Konstrukcija za najem z ojačanimi boji in UV-odpornimi materiali, ustvarjena za večkratne uporabe.',
+        },
+        {
+          problem: 'Prostor za shranjevanje je izven sezone omejen.',
+          solution: 'Napihljive različice, prijazne do shranjevanja, ki se ob koncu sezone spravijo v eno shrambo.',
+        },
+        {
+          problem: 'Oprema izgleda generično in ne kot vaš objekt.',
+          solution: 'Grafika po celotni deski, logotip in EVA podloga z znamko v barvah vašega letovišča — vključno s dodatki z znamko.',
+        },
+        {
+          problem: 'Zamenjava in obnova flote je neusklajena.',
+          solution: 'Program ponovnih naročil flote z dosledno kakovostjo, oskrba rezervnih delov in poštena navodila o količinah.',
+        },
+      ],
+      steps: [
+        { title: 'Opišite svoje poslovanje', body: 'Število gostov, obala, shranjevanje in dolžina sezone.' },
+        { title: 'Prejmite načrt flote', body: 'Priporočimo tipe desk in količine glede na vzorce uporabe.' },
+        { title: 'Odobrite vzorec z znamko', body: 'Vaše barve in logotip, potrjeni na fizični deski.' },
+        { title: 'Prevzemite in vzdržujte', body: 'Dostava, rezervni deli in program ponovnih naročil za prihodnje sezone.' },
+      ],
+      caseStudy: {
+        title: 'Flota za goste obmorskega letovišča',
+        body: 'Obmorsko letovišče je opremilo svoj program na plaži s 40 napihljivimi deskami z znamko v barvah letovišča, vključno z vesli in črpalkami z znamko. Deske se izven sezone shranjujejo v eni shrambi, flota pa je bila po drugi sezoni obnovljena pri dosledni kakovosti.',
+        tags: ['Flota za goste z znamko', 'Shranjevanje napihljivih desk', 'Sezonska obnova'],
+      },
+      faqs: [
+        {
+          q: 'Ali lahko letovišča prilagodijo opremo SUP s svojim logotipom?',
+          a: 'Da. Letovišča lahko prilagodijo grafike, barve in dodatke glede na zahteve projekta — znamka po celotni deski v barvah vašega objekta.',
+        },
+        {
+          q: 'Ali lahko dobavite več kosov SUP za delovanje letovišč?',
+          a: 'Da. Proizvodne rešitve se lahko razvijejo glede na zahteve flote — od začetne flote do programov sezonske obnove.',
+        },
+        {
+          q: 'Koliko desk potrebuje letovišče?',
+          a: 'Večina letovišč začne s 20–50 deskami in se prilagodi povpraševanju. Količine priporočamo glede na število gostov in obalo, ne ugibanj.',
+        },
+        {
+          q: 'Ali so napihljive deske primerne za uporabo v letoviščih?',
+          a: 'Da. Sodobne napihljive deske SUP so izjemno vzdržljive in precej lažje za shranjevanje in prevoz — priljubljena izbira letovišč z omejenim prostorom.',
+        },
+        {
+          q: 'Ali lahko flota nosi naš logotip in barve?',
+          a: 'Da — grafika po celotni deski, tisk logotipa, EVA podloga z znamko in dodatki z znamko so del programa za letovišča.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Zahtevajte rešitev SUP za letovišča',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Ekipne deske SUP po meri',
+      metaTitle: 'Oprema SUP po meri za klube in ekipe',
+      metaDescription:
+        'iSupfactory ponuja rešitve opreme SUP po meri za klube, ekipe in prireditve, vključno z grafikami, specifikacijami in proizvodno podporo.',
+      kicker: 'Ekipne deske SUP po meri',
+      serviceType: 'Oprema SUP za klube in ekipe',
+      answer:
+        'Klubi in ekipe prejmejo vzdržljive, dosledne flote v svojih barvah: postavitev logotipa, dolžine vesel po meri in paketi dodatkov na eni poenoteni specifikaciji deske, tako da ostanejo popravila in rezervni deli preprosti pri ponovnih naročilih. MOQ se začne pri 90–100+ kosov (prostornina); na voljo so pilotne serije 20–50 kosov za prvo potrditev specifikacije.',
+      h1: 'Oprema SUP po meri za klube in ekipe',
+      intro: [
+        'Veslaški klubi potrebujejo deske, ki prenesejo vsakodnevne treninge, izgledajo kot ekipa in ostanejo dosledne pri ponovnih naročilih. Izdelujemo ekipne deske po meri z imenom in barvami vašega kluba po cenah, prijaznih do flot.',
+        'Klubski programi vključujejo tudi praktično stran: rezervni deli, navodila za popravila in podpora ponovnih naročil pri enaki kakovosti.',
+      ],
+      scenario: {
+        title: 'Vaš klub izvaja treninge in skupinske ure',
+        body: 'Deske člani uporabljajo vsak dan, predstavljajo pa klub na prireditvah in regatah. Želite vzdržljivo ekipno opremo s klubsko znamko, ne da bi sami upravljali stike s tovarno.',
+      },
+      pairs: [
+        {
+          problem: 'Deske za trening prenašajo intenzivno večkratno uporabo.',
+          solution: 'Ojačana konstrukcija, ustvarjena za vsakodnevno poklicno uporabo, z navodili za popravila in oskrbo rezervnih delov.',
+        },
+        {
+          problem: 'Flote izgledajo neusklajeno in brez znamke.',
+          solution: 'Ime kluba, barve in logotip, natisnjeni na vsaki deski, za poenoteno ekipno floto.',
+        },
+        {
+          problem: 'Širitev flote pomeni iskanje ujemajočih se skladiščnih desk.',
+          solution: 'Ponovna naročila se izvajajo na istih preizkušenih platformah, tako da nove deske ustrezajo obstoječim.',
+        },
+        {
+          problem: 'Proračuni za flote so omejeni.',
+          solution: 'Cene za flote in določen kontakt za ponovna naročila, dele in vprašanja vzdrževanja.',
+        },
+      ],
+      steps: [
+        { title: 'Povejte nam o klubu', body: 'Število članov, vrste treningov in trenutna oprema.' },
+        { title: 'Izberite tipe desk', body: 'Trening, začetniške in ekipne oblike, prilagojene vašemu programu.' },
+        { title: 'Dodajte klubsko znamko', body: 'Vaše ime, barve in logotip na deskah in dodatkih.' },
+        { title: 'Naročite in rastite', body: 'Dostava za floto, rezervni deli in dosledna ponovna naročila.' },
+      ],
+      caseStudy: {
+        title: 'Obnova klubske flote',
+        body: 'Veslaški klub je zamenjal znamko in obnovil svojo floto s 25 deskami za trening z znamko in rezervnimi deli. Člani trenirajo na enaki opremi, klub pa je naslednjo sezono floto razširil z identičnim ponovnim naročilom.',
+        tags: ['Klubska znamka', 'Obnova flote', 'Oskrba delov'],
+      },
+      faqs: [
+        {
+          q: 'Ali lahko klubi SUP prilagodijo ekipne deske?',
+          a: 'Da. Klubi lahko prilagodijo grafike, barve in konfiguracije izdelkov — ime kluba, barve in logotip na vsaki deski.',
+        },
+        {
+          q: 'Ali lahko podpirate proizvodnjo SUP, vezano na prireditve?',
+          a: 'Da. Proizvodno načrtovanje se lahko razvije glede na zahteve prireditve, vključno z deskami in dodatki v izdaji za prireditev.',
+        },
+        {
+          q: 'Katere deske so najbolj primerne za klubske treninge?',
+          a: 'Stabilne, vzdržljive deske, prilagojene ravni vaših članov — široke oblike za začetnike pri urah, touring oblike za dolge treninge.',
+        },
+        {
+          q: 'Ali ponujate cene za flote za klube?',
+          a: 'Da — obsegovno oblikovanje cen velja za klubske flote, z določenim kontaktom za ponovna naročila, dele in vprašanja vzdrževanja.',
+        },
+        {
+          q: 'Ali je mogoče poškodovane deske popraviti ali zamenjati?',
+          a: 'Zagotavljamo rezervne dele, navodila za popravila in podporo ponovnih naročil, da flota ostane dosledna.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Pogovorite se o svojem klubskem projektu SUP',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Šolski program veslaških desk',
+      metaTitle: 'Šolska oprema SUP | Veslaške deske po meri za izobraževanje',
+      metaDescription:
+        'Zagotovite varne in zanesljive rešitve opreme SUP za šole, tabore in organizacije s proizvodno podporo po meri iSupfactory.',
+      kicker: 'Šolski program veslaških desk',
+      serviceType: 'Oprema SUP za šole in programe',
+      answer:
+        'Za šole in izobraževalne programe dobavljamo stabilne deske, primerne za začetnike, z natisnjenimi varnostnimi navodili, mehko oblazinjenimi vesli in zaščitnimi dodatki, dimenzionirane glede na število vaših razredov in možnosti shranjevanja. Standardna proizvodna serija je 90–100+ kosov na zvitek materiala 150 m s pilotnimi serijami 20–50 kosov; roki podpirajo šolski naročevalski cikel.',
+      h1: 'Varne in zanesljive rešitve SUP za šole in programe',
+      intro: [
+        'Šole upravljajo veslaške športe različno: veliki razredi, različne ravni sposobnosti, strogi varnostni standardi in izobraževalni proračuni. Naš šolski program zagotavlja stabilne, začetnikom prijazne deske, pakete, prilagojene velikostim razredov, in nasvete z vidika inštruktorjev.',
+        'Dostave v večjih količinah in podpora ponovnih naročil opremo ohranjajo razpoložljivo leto za letom za nove generacije učencev.',
+      ],
+      scenario: {
+        title: 'Učite učence veslaških športov',
+        body: 'Razredi so veliki in ravni sposobnosti se razlikujejo. Potrebujete deske, stabilne in varne za začetnike, količine, ki ustrezajo velikostim razredov, in program opreme, ki se prilega šolskemu proračunu in naročevalskemu ciklu.',
+      },
+      pairs: [
+        {
+          problem: 'Učenci potrebujejo največjo stabilnost na vodi.',
+          solution: 'Široke deske z visoko prostornino za začetnike in več osebne deske, oblikovane tako, da odpuščajo začetniške napake.',
+        },
+        {
+          problem: 'Velikosti razredov zahtevajo dosledno opremo v velikem obsegu.',
+          solution: 'Programske cene za velike količine za količine razredov, z enako kakovostjo na vsaki deski.',
+        },
+        {
+          problem: 'Inštruktorji zagotavljajo varnost z omejeno pomočjo.',
+          solution: 'Deske prihajajo z jasnimi navodili za uporabo, mi pa svetujemo o količinah in postavitvi za vašo vodno površino.',
+        },
+        {
+          problem: 'Oprema mora zdržati več generacij učencev.',
+          solution: 'Ojačana konstrukcija plus rezervni deli in podpora ponovnih naročil za dolgo življenjsko dobo programa.',
+        },
+      ],
+      steps: [
+        { title: 'Delite svoj program', body: 'Velikosti razredov, vodna površina, organizacija inštruktorjev in proračunski cikel.' },
+        { title: 'Sestavite paket', body: 'Tipi desk in količine, usklajeni z usposabljanjem in ne z ugibanji.' },
+        { title: 'Odobrite vzorec', body: 'Preverite stabilnost, konstrukcijo in obdelavo na fizični deski.' },
+        { title: 'Dobavite in obnovite', body: 'Dostava v večjih količinah, rezervni deli in ponovna naročila za nove generacije.' },
+      ],
+      caseStudy: {
+        title: 'Šolski program vodnih športov',
+        body: 'Šola je zagnala izbirni predmet veslaških športov z začetno floto 15 desk in več osebnimi deskami za prve ure. Inštruktorji so poročali o hitrejšem napredku v prvi uri na stabilnih platformah, program pa je naslednje leto opremo obnovil z ustreznim ponovnim naročilom.',
+        tags: ['Začetna flota', 'Zagon programa', 'Naročila za obnovo'],
+      },
+      faqs: [
+        {
+          q: 'Katera oprema SUP je primerna za šole?',
+          a: 'Izbira opreme SUP je odvisna od starosti uporabnikov, okolja uporabe in zahtev programa — široke, stabilne deske so standardna izbira za usposabljanje.',
+        },
+        {
+          q: 'Ali lahko šole prilagodijo opremo SUP?',
+          a: 'Da. Šole lahko prilagodijo grafike, barve in pakete opreme glede na svoj program.',
+        },
+        {
+          q: 'Katere deske so najboljše za šolske ure SUP?',
+          a: 'Široke, stabilne deske za začetnike in več osebne deske so idealne — njihova prostornina odpušča napake začetnikom in jih drži stabilne pod več veslači.',
+        },
+        {
+          q: 'Ali se lahko količine prilagodijo velikostim naših razredov?',
+          a: 'Da — programske cene se gradijo okoli količin razredov, številke pa priporočamo glede na vašo vodno površino in rotacijo.',
+        },
+        {
+          q: 'Ali delate s šolskimi roki naročanja?',
+          a: 'Da. Roke vzorcev in proizvodnje načrtujemo okoli šolskih proračunskih in sezonskih ciklov.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Pogovorite se o svojem šolskem programu SUP',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

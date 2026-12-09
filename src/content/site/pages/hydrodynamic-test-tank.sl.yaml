@@ -1,0 +1,115 @@
+meta:
+  title: 'Hidrodinamični preskusni bazen — preskušanje zmogljivosti desk SUP'
+  description: 'Preverite zmogljivost trupa deske SUP v našem hidrodinamičnem preskusnem bazenu. Vlečenje modelov v pomanjšanem merilu, analiza glisanja in merjenje upora za oblike desk.'
+  dateModified: '2026-08'
+back_text: 'Nazaj na center R&D'
+home_label: 'Domov'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Oblike trupov SUP preskušamo v bazenu na modelih v merilu 1:3 do 1:5 — profil premca, radij roba, rocker in omočena površina — in merimo upor, učinkovitost drsenja ter stabilnost, preden se odločimo za prototip v polni velikosti. Teden dni v bazenu prinese podatke o zmogljivosti, ki bi v polni velikosti zahtevali mesece preizkušanja in popravkov.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 04'
+  title: 'Hidrodinamični preskusni bazen'
+  subtitle: 'Preverjanje zmogljivosti pred prvim prototipom v polni velikosti'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Preskušanje zmogljivosti v hidrodinamičnem preskusnem bazenu Vatrad'
+
+intro: 'Pogosta je zmota, da je hidrodinamično preskušanje rezervirano za ladje in tekmovalna plovila. V resnosti je zmogljivost deske SUP — glisirajoči trup dolžine 10 do 14 čevljev — prav tako odvisna od svoje podvodne oblike kot katero koli drugo plovilo. Profil premca, radij roba, rocker in omočena površina imajo dramatičen učinek na upor, učinkovitost drsenja in stabilnost. Pri {SITE.name} upravljamo namenski hidrodinamični preskusni bazen, ki nam omogoča kvantificiranje teh učinkov na modelu v pomanjšanem merilu — preden vložimo tkanino in orodja v prototip v polni velikosti.'
+
+content_html: |
+  <h2>Zakaj preskušati desko SUP v bazenu?</h2>
+  <p>Preskušanje na modelu v pomanjšanem merilu (običajno 1:3 do 1:5) nam omogoča hitro in cenovno učinkovito ponavljanje oblik desk. Teden dni v bazenu lahko prinese iste podatke o zmogljivosti, ki bi v polni velikosti zahtevali mesece preizkušanja in popravkov — in za delček stroška.</p>
+
+  <h2>Specifikacije objekta</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Specifikacija</th></tr></thead>
+    <tbody>
+      <tr><td>Dimenzije bazena</td><td>35 m (D) × 3,5 m (Š) × 1,8 m (G)</td></tr>
+      <tr><td>Vlečna kočija</td><td>Električna s servopogonom, največja hitrost 12 m/s (23 kn), natančnost hitrosti ± 0,5 %</td></tr>
+      <tr><td>Generator valov</td><td>Loputni, programirljiva pravilna in nepravilna stanja morja, Hs do 0,3 m v merilu modela</td></tr>
+      <tr><td>Instrumentacija</td><td>Šestkomponentni dinamometer (upor, bočna sila, moment zavoja), akcelerometri, inklinometri, sonde za valove</td></tr>
+      <tr><td>Pridobivanje podatkov</td><td>Vzorčenje 1000 Hz na kanal, prikaz v realnem času + paket za naknadno obdelavo</td></tr>
+      <tr><td>Izdelava modelov</td><td>Lastno CNC frezanje in 3D tiskanje trupov modelov do 1,8 m LOA</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Naš preskusni program</h2>
+  <p>Standardni program razvoja deske v našem bazenu sledi temu zaporedju:</p>
+  <ol>
+    <li><strong>Izdelava modela</strong> — Model v merilu 1:4 se izdela s CNC strojem iz pene visoke gostote in ojači s steklenimi vlakni za togost. Masa in težišče se prilagodita Froudeovemu skaliranemu stanju polne obremenitve.</li>
+    <li><strong>Preskusi upora</strong> — Model se vleče pri 6-10 hitrostih, ki pokrivajo obseg veslanja (2–6 kn v polni velikosti). Skupni upor se izmeri in z metodo ITTC-1957 razčleni na trenjsko in preostalo komponento.</li>
+    <li><strong>Merjenje trimiranja in ugreza</strong> — Trimiranje med vožnjo in ugrez se zabeležita pri vsaki hitrosti. Cilj je kot trimiranja, ki minimizira omočeno površino, hkrati pa ohranja premec nad premčnim valom.</li>
+    <li><strong>Pregled valov</strong> — Prečni prerezi valov se izmerijo pri dveh hitrostih za oceno upora zaradi nastajanja valov in prepoznavanje interakcij oblike premca, ki desko v vodi upočasnjujejo.</li>
+    <li><strong>Obnašanje na valovih (neobvezno)</strong> — Vožnje v čelnih pravilnih valovih za merjenje dodatnega upora in navpičnega pospeška v razburkanem morju — podatki, ki stojijo za oblikovanjem premca touring deske.</li>
+    <li><strong>Analiza podatkov in priporočila</strong> — Dostavimo celotno poročilo s primerjalnimi grafikoni, krivuljami upora/hitrosti in konkretnimi oblikovalskimi priporočili za desko v polni velikosti.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tipični rezultati preskusov v bazenu — upor v odnosu na hitrost (all-around deska 11''0, merilo 1:4)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Upor modela v pomanjšanem merilu (N) pri Froudeovo skaliranih hitrostih. Napoved moči v polni velikosti sledi metodi napovedi zmogljivosti ITTC-1978.</p>
+  </div>
+
+  <h2>Strokovna ekipa</h2>
+  <p>Naš bazen upravlja hidrodinamik s doktoratom s področja pomorskega inženirstva in 8 let izkušenj z vlečnimi bazeni v velikem evropskem pomorskem raziskovalnem inštitutu. Podpira ga tehnik, ki pripravlja vse modele in instrumentacijo. Ekipa sledi priporočenim postopkom ITTC (International Towing Tank Conference), da je vsak preskus ponovljiv, sledljiv in mednarodno zagovorljiv.</p>
+
+  <h2>Preskušanje v bazenu za razvoj desk po meri</h2>
+  <p>Naš bazen se ne uporablja le za deske lastne zasnove — redno izvajamo preskusne programe za stranke, ki želijo preveriti obliko deske po meri ali raziskati vprašanje zmogljivosti:</p>
+  <ul>
+    <li><strong>Primerjava oblik</strong> — Dve ali več kandidatnih oblik desk se preskusi pod enakimi pogoji, kar da objektivno primerjavo upora/hitrosti/stabilnosti kot podlago za vašo oblikovalsko odločitev.</li>
+    <li><strong>Optimizacija robov in premca</strong> — Variacije profila premca in radija roba je mogoče preskusiti v različnih konfiguracijah in kvantificirati njihov prispevek k zmanjšanju upora.</li>
+    <li><strong>Študija obremenitve veslača</strong> — Podatki o uporu se preslikajo čez nazivni obseg teže veslača, kar vam omogoča določiti pravo dolžino in širino za vašega ciljnega veslača.</li>
+  </ul>
+
+  <h2>Zakaj preskušati pri nas?</h2>
+  <p>Ne podamo vam le množice surovih števil. Naša poročila prevedejo podatke iz bazena v izvedljiva inženirska priporočila: "Dvignite rocker premca za 10 mm, da zmanjšate upor premčnega vala pri hitrosti križarjenja", "Zaoblite rob na srednjem prerezu, da zmanjšate omočeno površino" ali "Premaknite stojišče 50 mm naprej za boljše trimiranje". Odhodite z jasnim razumevanjem, kaj spremeniti in zakaj.</p>
+  <p>Naš bazen je na voljo tudi za neodvisno preskušanje tretjih oseb na podlagi plačila po storitvi. Če razvijate desko in si želite nepristransko, strokovno izvedeno hidrodinamično oceno, vabimo k povpraševanju.</p>
+
+cta:
+  title: 'Rezervirajte termin preskusa v bazenu'
+  subtitle: 'Ne glede na to, ali potrebujete celoten razvojni program ali en sam primerjalni preskus, se lahko prilagodimo vašemu urniku.'
+  actions:
+    - variant: primary
+      text: Stopite v stik z našo ekipo za hidrodinamiko
+      href: /contact#project-brief
+    - text: Nazaj na center R&D
+      href: /randdcenter

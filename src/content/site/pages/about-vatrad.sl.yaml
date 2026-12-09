@@ -1,0 +1,100 @@
+meta:
+  title: 'O Vatradu — pomorska proizvodna divizija'
+  description: 'Vatrad je pomorska proizvodna divizija družbe Qingdao Vatrad Group, ustanovljena leta 2012 v Qingdaju na Kitajskem — tovarna za vsakim projektom iSupfactory po meri.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: O Vatradu
+  title: 'Vatrad — pomorska proizvodna divizija za {SITE}'
+  subtitle: 'Ustanovljena leta 2012 v Qingdaju na Kitajskem družba Vatrad izdeluje napihljiva plovila in deske SUP za projekti iSupfactory po meri — tovarna s površino 12 500 m², 350+ delavci in letno zmogljivostjo 120 000+ kosov.'
+  actions:
+    - text: 'Začni projekt po meri'
+      href: /contact
+      variant: primary
+    - text: 'Poglej tovarno'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> je pomorska proizvodna divizija družbe <strong>Qingdao Vatrad Group Co., Ltd.</strong> s sedežem v Gospodarski razvojni coni Laixi v Qingdaju v provinci Shandong na Kitajskem. Družba, ustanovljena leta 2012, je začela kot specializirana delavnica za plovila, zavezana morski obrti, in je zrasla v certificirano tovarno, ki oskrbuje stranke OEM in ODM v več kot 50 državah.</p>
+  <p>iSupfactory je B2B divizija tovarne Vatrad za razvoj po meri. Vsak projekt iSupfactory — od prvega vzorca ali majhne skupne serije do celotne linije izdelkov zasebne znamke — se izdeluje v istem obratu, z istimi ekipami in pod istim sistemom kakovosti, ki je opisan tukaj.</p>
+  <p>Tovarna pokriva 12 500 m² z namenskimi delavnicami za rezanje PVC, sestavljanje drop-stitch jeder, visokofrekvenčno varjenje, sestavljanje desk in preskuševalnim območjem za preverjanje zadrževanja zraka, vzdržanja tlaka in trdnosti šivov. Proizvodna zmogljivost presega 120 000 napihljivih kosov na leto, objekt pa deluje pod upravljanjem kakovosti ISO 9001 s skladnostjo CE, BSCI, REACH in USCG za izvožene izdelke.</p>
+  <p>Več kot 350 usposobljenih delavcev in 14+ inženirjev razvoja podpira dve vrsti dela, pomembni za znamke SUP: inženiring (oblikovanje trupa, izbira materialov, prototipiranje) in proizvodnjo (nanašanje grafik, sestavljanje, inšpekcija, izvozno pakiranje). Lastni razvojni center s laboratorijem za PVC tkanine in preskusnim bazenom obravnava kalupe po meri in validacijo konstrukcije pred začetkom serijske proizvodnje.</p>
+stats:
+  title: Vatrad v številkah
+  stats:
+    - title: Ustanovljeno
+      amount: 2012
+    - title: Objekt
+      amount: '12 500 m²'
+    - title: Obsegane države
+      amount: '50+'
+    - title: Letna zmogljivost
+      amount: '120 000+ kosov'
+    - title: Zaposleni
+      amount: '350+'
+    - title: Inženirji razvoja
+      amount: '14+'
+values_section:
+  title: Kako tovarna sodeluje z znamkami
+  subtitle: 'Tri načela, ki oblikujejo vsak projekt, izdelan v tovarni Vatrad.'
+  columns: 3
+  items:
+    - title: Inženiring pred proizvodnjo
+      description: 'Vsak projekt se začne z zahtevami, risbami in fizičnim vzorcem — oblika trupa, razred drop-stitch, postavitev grafik in pakiranje se validirajo pred vsako proizvodnjo, ne odkrivajo šele na liniji.'
+      icon: 'tabler:settings'
+    - title: Ena ekipa, en objekt
+      description: 'Oblikovanje, rezanje, varjenje, sestavljanje in preskušanje potekajo v enem objektu s površino 12 500 m². Brez posredovanj trgovskih podjetij: ljudje, ki odgovarjajo na vaša vprašanja, so ljudje, ki izdelujejo vaše deske.'
+      icon: 'tabler:building-factory-2'
+    - title: Najprej majhne serije
+      description: 'Majhne skupne serije co-branding se začnejo pri 5–10 kosih, standardna serijska proizvodnja pa obsega 90–100+ kosov na serijo (en zvitek drop-stitch materiala dolg 150 m), da znamke potrdijo trg pred povečanjem obsega — z orodji in grafikami, hranjenimi za ponovna naročila.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Kaj tovarna dostavi
+  subtitle: 'Proizvodne storitve, na voljo strankam iSupfactory.'
+  columns: 2
+  items:
+    - title: Razvoj SUP po meri
+      description: 'Ocena zahtev, specifikacija, izbira materialov, grafike, prototipiranje, odobritev vzorca in proizvodnja izdelkov napihljivih SUP po meri.'
+      icon: 'tabler:bulb'
+    - title: Proizvodnja zasebne znamke (private label)
+      description: 'Vaš logotip, barve in pakiranje na preizkušenih komercialnih platformah — deska, podloga palube, dodatki in kartoni nosijo vašo identiteto, brez tovarniške znamke.'
+      icon: 'tabler:tag'
+    - title: Proizvodnja OEM / ODM
+      description: 'Celotna proizvodnja napihljivih SUP OEM in ODM iz risb strank ali skupno razvitih oblik, vključno s kalupi po meri za nove oblike desk.'
+      icon: 'tabler:package'
+    - title: Oskrba flot
+      description: 'Deske z znamkami za letovišča, klube, šole in ponudnike najema, z ujemajočimi dodatki in proizvodnjami, prijaznimi za flote.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Certifikacija in skladnost
+  subtitle: 'Tovarna odpošilja v EU, ZDA in azijsko-pacifiško regijo pod dokumentiranim sistemom skladnosti.'
+  columns: 2
+  items:
+    - title: Certifikacija CE
+      description: 'Linije izdelkov napihljivih SUP in plovil izpolnjujejo varnostne direktive EU, z dokumentacijo, posredovano za vsak trg.'
+      icon: 'tabler:certificate'
+    - title: Sistem kakovosti ISO 9001
+      description: 'Proizvodni objekt deluje pod sistemom upravljanja kakovosti ISO 9001, ki zajema vhodni material, inšpekcijo med proizvodnjo in končno inšpekcijo.'
+      icon: 'tabler:badge-check'
+    - title: Družbena skladnost BSCI
+      description: 'Družbena odgovornost revidirana po BSCI, ki zajema delovne pogoje in skladnost tovarne.'
+      icon: 'tabler:shield-check'
+    - title: Skladnost materialov REACH
+      description: 'Materiali izpolnjujejo uredbi EU REACH za kemijsko varnost.'
+      icon: 'tabler:flask'
+    - title: Odobritev USCG
+      description: 'Proizvodnja, odobrena s strani ameriške obalne straže (USCG), za linije izdelkov napihljivih plovil.'
+      icon: 'tabler:anchor'
+    - title: Preskušanje izdelkov
+      description: 'Preskušanje plovnosti, nosilnosti, trdnosti šivov, odpornosti proti UV, odpornosti proti obrabi in vzdržanja tlaka na vsaki proizvodni liniji.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Zgradite svoj projekt SUP s tovarno Vatrad'
+  subtitle: 'Pošljite svoje zahteve — vrsta deske, velikost, količina in grafike — in prejmite podrobno ponudbo v enem delovnem dnevu.'
+  actions:
+    - text: Identiteta znamke
+      href: /about/identity

@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -473,6 +473,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Как се контролира качеството преди изпращане?',
       a: 'Всяка дъска преминава през 100-точков checklist за сглобяване и изпитване на налягане 18,0 PSI · задържане 24 ч преди опаковането — ключови проверки, при които бройки със спад на налягането над 0,50 PSI/24 ч се отхвърлят автоматично.',
+    },
+  ],
+  sl: [
+    {
+      q: 'Kakšno je najmanjše naročilo za prilagoditev te deske?',
+      a: 'MOQ je 90–100+ kosov na odobreno konfiguracijo, glede na zahteve za zvitek materiala in embalažo, na enem zvitku dolžine 150 m za standardno serijsko proizvodnjo; poskusne serije se začnejo pri 20–50 kosih, za kalup po meri pa je potrebnih 90–100+ kosov.',
+    },
+    {
+      q: 'Koliko časa trajata vzorci in proizvodnja?',
+      a: 'Vzorci so pripravljeni v 7–12 dneh; serijska proizvodnja se zaključi v 25–35 dneh po potrjenem PO in akontaciji.',
+    },
+    {
+      q: 'Ali lahko spremenim barve, grafiko in logotip?',
+      a: 'Da — grafika, barve, EVA podloga, logotip, embalaža in dodatki so prilagodljivi na vsaki platformi. Pošljite nam svoj logotip in pred proizvodnjo izdelamo vizualni predogled.',
+    },
+    {
+      q: 'Kako se nadzira kakovost pred odpošiljanjem?',
+      a: 'Vsaka deska pred pakiranjem opravi 100-točkovni kontrolni seznam sestavljanja ter preskus tlaka 18,0 PSI z 24-urnim vzdrževanjem; enote, pri katerih padec tlaka presega 0,50 PSI/24 h, se samodejno zavrnejo.',
     },
   ],
 }

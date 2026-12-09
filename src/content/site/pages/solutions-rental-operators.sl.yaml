@@ -1,0 +1,82 @@
+meta:
+  title: 'Dobavitelj opreme za najem SUP in rešitve za flote'
+  description: 'Poslovne deske SUP, inženirsko zasnovane za vsakodnevno najemno uporabo: PVC odporen proti UV, ojačeni šivi in hitro sušeči materiali za najemne flote z visokim obratom.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Ponudniki najema
+  title: 'Deske SUP, zasnovane za najemne flote'
+  subtitle: 'Določite floto, ki preživi vsakodnevno najemno uporabo: deske z visokim obratom iz PVC, odpornega proti UV, z ojačenimi šivi in hitro sušečimi materiali — inženirsko zasnovane za 365 dni uporabe na leto.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: Deske SUP pripravljene za vsakodnevno najemno uporabo
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Deske najemnih flot so zgrajene iz pomorskega PVC, odpornega proti UV, s šivi, 3× močnejšimi od standardne konstrukcije, in jedri drop-stitch, ocenjenimi na 15 PSI — preskušene za 500+ najemnih ciklov. MOQ se potrdi glede na konfiguracijo projekta: vzorec (1–2 kosa), pilot (20–50 kosov) in standardni obseg (90–100+ kosov na serijo iz zvitka 150 m); proizvodnja traja 25–35 dni po PO in pologu, s pogoji FOB, CIF ali DDP.'
+  verified: 'september 2026'
+
+features:
+  title: Zgrajeno za najemne obremenitve
+  subtitle: 'Vsaka deska je inženirsko zasnovana za 500+ najemnih ciklov z minimalnim vzdrževanjem.'
+  items:
+    - title: '500+ najemnih ciklov'
+      description: 'Preskušene za preživetje vsakodnevne uporabe v slani vodi, soncu in pesku.'
+      icon: 'tabler:shield-check'
+    - title: 'Tkanina, odporna proti UV'
+      description: 'Brez bledenja ali razpadanja po 1 letu shranjevanja na prostem.'
+      icon: 'tabler:sun'
+    - title: 'Ojačeni šivi'
+      description: 'Konstrukcija z ojačenimi šivi, zgrajena za vsakodnevni najemni obrat in ponavljajoče cikle napihovanja.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Hitro sušeči materiali'
+      description: 'Hitro sušeči materiali držijo deske pripravljene za naslednji najem med sejami.'
+      icon: 'tabler:droplet'
+    - title: 'Skladljivo shranjevanje'
+      description: 'Skladljiv dizajn prihrani prostor — v isti prostor spravite več desk.'
+      icon: 'tabler:stack'
+    - title: 'Barvno kodirane velikosti'
+      description: 'Osebje takoj zagrabi pravo desko z barvno kodiranimi velikostmi.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Operativne metrike
+  stats:
+    - title: Tovarniška etaža
+      amount: '12 500 m²'
+    - title: Preskus tlaka
+      amount: '18 PSI / 24h'
+    - title: Checklist sestavljanja
+      amount: '100 točk'
+    - title: Odpošiljanje delov
+      amount: '48h'
+
+fleet_guide:
+  title: Vodnik po velikosti flote
+  subtitle: 'Oceni, koliko desk potrebuje vaša operacija glede na dnevni najemni obrat.'
+  tiers:
+    - label: Majhen kiosk
+      boards: '15-20'
+      note: 'Do 2–3 obratov desk na dan v vrhuncu sezone'
+    - label: Srednje velika operacija
+      boards: '30-50'
+      note: 'Več izpeljavnih točk do vode ali močen promet ob koncih tedna'
+    - label: Velik plažni najem
+      boards: '50-100'
+      note: 'Polnostožne najemne flote po več plažnih postajah'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nadaljujte z branjem:</strong> najemne deske se začnejo pri vaši specifikaciji — glejte naš <a href="/oem-manufacturing">program OEM/ODM</a> za prilagoditve, nizke poskusne MOQ in cene za flote. Vsaka deska preteče <a href="/factory">proizvodno linijo</a> s površino 12 500 m&sup2; in se pred odpošiljanjem 100% preskusi na tlak.</p>
+  </div>
+
+cta:
+  title: 'Določite svojo najemno floto'
+  subtitle: 'Pošljite zahteve svoje flote ali primerjajte platforme desk za svojo operacijo.'
+  actions:
+    - text: 'Pošljite zahteve flote'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Primerjajte platforme desk'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

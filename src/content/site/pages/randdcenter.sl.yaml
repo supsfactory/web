@@ -1,0 +1,131 @@
+meta:
+  title: 'Center R&D — inženiring napihljivih SUP | {SITE}'
+  description: 'Razvoj in raziskave — preskušanje tkanin PVC, inženiring trupov, RF varjenje, hidrodinamično preskušanje in nadzor kakovosti. Storitve R&D po meri so na voljo.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Center R&D
+  title: Center R & D
+  subtitle: Osredotočen na napredek
+
+intro:
+  - Center za raziskave in razvoj (R&D) družbe Vatrad je gonilna sila našega poslanstva preoblikovanja opreme za vodne športe. Navdušencem za vodne športe po vsem svetu omogočamo varnejše, udobnejše in prijetnejše izdelke z neomajno inovacijo na področju napihljivih veslaških desk (SUP) in čolnov. Naš predan tim inženirjev, oblikovalcev in strastnih strokovnjakov za vodne šport oblikuje prihodnost industrije in dosledno dviguje letvico kakovosti, zmogljivosti in trajnosti.
+  - Naš objekt R&D pod eno streho združuje znanstvenike materialov, ladijske konstrukterje in proizvodne inženirje. Od formulacije tkanin in simulacije trupov do razvoja postopkov varjenja in obsežnih preizkusov na morju je vsaka stopnja razvoja izdelka vodena s podatki in validirana s preskušanjem.
+
+mission:
+  tagline: Naše poslanstvo
+  title: Inoviranje prihodnosti vodnih športov
+  pillars:
+    - icon: lightning
+      title: Tehnološki napredek
+      desc: Pionirstvo novih materialov, oblikovanj in proizvodnje za vrhunsko učinkovitost in življenjsko dobo izdelkov.
+    - icon: design
+      title: Uporabniško osredotočeno oblikovanje
+      desc: Poglobljeno razumevanje in preseganje potreb uporabnikov z ergonomskim in intuitivnim oblikovanjem izdelkov.
+    - icon: globe
+      title: Trajnostne prakse
+      desc: Manjšanje našega okoljskega odtisa z uporabo okolju prijaznih materialov in postopkov.
+    - icon: shield
+      title: Brezkompromisna varnost
+      desc: Zagotavljanje najvišjih standardov varnosti z strogim preskušanjem in certifikacijo.
+
+pillars:
+  - title: Tehnološki napredek
+    desc: Pionirstvo novih materialov, oblikovanj in proizvodnih postopkov za vrhunsko učinkovitost in življenjsko dobo izdelkov.
+    icon: tech
+  - title: Napredni materiali
+    desc: Preiskovanje najsodobnejših materialov PVC, Hypalon, kompozitov in trajnostnih alternativ za izboljšane lastnosti izdelkov.
+    icon: materials
+  - title: Trajnost
+    desc: 'Temeljna zaveza: Predani smo skrbništvu za okolje s trajnostno proizvodnjo in recikliranimi materiali.'
+    icon: sustainability
+
+capabilities:
+  tagline: Zmožnosti
+  title: Zmožnosti R&D
+  subtitle: Štiri temeljne discipline, ki nam dajejo celoten nadzor nad razvojem izdelkov —od raziskav surovin do končne certifikacije.
+  groups:
+    - title: Znanost materialov in tehnologija tkanin
+      items:
+        - Analiza in optimizacija formulacij PVC in Hypalon
+        - Razvoj dodatkov za UV stabilizacijo, negorljivost in protimikrobno zaščito
+        - Večslojna laminacija tkanin in inženiring oprijema
+        - Preskušanje pospešenega staranja (UV, toplota, vlažnost, slana megla)
+    - title: Inženiring trupov in hidrodinamika
+      items:
+        - Parametrično 3D oblikovanje trupov in optimizacija CFD
+        - Analiza končnih elementov za strukturne in udarne obremenitve
+        - Preskušanje modelov v merilu v vlečnem bazenu in validacija učinkovitosti
+        - Razvoj trupov po meri za posebne profile poslanstev
+    - title: Tehnologija varjenja in spajanja
+      items:
+        - Razvoj in optimizacija postopka RF dielektričnega varjenja
+        - Metode varjenja z vročim zrakom, vročim klinom in ultrazvokom
+        - Lepljenje in kvalifikacija šivnih trakov
+        - Modeliranje trdnosti varov in napoved življenjske dobe
+    - title: Preskušanje, certifikacija in skladnost
+      items:
+        - Upravljanje kakovosti in preskušanje skladnosti CE
+        - Samostojno preskušanje tretjih oseb in podpora certifikaciji
+        - Razvoj protokolov preskusov po meri za kvalifikacijo v nabavi
+        - Analiza odpovedi v uporabi in preiskava korenskih vzrokov
+
+rd_numbers:
+  tagline: Inovacije
+  title: R&D v številkah
+  stats:
+    - value: '14'
+      label: Inženirjev in znanstvenikov R&D
+    - value: '8'
+      label: Aktivnih patentov in prijav
+    - value: '6'
+      label: Specializiranih laboratorijev
+    - value: 12 let
+      label: Povprečne izkušnje tima
+
+rd_services:
+  tagline: R&D po meri
+  title: Storitve R&D za partnerje
+  services:
+    - title: Razvoj materialov po meri
+      desc: Razvijamo formulacije tkanin, sloje laminatov in sisteme lepil po meri, prilagojene vašemu obratovalnemu okolju in ciljem učinkovitosti.
+    - title: Inženiring izdelkov OEM / ODM
+      desc: Razvijamo formulacije tkanin, sloje laminatov in sisteme lepil po meri, prilagojene vašemu obratovalnemu okolju in ciljem učinkovitosti.
+    - title: Preskušanje in certifikacija tretje osebe
+      desc: Uporabite naše preskusne objekte v skladu s standardi ISO za samostojno preskušanje materialov, validacijo izdelkov in podporo certifikaciji.
+  cta: Pogovorite se o svojih zahtevah R&D →
+  cta_link: /contact
+
+vision:
+  tagline: Naša vizija
+  title: Oblikovanje prihodnosti vodnih športov
+  body: Vatrad si prizadeva voditi industrijo napihljivih čolnov in SUP z nenehno inovacijo, neomajno kakovostjo in stanovitno zavezo varnosti in trajnosti —s čimer bogati izkušnje navdušencev za vodne športe po vsem svetu. Center R&D družbe Vatrad je kraj, kjer se strast sreča z inovacijo in postavlja nove standarde industriji vodnih športov.
+
+labs_section:
+  tagline: Laboratoriji
+  title: Naši laboratoriji
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: Laboratorij za PVC tkanine
+      description: Nenehne raziskave in preskušanje cevnih tkanin PVC in Hypalon za natezno trdnost, odpornost proti UV, obrabi in prožnost pri nizkih temperaturah za zagotavljanje dolgoročne zanesljivosti v morskih okoljih.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Studio za inženiring trupov
+      description: Oblikovanje s CAD in analiza končnih elementov trupov iz HDPE, aluminija in steklenih vlaken. Vsak trup se digitalno simulira za porazdelitev napetosti in odpornost proti udarcem, preden je zgrajen prvi prototip.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: Center RF varjenja
+      description: Namenska naprava za varjenje z radijsko frekvenco z natančnim nadzorom temperature in tlaka, ki proizvaja visokotrdne, zrakotesne šive, ki izpolnjujejo standarde pomorske industrije za napihljiva plovila.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hidrodinamični preskusni bazen
+      description: Preskušanje modelov v merilu v našem lastnem preskusnem bazenu za optimizacijo oblike trupa, učinkovitosti glisanja, stabilnosti in porabe goriva v razponu obremenitev in morskih razmer.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Prototipna delavnica
+      description: Objekt za prototipiranje v polni velikosti in opremljanje, kjer se novi modeli gradijo, opremljajo in preizkušajo na morju. Vsak prototip opravi najmanj 20-urni preskusni program v vodi pred proizvodno odobritvijo.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Laboratorij kakovosti in inšpekcije
+      description: Namenski laboratorij zagotavljanja kakovosti, ki izvaja natezno preskušanje, cikle zadrževanja zraka, preskuse luščenja šivov in certifikacijo materialov, da vsak čoln, ki zapusti delavnico, izpolnjuje naše objavljene specifikacije.
+      href: /randdcenter/quality-inspection-lab

@@ -1,0 +1,347 @@
+meta:
+  title: 'Tovarna in proizvodnja — napihljivi SUP OEM'
+  description: 'Ogled tovarne Vatrad: obrat s 12 500 m² z rezanjem, RF varjenjem, tiskanjem, sestavo in laboratorijem kakovosti za proizvodnjo napihljivih SUP OEM/ODM.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Tovarna
+  title: Tovarna in proizvodnja
+  subtitle: Tovarna SUP s 12 500 m² v Qingdau na Kitajskem — proizvodnja SUP po meri od surovega PVC materiala do dokončane napihljive veslaške deske
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Certificirana tovarna napihljivih SUP v Qingdau na Kitajskem: ISO 9001, ISO 25649, BSCI, CE, REACH in RoHS. Obrat s 12 500 m² v 4 specializiranih delavnicah, 350+ delavcev, 120 000+ desk letno (10 000 desk/mesec na 4 samodejnih linijah). Vsaka deska je preizkušena na pritisku 18,0 PSI 24 ur, prestane 100-točkovni sestavni kontrolni seznam in nosi 10-letno sledljivost materialov.'
+  verified: 'september 2026'
+
+intro:
+  - Kot proizvodna divizija **Družbe Qingdao Vatrad Group Co., Ltd.** Vatrad nadzoruje vsako stopnjo proizvodnje napihljivih SUP — od prihoda surovih PVC materialov do končnega pregleda pred dobavo dokončane veslaške deske. Naš proizvodni obrat v gospodarsko razvojnem območju Qingdao obsega 12 500 kvadratnih metrov in gosti namenske delavnice za rezanje PVC, spajkanje jedra iz drop-stitch materiala, digitalno tiskanje SUP, končno sestavo in preizkušanje kakovosti.
+  - Z integracijo oblikovanja, inženiringa, izdelave prototipov, proizvodnje in preizkušanja pod eno streho odpravljamo neučinkovitost pogodbene proizvodnje in ohranjamo neposreden nadzor nad kakovostjo izdelave, izbiro materialov in roki dobave. Vsak SUP, ki zapusti našo delavnico, zgradijo naši ljudje, na naši opremi, po naših standardih.
+
+stats:
+  - value: 12,500 m2
+    label: Proizvodna površina
+  - value: 350+
+    label: Usposobljenih delavcev
+  - value: 120,000+
+    label: Letno izdelanih SUP
+  - value: ISO 9001
+    label: Certifikacija kakovosti
+
+intelligence_tagline: Informacije o tovarni
+intelligence_title: Raziščite naše proizvodne zmožnosti
+
+intelligence_cards:
+  - title: Proizvodne zmogljivosti
+    icon: C
+    icon_bg: blue
+    desc: 'Obrat s 12 500 m², ki izdeluje 120 000+ SUP letno čez liniji desk SUP in varnostne opreme. 350+ delavcev, 2 izmeni.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: vzorec 1–2 / pilot 20–50 / serijsko 90–100+'
+      - label: Rok dobave
+        value: '25–35 dni'
+    link: /factory/capacity
+    link_label: Podrobnosti o zmogljivostih →
+  - title: Laboratorij kakovosti in preizkušanje
+    icon: Q
+    icon_bg: green
+    desc: 'Neodvisen laboratorij QC s 4 stopnjami preizkušanja: pregled surovin (natezno, trganje, UV), 24-urno držanje pritiska pri 18,0 PSI, preizkus lupljenja šivov in preveritev upogibne togosti na vsaki deski.'
+    metrics:
+      - label: Oprema laboratorija
+        value: 'Natezni preizkuševalnik, temperaturna komora, kad za uhajanje'
+      - label: Standardi
+        value: 'QMS: ISO 9001; trg: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Postopki in oprema laboratorija →'
+  - title: Zmožnosti OEM/ODM
+    icon: O
+    icon_bg: purple
+    desc: 'Celovite storitve OEM/ODM: oblikovanje kalupov po meri, pakiranje zasebnih znamk (private label), barve desk po meri, grafike palub (digitalni in sitotisk) ter izvozu pripravljeno pakiranje.'
+    metrics:
+      - label: Certifikati
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Izvozni trgi
+        value: '50+ držav'
+    link: /factory/oem-capability
+    link_label: 'Celotne storitve OEM →'
+  - title: Standardi inšpekcije kakovosti
+    icon: I
+    icon_bg: orange
+    desc: 'Projektno določeni kriteriji inšpekcije kakovosti čez IQC, IPQC, FQC in OQC: preverjanje zrakotesnosti, vizualni in dimenzijski pregledi, potrditev dodatkov, sledljivost serij in podpis sprostitve pred odpremo — plus nadzorovana neustreznost zrakotesnosti in upravljanje popravil.'
+    metrics:
+      - label: Pokritost
+        value: 'Materiali → končno pakiranje'
+      - label: Prenosi
+        value: 'Protokol QC, poročilo PSI in dokumenti popravil (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Inšpekcijski standardi in prenosi →'
+  - title: Standard nadzora sprememb popravil
+    icon: C
+    icon_bg: blue
+    desc: 'Formalni nadzor sprememb po ISO 9001 za parametre popravil: ECR, razvrstitev tveganj, matrika medoddelčnih odobritev, 9-stopenjska zaprta zanka, kvantificirana inženirska validacija (18,0 PSI, 24-urno držanje, ΔP ≤ 0,2 PSI) in zaščite Poka-Yoke — z dvojezičnim SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokument
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Prenosi
+        value: 'SOP nadzora sprememb in priloga izvedbe (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Standard nadzora sprememb in prenosi →'
+  - title: Nadzor neustreznih izdelkov
+    icon: N
+    icon_bg: purple
+    desc: 'Nadzor neustreznih rezultatov po točki 8.7 standarda ISO 9001:2015: registracija NCR, karantena in zadržanje, razrešitev glede na resnost (podpis linije / vodja QC + tehnični inženir / MRB), nadzorovana predelava pod navodili SRI, neodvisna 100-odstotna ponovna inšpekcija in uničenje s prisotnostjo — video odpisa shranjen pod SHA-256.'
+    metrics:
+      - label: Standard
+        value: 'ISO 9001:2015 točka 8.7'
+      - label: Potrdilo o odpisu
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Nadzor neustreznosti in prenosi →'
+  - title: 7-stopenjski potek kontrole kakovosti
+    icon: Q
+    icon_bg: green
+    desc: 'Celoten potek kontrole kakovosti projekta, vrata za vrati: načrtovanje kakovosti (PPM) → pregled dohodnega materiala → nadzor med proizvodnjo in prvi izdelek → napihovanje in zrakotesnost → končna inšpekcija → pakiranje in PSI → sprostitev odpreme in sledljivost. Vsaka vrata pokažejo, kaj se preverja, kako se ocenjuje in katero dvojezično poročilo nastane.'
+    metrics:
+      - label: Vrata
+        value: '01 → 07'
+      - label: Prenosi
+        value: 'Zbirke poročil po vratih (PDF)'
+    link: /quality
+    link_label: 'Preglejte 7-stopenjski potek →'
+
+workshops_section:
+  tagline: Delavnice
+  title: Proizvodne delavnice
+  workshops:
+    - title: Rezanje PVC in priprava materiala
+      description: Samodejni CNC rezalni stroji obdelujejo PVC, Hypalon in drop-stitch tkanine s preciznostjo pod milimetrom. Računalniško optimizirana razporeditev ploskev zmanjšuje odpadek materiala in zagotavlja, da vsaka ploskev pred varjenjem izpolnjuje dimenzijsko specifikacijo.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: CNC rezalni stroj za PVC pripravlja ploskve tkanine napihljivega SUP v tovarni Qingdao
+    - title: Varjenje cevi in toplotno spajkanje
+      description: Namenska varilna delavnica s toplotnimi spajkalnimi stroji in RF dielektričnimi presami. Toplotni spajkalniki z vročim zrakom vežejo in zlivajo komore PVC cevi, RF vari pa ustvarjajo visokotrdne zrakotesne šive, ki presegajo zahteve.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: RF varilni stroj tesni komore cevi napihljivega čolna v tovarni Qingdao
+    - title: Spajkanje jedra iz drop-stitch materiala
+      description: Jedra desk SUP iz drop-stitch materiala se spojijo z zunanjimi PVC laminati s toplotno laminacijo. Tisoče notranjih poliestrskih niti povezuje zgornjo in spodnjo plast in ustvarja togo strukturo pri 12–15 PSI. Robni trakovi se troplastno spojijo z zlivanjem za trdnost robov.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Proizvodna linija napihljivih SUP z opremo za spajkanje jedra drop-stitch v tovarni Qingdao
+    - title: Tiskanje in dekoriranje SUP
+      description: Deske SUP se okrasijo z digitalnim tiskom za polnobarvne grafike in s sitotiskom za logotipe in ponavljajoče se vzorce. Digitalni tiskalniki izdelujejo fotografije kakovostne oblike palub, sitotisk pa prinaša trajne, žive znamčne oznake.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Notranjost proizvodnega oddelka v tovarni napihljivih SUP Qingdao
+    - title: Končna sestava in vgradnja
+      description: Sestavljalna linija, kjer se na vsako desko SUP vgradijo ventili, D-obročki, ročaji, nosilci plavuti in palubne blazinice. Vsaka deska sledi 100-točkovnemu sestavnemu kontrolnemu seznamu, ki ga podpiše vodja ekipe.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Proizvodni oddelek z sestavljalnimi delovnimi mesti v tovarni Qingdao
+    - title: Preizkušanje in inšpekcija kakovosti
+      description: Vsaka dokončana deska pred odpremo prestane obvezen preizkus zadrževanja zraka, preveritev lupljenja šivov in popoln pregled sistemov. Naš laboratorij kakovosti deluje neodvisno od proizvodnje in poroča neposredno managementu.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Preizkušanje pritiska napihljivega SUP za zadrževanje zraka pred odpremo v tovarni Qingdao
+
+equipment_section:
+  tagline: Oprema
+  title: Ključna proizvodna oprema
+  view_full: Oglejte si celoten seznam opreme →
+  view_full_link: /factory/equipment
+  items:
+    - name: Samodejni rezalni stroj za PVC
+      spec: CNC-krmiljen, natančnost 0,1 mm
+    - name: Toplotni spajkalni stroj
+      spec: Vroč zrak, 200 °C–300 °C, za vezavo cevi
+    - name: RF dielektrična varilna presa
+      spec: 15 kW, varjenje zrakotesnih šivov
+    - name: Laminacijska presa za jedra drop-stitch
+      spec: Jedra SUP do 14 ft
+    - name: Digitalni tiskalnik
+      spec: Polnobarvne grafike palub SUP
+    - name: Stroj za sitotisk
+      spec: Večbarvno tiskanje logotipov
+
+qc_section:
+  tagline: Kontrola kakovosti
+  title: Postopek preizkušanja in zagotavljanja kakovosti
+  subtitle: Vsaka deska pred odpremo prestane obvezno preizkušanje. Naš laboratorij kakovosti deluje neodvisno od proizvodnje in poroča neposredno managementu.
+  steps:
+    - step: '1'
+      title: Pregled surovin
+      desc: PVC, Hypalon in drop-stitch tkanine pred vstopom katere koli serije v proizvodnjo prestanejo natezno preizkušanje, širjenje trganja in preveritev odpornosti proti UV.
+    - step: '2'
+      title: 24-urni preizkus zadrževanja zraka
+      desc: Vsaka komora cevi se napihne na 18,0 PSI in drži 24 ur. Padec pritiska nad 0,50 PSI sproži samodejno zavrnitev in ponovno inšpekcijo šivov.
+    - step: '3'
+      title: Preizkušanje obremenitve in ravnovesja
+      desc: Dokončane deske se napihnejo na nazivni pritisk in preverijo za simetričen napuh, togost pri 15 PSI in stabilnost pod obremenitvijo. Vsaka deska se pred končno inšpekcijo preizkusi v vodi v našem preizkuševalnem bazenu.
+
+oem_section:
+  tagline: Projekti OEM
+  title: Študije primerov znamk in partnerstev OEM
+  subtitle: Od koncepta do proizvodnje — kako pomagamo globalnim znamkam zagnati in povečati njihove linije napihljivih SUP.
+  cases:
+    - challenge: Evropska trgovina na prostem je potrebovala linijo SUP zasebne znamke z edinstvenimi grafikami palub, okolju prijaznim PVC in maloprodajno pripravljenim pakiranjem — vse dobavljeno v 60 dneh.
+      solution: Razvili smo datoteke digitalnega tiska po meri, priskrbeli PVC v skladu z REACH in stisnili vzorčenje s 3 krogov na 1 z namestitvijo oblikovalske ekipe v naši tovarni Qingdao.
+      result: Proizvodnja 25–35 dni od podpisanega PO, prva dobava znotraj 60-dnevnega okvira pristanka. 2 400 enot čez 4 SKU-je. Ponovno naročilo je bilo oddano, preden je bila prva serija v celoti dostavljena.
+      disclaimer: 'Anonimiziran povzetek projekta — vrsta in obseg projekta sta reprezentativna; specifični rezultati niso neodvisno preverljivi.'
+    - challenge: Ameriško zagonsko vodno-športno podjetje je potrebovalo visokozmogljiv drop-stitch SUP z obliko po meri, pakiranjem z dvojno znamko (co-branded) in certifikacijo BSCI za postavitev v maloprodaji.
+      solution: Prilagodili smo obstoječi kalup SUP s spremenjenim obrisom, razvili grafiko pakiranja z dvojno znamko in zagotovili celotno revizijsko dokumentacijo BSCI.
+      result: Uspešno postavljeno čez ključne ameriške trgovine na prostem, z močnim zagonom — več kot 5 000 prodanih enot v 1. letu in 98-odstotna stopnja prodaje.
+      disclaimer: 'Anonimiziran povzetek projekta — vrsta in obseg projekta sta reprezentativna; specifični rezultati niso neodvisno preverljivi.'
+    - challenge: Avstralski distributer je zahteval paleto SUP s certifikatom CE z barvami po meri in skladnostjo z avstralskimi standardi.
+      solution: Izdelali smo predproizvodne vzorce s 4 barvnimi različicami in uskladili preizkušanje skladnosti pri tretji osebi.
+      result: Paleta 3 modelov SUP izdana na trg AU/NZ. Sledila je zmaga na vladnem razpisu za 12 patruljnih SUP.
+      disclaimer: 'Anonimiziran povzetek projekta — vrsta in obseg projekta sta reprezentativna; specifični rezultati niso neodvisno preverljivi.'
+
+faq_section:
+  tagline: Pogosta vprašanja
+  title: Pogosta vprašanja B2B in OEM
+  questions:
+    - q: Kaj je najmanjša količina naročila (MOQ) za napihljive deske SUP OEM?
+      a: 'MOQ se potrdi glede na projektno konfiguracijo in ne kot fiksna številka — trup in orodja, barvne kombinacije in PVC, grafika, pakiranje in dodatki. Standardna serijska proizvodnja obsega 90–100+ kosov na serijo iz polnega zvotka drop-stitch materiala dolgega 150 m, majhne skupne serije co-branding se začnejo pri 5–10 kosih, vsak projekt pa preide stopnji vzorca (1–2 kosa) in pilotne serije (20–50 kosov). Za celotno logiko izračuna si oglejte naš vodnik MOQ in prilagodljivega znamčenja.'
+    - q: Ali ima Vatrad certifikacijo BSCI?
+      a: Da. Naša tovarna vzdržuje veljavno certifikacijo družbene skladnosti BSCI (revizijsko poročilo na voljo na zahtevo). Imamo tudi ISO 9001 za upravljanje kakovosti. Certifikacija CE velja za modele, namenjene trgovi EU; obseg se potrdi po projektu. Dokumentacijo skladnosti REACH in RoHS priložimo vsakemu naročilu OEM.
+    - q: Kakšen je običajni rok dobave za naročilo OEM?
+      a: Standardni rok dobave je 25–35 dni od potrjenega PO in pologa za serijsko proizvodnjo OEM. Razvoj kalupov po meri doda 15–20 dni za orodja. Za nujna naročila in sezonske konice je na voljo pospešena proizvodnja. Prototipni vzorci so običajno pripravljeni v 7–12 dneh.
+    - q: Ali urejate izvozno dokumentacijo?
+      a: Da. Naša ekipa interno ureja izvozno dokumentacijo in carinsko odpravo, dobavljamo pa v 50+ držav na trgih EU, ZDA, AU in Azije.
+
+b2b_moq: 'MOQ potrjen po projektni konfiguraciji: vzorec 1–2, pilot 20–50, serijsko 90–100+ (na zvitek 150 m); majhne skupne serije co-branding od 5–10 kosov.'
+
+production_flow:
+  tagline: Proizvodni tok
+  title: Od materiala do dokončane deske
+  subtitle: Vsaka deska preide 6 proizvodnih stopenj s kontrolnimi točkami QC na vsakem koraku. Brez bližnjic, brez izpuščenih inšpekcij.
+  stages:
+    - stage: '01'
+      title: Prevzem materiala in dohodni QC
+      description: 'Vsi dohodni materiali se zabeležijo po številki serije/lota v našem sistemu ERP. Zvitki PVC tkanine, jedra drop-stitch, ventili, lepila in okovje ostanejo v karanteni do podpisa QC.'
+      qc_check: 'Natezna trdnost (ASTM D751), odpornost proti trganju (ISO 4674), merjenje debeline, viskoznost lepila, pregled vidnih napak'
+      qc_threshold: '100 % serij preizkušenih. Zavrnitev, če je natezna pod 90 % specifikacije, trganje pod najmanjšo vrednostjo specifikacije ali katera koli vidna napaka'
+      responsibility: Ekipa dohodnega QC (3 inšpektorji)
+    - stage: '02'
+      title: CNC rezanje in priprava materiala
+      description: 'Računalniško optimizirana razporeditev postavlja ploskve na PVC zalogo za zmanjšanje odpadka. Samodejni CNC rezalni stroji ohranjajo položajno natančnost 0,1 mm.'
+      qc_check: 'Dimenzijska preverba proti datotekam CAD DXF, pregled kakovosti robov, preveritev števila ploskev'
+      qc_threshold: 'Vsaka 20. ploskev izmerjena. Toleranca ±0,5 mm. Serija se zavrne, če je več kot 2 % zunaj tolerance'
+      responsibility: Vodja rezalne delavnice
+    - stage: '03'
+      title: Varjenje in spajkanje drop-stitch
+      description: 'Jedra drop-stitch se spojijo z zunanjimi PVC laminati s toplotno laminacijo. Komore cevi se varijo z RF ali z vročim zrakom. Robni trakovi se troplastno spojijo z zlivanjem.'
+      qc_check: 'Preizkus lupljenja na vsakih 50 enot (ASTM D751), merjenje širine varov, pregled dnevnika temperature vročega zraka, vizualni pregled šivov pod osvetlitvijo od zadaj'
+      qc_threshold: 'Najmanjša trdnost lupljenja 8 N/cm. Toleranca širine vara ±1 mm. Kateri koli viden kanal v šivu = zavrnitev'
+      responsibility: Varilni QC (2 inšpektorja na izmeno)
+    - stage: '04'
+      title: Sestava in oprema
+      description: 'Deske pridejo na končno sestavo, kjer se sestavijo vse komponente: palubne in trupne ploskve spojene z zlivanjem, ventili vgrajeni, D-obročki, ročaji, nosilci plavuti in prileganje nosilne vreče. Vsaka enota sledi 100-točkovnemu sestavnemu kontrolnemu seznamu.'
+      qc_check: 'Podpis 100-točkovnega kontrolnega seznama na enoto, preizkus delovanja ventila (10 ciklov odpiranja/zapiranja), preveritev navora okovja, vizualni pregled'
+      qc_threshold: 'Politika ničelnih napak na varnostno kritičnih postavkah (ventili, D-obročki, ročaji). Manjša kozmetika: AQL 2,5 (ISO 2859)'
+      responsibility: Vodja sestavne ekipe + QC linije
+    - stage: '05'
+      title: Preizkušanje pritiska in zadržanje kakovosti
+      description: 'Vsaka komora se napihne na 18,0 PSI (za SUP z nazivnim pritiskom 12–15 PSI) in drži 24 ur. Tlačni senzorji beležijo neprekinjeno. Komore, ki presežejo padec pritiska 0,50 PSI, se zavrnejo in pošljejo na ponovno inšpekcijo šivov.'
+      qc_check: 'Dnevnik 24-urnega držanja pritiska, umerjanje senzorjev preverjeno dnevno, temperaturno kompenzirano branje pritiska, ponoven preizkus šiva po popravilu'
+      qc_threshold: 'Največ 0,50 PSI padca pritiska v 24 urah pri stabilni temperaturi. Katera koli komora nad tem = 100-odstotni ponoven preizkus celotne proizvodne serije'
+      responsibility: Laboratorij kakovosti (neodvisen od proizvodnje, poroča managementu)
+    - stage: '06'
+      title: Končna inšpekcija in pakiranje
+      description: 'Končni vizualni in funkcionalni pregled. Površinske napake, doslednost barv, preveritev etiket/BIN, celovitost pakiranja in popolnost dodatkov. Enote se vakuumsko zapakirajo, zapakirajo v škatle in paletizirajo za nalaganje kontejnerja.'
+      qc_check: 'Popolen vizualni pregled, kontrolni seznam dodatkov po SKU, preizkus padca pakiranja (1 m, naključni vzorec), preveritev optičnega branja etiket/črtne kode'
+      qc_threshold: 'AQL 2,5 za velike napake, AQL 4,0 za manjše. Nič tolerance za varnostne napake. 100 % enot vizualno pregledanih'
+      responsibility: Ekipa končnega QC (4 inšpektorji) + vodja pakirne ekipe
+
+workforce:
+  tagline: Naši ljudje
+  title: Kadri in strokovnost
+  engineers: 25+
+  engineers_detail: 'Inženirji na področjih razvoja in raziskav, oblikovanja kalupov, laboratorija materialov in proizvodnega inženiringa. Povprečno 7+ let izkušenj v proizvodnji napihljivih izdelkov.'
+  shift_pattern: '2 izmeni/dan (07:00–15:30, 15:30–00:00). Neobvezna nočna izmena za naročila po meri.'
+  training: 'Mesečna usposabljanja QC, kvartalne varnostne vaje, letna ocena spretnosti. Novi zaposleni pred delom na proizvodni liniji opravijo 40-urno uvajanje.'
+  departments:
+    - name: Razvoj in inženiring
+      count: 25+
+      role: Oblikovanje izdelkov, inženiring kalupov, laboratorij materialov
+    - name: Rezanje in priprava materiala
+      count: 15
+      role: CNC rezanje, priprava ploskev, ravnanje z materialom
+    - name: Varjenje in laminacija
+      count: 40
+      role: RF varjenje, varjenje z vročim zrakom, spajkanje drop-stitch
+    - name: Spajkanje jeder SUP
+      count: 30
+      role: Laminacija drop-stitch, toplotno spajkanje, zlivanje robnih trakov
+    - name: Sestava in oprema
+      count: 35
+      role: Končna sestava, vgradnja okovja, pregled sistemov
+    - name: Kontrola kakovosti
+      count: 12
+      role: Dohodni QC, QC med proizvodnjo, končna inšpekcija, preizkušanje v laboratoriju
+    - name: Logistika in pakiranje
+      count: 20
+      role: Pakiranje, nalaganje kontejnerjev, izvozna dokumentacija
+    - name: Management in uprava
+      count: 15
+      role: Prodaja, nabava, kadri, finance, skladnost
+
+material_traceability:
+  tagline: Sledljivost
+  title: Sledenje materialom in nadzor serij
+  description: Vsaka serija surovine dobi edinstveno številko lota v našem sistemu ERP. Od prihoda skozi proizvodnjo do končanega izdelka se kosovnica vsake deske poveže nazaj na izvirno serijo dobavitelja. To omogoča popolno vzvratno sledljivost za vsako povpraševanje o kakovosti ali skladnosti.
+  system: Lastni ERP (interni sistem Qingdao Vatrad Group) + fizične oznake serij na vsakem delovnem naročilu
+  coverage: 100 % proizvodnih materialov — PVC, Hypalon, drop-stitch tkanina, lepila, ventili, okovje, pakiranje
+  records_retained: 10 let (po zahtevi CE 2013/53/EU)
+  suppliers:
+    - material: Pomorski PVC
+      source: Kitajski in korejski dobavitelji
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japonski dobavitelj
+      certified: ISO 9001, REACH
+    - material: Drop-stitch tkanina
+      source: Lastno tkanje + zunanji partner
+      certified: Interni QC + ISO 9001 dobavitelja
+    - material: Ventili in okovje
+      source: Kitajski dobavitelji OEM
+      certified: ISO 9001, certifikati materialov po serijah
+
+qc_dashboard:
+  tagline: QC v številkah
+  title: Metrike kontrole kakovosti
+  subtitle: Dejavni podatki o uspehu/neuspehu z naše proizvodne linije. Naš laboratorij kakovosti deluje neodvisno od proizvodnje in poroča neposredno managementu.
+  stats:
+    - value: 100%
+      label: Enot preizkušenih na pritisk
+      detail: Vsaka deska, vsaka komora, vsaka serija
+    - value: '<5%'
+      label: Največji dovoljeni padec pritiska
+      detail: V 24 h pri 18,0 PSI
+    - value: AQL 2.5
+      label: Prag velikih napak
+      detail: Po standardu vzorčenja ISO 2859
+    - value: 24h
+      label: Trajanje držanja pritiska
+      detail: Vsaka deska, vsaka komora
+    - value: 18 PSI
+      label: Preizkušni pritisk glede na nazivnega
+      detail: Varnostna rezerva na vsaki komori
+    - value: 0%
+      label: Toleranca za varnostne napake
+      detail: Ventili, D-obročki, šivi, plovnost
+
+process_cta:
+  title: Oglejte si naš proizvodni postopek
+  desc: Sledite SUP skozi vsako stopnjo proizvodnje — od surovine do deske, pripravljene za morje.
+  label: Oglejte si proizvodni postopek →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Dokazi in preverjanje'
+  title: 'Dokazi o tovarni — preverjeni'
+  body: 'Vse proizvodne trditve na tej strani preverja naša ekipa proizvodnega inženiringa v obratu Laixi v Qingdau. Certifikati, zapisi inšpekcij QC, poročila o tlačnih in strukturnih preizkusih ter zapisi sledljivosti serij so na voljo na zahtevo. Specifikacije nazadnje preverjene septembra 2026.'
+
+cta:
+  title: 'Raziščite našo tovarno'
+  actions:
+    - text: Kontrolni seznam revizije tovarne
+      href: /factory-audit-checklist

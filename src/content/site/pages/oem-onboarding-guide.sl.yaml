@@ -1,0 +1,125 @@
+meta:
+  title: 'Vodnik za OEM uvajanje — postopni proces od prvega stika do proizvodnje | iSupfactory'
+  description: 'Vodnik za OEM uvajanje: NDA, pregled izvedljivosti, proizvodnja vzorcev, odobritev, načrtovanje predproizvodnje, QC proizvodnje in odpošiljanje. Korak za korakom s časovnicami.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'Uvajanje OEM kupcev'
+  title: 'Vaše prvo naročilo SUP, korak za korakom'
+  subtitle: 'Od prvega stika do dostavljenih desk poteka proces OEM uvajanja pri iSupfactory skozi sedem določenih vrat — vsaka z jasno časovnico, dokumentiranim rezultatom in kontrolno točko nadaljevanja/ustavitve. Brez dvoumnosti, brez skritih korakov, brez presenečenj po pologu.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektni predlog
+      href: /contact#project-brief
+    - text: Primerjajte poti OEM, ODM in Private Label
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Tipično uvajanje OEM traja 2–4 tedne do odobritve vzorca in 6–8 tednov do prve proizvodne serije od potrjenega PO. Začnete z oddajo projektnega predloga (specifikacije deske, količina, zahteve skladnosti). Odgovorimo v enem delovnem dnevu, pred delitvijo lastniških podrobnosti ponudimo NDA in izdelamo 1–2 fizična vzorca v 7–12 dneh za vaš pregled in odobritev. Ko je vzorec zamrznjen, sledita načrtovanje proizvodnje in izdelava s fiksnimi QC vrati na vsaki stopnji. Vsak korak je dokumentiran in sledljiv.'
+  verified: 'september 2026'
+
+process_steps:
+  tagline: Sedem vrat
+  title: 'Potek uvajanja — sedem vrat od predloga do dostave'
+  subtitle: 'Vsaka vrata imajo določen vhod, določen izhod in časovnico, ki se je dogovorite vnaprej. Nikoli ne nadaljujete čez vrata brez izrecnega podpisa.'
+  steps:
+    - step: 'Vrata 1'
+      title: 'Začetno povpraševanje in NDA (dan 0)'
+      desc: 'Oddajte projektni predlog prek /contact s svojimi ciljnimi specifikacijami deske, količino naročila, zahtevami skladnosti in časovnico. NDA je takoj na voljo — preden delite kakršne koli lastniške tehnične specifikacije ali grafike. Odgovor v enem delovnem dnevu.'
+    - step: 'Vrata 2'
+      title: 'Pregled izvedljivosti in ponudba (dnevi 1–5)'
+      desc: 'Inženirstvo pregleda vaš predlog glede na proizvodne zmožnosti, razpoložljivost materialov in obseg skladnosti. Prejmete ponudbo po postavkah z izračunom MOQ, stroški vzorcev (upoštevani s proizvodnjo) in segmenti rokov — ne groba ocena, ampak urnik po vratih.'
+    - step: 'Vrata 3'
+      title: 'Proizvodnja vzorca (dnevi 6–17)'
+      desc: '1–2 fizični deski izdelani po vaši specifikaciji: togost trupa, tekstura EVA podloge, natančnost grafik, opremljenost z dodatki. Desko preizkusite in ocenite, preden se zavežete do česa koli drugega. Stroški vzorcev se ob podpisu pogodbe uparijo z vašim proizvodnim naročilom.'
+    - step: 'Vrata 4'
+      title: 'Pregled in odobritev vzorca (dnevi 18–21)'
+      desc: 'Vzorec ocenite glede na svoje specifikacije — kakovost vožnje, zvestobo grafik, pakiranje, dodatke. Prilagoditve se zabeležijo v revidiranem BOM in podpisu grafik. Zamrznjena specifikacija postane proizvodni referenčni primer za vse nadaljnje serije.'
+    - step: 'Vrata 5'
+      title: 'Načrtovanje predproizvodnje (dnevi 22–28)'
+      desc: 'Nabava materialov, nastavitev orodij, potrditev pakiranja in rezervacija proizvodnega termina. Vsi vhodni materiali se inšpicirajo glede na zamrznjeni BOM. Pred začetkom izdelave se izda proizvodni urnik z datumi QC vrat.'
+    - step: 'Vrata 6'
+      title: 'Proizvodnja in QC vrata (dnevi 29–55)'
+      desc: 'Izdelava poteka skozi 7-stopenjski sistem inšpekcijskih vrat: inšpekcija vhodnih materialov, inšpekcija drop-stitch tkanine, varjenje in sestavljanje, preskušanje tlaka in zrakotesnosti (zadrževanje 18,0 PSI, samodejna zavrnitev nad padcem 0,50 PSI), vgradnja EVA podlog in dodatkov, QC grafik in znamčenja, končno pakiranje in dokumentacija. Vsaka vrata imajo merila uspeha/neuspeha in zapise sledljivosti.'
+    - step: 'Vrata 7'
+      title: 'Odpošiljanje in pregled po dostavi (dnevi 56–63)'
+      desc: 'Izvozno pakiranje, dokumentacija o skladnosti (CE, ISO 9001, BSCI, REACH, RoHS) in koordinacija pomorskega prevoza v 50+ držav. Pregled po dostavi zabeleži izkušnje in izboljšave za naslednji cikel naročil.'
+
+collaboration_modes:
+  tagline: Izberite svojo pot
+  title: 'Trije modeli sodelovanja, en proces uvajanja'
+  subtitle: 'Vsak nov kupec gre skozi isto uvajanje s sedmimi vrati — spremeni se obseg inženirske vključenosti in mesto lastništva IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Proizvodnja OEM'
+      desc: 'Vi posredujete popolno oblikovalno specifikacijo — oblika trupa, konstrukcija, grafike, dodatki. Mi izdelujemo po vaši specifikaciji. Vsa IP je vaša. Najboljše za znamke z obstoječo linijo izdelkov in preizkušeno geometrijo desk.'
+      link_label: 'Kako deluje OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Razvoj ODM'
+      desc: 'Vi posredujete predlog — ciljna teža veslača, primer uporabe, cenovni razred — naša inženirska ekipa pa razvije desko iz vaših zahtev. Prilagojena platforma z vašim znamčenjem. Najboljše za znamke, ki vstopajo na trg brez lastne oblikovalne zmožnosti.'
+      link_label: 'Kako deluje ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private Label / skupno znamčenje'
+      desc: 'Nanesite svojo znamko na na terenu preizkušeno platformo — inženirska stopnja ni potrebna. Vaš logotip na premcu ali stranskih robovih že od 5–10 kosov. Najboljše za ponudnike in distributerje, ki želijo znamčne deske brez razvojnega cikla.'
+      link_label: 'Možnosti Private Label'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Kaj pripraviti pred svojim projektnim predlogom'
+  body: |
+    Bolj kot je vaš predlog popolen, hitrejša in natančnejša je ponudba. To imejte pripravljeno:
+
+    - **Specifikacije deske** — Ciljna dolžina, širina, debelina, obseg teže veslača in predvidena uporaba (touring, all-around, surf, ribolov, joga itd.). Če imate dimenzije referenčne deske ali model konkurenta, jih vključite.
+    - **Oblikovalske datoteke** — Vektorske grafike (AI, SVG ali PDF) za grafike deske, logotip EVA podloge in morebitno sekundarno znamčenje. Če grafike še niso pripravljene, za začetno oceno izvedljivosti zadostujejo tabla razpoloženja ali referenčne slike.
+    - **Količina naročila in časovnica** — Vaša ciljna količina za prvo naročilo in sezonski urnik, ki ga morate zadeti. Za potrditev izvedljivosti in razpoložljivosti terminov zadostuje že grob obseg (»20–50 desk do marca«).
+    - **Zahteve skladnosti** — Ciljni trgi (EU, Severna Amerika, Avstralija itd.) in morebitne posebne zahteve po certifikaciji ali preskušanju onkraj našega standardnega obsega (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Cenovni obseg** — Indikativni proračun na desko ali ciljna cena s prevozom in carinami nam pomaga priporočiti pravo platformo in raven konstrukcije. Natančne cene se potrdijo po inženirskem pregledu — nikoli prej.
+
+    Če še nimate vsega tega, oddajte, kar imate. Preostalo bomo vodili.
+
+evidence_review:
+  tagline: 'Dokazi in preverjanje'
+  title: 'PREVERJENE SPECIFIKACIJE'
+  body: 'Vse proizvodne trditve na tej strani preverja naša ekipa proizvodnega inženirstva v tovarni Laixi v Qingdaju. Certifikati, zapisi QC inšpekcij, poročila o preskusih tlaka in konstrukcije ter dnevniki sledljivosti serij so na voljo na zahtevo. Specifikacije so bile nazadnje preverjene septembra 2026.'
+
+faqs:
+  tagline: Pogosta vprašanja
+  title: 'OEM uvajanje — pogosto zastavljena vprašanja'
+  items:
+    - q: 'Kako dolgo traja celoten proces uvajanja?'
+      a: 'Odobritev vzorca običajno traja 2–4 tedne (vključno s proizvodnjo vzorca v 7–12 dneh in vašim obdobjem pregleda). Prva proizvodna serija traja 6–8 tednov od potrjenega PO in pologa. Oblika trupa po meri doda 15–20 dni razvoja kalupa. Vsaka vrata imajo fiksno časovnico, ki se je dogovorite vnaprej.'
+    - q: 'Ali moram pred delitvijo svojega oblikovanja podpisati NDA?'
+      a: 'NDA je na voljo takoj po zahtevi — preden delite kakršne koli lastniške tehnične specifikacije ali grafike. Izdelujemo izključno pod znamkami naših strank in jih nikoli ne konkuriramo na nobenem trgu. Isti pravilnik velja za vzorec ene deske kot za kontejnerski program.'
+    - q: 'Katero je minimalno naročilo za prvo serijo OEM?'
+      a: 'Vstopna točka je stopnjevana: najprej 1–2 vzorca (pripravljena v 7–12 dneh), poskusno ali pilotno naročilo 20–50 desk (proizvodnja v 25–35 dneh), nato standardne serije 90–100+ desk na odobreno konfiguracijo. Skupno znamčenje majhnih serij začne od 5–10 kosov, ko razvojna stopnja ni potrebna. Stroški vzorcev se uparijo z vašim proizvodnim naročilom.'
+    - q: 'Kako je med uvajanjem urejena zaščita IP?'
+      a: 'Vaša oblikovanja in specifikacije so zaščiteni z NDA, podpisano pred vsako delitvijo lastniških informacij. Vse grafike, podatki BOM in tehnične datoteke se hranijo v sistemih z nadzorom dostopa in sledilnimi zapisi. V načinu OEM je vsa IP vaša. V načinu ODM se IP prilagojene platforme deli po dogovoru. V načinu Private Label IP ostane pri iSupfactory, vi pa licencirate uporabo znamke.'
+    - q: 'Katere garancije kakovosti veljajo za prvo naročilo?'
+      a: 'Vsaka deska — vzorec, poskusna ali serijska — gre skozi isti 7-stopenjski sistem inšpekcijskih vrat: inšpekcija vhodnih materialov, inšpekcija drop-stitch tkanine, varjenje in sestavljanje, 24-urno preskušanje tlaka in zrakotesnosti (zadrževanje 18,0 PSI, samodejna zavrnitev nad padcem 0,50 PSI), vgradnja EVA podlog in dodatkov, QC grafik in znamčenja ter končno pakiranje in dokumentacija. Kakovost se za manjša naročila nikoli ne zmanjša.'
+
+cta:
+  title: 'Pripravljeni začeti svoj projekt SUP?'
+  subtitle: 'Pošljite nam svoje specifikacije deske, ciljno količino in časovnico. Potrdili bomo izvedljivost, izdelali vzorce in dostavili proizvodni urnik — po vratih, z dokumentiranim QC na vsakem koraku.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektni predlog
+      href: /contact#project-brief
+    - text: Primerjajte OEM, ODM in Private Label
+      href: /oem-odm-private-label-comparison
+    - text: Preverite tovarno in sistem kakovosti
+      href: /proof-center

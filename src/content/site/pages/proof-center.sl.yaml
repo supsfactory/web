@@ -1,0 +1,169 @@
+meta:
+  title: 'Center dokazov —dokazi za vsako proizvodno trditev'
+  description: 'Mapa dokazov za trditve iSupfactory: razmerja pravnih oseb, certifikati z obsegom, seznam opreme, sledljivost serij in inšpekcijska dokumentacija.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Središče dokazov tovarne'
+  title: 'Center dokazov —vse, kar trdimo, arhivirano tukaj'
+  subtitle: 'Ena stran, ki vsako trditev na tem spletišču poveže z njenim dokazom: registrirana pravna oseba za tovarno, certifikati z obsegom, stroji, ki opravljajo delo, in zapisi serij, ki preživijo vsako proizvodno serijo.'
+  actions:
+    - { variant: primary, text: 'Zahtevajte paket za preverjanje', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Raziščite sistem kakovosti', href: '/quality' }
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Veriga trditev in dokazov: za vsako izjavo na tem spletišču stoji registracija, certifikat, stroj, dokument ali preskusni zapis — vsakega od njih je mogoče pregledati. iSupfactory je divizija za razvoj in proizvodnjo SUP izdelkov družbe Qingdao Vatrad Group Co., Ltd. (registrirana v Qingdaju od leta 2012). Obrat s površino 12 500 m² nosi ISO 9001:2015 upravljanje kakovosti, skladnost ISO 25649, dokumentacijo o skladnosti CE, družbeno skladnost BSCI (revizijsko poročilo na zahtevo) in dokumentacijo materialov REACH/RoHS za vsako naročilo. Vsaka napihljiva komora se preskuša na 18,0 PSI 24 ur s samodejno zavrnitvijo nad padcem 0,50 PSI, zapisi serij pa se hranijo pod 10-letno ERP sledljivostjo. Papirna sled je objavljena ali deljiva, tovarna sama pa je odprta za revizije.'
+  verified: 'september 2026'
+
+entities:
+  tagline: 'Kdo stoji za tovarno'
+  title: 'Ena proizvodna operacija, ena pravna oseba'
+  subtitle: 'Prodajna stran, proizvodna divizija in pravna oseba vodijo do ene operacije, ki jo lahko preverite od spletišča do registra podjetij.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — javno spletišče'
+      desc: 'SUP OEM/ODM in private label linija izdelkov s svojo javno dokumentacijo: katalog, vodnik MOQ, strani sistema kakovosti in študije primerov. Ime, s katerim se pogajate, je ime, ki ga pregledujete.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Stran pravne osebe spletišča'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — proizvodna divizija'
+      desc: 'Divizija za pomorsko proizvodnjo za obratom: SUP deske, napihljivi čolni in RIB, izdelani v istem obratu v Qingdaju. Dokumentacija o izdelkih in kakovosti se izdaja pod tem imenom.'
+      link: '/factory'
+      link_label: 'Raziščite tovarno'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — pravna oseba'
+      desc: 'Registrirani proizvajalec (od leta 2012), ki upravlja obrat s površino 12 500 m² v Gospodarski razvojni coni Laixi, Qingdao. Podrobnosti registracije, izvozna trgovalna licenca in revizijski zapisi se delijo pod NDA ali med revizijo.'
+      link: '/oem-trust-assurance'
+      link_label: 'Poglejte študijo primera preverjanja'
+
+proof_stats:
+  - value: '12 500 m²'
+    label: 'Ena tovarniška etaža'
+    detail: '4 specializirane delavnice, odprte za revizije'
+  - value: '350+'
+    label: 'Delavcev na lokaciji'
+    detail: '25+ inženirjev v R&D, materialih in QC'
+  - value: '120 000+'
+    label: 'Desk na leto'
+    detail: '~10 000 desk/mesec na 4 avtomatiziranih linijah'
+  - value: '50+'
+    label: 'Obseženih držav'
+    detail: 'Evropa, Ameriki, APAC, Bližnji vzhod'
+  - value: '7-stopenjski'
+    label: 'Sistem inšpekcijskih točk'
+    detail: 'Točke 01–07, zabeležene po serijski številki'
+  - value: '10 let'
+    label: 'ERP sledljivost serij'
+    detail: 'Zapisi serij se hranijo in povezujejo po lotu'
+
+certifications:
+  tagline: 'Certifikati in obseg'
+  title: 'Kaj imamo, kaj pokriva, kako se preverja'
+  subtitle: 'Objavljeni seznam —nikoli "na voljo le na zahtevo". Številke certifikatov in revizijski zapisi se posredujejo na zahtevo ali med revizijo.'
+  headers:
+    certificate: 'Certifikat / standard'
+    scope: 'Obseg'
+    verify: 'Kako preveriti'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Upravljanje kakovosti za oblikovanje in proizvodnjo SUP'
+      verify: 'Številka certifikata in revizijski zapisi na zahtevo ali med revizijo'
+    - certificate: 'ISO 25649'
+      scope: 'Varnost napihljivih plovil in strukturna skladnost (Evropa)'
+      verify: 'Dokumentacija o skladnosti po družini izdelkov'
+    - certificate: 'CE'
+      scope: 'Skladnost EU za napihljive izdelke SUP'
+      verify: 'Dokumentacija CE se priloži naročilom'
+    - certificate: 'BSCI'
+      scope: 'Družbena skladnost obrata in delovne sile'
+      verify: 'Revizijsko poročilo na voljo na zahtevo'
+    - certificate: 'REACH & RoHS'
+      scope: 'Omejene snovi in dokumentacija materialov'
+      verify: 'Dokumentacija materialov ob vsakem naročilu'
+    - certificate: 'Inšpekcija tretje osebe (možnost)'
+      scope: 'SGS, TÜV, BV ali Intertek predodpošiljna inšpekcija'
+      verify: 'ISO 2859-1 raven II, razporejena po vaši izbiri'
+
+evidence_gates:
+  tagline: 'Kje živijo dokazi'
+  title: 'Mape dokazov —odprte za pregled'
+  subtitle: 'Vsaka mapa je živa stran, ki jo lahko pregledate zdaj, plus datoteke, ki potujejo z vašim naročilom.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Seznam opreme in strojev'
+      desc: 'Rezanje, varjenje, laminiranje, tiskanje in sestavljanje plus QC laboratorij — stroji z imeni, specifikacijami in tem, kaj vsak od njih počne. Zahtevajte vodični obhod v živo.'
+      link: '/factory/equipment'
+      link_label: 'Odpri seznam opreme'
+    - icon: P
+      icon_bg: green
+      title: 'Fotografije in poročila inšpekcijskih točk'
+      desc: 'Sedem inšpekcijskih točk s fotografijami tovarniškega poda in povezavami na dvojezična poročila — kaj se preverja, s katero metodo, glede na kateri kriterij, kje se beleži.'
+      link: '/factory/process'
+      link_label: 'Odpri inšpekcijske točke'
+    - icon: Q
+      icon_bg: orange
+      title: 'QC laboratorij in preskusni postopki'
+      desc: 'Univerzalni preizkuševalnik natezne trdnosti (ASTM D751), preizkuševalnik luščenja šiva (ISO 6185), naprave za zadrževanje zraka in ksenonska komora za weathering — stroji, ki preverjajo tkanine in komore.'
+      link: '/factory/quality-lab'
+      link_label: 'Odpri laboratorij'
+    - icon: T
+      icon_bg: purple
+      title: 'Vzorec sledljivosti in karantena'
+      desc: 'Dobesedna veriga od surovega zvitka do odposlane deske, 7-stopenjski potek karantene za neustrezno zalogo in matrika napak, ki ureja razpolaganje.'
+      link: '/factory/quality-inspection'
+      link_label: 'Odpri datoteko sledljivosti'
+
+traceability:
+  tagline: 'Serija, sledena od zvitka do deske'
+  title: 'Kako sledljivost dejansko izgleda'
+  body: |
+    Vsaka serija dobi **10-letno ERP kodo lota**. Veriga, zabeležena pod enim lotom:
+
+    - **Dohodni zvitek** — certifikat materiala, številka zvitka, preskušena serija tkanine (natezna trdnost, trganje, šiv)
+    - **Rezanje** — CNC razporeditev glede na oblikovno datoteko, zabeležen odstotek odpadka
+    - **Varjenje in laminiranje** — linija, operater, parametri stroja po komori
+    - **Sestavljanje** — serijska številka deske, vrsta ventila, lot palubne podloge
+    - **Preskus** — 18,0 PSI × 24 h držanje po komori, samodejna zavrnitev nad padcem 0,50 PSI
+    - **Sprostitev** — checklist s 100 točkami po deski, podpis direktorja QA po seriji
+    - **Naprej** — Potrdilo o skladnosti s pošiljko; pravica do revizije pridržana v pogodbi
+
+    Zahtevajte vzorčni QC zapis pred svojim prvim naročilom — isti format prejmete s svojo pošiljko.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Vprašanja o dokazih, ki jih postavljajo kupci'
+  items:
+    - q: 'Je ta stran namenjena le preverjanju in ne nadomešča due diligence?'
+      a: 'Pravilno — ta stran kaže, kje je mogoče preveriti vsako trditev: registracija pravne osebe, certifikati, stroji, zapisi in obrat, odprt za revizije. Vaši običajni koraki due diligence (preverjanje registracije, revizija, inšpekcija tretje osebe) še vedno veljajo in so dobrodošli.'
+    - q: 'Katera pravna oseba mora biti na moji naročilni dokumentaciji?'
+      a: 'Naročila se sklenejo s Qingdao Vatrad Group Co., Ltd., ki posluje kot Vatrad (proizvodna divizija), iSupfactory pa je linija SUP izdelkov. Pogodbene dokumente podpišejo podpredsednik prodaje, glavni inženir in direktor QA.'
+    - q: 'Lahko dobim kopije certifikatov pred naročilom?'
+      a: 'Da — številke certifikatov in revizijski zapisi se posredujejo na zahtevo ali med revizijo. Seznam je objavljen, nikoli "na voljo le na zahtevo".'
+    - q: 'Kako sam preverim preskusne zapise serij?'
+      a: 'Vsaka komora se preskuša na 18,0 PSI 24 ur s samodejno zavrnitvijo nad padcem 0,50 PSI; preskusni zapisi se povezujejo s serijskimi številkami in se odpošljejo s Potrdilom o skladnosti po seriji. SGS, TÜV, BV ali Intertek predodpošiljno inšpekcijo po ISO 2859-1 ravni II je mogoče razporediti po vaši izbiri.'
+    - q: 'Ali certifikati pokrivajo tudi dodatke?'
+      a: 'Dokumentacija materialov REACH/RoHS velja za deske in dodatke, dobavljene v istem naročilu, QC checklisti pa pokrivajo celoten komplet — deska, veslo, črpalka, leash in torba.'
+    - q: 'Kaj se zgodi z dokazi po naročilu?'
+      a: 'ERP sledljivost serij se hrani 10 let. SOP-ji QMS in standardi inšpekcije ostanejo na voljo za prenos, kupec pa si po pogodbi pridržuje pravico do revizije med proizvodnjo.'
+
+cta:
+  title: 'Najprej preverite —nato se pogovorimo o specifikacijah'
+  subtitle: 'Zahtevajte registracijski paket, kopije certifikatov ali termin za revizijo. Preverjanje pride prvo; pogovor o naročilu sledi. Oddaja povpraševanja vas ne zavezuje k naročilu.'
+  button_text: 'Zahtevajte paket za preverjanje'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Identiteta znamke
+      href: /about/identity
+    - text: Kontrolni seznam revizije tovarne
+      href: /factory-audit-checklist

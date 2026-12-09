@@ -1,0 +1,129 @@
+meta:
+  title: 'Laboratorij kakovosti — preizkušanje in zagotavljanje kakovosti | {SITE}'
+  description: 'Neodvisen laboratorij kakovosti s procesi ISO 9001 pri Vatradu: vsaka enota preizkušena pred odpremo za zagotovitev kakovosti napihljivih desk SUP.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: Laboratorij kontrole kakovosti
+  title: Preizkuševalni laboratorij in zagotavljanje kakovosti
+  subtitle: Neodvisen laboratorij kakovosti s procesi ISO 9001 — vsaka enota preizkušena pred odpremo
+
+answer:
+  label: 'Jasen odgovor'
+  text: '100 % enot je preizkušenih na pritisku 18,0 PSI 24 ur, s samodejno zavrnitvijo nad padcem pritiska 0,50 PSI. Serije surovih tkanin se preverijo po ASTM D751 in ISO 4674, preizkusi lupljenja varov pa se izvajajo na vsakih 50 enot s končnim vzorčenjem AQL 2,5 po ISO 2859.'
+  verified: 'september 2026'
+
+intro: Vatrad upravlja namenski laboratorij kontrole kakovosti, ki deluje neodvisno od proizvodnje. Vsaka serija surovin in vsaka dokončana deska SUP pred sprostitvijo prestane dokumentirane inšpekcijske protokole. Naša ekipa QC poroča neposredno managementu, kar zagotavlja nepristranske odločitve o kakovosti.
+
+highlights:
+  - value: 100%
+    label: Enot preizkušenih na pritisk
+    detail: Vsaka komora, vsaka deska
+  - value: 24 h
+    label: Trajanje preizkusa zadrževanja zraka
+    detail: Pri nazivnem pritisku 18,0 PSI
+  - value: '&lt;5%'
+    label: Največji dovoljeni padec pritiska
+    detail: V 24-urnem obdobju držanja
+  - value: AQL 2,5
+    label: Prag velikih napak
+    detail: Po vzorčenju ISO 2859
+
+test_procedures:
+  - title: Pregled surovin
+    description: Vsaka dohodna serija PVC, Hypalona, drop-stitch tkanine in okovja se pred sprejemom preizkusi. Preverijo se natezna trdnost (ASTM D751), odpornost proti trganju (ISO 4674) in odpornost proti UV. Neustrezni materiali se premestijo v karanteno in vrnejo.
+    standards:
+      - ASTM D751 (natezna)
+      - ISO 4674 (trganje)
+      - ISO 4892 (UV)
+  - title: Kontrolne točke QC med proizvodnjo
+    description: Proizvodni operaterji na vsaki stopnji izvajajo samoinspekcijo. Revizorji QC skozi izmeno izvajajo naključno vzorčenje. Preizkusi lupljenja varov se izvajajo na vsakih 50 enot. Dimenzijske preverbe potekajo na vsaki 20. ploskvi.
+    standards:
+      - ASTM D751 (lupljenje)
+      - Interni 100-točkovni kontrolni seznam
+      - Vzorčenje ISO 2859
+  - title: 48-urni preizkus zadrževanja zraka
+    description: Vsaka komora cevi se napihne na 18,0 PSI in drži 24 ur. Tlačni senzorji neprekinjeno beležijo s temperaturno kompenzacijo. Vsaka komora, ki preseže padec pritiska 0,50 PSI, sproži samodejno ponovno inšpekcijo serije.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: Preizkušanje obremenitve in ravnovesja
+    description: Dokončane deske se preizkusijo pri največji nazivni zmogljivosti za stabilnost, prosto višino borta in upravljanje. Vsaka deska pred odobritvijo končne inšpekcije prestane preizkus v vodi.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: Univerzalni preizkuševalni stroj (natezni)
+    spec: 5 kN, skladen z ASTM D751
+  - name: Preizkuševalnik padca pritiska
+    spec: Večkanalni, 0–50 psi, beleženje podatkov
+  - name: Komora za UV vremensko staranje
+    spec: ISO 4892, cikli 1 000 h
+  - name: Merilnik debeline (digitalna)
+    spec: Ločljivost 0,01 mm
+  - name: Preizkuševalnik lupljenja (var)
+    spec: Motoriziran, zmogljivost 50 N
+  - name: Temperaturna komora
+    spec: -40 °C do +100 °C
+  - name: Kad za zaznavanje uhajanja
+    spec: 6 m × 2 m, osvetljena
+
+lab_evidence:
+  tagline: Zbirke testnih poročil
+  title: 'Prenesite dejanska laboratorijska testna poročila'
+  subtitle: 'Ista dvojezična nadzorovana poročila, proti katerim zaključuje naša ekipa kakovosti — struktura, metode, kriteriji in rezultati, z odstranjenimi zaupnimi polji. Vsaka zbirka se preslika na eno od sedmih inšpekcijskih vrat.'
+  items:
+    - title: 'IQC — poročila o dohodnem materialu'
+      description: 'Preverjanje tkanine, zvitega PVC, ventilov in komponent proti odobreni specifikaciji.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila IQC (PDF)'
+    - title: 'IPQC — poročila med proizvodnjo in prvega izdelka'
+      description: 'Zapisi inšpekcije prvega izdelka in inšpekcij med proizvodnjo proti zaklenjeni reviziji.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila IPQC (PDF)'
+    - title: 'Zrakotesnost — zapisi pritiska in uhajanja'
+      description: '100-odstotno zaznavanje uhajanja šivov, celovitost ventilov in 24-urna potrditev držanja pritiska.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila o zrakotesnosti (PDF)'
+    - title: 'FQC — testna poročila končne deske'
+      description: 'Končna inšpekcija glede na odobreni vzorec — dimenzije, kozmetika in predal plavuti.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila FQC (PDF)'
+    - title: 'PSI — poročila pakiranja in pred odpremo'
+      description: 'Popolnost kompleta, razred črtne kode, oznake kartonov in zapisi varnosti padca.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Prenesi poročila PSI (PDF)'
+    - title: 'Zbirka sprostitve odpreme in sledljivosti'
+      description: 'Pooblastilo za sprostitev in sledljivost serij, preslikana na specifikacijo, grafiko in kosovnico.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Prenesi poročila o sprostitvi (PDF)'
+    - title: 'Celotna zbirka kakovosti'
+      description: 'En paket, ki pokriva celoten sistem dokumentacije — QIP, zapisi vrat, sledljivost in nadzor NCR.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Prenesi paket dokumentacije (PDF)'
+
+cta:
+  title: 'Revidirajte laboratorij za svojim naročilom'
+  subtitle: 'Laboratorij deluje neodvisno od proizvodnje in poroča neposredno managementu. Preglejte testna poročila, obiščite inšpekcijske standarde ali zahtevajte živ ogled laboratorija med načrtovanjem proizvodnje.'
+  actions:
+    - variant: primary
+      text: Zahtevajte projektni pregled kakovosti
+      href: /contact#quality-inquiry
+    - text: 7-stopenjski inšpekcijski sistem
+      href: /quality
+    - text: Inšpekcijski standardi in prenosi QMS
+      href: /factory/quality-inspection
+    - text: Obiščite laboratorij za preizkušanje materialov R&D
+      href: /randdcenter/quality-inspection-lab

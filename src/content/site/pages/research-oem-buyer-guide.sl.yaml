@@ -1,0 +1,103 @@
+meta:
+  title: 'Vodnik za kupce OEM: nabava desk SUP iz Azije | iSupfactory'
+  description: 'Nabava napihljivih desk SUP iz Azije: kontrolni seznam revizije tovarne, protokoli QC, skladnost, pogajanja o MOQ, pogoji prevoza in pasti.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Nazaj na raziskave'
+
+hero:
+  tagline: 'Nabava'
+  title: 'Vodnik za kupce OEM — nabava napihljivih desk SUP iz Azije'
+  subtitle: '12 min branja'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Minimalna količina naročila se potrdi glede na konfiguracijo projekta in ne po fiksni številki: razvoj vzorca (1–2 kosa) validira izdelavo, pilotna naročila (20–50 kosov) preskušajo trg na obstoječih platformah, standardna serijska proizvodnja obsega 90–100+ kosov na serijo iz polnega zvitka drop-stitch 150 m, majhne serije skupne znamke pa se začnejo pri 5–10 kosih. Vzorci se odpošljejo v 7–12 dneh; serijska proizvodnja traja 25–35 dni po potrjenem PO in pologu, plus 15–20 dni, kadar so potrebna nova orodja.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>1. Predkvalifikacija: kaj iskati v tovarni</h2>
+
+  <h3>Certifikati skladnosti</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Sistem upravljanja kakovosti</li>
+    <li><strong>Certifikat CE</strong> – Preverite številko notificirane osebe</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Revizije družbene skladnosti</li>
+    <li><strong>REACH / RoHS</strong> – Izjave o skladnosti materialov</li>
+  </ul>
+
+  <h3>Proizvodne zmožnosti</h3>
+  <ul>
+    <li>Votkanje jedra drop-stitch v lastni režiji ali zunanje</li>
+    <li>Linija prevlekanja / laminacije PVC</li>
+    <li>Oprema za RF varjenje in varjenje z vročim zrakom</li>
+    <li>Izdelava kalupov v lastni režiji (obdelava CNC)</li>
+    <li>Preskusni laboratorij (preskušanje tlaka, staranje UV, natezno preskušanje)</li>
+  </ul>
+
+  <h3>Preverjanje izkušenj</h3>
+  <ul>
+    <li>Leta proizvodnje napihljivih plovil (najmanj 5+ let)</li>
+    <li>Število inženirjev v kadru</li>
+    <li>Obstoječe stranke OEM/ODM (zahtevajte reference)</li>
+    <li>Izvozne destinacije – ali že odpošiljajo na vaš ciljni trg?</li>
+  </ul>
+
+  <h2>2. Protokoli nadzora kakovosti</h2>
+  <p>Dohodni QC materiala: natezna trdnost (ASTM D751 ali ISO 1421), odpornost proti trganju (ASTM D2261 ali ISO 4674), trdnost oprijema, vzorčna preverjanja staranja UV.</p>
+  <p>QC med procesom: spremljanje trdnosti šivov vsakih 50 kosov, preverjanje navora ventilov, preverjanja gostosti niti drop-stitch, dimenzijska preverjanja glede na risbe CAD.</p>
+  <p>Končna inšpekcija: 100% preskus držanja napihnjenosti (24 ur, največji padec 0,50 PSI), vizualna inšpekcija, preskus delovanja ventilov, preskušanje naključnih vzorcev (AQL 2,5 ali 4,0 po ISO 2859).</p>
+
+  <h2>3. Kontrolni seznam dokumentacije o skladnosti</h2>
+  <ul>
+    <li>Izjava o skladnosti (DoC) s sklicem na pravilno direktivo EU</li>
+    <li>Certifikat CE notificirane osebe</li>
+    <li>Preskusno poročilo akreditiranega laboratorija</li>
+    <li>Varnostne liste materialov (MSDS)</li>
+    <li>Izjava o skladnosti REACH</li>
+    <li>Kosovnica s sledljivostjo dobaviteljev</li>
+    <li>Poročilo o inšpekciji tovarne</li>
+  </ul>
+
+  <h2>4. Pogajanja o MOQ</h2>
+  <p>MOQ za napihljive deske SUP določata proizvodna pot in konfiguracija projekta, ne ugibanje. Vsi projekti OEM/ODM pri Vatradu sledijo trem ločenim količinskim stopnjam — vzorec, pilot in obseg — celotna logika izračuna pa je razložena v našem <a href="/oem-moq-guide">vodniku MOQ in prilagodljivega blagovnih znamk</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Proizvodna pot</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Časovnica</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Razvoj vzorca (po oblikovanju)</td><td class="p-3 border">1 – 2 kosa</td><td class="p-3 border">Vzorci v 7 – 12 dneh</td></tr>
+      <tr><td class="p-3 border font-medium">Pilotno naročilo (obstoječe platforme)</td><td class="p-3 border">20 – 50 kosov</td><td class="p-3 border">Validacija trga s materiali iz zaloge</td></tr>
+      <tr><td class="p-3 border font-medium">Standardna obsežna serija (po oblikovanju)</td><td class="p-3 border">90 – 100+ kosov</td><td class="p-3 border">25 – 35 dni po PO in pologu</td></tr>
+      <tr><td class="p-3 border font-medium">Kalup v celoti po meri / private label</td><td class="p-3 border">Potrjeno glede na konfiguracijo projekta</td><td class="p-3 border">Doda 15 – 20 dni za orodja</td></tr>
+    </tbody>
+  </table>
+  <p>Količine vzorčne, pilotne in obsežne proizvodnje se razlikujejo: razvoj vzorca (1–2 kosa) validira izdelavo, pilotna naročila (20–50 kosov) preskušajo trg na obstoječih platformah, standardna obsežna proizvodnja pa obsega 90–100+ kosov na serijo iz polnega zvitka drop-stitch 150 m — s stopnjevanimi cenami glede na velikost naročila. Preden se zavežete k dobavitelju, pridobite pisni izračun MOQ, rok in plačilne pogoje za svojo specifično desko.</p>
+
+  <h2>5. Logistika in prevoz</h2>
+  <p>Pogosti incotermsi: <strong>FOB</strong> (tovarna dostavi do pristanišča odhoda – najpogosteje), <strong>EXW</strong> (kupec organizira ves prevoz od vrat tovarne), <strong>CIF</strong> (tovarna plača prevoz in zavarovanje do pristanišča destinacije).</p>
+  <p>Napihljivi izdelki so lahki in prostorninski – volumetrična teža (DIM) pogosto določa strošek prevoza. Zahtevajte vakuumsko pakiranje, ki zmanjša volumen za 50–60%. Prevoz po morju iz Kitajske v EU običajno traja 25–35 dni, na zahodno obalo ZDA 7–12 dni — poleg 25–35-dnevnega proizvodnega roka.</p>
+
+  <h2>6. Pogoste pasti</h2>
+  <ul>
+    <li><strong>Brez revizije tovarne:</strong> Vedno izvedite ali naročite revizijo tretje osebe (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Samo ustne specifikacije:</strong> Podrobna tehnična specifikacija, podpisana s strani obeh strank</li>
+    <li><strong>Preskakovanje odobritve vzorca:</strong> Pisna odobritev vzorcev pred serijsko proizvodnjo</li>
+    <li><strong>Brez QC med proizvodnjo:</strong> Inšpekcija tretje osebe med proizvodnjo (DUPRO) in pred odpošiljanjem (PSI)</li>
+    <li><strong>Spregledovanje skladnosti:</strong> Pred proizvodnjo preverite oznako CE (Direktiva 2013/53/EU) in dokumentacijo specifično za trg</li>
+  </ul>
+
+  <h2>7. Zakaj Vatrad</h2>
+  <p>Vatrad od leta 2012 izdeluje napihljive deske SUP OEM/ODM. Z obratom 12 500 m&sup2; s certifikatom ISO 9001, 25+ inženirji in certifikatom CE za modele, namenjene trgom EU (obseg potrjen po projektu), izpolnjujemo vsak kriterij tega vodnika. Novim partnerjem ponujamo poskusne MOQ in popolne pakete dokumentacije o skladnosti.</p>
+  <p>Preglejte naše <a href="/oem-manufacturing">storitve proizvodnje napihljivih SUP OEM/ODM</a> ali obiščite <a href="/factory">tovarniško etažo s površino 12 500 m&sup2;</a> in si oglejte opremo in procese QC za vsak zgoraj opisani korak.</p>
+
+cta:
+  title: 'Pripravljeni začeti z nabavo?'
+  subtitle: 'Stopite v stik z našim timom OEM in se pogovorite o zahtevah svojega projekta.'
+  button_text: 'Zahtevajte ponudbo'
+  button_link: /contact

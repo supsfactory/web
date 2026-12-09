@@ -1,0 +1,477 @@
+meta:
+  title: 'Standardi inšpekcije kakovosti SUP po meri | tovarna OEM | iSupfactory'
+  description: 'Proizvodnja napihljivih SUP OEM: inšpekcija materialov, proizvodnje, preizkušanja, pakiranja in sledljivosti z nadzorom popravil zrakotesnosti po ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Inšpekcija in zagotavljanje kakovosti
+  title: Kontrola kakovosti napihljivih desk SUP po meri
+  subtitle: 'Družba QINGDAO VATRAD GROUP.,LTD. uporablja projektno določene inšpekcijske kriterije skozi pripravo materialov, izdelavo desk, končno preizkušanje napihovanja, pakiranje in sprostitev odpreme. Zahteve kakovosti se upravljajo dinamično glede na odobreni vzorec, tehnično specifikacijo, tiskovni predhodni grafični dokaz, kosovnico (BOM) in dogovorjene standarde pakiranja za vsako naročilo OEM/ODM.'
+  actions:
+    - text: Prenesi paket zagotavljanja kakovosti
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Prenesi vzorčni paket kakovosti (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Zahtevajte informacije o kakovosti OEM
+      href: /contact
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Družba QINGDAO VATRAD GROUP.,LTD. nadzira kakovost napihljivih SUP s 4-stopenjskim sistemom preverjanja: kontrolo dohodnega materiala (IQC), kontrolo kakovosti med proizvodnjo (IPQC), končno preizkušanje desk in preveritev napihovanja (FQC) ter pakiranje in sprostitev pred odpremo (OQC). Vsako naročilo se inšpicira glede na odobreni vzorec, tehnično specifikacijo, tiskovni grafični dokaz, kosovnico in standarde pakiranja, s preverjanjem zrakotesnosti, vizualnimi in dimenzijskimi pregledi, potrditvijo dodatkov in sledljivostjo serij. Postavke, ki ne izpolnjujejo kriterijev sprejema, se premestijo v nadzorovano zadržanje ali karanteno, popravijo le po odobrenih navodilih in pred pooblaščeno sprostitvijo ponovno inšpicirajo.'
+  verified: 'september 2026'
+
+intro: 'Naš sistem kakovosti je zgrajen za projekte OEM/ODM: inšpekcijski kriteriji so določeni po naročilu, dokumentirani in jih proizvodne ter kakovostne ekipe sledijo od dohodnega materiala do pakiranja. Tako ostajajo pričakovanja kakovosti usklajena med tovarno in vašo znamko od prvega vzorca do polnih kontejnerskih pošiljk.'
+
+scope_note:
+  tagline: Obseg
+  title: Projektno določeni inšpekcijski kriteriji
+  body: |
+    Specifikacije kakovosti se lahko razlikujejo glede na konstrukcijo deske (npr. enoslojna/dvoslojna, tkani drop-stitch, zliti rob), predvideno končno uporabo, predpise ciljnega trga in s stranko odobrene parametre. Končno pooblastilo za sprostitev temelji izključno na dokumentiranih inšpekcijskih kriterijih, dogovorjenih za naročilo.
+
+stages:
+  tagline: Okvir kakovosti
+  title: Naš 4-stopenjski sistem preverjanja kakovosti
+  subtitle: Celotna zanka QC od prihoda surovin do sprostitve odpreme.
+  steps:
+    - title: '1. Kontrola dohodnega materiala (IQC)'
+      desc: 'Glavni materiali in kupljeni komponente se pred vstopom v proizvodno linijo preverijo glede na odobrene specifikacije in referenčne vzorce. Drop-stitch in PVC se preverijo za identifikacijo materiala, serijo dobavitelja, težo/gostoto, debelino, ujemanje barve z odobrenimi vzorci tkanine in površinske napake. Palubne blazinice EVA se preverijo za vzorec, barvo, debelino, natančnost rezanja in združljivost lepila. Ventili in okovje prestanejo preizkuse delovanja, navitja, celovitosti tesnil in prileganja. Dodatki in pakiranje (črpalke, vesla, plavuti, varovalne vrvice, vreče, kartoni) se primerjajo glede količine, barve, znamčenja, natančnosti črtne kode in različice grafike z odobreno kosovnico.'
+    - title: '2. Kontrola kakovosti med proizvodnjo (IPQC)'
+      desc: 'Kritični proizvodni koraki se inšpicirajo, da se neustreznosti odkrijejo, preden deske pridejo na naslednja delovna mesta. Rezanje in tiskanje se preverita za dimenzije ploskev, postavitev grafike, zrcalno usmerjenost in čistočo robov glede na odobrene tehnične risbe. Sestava deske in spajkanje robov se preverita za simetrijo obrisov, zveznost prekrivanja šivov in odpravo votlin ali zračnih žepov ob visoko obremenjenih območjih. Priključitev ventilov in dodatkov, grafike in znamčenje se preverijo za položaj, usmerjenost, pokritost z lepilom, črkovanje logotipa in različico grafike.'
+    - title: '3. Končno preizkušanje desk in preveritev napihovanja (FQC)'
+      desc: 'Dokončane deske pred odobritvijo pakiranja prestanejo obvezna fizična in strukturna preizkušanja. Deske se napihnejo na projektom odobreni inšpekcijski pritisk in držijo za preveritev strukturne togosti in stabilnosti pritiska. Preiskave zrakotesnosti pokrijejo hišico ventila, robne šive, stožca nosu in repa ter obremenjene spoje z umerjenimi metodami zaznavanja uhajanja (spremljanje padca pritiska ali preizkus z mehurčki). Kozmetična in dimenzijska inšpekcija preveri dimenzije, profil rockerja in poravnavo blazinice EVA (toleranca ±2 mm) pod osvetlitvijo na ravni dnevne svetlobe.'
+    - title: '4. Pakiranje in sprostitev pred odpremo (OQC)'
+      desc: 'Celovito preverjanje pred odpremo zagotavlja nič neusklajenosti v konfiguraciji SKU ali oznakah odpreme. Popolnost kompleta navzkrižno preveri desko, plavut, varovalno vrvico, veslo, črpalko, vrečo, komplet za popravilo in priročnik glede na kosovnico naročila. Preverjanja pakiranja in črtne kode potrdijo oznake kartonov, etikete SKU, berljivost črtne kode, jezik priročnika in strukturno celovitost kartona. Naročila se sprostijo šele, ko pooblaščeno osebje kakovosti podpiše končno revizijo pakiranja.'
+
+inspection_points:
+  tagline: Pokritost inšpekcije
+  title: Ključne nadzorne točke inšpekcije
+  subtitle: Vsaka kontrolna točka se izvede glede na dokumentirane kriterije sprejema, dogovorjene po naročilu.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Preverjanje zrakotesnosti
+      desc: 'Dokončane deske se napihnejo na odobreni inšpekcijski pritisk in preverijo za zadrževanje pritiska, stanje osnove ventila, robne šive, območja nosu in repa ter visoko obremenjena mesta. Kjer to zahteva inšpekcijski postopek, se sumljiva območja uhajanja pregledajo z odobrenimi metodami zaznavanja uhajanja.'
+    - icon: B
+      icon_bg: green
+      title: Vizualna in dimenzijska inšpekcija
+      desc: 'Deske se pregledajo pod primerno osvetlitvijo za stanje površine materiala, tiskalne napake, odtenek barve, poravnavo EVA, gube, praske, onesnaženje in videz spajkov. Ključne dimenzije in položaji dodatkov se preverijo glede na odobrene risbe ali specifikacije.'
+    - icon: C
+      icon_bg: purple
+      title: Preverjanje dodatkov in pakiranja
+      desc: 'Pred odpremo se preveri celotna konfiguracija izdelka: model deske, sistem plavuti, veslo, črpalka, varovalna vrvica, nosilna vreča, komplet za popravilo, priročnik in dodatki po meri stranke — vsak primerjan z odobrenim vzorcem, risbami in kosovnico.'
+    - icon: D
+      icon_bg: orange
+      title: Pakiranje in sprostitev odpreme
+      desc: 'Pakirane enote se preverijo za konfiguracijo SKU, popolnost dodatkov, etikete izdelka, podatke črtne kode, različico priročnika, označevanje kartonov, količino pakiranja in stanje kartonov. Sprostitev odpreme se pooblasti šele, ko so izpolnjene vse zahteve inšpekcije in pakiranja.'
+
+traceability_intro:
+  tagline: Sledljivost serij
+  title: Sistem sledljivosti na ravni projekta in serij
+  body: |
+    Vsako naročilo SUP po meri se upravlja pod enotno projektno kodo, ki povezuje tehnične specifikacije, odobreno kosovnico, revizije grafike, številke lotov materialov, reference pakiranja in inšpekcijske zapise. Proizvodni in inšpekcijski zapisi se vzdržujejo po relevantnem projektu in proizvodni seriji, vsaka serija pa je lahko povezana nazaj z odobreno specifikacijo izdelka, kosovnico, grafiko in referencami pakiranja.
+
+    To podpira učinkovit pregled konfiguracije izdelka, statusa inšpekcije in prizadetega obsega, če se odkrije pomislek glede kakovosti — od končnega izdelka nazaj do izvirnih zapisov z identifikacijo deske ali kartona.
+
+traceability_chain:
+  tagline: Veriga sledljivosti
+  title: Od projektne kode do sprostitve odpreme
+  subtitle: Ena veriga nadzorovanih referenc od potrditve naročila do pooblaščene odpreme.
+  steps:
+    - step: '01'
+      title: Projektna koda
+      desc: Enotna projektna referenca, ki povezuje vsak nadzorovani dokument z naročilom.
+    - step: '02'
+      title: Revizije dokumentov
+      desc: Trenutne ravni revizij specifikacije, kosovnice, grafike in pakiranja — za proizvodnjo veljajo le odobrene različice.
+    - step: '03'
+      title: Serije in materiali
+      desc: Loti materialov in komponent, zapisani glede na proizvodno serijo.
+    - step: '04'
+      title: Inšpekcijski zapisi
+      desc: Rezultati inšpekcij IQC, medproizvodne, zrakotesnosti, končne in pakirne po serijah.
+    - step: '05'
+      title: Pakiranje in sprostitev
+      desc: Pakirna serija, status zaključka NCR in pooblaščeni povzetek sprostitve odpreme.
+
+traceability_sample:
+  tagline: Anonimiziran vzorec
+  title: Zapis kontrole sledljivosti (demo)
+  body: |
+    Predstavitvene vrednosti so prikazane zgolj za ponazoritev — imena strank, številke PO, grafike po meri, podatki dobaviteljev in poslovne informacije so odstranjeni za zaščito zaupnosti.
+
+    - **Proizvajalec:** QINGDAO VATRAD GROUP, LTD.
+    - **Projektna koda:** DEMO-SUP-2026-01
+    - **Referenca SKU:** DEMO-TR-126
+    - **Proizvodna serija:** BATCH-AUG-01
+    - **Revizija specifikacije / kosovnice / grafike:** Rev B / Rev C / Rev B
+    - **Zapis zrakotesnosti:** USPEŠNO — hranjeno po serijah
+    - **Status inšpekcije:** USPEŠNO
+    - **Status odpreme:** SPROŠČENO
+
+quarantine_intro:
+  tagline: Nadzor neustreznosti
+  title: Nadzor neustreznih izdelkov in karantena
+  body: |
+    Izdelki ali komponente, ki ne izpolnjujejo določenih kriterijev sprejema, se jasno identificirajo in premestijo v nadzorovano zadržanje ali karanteno. Ne morejo napredovati na naslednjo proizvodno stopnjo, v pakiranje ali odpremo, dokler ni dokončana pooblaščena razrešitev. Popravila se izvajajo po odobrenih navodilih in povezujejo z relevantnim zapisom neustreznosti; popravljene postavke se pred sprostitvijo kakovosti ponovno inšpicirajo glede na veljavne projektne zahteve.
+
+quarantine_flow:
+  tagline: 7-stopenjski potek nadzora
+  title: Kaj se zgodi, ko se odkrije neustreznost
+  subtitle: Identificiraj, nadzoruj, popravi, preveri — nato sprosti ali zavrzi. Neustrezen izdelek nikoli ne steče nazaj v proizvodnjo ali pakiranje nepreverjen.
+  steps:
+    - step: '01'
+      title: Identificiraj
+      desc: Neustreznost se zapiše glede na prizadeti izdelek, SKU, serijo ali stopnjo procesa.
+    - step: '02'
+      title: Označi
+      desc: Prizadete postavke se jasno identificirajo z nadzorovanimi statusnimi etiketami — ZADRŽANO, KARANTENA ali ZAVRNJENO.
+    - step: '03'
+      title: Karantena
+      desc: Postavke se ločijo v fizično nadzorovanem območju karantene ali sistemsko nadzorujejo za preprečitev nenamenske uporabe ali odpreme.
+    - step: '04'
+      title: Ovrednoti obseg
+      desc: Prizadeti obseg se pregleda po serijah, stopnji procesa, lotu materiala in reviziji dokumenta.
+    - step: '05'
+      title: Popravi / zamenjaj
+      desc: Popravek je dovoljen le prek odobrene razrešitve in nadzorovanega delovnega navodila.
+    - step: '06'
+      title: Ponovno inšpiciraj
+      desc: Popravljene postavke se pred sprostitvijo ponovno inšpicirajo glede na veljavne kriterije sprejema.
+    - step: '07'
+      title: Sprosti ali zavrzi
+      desc: Napreduje le pooblaščen skladen izdelek v pakiranje ali sprostitev odpreme.
+
+quarantine_evidence:
+  tagline: Na tleh tovarne
+  title: Nadzorovano preizkušanje in karantena v praksi
+  subtitle: Fotografije iz naše delavnice v Qingdao prikazujejo, kako se statusni nadzor in inšpekcijski zapisi uporabljajo na terenu.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Napihnjene napihljive deske SUP v tovarniškem območju preizkusa zrakotesnosti pod nadzorom digitalnega manometra
+      title: Območje preizkusa zrakotesnosti
+      desc: 'Napihnjene deske v območju preizkušanja QC pod industrijsko osvetlitvijo, digitalni manometri pa spremljajo odobreni preizkus držanja zraka na osnovi ventila, robnih šivih, nosu in repu ter visoko obremenjenih mestih. Zapisi se hranijo po serijah in povezujejo s končno inšpekcijo.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kontrolni listi kakovosti in nadzorovane statusne etikete zadržanja na tovarniški inšpekcijski postaji
+      title: Postaja zadržanja in karantene
+      desc: 'Inšpekcijska postaja s kontrolnimi listi QC in statusnim označevanjem. Vsaka postavka, ki ne izpolnjuje kriterijev sprejema, se označi, zabeleži in premesti v karanteno — ne more napredovati v pakiranje, dokler nista dokončana pooblaščena razrešitev in obvezna ponovna inšpekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: Tehnik QC izvaja nadzorovano popravilo zrakotesnosti napihljive deske SUP na tovarniški postaji popravil
+      title: Nadzorovana postaja popravil
+      desc: 'Popravilo zrakotesnosti se izvaja na namenski postaji po odobreni kartici metode: napaka je označena, deska ostaja v statusu ZADRŽANO, po zahtevanem obdobju utrjevanja pa se vrne v območje preizkušanja za ponovno inšpekcijo glede na izvirne kriterije sprejema.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Delavniška predstavitev nadzorovane ločitve karantene v tovarni Qingdao
+      title: Predstavitev območja karantene
+      desc: 'Predstavitvena fotografija iz delavnice prikazuje, kako deluje nadzorovana ločitev karantene na terenu: ločene enote ostanejo pod statusnim nadzorom, dokler ni dokončana pooblaščena razrešitev.'
+
+rework_intro:
+  tagline: Upravljanje popravil
+  title: Nadzorovana neustreznost zrakotesnosti in upravljanje popravil
+  body: |
+    Pri družbi QINGDAO VATRAD GROUP.,LTD. je popravilo strogo definirano kot vrnitev neustrezne enote v popolno skladnost z izvirno inženirsko specifikacijo — ne kot hitra rešitev. Vsaka deska z ugotovljeno neustreznostjo zrakotesnosti se premesti v nadzorovano zadržanje in poveže s poročilom o neustreznosti (NCR), preden se nadaljuje obdelava; vir uhajanja se locira in zapiše z odobreno diagnostično metodo.
+
+    Popravilo se lahko izvede le, kadar je napaka znotraj odobrenega obsega popravil in je na voljo pooblaščena metoda. Navodilo za popravilo identificira izdelek, serijo, lokacijo napake, odobreni material, metodo, zahtevane pogoje in obseg ponovne inšpekcije. Po zahtevanem obdobju utrjevanja ali stabilizacije se deska ponovno inšpicira glede na iste veljavne kriterije sprejema kot skladna deska — popravilo nikoli ne zniža standarda sprejema. Neuspeh ponovne inšpekcije zahteva novo inženirsko in kakovostno razrešitev; ponavljajoča se popravila brez dokumentirane odobritve niso dovoljena.
+
+rework_decision:
+  tagline: Interaktivni potek
+  title: Potek odločanja o popravilu — kliknite katero koli vozlišče
+  subtitle: Sledite, kako se neustreznost zrakotesnosti obravnava od odkritja do sprostitve ali odpisa. Kliknite vozlišče za razširitev zahtev nadzora na tej stopnji.
+  nodes:
+    - id: detect
+      type: start
+      label: Uhajanje odkrito
+      detail: 'Neustreznost zrakotesnosti se med inšpekcijo identificira — neuspeh zadrževanja pritiska, vidno uhajanje ali sorodna napaka zračnega sistema.'
+    - id: hold
+      type: step
+      label: Ustavitev linije · etiketa ZADRŽANO · NCR
+      detail: 'Obdelava se ustavi. Zapiše se ID deske, koda izdelka, serija, delovna postaja, datum in inšpektor; pritrdi se etiketa ZADRŽANO / KARANTENA in odpre NCR glede na veljavno revizijo specifikacije.'
+    - id: locate
+      type: step
+      label: Lociraj vir uhajanja
+      detail: 'Deska se napihne na projektom odobreni diagnostični pritisk, vir pa se locira z odobreno metodo — zadrževanje pritiska, umerjen preizkus z mehurčki, akustična ali detekcijska oprema za uhajanje.'
+    - id: classify
+      type: step
+      label: Razvrsti napako (A–G)
+      detail: 'Napaka se razvrsti po matriki odobritev: A vmesnik ventila, B šiv osnove ventila, C površinski prebod, D lokalni robni šiv, E obsežna odpoved roba, F ponavljajoče se uhajanje, G strukturna poškodba.'
+    - id: authorize
+      type: decision
+      label: Popravilo pooblaščeno?
+      yes: rework
+      no: escalate
+      detail: 'QC potrdi kategorijo napake, inženiring pa pregleda, ali je desko mogoče vrniti v izvirno specifikacijo. Pooblastilo zapiše kartico metode, materiale, pogoje in obseg ponovne inšpekcije — ali usmerja v zamenjavo, zavrnitev, odpis ali popust stranke.'
+    - id: rework
+      type: step
+      label: Nadzorovano popravilo
+      detail: 'Izvede se le znotraj odobrene meje napake z odobreno kartico metode, serijo materiala in orodji — nikoli ne spreminja dimenzij, konstrukcije, grafike, dodatkov ali zahtev pakiranja.'
+    - id: cure
+      type: step
+      label: Utrjevanje in stabilizacija
+      detail: 'Deska ostaja v statusu ZADRŽANO skozi obdobje utrjevanja in stabilizacije, določeno z odobrenim materialom in procesnim navodilom, nato prejme vizualni predpregled izdelave.'
+    - id: reinspect
+      type: decision
+      label: Ponovna inšpekcija uspešna?
+      yes: release
+      no: escalate
+      detail: 'Deska se napihne na projektom odobreni pritisk ponovne inšpekcije, izvirna odpoved pa vse morebitno prizadete značilnosti se znova preverijo — mesto uhajanja, ventil, robovi, šivi, visoko obremenjena območja, dodatki in videz. Popravilo nikoli ne zniža standarda sprejema.'
+    - id: release
+      type: release
+      label: Sprostitev kakovosti
+      detail: 'Kakovost pregleda zaprti NCR, zapis popravila in rezultat ponovne inšpekcije ter pooblasti sprostitev. Nobena popravljena deska se ne pakira ali pošilja brez pooblaščene sprostitve kakovosti.'
+    - id: escalate
+      type: escalate
+      label: Eskaliraj — zamenjaj / odpis / popust
+      detail: 'Brez ponovnega popravila brez dokumentirane odobritve. Deska se usmeri v zamenjavo, zavrnitev, odpis ali pisni popust stranke, kjer izvirne specifikacije ni mogoče obnoviti.'
+
+defect_matrix:
+  tagline: Razvrstitev napak
+  title: Razvrstitev napak zrakotesnosti in matrika odobritev
+  subtitle: Vsako uhajanje se ne popravi — vsaka napaka se razvrsti in njena razrešitev odobri na pravi ravni, od inšpektorja QC do vodje obrata.
+  headers:
+    category: Kategorija napake
+    area: Tipično območje
+    eligibility: Upravičenost do popravila
+    approval: Zahtevana odobritev
+  rows:
+    - category: 'Razred A — vmesnik ventila'
+      area: 'Jedro ventila, tesnilo pokrova, podložka, vmesnik črpalke'
+      eligibility: 'Standardno popravilo pooblaščeno'
+      approval: 'Inšpektor QC'
+    - category: 'Razred B — šiv osnove ventila'
+      area: 'Mikro-uhajanje vzdolž oboda ventila'
+      eligibility: 'Ovrednoteno popravilo po odobreni kartici metode'
+      approval: 'QC + inženiring'
+    - category: 'Razred C — površinski prebod'
+      area: 'Lokalni mikro-prebod na neobremenjeni površini'
+      eligibility: 'Pooblaščeno le ob skladnosti s specifikacijami stranke'
+      approval: 'QC + inženiring'
+    - category: 'Razred D — lokalni robni šiv'
+      area: 'Lokalno uhajanje prekrivanja na robnem traku'
+      eligibility: 'Visoko tveganje; zahtevana stroga inženirska razrešitev'
+      approval: 'Inženiring + vodja QA'
+    - category: 'Razred E — obsežna odpoved roba'
+      area: 'Zvezna odpoved šiva v visoko obremenjenih conah'
+      eligibility: 'Standardno popravilo ni pooblaščeno — zamenjava ali pregled vzroka'
+      approval: 'Vodja QA + popust stranke'
+    - category: 'Razred F — ponavljajoče se uhajanje'
+      area: 'Nelokalizirano uhajanje ali neuspeh ponovnega preizkusa'
+      eligibility: 'Brez ponovnega popravila; zamenjava, odpis ali inženirska analiza vzroka'
+      approval: 'Vodilni QA / inženiring'
+    - category: 'Razred G — strukturna poškodba'
+      area: 'Poškodba materiala, delaminacija, deformacija deske'
+      eligibility: 'Sprostitev popravila ni pooblaščena — zamenjava, odpis ali pisni popust stranke'
+      approval: 'Vodja kakovosti + odobritev stranke'
+
+rework_flow:
+  tagline: 7-stopenjska zaprta zanka
+  title: Nadzorovani potek popravil — od odkritja do sprostitve ali odpisa
+  subtitle: 'Vsako popravilo zrakotesnosti sledi isti nadzorovani zanki: odkrij, karantena, diagnosticiraj, pooblasti, popravi, ponovno inšpiciraj, sprosti.'
+  steps:
+    - step: '01'
+      title: Odkritje, ustavitev linije in karantena
+      desc: 'Obdelava prizadete deske se takoj ustavi. Zapiše se ID deske, koda izdelka, serija, delovna postaja, datum in inšpektor, pritrdi se etiketa ZADRŽANO / KARANTENA in odpre NCR glede na veljavno revizijo specifikacije.'
+    - step: '02'
+      title: Sistematična diagnostika uhajanja
+      desc: 'Deska se napihne na projektom odobreni diagnostični pritisk, vir uhajanja pa se locira z odobreno metodo — zadrževanje pritiska, umerjen preizkus z mehurčki, akustična ali detekcijska oprema. Sumljivo mesto se označi brez poškodbe deske.'
+    - step: '03'
+      title: Inženirska razrešitev in pooblastilo
+      desc: 'QC potrdi kategorijo napake, inženiring pa pregleda, ali je desko mogoče vrniti v izvirno specifikacijo. Pooblastilo za popravilo, ki se sklicuje na NCR, zapiše odobreno metodo, materiale, pogoje in obseg ponovne inšpekcije — ali določi zamenjavo, zavrnitev, odpis ali popust stranke.'
+    - step: '04'
+      title: Nadzorovana izvedba popravila
+      desc: 'Popravilo se izvede le znotraj odobrene meje napake z odobreno kartico metode, serijo materiala in orodji. Dimenzije deske, konstrukcija, grafika, konfiguracija dodatkov in zahteve pakiranja se nikoli ne spremenijo.'
+    - step: '05'
+      title: Stabilizacija utrjevanja in predpregled
+      desc: 'Popravljena deska ostaja v statusu ZADRŽANO skozi obdobje utrjevanja in stabilizacije, določeno z odobrenim materialom in procesnim navodilom, nato pred ponovno inšpekcijo prejme vizualni predpregled izdelave.'
+    - step: '06'
+      title: Ponovna inšpekcija in dokazno preizkušanje
+      desc: 'Deska se napihne na projektom odobreni pritisk ponovne inšpekcije, izvirna odpoved in vse morebitno prizadete značilnosti pa se znova preverijo: mesto uhajanja in okolica, ventil, robovi, šivi, visoko obremenjena območja, dodatki in videz. Popravilo nikoli ne zniža standarda sprejema.'
+    - step: '07'
+      title: Sprostitev QA ali končna razrešitev
+      desc: 'Kakovost pregleda dokončani NCR, zapis popravila in rezultat ponovne inšpekcije, nato pooblasti sprostitev — ali eskalira v zamenjavo, zavrnitev, odpis ali popust stranke. Nobena popravljena deska se ne pakira ali pošilja brez pooblaščene sprostitve kakovosti.'
+
+quality_safeguards:
+  tagline: Zaščite kakovosti
+  title: Pravila proti napakam, ki varujejo vašo znamko
+  subtitle: Trdi nadzori, ki preprečujejo nenadzorovane zanke popravil — eno dokumentirano popravilo na napako, pragovi opozoril na ravni serij, umerjena instrumentacija in nadzorovani pogoji preizkušanja.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Eno popravilo na napako
+      desc: 'Eno mesto se lahko popravi enkrat po pooblaščenem navodilu. Če ponovna inšpekcija še vedno ne uspe, se deska eskalira v zamenjavo, zavrnitev, odpis ali popust stranke — ponavljajoča se popravila brez dokumentirane odobritve niso dovoljena.'
+    - icon: 2
+      icon_bg: green
+      title: Opozorilo serije in ustavitev linije
+      desc: 'Ko neustreznost v proizvodni seriji preseže inženirsko določen prag, se linija ustavi in inženiring preišče vzrok — lot materiala, procesne pogoje in zapise — preden se proizvodnja nadaljuje.'
+    - icon: 3
+      icon_bg: purple
+      title: Umerjena instrumentacija
+      desc: 'Manometri, digitalni manometri in časomerilniki za preizkušanje zrakotesnosti se v obdobju veljavnosti nadzorujejo in umerjajo v zunanjih laboratorijih tretjih oseb, status umerjanja pa je viden v območju inšpekcije.'
+    - icon: 4
+      icon_bg: orange
+      title: Nadzorovani pogoji preizkušanja
+      desc: 'Območja preizkušanja zrakotesnosti in utrjevanja se hranijo v nadzorovanem okolju, da rezultate ne motijo temperaturna nihanja med dnem in nočjo.'
+
+rework_boundaries:
+  tagline: Obseg in meje
+  title: Česar ta sistem ne pokriva
+  body: |
+    Sistem nadzora popravil velja za dokončane ali v proizvodnji napihljive deske SUP z ugotovljenim uhajanjem zraka, neuspehom zadrževanja pritiska ali sorodnimi napakami zračnega sistema pred sprostitvijo odpreme. Ne pooblašča sprememb odobrene konstrukcije, materialov, grafike, konfiguracije izdelka ali zahtev stranke in ne pokriva:
+
+    - Izdelkov, ki so že odposlani ali v kanalih stranke.
+    - Strukturnih poškodb ali deformacij deske, ki jih ni ocenil inženiring.
+    - Obsežnih odpovedi robov ali šivov, poškodb materiala jedra ali napak, ki lahko vplivajo na varnost.
+    - Projektov, kjer popravilo ni dovoljeno: stranki odobreni vzorci, certificirane ali preizkuševalne enote.
+    - Projektov z lastniškimi procesi stranke, posebnimi materiali ali posebnimi zahtevami popravil.
+    - Ponavljajočega se uhajanja, ki ga ni mogoče locirati, ali desk, ki znova ne uspejo po popravilu.
+
+    Vsak odmik od specifikacij stranke zahteva dokumentirani inženirski pregled in, kjer je relevantno, pisno odobritev stranke. Deske, ki jih ni mogoče vrniti v izvirno specifikacijo, se sprostijo le ob izrecnem popustu stranke — nikoli s strani proizvodnje same.
+
+method_cards:
+  tagline: Sistem kartic metod
+  title: Kazalo nadzorovanih kartic metod popravil
+  subtitle: 'Splošno navodilo nadzoruje proces; kartice metod nadzorujejo operacijo. Navodilo za popravilo (WI-QC-AT-001) se sklicuje na kartice metod MC-RW-01 do MC-RW-06 ter MC-RW-00 za obvezen odpis in zavrnitev.'
+  headers:
+    code: Kartica metode
+    defect: Razred napake
+    scope: Obseg uporabe
+    controls: Ključni inženirski nadzori
+    approval: Pristojnost podpisa
+  rows:
+    - code: MC-RW-01
+      defect: Razred A (vmesnik ventila)
+      scope: 'Servis jedra ventila, čiščenje tesnila in ponovna sestava'
+      controls: 'Umerjen momentni ključ, čist sedež podložke, brez poškodb navitja ventila'
+      approval: 'Inšpektor QC'
+    - code: MC-RW-02
+      defect: Razred B (obod ventila)
+      scope: 'Tesnjenje pritrobne plošče osnove ventila in nadzorovano pripenjanje'
+      controls: 'Nadzorovana priprava površine, odobreni vezivni material, krožna tlačna sponka'
+      approval: 'QC + inženiring'
+    - code: MC-RW-03
+      defect: Razred C (površinsko mikro-uhajanje)
+      scope: 'Nestrukturno tesnjenje preboda'
+      controls: 'Dvokomponentno odobreno lepilo, brez otekanja v grafiko ali EVA'
+      approval: 'QC + inženiring'
+    - code: MC-RW-04
+      defect: Razred D (lokalni robni šiv)
+      scope: 'Ponovno spajkanje lokalnega prekrivanja roba'
+      controls: 'Toplotna aktivacija s temperaturno regulacijo, tlačni valjček, sponka proti zvijanju'
+      approval: 'Inženiring + vodja QA'
+    - code: MC-RW-05
+      defect: Razred B/C (obod dodatka)
+      scope: 'Zakrpa predala plavuti in tesnjenje montažne osnove dodatka'
+      controls: 'Promotor oprijema na površini, oblikovana sponka, določeno obdobje držanja'
+      approval: 'QC + inženiring'
+    - code: MC-RW-06
+      defect: Razred D (šiv nosu/repa)
+      scope: 'Posredovanje na obloženem šivu visoke obremenitve'
+      controls: 'Visokosmični odobreni vezivni material, podaljšano obdobje utrjevanja pred ponovnim preizkusom'
+      approval: 'Glavni inženir'
+    - code: MC-RW-00
+      defect: Razred E/F/G (kritično / pretrganje)
+      scope: 'Obvezen odpis in fizično uničenje'
+      controls: 'Fizični odrez za preprečitev zmešnjave, zapis odpisa, medoddelčni pregled vzroka'
+      approval: 'Vodja obrata'
+
+inspector_friendly:
+  tagline: Inšpekcija tretjih oseb
+  title: Protokol prijazen inšpektorjem
+  body: |
+    Zagotavljamo namensko inšpekcijsko območje z umerjenimi manometri, standardiziranimi svetlobnimi mizami za preverjanje šivov in grafike ter vnaprej izpolnjenimi inšpekcijskimi povzetki, da lahko third-party agencije (SGS, BV, Intertek, QIMA) učinkovito opravijo inšpekcijo pred odpremo — s čimer prihranijo vaše stroške inšpekcije.
+
+    Vsak povzetek povzema veljavne revizije dokumentov, referenco odobrenega vzorca, preverbe ključne za kakovost, dogovorjeno raven vzorčenja, funkcionalne preizkuse ter zahteve pakiranja in črtne kode za PO. Določene količine, kakovost, pakiranje in osnovne varnostne postavke se preverijo glede na odobrene projektne reference — brez iskanja dokumentov v zadnjem trenutku na kraju.
+
+document_pack:
+  tagline: Paket dokumentacije kakovosti
+  title: Prenesite vzorčni paket kakovosti in predloge protokolov
+  subtitle: 'Standardne nadzorovane predloge za projekte OEM/ODM — strukturirane kot register dokumentacije 00–15 (projektni kazalo, odobrena specifikacija, kosovnica, reference grafike in pakiranja, QIP, inšpekcijski zapisi, NCR, nadzor sprememb, povzetek tretje osebe, povzetek sprostitve).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Paket dokumentacije kakovosti (PDF)
+      desc: 'Celotna nadzorovana struktura dokumentov 00–15: projektno kazalo, specifikacija, kosovnica, reference grafike in pakiranja, načrt inšpekcije kakovosti (QIP), inšpekcijski zapisi, NCR, nadzor sprememb, obveščanje tretjih oseb in povzetek sprostitve pred odpremo.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Prenesi PDF
+    - icon: T
+      icon_bg: green
+      title: Povzetek inšpekcije tretje osebe (PDF)
+      desc: 'Enostranski povzetek za inšpektorje SGS / BV / Intertek / QIMA: količina naročila, raven vzorčenja AQL, veljavne revizije in preverbe ključne za kakovost, vključno z overjanjem zapisa zrakotesnosti, preizkusom držanja pritiska, popolnostjo kompleta, optičnim branjem črtne kode in padalnim preizkusom kartonov.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Prenesi PDF
+    - icon: C
+      icon_bg: purple
+      title: Protokol nadzora sprememb (PDF)
+      desc: 'Dnevnik nadzora sprememb za grafiko, stranki odobreno kosovnico in revizije oznak kartonov — s povzetkom spremembe, razlogom, oceno učinka, statusom odobritve stranke, učinkovito serijo in umikom zastarelih dokumentov.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Prenesi PDF
+    - icon: R
+      icon_bg: orange
+      title: Povzetek sprostitve pred odpremo (PDF)
+      desc: 'Enostranski podpis sprostitve: preveritev vrat kakovosti (IQC, IPQC, zrakotesnost, končna inšpekcija, pakiranje), status odprtih NCR in pooblaščena odločitev o sprostitvi, podpisana s strani kakovosti in operacij.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Prenesi PDF
+    - icon: W
+      icon_bg: blue
+      title: Navodilo za popravila zrakotesnosti (PDF)
+      desc: 'Nadzorovano delovno navodilo WI-QC-AT-001 Rev A: obseg in meje, razvrstitev napak, NCR in pooblastilo za popravilo, nadzorovana izvedba, utrjevanje, ponovna inšpekcija in sprostitev za napihljive deske SUP.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Prenesi PDF
+    - icon: M
+      icon_bg: green
+      title: Kazalo kartic metod (PDF)
+      desc: 'Nadzorovani dokument SOP-QC-AT-IDX-001 Rev A: številčni sistem kartic metod MC-RW-01 do MC-RW-06 ter MC-RW-00 za odpis in zavrnitev, povezan z navodilom za popravila zrakotesnosti.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Prenesi PDF
+    - icon: V
+      icon_bg: orange
+      title: Standard nadzora sprememb popravil (stran)
+      desc: 'Formalni nadzor sprememb po ISO 9001 za parametre popravil: ECR, razvrstitev tveganj, matrika medoddelčnih odobritev, 9-stopenjska zaprta zanka, kvantificirana inženirska validacija in zaščite Poka-Yoke — z dvojezičnim SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Oglejte si stran
+    - icon: N
+      icon_bg: blue
+      title: Nadzor neustreznih izdelkov (stran)
+      desc: 'Nadzor neustreznih rezultatov po točki 8.7 standarda ISO 9001:2015: registracija NCR, karantena, pristojnost razrešitve glede na resnost, nadzorovana predelava pod SRI, neodvisna ponovna inšpekcija in uničenje s prisotnostjo, shranjeno pod SHA-256 — s prenosoma dvojezičnega SOP in potrdila o odpisu.'
+      link: '/factory/non-conforming-control'
+      link_label: Oglejte si stran
+
+faqs:
+  tagline: Pogosta vprašanja
+  title: Pogosta vprašanja o kontroli kakovosti SUP
+  items:
+    - q: 'Kako družba QINGDAO VATRAD GROUP.,LTD. nadzoruje kakovost napihljivih desk SUP?'
+      a: 'Kakovost se nadzoruje z inšpekcijo dohodnega materiala, kontrolnimi točkami proizvodnega procesa, končno preveritvijo izdelka, inšpekcijo pakiranja in sledljivostjo proizvodnje — vsako izvedeno glede na projektom odobrene vzorce, specifikacije in inšpekcijske kriterije.'
+    - q: 'Katere kakovostne inšpekcije se izvajajo med proizvodnjo SUP?'
+      a: 'Inšpekcije vključujejo preverjanje materialov, preverbe rezanja in tiska, inšpekcijo konstrukcije deske, preveritev vgradnje ventilov, inšpekcijo dodatkov, preizkušanje zrakotesnosti, inšpekcijo videza in preverbo pakiranja.'
+    - q: 'Ali lahko stranke OEM zahtevajo inšpekcijske zapise SUP?'
+      a: 'Da. Inšpekcijski zapisi in dokumentacija kakovosti se lahko zagotovijo glede na projektne zahteve in kakovostne sporazume s stranko, vključno z vzorčnimi poročili inšpekcije pred odpremo.'
+    - q: 'Kako tovarna zagotavlja doslednost proizvodnje OEM?'
+      a: 'Doslednost proizvodnje se vzdržuje z odobrenimi vzorci, tehničnimi specifikacijami, proizvodnimi kontrolnimi točkami, inšpekcijskimi postopki in dokumentiranimi procesi kontrole kakovosti, povezanimi z vsakim naročilom.'
+    - q: 'Ali lahko uredim inšpekcijo tretje osebe prek SGS, BV, Intertek ali QIMA?'
+      a: 'Da. Gostimo inšpektorje tretjih oseb z namenskim inšpekcijskim območjem, umerjenimi manometri, vnaprej izpolnjenimi inšpekcijskimi povzetki in dostopnimi zapisi. Delite svojo specifikacijo, odobreni vzorec, grafiko, zahteve pakiranja in kriterije napak — ali uporabite našo predlogo povzetka inšpekcije tretje osebe.'
+    - q: 'Kako se obravnavajo spremembe grafike, kosovnice ali pakiranja med proizvodnjo?'
+      a: 'Spremembe se zabeležijo v našem dnevniku nadzora sprememb z veljavno revizijo dokumenta, povzetkom spremembe, razlogom, oceno učinka, statusom odobritve stranke in učinkovito serijo. Zastarele različice se umaknejo, tako da proizvodnja in inšpekcija vedno uporabljata trenutne odobrene dokumente.'
+    - q: 'Ali tovarna podpira projekte napihljivih SUP po meri?'
+      a: 'Da. Projekti napihljivih SUP OEM/ODM po meri se podpirajo glede na specifikacije stranke, zahteve grafike, konfiguracije dodatkov in potrebe pakiranja, s projektno določenimi inšpekcijskimi kriteriji, dogovorjenimi pred proizvodnjo.'
+    - q: 'Ali se lahko uhajajoča deska SUP popravi v tovarni?'
+      a: 'Da — pod nadzorovanimi pogoji. Deska se premesti v ZADRŽANO in poveže z NCR, uhajanje se locira z odobreno diagnostično metodo, popravilo pa se izvede šele po pooblastilu QC/inženiringa in le znotraj razredov napak, odobrenih za popravilo. Deska se nato pred sprostitvijo ponovno inšpicira glede na iste kriterije sprejema kot skladna deska.'
+    - q: 'Kolikokrat lahko tovarna popravi desko?'
+      a: 'Eno mesto se lahko popravi enkrat po pooblaščenem navodilu. Če ponovna inšpekcija še vedno ne uspe, se deska eskalira v zamenjavo, zavrnitev, odpis ali popust stranke — ponavljajoča se popravila brez dokumentirane odobritve niso dovoljena.'
+
+cta:
+  title: Potrebujete vzorec celotnega projektnega paketa kakovosti?
+  desc: 'Zahtevajte anonimiziran paket podpore inšpekciji tretje osebe in načrt inšpekcije kakovosti (QIP) za svoj projekt OEM/ODM — ali prenesite vzorčne predloge za pregled strukture dokumentacije, ki jo lahko pričakujete za svoje naročilo.'
+  actions:
+    - text: Zahtevajte pregled kakovosti
+      variant: primary
+      href: /contact
+    - text: Prenesi vzorčni paket kakovosti (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Prenesi protokol QC in kontrolni seznam PSI
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

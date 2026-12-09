@@ -1,0 +1,81 @@
+meta:
+  title: 'Preverite našo tovarno SUP | Obisk, revizija in inšpekcija v Qingdaou'
+  description: 'Kako preveriti tovarno SUP, preden se zavežete: razporedite obisk tovarne, izvedite revizijo ali inšpekcijo tretje osebe in preglejte zapise QC, sledljivost serij in certifikate v Qingdaou na Kitajskem.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'verify SUP factory'
+    - 'SUP factory visit Qingdao'
+    - 'SUP factory audit'
+    - 'third-party SUP inspection'
+    - 'inflatable paddle board factory verification'
+
+hero:
+  tagline: Preverjanje tovarne
+  title: 'Preverite tovarno SUP, preden se zavežete'
+  subtitle: 'Tovarne ne smete jemati zgolj na zaupanje. Pred prvim naročilom razporedite obisk, izvedite neodvisno revizijo ali inšpekcijo in preglejte certifikate, zapise QC in sledljivost serij — vse to je odprto za resne kupce.'
+
+answer:
+  label: 'Neposreden odgovor'
+  text: 'Obrat iSupfactory je naprava s površino 12 500 m² v Qingdaou na Kitajskem z 350+ delavci, 4 avtomatiziranimi proizvodnimi linijami in 4 specializiranimi delavnicami. Kupci jo lahko preverijo na štiri načine: z obiskom obrata vse leto, z soorganizacijo ali zahtevo po revizijah (BSCI, ISO 9001), z inšpekcijo tretje osebe (SGS, TÜV, BV, Intertek; vzorčenje ISO 2859-1 ravni II) ali s pregledom dokumentiranih dokazov — certifikati, 100-točkovni checklisti sestave, poročila 24-urnega vzdrževanja tlaka 18,0 PSI in 10-letna sledljivost serij v ERP po serijski oznaki.'
+  verified: 'september 2026'
+
+features:
+  title: Načini preverjanja tovarne
+  subtitle: 'Štiri poti preverjanja, vsako uredi vaš projektni specialist — izberite eno ali jih kombinirajte.'
+  items:
+    - title: Razporedite obisk tovarne
+      description: 'Obiske kupcev gostimo v Qingdaou vse leto, s prevozom z letališča in vodenjem po proizvodni hlevi, prilagojenima vašim datumom. NDA je dobrodošla kadar koli.'
+      icon: 'tabler:map-pin'
+    - title: Revizija tretje osebe
+      description: 'Poročili revizij BSCI in ISO 9001 sta na voljo na željo, dobrodošle so tudi soorganizirane revizije, da lahko z revizorjem hodite po proizvodnji.'
+      icon: 'tabler:clipboard-check'
+    - title: Neodvisna inšpekcija
+      description: 'Predodpošiljna ali medproizvodna inšpekcija s SGS, TÜV, BV ali Intertek po vzorčenju ISO 2859-1 ravni II — na vaš strošek, urejeno od nas, poročano neposredno vam.'
+      icon: 'tabler:zoom-check'
+    - title: Pregled dokumentacije
+      description: 'Kopije certifikatov, zapisi vhodne/medproizvodne/končne inšpekcije, poročila preskusov vzdrževanja tlaka in datoteke sledljivosti serij, deljene, preden se zavežete.'
+      icon: 'tabler:file-search'
+    - title: Video vodenje v živo
+      description: 'Še ne morete potovati? Po živem klicu vas vodimo po proizvodni hlevi — obdelava drop-stitch, varjenje, tiskanje, sestavljanje, preizkušanje in pakiranje — preden oddate naročilo.'
+      icon: 'tabler:device-camera-phone'
+
+faq_section:
+  tagline: Vprašanja o preverjanju
+  title: 'Vprašanja in odgovori o preverjanju in inšpekciji tovarne'
+  questions:
+    - q: Kje je tovarna?
+      a: 'Obrat je v Qingdaou na Kitajskem — naprava s površino 12 500 m² z 350+ delavci, 4 avtomatiziranimi linijami in 4 specializiranimi delavnicami. Naslov in zemljevid delimo s preverjenimi kupci, ko dogovarjamo obisk, naslov izročitve pa se pojavi v pogodbah, reviziji BSCI in izvozni dokumentaciji.'
+    - q: Kaj tovarna izdeluje?
+      a: 'Napihljive SUP deske — od inženiringa trupa in obdelave drop-stitch jedra do grafike, sestavljanja, preizkušanja in izvoznega pakiranja. Vsi ključni procesi SUP potekajo pod eno streho.'
+    - q: Kateri procesi potekajo v lastni režiji?
+      a: 'Dizajn trupa, dimenzijski inženiring, obdelava drop-stitch jedra, varjenje RF, tisk grafike, izrezovanje EVA podlog, orodje za kalupe po meri, sestavljanje, preizkušanje in pakiranje — vse v lastni režiji. Dodatki in nekateri surovi materiali prihajajo od certificiranih dobaviteljev in se komplektirajo v tovarni za sledljivost.'
+    - q: Ali lahko kupci obiščejo tovarno?
+      a: 'Da. Obiske kupcev gostimo v Qingdaou vse leto. Prevoz z mednarodnega letališča Qingdao Jiaodong in celovito vodenje po proizvodni hlevi uredi vaš projektni specialist.'
+    - q: Ali lahko kupci uredijo inšpekcijo tretje osebe?
+      a: 'Da. Inšpekcije SGS, TÜV, BV in Intertek so dobrodošle pred ali med proizvodnjo. Predodpošiljna inšpekcija uporablja vzorčenje ISO 2859-1 ravni II, poročilo pa vam inšpekcijska ustanova pošlje neposredno.'
+    - q: Ali lahko kupci zahtevajo dokumentacijo QC?
+      a: 'Da. Kopije certifikatov, zapisi vhodne/medproizvodne/končne inšpekcije, poročila 24-urnega vzdrževanja tlaka 18,0 PSI in 100-točkovni checklist sestave se izdajo po serijah na željo.'
+    - q: Kako se upravlja sledljivost serij?
+      a: 'Vsaka deska nosi serijsko oznako. Serije so zabeležene v 10-letnem zapisu ERP, ki vsako serijsko številko povezuje z zvitkom tkanine, materiali, datumom proizvodnje, operaterji in rezultati preizkusov.'
+    - q: Kako se uporablja odobreni vzorec?
+      a: 'Odobreni vzorec postane proizvodni referenčni vzorec. Materiali, dimenzije, grafika, dodatki in zaključitev se na vsakih QC vratih primerjajo z njim, tako da proizvodnja ustreza tistemu, kar ste odobrili.'
+    - q: Kako se nadzoruje kakovost proizvodnje?
+      a: 'Sedmestopenjski sistem kakovosti (vozlišča 01–07) poganja vrata vhodne, medproizvodne in končne inšpekcije materialov, s 24-urnim preskušanjem vzdrževanja tlaka 18,0 PSI (samodejna zavrnitev nad padcem 0,50 PSI) in sprostitvijo na koncu linije po vzorčenju ISO 2859-1 ravni II.'
+
+cta:
+  title: 'Najprej preverite, nato se zavežite'
+  subtitle: 'Rezervirajte vodenje po obratu ali zahtevajte dokumente za preverjanje — projektni specialist odgovori v enem delovnem dnevu.'
+  actions:
+    - variant: primary
+      text: Dogovorite klic za preverjanje tovarne
+      href: /contact
+    - text: Center dokazov — dokazi o tovarni
+      href: /proof-center
+    - text: Checklist revizije tovarne
+      href: /factory-audit-checklist
+    - text: Zaupanje OEM in zagotovila tovarne
+      href: /oem-trust-assurance
+    - text: Kakovost in preizkušanje
+      href: /quality
+    - text: Tovarna in proizvodnja
+      href: /factory

@@ -1,0 +1,66 @@
+meta:
+  title: "MOQ napihljivih SUP — razlaga minimalnih količin naročil"
+  description: "Jasne ravni MOQ za proizvodnjo napihljivih SUP po meri: 5–10 skupno znamčenje, 20–50 pilot, 90–100+ serija na zvitek. Drevo odločitev glede na raven prilagoditve."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Neposreden odgovor"
+    directAnswer:
+      answer: "Pilotne serije na obstoječih platformah začnejo pri 20–50 kosih; standardni serijski MOQ je 90–100+ kosov na 150 m zvitek drop-stitch (~180–220 desk)."
+      condition: "Konkreten MOQ je odvisen od oblike deske, zvotka materiala, tiska, pakiranja in tega, ali je potreben nov kalup."
+      value: "5–10 skupno znamčenje · 20–50 pilot · 90–100+ serija na zvitek"
+      verifiedDate: "september 2026"
+      sourceType: "factory-record"
+    body: |
+      MOQ pri iSupfactory je stopnjevan glede na raven prilagoditve in ni enotna številka.
+      Vsaka raven ustreza konkretnemu proizvodnemu scenariju:
+
+      | Scenarij | MOQ | Enota | Pogoj |
+      |----------|-----|------|-----------|
+      | Obstoječa platforma, samo prekrivanje logotipa | 5–10 kosov | na oblikovanje | Ista oblika, isti zvitek materiala, ista barvna kombinacija |
+      | Grafike / EVA / pakiranje po meri na obstoječi platformi | 20–50 kosov | pilotna serija | Ista oblika; nova grafika zahteva vizualni dokaz |
+      | Standardna serijska proizvodnja (katera koli platforma) | 90–100+ kosov | na 150 m zvitek (~180–220 desk) | Na zvitek materiala; več SKU = ločeni zvitki |
+      | Nova oblika / kalup po meri | 90–100+ kosov | proizvodna serija | Orodja kalupa dodajo 15–20 dni; enkratni strošek kalupa |
+
+  - title: "Kaj šteje za 'zvitek materiala'?"
+    body: |
+      150-metrski zvitek drop-stitch tkanine proizvede približno 180–220 desk, odvisno od
+      dimenzij desk (običajno 10–11 ft). Vsak ločen SKU — torej drugačna velikost, barvna
+      kombinacija ali specifikacija materiala — zahteva svoj zvitek in zato svoj MOQ.
+
+      Zato se MOQ navaja »na 150 m zvitek« in ne »na oblikovanje«: dve barvni kombinaciji
+      iste oblike deske sta dva zvitka, dva MOQ.
+
+  - title: "Skupno znamčenje proti pilotni seriji proti seriji"
+    body: |
+      **Skupno znamčenje (5–10 kosov)**: Vaš logotip nanesen na obstoječo platformo, ki je že
+      v proizvodnji za drugo znamko. Brez sprememb grafik onkraj postavitve logotipa. Najhitrejša
+      pot do znamčnega vzorca.
+
+      **Pilotna serija (20–50 kosov)**: Grafike po meri, oblikovanje EVA oprijemalne podloge ali
+      pakiranje na obstoječi obliki platforme. Pred proizvodnjo zahteva odobritev vizualnega dokaza.
+      Idealno za tržno preizkušanje novega videza.
+
+      **Serijska proizvodnja (90–100+ kosov na zvitek)**: Polna proizvodna serija s katero koli
+      kombinacijo prilagoditev. To je standardna poslovna raven. Vsak zvitek materiala da ~180–220 desk.
+
+  - title: "MOQ za kalupe po meri"
+    body: |
+      Ko vaše oblikovanje zahteva novo obliko deske (ne le nove grafike na obstoječi obliki),
+      je treba izdelati namenski kalup. Ta poteka na serijski ravni (90–100+ kosov), ker
+      naložba v kalup zahteva proizvodno serijo za amortizacijo. Orodja standardnemu roku
+      dodajo 15–20 dni.
+
+      Lastništvo kalupa: kalup je vaš. Shranjen je v našem objektu in se uporablja izključno
+      za vaše proizvodne serije.
+
+  - title: "Vzorčna naročila"
+    body: |
+      Predproizvodni vzorci so na voljo v obsegu 1–2 deski za potrditev ujemanja in zaključne
+      obdelave. Ti so ročno izdelani po vaši specifikaciji in običajno trajajo 7–12 dni. Strošek
+      vzorca se upošteva z vašim prvim serijskim naročilom.
+
+evidence_review:
+  tagline: 'Dokazi in preverjanje'
+  title: 'PREVERJENE SPECIFIKACIJE'
+  body: 'Vse proizvodne trditve na tej strani preverja naša ekipa proizvodnega inženirstva v obratu Laixi v Qingdaju. Certifikati, zapisi QC inšpekcij, poročila o preskusih tlaka in konstrukcije ter zapisi sledljivosti serij so na voljo na zahtevo. Specifikacije so bile nazadnje preverjene septembra 2026.'

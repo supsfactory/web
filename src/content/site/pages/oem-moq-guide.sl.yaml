@@ -1,0 +1,170 @@
+meta:
+  title: 'Vodnik SUP MOQ: prilagodljivo znamčenje in minimalne količine naročil'
+  description: 'Kako se izračuna MOQ napihljivih SUP: 150 m zvitki drop-stitch dajo 90–100 desk, skupno znamčenje od 5–10 kosov in pregledni stroški kalupov.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP MOQ'
+    - 'minimum order quantity inflatable SUP'
+    - 'SUP co-branding program'
+    - 'small batch SUP'
+    - 'custom paddle board MOQ'
+    - 'OEM SUP factory China'
+
+hero:
+  tagline: 'Pregledno in projektno specifično'
+  title: 'Vodnik za prilagodljivo znamčenje in proizvodni MOQ'
+  subtitle: 'Razumite fiziko surovih materialov drop-stitch, ki določa proizvodne serije SUP — in kako naš program skupnega znamčenja z nizko stopnjo vstopa deluje za ponudnike najema, klube, letovišča in rastoče znamke vodnih športov. Inženirsko obdelano in upravljano s strani Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'MOQ ni enotna številka za vse. Vsak MOQ se potrdi glede na konfiguracijo projekta: oblika trupa in orodja, barvne kombinacije in PVC, zapletenost grafik, pakiranje in mešanica dodatkov. Polno prilagojena serijska proizvodnja poteka v količini 90–100 kosov na serijo iz standardnega 150 m zvotka drop-stitch tkanine; skupno znamčenje majhnih serij začne od 5–10 kosov; vsak projekt pa je razdeljen na tri ločene stopnje — razvoj vzorca (1–2 kosa), pilotno naročilo (20–50 kosov) in serijska proizvodnja (90–100+ kosov). Natančen izračun za vašo mešanico SKU potrdimo pred ponudbo — brez meglenih obljub o »nizkem MOQ« in brez skritih kompromisov.'
+  verified: 'september 2026'
+
+moq_principle:
+  tagline: Inženirska logika
+  title: 'Zakaj je standardni serijski MOQ 90–100 kosov: fizika zvitkov surovih materialov'
+  subtitle: 'Velikosti proizvodnih serij niso poljubne številke, ki jih določa prodajna ekipa — določa jih dolžina zvitkov surove drop-stitch tkanine in fizika preklopov linij.'
+  body: |
+    **Izhodišče 150-metrske surove tkanine.** Visokotrdna tkana drop-stitch tkanina se proizvaja in prevleče na neprekinjenih glavnih zvitkih. Standardna industrijska dolžina zvitka za eno serijo je 150 metrov neprekinjenega materiala.
+
+    **Izračun pridelka (90 do 100 desk).** Za standarden trup SUP touring ali all-around (10 ft 6 in do 11 ft 6 in) en poln 150 m glavni zvitek da približno 90 do 100 končnih veslaških desk.
+
+    **Pravilnik ničnih spojev tkanine.** Polni zvitki tkanine zagotavljajo popolno strukturno kontinuiteto — brez prečnega visokorizičnega spajanja tkanine in z enakomerno napetostjo vlaken po zgornji in spodnji površini deske.
+
+    **Toplotna in lepilna umeritev.** Avtomatizirane linije visokofrekvenčnega varjenja z vročim zrakom in morskega lepilnega laminiranja potrebujejo 2 uri predgrevanja, profiliranja temperature in umeritve tlaka. Polna serija 90–100 kosov amortizira te fiksne nastavitvene stroške in prinese najnižjo možno ceno na kos.
+
+moq_tiers:
+  tagline: Dve poti do vaše znamke
+  title: 'Polno prilagojena serijska proizvodnja OEM proti skupnemu znamčenju majhnih serij'
+  subtitle: 'Ena tovarna, dve vstopni točki: polno prilagojena serijska proizvodnja za uveljavljene linije in program skupnega znamčenja z nizko stopnjo vstopa za klube, najemne centre in rastoče znamke.'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 'Polno prilagojena serijska proizvodnja OEM — 90–100 kosov na serijo'
+      desc: 'Določa jo standardna dolžina 150 m zvitka visokokakovostne surove drop-stitch tkanine za optimalno izrabo materiala in strukturno doslednost. · 100 % popolna prilagoditev: izključna oblika trupa in barvne kombinacije Pantone po meri · Grafično pokritje cele površine, digitalno ali sitotisk · Znamčno maloprodajno pakiranje po meri, tiskani kartoni in znamčni dodatki · Največja stroškovna učinkovitost in ekonomija obsega'
+      link: '/contact#custom-oem'
+      link_label: 'Povprašajte po serijskem OEM'
+    - icon: B
+      icon_bg: green
+      title: 'Skupno znamčenje majhnih serij — pod 20 kosi'
+      desc: 'Rešitev z nizko stopnjo vstopa, zgrajena na naših na terenu preizkušenih letnih zbirkah izdelkov za klube, najemne centre in letovišča — brez težke zaloge. · Fiksna lupina in geometrija: na terenu preizkušene oblike trupov s skladnostjo CE / ISO 25649 · Primarni označevalec: uradno znamčenje iSupfactory v osrednjem delu · Sekundarno znamčenje po meri: vaš logotip natisnjen na premcu ali stranskih robovih · 100 % 24-urno preskušanje tlaka in zrakotesnosti celotne serije'
+      link: '/contact#cobranding'
+      link_label: 'Začnite skupno znamčenje majhnih serij'
+
+moq_fees:
+  tagline: Pregledni stroški sitotiska
+  title: 'Struktura stroškov skupnega znamčenja — postavizirana vnaprej'
+  subtitle: 'Jasne, postavizirane cene za sitotisk majhnih serij. Stroški kalupov se zaračunajo enkrat ob začetni nastavitvi in se pri ponovnih naročilih z enakimi dimenzijami grafike ne zaračunajo.'
+  headers:
+    fee: Strošek
+    amount: Znesek
+    detail: Podrobnosti
+  rows:
+    - fee: 'Strošek kalupa za sitotisk (enkratno, logotip do 30 cm)'
+      amount: '$10.00 USD'
+      detail: 'Zaračuna se enkrat ob začetni nastavitvi; pri ponovnih naročilih z enakimi dimenzijami grafike se ne zaračuna.'
+    - fee: 'Strošek kalupa za sitotisk (enkratno, logotip do 50 cm)'
+      amount: '$15.00 USD'
+      detail: 'Zaračuna se enkrat ob začetni nastavitvi; pri ponovnih naročilih z enakimi dimenzijami grafike se ne zaračuna.'
+    - fee: 'Strošek tovarniške obravnave in natančnega tiska'
+      amount: '$1.00 USD na desko'
+      detail: 'Pokriva ročno koordinatno pozicioniranje, predobdelavo s topilom, prenos barve in toplotno utrjevanje.'
+
+moq_stages:
+  tagline: Vzorec · Pilot · Serija
+  title: 'Tri ločene količinske stopnje'
+  subtitle: 'Količine vzorca, pilotne in serijske proizvodnje se razlikujejo. Vsak projekt se razvrsti v tri ločene ravni, da preverite, preden se zavežete.'
+  steps:
+    - step: '01'
+      title: 'Razvoj vzorca (1–2 kosa)'
+      desc: 'Fizična potrditev togosti trupa, teksture EVA podloge, natančnosti grafik in opremljenosti z dodatki pred kakršno koli finančno zavezanostjo. Veljajo stroški vzorcev, ki se ob podpisu pogodbe uparijo z vašim proizvodnim naročilom.'
+    - step: '02'
+      title: 'Pilotno naročilo (20–50 kosov)'
+      desc: 'Predsezonsko poslovno preizkušanje in validacija regionalnega trga z obstoječimi platformami trupov, standardnimi materiali in poenostavljenim pakiranjem za čim manjše nastavitvene trenje.'
+    - step: '03'
+      title: 'Serijska proizvodnja (90–100+ kosov)'
+      desc: 'Potrjena po zamrznjenem BOM, dokončanih grafikah, pakiranju po meri in načrtovanih dobavnih načrtih — polni 150 m zvitki tkanine, tkanine Pantone po meri, pakiranje po meri, volumenski popusti in sledljivost serij po celotni verigi.'
+
+moq_factors:
+  tagline: Kaj poganja vaš MOQ
+  title: 'Zakaj je MOQ popolne prilagoditve vedno projektno specifičen'
+  subtitle: 'Za 100 % prilagojeno proizvodnjo se MOQ izračuna iz celotne arhitekture izdelka — te štiri komponente se ovrednotijo skupaj pred ponudbo.'
+  headers:
+    component: Projektna komponenta
+    driver: Proizvodni dejavnik
+    impact: Vpliv na minimalno količino
+  rows:
+    - component: 'Oblika trupa in orodja'
+      driver: 'Obstoječi tovarniški kalupi rocker proti CAD rezalnim orodjem po meri in orodjem za vroče stiskanje EVA'
+      impact: 'Obstoječe platforme: pilotna naročila od 20 kosov. Trupi po meri: potrebna amortizacija namenskih orodij.'
+    - component: 'Barvne kombinacije in PVC'
+      driver: 'Enojne standardne barve iz zaloge proti lastnim PVC ploščam, barvanim po Pantone'
+      impact: 'PVC po meri Pantone zahteva namenske kemične barvalne serije z neodvisnimi MOQ surovin.'
+    - component: 'Znamčno pakiranje'
+      driver: 'Generični kartoni z nalepkami črtne kode proti petplastnim maloprodajnim darilnim škatlam v polni barvi in znamčnim priročnikom'
+      impact: 'Škatle po meri v barvah imajo neodvisno minimalno serijo ofsetnega tiska (običajno 500+ škatel).'
+    - component: 'Paketi dodatkov'
+      driver: 'Standardna aluminijasta ali najlonska vesla proti usklajenim karbonskim veslom po meri in znamčnim črpalkam'
+      impact: 'Popolnoma znamčni dodatki sledijo proizvodnim serijam dobaviteljev na nižji ravni.'
+
+moq_downloads:
+  tagline: Uradni dokumenti
+  title: 'Dvojezične datoteke pravilnikov — prenesite in delite'
+  subtitle: 'Uradni dokumenti Qingdao Vatrad Group Co., Ltd., pripravljeni za prilogo k povpraševanjem kupcev. Obe datoteki sta dvojezični (angleščina / kitajščina).'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Vodnik za prilagodljivo znamčenje in MOQ (PDF)'
+      desc: 'Uradni B2B vodnik (I. del, DOC-MOQ-EXP-2026-EN, objavljen 14. avgusta 2026): inženirska logika za pridelke 150 m drop-stitch zvitkov (90–100 desk), program skupnega znamčenja od 5–10 kosov, pregledni stroški sitotiska in tri proizvodne stopnje.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Prenesi vodnik (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Pravilnik o prilagodljivem znamčenju in skupnem znamčenju (PDF)'
+      desc: 'Uradna mapa pravilnika (1. del, POL-MOQ-2026-V1): pravila skupnega znamčenja majhnih serij, projektno specifičen okvir MOQ, štirje dejavniki, ki poganjajo minimume, in skupni podpis podpredsednika prodaje, glavnega inženirja in direktorja QA.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-policy.pdf'
+      link_label: 'Prenesi pravilnik (PDF)'
+
+moq_faqs:
+  tagline: Pogosta vprašanja
+  title: 'Pogosto zastavljena vprašanja o MOQ'
+  items:
+    - q: 'Ali se MOQ izračuna po naročilu, po modelu ali po barvni kombinaciji?'
+      a: 'MOQ lahko velja po modelu, barvni kombinaciji, različici grafike, konfiguraciji pakiranja ali skupnem naročilu. Ker različne debeline drop-stitch (12 cm proti 15 cm) in barve PVC prihajajo iz ločenih zvitkov surovin, ustvari naročilo 50 desk v 5 barvah 5 ločenih zahtev po zvitkih tkanine. Natančen izračun potrdimo glede na vašo matriko SKU pred ponudbo, da lahko jasno načrtujete svojo mešanico.'
+    - q: 'Ali lahko pred serijsko proizvodnjo naročim vzorec?'
+      a: 'Da. Razvoj vzorca (1–2 kosa) pred sprostitvijo serijske proizvodnje preveri togost trupa, teksturo EVA podloge, natančnost grafik in opremljenost z dodatki. Veljajo stroški vzorcev, ki se ob podpisu pogodbe uparijo z vašim proizvodnim naročilom.'
+    - q: 'Zakaj ima maloprodajno pakiranje po meri svoj lasten MOQ?'
+      a: 'Tiskarne kartonov po meri s fleksografskim ali ofsetnim tiskom zahtevajo minimalno proizvodno nastavitev 500+ kosov. Ponujamo hibridno rešitev shranjevanja pakiranja: izdelamo 500 kartonov po meri, odveček shranimo v našem čistem skladišču in jih sproščamo z vašimi načrtovanimi pošiljkami desk — tako lahko manjše naročilo desk potuje v popolnoma znamčnem maloprodajnem pakiranju.'
+    - q: 'Zakaj je standardni serijski MOQ 90–100 kosov?'
+      a: 'Standardni serijski MOQ sledi surovemu materialu: 150 m glavni zvitek visokokakovostne drop-stitch tkanine da približno 90–100 končnih desk za standarden trup touring ali all-around. Uporaba polnih zvitkov izključi spajanje tkanine, ohrani enakomerno napetost vlaken in amortizira 2-urno umeritev varjalne in laminacijske linije — s tem prinese najnižjo možno ceno na kos.'
+    - q: 'Ali višja količina zniža ceno na kos?'
+      a: 'Pri večini projektov da. Višje količine izboljšajo izkoristek materiala, porazdelijo fiksne režijske stroške nastavitve proizvodne linije na več desk in znižajo stroške pakiranja na kos.'
+    - q: 'Ali se stroški kalupov skupnega znamčenja pri ponovnih naročilih zaračunajo znova?'
+      a: 'Ne. Stroški kalupov za sitotisk se zaračunajo enkrat ob začetni nastavitvi in se pri ponovnih naročilih z enakimi dimenzijami grafike ne zaračunajo. Plačate le strošek tovarniške obravnave in tiska 1,00 USD na desko.'
+    - q: 'Ali zahteva po smernicah MOQ pomeni zavezanost do naročila?'
+      a: 'Ne. Zahteva po projektnih smernicah MOQ naši inženirski ekipi pri Qingdao Vatrad Group Co., Ltd. preprosto omogoča pregled vašega tehničnega predloga in svetovanje o najbolj stroškovno učinkoviti proizvodni poti. Sporazum o nerazkrivanju (NDA) je na voljo, preden delite lastniške tehnične specifikacije ali grafike.'
+
+evidence_review:
+  tagline: 'Dokazi in preverjanje'
+  title: 'PREVERJENE SPECIFIKACIJE'
+  body: 'Vse proizvodne trditve na tej strani preverja naša ekipa proizvodnega inženirstva v obratu Laixi v Qingdaju. Certifikati, zapisi QC inšpekcij, poročila o preskusih tlaka in konstrukcije ter zapisi sledljivosti serij so na voljo na zahtevo. Specifikacije so bile nazadnje preverjene septembra 2026.'
+
+cta:
+  title: 'Potrebujete smernice MOQ za svoj projekt SUP?'
+  subtitle: 'Delite svoj ciljni model deske, ocenjeni obseg prvega naročila in zahteve znamčenja. Svetovali bomo, ali je vzorec, pilotna ali serijska pot najbolj primeren naslednji korak. Oddaja povpraševanja vas ne zavezuje do končne količine naročila — razprava o NDA je na voljo.'
+  actions:
+    - variant: primary
+      text: Zahtevajte projektne smernice MOQ
+      href: /contact#moq-guide
+    - text: Razčlenitev MOQ in rokov SUP po meri
+      href: /sup-oem-moq-lead-time
+    - text: Zaženite novo znamko s poskusnim naročilom
+      href: /new-brand-trial-order
+    - text: Preverite tovarno in sistem kakovosti
+      href: /oem-trust-assurance
+    - text: 7-stopenjski sistem inšpekcije
+      href: /quality
+    - text: Pregled proizvodnje OEM in ODM
+      href: /oem-manufacturing
+    - text: Primerjava konstrukcij SUP
+      href: /sup-construction-comparison

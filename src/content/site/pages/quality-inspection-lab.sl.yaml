@@ -1,0 +1,145 @@
+meta:
+  title: 'Laboratorij kakovosti in inšpekcije — preskušanje SUP v skladu s standardi ISO'
+  description: 'Samostojno preverjanje kakovosti napihljivih desk SUP: natezno preskušanje, cikli zadrževanja zraka, preskusi luščenja šivov in certifikacija materialov.'
+  back_text: 'Nazaj v center R&D'
+  home_label: 'Domov'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Laboratorij kakovosti in inšpekcije'
+  subtitle: 'Samostojno preverjanje — vsak preskus opravljen pred dobavo'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Preskušanje UV v inšpekcijskem laboratoriju kakovosti Vatrad'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Vsaka deska se pred odpošiljanjem inšpicira glede na objavljene specifikacije: 100% preskus držanja napihnjenosti na 18,0 PSI 24 ur (samodejna zavrnitev nad padcem tlaka 0,50 PSI), natezno preskušanje in preskušanje luščenja šivov po ISO 1421 ter checklist sestavljanja s 100 točkami. Laboratorij poroča direktorju podjetja, ne proizvodnji, in lahko ustavi vsako odpošiljanje.'
+  verified: 'september 2026'
+
+intro: 'Vsaka deska, ki zapusti našo delavnico, nosi potrdilo, da je opravila določen niz inšpekcij kakovosti in preskusov materialov. Naš laboratorij kakovosti in inšpekcije je samostojna funkcija v organizaciji — poroča neposredno direktorju podjetja, ne proizvodnji — kar zagotavlja, da noben komercialni pritisk ne more ogroziti inšpekcijske točke. Če serija materiala ali končana deska ne izpolnjuje objavljene specifikacije, ima laboratorij pristojnost ustaviti odpošiljanje, dokler neustreznost ni rešena.'
+
+content_html: |
+  <h2>Zaupaj, a preveri</h2>
+  <p>Laboratorij deluje pod sistemom upravljanja kakovosti, usklajenim z načeli ISO 9001, naše preskusne metode pa temeljijo na standardih ISO, ASTM in EN, kjer je to uporabno. Vodimo podrobne evidence o vsakem opravljenem preskusu in s tem ustvarjamo popolno verigo sledljivosti od prevzema surovih materialov do dostave končne deske.</p>
+
+  <h2>Preskusna oprema in zmožnosti</h2>
+  <table>
+    <thead><tr><th>Oprema</th><th>Opravljeni preskusi</th><th>Standard / metoda</th></tr></thead>
+    <tbody>
+      <tr><td>Univerzalna preskusna naprava (50 kN)</td><td>Natezna trdnost (tkanina), odpornost luščenja (šivi), širjenje trganja</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Naprava za preskus zadrževanja zraka (programirljiva)</td><td>1000-cikelska vzdržljivost napihovanja/izpihovanja, 30-minutni preskus držanja tlaka</td><td>Notranja (po metodi ISO 6185)</td></tr>
+      <tr><td>Naprava za luščenje šivov (motorizirani upogib 180°)</td><td>Trdnost luščenja varjenih in lepljenih šivov pri 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Preizkuševalnik vodnega stolpca</td><td>Odpornost tkanine proti prodiranju vode (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Digitalni debelinomer in mikrometer</td><td>Debelina tkanine, debelina vara, debelina lepilne folije</td><td>ISO 2286-3</td></tr>
+      <tr><td>Klimatska komora</td><td>Temperaturno kondicioniranje (-40 °C do +80 °C) za preskuse hladnih razpok in toplotnega staranja</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Barvni spektrofotometer</td><td>Merjenje barvne razlike Delta-E po izpostavitvi UV</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Inšpekcijske točke — od materiala do dostave</h2>
+  <p>Vsaka deska sledi določenemu načrtu kakovosti z obveznimi inšpekcijskimi točkami. Nobena deska ne more preskočiti točke; vsako točko mora podpisati inšpektor kakovosti, preden se začne naslednja proizvodna stopnja.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inšpekcija dohodnega materiala</p>
+            <p class="text-xs text-gray-500 mt-1">Serija tkanine, jedro drop-stitch, serija lepila, okovje — vse preverjeno glede na specifikacijo prevzema pred sprostitvijo v proizvodnjo.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inšpekcija vara med procesom</p>
+            <p class="text-xs text-gray-500 mt-1">Prvi vzorec vara preskušen (luščenje + vizualno) na začetku vsake proizvodne izmene.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Preskus zraka komore</p>
+            <p class="text-xs text-gray-500 mt-1">Deska napolnjena na 18,0 PSI (12–15 PSI delovni tlak), zadržana 24 h. Padec tlaka &gt; 0,50 PSI samodejno zavrne. Podatki se beležijo po serijski številki.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inšpekcija pred dobavo</p>
+            <p class="text-xs text-gray-500 mt-1">Celotna deska inšpicirana: vsa okovja privijačena z ustreznim navorom, oprijem palubne podloge, poravnava grafik, brez kozmetičnih napak. Checklist s 100 točkami.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Točka 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Končna certifikacija</p>
+            <p class="text-xs text-gray-500 mt-1">Poročila o preskusih zbrana, inšpekcijski zapisi pregledani, izdano Potrdilo o skladnosti.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Standardna preverjanja vsake serije</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18,0 PSI v preskusu zraka komore, zadržano 24 h</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5%</span>
+      <span class="text-xs text-gray-500">Padec tlaka sproži samodejno zavrnitev</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100%</span>
+      <span class="text-xs text-gray-500">Komore preskušene na zrak pred sestavljanjem</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Sistem upravljanja kakovosti</span>
+    </div>
+  </div>
+
+  <h2>Naš tim kakovosti</h2>
+  <p>V laboratoriju delujejo vodja kakovosti (10 let v pomorski QA, ASQ Certified Quality Engineer), dva inšpektorja kakovosti (vsak s certifikatom NDT ravni 2 za vizualno preskušanje) in tehnik materialov, odgovoren za vsa fizična preskušanja. Tim letno opravlja preverjanje usposobljenosti pri neodvisnem ponudniku tretje osebe, da rezultati naših preskusov ostanejo natančni in ponovljivi.</p>
+
+  <h2>Samostojno preskušanje za stranke</h2>
+  <p>Naš laboratorij kakovosti in inšpekcije je na voljo za storitve samostojnega preskušanja. Če morate preveriti specifikacijo tkanine, validirati nov sistem lepila ali pridobiti preskusno poročilo tretje osebe za kvalifikacijo v nabavi, lahko izvedemo preskuse po ustreznem standardu in izdamo overjeno preskusno poročilo.</p>
+  <p>Primeri nedavnih del samostojnega preskušanja:</p>
+  <ul>
+    <li>Primerjava trdnosti luščenja petih konkurenčnih izdelkov lepilnih folij za evropski nabavni program.</li>
+    <li>Študija pospešenega staranja (UV + temperaturni cikli) za novo formulacijo PVC z oranžnim pigmentom, z rednimi vmesnimi meritvami v intervalih 500 h.</li>
+    <li>Validacija zadrževanja zraka 50 prototipnih sestavov ventilov za novo oblikovanje deske za visok tlak.</li>
+  </ul>
+
+  <h2>Naša zaveza vam</h2>
+  <p>Ko prejmete desko {SITE.name}, prejmete tudi njen dosje kakovosti — zbrani zapis rezultatov preskusov, ki veljajo za vašo specifično desko. Certifikat serije tkanine, preskusi luščenja varov, zapisi preskusov zraka komor in checklist pred dobavo. Vsako številko je mogoče slediti. Vsak inšpektor je identificiran. To ni zgolj papirjevanje — to je naša obljuba, da je tisto, kar smo dobavili, tisto, kar smo specificirali.</p>
+  <p>Če kdaj imate pomislek glede kakovosti, se lahko obrnete neposredno na laboratorij — kontaktni podatki so natisnjeni na vašem potrdilu o skladnosti. Vsako vprašanje jemljemo resno in se zavezujemo k formalni preiskavi v 48 urah.</p>
+
+  <h2>Kaj se zgodi, če deska ne opravi inšpekcije?</h2>
+  <p>Neuspešna deska nikoli tiho ne izgine. Laboratorij sledi fiksnemu poteku obravnave neustreznosti, tako da se problem obvlada, odpravi in prepreči njegovo ponavljanje:</p>
+  <ul>
+    <li><strong>Izolacija</strong> — deska se označi, umakne z linije in zabeleži v register neustreznosti z imenom inšpektorja in neizpolnjenimi kriteriji.</li>
+    <li><strong>Predelava ali odpis</strong> — popravljive napake (npr. ventil, var roba ali kot palubne podloge) predela certificiran operater, popravljeno območje pa se znova preskusi po istem standardu. Desk, ki ne morejo izpolniti specifikacije, se odpise, ne degradira.</li>
+    <li><strong>Ponovna inšpekcija</strong> — vsaka predelana deska znova opravi celotno prizadeto točko, preden se lahko vrne v pakirno linijo.</li>
+    <li><strong>Sprostitev</strong> — obrat zapustijo samo deske z vsemi podpisanimi točkami. Stopnja zavrnitev, korenski vzrok in korektivni ukrep so zbrani v vašem poročilu o kakovosti serije.</li>
+  </ul>
+
+  <h2>Dokumentacija kakovosti, ki jo prejmete</h2>
+  <p>Vsaka serija se odpošlje s paketom dokumentov, proti katerim lahko vaš tim QC opravi revizijo: certifikat serije (številke lotov tkanine, lepila, okovja), zapisi preskusov luščenja varov, zapisi preskusov zraka komor po serijski številki, podpisani checklist pred dobavo s 100 točkami, paketni seznam in fotografski zapis vaših desk pred nalaganjem.</p>
+
+cta:
+  title: 'Zahtevajte vzorčni checklist QC'
+  subtitle: 'Poglejte točne inšpekcijske točke, preskusne metode in dokumente, proti katerim bi bila preverjena vaša serija — pošljite svojo vrsto deske in količino.'
+  actions:
+    - variant: primary
+      text: Zahtevajte checklist QC
+      href: /contact#quality-inquiry
+    - text: 7-stopenjski inšpekcijski sistem
+      href: /quality
+    - text: Tovarniški laboratorij kakovosti in prenosi preskusnih poročil
+      href: /factory/quality-lab
+    - text: Standard nadzora neustreznih izdelkov
+      href: /factory/non-conforming-control

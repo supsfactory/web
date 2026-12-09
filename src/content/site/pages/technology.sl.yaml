@@ -1,0 +1,45 @@
+meta:
+  title: 'Tehnologija — drop stitch in pomorski PVC | {SITE}'
+  description: 'Tehnologije Vatrad: konstrukcija drop stitch, pomorski PVC, dvoslojne izdelave in visok tlak. Inovacije profesionalnega proizvajalca napihljivih SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Tehnologija
+  title: 'Zgrajeno za zmogljivost'
+  subtitle: 'Vsak napihljivi SUP Vatrad je konstruiran s konstrukcijo drop-stitch in pomorskim PVC — natančni materiali in proizvodne metode, preizkušene za zahtevna morska okolja.'
+
+sections:
+  - title: Drop-stitch jedro
+    description: 'Tisoče notranjih poliestrskih niti povezuje zgornjo in spodnjo plast in ustvarja trdno strukturo pri 12-15 PSI. To je ista tehnologija, ki se uporablja v profesionalnih veslaških deskah in napihljivih dirkalnih SUP.'
+    imageAlt: Diagram jedra DS
+  - title: Pomorski PVC
+    description: 'Večslojna laminirana tkanina PVC, ocenjena za pomorska okolja. Vsaka plast je fuzijsko zavarna in ne lepljena, kar odpravlja tveganja delaminacije. Preizkušena za odpornost proti UV, korozijo slane vode in obrabo.'
+    imageAlt: Plast PVC
+  - title: Vojaški PVC
+    description: 'Uporablja se na vseh modelih SUP, premium PVC nudi vrhunsko odpornost proti UV in kemikalijam. Ohranja prožnost v skrajnih temperaturah in se upira razgradnji.'
+    imageAlt: PVC
+  - title: Napihljivi tlak Air Deck
+    description: 'Visokotlačna napihljiva konstrukcija drop-stitch zagotavlja izjemno togost za stojo, ribolov in jogo. Skrajša čas priprave, skupno težo in prostor za shranjevanje.'
+    imageAlt: Air Deck
+
+related:
+  title: Povezano
+  links:
+    - text: Center za razvoj in raziskave
+      url: /randdcenter
+    - text: Preizkušanje kakovosti
+      url: /quality
+    - text: Varnostni standardi
+      url: /quality
+    - text: Garancija
+      url: /warranty
+    - text: Turizem in rekreacija
+      url: /tourism-recreation
+    - text: Vodniki
+      url: /knowledge
+    - text: Izdelki
+      url: /products

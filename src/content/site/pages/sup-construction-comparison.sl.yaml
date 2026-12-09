@@ -1,0 +1,123 @@
+meta:
+  title: 'Primerjava konstrukcij SUP — enoslojni ali dvoslojni ali drop-stitch PVC | iSupfactory'
+  description: 'Primerjava konstrukcij napihljivih SUP desk: enoslojni PVC, dvoslojni PVC in drop-stitch jedro — togost, teža, trajnost, cena in najboljša namembnost.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Vodnik po konstrukcijah'
+  title: 'Primerjava konstrukcij SUP'
+  subtitle: 'Trije tipi konstrukcije, ena proizvodna linija. Razumete kompromise med togostjo, težo, trajnostjo in ceno med enoslojnim PVC, dvoslojnim PVC in deskami SUP z drop-stitch jedrom — in katera ustreza vašemu ciljnemu veslaču in tržnemu položaju.'
+
+answer:
+  label: 'Hitra primerjava'
+  text: 'Enoslojni PVC je najlažji in najbolj cenovno dostopen — najboljši za rekreativne veslače in cenovno občutljive trge. Dvoslojni PVC doda drugo kožo iz PVC za togost in trajnost pri zmerni teži — industrijsko standardna izbira za najemne flote in blagovne znamke srednjega razreda. Drop-stitch jedro s PVC lupino prinaša najvišjo togost in toleranco tlaka — priljubljeno za performanse, surf in težje veslače. Vse tri konstrukcije izdelujemo na isti proizvodni liniji z istimi kontrolnimi točkami QC; razlika so materiali in koraki laminiranja.'
+  verified: 'september 2026'
+
+comparison_table:
+  tagline: Drug ob drugem
+  title: 'Primerjava tipov konstrukcije'
+  headers:
+    - 'Lastnost'
+    - 'Enoslojni PVC'
+    - 'Dvoslojni PVC'
+    - 'Drop-stitch jedro + PVC lupina'
+  rows:
+    - - 'Togost (ocena PSI)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Teža (deska 11 ft)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Trajnost'
+      - 'Dobra — rekreacijska uporaba'
+      - 'Zelo dobra — najem in komercialna uporaba'
+      - 'Odlična — performanse in težji veslači'
+    - - 'Plasti konstrukcije'
+      - '1 sloj PVC + drop-stitch jedro'
+      - '2 sloja PVC + drop-stitch jedro'
+      - 'Ojačan drop-stitch + PVC lupina + trak robov'
+    - - 'Tipična namembnost'
+      - 'Vstopni razred, rekreacija, cenovno občutljivi trgi'
+      - 'All-around, najem, klubi, blagovne znamke srednjega razreda'
+      - 'Touring, surf, težji veslači, premium blagovne znamke'
+    - - 'Relativni strošek'
+      - 'Najnižji'
+      - 'Srednji'
+      - 'Višji'
+    - - 'Metoda varjenja'
+      - 'RF toplotno zatesnjeni šivi'
+      - 'RF toplotno zatesnjeni šivi + laminiranje'
+      - 'RF toplotno zatesnjeni šivi + ojačani robovi'
+    - - 'Standard preskusa tlaka'
+      - 'Preskus vzdržanja 18,0 PSI'
+      - 'Preskus vzdržanja 18,0 PSI'
+      - 'Preskus vzdržanja 18,0 PSI (ocenjen višje)'
+
+use_cases:
+  tagline: Katera konstrukcija za katerega kupca
+  title: 'Uskladite konstrukcijo s ciljnim trgom'
+  subtitle: 'Izbira konstrukcije ni le odločitev o strošku — določa izkušnjo veslača, profil tveganja garancije in pozicioniranje blagovne znamke, ki ga lahko vzdržujete.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Enoslojna za vstopni razred in količine'
+      desc: 'Najlažja deska po najnižji ceni. Idealna za blagovne znamke, ki ciljajo prve kupce, velike maloprodajne verige in spletna tržišča, kjer je cena glavni dejavnik nakupa. Zadovoljiva togost za veslanje na mirni vodi pri zmernem PSI. Nižja stopnja garancijskih zahtevkov pri uporabi znotraj ocenjenega obsega tlaka.'
+      link_label: 'Oglejte si OEM deske vstopnega razreda'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Dvoslojna za najem in komercialno uporabo'
+      desc: 'Delna konstrukcija za najemne flote, klube, letovišča in šolske programe. Dodatna plast PVC kljubuje udarcem, izpostavljenosti UV in vsakodnevnemu rokovanju, ki v komercialnem okolju uničijo enoslojne deske. Višja toleranca tlaka pomeni tršo vožnjo za težje veslače. Najbolj priljubljena raven konstrukcije globalno.'
+      link_label: 'Rešitve za najem in letovišča'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-stitch jedro za performanse'
+      desc: 'Največja togost za touring, surf, ribolov in uporabo s težjimi veslači. Ojačana konstrukcija robov in višja ocena PSI prinašata zmogljivost, primerljivo s trdo desko, v prenosnem paketu. Priljubljeno pri performančnih znamkah in izkušenih veslačih. Višji strošek materiala, vendar močnejše pozicioniranje blagovne znamke in nižja stopnja garancije na kos.'
+      link_label: 'Razvoj performančne deske'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Ključni dejavniki onkraj tipa konstrukcije'
+  body: |
+    Tip konstrukcije je le ena spremenljivka v zmogljivosti deske. Trije dodatni dejavniki so enako ali bolj pomembni:
+
+    - **Gostota drop-stitch** — Število niti na palec določa, kako enakomerno deska ohranja obliko pod tlakom. Uporabljamo 96 niti/palec kot standard in 140 niti/palec za performančne izdelave. Višja gostota = bolj ravna deska = boljše drsanje.
+    - **Razred in debelina PVC** — Vsi PVC niso enaki. Korejski PVC debeline 0,7 mm ima višjo trdnost pri trganju in odpornost proti UV kot tanjše alternative. Razred materiala določimo po projektu.
+    - **Konstrukcija robov** — Enoslojni robovi so najpogostejša točka okvare na poceni deskah. Dvoslojni in ojačani trak robov dramatično zmanjšata tveganje preboda robov. Vse naše deske uporabljajo ojačane robove ne glede na raven konstrukcije.
+
+faqs:
+  tagline: Pogosta vprašanja
+  title: 'Konstrukcija SUP — pogosto zastavljena vprašanja'
+  items:
+    - q: 'Kateri tip konstrukcije naj izberem za svojo blagovno znamko?'
+      a: 'Odvisno je od vašega ciljnega trga in cenovnega pozicioniranja. Vstopni razred in velike maloprodajne verige: enoslojna. Najemne flote, klubi in znamke srednjega razreda: dvoslojna. Performanse, touring in premium: drop-stitch jedro. Večina znamk začne z dvoslojno kot najboljšim ravnovesjem cene, trajnosti in izkušnje veslača. Priporočimo glede na vaš konkreten trg med pregledom izvedljivosti.'
+    - q: 'Ali lahko pod eno blagovno znamko ponudim več ravni konstrukcije?'
+      a: 'Da — mnoge znamke ponujajo dve ali tri ravni. Vse tri konstrukcije izdelujemo na isti liniji z istimi kontrolnimi točkami QC, zato lahko mešate tipe konstrukcije znotraj enega naročila. Oblika trupa in grafika sta lahko identični med ravnmi; spremeni se le konstrukcija in materiali.'
+    - q: 'Kakšen je standard preskusa tlaka za vse konstrukcije?'
+      a: 'Vsaka deska ne glede na tip konstrukcije opravi preskus vzdržanja 18,0 PSI s samodejno zavrnitvijo nad padcem tlaka 0,50 PSI v 24 urah. Enoslojne deske so ocenjene za vozni tlak 12–15 PSI, dvoslojne za 15–18 PSI, drop-stitch jedro pa za 18–25 PSI. Preskusni tlak presega ocenjeni tlak za vse tipe.'
+    - q: 'Kako konstrukcija vpliva na garancijske zahtevke?'
+      a: 'Enoslojne deske imajo v komercialni/najemni uporabi nekoliko višje stopnje garancijskih zahtevkov zaradi izpostavljenosti robov in prebodom. Dvoslojne konstrukcije in konstrukcije s drop-stitch jedrom imajo bistveno nižje stopnje zahtevkov. Med fazo ponudbe vam predstavimo podatke o garanciji po ravneh iz naših proizvodnih zapisov.'
+
+cta:
+  title: 'Potrebujete pomoč pri izbiri prave konstrukcije?'
+  subtitle: 'Povejte nam svojega ciljnega veslača, cenovni razred in trg — priporočili bomo raven konstrukcije in zagotovili vzorčne deske za vašo oceno.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektni brief
+      href: /contact#project-brief
+    - text: Oglejte si podrobnosti OEM proizvodnje
+      href: /oem-manufacturing
+    - text: Primerjajte OEM, ODM in private label
+      href: /oem-odm-private-label-comparison

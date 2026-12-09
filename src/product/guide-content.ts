@@ -6960,7 +6960,274 @@ export const GUIDES_BG: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG }
+export const GUIDES_SL: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Kako izbrati svoj SUP',
+    intro: [
+      'Izbira vaše prve napihljive deske SUP se v osnovi izvede glede na velikost deske, širino, konstrukcijo in vsebino kompleta. Tukaj je, kaj je pomembno — v preprostem jeziku.',
+    ],
+    sections: [
+      {
+        title: 'Dolžina in prostornina',
+        body: 'Daljše deske (11–12 ft) z vsakim zamahom drsijo dlje in držijo bolj ravno smer — idealne za touring in veslanje na dolge razdalje. Krajše deske se lažje obračajo. Za večino veslačev je vsestranska deska 10′6″–11′0″ zlata sredina.',
+      },
+      {
+        title: 'Širina in stabilnost',
+        body: 'Nič ne vpliva na stabilnost bolj kot širina. Paluba širine 32 palcev je popustljiva do začetnikov in dovolj stabilna za jogo; 30-palčne deske ustrezajo lažjim ali bolj izkušenim veslačem, ki iščejo hitrost in okretnost.',
+      },
+      {
+        title: 'Kakovost konstrukcije',
+        body: 'Iščite drop-stitch PVC jedro vojaškega standarda z nominalnim tlakom vsaj 15 PSI, dvoslojno PVC laminacijo in ojačane bočne trakove. Prav ti določajo, kako trdna se deska zdi na dotik in kako dolgo zdrži pri vsakodnevni uporabi.',
+      },
+      {
+        title: 'Kaj mora biti v kompletu',
+        body: 'Popoln komplet prihrani denar in skrbi: deska, tridelno nastavljivo veslo, črpalka z dvojnim delovanjem in manometrom, zvita varnostna vrvica, plavut(i), potovalni nahrbtnik in popravilni komplet.',
+      },
+    ],
+    faqs: [
+      { q: 'Kako veliko desko SUP potrebujem?', a: 'Večina začetnikov izbere vsestransko desko okoli 11′0″ × 32″ × 6″ — stabilna, vsestranska in enostavna za prevoz. Težji veslači ali tisti, ki želijo razdalje, naj izberejo večjo velikost.' },
+      { q: 'Je napihljivi SUP tako trden kot trda deska?', a: 'Sodobna drop-stitch napihljiva deska pri 15–20 PSI se po trdnosti približa trdi deski vstopne ravni, s prednostjo, da se spravi v nahrbtnik.' },
+    ],
+    related: [
+      { label: 'Prebrskajte naše platforme SUP', href: '/sl/products' },
+      { label: 'Napihljiva ali trda deska', href: '/sl/inflatable-vs-hardboard' },
+      { label: 'Proizvodnja OEM', href: '/sl/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Vodnik za veslanje za začetnike',
+    intro: [
+      'Vse, kar potrebujete za svoje prve ure na vodi: napihovanje, prvi pokončni stan, osnovni zamah in kako ostati varen, medtem ko pridobivate samozavest.',
+    ],
+    sections: [
+      {
+        title: 'Napihnite do specifikacije, ne po občutku',
+        body: 'Napihnite desko do nominalnega tlaka (običajno 15 PSI) z manometrom na črpalki. Deska pri 10 PSI je na travi v redu, na vodi pa se hudo upogiba. Preverjajte tlak v toplejših dneh — sonce segreva zrak v deski in dviguje tlak.',
+      },
+      {
+        title: 'Prvi koraki na deski',
+        body: 'Krenite iz plaže ali plitvega vhoda, najprej klečite, nato stopite eno nogo za drugo čez osrednjo črto. Držite stopala v širini ramen, kolena mehko upognjena in glejte horizont — deska sledi vašemu pogledu.',
+      },
+      {
+        title: 'Osnovni zamah',
+        body: 'Sezite z veslom naprej, potopite lopatico v celoti in jo povlecite ob deski, medtem ko vrtite trup. Menjujte strani vsakih nekaj zamahov, da plujete naravnost; za zavoj uporabite nekaj širokih zamahov na eni strani.',
+      },
+      {
+        title: 'Najprej vadite padec',
+        body: 'Padec v vodo je del učenja. Vadite ponovni vzpon na desko v plitvi vodi: doplavajte do osrednjega ročaja, z nogami brcite proti površini in se z enim gibom povlecite na desko.',
+      },
+    ],
+    faqs: [
+      { q: 'Koliko časa traja, da se naučite SUP?', a: 'Večina ljudi že v prvi urni seji udobno vesla v mirni vodi. Samozavest pri zavojih, vetru in dolgih razdaljah se gradi skozi več sej.' },
+      { q: 'Ali moram biti v formi?', a: 'Ne — SUP je zelo dostopen. Z rednim veslanjem boste naravno razvili ravnotežje, moč trupa in vzdržljivost.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Napihljiva ali trda deska',
+    intro: [
+      'Dve družini konstrukcij zmagata v različnih scenarijih. Tukaj je poštena primerjava za rekreativne veslače, klube in ponudnike najema.',
+    ],
+    sections: [
+      {
+        title: 'Prenosljivost in shranjevanje',
+        body: 'Napihljive deske se izpustijo in spravijo v nahrbtnik, ki gre v prtljažnik avtomobila, v kombi ali v shrambo stanovanja — in so standardna izbira za potovanja. Trde deske zahtevajo strešne nosilce, prostor za shranjevanje in bolj previdno ravnanje.',
+      },
+      {
+        title: 'Trdnost in zmogljivost',
+        body: 'Premium trde deske so trša in odzivnejša pri visoki ravni zmogljivosti. Pri rekreativnih hitrostih se dobro izdelana drop-stitch napihljiva deska pri 15–20 PSI primerljivo izkaže, pri delu stroškov shranjevanja.',
+      },
+      {
+        title: 'Vzdržljivost',
+        body: 'Napihljive PVC deske brez posledic prenesejo praske s pomolov in udarce ob breg, ki bi poškodovali trdo lupino — ključni razlog, da flote za najem in letovišča izbirajo napihljive deske za vsakodnevno uporabo gostov.',
+      },
+      {
+        title: 'Skupni stroški lastništva',
+        body: 'Napihljive deske stanejo manj za prevoz, shranjevanje in vzdrževanje in prenesejo bolj grobo ravnanje. Za večino uporabnikov in večino flot je napihljiva deska boljša vrednost na celoto.',
+      },
+    ],
+    faqs: [
+      { q: 'Kaj je boljše za začetnike?', a: 'Napihljive deske — stabilne, odpuščajoče napake, enostavne za shranjevanje in dovolj vzdržljive za praske, ki jih povzročajo začetniki.' },
+      { q: 'Ali je lahko napihljivi SUP tako hiter kot trda deska?', a: 'Pri rekreativnih hitrostih je razlika majhna. Trde deske kategorično zmagajo le na tekmovanjih in v scenarijih z najvišjo zmogljivostjo.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Nasveti za varnost na vodi',
+    intro: [
+      'Varna seja je prijetna seja. Te osnove enako veljajo za jezera, reke in veslanje ob obali.',
+    ],
+    sections: [
+      {
+        title: 'Preverjajte veter in napoved',
+        body: 'Veter s kopnega je klasična past SUP: odnese vas dlje od brega, kot lahko veslate nazaj. Preverite napoved, ob dvomu pa ostanite v zavarovanih vodah.',
+      },
+      {
+        title: 'Vedno nosite varnostno vrvico',
+        body: 'Zvita varnostna vrvica drži vašo desko na razdaljo ene roke, če padete — deska je vaš rešilni pripomoček. Izberite vrvico glede na razmere: zvito za mirno vodo, ravno za surf.',
+      },
+      {
+        title: 'PFD in osebna varnost',
+        body: 'Nosite rešilni jopič, kadar razmere ali predpisi to zahtevajo. Nosite žvižg, povejte nekomu svojo progo in čas vračanja ter razmislite o telefonu v vodotesnem etuiju.',
+      },
+      {
+        title: 'Poznajte svoje meje',
+        body: 'Z izkušnjami napredujte v mirni vodi, preden se spopadete z vetrom ali tokom. Spoštujte hladno vodo — hitro izčrpava moč. In nikoli ne vesljajte sami v oddaljenih ali odprtih vodah brez načrta.',
+      },
+    ],
+    faqs: [
+      { q: 'Ali potrebujem rešilni jopič na SUP?', a: 'Zahteve se razlikujejo po državah in vodah. Tudi tam, kjer ni obvezen, sta varnostna vrvica in rešilni jopič odgovorno izhodišče, otroci pa naj vedno nosijo pravilno nastavljen PFD.' },
+      { q: 'Ali je veslanje SUP na jezeru varno?', a: 'Da — mirna jezera so idealna za učenje. Preverite smer vetra, ostanite vidni ladijskemu prometu in se izogibajte prometnim ladijskim progam.' },
+    ],
+    related: [
+      { label: 'Varnostna oprema na naših platformah', href: '/sl/products' },
+      { label: 'Kontrola kakovosti v tovarni', href: '/sl/quality' },
+      { label: 'Izberite svojo prvo desko', href: '/sl/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Kako izbrati tovarno OEM za deske SUP po meri',
+    intro: [
+      'Nakup napihljivih veslaških desk pod lastno znamko se v osnovi izvede na eni odločitvi: kateri tovarni boste zaupali svojo prvo serijo. Tukaj je, kako oceniti proizvajalca desk SUP po meri, preden pošljete PO.',
+    ],
+    sections: [
+      {
+        title: 'Začnite s poskusnim naročilom, ne s pogajanjem o MOQ',
+        body: 'Tovarna, ki govori samo o minimumih, je znak trgovske pisarne in ne tovarne. Pravi proizvajalci ponujajo stopnjevane minimume — serije co-branding od 5–10 kosov, pilotne serije od 20–50 kosov, standardno serijsko proizvodnjo 90–100+ kosov na zvitek materiala 150 m in projekte s povsem lastnim kalupom na ravni prostornine. Naročite najprej majhno serijo: preveri komunikacijo, disciplino specifikacij in kakovost vzorca, ne da bi tvegali celoten zagon.',
+      },
+      {
+        title: 'Preverite, kaj se dejansko izdeluje na kraju',
+        body: 'Proizvodnja desk SUP drop-stitch ima štiri ključne faze: laminacija materialov, varjenje, tisk in sestavljanje. Prava tovarna vse to opravlja pod eno streho in vam omogoča revizijo proizvodnega prostora. Če vam prodajalec ne more pokazati proizvodne linije, najverjetneje kupujete prek posrednika brez nadzora nad kakovostjo ali rokom.',
+      },
+      {
+        title: 'Vzorci morajo ustrezati serijski proizvodnji',
+        body: 'Ročno dodelan vzorec je lahek; dosledna serijska proizvodnja je težka. Vprašajte, kako tovarna nadzoruje ponovljivost: zapisi serij materialov, parametri varjenja in QC checklist, ki gre čez vsako posamično desko — ne le čez tisto, ki jo odobrite.',
+      },
+      {
+        title: 'Poznajte svoje stroške pred PO',
+        body: 'Dobite popolno sliko stroškov pisno: cena na kos glede na količino, stroški orodij ali kalupa, če želite novo obliko, priprava grafik in tiska ter embalaža.',
+      },
+      {
+        title: 'Zahtevajte inšpekcijo tretje osebe',
+        body: 'Renomirane tovarne SUP OEM sprejemajo inšpekcije pred odpošiljanjem — mnoge znamke rezervirajo QC obisk tretje osebe za vsak kontejner. Potrdite, da tovarna lahko uredi inšpekcije vzorcev in proizvodnih serij ter da se zavrnjeni kosi (na primer deske, ki izgubijo več kot 5% tlaka) izločijo iz serije.',
+      },
+      {
+        title: 'Roki, ki se držijo',
+        body: 'Pri napihljivih SUP pričakujte vzorce v 7–12 dneh in proizvodnjo serije v 25–35 dneh po potrjenem PO in akontaciji, plus čas za orodja, kadar naročate nov kalup. Tovarna, ki navaja dramatično krajše roke od vseh drugih, citira iz brošure in ne po proizvodnem koledarju.',
+      },
+    ],
+    faqs: [
+      { q: 'Kakšna je minimalna količina naročila desk SUP po meri?', a: 'Stopnjevani minimumi so standard: 1–2 kosa za vzorce, 5–10 kosov za co-branding, 20–50 kosov za pilotno serijo in 90–100+ kosov na zvitek materiala 150 m za standardno prostornino; projekti s povsem lastnim kalupom se proizvajajo na ravni prostornine.' },
+      { q: 'Ali lahko vidim vzorec pred serijsko proizvodnjo?', a: 'Da — vzorci so pripravljeni v 7–12 dneh. Večina tovarn stroške vzorca in kalupa dobropiše vašemu prvemu proizvodnemu naročilu, ko ga potrdite.' },
+      { q: 'Kako preverim, da je dana tovarna SUP prava?', a: 'Zahtevajte video ogled proizvodnega prostora v živo, preverite dejanski naslov tovarne v Qingdaju ali drugem proizvodnem centru in zahtevajte dokumentacijo prejšnjih izvoznih naročil. Poskusna naročila so končni dokaz.' },
+      { q: 'Kaj mora vključevati ponudba tovarne SUP?', a: 'Cena deske na kos, stroški orodij ali kalupa, priprava grafik, embalaža, pogoji QC in inšpekcije ter plačilni pogoji.' },
+    ],
+    related: [
+      { label: 'Naša proizvodnja OEM / ODM', href: '/sl/oem-manufacturing' },
+      { label: 'Proces razvoja izdelka SUP', href: '/sl/product-development' },
+      { label: 'Zmogljivost in tovarna', href: '/sl/factory' },
+      { label: 'Kako nadzorujemo kakovost — 7 kontrolnih točk', href: '/sl/quality' },
+      { label: 'Smernice za MOQ in prilagodljivo znamko (PDF)', href: '/sl/oem-moq-guide' },
+      { label: 'Preverite nas: zaupanje in tovarniška zagotovila', href: '/sl/oem-trust-assurance' },
+      { label: 'Začnite projekt SUP po meri', href: '/sl/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'SUP zasebne znamke: kaj od tovarne dejansko dobite',
+    intro: [
+      'Zasebna znamka je najhitrejša pot do zagona znamke SUP: vaš logotip na preizkušeni platformi, brez stroškov in tveganja načrtovanja deske iz nič. Tukaj je, kaj sodelovanje s proizvajalcem desk SUP po meri dejansko vključuje.',
+    ],
+    sections: [
+      {
+        title: 'Zasebna znamka pomeni preizkušene platforme',
+        body: 'Izhajate iz platform, ki jih tovarna že proizvaja in preizkuša — all-around, touring, joga, tekmovalne in druge. Tovarna prilagodi znamko, grafike in obdelavo, kar drži stroške nizke in roke kratke. Minimumi so stopnjevani: co-branding od 5–10 kosov, pilotne serije od 20–50 kosov in 90–100+ kosov na zvitek materiala 150 m za standardno prostornino zasebne znamke.',
+      },
+      {
+        title: 'Znamka se ne konča z logotipom',
+        body: 'Zasebna znamka zajema tisk vašega logotipa (digitalni ali sitotisk), barvne sheme po meri, po obliki izrezane protizdrsne EVA podloge z vašim logotipom, znamko dodatkov (veslo, črpalka, varnostna vrvica), oblikovanje trgovske škatle in celo displeje na prodajnem mestu. Pošljite svoje grafike in tovarna pripravi vizualni predogled pred proizvodnjo.',
+      },
+      {
+        title: 'Kaj tovarna prevzame namesto vas',
+        body: 'Tovarna SUP s celotnim spektrom storitev upravlja pripravo grafik, sourcing materialov, izdelavo vzorcev, 100-točkovni QC checklist sestavljanja, preizkuse tlaka in izvozno dokumentacijo (faktura, packing list, certifikat o izvoru). Vi pregledate predloge in odobrite vzorec — tovarna upravlja vse ostalo.',
+      },
+      {
+        title: 'Vaše ostane: znamka, trg, stranka',
+        body: 'Pri sporazumu zasebne znamke tovarna proizvaja deske, znamka pa je vaša. Renomirani proizvajalci ne prodajajo na drobno lastnih desk na vašem trgu in ne prodajajo vašega oblikovanja po meri drugim. V ponudbi zahtevajte ekskluzivnost trga.',
+      },
+      {
+        title: 'Stroški: vzorec, kalup, priprava grafik',
+        body: 'Pričakujte tri vrste pristojbin: pristojbine za vzorce (pripravljeni v 7–12 dneh), stroške orodij, kadar je potreben nov kalup (minimum na ravni prostornine), in pripravo grafik za tisk. Večina tovarn stroške vzorca in kalupa dobropiše vašemu prvemu proizvodnemu naročilu.',
+      },
+      {
+        title: 'Od PO do gotove serije',
+        body: 'Tipičen potek zasebne znamke: akontacija 30% zažene proizvodnjo, proizvodnja serije se zaključi v 25–35 dneh po potrjenem PO in akontaciji, preostanek pa se poravna po odobreni seriji. V prvem naročilu predvidite proračun za celotno serijo.',
+      },
+    ],
+    faqs: [
+      { q: 'Kakšna je minimalna količina naročila desk SUP zasebne znamke?', a: 'Serije co-branding od 5–10 kosov, pilotne serije od 20–50 kosov in standardna prostornina zasebne znamke 90–100+ kosov na zvitek materiala 150 m; projekti s povsem lastnim kalupom se proizvajajo na ravni prostornine.' },
+      { q: 'Ali lahko pošljem lastni logotip in grafike?', a: 'Da — pošljite svoj logotip in grafike; tovarna pred proizvodnjo pripravi vizualni predogled, da odobrite barve, postavitev in obdelavo.' },
+      { q: 'Je moje oblikovanje SUP po meri izključno za mojo znamko?', a: 'Da, pri standardnih pogojih zasebne znamke. Zahtevajte klavzulo o ekskluzivnosti v kupnem sporazumu; tovarne kot naša vašega oblikovanja z znamko ne prodajajo naprej.' },
+      { q: 'Koliko časa traja naročilo SUP zasebne znamke?', a: 'Vzorci se odpošljejo v 7–12 dneh; proizvodnja serije se zaključi v 25–35 dneh po potrjenem PO in akontaciji. Za prvo celotno serijo predvidite 8–12 tednov.' },
+    ],
+    related: [
+      { label: 'Rešitve za SUP zasebne znamke', href: '/sl/solutions/private-label-sup' },
+      { label: 'Prebrskajte preizkušene platforme', href: '/sl/products/all-around' },
+      { label: 'Proizvodnja OEM / ODM', href: '/sl/oem-manufacturing' },
+      { label: 'Začnite projekt SUP po meri', href: '/sl/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'Nakup flot SUP za najem, letovišča in klube',
+    intro: [
+      'Kupci flot potrebujejo drugačne odgovore kot končni uporabniki: vzdržljivost na sejo, standardizirani rezervni deli, količine na ravni prostornine in dobavitelja, ki dostavlja sezono za sezono. Tukaj je, kaj načrtovati, preden naročite prvo floto.',
+    ],
+    sections: [
+      {
+        title: 'Standardizirajte eno ali dve specifikaciji',
+        body: 'Delovanje flote stoji na standardizaciji: ena velikost deske (običajno 10′6″–11′0″ × 32″) za večino gostov, en vzdržljiv komplet, en nabor rezervnih delov. To poenostavi popravila, usposabljanje osebja, shranjevanje in ponovna naročila. Uprite se skušnjavi nakupa desetih različnih modelov.',
+      },
+      {
+        title: 'Deske za intenzivno uporabo so drugačen izdelek',
+        body: 'Najemna deska opravi na desetine ur na sezono. Zahtevajte debelejše plasti PVC, ojačane bočne trakove in dodatke za težjo uporabo v primerjavi s potrošniškimi deskami. Vprašajte tovarno, kako se specifikacija flote razlikuje od potrošniške različice — prave tovarne imajo oboje.',
+      },
+      {
+        title: 'Uskladite količine s povpraševanjem',
+        body: 'Izračunajte velikost flote glede na vsakodnevno rotacijo in dolžino sezone: 20–30 desk oskrbuje majhen najemni punkt, 100+ obremenjeno letovišče ali klub. Od tovarne zahtevite napotke o količinah, usklajene z vašim vzorcem povpraševanja.',
+      },
+      {
+        title: 'Kupite rezervne dele skupaj s floto',
+        body: 'Naročite rezervne ventile, popravilne komplete, črpalke, varnostne vrvice in vesla v istem PO — zdaj stanejo malo na kos, sredi sezone pa jih je težko najti. Od tovarne zahtevite priporočeno razmerje rezervnih delov (običajno 5–10% velikosti flote za potrošni material).',
+      },
+      {
+        title: 'Naročajte pred sezono, ne med njo',
+        body: 'Proizvodnja traja 25–35 dni po potrjenem PO in akontaciji. Da bi imeli pomladi deske na plaži, potrdite naročila pozno jeseni, da proizvodnja steče pred sezono.',
+      },
+      {
+        title: 'Označite floto z znamko za višjo vrednost ob prodaji',
+        body: 'Deske flote lahko nosijo vaš logotip, sistem številčenja najemov in barvno kodiranje po velikosti. Sitotisk logotipov na serije 200+ kosov se izplača, flota z znamko pa hkrati služi kot marketing na vodi.',
+      },
+    ],
+    faqs: [
+      { q: 'Kateri SUP je najboljši za najemno floto?', a: 'Vsestranska deska 10′6″–11′0″ × 32″ z ojačano konstrukcijo je industrijski standard — stabilna za začetnike, vzdržljiva za vsakodnevno uporabo in enostavna za vzdrževanje.' },
+      { q: 'Koliko desek potrebuje najemna flota?', a: 'Načrtujte 20–30 desk za majhen najemni punkt, glede na rotacijo povečujte: 100+ kosov za obremenjena letovišča in klube. Rezervni deli naj predstavljajo 5–10% velikosti flote.' },
+      { q: 'Ali lahko deske flote nosijo naš logotip?', a: 'Da — sitotisk logotipov, številčenje najemov in barvno kodirane palube po velikosti so standardne prilagoditve, še posebej izplačljive od 200 kosov.' },
+      { q: 'Koliko časa traja naročilo flote?', a: 'Vzorci v 7–12 dneh, proizvodnja v 25–35 dneh po potrjenem PO in akontaciji — zato naročila flote oddajte dovolj zgodaj pred začetkom sezone.' },
+    ],
+    related: [
+      { label: 'Rešitve za letovišča in klube', href: '/sl/solutions/resort-sup' },
+      { label: 'Primer najemne flote', href: '/sl/projects/rental-fleet-multi-site' },
+      { label: 'Platforme, primerne za flote', href: '/sl/products/all-around' },
+      { label: 'Pogovor s projektnim specialistom', href: '/sl/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -8082,6 +8349,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'Купуване на SUP флотилии за наемане, курорти и клубове',
       intro:
         'Купувачите на флотилии се нуждаят от различни отговори от крайните потребители: издръжливост на сесия, стандартизирани резервни части, количества на ниво обем и доставчик, който доставя сезон след сезон. Ето какво да планирате, преди да поръчате първата си флотилия.',
+    },
+  ],
+  sl: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Kako izbrati svoj SUP',
+      intro:
+        'Izbira vaše prve napihljive deske SUP se v osnovi izvede glede na velikost deske, širino, konstrukcijo in vsebino kompleta. Tukaj je, kaj je pomembno — v preprostem jeziku.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Vodnik za veslanje za začetnike',
+      intro:
+        'Vse, kar potrebujete za svoje prve ure na vodi: napihovanje, prvi pokončni stan, osnovni zamah in kako ostati varen, medtem ko pridobivate samozavest.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Napihljiva ali trda deska',
+      intro:
+        'Dve družini konstrukcij zmagata v različnih scenarijih. Tukaj je poštena primerjava za rekreativne veslače, klube in ponudnike najema.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Nasveti za varnost na vodi',
+      intro:
+        'Varna seja je prijetna seja. Te osnove enako veljajo za jezera, reke in veslanje ob obali.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Kako izbrati tovarno OEM za deske SUP po meri',
+      intro:
+        'Nakup napihljivih veslaških desk pod lastno znamko se v osnovi izvede na eni odločitvi: kateri tovarni boste zaupali svojo prvo serijo. Tukaj je, kako oceniti proizvajalca desk SUP po meri, preden pošljete PO.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'SUP zasebne znamke: kaj od tovarne dejansko dobite',
+      intro:
+        'Zasebna znamka je najhitrejša pot do zagona znamke SUP: vaš logotip na preizkušeni platformi, brez stroškov in tveganja načrtovanja deske iz nič. Tukaj je, kaj sodelovanje s proizvajalcem desk SUP po meri dejansko vključuje.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'Nakup flot SUP za najem, letovišča in klube',
+      intro:
+        'Kupci flot potrebujejo drugačne odgovore kot končni uporabniki: vzdržljivost na sejo, standardizirani rezervni deli, količine na ravni prostornine in dobavitelja, ki dostavlja sezono za sezono. Tukaj je, kaj načrtovati, preden naročite prvo floto.',
     },
   ],
 }

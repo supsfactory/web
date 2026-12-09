@@ -1,0 +1,176 @@
+meta:
+  title: 'Zaženite svojo znamko SUP s poskusnim naročilom z nizkim MOQ | iSupfactory'
+  description: 'Zaženite znamko napihljivih SUP s poskusnim naročilom z nizkim MOQ: vzorci v 7–12 dneh, pilotne serije 20–50 desk, proizvodnja v 25–35 dneh. Znamčenje in QC urejena.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'start a SUP brand'
+    - 'SUP brand launch'
+    - 'low MOQ SUP'
+    - 'SUP trial order'
+    - 'startup SUP brand'
+    - 'small batch SUP branding'
+    - 'inflatable SUP private label'
+
+hero:
+  tagline: 'Za nove in rastoče znamke SUP'
+  title: 'Zaženite svojo znamko SUP s poskusnim naročilom z nizkim MOQ'
+  subtitle: 'Za zagon znamke SUP ne potrebujete kontejnerja. Preverite svojo desko, grafike in trg z enim samim vzorcem, nato preizkusite prodajo s poskusnim naročilom 20–50 desk — šele preden se zavežete do polnih proizvodnih količin. Znamčenje, nadzor kakovosti in izvozna logistika so urejeni s strani Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Začnite svoj zagon z vzorcem
+      href: /contact#custom-oem
+    - text: Poglejte celoten okvir MOQ in rokov
+      href: /sup-oem-moq-lead-time
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Da — znamko napihljivih SUP lahko zaženete s poskusnim naročilom z nizkim MOQ. Vstopna točka je stopnjevana in ne vse-ali-nič: najprej naročite 1–2 vzorca (pripravljena v 7–12 dneh), da zamrznete svoj trup, grafike in pakiranje; nato oddajte poskusno naročilo 20–50 desk (proizvodnja v 25–35 dneh) za preizkus realne prodaje; nazadnje preidite na standardne serijske količine 90–100+ desk na 150 m zvitek drop-stitch tkanine, ko je format dokazan. Skupno znamčenje majhnih serij začne že pri 5–10 kosih za ponudnike, ki želijo znamčne deske brez kakršne koli razvojne stopnje. Vaš prvi kontejner pride šele takrat, ko to dopuščajo podatki.'
+  verified: 'september 2026'
+
+trial_included:
+  tagline: Kaj poskusno naročilo pokriva
+  title: 'Vse, kar zagon potrebuje, brez režijskih stroškov'
+  subtitle: 'Poskusno naročilo ni pomanjšan račun — to je isti tovarniški proces, dimenzioniran za znamko v zagonu. To je vsebina vsakega poskusnega programa.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: B
+      icon_bg: blue
+      title: 'Platforma in konstrukcija deske'
+      desc: 'Na terenu preizkušeni trupi touring in all-around s konstrukcijo drop-stitch, fuzija trislojnega robnega pasu in togostjo 12–15 PSI — iste platforme, ki jih uporabljajo naši serijski kupci, v standardnih velikostih od 10 ft do 11 ft 6 in.'
+    - icon: L
+      icon_bg: green
+      title: 'Vaše znamčenje, zares uporabljeno'
+      desc: 'Grafično oblikovanje po celotni površini, digitalno ali sitotisk, EVA oprijemalna podloga z vašim logotipom in sekundarno znamčenje na premcu ali stranskih robovih. Skupno znamčenje majhnih serij uporablja osrednje znamčenje iSupfactory z vašim logotipom na premcu ali robovih.'
+    - icon: P
+      icon_bg: purple
+      title: 'Možnosti pakiranja, ki se prilagajajo'
+      desc: 'Začnite z generičnimi kartoni in nalepkami črtne kode, pozneje preidite na petplastne maloprodajne škatle z vašo znamko v polni barvi. Pakiranje po meri ima neodvisno minimalno nakupno količino; odvečne škatle se shranijo in sprostijo po urniku.'
+    - icon: Q
+      icon_bg: orange
+      title: 'Tovarniški nadzor kakovosti'
+      desc: 'Vsaka deska gre skozi isti 100-točkovni checklist sestavljanja in 24-urno preskušanje tlaka in zrakotesnosti (zadrževanje 18,0 PSI, samodejna zavrnitev nad padcem 0,50 PSI), ki velja za vsako naročilo, vzorec ali kontejner.'
+    - icon: D
+      icon_bg: blue
+      title: 'Izvoz in dokumentacija'
+      desc: 'Dokumentacija o skladnosti CE, ISO 9001, BSCI, REACH in RoHS, izvozno pakiranje in koordinacija pomorskega prevoza v 50+ držav — od vzorca ene deske do celotnih programov.'
+    - icon: T
+      icon_bg: green
+      title: 'Časovnica, okrog katere lahko načrtujete'
+      desc: 'Vzorci v 7–12 dneh, poskusna proizvodnja v 25–35 dneh po potrjenem PO in pologu ter potrjeni proizvodni termini za predsezonska naročila — da zagon pristane v sezoni in ne za njo.'
+
+trial_steps:
+  tagline: Načrt zagona
+  title: 'Od ideje do prve prodaje v šestih vratih'
+  subtitle: 'Tipičen prvi zagon traja 8–12 tednov od predloga do dostavljenega poskusnega naročila z uporabo obstoječih platform — dlje, ko trup po meri doda razvoj kalupa. Vsaka vrata imajo datum, ki se ga dogovorite vnaprej.'
+  steps:
+    - step: 'Vrata 1'
+      title: 'Predlog izdelka in inženirski pregled (dnevi 0–2)'
+      desc: 'Delite ciljni model deske, količino naročila, grafike in namen pakiranja. Inženirski pregled se zaključi v enem delovnem dnevu, NDA pa je na voljo, preden delite lastniške specifikacije.'
+    - step: 'Vrata 2'
+      title: 'Specifikacija, MOQ in ponudba (dnevi 3–7)'
+      desc: 'Ponudba po postavkah z natančnim izračunom MOQ, stroški vzorcev in segmenti rokov. Stroški vzorcev se ob podpisu pogodbe uparijo z vašim proizvodnim naročilom.'
+    - step: 'Vrata 3'
+      title: 'Vzorci v 7–12 dneh'
+      desc: '1–2 fizični deski preverita togost trupa, teksturo EVA podloge, natančnost grafik in opremljenost z dodatki. Desko preizkusite, preden se zavežete do česa koli drugega.'
+    - step: 'Vrata 4'
+      title: 'Poskusno naročilo 20–50 desk (25–35 dni)'
+      desc: 'Proizvodnja na obstoječih platformah trupov s standardnimi materiali in poenostavljenim pakiranjem — minimalno poslovno preverjanje, ki odraža realne razmere zaloge.'
+    - step: 'Vrata 5'
+      title: 'Okno prodaje in povratnih informacij'
+      desc: 'Pomembna vrata so na vašem trgu, ne v naši tovarni: najemniki in stranke potrdijo format deske, grafike in cenovni razred, preden povečate obseg.'
+    - step: 'Vrata 6'
+      title: 'Povečanje na serijske količine (90–100+ desk)'
+      desc: 'Ko je format dokazan, standardne serije na 150 m zvitkih prinesejo polno proizvodno učinkovitost, znamčno pakiranje in volumen cene. Kontejnerski program je cilj, ne pogoj.'
+
+trial_budget:
+  tagline: Indikativni cenovni razredi
+  title: 'Koliko stane zagon — referenčni cenovni razredi'
+  subtitle: 'Indikativni referenčni razredi, EXW Qingdao (Kitajska), za standarden trup touring ali all-around v standardnih velikostih. Končna ponudba je odvisna od oblike trupa, PVC, pokritosti grafik, pakiranja, dodatkov in količine — potrdi se glede na vašo konfiguracijo pred kakršno koli zavezanostjo.'
+  headers:
+    stage: Faza naročila
+    price: Referenčna cena na desko
+    notes: Opombe
+  rows:
+    - stage: 'Vzorci (1–2 deski)'
+      price: 'USD 250–350'
+      notes: 'Fizični vzorec z vašimi grafikami. Stroški vzorcev se ob podpisu pogodbe uparijo s proizvodnim naročilom.'
+    - stage: 'Poskusno / pilotno naročilo (20–50 desk)'
+      price: 'USD 180–260'
+      notes: 'Obstoječe platforme trupov, standardni materiali in poenostavljeno pakiranje. Standardna pot zagona z nizkim MOQ.'
+    - stage: 'Standardna količina (90–100+ desk na 150 m zvitek)'
+      price: 'USD 150–220'
+      notes: 'Polni 150 m zvitki tkanine, možnosti PVC po meri Pantone, znamčno pakiranje in volumen cene.'
+    - stage: 'Trup in orodja po meri (dodatek)'
+      price: 'Ponudba po projektu'
+      notes: 'Trup po meri doda 15–20 dni razvoja kalupa v okviru celotnega urnika; orodja se razčlenijo po postavkah in ponudijo enkrat.'
+
+derisk:
+  tagline: Zagon brez tveganja
+  title: 'Štirje načini, kako poskusno naročilo zmanjša tveganje zagona'
+  subtitle: 'Večina zagonov novih znamk padne zaradi zaloge in ne zaradi kakovosti izdelka. Poskusno naročilo je zasnovano tako, da izključi izogibljive napake.'
+  features:
+    - icon: I
+      icon_bg: blue
+      title: 'Brez težke zavezanosti do zaloge'
+      desc: 'Vaša izpostavljenost v prvi sezoni ostane pod 50 deskami. Če format potrebuje prilagoditev, jo izvedete pred velikim stroškom in ne za njim.'
+    - icon: C
+      icon_bg: green
+      title: 'Denarni tok ostane obvladljiv'
+      desc: 'Manjša naročila pomenijo manjše akontacije, stopnjevana plačila in brez vezanega kapitala v skladišču. Volumen cena počaka, dokler ni zares zaslužena.'
+    - icon: Q
+      icon_bg: purple
+      title: 'Kakovost se nikoli ne zmanjša'
+      desc: 'Poskusno naročilo 20 desk gre skozi isti 100-točkovni checklist in preskušanje tlaka kot kontejnerski program — brez kompromisov tipa »preizkusi pred kakovostjo«.'
+    - icon: G
+      icon_bg: orange
+      title: 'Zagotovljena pot do povečanja obsega'
+      desc: 'Vsako poskusno naročilo nosi potrjeno pot do količine: pridržana upoštevanja vzorcev, zamrznjene grafike in BOM ter proizvodni termini, rezervirani za vašo nadaljnjo serijo.'
+
+scale_path:
+  tagline: Po poskusu
+  title: 'Kaj pride po uspešnem poskusnem naročilu'
+  subtitle: 'Poskusno naročilo je premišljeno zasnovano kot prvi korak daljšega odnosa. To je pot, ki se je dogovorimo, preden se odpošlje prva deska.'
+  steps:
+    - step: 'Faza 1'
+      title: 'Poskusno naročilo dostavljeno in pregledano'
+      desc: '20–50 desk prispe v sezoni, podatki o prodaji se vrnejo iz vašega kanala — najem, maloprodaja ali neposredna prodaja.'
+    - step: 'Faza 2'
+      title: 'Povratne informacije in izboljšave'
+      desc: 'Barvne kombinacije, grafike, pakiranje in mešanica dodatkov se prilagodijo realnemu tržnemu odzivu. Grafike in BOM se zamrznejo za nadaljevanje.'
+    - step: 'Faza 3'
+      title: 'Serijska proizvodnja (90–100+ desk)'
+      desc: 'Standardne serije na 150 m zvitkih s polno proizvodno učinkovitostjo, znamčnim maloprodajnim pakiranjem in volumen ceno — upoštevanja vzorcev že uporabljena.'
+    - step: 'Faza 4'
+      title: 'Programi v obsegu kontejnerjev'
+      desc: 'Programi 300+ desk z stopnjevanimi pošiljkami, materiali Pantone po meri in celotno razvojno verigo — ista tovarna, zdaj v polnem obsegu.'
+
+trial_faqs:
+  tagline: Pogosta vprašanja
+  title: 'Pogosto zastavljena vprašanja o zagonu s poskusnim naročilom'
+  items:
+    - q: 'Ali lahko znamko SUP res zaženem brez kontejnerskega naročila?'
+      a: 'Da. Vstopna točka je stopnjevana: 1–2 vzorca preverita desko (pripravljena v 7–12 dneh), poskusno naročilo 20–50 desk preveri trg (proizvodnja v 25–35 dneh), serijske količine 90–100+ desk pa sledijo šele, ko prodaja dokaže format. Skupno znamčenje majhnih serij začne že pri 5–10 kosih, če želite znamčne deske brez kakršne koli razvojne stopnje.'
+    - q: 'Kako dolgo traja celoten zagon od začetka do konca?'
+      a: 'Z uporabo obstoječih platform trupov tipičen prvi zagon traja 8–12 tednov od predloga izdelka do dostavljenega poskusnega naročila: vzorci v 7–12 dneh, poskusna proizvodnja v 25–35 dneh po potrjenem PO in pologu. Trup po meri doda 15–20 dni razvoja kalupa.'
+    - q: 'Kaj cena vključuje — in kaj ne?'
+      a: 'Referenčni razredi so EXW Qingdao za same deske, vključno z uporabo znamčenja in standardnim QC. So indikativni: končna ponudba se potrdi glede na vašo konfiguracijo — trup, PVC, pokritost grafik, pakiranje in dodatki — pred kakršno koli zavezanostjo. Prevoz, carine in izpostava na destinaciji se ponudijo ločeno.'
+    - q: 'Ali moram za svoj logotip na deskah kupiti 100 ali 500 desk?'
+      a: 'Ne. Skupno znamčenje majhnih serij da vaš logotip na premec ali stranske robove že od 5–10 kosov, poskusna naročila 20–50 desk pa podpirajo uporabo polnih grafik v isti kakovosti kot serijska proizvodnja. S količino se spremeni cena na kos, ne razpoložljivost.'
+    - q: 'Kaj se zgodi, če želim po poskusu spremeniti oblikovanje?'
+      a: 'Spremembe med poskusom in serijo so normalne in zaželene — to je smisel poskusa. Barvne kombinacije, grafike, pakiranje in dodatki se na novo ocenijo glede na novo konfiguracijo, nato zamrznejo s podpisom grafik in BOM pred serijsko proizvodnjo. Stroški kalupov za sitotisk se pri ponovnih naročilih z enakimi dimenzijami grafike ne zaračunajo.'
+    - q: 'Ali podpišete NDA, preden delim svoje oblikovanje?'
+      a: 'Da. Sporazum o nerazkrivanju je na voljo, preden delite lastniške tehnične specifikacije ali grafike. Izdelujemo izključno pod znamkami naših strank in jih nikoli ne konkuriramo na nobenem trgu — isti pravilnik velja za vzorec ene deske kot za kontejnerski program.'
+
+cta:
+  title: 'Pripravljeni zagnati svojo znamko SUP?'
+  subtitle: 'Pošljite nam svoj ciljni model deske, količino prve sezone in ideje za znamčenje. Potrdili bomo natančno pot vzorca in poskusa s postaviziranimi stroški in urnikom po dnevih — brez zavezanosti do vašega podpisa.'
+  actions:
+    - variant: primary
+      text: Začnite svoj zagon
+      href: /contact#custom-oem
+    - text: Najprej razumite MOQ in rok SUP po meri
+      href: /sup-oem-moq-lead-time
+    - text: Vodnik za prilagodljivo znamčenje in MOQ
+      href: /oem-moq-guide
+    - text: Preverite tovarno in sistem kakovosti
+      href: /oem-trust-assurance

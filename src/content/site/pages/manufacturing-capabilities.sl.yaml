@@ -1,0 +1,125 @@
+meta:
+  title: 'Proizvodne zmožnosti SUP | Tovarna napihljivih veslaških desk'
+  description: 'Proizvodne zmožnosti SUP v Qingdaju: lastno inženirstvo trupov (0,1 mm), obdelava drop-stitch, RF varjenje, tiskanje, izdelava kalupov, 100-točkovna QC in 120 000+ desk na leto.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Proizvodne zmožnosti
+  title: 'Proizvodne zmožnosti SUP'
+  subtitle: 'Vsak proces — inženirstvo trupov, obdelava drop-stitch jedra, RF varjenje, tiskanje, izdelava kalupov, sestavljanje, preskušanje in pakiranje — poteka v našem obratu s površino 12 500 m² v Qingdaju, zato ena odgovorna ekipa popelje vaš projekt od prve risbe do odposlanega kontejnerja.'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Proizvodnja SUP je v celoti lastna v našem obratu v Qingdaju: oblikovanje trupov in dimenzionalno inženirstvo s CNC natančnostjo 0,1 mm; obdelava materiala drop-stitch in RF varjenje na 4 avtomatiziranih linijah; tiskanje grafik; izrez EVA podlog; izdelava kalupov po meri (+15–20 dni za nove oblike); sestavljanje po 100-točkovnem checklistu; in 24-urni preskus zadrževanja tlaka 18,0 PSI s samodejnim zavrnitvijo nad padcem 0,50 PSI. Letna zmogljivost je 120 000+ desk (~10 000/mesec) iz 4 specializiranih delavnic s 350+ delavci, odposlanih v 50+ držav pod vašo znamko.'
+  verified: 'september 2026'
+
+capabilities:
+  tagline: Lastne zmožnosti
+  title: 'Skupine zmožnosti, vsaka izvedena v hiši'
+  subtitle: 'Vsaka spodnja zmožnost se izvaja znotraj tovarne, kar krajša rok, zaklene nadzor kakovosti v vsak korak in ohrani vašo specifikacijo na enem mestu.'
+  groups:
+    - title: Oblikovanje in inženirstvo
+      items:
+        - 'Oblikovanje trupov in dimenzionalno inženirstvo'
+        - 'CNC natančnost 0,1 mm'
+        - 'Oblikovanje kalupov in orodij po meri'
+        - 'Pakiranje in maloprodajne grafike'
+    - title: Proizvodnja
+      items:
+        - 'Obdelava drop-stitch jedra'
+        - 'RF varjenje 15 kW (4 avtomatizirane linije)'
+        - 'Tiskanje grafik in grafično oblikovanje'
+        - 'Izrez EVA podlog'
+        - 'Sestavljanje in dokončanje desk'
+        - 'Kompletiranje dodatkov'
+    - title: Kakovost in skladnost
+      items:
+        - '100-točkovni checklist sestavljanja'
+        - '18,0 PSI · 24-urno zadrževanje tlaka'
+        - 'Vzorčenje ISO 2859-1 raven II'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10-letna sledljivost serij'
+    - title: Storitve in logistika
+      items:
+        - 'Prototipni vzorci v 7–12 dneh'
+        - 'Proizvodnja v 25–35 dneh'
+        - 'Kalupi po meri v +15–20 dneh'
+        - 'FOB Qingdao · CIF · DDP v 50+ držav'
+
+table:
+  headers:
+    capability: Zmožnost
+    in_house: V hiši
+    standard: Kaj standard vključuje
+  rows:
+    - capability: 'Oblikovanje trupov in dimenzionalno inženirstvo'
+      in_house: 'Da — lastna inženirska ekipa'
+      standard: 'Inženirsko obdelano in preverjeno pred izdelavo orodij; CNC natančnost 0,1 mm za kalupe in rezanje'
+    - capability: 'Obdelava materiala drop-stitch'
+      in_house: 'Da — lastna proizvodnja jedra'
+      standard: 'Obseg gostote drop-stitch 12–15 PSI, gnezdenje optimizirano po velikosti deske'
+    - capability: 'RF varjenje in konstrukcija šivov'
+      in_house: 'Da — v hiši'
+      standard: 'Kapaciteta RF varjenja 15 kW na 4 avtomatiziranih proizvodnih linijah'
+    - capability: 'Tiskanje grafik in grafično oblikovanje'
+      in_house: 'Da — lastno oblikovanje in tisk'
+      standard: 'Neomejene palete, grafike čez celo površino, podpora grafičnega oblikovanja s strani tovarniške ekipe'
+    - capability: 'Izrez EVA oprijemalnih podlog'
+      in_house: 'Da — v hiši'
+      standard: 'Specifikacija podlog 45–55 Shore C, palube in logotipi izrezani po meri'
+    - capability: 'Kalupi in orodja po meri'
+      in_house: 'Da — lastna kalupna delavnica'
+      standard: 'Orodja za novo obliko dodajo 15–20 dni; kalupi ostanejo v lasti tovarne, razen če ni dogovorjeno drugače'
+    - capability: 'Sestavljanje in dokončanje desk'
+      in_house: 'Da — v hiši'
+      standard: '100-točkovni checklist sestavljanja; ročaji, D-obroči in dodatki nameščeni po specifikaciji'
+    - capability: 'Preskušanje tlaka in obremenitve'
+      in_house: 'Da — lastna preskusna postaja'
+      standard: '24-urno zadrževanje tlaka 18,0 PSI, samodejna zavrnitev nad padcem 0,50 PSI'
+    - capability: 'Končna inšpekcija in sledljivost'
+      in_house: 'Da — lastna ekipa QC'
+      standard: 'Vzorčenje ISO 2859-1 raven II; 10-letna sledljivost serij v ERP po serijski številki'
+    - capability: 'Pakiranje in izvoz'
+      in_house: 'Lastno kompletiranje + certificirana logistika'
+      standard: 'Maloprodajne škatle, morsko vredno izvozno pakiranje in serijske oznake pod vašo znamko'
+
+faq_section:
+  tagline: Pogosta vprašanja
+  title: Vprašanja o proizvodnih zmožnostih SUP
+  questions:
+    - q: Kateri proizvodni procesi so v hiši?
+      a: 'Vsi ključni procesi so v hiši: inženirstvo trupov, obdelava drop-stitch jedra, RF varjenje, tiskanje, izrez EVA, sestavljanje, preskušanje in pakiranje. Dodatki in nekatere surovine prihajajo od certificiranih dobaviteljev; končno kompletiranje poteka v hiši za popolno sledljivost.'
+    - q: Kakšna je vaša proizvodna zmogljivost?
+      a: '120 000+ desk na leto (približno 10 000/mesec) na 4 avtomatiziranih linijah in v 4 specializiranih delavnicah obrata s površino 12 500 m² s 350+ delavci.'
+    - q: Kateri MOQ velja za te zmožnosti?
+      a: 'Standardna serijska proizvodnja 90–100+ kosov na odobreno konfiguracijo (en 150 m zvitek drop-stitch tkanine); pilotne serije začnejo pri 20–50 kosih na obstoječih platformah; naročila samo z logotipom od 5–10 kosov.'
+    - q: Katere roke moramo načrtovati?
+      a: 'Prototipni vzorci v 7–12 dneh; proizvodnja 25–35 dni po potrjenem PO in pologu; razvoj kalupa po meri doda 15–20 dni za orodja.'
+    - q: Kako se zmožnosti prevedejo v kakovost?
+      a: 'Vsak proces napaja 7-stopenjski sistem kakovosti: 100-točkovni checklist sestavljanja, 24-urno zadrževanje tlaka 18,0 PSI s samodejno zavrnitvijo nad padcem 0,50 PSI, vzorčenje ISO 2859-1 raven II in 10-letna sledljivost serij v ERP.'
+
+cta:
+  title: 'Poglejte, katere zmožnosti ustrezajo vašemu projektu'
+  subtitle: 'Pošljite svoj predlog izdelka — inženirski pregled in ponudba, prilagojena zmožnostim, v enem delovnem dnevu.'
+  actions:
+    - variant: primary
+      text: Zahtevajte proizvodno ponudbo
+      href: /contact#custom-oem
+    - text: Sprehodite se po tovarni
+      href: /factory
+    - text: Proizvodni proces tovarne
+      href: /factory/process
+    - text: Zmogljivost tovarne in roki
+      href: /factory/capacity
+    - text: Kakovost in preskušanje
+      href: /quality
+    - text: Center dokazov — tovarniški dokazi
+      href: /proof-center
+    - text: Proizvodnja OEM in ODM
+      href: /oem-manufacturing

@@ -1,0 +1,114 @@
+meta:
+  title: 'Začnite svoj projekt SUP — od briefa do dostavljenih desk | iSupfactory'
+  description: 'Začnite svoj projekt SUP po meri: pošljite brief, pridobite varstvo z NDA, vzorce prejmete v 7–12 dneh, jih odobrite in povečajte v proizvodnjo. Korak za korakom s časovnico.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Začnite tukaj'
+  title: 'Začnite svoj projekt SUP'
+  subtitle: 'Ne glede na to, ali uvajate novo blagovno znamko, širite linijo izdelkov ali iščete deske z znamko za svoje poslovanje — vsak projekt se začne enako: projektni brief, NDA, vzorec in jasna pot do proizvodnje. To se zgodi po kliku "Začni".'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektni brief
+      href: /contact#project-brief
+    - text: Oglejte si, kako potek postopka deluje
+      href: /how-it-works
+
+answer:
+  label: 'Kaj sledi'
+  text: 'Ko pošljete projektni brief, odgovor prejmete v enem delovnem dnevu. NDA je na voljo, preden delite kakršne koli lastniške podrobnosti. Inženiring pregleda vaš brief in vrne podrobno ponudbo po postavkah z MOQ, stroški vzorcev in časovnico po kontrolnih točkah — običajno 7–12 dni za vzorce in 6–8 tednov za prvo proizvodnjo od potrjenega PO. Stroški vzorcev se vam prištejejo k proizvodnemu naročilu. Brez obveznosti, dokler ne podpišete.'
+  verified: 'september 2026'
+
+process_steps:
+  tagline: Postopek
+  title: 'Od briefa do dostavljenih desk — pet korakov'
+  subtitle: 'Vsak korak ima določeno časovnico, dokumentiran rezultat in kontrolno točko za nadaljevanje/ustavitev. Nadaljujete samo, ko ste pripravljeni.'
+  steps:
+    - step: 'Korak 1'
+      title: 'Pošljite svoj projektni brief'
+      desc: 'Povejte nam o svoji deski — ciljne specifikacije, količina, zahteve skladnosti in časovnica. Izpolnitev briefa vzame 5–10 minut. Če niste prepričani o vsaki podrobnosti, delite tisto, kar imate, ostalo bomo vodili mi. NDA je na voljo, preden delite lastniške dizajne.'
+    - step: 'Korak 2'
+      title: 'NDA in pregled izvedljivosti (1–5 dni)'
+      desc: 'NDA podpišemo na željo, nato inženiring pregleda vaš brief glede na proizvodne zmožnosti, razpoložljivost materialov in obseg skladnosti. Prejmete podrobno ponudbo po postavkah z izračunom MOQ, stroški vzorcev in časovnico po kontrolnih točkah.'
+    - step: 'Korak 3'
+      title: 'Vzorec in odobritev (7–21 dni)'
+      desc: '1–2 fizični deski, izdelani po vaši specifikaciji. Vi ju preizkusite in ocenite — togost trupa, natančnost grafike, prileganje dodatkov. Prilagoditve se zapišejo v revidirani BOM. Zamrznjeni vzorec postane proizvodni referenčni vzorec. Stroški vzorcev se prištejejo k proizvodnji.'
+    - step: 'Korak 4'
+      title: 'Načrtovanje predproizvodnje (7 dni)'
+      desc: 'Nabava materialov, priprava orodja, potrditev embalaže in rezervacija proizvodnega termina. Vsi materiali se ob prihodu pregledajo glede na zamrznjeni BOM. Proizvodni urnik z datumi QC kontrolnih točk se izda pred začetkom proizvodnje.'
+    - step: 'Korak 5'
+      title: 'Proizvodnja, QC in odprema (4–6 tednov)'
+      desc: 'Proizvodnja poteka skozi sistem 7 kontrolnih točk inšpekcije z merili uspeh/poraz na vsaki točki. Embalaža izvoznega razreda, dokumentacija skladnosti in koordinacija pomorskega prevoza v 50+ držav. Pregled po dostavi zabeleži izboljšave za naslednje naročilo.'
+
+collaboration_types:
+  tagline: Izberite svojo pot
+  title: 'Trije načini sodelovanja z iSupfactory'
+  subtitle: 'Vsak projekt poteka skozi enak postopek — spremenita se le obseg inženiringa in mesto lastništva IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM proizvodnja'
+      desc: 'Vi priskrbite dizajn. Mi izdelujemo po vaši specifikaciji. Vse IP imate vi. Najbolje za blagovne znamke s preizkušeno geometrijo deske.'
+      link_label: 'Oglejte si podrobnosti OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM razvoj'
+      desc: 'Vi priskrbite brief. Mi razvijemo desko. Prilagojena platforma z vašo znamko. Najbolje za blagovne znamke, ki vstopajo na trg brez lastnega dizajna.'
+      link_label: 'Oglejte si podrobnosti ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Private label / co-branding'
+      desc: 'Vaša blagovna znamka na preizkušeni platformi. Brez faze inženiringa. Že od 5–10 kosov. Najbolje za operaterje in distributerje.'
+      link_label: 'Oglejte si možnosti private label'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Kaj pripraviti pred briefom'
+  body: |
+    Popoln brief pospeši postopek. To pomaga:
+
+    - **Specifikacije deske** — ciljna dolžina, širina, debelina, teža veslača, namembnost. Dimenzije referenčne deske ali modeli konkurence so uporabni.
+    - **Dizajnerske datoteke** — vektorska grafika (AI, SVG, PDF) za grafike in logotipe. Če niso pripravljene, za začetno oceno izvedljivosti služijo mood boardi ali referenčne slike.
+    - **Količina in časovnica** — ciljna količina in razpored sezone. Za začetek zadostuje že grob razpon ("20–50 desk do marca").
+    - **Zahteve skladnosti** — ciljni trgi in morebitne posebne certifikacijske zahteve onkraj CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Okvir proračuna** — indikativen proračun na desko ali ciljna skupna nabavna cena nam pomaga priporočiti pravo platformo.
+
+    **Ničesar nimate pripravljenega?** Pošljite tisto, kar imate. Ostalo bomo vodili mi.
+
+faqs:
+  tagline: Pogosta vprašanja
+  title: 'Začetek projekta SUP — pogosto zastavljena vprašanja'
+  items:
+    - q: 'Katero je minimalno naročilo za začetek?'
+      a: 'Vstopna točka je stopnjevana: najprej 1–2 vzorca (7–12 dni), poskusno naročilo 20–50 desk (25–35 dni), nato standardne serije 90–100+ desk po odobreni konfiguraciji. Private label co-branding se začne že pri 5–10 kosih brez faze razvoja.'
+    - q: 'Kako dolgo traja, da dobim vzorce?'
+      a: 'Fizični vzorci se izdelajo v 7–12 dneh od potrjene specifikacije in akontacije. Z obstoječimi platformami trupov celoten cikel od briefa do dostavljenega poskusnega naročila običajno traja 8–12 tednov. Trup po meri doda 15–20 dni razvoja kalupa.'
+    - q: 'Je moj dizajn zaščiten?'
+      a: 'Da. NDA je na voljo takoj — preden delite kakršne koli lastniške informacije. Izdelujemo izključno pod blagovnimi znamkami naših strank in se z njimi nikoli ne tekmujemo. Vse tehnične datoteke se hranijo v sistemih z nadzorom dostopa in sledljivostjo sprememb.'
+    - q: 'Kaj zahteva obrazec projektnega briefa?'
+      a: 'Brief zahteva vrsto vašega poslovanja, ime podjetja, ciljne specifikacije deske, obseg količine naročila, časovnico in morebitne zahteve skladnosti. Izpolnitev vzame približno 5–10 minut. Priložite lahko dizajnerske datoteke (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) do 10 MB. Če pri kakšnem polju niste prepričani, ga preskočite — sledili bomo sami.'
+    - q: 'Kaj se zgodi, ko pošljem brief?'
+      a: 'Odgovor prejmete v enem delovnem dnevu. Inženiring pregleda vaš brief in vrne podrobno ponudbo po postavkah z MOQ, stroški vzorcev in časovnico po kontrolnih točkah. Nobena obveznost ni potrebna, dokler ne pregledate in podpišete pogodbe. Stroški vzorcev se vam prištejejo k proizvodnemu naročilu.'
+
+cta:
+  title: 'Pripravljeni na začetek?'
+  subtitle: 'Pošljite svoj projektni brief — specifikacije deske, količina in časovnica — mi bomo potrdili izvedljivost, izdelali vzorce in dostavili proizvodni urnik z dokumentiranim QC v vsakem koraku.'
+  actions:
+    - variant: primary
+      text: Začnite svoj projektni brief
+      href: /contact#project-brief
+    - text: Preberite celoten vodnik po uvajanju
+      href: /oem-onboarding-guide
+    - text: Preverite tovarno in sistem kakovosti
+      href: /proof-center

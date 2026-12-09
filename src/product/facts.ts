@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -554,6 +554,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18,0 PSI · задържане 24 ч',
     pressureReject: 'спад на налягането >0,50 PSI/24 ч (автоматично отхвърляне)',
+  },
+  sl: {
+    moq: {
+      existingPlatform: '5–10 kosov (samo logotip na obstoječi obliki, isti zvitek materiala)',
+      trialStandard: '20–50 kosov (lastna grafika ali manjša sprememba specifikacije, isti zvitek materiala)',
+      standardRun: '90–100+ kosov na odobreno konfiguracijo, glede na zahteve za zvitek materiala in embalažo',
+      customMould: '90–100+ kosov (nova oblika zahteva lasten kalup; izdelava orodij doda 15–20 dni)',
+    },
+    leadTime: '25–35 dni',
+    leadTimeDetail: '25–35 dni od potrjenega PO in akontacije; razvoj lastnega kalupa doda 15–20 dni za izdelavo orodij.',
+    sampleTime: '7–12 dni',
+    annualCapacity: '120 000+ kosov',
+    ndaWindow: '4 delovne ure',
+    assemblyChecklist: '100',
+    pressureTest: '18,0 PSI · vzdrževanje 24 h',
+    pressureReject: 'padec tlaka >0,50 PSI/24 h (samodejna zavrnitev)',
   },
 }
 

@@ -1,0 +1,102 @@
+meta:
+  title: 'Prototipna delavnica SUP — izdelava vzorčnih desk'
+  description: 'Od modela CAD do preskušene vzorčne deske v 7–12 dneh. Naša prototipna delavnica izdeluje, preskuša in validira vzorce SUP po meri. Začnite svoj prototipni projekt danes.'
+  dateModified: '2026-08'
+back_text: 'Nazaj v center R&D'
+home_label: 'Domov'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Model CAD spremenimo v vozno, preskušeno vzorčno desko v 7–12 dneh: prototipiranje napihljive deske, vožnje po jezeru z valovi, ponovitve robov in premca, nato zaveza proizvodnih orodij. Kalupi po meri v celoti zahtevajo 15–20 dni izdelave orodij poleg standardnega roka serijske proizvodnje 25–35 dni.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Prototipna delavnica'
+  subtitle: 'Od modela CAD do preskušene vzorčne deske — izdelana, opremljena in dokazana'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Izdelava desk SUP v prototipni delavnici Vatrad'
+
+intro: 'Model CAD, ne glede na to, kako podroben je, ne more pokazati, kako se bo deska dejansko odzivala, dokler ni napihnjena, da stojimo na njej in z njo veslamo. Zato je naša prototipna delavnica zasnovana tako, da inženirske podatke čim hitreje in natančneje pretvori v fizično, vozno desko. Vsak nov model {SITE.name} — in vsaka pomembnejša izdelava po meri — poteka skozi to delavnico, preden se zavežejo proizvodna orodja.'
+
+content_html: |
+  <h2>Kje oblikovanje postane resničnost</h2>
+  <p>Delavnica je opremljena za sočasno izdelavo panelov, drop-stitch jeder in robov. Ta vzporedni potek dela skrajša rok prototipa na 7–12 dni od inženirske sprostitve. Ko vaša aplikacija zahteva specializirano rešitev, lahko od koncepta do validacije na vodi pridemo v manj kot treh tednih.</p>
+
+  <h2>Zmožnosti delavnice</h2>
+  <table>
+    <thead><tr><th>Delovna postaja</th><th>Oprema</th><th>Namen</th></tr></thead>
+    <tbody>
+      <tr><td>Rezanje panelov</td><td>CNC rezalnik tkanin, programska oprema za razporeditev, knjižnica vzorcev panelov</td><td>Natančno rezanje panelov palube, trupa in robov za katero koli velikost deske</td></tr>
+      <tr><td>Sestavljanje jedra</td><td>Laminacijska miza jedra drop-stitch, valjčki za nanašanje lepila</td><td>Lepljenje jedra drop-stitch med PVC ovojnicami z enakomernim nanosom lepila</td></tr>
+      <tr><td>Varjenje</td><td>RF varilni press, postaja za predhodno pripravo z vročim zrakom, naprava za preskus napihovanja</td><td>Varjenje šivov sestavov desk v polni velikosti z ventili, ročaji in fin boxi</td></tr>
+      <tr><td>Opremljanje in dodelava</td><td>Nanašalnik palubnih podlog, laminacijska miza grafik, delovna miza za okovje</td><td>Celotna oprema: palubne podloge, logotipi, nosilec ročaja, privezni čep, fin boxi</td></tr>
+      <tr><td>Instrumentacijski prostor</td><td>Manometri, podatkovni zapisnik, naprava za merjenje upogiba</td><td>Preskušanje vzorcev: cikli napihovanja, uklon palube, merjenje zadrževanja zraka</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Pot prototipa — korak za korakom</h2>
+  <ol>
+    <li><strong>Inženirska predaja</strong> — Oblikovni paket (3D model, poročilo FEA, kosovnica, načrt razrezov panelov) formalno pregledata vodja delavnice in projektni inženir. Morebitne proizvodne pomisleke se označi in reši pred začetkom rezanja.</li>
+    <li><strong>Izdelava panelov</strong> — Deska se izdela po inženirski specifikaciji. Panele prereže CNC, jedro drop-stitch se laminira med PVC ovojnicami, paluba in trup pa sestavita z odobrenim skladom materialov.</li>
+    <li><strong>Varjenje</strong> — Panele se zvari RF v celotno obliko deske. Komora se napihne na preskusni tlak in pusti 24 h za začetno stabilizacijo.</li>
+    <li><strong>Sestavljanje in dodelava</strong> — Palubna podloga, grafike, ročaj, privezni čep in fin boxi se vgradi. Vsa okovja se vgradi in preveri glede na specifikacijo.</li>
+    <li><strong>Statični preskusi</strong> — Preden se deska dotakne vode, opravi: cikle napihovanja, preskus držanja zraka, merjenje uklona palube pri nazivnem tlaku in preverjanje navorov okovja.</li>
+    <li><strong>Preskusni program na vodi</strong> — 10 ur preskušanja v vodi, podrobno opisano spodaj.</li>
+    <li><strong>Pregled prototipa</strong> — Izvede se formalni sestanek odobritve z inženirskimi, proizvodnimi in kakovostnimi timi. Morebitne zahtevane spremembe oblikovanja se dokumentira in vključi v proizvodno sprostitev.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10-urni preskusni program na vodi — razpored preskusov</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Preverjanje stabilnosti — ravnotežje pri stoje v mirovanju, toleranca stranske obremenitve</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Veslaški preizkus — drsanje, držanje smeri in zavijanje pri 3 hitrostih; udobje veslaškega zamaha</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Preskus obremenitve veslača — stabilnost in upogib pri veslačih 60 / 80 / 100 / 120 kg</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Preskus valov — ponavljajoče vožnje skozi valove za čolni; pršenje premca, uklon robov</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Vzdržljivostna vožnja — neprekinjeno veslanje s periodičnimi preverjanji tlaka; beleženje zadrževanja zraka</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Končna inšpekcija — inšpekcija šivov, okovja in grafik po preizkusu; dokumentiranje ugotovitev</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Prototipiranje po meri za edinstvene aplikacije</h2>
+  <p>Prototipna delavnica je kraj, kjer rešujemo probleme, ki jih standardne proizvodne deske ne morejo nasloviti. Nedavni primeri:</p>
+  <ul>
+    <li>Turistična deska 14'' za evropsko znamko vzdržljivostnega veslanja, z vdolbljeno tovorno palubo in ojačanim premcem — prototip, opremljen in preskušen v našem obratu.</li>
+    <li>Joga deska 10'6'' s poljedolžno podlogo za oprijem in dodatno debelino za togost, validirana skozi 4-tedensko poskusno sezono najema.</li>
+    <li>Deska za floto pod white-label z grafikami palube po meri in dvojnim ročajem, kjer je prototip služil za validacijo barve, postavitve logotipa in pakiranja, preden se je stranka zavezala k kontejnerju.</li>
+  </ul>
+
+  <h2>Naš prototipni tim</h2>
+  <p>V delavnici dela osem veščih proizvodnih tehnikov, vsak usposobljen za vsaj dve od treh temeljnih disciplin (rezanje, varjenje, opremljanje). Vodja tima je mojster z 16 leti izkušenj, od izdelav po meri v enem izvodu do proizvodnih serij. Vsakemu prototipu je dodeljen poseben projektni inženir, ki je med izdelavo in preskušanjem edini stik za stranko.</p>
+
+  <h2>Vključenost stranke</h2>
+  <p>Kliente aktivno spodbujamo, da se udeležijo ključnih mejnikov med izdelavo prototipa — zlasti prvega pregleda opremljanja in preskusa na vodi. Vaša operativna povratna informacija v teh stopnjah je neprecenljiva pri podrobnem uglaševanju deske, preden vstopi v proizvodnjo. Ne gradimo v vakuumu; gradimo v partnerstvu z vami.</p>
+  <p>Preskusni program na vodi je za vaš tim tudi priložnost, da se seznani z ravnanjem z desko in zahtevami vzdrževanja, kar zagotavlja gladek prehod v proizvodnjo, ko so končne deske dostavljene.</p>
+
+cta:
+  title: 'Začnite svoj prototipni projekt'
+  subtitle: 'Povejte nam, katero desko potrebujete, in predlagali bomo načrt razvoja prototipa.'
+  actions:
+    - variant: primary
+      text: Stopite v stik z našim prototipnim timom
+      href: /contact#project-brief
+    - text: Nazaj v center R&D
+      href: /randdcenter

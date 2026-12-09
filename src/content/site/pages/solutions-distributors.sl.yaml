@@ -1,0 +1,135 @@
+meta:
+  title: 'Zasebna znamka in veleprodaja za distributerje | {SITE}'
+  description: 'Programi zasebne znamke in veleprodaje neposredno iz tovarne za distributerje in trgovce na drobno: ekskluzivna ozemlja, proizvodnja SUP white-label in posvečeno upravljanje računov.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Distributerji in zasebna znamka
+  title: 'Programi neposredno iz tovarne za distributerje in znamke'
+  subtitle: 'Programi veleprodaje in zasebne znamke iz proizvodnega obrata napihljivih SUP. Kupujte po cenah neposredno iz tovarne, gradite ponudbo pod lastno znamko in odpošiljajte v ekskluzivna ozemlja v več kot 50 državah.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Proizvodne in odpošiljne operacije iSupfactory
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Distributerji in znamke sodelujejo neposredno s tovarno: deske SUP white-label, izdelane pod vašo znamko, veleprodajne cene neposredno iz tovarne, ekskluzivno ozemlje po programu, 3–8 SKU za odprtje in 45–60-dnevni plačilni pogoji (vse glede na poslovni sporazum), s 100% preskušeno zalogo pred odpošiljanjem. Minimalne začetne količine in pogoji prevoza se dogovorijo po ozemljih, odpošiljanje FOB Qingdao ali CIF.'
+  verified: 'september 2026'
+
+intro:
+  tagline: O programu
+  title: 'Distribucija zasebne znamke, zgrajena na proizvodnih zmogljivostih'
+  body: |
+    iSupfactory oblikuje, izdeluje in kakovostno preskuša vsak napihljivi SUP, kajak in dodatek v svojem obratu v Laixiju, Qingdao. Sporazum o zasebni znamki z nami pomeni, da je vir dobave vgrajen v vašo znamko: prejmete deske, izdelane pod vašim imenom v tovarni, ne preprodano zalogo drugega distributerja.
+
+    Ker načrtujemo proizvodnjo glede na napovedi naših strank, lahko razporedimo velike serije za začetek sezone na severni polobli, stabiliziramo stroške prevoza s predhodnimi naročili in sprostimo delovni kapital s preglednimi veleprodajnimi pogoji in dogovorjenimi plačilnimi razporedi. Inženiring, vzorčenje, QC in izvozno dokumentacijo obravnavamo vsa v lastni režiji — v verigi ni posrednika ali trgovalnega vmesnika.
+
+    Ta program je eden od dveh načinov sodelovanja s tovarno. Če nosite lastno veleprodajno znamko in želite, da je izdelana za vas, je ta stran za vas. Letovišča, šole za usposabljanje in najemne flote, ki kupujejo neposredno za lastno uporabo, naj namesto tega pregledajo programe proizvodnje OEM/ODM in flot.
+
+wholesale_pricing:
+  tagline: Zakaj se pridružiti
+  title: 'Kaj dobijo distributerji'
+  subtitle: 'Vse, kar potrebujete za zagon blagovne znamke na vašem trgu.'
+  intro: 'Partnerji distribucije prejmejo enako tovarniško kakovost in inženirsko globino, ki jo zagotavljamo znamkam OEM/ODM, pakirano za veleprodajni kanal pod njihovo lastno znamko. Pogoji programa — ekskluzivnost ozemlja, začetni nabor SKU in plačilni pogoji — se potrdijo po programu v poslovnem sporazumu.'
+  stats:
+    - value: '50+'
+      label: 'Držav odpošiljanja'
+    - value: '1'
+      label: 'Posvečen vodja računa'
+    - value: '45–60'
+      label: 'Dnevi plačilnih pogojev'
+    - value: '120 000+'
+      label: 'Desk letne zmogljivosti'
+    - value: '3–8'
+      label: 'SKU za odprtje programa'
+    - value: '100%'
+      label: 'Tovarniško preskušeno pred odpošiljanjem'
+
+steps:
+  tagline: Kako deluje
+  title: 'Pot od prijave do prvega kontejnerja'
+  subtitle: 'Jasen, večstopenjski postopek uvajanja, tako da vaš program znamke odide pravočasno v prvi sezoni.'
+  steps:
+    - step: 1
+      title: Prijavite se
+      desc: 'Oddajte distributersko prijavo s profilom svojega podjetja, obstoječim veleprodajnim prometom in ozemljem.'
+    - step: 2
+      title: Kartiranje ozemlja
+      desc: 'Potrdimo, katere države ali regije bo pokrival vaš program znamke in ali je ozemlje ekskluzivno.'
+    - step: 3
+      title: Načrt ponudbe in znamke
+      desc: 'Izberite temeljne modele iz proizvodnega kataloga, zamrznete specifikacije in dokončate grafiko svoje znamke za proizvodnjo.'
+    - step: 4
+      title: Odobritev vzorca in kakovosti
+      desc: 'Naročite certificirane vzorce za preskušanje kakovosti, pakiranja in obravnave drop-ship. Vzorci se odobrijo pred začetkom serijske proizvodnje.'
+    - step: 5
+      title: Sezonsko dopolnjevanje
+      desc: 'Vaš vodja računa razporedi proizvodnjo in dopolnjevanje glede na vašo napoved in koledar sezone.'
+
+benefits:
+  title: Kaj dobijo distributerji
+  subtitle: 'Vse, kar potrebujete za uspeh na vašem trgu.'
+  items:
+    - 'Zasebna znamka pod vašo lastno znamko (OEM white-label)'
+    - 'Ekskluzivne ozemeljske pravice (glede na poslovni sporazum)'
+    - 'Proizvodni katalog: SUP, dodatki, deli'
+    - 'Konkurenčne cene neposredno iz tovarne'
+    - 'Marketing in prodajna gradiva (prevedena)'
+    - 'Program usposabljanja (izdelek, prodaja, vzdrževanje)'
+    - 'Podpora na sejmih'
+    - 'Program odobritve vzorcev in predproizvodnje'
+    - 'Zmožnost drop-ship'
+    - 'Posvečen vodja distributerskega računa'
+    - '45-60-dnevni plačilni pogoji (glede na poslovni sporazum)'
+
+coverage:
+  title: Trenutna distribucija
+  subtitle: 'iSupfactory trenutno odpošilja neposredno na te trge.'
+  regions:
+    - name: Evropa
+      countries: 'Francija, Nemčija, Združeno kraljestvo, Španija, Italija, Nizozemska, Švedska, Norveška, Poljska, Grčija'
+    - name: Azija
+      countries: 'Japonska, Južna Koreja, Kitajska, Tajska, Singapur'
+    - name: Bližnji vzhod
+      countries: 'ZAE, Saudova Arabija'
+    - name: Ameriki
+      countries: 'ZDA, Kanada, Brazilija, Mehika'
+    - name: Oceanija
+      countries: 'Avstralija, Nova Zelandija'
+    - name: Afrika
+      countries: 'Južna Afrika, Maroko'
+
+faqs:
+  tagline: Pogosta vprašanja distributerjev
+  title: 'Program veleprodaje — pogosto zastavljena vprašanja'
+  items:
+    - q: 'Kaj je minimalno naročilo za novega distributerja?'
+      a: 'Novi partnerji distribucije običajno odprejo z naročilom vzorca in odobritvijo pred proizvodnjo, ki mu sledi prvi kontejner, razporejen na njihovo sezono. Natančni minimumi so odvisni od velikosti ozemlja in izbrane ponudbe; vaš vodja računa potrdi začetno količino med načrtovanjem ponudbe in znamke.'
+    - q: 'Lahko deske prodajamo pod lastno znamko?'
+      a: 'Da. Zasebna znamka je tukaj standardni model: deske se izdelujejo pod vašo znamko z vašo grafiko, pakiranjem in specifikacijami. iSupfactory izdeluje izključno za svoje stranke in na nobenem trgu ne konkurira svojim strankam.'
+    - q: 'Ali so ozemlja ekskluzivna?'
+      a: 'Da. Distributerski programi so zgrajeni na ekskluzivnih ozemljih — vsak veleprodajni partner pokriva določeno državo ali regijo in prejema cene in podporo programa za ta trg, kot je določeno v poslovnem sporazumu.'
+    - q: 'Ali podpirate drop-shipping?'
+      a: 'Zmožnost drop-ship je vključena v program. Vzorci, pakiranje in obravnava se validirajo med stopnjo odobritve vzorcev, tako da drop-ship naročila tečejo brezhibno od prvega dne.'
+    - q: 'Katere modele lahko naročimo?'
+      a: 'Proizvodni katalog pokriva napihljive deske SUP v oblikah all-around, touring in surf, napihljive kajake, črpalke, vesla, rešilne jopiče in dodatke za nego ter oblike po meri, razvite z našim inženirskim timom. Večina partnerjev odpre s 4–8 najbolje prodajanimi SKU in se širi v poznejših sezonah.'
+    - q: 'Kako se naročila odpošiljajo?'
+      a: 'Naročila zapustijo tovarno po razporejenih odplujah, na voljo je predhodno naročanje za stabilizacijo stroškov prevoza. Vaš posvečen vodja računa načrtuje proizvodnjo in odpošiljanje glede na vašo napoved in koledar sezone.'
+    - q: 'Kako se prijavim?'
+      a: 'Uporabite prijavni obrazec na tej strani ali se obrnite na nas neposredno. Prijave pregleda distribucijski tim, mi pa v nekaj delovnih dneh odgovorimo z naslednjimi koraki, vključno z določitvijo ozemlja in osnutkom sporazuma.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nadaljujte z branjem:</strong> partnerji distribucije nosijo deske, izdelane zanje pod njihovo lastno znamko — pregledajte <a href="/oem-manufacturing">program proizvodnje OEM/zasebne znamke</a> in <a href="/factory">proces kakovosti v tovarni</a>, da lahko izdelek pozicionirate s samozavestjo.</p>
+  </div>
+
+cta:
+  title: 'Pripravljeni zagnati svojo blagovno znamko?'
+  subtitle: 'Prijavite se v program za distributerje ali brskajte po proizvodnem katalogu.'
+  actions:
+    - text: 'Prijavite se v program za distributerje'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Brskajte po proizvodnem katalogu'
+      href: '/products'
+      variant: 'secondary'

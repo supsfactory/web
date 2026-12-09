@@ -1,0 +1,93 @@
+meta:
+  title: 'Oprema tovarne — rezanje, varjenje in tiskanje'
+  description: 'Industrijska proizvodna oprema Vatrad: rezanje PVC, RF varjenje, digitalni tisk, sestavljanje in preskušanje napihljivih desk SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Oprema
+  title: Proizvodna oprema in stroji
+  subtitle: Industrijska oprema za rezanje, varjenje, tiskanje in sestavljanje
+  back_label: Nazaj na tovarno
+  back_link: /factory
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Naša tovarna s površino 12 500 m² poganja CNC-krmiljeno samodejno rezanje (natančnost 0,1 mm, odpad pod 5%), zatesnjevanje z vročim zrakom pri 200–600 °C ter 15 kW RF dielektrično varjenje za glavne šive, stiskalnice za laminiranje drop-stitch jeder do 14 ft ter laboratorij QC, ki vsako komoro preskusi na tlak, izvaja natezne preglede po ASTM D751 in preverjanje luščenja šivov po ISO 6185.'
+  verified: 'september 2026'
+
+categories:
+  - title: Rezanje in priprava materialov
+    items:
+      - name: Samodejni stroj za rezanje PVC
+        spec: CNC-krmiljen, 6,5 m × 2,5 m, natančnost 0,1 mm
+        desc: Računalniško krmiljen samodejni stroj za rezanje tkanin PVC, Hypalon in drop-stitch. Programska oprema za gnezdenje optimizira izkoristek materiala na odpad pod 5%.
+      - name: Razgrnjalnik tkanin
+        spec: Največja širina 3 m, napajanje z nadzorovano napetostjo
+        desc: Razgrne tkanino v eni ali več plasteh z nadzorovano napetostjo, da se pred rezanjem prepreči popačenje.
+
+  - title: Varjenje cevi in spajanje
+    items:
+      - name: Stroj za toplotno zatesnjevanje
+        spec: Varjenje z vročim zrakom, nastavljivo 200–600 °C, 0,5–5 m/min
+        desc: Stroj za toplotno zatesnjevanje z vročim zrakom za spajanje in varjenje šivov cevi iz PVC in Hypalona. Uporablja se za začasno pritrjevanje, zatesnjevanje in spajanje komor cevi in spojev plovcev.
+      - name: Dielektrična RF stiskalnica
+        spec: 15 kW, plošča 2000 × 600 mm
+        desc: Visokofrekvenčna varilna stiskalnica za glavne vzdolžne šive, spoje krme s cevjo in izdelavo velikih komor.
+      - name: CNC-krmiljen RF vari
+        spec: 8 kW, XY miza 2500 × 1200 mm
+        desc: Programabilno varjenje zakrivljenih šivov za kompleksne geometrije, reljefni žig logotipov in natančno krpljenje.
+
+  - title: Izdelava desk SUP
+    items:
+      - name: Stiskalnica za laminiranje drop-stitch jeder
+        spec: Stiskalnica velikega formata za jedra desk do 14 ft LOA
+        desc: Natančno laminiranje drop-stitch jeder na zunanje laminate PVC. Vsaka plast se pritrdi pod pritiskom za dosledno kakovost in trdnost.
+      - name: CNC frezalnik (5-osni)
+        spec: Delovni prostor 3 m × 2 m × 1 m, vodno hlajeno vreteno
+        desc: Obdelava zabojčkov za peresa, izrezov ročajev in komponent desk po meri.
+
+  - title: Tiskanje in dekoriranje SUP
+    items:
+      - name: Digitalni tiskalnik
+        spec: Visokoločljivostni brizgalni tisk, širina tiska do 2 m
+        desc: Digitalni tisk neposredno na tkanino za polnobarvne grafike palub SUP. Tiska vzorce po meri, barvne prehode in fotografike kakovosti slike z UV-odpornimi vodnimi črnili.
+      - name: Stroj za sitotisk
+        spec: Ročno in polavtomatsko, večbarvna registracija
+        desc: Sitotisk za logotipe desk SUP, znamčne oznake in ponavljajoče vzorce. Zagotavlja trajne, pokrivne odtiske z živim nasičenjem barv.
+
+  - title: Sestavljanje in opremljanje
+    items:
+      - name: Postaja sestavljanja desk
+        spec: Modularna nastavljiva, večpostajna razporeditev
+        desc: Sestavljanje zabojčkov za peresa, ročajev, D-obročkov, ventilov in podlog palub na deske SUP.
+      - name: Stiskalnica za vgradnjo ventilov
+        spec: Pnevmatska, nastavljiv pritisk
+        desc: Natančna vgradnja in zatesnitev ventilov Halkey-Roberts in Leafield.
+      - name: Laminator podlog palub
+        spec: 3 m × 1,5 m, nadzorovana temperatura
+        desc: Toplotno laminiranje penastih podlog EVA na zgornje strani desk SUP z dosledno trdnostjo spoja.
+
+  - title: Preskušanje in nadzor kakovosti
+    items:
+      - name: Univerzalni natezni preskuševalnik
+        spec: 50 kN,  / ASTM D751
+        desc: Preskušanje lomne sile, raztezka pri pretrgu in širjenja raztrganine za serije tkanin.
+      - name: Naprava za preskus zadrževanja zraka
+        spec: Programabilna, 30-minutno vzdržanje tlaka
+        desc: Samodejni preskus vzdržanja tlaka za vsako komoro cevi pred sestavljanjem.
+      - name: Preskuševalnik luščenja šivov
+        spec: Motorizirano luščenje 180° pri 100 mm/min
+        desc: Preskušanje trdnosti luščenja varjenih in lepljenih šivov po ISO 6185.
+      - name: Ksenonska komora za staranje
+        spec: 2000 h izpostavljenosti
+        desc: Preskušanje odpornosti proti UV za spremembo barve in ohranjanje trdnosti.
+
+cta:
+  title: Zanima vas ogled tovarne?
+  desc: Obiskovalce v našem obratu v Qingdaju z veseljem sprejmemo. Osebno si oglejte našo opremo in procese.
+  label: Dogovorite obisk →
+  link: /contact

@@ -3367,6 +3367,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  sl: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Kako nastajajo SUP deske po meri',
+      metaTitle: 'Kako nastajajo SUP deske po meri | iSupfactory',
+      metaDescription:
+        'Kako SUP deska po meri potuje od ideje do tovarne: specifikacija, dizajn, prototipiranje, vzorčenje in proizvodnja — razloženo korak za korakom.',
+      kicker: 'Znanje',
+      h1: 'Kako nastajajo SUP deske po meri',
+      intro:
+        'Preden deska po meri prispe do vaših strank, prepotuje določeno pot razvoja. Poznavanje vsake faze vam pomaga pravilno predstaviti zahteve tovarni, postaviti realne roke in se izogniti klasičnim napakam kupcev ob prvem naročilu.',
+      sections: [
+        {
+          title: '1. korak: Določite zahtevo',
+          body: [
+            'Vsak razvojni projekt se začne s primerom uporabe: kdo vozi desko, kje in kako pogosto. Deska za najemno floto se razlikuje od deske za lansiranje nove znamke ali šolske deske — stabilnost, obstojnost in cenovni cilji se premaknejo glede na odgovor.',
+            'Zapišite količino, ciljno ceno in obvezne funkcije, preden stopite v stik s tovarno. Jasne zahteve prinesejo boljše prve ponudbe in manj kasnejšega dopisovanja.',
+          ],
+        },
+        {
+          title: '2. korak: Določite specifikacijo',
+          body: [
+            'Specifikacija pretvori zahtevo v merljive vrednosti: dolžina, širina, debelina, prostornina, materiali (gostota drop-stitch, teža tkanine), postavitev plavuti, nosilnost in embalaža.',
+            'To je dokument, na podlagi katerega obe strani pripravljata ponudbe. Spremembe v kasnejših fazah so počasnejše in dražje — zamrznjena specifikacija je najcenejše, kar lahko nadzorujete.',
+          ],
+        },
+        {
+          title: '3. korak: Dizajn in grafika',
+          body: [
+            'S fiksno specifikacijo se začne oblikovalno delo: prilagoditve oblike, barvne sheme, postavitev logotipa, grafika palubne blazinice in usklajevanje dodatkov (leash, veslo, plavut, torba).',
+            'Proizvajalci lahko izdelajo digitalne makete, tako da videz odobrite še pred izdelavo kakršnega koli fizičnega vzorca — ceneje in hitreje kot ponavljanje na fizičnem izdelku.',
+          ],
+        },
+        {
+          title: '4. korak: Prototip in vzorec',
+          body: [
+            'Vzorec je prvi fizični dokaz. Za napihljive deske to pomeni ročno izdelano desko ali desko iz poskusne serije, ki jo lahko vozite in preizkusite glede na specifikacijo.',
+            'Vzorec preizkusite tako, kot ga bo vaš končni uporabnik: stabilnost, togost, držanje smeri, težo in kako se obnese grafika. En temeljit krog z vzorci običajno razkrije večino težav pred proizvodnjo.',
+          ],
+        },
+        {
+          title: '5. korak: Proizvodnja in dostava',
+          body: [
+            'Po odobritvi vzorca se proizvodnja izvaja v serijah s kontrolnimi točkami QC. Inšpekcija v tovarni pred odpošiljanjem — fotografije, videoposnetki ali inšpekcija tretje osebe — varuje serijo, ki jo prejmete.',
+            'Dober projektni urnik se računa nazaj od datuma lansiranja, ne naprej od naročila.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Konstrukcija napihljivih SUP razložena',
+      metaTitle: 'Konstrukcija napihljive SUP: materiali in plasti | iSupfactory',
+      metaDescription:
+        'Iz česar je narejen napihljivi SUP — plasti PVC, drop-stitch tkanina, robovi in kazalniki kakovosti — da lahko za svoj projekt zahtevate boljše deske.',
+      kicker: 'Znanje',
+      h1: 'Konstrukcija napihljivih SUP razložena',
+      intro:
+        'Večina današnjih projektov SUP desk po meri temelji na napihljivih deskah. Lažje so, lažje jih je shraniti in poslati ter so bolj odpuščajoče do začetnikov. Ta vodnik razlaga konstrukcijo, da lahko samozavestno zahtevate kakovostne specifikacije.',
+      sections: [
+        {
+          title: 'Jedro: drop-stitch tkanina',
+          body: [
+            'Napihljiva deska je zgrajena okoli drop-stitch tkanine: tisoče poliesternih nitic povezuje zgornjo in spodnjo plast PVC. Ob napihovanju te nitice držijo desko na fiksni debelini — prav to daje iSUP obliko in togost.',
+            'Višja gostota nitic (število šivov na kvadratni palec) pomeni tršo in bolj stabilno desko pri enakem tlaku. Cenovno ugodnejše deske uporabljajo nižjo gostoto, premium deske višjo.',
+          ],
+        },
+        {
+          title: 'Plasti PVC in robovi',
+          body: [
+            'Tkanina je položena med plasti PVC, ki jo ščitijo pred obrabo, UV žarki in udarci. Težji PVC (več mil ali mm) bolje prenese preboje, a doda težo.',
+            'Robovi — robovi deske — sprejmejo največ udarcev pri vsakodnevni uporabi. Dvojna ali trojna konstrukcija robov je močan kazalnik obstojnosti in primernosti za najem.',
+          ],
+        },
+        {
+          title: 'Kaj doda težo in kaj trdnost',
+          body: [
+            'Teža je kompromis: debelejši PVC poveča obstojnost in težo; lažje konstrukcije ustrezajo veslačem, ki svoje deske nosijo na dolge razdalje. To je eden najjasnejših načinov, kako specifikacija po meri sledi realnosti kupca.',
+            'Kazalniki kakovosti, po katerih se splača vprašati: nominalni tlak napihovanja, izvedba šivov, tip ventila in gostota drop-stitch. Ugledne tovarne te številke objavljajo.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Kako organizacije izbirajo SUP opremo',
+      metaTitle: 'Kako resorti, klubi in šole izbirajo SUP opremo',
+      metaDescription:
+        'Kako resorti, klubi in šole izbirajo SUP opremo: velikost flote, tipi desk, obstojnost, shranjevanje in načrtovanje proračuna za dolgoročen program.',
+      kicker: 'Znanje',
+      h1: 'Kako organizacije izbirajo SUP opremo',
+      intro:
+        'Resorti, klubi in šole nakupujejo drugače kot potrošniške znamke: oprema mora zdržati vsakodnevno uporabo, omogočati različne ravni znanja in se prilegati proračunu programa. Ta okvir pokriva odločitve, ki se res štejejo.',
+      sections: [
+        {
+          title: 'Določite velikost flote glede na uporabo',
+          body: [
+            'Preštejte, koliko veslačev bo hkrati na vodi, ne koliko gostov imate. Resort, ki deske izposoja v rotaciji, potrebuje manj desk kot šola z istočasnimi urami — in več nadomestnih.',
+            'Dobro pravilo: ena deska na vsakega istočasnega veslača, plus 10–15% rezervne kapacitete za vzdrževanje in rast.',
+          ],
+        },
+        {
+          title: 'Uskladite tipe desk z ravnmi znanja',
+          body: [
+            'Začetnikom ustrezajo širše in prostornnejše deske, ki se zdijo bolj stabilne; izkušeni veslači imajo raje ožje deske, ki se hitreje veslajo. Mešana flota — večinoma prijazna začetnikom z nekaj zmogljivostnimi deskami — ustreza večini programov.',
+            'Večosedne deske si zaslužijo svoje mesto v šolah in skupinskih doživetjih: inštruktorjem omogočajo poučevanje in lahko v rotaciji ur nadomestijo več posameznih desk.',
+          ],
+        },
+        {
+          title: 'Obstojnost je proračunska odločitev',
+          body: [
+            'Konstrukcija v najemnem razredu stane več vnaprej in prihrani sredstva v dveh do treh sezonah. Vprašajte za ojačitev robov, debelino PVC in garancijo, ki jo tovarna nudi za naročila flot.',
+            'Načrtujte tudi shranjevanje in napihovanje: kompresorji, stojala in rutine pakiranja določajo, koliko vsakodnevnega dela program zahteva. Dobavitelji, osredotočeni na flote, to vključijo v paket.',
+          ],
+        },
+        {
+          title: 'Načrtujte program, ne le naročilo',
+          body: [
+            'Najboljša naročila opreme so del načrta programa: usposabljanje inštruktorjev, rutine vzdrževanja in cikel zamenjave obrabljenih desk. Organizacije, ki načrtujejo program, obnavljajo opremo po urniku; tiste, ki ne načrtujejo, kupujejo nujne nadomestke po polni ceni.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -3541,5 +3665,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'Практически ръководства за разработката на персонализирани SUP продукти, конструкцията на надуваемите дъски и избора на SUP оборудване за курорти, клубове и училища.',
     h1: 'Център за знания — разработка на продукти, обяснена',
+  },
+  sl: {
+    metaTitle: 'Center znanja: vodniki za razvoj izdelkov SUP | iSupfactory',
+    metaDescription:
+      'Praktični vodniki o razvoju izdelkov SUP po meri, konstrukciji napihljivih desk in izbiri SUP opreme za resorte, klube in šole.',
+    h1: 'Center znanja — razvoj izdelkov, razložen',
   },
 }

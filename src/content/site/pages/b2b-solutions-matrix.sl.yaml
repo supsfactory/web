@@ -1,0 +1,134 @@
+meta:
+  title: 'Matrika B2B rešitev za stranke | {SITE}'
+  description: 'Popolna matrika B2B rešitev družbe Vatrad za stranke, ki zajema 24 vrst strank — od startupov na prostem do ustanov za ohranjanje morja.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: B2B rešitve za stranke
+  title: '24 B2B rešitev, prilagojenih vašemu podjetju'
+  subtitle: 'Od ustanoviteljev startupov do globalnih distributerjev — poiščite točno rešitev Vatrad, zasnovano za vaš poslovni model, industrijo in cilje.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Tovarna in proizvodni obrat Vatrad
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Ena tovarna streže vsaki B2B poti: proizvodnja OEM/ODM s projektno potrjenim MOQ (vzorec 1–2 kosa, pilotna serija 20–50 kosov, standardna količina 90–100+ kosov na zvitek 150 m; skupna znamka (co-branding) od 5–10 kosov), zasebna znamka (private label) na preizkušenih platformah, veleprodajna distribucija in programi flot za letovišča, klube in šole. Vsaka vrsta stranke se preslika v konkreten nabor rešitev — vzorci v 7–12 dneh, proizvodnja 25–35 dni po PO in pologu.'
+  verified: 'september 2026'
+
+solutions:
+  title: Matrika rešitev za stranke
+  subtitle: 'Vsaka vrsta stranke, njena osnovna potreba in stran z rešitvijo Vatrad, zasnovana zanjo.'
+  items:
+    - clientType: Ustanovitelj startupa na prostem
+      need: Ustvarjanje znamke
+      solutionPage: Zgradite svojo znamko SUP
+      link: /solutions/private-label-sup
+    - clientType: Vodja znamke na prostem
+      need: Širitev znamke na prostem na vodne športe
+      solutionPage: Razširite znamko na prostem na vodne športe
+      link: /solutions/private-label-sup
+    - clientType: Lastnik surf trgovine
+      need: Nadgradnja surf podjetja
+      solutionPage: Vnesite napihljivo tehnologijo v surf podjetje
+      link: /products/surf
+    - clientType: Prodajalec na Amazonu
+      need: Rast e-trgovine
+      solutionPage: Diferenciacija izdelkov in hitra oskrba
+      link: /solutions/private-label-sup
+    - clientType: Znamka ribiške opreme
+      need: Ribolovni SUP
+      solutionPage: Ustvarite svojo znamko ribolovnega SUP
+      link: /products/fishing
+    - clientType: Znamka za jogo in wellness
+      need: Wellness izdelki za vodo
+      solutionPage: Rešitve opreme za SUP jogo
+      link: /products/yoga
+    - clientType: Znamka ustvarjalca
+      need: Znamka vplivneža
+      solutionPage: Zagon SUP znamke ustvarjalca
+      link: /solutions/private-label-sup
+    - clientType: Ustanovitelj veslaškega kluba
+      need: Flota kluba
+      solutionPage: Komercialna flota SUP
+      link: /solutions/club-sup
+    - clientType: Lastnik najemnega podjetja
+      need: Najemne operacije
+      solutionPage: Trajna rešitev najemne flote
+      link: /solutions/rental-operators
+    - clientType: Vodja aktivnosti v letovišču
+      need: Izkušnja v hotelu
+      solutionPage: Paket vodnih aktivnosti za letovišča
+      link: /solutions/resort-sup
+    - clientType: Akademija vodnih športov
+      need: Usposabljanje in izobraževanje
+      solutionPage: Program opreme za SUP akademijo
+      link: /solutions/school-sup
+    - clientType: Potovalna in jahtna družba
+      need: Izkušnja jahte
+      solutionPage: Luksuzni prenosni paket SUP
+      link: /product-development
+    - clientType: Maloprodajni kupec opreme za prosti čas
+      need: Maloprodajni kanal
+      solutionPage: Program maloprodajne zasebne znamke (private label)
+      link: /solutions/retail-partners
+    - clientType: Distributer in uvoznik
+      need: Regionalna distribucija
+      solutionPage: Regionalni partner OEM in oskrbovalne verige
+      link: /solutions/distributors
+    - clientType: Korporativni kupec projektov
+      need: Korporativna dogodki
+      solutionPage: Paket SUP za korporativne dogodke
+      link: /contact
+    - clientType: Vodja znamke vodnih športov
+      need: Širitev znamke vodnih športov
+      solutionPage: Razširite svoj portfelj vodnih športov
+      link: /solutions/private-label-sup
+    - clientType: Lastnik znamke za pustolovščine s hišnimi ljubljenčki
+      need: Hišni ljubljenčki na prostem
+      solutionPage: Program veslaških desk, prijazen do hišnih ljubljenčkov
+      link: /product-development
+    - clientType: Ponudnik rekreacije na plaži
+      need: Zabava na plaži
+      solutionPage: Celovite rešitve opreme za aktivnosti na plaži
+      link: /solutions/rental-operators
+    - clientType: Razvijalec vodnega parka
+      need: Tematska zabava
+      solutionPage: Komercialna flota SUP za vodne parke
+      link: /solutions/resort-sup
+    - clientType: Lastnik zasebnega otoka in luksuznega kluba
+      need: Vrhunski življenjski slog
+      solutionPage: Premium zbirka SUP po meri
+      link: /product-development
+    - clientType: Turistična organizacija in upravitelj javnega parka
+      need: Javni turistični projekti
+      solutionPage: Paket vodnih športov za destinacije
+      link: /solutions/rental-operators
+    - clientType: Ponudnik otroških pustolovščin in poletnih taborov
+      need: Izobraževanje mladih
+      solutionPage: Program raziskovalnega SUP za otroke
+      link: /solutions/school-sup
+    - clientType: Organizacija za reševanje na vodi in varnost
+      need: Profesionalno reševanje
+      solutionPage: Sistem SUP za profesionalno reševanje na vodi
+      link: /product-development
+    - clientType: Ustanova za ohranjanje morja in raziskave
+      need: Okoljske raziskave
+      solutionPage: Ekološka raziskovalna platforma SUP za monitoring
+      link: /product-development
+
+cta:
+  title: 'Niste prepričani, katera rešitev ustreza vašemu podjetju?'
+  subtitle: 'Opišite svoj projekt naši B2B ekipi in priporočili bomo pravo konfiguracijo in cene.'
+  actions:
+    - variant: primary
+      text: Pogovorite se z našo B2B ekipo
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Prenesite katalog
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Vsaka pot na tej matriki se začne z istima dvema stvarema: naš <a href="/oem-manufacturing">program proizvodnje OEM/ODM</a> in <a href="/factory">tovarna za njim</a> — en obrat s površino 12 500 m&sup2;, en nabor standardov kakovosti, oskrba vsakega kanala.</p>
+  </div>

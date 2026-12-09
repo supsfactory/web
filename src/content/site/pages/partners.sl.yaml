@@ -1,0 +1,83 @@
+meta:
+  title: 'Partnerji — distribucija in veleprodaja | {SITE}'
+  description: 'Proizvodna partnerstva z iSupfactory: distribucija, veleprodajna oskrba, programi OEM/private label in podpora specifikacij za veslaška podjetja po vsem svetu.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Partnerji in distribucija
+  title: 'Proizvodna partnerstva in distribucija'
+  subtitle: "Izdelujemo za pomorske distributerje, prodajalce, maloprodajne znamke in organizacije v 50+ državah. Vi določite izdelek — mi ga inženirsko obdelamo, vzorčimo in proizvedemo pod vašo znamko."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Globalno partnerstvo in distribucijsko omrežje Vatrad
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Pogoji partnerstva se začnejo z vzorcem (1–2 kosa) in pilotnimi serijami (20–50 kosov, vzorci v 7–12 dneh), nato se povečajo na standardne OEM serije 90–100+ kosov na serijo iz polnega 150 m zvotka drop-stitch ali pa vlagate v kalupe po meri za izdelke private label. MOQ se potrdi glede na konfiguracijo projekta. Distribucijski programi vključujejo ekskluzivna ozemlja, veleprodajne cene neposredno iz tovarne in 45–60-dnevne plačilne pogoje, odpošiljanje pa FOB Qingdao ali CIF.'
+  verified: 'september 2026'
+content_programs:
+  tagline: Partnerski programi
+  title: 'Modeli partnerstva, zgrajeni na proizvodnji'
+  subtitle: 'Ne glede na to, ali ste distributer, prodajalec ali znamčni partner, je program zgrajen okoli vaših zahtev izdelka in proizvodnega načrta.'
+  columns: 3
+  items:
+    - title: 'Distribucijski program'
+      description: 'Distribucijski sporazumi z neposrednim dostopom do tovarne, podporo specifikacij in dosledno kakovostjo ponovnih naročil po ozemljih. Minimalna zavezanost glede na velikost ozemlja.'
+      icon: tabler:world
+    - title: 'Program za prodajalce'
+      description: 'Specifikacije izdelkov, odobritev vzorcev, podpora garancije in zanesljiva ponovna naročila za maloprodajne lokacije in spletne trgovine.'
+      icon: tabler:building-store
+    - title: 'Partnerstvo OEM/ODM'
+      description: 'Popolna proizvodnja OEM in ODM z znamčenjem, pakiranjem in specifikacijami izdelkov po meri. Od koncepta do kontejnerja.'
+      icon: tabler:certificate
+    - title: 'Znamčno partnerstvo'
+      description: 'Private label in razvoj modelov za uveljavljene znamke na področju pomorstva in rekreacije na prostem.'
+      icon: tabler:stars
+    - title: 'Vladni in institucionalni program'
+      description: 'Programi prednostnega dobavitelja za vladne agencije, obalne straže, vojsko in humanitarne organizacije. Dokumentacija, pripravljena za razpise.'
+      icon: tabler:building-community
+    - title: 'Partner za letovišča in najem'
+      description: 'Cene flot, dosledna kakovost in znamčenje po meri za letovišča, potapljaške centre in najemne operacije po vsem svetu.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Zakaj postati naš partner
+  title: 'Zakaj partnerji izberejo Vatrad'
+  subtitle: 'Naši partnerji sodelujejo z realno proizvodno zmožnostjo, dosledno kakovostjo in odzivno inženirsko podporo.'
+  list:
+    - 'Neposreden dostop do tovarne: delajte neposredno z našo proizvodno ekipo — brez posrednikov. Hitrejši odzivi, popoln vpogled v proizvodnjo in inženirski odgovori ljudi, ki izdelujejo deske.'
+    - 'Pripravljenost na prilagoditev: Znamčite svoje izdelke z barvami, logotipi, pakiranjem in specifikacijami po meri. MOQ se potrdi glede na konfiguracijo projekta — stopnje vzorca, pilotne in serijske proizvodnje.'
+    - 'Garantirana kakovost: proizvodnja z certifikatom ISO 9001 s skladnostjo CE, BSCI in REACH. Vsak izdelek se pred odpošiljanjem preskusi na tlak.'
+    - 'Globalna logistika: odpošiljanje iz Qingdaa na Kitajskem z možnostmi FOB, CIF in DDP. Skladišče v ZDA v Montclairu v Kaliforniji za distribucijo v Severni Ameriki.'
+    - 'Tehnična dokumentacija: katalogi izdelkov, fotografije in tehnična dokumentacija za podporo odločitvam o specifikacijah in ponovnih naročilih.'
+    - 'Podpora specifikacij in QC: vzorčenje pred serijsko proizvodnjo, tehnična podpora za vaše stranke in koordinacija garancijskega servisa.'
+content_process:
+  tagline: Kako postati partner
+  title: 'Proces partnerstva'
+  subtitle: 'Preprost proces — od prijave do vaše prve proizvodne serije.'
+  items:
+    - title: '1. korak: oddajte prijavo'
+      description: 'Izpolnite naš obrazec za partnerje s svojim profilom podjetja, ciljnim trgom in interesi za izdelke.'
+    - title: '2. korak: pregled kvalifikacije'
+      description: 'Naša ekipa pregleda vašo prijavo in vas kontaktira v 3 delovnih dneh za razpravo o zahtevah.'
+    - title: '3. korak: sporazum in nastavitev'
+      description: 'Podpišite sporazum o partnerstvu, nastavite svoj račun in prejmite vzorce izdelkov, specifikacije in dogovorjene pogoje.'
+    - title: '4. korak: vzorčenje in proizvodnja'
+      description: 'Odobrite fizične vzorce, potrdite specifikacije in MOQ, proizvodnja pa poteka pod vašo znamko.'
+cta:
+  title: 'Razpravljajte o partnerstvu'
+  subtitle: 'Pošljite svoje zahteve in naša ekipa bo odgovorila v 3 delovnih dneh.'
+  actions:
+    - variant: primary
+      text: Pošljite svoje zahteve
+      href: /contact
+    - text: Poglejte naše izdelke
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Nadaljujte z branjem:</strong> partnerski programi si delijo en <a href="/oem-manufacturing">proizvodni stroj OEM/ODM</a> — pogoji, poskusni MOQ in prilagoditve so določeni tam — vsa proizvodnja pa poteka skozi <a href="/factory">tovarno s površino 12 500 m&sup2;</a>.</p>
+  </div>

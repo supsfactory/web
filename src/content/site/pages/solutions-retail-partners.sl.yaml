@@ -1,0 +1,104 @@
+meta:
+  title: 'Proizvodnja SUP desk po meri in private label za maloprodajo | {SITE}'
+  description: 'Proizvodnja SUP desk po meri in private label za maloprodajne blagovne znamke: specifikacije desk, grafika z blagovno znamko, nizek poskusni MOQ in tovarniški QC — od vzorca do serijske proizvodnje.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Maloprodajne blagovne znamke
+  title: 'Proizvodnja SUP desk po meri za maloprodajne blagovne znamke'
+  subtitle: 'Maloprodajne blagovne znamke pri naši tovarni zaženejo svojo linijo veslaških desk: specifikacije desk, razvite iz vaših zahtev, vaša blagovna znamka na izdelku in proizvodni QC, ki ga vodimo od začetka do konca.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Deske Vatrad SUP, izdelane za maloprodajno blagovno znamko
+
+answer:
+  label: 'Neposreden odgovor'
+  text: 'MOQ se potrdi glede na konfiguracijo projekta: maloprodajne blagovne znamke začnejo z vzorcem (1–2 kosa) ali poskusno serijo (20–50 kosov, vzorci v 7–12 dneh), povečajo na standardno serijsko OEM proizvodnjo 90–100+ kosov na obliko (25–35 dni po PO in akontaciji) ali vložijo v kalup po meri za povsem prilagojene linije (izdelava orodja doda 15–20 dni). Vsaka deska je pred odpošiljanjem preskušena pod tlakom, z dobavnimi pogoji FOB, CIF ali DDP iz Qingdaa.'
+  verified: 'september 2026'
+
+margin_section:
+  title: 'Proizvodne stopnje za maloprodajne blagovne znamke'
+  subtitle: 'Začnite z vzorcem, preverite s poskusno serijo, povečajte na standardno serijsko proizvodnjo ali vložite v kalup po meri — MOQ in roke določa proizvodna pot, ne ugibanje.'
+  items:
+    - tier: 'Stopnja vzorca'
+      moq: '1–2 kosa'
+      margin_note: 'Rok za vzorce 7–12 dni'
+      features:
+        - 'Razvoj grafike iz materialov vaše blagovne znamke'
+        - 'Fizični vzorec za odobritev'
+        - 'Standardni QC platforme'
+    - tier: 'Pilotna stopnja'
+      moq: '20–50 kosov'
+      margin_note: 'Preverjanje tržišča na platformah iz zaloge'
+      features:
+        - 'Grafika po celi deski, logotip in postavitev EVA'
+        - 'Ponovna naročila na istih preverjenih platformah'
+        - 'Izvozna dokumentacija je vključena'
+    - tier: 'Kalup po meri'
+      moq: 'Potrjeno glede na konfiguracijo projekta'
+      margin_note: 'Izdelava orodja doda 15–20 dni'
+      features:
+        - 'Nova oblika deske in razvoj kalupa'
+        - 'Popoln nadzor nad specifikacijo'
+        - 'Prednostna dodelitev proizvodnje'
+
+product_line:
+  title: Celotna linija izdelkov
+  subtitle: 'Proizvodna platforma za vsak segment v vaši trgovini.'
+  items:
+    - name: All-Round serija
+      description: 'Vsestranska oblika — najpogostejša začetna platforma'
+    - name: Touring serija
+      description: 'Trup z izpodrivom za veslanje na daljše razdalje'
+    - name: Yoga serija
+      description: 'Široka, stabilna platforma za wellness segment'
+    - name: Kids serija
+      description: 'Kratke, lahke deske za mlajše veslače'
+    - name: Racing serija
+      description: 'Hitri trupi za segment navdušencev'
+    - name: Dodatki
+      description: 'Vesla, rešilni jopiči, črpalke in torbe za dopolnitev linije'
+
+catalog:
+  title: Viri za maloprodajne partnerje
+  subtitle: 'Specifikacije, podrobnosti naročanja in dokumentacija izdelkov.'
+  items:
+    - name: 'Katalog izdelkov 2026'
+      desc: 'Celotna ponudba s specifikacijami in informacijami za naročanje'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Vodnik za maloprodajne partnerje'
+      desc: 'Vodnik po specifikacijah, postopku naročanja in standardih QC'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Produktni in tehnični materiali'
+      desc: 'Fotografije izdelkov v visoki ločljivosti, lifestyle fotografije in tehnična dokumentacija'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Proizvodna podpora
+  subtitle: 'Kaj vam proizvodni partner nudi ob naročilu.'
+  items:
+    - 'Fizični vzorec pred serijsko proizvodnjo'
+    - 'Tolerance in QC: vsaka deska pred odpošiljanjem preskušena pod tlakom'
+    - 'Podpora pri specifikacijah — oblike, grafika, postavitev EVA, dodatki'
+    - 'Rok serijske proizvodnje 25–35 dni po potrjenem PO'
+    - 'Nadomestni deli in navodila za popravila za vaše stranke'
+    - 'Izvoz in dokumentacija: FOB/CIF/DDP iz Qingdaa'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Berite naprej:</strong> oglejte si celoten <a href="/oem-manufacturing">proizvodni program OEM/ODM</a> — po projektu potrjeni MOQ v stopnjah vzorca, pilotne in serijske proizvodnje, private-label označevanje in skladnost s CE — ali preberite <a href="/oem-moq-guide">Vodnik za MOQ in prilagodljivo blagovno znamko</a> ali si oglejte <a href="/factory">tovarno</a> in poglejte, kako poteka QC, pripravljen za maloprodajo.</p>
+  </div>
+
+cta:
+  title: 'Pogovorimo se o vaši maloprodajni liniji izdelkov'
+  subtitle: 'Pošljite nam svoje zahteve — naša ekipa odgovori v enem delovnem dnevu.'
+  actions:
+    - text: 'Pošljite svoje zahteve'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Oglejte si proizvodne platforme'
+      href: '/products'
+      variant: 'secondary'

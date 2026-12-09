@@ -1,0 +1,82 @@
+meta:
+  title: 'Kako izbrati debelino SUP — inženirska analiza'
+  description: 'Kako se napihljive deske SUP z debelino 4", 5" in 6" razlikujejo po togosti, teži, stabilnosti in držanju smeri, z nasveti o debelini.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Nazaj na raziskave'
+
+hero:
+  tagline: 'Inženiring'
+  title: 'Kako izbrati debelino SUP — inženirska analiza'
+  subtitle: '6 min branja'
+
+answer:
+  label: 'Jasen odgovor'
+  text: 'Debelina izmenjuje togost za stabilnost: 4\" (10 cm) je najtogejša, najlažja in najhitrejša — najboljša za touring in tekmovanja; 5\" (12,7 cm) je vsestranska izbira za večino veslačev; 6\" (15,2 cm) maksimizira primarno stabilnost za jogo in težje veslače (100+ kg). Tanjši prerez je strukturno togejši, zato se deska 4\" pri 15 PSI upogne manj kot deska 6\" pri 25 PSI.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>Tri standardne debeline</h2>
+
+  <h3>4" (10 cm) – Touring in zmogljivost</h3>
+  <ul>
+    <li>Najvišja togost – manj upogiba pod obremenitvijo</li>
+    <li>Najlažja – manj materiala, manj zračnega volumna</li>
+    <li>Odlično držanje smeri – zmanjšano bočno guganje</li>
+    <li>Najhitrejša – zmanjšen upor, lažje drsanje</li>
+    <li>Najboljša za: touring, tekmovanja, fitnes veslanje, izkušene veslače</li>
+  </ul>
+
+  <h3>5" (12,7 cm) – Vsestranska</h3>
+  <ul>
+    <li>Dobra togost – uravnoteženo razmerje med upogibom in togostjo</li>
+    <li>Zmerna teža – standardna poraba materiala</li>
+    <li>Dobra primarna + sekundarna stabilnost</li>
+    <li>Najboljša za: rekreativno veslanje, začetnike, sproščeno uporabo na jezerih in rekah</li>
+  </ul>
+
+  <h3>6" (15,2 cm) – Stabilnost in joga</h3>
+  <ul>
+    <li>Najvišja primarna stabilnost – velikanska plovnost</li>
+    <li>Najtežja – več materiala PVC, večji zračni volumen</li>
+    <li>Najpočasnejša – več upora, težje ohranjati drsanje</li>
+    <li>Najboljša za: jogo/fitnes, težje veslače (100+ kg), zelo valovite razmere</li>
+  </ul>
+
+  <h2>Inženirska analiza</h2>
+  <p>Togost napihljivega SUP določata notranji zračni tlak in vztrajnostni moment prereza deske. Pri 20 PSI deska 4\" pod obremenitvijo pokaže približno 30% manj uklona kot deska 6\" enake širine in dolžine. Primarna stabilnost izhaja iz širine vodne črte in plovnosti; sekundarno stabilnost vplivata oblika robov in širina deske.</p>
+
+  <h2>Debelina glede na težo veslača</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Teža veslača</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Priporočena debelina</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Pod 65 kg (143 funtov)</td><td class="p-3 border">4"</td></tr>
+      <tr><td class="p-3 border">65 – 90 kg (143 – 198 funtov)</td><td class="p-3 border">5"</td></tr>
+      <tr><td class="p-3 border">90 – 115 kg (198 – 253 funtov)</td><td class="p-3 border">5" ali 6"</td></tr>
+      <tr><td class="p-3 border">Nad 115 kg (253 funtov)</td><td class="p-3 border">6"</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Debelina in PSI</h2>
+  <p>Pogosta zmota je, da višji PSI lahko nadomesti prekomerno debelino. Pri 25 PSI deska 6\" pokaže več upogiba kot deska 4\" pri 15 PSI, ker geometrični vztrajnostni moment prevladuje v enačbi togosti. Za veslače, usmerjene v zmogljivost, tanjša deska pri nižjem tlaku prekaša debelejšo desko pri višjem tlaku.</p>
+
+  <h2>Ponudba Vatrad</h2>
+  <ul>
+    <li><strong>Deske 4\":</strong> Serija Cheetah Touring – touring SUP 12' x 30" x 4" za fitnes in dolge razdalje</li>
+    <li><strong>Deske 5":</strong> Serija Cheetah All-Round – 10'6" x 32" x 5" za rekreativno uporabo</li>
+    <li><strong>Deske 6":</strong> Serija Cheetah Ultra-Stable – 10' x 34" x 6" za jogo, večje veslače in fotografske platforme</li>
+  </ul>
+  <p>Vse deske uporabljajo jedra drop-stitch 1 680 DTEX s tlakom, ocenjenim na 15 PSI, in laminate PVC 1,2 mm.</p>
+  <p>Debelina, PSI in specifikacija tkanine so za linije po meri vse nastavljive — poglejte, kako <a href="/oem-manufacturing">inženirimo deske za znamke OEM in private label</a>, in si po korakih oglejte konstrukcijo desk na <a href="/factory">tovarniški etaži</a>.</p>
+
+cta:
+  title: 'Niste prepričani, katera debelina je prava za vas?'
+  subtitle: 'Brskajte po naši ponudbi SUP ali se posvetujte z našim timom za velikosti.'
+  button_text: 'Poglej deske SUP'
+  button_link: /products
