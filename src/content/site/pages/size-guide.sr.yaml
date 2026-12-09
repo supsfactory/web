@@ -1,0 +1,85 @@
+meta:
+  title: 'Водич за величине и спецификације SUP — надуване даске за веслање | {SITE}'
+  description: 'Димензије, носивости и препоручене примене за сваку Vatrad даску. Пронађите праву величину надуваног SUP-а за ваше потребе.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Водич за величине и спецификације
+  subtitle: Димензије, носивости и препоручене примене за сваки Vatrad производ.
+
+categories:
+  inflatable: Надувани SUP-ови дизајнирани за преносивост без жртвовања перформанси. Поклопите праву величину са својом тежином и стилом веслања.
+  sup: Даске за веслање стојећи за touring, јогу, фитнес и рекреативно веслање. Изаберите по дужини и тежини веслача.
+  accessory: Опрема и безбедносна опрема која допуњује вашу SUP даску. Универзалне величине са више опција.
+
+table:
+  headers:
+    product: Производ
+    length: Дужина
+    width: Ширина
+    weight: Тежина
+    max_load: Максимална носивост
+    best_for: Најбоље за
+  rows:
+    - product: 'All-Around SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8,6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Почетници, рекреација, породично веслање на језерима и мирним рекама
+    - product: 'All-Around SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8,2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Лакши веслачи, јога и општа рекреација
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10,4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Веслање на даљину, брзина и обално touring
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11,8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Трке и веслање на дуже експедиционе руте
+    - product: 'Surf SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7,7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Вожња на таласима и покретно сурфовање
+    - product: 'Yoga / Fitness SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Јога, фитнес и стабилна рекреација
+
+how_to_choose:
+  title: Како изабрати праву величину
+  cards:
+    - title: SUP даске
+      description: Изаберите дужину према својој тежини и намењеној употреби. Шире даске (32"+) нуде више стабилности. Дуже даске (11-12 ft) боље држе правац за touring. Тежи веслачи требају даске веће запремине.
+    - title: Touring SUP-ови
+      description: Дуже даске (11–12 ft) најбоље су за прелажење даљина и touring. Шире даске (32"+) нуде више стабилности. Проверите носивост за укупно оптерећење укључујући опрему.
+    - title: All-Around SUP-ови
+      description: Изаберите дужину према тежини веслача и намењеној употреби. All-around даске служе за рекреацију, фитнес и јогу. Мање даске су покретније.
+
+cta:
+  title: 'Прегледајте даске по величини или разговарајте са инжењером'
+  subtitle: 'Упоредите touring, all-around и јога моделе кроз наш производни програм — или пошаљите свој састав веслача и препоручићемо праве величине за ваш пројекат.'
+  actions:
+    - variant: primary
+      text: Прегледај SUP производе
+      href: /products
+    - text: Више знања о веслању
+      href: /knowledge
+    - text: Како се граде даске
+      href: /factory/process

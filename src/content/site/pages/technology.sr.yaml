@@ -1,0 +1,45 @@
+meta:
+  title: 'Технологија — Drop Stitch и морски PVC | {SITE}'
+  description: 'Vatrad технологије: drop stitch конструкција, морски PVC, двослојне израде и висок притисак. Иновације професионалног произвођача надуваних SUP.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Технологија
+  title: Направљено за перформансе
+  subtitle: Свака надувана Vatrad SUP даска конструисана је са drop-stitch конструкцијом и морским PVC — прецизни материјали и производне методе тестиране за захтевна морска окружења.
+
+sections:
+  - title: Drop-stitch језгро
+    description: Хиљаде унутрашњих полиестерских нити повезују горњи и доњи слој, стварајући круту структуру на 12-15 PSI. То је иста технологија која се користи у професионалним даскама за веслање и надуваним тркачким SUP.
+    imageAlt: Дијаграм DS језгра
+  - title: Морски PVC
+    description: Вишеслојна ламинрана PVC тканина оцењена за морска окружења. Сваки слој је заварен фузијом уместо лепљењем, чиме се елиминише ризик деламинације. Тестирано на UV отпорност, корозију од слане воде и хабање.
+    imageAlt: PVC слој
+  - title: Војни PVC
+    description: Користи се на свим SUP моделима, премијум PVC пружа надмоћну UV и хемијску отпорност. Одржава флексибилност на екстремним температурама и одолева деградацији.
+    imageAlt: PVC
+  - title: Air Deck под
+    description: Надувана drop-stitch конструкција за висок притисак са изузетном крутошћу за стајање, риболов и јогу. Смањује време подешавања, укупну тежину и запремину складиштења.
+    imageAlt: Air Deck
+
+related:
+  title: Сродно
+  links:
+    - text: R&D центар
+      url: /randdcenter
+    - text: Тестирање квалитета
+      url: /quality
+    - text: Стандарди безбедности
+      url: /quality
+    - text: Гаранција
+      url: /warranty
+    - text: Туризам и рекреација
+      url: /tourism-recreation
+    - text: Водичи
+      url: /knowledge
+    - text: Производи
+      url: /products

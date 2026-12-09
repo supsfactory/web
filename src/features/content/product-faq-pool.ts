@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -491,6 +491,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Kako se nadzira kakovost pred odpošiljanjem?',
       a: 'Vsaka deska pred pakiranjem opravi 100-točkovni kontrolni seznam sestavljanja ter preskus tlaka 18,0 PSI z 24-urnim vzdrževanjem; enote, pri katerih padec tlaka presega 0,50 PSI/24 h, se samodejno zavrnejo.',
+    },
+  ],
+  sr: [
+    {
+      q: 'Која је најмања поруџбина за прилагођавање ове даске?',
+      a: 'MOQ је 90–100+ комада по одобреној конфигурацији, у зависности од захтева за ролну материјала и паковање, на једној ролни од 150 m за стандардну серијску производњу; пробне серије почињу од 20–50 комада, а за прилагођени калуп потребно је 90–100+ комада.',
+    },
+    {
+      q: 'Колико трају узорци и производња?',
+      a: 'Узорци ће бити спремни за 7–12 дана; серијска производња се завршава за 25–35 дана од потврђеног PO-а и депозита.',
+    },
+    {
+      q: 'Могу ли да променим боје, графику и лого?',
+      a: 'Да — графика, боје, EVA подлога, лого, паковање и опрема прилагодљиви су на свакој платформи. Пошаљите нам ваш лого и жељене боје, а ми ћемо припремити визуелни предлог пре производње.',
+    },
+    {
+      q: 'Како се контролише квалитет пре испоруке?',
+      a: 'Свака даска пре паковања пролази листу контроле склапања од 100 тачака и тест притиска 18,0 PSI са задржавањем од 24 h; јединице код којих пад притиска прелази 0,50 PSI/24 h се аутоматски одбијају.',
     },
   ],
 }

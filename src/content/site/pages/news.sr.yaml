@@ -1,0 +1,14 @@
+meta:
+  title: 'Вести — произвођач SUP и поморске новости | {SITE}'
+  description: 'Најновије вести из Vatrad: ажурирања из фабрике, нови модели надуваних SUP, сертификати и саопштења из поморске индустрије.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Вести
+  subtitle: Најновије из Vatrad —лансирања производа, ажурирања компаније, водичи и приче са воде
+news_list:
+  limit: 100

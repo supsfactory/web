@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -570,6 +570,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18,0 PSI · vzdrževanje 24 h',
     pressureReject: 'padec tlaka >0,50 PSI/24 h (samodejna zavrnitev)',
+  },
+  sr: {
+    moq: {
+      existingPlatform: '5–10 комада (само лого на постојећем облику, иста ролна материјала)',
+      trialStandard: '20–50 комада (прилагођена графика или мања измена спецификације, иста ролна материјала)',
+      standardRun: '90–100+ комада по одобреној конфигурацији, према захтевима за ролну материјала и паковање',
+      customMould: '90–100+ комада (нови облик захтева посебан калуп; израда алата додаје 15–20 дана)',
+    },
+    leadTime: '25–35 дана',
+    leadTimeDetail: '25–35 дана од потврђеног PO-а и депозита; развој прилагођеног калупа додаје 15–20 дана за израду алата.',
+    sampleTime: '7–12 дана',
+    annualCapacity: '120 000+ комада',
+    ndaWindow: '4 радна сата',
+    assemblyChecklist: '100',
+    pressureTest: '18,0 PSI · задржавање 24 h',
+    pressureReject: 'пад притиска >0,50 PSI/24 h (аутоматско одбијање)',
   },
 }
 

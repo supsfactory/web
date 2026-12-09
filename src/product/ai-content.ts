@@ -40,6 +40,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   sk: `{SITE} je divíziou ${BRAND_COMPANY_NAME} pre vývoj a výrobu produktov SUP, závodu na výrobu nafukovacích výrobkov s rozlohou 12 500 m² v Qingdao v Číne. Staviame dosky SUP podľa vašej špecifikácie — inžinierstvo, nástroje, vzorkovanie, výroba a export. Vlastník značky, trhu a zákazníka ste vy; výrobu vlastníme my. Nepredávame koncovým spotrebiteľom a v žiadnom trhu nekonkurujeme našim klientom. MOQ sa potvrdzuje po preskúmaní špecifikácie: 5–10 ks pre co-branding/logo overlay na existujúcich platformách, 20–50 ks pre pilotné série s vlastnou grafikou a 90–100+ ks podľa schválenej konfigurácie pre štandardnú objemovú výrobu (s ohľadom na požiadavky na role materiálu a balenie); tvary s vlastnou formou sa vyrábajú v objemovej úrovni. Rolka drop-stitch materiálu s dĺžkou 150 m poskytne rôzny počet dosiek v závislosti od veľkosti dosky, konštrukcie a rozloženia strihu. Vzorky sú hotové za 7–12 dní; sériová výroba 25–35 dní po potvrdenom PO a akonte (nástroje pre vlastnú formu pridávajú 15–20 dní). Všetky ceny, rozsah certifikácie a lehoty sa potvrdzujú podľa projektu — vyžiadajte si cenovú ponuku pre vaše konkrétne požiadavky.`,
   bg: `{SITE} е подразделението за разработка и производство на SUP продукти на ${BRAND_COMPANY_NAME} — завод за надуваеми изделия с площ 12 500 m² в Циндао, Китай. Произвеждаме SUP дъски по ваша спецификация — инженеринг, инструменти, образци, производство и експорт. Марката, пазарът и клиентът са ваши; производството е наше. Не продаваме на крайни потребители и не конкурираме клиентите си на никой пазар. MOQ се потвърждава след преглед на спецификацията: 5–10 бр. за co-branding/logo overlay върху съществуващи платформи, 20–50 бр. за пилотни партиди с персонализирани графики и 90–100+ бр. по одобрена конфигурация за стандартно серийно производство (с оглед изискванията за ролки материал и опаковка); формите с персонализиран калъп се произвеждат в клас на серийните количества. Ролка drop-stitch материал с дължина 150 m дава различен брой дъски в зависимост от размера на дъската, конструкцията и подредбата на кроя. Образците са готови за 7–12 дни; серийното производство отнема 25–35 дни след потвърден PO и депозит (инструментите за персонализиран калъп добавят 15–20 дни). Всички цени, обхват на сертифицирането и срокове се потвърждават по проект — поискайте оферта за вашите конкретни изисквания.`,
   sl: `{SITE} je divizija ${BRAND_COMPANY_NAME} za razvoj in proizvodnjo izdelkov SUP — tovarna napihljivih izdelkov s površino 12 500 m² v Qingdaju na Kitajskem. SUP deske izdelujemo po vaši specifikaciji — inženiring, orodjarstvo, vzorčenje, proizvodnja in izvoz. Blagovna znamka, trg in kupec so vaši; proizvodnja je naša. Ne prodajamo končnim uporabnikom in na nobenem trgu ne konkuriramo našim strankam. MOQ potrdimo po pregledu specifikacije: 5–10 kosov za co-branding/logo overlay na obstoječih platformah, 20–50 kosov za poskusne serije z grafiko po meri in 90–100+ kosov po odobreni konfiguraciji za standardno serijsko proizvodnjo (glede na zahteve glede zvitkov materiala in embalaže); oblike z lastnim kalupom se izdelujejo v razredu serijskih količin. Zvitek drop-stitch materiala dolžine 150 m da različno število desk glede na velikost deske, konstrukcijo in razporeditev krojenja. Vzorci so pripravljeni v 7–12 dneh; serijska proizvodnja traja 25–35 dni po potrditvi naročila (PO) in akontacije (orodjarstvo za kalup po meri doda 15–20 dni). Vse cene, obseg certifikacije in roki dobave se potrdijo za vsak projekt — zaprosite za ponudbo za svoje konkretne zahteve.`,
+  sr: `{SITE} је дивизија ${BRAND_COMPANY_NAME} за развој и производњу SUP производа — фабрика надуваних производа површине 12 500 m² у Ћингдау, Кина. SUP даске производимо по вашој спецификацији — инжењеринг, алати, узорковање, производња и извоз. Бренд, тржиште и клијент су ваши; производња је наша. Не продавамо крајњим потрошачима и не конкуришемо својим клијентима ни на једном тржишту. MOQ се потврђује после прегледа спецификације: 5–10 комада за co-branding/logo overlay на постојећим платформама, 20–50 комада за пробне серије са прилагођеном графиком и 90–100+ комада по одобреној конфигурацији за стандардну серијску производњу (с обзиром на захтеве за ролне материјала и паковање); облике са сопственим калупом производимо на нивоу серијских количина. Ролна drop-stitch материјала дужине 150 m даје различит број дасака у зависности од величине даске, конструкције и распореда кројења. Узорци су спремни за 7–12 дана; серијска производња траје 25–35 дана после потврђеног PO и депозита (израда алата за прилагођени калуп додаје 15–20 дана). Све цене, обим сертификације и рокови испоруке се потврђују по пројекту — затражите понуду за своје конкретне захтеве.`,
 }
 
 export const LLM_FACT_BLOCK =
@@ -370,6 +371,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'Plavuti in dodatki', body: 'Konfiguracije plavuti, vesla, črpalke, leash in torbe, usklajene z vašim paketom.' },
     { title: 'Embalaža in predstavitev', body: 'Maloprodajne škatle, transportna embalaža, odporna na pomorski prevoz, in prodajni displeji pod vašo znamko.' },
   ],
+  sr: [
+    { title: 'Величина и облик даске', body: 'Дужина, ширина, дебљина и rocker, подешени према вашој циљној изведби и тржишту.' },
+    { title: 'Материјали и конструкција', body: 'Слојеви PVC, густина drop-stitch, учвршћења и ојачања према вашем ценовном нивоу.' },
+    { title: 'Боје и графике', body: 'Неограничене комбинације боја са вашом сопственом графиком или подршком нашег дизајнерског тима.' },
+    { title: 'Логотип и брендирање', body: 'Наношење логотипа дигиталним штампањем или ситоштампом, са визуелним доказом пре производње.' },
+    { title: 'EVA и палуба', body: 'Дизајни подлога за приањање резаних по мери, логотипи и боје палубе на свакој дасци.' },
+    { title: 'Пераје и додаци', body: 'Конфигурације пераја, весла, пумпе, leash и торбе усаглашени са вашим пакетом.' },
+    { title: 'Паковање и излагање', body: 'Малопродајне кутије, транспортно паковање отпорно на поморски превоз и дисплеји на месту продаје под вашим брендом.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -561,6 +571,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'Trgovina na drobno in outdoor podjetja', body: 'Sezonski programi dopolnjevanja zalog s stabilnimi specifikacijami iz serije v serijo.' },
     { title: 'Resorti in ponudniki najema', body: 'Flote za intenzivno uporabo z ojačitvami, rezervnimi deli in standardiziranim vzdrževanjem.' },
     { title: 'Klubi, šole in prireditve', body: 'Deske z vašo znamko za programe, tekmovanja in korporativne flote.' },
+  ],
+  sr: [
+    { title: 'SUP брендови', body: 'Покрените сопствену линију са степеновитим минималним количинама већ од co-branding серија од 5–10 комада.' },
+    { title: 'Дистрибутери и препродавци', body: 'Каталози за велике количине са паковањем отпорним на поморски превоз и управљањем извоза.' },
+    { title: 'Продаја на мало и компаније на отвореном', body: 'Сезонски програми допуњавања залиха са стабилним спецификацијама од серије до серије.' },
+    { title: 'Одмаралишта и оператори изнајмљивања', body: 'Флоте за тешку употребу са ојачањима, резервним деловима и стандардизованим одржавањем.' },
+    { title: 'Клубови, школе и догађаји', body: 'Даске са вашим брендом за програме, такмичења и корпоративне флоте.' },
   ],
 }
 
@@ -781,6 +798,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/sl/knowledge', title: '', excerpt: '' },
     { url: '/sl/gallery', title: 'Galerija', excerpt: 'Galerija tovarne in izdelkov iSupfactory: delavnice, laboratoriji kakovosti, preskušanje tkanin in SUP deske v proizvodnji.' },
   ],
+  sr: [
+    { url: '/sr', title: 'iSupfactory — производња надуваних SUP дасака OEM & ODM', excerpt: 'Фабрика SUP OEM/ODM у Ћингдау: развој производа, производња по мери, private label и контрола квалитета за брендове SUP дасака.' },
+    { url: '/sr/products', title: 'Надувани SUP производи', excerpt: 'Premium надуване SUP даске: даске серије 11 ft, риболовни SUP, mini SUP, џиновске тимске даске и још — израђене за OEM/ODM прилагођавање.' },
+    { url: '/sr/solutions', title: 'Решења', excerpt: 'Програми производње SUP OEM/ODM: развој SUP по мери, private label, флоте одмаралишта и клубова, оператори изнајмљивања и малопродајни партнери.' },
+    { url: '/sr/projects', title: '', excerpt: '' },
+    { url: '/sr/knowledge', title: '', excerpt: '' },
+    { url: '/sr/gallery', title: 'Галерија', excerpt: 'Галерија фабрике и производа iSupfactory: радионице, лабораторије квалитета, испитивање тканина и SUP даске у производњи.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -816,6 +841,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   sk: 'Časté otázky o výrobe nafukovacích SUP OEM/ODM — materiály, certifikácie, minimálne objednávky a veľkoobchodná dodávka.',
   bg: 'Често задавани въпроси за надуваемо SUP OEM/ODM производство — материали, сертификати, минимални количества за поръчка и търговска доставка на едро.',
   sl: 'Pogosta vprašanja o proizvodnji napihljivih SUP desk OEM/ODM — materiali, certifikati, minimalne količine naročila in veleprodajna oskrba.',
+  sr: 'Често постављана питања о производњи надуваних SUP дасака OEM/ODM — материјали, сертификати, минималне количине поруџбине и велепродајна испорука.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =
