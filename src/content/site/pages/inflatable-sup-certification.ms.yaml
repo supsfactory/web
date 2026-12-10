@@ -1,0 +1,52 @@
+meta:
+  title: "Pensijilan SUP Tiup — Panduan CE, REACH, RoHS & Pematuhan"
+  description: "Skop pensijilan untuk pembuatan SUP tiup: CE (model EU), BSCI, ISO 9001, REACH, RoHS. Nombor sijil tersedia mengikut projek atas permintaan."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Jawapan Terus"
+    directAnswer:
+      answer: "iSupfactory memegang pensijilan BSCI, ISO 9001, ISO 25649, CE, REACH dan RoHS. CE terpakai untuk model yang ditujukan ke pasaran EU — bukan secara universal 'semua produk'."
+      condition: "Skop pensijilan berbeza mengikut pasaran sasaran dan konfigurasi produk. Nombor sijil, tempoh sah dan pihak penerbit tersedia mengikut projek atas permintaan."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "September 2026"
+      sourceType: "certificate"
+    body: |
+      Pensijilan ialah kebimbangan perolehan utama dan mesti dinyatakan dengan tepat.
+      Tuntutan menyeluruh seperti "CE pada semua produk" boleh menimbulkan isu amanah
+      jika pembeli kemudian mendapati skopnya lebih sempit daripada yang dijangka.
+
+  - title: "Butiran pensijilan"
+    body: |
+      | Pensijilan | Skop | Pihak berkuasa | Terpakai kepada |
+      |---------------|-------|-----------|------------|
+      | BSCI | Audit tanggungjawab sosial | amfori BSCI | Premis pembuatan |
+      | ISO 9001 | Sistem pengurusan kualiti | Badan pensijilan (tersedia atas permintaan) | Premis pembuatan |
+      | ISO 25649 | Keselamatan kraf air tiup | ISO | Model SUP terpakai mengikut pasaran |
+      | CE | Keselarasan pasaran EU (EN ISO 6185 / 10087 / 10240) | Badan pemberitahu EU | Model yang ditujukan ke pasaran EU |
+      | REACH | Keselamatan kimia EU | ECHA | Material yang digunakan dalam pengeluaran |
+      | RoHS | Pengehadan bahan berbahaya | Arahan EU | Aksesori elektronik (pam) |
+
+  - title: "Nota skop penting"
+    body: |
+      - **CE** terpakai untuk model yang dikonfigurasikan untuk jualan pasaran EU. Papan yang dibina untuk
+        edaran AS atau Australia tidak membawa tanda CE melainkan diminta secara khusus.
+      - **ISO 9001** meliputi sistem pengurusan kualiti premis pembuatan, bukan pensijilan
+        produk secara individu.
+      - Pematuhan **REACH** meliputi material yang digunakan dalam pengeluaran — dokumentasi tersedia untuk
+        pengimport yang perlu mendaftarkan bahan.
+      - Nombor sijil, tarikh tempoh sah dan pihak penerbit tersedia mengikut projek atas
+        permintaan. Kami tidak menerbitkan nombor sijil secara awam atas sebab keselamatan.
+      - Pemeriksaan pihak ketiga tersedia melalui SGS, TÜV, BV atau Intertek untuk sebarang penghantaran.
+
+  - title: "Cara meminta dokumen pensijilan"
+    body: |
+      Semasa proses pertanyaan, nyatakan pasaran sasaran anda dan kami akan mengesahkan pensijilan
+      yang terpakai untuk konfigurasi produk khusus anda. Salinan sijil
+      (dengan butiran komersial disensur jika perlu) disediakan sebagai sebahagian daripada
+      pakej dokumentasi projek.
+
+evidence_review:
+  tagline: 'Bukti & Pengesahan'
+  title: 'SPESIFIKASI DISAHKAN'
+  body: 'Semua tuntutan pembuatan pada halaman ini disahkan oleh Pasukan Kejuruteraan Pembuatan kami di kilang Laixi, Qingdao. Sijil, rekod pemeriksaan QC, laporan ujian tekanan & struktur, dan rekod kebolehjejakkan kelompok tersedia atas permintaan. Spesifikasi disahkan terakhir September 2026.'

@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -527,6 +527,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'כיצד נשלטת האיכות לפני המשלוח?',
       a: 'כל לוח עובר רשימת בדיקת הרכבה של 100 נקודות ומבחן לחץ של 18.0 PSI · החזקה של 24 שעות לפני האריזה; יחידות שחורגות מירידת לחץ של 0.50 PSI/24 שעות נדחות אוטומטית.',
+    },
+  ],
+  ms: [
+    {
+      q: 'Berapakah kuantiti pesanan minimum untuk menterapkan papan ini?',
+      a: 'MOQ adalah 90–100+ unit setiap konfigurasi diluluskan, tertakluk kepada keperluan gulungan material dan pembungkusan, dengan satu gulungan 150 m untuk pengeluaran volum standard, kelompok pilot dari 20–50 unit, dan 90–100+ unit untuk acuan tersuai.',
+    },
+    {
+      q: 'Berapa lama masa untuk sampel dan pengeluaran?',
+      a: 'Sampel siap dalam 7–12 hari; pengeluaran pukal selesai dalam 25–35 hari selepas PO dan deposit disahkan.',
+    },
+    {
+      q: 'Bolehkah saya menukar warna, grafik dan logo?',
+      a: 'Ya — grafik, warna, pad dek EVA, logo, pembungkusan dan aksesori semuanya boleh diterapkan pada setiap platform. Kongsi logo anda dan kami akan menghasilkan bukti visual sebelum pengeluaran.',
+    },
+    {
+      q: 'Bagaimana kualiti dikawal sebelum penghantaran?',
+      a: 'Setiap papan melalui senarai semak pemasangan 100 titik dan ujian tekanan 18.0 PSI · ditahan 24 jam sebelum pembungkusan; unit dengan susutan tekanan melebihi 0.50 PSI/24 jam ditolak secara automatik.',
     },
   ],
 }

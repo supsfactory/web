@@ -1,0 +1,135 @@
+meta:
+  title: 'Label Persendirian & Pengedaran Borong untuk Pengedar | {SITE}'
+  description: 'Program label persendirian dan pengedaran borong terus daripada kilang untuk pengedar dan peruncit: wilayah eksklusif, pembuatan SUP label putih dan pengurusan akaun khusus.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Pengedar & Label Persendirian
+  title: 'Program Terus Kilang untuk Pengedar dan Jenama'
+  subtitle: 'Program borong dan label persendirian daripada kemudahan pembuatan SUP tiup. Beli pada harga terus kilang, bina julat produk di bawah jenama anda sendiri dan hantar ke wilayah eksklusif merentas 50+ negara.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Operasi pembuatan dan penghantaran iSupfactory
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Pengedar dan jenama bekerja terus dengan kilang: papan SUP label putih dibina di bawah jenama anda, harga borong terus kilang, wilayah eksklusif bagi setiap program, 3–8 SKU untuk pembukaan dan terma pembayaran 45–60 hari (semua tertakluk kepada perjanjian komersial), dengan 100% stok diuji tekanan sebelum penghantaran. Volum pembukaan minimum dan terma pengangkutan dipersetujui bagi setiap wilayah, dihantar FOB Qingdao atau CIF.'
+  verified: 'September 2026'
+
+intro:
+  tagline: Tentang program ini
+  title: 'Pengedaran Label Persendirian, Dibina atas Kapasiti Pembuatan'
+  body: |
+    iSupfactory mereka bentuk, membina dan menguji kualiti setiap SUP tiup, kayak dan aksesori di kemudahannya sendiri di Laixi, Qingdao. Perjanjian label persendirian dengan kami bermakna sumber bekalan dibina ke dalam jenama anda: anda menerima papan yang dikeluarkan di bawah nama anda sendiri oleh kilang, bukan stok dijual semula daripada pengedar lain.
+
+    Oleh sebab kami merancang pengeluaran berdasarkan ramalan pelanggan kami, kami boleh menjadualkan operasi besar untuk permulaan musim hemisfera utara, menstabilkan kos pengangkutan dengan pesanan ke hadapan dan membebaskan modal kerja dengan terma borong telus serta jadual pembayaran yang dipersetujui. Kejuruteraan, pensampelan, QC dan dokumentasi eksport semuanya dikendalikan di premis kami — tiada broker atau orang tengah perdagangan dalam rantaian tersebut.
+
+    Program ini adalah salah satu daripada dua cara untuk bekerja dengan kilang. Jika anda membawa jenama borong anda sendiri dan mahu ia dibina untuk anda, halaman ini untuk anda. Resort, sekolah latihan dan armada sewaan yang membeli terus untuk kegunaan sendiri perlu menyemak program pembuatan OEM/ODM dan armada sebagai gantinya.
+
+wholesale_pricing:
+  tagline: Mengapa menyertai
+  title: 'Apa yang Diterima Pengedar'
+  subtitle: 'Semua yang anda perlukan untuk melancarkan julat berjenama di pasaran anda.'
+  intro: 'Rakan pengedaran menerima kualiti kilang dan kedalaman kejuruteraan yang sama seperti yang kami berikan kepada jenama OEM/ODM, dibungkus untuk saluran borong di bawah label mereka sendiri. Terma program — eksklusiviti wilayah, julat SKU pembukaan dan terma pembayaran — disahkan bagi setiap program dalam perjanjian komersial.'
+  stats:
+    - value: '50+'
+      label: 'Negara dihantar'
+    - value: '1'
+      label: 'Pengurus akaun khusus'
+    - value: '45–60'
+      label: 'Hari terma pembayaran'
+    - value: '120,000+'
+      label: 'Papan kapasiti tahunan'
+    - value: '3–8'
+      label: 'SKU untuk membuka program'
+    - value: '100%'
+      label: 'Diuji di kilang sebelum penghantaran'
+
+steps:
+  tagline: Cara ia berfungsi
+  title: 'Laluan daripada Permohonan hingga Kontena Pertama'
+  subtitle: 'Proses onboarding berbilang peringkat yang jelas supaya program berjenama anda dihantar tepat pada masanya pada musim pertamanya.'
+  steps:
+    - step: 1
+      title: Mohon
+      desc: 'Hantar permohonan pengedar dengan profil syarikat anda, perolehan borong sedia ada dan wilayah anda.'
+    - step: 2
+      title: Pemetaan wilayah
+      desc: 'Kami mengesahkan negara atau wilayah mana yang akan diliputi oleh program jenama anda dan sama ada wilayah tersebut eksklusif.'
+    - step: 3
+      title: Rancangan julat & penjenamaan
+      desc: 'Pilih model asas anda daripada katalog pembuatan, kunci spesifikasi dan muktamadkan karya seni jenama anda untuk pengeluaran.'
+    - step: 4
+      title: Kelulusan sampel & kualiti
+      desc: 'Pesan sampel pensijilan untuk menguji kualiti, pembungkusan dan pengendalian drop-ship. Sampel diluluskan sebelum pengeluaran besar-besaran bermula.'
+    - step: 5
+      title: Pengisian semula bermusim
+      desc: 'Pengurus akaun anda menjadualkan pengeluaran dan pengisian semula berdasarkan ramalan anda dan kalendar musim.'
+
+benefits:
+  title: Apa yang Diterima Pengedar
+  subtitle: 'Semua yang anda perlukan untuk berjaya di pasaran anda.'
+  items:
+    - 'Label persendirian di bawah jenama anda sendiri (label putih OEM)'
+    - 'Hak wilayah eksklusif (mengikut perjanjian komersial)'
+    - 'Katalog pembuatan: SUP, aksesori, alat ganti'
+    - 'Harga terus kilang yang kompetitif'
+    - 'Bahan pemasaran & jualan (diterjemah)'
+    - 'Program latihan (produk, jualan, penyenggaraan)'
+    - 'Sokongan pameran perdagangan'
+    - 'Program kelulusan sampel & pra-pengeluaran'
+    - 'Keupayaan drop-ship'
+    - 'Pengurus akaun pengedar khusus'
+    - 'Terma pembayaran 45-60 hari (tertakluk kepada perjanjian komersial)'
+
+coverage:
+  title: Pengedaran Semasa
+  subtitle: 'iSupfactory kini menghantar ke pasaran ini secara terus.'
+  regions:
+    - name: Eropah
+      countries: 'Perancis, Jerman, UK, Sepanyol, Itali, Belanda, Sweden, Norway, Poland, Yunani'
+    - name: Asia
+      countries: 'Jepun, Korea Selatan, China, Thailand, Singapura'
+    - name: Timur Tengah
+      countries: 'UAE, Arab Saudi'
+    - name: Amerika
+      countries: 'USA, Kanada, Brazil, Mexico'
+    - name: Oseania
+      countries: 'Australia, New Zealand'
+    - name: Afrika
+      countries: 'Afrika Selatan, Maghribi'
+
+faqs:
+  tagline: FAQ Pengedar
+  title: 'Program Pengedaran Borong — Soalan Lazim'
+  items:
+    - q: 'Berapakah pesanan minimum untuk pengedar baharu?'
+      a: 'Rakan pengedaran baharu lazimnya membuka dengan pesanan kelulusan sampel dan pra-pengeluaran diikuti kontena pertama yang dijadualkan mengikut musim mereka. Minimum tepat bergantung pada saiz wilayah dan julat yang dipilih; pengurus akaun anda mengesahkan volum pembukaan semasa perancangan julat dan penjenamaan.'
+    - q: 'Bolehkah kami menjual papan di bawah jenama kami sendiri?'
+      a: 'Ya. Label persendirian ialah model standard di sini: papan dikeluarkan di bawah jenama anda dengan karya seni, pembungkusan dan spesifikasi anda. iSupfactory mengeluarkan secara eksklusif untuk pelanggannya dan tidak bersaing dengan mereka di mana-mana pasaran.'
+    - q: 'Adakah wilayah eksklusif?'
+      a: 'Ya. Program pengedar dibina atas wilayah eksklusif — setiap rakan borong meliputi negara atau wilayah tertentu dan menerima harga serta sokongan program untuk pasaran tersebut, seperti yang dinyatakan dalam perjanjian komersial.'
+    - q: 'Adakah anda menyokong drop-shipping?'
+      a: 'Keupayaan drop-ship disertakan dalam program. Sampel, pembungkusan dan pengendalian disahkan semasa peringkat kelulusan sampel supaya pesanan drop-ship berjalan lancar dari hari pertama.'
+    - q: 'Model apa yang boleh kami pesan?'
+      a: 'Katalog pembuatan merangkumi papan SUP tiup merentas bentuk all-around, touring dan surf, kayak tiup, pam, dayung, jaket keselamatan dan aksesori penjagaan, serta bentuk tersuai yang dibangunkan bersama pasukan kejuruteraan kami. Kebanyakan rakan membuka dengan 4–8 SKU terlaris dan mengembang pada musim berikutnya.'
+    - q: 'Bagaimanakah pesanan dihantar?'
+      a: 'Pesanan meninggalkan kilang mengikut pelayaran berjadual, dengan pesanan ke hadapan tersedia untuk menstabilkan kos pengangkutan. Pengurus akaun khusus anda merancang pengeluaran dan penghantaran berdasarkan ramalan anda dan kalendar musim.'
+    - q: 'Bagaimana saya memohon?'
+      a: 'Gunakan borang permohonan di halaman ini atau hubungi kami terus. Permohonan disemak oleh pasukan pengedaran, dan kami membalas dengan langkah seterusnya, termasuk pemetaan wilayah dan draf perjanjian, dalam masa beberapa hari bekerja.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruskan membaca:</strong> rakan pengedaran membawa papan yang dikeluarkan untuk mereka di bawah jenama mereka sendiri — semak <a href="/oem-manufacturing">program pembuatan OEM/label persendirian</a> dan <a href="/factory">proses kualiti kilang</a> supaya anda boleh memposisikan produk dengan yakin.</p>
+  </div>
+
+cta:
+  title: 'Sedia melancarkan julat berjenama anda?'
+  subtitle: 'Mohon program pengedar atau layari katalog pembuatan.'
+  actions:
+    - text: 'Mohon Program Pengedar'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Layari Katalog Pembuatan'
+      href: '/products'
+      variant: 'secondary'

@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -602,6 +602,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100 נקודות',
     pressureTest: '18.0 PSI · החזקה של 24 שעות',
     pressureReject: 'ירידת לחץ >0.50 PSI/24 שעות (דחייה אוטומטית)',
+  },
+  ms: {
+    moq: {
+      existingPlatform: '5–10 unit (logo sahaja pada bentuk sedia ada, gulungan material yang sama)',
+      trialStandard: '20–50 unit (grafik tersuai atau perubahan kecil pada spesifikasi, gulungan material yang sama)',
+      standardRun: '90–100+ unit setiap konfigurasi diluluskan, tertakluk kepada keperluan gulungan material dan pembungkusan',
+      customMould: '90–100+ unit (bentuk baharu memerlukan acuan tersuai; pembikinan perkakasan menambah 15–20 hari)',
+    },
+    leadTime: '25–35 hari',
+    leadTimeDetail: '25–35 hari daripada PO dan deposit disahkan; pembangunan acuan tersuai menambah 15–20 hari untuk pembikinan perkakasan.',
+    sampleTime: '7–12 hari',
+    annualCapacity: '120,000+ unit',
+    ndaWindow: '4 jam bekerja',
+    assemblyChecklist: '100',
+    pressureTest: '18.0 PSI · ditahan 24 jam',
+    pressureReject: 'susutan tekanan >0.50 PSI/24 jam (penolakan automatik)',
   },
 }
 

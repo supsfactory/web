@@ -1,0 +1,93 @@
+meta:
+  title: 'Peralatan Kilang — Pemotongan, Kimpalan & Percetakan'
+  description: 'Peralatan pembuatan Vatrad gred perindustrian: pemotongan PVC, kimpalan RF, percetakan digital, pemasangan dan pengujian untuk papan SUP tiup.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Peralatan
+  title: Peralatan & Jentera Pembuatan
+  subtitle: Peralatan gred perindustrian merentasi pemotongan, kimpalan, percetakan dan pemasangan
+  back_label: Kembali ke Kilang
+  back_link: /factory
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Kilang kami seluas 12,500 m² menjalankan pemotongan automatik terkawal CNC (ketepatan 0.1 mm, sisa bawah 5%), penyatuan udara panas pada 200–600 °C serta kimpalan dielektrik RF 15 kW untuk jahitan utama, penekan laminasi teras drop-stitch sehingga 14 ft, dan makmal QC yang menguji tekanan setiap ruang, semakan tegangan ASTM D751 serta pengesahan pengelupasan jahitan ISO 6185.'
+  verified: 'September 2026'
+
+categories:
+  - title: Pemotongan & Penyediaan Material
+    items:
+      - name: Mesin Pemotong PVC Automatik
+        spec: Terkawal CNC, 6.5 m × 2.5 m, ketepatan 0.1 mm
+        desc: Mesin pemotongan automatik terkawal komputer untuk fabrik PVC, Hypalon dan drop-stitch. Perisian penyarangan mengoptimumkan penggunaan material kepada sisa bawah 5%.
+      - name: Mesin Sebar Fabrik
+        spec: Lebar maks 3 m, suapan terkawal ketegangan
+        desc: Menybar fabrik dalam satu atau berbilang lapisan dengan ketegangan terkawal untuk mencegah herotan sebelum pemotongan.
+
+  - title: Kimpalan & Pengikatan Tiub
+    items:
+      - name: Mesin Penyatuan Haba
+        spec: Kimpalan udara panas, boleh ubah 200–600 °C, 0.5–5 m/min
+        desc: Mesin penyatuan haba udara panas untuk mengikat dan mengimpal jahitan tiub PVC dan Hypalon. Digunakan untuk penackingan, penyegelan dan peleburan ruang tiub dan sambungan pelampung.
+      - name: Penekan RF Dielektrik
+        spec: 15 kW, platen 2000 × 600 mm
+        desc: Penekan kimpalan frekuensi radio untuk jahitan membujur utama, sambungan transom-ke-tiub dan pembikinan ruang besar.
+      - name: Pengimpal RF Terkawal CNC
+        spec: 8 kW, meja XY 2500 × 1200 mm
+        desc: Kimpalan jahitan melengkung boleh atur cara untuk geometri kompleks, timbulan logo dan kerja tampalan berketepatan tinggi.
+
+  - title: Pembuatan Papan SUP
+    items:
+      - name: Penekan Laminasi Teras Drop-Stitch
+        spec: Penekan format besar untuk teras papan sehingga 14 ft LOA
+        desc: Laminasi berketepatan tinggi teras drop-stitch pada laminat PVC luar. Setiap lapisan diikat tekanan untuk kualiti dan kekuatan yang konsisten.
+      - name: Penghala CNC (5-paksi)
+        spec: Sampul 3 m × 2 m × 1 m, spindle disejukkan air
+        desc: Pemesinan kotak sirip, potongan pemegang dan komponen papan tersuai.
+
+  - title: Percetakan & Hiasan SUP
+    items:
+      - name: Pencetak Digital
+        spec: Inkjet resolusi tinggi, lebar cetak sehingga 2 m
+        desc: Percetakan digital terus-ke-fabrik untuk grafik dek SUP warna penuh. Mencetak corak tersuai, gradien dan imej berkualiti foto dengan dakwat berasaskan air rintangan UV.
+      - name: Mesin Percetakan Skrin
+        spec: Manual dan separa automatik, pendaftaran berbilang warna
+        desc: Percetakan skrin untuk logo papan SUP, tanda jenama dan corak berulang. Menyediakan cetakan tahan lasak, legap dengan tepu warna cerah.
+
+  - title: Pemasangan & Perlengkapan
+    items:
+      - name: Stesen Pemasangan Papan
+        spec: Modul boleh laras, susun atur berbilang stesen
+        desc: Pemasangan kotak sirip, pemegang, cincin-D, injap dan pad dek pada papan SUP.
+      - name: Penekan Pemasangan Injap
+        spec: Pneumatik, tekanan boleh laras
+        desc: Pemasangan dan penyegelan berketepatan tinggi injap Halkey-Roberts dan Leafield.
+      - name: Pelaminator Pad Dek
+        spec: 3 m × 1.5 m, terkawal suhu
+        desc: Laminasi haba pad dek buih EVA pada bahagian atas papan SUP dengan kekuatan ikatan konsisten.
+
+  - title: Pengujian & Kawalan Kualiti
+    items:
+      - name: Penguji Tegangan Universal
+        spec: 50 kN, / ASTM D751
+        desc: Pengujian daya putus, pemanjangan saat putus dan perambatan koyakan untuk kelompok fabrik.
+      - name: Rig Ujian Penahanan Udara
+        spec: Boleh atur cara, tahanan tekanan 30 minit
+        desc: Ujian tahanan tekanan automatik untuk setiap ruang tiub sebelum pemasangan.
+      - name: Penguji Pengelupasan Jahitan
+        spec: Pengelupasan 180° bermotor pada 100 mm/min
+        desc: Pengujian kekuatan pengelupasan jahitan kimpalan dan dilekat mengikut ISO 6185.
+      - name: Kebuk Pendedahan Xenon-Arc
+        spec: Pendedahan 2000 jam
+        desc: Pengujian rintangan UV untuk perubahan warna dan pengekalan kekuatan.
+
+cta:
+  title: Berminat dengan lawatan kilang?
+  desc: Kami mengalu-alukan pelawat ke premis Qingdao kami. Lihat peralatan dan proses kami secara langsung.
+  label: Jadualkan lawatan →
+  link: /contact

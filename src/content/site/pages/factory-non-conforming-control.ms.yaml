@@ -1,0 +1,242 @@
+meta:
+  title: 'Kawalan SUP Tidak Menepati & Kerja Semula | Kilang OEM | iSupfactory'
+  description: 'Kawalan produk tidak menepati (Klausa 8.7 ISO 9001:2015): kuarantin NCR, kerja semula terkawal di bawah SRI, pemeriksaan semula bebas dan pemusnahan disaksikan.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Kawalan Produk Tidak Menepati
+  title: Proses Pencilan, Kerja Semula & Pemeriksaan Semula untuk Produk Tidak Menepati
+  subtitle: 'Di QINGDAO VATRAD GROUP.,LTD., papan tidak menepati tidak pernah dibiarkan mengalir. Sebarang produk atau komponen yang gagal kriteria penerimaan ditakrifkan dikenal pasti, direkodkan pada Laporan Ketidakmenepatan (NCR), dilabel dan diasingkan, dinilai skop terjejasnya, dan diberi disposisi pada tahap kuasa yang betul. Kerja semula yang dibenarkan mengikut arahan terkawal, item diperbetulkan diperiksa semula terhadap kriteria penerimaan asal — termasuk ujian semula lengkap jika diperlukan — dan produk dihantar hanya selepas pengesahan kualiti dibenarkan. Halaman ini membentangkan standard terkawal kami di bawah Klausa 8.7 ISO 9001:2015 dan bukti kebolehjejakkan di sebaliknya.'
+  actions:
+    - text: Muat Turun SOP Kawalan NCP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Muat Turun Sijil Pemusnahan & Pelupusan (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Mohon Kajian Semak Kualiti
+      href: /contact
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Produk tidak menepati tidak pernah disembunyikan, dikerja semula secara tidak formal, atau dilepaskan tanpa pengesahan di QINGDAO VATRAD GROUP.,LTD. Setiap ketidakmenepatan yang dikenal pasti direkodkan pada produk, kelompok atau komponen terjejas dan dipautkan pada NCR. Item dilabel (TAHAN / KUARANTIN / DITOLAK), diasingkan secara fizikal, dan skop terjejas dinilai mengikut kelompok, lot material, peringkat proses dan semakan dokumen. Disposisi diputuskan pada tahap kuasa sepadan dengan keterukan kecacatan: Isu Kecil disahkan pada peringkat barisan, Isu Utama memerlukan disposisi Pengurus QC + Jurutera Teknikal dengan arahan kerja semula terkawal dan pemeriksaan semula bebas 100%, dan Isu Kritikal memerlukan keputusan Material Review Board dengan konsesi bertulis pelanggan jika diperlukan — jika tidak pemusnahan disaksikan wajib. Item dikerja semula diperiksa semula terhadap kriteria penerimaan asal, pembaikan kedap udara menerima kitaran ujian tekanan baharu yang lengkap, dan pelepasan penghantaran berlaku hanya selepas pengesahan kualiti dibenarkan. Isu berulang atau sistemik mencetuskan tindakan pembetulan punca akar (CAPA).'
+  verified: 'September 2026'
+
+stats:
+  tagline: Sekali Pandang
+  title: Kawalan Ketidakmenepati dalam Angka
+  stats:
+    - value: '7'
+      label: Langkah daripada kenal pasti ke tindakan pembetulan
+    - value: '100%'
+      label: Pemeriksaan semula setiap papan dikerja semula oleh QA bebas
+    - value: '24h'
+      label: Ujian semula tekanan lengkap untuk pembaikan kedap udara
+    - value: '≥ 5 tahun'
+      label: Pengekalan bukti pemusnahan disaksikan (vault SHA-256)
+
+nc_intro:
+  tagline: Kawalan Produk Tidak Menepati
+  title: Apa yang Berlaku Apabila Produk Tidak Memenuhi Kriteria
+  body: |
+    Produk atau komponen yang tidak memenuhi kriteria penerimaan ditakrifkan dikenal pasti dan dikawal untuk mencegah penggunaan tidak dijangka, pemprosesan lanjutan atau penghantaran. Kriteria penerimaan terpakai berdasarkan sampel yang diluluskan, spesifikasi teknikal, karya seni, senarai bahan, keperluan pembungkusan dan pelan pemeriksaan projek.
+
+    Item tidak menepati dinilai untuk menentukan skop terjejas dan disposisi yang sewajarnya. Bergantung pada isu, item mungkin ditahan, dikerja semula di bawah arahan terkawal, diganti, ditolak atau dikendalikan menerusi proses diluluskan. Item dikerja semula atau diperbetulkan diperiksa semula sebelum dilepaskan. Pelepasan penghantaran hanya dibenarkan selepas rekod kualiti berkaitan lengkap dan produk memenuhi kriteria penerimaan terpakai.
+
+nc_flow:
+  tagline: Gelung Tertutup Standard 7 Langkah
+  title: Daripada Kenal Pasti ke Tindakan Pembetulan
+  subtitle: 'Satu gelung terkawal untuk setiap ketidakmenepatan: kenal pasti, kuwarantin, kaji semula, kerja semula atau ganti, periksa semula, lepaskan atau tolak, tambah baik.'
+  steps:
+    - step: '01'
+      title: Kenal Pasti
+      desc: 'Sebarang ketidakmenepatan dikenal pasti direkodkan pada produk, kelompok atau komponen terjejas dan dinilai terhadap keperluan projek terpakai. Pengesanan boleh berlaku pada material masuk, kawalan dalam proses, pengujian akhir, pembungkusan atau pemeriksaan pelanggan/pihak ketiga.'
+    - step: '02'
+      title: Kuarantin
+      desc: 'Item dikenal pasti dengan jelas dan diletakkan di bawah status tahanan atau kuarantin terkawal untuk mencegah penggunaan tidak dijangka, pemprosesan lanjutan atau penghantaran. Label TAHAN / KUARANTIN / DITOLAK memuatkan nombor NCR, SKU, kelompok, kuantiti, penerangan kecacatan dan tarikh.'
+    - step: '03'
+      title: Kaji Semula
+      desc: 'Skop terjejas dan disposisi sewajarnya dinilai: unit tunggal, lot syif, kelompok penuh atau berbilang kelompok — merentasi lot material dikongsi, semakan karya seni, peringkat proses dan semakan dokumen. Penahanan tambahan atau pemeriksaan diperketat digunakan jika diperlukan.'
+    - step: '04'
+      title: Kerja Semula atau Penggantian
+      desc: 'Kerja semula yang dibenarkan mengikut arahan diluluskan yang mengenal pasti item terjejas, kaedah, material, titik pemeriksaan dan keperluan pemeriksaan semula. Perubahan tidak diluluskan pada spesifikasi produk, karya seni, konfigurasi aksesori atau pembungkusan tidak pernah dibenarkan. Item pengganti memasuki semula titik pemeriksaan terpakai.'
+    - step: '05'
+      title: Pemeriksaan Semula
+      desc: 'Item dikerja semula atau diperbetulkan diperiksa semula terhadap kriteria penerimaan terpakai. Ciri gagal asal dan sebarang ciri berkaitan yang berpotensi terjejas oleh kerja semula disahkan sebelum pelepasan — oleh QC bebas, dan dengan kitaran ujian tekanan 24 jam baharu yang lengkap untuk pembaikan kedap udara.'
+    - step: '06'
+      title: Lepaskan atau Tolak
+      desc: 'Produk dilepaskan hanya selepas pemeriksaan semula diperlukan selesai dan personel kualiti dibenarkan mengesahkan pematuhan dengan keperluan projek terpakai. Item yang tidak dapat dipatuhi ditolak, diganti, dipulangkan atau diberi disposisi di bawah prosedur terkawal — termasuk pemusnahan fizikal disaksikan.'
+    - step: '07'
+      title: Tindakan Pembetulan
+      desc: 'Ketidakmenepatan berulang, ketara atau sistemik dikaji semula untuk punca akar dan tindakan pembetulan (CAPA). Penambahbaikan mungkin termasuk kemas kini arahan kerja, kawalan material, titik pemeriksaan, latihan, pengurusan pembekal atau kawalan dokumen.'
+
+nc_pillars:
+  tagline: Tonggak Amanah Pembeli
+  title: Tiga Kawalan yang Melindungi Jenama Anda
+  subtitle: 'Proses ini direka mengelilingi soalan yang sebenarnya ditanya pembeli luar negara: adakah masalah disembunyikan, adakah kerja semula tidak terkawal, dan adakah papan dibaiki disahkan semula.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Arahan Terkawal Sahaja
+      desc: 'Kerja semula ditadbir ketat oleh Arahan Kerja Semula Standard (SRI) yang dibenarkan. Pengubahan lapangan tidak diluluskan, menukar spesifikasi, atau mengubah suai karya seni tanpa kebenaran bertulis dilarang keras.'
+    - icon: 2
+      icon_bg: green
+      title: Pemeriksaan Semula Bebas
+      desc: 'Papan dikerja semula menjalani pemeriksaan semula 100% oleh pemeriksa QA terhadap kriteria penerimaan asal. Pembaikan kedap udara memerlukan kitaran ujian tekanan 24 jam baharu yang lengkap — tidak pernah semakan semula separa.'
+    - icon: 3
+      icon_bg: purple
+      title: Pengesahan Dibenarkan & Kebolehjejakkan
+      desc: 'Pelepasan penghantaran hanya dibenarkan selepas dokumentasi NCR lengkap dan pengesahan QC dibenarkan, dengan status kelompok bergerak daripada TAHAN ke DILEPASKAN. Sisihan sistemik atau berulang mencetuskan aliran kerja CAPA punca akar secara automatik.'
+
+nc_photos:
+  tagline: Di Lantai Kilang
+  title: Kuarantin, Kerja Semula & Pemeriksaan Semula dalam Amalan
+  subtitle: Foto daripada bengkel kami di Qingdao menunjukkan bagaimana papan tidak menepati diasingkan secara fizikal, dikerja semula di bawah arahan terkawal dan disahkan semula sebelum sebarang keputusan pelepasan.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Papan SUP tiup digelembung di kawasan ujian kedap udara kilang dipantau tolok tekanan digital
+      title: Titik Pemeriksaan Semula
+      desc: 'Selepas kerja semula, setiap papan kembali ke kawasan ujian QC untuk pengesahan semula bebas: digelembung dan dipantau dengan tolok tekanan digital terhadap kriteria penerimaan diluluskan projek — tidak pernah semakan separa.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Helaian semak kawalan kualiti dan label status tahanan terkawal di stesen pemeriksaan kilang
+      title: Stesen Tahanan & Kuarantin
+      desc: 'Stesen pemeriksaan dengan helaian semak QC dan pelabelan status. Sebarang item yang gagal kriteria penerimaan ditanda TAHAN / KUARANTIN, direkodkan pada NCR dan diasingkan secara fizikal — ia tidak boleh meneruskan ke pembungkusan sehingga disposisi dibenarkan dan pemeriksaan semula wajib selesai.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: Juruteknik QC menjalankan kerja semula kedap udara terkawal pada SUP tiup di stesen kerja semula kilang
+      title: Stesen Kerja Semula Terkawal
+      desc: 'Kerja semula dilakukan di stesen khusus di bawah arahan SRI diluluskan: kecacatan ditanda, papan kekal TAHAN, dan selepas tempoh pulih diperlukan ia kembali ke kawasan ujian untuk pemeriksaan semula terhadap kriteria penerimaan asal.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Demonstrasi bengkel semakan kawalan kualiti di kilang Qingdao
+      title: Demonstrasi QC Bengkel
+      desc: 'Foto demonstrasi daripada bengkel menunjukkan semakan kawalan kualiti yang digunakan dalam amalan, menyokong rekod pemeriksaan dan kawalan status yang dirujuk sepanjang halaman ini.'
+
+nc_severity:
+  tagline: Keterukan Kecacatan & Kuasa
+  title: Klasifikasi Keterukan & Kuasa Disposisi
+  subtitle: Tidak setiap ketidakmenepatan dikendalikan pada tahap yang sama — kuasa disposisi berskala dengan keterukan kecacatan, daripada pengesahan peringkat barisan hingga Material Review Board dan konsesi pelanggan.
+  headers:
+    severity: Keterukan
+    examples: Contoh Biasa
+    authority: Kuasa Disposisi & Kawalan
+    control: Keadaan Pelepasan
+  rows:
+    - severity: 'Kecil'
+      examples: 'Kerutan penjuru kotak, sisihan aksesori bukan kritikal yang kecil'
+      authority: 'Ketua QC seksyen + penyelia barisan mengesahkan di tapak, ganti atau lepaskan'
+      control: 'Direkodkan pada NCR; tiada kesan pada kefungsian produk atau keperluan pelanggan'
+    - severity: 'Utama'
+      examples: 'Kebocoran injap perlahan, sisihan EVA melebihi toleransi (>2 mm), aksesori hilang'
+      authority: 'Pengurus QC + Jurutera Teknikal mengeluarkan arahan kerja semula terkawal (SRI)'
+      control: 'Ujian semula bebas 100% ciri gagal asal dan terjejas sebelum pelepasan'
+    - severity: 'Kritikal'
+      examples: 'Kerosakan ruang drop-stitch, gelembung rel atau retakan di bawah tekanan tinggi, salah cetak logo pelanggan atau sisihan warna'
+      authority: 'Keputusan Material Review Board (MRB); konsesi bertulis pelanggan jika diperlukan'
+      control: 'Tiada pelepasan tanpa konsesi dibenarkan; jika tidak pemusnahan fizikal disaksikan wajib'
+
+nc_matrix:
+  tagline: Matriks Protokol Kejuruteraan
+  title: Matriks Disposisi & Pemeriksaan Semula Kecacatan SUP
+  subtitle: Protokol kejuruteraan standard yang digunakan pada sisihan pembuatan paling lazim — parameter terkuantifikasi yang sama boleh disahkan pelanggan semasa audit.
+  headers:
+    defect: Kategori Kecacatan
+    protocol: Protokol Disposisi Terkawal
+    validation: Pemeriksaan Semula & Pengesahan Bebas
+  rows:
+    - defect: 'Kebocoran Injap Perlahan'
+      protocol: 'Asingkan papan. Bongkar teras injap dengan alat tork terkalibrasi (25 N·m), bersihkan ulir dalaman, ganti O-ring silikon dan tork semula.'
+      validation: 'Rendam dalam larutan buih; gelembung semula ke 18 PSI untuk ujian semula susutan tekanan 24 jam penuh (ΔP ≤ 0.05 PSI).'
+    - defect: 'Gelembung Udara Jahitan Rel'
+      protocol: 'Kuwarantin lot syif. Delaminasi zon gelembung dengan muncung bantuan haba, bersihkan permukaan dengan pelarut, sapukan pelekat PU dua komponen di bawah tekanan 5 bar.'
+      validation: 'Pemeriksaan visual dan sentuhan jahitan 100%; ujian tekanan bukti struktur (18.0 PSI) serta tahanan kedap udara 24 jam.'
+    - defect: 'Sisihan Pad EVA'
+      protocol: 'Penyeliaan bantuan haba dengan alat terkawal suhu (80°C). Selaraskan semula menggunakan jig pemposisian akrilik berketepatan tinggi.'
+      validation: 'Pengesahan toleransi kelonggaran (≤ ±1.5 mm), semakan simetri corak berlian, ujian pelekat ikatan tepi 100%.'
+    - defect: 'Salah Taip Penjenamaan / Logo'
+      protocol: 'Hentikan barisan cetakan serta-merta. Tahan semua panel bercetak. Kaji semula semakan vektor dengan pelanggan; sifar pengubahan tidak diluluskan.'
+      validation: 'Semakan warna spektrofotometer (ΔE ≤ 1.5); pengesahan visual 100% penjajaran teks terhadap PDF master vektor ditandatangani pelanggan.'
+    - defect: 'Ketidakpadanan Pembungkusan / SKU Hilang'
+      protocol: 'Kuwarantin palet eksport. Buka kotak dan lakukan semakan BOL berperincian 100% (pam, sirip, tali, dayung, tiub pembaikan).'
+      validation: 'Pengesahan penimbang semak elektronik dinamik dalam barisan (varians ±30 g); pengesahan pengimbas kod bar 2D optik.'
+
+nc_scrap:
+  tagline: Sifar Kebocoran Pasaran
+  title: Pelupusan & Pemusnahan Disaksikan — Protokol Anti-Pelencongan Sifar Kecacatan
+  body: |
+    Rakan jenama luar negara memerlukan kepastian bahawa papan gagal tidak pernah sampai ke runcit sekunder, pasaran kelabu atau saluran e-dagang. Papan yang tidak dapat dipatuhi dimusnahkan di bawah protokol disaksikan dan dirakam:
+
+    **1. Pemotongan perkakasan & aksesori.** Di bawah penyeliaan Pengarah QA, ricihidraulik membuang semua cincin-D keluli tahan karat 316, tali webbing pemegang bawa dan gesper bagasi. Set penghimpunan injap penggelembungan dan tapak kotak sirip (US-Box / sirip snap-in) dipotong pada akar papan, menghapuskan sebarang komponen boleh diselamatkan.
+
+    **2. Penyayatan drop-stitch & pemenggalan rel.** Teras drop-stitch dalaman dipotong melintang menembusi papan dan dek dengan sayatan silang dalam (≥ 50 cm setiap potongan), dan rel sisi diperkukuh dipotong sekurang-kurangnya 4 segmen — memusnahkan keupayaan penyegelan dan keapungan secara kekal.
+
+    **3. Vault video & foto.** Pemusnahan dirakam sebagai video 1080p tanpa potongan dengan gambar jelas kod bar siri, proses pemotongan, penyayatan teras dan timbunan pelupusan akhir yang ditimbang. Video dihash (SHA-256) dan diarkibkan pada pelayan terkawal selama ≥ 5 tahun.
+
+    **4. Pelupusan sisa tersijil.** Semua serpihan PVC dan drop-stitch ditimbang, direkodkan dalam lejar keluar dan diangkut hanya oleh rakan kitar semula polimer yang berkelayakan — tiada sisa meninggalkan premis melalui saluran lain.
+
+    > **Jaminan perlindungan jenama:** QINGDAO VATRAD GROUP CO., LTD. menjamin pemusnahan 100% kraf air luar spesifikasi yang tidak boleh dikerja semula. Sifar unit kilang kedua atau papan terjejas tidak akan pernah memasuki runcit sekunder, pasaran kelabu atau saluran e-dagang. Sijil Pemusnahan & Pelupusan (VAT-QA-SCRAP-CERT-2026) merekodkan produk, kelompok, kesimpulan MRB, foto saksi dan pengesahan berganda oleh Pengarah QA dan Pengurus Loji.
+
+nc_downloads:
+  tagline: Dokumen QMS Boleh Muat Turun
+  title: Dokumen Dwibahasa Terkawal (PDF)
+  subtitle: Dokumen dwibahasa EN/ZH rasmi QINGDAO VATRAD GROUP.,LTD. — berstruktur di bawah Klausa 8.7 ISO 9001:2015 dan sedia untuk audit pelanggan, kertas putih teknikal B2B dan pengedaran terkawal lantai kedai.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: SOP Kawalan Produk Tidak Menepati (PDF)
+      desc: 'SOP dwibahasa berasaskan Klausa 8.7 ISO 9001:2015: kawalan gelung tertutup 8 peringkat, matriks disposisi kecacatan SUP, struktur data NCR dan komitmen kualiti pelanggan.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Muat Turun PDF
+    - icon: S
+      icon_bg: orange
+      title: Sijil Pemusnahan & Pelupusan (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: kebolehjejakkan produk dan kelompok, kesimpulan MRB, protokol pemusnahan fizikal 4 langkah, medan foto saksi dan blok pengesahan berganda.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Muat Turun PDF
+    - icon: R
+      icon_bg: green
+      title: Tadbir Urus Kerja Semula Terkawal (Halaman)
+      desc: 'Halaman pendamping untuk kad kaedah kerja semula kedap udara diluluskan MC-RW-01 hingga MC-RW-06 dan aliran kerja kerja semula terkawal 7 langkah.'
+      link: '/factory/quality-inspection'
+      link_label: Lihat halaman
+    - icon: C
+      icon_bg: purple
+      title: Standard Kawalan Perubahan Kerja Semula (Halaman)
+      desc: 'Kawalan perubahan ISO 9001 formal untuk parameter kerja semula: ECR, klasifikasi risiko, matriks kelulusan, pelan pengesahan dan perlindungan Poka-Yoke — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Lihat halaman
+
+faqs:
+  tagline: FAQ
+  title: FAQ Kualiti & Kawalan Kecacatan untuk Pembeli Global
+  items:
+    - q: 'Bagaimana anda menjamin papan dikerja semula memenuhi standard keselamatan penuh?'
+      a: 'Sebarang papan dikerja semula dianggap unit baharu dan mesti melengkapkan kitaran ujian penuh yang sama daripada sifar — untuk pembaikan kedap udara, ujian tekanan 24 jam lengkap. Pemeriksa QC bebas, bukan operator kerja semula, melaksanakan pengesahan pelepasan.'
+    - q: 'Adakah kilang akan menghantar papan dengan sisihan kosmetik kecil tanpa memberitahu kami?'
+      a: 'Tidak pernah. Sebarang sisihan yang menjejaskan sampel emas diluluskan pelanggan, karya seni logo, skema warna atau pembungkusan memerlukan Perjanjian Konsesi bertulis rasmi ditandatangani oleh pelanggan sebelum pelepasan penghantaran.'
+    - q: 'Apa yang berlaku jika papan dikerja semula gagal pemeriksaan semula?'
+      a: 'Papan tidak dilepaskan. Ia kembali ke kajian semula disposisi baharu, dan jika tidak dapat dipatuhi ia diganti, ditolak atau dimusnahkan di bawah protokol pelupusan disaksikan. Kegagalan berulang kelas kecacatan yang sama mencetuskan CAPA punca akar.'
+    - q: 'Bolehkah papan gagal dijual sebagai unit kilang kedua atau melalui saluran lain?'
+      a: 'Tidak. Papan luar spesifikasi yang tidak boleh dikerja semula dimusnahkan secara fizikal di bawah protokol pelupusan disaksikan — perkakasan dipotong, teras dan rel dipenggal, video dirakam dengan hash SHA-256 dan diarkibkan sekurang-kurangnya 5 tahun. Sijil Pemusnahan & Pelupusan ditandatangani oleh Pengarah QA dan Pengurus Loji.'
+    - q: 'Bagaimana skop terjejas dinilai apabila kecacatan ditemui?'
+      a: 'Skop dikaji semula mengikut pengenalan produk, kelompok pengeluaran, kelompok material atau komponen, peringkat proses dan semakan dokumen terpakai. Jika lot material, semakan karya seni atau stesen kerja yang sama terlibat, produk terjejas ditahan dan disemak sewajarnya.'
+    - q: 'Adakah anda memerlukan kelulusan kami sebelum membuat konsesi?'
+      a: 'Ya. Sebarang penerimaan di bawah konsesi terdokumentasi yang menjejaskan keperluan pelanggan — sampel diluluskan, spesifikasi, karya seni, pembungkusan atau kriteria penerimaan — memerlukan kelulusan bertulis pelanggan sebelum pelepasan. Tanpanya, produk dikerja semula mengikut keperluan asal, diganti atau ditolak.'
+    - q: 'Dokumentasi apa yang kami terima untuk ketidakmenepatan?'
+      a: 'Rekod NCR merangkumi nombor NCR, peringkat pengesanan, produk/SKU, kelompok, semakan dokumen terpakai, penerangan kecacatan, penahanan, disposisi, rujukan arahan kerja semula, keputusan pemeriksaan semula dan kelulusan pelepasan atau penutupan — tersedia mengikut perjanjian kualiti projek anda.'
+
+cta:
+  title: Kebimbangan Kualiti Diuruskan Melalui Proses Terkawal
+  desc: 'Kongsikan keperluan kualiti, pemeriksaan atau dokumentasi khusus projek anda semasa pertanyaan — kami boleh menyemak titik kawalan terpakai sebelum pembangunan sampel atau perancangan pengeluaran.'
+  actions:
+    - text: Bincang Keperluan Kualiti
+      variant: primary
+      href: /contact
+    - text: Muat Turun SOP Kawalan NCP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Muat Turun Sijil Pemusnahan (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

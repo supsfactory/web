@@ -1,0 +1,100 @@
+meta:
+  title: 'Tentang Vatrad — Bahagian Pembuatan Marin'
+  description: 'Vatrad ialah bahagian pembuatan marin Qingdao Vatrad Group, ditubuhkan pada 2012 di Qingdao, China — kilang di sebalik setiap projek tersuai iSupfactory.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Tentang Vatrad
+  title: 'Vatrad — Bahagian Pembuatan Marin Di Sebalik {SITE}'
+  subtitle: 'Ditubuhkan pada 2012 di Qingdao, China, Vatrad membina kraf air tiup dan papan SUP di sebalik projek tersuai iSupfactory — kilang seluas 12,500 m², 350+ pekerja dan kapasiti tahunan 120,000+ unit.'
+  actions:
+    - text: 'Mulakan Projek Tersuai'
+      href: /contact
+      variant: primary
+    - text: 'Lihat Kilangnya'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> ialah bahagian pembuatan marin <strong>Qingdao Vatrad Group Co., Ltd.</strong>, berpusat di Zon Pembangunan Ekonomi Laixi, Qingdao, Shandong, China. Ditubuhkan pada 2012, syarikat ini bermula sebagai bengkel kraf air khusus yang beriltizam kepada kraf tangan marin, dan telah berkembang menjadi kilang tersijil yang melayan pelanggan OEM dan ODM di lebih 50 negara.</p>
+  <p>iSupfactory ialah bahagian pembangunan tersuai B2B kilang Vatrad. Setiap projek iSupfactory — daripada sampel pertama atau kelompok kecil penjenamaan bersama hingga lini produk label peribadi penuh — dihasilkan di premis yang sama, oleh pasukan yang sama, dan di bawah sistem kualiti yang sama seperti yang dinyatakan di sini.</p>
+  <p>Kilang ini meliputi 12,500 m² dengan bengkel khusus untuk pemotongan PVC, pemasangan teras drop-stitch, kimpalan frekuensi tinggi, pemasangan papan dan kawasan pengujian untuk semakan penahanan udara, penahanan tekanan dan kekuatan jahitan. Kapasiti pengeluaran melebihi 120,000 unit tiup setahun, dan premis ini beroperasi di bawah pengurusan kualiti ISO 9001 dengan pematuhan CE, BSCI, REACH dan diluluskan USCG untuk produk eksport.</p>
+  <p>Lebih 350 pekerja mahir dan 14+ jurutera R&D menyokong dua lini kerja yang penting kepada jenama SUP: kejuruteraan (reka bentuk badan kapal, pemilihan material, pembikinan prototaip) dan pengeluaran (penerapan grafik, pemasangan, pemeriksaan, pembungkusan eksport). Pusat R&D dalaman dengan makmal fabrik PVC dan tangki ujian mengendalikan acuan tersuai dan pengesahan struktur sebelum pengeluaran besar-besaran bermula.</p>
+stats:
+  title: Vatrad dalam Angka
+  stats:
+    - title: Ditubuhkan
+      amount: 2012
+    - title: Premis
+      amount: '12,500 m²'
+    - title: Negara Dilayani
+      amount: '50+'
+    - title: Kapasiti Tahunan
+      amount: '120,000+ unit'
+    - title: Pekerja
+      amount: '350+'
+    - title: Jurutera R&D
+      amount: '14+'
+values_section:
+  title: Bagaimana Kilang Bekerja Dengan Jenama
+  subtitle: 'Tiga prinsip yang membentuk setiap projek yang dibina oleh kilang Vatrad.'
+  columns: 3
+  items:
+    - title: Kejuruteraan Sebelum Pengeluaran
+      description: 'Setiap projek bermula dengan keperluan, lukisan dan sampel fizikal — bentuk badan kapal, gred drop-stitch, penempatan grafik dan pembungkusan disahkan sebelum sebarang pengeluaran dijalankan, bukan ditemui di atas barisan.'
+      icon: 'tabler:settings'
+    - title: Satu Pasukan, Satu Premis
+      description: 'Reka bentuk, pemotongan, kimpalan, pemasangan dan pengujian berlaku di satu premis seluas 12,500 m². Tiada pemindahan syarikat perdagangan: orang yang menjawab soalan anda ialah orang yang membina papan anda.'
+      icon: 'tabler:building-factory-2'
+    - title: Kelompok Pertama Kecil
+      description: 'Penjenamaan bersama kelompok kecil bermula pada 5–10 unit dan pengeluaran volum standard dijalankan pada 90–100+ unit setiap kelompok (satu gulungan drop-stitch 150 m), supaya jenama mengesahkan pasaran sebelum meningkatkan skala — dengan perkakasan dan karya seni disimpan untuk pesanan semula.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Apa yang Kilang Sediakan
+  subtitle: 'Perkhidmatan pembuatan yang tersedia untuk pelanggan iSupfactory.'
+  columns: 2
+  items:
+    - title: Pembangunan SUP Tersuai
+      description: 'Penilaian keperluan, spesifikasi, pemilihan material, grafik, pembikinan prototaip, kelulusan sampel dan pengeluaran untuk produk SUP tiup tersuai.'
+      icon: 'tabler:bulb'
+    - title: Pengeluaran Label Peribadi
+      description: 'Logo, warna dan pembungkusan anda pada platform gred komersial yang terbukti — papan, pad dek, aksesori dan kotak semuanya memikul identiti anda, tanpa penjenamaan kilang.'
+      icon: 'tabler:tag'
+    - title: Pembuatan OEM / ODM
+      description: 'Pembuatan SUP tiup OEM dan ODM penuh daripada lukisan pelanggan atau reka bentuk dibangunkan bersama, termasuk acuan tersuai untuk bentuk papan baharu.'
+      icon: 'tabler:package'
+    - title: Bekalan Armada
+      description: 'Armada papan berjenama untuk resort, kelab, sekolah dan pengendali sewaan, dengan aksesori sepadan dan kelompok pengeluaran mesra armada.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Pensijilan & Pematuhan
+  subtitle: 'Kilang ini menghantar ke EU, AS dan Asia-Pasifik di bawah sistem pematuhan terdokumentasi.'
+  columns: 2
+  items:
+    - title: Pensijilan CE
+      description: 'Lini produk SUP tiup dan kraf air mematuhi arahan keselamatan EU, dengan dokumentasi disediakan untuk setiap pasaran.'
+      icon: 'tabler:certificate'
+    - title: Sistem Kualiti ISO 9001
+      description: 'Premis pembuatan beroperasi di bawah sistem pengurusan kualiti ISO 9001 yang meliputi pemeriksaan material masuk, dalam proses dan akhir.'
+      icon: 'tabler:badge-check'
+    - title: Pematuhan Sosial BSCI
+      description: 'Tanggungjawab sosial diaudit di bawah BSCI, meliputi keadaan bekerja dan pematuhan kilang.'
+      icon: 'tabler:shield-check'
+    - title: Pematuhan Material REACH
+      description: 'Material mematuhi peraturan REACH EU untuk keselamatan kimia.'
+      icon: 'tabler:flask'
+    - title: Kelulusan USCG
+      description: 'Pembuatan diluluskan US Coast Guard untuk lini produk kraf air tiup.'
+      icon: 'tabler:anchor'
+    - title: Pengujian Produk
+      description: 'Pengujian keapungan, kapasiti beban, kekuatan jahitan, rintangan UV, rintangan haus dan penahanan tekanan pada setiap barisan pengeluaran.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Bina projek SUP anda bersama kilang Vatrad'
+  subtitle: 'Hantar keperluan anda — jenis papan, saiz, kuantiti dan grafik — dan terima sebut harga terperinci dalam masa satu hari bekerja.'
+  actions:
+    - text: Identiti Jenama
+      href: /about/identity

@@ -1,0 +1,219 @@
+meta:
+  title: 'MOQ & Masa Penghantaran SUP Tersuai: Daripada 1 Sampel hingga Operasi Skala Kontena'
+  description: 'Peringkat MOQ dan masa penghantaran SUP tersuai: sampel dalam 7–12 hari, pesanan rintis 20–50 papan, volum standard 90–100+ setiap gulungan 150 m, pengeluaran dalam 25–35 hari.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'MOQ & Masa Penghantaran SUP Tersuai'
+  title: 'Daripada 1 Sampel hingga Operasi Skala Kontena — MOQ dan Masa Penghantaran, Dijelaskan'
+  subtitle: 'Penguraian bahasa mudah tentang peringkat kuantiti pesanan dan masa penghantaran pengeluaran untuk SUP tiup tersuai: apa yang boleh anda pesan pada setiap peringkat, berapa lama setiap peringkat sebenarnya mengambil masa, dan bagaimana sampel, rintis dan pesanan volum muat dalam satu projek. Direkabentuk dan dikendalikan oleh Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Dapatkan Penguraian MOQ & Masa Penghantaran Projek
+      href: /contact#moq-guide
+    - text: Panduan MOQ & penjenamaan fleksibel
+      href: /oem-moq-guide
+
+answer:
+  label: 'Jawapan terus'
+  text: 'MOQ dan masa penghantaran adalah khusus projek, tetapi rangka kerjanya tetap. Setiap projek SUP tersuai bergerak melalui peringkat berperingkat yang sama: pembangunan sampel (1–2 papan, sedia dalam 7–12 hari), pesanan percubaan dan rintis (20–50 papan), dan operasi volum standard (90–100+ papan setiap gulungan fabrik drop-stitch 150 m). Masa penghantaran pengeluaran ialah 25–35 hari daripada PO dan deposit disahkan; jika projek anda memerlukan lambung bespoke, pembangunan acuan menambah 15–20 hari sebelum pengeluaran bermula. Jadi projek pertama yang lazim kelihatan seperti ini: sampel dalam kira-kira 1–2 minggu, papan rintis dalam 4–6 minggu, dan operasi penuh pertama dihantar kira-kira 6–8 minggu selepas pengesahan pesanan.'
+  verified: 'September 2026'
+
+moq_lead_table:
+  tagline: Rangka Kerja
+  title: 'Peringkat MOQ & Masa Penghantaran SUP Tersuai Sekali Imbas'
+  subtitle: 'Setiap peringkat mengesahkan peringkat seterusnya. Anda tidak pernah melompat terus daripada lakaran ke kontena — anda mengesahkan lambung, grafik dan pembungkusan pada setiap peringkat sebelum komit kepada lebih banyak papan.'
+  headers:
+    stage: Peringkat Pesanan
+    quantity: Kuantiti Lazim
+    lead_time: Masa Penghantaran
+    best_for: Sesuai Untuk
+  rows:
+    - stage: 'Pembangunan sampel'
+      quantity: '1–2 papan'
+      lead_time: '7–12 hari'
+      best_for: 'Mengesahkan kekakuan lambung, tekstur pad cengkaman EVA, ketepatan grafik dan pemasangan aksesori. Yuran sampel terpakai dan dikreditkan ke pesanan pengeluaran anda selepas penandatanganan kontrak.'
+    - stage: 'Pesanan percubaan / rintis'
+      quantity: '20–50 papan'
+      lead_time: '25–35 hari'
+      best_for: 'Pengujian komersial pra-musim, pengesahan pasaran dan jualan pertama menggunakan platform lambung sedia ada, material stok dan pembungkusan dipermudahkan.'
+    - stage: 'Operasi volum standard'
+      quantity: '90–100+ papan setiap gulungan 150 m'
+      lead_time: '25–35 hari'
+      best_for: 'Kecekapan pengeluaran penuh pada gulungan fabrik 150 m lengkap — sifar sambungan fabrik, ketegangan gentian seragam dan persediaan barisan diamortisasi. Bentuk acuan tersuai berjalan pada peringkat ini.'
+    - stage: 'Program berskala besar'
+      quantity: '300+ papan'
+      lead_time: '25–35 hari setiap kelompok, penghantaran berperingkat'
+      best_for: 'Program berskala kontena dan armada bermusim, dijadualkan merentas berbilang kelompok pengeluaran supaya gudang dan aliran tunai anda kekal terurus.'
+
+moq_drivers:
+  tagline: Apa yang Memacu MOQ Anda
+  title: 'Enam Faktor yang Menentukan Kuantiti Minimum Anda'
+  subtitle: 'MOQ bukan nombor rawak yang dipilih oleh pasukan jualan. Ia dikira daripada seni bina produk penuh — komponen ini dinilai bersama sebelum sebut harga.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Bentuk Lambung & Perkakasan'
+      desc: 'Acuan rocker kilang sedia ada membolehkan pesanan rintis daripada 20 papan. Lambung bespoke memerlukan acuan pemotongan CAD khusus dan perkakasan penekan-panas EVA, dan pembangunan perkakasan menambah 15–20 hari pada jadual.'
+    - icon: C
+      icon_bg: green
+      title: 'Skema Warna & PVC'
+      desc: 'Warna stok standard berjalan dalam kuantiti rintis, manakala helaian PVC pewarna Pantone proprietari memerlukan operasi pewarnaan kimia khusus dengan minimum bahan mentahnya sendiri.'
+    - icon: A
+      icon_bg: purple
+      title: 'Karya Seni & Liputan Cetakan'
+      desc: 'Logo hidung boleh dicetak skrin dalam operasi kecil, manakala karya seni permukaan penuh atau berbilang panel memerlukan penyediaan plat cetakan digital dan pengujian liputan, yang menaikkan saiz kelompok praktikal.'
+    - icon: B
+      icon_bg: orange
+      title: 'Pembungkusan Berjenama'
+      desc: 'Kotak hadiah runcit 5-lapis tersuai mempunyai minimum mesin cetakan ofset bebas. Pesan lebih sedikit kotak dan kami menyimpan lebihan dan melepaskannya merentas penghantaran berjadual anda.'
+    - icon: G
+      icon_bg: blue
+      title: 'Pakej Aksesori'
+      desc: 'Dayung aluminium atau nilon standard, pam dan beg mengikuti kelompok pembekal sub-peringkat. Dayung karbon berjenama penuh dan pam tersuai mengikuti minimum pengeluaran mereka sendiri.'
+    - icon: S
+      icon_bg: green
+      title: 'Penjadualan Musim & Pembayaran'
+      desc: 'Pesanan diletakkan dalam tetingkap pra-musim mendapat slot pengeluaran disahkan. Jadual penghantaran berperingkat untuk program 300+ papan disahkan semasa kontrak, bukan selepas pengeluaran.'
+
+moq_timeline:
+  tagline: Garis Masa Hujung-ke-Hujung
+  title: 'Daripada Ringkasan Produk hingga Papan Dihantar: Hari Demi Hari'
+  subtitle: 'Jadual penuh untuk program SUP tersuai yang lazim. Platform lambung sedia ada dimampatkan ke bahagian kiri garis masa ini; lambung bespoke menambah peringkat pembangunan acuan.'
+  steps:
+    - step: 'Hari 0'
+      title: 'Hantar Ringkasan Produk Anda'
+      desc: 'Model papan, kuantiti sasaran, skema warna, karya seni dan keperluan pembungkusan. Semakan kejuruteraan disiapkan dalam masa satu hari bekerja.'
+    - step: 'Hari 1–2'
+      title: 'Semakan Kejuruteraan & Kebolehlaksanaan'
+      desc: 'Pasukan kejuruteraan kami menyemak geometri lambung, material dan laluan pematuhan, dan mengesahkan sama ada projek sesuai dengan platform sedia ada atau memerlukan perkakasan baharu.'
+    - step: 'Hari 3–7'
+      title: 'Spesifikasi & Sebut Harga Berperincian'
+      desc: 'Anda menerima spesifikasi penuh dengan pengiraan MOQ, segmen masa penghantaran dan kos berperincian — termasuk sebarang yuran acuan — sebelum sebarang komitmen.'
+    - step: 'Hari 7–12'
+      title: 'Pembangunan Sampel (1–2 papan)'
+      desc: 'Sampel fizikal dibina dan diuji: kekakuan lambung, tekstur pad cengkaman EVA, ketepatan grafik dan pemasangan aksesori. Yuran sampel dikreditkan ke pesanan pengeluaran selepas penandatanganan.'
+    - step: '+15–20 hari'
+      title: 'Pembangunan Acuan Tersuai (lambung bespoke sahaja)'
+      desc: 'Hanya untuk projek dengan bentuk lambung baharu: acuan pemotongan CNC, perkakasan penekan-panas EVA dan percubaan acuan disiapkan sebelum pengeluaran volum boleh bermula.'
+    - step: '25–35 hari'
+      title: 'Pengeluaran Selepas PO & Deposit Disahkan'
+      desc: 'Gulungan fabrik 150 m penuh, material Pantone, pembungkusan berjenama dan pemasangan 100 titik. Setiap papan melalui pengujian tekanan dan kedap udara 24 jam.'
+    - step: '300+ papan'
+      title: 'Penjadualan Penghantaran Berperingkat'
+      desc: 'Program besar dihantar merentas kelompok berjadual untuk memadankan jualan bermusim, kapasiti gudang dan pencapaian pembayaran.'
+    - step: 'Hari 0–90'
+      title: 'Ufuk Pesanan Pertama Lazim'
+      desc: 'Daripada ringkasan hingga operasi pertama dihantar: kira-kira 6–8 minggu menggunakan platform sedia ada, 8–12 minggu termasuk acuan tersuai. Program berbilang gulungan dan kontena melangkaui itu mengikut reka bentuk.'
+
+expedite:
+  tagline: Kekalkan Jadual Pendek
+  title: 'Apa yang Mengekalkan Masa Penghantaran Ketat'
+  subtitle: 'Tiga tuas membolehkan anda memampatkan garis masa tanpa mengubah asas fizik gulungan.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Sampel Pantas Secara Lalai'
+      desc: 'Pembangunan sampel mengambil masa 7–12 hari pada setiap projek. Gunakan pusingan sampel untuk membekukan spesifikasi anda supaya pengeluaran tidak pernah menunggu keputusan karya seni lewat.'
+    - icon: P
+      icon_bg: green
+      title: 'Slot Pengeluaran Disahkan Awal'
+      desc: 'Pesanan pra-musim mengunci slot pengeluaran disahkan. Berbilang pelanggan menempah slot yang sama itulah sebabnya deposit lebih awal mendapat barisan lebih awal.'
+    - icon: T
+      icon_bg: purple
+      title: 'Pintu Peringkat Telus'
+      desc: 'Setiap pintu — kelulusan sampel, pembekuan BOM, pembekuan karya seni, PO dan deposit — dipersetujui semasa kontrak dengan tarikh. Anda sentiasa tahu hari mana jam bermula semula.'
+
+scenarios:
+  tagline: Tiga Titik Masuk Realistik
+  title: 'Laluan Mana Sesuai dengan Projek Anda?'
+  subtitle: 'Kilang yang sama, tiga cara masuk berbeza. Pilih senario paling hampir dengan situasi anda dan gunakannya apabila anda menghubungi kami.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Jenama Permulaan: Sahkan Sebelum Komit'
+      desc: 'Pesan 1–2 sampel dahulu (7–12 hari), uji kualiti tunggangan dan fotografi, kemudian letakkan pesanan percubaan 20–50 papan untuk menguji jualan sebelum sebarang operasi penuh. Pendedahan musim pertama jumlah kekal bawah 50 papan.'
+    - icon: B
+      icon_bg: blue
+      title: 'Operator Resort atau Sewaan: Rintis, Kemudian Skalakan'
+      desc: 'Pesanan rintis 20–50 papan dengan pembungkusan dipermudahkan membawa anda melalui pra-musim. Selepas data penggunaan kembali, skalakan ke operasi standard 90–100+ papan dengan pembungkusan berjenama.'
+    - icon: C
+      icon_bg: green
+      title: 'Jenama Terkemuka: Program Kontena Sepenuh-Tersuai'
+      desc: 'Jenama sedia ada memesan 90–100+ papan setiap gulungan 150 m dengan lambung bespoke dan penjenamaan permukaan penuh. Perkakasan acuan tersuai menambah 15–20 hari; program 300+ papan dihantar mengikut jadual berperingkat.'
+
+moq_quality:
+  tagline: QC & Pematuhan
+  title: 'Sistem Kualiti yang Sama pada Setiap Saiz Pesanan'
+  subtitle: 'Sampel 1 papan dan program 300+ papan melalui pintu kualiti yang sama dan dokumentasi pematuhan yang sama. "MOQ rendah" tidak pernah bermakna "standard rendah".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Dokumen Pematuhan, Semua Skala'
+      desc: 'Dokumentasi pensijilan CE, ISO 9001, BSCI, REACH dan RoHS disediakan dengan setiap pesanan — termasuk sampel tunggal — dengan nombor sijil diberikan atas permintaan.'
+    - icon: A
+      icon_bg: green
+      title: 'Senarai Semak Pemasangan 100 Titik'
+      desc: 'Setiap papan lulus senarai semak pemasangan 100 titik yang sama tanpa mengira saiz kelompok: material, kimpalan, injap, rel, sirip dan pemasangan aksesori disemak baris demi baris.'
+    - icon: P
+      icon_bg: purple
+      title: 'Pengujian Tekanan & Kedap Udara 24 Jam'
+      desc: 'Setiap papan ditipukan sehingga 18.0 PSI dan ditahan selama 24 jam. Susutan tekanan melebihi 0.50 PSI mencetuskan penolakan automatik — pintu yang sama untuk sampel dan kontena.'
+    - icon: R
+      icon_bg: orange
+      title: 'Pengesahan Kimpalan RF & Pelakuran Rel'
+      desc: 'Pelakuran jalur rel tiga lapis dan jahitan kimpalan RF disahkan secara visual dan dimensi terhadap sampel diluluskan sebelum sebarang operasi pengeluaran bermula.'
+    - icon: B
+      icon_bg: blue
+      title: 'Kebolehjejakkan Kelompok ERP (10 Tahun)'
+      desc: 'Setiap papan membawa rekod pengeluaran bernombor siri — material, operator, ujian dan keputusan pemeriksaan — disimpan selama 10 tahun dan tersedia untuk audit.'
+    - icon: I
+      icon_bg: green
+      title: 'Sedia Pemeriksaan Pihak Ketiga'
+      desc: 'Pengeluaran kelompok sedia untuk pemeriksaan pihak ketiga pada setiap peringkat. Kebanyakan pelanggan juga menjalankan sistem pemeriksaan 7 peringkat kami atau pemeriksaan pra-penghantaran pada program volum.'
+
+moq_faqs:
+  tagline: FAQ
+  title: 'Soalan Lazim Tentang MOQ & Masa Penghantaran'
+  items:
+    - q: 'Berapakah kuantiti pesanan minimum untuk SUP tersuai?'
+      a: 'Ia bergantung pada peringkat projek anda: sampel ialah 1–2 papan, pukal kecil penjenamaan bersama bermula pada 5–10 unit, pesanan percubaan dan rintis 20–50 papan, dan pengeluaran volum standard 90–100+ papan setiap gulungan fabrik drop-stitch 150 m. Bentuk acuan tersuai berjalan pada peringkat volum. Kami mengesahkan pengiraan tepat untuk konfigurasi anda sebelum sebut harga.'
+    - q: 'Berapa lama masa sampel SUP tiup?'
+      a: 'Pembangunan sampel mengambil masa 7–12 hari. Sampel mengesahkan kekakuan lambung, tekstur pad cengkaman EVA, ketepatan grafik dan pemasangan aksesori. Yuran sampel terpakai dan dikreditkan ke pesanan pengeluaran anda selepas penandatanganan kontrak.'
+    - q: 'Berapa lama masa pengeluaran selepas saya mengesahkan pesanan?'
+      a: 'Masa penghantaran pengeluaran ialah 25–35 hari daripada PO dan deposit disahkan. Jika projek anda merangkumi lambung bespoke, pembangunan acuan tersuai menambah 15–20 hari perkakasan sebelum pengeluaran bermula.'
+    - q: 'Adakah MOQ dikira setiap pesanan, setiap model atau setiap skema warna?'
+      a: 'MOQ boleh terpakai setiap model, skema warna, versi karya seni, konfigurasi pembungkusan atau jumlah pesanan. Oleh sebab ketebalan drop-stitch dan warna PVC berbeza datang daripada gulungan bahan mentah berbeza, memesan 50 papan dipecah merentas 5 warna mewujudkan 5 keperluan gulungan fabrik berasingan. Kami mengesahkan pengiraan terhadap matriks SKU anda.'
+    - q: 'Bolehkah saya bermula dengan hanya 1–2 papan untuk menguji pasaran?'
+      a: 'Ya. Pesanan sampel 1–2 papan adalah pengesahan termurah yang mungkin: kekakuan lambung, grafik dan pemasangan aksesori disahkan sebelum sebarang komitmen kewangan kepada operasi. Dari situ anda naik ke pesanan percubaan 20–50 papan untuk pengesahan komersial.'
+    - q: 'Bolehkah program 300+ papan dihantar dalam berbilang kelompok?'
+      a: 'Ya. Program berskala besar boleh dijadualkan sebagai penghantaran berperingkat merentas kelompok pengeluaran, supaya armada bermusim tiba apabila diperlukan dan aliran tunai serta ruang gudang kekal terurus. Jadual disahkan semasa kontrak, bukan selepas pengeluaran.'
+
+evidence_review:
+  tagline: 'Bukti & Pengesahan'
+  title: 'SPESIFIKASI DISAHKAN'
+  body: 'Semua dakwaan pembuatan pada halaman ini disahkan oleh Pasukan Kejuruteraan Pembuatan kami di kilang Laixi, Qingdao. Sijil, rekod pemeriksaan QC, laporan ujian tekanan & struktur, dan rekod kebolehjejakkan kelompok tersedia atas permintaan. Spesifikasi terakhir disahkan September 2026.'
+
+cta:
+  title: 'Dapatkan MOQ & Masa Penghantaran Khusus Projek Anda?'
+  subtitle: 'Hantar model papan, kuantiti musim pertama sasaran dan keperluan penjenamaan anda. Pasukan kejuruteraan kami akan mengesahkan sama ada laluan sampel, percubaan atau volum sesuai — dengan pengiraan MOQ tepat dan jadual hari demi hari. Menghantar pertanyaan tidak mengikat anda kepada pesanan.'
+  actions:
+    - variant: primary
+      text: Mohon Penguraian MOQ & Masa Penghantaran
+      href: /contact#moq-guide
+    - text: Ukur terhadap panduan penjenamaan fleksibel
+      href: /oem-moq-guide
+    - text: Lancarkan jenama baharu dengan pesanan percubaan MOQ rendah
+      href: /new-brand-trial-order
+    - text: Sahkan kilang & sistem kualiti
+      href: /oem-trust-assurance

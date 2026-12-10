@@ -1,0 +1,108 @@
+meta:
+  title: 'SUP Product Development — Custom Design, Prototype & Production'
+  description: 'Pembangunan produk SUP daripada konsep hingga kontena: spesifikasi, kejuruteraan, pembikinan prototaip, pengujian, perkakasan dan pengeluaran besar-besaran di dalam kilang SUP khusus.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Pembangunan Produk
+  title: 'Pembangunan Produk SUP Tersuai, Daripada Konsep Hingga Kontena'
+  subtitle: 'Enam peringkat mengubah idea produk anda menjadi papan SUP yang sedia dikeluarkan — spesifikasi, kejuruteraan, pembikinan prototaip, pengujian, perkakasan dan pengeluaran besar-besaran, semuanya di dalam satu kilang dengan satu sistem kualiti yang bertanggungjawab.'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Pembangunan produk SUP di iSupfactory berjalan dalam enam peringkat — spesifikasi produk, kejuruteraan struktur, pensampelan prototaip, pengujian dan pengesahan, perkakasan tersuai, dan pengeluaran besar-besaran. Sampel fizikal pertama dihantar dalam masa 7–12 hari selepas spesifikasi diluluskan; pengeluaran mengambil masa 25–35 hari selepas PO dan deposit disahkan; pembangunan acuan baharu menambah 15–20 hari.'
+  verified: 'September 2026'
+
+stages:
+  title: 'Enam Peringkat Pembangunan Produk SUP'
+  subtitle: 'Setiap peringkat mempunyai hasil serahan yang jelas, jadi anda sentiasa tahu di mana projek anda berada — dan apa yang tiba seterusnya.'
+  items:
+    - title: '1. Idea & Spesifikasi Produk'
+      description: 'Geometri papan, julat berat penunggang, isipadu, sasaran pembinaan dan pakej aksesori. Papan rujukan, lakaran atau spesifikasi pesaing sudah cukup untuk memulakan.'
+      icon: 'tabler:bulb'
+    - title: '2. Kejuruteraan & Reka Bentuk 3D'
+      description: 'Kejuruteraan struktur, ketebalan drop-stitch dan pemilihan gred PVC, serta semakan kebolehbinaan dan sebut harga — dikembalikan dalam masa satu hari bekerja.'
+      icon: 'tabler:blueprint'
+    - title: '3. Pensampelan Prototaip'
+      description: 'Sampel fizikal pertama anda dihantar dalam masa 7–12 hari, didokumenkan dengan helaian kelulusan yang merangkumi pembinaan, warna cetakan dan keputusan ujian tekanan.'
+      icon: 'tabler:tools'
+    - title: '4. Pengujian & Pengesahan'
+      description: 'Pengekalan tekanan, kekuatan jahitan dan semakan dimensi terhadap sampel yang diluluskan, dengan dokumentasi CE dan REACH disediakan untuk pasaran sasaran anda.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Perkakasan & Pengeluaran Besar-besaran'
+      description: 'Pembangunan acuan tersuai dalam masa 15–20 hari apabila diperlukan; pengeluaran mengambil masa 25–35 hari dengan titik semakan QC dalam proses dan kebolehjejakkan kelompok.'
+      icon: 'tabler:settings'
+    - title: '6. Penghantaran & Penskalaan'
+      description: 'Logistik FOB, CIF atau DDP ke lebih 50 negara — kemudian pesanan berulang pada barisan anda yang mantap dengan masa penghantaran stabil dan karya seni diluluskan tersimpan dalam fail.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Mengapa Pembangunan Di Dalam Kilang Mengatasi Projek Melalui Broker'
+  subtitle: 'Kerja pembangunan yang berada dalam loji pengeluaran mengubah apa yang anda peroleh pada setiap peringkat.'
+  items:
+    - title: Tiada Jurang Serahan Reka Bentuk
+      description: 'Pasukan kejuruteraan dan lukisan teknikal bekerja di tingkat yang sama dengan barisan kimpalan — perubahan lukisan dihantar ke pengeluaran pada minggu yang sama, bukan selepas perjalanan ulang-alik komersial.'
+      icon: 'tabler:handshake'
+    - title: Sampel Yang Sepadan Dengan Pengeluaran
+      description: 'Proses pensampelan dan proses pengeluaran berkongsi mesin, material dan stesen QC yang sama, jadi sampel yang diluluskan itulah yang benar-benar anda terima pada skala kontena.'
+      icon: 'tabler:stack-2'
+    - title: Kejuruteraan Yang Tidak Menjual Apa-apa
+      description: 'Keputusan dibuat berdasarkan kos sasaran, berat dan ketahanan — bukan berdasarkan margin jualan tambahan, kerana ini ialah kilang dan pengeluaran ialah satu-satunya sumber hasil.'
+      icon: 'tabler:scale'
+    - title: Kerahsiaan Sebagai Kontrak Tetap
+      description: 'NDA ditandatangani sebelum sebarang pertukaran fail, dan karya seni, perkakasan serta fail spesifikasi anda kekal milik anda — tidak pernah digunakan semula, dijual semula atau ditunjukkan kepada pelanggan lain.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Panduan Pembeli"
+  title: 'Pustaka Sumber Lengkap'
+  subtitle: 'Setiap peringkat projek SUP tersuai, dijelaskan dengan masa penghantaran, terma dan dokumentasi sebenar kami.'
+  items:
+    - title: 'Private Label: Panduan Lengkap Langkah Demi Langkah'
+      body: 'Daripada memilih kilang hingga kontena dihantar — perjalanan enam langkah yang lengkap untuk jenama baharu.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Cara Memilih Pengeluar OEM SUP'
+      body: 'Soalan audit yang membezakan kilang sebenar daripada peniaga: pensijilan, QC, sampel dan pemilikan.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'Garis Masa Pembangunan Produk SUP'
+      body: 'Sampel dalam 7–12 hari, pengeluaran dalam 25–35 hari, perkakasan tambahan 15–20 — kalendar penuh, peringkat demi peringkat.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Maklumat untuk Disediakan Sebelum Memesan'
+      body: 'Lima butiran yang membolehkan kilang memberi sebut harga yang tepat pada percubaan pertama — dan mengelakkan kerja semula spesifikasi.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'MOQ dan Harga OEM SUP'
+      body: 'Tahap MOQ merentas peringkat sampel (1–2), pilot (20–50) dan volum (90–100+ setiap gulungan 150 m), enam pemacu kos dan lima cara mengurangkan kos tanpa mengurangkan kualiti.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'Pensijilan CE untuk SUP Tiup'
+      body: 'Apa yang sebenarnya diliputi oleh CE, lima dokumen yang perlu dituntut, dan cara mengesahkan sijil anda menyebut model anda.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Penghantaran: FOB vs CIF vs DDP'
+      body: 'Apa yang diliputi dan kosnya bagi setiap incoterm, garis masa pengangkutan laut 4–6 minggu, dan terma mana yang sesuai untuk perniagaan anda.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: FAQ
+  title: 'Soalan Lazim Pembangunan SUP'
+  questions:
+    - q: Bolehkah anda membangunkan produk SUP daripada sebuah idea?
+      a: 'Ya. Kami menyokong keseluruhan perjalanan daripada spesifikasi produk dan kejuruteraan hingga pembangunan prototaip, penerapan dan pengeluaran besar-besaran berdasarkan keperluan anda. Lakaran, papan rujukan atau malah spesifikasi pesaing sudah cukup untuk memulakan semakan kejuruteraan.'
+    - q: Berapakah kos pembangunan produk SUP?
+      a: 'Semakan spesifikasi dan penilaian kejuruteraan adalah percuma dan dikembalikan dalam masa satu hari bekerja. Pensampelan prototaip disebut harga mengikut projek selepas spesifikasi ditetapkan; harga pengeluaran bergantung pada material, kuantiti dan sama ada perkakasan tersuai diperlukan.'
+    - q: Berapa lama masa pembangunan produk SUP?
+      a: 'Sampel pertama dihantar dalam masa 7–12 hari selepas spesifikasi diluluskan, dengan 3–7 hari bagi setiap pusingan semakan. Pengeluaran mengambil masa 25–35 hari selepas PO dan deposit. Pembangunan acuan tersuai menambah 15–20 hari di awal, dan pengangkutan laut menambah 4–6 minggu ke kebanyakan destinasi.'
+    - q: Apa yang dahulu — sampel atau pengeluaran?
+      a: 'Sentiasa sampel dahulu. Prototaip fizikal dihasilkan, diukur dan diluluskan berdasarkan spesifikasi sebelum sebarang pengeluaran bermula. Kami tidak menjalankan pengeluaran pukal atas reka bentuk yang belum diluluskan.'
+    - q: Adakah anda menandatangani NDA untuk pembangunan produk?
+      a: 'Ya. NDA ditandatangani sebelum sebarang pertukaran fail, dan reka bentuk, karya seni serta perkakasan anda kekal milik anda sepanjang pembangunan dan pembuatan.'
+    - q: Bolehkah anda melindungi reka bentuk dan spesifikasi SUP saya?
+      a: 'Reka bentuk, spesifikasi dan konsep produk pelanggan dikendalikan secara sulit semasa pembangunan dan pembuatan. Fail perkakasan anda tidak pernah digunakan semula, dijual semula atau ditunjukkan kepada pelanggan lain.'
+
+cta:
+  title: 'Mulakan projek produk SUP anda'
+  subtitle: 'Hantar lakaran, papan rujukan atau spesifikasi — semakan kejuruteraan dan sebut harga dalam masa satu hari bekerja.'

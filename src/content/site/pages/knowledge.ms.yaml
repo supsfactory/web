@@ -1,0 +1,111 @@
+meta:
+  title: 'Pengetahuan — Panduan SUP Tiup & OEM | {SITE}'
+  description: 'Pangkalan pengetahuan Vatrad: panduan tentang SUP tiup, material papan dayung, pemilihan papan, dan pandangan industri untuk jenama dan profesional.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Pusat Pengetahuan'
+  title: 'Pusat Pengetahuan SUP'
+  subtitle: |
+    Pangkalan pengetahuan berstruktur yang meliputi teknologi SUP tiup,
+    keselamatan air, kejuruteraan papan dan perancangan pengembaraan.
+  taglineSection: 'Terokai. Belajar. Pergi dengan keyakinan.'
+
+clusters:
+  tagline: 'Kelompok Pengetahuan'
+  title: 'Terokai mengikut topik'
+  subtitle: 'Kajian mendalam tentang teknologi, keselamatan dan kemahiran di sebalik setiap produk Vatrad.'
+  items:
+    - title: 'Panduan Membeli SUP'
+      description: 'Daripada memilih papan pertama anda hingga teknik touring lanjutan — segala-galanya tentang papan dayung berdiri.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Cara memilih SUP tiup pertama anda'
+        - 'Panduan saiz SUP dan kapasiti berat'
+        - 'SUP terbaik untuk pemula, touring, yoga dan perlumbaan'
+        - 'Kesilapan membeli SUP yang lazim dan cara mengelaknya'
+        - 'Perbandingan papan tiup dengan papan keras'
+    - title: 'Kejuruteraan & Teknologi SUP'
+      description: 'Panduan teknikal tentang papan SUP tiup — material, kaedah pembinaan dan proses pembuatan.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Kajian mendalam teknologi drop-stitch'
+        - 'Spesifikasi PVC gred ketenteraan'
+        - 'Laminasi fusion lwn bonding pelekat'
+        - 'Teknologi buih EVA dan kaedah karya seni'
+        - 'Jenis injap SUP dan sistem sirip'
+    - title: 'Keselamatan & Penyelenggaraan SUP'
+      description: 'Pengetahuan keselamatan penting untuk setiap pendayung — daripada pemilihan PFD hingga membaca cuaca, penjagaan papan dan pembaikan.'
+      icon: 'tabler:shield'
+      topics:
+        - 'Senarai semak keselamatan SUP dan keperluan PFD'
+        - 'Keselamatan berbilang ruang untuk air terpencil'
+        - 'Panduan PSI peniupan SUP'
+        - 'Penyimpanan papan dan penjagaan musim sejuk'
+        - 'Teknik pembaikan papan tiup'
+    - title: 'Kemahiran & Teknik SUP'
+      description: 'Teknik mendayung, kemahiran touring dan latihan kecergasan untuk semua tahap kemahiran.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Teknik mendayung untuk pemula'
+        - 'Penguasaan kayuhan peringkat pertengahan'
+        - 'Perancangan touring dan ekspedisi'
+        - 'Latihan kecergasan SUP dan perlumbaan'
+        - 'Kemahiran air deras dan larian sungai'
+    - title: 'Gaya Hidup & Kegunaan Khas SUP'
+      description: 'Aktiviti SUP khusus — yoga, memancing, anjing, keluarga dan tip perjalanan.'
+      icon: 'tabler:heart'
+      topics:
+        - 'Yoga SUP dan meditasi di atas air'
+        - 'Memancing daripada SUP tiup'
+        - 'Papan dayung bersama anjing dan kanak-kanak'
+        - 'Membawa SUP anda melancong melalui udara dan kereta'
+        - 'Aksesori SUP dan kelengkapan asas'
+    - title: 'Perbandingan & Rujukan SUP'
+      description: 'Perbandingan bersebelahan untuk membantu anda membuat keputusan yang termaklum.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP lwn kayak — manakah sesuai untuk anda?'
+        - 'Perbandingan material PVC dengan Hypalon'
+        - 'Keselamatan satu ruang lwn berbilang ruang'
+        - 'Penjelasan material papan SUP'
+        - 'Percetakan UV lwn karya seni blok EVA'
+
+featured_guides:
+  tagline: 'Panduan Pilihan'
+  title: 'Sumber pengetahuan paling popular'
+  items:
+    - title: 'Asas SUP'
+      href: '/knowledge'
+    - title: 'SUP Tiup lwn Papan Keras'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Panduan Keselamatan Air'
+      href: '/guides/safety-tips'
+    - title: 'Rujukan Material'
+      href: '/knowledge'
+    - title: 'Panduan Membeli SUP'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'Panduan Saiz SUP'
+      href: '/size-guide'
+    - title: 'Pusat Teknologi SUP'
+      href: '/technology'
+    - title: 'Penyelenggaraan SUP'
+      href: '/knowledge'
+    - title: 'Panduan Touring'
+      href: '/products/touring'
+    - title: 'Teknik Mendayung'
+      href: '/knowledge'
+
+cta:
+  title: 'Mula meneroka'
+  subtitle: 'Selami pangkalan pengetahuan kami dan dapatkan maklumat yang anda perlukan untuk pengembaraan air seterusnya anda.'
+  actions:
+    - variant: primary
+      text: 'Layari semua panduan'
+      href: '/knowledge'
+    - text: 'Terokai Graf Pengetahuan'
+      href: '/knowledge'

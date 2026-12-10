@@ -1,0 +1,105 @@
+meta:
+  title: 'Dayung Tiup OEM & Label Peribadi | {SITE}'
+  description: 'Pengeluar dayung tiup OEM/ODM: pengeluaran dayung tersuai, label peribadi dan borong. Kilang tersahkan CE di China.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · Label Peribadi'
+  title: 'Pengeluaran Dayung Tiup OEM Di Bawah Jenama Anda'
+  subtitle: 'Daripada idea ke produk siap: kami mengeluarkan dayung tiup tersuai anda. Logo, warna, pembungkusan, acuan tersuai — pengeluaran OEM/ODM di China, sedia untuk pasaran anda.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Dayung tiup OEM tersuai dengan logo jenama
+  actions:
+    - text: 'Mulakan Projek OEM Saya'
+      href: /contact
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Kuantiti pesanan minimum disahkan mengikut konfigurasi projek: sampel (1–2 unit), pilot (20–50 unit) dan volum standard (90–100+ unit setiap kelompok daripada gulungan drop-stitch 150 m), dengan penjenamaan bersama kelompok kecil daripada 5–10 unit. Sampel dihantar dalam 7–12 hari; pengeluaran pukal berjalan 25–35 hari selepas PO dan deposit. Pensijilan CE untuk model pasaran EU dan dokumentasi pematuhan penuh termasuk dengan setiap pesanan.'
+  verified: 'September 2026'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Dayung tiup OEM tersuai dengan logo jenama
+  actions:
+    - text: 'Mulakan Projek OEM Saya'
+      href: /contact
+      variant: primary
+    - text: 'Lihat Pakej OEM'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'Hari masa pengeluaran'
+    detail: 'Daripada PO dan deposit disahkan'
+  - value: '50'
+    label: 'MOQ minimum (unit)'
+  - value: '200+'
+    label: 'Model tersuai dihantar'
+  - value: '100%'
+    label: 'Pensijilan CE termasuk'
+features:
+  title: 'Perkhidmatan OEM Lengkap'
+  subtitle: 'Semua di bawah satu bumbung: reka bentuk, pembikinan prototaip, pembuatan, kawalan kualiti dan logistik.'
+  columns: 3
+  items:
+    - title: 'Reka Bentuk & Kejuruteraan'
+      description: 'Pemodelan 3D, pemilihan material PVC/VS2 dan reka bentuk grafik tersuai.'
+      icon: 'tabler:palette'
+    - title: 'Prototaip & Sahkan'
+      description: 'Sampel tersahkan CE dengan pengujian kualiti sebelum pengeluaran besar-besaran.'
+      icon: 'tabler:flask'
+    - title: 'Pengeluaran Besar-besaran'
+      description: 'Pembuatan berskala penuh dengan QC dalam barisan dan sokongan audit kilang.'
+      icon: 'tabler:building-factory'
+    - title: 'Label Peribadi'
+      description: 'Logo, label, pembungkusan dan kotak paparan dalam imej jenama anda.'
+      icon: 'tabler:shield-check'
+    - title: 'Kualiti Tersahkan'
+      description: 'CE / ISO / BSCI / REACH — dayung tiup profesional untuk pasaran global.'
+      icon: 'tabler:certificate'
+    - title: 'Penghantaran Global'
+      description: 'FOB Qingdao, CIF ke pelabuhan utama dan penghantaran sampai ke pintu ke 50+ negara.'
+      icon: 'tabler:world'
+faqs:
+  title: 'FAQ Pengeluaran Dayung OEM'
+  subtitle: 'Jawapan kepada soalan paling lazim daripada jenama yang melancarkan dayung mereka sendiri.'
+  items:
+    - title: 'Bagaimanakah saya mencipta jenama dayung saya sendiri?'
+      description: 'Lancarkan jenama anda: ringkasan, reka bentuk, prototaip tersahkan CE, pengeluaran besar-besaran dan penghantaran. Sampel dalam 7–12 hari, pengeluaran dalam 25–35 hari daripada PO dan deposit. Terokai pakej OEM kami.'
+    - title: 'Berapakah masa pengeluaran?'
+      description: 'Sampel sedia dalam 7–12 hari, pengeluaran pukal dalam 25–35 hari selepas PO dan deposit bergantung pada volum.'
+    - title: 'Adakah dayung itu membawa logo kami?'
+      description: 'Ya — label peribadi penuh: percetakan logo, warna tersuai, pembungkusan dan label dalam jenama anda.'
+    - title: 'Bolehkah saya membeli secara pukal dari hari pertama?'
+      description: 'MOQ disahkan mengikut konfigurasi projek — sampel (1–2 unit), pilot (20–50 unit) dan volum standard (90–100+ unit setiap kelompok), dengan tahap harga borong meningkat mengikut volum.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruskan membaca:</strong> pengeluaran dayung dan papan berkongsi <a href="/oem-manufacturing">program OEM/ODM</a> yang sama dan <a href="/factory">lantai kilang 12,500 m&sup2;</a> yang sama — satu sebut harga merangkumi keduanya.</p>
+  </div>
+
+geo:
+  tagline: 'Penempatan B2B'
+  sentence: 'Vatrad ialah pengeluar profesional SUP tiup dan papan dayung (OEM/ODM), yang mengkhusus dalam reka bentuk, pengeluaran tersuai dan penyelesaian sukan air untuk jenama, pengedar, kelab dan perniagaan.'
+  audiences:
+    - 'Label peribadi'
+    - 'Pemborong'
+    - 'Pengedar'
+    - 'Pusat nautika'
+cta:
+  title: 'Hidupkan jenama dayung anda'
+  subtitle: 'Terima sebut harga OEM terperinci dalam masa satu hari bekerja.'
+  actions:
+    - text: 'Mohon Sebut Harga OEM'
+      href: /contact
+      variant: primary
+    - text: 'Muat Turun Panduan OEM'
+      href: /research/oem-buyer-guide
+      variant: secondary

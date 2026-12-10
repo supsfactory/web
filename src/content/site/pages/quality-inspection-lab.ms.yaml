@@ -1,0 +1,145 @@
+meta:
+  title: 'Makmal Kualiti & Pemeriksaan — Pengujian SUP Mematuhi ISO'
+  description: 'Pengesahan kualiti bebas untuk papan SUP tiup: pengujian tegangan, kitaran penahanan udara, ujian pengelupasan jahitan dan pensijilan material.'
+  back_text: 'Kembali ke Pusat R&D'
+  home_label: 'Utama'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Makmal Kualiti & Pemeriksaan'
+  subtitle: 'Pengesahan bebas — setiap ujian lulus sebelum penghantaran'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Pengujian UV makmal pemeriksaan kualiti Vatrad'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Setiap papan diperiksa berdasarkan spesifikasi yang diterbitkan sebelum penghantaran: ujian penahanan peniupan 100% pada 18.0 PSI selama 24 jam (penolakan automatik melebihi susutan tekanan 0.50 PSI), pengujian tegangan dan pengelupasan jahitan mengikut ISO 1421, serta senarai semak pemasangan 100 titik. Makmal ini melapor kepada pengarah urusan, bukan pengeluaran, dan boleh menghentikan sebarang penghantaran.'
+  verified: 'September 2026'
+
+intro: 'Setiap papan yang meninggalkan bengkel kami membawa pensijilan bahawa ia telah lulus satu set pemeriksaan kualiti dan ujian material yang ditetapkan. Makmal Kualiti & Pemeriksaan kami ialah fungsi bebas dalam organisasi — ia melapor terus kepada pengarah urusan, bukan kepada pengeluaran — memastikan tiada tekanan komersial boleh menjejaskan gerbang pemeriksaan. Jika kelompok material atau papan siap tidak menepati spesifikasi yang diterbitkan, makmal mempunyai kuasa untuk menghentikan penghantaran sehingga ketidakpatuhan itu diselesaikan.'
+
+content_html: |
+  <h2>Percayai, tetapi sahkan</h2>
+  <p>Makmal ini beroperasi di bawah sistem pengurusan kualiti yang sejajar dengan prinsip ISO 9001, dan kaedah ujian kami berdasarkan standard ISO, ASTM dan EN di mana berkenaan. Kami menyimpan rekod terperinci bagi setiap ujian yang dijalankan, mewujudkan rantaian kebolehjejakkan lengkap daripada penerimaan material mentah hingga penghantaran papan akhir.</p>
+
+  <h2>Peralatan dan keupayaan ujian</h2>
+  <table>
+    <thead><tr><th>Peralatan</th><th>Ujian Dijalankan</th><th>Standard / Kaedah</th></tr></thead>
+    <tbody>
+      <tr><td>Mesin ujian sejagat (50 kN)</td><td>Kekuatan tegangan (fabrik), rintangan pengelupasan (jahitan), perambatan koyakan</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Rig ujian penahanan udara (boleh diprogram)</td><td>Ketahanan peniupan/kempisan 1000 kitaran, ujian penahanan tekanan 30 minit</td><td>Dalaman (mengikut kaedah ISO 6185)</td></tr>
+      <tr><td>Jig pengelupasan jahitan (pengelupasan 180° bermotor)</td><td>Kekuatan pengelupasan jahitan kimpalan dan dilem pada 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Mesin ujian kepala hidrostatik</td><td>Rintangan penembusan air fabrik (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Tolok ketebalan digital &amp; mikrometer</td><td>Ketebalan fabrik, ketebalan kimpalan, ketebalan filem pelekat</td><td>ISO 2286-3</td></tr>
+      <tr><td>Kebuk persekitaran</td><td>Pengondisian suhu (-40 °C hingga +80 °C) untuk ujian retak sejuk dan penuaan haba</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Spektrofotometer warna</td><td>Pengukuran warna Delta-E selepas pendedahan UV</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Gerbang pemeriksaan — daripada material kepada penghantaran</h2>
+  <p>Setiap papan mengikuti pelan kualiti yang ditetapkan dengan titik pemeriksaan wajib. Tiada papan boleh melangkau gerbang; setiap gerbang mesti ditandatangani oleh pemeriksa kualiti sebelum peringkat pengeluaran seterusnya bermula.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Pemeriksaan material masuk</p>
+            <p class="text-xs text-gray-500 mt-1">Kelompok fabrik, teras drop-stitch, kelompok pelekat, perkakasan — semuanya disemak berdasarkan spesifikasi masuk sebelum dilepaskan kepada pengeluaran.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Pemeriksaan kimpalan dalam proses</p>
+            <p class="text-xs text-gray-500 mt-1">Kupon kimpalan pertama diuji (pengelupasan + visual) pada permulaan setiap syif pengeluaran.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Ujian udara ruang</p>
+            <p class="text-xs text-gray-500 mt-1">Papan diberi tekanan sehingga 18.0 PSI (12–15 PSI bekerja), ditahan 24 jam. Susutan tekanan &gt; 0.50 PSI ditolak secara automatik. Data direkodkan mengikut nombor siri.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Pemeriksaan pra-penghantaran</p>
+            <p class="text-xs text-gray-500 mt-1">Papan lengkap diperiksa: semua kelengkapan diketatkan mengikut tork, pelekatan pad dek, penjajaran grafik, tiada kecacatan kosmetik. Senarai semak 100 titik.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Gerbang 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Pensijilan akhir</p>
+            <p class="text-xs text-gray-500 mt-1">Laporan ujian disusun, rekod pemeriksaan disemak, Sijil Pematuhan dikeluarkan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Semakan standard pada setiap kelompok</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18.0 PSI dalam ujian udara ruang, ditahan 24 jam</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">Susutan tekanan mencetuskan penolakan automatik</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">Ruang diuji udara sebelum pemasangan</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Sistem pengurusan kualiti</span>
+    </div>
+  </div>
+
+  <h2>Pasukan kualiti kami</h2>
+  <p>Makmal ini dikendalikan oleh seorang pengurus kualiti (10 tahun dalam QA marin, Jurutera Kualiti Bersijil ASQ), dua pemeriksa kualiti (setiap seorang dengan pensijilan NDT Tahap 2 dalam pengujian visual), dan seorang juruteknik material yang bertanggungjawab atas semua pengujian fizikal. Pasukan ini menjalani ujian kecekapan tahunan melalui penyedia pihak ketiga bebas untuk memastikan keputusan ujian kami kekal tepat dan boleh diulang.</p>
+
+  <h2>Pengujian bebas untuk pelanggan</h2>
+  <p>Makmal Kualiti &amp; Pemeriksaan kami tersedia untuk perkhidmatan pengujian bebas. Jika anda perlu mengesahkan spesifikasi fabrik, mengesahkan sistem pelekat baharu, atau mendapatkan laporan ujian pihak ketiga untuk kelayakan perolehan, kami boleh menjalankan ujian mengikut standard yang terpakai dan mengeluarkan laporan ujian bersijil.</p>
+  <p>Contoh kerja pengujian pihak ketiga terkini:</p>
+  <ul>
+    <li>Perbandingan kekuatan pengelupasan bagi lima produk filem pelekat kompetitif untuk program perolehan Eropah.</li>
+    <li>Kajian penuaan dipercepat (UV + kitaran terma) untuk formulasi PVC berpigmen jingga baharu, dengan pengukuran sementara berkala pada selang 500 jam.</li>
+    <li>Pengesahan penahanan udara bagi 50 himpunan injap prototaip untuk reka bentuk papan tekanan tinggi baharu.</li>
+  </ul>
+
+  <h2>Komitmen kami kepada anda</h2>
+  <p>Apabila anda menerima papan {SITE.name}, anda juga menerima dosir kualitinya — rekod himpunan keputusan ujian yang terpakai pada papan khusus anda. Sijil kelompok fabrik, ujian pengelupasan kimpalan, log ujian udara ruang, dan senarai semak pra-penghantaran. Setiap angka boleh dijejak. Setiap pemeriksa dikenal pasti. Ini bukan sekadar kerja kertas — ia adalah janji kami bahawa apa yang kami hantar itulah yang kami spesifikasikan.</p>
+  <p>Jika anda pernah mempunyai kebimbangan kualiti, anda boleh menghubungi makmal secara terus — butiran hubungan dicetak pada sijil pematuhan anda. Kami mengambil setiap pertanyaan dengan serius dan berkomitmen untuk siasatan rasmi dalam masa 48 jam.</p>
+
+  <h2>Apa yang berlaku jika papan gagal pemeriksaan?</h2>
+  <p>Papan yang gagal tidak pernah hilang secara senyap. Makmal mengikuti aliran kerja ketidakpatuhan tetap supaya masalah itu dikawal, dibetulkan dan dicegah daripada berulang:</p>
+  <ul>
+    <li><strong>Pengasingan</strong> — papan ditanda, dialihkan daripada barisan dan direkodkan dalam daftar ketidakpatuhan bersama nama pemeriksa dan kriteria yang gagal.</li>
+    <li><strong>Kerja semula atau pelupusan</strong> — kecacatan yang boleh dibaiki (cth. injap, kimpalan rel atau penjuru pad dek) dikerja semula oleh operator bersijil dan kawasan yang dibaiki diuji semula mengikut standard yang sama. Papan yang tidak dapat menepati spesifikasi dilupuskan, bukan diturunkan gred.</li>
+    <li><strong>Pemeriksaan semula</strong> — setiap papan yang dikerja semula lulus semula gerbang terjejas sepenuhnya sebelum boleh kembali ke barisan pembungkusan.</li>
+    <li><strong>Pelepasan</strong> — hanya papan dengan semua gerbang ditandatangani meninggalkan loji. Kadar penolakan, punca akar dan tindakan pembetulan dirumuskan dalam laporan kualiti kelompok anda.</li>
+  </ul>
+
+  <h2>Dokumentasi kualiti yang anda terima</h2>
+  <p>Setiap kelompok dihantar bersama pakej dokumen yang boleh diaudit oleh pasukan QC anda: sijil kelompok (nombor lot fabrik, pelekat, perkakasan), rekod ujian pengelupasan kimpalan, log ujian udara ruang mengikut nombor siri, senarai semak pra-penghantaran 100 titik bertandatangan, senarai pembungkusan dan rekod bergambar papan anda sebelum pemuatan.</p>
+
+cta:
+  title: 'Mohon senarai semak QC sampel'
+  subtitle: 'Lihat gerbang pemeriksaan, kaedah ujian dan dokumen tepat yang kelompok anda akan disemak — hantar jenis papan dan kuantiti anda.'
+  actions:
+    - variant: primary
+      text: Mohon senarai semak QC
+      href: /contact#quality-inquiry
+    - text: Sistem pemeriksaan 7 peringkat
+      href: /quality
+    - text: Muat turun makmal kualiti kilang & laporan ujian
+      href: /factory/quality-lab
+    - text: Standard kawalan tidak menepati
+      href: /factory/non-conforming-control

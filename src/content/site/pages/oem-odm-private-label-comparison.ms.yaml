@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM lwn ODM lwn Pembuatan SUP Label Peribadi — Panduan Perbandingan'
+  description: 'Perbandingan pembuatan SUP OEM lwn ODM lwn label peribadi: takrif, pemilikan, titik masuk MOQ, masa penghantaran, perkakasan, peraturan IP dan senario paling sesuai.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Pilih Laluan Kerjasama Anda'
+  title: 'OEM lwn ODM lwn Label Peribadi — Model Mana Sesuai untuk Projek Anda?'
+  subtitle: 'Tiga cara untuk bekerja dengan kilang SUP, setiap satu dengan pemilikan, pelaburan dan pertukaran kelajuan yang berbeza. Panduan ini menerangkan perbezaannya supaya anda boleh memilih laluan yang tepat sebelum pertanyaan pertama anda.'
+
+answer:
+  label: 'Perbandingan pantas'
+  text: 'OEM: anda memiliki reka bentuk dan spesifikasi — kami mengeluarkan mengikut lukisan anda. ODM: pasukan kejuruteraan kami membangunkan papan daripada ringkasan anda — anda meluluskan sebelum pengeluaran. Label Peribadi: jenama anda di platform sedia ada yang terbukti tanpa perubahan struktur — laluan terpantas ke pasaran. Ketiga-tiga laluan melalui premis, sistem QC dan pasukan eksport yang sama di Qingdao, China.'
+  verified: 'September 2026'
+
+comparison_table:
+  tagline: 'Bersebelahan'
+  title: 'Perbandingan OEM / ODM / Label Peribadi'
+  subtitle: 'Perbezaan utama dari segi pemilikan reka bentuk, MOQ, perkakasan, masa penghantaran dan harta intelek.'
+  headers:
+    dimension: Dimensi
+    oem: Pembuatan OEM
+    odm: Pembangunan ODM
+    pl: Label Peribadi
+  rows:
+    - dimension: 'Siapa yang merekabentuk papan?'
+      oem: 'Anda menyediakan spesifikasi, lukisan atau papan rujukan'
+      odm: 'Pasukan kejuruteraan kilang membangunkan daripada ringkasan anda'
+      pl: 'Platform kilang sedia ada — tiada kerja reka bentuk diperlukan'
+    - dimension: 'Pemilikan reka bentuk & IP'
+      oem: 'Anda memiliki semua reka bentuk, acuan dan harta intelek'
+      odm: 'Anda memiliki reka bentuk akhir yang diluluskan; kilang memegang IP proses pembangunan'
+      pl: 'Kilang memiliki reka bentuk platform; anda memiliki jenama dan grafik anda'
+    - dimension: 'Acuan / perkakasan'
+      oem: 'Acuan tersuai diperlukan untuk bentuk baharu — yuran perkakasan sekali, 15–20 hari tambahan'
+      odm: 'Mungkin memerlukan acuan tersuai bergantung pada spesifikasi — tempoh perkakasan yang sama'
+      pl: 'Tiada acuan baharu — perkakasan platform sedia ada digunakan'
+    - dimension: 'Kuantiti pesanan minimum'
+      oem: '90–100+ unit setiap konfigurasi diluluskan'
+      odm: '90–100+ unit setiap konfigurasi diluluskan; kelompok pilot daripada 20–50'
+      pl: '5–10 unit (penjenamaan bersama) atau 20–50 (kelompok pilot di platform sedia ada)'
+    - dimension: 'Masa penghantaran lazim'
+      oem: '25–35 hari + 15–20 hari perkakasan jika acuan baharu'
+      odm: '25–35 hari + masa iterasi pembangunan (berbeza mengikut kerumitan)'
+      pl: '25–35 hari (tiada kelewatan perkakasan)'
+    - dimension: 'Tahap penerapan'
+      oem: 'Penuh — bentuk, pembinaan, material, grafik, pembungkusan'
+      odm: 'Penuh — kilang mencadangkan, anda meluluskan setiap elemen'
+      pl: 'Grafik dan pembungkusan sahaja — tiada perubahan struktur'
+    - dimension: 'Proses sampel'
+      oem: '1–2 sampel prototaip dalam 7–12 hari selepas spesifikasi diluluskan'
+      odm: '1–2 sampel prototaip dalam 7–12 hari selepas reka bentuk diluluskan'
+      pl: '1–2 sampel dalam 7–12 hari — platform sudah disahkan'
+    - dimension: 'Paling sesuai untuk'
+      oem: 'Pembeli dengan reka bentuk sedia ada, papan rujukan atau spesifikasi terperinci'
+      odm: 'Pembeli dengan idea produk atau keperluan pasaran tetapi tiada spesifikasi terperinci'
+      pl: 'Pembeli yang memerlukan papan berjenama dengan cepat tanpa pembangunan produk'
+
+scenario_cards:
+  tagline: 'Bila Memilih Setiap Laluan'
+  title: 'Senario Dunia Sebenar'
+  subtitle: 'Situasi pembeli yang lazim dan model kerjasama yang disyorkan.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Anda mempunyai spesifikasi lengkap dan memiliki reka bentuk'
+      desc: 'Anda mempunyai lukisan CAD, papan rujukan, atau helaian spesifikasi terperinci dengan dimensi, material, pembinaan dan keperluan pembungkusan. Pilih OEM — kami mengeluarkan tepat mengikut spesifikasi anda.'
+      link: '/factory/oem-capability'
+      link_label: 'Butiran Pembuatan OEM'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Anda mempunyai konsep produk tetapi tiada spesifikasi kejuruteraan'
+      desc: 'Anda tahu pasaran sasaran, titik harga dan keperluan prestasi, tetapi memerlukan sokongan kejuruteraan untuk membangunkan papan. Pilih ODM — pasukan kami membangunkan daripada ringkasan anda, anda meluluskan sebelum pengeluaran.'
+      link: '/odm-manufacturing'
+      link_label: 'Butiran Pembangunan ODM'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Anda memerlukan papan berjenama dengan pantas, tanpa pembangunan produk'
+      desc: 'Anda pengedar, resort atau pengendali sewaan yang mahu logo anda pada papan berkualiti tanpa melabur dalam pembangunan produk. Pilih Label Peribadi — laluan terpantas daripada konsep ke penghantaran.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Butiran Label Peribadi'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Anda mengendalikan resort, kelab atau armada sewaan'
+      desc: 'Anda memerlukan pakej SUP tahan lama dengan penggunaan frekuensi tinggi, konsistensi kelompok, alat ganti dan pengurusan warna merentas pesanan semula. Pilih Program Armada Komersial kami.'
+      link: '/solutions/resort-sup'
+      link_label: 'Butiran Armada Komersial'
+
+ip_rules:
+  tagline: 'Perlindungan Harta Intelek'
+  title: 'Bagaimana Kami Melindungi Reka Bentuk dan Jenama Anda'
+  subtitle: 'Tidak kira model kerjasama, karya seni, perkakasan dan fail spesifikasi anda kekal menjadi harta anda.'
+  body: |
+    **NDA sebelum pertukaran fail.** Kami menandatangani perjanjian tidak dedah sebelum sebarang pertukaran fail teknikal — masa respons standard dalam masa 4 jam bekerja.
+
+    **Tiada penggunaan semula reka bentuk.** Karya seni, perkakasan dan fail spesifikasi anda tidak pernah dikongsi dengan atau dijual kepada pelanggan lain. Acuan OEM adalah milik anda sepenuhnya. Reka bentuk ODM diluluskan oleh anda sebelum pengeluaran. Platform Label Peribadi ialah struktur perkongsian, tetapi grafik dan penjenamaan anda adalah eksklusif.
+
+    **B2B sahaja.** Kami mengeluarkan secara eksklusif di bawah jenama pelanggan kami. Kami tidak menjual kepada pengguna akhir dan tidak bersaing dengan pelanggan kami di mana-mana pasaran.
+
+    **Pemilikan acuan.** Acuan tersuai yang dibayar oleh pembeli adalah milik pembeli. Kami menyimpan dan menyelenggarakannya, tetapi tidak boleh menggunakannya untuk pelanggan lain tanpa kebenaran bertulis.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Soalan Lazim Tentang OEM, ODM dan Label Peribadi'
+  items:
+    - q: 'Bolehkah saya bertukar daripada label peribadi ke OEM kemudian?'
+      a: 'Ya. Ramai pelanggan bermula dengan kelompok label peribadi atau pilot untuk mengesahkan pasaran, kemudian melabur dalam perkakasan tersuai untuk program OEM penuh setelah permintaan terbukti. Premis dan sistem QC yang sama menyokong kedua-dua laluan.'
+    - q: 'Adakah ODM bermaksud kilang memiliki jenama saya?'
+      a: 'Tidak. Di bawah ODM, anda memiliki jenama, grafik dan pembungkusan anda. Kilang membangunkan struktur papan daripada ringkasan anda dan anda meluluskan reka bentuk sebelum pengeluaran. Kilang mengekalkan IP proses pembangunan, tetapi spesifikasi produk yang diluluskan adalah milik anda.'
+    - q: 'Adakah label peribadi berkualiti lebih rendah daripada OEM?'
+      a: 'Tidak. Ketiga-tiga laluan melalui premis yang sama, sistem QC yang sama dan pasukan eksport yang sama. Papan label peribadi dibina di atas platform terbukti dan disahkan dengan pengujian tekanan penuh 18 PSI / 24 jam dan senarai semak pemasangan 100 titik yang sama.'
+    - q: 'Bagaimana jika saya tidak pasti model mana untuk dipilih?'
+      a: 'Hubungi kami dengan situasi anda — pasukan kejuruteraan kami akan mengesyorkan laluan paling praktikal berdasarkan keperluan produk, garis masa dan sasaran volum anda. Tiada komitmen diperlukan sebelum semakan spesifikasi.'
+    - q: 'Bolehkah saya mendapatkan sampel sebelum komit kepada mana-mana model?'
+      a: 'Ya. 1–2 sampel prototaip dihantar dalam 7–12 hari. Kos sampel dikreditkan terhadap pesanan pukal anda. Ini membolehkan anda menilai pembinaan dan kualiti sebelum sebarang komitmen volum.'
+
+cta:
+  title: 'Sedia Membincangkan Projek SUP Anda?'
+  subtitle: 'Ceritakan keperluan produk, pasaran dan sasaran volum anda — kami akan mengesyorkan laluan kerjasama yang paling praktikal.'
+  button: 'Mulakan Projek SUP Anda'
+  note: 'Balasan dalam masa 1 hari bekerja · NDA tersedia sebelum pertukaran fail'

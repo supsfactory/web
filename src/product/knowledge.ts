@@ -3739,6 +3739,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  ms: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Bagaimana Papan SUP Tersuai Dibangunkan',
+      metaTitle: 'Bagaimana Papan SUP Tersuai Dibangunkan | iSupfactory',
+      metaDescription:
+        'Bagaimana papan SUP tersuai bergerak daripada idea ke kilang: spesifikasi, reka bentuk, prototaip, pensampelan dan pengeluaran — dijelaskan langkah demi langkah.',
+      kicker: 'Pusat Pengetahuan',
+      h1: 'Bagaimana Papan SUP Tersuai Dibangunkan',
+      intro:
+        'Sebelum papan dayung tersuai dihantar kepada pelanggan anda, ia melalui laluan pembangunan yang ditetapkan. Mengetahui setiap peringkat membantu anda memberi taklimat kepada kilang dengan betul, menetapkan garis masa yang realistik dan mengelakkan kesilapan klasik yang kerap dilakukan pembeli kali pertama.',
+      sections: [
+        {
+          title: 'Langkah 1: Tetapkan Keperluan',
+          body: [
+            'Setiap projek pembangunan bermula dengan kes penggunaan: siapa menunggang papan itu, di mana dan berapa kerap. Papan untuk armada sewaan berbeza daripada papan pelancaran jenama atau papan sekolah — kestabilan, ketahanan dan sasaran kos semuanya berubah mengikut jawapannya.',
+            'Tuliskan kuantiti, harga sasaran dan ciri wajib sebelum menghubungi kilang. Keperluan yang jelas menghasilkan sebut harga pertama yang lebih baik serta komunikasi berbalas-balas yang lebih singkat.',
+          ],
+        },
+        {
+          title: 'Langkah 2: Tetapkan Spesifikasi',
+          body: [
+            'Spesifikasi menukar keperluan kepada nilai yang boleh diukur: panjang, lebar, ketebalan, volum, material (ketumpatan drop-stitch, berat fabrik), konfigurasi sirip, had berat dan pembungkusan.',
+            'Inilah dokumen yang menjadi asas sebut harga kedua-dua pihak. Perubahan pada peringkat kemudian proses lebih lambat dan lebih mahal — spesifikasi yang dibekukan ialah perkara paling murah yang boleh anda kawal.',
+          ],
+        },
+        {
+          title: 'Langkah 3: Reka Bentuk dan Grafik',
+          body: [
+            'Setelah spesifikasi ditetapkan, kerja reka bentuk bermula: penyesuaian bentuk, skema warna, penempatan logo, grafik pad dek dan padanan aksesori (tali pengikat, dayung, sirip, beg).',
+            'Pengeluar boleh menghasilkan mockup digital supaya anda meluluskan penampilannya sebelum sebarang sampel fizikal dibuat — lebih murah dan lebih cepat daripada membuat lelaran pada produk fizikal.',
+          ],
+        },
+        {
+          title: 'Langkah 4: Prototaip dan Sampel',
+          body: [
+            'Sampel ialah bukti fizikal pertama. Bagi papan tiup, ini bermaksud papan yang dibina secara manual atau papan daripada kumpulan pilot yang boleh anda tunggangi dan uji terhadap spesifikasi.',
+            'Uji sampel seperti pengguna akhir anda akan melakukannya: kestabilan, kekakuan, penjejakan, berat dan ketahanan grafik. Satu pusingan pensampelan yang teliti lazimnya mengesan kebanyakan masalah sebelum pengeluaran.',
+          ],
+        },
+        {
+          title: 'Langkah 5: Pengeluaran dan Penghantaran',
+          body: [
+            'Selepas sampel diluluskan, pengeluaran dijalankan secara kelompok dengan titik semakan QC. Pemeriksaan kilang sebelum penghantaran — foto, video atau pemeriksaan pihak ketiga — melindungi kelompok yang anda terima.',
+            'Jadual projek yang baik dikira ke belakang daripada tarikh pelancaran anda, bukan ke hadapan daripada pesanan.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Pembinaan Papan SUP Tiup Dijelaskan',
+      metaTitle: 'Pembinaan SUP Tiup: Material & Lapisan | iSupfactory',
+      metaDescription:
+        'Daripada apa papan SUP tiup dibuat — lapisan PVC, fabrik drop-stitch, rel dan penunjuk kualiti — untuk menetapkan spesifikasi papan yang lebih baik bagi projek anda.',
+      kicker: 'Pusat Pengetahuan',
+      h1: 'Pembinaan Papan SUP Tiup Dijelaskan',
+      intro:
+        'Kebanyakan projek SUP tersuai hari ini adalah papan tiup. Papan ini lebih ringan, lebih mudah disimpan dan dihantar, serta lebih memaafkan bagi pemula. Panduan ini menjelaskan pembinaannya supaya anda boleh menetapkan spesifikasi kualiti dengan yakin.',
+      sections: [
+        {
+          title: 'Teras: Fabrik Drop-Stitch',
+          body: [
+            'Papan tiup dibina di sekeliling fabrik drop-stitch: beribu-ribu benang polyester yang menghubungkan lapisan PVC atas dan bawah. Apabila ditip, benang-benang ini mengekalkan ketebalan papan yang tetap — inilah yang memberikan iSUP bentuk dan kekakuannya.',
+            'Ketumpatan benang yang lebih tinggi (jahitan setiap inci persegi) bermaksud papan yang lebih tegar dan stabil pada tekanan yang sama. Papan bajet menggunakan ketumpatan lebih rendah; papan premium menggunakan ketumpatan lebih tinggi.',
+          ],
+        },
+        {
+          title: 'Lapisan PVC dan Rel',
+          body: [
+            'Fabrik ini terletak di antara lapisan PVC, yang melindunginya daripada lelasan, UV dan hentaman. PVC yang lebih berat (lebih banyak mils atau mm) lebih tahan tusukan tetapi menambah berat.',
+            'Rel — tepi papan — menyerap paling banyak hentaman dalam penggunaan harian. Pembinaan rel dua atau tiga lapisan ialah penunjuk kuat ketahanan dan kesesuaian untuk sewaan.',
+          ],
+        },
+        {
+          title: 'Apa yang Menambah Berat vs. Apa yang Menambah Kekuatan',
+          body: [
+            'Berat adalah satu pertukaran: PVC lebih tebal menambah ketahanan dan berat; susunan lapisan yang lebih ringan sesuai untuk penunggang yang membawa papan mereka jauh. Ini adalah antara cara paling jelas spesifikasi tersuai ditala kepada realiti pembeli.',
+            'Penunjuk kualiti yang patut diminta: kadaran tekanan peniupan, pembinaan jahitan, jenis injap dan ketumpatan drop-stitch. Kilang yang bereputasi menerbitkan nombor-nombor ini.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Bagaimana Organisasi Memilih Peralatan SUP',
+      metaTitle: 'Bagaimana Resort, Kelab dan Sekolah Memilih Peralatan SUP',
+      metaDescription:
+        'Bagaimana resort, kelab dan sekolah memilih peralatan SUP: pensaizan armada, jenis papan, ketahanan, penyimpanan dan perbelanjawan untuk program yang bertahan lama.',
+      kicker: 'Pusat Pengetahuan',
+      h1: 'Bagaimana Organisasi Memilih Peralatan SUP',
+      intro:
+        'Resort, kelab dan sekolah membeli dengan cara yang berbeza daripada jenama pengguna: peralatan mesti bertahan dalam penggunaan harian, melayan tahap kemahiran bercampur dan sesuai dengan belanjawan program. Rangka kerja ini meliputi keputusan yang benar-benar penting.',
+      sections: [
+        {
+          title: 'Saizkan Armada Berdasarkan Penggunaan',
+          body: [
+            'Kira berapa ramai penunggang akan berada di atas air pada satu masa, bukan berapa ramai tetamu anda. Resort yang menyewa secara putaran memerlukan lebih sedikit papan berbanding sekolah yang mengendalikan kelas serentak — dan lebih banyak papan ganti.',
+            'Panduan praktikal yang baik: satu papan bagi setiap penunggang serentak, tambah 10–15% kapasiti lebih untuk penyelenggaraan dan pertumbuhan.',
+          ],
+        },
+        {
+          title: 'Padankan Jenis Papan dengan Tahap Kemahiran',
+          body: [
+            'Pemula mendapat manfaat daripada papan yang lebih lebar dan bervolum yang terasa stabil; penunggang berpengalaman lebih menyukai papan lebih sempit yang boleh didayung lebih laju. Armada bercampur — kebanyakannya mesra pemula dengan beberapa papan prestasi — melayan kebanyakan program.',
+            'Papan berbilang penumpang beroleh tempatnya di sekolah dan pengalaman berkumpulan: papan ini membolehkan instruktur mengajar dan boleh menggantikan beberapa papan tunggal dalam putaran kelas.',
+          ],
+        },
+        {
+          title: 'Ketahanan Adalah Keputusan Belanjawan',
+          body: [
+            'Pembinaan gred sewaan lebih mahal pada awalnya dan menjimatkan wang sepanjang dua hingga tiga musim. Tanyakan tentang pengukuhan rel, ketebalan PVC dan jaminan yang disediakan kilang untuk pesanan armada.',
+            'Rancang juga penyimpanan dan peniupan: pemampat, rak dan rutin pembungkusan menentukan jumlah kerja harian program tersebut. Pembekal yang sesuai untuk armada memasukkan semua ini dalam pakej.',
+          ],
+        },
+        {
+          title: 'Rancang Programnya, Bukan Sekadar Pesanannya',
+          body: [
+            'Pesanan peralatan yang terbaik adalah sebahagian daripada pelan program: latihan instruktur, rutin penyelenggaraan dan kitaran penggantian untuk papan yang haus. Organisasi yang merancang programnya memperbaharui peralatan mengikut jadual; yang tidak, membeli penggantian kecemasan pada harga penuh.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -3931,5 +4055,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'מדריכים מעשיים על פיתוח מוצרי SUP מותאמים אישית, מבנה לוחות מתנפחים ובחירת ציוד SUP לאתרי נופש, מועדונים ובתי ספר.',
     h1: 'מרכז הידע — פיתוח מוצרים, מוסבר',
+  },
+  ms: {
+    metaTitle: 'Pusat Pengetahuan: Panduan Pembangunan Produk SUP | iSupfactory',
+    metaDescription:
+      'Panduan praktikal tentang pembangunan produk SUP tersuai, pembinaan papan tiup dan pemilihan peralatan SUP untuk resort, kelab dan sekolah.',
+    h1: 'Pusat Pengetahuan — Pembangunan Produk, Dijelaskan',
   },
 }

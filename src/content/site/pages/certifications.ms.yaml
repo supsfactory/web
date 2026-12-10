@@ -1,0 +1,513 @@
+meta:
+  title: 'Kawalan Kualiti SUP Tersuai: Pemeriksaan 7 Peringkat | iSupfactory'
+  description: 'Bagaimana setiap pesanan SUP tersuai dikawal: 7 titik pemeriksaan daripada perancangan pra-pengeluaran hingga pelepasan penghantaran, dengan laporan dwibahasa boleh dimuat turun.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Kawalan Kualiti untuk Projek Tersuai
+  title: 'Kawalan Kualiti untuk Projek SUP Tiup Tersuai'
+  subtitle: 'Kualiti disahkan terhadap sampel yang diluluskan, spesifikasi teknikal, karya seni, senarai bahan dan keperluan pembungkusan untuk setiap projek — bukan terhadap tuntutan umum. Daripada material masuk hingga pelepasan penghantaran, proses pemeriksaan kami berstruktur untuk mengesahkan pematuhan produk pada peringkat pengeluaran yang ditetapkan. Dikuasakan oleh QINGDAO VATRAD GROUP, kilang SUP tiup seluas 12,500 m² di sebalik Vatrad.'
+stats:
+  - value: 100%
+    label: Unit diuji tekanan
+  - value: '7'
+    label: Titik pemeriksaan terkawal
+  - value: 18.0 PSI
+    label: Penahanan tekanan 24 jam
+  - value: ISO 9001
+    label: Kualiti tersijil
+quality_basis:
+  tagline: Asas Kualiti
+  title: 'Apa yang Mentakrifkan Penerimaan Produk'
+  subtitle: 'Kriteria penerimaan akhir ditetapkan sebelum pelepasan pengeluaran. Dokumen projek terkawal ini mentakrifkan apa yang akan dibuat, bagaimana butiran utama disahkan dan apa yang mesti diperiksa sebelum penghantaran — diluluskan bersama pembeli dan dibekukan dalam Pelan Pemeriksaan Kualiti (QIP). Sebarang permintaan perubahan melalui kawalan perubahan terdokumentasi, tidak pernah senyap melalui barisan.'
+  items:
+    - title: 'Sampel Diluluskan'
+      description: 'Papan rujukan fizikal yang disahkan oleh pembeli. Setiap papan siap dibandingkan dengannya dari segi dimensi, profil, kekukuhan dan kemasan.'
+      icon: tabler:medal
+    - title: 'Spesifikasi Teknikal'
+      description: 'Material, pembinaan dan lukisan berdimensi dikunci pada nombor semakan. FAI mengesahkan artikel pertama terhadap semakan tepat ini.'
+      icon: tabler:file-check
+    - title: 'Karya Seni Diluluskan'
+      description: 'Karya seni, warna cetakan dan penempatan diluluskan dan dikunci versi sebelum pemotongan, supaya setiap dek dihantar dengan rupa yang diluluskan jenama.'
+      icon: tabler:palette
+    - title: 'BOM Diluluskan Pelanggan'
+      description: 'Senarai bahan — papan, dayung, pam, tali, beg, manual — disahkan oleh pembeli. PSI memeriksa 100% kelengkapan set terhadap BOM ini.'
+      icon: tabler:list-checks
+    - title: 'Keperluan Pembungkusan & Pelabelan'
+      description: 'Struktur kotak, penandaan, kod bar, kandungan label dan tanda penghantaran ditetapkan secara bertulis. Kebolehbacaan kod bar dan ketepatan penandaan disahkan semasa PSI.'
+      icon: tabler:package
+tests:
+  - title: Ujian Tekanan
+    description: Ruang tiup dikenakan tekanan melebihi had operasi disyorkan untuk tempoh yang panjang. Ini mengesahkan ketiadaan kebocoran dan integriti struktur material serta jahitan, memastikan produk menahan penggunaan yang dimaksudkan dan penggelembungan berlebihan berpotensi tanpa kegagalan atau kebocoran.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Ruang SUP tiup di bawah ujian tekanan untuk mengesahkan ketiadaan kebocoran
+  - title: Ujian Hentaman
+    description: Produk dikenakan hentaman terkawal daripada pelbagai berat dan sudut. Ini menilai rintangan material terhadap tusukan, koyakan dan kerosakan daripada pelanggaran halangan di dalam air, menunjukkan ketahanan dan jangka hayat.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Rig ujian hentaman menilai rintangan tusukan material bot tiup
+  - title: Ujian Rintangan UV
+    description: Sampel material didedahkan kepada sinaran UV dipercepat untuk mengesahkan ia tidak menguning, retak atau kehilangan kekuatan dari masa ke masa. Setiap kelompok PVC disemak terhadap degradasi solar sebelum digunakan dalam pengeluaran.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: Sampel material PVC di bawah sinaran UV dipercepat dalam ujian rintangan
+  - title: Ujian Rintangan Haus
+    description: Sampel material digosok pada permukaan kasar untuk bilangan kitaran yang ditetapkan di bawah tekanan terkawal. Ini mengukur keupayaan material menahan kehausan daripada penggunaan berulang, sentuhan dengan pasir, batu atau permukaan lain, memastikan ketahanan jangka panjang.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Mesin ujian haus menggosok sampel fabrik PVC untuk mengukur rintangan kehausan
+  - title: Ujian Prestasi Suhu Rendah
+    description: Produk diuji dalam persekitaran sejuk untuk menilai kefungsian dan ketahanan dalam pelbagai keadaan suhu, mencegah kekakuan atau keretakan di perairan lebih sejuk. Penting untuk bot destinasi penggunaan musim sejuk atau latitud tinggi.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Produk tiup di dalam kebuk sejuk untuk ujian prestasi suhu rendah
+  - title: Ujian Keapungan & Kapasiti Beban
+    description: Produk diuji dengan pelbagai berat untuk menentukan kapasiti beban maksimum dan memastikan ia menyokong pengguna dan kelengkapan dengan selamat. Kapasiti kadar setiap model disahkan sebelum pelepasan.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Ujian keapungan dan kapasiti beban dengan pemberat pada kraf air tiup
+  - title: Ujian Kebolehkendalian
+    description: Produk diuji untuk tindak balas terhadap input dayung atau motor, menilai jejari pusingan dan kemudahan pengendalian. Percubaan di atas air mengesahkan pengendalian sebenar sepadan dengan spesifikasi reka bentuk.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: Ujian kebolehkendalian di atas air badan kapal SUP tiup dan bot
+  - title: Ujian Kedap Air
+    description: Produk yang dipasang sepenuhnya direndam atau dikenakan semburan air untuk memeriksa sebarang kebocoran melalui jahitan, injap atau material. Setiap bot lulus semakan kedap air wajib sebelum penghantaran.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Ujian kedap air rendaman memeriksa jahitan dan injap untuk kebocoran
+qc_flow:
+  tagline: Aliran Pemeriksaan 7 Peringkat
+  title: 'Tujuh Titik Kualiti Terkawal, Hujung ke Hujung'
+  subtitle: 'Setiap titik di bawah ditakrifkan dalam Pelan Pemeriksaan Kualiti projek dengan objek pemeriksaan, kaedah, kriteria penerimaan dan output rekodnya. Dosier laporan dwibahasa ialah rekod terkawal sebenar — buka mana-mana untuk melihat struktur sebenarnya.'
+  obj_label: Objek pemeriksaan
+  method_label: Kaedah pemeriksaan
+  criteria_label: Kriteria penerimaan
+  record_label: Output rekod
+  stages:
+    - stage: STAGE 01
+      title: 'Perancangan Kualiti Projek (PPM)'
+      summary: 'Mesyuarat pra-pengeluaran mengunci skop, garis asas dan pelan pemeriksaan sebelum barisan bermula.'
+      checks:
+        - 'Nama produk, kod dalaman, SKU pelanggan, nombor pesanan dan takrifan kelompok direkodkan.'
+        - 'Jenis papan, teras drop-stitch, material, jalur rel, EVA, injap dan sistem sirip dinyatakan.'
+        - 'Nama fail karya seni, versi, warna, kedudukan logo dan kawasan percetakan dikunci dan diluluskan.'
+        - 'BOM — setiap item setiap set dengan kuantiti, warna, nombor bahagian dan peraturan penggantian — diluluskan pelanggan.'
+        - 'Pembungkusan, pelabelan, kod bar, bahasa manual dan pengaturan pemeriksaan pihak ketiga ditetapkan secara bertulis.'
+      object: 'Skop projek vs. keperluan pelanggan — material, dimensi, karya seni, pembungkusan, pasaran sasaran dan standard terpakai.'
+      method: 'Mesyuarat pra-pengeluaran dengan jualan, kejuruteraan dan QC; pengesahan Sampel Emas; Pelan Pemeriksaan Kualiti (QIP) dikeluarkan untuk pesanan.'
+      criteria: 'Kelima-lima garis asas diluluskan dan dibekukan sebelum pengeluaran besar-besaran bermula. Item belum selesai menyekat pelepasan pengeluaran.'
+      record: 'QIP + minit PPM, rekod sampel diluluskan.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Mesyuarat pra-pengeluaran menyemak sampel emas dan pelan pemeriksaan kualiti untuk pesanan SUP OEM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Muat turun QIP (PDF)'
+    - stage: STAGE 02
+      title: 'Pemeriksaan Material Masuk (IQC)'
+      summary: 'Bahan mentah disahkan terhadap spesifikasi pembekal yang diluluskan sebelum memasuki pengeluaran.'
+      checks:
+        - 'Fabrik drop-stitch, gulungan PVC, material rel dan pad dek EVA disemak terhadap sampel yang diluluskan — warna, ketebalan, berat dan kecacatan permukaan.'
+        - 'Injap, kotak sirip, cincin-D, pemegang dan perkakasan disemak untuk jenis, saiz, kemasan, karat dan kefungsian yang betul.'
+        - 'Pam, dayung, tali, beg dan kit pembaikan disahkan untuk model, warna dan konfigurasi projek.'
+        - 'Sijil pembekal (COA), pengisytiharan material dan dokumen pematuhan REACH/RoHS disemak setiap kelompok.'
+        - 'Lot tidak menepati dikuarantin dan dipulangkan sebelum sebarang material sampai ke barisan.'
+      object: 'Fabrik drop-stitch, gulungan PVC, injap, sirip, aksesori dan material pembungkusan terhadap spesifikasi yang diluluskan dan sijil ujian pembekal.'
+      method: 'Semakan visual, berdimensi dan berat; pensampelan kelompok mengikut AQL; sijil material disemak; senarai pembekal diluluskan dikuatkuasakan.'
+      criteria: 'Memenuhi spesifikasi dan sijil yang diluluskan. Lot tidak menepati dikuarantin dan ditolak sebelum dilepaskan ke barisan.'
+      record: 'Laporan ujian IQC dengan rujukan lot dan disposisi.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Pemeriksaan material masuk fabrik PVC dan komponen SUP di kilang
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan IQC (PDF)'
+    - stage: STAGE 03
+      title: 'Kawalan Dalam Proses & Artikel Pertama (IPQC / FAI)'
+      summary: 'Kaedah pembinaan dan titik semakan dipilih mengikut platform papan yang diluluskan dan konfigurasi projek. Artikel pertama disemak terhadap garis asas yang dikunci; setiap syif mengekalkan semakan rondaan di barisan.'
+      checks:
+        - 'Artikel pertama disahkan terhadap sampel diluluskan, lukisan teknikal, BOM, fail karya seni dan pembungkusan sebelum pengeluaran besar-besaran bermula.'
+        - 'Dimensi papan, garis luar dan simetri diukur; arah dakwat dan logo, kedudukan, warna dan semakan disahkan.'
+        - 'Kesinambungan jahitan dan rel disemak untuk celah, delaminasi, kedutan, pencemaran atau ketidaksejajaran di barisan.'
+        - 'Pemasangan injap, cincin-D, pemegang dan kotak sirip disemak untuk kedudukan, kuantiti dan kesesuaian terhadap BOM diluluskan pelanggan.'
+        - 'Kelulusan FAI mengunci versi karya seni, dimensi dan BOM; sisihan diarahkan ke aliran keputusan kerja semula — tidak pernah tampalan segerak dalam barisan.'
+      object: 'Artikel pertama dan pemasangan dalam proses — jahitan, rel, kotak sirip, tapak injap, kedudukan karya seni, tork perkakasan.'
+      method: 'Pemeriksaan Artikel Pertama pada unit pertama; semakan rondaan setiap syif; kekuatan kimpalan dan keselarasan jahitan disahkan dalam barisan.'
+      criteria: 'Kelulusan FAI mengunci versi karya seni, dimensi dan BOM. Sisihan diarahkan ke aliran keputusan kerja semula — tidak pernah tampalan segerak dalam barisan.'
+      record: 'Rekod FAI, log rondaan syif, nota kerja semula dan disposisi.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Pemeriksaan dalam proses dan semakan artikel pertama semasa pengeluaran SUP
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan IPQC (PDF)'
+    - stage: STAGE 04
+      title: 'Penggelembungan & Ujian Kedap Udara'
+      summary: 'Setiap papan siap menjalani penggelembungan dan pengesahan kedap udara sebelum pembungkusan — 100% unit, bukan sampel.'
+      checks:
+        - 'Permukaan papan, rel dan kawasan injap disemak untuk liang halus, retakan, lipatan tidak normal atau delaminasi sebelum penggelembungan.'
+        - 'Ruang digelembung dengan tolok digital terkalibrasi ke tekanan ujian projek dan bacaan awal dikunci.'
+        - 'Teras injap, tapak injap dan jahitan rel disemak mengelilingi penuh — hidung, ekor dan kawasan melengkung.'
+        - 'Penahanan tekanan 24 jam dengan log berterusan; penolakan automatik melebihi susutan tekanan dibenarkan.'
+        - 'Papan gagal dikuarantin, dikerja semula di bawah arahan dan diuji semula sepenuhnya — bukan sekadar disemak semula di titik pembaikan.'
+      object: '100% ruang digelembung — pengesanan kebocoran jahitan penuh, integriti injap dan penahanan susutan tekanan.'
+      method: 'Pengesanan kebocoran jahitan penuh diikuti penahanan tekanan 24 jam pada 18.0 PSI; penolakan automatik melebihi susutan 0.50 PSI.'
+      criteria: 'Sifar titik kebocoran dan susutan tekanan dalam 0.50 PSI setiap ruang; unit gagal dikuarantin dan dikerja semula atau dibuang.'
+      record: 'Laporan ujian kedap udara, satu setiap ruang, dipautkan pada kelompok.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Penggelembungan dan ujian kedap udara ruang SUP tiup
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan kedap udara (PDF)'
+    - stage: STAGE 05
+      title: 'Pemeriksaan Produk Akhir (FQC)'
+      summary: 'Papan siap diukur dan digredkan secara kosmetik terhadap sampel emas yang diluluskan.'
+      checks:
+        - 'Dimensi utama — panjang, lebar dan ketebalan — diukur pada tekanan kerja terhadap toleransi lukisan.'
+        - 'Garis luar, rocker dan simetri papan disahkan; tiada herotan, puntiran atau pelengkungan tidak normal selepas penggelembungan.'
+        - 'Kosmetik digredkan di bawah lampu siang D65: calar, kotoran, tanda gam, gelembung, kedutan, sisihan warna.'
+        - 'Semakan kefungsian: buka/tutup injap dan kesesuaian penutup, penyisipan dan penguncian sirip, cincin-D, pemegang dan kefungsian dayung.'
+        - 'Konfigurasi disahkan terhadap BOM dan SKU diluluskan pelanggan — aksesori, label, kod bar dan nombor siri.'
+      object: 'Papan siap vs. sampel emas — dimensi, rocker, profil, kosmetik, kesesuaian kotak sirip dan kelengkapan aksesori.'
+      method: 'Pengesahan berdimensi terhadap toleransi lukisan; kosmetik digredkan di bawah lampu siang D65; ujian kesesuaian kotak sirip dan perkakasan.'
+      criteria: 'Dimensi dalam toleransi (cth. 3508 × 814 × 150.3 mm), gred kosmetik mengikut sampel diluluskan, semua aksesori lengkap.'
+      record: 'Laporan FQC dengan pengesahan pemeriksa dan disposisi.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Pemeriksaan produk akhir papan SUP siap sebelum pembungkusan
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan FQC (PDF)'
+    - stage: STAGE 06
+      title: 'Pembungkusan & Pemeriksaan Pra-Penghantaran (PSI)'
+      summary: 'Set yang dibungkus disemak untuk kelengkapan, ketepatan penandaan dan kesediaan penghantaran.'
+      checks:
+        - '100% kelengkapan set vs. BOM: papan, dayung, pam, tali, beg, kit pembaikan dan manual — satu set pada satu masa.'
+        - 'Bahagian rapuh dilindungi (beg pam dan bilah), papan dilipat mengikut SOP pembungkusan, aksesori sepadan dengan model dan warna.'
+        - 'Grafik kotak, jenama, amaran dan versi bahasa disahkan terhadap semakan karya seni yang diluluskan.'
+        - 'Jenis, nombor, kedudukan dan kebolehimbasan kod bar disahkan; tanda penghantaran, SKU, PO, nombor kotak dan kuantiti betul.'
+        - 'Saiz kotak, berat kasar/neto dan pembungkusan dalaman sepadan dengan spesifikasi pembungkusan; keputusan ujian jatuh direkodkan apabila diperlukan.'
+      object: 'Set dibungkus — papan, dayung, pam, tali, beg, manual — terhadap BOM diluluskan pelanggan dan spesifikasi pembungkusan.'
+      method: '100% kelengkapan set vs. BOM; imbasan kod bar (Gred ≥ B); ketepatan penandaan kotak; ujian jatuh ISTA-1A pada kotak dibungkus.'
+      criteria: '100% padanan set dengan BOM, kod bar boleh dibaca, penandaan betul dan pembungkusan selamat jatuh sebelum pemuatan.'
+      record: 'Senarai semak PSI dan rekod pembungkusan setiap kotak.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Pemeriksaan pra-penghantaran menyemak set SUP dibungkus terhadap BOM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan PSI (PDF)'
+    - stage: STAGE 07
+      title: 'Pelepasan Penghantaran & Kebolehjejakkan'
+      summary: 'Kualiti mengesahkan kelompok hanya apabila keenam-enam titik sebelumnya ditutup dan setiap rekod lengkap.'
+      checks:
+        - 'Kelompok pengeluaran, nombor pesanan, SKU, kuantiti dan bilangan kotak sepadan dengan senarai pembungkusan dan invois komersial.'
+        - 'Spesifikasi, BOM, karya seni dan fail pembungkusan semuanya pada semakan diluluskan semasa.'
+        - 'Rekod IQC, FAI, dalam proses, kedap udara, FQC dan PSI lengkap untuk kelompok yang dilepaskan.'
+        - 'Semua ketidakmenepatan diselesaikan, dikerja semula, diperiksa semula dan ditutup — tiada item terbuka pada pelepasan.'
+        - 'Medan kebolehjejakkan direkodkan setiap kelompok: kod projek, PO, SKU, semakan karya seni/BOM/pembungkusan, tarikh pengeluaran, pemeriksa dan nombor rekod.'
+      object: 'Kebenaran pelepasan untuk kelompok — semua titik ditutup, rekod lengkap, nombor siri dipetakan pada kelompok.'
+      method: 'Kajian semak titik kesemua enam rekod terdahulu oleh kualiti; dosier kebolehjejakkan kelompok disusun; rekod diserahkan bersama penghantaran.'
+      criteria: 'Semua titik diluluskan oleh QA; rekod kelompok dan dosier kebolehjejakkan diserahkan kepada pembeli atau disimpan di bawah NDA atas permintaan.'
+      record: 'Kebenaran pelepasan penghantaran dan dosier kebolehjejakkan kelompok.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Pengesahan pelepasan penghantaran dan penyerahan rekod kebolehjejakkan kelompok
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Muat turun laporan pelepasan (PDF)'
+system_map:
+  tagline: Sistem Kualiti
+  title: 'Satu Sistem, Empat Standard Terkawal'
+  subtitle: 'Tujuh titik di atas berjalan pada empat standard terdokumentasi, setiap satu diterbitkan sebagai prosedur terkawal yang boleh anda muat turun dan audit. Bersama-sama ia membentuk QMS di sebalik setiap pesanan OEM/ODM — kriteria pemeriksaan, kawalan perubahan, ketidakmenepatan dan pengujian makmal.'
+  items:
+    - title: 'Standard Pemeriksaan & Pelepasan'
+      description: 'QIP projek memandu setiap titik: objek pemeriksaan, kaedah, kriteria penerimaan dan output rekod setiap pesanan. Termasuk rangka kerja QC 4 peringkat, rantaian kebolehjejakkan, aliran kuarantin, matriks kecacatan dan daftar dokumentasi 00–15.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Standard pemeriksaan & muat turun QMS'
+    - title: 'Kawalan Perubahan Kerja Semula'
+      description: 'Tiada parameter kerja semula berubah tanpa kawalan terdokumentasi: penahanan, klasifikasi risiko, gelung perubahan 9 langkah, matriks kelulusan dan pengesahan. Sebarang perubahan pada spesifikasi, sampel, BOM atau kriteria penerimaan yang diluluskan memerlukan kelulusan bertulis pelanggan.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Standard kawalan perubahan'
+    - title: 'Kawalan Produk Tidak Menepati'
+      description: 'Gelung tertutup 7 langkah di bawah klausa ISO 9001:2015 8.7: kenal pasti, kuwarantin, disposisi mengikut NCR, kerja semula atau tolak, periksa semula, lepaskan, betulkan. Termasuk kuasa tahap keterukan, matriks disposisi kecacatan SUP dan pemusnahan disaksikan.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Standard kawalan produk tidak menepati'
+    - title: 'Pengujian Makmal & Peralatan'
+      description: 'Makmal kualiti beroperasi bebas daripada pengeluaran: tegangan, susutan tekanan, pendedahan cuaca UV, pengelupasan kimpalan, pengesanan kebocoran dan kebuk suhu — dengan kalibrasi dan prosedur ujian di sebalik tuntutan kami yang diterbitkan.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Makmal kualiti & peralatan ujian'
+    - title: 'Makmal Ujian Material (R&D)'
+      description: 'Pusat R&D menjalankan ujian material bebas untuk formulasi PVC/Hypalon, penuaan dipercepat dan sokongan pensijilan, membekalkan standard yang digunakan pengeluaran.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'Makmal ujian material R&D'
+intelligence_cards:
+  tagline: Dokumentasi & Kebolehjejakkan
+  title: 'Rekod Kualiti yang Menyokong Kebolehjejakkan Projek'
+  subtitle: 'Rekod pemeriksaan disimpan mengikut kelompok pengeluaran dan dipautkan pada dokumentasi projek terpakai — semakan spesifikasi, semakan karya seni, BOM dan keperluan pembungkusan. Untuk melindungi kerahsiaan pelanggan, sampel pada halaman ini ditanpanonimkan: hanya medan struktural ditunjukkan (kod projek, produk/SKU, kelompok, peringkat pemeriksaan, item pemeriksaan, kriteria penerimaan, keputusan, pemeriksa, tarikh dan status pelepasan).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Rekod Pemeriksaan Material Masuk
+      desc: 'Membuktikan bahan mentah, fabrik drop-stitch, gulungan PVC dan komponen disahkan terhadap spesifikasi yang diluluskan sebelum pelepasan pengeluaran.'
+      metrics:
+        - { label: Peringkat, value: '02 · IQC' }
+        - { label: Rujukan Kelompok, value: 'LOT-DEMO-DS-0814' }
+        - { label: Keputusan, value: 'Lulus · Diluluskan untuk Pengeluaran' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Lihat sampel tanpa nama (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: Rekod Pemeriksaan Artikel Pertama (FAI)
+      desc: 'Menunjukkan penguncian versi (karya seni, dimensi, spesifikasi BOM) sebelum memasuki pengeluaran besar-besaran penuh.'
+      metrics:
+        - { label: Peringkat, value: '03 · IPQC' }
+        - { label: Kod Sampel, value: 'SN-DEMO-FAI-001' }
+        - { label: Keputusan, value: 'Lulus · FAI Diluluskan' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Lihat sampel tanpa nama (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Rekod Ujian Penggelembungan & Kedap Udara
+      desc: 'Mengesahkan 100% pengesanan kebocoran jahitan penuh, integriti injap dan penahanan susutan tekanan mengikut pelan kualiti projek.'
+      metrics:
+        - { label: Peringkat, value: '04 · Kedap Udara' }
+        - { label: Keadaan Ujian, value: 'Mengikut Pelan Projek (18.0 PSI)' }
+        - { label: Keputusan, value: 'Lulus · Diluluskan untuk Pemeriksaan Akhir' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Lihat sampel tanpa nama (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Laporan Pemeriksaan Produk Akhir
+      desc: 'Mengesahkan papan siap terhadap sampel diluluskan untuk dimensi, rocker, kosmetik (cahaya D65) dan kesesuaian kotak sirip.'
+      metrics:
+        - { label: Peringkat, value: '05 · FQC' }
+        - { label: Dimensi, value: '3508 × 814 × 150.3 mm' }
+        - { label: Keputusan, value: 'Lulus · Diluluskan untuk Pembungkusan' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Lihat sampel tanpa nama (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Senarai Semak Pembungkusan & Pra-Penghantaran
+      desc: 'Memastikan 100% kelengkapan set, kebolehbacaan kod bar (Gred ≥ B), ketepatan penandaan kotak dan keselamatan jatuh ISTA-1A.'
+      metrics:
+        - { label: Peringkat, value: '06 · PSI' }
+        - { label: Set, value: '100% Padan BOM' }
+        - { label: Keputusan, value: 'Lulus · Diluluskan untuk Penghantaran' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Lihat sampel tanpa nama (PDF)'
+doc_register:
+  tagline: Daftar Dokumen Terkawal
+  title: 'Setiap Dokumen Di Sebalik Penghantaran, Disenaraikan'
+  subtitle: 'Setiap pesanan menjana daftar dokumentasi berstruktur 00–15 — indeks projek, spesifikasi diluluskan, BOM, rujukan karya seni dan pembungkusan, QIP, rekod pemeriksaan, NCR, kawalan perubahan, ringkasan pihak ketiga dan ringkasan pelepasan. Muat turun dokumen awam untuk melihat struktur dan kriteria tepat yang kami kawal.'
+  items:
+    - title: '00 · Pelan Pemeriksaan Kualiti Projek (QIP)'
+      description: 'Kontrak kualiti setiap pesanan: titik, skop pemeriksaan, kaedah, kriteria penerimaan dan rekod yang akan anda terima.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Muat turun QIP (PDF)'
+    - title: '01 · Standard Pemeriksaan Kualiti'
+      description: 'Standard pemeriksaan dan jaminan penuh yang digunakan pada pesanan SUP tiup tersuai.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'Muat turun standard (PDF)'
+    - title: '02 · Pakej Dokumentasi Kualiti'
+      description: 'Struktur dokumen lengkap yang diterima sesebuah projek, dalam satu pakej gambaran keseluruhan.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'Muat turun pakej (PDF)'
+    - title: '03 · Laporan Ujian IQC'
+      description: 'Laporan pemeriksaan material masuk — fabrik, gulungan PVC, injap dan komponen.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan IQC (PDF)'
+    - title: '04 · Laporan Ujian IPQC'
+      description: 'Laporan pemeriksaan dalam proses dan artikel pertama terhadap semakan yang dikunci.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan IPQC (PDF)'
+    - title: '05 · Laporan Ujian Kedap Udara'
+      description: '100% pengesanan kebocoran jahitan, integriti injap dan rekod penahanan tekanan.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan kedap udara (PDF)'
+    - title: '06 · Laporan Ujian FQC'
+      description: 'Pemeriksaan papan akhir terhadap sampel yang diluluskan — dimensi, kosmetik, kotak sirip.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan FQC (PDF)'
+    - title: '07 · Laporan Ujian PSI'
+      description: 'Pembungkusan dan pemeriksaan pra-penghantaran — 100% kelengkapan set, gred kod bar, keselamatan jatuh.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan PSI (PDF)'
+    - title: '08 · Laporan Pelepasan Penghantaran'
+      description: 'Kebenaran pelepasan ditandatangani apabila semua titik ditutup, bersama dosier kelompok.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Muat turun laporan pelepasan (PDF)'
+    - title: '09 · Dosier Kebolehjejakkan & NCR'
+      description: 'Kebolehjejakkan kelompok dipetakan pada spesifikasi/karya seni/BOM, bersama rekod kawalan ketidakmenepatan.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Muat turun dosier (PDF)'
+    - title: '10 · SOP Kawalan NCP (ISO 8.7)'
+      description: 'Prosedur terkawal untuk kuarantin, disposisi, kerja semula dan pelepasan produk tidak menepati.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'Muat turun SOP (PDF)'
+    - title: '11 · SOP Kawalan Perubahan Kerja Semula + Aneks'
+      description: 'Prosedur kawalan perubahan dan aneks pelaksanaannya — penahanan, kelulusan dan pengesahan.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Muat turun SOP (PDF)'
+    - title: '12 · Ringkasan Pelepasan Pra-Penghantaran'
+      description: 'Ringkasan pelepasan dwibahasa yang dihantar bersama setiap kelompok, menghubungkan daftar ini.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'Muat turun ringkasan (PDF)'
+    - title: '13 · Templat Ringkasan Pemeriksaan Pihak Ketiga'
+      description: 'Templat ringkasan yang digunakan pemeriksa untuk mengumumkan, merancang dan melaporkan pemeriksaan pra-penghantaran.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Muat turun templat (PDF)'
+    - title: '14 · Senarai Semak PSI'
+      description: 'Senarai semak pra-penghantaran di lantai kilang — kelengkapan set, gred kod bar, penandaan dan keselamatan jatuh.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Muat turun senarai semak (PDF)'
+    - title: '15 · Panduan Kelayakan & Kualiti Projek OEM'
+      description: 'Bagaimana sesebuah projek bergerak daripada pertanyaan ke sampel emas diluluskan — langkah kejuruteraan dan kualiti sebelum pengeluaran besar-besaran.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Muat turun panduan (PDF)'
+traceability:
+  tagline: Kebolehjejakkan Peringkat Kelompok
+  title: 'Empat Soalan yang Dijawab Setiap Kelompok'
+  subtitle: 'Rekod kualiti disimpan mengikut kelompok pengeluaran dan dipautkan pada spesifikasi produk terpakai, karya seni, BOM dan keperluan pembungkusan. Ini menyokong penyiasatan dan tindakan terkawal jika isu kualiti dikenal pasti. Semasa audit pembeli, pasukan kualiti kami menjawab empat soalan ini di lantai kilang — setiap jawapan merujuk rekod terkawal.'
+  items:
+    - title: 'Apa yang dikeluarkan?'
+      description: 'Produk, model, konfigurasi dan semakan dipautkan pada nombor pesanan dan semakan spesifikasi yang diluluskan.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Lihat dosier kebolehjejakkan (PDF)'
+    - title: 'Material mana yang digunakan?'
+      description: 'Setiap lot material untuk kelompok direkodkan dengan pembekal, sijil dan disposisi IQC-nya.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Lihat dosier kebolehjejakkan (PDF)'
+    - title: 'Siapa memeriksa, dan bila?'
+      description: 'Setiap rekod memuatkan peranan pemeriksa, tarikh, alat digunakan dan keputusan — tiada pengesahan tanpa nama.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Lihat dosier kebolehjejakkan (PDF)'
+    - title: 'Bagaimana kelompok dilepaskan?'
+      description: 'Pelepasan dibenarkan oleh kualiti hanya apabila semua titik ditutup; dispositi didokumenkan pada rekod.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Lihat dosier kebolehjejakkan (PDF)'
+non_conformance:
+  tagline: Kawalan Produk Tidak Menepati
+  title: 'Apabila Kecacatan Ditemui: Tahan, Putuskan, Dokumenkan'
+  subtitle: 'Produk atau komponen yang tidak memenuhi kriteria penerimaan ditakrifkan dikenal pasti dan diletakkan di bawah tahanan terkawal. Kerja semula atau penggantian hanya dibenarkan melalui prosedur kualiti terpakai, diikuti pemeriksaan semula sebelum pelepasan dibenarkan.'
+  items:
+    - title: 'Kesan & Asingkan'
+      description: 'Unit gagal ditanda merah dan dipindahkan ke stesen kuarantin — tiada pemprosesan atau pembungkusan lanjut sehingga disposisi.'
+      icon: tabler:alert-triangle
+    - title: 'Disposisi mengikut NCR'
+      description: 'Kualiti mengeluarkan Laporan Ketidakmenepatan dan mengarahkan unit ke kerja semula, pemeriksaan semula, penolakan atau pemusnahan mengikut matriks disposisi.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Standard kawalan produk tidak menepati'
+    - title: 'Sahkan & Lepaskan'
+      description: 'Unit dikerja semula diperiksa semula terhadap kriteria yang sama; NCR ditutup hanya selepas pengesahan semula lulus.'
+      icon: tabler:shield-check
+    - title: 'Kawalan Pemusnahan'
+      description: 'Material dibuang dimusnahkan dengan sijil pemusnahan bertandatangan, supaya ia tidak pernah kembali ke stok atau pasaran.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Sijil pemusnahan & pelupusan (PDF)'
+    - title: 'Maklum Balas Punca Akar'
+      description: 'Kecacatan berulang mencetuskan tindakan pembetulan dengan proses atau pembekal yang bertanggungjawab — gelung tertutup, bukan kerja kertas.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'SOP kawalan perubahan kerja semula (PDF)'
+third_party:
+  tagline: Sokongan Pemeriksaan Dilantik Pembeli & Bebas
+  title: 'Pemeriksa Anda Dialu-alukan di Lantai Kilang'
+  subtitle: 'Pemeriksaan pihak ketiga dilantik pembeli dan bebas (SGS, TÜV, Bureau Veritas, broker kastam) boleh dibincangkan sebelum pelepasan pengeluaran. Skop pemeriksaan, tahap pensampelan, kriteria penerimaan, masa dan keperluan pelaporan perlu disahkan sebelum pengeluaran bermula. Jika terpakai, kami menyelaraskan akses kepada peringkat pengeluaran, pemeriksaan akhir dan pembungkusan yang berkaitan mengikut pelan pemeriksaan yang dipersetujui.'
+  items:
+    - title: 'Penjadualan Pemeriksaan'
+      description: 'Pemeriksaan dalaman atau pihak ketiga boleh diuruskan pada mana-mana tujuh titik, dengan pelan pemeriksaan anda digunakan sebagai asas penerimaan.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Standard pemeriksaan & muat turun QMS'
+    - title: 'Templat Ringkasan Pra-Penghantaran'
+      description: 'Templat ringkasan yang digunakan pemeriksa untuk mengumumkan, merancang dan melaporkan pemeriksaan pra-penghantaran di premis kami.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Muat turun templat ringkasan (PDF)'
+    - title: 'Senarai Semak PSI'
+      description: 'Senarai semak pra-penghantaran yang digunakan di lantai kilang — kelengkapan set, gred kod bar, penandaan dan keselamatan jatuh.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Muat turun senarai semak PSI (PDF)'
+    - title: 'Pakej Dokumentasi Kualiti Penuh'
+      description: 'Satu dosier meliputi sistem dokumentasi lengkap — QIP, rekod titik, kebolehjejakkan dan kawalan NCR.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Muat turun pakej dokumentasi (PDF)'
+    - title: 'Panduan Kelayakan & Kualiti Projek OEM'
+      description: 'Bagaimana sesebuah projek bergerak daripada pertanyaan ke sampel emas diluluskan — langkah kejuruteraan dan kualiti sebelum pengeluaran besar-besaran.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Muat turun panduan projek (PDF)'
+content_certifications:
+  tagline: Pensijilan & Standard
+  title: 'Kualiti Tersijil, Diiktiraf Global'
+  subtitle: 'Pensijilan hanya bernilai setakat liputannya. Di bawah ialah skop pensijilan, pemegang sijil, dan cara mengesahkan atau memohon dokumen untuk projek anda.'
+  items:
+    - title: 'Penandaan CE'
+      description: 'Dokumentasi pematuhan CE tersedia untuk konfigurasi pasaran EU terpakai mengikut Direktif 2013/53/EU (kraf rekreasi); skop disahkan mengikut projek. Nombor sijil dan laporan ujian tersedia atas permintaan.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Sistem pengurusan kualiti tersijil ISO 9001:2015, meliputi reka bentuk, pembuatan dan pengedaran kraf air tiup dan peralatan marin. Skop pensijilan dan laporan audit tersedia atas permintaan.'
+      icon: tabler:clipboard-check
+    - title: 'Pematuhan Sosial BSCI'
+      description: 'Diaudit BSCI (Business Social Compliance Initiative), meliputi keadaan bekerja dan pematuhan kilang. Laporan audit tersedia atas permintaan.'
+      icon: tabler:heart-handshake
+    - title: 'Pematuhan Material REACH'
+      description: 'Material mematuhi peraturan REACH EU untuk keselamatan kimia. Pengisytiharan material disertakan bersama dokumentasi pengeluaran untuk setiap penghantaran.'
+      icon: tabler:flask
+    - title: 'Pematuhan RoHS'
+      description: 'Pematuhan bahan berbahaya terhad didokumenkan mengikut RoHS untuk komponen dan material terpakai.'
+      icon: tabler:flame
+    - title: 'Ujian Material'
+      description: 'Fabrik diuji untuk kekuatan tegangan, rintangan koyakan, degradasi UV dan prestasi retak sejuk. Setiap kelompok pengeluaran disampel dan disahkan mengikut protokol ujian yang diterbitkan.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: FAQ
+  title: Soalan Lazim Tentang Sistem Kualiti Kami
+  items:
+    - q: 'Bolehkah saya memuat turun laporan pemeriksaan sebenar?'
+      a: 'Ya. Tujuh dosier laporan dwibahasa pada halaman ini — QIP, IQC, IPQC/FAI, kedap udara, FQC, PSI dan pelepasan penghantaran — ialah rekod terkawal sebenar dengan medan sulit dibuang. Ia menunjukkan struktur, kaedah dan kriteria penerimaan tepat yang digunakan pada setiap pesanan.'
+    - q: 'Bagaimana tujuh titik ini dipetakan pada projek saya?'
+      a: 'Setiap projek menerima Pelan Pemeriksaan Kualiti (QIP) yang mentakrifkan titik terpakai untuk produk dan pasaran anda, skop pemeriksaan pada setiap titik dan rekod yang akan anda terima. Muat turun sampel QIP pada halaman ini untuk melihat strukturnya.'
+    - q: 'Adakah sampel rekod pemeriksaan ini sebenar?'
+      a: 'Ya. Sampel ini mengikuti struktur rekod terkawal sebenar kami — pengepala dokumen, senarai semak pemeriksaan, kriteria penerimaan, kaedah, keputusan, peranan pemeriksa dan disposisi pelepasan. Semua nilai pengenalan diganti dengan nilai demonstrasi (kod DEMO-*), jadi tiada data pelanggan, karya seni, pesanan atau harga didedahkan.'
+    - q: 'Mengapa sampel ditanpanonimkan?'
+      a: 'Kerahsiaan pembeli diutamakan. Nama pelanggan, karya seni, butiran pesanan, maklumat pembekal dan harga dilindungi secara reka bentuk. Penanpanoniman membolehkan mana-mana bakal pembeli mengesahkan struktur rekod dan kebolehjejakkan kami tanpa mendedahkan perniagaan pelanggan lain.'
+    - q: 'Bolehkah kami menerima laporan pemeriksaan penuh untuk projek kami?'
+      a: 'Ya. Untuk projek diluluskan kami berkongsi dokumentasi kualiti terpakai untuk pesanan anda — pelan pemeriksaan kualiti, laporan pemeriksaan material masuk, dalam proses, kedap udara, akhir dan pembungkusan, serta kebenaran pelepasan penghantaran — dipautkan pada kebolehjejakkan kelompok anda. Data komersial sensitif kekal di bawah NDA seperti dipersetujui.'
+    - q: 'Apa yang terkandung dalam rekod pemeriksaan peringkat kelompok?'
+      a: 'Setiap rekod memautkan kelompok pengeluaran pada semakan spesifikasi atau lukisan terpakai, merekodkan setiap item pemeriksaan terhadap kriteria penerimaannya dengan kaedah dan alat digunakan, dan ditutup dengan peranan pemeriksa, status keputusan dan disposisi pelepasan yang disahkan oleh kualiti.'
+evidence_review:
+  tagline: 'Bukti & Pengesahan'
+  title: 'SPESIFIKASI DISAHKAN'
+  body: 'Semua tuntutan pembuatan pada halaman ini disahkan oleh Pasukan Kejuruteraan Pembuatan kami di loji Laixi, Qingdao. Sijil, rekod pemeriksaan QC, laporan ujian tekanan & struktur, dan rekod kebolehjejakkan kelompok tersedia atas permintaan. Spesifikasi disahkan terakhir September 2026.'
+
+cta:
+  title: 'Perlukan Keperluan Kualiti untuk Projek SUP Anda?'
+  subtitle: 'Kongsikan kategori produk, pasaran sasaran, anggaran kuantiti dan sebarang keperluan pemeriksaan, dokumentasi atau pembungkusan anda. Kami akan menyemak input projek terpakai dan menasihati langkah seterusnya untuk pembangunan sampel atau perancangan pengeluaran. Perbincangan NDA tersedia sebelum berkongsi spesifikasi bukan awam, karya seni atau keperluan kualiti.'
+  actions:
+    - variant: primary
+      text: Mohon Kajian Semak Kualiti Projek
+      href: /contact#quality-inquiry
+    - text: Lawati makmal pemeriksaan kualiti kami
+      href: /randdcenter/quality-inspection-lab
+    - text: Standard pemeriksaan & muat turun QMS
+      href: /factory/quality-inspection
+    - text: Standard kawalan produk tidak menepati
+      href: /factory/non-conforming-control

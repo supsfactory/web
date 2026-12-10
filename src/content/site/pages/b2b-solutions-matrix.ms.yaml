@@ -1,0 +1,134 @@
+meta:
+  title: 'Matriks Penyelesaian Pelanggan B2B | {SITE}'
+  description: 'Matriks penyelesaian pelanggan B2B Vatrad lengkap yang meliputi 24 jenis pelanggan — daripada syarikat permulaan luar rumah hingga institusi pemuliharaan marin.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Penyelesaian Pelanggan B2B
+  title: '24 Penyelesaian B2B Dipadankan dengan Perniagaan Anda'
+  subtitle: 'Daripada pengasas syarikat permulaan hingga pengedar global — temui penyelesaian Vatrad yang tepat direka untuk model perniagaan, industri dan matlamat anda.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Kilang Vatrad dan premis pembuatan
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Satu kilang melayan setiap laluan B2B: pembuatan OEM/ODM dengan MOQ disahkan mengikut projek (sampel 1–2 unit, pilot 20–50, volum standard 90–100+ setiap gulungan 150 m; penjenamaan bersama dari 5–10 unit), label peribadi pada platform yang terbukti, pengedaran borong dan program armada untuk resort, kelab dan sekolah. Setiap jenis pelanggan dipetakan pada set penyelesaian khusus — sampel dalam 7–12 hari, pengeluaran 25–35 hari selepas PO dan deposit.'
+  verified: 'September 2026'
+
+solutions:
+  title: Matriks Penyelesaian Pelanggan
+  subtitle: 'Setiap jenis pelanggan, keperluan teras mereka, dan halaman penyelesaian Vatrad yang direka untuk mereka.'
+  items:
+    - clientType: Pengasas Syarikat Permulaan Luar Rumah
+      need: Penciptaan Jenama
+      solutionPage: Bina Jenama SUP Anda
+      link: /solutions/private-label-sup
+    - clientType: Pengurus Jenama Luar Rumah
+      need: Pengembangan Jenama Luar Rumah ke Sukan Air
+      solutionPage: Kembangkan Jenama Luar Rumah ke Sukan Air
+      link: /solutions/private-label-sup
+    - clientType: Pemilik Kedai Luncur
+      need: Penambahbaikan Perniagaan Luncur
+      solutionPage: Bawa Teknologi Tiup ke Perniagaan Luncur
+      link: /products/surf
+    - clientType: Penjual Amazon
+      need: Pertumbuhan E-dagang
+      solutionPage: Pembezaan Produk & Bekalan Pantas
+      link: /solutions/private-label-sup
+    - clientType: Jenama Peralatan Memancing
+      need: SUP Memancing
+      solutionPage: Cipta Jenama SUP Memancing Anda
+      link: /products/fishing
+    - clientType: Jenama Yoga & Kecergasan
+      need: Produk Air Kecergasan
+      solutionPage: Penyelesaian Peralatan SUP Yoga
+      link: /products/yoga
+    - clientType: Jenama Pencipta Kandungan
+      need: Jenama Influencer
+      solutionPage: Permulaan SUP Edisi Pencipta
+      link: /solutions/private-label-sup
+    - clientType: Pengasas Kelab Dayung
+      need: Armada Kelab
+      solutionPage: Armada SUP Komersial
+      link: /solutions/club-sup
+    - clientType: Pemilik Perniagaan Sewaan
+      need: Operasi Sewaan
+      solutionPage: Penyelesaian Armada Sewaan Tahan Lasak
+      link: /solutions/rental-operators
+    - clientType: Pengurus Aktiviti Resort
+      need: Pengalaman Hotel
+      solutionPage: Pakej Aktiviti Air Resort
+      link: /solutions/resort-sup
+    - clientType: Akademi Sukan Air
+      need: Latihan & Pendidikan
+      solutionPage: Program Peralatan Akademi SUP
+      link: /solutions/school-sup
+    - clientType: Syarikat Kapal Persiaran & Yacht
+      need: Pengalaman Yacht
+      solutionPage: Pakej SUP Mudah Alih Mewah
+      link: /product-development
+    - clientType: Pembeli Runcit Luar Rumah
+      need: Saluran Runcit
+      solutionPage: Program Label Peribadi Runcit
+      link: /solutions/retail-partners
+    - clientType: Pengedar & Pengimport
+      need: Pengedaran Wilayah
+      solutionPage: Rakan OEM & Rantaian Bekalan Wilayah
+      link: /solutions/distributors
+    - clientType: Pembeli Projek Korporat
+      need: Acara Korporat
+      solutionPage: Pakej Acara SUP Korporat
+      link: /contact
+    - clientType: Pengurus Jenama Sukan Air
+      need: Pengembangan Jenama Sukan Air
+      solutionPage: Kembangkan Portofolio Sukan Air Anda
+      link: /solutions/private-label-sup
+    - clientType: Pemilik Jenama Pengembaraan Peliharaan
+      need: Peliharaan Luar Rumah
+      solutionPage: Program Papan Dayung Mesra Peliharaan
+      link: /product-development
+    - clientType: Pengendali Rekreasi Pantai
+      need: Hiburan Pantai
+      solutionPage: Penyelesaian Peralatan Aktiviti Pantai Lengkap
+      link: /solutions/rental-operators
+    - clientType: Pembangun Taman Air
+      need: Hiburan Bertema
+      solutionPage: Armada SUP Taman Air Komersial
+      link: /solutions/resort-sup
+    - clientType: Pemilik Pulau Persendirian & Kelab Mewah
+      need: Gaya Hidup Atas
+      solutionPage: Koleksi SUP Tersuai Premium
+      link: /product-development
+    - clientType: Lembaga Pelancongan & Pengendali Taman Awam
+      need: Projek Pelancongan Awam
+      solutionPage: Pakej Sukan Air Destinasi
+      link: /solutions/rental-operators
+    - clientType: Pengendali Kem Pengembaraan & Musim Panas Kanak-kanak
+      need: Pendidikan Belia
+      solutionPage: Program Penerokaan SUP Kanak-kanak
+      link: /solutions/school-sup
+    - clientType: Organisasi Penyelamat & Keselamatan Air
+      need: Penyelamatan Profesional
+      solutionPage: Sistem SUP Penyelamat Air Profesional
+      link: /product-development
+    - clientType: Institusi Pemuliharaan & Penyelidikan Marin
+      need: Penyelidikan Alam Sekitar
+      solutionPage: Platform SUP Penyelidikan Ekologi & Pemantauan
+      link: /product-development
+
+cta:
+  title: 'Tidak pasti penyelesaian mana sesuai dengan perniagaan anda?'
+  subtitle: 'Terangkan projek anda kepada pasukan B2B kami dan kami akan mengesyorkan konfigurasi dan harga yang tepat.'
+  actions:
+    - variant: primary
+      text: Bercakap dengan Pasukan B2B Kami
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Muat Turun Katalog
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Setiap laluan pada matriks ini bermula dengan dua perkara yang sama: <a href="/oem-manufacturing">program pembuatan OEM/ODM</a> kami dan <a href="/factory">kilang di sebaliknya</a> — satu loji seluas 12,500 m&sup2;, satu set standard kualiti, setiap saluran dilayani.</p>
+  </div>

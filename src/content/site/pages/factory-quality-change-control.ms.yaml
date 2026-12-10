@@ -1,0 +1,349 @@
+meta:
+  title: 'Kawalan Perubahan & Pengesahan Parameter Kerja Semula | iSupfactory'
+  description: 'Kawalan perubahan parameter kerja semula di bawah ISO 9001: ECR, klasifikasi risiko, matriks kelulusan, pengesahan dan pemeriksaan semula untuk pengeluaran SUP.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Kawalan Perubahan Parameter Kerja Semula
+  title: Standard Kawalan Perubahan & Pengesahan Parameter Proses Kerja Semula
+  subtitle: 'Di QINGDAO VATRAD GROUP.,LTD., tiada operator, ketua syif atau jabatan tunggal boleh mengubah parameter kerja semula yang diluluskan serta-merta. Sebarang perubahan yang dicadangkan pada material kerja semula diluluskan, keadaan proses, perkakasan, kaedah ujian, kriteria pemeriksaan atau personel dibenarkan diuruskan melalui kawalan perubahan terdokumentasi — Permintaan Perubahan Kejuruteraan, penilaian impak & risiko, kelulusan merentas fungsi, pelan pengesahan, pelaksanaan terkawal, pemeriksaan semula dan kajian semula keberkesanan, kemudian penutupan dan pengekalan rekod. Halaman ini membentangkan standard terkawal kami QMS-SOP-QC-CC-001 (Rev 2.0, berasaskan ISO 9001:2015) dan bukti kejuruteraan di sebaliknya.'
+  actions:
+    - text: Muat Turun SOP Kawalan Perubahan (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Muat Turun Aneks Pelaksanaan A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Mohon Kajian Semak Kualiti
+      href: /contact
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Perubahan parameter kerja semula tidak pernah diputuskan secara lisan atau retrospektif di QINGDAO VATRAD GROUP.,LTD. Setiap perubahan yang dicadangkan pada material kerja semula diluluskan, keadaan proses, peralatan, kaedah ujian, kriteria pemeriksaan atau personel dibenarkan mesti melalui kawalan perubahan formal sebelum pelaksanaan: Permintaan Perubahan Kejuruteraan (ECR) terdokumentasi, penilaian impak dan risiko, kajian semula merentas fungsi oleh Kejuruteraan, Kualiti, Pengeluaran, Perolehan dan Projek, kelulusan pada tahap ditetapkan oleh matriks kebenaran kami, pelan pengesahan diluluskan untuk perubahan berisiko tinggi, pelaksanaan pilot terkawal, pemeriksaan semula dan kajian semula keberkesanan, serta penutupan hanya selepas semakan dokumen dan latihan. Sebarang perubahan yang menjejaskan spesifikasi, sampel, BOM, karya seni atau kriteria penerimaan diluluskan pelanggan turut memerlukan kelulusan bertulis pelanggan.'
+  verified: 'September 2026'
+
+stats:
+  tagline: Sekali Pandang
+  title: Kawalan Perubahan dalam Angka
+  stats:
+    - value: '9'
+      label: Langkah dalam gelung tertutup kawalan perubahan
+    - value: '6'
+      label: Kategori perubahan yang memerlukan kawalan perubahan formal
+    - value: '4'
+      label: Proses kerja semula teras dengan parameter terkuantifikasi
+    - value: '≥ 5'
+      label: Papan sampel + 2 QC bebas untuk pengesahan berisiko tinggi
+
+
+cc_intro:
+  tagline: Skop & Polisi
+  title: Prinsip Tadbir Urus Teras
+  body: |
+    **Dokumen:** QMS-SOP-QC-CC-001 — *Standard Kawalan Perubahan Parameter Proses Kerja Semula* (Rev 2.0, Keluaran Rasmi). **Pengeluar:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Rujukan standard:** ISO 9001:2015 Sistem Pengurusan Kualiti.
+
+    - **Tiada perubahan tidak terkawal.** Perubahan parameter kerja semula mesti diarahkan melalui kawalan perubahan formal. Operator di tapak, ketua syif atau jabatan tunggal tidak pernah dibenarkan mengubah suai parameter kerja semula yang diluluskan melalui persetujuan lisan atau tulisan tangan pada rekod kerja semula.
+    - **Liputan elemen penuh.** Skop terkawal meliputi kedap udara, tapak injap, jalur rel, pengikatan jahitan, pemulihan udara panas dan ujian tahanan tekanan — setiap parameter yang boleh mempengaruhi penyegelan, ketahanan struktur, rupa, penerimaan pelanggan atau kebolehjejakkan.
+    - **Garis bawah kelulusan pelanggan.** Sebarang perubahan yang menjauhkan produk daripada sampel diluluskan pelanggan, spesifikasi teknikal, BOM, karya seni, keperluan pembungkusan atau kriteria penerimaan hanya dilaksanakan dengan kelulusan bertulis pelanggan. Tanpanya, papan dikerja semula mengikut keperluan asal, diganti atau ditolak — tidak pernah "dikendurkan" oleh kilang sahaja.
+
+cc_scope:
+  tagline: Klasifikasi Risiko
+  title: Skop Perubahan & Klasifikasi Risiko
+  subtitle: Mana-mana berikut mencetuskan kawalan perubahan formal — ia tidak pernah dikendalikan dengan menulis nota pada rekod kerja semula. Tahap risiko menentukan siapa yang meluluskan dan berapa banyak pengesahan diperlukan.
+  headers:
+    category: Kategori Perubahan
+    examples: Contoh Biasa
+    risk: Risiko
+    requirements: Keperluan Kawalan & Kelulusan
+  rows:
+    - category: 'Material Kerja Semula'
+      examples: 'Pelekat, pembersih, material tampalan, sil injap, primer atau perubahan pembekal'
+      risk: 'Tinggi'
+      requirements: 'Kajian semula antara jabatan + pengesahan keserasian material & tahanan tekanan + pengesahan pelanggan jika terpakai'
+    - category: 'Keadaan Proses'
+      examples: 'Penyediaan permukaan, suhu/kelembapan pemulihan udara panas, tekanan pengepit, tempoh tahanan'
+      risk: 'Tinggi'
+      requirements: 'Kelulusan Kejuruteraan + Kualiti dengan pengesahan tetingkap suhu & kelembapan ditakrifkan'
+    - category: 'Perkakasan & Tolok'
+      examples: 'Tolok tekanan, pengesan kebocoran, pistol haba, alat injap, perisian ujian'
+      risk: 'Sederhana/Tinggi'
+      requirements: 'Semakan kesahan kalibrasi + penilaian kesesuaian peralatan'
+    - category: 'Skop Kecacatan'
+      examples: 'Pengembangan kawasan kerja semula; kebocoran mikro permukaan membesar ke zon kritikal rel, jahitan atau tapak injap'
+      risk: 'Tinggi'
+      requirements: 'Permukaan penanggung beban struktur: hentian wajib dan penilaian semula'
+    - category: 'Kaedah Pemeriksaan'
+      examples: 'Kaedah pengesanan kebocoran, tekanan ujian (18.0 PSI), tempoh tahanan (24h)'
+      risk: 'Tinggi'
+      requirements: 'Kelulusan Kualiti + pengesahan persetujuan teknikal pelanggan'
+    - category: 'Dokumentasi & Kebenaran'
+      examples: 'Arahan kerja semula, helaian pemeriksaan, logik disposisi NCR, kelayakan operator'
+      risk: 'Sederhana'
+      requirements: 'Semakan dokumen terkawal (Rev A → Rev B) + rekod latihan'
+
+cc_containment:
+  tagline: Peraturan Hentian Keras
+  title: Penahanan Serta-merta Apabila Keadaan Menjadi Serius
+  body: |
+    > "Kaedah kerja semula sedia ada hendaklah diletakkan di bawah kajian semula dan tidak boleh digunakan pada produk terjejas tambahan sehingga perubahan dinilai dan dibenarkan, melainkan sisihan sementara terdokumentasi diluluskan oleh Kualiti dan Kejuruteraan."
+
+    Kaedah kerja semula semasa mesti digantung serta-merta apabila pemeriksaan semula kerja semula terus gagal, apabila kecacatan melibatkan zon penanggung beban struktur (tapak injap, rel, jahitan, kawasan tekanan hidung/ekor), apabila material pengganti belum disahkan, atau apabila parameter semasa bercanggah dengan spesifikasi diluluskan pelanggan.
+
+    Sisihan sementara tidak pernah menjadi amalan kekal: setiap satu membawa tetingkap kesahan ditakrifkan, skop kelompok terpakai, had kuantiti, keperluan pengesahan dan mekanisme tamat tempoh automatik. Pengecualian lisan bukan pengecualian — jika ia tidak didokumenkan dengan tarikh luputnya, ia tidak wujud.
+
+cc_flow:
+  tagline: Gelung Tertutup Standard 9 Langkah
+  title: Daripada Permintaan Perubahan ke Penutupan & Pengekalan
+  subtitle: 'Satu gelung terdokumentasi untuk setiap perubahan parameter: cadang, tapis, nilai, luluskan, sahkan, uji perintis, pastikan, semak, tutup.'
+  steps:
+    - step: '01'
+      title: Permintaan Perubahan (ECR)
+      desc: 'Mana-mana jabatan boleh mengemukakan permintaan, tetapi pengurusan Kejuruteraan, Kualiti atau Pengeluaran menaja nya. ECR menjawab mengapa perubahan dicadangkan, apa yang berubah, apa yang terjejas dan bagaimana ia akan disahkan — dengan nombor kawalan perubahan, NCR/CAPA berkaitan, parameter semasa vs dicadangkan, kelompok terjejas dan klasifikasi sementara/kekal.'
+    - step: '02'
+      title: Penapisan Awal & Penahanan
+      desc: 'Permintaan ditapis dahulu untuk penahanan segera: adakah kaedah semasa mesti berhenti sekarang? Jika sisihan sementara dibenarkan, ia dihadkan oleh tetingkit kesahan, skop kelompok, had kuantiti dan tarikh luput automatik.'
+    - step: '03'
+      title: Penilaian Impak & Risiko
+      desc: 'Kejuruteraan, Kualiti, Pengeluaran, Perolehan/Rantaian Bekalan dan Projek menilai prestasi produk, kriteria penerimaan, keserasian material, rupa, keupayaan proses, peralatan dan tolok, kelayakan personel, keperluan pelanggan, pematuhan dan skop kebolehjejakkan.'
+    - step: '04'
+      title: Kajian Semula & Kelulusan Bersama
+      desc: 'Kelulusan mengikut matriks kebenaran tetap — bukan "siapa paling lantang". Perubahan berisiko tinggi memerlukan kelulusan antara jabatan dan, jika diperlukan, kelulusan bertulis pelanggan sebelum sebarang percubaan.'
+    - step: '05'
+      title: Pelan Pengesahan
+      desc: 'Untuk perubahan berisiko tinggi, pelan pengesahan diluluskan diperlukan sebelum penggunaan rutin: papan sampel representatif, kaedah semasa vs dicadangkan, kaedah ujian, kriteria penerimaan, peringkat pemeriksaan, orang bertanggungjawab dan jadual.'
+    - step: '06'
+      title: Perintis & Pelaksanaan Terkawal
+      desc: 'Dokumen baharu dikeluarkan dan versi usang ditarik balik dan ditanda OBSOLETE; material dan tolok baharu disahkan dan dikalibrasi; operator dilatih dan diberi kelayakan; kelompok pertama berjalan di bawah pemeriksaan diperketat dengan pengenalan status yang jelas.'
+    - step: '07'
+      title: Pemeriksaan Semula & Kajian Semula Keberkesanan
+      desc: 'Kadar kerja semula lulusan pertama, kadar lulus pemeriksaan semula, kadar kambuhan dan penerimaan rupa diukur dan dikaji semula sebelum perubahan boleh dianggap berkesan — satu papan dibaiki tidak pernah dianggap pengesahan proses.'
+    - step: '08'
+      title: Semakan Dokumen & Latihan
+      desc: 'Arahan kerja, helaian pemeriksaan, pilihan disposisi NCR, kad parameter dan bahan latihan dikemas kini ke semakan baharu dengan latihan amali dan kelayakan operator direkodkan.'
+    - step: '09'
+      title: Penutupan & Pengekalan Rekod
+      desc: 'Perubahan ditutup hanya selepas bukti pengesahan, kemas kini dokumen, rekod latihan dan keberkesanan pelaksanaan dikaji semula dan diluluskan. Jika hasil yang dihasratkan tidak dicapai, perubahan disemak, dilanjutkan, digantung atau ditarik balik.'
+
+cc_approval:
+  tagline: Matriks Kelulusan
+  title: Matriks Kebenaran Antara Jabatan
+  subtitle: 'Jadual kebenaran tetap mencegah keputusan ad-hoc: setiap jenis perubahan mempunyai pelulusnya yang diperlukan, daripada penjelasan peringkat dokumen hingga pengesahan pelanggan.'
+  headers:
+    change: Kandungan Perubahan
+    engineering: Kejuruteraan
+    quality: Kualiti
+    production: Pengeluaran
+    procurement: Perolehan
+    project: Projek / Jualan
+    customer: Pelanggan
+  rows:
+    - change: 'Penjelasan perkataan dokumen (tiada impak parameter)'
+      engineering: Kaji semula
+      quality: 'Luluskan'
+      production: Maklumkan
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Pelarasan turutan operasi kerja semula'
+      engineering: 'Luluskan'
+      quality: 'Luluskan'
+      production: Sahut tanda
+      procurement: '—'
+      project: Maklumkan
+      customer: Jika diperlukan
+    - change: 'Kelayakan operator kerja semula baharu'
+      engineering: Kaji semula
+      quality: 'Luluskan'
+      production: 'Luluskan'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Perubahan perkakasan / peralatan ujian'
+      engineering: 'Luluskan'
+      quality: 'Luluskan'
+      production: Sahut tanda
+      procurement: Jika perlu
+      project: '—'
+      customer: Jika diperlukan
+    - change: 'Material / pembekal kerja semula pengganti'
+      engineering: 'Luluskan'
+      quality: 'Luluskan'
+      production: Sahut tanda
+      procurement: Sahut tanda
+      project: Maklumkan
+      customer: Mungkin diperlukan
+    - change: 'Perubahan parameter tekanan / tahanan / pemulihan'
+      engineering: 'Luluskan'
+      quality: 'Luluskan'
+      production: Sahut tanda
+      procurement: '—'
+      project: Maklumkan
+      customer: Apabila projek memerlukan
+    - change: 'Perubahan kaedah kerja semula rel / jahitan / tapak injap'
+      engineering: 'Luluskan'
+      quality: 'Luluskan'
+      production: Sahut tanda
+      procurement: Jika perlu
+      project: Maklumkan
+      customer: Lazimnya disyorkan
+    - change: 'Perubahan spesifikasi pelanggan, sampel diluluskan atau kriteria penerimaan'
+      engineering: 'Luluskan'
+      quality: 'Luluskan'
+      production: Sahut tanda
+      procurement: '—'
+      project: Sahut tanda
+      customer: 'Kelulusan bertulis wajib'
+
+cc_validation:
+  tagline: Pengesahan Kejuruteraan
+  title: Protokol Pengesahan & Penerimaan — Bukti Melebihi Pernyataan
+  body: |
+    Perkataan penerimaan kabur seperti *"papan dibaiki mesti baik"* tidak diterima. Perkataan terkawalnya:
+
+    > "Sampel dikerja semula hendaklah memenuhi kriteria penerimaan kedap udara, mutu kerja visual, kefungsian injap dan khusus projek yang sama terpakai seperti papan menepati, melainkan sisihan diluluskan pelanggan secara khusus mentakrifkan kriteria alternatif."
+
+    Bukti pengesahan bersifat kuantitatif, dan garis asas kejuruteraan untuk kerja semula kedap udara merangkumi:
+
+    - **Penghapusan kebocoran & tahanan tekanan.** Kebocoran asal disingkirkan tanpa gelembung berterusan dalam pengesanan kebocoran air sabun; papan menahan pada tekanan ujian standard 18.0 PSI selama 24 jam, dengan susutan tekanan bersih ΔP ≤ 0.2 PSI selepas kompensasi suhu/kelembapan — garis asas pengesahan kerja semula yang lebih ketat, berbeza daripada ambang penolakan automatik 0.50 PSI yang digunakan pada penerimaan akhir barisan pengeluaran.
+    - **Kefungsian injap.** Tork teras injap memenuhi spesifikasi 15–20 N·m, tanpa kebocoran mikro pada sil di bawah penggelembungan tekanan tinggi dan penekanan dinamik.
+    - **Pengikatan & ketahanan jahitan.** Tepi ikatan menunjukkan tiada pengangkatan, pengputihan atau delaminasi; selepas kitaran penuaan haba-kelembapan lapisan pelekat menunjukkan tiada pelembutan atau retakan rapuh.
+    - **Rupa & mutu kerja.** Tiada tanda aliran pelekat, tiada kerosakan EVA, tiada herotan papan, dan tiada anjakan logo atau calar permukaan bercetak.
+
+cc_engineering:
+  tagline: Matriks Pelaksanaan Kejuruteraan
+  title: Parameter Terkuantifikasi untuk Empat Proses Kerja Semula Teras
+  subtitle: 'Setiap proses kerja semula terkawal membawa parameter, metodologi dan kriteria penerimaan ditakrifkan — angka yang sama diikuti operator kami dan boleh disahkan pelanggan kami semasa audit.'
+  headers:
+    process: Proses Kerja Semula
+    parameters: Parameter Terkawal
+    methodology: Metodologi Ujian
+    acceptance: Kriteria Penerimaan
+  rows:
+    - process: 'Pembaikan Tampalan Liang Halus / Kebocoran Mikro'
+      parameters: 'Bersih & kering pelarut 3–5 min; pengaktifan udara panas 60°C ± 5°C; penggelek tekanan ≥ 0.4 MPa'
+      methodology: 'Gelembung ke 18 PSI; perendaman air penuh atau sapuan sabun; pemerhatian 10 minit'
+      acceptance: 'Sifar pemancaran gelembung; pengelupasan tepi 180° tanpa pengangkatan dan tanpa tanda aliran pelekat'
+    - process: 'Pengikatan Semula Jalur Rel / Jahitan'
+      parameters: 'Nisbah pelekat dua komponen dikawal ketat; persekitaran 22–28°C, ≤ 65% RH; pengepit pemegang ≥ 4 jam'
+      methodology: 'Ujian tekanan berlebih 22 PSI selama 2 jam; kemudian bakar kotak haba 50°C 6 jam dan rehat suhu bilik 2 jam'
+      acceptance: 'Sifar pemisahan, sifar retakan; susutan tekanan bersih ΔP ≤ 0.1 PSI; lapisan pelekat tanpa pengputihan atau kerapuhan'
+    - process: 'Pelonggaran Tapak Injap / Kebocoran Mikro'
+      parameters: 'Tork sepanas khusus 18–20 N·m; gasket sil rata tanpa herotan; kebersihan ulir disahkan'
+      methodology: 'Gelembung ke 15 PSI; 20 kitaran penggelembungan/pengempitan; pemerhatian perendaman bawah air'
+      acceptance: 'Sifar gelembung pada teras injap dan periferali tapak; tork selepas kitaran ≥ 16 N·m'
+    - process: 'Ujian Tahanan Tekanan Akhir 24 Jam'
+      parameters: 'Penggelembungan rujukan 18.0 PSI; tolok digital Kelas 1.0 / ±0.5%; suhu & kelembapan persekitaran direkodkan dan diberi kompensasi'
+      methodology: 'Perakam tekanan digital; lengkung tekanan 24 jam berterusan'
+      acceptance: 'Susutan tekanan bersih ΔP ≤ 0.20 PSI / 24 jam selepas kompensasi; tiada pengembungan atau deformasi papan'
+
+cc_photos:
+  tagline: Di Lantai Kilang
+  title: Bina Semula, Uji Semula, Lepaskan — Didokumenkan pada Setiap Langkah
+  subtitle: Foto daripada bengkel Qingdao kami menunjukkan setiap proses kerja semula terkawal dengan tolok terkalibrasinya, parameter ditakrifkan dan rekod di tapak — bukti yang sama yang boleh diminta pemeriksa pada bila-bila masa.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Juruteknik membaiki kebocoran mikro liang halus pada SUP tiup dengan pistol haba dan penggelek tekanan
+      title: Pembaikan Liang Halus
+      desc: 'Juruteknik merawat kebocoran mikro bertanda dengan pistol haba ditetapkan pada spesifikasi 60°C dan penggelek tekanan; air sabun mengesahkan lokasi kebocoran, dan tiket ECR disahkan QC di bangku menunjukkan titik kawalan perubahan (Poka-Yoke #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Juruteknik menyapukan pelekat PU dua komponen pada jahitan rel dengan berus berketepatan tinggi di bawah iklim terkawal
+      title: Pengikatan Jahitan Rel
+      desc: 'Pelekat PU dua komponen disapukan pada jahitan rel dengan berus berketepatan tinggi sementara papan dipegang dalam pengepit pemegang; termometer/higrometer di tapak menunjukkan tetingkap terkawal 24°C / 55% RH.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Penjenjangan tork digital ditetapkan 19 N·m mengetatkan teras injap pada material drop-stitch
+      title: Integriti Tapak Injap
+      desc: 'Penjenjangan tork digital ditetapkan pada spesifikasi 19 N·m melakukan ketatanan akhir teras injap, menyegel tapak pada material drop-stitch — tolok itu memikul label hijau CALIBRATED.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Papan SUP tiup siap disambungkan kepada perakam tekanan digital di kawasan ujian tahanan tekanan akhir
+      title: Ujian Tahanan Tekanan Akhir
+      desc: 'Papan siap disambungkan kepada perakam tekanan digital berketepatan tinggi; tolok master membaca rujukan 18.00 PSI, dan semua data ujian dimuat naik secara automatik dan dipautkan pada sistem kebolehjejakkan kontrak.'
+
+cc_pokayoke:
+  tagline: Perlindungan Anti-Ralat
+  title: 'Poka-Yoke: Sekatan Keras yang Menghentikan Perubahan Tidak Terkawal'
+  subtitle: Standard ini dikuatkuasakan bukan sahaja melalui prosedur tetapi melalui sekatan fizikal dan peringkat sistem yang menjadikan perubahan tidak terkawal mustahil dilaksanakan.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Titik ECR untuk Buka Kunci Perkakasan
+      desc: 'Stesen kerja semula membaca kod bar ECR disahkan QA sebelum injap penggelembungan pneumatik dan pengadun gam terbuka kunci. Tiada rekod kawalan perubahan diluluskan, tiada bekalan — pengesahan retrospektif ("ubah dahulu, tandatangan kemudian") disekat secara fizikal.'
+    - icon: 2
+      icon_bg: green
+      title: Tamat Tempoh Automatik Sisihan Sementara
+      desc: 'Sisihan sementara dihadkan keras dalam sistem (contohnya maksimum 50 papan atau 7 hari kalendar). Mencapai had mengunci kelompok dan menyekat percetakan tag lulus penghantaran sehingga perubahan dinilai secara formal.'
+    - icon: 3
+      icon_bg: purple
+      title: Bukti Pengesahan Minimum
+      desc: 'Perubahan berisiko tinggi memerlukan sekurang-kurangnya 5 papan sampel representatif meliputi had toleransi atas dan bawah, diperiksa sepenuhnya oleh 2 pemeriksa QC bebas, sebelum laporan pengesahan boleh dikeluarkan — satu papan dibaiki tidak pernah dianggap pengesahan proses.'
+    - icon: 4
+      icon_bg: orange
+      title: Kawalan Dokumen 1-Masuk-1-Keluar
+      desc: 'Kad stesen kerja usang dikutip secara fizikal dan dibatalkan (dilubang) sebelum kad baharu dicop dengan meterai merah terkawal dikeluarkan — versi lama dan baharu tidak pernah berkongsi stesen kerja.'
+
+cc_downloads:
+  tagline: Dokumen QMS Boleh Muat Turun
+  title: Dokumen Dwibahasa Terkawal (PDF)
+  subtitle: Dokumen dwibahasa EN/ZH rasmi QINGDAO VATRAD GROUP.,LTD. — sedia untuk audit pelanggan, kertas putih teknikal B2B dan pengedaran terkawal lantai kedai.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: SOP Kawalan Perubahan Kerja Semula (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: jadual klasifikasi perubahan, matriks kebenaran antara jabatan, parameter pengesahan kejuruteraan, garis merah penahanan dan blok tandatangan kualiti.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Muat Turun PDF
+    - icon: A
+      icon_bg: green
+      title: Aneks Pelaksanaan A (PDF)
+      desc: 'Skema data ECR, matriks pelaksanaan kejuruteraan terkuantifikasi untuk empat proses kerja semula teras, logik sekatan Poka-Yoke dan blok pengesahan pelepasan tiga pihak.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Muat Turun PDF
+    - icon: R
+      icon_bg: purple
+      title: Tadbir Urus Kerja Semula Terkawal (Halaman)
+      desc: 'Halaman pendamping untuk sistem kerja semula kedap udara: klasifikasi kecacatan A–G, kad kaedah diluluskan MC-RW-01 hingga MC-RW-06, dan aliran kerja kerja semula terkawal 7 langkah.'
+      link: '/factory/quality-inspection'
+      link_label: Lihat halaman
+    - icon: N
+      icon_bg: orange
+      title: Kawalan Produk Tidak Menepati (Halaman)
+      desc: 'Kawalan output tidak menepati Klausa 8.7 ISO 9001:2015: pendaftaran NCR, kuarantin, kuasa disposisi berdasarkan keterukan, kerja semula terkawal di bawah arahan SRI, pemeriksaan semula bebas dan protokol pemusnahan disaksikan.'
+      link: '/factory/non-conforming-control'
+      link_label: Lihat halaman
+
+faqs:
+  tagline: FAQ
+  title: Soalan Lazim Tentang Kawalan Perubahan Kerja Semula
+  items:
+    - q: 'Bolehkah kilang menukar parameter kerja semula tanpa memberitahu kami?'
+      a: 'Tidak. Sebarang perubahan yang dicadangkan pada material kerja semula diluluskan, keadaan proses, perkakasan, kaedah ujian, kriteria pemeriksaan atau personel dibenarkan mesti melalui kawalan perubahan terdokumentasi dahulu. Perubahan yang menjejaskan spesifikasi, sampel, BOM, karya seni atau kriteria penerimaan diluluskan pelanggan memerlukan kelulusan bertulis pelanggan.'
+    - q: 'Apa yang dikira sebagai perubahan berisiko tinggi?'
+      a: 'Perubahan pada material kerja semula atau pembekal, keadaan tekanan/tahanan atau pemulihan, kaedah kerja semula injap/rel/jahitan, kriteria pemeriksaan atau penerimaan, dan pengembangan skop kecacatan ke zon struktur dikelaskan berisiko tinggi. Ia memerlukan kajian semula antara jabatan, pelan pengesahan diluluskan dan pelaksanaan perintis terkawal sebelum penggunaan rutin.'
+    - q: 'Bolehkah sisihan sementara digunakan tanpa had?'
+      a: 'Tidak. Setiap sisihan sementara membawa tetingkap kesahan ditakrifkan, skop kelompok, had kuantiti dan keperluan pengesahan, dengan tarikh luput automatik. Mencapai had mengunci kelompok dan menyekat percetakan tag lulus sehingga perubahan dinilai secara formal.'
+    - q: 'Bagaimana kaedah yang diubah dibuktikan berfungsi sebelum penggunaan penuh?'
+      a: 'Perubahan berisiko tinggi memerlukan pelan pengesahan: sekurang-kurangnya 5 papan sampel representatif meliputi had toleransi, diuji oleh 2 pemeriksa QC bebas terhadap kriteria penerimaan terkuantifikasi (penghapusan kebocoran, tahanan tekanan, kefungsian injap, ketahanan jahitan, rupa). Kelulusan untuk mengesahkan bukan kelulusan untuk menggunakan.'
+    - q: 'Adakah kami perlu meluluskan setiap perubahan?'
+      a: 'Bukan setiap perubahan, tetapi sebarang perubahan yang menjauhkan produk daripada sampel diluluskan pelanggan, spesifikasi teknikal, BOM, karya seni, pembungkusan atau kriteria penerimaan hanya dilaksanakan dengan kelulusan bertulis pelanggan. Tanpanya, papan dikerja semula mengikut keperluan asal, diganti atau ditolak.'
+    - q: 'Apa yang berlaku pada dokumen lama apabila perubahan diluluskan?'
+      a: 'Arahan kerja, kad parameter dan helaian pemeriksaan lama dikutip secara fizikal dan dibatalkan (1-masuk-1-keluar), ditanda OBSOLETE, dan digantikan dengan semakan terkawal baharu selepas latihan. Versi lama dan baharu tidak pernah berkongsi stesen kerja.'
+    - q: 'Berapa lama rekod kawalan perubahan disimpan?'
+      a: 'Rekod penutupan — bukti pengesahan, semakan dokumen, rekod latihan dan kajian semula keberkesanan — disimpan mengikut polisi pengekalan rekod kami (minimum 3 tahun untuk rekod penutupan) supaya setiap perubahan kekal boleh dijejak untuk audit dan kajian semula kebolehjejakkan.'
+
+cta:
+  title: Perlukan Dokumen Kawalan Perubahan untuk Audit Anda?
+  desc: 'Muat turun SOP Kawalan Perubahan dwibahasa dan Aneks Pelaksanaan, atau mohon sampel tanpa nama templat ECR dan pelan pengesahan kami untuk projek OEM/ODM anda.'
+  actions:
+    - text: Mohon Kajian Semak Kualiti
+      variant: primary
+      href: /contact
+    - text: Muat Turun SOP Kawalan Perubahan (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Muat Turun Aneks Pelaksanaan A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

@@ -1,0 +1,123 @@
+meta:
+  title: 'Perbandingan Binaan SUP — Lapisan Tunggal vs Lapisan Berganda vs Drop-Stitch PVC | iSupfactory'
+  description: 'Perbandingan binaan SUP tiup: PVC lapisan tunggal, PVC lapisan berganda dan teras drop-stitch — kekakuan, berat, ketahanan, harga dan kes penggunaan terbaik.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Panduan Binaan'
+  title: 'Perbandingan Binaan SUP'
+  subtitle: 'Tiga jenis binaan, satu barisan pembuatan. Fahami pertukaran kekakuan, berat, ketahanan dan kos antara papan SUP PVC lapisan tunggal, PVC lapisan berganda dan teras drop-stitch — dan yang mana satu sepadan dengan penunggang sasaran dan kedudukan pasaran anda.'
+
+answer:
+  label: 'Perbandingan pantas'
+  text: 'PVC lapisan tunggal adalah paling ringan dan paling mampat — terbaik untuk penunggang santai dan pasaran sensitif harga. PVC lapisan berganda menambah kulit PVC kedua untuk kekakuan dan ketahanan pada berat sederhana — pilihan standard industri untuk armada sewaan dan jenama julat pertengahan. Teras drop-stitch dengan cangkerang PVC memberikan kekakuan dan toleransi tekanan tertinggi — diutamakan untuk prestasi, surf dan aplikasi penunggang berat. Ketiga-tiga binaan dikeluarkan pada barisan pengeluaran yang sama dengan pintu QC yang sama; bezanya adalah material dan langkah laminasi.'
+  verified: 'September 2026'
+
+comparison_table:
+  tagline: Berdampingan
+  title: 'Jenis Binaan Dibandingkan'
+  headers:
+    - 'Atribut'
+    - 'PVC Lapisan Tunggal'
+    - 'PVC Lapisan Berganda'
+    - 'Teras Drop-Stitch + Cangkerang PVC'
+  rows:
+    - - 'Kekakuan (nilai PSI)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Berat (papan 11 ft)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Ketahanan'
+      - 'Baik — penggunaan rekreasi'
+      - 'Sangat baik — sewaan dan komersial'
+      - 'Cemerlang — prestasi dan penunggang berat'
+    - - 'Lapisan binaan'
+      - '1 lapisan PVC + teras drop-stitch'
+      - '2 lapisan PVC + teras drop-stitch'
+      - 'Drop-stitch diperkukuh + cangkerang PVC + pita rel'
+    - - 'Kes penggunaan lazim'
+      - 'Tahap permulaan, santai, pasaran sensitif harga'
+      - 'All-around, sewaan, kelab, jenama julat pertengahan'
+      - 'Touring, surf, penunggang berat, jenama premium'
+    - - 'Kos relatif'
+      - 'Terendah'
+      - 'Pertengahan'
+      - 'Lebih tinggi'
+    - - 'Kaedah kimpalan'
+      - 'Jahitan dikimpal haba RF'
+      - 'Jahitan dikimpal haba RF + laminasi'
+      - 'Jahitan dikimpal haba RF + rel diperkukuh'
+    - - 'Standard ujian tekanan'
+      - 'Ujian tahan 18.0 PSI'
+      - 'Ujian tahan 18.0 PSI'
+      - 'Ujian tahan 18.0 PSI (dinilai lebih tinggi)'
+
+use_cases:
+  tagline: Binaan Mana untuk Pembeli Mana
+  title: 'Padankan Binaan dengan Pasaran Sasaran Anda'
+  subtitle: 'Pemilihan binaan bukan sekadar keputusan kos — ia mentakrifkan pengalaman penunggang, profil risiko jaminan dan kedudukan jenama yang boleh anda kekalkan.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Lapisan Tunggal untuk Permulaan & Volum'
+      desc: 'Papan paling ringan pada titik harga terendah. Ideal untuk jenama yang mensasarkan pembeli kali pertama, runcit besar dan pasar dalam talian di mana harga adalah pendorong pembelian utama. Kekakuan boleh diterima untuk kayuhan air tenang pada PSI sederhana. Kadar tuntutan jaminan lebih rendah apabila digunakan dalam julat tekanan bernilai.'
+      link_label: 'Lihat papan OEM tahap permulaan'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Lapisan Berganda untuk Sewaan & Komersial'
+      desc: 'Binaan kuda beban untuk armada sewaan, kelab, resort dan program sekolah. Lapisan PVC tambahan menahan hentakan, pendedahan UV dan pengendalian harian yang memusnahkan papan lapisan tunggal dalam persekitaran komersial. Toleransi tekanan lebih tinggi bermakna tunggangan lebih kaku untuk penunggang lebih berat. Peringkat binaan paling popular di peringkat global.'
+      link_label: 'Penyelesaian sewaan & resort'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Teras Drop-Stitch untuk Prestasi'
+      desc: 'Kekakuan maksimum untuk touring, surf, memancing dan aplikasi penunggang berat. Binaan rel diperkukuh dan nilai PSI lebih tinggi memberikan prestasi seakan papan keras dalam bungkusan mudah alih. Diutamakan oleh jenama prestasi dan penunggang berpengalaman. Kos material lebih tinggi, tetapi kedudukan jenama lebih kukuh dan kadar jaminan lebih rendah setiap unit.'
+      link_label: 'Pembangunan papan prestasi'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Faktor Utama Melampaui Jenis Binaan'
+  body: |
+    Jenis binaan adalah satu pemboleh ubah dalam prestasi papan. Tiga faktor tambahan sama penting atau lebih penting:
+
+    - **Ketumpatan drop-stitch** — Benang per inci menentukan seberapa sekata papan mengekalkan bentuk di bawah tekanan. Kami menggunakan 96 benang/inci standard dan 140 benang/inci untuk binaan prestasi. Ketumpatan lebih tinggi = papan lebih rata = luncuran lebih baik.
+    - **Gred dan ketebalan PVC** — Tidak semua PVC sama. PVC 0.7 mm import Korea mempunyai kekuatan koyak dan rintangan UV lebih tinggi daripada alternatif lebih nipis. Kami menetapkan gred material mengikut projek.
+    - **Binaan rel** — Rel lapisan tunggal adalah titik kegagalan paling lazim pada papan murah. Pita rel lapisan berganda dan diperkukuh mengurangkan risiko tusukan rel secara dramatik. Semua papan kami menggunakan rel diperkukuh tanpa mengira peringkat binaan.
+
+faqs:
+  tagline: FAQ
+  title: 'Binaan SUP — Soalan Lazim'
+  items:
+    - q: 'Jenis binaan mana patut saya pilih untuk jenama saya?'
+      a: 'Ia bergantung pada pasaran sasaran dan kedudukan harga anda. Tahap permulaan dan runcit besar: lapisan tunggal. Armada sewaan, kelab dan jenama julat pertengahan: lapisan berganda. Prestasi, touring dan premium: teras drop-stitch. Kebanyakan jenama bermula dengan lapisan berganda sebagai keseimbangan terbaik kos, ketahanan dan pengalaman penunggang. Kami mengesyorkan berdasarkan pasaran khusus anda semasa semakan kebolehlaksanaan.'
+    - q: 'Bolehkah saya menawarkan berbilang peringkat binaan di bawah satu jenama?'
+      a: 'Ya — banyak jenama menawarkan dua atau tiga peringkat. Kami mengeluarkan ketiga-tiga binaan pada barisan yang sama dengan pintu QC yang sama, jadi anda boleh mencampurkan jenis binaan dalam satu pesanan. Bentuk lambung dan grafik boleh serupa merentas peringkat; hanya binaan dan material berubah.'
+    - q: 'Apakah standard ujian tekanan untuk semua binaan?'
+      a: 'Setiap papan tanpa mengira jenis binaan lulus ujian tahan 18.0 PSI dengan penolakan automatik melebihi susutan tekanan 0.50 PSI dalam masa 24 jam. Papan lapisan tunggal dinilai untuk tekanan tunggangan 12–15 PSI, lapisan berganda 15–18 PSI, dan teras drop-stitch 18–25 PSI. Tekanan ujian melebihi tekanan bernilai untuk semua jenis.'
+    - q: 'Bagaimanakah binaan menjejaskan tuntutan jaminan?'
+      a: 'Papan lapisan tunggal mempunyai kadar tuntutan jaminan sedikit lebih tinggi dalam penggunaan komersial/sewaan kerana pendedahan rel dan tusukan. Binaan lapisan berganda dan teras drop-stitch mempunyai kadar tuntutan jauh lebih rendah. Kami menyediakan data jaminan setiap peringkat daripada rekod pengeluaran kami semasa fasa sebut harga.'
+
+cta:
+  title: 'Perlukan Bantuan Memilih Binaan yang Betul?'
+  subtitle: 'Beritahu kami penunggang sasaran, titik harga dan pasaran anda — kami akan mengesyorkan peringkat binaan dan menyediakan papan sampel untuk penilaian anda.'
+  actions:
+    - variant: primary
+      text: Mulakan Ringkasan Projek Anda
+      href: /contact#project-brief
+    - text: Lihat butiran pembuatan OEM
+      href: /oem-manufacturing
+    - text: Bandingkan OEM, ODM dan Label Persendirian
+      href: /oem-odm-private-label-comparison

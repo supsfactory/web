@@ -1,0 +1,125 @@
+meta:
+  title: 'Keupayaan Pembuatan SUP | Kilang Papan Dayung Tiup'
+  description: 'Keupayaan pembuatan SUP di Qingdao: kejuruteraan lambung dalaman (0.1 mm), pemprosesan drop-stitch, kimpalan RF, percetakan, pembentukan acuan, QC 100 titik dan 120,000+ papan setahun.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Keupayaan Pembuatan
+  title: 'Keupayaan Pembuatan SUP'
+  subtitle: 'Setiap proses — kejuruteraan lambung, pemprosesan teras drop-stitch, kimpalan RF, percetakan, perkakasan acuan, pemasangan, pengujian dan pembungkusan — dijalankan secara dalaman di premis kami seluas 12,500 m² di Qingdao, supaya satu pasukan yang bertanggungjawab membawa projek anda daripada lukisan pertama hingga kontena terhantar.'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Pembuatan SUP sepenuhnya dijalankan secara dalaman di premis kami di Qingdao: reka bentuk lambung dan kejuruteraan dimensi dengan ketepatan CNC 0.1 mm; pemprosesan material drop-stitch dan kimpalan RF merentas 4 barisan automatik; percetakan grafik; pemotongan acuan pad EVA; perkakasan acuan tersuai (+15–20 hari untuk bentuk baharu); pemasangan mengikut senarai semak 100 titik; dan ujian tahan tekanan 18.0 PSI selama 24 jam dengan penolakan automatik melebihi susutan 0.50 PSI. Kapasiti tahunan ialah 120,000+ papan (~10,000/bulan) daripada 4 bengkel khusus dengan 350+ pekerja, dihantar ke 50+ negara di bawah jenama anda.'
+  verified: 'September 2026'
+
+capabilities:
+  tagline: Keupayaan Dalaman
+  title: 'Kumpulan Keupayaan, Setiap Satu Dijalankan Secara Dalaman'
+  subtitle: 'Setiap keupayaan di bawah dijalankan di dalam kilang, yang memendekkan masa penghantaran, mengunci kawalan kualiti pada setiap langkah dan mengekalkan spesifikasi anda di satu tempat.'
+  groups:
+    - title: Reka Bentuk & Kejuruteraan
+      items:
+        - 'Reka bentuk lambung & kejuruteraan dimensi'
+        - 'Ketepatan CNC 0.1 mm'
+        - 'Reka bentuk acuan & perkakasan tersuai'
+        - 'Pembungkusan & grafik runcit'
+    - title: Pengeluaran
+      items:
+        - 'Pemprosesan teras drop-stitch'
+        - 'Kimpalan RF 15 kW (4 barisan automatik)'
+        - 'Percetakan grafik & karya seni'
+        - 'Pemotongan acuan pad EVA'
+        - 'Pemasangan & kemasan papan'
+        - 'Penyusunan aksesori'
+    - title: Kualiti & Pematuhan
+      items:
+        - 'Senarai semak pemasangan 100 titik'
+        - '18.0 PSI · tahan tekanan 24 jam'
+        - 'Pensampelan ISO 2859-1 Tahap II'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - 'Kebolehjejakkan kelompok 10 tahun'
+    - title: Perkhidmatan & Logistik
+      items:
+        - 'Sampel prototaip dalam 7–12 hari'
+        - 'Pengeluaran dalam 25–35 hari'
+        - 'Acuan tersuai dalam +15–20 hari'
+        - 'FOB Qingdao · CIF · DDP ke 50+ negara'
+
+table:
+  headers:
+    capability: Keupayaan
+    in_house: Dalaman
+    standard: Apa yang termasuk dalam standard
+  rows:
+    - capability: 'Reka bentuk lambung & kejuruteraan dimensi'
+      in_house: 'Ya — pasukan kejuruteraan dalaman'
+      standard: 'Direka bentuk dan disahkan sebelum perkakasan; ketepatan CNC 0.1 mm untuk acuan dan pemotongan'
+    - capability: 'Pemprosesan material drop-stitch'
+      in_house: 'Ya — pengeluaran teras dalaman'
+      standard: 'Julat ketumpatan drop-stitch 12–15 PSI, penyusunan sarang dioptimumkan mengikut saiz papan'
+    - capability: 'Kimpalan RF & pembinaan jahitan'
+      in_house: 'Ya — dalaman'
+      standard: 'Kapasiti kimpalan RF 15 kW merentas 4 barisan pengeluaran automatik'
+    - capability: 'Percetakan grafik & karya seni'
+      in_house: 'Ya — reka bentuk & percetakan dalaman'
+      standard: 'Palet tanpa had, grafik full-bleed, sokongan karya seni daripada pasukan kilang'
+    - capability: 'Pemotongan acuan pad cengkaman EVA'
+      in_house: 'Ya — dalaman'
+      standard: 'Spesifikasi pad 45–55 Shore C, dek dan logo potongan tersuai'
+    - capability: 'Acuan & perkakasan tersuai'
+      in_house: 'Ya — bengkel acuan dalaman'
+      standard: 'Perkakasan bentuk baharu menambah 15–20 hari; acuan kekal milik kilang melainkan dipersetujui sebaliknya'
+    - capability: 'Pemasangan & kemasan papan'
+      in_house: 'Ya — dalaman'
+      standard: 'Senarai semak pemasangan 100 titik; pemegang, D-ring dan aksesori dipasang mengikut spesifikasi'
+    - capability: 'Pengujian tekanan & beban'
+      in_house: 'Ya — bangku ujian dalaman'
+      standard: 'Tahan tekanan 18.0 PSI selama 24 jam, penolakan automatik melebihi susutan 0.50 PSI'
+    - capability: 'Pemeriksaan akhir & kebolehjejakkan'
+      in_house: 'Ya — pasukan QC dalaman'
+      standard: 'Pensampelan ISO 2859-1 Tahap II; kebolehjejakkan kelompok ERP 10 tahun mengikut nombor siri'
+    - capability: 'Pembungkusan & eksport'
+      in_house: 'Penyusunan dalaman + logistik tersahkan'
+      standard: 'Kotak runcit, pembungkusan eksport kalis laut dan label siri di bawah jenama anda'
+
+faq_section:
+  tagline: FAQ
+  title: Soalan Keupayaan Pembuatan SUP
+  questions:
+    - q: Proses pembuatan manakah yang dijalankan secara dalaman?
+      a: 'Semua proses teras dijalankan secara dalaman: kejuruteraan lambung, pemprosesan teras drop-stitch, kimpalan RF, percetakan, pemotongan acuan EVA, pemasangan, pengujian dan pembungkusan. Aksesori dan sebahagian bahan mentah datang daripada pembekal tersahkan; penyusunan akhir berlaku secara dalaman untuk kebolehjejakkan penuh.'
+    - q: Berapakah kapasiti pengeluaran anda?
+      a: '120,000+ papan setahun (sekitar 10,000/bulan) merentas 4 barisan automatik dan 4 bengkel khusus di premis seluas 12,500 m² dengan 350+ pekerja.'
+    - q: MOQ manakah yang terpakai merentas keupayaan ini?
+      a: 'Volum standard ialah 90–100+ unit setiap konfigurasi diluluskan (satu gulungan kain drop-stitch 150 m); kelompok pilot bermula pada 20–50 unit di platform sedia ada; pesanan logo sahaja daripada 5–10 unit.'
+    - q: Masa penghantaran manakah yang perlu kami rancangkan?
+      a: 'Sampel prototaip dalam 7–12 hari; pengeluaran 25–35 hari selepas PO dan deposit disahkan; pembangunan acuan tersuai menambah 15–20 hari untuk perkakasan.'
+    - q: Bagaimanakah keupayaan ini diterjemahkan menjadi kualiti?
+      a: 'Setiap proses menyumbang kepada sistem kualiti 7 peringkat: senarai semak pemasangan 100 titik, tahan tekanan 18.0 PSI selama 24 jam dengan penolakan automatik melebihi susutan 0.50 PSI, pensampelan ISO 2859-1 Tahap II dan kebolehjejakkan kelompok ERP 10 tahun.'
+
+cta:
+  title: 'Lihat keupayaan mana yang sesuai dengan projek anda'
+  subtitle: 'Hantar ringkasan produk anda — semakan kejuruteraan dan sebut harga disesuaikan keupayaan dalam masa satu hari bekerja.'
+  actions:
+    - variant: primary
+      text: Mohon Sebut Harga Pembuatan
+      href: /contact#custom-oem
+    - text: Lawati kilangnya
+      href: /factory
+    - text: Proses pengeluaran kilang
+      href: /factory/process
+    - text: Kapasiti kilang & masa penghantaran
+      href: /factory/capacity
+    - text: Kualiti & pengujian
+      href: /quality
+    - text: Pusat Bukti — bukti kilang
+      href: /proof-center
+    - text: Pembuatan OEM & ODM
+      href: /oem-manufacturing

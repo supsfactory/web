@@ -7248,6 +7248,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  ms: [
+    {
+      slug: 'all-around',
+      navLabel: 'Platform All-Around',
+      metaTitle: 'Papan SUP All-Around Tersuai — Pengeluar OEM Produk Tiup | iSupfactory',
+      metaDescription:
+        'Papan SUP tiup all-around tersuai, dikeluarkan di bawah jenama anda — kestabilan badan lebar, volum OEM/ODM daripada 90–100+ unit, sampel dalam 7–12 hari. Terus dari kilang di Qingdao, China.',
+      kicker: 'Siri · All-Around',
+      h1: 'Papan SUP All-Around Tersuai — Platform Permulaan Lalai Untuk Jenama Baharu',
+      intro: [
+        'Papan all-around ialah kuda beban kategori SUP: cukup lebar untuk berasa stabil bagi pemula, cukup lincah untuk mengekalkan minat pendayung pertengahan, dan cukup ringan untuk dibawa ke mana-mana. Kebanyakan jenama baharu dan kebanyakan armada sewaan bermula di sini.',
+        'Kami mengeluarkan platform all-around di bawah jenama anda daripada 90–100+ unit setiap gulungan material 150 m (volum), dengan siri pilot daripada 20–50 unit. Bentuk, rail, layup, warna, grafik seluruh papan dan pembungkusan ditetapkan mengikut setiap projek.',
+      ],
+      faqs: [
+        {
+          q: 'Bolehkah saya membuat papan SUP all-around tersuai untuk jenama saya?',
+          a: 'Ya. Setiap platform all-around ialah asas pengeluaran — anda menetapkan dimensi (lazimnya 10′6″ hingga 11′6″), lebar, ketebalan, layup (satu lapisan/dua lapisan atau fusion), konfigurasi rail, pad EVA, grafik seluruh papan dan pembungkusan. Bentuk acuan tersuai bermula daripada 90–100+ unit setiap bentuk; pengeluaran volum standard daripada 90–100+ unit setiap gulungan material 150 m.',
+        },
+        {
+          q: 'Berapakah MOQ untuk papan SUP all-around?',
+          a: 'Kelompok volum standard bermula daripada 90–100+ unit setiap gulungan material 150 m; siri pilot pada platform standard bermula daripada 20–50 unit; pengeluaran acuan tersuai sepenuhnya daripada 90–100+ unit setiap bentuk. Sampel dihantar dalam 7–12 hari dan pengeluaran pukal mengambil masa 25–35 hari selepas PO dan deposit disahkan.',
+        },
+        {
+          q: 'Apakah yang termasuk dalam pakej sedia runcit?',
+          a: 'Pakej lengkap: papan tiup dengan teras drop-stitch, dayung boleh dilaraskan, pam tangan (atau pam elektrik dua peringkat), kit pembaikan, beg galas dan kotak bercetak. Aksesori boleh ditukar atau ditingkatkan mengikut pasaran sasaran anda.',
+        },
+        {
+          q: 'Apakah kekerasan dek EVA yang anda keluarkan?',
+          a: 'Pad cengkaman dek berada dalam julat 45–55 Shore C — sederhana lembut, mesra cengkaman di bawah kaki tanpa mengeras di bawah matahari. Ketebalan, alur, potongan dan penempatan logo ditetapkan mengikut setiap projek.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Platform Perlumbaan',
+      metaTitle: 'Papan SUP Perlumbaan Tersuai — Platform Perlumbaan Tiup OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP perlumbaan tiup tersuai untuk kelab, acara dan jenama — badan perlumbaan drop-stitch, volum OEM daripada 90–100+ unit, pengeluaran disahkan CE. Terus dari kilang.',
+      kicker: 'Siri · Race',
+      h1: 'Papan SUP Perlumbaan Tersuai — Badan Perlumbaan Dikeluarkan Untuk Jenama Anda',
+      intro: [
+        'Papan perlumbaan mengorbankan kestabilan demi kelajuan: profil lebih panjang dan lebih sempit dengan bentuk hidung halus dan rocker rendah, dibina untuk pendayungan displacement. Versi tiup menyamai prestasi perlumbaan papan keras dalam platform mudah alih.',
+        'Kami mengeluarkan platform perlumbaan untuk jenama, kelab dan penganjur acara dengan teras drop-stitch berketepatan tinggi, layup spesifikasi perlumbaan dan bentuk badan berfokus kelajuan — diuji secara statistik dalam tangki ujian hidrodinamik kami.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah dimensi papan SUP perlumbaan yang boleh anda keluarkan?',
+          a: 'Platform perlumbaan tipikal berjulat daripada 12′6″ × 28″ untuk kelas perlumbaan 12′6 hingga 14′ × 23″–25″ untuk format perlumbaan unlimited/Touring. Lebar, rocker dan profil hidung ditetapkan mengikut kumpulan pendayung sasaran dan disahkan pada sampel fizikal.',
+        },
+        {
+          q: 'Adakah papan perlumbaan memerlukan pembinaan khas?',
+          a: 'Ya — papan perlumbaan menggunakan teras drop-stitch lebih ringan yang dianyam rapat dengan psi lebih tinggi (18–20 PSI) dan pengukuhan rail lebih kaku untuk mengekalkan bentuk badan pada kelajuan tinggi. Pilihan layup (satu lapisan berbanding dua lapisan) mengimbangi berat dengan kekakuan, yang kami tetapkan bersama anda mengikut setiap projek.',
+        },
+        {
+          q: 'Bolehkah kelab membuat pesanan papan perlumbaan untuk pasukan mereka?',
+          a: 'Ya. Program kelab dan pasukan membuat pesanan daripada 90–100+ unit (volum) dengan grafik kelab, dan boleh mencampurkan platform perlumbaan dan latihan dalam satu pesanan. Harga armada terpakai pada volum gabungan.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Platform Surf',
+      metaTitle: 'Papan Surf SUP Tersuai — Platform Surf Hibrid Tiup OEM | iSupfactory',
+      metaDescription:
+        'Papan Surf SUP tiup tersuai — profil surf hibrid dengan rail bulat dan rocker tinggi, dikeluarkan di bawah jenama anda daripada 90–100+ unit di Qingdao, China.',
+      kicker: 'Siri · Surf',
+      h1: 'Papan Surf SUP Tersuai — Platform Surf Hibrid Untuk Menunggang Ombak',
+      intro: [
+        'Papan Surf SUP membawa prestasi ombak ke platform mudah alih: panjang lebih pendek, rocker lebih tinggi, rail bulat dan hidung concave yang mengekalkan garisan pada muka ombak. Bentuk surf tiup ialah cara paling memaafkan untuk memperkenalkan pendayungan surf.',
+        'Kami mengeluarkan platform surf di bawah jenama anda dengan pembentukan dan butiran pembinaan khusus ombak — daripada pakej lengkap bergaya soft-top hingga layup prestasi.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah saiz papan Surf SUP yang tersedia?',
+          a: 'Platform surf lazim berjulat 8′6″ hingga 10′6″ dengan lebar sekitar 30″–34″. Panjang, rocker dan profil rail ditetapkan mengikut berat penunggang dan jenis ombak, dan disahkan pada sampel fizikal sebelum pengeluaran.',
+        },
+        {
+          q: 'Adakah papan surf tiup cukup tahan lasak untuk sewaan?',
+          a: 'Dengan rail diperkukuh dan PVC tahan UV, platform surf kami menanggung penggunaan sewaan dan pengajaran di sekolah surf. Armada sewaan lazim menggabungkan bentuk all-around dan surf — harga armada terpakai pada volum campuran.',
+        },
+        {
+          q: 'Bolehkah anda memadankan grafik jenama kami pada papan surf?',
+          a: 'Ya. Grafik dek seluruh papan, seni bahagian bawah, pad cengkaman EVA dan pembungkusan dihasilkan daripada karya seni anda atau dibangunkan daripada aset jenama anda oleh pasukan reka bentuk kami.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Platform Touring',
+      metaTitle: 'Papan Touring SUP Tersuai — Platform Jarak Jauh OEM | iSupfactory',
+      metaDescription:
+        'Papan touring SUP tiup tersuai untuk pendayungan jarak jauh — badan displacement 12′6″+, keupayaan trip berbilang hari, volum OEM daripada 90–100+ unit, terus dari kilang.',
+      kicker: 'Siri · Touring',
+      h1: 'Papan Touring SUP Tersuai — Dibina Untuk Jarak, Membawa Muatan, Menempuh Perjalanan',
+      intro: [
+        'Papan touring panjang dan cekap: hidung runcing untuk luncuran, volum sederhana untuk kestabilan di air terbuka, dan panjang badan yang cukup untuk membawa peralatan pada trip berbilang hari. Ia ialah platform pilihan pendayung jarak jauh dan penganjur ekspedisi.',
+        'Kami mengeluarkan platform touring di bawah jenama anda dengan pembentukan displacement, titik pelekatan dan ruang dek untuk kargo, serta ekosistem aksesori serasi karbon (bungee, cincin D, pelekap).',
+      ],
+      faqs: [
+        {
+          q: 'Apakah saiz papan Touring SUP yang anda keluarkan?',
+          a: 'Platform touring lazim berjulat 12′6″ hingga 14′ dengan lebar 28″–32″. Badan 14′ yang lebih panjang mengutamakan luncuran; versi lebih lebar menambah kestabilan kargo. Spesifikasi disahkan dengan sampel fizikal sebelum pengeluaran pukal.',
+        },
+        {
+          q: 'Adakah papan touring datang dengan pilihan kargo dan pelekatan?',
+          a: 'Ya — jaring kargo bungee, grid cincin D, pelekap rod dan sistem trek aksesori ditetapkan mengikut setiap projek. Pakej touring lazim memadankan papan dengan beg bergaya galas belakang dan pam tekanan tinggi.',
+        },
+        {
+          q: 'Adakah anda membekalkan papan touring untuk penganjur lawatan dan pengendali sewaan?',
+          a: 'Ya. Penganjur lawatan dan pengendali boleh mengendalikan armada touring khusus daripada 20–50 unit (pilot) dengan harga armada, alat gantian dan kitaran penambahbaikan bermusim yang ditetapkan.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Platform Yoga',
+      metaTitle: 'Papan Yoga SUP Tersuai — Platform Luas Stabil OEM | iSupfactory',
+      metaDescription:
+        'Papan yoga SUP tiup tersuai — platform stabil sangat luas dengan dek lembut untuk studio, resort dan pengajar. Volum OEM daripada 90–100+ unit, terus dari kilang.',
+      kicker: 'Siri · Yoga',
+      h1: 'Papan Yoga SUP Tersuai — Platform Sangat Luas Untuk Latihan Di Atas Air',
+      intro: [
+        'Papan yoga dibina untuk ketenangan: lebar dan volum tambahan untuk platform yang stabil, permukaan lembut mewah untuk tangan dan kaki, serta profil rendah yang mengekalkan papan hampir dengan air. Ia memenuhi keperluan studio, resort dan pengajar yang menjalankan program yoga air.',
+        'Kami mengeluarkan platform yoga di bawah jenama anda dengan profil stabil paling luas, pendekapan EVA premium dan pilihan berskala program untuk studio dan armada resort.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah yang menjadikan papan SUP baik untuk yoga?',
+          a: 'Kestabilan diutamakan: lebar tambahan (33″–36″) dan volum mengekalkan papan rata dan stabil. Dek EVA lembut sentuhan melindungi tangan, lutut dan kaki, manakala rail profil rendah mengurangkan goyangan ketika menaiki dan menuruni papan.',
+        },
+        {
+          q: 'Bolehkah resort membuat pesanan papan yoga sebagai sebahagian daripada armada?',
+          a: 'Ya. Resort lazim mencampurkan platform yoga dengan papan tetamu all-around. Volum armada gabungan layak mendapat harga armada, dan grafik berjenama dalam palet warna hartanah terpakai pada seluruh pesanan.',
+        },
+        {
+          q: 'Adakah papan yoga disertakan pakej lengkap?',
+          a: 'Ya — papan tiup, dayung, pam, beg galas dan kit pembaikan, atau kit ringkas untuk simpanan di lokasi (papan + dayung + pam elektrik), mengikut keperluan program anda.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Platform Whitewater',
+      metaTitle: 'Papan Whitewater SUP Tersuai — Platform Sungai & Jeram OEM | iSupfactory',
+      metaDescription:
+        'Papan whitewater SUP tiup tersuai untuk sungai dan jeram — badan pendek mudah manuver dengan pembinaan tahan hentaman diperkukuh. Volum OEM daripada 90–100+ unit di Qingdao, China.',
+      kicker: 'Siri · Whitewater',
+      h1: 'Papan Whitewater SUP Tersuai — Badan Sungai Dibina Untuk Menahan Hentaman',
+      intro: [
+        'Papan whitewater pendek, lebar dan lasak: badan mudah manuver yang berpusing mengikut kehendak, rintangan hentaman tinggi untuk hentaman rail, dan pembinaan heavy-duty untuk dasar sungai cetek dan titik masuk berbatu.',
+        'Kami mengeluarkan platform whitewater di bawah jenama anda dengan jahitan diperkukuh, rail tahan hentaman dan bentuk khusus sungai — dibina untuk sekolah, panduan dan penganjur lawatan sungai yang menjalankan pelajaran dan lawatan harian.',
+      ],
+      faqs: [
+        {
+          q: 'Pembinaan apakah yang diperlukan untuk papan whitewater?',
+          a: 'Rail diperkukuh dan pembinaan jahitan bertindih menyerap hentaman rail; PVC tebal dan layup berbilang lapisan menahan tusukan daripada dasar sungai. Reka bentuk dua ruang menambah sandaran apungan untuk sungai terpencil.',
+        },
+        {
+          q: 'Adakah anda membekalkan penganjur lawatan sungai dan sekolah panduan?',
+          a: 'Ya. Penganjur dan sekolah panduan mengendalikan armada whitewater daripada 20–50 unit (pilot) dengan harga armada, kit pembaikan heavy-duty dan komponen sirip/injap gantian — tipikal untuk program sungai berpenggunaan tinggi.',
+        },
+        {
+          q: 'Bolehkah papan whitewater membawa grafik jenama?',
+          a: 'Ya — grafik seluruh papan, penempatan logo dan warna pasukan dihasilkan daripada karya seni anda. Lapisan cetakan tahan koyak mengekalkan penjenamaan utuh dalam penggunaan berat.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Platform Pancing',
+      metaTitle: 'Papan Pancing SUP Tersuai — OEM & Label Peribadi | iSupfactory',
+      metaDescription:
+        'Papan pancing SUP tiup tersuai dengan kestabilan, kapasiti berat dan pelekap aksesori — volum OEM/label peribadi daripada 90–100+ unit, terus dari kilang di Qingdao, China.',
+      kicker: 'Siri · Fishing',
+      h1: 'Papan Pancing SUP Tersuai — Dibina Khusus Untuk Pemancing',
+      intro: [
+        'Papan pancing ialah platform lontaran yang stabil: lebar dan cukup volum untuk membawa pemancing bersama kelengkapan, dengan sistem pelekap untuk pemegang rod, kotak sejuk dan peralatan pancing, serta pembinaan senyap untuk pendekatan senyap.',
+        'Kami mengeluarkan platform pancing di bawah jenama anda dengan ciri khusus pemancing yang ditetapkan mengikut setiap projek — daripada pakej hujung minggu hingga konfigurasi kejohanan penuh.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah ciri papan SUP pancing yang boleh ditetapkan?',
+          a: 'Grid pelekap untuk pemegang rod dan aksesori, trek kelengkapan, tali kotak sejuk, titik sauh, dan papan berkapasiti tinggi sehingga 500 lbs untuk pemancing dan kelengkapan. Pakej boleh termasuk dayung, pam dan beg berlabel jenama.',
+        },
+        {
+          q: 'Berapakah MOQ untuk pesanan OEM papan pancing SUP?',
+          a: 'Kelompok volum standard bermula daripada 90–100+ unit setiap gulungan material 150 m; siri pilot daripada 20–50 unit pada platform standard; pengeluaran dengan perkakasan tersuai daripada 90–100+ unit setiap bentuk. Sampel dihantar dalam 7–12 hari; pengeluaran mengambil masa 25–35 hari selepas PO dan deposit disahkan.',
+        },
+        {
+          q: 'Adakah anda mengeluarkan papan pancing untuk operasi sewaan dan panduan?',
+          a: 'Ya. Operasi panduan dan sewaan mengendalikan armada pancing dengan harga armada, alat gantian dan kit pembaikan bersaiz mengikut program penggunaan harian.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Platform Kanak-Kanak',
+      metaTitle: 'Papan SUP Kanak-Kanak Tersuai — Platform Kecil Ringan OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP tiup kanak-kanak tersuai — platform lebih pendek dan ringan dengan dek mesra kanak-kanak yang direka untuk keselamatan dan keseronokan. Volum OEM daripada 90–100+ unit, terus dari kilang.',
+      kicker: 'Siri · Kids',
+      h1: 'Papan SUP Kanak-Kanak Tersuai — Kecil, Ringan Dan Dibina Untuk Dayungan Pertama',
+      intro: [
+        'Papan kanak-kanak direka mengikut kadar untuk penunggang muda: badan lebih pendek, berat lebih ringan, lebar lebih sempit disuaikan dengan badan kecil, dan dek lembut yang memaafkan kejatuhan. Ia merupakan titik permulaan untuk jenama keluarga, sekolah dan armada sewaan yang melayan kanak-kanak.',
+        'Kami mengeluarkan platform kanak-kanak di bawah jenama anda dalam saiz standard dan junior, dengan pilihan pakej mesra keluarga.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah saiz papan SUP kanak-kanak yang tersedia?',
+          a: 'Platform kanak-kanak tipikal berjulat daripada 7′ hingga 9′6″ dengan lebar daripada 26″ hingga 30″ dan berat sekitar 7–9 kg (15–20 lbs). Saiz dipadankan dengan umur dan berat penunggang, disahkan pada sampel fizikal sebelum pengeluaran.',
+        },
+        {
+          q: 'Adakah anda membekalkan sekolah dan program belia?',
+          a: 'Ya — platform kanak-kanak kami merupakan komponen biasa dalam armada sekolah dan program belia, dipesan bersama dayung junior dan aksesori pemula dengan harga program.',
+        },
+        {
+          q: 'Bolehkah papan kanak-kanak membawa grafik jenama dan watak?',
+          a: 'Ya. Warna seluruh papan, karya seni watak dan penempatan logo dibangunkan daripada karya seni anda atau arah tuju jenama — dicetak dengan lapisan tahan koyak yang sama seperti papan dewasa.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Platform Berbilang Penunggang',
+      metaTitle: 'Papan SUP Berbilang Penunggang Tersuai — Tandem & Keluarga OEM | iSupfactory',
+      metaDescription:
+        'Papan SUP tiup berbilang penunggang tersuai untuk rekreasi keluarga dan pelajaran kumpulan — platform tandem, yard dan parti. Volum OEM daripada 90–100+ unit, terus dari kilang.',
+      kicker: 'Siri · Multi-Person',
+      h1: 'Papan SUP Berbilang Penunggang Tersuai — Tandem, Yard Dan Platform Parti',
+      intro: [
+        'Papan berbilang penunggang membuka SUP kepada kumpulan: tandem dengan kedudukan dayung tambahan, papan yard untuk bersantai, dan platform parti yang membawa beberapa penunggang. Ia menjadi tunjangan hasil sewaan di resort, pantai dan operasi tasik.',
+        'Kami mengeluarkan platform berbilang penunggang di bawah jenama anda dengan profil kestabilan dan volum yang dituntut oleh setiap kes penggunaan.',
+      ],
+      faqs: [
+        {
+          q: 'Apakah jenis papan berbilang penunggang yang anda buat?',
+          a: 'Tandem (dua pendayung, ~13′–14′), papan yard (platform bersantai pendek dan lebar) dan platform parti dengan volum tinggi untuk 3–6 penunggang. Setiap jenis ditetapkan mengikut kapasiti, berat dan penggunaan yang dirancang.',
+        },
+        {
+          q: 'Adakah papan berbilang penunggang pelaburan sewaan yang baik?',
+          a: 'Ya — ia mencapai kadar sejam premium dengan kos peralatan per penunggang yang lebih rendah, dan mengekalkan kumpulan bersama daripada memecahkan mereka kepada papan tunggal. Pengendali sewaan lazim memadankan papan berbilang penunggang dengan armada all-around.',
+        },
+        {
+          q: 'Apakah kapasiti platform parti?',
+          a: 'Kapasiti bergantung pada dimensi dan volum: platform yard dan parti tipikal menyokong 400–700 lbs dan membawa 3–6 penunggang bergantung pada saiz dan konfigurasi. Spesifikasi disahkan pada sampel fizikal sebelum pengeluaran volum.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

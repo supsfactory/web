@@ -1,0 +1,74 @@
+meta:
+  title: 'Pembuatan OEM & Label Peribadi | {SITE}'
+  description: 'Daripada konsep ke pengeluaran: terapkan setiap butiran lini SUP tiup anda. Perkhidmatan OEM/ODM penuh untuk jenama papan dayung label peribadi.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: Pembuatan OEM/ODM
+  title: Pembuatan OEM & Label Peribadi
+  subtitle: Daripada konsep ke pengeluaran — terapkan setiap butiran lini SUP tiup anda
+
+answer:
+  label: 'Jawapan terus'
+  text: 'MOQ disahkan mengikut konfigurasi projek dan bukannya angka tetap: setiap projek bergerak melalui peringkat sampel (1–2 unit) dan pilot (20–50 unit), dengan pengeluaran volum standard dijalankan pada 90–100+ unit setiap kelompok daripada gulungan drop-stitch penuh 150 m. Sampel sedia dalam 7–12 hari; pengeluaran standard dijalankan 25–35 hari selepas PO dan deposit disahkan.'
+  verified: 'September 2026'
+
+intro: Vatrad menawarkan perkhidmatan OEM dan ODM menyeluruh untuk jenama, pengedar dan agensi kerajaan di seluruh dunia. Dengan pengalaman eksport 10+ tahun dan kilang tersijil ISO 9001 & BSCI seluas 12,500 m², kami mengendalikan segala-galanya daripada reka bentuk produk dan pembangunan acuan hingga pengeluaran berskala penuh, pembungkusan dan pengurusan eksport.
+
+highlight:
+  - value: 10+
+    label: Tahun pengalaman OEM
+    detail: Sejak 2012
+  - value: 50+
+    label: Negara eksport
+    detail: Jangkauan global
+  - value: 200+
+    label: Projek tersuai dihantar
+    detail: Merentasi semua lini produk
+  - value: 25–35
+    label: Masa penghantaran standard (hari)
+    detail: Selepas PO dan deposit disahkan
+
+services:
+  - title: Reka Bentuk Produk & Kejuruteraan
+    description: Pasukan R&D dalaman kami bekerja dengan konsep atau spesifikasi anda untuk membangunkan lukisan CAD, model 3D dan prototaip. Kami menawarkan reka bentuk acuan, pengoptimuman bentuk badan kapal dan panduan pemilihan material.
+  - title: Penjenamaan & Grafik Tersuai
+    description: Percetakan digital warna penuh, percetakan skrin, timbulan dan pilihan label. Kami membangunkan grafik dek khusus jenama, penjenamaan tiub dan pembungkusan sedia runcit.
+  - title: Penerapan Material & Spesifikasi
+    description: Pilih daripada PVC (standard, mesra alam, tahan api), Hypalon/CSM, drop-stitch dan pembinaan hibrid. Warna tiub tersuai, berat fabrik dan pilihan pengukuhan.
+  - title: Pembungkusan & Logistik
+    description: Pembungkusan runcit tersuai, kotak label peribadi, pembungkusan vakum, pem palet dan pembungkusan gred eksport disediakan secara dalaman.
+
+moq_table:
+  - product: Papan SUP Tiup
+    standard_moq: 'Sampel 1–2 | Pilot 20–50'
+    custom_moq: 'Volum 90–100+ (setiap gulungan 150 m)'
+    lead_time: 25–35 hari
+
+why_us:
+  - title: Integrasi Menegak
+    description: Kami memiliki kilang, acuan dan rantaian bekalan kami sendiri — tiada orang tengah, tiada subkontraktor. Ini memberi kami kawalan ke atas kualiti, kos dan penghantaran.
+  - title: Pensijilan Berganda
+    description: Pengurusan kualiti ISO 9001 dan pensijilan pematuhan sosial BSCI. Laporan audit kilang tersedia atas permintaan.
+  - title: Pematuhan CE
+    description: Pensijilan CE terpakai pada model destinasi pasaran EU (skop disahkan mengikut projek). Model tersuai boleh disijilkan CE menerusi proses kami yang mantap.
+  - title: MOQ Khusus Projek
+    description: 'MOQ disahkan mengikut konfigurasi projek anda — penjenamaan bersama kelompok kecil bermula pada 5–10 unit, volum standard dijalankan 90–100+ unit setiap kelompok. Kami membantu jenama baharu melancarkan tanpa terlebih komitmen inventori.'
+
+cta:
+  title: 'Letakkan Jenama Anda Sendiri pada Papan yang Terbukti'
+  subtitle: 'Daripada kajian semak spesifikasi hingga kontena terhantar — hantar ringkasan anda hari ini dan terima sebut harga OEM terperinci dalam masa satu hari bekerja. Sahkan kilang dan sistem kualitinya sebelum anda beriltizam.'
+  actions:
+    - variant: primary
+      text: Mohon Sebut Harga OEM
+      href: /contact#custom-oem
+    - text: Sahkan kilang & sistem kualiti
+      href: /oem-trust-assurance
+    - text: Sistem pemeriksaan 7 peringkat
+      href: /quality
+    - text: Lihat barisan pengeluaran
+      href: /factory/process

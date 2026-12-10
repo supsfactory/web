@@ -1,0 +1,109 @@
+meta:
+  title: 'Proses Pembuatan — Daripada Material Mentah ke SUP'
+  description: 'Daripada material mentah ke SUP sedia ke laut: setiap langkah proses pembuatan Vatrad di bawah kawalan kami, daripada pemotongan dan kimpalan hingga pengujian.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Proses
+  title: Proses Pembuatan
+  subtitle: Daripada material mentah ke SUP sedia ke laut — setiap langkah di bawah kawalan kami
+  back_label: Kembali ke Kilang
+  back_link: /factory
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Papan melalui lima peringkat terkawal: pemeriksaan material (1–2 hari), pemotongan automatik CNC (sisa <5%, 2–4 jam setiap kit), penyatuan haba tiub dengan jahitan diperkukuh RF (1–2 hari setiap papan), pelekat teras drop-stitch, dan pemasangan akhir dengan ujian penahanan udara dan beban 100% sebelum pembungkusan.'
+  verified: 'September 2026'
+
+intro: Berbeza dengan jenama yang menyerahkan pengeluaran kepada kilang pihak ketiga, Vatrad memiliki dan mengendalikan keseluruhan rantaian pembuatannya sendiri. Integrasi menegak ini membolehkan kami mengekalkan kawalan kualiti ketat pada setiap peringkat, bertindak pantas terhadap keperluan tersuai, dan menghantar kualiti produk yang konsisten kelompok demi kelompok. Berikut bagaimana papan SUP dibina di premis kami.
+
+steps:
+  - step: '01'
+    title: Penerimaan & Pemeriksaan Material
+    description: Setiap kelompok fabrik PVC, tikar gentian kaca, resin dan perkakasan yang masuk diperiksa terhadap spesifikasi. Sampel fabrik diuji untuk kekuatan tegangan, keseragaman ketebalan dan rintangan UV sebelum dilepaskan ke pengeluaran. Material tidak menepati dikuarantin dan dipulangkan.
+    duration: 1–2 hari
+  - step: '02'
+    title: Pemotongan PVC Automatik
+    description: <p>Fabrik diluluskan disusun pada mesin pemotong CNC automatik dan dipotong dengan ketepatan bawah milimeter. Penyarangan dioptimumkan komputer menyusun panel untuk meminimumkan sisa — lazimnya bawah 5%. Panel dipotong dilabel mengikut model SUP dan ruang, kemudian dibungkus untuk dipindahkan ke bengkel kimpalan.</p>
+    duration: 2–4 jam setiap kit papan
+  - step: '03'
+    title: Penyatuan Haba & Kimpalan Tiub
+    description: Panel ditack dan diikat menggunakan mesin penyatuan haba dengan kimpalan udara panas pada suhu terkawal 200–300 °C. Jahitan utama diperkukuh dengan kimpalan dielektrik RF untuk sendi kedap udara berkekuatan tinggi. Ruang siap digelembung ke 18.0 PSI untuk semakan kedap udara awal sebelum tahanan penahanan 24 jam.
+    duration: 1–2 hari setiap papan SUP
+  - step: '04'
+    title: Pelekat Teras Drop-Stitch
+    description: Teras drop-stitch papan SUP dilekatkan pada laminat PVC luar menggunakan laminasi haba. Ribuan benang poliester dalaman menghubungkan lapisan atas dan bawah, mencipta struktur kaku pada 12-15 PSI. Jalur rel dileburkan tiga lapisan untuk kekuatan tepi.
+    duration: 1–2 hari setiap papan
+  - step: '05'
+    title: Percetakan & Hiasan SUP
+    description: Grafik dek papan SUP diterapkan menggunakan percetakan digital untuk reka bentuk warna penuh berkualiti foto, dan percetakan skrin untuk logo tahan lasak dan corak berulang. Cetakan dipulihkan dan disegel untuk rintangan UV dan haus.
+    duration: 1–2 hari
+  - step: '06'
+    title: Pemasangan & Perlengkapan Akhir
+    description: Injap, cincin-D, pemegang, kotak sirip dan pad dek dipasang pada barisan pemasangan. Setiap papan mengikuti senarai semak pemasangan 100 titik dengan pengesahan wajib pada setiap peringkat.
+    duration: 1–2 hari
+  - step: '07'
+    title: Pengujian & Pemeriksaan Kualiti
+    description: 'Setiap papan siap menjalani titik kualiti wajib: ujian penahanan udara ruang, semakan kefungsian perkakasan, pengesahan tork pengencang dan pemeriksaan kosmetik. Binaan tersuai dan prototaip juga menerima percubaan di dalam air yang meliputi kestabilan dan pengendalian.'
+    duration: 1–2 hari
+  - step: '08'
+    title: Pembungkusan & Penghantaran
+    description: Papan dikempiskan, dilipat mengikut prosedur, dibungkus dalam beg tenunan berat atau kotak runcit, dan dimuatkan untuk penghantaran. Setiap bungkusan dilabel dengan model, nombor siri dan destinasi. Kami menyelaraskan dengan penghantar kargo untuk penghantaran kontena FCL dan LCL ke seluruh dunia.
+    duration: 1 hari
+
+evidence_gates:
+  tagline: Bukti Pemeriksaan
+  title: 'Setiap Peringkat Meninggalkan Rekod — Foto & Laporan'
+  subtitle: 'Di bawah ialah foto pemeriksaan sebenar dan dosier laporan ujian daripada tujuh titik kualiti terkawal kami. Setiap PDF ialah rekod dwibahasa sebenar yang boleh anda muat turun dan audit — rekod yang sama yang menyokong setiap kelompok dalam arkib kebolehjejakkan ERP 10 tahun. Lihat aliran penuh 7 peringkat di /quality.'
+  items:
+    - title: 'PPM — Perancangan Kualiti Projek'
+      description: 'Mesyuarat pra-pengeluaran mengunci skop, sampel emas dan Pelan Pemeriksaan Kualiti sebelum barisan bermula. Item belum selesai menyekat pelepasan pengeluaran.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Muat turun QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Mesyuarat pra-pengeluaran menyemak sampel emas dan pelan pemeriksaan kualiti untuk pesanan SUP OEM
+    - title: 'IQC — Pemeriksaan Material Masuk'
+      description: 'Setiap kelompok PVC, fabrik dan perkakasan yang masuk disemak terhadap spesifikasi diluluskan. Lot tidak menepati dikuarantin dan ditolak sebelum dilepaskan ke barisan.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan IQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Pemeriksaan material masuk fabrik PVC dan komponen SUP di kilang
+    - title: 'IPQC / FAI — Kawalan Dalam Proses'
+      description: 'Artikel pertama disahkan terhadap garis asas yang dikunci dan setiap syif mengekalkan semakan rondaan di barisan. Kelulusan FAI mengunci versi karya seni, dimensi dan BOM.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan IPQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Pemeriksaan dalam proses dan semakan artikel pertama semasa pengeluaran SUP
+    - title: 'Penggelembungan & Ujian Kedap Udara'
+      description: '100% papan siap — bukan sampel — mendapat tahanan tekanan 24 jam pada 18.0 PSI dengan penolakan automatik melebihi susutan 0.50 PSI. Satu rekod setiap ruang.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan kedap udara (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Penggelembungan dan ujian kedap udara ruang SUP tiup
+    - title: 'FQC — Pemeriksaan Produk Akhir'
+      description: 'Papan siap diukur terhadap toleransi lukisan dan digredkan secara kosmetik di bawah lampu siang D65 terhadap sampel emas yang diluluskan.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan FQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Pemeriksaan produk akhir papan SUP siap sebelum pembungkusan
+    - title: 'PSI — Pembungkusan & Pemeriksaan Pra-Penghantaran'
+      description: 'Set dibungkus disemak 100% terhadap BOM diluluskan pelanggan — imbasan kod bar (Gred ≥ B), penandaan kotak dan ujian jatuh ISTA-1A sebelum pemuatan.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Muat turun laporan PSI (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Pemeriksaan pra-penghantaran menyemak set SUP dibungkus terhadap BOM
+    - title: 'Pelepasan Penghantaran & Kebolehjejakkan'
+      description: 'Kualiti mengesahkan kelompok hanya apabila keenam-enam titik sebelumnya ditutup. Nombor siri dipetakan pada kelompok dan dosier diserahkan bersama penghantaran.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Muat turun laporan pelepasan (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Pengesahan pelepasan penghantaran dan penyerahan rekod kebolehjejakkan kelompok
+cta:
+  title: Lihat peralatan dan jentera kami
+  desc: Terokai peralatan gred perindustrian di sebalik setiap papan SUP Vatrad.
+  label: Lihat peralatan →
+  link: /factory/equipment

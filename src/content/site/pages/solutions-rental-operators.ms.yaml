@@ -1,0 +1,82 @@
+meta:
+  title: 'Pembekal Peralatan Sewa SUP & Penyelesaian Armada'
+  description: 'Papan SUP komersial yang direkabentuk untuk penggunaan sewaan harian: PVC tahan UV, jahitan diperkukuh dan material kering-pantas untuk armada sewaan putaran tinggi.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Operator Sewaan
+  title: 'Papan SUP Direkabentuk untuk Armada Sewaan'
+  subtitle: 'Tentukan armada yang bertahan dalam penggunaan sewaan harian: papan putaran tinggi dengan PVC tahan UV, jahitan diperkukuh dan material kering-pantas — direkabentuk untuk 365 hari penggunaan setahun.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: Papan SUP disusun dan sedia untuk penggunaan sewaan harian
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Papan armada sewaan dibina dengan PVC marin tahan UV, jahitan 3× lebih kuat daripada binaan standard dan teras drop-stitch bernilai hingga 15 PSI — diuji untuk 500+ kitaran sewaan. MOQ disahkan mengikut konfigurasi projek: sampel (1–2 unit), rintis (20–50 unit) dan volum standard (90–100+ unit setiap kelompok daripada gulungan 150 m); pengeluaran mengambil masa 25–35 hari selepas PO dan deposit, dengan terma FOB, CIF atau DDP.'
+  verified: 'September 2026'
+
+features:
+  title: Dibina untuk Intensiti Sewaan
+  subtitle: 'Setiap papan direkabentuk untuk 500+ kitaran sewaan dengan penyenggaraan minimum.'
+  items:
+    - title: '500+ Kitaran Sewaan'
+      description: 'Diuji untuk bertahan dalam penggunaan harian di air masin, matahari dan pasir.'
+      icon: 'tabler:shield-check'
+    - title: 'Fabrik Tahan UV'
+      description: 'Tiadanya pudar atau degradasi selepas 1 tahun penyimpanan luar.'
+      icon: 'tabler:sun'
+    - title: 'Jahitan Diperkukuh'
+      description: 'Binaan jahitan diperkukuh direka untuk putaran sewaan harian dan kitaran tiupan berulang.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Material Kering-Pantas'
+      description: 'Material kering-pantas memastikan papan sedia untuk sewaan seterusnya antara sesi.'
+      icon: 'tabler:droplet'
+    - title: 'Penyimpanan Bertindan'
+      description: 'Reka bentuk bertindan penjimat ruang — muatkan lebih banyak papan dalam kawasan penyimpanan yang sama.'
+      icon: 'tabler:stack'
+    - title: 'Pensaizan Berkod Warna'
+      description: 'Staf mengambil papan yang betul serta-merta dengan pensaizan berkod warna.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Metrik Operasi
+  stats:
+    - title: Lantai Kilang
+      amount: '12,500 m²'
+    - title: Ujian Tekanan
+      amount: '18 PSI / 24h'
+    - title: Senarai Semak Pemasangan
+      amount: '100 titik'
+    - title: Penghantaran Alat Ganti
+      amount: '48h'
+
+fleet_guide:
+  title: Panduan Saiz Armada
+  subtitle: 'Anggarkan berapa banyak papan yang operasi anda perlukan mengikut putaran sewaan harian.'
+  tiers:
+    - label: Kios Kecil
+      boards: '15-20'
+      note: 'Hingga 2–3 putaran papan sehari pada musim puncak'
+    - label: Operasi Sederhana
+      boards: '30-50'
+      note: 'Berbilang titik pelancaran atau trafik hujung minggu tinggi'
+    - label: Sewaan Pantai Besar
+      boards: '50-100'
+      note: 'Armada sewaan perkhidmatan penuh merentas beberapa stesen pantai'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruskan membaca:</strong> papan sewaan bermula daripada spesifikasi anda — lihat <a href="/oem-manufacturing">program OEM/ODM</a> kami untuk penyesuaian, MOQ percubaan rendah dan harga armada. Setiap papan melalui <a href="/factory">barisan pengeluaran</a> 12,500 m&sup2; dan 100% diuji tekanan sebelum dihantar.</p>
+  </div>
+
+cta:
+  title: 'Tentukan Armada Sewaan Anda'
+  subtitle: 'Hantar keperluan armada anda atau bandingkan platform papan untuk operasi anda.'
+  actions:
+    - text: 'Hantar Keperluan Armada'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Bandingkan Platform Papan'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

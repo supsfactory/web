@@ -1,0 +1,45 @@
+meta:
+  title: 'Teknologi — Drop Stitch & PVC Marin | {SITE}'
+  description: 'Teknologi Vatrad: binaan drop stitch, PVC marin, binaan lapisan berganda dan tekanan tinggi. Inovasi daripada pengeluar SUP tiup profesional.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Teknologi
+  title: Dibina untuk Prestasi
+  subtitle: Setiap SUP tiup Vatrad direkabentuk dengan binaan drop-stitch dan PVC gred marin — bahan dan kaedah pembuatan tepat yang diuji untuk persekitaran marin yang mencabar.
+
+sections:
+  - title: Teras Drop-Stitch
+    description: Ribuan benang poliester dalaman menghubungkan lapisan atas dan bawah, mewujudkan struktur kaku pada 12-15 PSI. Ini adalah teknologi yang sama digunakan dalam papan kayuh profesional dan SUP perlumbaan tiup.
+    imageAlt: Rajah Teras DS
+  - title: PVC Gred Marin
+    description: Fabrik PVC berlamina pelbagai lapisan bernilai untuk persekitaran marin. Setiap lapisan dilakur haba dan bukannya dilekat, menghapuskan risiko delaminasi. Diuji untuk rintangan UV, kakisan air masin dan lelasan.
+    imageAlt: Lapisan PVC
+  - title: PVC Gred Ketenteraan
+    description: Digunakan pada semua model SUP, PVC premium memberikan rintangan UV dan kimia unggul. Mengekalkan fleksibiliti dalam suhu ekstrem dan menentang degradasi.
+    imageAlt: PVC
+  - title: Lantai Dek Udara
+    description: Binaan drop-stitch tiup bertekanan tinggi yang memberikan kekakuan luar biasa untuk berdiri, memancing dan yoga. Mengurangkan masa persediaan, berat keseluruhan dan volum penyimpanan.
+    imageAlt: Dek Udara
+
+related:
+  title: Berkaitan
+  links:
+    - text: Pusat R&D
+      url: /randdcenter
+    - text: Pengujian Kualiti
+      url: /quality
+    - text: Standard Keselamatan
+      url: /quality
+    - text: Jaminan
+      url: /warranty
+    - text: Pelancongan & Rekreasi
+      url: /tourism-recreation
+    - text: Panduan
+      url: /knowledge
+    - text: Produk
+      url: /products

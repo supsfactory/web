@@ -1,0 +1,131 @@
+meta:
+  title: 'Pusat R&D — Kejuruteraan SUP Tiup | {SITE}'
+  description: 'Penyelidikan & Pembangunan — pengujian fabrik PVC, kejuruteraan lunas, kimpalan RF, pengujian hidrodinamik dan kawalan kualiti. Perkhidmatan R&D tersuai tersedia.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Pusat R&D
+  title: Pusat R & D
+  subtitle: Fokus kepada Kemajuan
+
+intro:
+  - Pusat Penyelidikan dan Pembangunan (R&D) Vatrad ialah daya penggerak di sebalik misi kami untuk merevolusikan peralatan sukan air. Kami memperkasakan peminat sukan air di seluruh dunia dengan produk yang lebih selamat, lebih selesa dan lebih menyeronokkan melalui inovasi tanpa henti dalam papan dayung berdiri tiup (SUP) dan bot. Pasukan kami yang berdedikasi — jurutera, pereka dan pakar sukan air yang berbakat — membentuk masa depan industri, sentiasa meningkatkan piawaian kualiti, prestasi dan kelestarian.
+  - Premis R&D kami menghimpunkan saintis material, arkitek naval dan jurutera pengeluaran di bawah satu bumbung. Daripada formulasi fabrik dan simulasi lunas hingga pembangunan proses kimpalan dan ujian laut skala penuh, setiap peringkat pembangunan produk didorong oleh data dan disahkan melalui pengujian.
+
+mission:
+  tagline: Misi Kami
+  title: Menginovasi Masa Depan Sukan Air
+  pillars:
+    - icon: lightning
+      title: Kemajuan Teknologi
+      desc: Merintis material, reka bentuk dan pembuatan baharu untuk prestasi dan ketahanan produk yang unggul.
+    - icon: design
+      title: Reka Bentuk Berpusatkan Pengguna
+      desc: Memahami secara mendalam dan melebihi keperluan pengguna melalui reka bentuk produk ergonomik dan intuitif.
+    - icon: globe
+      title: Amalan Lestari
+      desc: Meminimumkan jejak alam sekitar kami dengan menggunakan material dan proses mesra alam.
+    - icon: shield
+      title: Keselamatan Tanpa Kompromi
+      desc: Memastikan standard keselamatan tertinggi melalui pengujian dan pensijilan yang ketat.
+
+pillars:
+  - title: Kemajuan Teknologi
+    desc: Merintis material, reka bentuk dan proses pembuatan baharu untuk menghasilkan prestasi dan ketahanan produk yang unggul.
+    icon: tech
+  - title: Material Termaju
+    desc: Menyiasat PVC termaju, Hypalon, komposit dan alternatif mampan untuk ciri produk yang dipertingkat.
+    icon: materials
+  - title: Kelestarian
+    desc: 'Komitmen Teras: Kami berdedikasi kepada pemuliharaan alam sekitar melalui pembuatan mampan dan material boleh dikitar semula.'
+    icon: sustainability
+
+capabilities:
+  tagline: Keupayaan
+  title: Keupayaan R&D
+  subtitle: Empat disiplin teras yang memberikan kami kawalan hujung-ke-hujung ke atas pembangunan produk — daripada penyelidikan material mentah hingga pensijilan akhir.
+  groups:
+    - title: Sains Material & Teknologi Fabrik
+      items:
+        - Analisis dan pengoptimuman formulasi PVC dan Hypalon
+        - Pembangunan penambah UV, rintangan api dan bahan tambah anti-mikrob
+        - Laminasi fabrik pelbagai lapisan dan kejuruteraan pelekatan
+        - Pengujian penuaan dipercepat (UV, terma, kelembapan, semburan garam)
+    - title: Kejuruteraan Lunas & Hidrodinamik
+      items:
+        - Reka bentuk lunas 3D parametrik dan pengoptimuman CFD
+        - Analisis unsur terhingga untuk beban struktur dan hentaman
+        - Pengujian tangki penundaan model skala dan pengesahan prestasi
+        - Pembangunan lunas tersuai untuk profil misi khusus
+    - title: Teknologi Kimpalan & Penyambungan
+      items:
+        - Pembangunan dan pengoptimuman proses kimpalan dielektrik RF
+        - Kaedah kimpalan udara panas, baji panas dan ultrasonik
+        - Perekatan pelekat dan kelayakan pita jahitan
+        - Pemodelan kekuatan kimpalan dan ramalan hayat
+    - title: Pengujian, Pensijilan & Pematuhan
+      items:
+        - Pengurusan kualiti dan pengujian pematuhan CE
+        - Pengujian dan sokongan pensijilan pihak ketiga bebas
+        - Pembangunan protokol ujian tersuai untuk kelayakan perolehan
+        - Analisis kegagalan semasa perkhidmatan dan siasatan punca akar
+
+rd_numbers:
+  tagline: Inovasi
+  title: R&D dalam Angka
+  stats:
+    - value: '14'
+      label: Jurutera & saintis R&D
+    - value: '8'
+      label: Paten & permohonan aktif
+    - value: '6'
+      label: Makmal khusus
+    - value: 12 thn
+      label: Purata pengalaman pasukan
+
+rd_services:
+  tagline: R&D Tersuai
+  title: Perkhidmatan R&D untuk Rakan Kongsi
+  services:
+    - title: Pembangunan Material Tersuai
+      desc: Kami membangunkan formulasi fabrik tersuai, susunan laminat dan sistem pelekat yang disesuaikan dengan persekitaran operasi dan sasaran prestasi anda.
+    - title: Kejuruteraan Produk OEM / ODM
+      desc: Kami membangunkan formulasi fabrik tersuai, susunan laminat dan sistem pelekat yang disesuaikan dengan persekitaran operasi dan sasaran prestasi anda.
+    - title: Pengujian & Pensijilan Pihak Ketiga
+      desc: Gunakan kemudahan ujian kami yang mematuhi ISO untuk pengujian material bebas, pengesahan produk dan sokongan pensijilan.
+  cta: Bincangkan keperluan R&D anda →
+  cta_link: /contact
+
+vision:
+  tagline: Visi Kami
+  title: Membentuk Masa Depan Sukan Air
+  body: Vatrad berusaha memimpin industri bot tiup dan SUP melalui inovasi berterusan, kualiti yang tidak tergoyah dan komitmen teguh kepada keselamatan dan kelestarian — memperkaya pengalaman peminat sukan air di seluruh dunia. Pusat R&D Vatrad ialah tempat keghairahan bertemu inovasi, menetapkan standard baharu untuk industri sukan air.
+
+labs_section:
+  tagline: Makmal
+  title: Makmal Kami
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: Makmal Fabrik PVC
+      description: Penyelidikan dan pengujian berterusan fabrik tiub PVC dan Hypalon untuk kekuatan tegangan, rintangan UV, haus dan fleksibiliti suhu rendah bagi memastikan kebolehpercayaan jangka panjang dalam persekitaran marin.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Studio Kejuruteraan Lunas
+      description: Reka bentuk berasaskan CAD dan analisis unsur terhingga bagi lunas HDPE, aluminium dan gentian kaca. Setiap lunas disimulasikan secara digital untuk taburan tegasan dan rintangan hentaman sebelum prototaip pertama dibina.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: Pusat Kimpalan RF
+      description: Kemudahan kimpalan frekuensi radio khusus dengan kawalan suhu dan tekanan yang tepat, menghasilkan jahitan kukuh dan kedap udara yang memenuhi standard industri marin untuk kraf tiup.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Tangki Ujian Hidrodinamik
+      description: Pengujian model skala dalam tangki ujian kami sendiri untuk mengoptimumkan bentuk lunas, prestasi planing, kestabilan dan kecekapan bahan api merentas pelbagai keadaan beban dan laut.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Bengkel Prototaip
+      description: Kemudahan pembikinan prototaip dan pemasangan skala penuh tempat model baharu dibina, dipasang dan diuji di laut. Setiap prototaip menjalani program ujian di air sekurang-kurangnya 20 jam sebelum kelulusan pengeluaran.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Makmal Kualiti & Pemeriksaan
+      description: Makmal jaminan kualiti khusus yang menjalankan pengujian tegangan, kitaran penahanan udara, ujian pengelupasan jahitan dan pensijilan material bagi memastikan setiap bot yang meninggalkan bengkel menepati spesifikasi yang kami terbitkan.
+      href: /randdcenter/quality-inspection-lab

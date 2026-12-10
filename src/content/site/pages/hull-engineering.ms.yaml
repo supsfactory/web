@@ -1,0 +1,94 @@
+meta:
+  title: 'Kejuruteraan Lambung SUP — Reka Bentuk Papan CAD & FEA'
+  description: 'Studio kejuruteraan papan SUP: reka bentuk papan CAD, analisis elemen terhingga (FEA) struktur drop-stitch dan bentuk lambung tersuai untuk projek OEM.'
+  back_text: 'Kembali ke Pusat R&D'
+  home_label: 'Utama'
+
+hero:
+  tagline: 'Lab 02'
+  title: 'Studio Kejuruteraan Papan'
+  subtitle: 'Simulasi digital, kepintaran struktur, reka bentuk papan tersuai'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Stesen kerja reka bentuk CAD kejuruteraan papan SUP Vatrad'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Papan SUP tersuai direka bentuk secara dalaman dengan pensurfatan 3D SolidWorks, ANSYS FEA dan CFD — setiap papan disimulasikan untuk agihan tegasan dan kekakuan dek dengan faktor keselamatan ≥ 2.5 wajib sebelum pembikinan prototaip. Bentuk tersuai mengambil masa 7–12 hari untuk diprototaipkan; perkakasan acuan tersuai penuh menambah 15–20 hari kepada masa pengeluaran 25–35 hari, dengan MOQ disahkan mengikut konfigurasi projek (lihat panduan MOQ kami).'
+  verified: 'September 2026'
+
+intro: 'Bentuk papan SUP — rockernya, profil rel, volum hidung dan ekor — menentukan bagaimana ia dikayuh, berpusing dan menjejak. Di {SITE.name}, Studio Kejuruteraan Papan kami menggabungkan pensurfatan CAD, analisis elemen terhingga (FEA) struktur drop-stitch dan pengalaman pengeluaran untuk menyerahkan papan yang dioptimumkan untuk kegunaan yang dimaksudkan: kestabilan all-around, luncuran touring atau prestasi surf. Setiap papan tersuai bermula daripada spesifikasi anda, bukan bentuk generik daripada katalog.'
+
+content_html: |
+  <h2>Di mana kekuatan bertemu hidrodinamik</h2>
+  <p>Papan SUP tiup ialah struktur drop-stitch: beribu-ribu benang poliester menyambungkan kulit PVC atas dan bawah, menahan dek rata pada 12–15 PSI sementara geometri rel dan hidung mengawal bagaimana papan berinteraksi dengan air. Kami mereka bentuk 3D, mensimulasikan struktur yang digelembungkan dan mengesahkan keputusannya secara dalaman sebelum satu sampel pun dipotong.</p>
+
+  <h2>Alat reka bentuk dan standard</h2>
+  <p>Persekitaran kejuruteraan digital kami merangkumi:</p>
+  <table>
+    <thead><tr><th>Keupayaan</th><th>Perisian / Alat</th><th>Aplikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Pemodelan parametrik 3D</td><td>SolidWorks Professional</td><td>Permukaan papan, garis rocker, profil rel, integrasi pemegang &amp; sirip</td></tr>
+      <tr><td>Analisis elemen terhingga</td><td>ANSYS Mechanical</td><td>Pemetaan tegasan teras drop-stitch, kekakuan dek di bawah beban, pengukuhan titik pemegang</td></tr>
+      <tr><td>Dinamik bendalir pengiraan</td><td>Ansys Fluent</td><td>Ramalan seretan hidrodinamik, pengoptimuman trim planing</td></tr>
+      <tr><td>Kejuruteraan laminasi</td><td>ESAComp</td><td>Penyusunan lapisan PVC, pemilihan berat fabrik, anggaran berat</td></tr>
+      <tr><td>Semakan permukaan acuan</td><td>Moldex3D</td><td>Semakan geometri alat kimpalan untuk kimpalan RF</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Aliran kerja kejuruteraan kami</h2>
+  <p>Setiap reka bentuk papan, sama ada model standard atau projek tersuai sepenuhnya, mengikut proses lima peringkat yang ketat:</p>
+  <ol>
+    <li><strong>Pengumpulan konsep &amp; keperluan</strong> — Kami mentakrifkan julat berat penunggang, kegunaan yang dimaksudkan (all-around, touring, surf, yoga, armada sewaan), sasaran panjang, lebar dan ketebalan, serta sebarang ciri khas (sistem kargo, pad dek, titik tali pengikat).</li>
+    <li><strong>Pensurfatan 3D &amp; pengiraan volum</strong> — Borang papan dimodelkan dalam SolidWorks dan disemak untuk agihan volum, sesaran dan kestabilan terhadap berat penunggang sasaran.</li>
+    <li><strong>FEA struktur</strong> — Papan yang digelembungkan dianalisis di bawah beban berdiri, statik (penunggang di tengah, 100 kg) dan dinamik (hentaman ombak pada rel). Kontur tegasan disemak; faktor keselamatan ≥ 2.5 adalah wajib.</li>
+    <li><strong>Pengoptimuman seretan CFD</strong> — Lambung disimulasikan pada tiga keadaan pemuatan dan lima kelajuan. Permukaan terbasah, sudut trim dan rintangan baki dikurangkan secara beriterasi.</li>
+    <li><strong>Semakan reka bentuk &amp; pelepasan</strong> — Pakej kejuruteraan lengkap (model 3D, laporan FEA, laporan CFD, anggaran berat, pelan susunan panel) disemak oleh jurutera kanan kami sebelum dilepaskan ke bengkel prototaip.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Keputusan FEA — Papan All-Around 11''0 (32'' Lebar, 6'' Tebal)</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2.8 : 1</span>
+        <span class="text-gray-500">Faktor keselamatan pada beban berdiri 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Pesongan dek pada 15 PSI, tanpa beban</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3.2 mm</span>
+        <span class="text-gray-500">Lenturan dek maksimum di bawah penunggang 120 kg</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Tekanan analisis — kadar kerja platform</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Penerapan: papan anda, peraturan anda</h2>
+  <p>Tiada dua jenama mempunyai keperluan yang serupa. Armada sewaan memerlukan papan all-around yang lebar dan stabil dengan rel yang diperkukuh; jenama touring memerlukan hidung sesaran yang lebih panjang dengan tali pengikat kargo; lini berfokus surf memerlukan ekor yang dirapatkan dan profil rocker. Kami tidak memaksa julat anda ke dalam bentuk sedia ada — kami mereka bentuk daripada spesifikasi anda ke atas.</p>
+  <p>Contoh projek kejuruteraan papan tersuai terkini:</p>
+  <ul>
+    <li>SUP touring 14'' untuk jenama kayuh daya tahan, dengan hidung sesaran dan dek kargo yang direndahkan (+15% panjang garis air untuk luncuran).</li>
+    <li>Papan all-around lebar 10'6'' untuk armada resort, dengan rel sisi dua lapisan dan kapasiti berkadar 220 lb.</li>
+    <li>SUP surf 9'' dengan ekor yang dirapatkan dan rocker progresif, dibangunkan untuk lini sekolah surf khusus.</li>
+  </ul>
+
+  <h2>Jurutera kami</h2>
+  <p>Studio ini dipimpin oleh seorang jurutera produk kanan dengan pengalaman 14 tahun dalam reka bentuk produk tiup, disokong oleh dua jurutera mekanikal yang mengkhusus dalam FEA dan CFD. Ketiga-tiganya memegang ijazah lanjutan dalam kejuruteraan daripada universiti yang diiktiraf antarabangsa, dan pasukan bekerja terus dengan lantai pengeluaran kami untuk memastikan setiap reka bentuk boleh dikeluarkan pada skala kontena.</p>
+
+  <h2>Bekerjasama dengan kami pada papan anda seterusnya</h2>
+  <p>Daripada lakaran konsep pertama hingga laporan tegasan akhir, Studio Kejuruteraan Papan kami ialah rakan anda dalam mencipta papan yang bukan sekadar dibina — tetapi hasil kejuruteraan sebenar. Kami melabur jam simulasi di awal supaya setiap kimpalan, setiap lapisan laminat dan setiap lengkung rel ada sebabnya.</p>
+  <p>Sama ada anda memerlukan pengubahsuaian kecil pada model sedia ada atau reka bentuk daripada kosong sepenuhnya, kami sedia membincangkan keperluan anda.</p>
+
+cta:
+  title: 'Mulakan perundingan reka bentuk papan anda'
+  subtitle: 'Beritahu kami tentang penunggang sasaran dan kes penggunaan anda dan kami akan mengcadangkan laluan kejuruteraan.'
+  actions:
+    - variant: primary
+      text: Hubungi pasukan kejuruteraan kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

@@ -1,0 +1,105 @@
+meta:
+  title: 'Senarai Semak Audit Kilang — Apa yang Perlu Disahkan Sebelum Memilih Pengeluar SUP | iSupfactory'
+  description: 'Senarai semak audit kilang untuk pembeli SUP tiup: sistem kualiti, kapasiti, kebolehjejakkan material, ujian tekanan, pematuhan sosial dan dokumentasi.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Usaha Wajar'
+  title: 'Senarai Semak Audit Kilang'
+  subtitle: 'Sebelum anda beriltizam kepada pengeluar SUP, sahkan asasnya. Senarai semak ini meliputi lapan bidang yang perlu diaudit oleh pembeli profesional — daripada pengurusan kualiti dan kapasiti pengeluaran hingga kebolehjejakkan material dan pematuhan sosial. Setiap item dalam senarai ini adalah perkara yang boleh kami tunjukkan dengan rekod, bukan sekadar tuntutan.'
+
+answer:
+  label: 'Jawapan pantas'
+  text: 'Lapan bidang audit yang paling penting: (1) Sistem pengurusan kualiti — pensijilan ISO 9001 dan rekod pemeriksaan sebenar titik demi titik, bukan sekadar sijil di dinding. (2) Kapasiti pengeluaran — angka keluaran sebenar, bukan kapasiti atas kertas. (3) Kebolehjejakkan material — rekod pemeriksaan masuk dan laporan ujian peringkat kelompok. (4) Ujian tekanan dan struktur — protokol ujian tahanan terdokumentasi. (5) Kawalan kimpalan dan pemasangan — parameter kimpalan RF dan pemeriksaan jahitan. (6) Pematuhan sosial — audit BSCI atau setara. (7) Dokumentasi dan kebolehjejakkan — rekod kelompok, log pemeriksaan, sijil pematuhan. (8) Sokongan selepas penghantaran — proses jaminan, alat ganti, daya tindak balas komunikasi.'
+  verified: 'September 2026'
+
+audit_areas:
+  tagline: Lapan Bidang Audit
+  title: 'Apa yang Perlu Disahkan — Lapan Bidang Audit'
+  subtitle: 'Setiap bidang merangkumi soalan untuk ditanya, rekod untuk dimohon dan tanda bahaya untuk diperhatikan.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Sistem Pengurusan Kualiti'
+      desc: 'Minta: sijil ISO 9001 (badan berakreditasi, semasa), jadual audit dalaman, log CAPA (tindakan pembetulan dan pencegahan), prosedur titik pemeriksaan. Tanda bahaya: Sijil sahaja, tiada rekod pemeriksaan peringkat titik atau proses CAPA.'
+    - icon: C
+      icon_bg: green
+      title: '2. Kapasiti Pengeluaran'
+      desc: 'Minta: Angka keluaran bulanan mengikut jenis produk, jadual pengeluaran menunjukkan penggunaan semasa, kapasiti perkakasan (bilangan acuan, mesin CNC, pengimpal RF). Tanda bahaya: Kapasiti atas kertas sahaja, tiada data penggunaan atau jadual pengeluaran.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Kebolehjejakkan Material'
+      desc: 'Minta: Rekod pemeriksaan material masuk, sijil pembekal PVC dan drop-stitch, kebolehjejakkan kelompok daripada material mentah ke papan siap, pengisytiharan bahan REACH/RoHS. Tanda bahaya: Tiada kebolehjejakkan peringkat kelompok, sijil material tidak tersedia.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Ujian Tekanan & Struktur'
+      desc: 'Minta: Protokol ujian tekanan (PSI, tempoh, kriteria lulus/gagal), log ujian untuk kelompok pengeluaran terkini, rekod ujian struktur (jatuh, hentaman, tekanan rel). Tanda bahaya: "Pemeriksaan visual sahaja" atau tiada protokol ujian terdokumentasi dengan kriteria lulus/gagal terkuantifikasi.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Kawalan Kimpalan & Pemasangan'
+      desc: 'Minta: Rekod parameter kimpalan RF (suhu, tekanan, masa tahan), kriteria pemeriksaan jahitan dan kadar penolakan, dokumentasi turutan pemasangan. Tanda bahaya: Tiada log parameter kimpalan, kadar penolakan jahitan tinggi tanpa CAPA.'
+    - icon: S
+      icon_bg: green
+      title: '6. Pematuhan Sosial'
+      desc: 'Minta: Laporan audit BSCI atau SMETA (semasa, skop penuh), rekod jam bekerja dan upah, laporan pemeriksaan kesihatan dan keselamatan, dokumentasi pematuhan alam sekitar. Tanda bahaya: Tiada audit sosial pihak ketiga, atau audit dengan ketidakmenepatan utama belum selesai.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentasi & Kebolehjejakkan'
+      desc: 'Minta: Rekod pengeluaran kelompok, log pemeriksaan setiap titik, sijil pematuhan, senarai pembungkusan dengan rujukan kelompok, sistem penjejakan tuntutan jaminan. Tanda bahaya: Tiada dokumentasi peringkat kelompok, tuntutan jaminan tidak dijejak atau dianalisis.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Sokongan Selepas Penghantaran'
+      desc: 'Minta: Terma jaminan dan proses tuntutan, purata masa penyelesaian tuntutan, ketersediaan alat ganti, komitmen masa tindak balas komunikasi, proses kajian semula selepas penghantaran. Tanda bahaya: Tiada proses jaminan terdokumentasi, komunikasi lambat atau tidak konsisten selepas penghantaran.'
+
+our_position:
+  heading: 'Kedudukan Kami pada Setiap Bidang Audit'
+  body: |
+    Kami tidak sekadar menuntut pematuhan — kami menyediakan rekodnya. Berikut kedudukan kami pada setiap lapan bidang audit:
+
+    - **Pengurusan kualiti**: Tersijil ISO 9001:2015, diaudit setahun sekali oleh pihak ketiga berakreditasi. Sistem titik pemeriksaan 7 peringkat dengan kriteria lulus/gagal terdokumentasi pada setiap titik. Log CAPA diselenggara dan disemak suku tahunan.
+    - **Kapasiti pengeluaran**: Kapasiti tahunan 120,000+ papan, keluaran ~10,000 sebulan. Jadual pengeluaran tersedia untuk kajian semula semasa lawatan kilang. 4 barisan pengeluaran automatik, pemotongan CNC, kimpalan RF dan makmal ujian tekanan.
+    - **Kebolehjejakkan material**: Kebolehjejakkan peringkat kelompok daripada material masuk ke papan siap. Sijil pembekal PVC dan drop-stitch dalam fail. Pengisytiharan bahan REACH dan RoHS tersedia setiap kelompok.
+    - **Ujian tekanan**: Ujian tahanan 18.0 PSI dengan penolakan automatik melebihi susutan 0.50 PSI dalam 24 jam. Log ujian tersedia untuk setiap kelompok pengeluaran. Ujian struktur dan hentaman mengikut jenis pembinaan.
+    - **Kawalan kimpalan**: Parameter kimpalan RF direkodkan setiap kali pengeluaran dijalankan. Pemeriksaan jahitan pada titik 3 dengan kadar penolakan terdokumentasi. CAPA dimulakan untuk kadar penolakan melebihi ambang.
+    - **Pematuhan sosial**: Diaudit BSCI. Rekod jam bekerja, upah dan keselamatan tersedia untuk pemeriksaan semasa lawatan kilang.
+    - **Dokumentasi**: Rekod pengeluaran kelompok, log pemeriksaan setiap titik, sijil pematuhan dan senarai pembungkusan dengan rujukan kelompok dihantar bersama setiap pesanan. Sistem penjejakan tuntutan jaminan diselenggara.
+    - **Sokongan selepas penghantaran**: Terma jaminan didokumenkan mengikut kontrak. Purata penyelesaian tuntutan bawah 14 hari bekerja. Alat ganti tersedia daripada stok. Kajian semula selepas penghantaran ditawarkan untuk setiap pesanan pertama.
+
+evidence_review:
+  tagline: 'Bukti & Pengesahan'
+  title: 'SPESIFIKASI DISAHKAN'
+  body: 'Semua tuntutan pembuatan dan kualiti pada halaman ini disahkan oleh pasukan kejuruteraan pembuatan kami di kilang Laixi, Qingdao. Sijil, rekod pemeriksaan QC, laporan ujian tekanan dan struktur, serta log kebolehjejakkan kelompok tersedia atas permintaan. Spesifikasi disahkan terakhir September 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'Audit Kilang — Soalan Lazim'
+  items:
+    - q: 'Bolehkah saya melawat kilang untuk audit di tapak?'
+      a: 'Ya. Kami mengalu-alukan lawatan kilang dan boleh menguruskan audit berstruktur yang meliputi kelapan-lapan bidang. Lawatan biasa merangkumi lawatan lantai pengeluaran, pemerhatian titik QC, pemeriksaan gudang material, semakan dokumen dan sesi soal jawab dengan pengurus kualiti. Peruntukkan satu hari penuh. Hubungi kami untuk penjadualan.'
+    - q: 'Adakah anda menyediakan dokumentasi audit sebelum lawatan?'
+      a: 'Ya. Kami boleh berkongsi sijil ISO 9001, laporan BSCI, ringkasan kapasiti pengeluaran, protokol ujian tekanan dan sampel rekod pemeriksaan sebelum lawatan anda — supaya anda boleh menyediakan soalan bersasar. Rekod kelompok penuh tersedia di tapak semasa lawatan.'
+    - q: 'Pemeriksaan pihak ketiga manakah yang anda gunakan?'
+      a: 'Kami bekerja dengan SGS, Intertek dan TUV untuk pemeriksaan dan pensijilan pihak ketiga. Pemeriksaan pra-penghantaran pihak ketiga tersedia atas permintaan untuk sebarang pesanan. Skop dan kos pemeriksaan disahkan semasa fasa sebut harga.'
+    - q: 'Bagaimana saya tahu sistem kualiti anda benar-benar dikuatkuasakan, bukan sekadar didokumenkan?'
+      a: 'Setiap papan lulus 7 titik pemeriksaan dengan kriteria lulus/gagal terkuantifikasi — bukan senarai semak visual. Data ujian tekanan, parameter kimpalan dan kadar penolakan direkodkan setiap kelompok dan tersedia untuk kajian semula anda. CAPA dicetuskan secara automatik untuk keputusan luar spesifikasi. Kami menggalakkan anda mengaudit proses langsung semasa lawatan kilang.'
+
+cta:
+  title: 'Jadualkan Audit Kilang'
+  subtitle: 'Mohon dokumentasi audit atau jadualkan lawatan di tapak. Kami menyediakan rekodnya — anda mengesahkan prosesnya.'
+  actions:
+    - variant: primary
+      text: Mohon Dokumentasi Audit
+      href: /contact#project-brief
+    - text: Sahkan pensijilan dan sistem kualiti
+      href: /proof-center
+    - text: Proses onboarding OEM
+      href: /oem-onboarding-guide

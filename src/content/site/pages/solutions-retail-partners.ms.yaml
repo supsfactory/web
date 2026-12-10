@@ -1,0 +1,104 @@
+meta:
+  title: 'Pengeluaran SUP Tersuai & Label Persendirian untuk Peruncit | {SITE}'
+  description: 'Pengeluaran SUP tersuai dan label persendirian untuk jenama runcit: spesifikasi papan, grafik berjenama, MOQ percubaan rendah dan QC kilang — daripada sampel hingga pukal.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Jenama Runcit
+  title: 'Pengeluaran SUP Tersuai untuk Jenama Runcit'
+  subtitle: 'Jenama runcit melancarkan barisan papan kayuh mereka sendiri dengan kilang kami: spesifikasi papan dibangunkan daripada keperluan anda, jenama anda pada produk, dan QC pengeluaran dikendalikan hujung ke hujung.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Papan SUP Vatrad dikeluarkan untuk jenama runcit
+
+answer:
+  label: 'Jawapan terus'
+  text: 'MOQ disahkan mengikut konfigurasi projek: jenama runcit bermula dengan sampel (1–2 unit) atau kelompok rintis (20–50 unit, sampel dalam 7–12 hari), menskalakan kepada operasi OEM volum standard 90–100+ unit setiap reka bentuk (25–35 hari selepas PO dan deposit), atau melabur dalam acuan tersuai untuk barisan sepenuhnya bespoke (perkakasan menambah 15–20 hari). Setiap papan diuji tekanan sebelum penghantaran, dengan terma FOB, CIF atau DDP dari Qingdao.'
+  verified: 'September 2026'
+
+margin_section:
+  title: 'Peringkat Pengeluaran untuk Jenama Runcit'
+  subtitle: 'Mulakan dengan sampel, rintis untuk pengesahan, skalakan kepada operasi volum standard, atau labur dalam acuan tersuai — MOQ dan masa penghantaran ditetapkan oleh laluan pengeluaran, bukan oleh agakan.'
+  items:
+    - tier: 'Peringkat Sampel'
+      moq: '1–2 unit'
+      margin_note: 'Masa penghantaran sampel 7–12 hari'
+      features:
+        - 'Pembangunan karya seni daripada aset jenama anda'
+        - 'Sampel fizikal untuk kelulusan'
+        - 'QC platform standard'
+    - tier: 'Peringkat Rintis'
+      moq: '20–50 unit'
+      margin_note: 'Pengesahan pasaran pada platform stok'
+      features:
+        - 'Grafik penuh papan, logo dan susun atur EVA'
+        - 'Pesanan semula pada platform tersahkan yang sama'
+        - 'Dokumentasi eksport disertakan'
+    - tier: 'Acuan Tersuai'
+      moq: 'Disahkan oleh konfigurasi projek'
+      margin_note: 'Perkakasan menambah 15–20 hari'
+      features:
+        - 'Bentuk papan baharu dan pembangunan acuan'
+        - 'Kawalan spesifikasi penuh'
+        - 'Peruntukan pengeluaran keutamaan'
+
+product_line:
+  title: Barisan Produk Lengkap
+  subtitle: 'Platform pengeluaran untuk setiap segmen di kedai anda.'
+  items:
+    - name: Siri All-Round
+      description: 'Bentuk serbaguna — platform permulaan paling lazim'
+    - name: Siri Touring
+      description: 'Lambung sesaran untuk kayuhan jarak jauh'
+    - name: Siri Yoga
+      description: 'Platform lebar dan stabil untuk segmen kesejahteraan'
+    - name: Siri Kanak-kanak
+      description: 'Papan pendek dan ringan untuk penunggang lebih muda'
+    - name: Siri Perlumbaan
+      description: 'Lambung laju untuk segmen peminat'
+    - name: Aksesori
+      description: 'Dayung, jaket keselamatan, pam dan beg untuk melengkapkan barisan'
+
+catalog:
+  title: Sumber Rakan Runcit
+  subtitle: 'Spesifikasi, butiran pesanan dan dokumentasi produk.'
+  items:
+    - name: 'Katalog Produk 2026'
+      desc: 'Barisan penuh dengan spesifikasi dan maklumat pesanan'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Panduan Rakan Runcit'
+      desc: 'Panduan spesifikasi, proses pesanan dan standard QC'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Aset Produk & Teknikal'
+      desc: 'Foto produk resolusi tinggi, imej gaya hidup dan dokumentasi teknikal'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Sokongan Pembuatan
+  subtitle: 'Apa yang rakan pembuatan anda sediakan sekitar pesanan.'
+  items:
+    - 'Sampel fizikal sebelum pengeluaran pukal'
+    - 'Toleransi dan QC: setiap papan diuji tekanan sebelum penghantaran'
+    - 'Sokongan spesifikasi — bentuk, grafik, susun atur EVA, aksesori'
+    - 'Masa penghantaran pukal 25–35 hari selepas PO disahkan'
+    - 'Alat ganti dan panduan pembaikan untuk pelanggan anda'
+    - 'Eksport dan dokumentasi: FOB/CIF/DDP dari Qingdao'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruskan membaca:</strong> lihat <a href="/oem-manufacturing">program pembuatan OEM/ODM</a> penuh — MOQ disahkan mengikut projek merentas peringkat sampel, rintis dan volum, penjenamaan label persendirian dan pematuhan CE — atau baca <a href="/oem-moq-guide">Panduan MOQ &amp; Penjenamaan Fleksibel</a>, atau lawati <a href="/factory">kilang</a> untuk melihat bagaimana QC sedia runcit dijalankan.</p>
+  </div>
+
+cta:
+  title: 'Bincangkan Barisan Produk Runcit Anda'
+  subtitle: 'Hantar keperluan anda — pasukan kami membalas dalam masa 1 hari bekerja.'
+  actions:
+    - text: 'Hantar Keperluan Anda'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Lihat Platform Produk'
+      href: '/products'
+      variant: 'secondary'

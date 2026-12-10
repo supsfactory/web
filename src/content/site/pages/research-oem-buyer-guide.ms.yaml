@@ -1,0 +1,103 @@
+meta:
+  title: 'Panduan Pembeli OEM: Sumber Papan SUP dari Asia | iSupfactory'
+  description: 'Sumber papan SUP tiup dari Asia: senarai semak audit kilang, protokol QC, pematuhan, rundingan MOQ, terma penghantaran dan perangkap.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Kembali ke Penyelidikan'
+
+hero:
+  tagline: 'Sumber'
+  title: 'Panduan Pembeli OEM — Sumber Papan SUP Tiup dari Asia'
+  subtitle: '12 minit baca'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Kuantiti pesanan minimum disahkan mengikut konfigurasi projek dan bukan angka tetap: pembangunan sampel (1–2 unit) mengesahkan binaan, pesanan pilot (20–50 unit) menguji pasaran pada platform sedia ada, pengeluaran volum standard berjalan 90–100+ unit setiap kelompok daripada gulungan drop-stitch penuh 150 m, dan penjenamaan bersama kelompok kecil bermula pada 5–10 unit. Sampel dihantar dalam masa 7–12 hari; pengeluaran pukal berjalan 25–35 hari selepas PO dan deposit disahkan, tambah 15–20 hari apabila perkakasan baharu diperlukan.'
+  verified: 'September 2026'
+
+content_html: |
+  <h2>1. Pra-Kelayakan: Apa yang Perlu Dicari dalam sebuah Kilang</h2>
+
+  <h3>Sijil Pematuhan</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Sistem pengurusan kualiti</li>
+    <li><strong>Pensijilan CE</strong> – Sahkan nombor Badan Diberitahu</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Audit pematuhan sosial</li>
+    <li><strong>REACH / RoHS</strong> – Pengisytiharan pematuhan material</li>
+  </ul>
+
+  <h3>Keupayaan Pembuatan</h3>
+  <ul>
+    <li>Pertenunan teras drop-stitch di premis sendiri vs. luar</li>
+    <li>Barisan salutan / laminasi PVC</li>
+    <li>Peralatan kimpalan RF dan kimpalan udara panas</li>
+    <li>Pembuatan acuan di premis sendiri (pemesinan CNC)</li>
+    <li>Makmal pengujian (pengujian tekanan, penuaan UV, pengujian tegangan)</li>
+  </ul>
+
+  <h3>Pengesahan Pengalaman</h3>
+  <ul>
+    <li>Tahun dalam pembuatan kraf air tiup (minimum 5+ tahun)</li>
+    <li>Bilangan jurutera dalam perkhidmatan</li>
+    <li>Pelanggan OEM/ODM sedia ada (minta rujukan)</li>
+    <li>Destinasi eksport – adakah mereka sudah menghantar ke pasaran sasaran anda?</li>
+  </ul>
+
+  <h2>2. Protokol Kawalan Kualiti</h2>
+  <p>QC material masuk: kekuatan tegangan (ASTM D751 atau ISO 1421), rintangan koyakan (ASTM D2261 atau ISO 4674), kekuatan pelekatan, semakan titik penuaan UV.</p>
+  <p>QC dalam proses: pemantauan kekuatan jahitan setiap 50 unit, pengesahan tork injap, semakan ketumpatan benang drop-stitch, semakan dimensi berdasarkan lukisan CAD.</p>
+  <p>Pemeriksaan akhir: ujian penahanan peniupan 100% (24 jam, susutan maksimum 0.50 PSI), pemeriksaan visual, ujian fungsi injap, pengujian sampel rawak (AQL 2.5 atau 4.0 mengikut ISO 2859).</p>
+
+  <h2>3. Senarai Semak Dokumentasi Pematuhan</h2>
+  <ul>
+    <li>Pengisytiharan Pematuhan (DoC) merujuk direktif EU yang betul</li>
+    <li>Sijil CE daripada badan diberitahu</li>
+    <li>Laporan ujian daripada makmal berakreditasi</li>
+    <li>Helaian data keselamatan material (MSDS)</li>
+    <li>Pengisytiharan pematuhan REACH</li>
+    <li>Senarai Bahan dengan kebolehjejakkan pembekal</li>
+    <li>Laporan pemeriksaan kilang</li>
+  </ul>
+
+  <h2>4. Rundingan MOQ</h2>
+  <p>MOQ papan SUP tiup ditetapkan oleh laluan pengeluaran dan konfigurasi projek, bukan oleh agakan. Semua projek OEM/ODM Vatrad mengikuti tiga peringkat kuantiti yang berbeza — sampel, pilot dan volum — dan logik pengiraan penuh dijelaskan dalam <a href="/oem-moq-guide">Panduan MOQ &amp; Penjenamaan Fleksibel</a> kami:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Laluan Pengeluaran</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Garis Masa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Pembangunan sampel (setiap reka bentuk)</td><td class="p-3 border">1 – 2 unit</td><td class="p-3 border">Sampel dalam 7 – 12 hari</td></tr>
+      <tr><td class="p-3 border font-medium">Pesanan pilot (platform sedia ada)</td><td class="p-3 border">20 – 50 unit</td><td class="p-3 border">Pengesahan pasaran dengan material stok</td></tr>
+      <tr><td class="p-3 border font-medium">Kelompok volum standard (setiap reka bentuk)</td><td class="p-3 border">90 – 100+ unit</td><td class="p-3 border">25 – 35 hari selepas PO dan deposit</td></tr>
+      <tr><td class="p-3 border font-medium">Acuan tersuai penuh / label peribadi</td><td class="p-3 border">Disahkan mengikut konfigurasi projek</td><td class="p-3 border">Menambah 15 – 20 hari untuk perkakasan</td></tr>
+    </tbody>
+  </table>
+  <p>Kuantiti pengeluaran sampel, pilot dan volum adalah berbeza: pembangunan sampel (1–2 unit) mengesahkan binaan, pesanan pilot (20–50 unit) menguji pasaran pada platform sedia ada, dan pengeluaran volum standard berjalan 90–100+ unit setiap kelompok daripada gulungan drop-stitch penuh 150 m — dengan peringkat harga volum meningkat mengikut saiz pesanan. Dapatkan pengiraan MOQ, masa penghantaran dan terma pembayaran untuk papan khusus anda secara bertulis sebelum anda membuat komitmen dengan pembekal.</p>
+
+  <h2>5. Logistik dan Penghantaran</h2>
+  <p>Incoterms lazim: <strong>FOB</strong> (Kilang menghantar ke pelabuhan pelepasan – paling lazim), <strong>EXW</strong> (Pembeli menguruskan semua pengangkutan dari pintu kilang), <strong>CIF</strong> (Kilang membayar tambang dan insurans ke pelabuhan destinasi).</p>
+  <p>Produk tiup berat rendah dan volum tinggi – berat volumetrik (DIM) selalunya menentukan kos pengangkutan. Minta pembungkusan vakum untuk mengurangkan volum sebanyak 50–60%. Pengangkutan laut dari China ke EU lazimnya mengambil masa 25–35 hari, dan 7–12 hari ke Pantai Barat AS — di atas masa pengeluaran 25–35 hari.</p>
+
+  <h2>6. Perangkap Lazim</h2>
+  <ul>
+    <li><strong>Tiada audit kilang:</strong> Sentiasa jalankan atau upahkan audit pihak ketiga (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Spesifikasi lisan sahaja:</strong> Helaian spesifikasi teknikal terperinci ditandatangani kedua-dua pihak</li>
+    <li><strong>Melangkau kelulusan sampel:</strong> Tandatangan bertulis atas sampel sebelum pengeluaran pukal</li>
+    <li><strong>Tiada QC semasa pengeluaran:</strong> Pemeriksaan pihak ketiga semasa pengeluaran (DUPRO) dan sebelum penghantaran (PSI)</li>
+    <li><strong>Mengabaikan pematuhan:</strong> Sahkan tanda CE (Direktif 2013/53/EU) dan dokumentasi khusus pasaran sebelum pengeluaran</li>
+  </ul>
+
+  <h2>7. Mengapa Vatrad</h2>
+  <p>Vatrad telah mengeluarkan papan SUP tiup OEM/ODM sejak 2012. Dengan premis bersijil ISO 9001 seluas 12,500 m&sup2;, 25+ jurutera dan pensijilan CE untuk model yang ditujukan ke pasaran EU (skop disahkan mengikut projek), kami memenuhi setiap kriteria dalam panduan ini. Kami menawarkan MOQ percubaan untuk rakan baharu dan pakej dokumentasi pematuhan penuh.</p>
+  <p>Semak <a href="/oem-manufacturing">perkhidmatan pembuatan OEM/ODM SUP tiup</a> kami atau lawati <a href="/factory">lantai kilang seluas 12,500 m&sup2;</a> untuk melihat peralatan dan proses QC di sebalik setiap langkah di atas.</p>
+
+cta:
+  title: 'Sedia mula mencari sumber?'
+  subtitle: 'Hubungi pasukan OEM kami untuk membincangkan keperluan projek anda.'
+  button_text: 'Mohon sebut harga'
+  button_link: /contact

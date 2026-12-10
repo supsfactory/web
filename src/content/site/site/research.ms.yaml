@@ -1,0 +1,49 @@
+badge: Kajian Terkini
+heading: Pusat Pengetahuan
+description: Kajian teknikal mendalam tentang material, pembinaan, standard keselamatan dan pembuatan SUP serta vesel air tiup
+topics:
+  - slug: drop-stitch-technology
+    category: Teknologi
+    readTime: 8 minit baca
+  - slug: pvc-vs-hypalon
+    category: Material
+    readTime: 10 minit baca
+  - slug: ce-certification-guide
+    category: Pematuhan
+    readTime: 7 minit baca
+  - slug: sup-thickness-guide
+    category: Kejuruteraan
+    readTime: 6 minit baca
+  - slug: oem-buyer-guide
+    category: Sumber
+    readTime: 12 minit baca
+  - slug: sup-manufacturing-process
+    category: Pembuatan
+    readTime: 10 minit baca
+  - slug: eva-foam-technology
+    category: Material
+    readTime: 7 minit baca
+  - slug: uv-printing-vs-eva-block
+    category: Teknologi
+    readTime: 6 minit baca
+  - slug: fusion-lamination-vs-glue
+    category: Pembuatan
+    readTime: 8 minit baca
+  - slug: sup-valve-types
+    category: Kejuruteraan
+    readTime: 6 minit baca
+  - slug: fin-systems-guide
+    category: Kejuruteraan
+    readTime: 7 minit baca
+  - slug: board-hull-design
+    category: Kejuruteraan
+    readTime: 9 minit baca
+  - slug: quality-testing-standards
+    category: Pematuhan
+    readTime: 8 minit baca
+  - slug: sup-paddle-technology
+    category: Kelengkapan
+    readTime: 7 minit baca
+  - slug: military-grade-pvc-specs
+    category: Material
+    readTime: 8 minit baca

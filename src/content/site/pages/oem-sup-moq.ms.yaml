@@ -1,0 +1,66 @@
+meta:
+  title: "MOQ SUP Tiup — Kuantiti Pesanan Minimum Diterangkan"
+  description: "Tahap MOQ yang jelas untuk pembuatan SUP tiup tersuai: 5–10 penjenamaan bersama, 20–50 pilot, 90–100+ volum setiap gulungan. Pokok keputusan mengikut tahap penerapan."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Jawapan Terus"
+    directAnswer:
+      answer: "Kelompok pilot di platform sedia ada bermula pada 20–50 pcs; MOQ volum standard ialah 90–100+ pcs setiap gulungan drop-stitch 150 m (~180–220 papan)."
+      condition: "MOQ khusus bergantung pada bentuk papan, gulungan material, percetakan, pembungkusan dan sama ada acuan baharu diperlukan."
+      value: "5–10 penjenamaan bersama · 20–50 pilot · 90–100+ volum setiap gulungan"
+      verifiedDate: "September 2026"
+      sourceType: "factory-record"
+    body: |
+      MOQ di iSupfactory berperingkat mengikut tahap penerapan, bukan satu angka rata tunggal.
+      Setiap tahap sepadan dengan senario pengeluaran tertentu:
+
+      | Senario | MOQ | Unit | Keadaan |
+      |----------|-----|------|-----------|
+      | Platform sedia ada, tindanan logo sahaja | 5–10 pcs | setiap reka bentuk | Bentuk sama, gulungan material sama, skema warna sama |
+      | Grafik / EVA / pembungkusan tersuai di platform sedia ada | 20–50 pcs | kelompok pilot | Bentuk sama; karya seni baharu memerlukan bukti visual |
+      | Pengeluaran volum standard (mana-mana platform) | 90–100+ pcs | setiap gulungan 150 m (~180–220 papan) | Setiap gulungan material; berbilang SKU = gulungan berasingan |
+      | Bentuk baharu / acuan tersuai | 90–100+ pcs | kelompok pengeluaran | Perkakasan acuan menambah 15–20 hari; yuran acuan sekali |
+
+  - title: "Apa yang dikira sebagai 'gulungan material'?"
+    body: |
+      Satu gulungan kain drop-stitch sepanjang 150 meter menghasilkan lebih kurang 180–220 papan bergantung
+      pada dimensi papan (biasanya 10–11 ft). Setiap SKU berbeza — gabungan saiz, warna atau spesifikasi
+      material yang berbeza — memerlukan gulungannya sendiri dan oleh itu MOQnya sendiri.
+
+      Inilah sebabnya MOQ dinyatakan "setiap gulungan 150 m" dan bukannya "setiap reka bentuk":
+      dua skema warna bagi bentuk papan yang sama ialah dua gulungan, dua MOQ.
+
+  - title: "Penjenamaan bersama lwn pilot lwn volum"
+    body: |
+      **Penjenamaan bersama (5–10 pcs)**: Logo anda diterapkan pada platform sedia ada yang
+      sudahpun dalam pengeluaran untuk jenama lain. Tiada perubahan karya seni melainkan penempatan
+      logo. Laluan terpantas ke sampel berjenama.
+
+      **Kelompok pilot (20–50 pcs)**: Grafik tersuai, reka bentuk pad cengkaman EVA atau pembungkusan
+      pada bentuk platform sedia ada. Memerlukan kelulusan bukti visual sebelum pengeluaran. Ideal
+      untuk menguji pasaran bagi rupa baharu.
+
+      **Pengeluaran volum (90–100+ pcs setiap gulungan)**: Kelompok pengeluaran penuh dengan sebarang gabungan
+      penerapan. Ini ialah tahap komersial standard. Setiap gulungan material menghasilkan ~180–220 papan.
+
+  - title: "MOQ acuan tersuai"
+    body: |
+      Apabila reka bentuk anda memerlukan bentuk papan baharu (bukan sekadar grafik baharu pada
+      bentuk sedia ada), acuan khusus mesti dicipta. Ini berjalan pada tahap volum (90–100+ pcs)
+      kerana pelaburan acuan memerlukan kelompok pengeluaran untuk diamortisasikan. Perkakasan
+      menambah 15–20 hari pada masa penghantaran standard.
+
+      Pemilikan acuan: anda memiliki acuan itu. Ia disimpan di premis kami dan digunakan
+      secara eksklusif untuk kelompok pengeluaran anda.
+
+  - title: "Pesanan sampel"
+    body: |
+      Sampel pra-pengeluaran tersedia pada 1–2 papan untuk pengesahan padanan/kemasan.
+      Ia dibina tangan mengikut spesifikasi anda dan biasanya mengambil masa 7–12 hari. Kos sampel
+      dikreditkan terhadap pesanan volum pertama anda.
+
+evidence_review:
+  tagline: 'Bukti & Pengesahan'
+  title: 'SPESIFIKASI DISAHKAN'
+  body: 'Semua tuntutan pembuatan pada halaman ini disahkan oleh Pasukan Kejuruteraan Pembuatan kami di kilang Laixi, Qingdao. Sijil, rekod pemeriksaan QC, laporan ujian tekanan & struktur, dan rekod kebolehjejakkan kelompok tersedia atas permintaan. Spesifikasi disahkan terakhir September 2026.'

@@ -1,0 +1,69 @@
+meta:
+  title: 'Bagaimana Pensijilan CE Berfungsi untuk Papan SUP Tiup'
+  description: 'Bagaimana pensijilan CE berfungsi untuk SUP tiup, bot dan kayak: direktif (2013/53/EU RCD, PPE 2016/425), pengujian, badan diberitahu dan fail teknikal.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Kembali ke Penyelidikan'
+
+hero:
+  tagline: 'Pematuhan'
+  title: 'Bagaimana Pensijilan CE Berfungsi untuk SUP & Kayak Tiup'
+  subtitle: '7 minit baca'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'SUP tiup tertakluk kepada EU Recreational Craft Directive 2013/53/EU apabila panjang lunas melebihi 2.5 m, atau General Product Safety Directive apabila lebih kecil. Pensijilan berkos lebih kurang 13,000&ndash;31,000 EUR dan 8&ndash;14 minggu bagi produk pertama: fail teknikal, ujian jenis oleh badan diberitahu, audit kilang, kemudian Pengisytiharan Pematuhan.'
+  verified: 'September 2026'
+
+content_html: |
+  <h2>Apakah Itu Pensijilan CE?</h2>
+  <p>Tanda CE (Conformit&eacute; Europ&eacute;enne) menunjukkan bahawa sesuatu produk memenuhi keperluan kesihatan, keselamatan dan alam sekitar EU. Bagi kraf air tiup, kerangka peraturan yang terpakai bergantung pada kategori produk.</p>
+
+  <h2>Direktif Yang Terpakai</h2>
+
+  <h3>Recreational Craft Directive (2013/53/EU)</h3>
+  <p>Direktif utama bagi kebanyakan bot tiup, SUP dan kayak. Ia terpakai pada kraf rekreasi dengan panjang lunas 2.5 m hingga 24 m, bot tidak lengkap sebahagian (untuk bekalan OEM) dan kraf air peribadi.</p>
+
+  <h3>Personal Protective Equipment Regulation (2016/425)</h3>
+  <p>Jaket keselamatan, alat bantuan terapung dan peralatan keselamatan yang dibekalkan bersama kraf air mesti memenuhi keperluan PPE Regulation, termasuk pemeriksaan jenis (Modul B) oleh badan diberitahu dan jaminan kualiti pengeluaran (Modul D atau E).</p>
+
+  <h2>Proses Pensijilan</h2>
+  <ol>
+    <li>Pengelasan produk: Tentukan kategori reka bentuk kraf (A – D mengikut ISO 8666)</li>
+    <li>Standard yang terpakai: EN ISO 6185 (Bahagian 1 – 4), EN ISO 10087 (HIN), EN ISO 14945 (plat pembina)</li>
+    <li>Penyediaan fail teknikal: Lukisan reka bentuk, Senarai Bahan, sijil material, penilaian risiko</li>
+    <li>Ujian jenis: Keapungan, kestabilan, kapasiti beban, pengujian material, kekuatan jahitan, penahanan udara</li>
+    <li>Kawalan pengeluaran kilang: Audit badan diberitahu ke atas proses pembuatan</li>
+    <li>Pengisytiharan Pematuhan: Pengeluar menandatangani DoC, memasang tanda CE</li>
+  </ol>
+
+  <h2>Badan Diberitahu untuk Kraf Air Tiup</h2>
+  <p>Badan diberitahu lazim termasuk Bureau Veritas (Perancis), DNV GL (Jerman), RINA (Itali), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Jerman).</p>
+
+  <h2>Garis Masa dan Kos</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Fasa</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tempoh</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Kos Tipikal (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Penyediaan fail teknikal</td><td class="p-3 border">2 – 4 minggu</td><td class="p-3 border">2,000 – 5,000</td></tr>
+      <tr><td class="p-3 border">Ujian jenis</td><td class="p-3 border">4 – 8 minggu</td><td class="p-3 border">8,000 – 20,000</td></tr>
+      <tr><td class="p-3 border">Audit kilang</td><td class="p-3 border">1 – 2 hari (di lokasi)</td><td class="p-3 border">3,000 – 6,000</td></tr>
+      <tr><td class="p-3 border">Jumlah (produk pertama)</td><td class="p-3 border">8 – 14 minggu</td><td class="p-3 border">13,000 – 31,000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Apakah Maksudnya Bagi Pembeli</h2>
+  <p>Apabila membeli papan tiup bersijil CE, sentiasa sahkan tanda CE ada pada plat pembina, DoC yang sah wujud, nombor Badan Diberitahu tersenarai, dan manual pemilik mengandungi arahan keselamatan dalam bahasa tempatan anda. Semua produk Vatrad membawa pensijilan CE dengan kebolehjejakkan penuh kepada laporan audit badan diberitahu.</p>
+  <p>Pensijilan adalah sebahagian daripada setiap proses pengeluaran di loji Qingdao kami — lihat <a href="/factory">aliran kerja kualiti &amp; pengujian kilang</a> dan cara kami menyokong <a href="/oem-manufacturing">pematuhan CE untuk rakan OEM/label peribadi</a>.</p>
+
+cta:
+  title: 'Perlukan sokongan pensijilan CE?'
+  subtitle: 'Kami menguruskan pensijilan untuk rakan OEM di seluruh dunia.'
+  button_text: 'Mulakan proses pensijilan'
+  button_link: /contact

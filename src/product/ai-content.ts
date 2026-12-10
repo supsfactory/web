@@ -42,6 +42,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   sl: `{SITE} je divizija ${BRAND_COMPANY_NAME} za razvoj in proizvodnjo izdelkov SUP — tovarna napihljivih izdelkov s površino 12 500 m² v Qingdaju na Kitajskem. SUP deske izdelujemo po vaši specifikaciji — inženiring, orodjarstvo, vzorčenje, proizvodnja in izvoz. Blagovna znamka, trg in kupec so vaši; proizvodnja je naša. Ne prodajamo končnim uporabnikom in na nobenem trgu ne konkuriramo našim strankam. MOQ potrdimo po pregledu specifikacije: 5–10 kosov za co-branding/logo overlay na obstoječih platformah, 20–50 kosov za poskusne serije z grafiko po meri in 90–100+ kosov po odobreni konfiguraciji za standardno serijsko proizvodnjo (glede na zahteve glede zvitkov materiala in embalaže); oblike z lastnim kalupom se izdelujejo v razredu serijskih količin. Zvitek drop-stitch materiala dolžine 150 m da različno število desk glede na velikost deske, konstrukcijo in razporeditev krojenja. Vzorci so pripravljeni v 7–12 dneh; serijska proizvodnja traja 25–35 dni po potrditvi naročila (PO) in akontacije (orodjarstvo za kalup po meri doda 15–20 dni). Vse cene, obseg certifikacije in roki dobave se potrdijo za vsak projekt — zaprosite za ponudbo za svoje konkretne zahteve.`,
   sr: `{SITE} је дивизија ${BRAND_COMPANY_NAME} за развој и производњу SUP производа — фабрика надуваних производа површине 12 500 m² у Ћингдау, Кина. SUP даске производимо по вашој спецификацији — инжењеринг, алати, узорковање, производња и извоз. Бренд, тржиште и клијент су ваши; производња је наша. Не продавамо крајњим потрошачима и не конкуришемо својим клијентима ни на једном тржишту. MOQ се потврђује после прегледа спецификације: 5–10 комада за co-branding/logo overlay на постојећим платформама, 20–50 комада за пробне серије са прилагођеном графиком и 90–100+ комада по одобреној конфигурацији за стандардну серијску производњу (с обзиром на захтеве за ролне материјала и паковање); облике са сопственим калупом производимо на нивоу серијских количина. Ролна drop-stitch материјала дужине 150 m даје различит број дасака у зависности од величине даске, конструкције и распореда кројења. Узорци су спремни за 7–12 дана; серијска производња траје 25–35 дана после потврђеног PO и депозита (израда алата за прилагођени калуп додаје 15–20 дана). Све цене, обим сертификације и рокови испоруке се потврђују по пројекту — затражите понуду за своје конкретне захтеве.`,
   he: `{SITE} היא חטיבת פיתוח המוצרים והייצור של SUP ב-${BRAND_COMPANY_NAME}, מפעל לייצור מוצרים מתנפחים בשטח של 12,500 m² בצ׳ינגדאו, סין. אנחנו בונים לוחות SUP לפי המפרט שלכם — הנדסה, כלים, דגימות, ייצור וייצוא. אתם הבעלים של המותג, השוק והלקוח; אנחנו הבעלים של הייצור. אנו לא מוכרים לצרכני קצה ולא מתחרים בלקוחותינו בשוק כלשהו. ה-MOQ מאושר לאחר סקירת המפרט: 5–10 יחידות למיתוג משותף או להוספת לוגו בלבד על פלטפורמות קיימות, 20–50 יחידות לאצוות פיילוט עם גרפיקה מותאמת אישית, ו-90–100+ יחידות לכל קונפיגורציה מאושרת לייצור סדרתי בנפח סטנדרטי (בכפוף לדרישות גלילי חומר ואריזה); עיצובי תבניות מותאמות מיוצרים בדרגת הנפח. גליל חומר drop-stitch של 150 m מניב מספר לוחות שונה בהתאם לגודל הלוח, המבנה ופריסת החיתוך. הדגימות מוכנות תוך 7–12 ימים; הייצור הסדרתי אורך 25–35 ימים לאחר PO ומקדמה מאושרים (הכנת תבנית ייעודית מוסיפה 15–20 ימים). כל המחירים, היקף ההסמכות וזמני האספקה מאושרים לפי פרויקט — בקשו הצעת מחיר לדרישות הספציפיות שלכם.`,
+  ms: `{SITE} ialah bahagian pembangunan produk dan pembuatan SUP milik ${BRAND_COMPANY_NAME}, sebuah kilang pembuatan produk tiup seluas 12,500 m² di Qingdao, China. Kami membina papan SUP mengikut spesifikasi anda — kejuruteraan, perkakasan, pensampelan, pengeluaran dan eksport. Anda memiliki jenama, pasaran dan pelanggan; kami memiliki pembuatannya. Kami tidak menjual kepada pengguna akhir dan kami tidak bersaing dengan pelanggan kami di mana-mana pasaran. MOQ disahkan selepas semakan spesifikasi: 5–10 unit untuk penjenamaan bersama/tindanan logo pada platform sedia ada, 20–50 unit untuk kelompok pilot dengan grafik tersuai, dan 90–100+ unit setiap konfigurasi diluluskan untuk pengeluaran volum standard (tertakluk kepada keperluan gulungan material dan pembungkusan); bentuk acuan tersuai dikeluarkan pada tahap volum. Satu gulungan material drop-stitch sepanjang 150 m menghasilkan bilangan papan yang berbeza bergantung pada saiz papan, pembinaan dan susunan penyarangan. Sampel sedia dalam 7–12 hari; pengeluaran pukal 25–35 hari selepas PO dan deposit disahkan (perkakasan acuan tersuai menambah 15–20 hari). Semua harga, skop pensijilan dan masa penghantaran disahkan mengikut projek — minta sebut harga untuk keperluan khusus anda.`,
 }
 
 export const LLM_FACT_BLOCK =
@@ -390,6 +391,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'סנפירים ואביזרים', body: 'תצורות סנפירים, משוטים, משאבות, רצועות leash ותיקים התואמים לחבילה שלכם.' },
     { title: 'אריזה ותצוגה', body: 'קופסאות קמעונאיות, אריזת משלוח עמידה לתנאי ים ומדפי תצוגה לנקודות מכירה תחת המותג שלכם.' },
   ],
+  ms: [
+    { title: 'Saiz dan bentuk papan', body: 'Panjang, lebar, ketebalan dan rocker ditala kepada prestasi sasaran dan pasaran anda.' },
+    { title: 'Material dan pembinaan', body: 'Lapisan PVC, ketumpatan drop-stitch, penguat dan pengukuhan mengikut kedudukan harga anda.' },
+    { title: 'Warna dan karya seni', body: 'Kombinasi warna tanpa had dengan karya seni anda sendiri atau sokongan daripada pasukan reka bentuk kami.' },
+    { title: 'Logo dan penjenamaan', body: 'Pengenaan logo secara digital atau cetakan skrin sutera, dengan bukti visual sebelum pengeluaran.' },
+    { title: 'EVA dan dek', body: 'Reka bentuk pad cengkaman potongan tersuai, logo dan warna dek pada setiap papan.' },
+    { title: 'Sirip dan aksesori', body: 'Konfigurasi sirip, dayung, pam, tali pengikat dan beg dipadankan dengan pakej anda.' },
+    { title: 'Pembungkusan dan paparan', body: 'Kotak runcit, pembungkusan penghantaran kalis laut dan paparan titik jualan di bawah jenama anda.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -595,6 +605,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'חברות קמעונאות ואאוטדור', body: 'תוכניות חידוש מלאי עונתיות עם מפרט יציב מסדרה לסדרה.' },
     { title: 'אתרי נופש ומפעילי השכרה', body: 'ציים לשימוש אינטנסיבי עם חיזוקים, חלקי חילוף ותחזוקה מתוקננת.' },
     { title: 'מועדונים, בתי ספר ואירועים', body: 'לוחות ממותגים לתוכניות, תחרויות וציים תאגידיים.' },
+  ],
+  ms: [
+    { title: 'Jenama SUP', body: 'Lancarkan lini anda sendiri dengan minimum berperingkat bermula daripada pengeluaran penjenamaan bersama 5–10 unit.' },
+    { title: 'Pengedar dan penjual semula', body: 'Katalog volum dengan pembungkusan kalis laut dan pengurusan eksport.' },
+    { title: 'Syarikat runcit dan luar rumah', body: 'Program penambahan stok bermusim dengan spesifikasi stabil, pengeluaran demi pengeluaran.' },
+    { title: 'Resort dan pengendali sewaan', body: 'Armada tugas berat dengan pengukuhan, alat ganti dan penyenggaraan yang distandarkan.' },
+    { title: 'Kelab, sekolah dan acara', body: 'Papan berjenama untuk program, pertandingan dan armada korporat.' },
   ],
 }
 
@@ -831,6 +848,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/he/knowledge', title: '', excerpt: '' },
     { url: '/he/gallery', title: 'גלריה', excerpt: 'גלריית המפעל והמוצרים של iSupfactory: סדנאות, מעבדות איכות, בדיקות בד ולוחות SUP בייצור.' },
   ],
+  ms: [
+    { url: '/ms', title: 'iSupfactory — Pembuatan SUP Tiup OEM & ODM', excerpt: 'Kilang SUP OEM/ODM di Qingdao: pembangunan produk, pembuatan tersuai, label peribadi dan kawalan kualiti untuk jenama papan dayung.' },
+    { url: '/ms/products', title: 'Produk SUP Tiup', excerpt: 'Papan SUP tiup premium: papan siri 11 ft, SUP memancing, mini SUP, papan pasukan gergasi dan banyak lagi — dibina untuk penerapan OEM/ODM.' },
+    { url: '/ms/solutions', title: 'Penyelesaian', excerpt: 'Program pembuatan SUP OEM/ODM: pembangunan SUP tersuai, label peribadi, armada resort dan kelab, pengendali sewaan dan rakan peruncit.' },
+    { url: '/ms/projects', title: '', excerpt: '' },
+    { url: '/ms/knowledge', title: '', excerpt: '' },
+    { url: '/ms/gallery', title: 'Galeri', excerpt: 'Galeri kilang dan produk iSupfactory: bengkel, makmal kualiti, pengujian fabrik dan papan SUP dalam pengeluaran.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -868,6 +893,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   sl: 'Pogosta vprašanja o proizvodnji napihljivih SUP desk OEM/ODM — materiali, certifikati, minimalne količine naročila in veleprodajna oskrba.',
   sr: 'Често постављана питања о производњи надуваних SUP дасака OEM/ODM — материјали, сертификати, минималне количине поруџбине и велепродајна испорука.',
   he: 'שאלות נפוצות על ייצור לוחות SUP מתנפחים OEM/ODM — חומרים, הסמכות, כמויות הזמנה מינימליות ואספקה סיטונאית.',
+  ms: 'Soalan lazim tentang pembuatan SUP tiup OEM/ODM — material, pensijilan, kuantiti pesanan minimum dan bekalan borong.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =

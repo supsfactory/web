@@ -1,0 +1,125 @@
+meta:
+  title: 'Panduan Onboarding OEM — Proses Langkah demi Langkah daripada Kontak Pertama ke Pengeluaran | iSupfactory'
+  description: 'Panduan onboarding OEM: NDA, semakan kelayakan, pengeluaran sampel, kelulusan, perancangan pra-pengeluaran, QC pengeluaran dan penghantaran. Langkah demi langkah dengan garis masa.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'Onboarding Pembeli OEM'
+  title: 'Pesanan SUP Pertama Anda, Langkah demi Langkah'
+  subtitle: 'Daripada kontak pertama hingga papan terhantar, proses onboarding OEM di iSupfactory melalui tujuh pintu yang ditetapkan — setiap satu dengan garis masa yang jelas, hasil terdokumenkan, dan titik semak terus/henti. Tiada kekaburan, tiada langkah tersembunyi, tiada kejutan selepas deposit.'
+  actions:
+    - variant: primary
+      text: Mulakan Ringkasan Projek Anda
+      href: /contact#project-brief
+    - text: Bandingkan laluan OEM, ODM dan Label Peribadi
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Onboarding OEM yang lazim mengambil masa 2–4 minggu untuk kelulusan sampel dan 6–8 minggu untuk pengeluaran pertama daripada PO disahkan. Anda bermula dengan menghantar ringkasan projek (spesifikasi papan, volum, keperluan pematuhan). Kami membalas dalam masa satu hari bekerja, menawarkan NDA sebelum anda berkongsi butiran milik anda, dan menghasilkan 1–2 sampel fizikal dalam 7–12 hari untuk semakan dan kelulusan anda. Setelah sampel dibekukan, perancangan pengeluaran dan pembuatan mengikuti dengan pintu QC tetap pada setiap peringkat. Setiap langkah terdokumen dan boleh dijejak.'
+  verified: 'September 2026'
+
+process_steps:
+  tagline: Tujuh Pintu
+  title: 'Aliran Onboarding — Tujuh Pintu daripada Ringkasan ke Penghantaran'
+  subtitle: 'Setiap pintu mempunyai input yang ditetapkan, output yang ditetapkan, dan garis masa yang anda setujui terlebih dahulu. Anda tidak pernah meneruskan melewati satu pintu tanpa pengesahan yang jelas.'
+  steps:
+    - step: 'Pintu 1'
+      title: 'Pertanyaan Awal & NDA (Hari 0)'
+      desc: 'Hantar ringkasan projek melalui /contact dengan spesifikasi papan sasaran, volum pesanan, keperluan pematuhan dan garis masa anda. NDA tersedia serta-merta — sebelum anda berkongsi sebarang spesifikasi teknikal atau karya seni milik anda. Respons dalam masa satu hari bekerja.'
+    - step: 'Pintu 2'
+      title: 'Semakan Kelayakan & Sebut Harga (Hari 1–5)'
+      desc: 'Kejuruteraan menyemak ringkasan anda terhadap keupayaan pembuatan, ketersediaan material dan skop pematuhan. Anda menerima sebut harga berperincian dengan pengiraan MOQ, yuran sampel (dikreditkan ke arah pengeluaran), dan segmen masa penghantaran — bukan julat kasar, tetapi jadual pintu demi pintu.'
+    - step: 'Pintu 3'
+      title: 'Pengeluaran Sampel (Hari 6–17)'
+      desc: '1–2 papan fizikal dihasilkan mengikut spesifikasi anda: kekakuan lambung, tekstur pad cengkaman EVA, ketepatan grafik, pemadanan aksesori. Anda menaiki dan menilai papan itu sebelum komit kepada apa-apa lagi. Yuran sampel dikreditkan ke pesanan pengeluaran anda selepas kontrak ditandatangani.'
+    - step: 'Pintu 4'
+      title: 'Semakan & Kelulusan Sampel (Hari 18–21)'
+      desc: 'Anda menilai sampel terhadap spesifikasi anda — kualiti tunggangan, ketepatan grafik, pembungkusan, aksesori. Pelarasan direkodkan dalam BOM semak dan pengesahan karya seni. Spesifikasi yang dibekukan menjadi rujukan pengeluaran untuk semua kelompok seterusnya.'
+    - step: 'Pintu 5'
+      title: 'Perancangan Pra-Pengeluaran (Hari 22–28)'
+      desc: 'Perolehan material, persediaan perkakasan, pengesahan pembungkusan dan tempahan slot pengeluaran. Semua material diperiksa semasa masuk terhadap BOM yang dibekukan. Jadual pengeluaran dengan tarikh pintu QC dikeluarkan sebelum pembuatan bermula.'
+    - step: 'Pintu 6'
+      title: 'Pengeluaran & Pintu QC (Hari 29–55)'
+      desc: 'Pembuatan melalui sistem pintu pemeriksaan 7 peringkat: pemeriksaan material masuk, pemeriksaan kain drop-stitch, kimpalan & pemasangan, pengujian tekanan & ketumpatan udara (tahan 18.0 PSI, penolakan automatik melebihi susutan 0.50 PSI), pemasangan pad EVA & aksesori, QC grafik & penjenamaan, pembungkusan akhir & dokumentasi. Setiap pintu mempunyai kriteria lalu/gagal dan rekod kebolehjejakkan.'
+    - step: 'Pintu 7'
+      title: 'Penghantaran & Semakan Pasca-Penghantaran (Hari 56–63)'
+      desc: 'Pembungkusan gred eksport, dokumentasi pematuhan (CE, ISO 9001, BSCI, REACH, RoHS), dan penyelarasan pengangkutan laut ke 50+ negara. Semakan pasca-penghantaran merakam pengajaran dan penambahbaikan untuk kitaran pesanan seterusnya.'
+
+collaboration_modes:
+  tagline: Pilih Laluan Anda
+  title: 'Tiga Model Kerjasama, Satu Proses Onboarding'
+  subtitle: 'Setiap pembeli baharu melalui onboarding tujuh pintu yang sama — yang berbezanya ialah skop penglibatan kejuruteraan dan di mana pemilikan IP terletak.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Pembuatan OEM'
+      desc: 'Anda menyediakan spesifikasi reka bentuk lengkap — bentuk lambung, pembinaan, grafik, aksesori. Kami mengeluarkan mengikut spesifikasi anda. Anda memiliki semua IP. Paling sesuai untuk jenama dengan lini produk sedia ada dan geometri papan yang terbukti.'
+      link_label: 'Cara OEM berfungsi'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Pembangunan ODM'
+      desc: 'Anda menyediakan ringkasan — berat penunggang sasaran, kes penggunaan, titik harga — dan pasukan kejuruteraan kami membangunkan papan daripada keperluan anda. Platform disesuaikan dengan penjenamaan anda. Paling sesuai untuk jenama yang baru memasuki pasaran tanpa keupayaan reka bentuk dalaman.'
+      link_label: 'Cara ODM berfungsi'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Label Peribadi / Penjenamaan Bersama'
+      desc: 'Terapkan jenama anda pada platform yang teruji di lapangan — tiada peringkat kejuruteraan diperlukan. Logo anda di hidung atau rail sisi seawal 5–10 unit. Paling sesuai untuk pengendali dan pengedar yang mahu papan berjenama tanpa kitaran pembangunan.'
+      link_label: 'Pilihan Label Peribadi'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Apa yang Perlu Disediakan Sebelum Ringkasan Projek Anda'
+  body: |
+    Semakin lengkap ringkasan anda, semakin pantas dan tepat sebut harganya. Inilah yang perlu anda sediakan:
+
+    - **Spesifikasi papan** — Panjang, lebar, ketebalan sasaran, julat berat penunggang dan kegunaan yang dimaksudkan (touring, all-around, luncur, memancing, yoga, dll.). Jika anda mempunyai dimensi papan rujukan atau model pesaing, sertakan itu.
+    - **Fail reka bentuk** — Karya seni vektor (AI, SVG atau PDF) untuk grafik papan, logo pad EVA dan sebarang penjenamaan sekunder. Jika karya seni belum sedia, papan mood atau imej rujukan sudah memadai untuk kelayakan awal.
+    - **Volum pesanan & garis masa** — Kuantiti sasaran anda untuk pesanan pertama dan jadual musim yang perlu anda capai. Malah julat kasar ("20–50 papan menjelang Mac") sudah memadai untuk mengesahkan kelayakan dan ketersediaan slot.
+    - **Keperluan pematuhan** — Pasaran sasaran (EU, Amerika Utara, Australia, dll.) dan sebarang keperluan pensijilan atau pengujian khusus di luar skop standard kami (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Julat belanjawan** — Belanjawan seunit indikatif atau kos pendaratan sasaran membantu kami mengesyorkan platform dan tahap pembinaan yang betul. Harga tepat disahkan selepas semakan kejuruteraan — tidak pernah sebelum itu.
+
+    Jika anda belum mempunyai semuanya, hantar apa yang ada. Kami akan memandu yang selebihnya.
+
+evidence_review:
+  tagline: 'Bukti & Pengesahan'
+  title: 'SPESIFIKASI DISAHKAN'
+  body: 'Semua tuntutan pembuatan pada halaman ini disahkan oleh pasukan kejuruteraan pembuatan kami di kilang Laixi, Qingdao. Sijil, rekod pemeriksaan QC, laporan ujian tekanan dan struktur, dan log kebolehjejakkan kelompok tersedia atas permintaan. Spesifikasi disahkan terakhir September 2026.'
+
+faqs:
+  tagline: FAQ
+  title: 'Onboarding OEM — Soalan Lazim'
+  items:
+    - q: 'Berapa lama proses onboarding penuh mengambil masa?'
+      a: 'Kelulusan sampel lazimnya mengambil masa 2–4 minggu (termasuk pengeluaran sampel dalam 7–12 hari dan tempoh semakan anda). Pengeluaran pertama mengambil masa 6–8 minggu daripada PO dan deposit disahkan. Bentuk lambung tempahan khas menambah 15–20 hari pembangunan acuan. Setiap pintu mempunyai garis masa tetap yang anda setujui terlebih dahulu.'
+    - q: 'Adakah saya perlu menandatangani NDA sebelum berkongsi reka bentuk saya?'
+      a: 'NDA tersedia serta-merta atas permintaan — sebelum anda berkongsi sebarang spesifikasi teknikal atau karya seni milik anda. Kami mengeluarkan secara eksklusif di bawah jenama pelanggan kami dan tidak pernah bersaing dengan mereka di mana-mana pasaran. Polisi yang sama terpakai pada sampel 1 papan seperti program kontena.'
+    - q: 'Berapakah pesanan minimum untuk pengeluaran OEM pertama?'
+      a: 'Titik masuknya berperingkat: 1–2 sampel dahulu (sedia dalam 7–12 hari), pesanan percubaan atau pilot 20–50 papan (pengeluaran dalam 25–35 hari), kemudian pengeluaran volum standard 90–100+ papan setiap konfigurasi diluluskan. Penjenamaan bersama kelompok kecil bermula daripada 5–10 unit apabila tiada peringkat pembangunan diperlukan. Yuran sampel dikreditkan ke pesanan pengeluaran anda.'
+    - q: 'Bagaimanakah perlindungan IP dikendalikan semasa onboarding?'
+      a: 'Reka bentuk dan spesifikasi anda dilindungi di bawah NDA yang ditandatangani sebelum sebarang maklumat milik dikongsi. Semua karya seni, data BOM dan fail teknikal disimpan dalam sistem berkawalan akses dengan jejak audit. Dalam mod OEM, anda memiliki semua IP. Dalam mod ODM, IP platform yang disesuaikan dikongsi mengikut perjanjian. Dalam mod Label Peribadi, IP kekal dengan iSupfactory dan anda melesenkan penerapan jenama.'
+    - q: 'Jaminan kualiti apakah yang terpakai untuk pesanan pertama?'
+      a: 'Setiap papan — sampel, percubaan atau volum — melalui sistem pintu pemeriksaan 7 peringkat yang sama: pemeriksaan material masuk, pemeriksaan kain drop-stitch, kimpalan & pemasangan, pengujian tekanan dan ketumpatan udara 24 jam (tahan 18.0 PSI, penolakan automatik melebihi susutan 0.50 PSI), pemasangan pad EVA & aksesori, QC grafik & penjenamaan, dan pembungkusan akhir & dokumentasi. Kualiti tidak pernah diturunkan skalanya untuk pesanan yang lebih kecil.'
+
+cta:
+  title: 'Sedia Memulakan Projek SUP Anda?'
+  subtitle: 'Hantar spesifikasi papan, sasaran volum dan garis masa anda. Kami akan mengesahkan kelayakan, menghasilkan sampel dan menyerahkan jadual pengeluaran — pintu demi pintu, dengan QC terdokumenkan pada setiap langkah.'
+  actions:
+    - variant: primary
+      text: Mulakan Ringkasan Projek Anda
+      href: /contact#project-brief
+    - text: Bandingkan OEM, ODM dan Label Peribadi
+      href: /oem-odm-private-label-comparison
+    - text: Sahkan kilang & sistem kualiti
+      href: /proof-center

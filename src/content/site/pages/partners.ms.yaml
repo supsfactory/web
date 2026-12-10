@@ -1,0 +1,83 @@
+meta:
+  title: 'Perkongsian — Pengedaran & Borong | {SITE}'
+  description: 'Perkongsian pembuatan dengan iSupfactory: pengedaran, bekalan borong, program OEM/label-peribadi dan sokongan spesifikasi untuk perniagaan papan dayung di seluruh dunia.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Perkongsian & Pengedaran
+  title: 'Perkongsian Pembuatan & Pengedaran'
+  subtitle: "Kami mengeluarkan untuk pengedar marin, peniaga, jenama runcit dan pertubuhan di 50+ negara. Anda menetapkan spesifikasi produknya — kami merekabentuk, membina sampel dan mengeluarkannya di bawah jenama anda."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Rangkaian rakan kongsi dan pengedar global Vatrad
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Terma perkongsian bermula dengan sampel (1–2 unit) dan kelompok pilot (20–50 unit, sampel dalam 7–12 hari), kemudian menskala ke pengeluaran OEM volum standard 90–100+ unit setiap kelompok daripada gulungan drop-stitch 150 m penuh, atau melabur dalam acuan tersuai untuk produk label peribadi. MOQ disahkan mengikut konfigurasi projek. Program pengedaran membawa wilayah eksklusif, harga borong terus daripada kilang dan terma pembayaran 45–60 hari, dihantar FOB Qingdao atau CIF.'
+  verified: 'September 2026'
+content_programs:
+  tagline: Program Rakan Kongsi
+  title: 'Model Perkongsian Dibina Atas Pembuatan'
+  subtitle: 'Sama ada anda pengedar, peniaga atau rakan jenama, program ini dibina di sekeliling keperluan produk dan pelan pengeluaran anda.'
+  columns: 3
+  items:
+    - title: 'Program Pengedar'
+      description: 'Perjanjian pengedaran dengan akses terus ke kilang, sokongan spesifikasi dan kualiti pesanan semula yang konsisten merentas wilayah. Komitmen minimum berdasarkan saiz wilayah.'
+      icon: tabler:world
+    - title: 'Program Peniaga'
+      description: 'Spesifikasi produk, kelulusan sampel, sokongan jaminan dan pesanan semula yang boleh dipercayai untuk lokasi runcit dan kedai dalam talian.'
+      icon: tabler:building-store
+    - title: 'Perkongsian OEM/ODM'
+      description: 'Pembuatan OEM dan ODM perkhidmatan penuh dengan penjenamaan tersuai, pembungkusan dan spesifikasi produk. Daripada konsep ke kontena.'
+      icon: tabler:certificate
+    - title: 'Perkongsian Jenama'
+      description: 'Label peribadi dan pembangunan model untuk jenama yang telah mantap dalam bidang rekreasi marin dan luar.'
+      icon: tabler:stars
+    - title: 'Kerajaan & Institusi'
+      description: 'Program pembekal pilihan untuk agensi kerajaan, penjaga pantai, tentera dan pertubuhan kemanusiaan. Dokumentasi sedia tender.'
+      icon: tabler:building-community
+    - title: 'Rakan Resort & Sewaan'
+      description: 'Harga armada, kualiti konsisten dan penjenamaan tersuai untuk resort, pusat menyelam dan operasi sewaan di seluruh dunia.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Mengapa Berpasangan Dengan Kami
+  title: 'Mengapa Rakan Kongsi Memilih Vatrad'
+  subtitle: 'Rakan kongsi kami bekerja dengan keupayaan pembuatan sebenar, kualiti konsisten dan sokongan kejuruteraan yang responsif.'
+  list:
+    - 'Akses Terus ke Kilang: Bekerja terus dengan pasukan pembuatan kami — tiada orang tengah. Respons lebih pantas, ketelusan penuh ke dalam pengeluaran, dan jawapan kejuruteraan daripada orang yang membina papan itu.'
+    - 'Sedia Diterapkan: Jenamakan produk anda dengan warna, logo, pembungkusan dan spesifikasi tersuai. MOQ disahkan mengikut konfigurasi projek — peringkat sampel, pilot dan volum.'
+    - 'Kualiti Terjamin: Pengeluaran tersahkan ISO 9001 dengan pematuhan CE, BSCI dan REACH. Setiap produk diuji tekanan sebelum penghantaran.'
+    - 'Logistik Global: Penghantaran daripada Qingdao, China dengan pilihan FOB, CIF dan DDP. Gudang AS di Montclair, CA untuk pengedaran Amerika Utara.'
+    - 'Dokumentasi Teknikal: Katalog produk, fotografi dan dokumentasi teknikal untuk menyokong keputusan spesifikasi dan pesanan semula.'
+    - 'Sokongan Spesifikasi & QC: Pensampelan sebelum pukal, sokongan teknikal untuk pelanggan anda dan penyelarasan perkhidmatan jaminan.'
+content_process:
+  tagline: Cara Menjadi Rakan Kongsi
+  title: 'Proses Perkongsian'
+  subtitle: 'Proses yang mudah — daripada permohonan ke pengeluaran pertama anda.'
+  items:
+    - title: 'Langkah 1: Hantar Permohonan'
+      description: 'Lengkapkan borang permohonan rakan kongsi kami dengan profil syarikat, pasaran sasaran dan minat produk anda.'
+    - title: 'Langkah 2: Semakan Kelayakan'
+      description: 'Pasukan kami menyemak permohonan anda dan menghubungi anda dalam masa 3 hari bekerja untuk membincangkan keperluan.'
+    - title: 'Langkah 3: Perjanjian & Persediaan'
+      description: 'Tandatangani perjanjian perkongsian, sediakan akaun anda dan terima sampel produk, spesifikasi serta terma yang dipersetujui.'
+    - title: 'Langkah 4: Pensampelan & Pengeluaran'
+      description: 'Luluskan sampel fizikal, sahkan spesifikasi dan MOQ, dan pengeluaran berjalan di bawah jenama anda.'
+cta:
+  title: 'Bincangkan Perkongsian'
+  subtitle: 'Hantar keperluan anda dan pasukan kami akan membalas dalam masa 3 hari bekerja.'
+  actions:
+    - variant: primary
+      text: Hantar keperluan anda
+      href: /contact
+    - text: Lihat produk kami
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Teruskan membaca:</strong> program rakan kongsi berkongsi satu <a href="/oem-manufacturing">enjin pembuatan OEM/ODM</a> — terma, MOQ percubaan dan penerapan ditakrifkan di sana — dan semua pengeluaran melalui <a href="/factory">kilang 12,500 m&sup2;</a>.</p>
+  </div>

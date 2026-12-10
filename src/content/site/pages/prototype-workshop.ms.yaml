@@ -1,0 +1,102 @@
+meta:
+  title: 'Bengkel Prototaip SUP — Pembinaan Papan Sampel'
+  description: 'Daripada model CAD kepada papan sampel teruji dalam masa 7–12 hari. Bengkel Prototaip kami membina, menguji dan mengesahkan sampel SUP tersuai. Mulakan projek prototaip anda hari ini.'
+  dateModified: '2026-08'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Utama'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Kami mengubah model CAD menjadi papan sampel yang boleh ditunggang dan teruji dalam masa 7–12 hari: pembikinan prototaip tiup, larian air bergelora, lelaran rel dan hidung, kemudian komitmen perkakasan pengeluaran. Acuan tersuai penuh mengambil masa 15–20 hari perkakasan di atas masa penghantaran pukal standard 25–35 hari.'
+  verified: 'September 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Bengkel Prototaip'
+  subtitle: 'Daripada model CAD kepada papan sampel teruji — dibina, dipasang dan dibuktikan'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Pembuatan papan SUP bengkel prototaip Vatrad'
+
+intro: 'Model CAD, seberapa terperinci sekalipun, tidak dapat menunjukkan bagaimana rasa sebenar sesuatu papan sehingga ia ditiup, dipijak dan didayung. Itulah sebabnya Bengkel Prototaip kami direka untuk menterjemahkan data kejuruteraan menjadi papan fizikal yang boleh ditunggang secepat dan setepat mungkin. Setiap model {SITE.name} baharu — dan setiap binaan tersuai yang ketara — melalui bengkel ini sebelum komitmen perkakasan pengeluaran dibuat.'
+
+content_html: |
+  <h2>Di mana reka bentuk menjadi kenyataan</h2>
+  <p>Bengkel ini dilengkapi untuk pembuatan serentak panel, teras drop-stitch dan rel. Pendekatan aliran kerja selari ini memendekkan masa penghantaran prototaip kepada 7–12 hari daripada pelepasan kejuruteraan. Apabila permohonan anda memerlukan penyelesaian khusus, kami boleh bergerak daripada konsep kepada pengesahan di air dalam masa kurang daripada tiga minggu.</p>
+
+  <h2>Keupayaan bengkel</h2>
+  <table>
+    <thead><tr><th>Stesen kerja</th><th>Peralatan</th><th>Tujuan</th></tr></thead>
+    <tbody>
+      <tr><td>Pemotongan panel</td><td>Pemotong fabrik CNC, perisian penyusunan, pustaka corak panel</td><td>Pemotongan tepat panel dek, lunas dan rel untuk sebarang saiz papan</td></tr>
+      <tr><td>Pemasangan teras</td><td>Meja laminasi teras drop-stitch, penggelek gam</td><td>Perekatan teras drop-stitch di antara kulit PVC dengan liputan pelekat yang rata</td></tr>
+      <tr><td>Kimpalan</td><td>Penekan kimpalan RF, stesen pengetuman udara panas, jig ujian peniupan</td><td>Kimpalan jahitan himpunan papan saiz penuh dengan injap, pemegang dan kotak sirip</td></tr>
+      <tr><td>Pemasangan &amp; penyempurnaan</td><td>Pengaplikator pad dek, meja laminasi grafik, bangku perkakasan</td><td>Penyiapan lengkap: pad dek, logo, pelekap pemegang, plag leash, kotak sirip</td></tr>
+      <tr><td>Bahagian instrumentasi</td><td>Tolok tekanan, perekod data, rig pengukuran lenturan</td><td>Pengujian sampel: kitaran peniupan, pesongan dek, pengukuran penahanan udara</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Perjalanan prototaip — langkah demi langkah</h2>
+  <ol>
+    <li><strong>Serahan kejuruteraan</strong> — Pakej reka bentuk (model 3D, laporan FEA, senarai bahan, pelan susunan panel) disemak secara rasmi oleh ketua bengkel dan jurutera projek. Sebarang kebimbangan pembuatan ditandakan dan diselesaikan sebelum pemotongan bermula.</li>
+    <li><strong>Pengeluaran panel</strong> — Papan dibina mengikut spesifikasi kejuruteraan. Panel dipotong dengan CNC, teras drop-stitch dilaminasi di antara kulit PVC, dan dek serta lunas dipasangkan dengan susunan material yang diluluskan.</li>
+    <li><strong>Kimpalan</strong> — Panel dikimpal RF menjadi bentuk papan penuh. Ruang ditiup sehingga tekanan ujian dan dibiarkan selama 24 jam untuk penstabilan awal.</li>
+    <li><strong>Pemasangan &amp; penyempurnaan</strong> — Pad dek, grafik, pemegang, plag leash dan kotak sirip dipasang. Semua kelengkapan dipasang dan disahkan berdasarkan spesifikasi.</li>
+    <li><strong>Ujian statik</strong> — Sebelum papan menyentuh air, ia menjalani: kitaran peniupan, ujian penahanan udara, pengukuran pesongan dek pada tekanan nominal, dan semakan tork perkakasan.</li>
+    <li><strong>Program ujian di air</strong> — 10 jam pengujian dalam air, diperincikan di bawah.</li>
+    <li><strong>Semakan prototaip</strong> — Mesyuarat tandatangan rasmi diadakan bersama pasukan kejuruteraan, pengeluaran dan kualiti. Sebarang perubahan reka bentuk yang diperlukan didokumenkan dan digabungkan ke dalam pelepasan pengeluaran.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Program Ujian Di Air 10 Jam — Jadual Ujian</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Semakan kestabilan — keseimbangan berdiri ketika rehat, toleransi beban sisi</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Ujian dayung — luncuran, penjejakan dan pusingan pada 3 kelajuan; keselesaan ayunan dayung</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Ujian beban penunggang — kestabilan dan lenturan pada penunggang 60 / 80 / 100 / 120 kg</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Ujian air bergelora — larian berulang merentasi gelora buritan bot; percikan hidung, pesongan rel</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Larian ketahanan — dayung berterusan dengan semakan tekanan berkala; perakodan penahanan udara</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Pemeriksaan akhir — pemeriksaan pasca-ujian jahitan, kelengkapan dan grafik; dokumentasikan penemuan</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Pembikinan prototaip tersuai untuk aplikasi unik</h2>
+  <p>Bengkel Prototaip ialah tempat kami menyelesaikan masalah yang tidak dapat ditangani oleh papan pengeluaran standard. Contoh terkini termasuk:</p>
+  <ul>
+    <li>Papan touring 14'' untuk jenama dayung ketahanan Eropah, dengan dek kargo tenggelam dan hidung diperkukuh — dijadikan prototaip, dipasang dan diuji di premis kami.</li>
+    <li>Papan yoga 10'6'' dengan dek cengkaman sepanjang papan dan ketebalan tambahan untuk kekukuhan, disahkan merentas ujian musim sewaan 4 minggu.</li>
+    <li>Papan armada label putih dengan grafik dek tersuai dan pemegang berkembar, dengan prototaip digunakan untuk mengesahkan warna, penempatan logo dan pembungkusan sebelum pelanggan membuat komitmen kontena.</li>
+  </ul>
+
+  <h2>Pasukan pembikinan prototaip kami</h2>
+  <p>Bengkel ini dikendalikan oleh lapan juruteknik pengeluaran pelbagai kemahiran, setiap seorang dilatih silang dalam sekurang-kurangnya dua daripada tiga disiplin teras (pemotongan, kimpalan, pemasangan). Ketua pasukan ialah tukang mahir dengan pengalaman 16 tahun merentas binaan tunggal tersuai hingga siri pengeluaran. Setiap prototaip diberikan seorang jurutera projek khusus yang menjadi titik hubungan tunggal untuk pelanggan sepanjang proses binaan dan ujian.</p>
+
+  <h2>Penglibatan pelanggan</h2>
+  <p>Kami menggalakkan pelanggan kami hadir pada penanda aras utama semasa binaan prototaip — terutamanya semakan pemasangan awal dan ujian di air. Maklum balas operasi anda semasa peringkat ini amat berharga untuk menala halus papan sebelum ia memasuki pengeluaran. Kami tidak membina secara terasing; kami membina secara perkongsian dengan anda.</p>
+  <p>Program ujian di air juga merupakan peluang untuk pasukan anda membiasakan diri dengan pengendalian dan keperluan penyelenggaraan papan, memastikan peralihan lancar ke pengeluaran apabila papan muktamad dihantar.</p>
+
+cta:
+  title: 'Mulakan projek prototaip anda'
+  subtitle: 'Beritahu kami tentang papan yang anda perlukan dan kami akan mencadangkan pelan pembangunan prototaip.'
+  actions:
+    - variant: primary
+      text: Hubungi pasukan pembikinan prototaip kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

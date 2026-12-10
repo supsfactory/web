@@ -1,0 +1,99 @@
+meta:
+  title: 'Pusat Kimpalan RF — Penyambungan Jahitan Dielektrik SUP | {SITE}'
+  description: 'Teknologi kimpalan frekuensi radio yang menghasilkan jahitan papan SUP kedap udara dan patuh. Pengujian pengelupasan, pengesahan penahanan udara dan spesifikasi jahitan tersuai.'
+  dateModified: '2026-08'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Utama'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Kami mengendalikan penekan RF dielektrik 15 kW yang menyambung jahitan PVC secara molekul pada setara udara panas 200–600 °C, kemudian mengesahkan setiap kimpalan: ujian pengelupasan mengikut ASTM D751, penahanan udara pada 18.0 PSI, dengan jahitan didokumenkan dan boleh dijejak mengikut unit.'
+  verified: 'September 2026'
+
+hero:
+  tagline: 'Lab 03'
+  title: 'Pusat Kimpalan RF'
+  subtitle: 'Teknologi penyambungan dielektrik untuk kimpalan yang kekal di bawah tekanan'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Proses penyambungan dielektrik kimpalan RF Vatrad'
+
+intro: 'Kebolehpercayaan papan SUP tiup bergantung pada jahitannya. Satu kimpalan lemah sahaja boleh menjejaskan keseluruhan ruang — dan di bawah kaki anda, kegagalan ruang bukan sekadar kesulitan; ia adalah bahaya keselamatan. Di {SITE.name}, kami telah melabur dalam Pusat Kimpalan Frekuensi Radio (RF) khusus yang menggabungkan penekan kimpalan dielektrik gred perindustrian dengan kawalan proses yang ketat dan pengujian pasca kimpalan. Setiap jahitan yang kami hasilkan didokumenkan, boleh dijejak dan disahkan memenuhi atau melebihi keperluan standard antarabangsa untuk kraf tiup.'
+
+content_html: |
+  <h2>Sains di sebalik jahitan</h2>
+  <p>Kimpalan RF menggunakan tenaga elektromagnet frekuensi tinggi (lazimnya 27.12 MHz) untuk menguja molekul polar dalam fabrik bersalut PVC, menjana haba dengan tepat pada antara muka material. Tidak seperti kimpalan udara panas atau baji panas, kimpalan RF mewujudkan ikatan molekul sebenar — dua lapisan fabrik menyatu menjadi satu material homogen di zon kimpalan, menghasilkan sambungan yang sama kuat dengan material asalnya.</p>
+
+  <h2>Peralatan kimpalan dan kawalan proses</h2>
+  <p>Pusat kimpalan kami dilengkapi dengan:</p>
+  <table>
+    <thead><tr><th>Mesin</th><th>Kuasa / Kapasiti</th><th>Aplikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Penekan RF dielektrik 1</td><td>15 kW, plat 2000 × 600 mm</td><td>Jahitan papan utama, sambungan jalur rel ke dek</td></tr>
+      <tr><td>Penekan RF dielektrik 2</td><td>10 kW, plat 1500 × 500 mm</td><td>Kimpalan kon hidung, tampalan pemegang, tampalan injap</td></tr>
+      <tr><td>Pengimpal RF terkawal CNC</td><td>8 kW, meja XY 2500 × 1200 mm</td><td>Jahitan rel melengkung, timbulan logo/panel, kerja tampalan tepat</td></tr>
+      <tr><td>Pengimpal baji panas automatik</td><td>Suhu boleh ubah, maks 1.2 m/min</td><td>Kaedah sandaran untuk material CSM khusus</td></tr>
+    </tbody>
+  </table>
+  <p>Setiap penekan RF dilengkapi dengan pemantauan suhu dan tekanan gelung tertutup. Parameter kimpalan — kuasa, masa tekan, masa penyejukan, tekanan elektrod — diprogram mengikut jenis material dan direkodkan dalam Sistem Pelaksanaan Pembuatan (MES) kami untuk kebolehjejakkan penuh.</p>
+
+  <h2>Ujian kualiti kimpalan — setiap jahitan, setiap papan</h2>
+  <p>Integriti kimpalan disahkan melalui protokol empat ujian wajib:</p>
+  <ol>
+    <li><strong>Pemeriksaan visual</strong> — 100 % jahitan diperiksa secara visual untuk kebakaran tembus, ketidakjajaran, pencemaran atau peleburan tidak lengkap. Ambang kadar penolakan: 0.5 % daripada meter linear.</li>
+    <li><strong>Ujian pengelupasan</strong> — Jalur selebar 25 mm dipotong daripada kupon ujian yang dikimpal bersama setiap kelompok pengeluaran. Daya pengelupasan minimum: 120 N/25 mm untuk PVC 1100 dtex.</li>
+    <li><strong>Ujian penahanan udara</strong> — Setiap papan siap diberi tekanan sehingga 18.0 PSI dan ditahan selama 24 jam. Susutan tekanan tidak boleh melebihi 0.50 PSI.</li>
+    <li><strong>Ujian kitaran terma</strong> — Kupon sampel dikitar daripada -20 °C ke +60 °C selama 50 kitaran, kemudian diuji pengelupasan semula. Kehilangan kekuatan boleh diterima: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Perbandingan Kekuatan Pengelupasan — Kimpalan RF vs Udara Panas (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Kimpalan RF</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Udara Panas</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Minimum standard</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Kimpalan RF secara konsisten mencapai 90-95 % kekuatan material asal, jauh melebihi minimum.</p>
+  </div>
+
+  <h2>Kepakaran profesional</h2>
+  <p>Pasukan kimpalan kami dipimpin oleh seorang jurutera proses kanan dengan pengalaman 11 tahun dalam kimpalan dielektrik tekstil bersalut. Setiap operator melengkapkan program pensijilan dalaman 6 bulan sebelum dibenarkan bekerja pada jahitan pengeluaran. Pensijilan semula diperlukan setiap tahun, termasuk ujian kimpalan praktikal dinilai berdasarkan standard Gred-A dalaman kami (kekuatan pengelupasan ≥ 160 N/25 mm).</p>
+
+  <h2>Penyelesaian kimpalan tersuai untuk keperluan unik</h2>
+  <p>Kami memahami bahawa satu spesifikasi kimpalan tidak sesuai untuk semua aplikasi. Pusat Kimpalan RF kami secara rutin membangunkan konfigurasi jahitan tersuai untuk pelanggan dengan keperluan khusus:</p>
+  <ul>
+    <li><strong>Tampalan pengukuhan pelbagai lapisan</strong> — untuk kawasan haus tinggi seperti jalur rel dan penutup hidung, kami membangunkan kimpalan RF pelbagai laluan yang mengintegrasikan lapisan luar tahan haus tanpa menjejaskan fleksibiliti.</li>
+    <li><strong>Jahitan papan bertekanan tinggi</strong> — untuk papan bernilai melebihi 15 PSI, kami mengesahkan geometri kimpalan pada tekanan kerja tinggi dan mendokumenkan hadnya dalam laporan ujian.</li>
+    <li><strong>Kimpalan panel pertukaran warna</strong> — panel fabrik dwiwarna (cth. dek jingga + rel kelabu) dikimpal dengan tindanan tersembunyi untuk mengekalkan estetika jenama tanpa garis sambungan ketara.</li>
+  </ul>
+
+  <h2>Komitmen kami kepada anda</h2>
+  <p>Setiap papan yang kami hantar membawa jaminan kualiti kimpalan kami: jika sebarang jahitan gagal dalam perkhidmatan normal dalam tempoh jaminan, kami membaiki atau menggantikan ruang terjejas tanpa kos, dan siasatan punca akar dijalankan untuk mengelakkan pengulangan. Ini bukan sekadar jaminan — ia adalah komitmen terhadap penambahbaikan berterusan yang didorong oleh data operasi dunia sebenar.</p>
+  <p>Apabila anda memilih {SITE.name}, anda memilih jahitan yang direkabentuk, diuji dan didokumenkan — bukan sekadar dikimpal. Itulah perbezaan antara papan yang terapung dan papan yang berprestasi.</p>
+
+cta:
+  title: 'Bincangkan keperluan kimpalan anda'
+  subtitle: 'Spesifikasi jahitan tersuai, keserasian material atau pengesahan proses.'
+  actions:
+    - variant: primary
+      text: Hubungi pasukan kimpalan kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

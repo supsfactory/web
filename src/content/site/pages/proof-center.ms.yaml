@@ -1,0 +1,169 @@
+meta:
+  title: 'Pusat Bukti — Bukti Di Sebalik Setiap Tuntutan Pembuatan'
+  description: 'Fail bukti di sebalik tuntutan iSupfactory: hubungan entiti, sijil beserta skop, senarai peralatan, kebolehjejakkan kelompok dan dokumentasi pemeriksaan.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Pusat Bukti Kilang'
+  title: 'Pusat Bukti — Semua Yang Kami Tuntut, Difailkan Di Sini'
+  subtitle: 'Satu halaman yang memetakan setiap tuntutan di laman ini kepada buktinya: entiti berdaftar di sebalik kilang, sijil beserta skop, mesin yang melakukan kerja itu, dan rekod kelompok yang kekal bagi setiap proses pengeluaran.'
+  actions:
+    - { variant: primary, text: 'Mohon Pakej Pengesahan', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Terokai Sistem Kualiti', href: '/quality' }
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Rantaian tuntutan-kepada-bukti ialah: setiap pernyataan di laman ini disokong oleh pendaftaran, sijil, mesin, dokumen atau rekod ujian — dan setiap satunya boleh disemak. iSupfactory ialah bahagian pembangunan produk dan pembuatan SUP milik Qingdao Vatrad Group Co., Ltd. (berdaftar di Qingdao sejak 2012). Loji seluas 12,500 m² ini memegang pengurusan kualiti ISO 9001:2015, pematuhan ISO 25649, dokumentasi pematuhan CE, pematuhan sosial BSCI (laporan audit atas permintaan) dan dokumentasi material REACH/RoHS bagi setiap pesanan. Setiap ruang tiup diuji pada 18.0 PSI selama 24 jam dengan penolakan automatik melebihi susutan 0.50 PSI, dan rekod kelompok disimpan di bawah kebolehjejakkan ERP 10 tahun. Jejak kertas diterbitkan atau boleh dikongsi, dan kilang itu sendiri terbuka untuk audit.'
+  verified: 'September 2026'
+
+entities:
+  tagline: 'Siapa Di Sebalik Kilang'
+  title: 'Satu Operasi Pembuatan, Satu Entiti Undang-undang'
+  subtitle: 'Bahagian jualan, bahagian pembuatan dan entiti undang-undang semuanya kembali kepada satu operasi yang boleh anda sahkan daripada laman web hingga daftar syarikat.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — laman web awam'
+      desc: 'Lini produk OEM/ODM SUP dan label peribadi beserta dokumentasi awamnya: katalog, panduan MOQ, halaman sistem kualiti dan kajian kes. Nama yang anda rundingkan ialah nama yang anda periksa.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Halaman entiti laman'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — bahagian pembuatan'
+      desc: 'Bahagian pembuatan marin di sebalik loji ini: papan SUP, bot tiup dan RIB dikeluarkan di premis Qingdao yang sama. Dokumentasi produk dan kualiti dikeluarkan di bawah nama ini.'
+      link: '/factory'
+      link_label: 'Terokai kilangnya'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — entiti undang-undang'
+      desc: 'Pengeluar berdaftar (sejak 2012) yang mengendalikan loji seluas 12,500 m² di Zon Pembangunan Ekonomi Laixi, Qingdao. Butiran pendaftaran, lesen perdagangan eksport dan rekod audit dikongsi di bawah NDA atau semasa audit.'
+      link: '/oem-trust-assurance'
+      link_label: 'Lihat kajian kes pengesahan'
+
+proof_stats:
+  - value: '12,500 m²'
+    label: 'Satu lantai kilang'
+    detail: '4 bengkel khusus, terbuka untuk audit'
+  - value: '350+'
+    label: 'Pekerja di lokasi'
+    detail: '25+ jurutera dalam R&D, material dan QC'
+  - value: '120,000+'
+    label: 'Papan setiap tahun'
+    detail: '~10,000 papan/bulan pada 4 barisan automatik'
+  - value: '50+'
+    label: 'Negara dilayani'
+    detail: 'Eropah, Amerika, APAC, Timur Tengah'
+  - value: '7-stage'
+    label: 'Sistem gerbang pemeriksaan'
+    detail: 'Nod 01–07, direkodkan mengikut nombor siri'
+  - value: '10 years'
+    label: 'Kebolehjejakkan kelompok ERP'
+    detail: 'Rekod kelompok disimpan dan dipautkan mengikut lot'
+
+certifications:
+  tagline: 'Sijil & Skop'
+  title: 'Apa Yang Kami Pegang, Apa Yang Diliputi, Bagaimana Ia Disahkan'
+  subtitle: 'Senarai yang diterbitkan — bukan sekadar "tersedia atas permintaan sahaja". Nombor sijil dan rekod audit disediakan atas permintaan atau semasa audit.'
+  headers:
+    certificate: 'Sijil / standard'
+    scope: 'Liputan'
+    verify: 'Cara mengesahkan'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Pengurusan kualiti untuk reka bentuk dan pengeluaran SUP'
+      verify: 'Nombor sijil dan rekod audit atas permintaan atau semasa audit'
+    - certificate: 'ISO 25649'
+      scope: 'Keselamatan kraf tiup dan pematuhan struktur (Eropah)'
+      verify: 'Dokumentasi pematuhan mengikut keluarga produk'
+    - certificate: 'CE'
+      scope: 'Pematuhan EU untuk produk SUP tiup'
+      verify: 'Dokumentasi CE disertakan bersama pesanan'
+    - certificate: 'BSCI'
+      scope: 'Pematuhan sosial untuk premis dan tenaga kerja'
+      verify: 'Laporan audit tersedia atas permintaan'
+    - certificate: 'REACH & RoHS'
+      scope: 'Bahan terhad dan dokumentasi material'
+      verify: 'Dokumentasi material bersama setiap pesanan'
+    - certificate: 'Pemeriksaan pihak ketiga (pilihan)'
+      scope: 'Pemeriksaan pra-penghantaran SGS, TÜV, BV atau Intertek'
+      verify: 'ISO 2859-1 Tahap II, dijadualkan mengikut pilihan anda'
+
+evidence_gates:
+  tagline: 'Di Mana Bukti Disimpan'
+  title: 'Folder Bukti — Dibuka Untuk Pemeriksaan'
+  subtitle: 'Setiap folder ialah halaman langsung yang boleh anda semak sekarang, serta fail yang mengiringi pesanan anda.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Senarai peralatan & jentera'
+      desc: 'Pemotongan, kimpalan, laminasi, percetakan dan pemasangan serta makmal QC — mesin dengan nama, spesifikasi dan fungsi masing-masing. Minta lawatan langsung.'
+      link: '/factory/equipment'
+      link_label: 'Buka senarai peralatan'
+    - icon: P
+      icon_bg: green
+      title: 'Foto & laporan gerbang pemeriksaan'
+      desc: 'Tujuh gerbang pemeriksaan dengan foto lantai kilang dan pautan laporan dwibahasa — apa yang diperiksa, dengan kaedah mana, berdasarkan kriteria mana, direkodkan di mana.'
+      link: '/factory/process'
+      link_label: 'Buka gerbang pemeriksaan'
+    - icon: Q
+      icon_bg: orange
+      title: 'Makmal QC & prosedur ujian'
+      desc: 'Mesin ujian tegangan sejagat (ASTM D751), mesin ujian pengelupasan jahitan (ISO 6185), rig penahanan udara dan kebuk luluhawa xenon-arc — mesin yang mengesahkan fabrik dan ruang.'
+      link: '/factory/quality-lab'
+      link_label: 'Buka makmalnya'
+    - icon: T
+      icon_bg: purple
+      title: 'Sampel kebolehjejakkan & kuarantin'
+      desc: 'Rantaian sebenar daripada gulungan mentah kepada papan terhantar, aliran kuarantin 7 langkah untuk stok tidak menepati, dan matriks kecacatan yang menentukan pelupusan.'
+      link: '/factory/quality-inspection'
+      link_label: 'Buka fail kebolehjejakkan'
+
+traceability:
+  tagline: 'Satu Kelompok, Diikuti Daripada Gulungan Ke Papan'
+  title: 'Bagaimana Rupa Kebolehjejakkan Sebenarnya'
+  body: |
+    Setiap kelompok dikeluarkan **kod lot ERP 10 tahun**. Rantaian yang direkodkan di bawah satu lot:
+
+    - **Gulungan masuk** — sijil material, nombor gulungan, kelompok fabrik diuji (tegangan, koyakan, jahitan)
+    - **Pemotongan** — kerja penyusunan CNC vs fail reka bentuk, peratusan sisa direkodkan
+    - **Kimpalan & laminasi** — barisan, operator, parameter mesin mengikut ruang
+    - **Pemasangan** — nombor siri papan, jenis injap, lot pad dek
+    - **Ujian** — penahanan 18.0 PSI × 24 jam mengikut ruang, penolakan automatik melebihi susutan 0.50 PSI
+    - **Pelepasan** — senarai semak 100 titik mengikut papan, tandatangan Pengarah QA mengikut kelompok
+    - **Seterusnya** — Sijil Pematuhan bersama penghantaran; hak audit dikekalkan dalam kontrak
+
+    Minta rekod QC sampel sebelum pesanan pertama anda — formatnya sama dengan yang anda terima bersama penghantaran anda.
+
+faqs:
+  tagline: 'FAQ'
+  title: 'Soalan Bukti Yang Ditanya Pembeli'
+  items:
+    - q: 'Adakah halaman ini untuk pengesahan sahaja, dan bukan menggantikan usaha wajar?'
+      a: 'Betul — halaman ini menunjukkan di mana setiap tuntutan boleh disahkan: pendaftaran entiti, sijil, mesin, rekod dan loji yang terbuka untuk audit. Langkah usaha wajar biasa anda (semakan pendaftaran, audit, pemeriksaan pihak ketiga) masih terpakai dan dialu-alukan.'
+    - q: 'Entiti mana yang patut muncul pada dokumentasi pesanan saya?'
+      a: 'Pesanan dibuat dengan Qingdao Vatrad Group Co., Ltd., yang beroperasi sebagai Vatrad (bahagian pembuatan), dengan iSupfactory sebagai lini produk SUP. Dokumen kontrak ditandatangani oleh VP Jualan, Ketua Jurutera dan Pengarah QA.'
+    - q: 'Bolehkah saya mendapatkan salinan sijil sebelum memesan?'
+      a: 'Ya — nombor sijil dan rekod audit disediakan atas permintaan atau semasa audit. Senarainya diterbitkan, bukan sekadar "tersedia atas permintaan sahaja".'
+    - q: 'Bagaimana saya mengesahkan rekod ujian kelompok sendiri?'
+      a: 'Setiap ruang diuji pada 18.0 PSI selama 24 jam dengan penolakan automatik melebihi susutan 0.50 PSI; log ujian dipautkan pada nombor siri dan dihantar bersama Sijil Pematuhan mengikut kelompok. Pemeriksaan pra-penghantaran SGS, TÜV, BV atau Intertek mengikut ISO 2859-1 Tahap II boleh dijadualkan mengikut pilihan anda.'
+    - q: 'Adakah sijil itu meliputi aksesori juga?'
+      a: 'Dokumentasi material REACH/RoHS terpakai pada papan dan aksesori yang dibekalkan dalam pesanan yang sama, dan senarai semak QC meliputi set lengkap — papan, dayung, pam, leash dan beg.'
+    - q: 'Apa yang berlaku kepada bukti selepas pesanan?'
+      a: 'Kebolehjejakkan kelompok ERP disimpan selama 10 tahun. SOP QMS dan standard pemeriksaan kekal boleh dimuat turun, dan pembeli mengekalkan hak audit semasa pengeluaran mengikut kontrak.'
+
+cta:
+  title: 'Sahkan Dahulu — Kemudian Bincang Spesifikasi'
+  subtitle: 'Minta pakej pendaftaran, salinan sijil atau slot audit. Pengesahan dahulu; perbincangan pesanan menyusul. Menghantar pertanyaan tidak mengikat anda pada sebarang pesanan.'
+  button_text: 'Mohon Pakej Pengesahan'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Identiti Jenama
+      href: /about/identity
+    - text: Senarai Semak Audit Kilang
+      href: /factory-audit-checklist

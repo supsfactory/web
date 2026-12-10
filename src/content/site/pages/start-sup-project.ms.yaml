@@ -1,0 +1,114 @@
+meta:
+  title: 'Mulakan Projek SUP Anda — Daripada Ringkasan hingga Papan Dihantar | iSupfactory'
+  description: 'Mulakan projek SUP tersuai anda: hantar ringkasan projek, dapatkan perlindungan NDA, terima sampel dalam 7–12 hari, luluskan dan skalakan kepada pengeluaran. Langkah demi langkah dengan garis masa.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Mulakan Di Sini'
+  title: 'Mulakan Projek SUP Anda'
+  subtitle: 'Sama ada anda melancarkan jenama baharu, mengembangkan barisan produk, atau memperoleh papan berjenama untuk operasi anda — setiap projek bermula dengan cara yang sama: ringkasan projek, NDA, sampel dan laluan jelas kepada pengeluaran. Inilah yang berlaku selepas anda klik "Mulakan".'
+  actions:
+    - variant: primary
+      text: Mulakan Ringkasan Projek Anda
+      href: /contact#project-brief
+    - text: Lihat cara proses berfungsi
+      href: /how-it-works
+
+answer:
+  label: 'Apa yang berlaku seterusnya'
+  text: 'Selepas anda menghantar ringkasan projek, anda menerima balasan dalam masa satu hari bekerja. NDA tersedia sebelum anda berkongsi sebarang butiran proprietari. Kejuruteraan menyemak ringkasan anda dan memulangkan sebut harga berperincian dengan MOQ, yuran sampel dan garis masa pintu demi pintu — lazimnya 7–12 hari untuk sampel dan 6–8 minggu untuk pengeluaran pertama daripada PO disahkan. Yuran sampel dikreditkan ke pesanan pengeluaran anda. Tiada komitmen sehingga anda menandatangani.'
+  verified: 'September 2026'
+
+process_steps:
+  tagline: Proses
+  title: 'Daripada Ringkasan hingga Papan Dihantar — Lima Langkah'
+  subtitle: 'Setiap langkah mempunyai garis masa ditetapkan, hasil terdokumen dan titik semak terus/batal. Anda meneruskan hanya apabila anda sedia.'
+  steps:
+    - step: 'Langkah 1'
+      title: 'Hantar Ringkasan Projek Anda'
+      desc: 'Ceritakan tentang papan anda — spesifikasi sasaran, volum, keperluan pematuhan dan garis masa. Ringkasan mengambil masa 5–10 minit. Jika anda tidak pasti tentang setiap butiran, kongsi apa yang ada dan kami akan memandu selebihnya. NDA tersedia sebelum anda berkongsi reka bentuk proprietari.'
+    - step: 'Langkah 2'
+      title: 'NDA & Semakan Kebolehlaksanaan (1–5 Hari)'
+      desc: 'Kami menandatangani NDA jika diminta, kemudian kejuruteraan menyemak ringkasan anda terhadap keupayaan pembuatan, ketersediaan material dan skop pematuhan. Anda menerima sebut harga berperincian dengan pengiraan MOQ, yuran sampel dan garis masa pintu demi pintu.'
+    - step: 'Langkah 3'
+      title: 'Sampel & Kelulusan (7–21 Hari)'
+      desc: '1–2 papan fizikal dikeluarkan mengikut spesifikasi anda. Anda menunggang dan menilai — kekakuan lambung, ketepatan grafik, pemasangan aksesori. Pelarasan direkodkan dalam BOM semakan. Sampel beku menjadi rujukan pengeluaran. Yuran sampel dikreditkan ke pengeluaran.'
+    - step: 'Langkah 4'
+      title: 'Perancangan Pra-Pengeluaran (7 Hari)'
+      desc: 'Perolehan material, persediaan perkakasan, pengesahan pembungkusan dan tempahan slot pengeluaran. Semua material diperiksa ketibaan terhadap BOM beku. Jadual pengeluaran dengan tarikh pintu QC dikeluarkan sebelum pembuatan bermula.'
+    - step: 'Langkah 5'
+      title: 'Pengeluaran, QC & Penghantaran (4–6 Minggu)'
+      desc: 'Pembuatan berjalan melalui sistem pintu pemeriksaan 7 peringkat dengan kriteria lalu/gagal pada setiap pintu. Pembungkusan gred eksport, dokumentasi pematuhan dan penyelarasan pengangkutan laut ke 50+ negara. Semakan pasca penghantaran merekodkan penambahbaikan untuk pesanan seterusnya.'
+
+collaboration_types:
+  tagline: Pilih Laluan Anda
+  title: 'Tiga Cara Bekerja dengan iSupfactory'
+  subtitle: 'Setiap projek melalui proses yang sama — yang berubah ialah skop kejuruteraan dan kedudukan pemilikan IP.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'Pembuatan OEM'
+      desc: 'Anda menyediakan reka bentuk. Kami mengeluarkan mengikut spesifikasi anda. Anda memiliki semua IP. Terbaik untuk jenama dengan geometri papan terbukti.'
+      link_label: 'Lihat butiran OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Pembangunan ODM'
+      desc: 'Anda menyediakan ringkasan. Kami membangunkan papan. Platform diadaptasi dengan penjenamaan anda. Terbaik untuk jenama yang memasuki pasaran tanpa reka bentuk dalaman.'
+      link_label: 'Lihat butiran ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Label Persendirian / Penjenamaan Bersama'
+      desc: 'Jenama anda pada platform terbukti. Tiada peringkat kejuruteraan. Serendah 5–10 unit. Terbaik untuk operator dan pengedar.'
+      link_label: 'Lihat pilihan Label Persendirian'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Apa yang Perlu Disediakan Sebelum Ringkasan Anda'
+  body: |
+    Ringkasan lengkap mempercepatkan proses. Berikut adalah yang membantu:
+
+    - **Spesifikasi papan** — Panjang, lebar, ketebalan sasaran, berat penunggang, kes penggunaan. Dimensi papan rujukan atau model pesaing adalah berguna.
+    - **Fail reka bentuk** — Karya seni vektor (AI, SVG, PDF) untuk grafik dan logo. Jika belum sedia, papan mood atau imej rujukan memadai untuk kebolehlaksanaan awal.
+    - **Volum & garis masa** — Kuantiti sasaran dan jadual bermusim. Malah julat kasar ("20–50 papan menjelang Mac") pun memadai untuk bermula.
+    - **Keperluan pematuhan** — Pasaran sasaran dan sebarang keperluan pensijilan khusus melebihi CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Julat bajet** — Bajet penunjuk setiap papan atau kos pendaratan sasaran membantu kami mengesyorkan platform yang betul.
+
+    **Belum sedia dengan segalanya?** Hantar apa yang ada. Kami akan memandu selebihnya.
+
+faqs:
+  tagline: FAQ
+  title: 'Memulakan Projek SUP — Soalan Lazim'
+  items:
+    - q: 'Berapakah pesanan minimum untuk bermula?'
+      a: 'Titik masuk berperingkat: 1–2 sampel dahulu (7–12 hari), pesanan percubaan 20–50 papan (25–35 hari), kemudian operasi volum standard 90–100+ papan setiap konfigurasi diluluskan. Penjenamaan bersama label persendirian bermula serendah 5–10 unit tanpa peringkat pembangunan.'
+    - q: 'Berapa lama untuk mendapatkan sampel?'
+      a: 'Sampel fizikal dikeluarkan dalam 7–12 hari daripada spesifikasi dan deposit disahkan. Menggunakan platform lambung sedia ada, kitaran penuh daripada ringkasan hingga pesanan percubaan dihantar lazimnya mengambil masa 8–12 minggu. Lambung bespoke menambah 15–20 hari pembangunan acuan.'
+    - q: 'Adakah reka bentuk saya dilindungi?'
+      a: 'Ya. NDA tersedia serta-merta — sebelum anda berkongsi sebarang maklumat proprietari. Kami mengeluarkan secara eksklusif di bawah jenama pelanggan kami dan tidak pernah bersaing dengan mereka. Semua fail teknikal disimpan dalam sistem berkawalan akses dengan jejak audit.'
+    - q: 'Apa yang diminta oleh borang ringkasan projek?'
+      a: 'Ringkasan meminta jenis perniagaan anda, nama syarikat, spesifikasi papan sasaran, julat kuantiti pesanan, garis masa dan sebarang keperluan pematuhan. Ia mengambil masa kira-kira 5–10 minit. Anda boleh melampirkan fail reka bentuk (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) sehingga 10 MB. Jika anda tidak pasti tentang mana-mana medan, langkau — kami akan susuli.'
+    - q: 'Apa yang berlaku selepas saya menghantar ringkasan?'
+      a: 'Anda menerima balasan dalam masa satu hari bekerja. Kejuruteraan menyemak ringkasan anda dan memulangkan sebut harga berperincian dengan MOQ, yuran sampel dan garis masa pintu demi pintu. Tiada komitmen diperlukan sehingga anda menyemak dan menandatangani kontrak. Yuran sampel dikreditkan ke pesanan pengeluaran anda.'
+
+cta:
+  title: 'Sedia untuk Bermula?'
+  subtitle: 'Hantar ringkasan projek anda — spesifikasi papan, volum dan garis masa — dan kami akan mengesahkan kebolehlaksanaan, menghasilkan sampel dan menyampaikan jadual pengeluaran dengan QC terdokumen pada setiap langkah.'
+  actions:
+    - variant: primary
+      text: Mulakan Ringkasan Projek Anda
+      href: /contact#project-brief
+    - text: Baca panduan onboarding penuh
+      href: /oem-onboarding-guide
+    - text: Sahkan kilang & sistem kualiti
+      href: /proof-center

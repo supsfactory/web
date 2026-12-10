@@ -19987,6 +19987,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['קונפיגורציית יוגה', 'כיסוי סיפון מלא', 'צי תוכנית'],
     },
   ],
+  ms: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Pengendali Armada Sewaan',
+      region: 'Mediterranean — Sepanyol, Itali, Yunani',
+      productCategory: 'Papan SUP tiup gred sewaan (10′6″ + 11′0″)',
+      projectStage: 'Penilaian armada → Kelulusan sampel → Penghantaran berperingkat dalam 3 kelompok',
+      manufacturingScope: 'Spesifikasi armada, pembinaan diperkukuh, pengeluaran berperingkat, bekalan alat ganti',
+      keyRequirements: 'Papan sewaan tahan lasak, penghantaran berperingkat merentasi stesen, kadar penggantian awal yang lebih rendah',
+      qualityFocus: 'Pembinaan diperkukuh, ketumpatan udara, grafik armada, kelengkapan set',
+      navLabel: 'Armada Sewaan Pesisir Pantai',
+      metaTitle: 'Armada Sewaan Pesisir Pantai | 320 Papan dalam 120 Hari — iSupfactory',
+      metaDescription:
+        'Bagaimana seorang pengendali sewaan Mediterranean membina armada pesisir pantai 320 papan merentasi Sepanyol, Itali dan Yunani — tiga kelompok berperingkat dalam 120 hari, dengan pengurangan dianggarkan 20–25% dalam penggantian awal.',
+      kicker: 'Projek Sewaan Pesisir Pantai',
+      h1: 'Bagaimana Seorang Pengendali Sewaan Mediterranean Membina Armada Pesisir Pantai 320 Papan dalam 120 Hari',
+      intro: [
+        'Seorang pengendali sewaan pesisir pantai yang mengendalikan stesen di Sepanyol, Itali dan Yunani memerlukan armada tahan lasak untuk musim panas berputaran tinggi — dihantar dalam tiga kelompok, tepat pada masanya untuk pembukaan setiap stesen.',
+      ],
+      industry: 'Pengendali Armada Sewaan',
+      requirement: '320 papan sewaan dalam dua saiz — 10′6″ dan 11′0″ — merentasi stesen pesisir pantai di tiga negara, dihantar dalam tiga kelompok berperingkat dalam masa 120 hari.',
+      challenge:
+        'Putaran sewaan harian mengakis papan dengan cepat, dan kadar penggantian awal pengendali berada pada 20–25%. Stesen dibuka pada tarikh berbeza di tiga negara, jadi penghantaran sekali gus tidak praktikal — dan armada satu saiz juga tidak.',
+      solution:
+        'Dua platform sewaan tahan lasak dalam saiz yang meliputi kebanyakan penyewa, pembinaan diperkukuh untuk kegunaan berputaran tinggi, dan tiga kelompok pengeluaran dijadualkan tiba pada pembukaan setiap stesen — dengan pek alat ganti dan panduan pembaikan untuk setiap stesen.',
+      product: 'Papan SUP tiup gred sewaan — platform 10′6″ dan 11′0″ dengan rel diperkukuh dan material stabil UV, set untuk setiap stesen.',
+      process: [
+        { title: 'Penilaian armada', body: 'Pembukaan stesen dan volum puturan menetapkan dua saiz dan agihan kelompok.' },
+        { title: 'Pemilihan papan', body: 'Platform sewaan 10′6″ dan 11′0″ dipilih untuk liputan penyewa dan ketahanan.' },
+        { title: 'Pengeluaran berperingkat', body: 'Tiga kelompok dijadualkan mengikut tarikh pembukaan setiap stesen.' },
+        { title: 'Penghantaran & sokongan', body: 'Armada dihantar mengikut kelompok dengan pek alat ganti dan panduan pembaikan untuk setiap stesen.' },
+      ],
+      result:
+        'Ketiga-tiga kelompok tiba dalam masa 120 hari, tepat dengan pembukaan setiap stesen. Platform diperkukuh dijangka mengurangkan kadar penggantian awal sebanyak 20–25% (anggaran), dengan pek alat ganti meliputi pembaikan lapangan antara musim.',
+      outcome: '320 papan · 120 hari · 3 kelompok · dianggarkan −20–25% penggantian awal.',
+      metrics: [
+        { value: '320', label: 'papan dalam dua saiz' },
+        { value: '120', label: 'hari daripada pesanan hingga kelompok terakhir' },
+        { value: '3', label: 'penghantaran berperingkat, satu untuk setiap pembukaan stesen' },
+        { value: '−20–25%', label: 'kadar penggantian awal dianggarkan' },
+      ],
+      takeaways: [
+        'Kelompok berperingkat membolehkan armada tiba tepat apabila setiap stesen dibuka — tiada inventori terbiar, tiada mula lewat.',
+        'Dua saiz (10′6″ dan 11′0″) meliputi kebanyakan penyewa tanpa memecahkan armada.',
+        'Pembinaan diperkukuh ialah faktor yang menggerakkan angka penggantian awal, bukan harga semata-mata.',
+        'Pek alat ganti setiap stesen mengekalkan papan dalam perkhidmatan antara musim penuh.',
+      ],
+      customizations: [
+        'Platform sewaan 10′6″ dan 11′0″ dipadankan dengan profil penyewa',
+        'Rel diperkukuh dan material stabil UV untuk kegunaan berputaran tinggi',
+        'Grafik armada dan penomboran setiap stesen',
+        'Jadual pengeluaran tiga kelompok sejajar dengan pembukaan stesen',
+        'Pek alat ganti dan panduan pembaikan untuk setiap stesen',
+        'Pembungkusan tapak berasingan dan pengesahan penghantaran setiap kelompok',
+      ],
+      inspectionFocus: [
+        'Pengesahan pembinaan diperkukuh pada setiap papan',
+        'Penggelembungan dan ketumpatan udara pada setiap papan',
+        'Ketepatan grafik armada dan penomboran stesen',
+        'Kelengkapan aksesori dan pek alat ganti setiap stesen',
+        'Semakan pembungkusan untuk penghantaran berbilang kelompok ke tapak berasingan',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama pengendali dan lokasi stesen tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Penghantaran armada berperingkat', 'Pembinaan gred sewaan', 'Kadar penggantian lebih rendah'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Pengedar & Pemborong',
+      region: 'Eropah',
+      productCategory: 'Papan SUP tiup label peribadi (2 SKU)',
+      projectStage: 'Perancangan lini → Kelulusan sampel → Penghantaran volum 90 hari',
+      manufacturingScope: 'Penjenamaan label peribadi, pembungkusan runcit, pengeluaran volum, sokongan pesanan semula',
+      keyRequirements: 'Dua SKU terbukti di pasaran di bawah jenama pengedar sendiri, pembungkusan runcit EU, penjajaran tarikh musim',
+      qualityFocus: 'Ketepatan karya seni, kod bar dan label mengikut pasaran, kelengkapan set, ketumpatan udara',
+      navLabel: 'Label Peribadi Pengedar',
+      metaTitle: 'Label Peribadi Pengedar EU | 1,200 Papan dalam 90 Hari — iSupfactory',
+      metaDescription:
+        'Bagaimana seorang pengedar Eropah melancarkan lini SUP label peribadi 1,200 papan dalam 90 hari — dua SKU, pembungkusan runcit EU, dan pesanan semula Q4 pada spesifikasi dikunci yang sama.',
+      kicker: 'Projek Label Peribadi',
+      h1: 'Bagaimana Seorang Pengedar Eropah Melancarkan Lini SUP Label Peribadi 1,200 Papan dalam 90 Hari',
+      intro: [
+        'Seorang pengedar Eropah mahu lini SUP berjenama sendiri di rak untuk musim panas — dua SKU terbukti di pasaran, pembungkusan runcit lengkap, dan tiada hubungan kilang sendiri.',
+      ],
+      industry: 'Pengedar & Pemborong',
+      requirement: '1,200 papan berjenama merentasi dua SKU — 10′6″ all-around dan 12′6″ touring — dengan pembungkusan runcit EU, dihantar dalam 90 hari.',
+      challenge:
+        'Tetingkap rak musim panas adalah tetap, jadi kesemua 1,200 papan dan pembungkusannya mesti tiba bersama-sama tepat pada masanya. Pembungkusan label peribadi — kod bar, label, manual — mesti menepati keperluan runcit EU, dan pengedar itu tiada pengalaman dengan kilang SUP untuk diharapkan.',
+      solution:
+        'Dua platform terbukti di pasaran dipilih untuk lini runcit, karya seni label peribadi penuh dan pembungkusan runcit EU dikendalikan dalam satu program, dan pengeluaran dijadualkan supaya kedua-dua SKU dihantar bersama dalam tetingkap 90 hari — dengan spesifikasi dikunci untuk pesanan semula yang bersih.',
+      product: 'Papan SUP tiup label peribadi — 10′6″ all-around dan 12′6″ touring, dengan dayung, pam, beg galas berjenama dan kotak runcit bercetak.',
+      process: [
+        { title: 'Perancangan lini', body: 'Dua SKU dipilih — 10′6″ all-around dan 12′6″ touring — untuk liputan runcit.' },
+        { title: 'Kelulusan sampel', body: 'Karya seni, pembungkusan dan kemasan disahkan pada papan fizikal.' },
+        { title: 'Pengeluaran 90 hari', body: 'Volum dijadualkan supaya kedua-dua SKU dihantar bersama untuk tetingkap musim.' },
+        { title: 'Pesanan semula Q4', body: 'Pesanan semula dibuat pada spesifikasi dikunci yang sama.' },
+      ],
+      result:
+        'Kesemua 1,200 papan dengan pembungkusan runcit lengkap dihantar dalam masa 90 hari, tepat untuk tetingkap rak musim panas. Lini itu habis dijual dan pengedar kembali pada Q4 dengan pesanan semula pada spesifikasi dikunci yang sama.',
+      outcome: '1,200 papan · 90 hari · 2 SKU · pesanan semula Q4.',
+      metrics: [
+        { value: '1,200', label: 'papan dalam satu pelancaran' },
+        { value: '90', label: 'hari hingga penghantaran penuh' },
+        { value: '2', label: 'SKU runcit, kedua-duanya tepat untuk tetingkap' },
+        { value: 'Q4', label: 'pesanan semula pada spesifikasi yang sama' },
+      ],
+      takeaways: [
+        'Bermula dengan dua SKU terbukti mengekalkan risiko inventori rendah sambil tetap mengisi lini runcit.',
+        'Satu program yang meliputi papan, aksesori dan pembungkusan menghapuskan titik kegagalan pelancaran yang lazim.',
+        'Tarikh musim yang tetap mendikte jadual — perancangan pengeluaran mesti menganggapnya tidak boleh dirunding.',
+        'Mengunci spesifikasi semasa pelancaran menjadikan pesanan semula bersih dan konsisten.',
+      ],
+      customizations: [
+        'Platform 10′6″ all-around dan 12′6″ touring untuk lini runcit',
+        'Karya seni dek, bawah dan pembungkusan label peribadi',
+        'Dayung, pam dan beg galas berjenama untuk setiap SKU',
+        'Kotak runcit bercetak, kod bar, label dan manual pengguna untuk runcit EU',
+        'BOM dan spesifikasi dikunci untuk konsistensi pesanan semula',
+        'Penghantaran mengikut kelompok sejajar dengan tetingkap pelancaran runcit',
+      ],
+      inspectionFocus: [
+        'Ketepatan karya seni berbanding fail label peribadi diluluskan',
+        'Pengesahan kod bar, label dan manual mengikut pasaran',
+        'Kelengkapan set setiap SKU sepanjang kelompok 1,200 papan',
+        'Semakan rawak ketumpatan udara semasa pengeluaran',
+        'Pengesahan kotak dan pembungkusan setiap SKU',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama pengedar dan pelanggan runcitnya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Label peribadi', 'Lini runcit 2-SKU', 'Penghantaran tetingkap musim'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Resort & Hospitaliti',
+      region: 'Eropah / Amerika Utara',
+      productCategory: 'Papan SUP tiup all-around',
+      projectStage: 'Kelulusan sampel → Pengeluaran volum → Pembaharuan armada',
+      manufacturingScope: 'Grafik, aksesori, pembungkusan dan pengeluaran armada',
+      keyRequirements: 'Ketahanan sewaan, penyimpanan padat, penjenamaan penuh premis',
+      qualityFocus: 'Ketumpatan udara, ketepatan karya seni, kelengkapan aksesori, penandaan kotak',
+      navLabel: 'Armada SUP Resort Mewah',
+      metaTitle: 'Armada SUP Resort Mewah | 100 Papan Berjenama — iSupfactory',
+      metaDescription:
+        'Bagaimana sebuah resort mewah melengkapi program pantainya dengan 100 papan SUP berjenama — grafik tersuai, pembinaan gred sewaan dan pengurusan armada bermusim.',
+      kicker: 'Projek Resort',
+      h1: 'Bagaimana Sebuah Resort Mewah Menyeragamkan Armada SUP Berjenama 100 Papan',
+      intro: [
+        'Sebuah resort mewah mahu program pantainya terasa sebahagian daripada premis itu — papan berjenama dalam palet warna resort, cukup tahan lasak untuk kegunaan harian tetamu dan mudah disimpan antara musim.',
+      ],
+      industry: 'Resort & Hospitaliti',
+      requirement: '100 papan SUP berjenama untuk sewaan tetamu, dalam palet warna premis.',
+      challenge:
+        'Kegunaan sewaan harian menghauskan armada generik dengan cepat, dan penyimpanan luar musim adalah terhad. Resort itu memerlukan papan yang bertahan dalam kegunaan berat, disimpan secara padat dan membawa penjenamaan penuh premis.',
+      solution:
+        'Pembinaan tiup gred sewaan dengan rel diperkukuh dan material tahan UV, grafik papan penuh dalam warna resort, dan dayung serta pam berjenama sebagai sebahagian pakej armada.',
+      product: 'Papan SUP tiup tersuai — platform all-around 11′, grafik dek berjenama dan aksesori.',
+      process: [
+        { title: 'Perundingan armada', body: 'Volum tetamu, garis pantai dan panjang musim menentukan saiz armada dan campuran papan.' },
+        { title: 'Sampel berjenama', body: 'Warna dan logo diluluskan pada papan fizikal sebelum pengeluaran.' },
+        { title: 'Pengeluaran & QC', body: '100 papan dikeluarkan dengan QC berbilang titik sepanjang kelompok.' },
+        { title: 'Penghantaran & pembaharuan', body: 'Penghantaran bermusim, alat ganti dan program pembaharuan untuk musim seterusnya.' },
+      ],
+      result:
+        'Armada dilancarkan tepat pada masanya untuk musim, papan disimpan dalam satu bilik sahaja pada luar musim, dan maklum balas tetamu terhadap peralatan berjenama mendorong pengembangan armada pada tahun berikutnya.',
+      outcome: 'Pelancaran musim tepat pada masanya, armada 100% berjenama, pengembangan pada musim seterusnya.',
+      customizations: [
+        'Platform papan, saiz dan pembinaan dipilih untuk kegunaan sewaan harian',
+        'Grafik dek papan penuh dalam palet warna premis',
+        'Penjenamaan rel dan penempatan logo diluluskan pada sampel fizikal',
+        'Set dayung, pam dan aksesori berjenama untuk setiap papan',
+        'Penomboran armada dan pengekodan warna sepanjang kelompok',
+        'Konfigurasi penyimpanan padat dan skop pembaharuan bermusim',
+      ],
+      inspectionFocus: [
+        'Penggelembungan dan ketumpatan udara pada setiap papan',
+        'Keadaan injap dan rel diperkukuh',
+        'Ketepatan karya seni dan padanan warna dengan sampel diluluskan',
+        'Kelengkapan aksesori dan set setiap papan',
+        'Penandaan kotak dan label armada sebelum pelepasan penghantaran',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama resort dan aset jenamanya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Armada tetamu berjenama', 'Pembinaan gred sewaan', 'Pembaharuan bermusim'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Jenama Runcit & Luar Rumah',
+      region: 'Eropah',
+      productCategory: 'Papan SUP tiup all-around (label peribadi)',
+      projectStage: 'Kelulusan sampel → Kelompok pengesahan → Penskalaan',
+      manufacturingScope: 'Karya seni produk dan pembungkusan, pensampelan, pengeluaran, pengekalan perkakasan',
+      keyRequirements: 'Lini yang boleh dijual tanpa reka bentuk atau pengeluaran SUP dalaman',
+      qualityFocus: 'Kawalan versi karya seni, ketepatan pembungkusan, kelengkapan set',
+      navLabel: 'Pelancaran Jenama Label Peribadi',
+      metaTitle: 'Pelancaran SUP Label Peribadi | Sambungan Jenama — iSupfactory',
+      metaDescription:
+        'Bagaimana sebuah jenama luar rumah sedia ada meluaskan ke SUP dengan lini produk label peribadi — daripada logo hingga kontena pertama, dengan MOQ yang boleh diperluas.',
+      kicker: 'Projek Label Peribadi',
+      h1: 'Bagaimana Sebuah Jenama Luar Rumah Melancarkan Lini SUP Label Peribadi daripada Logo hingga Kontena Pertama',
+      intro: [
+        'Sebuah peruncit sukan dengan jenama yang mantap mahu meluaskan ke sukan dayung tanpa membina hubungan kilang — lini SUP yang boleh dijual di bawah nama sendiri.',
+      ],
+      industry: 'Jenama Runcit & Luar Rumah',
+      requirement: 'Lini SUP label peribadi — logo, warna dan pembungkusan pada platform terbukti, kelompok pertama 50 unit.',
+      challenge:
+        'Tiada pasukan reka bentuk SUP dalaman, tiada pengalaman pembuatan, dan pesanan pertama yang cukup kecil untuk menguji pasaran sebelum penskalaan.',
+      solution:
+        'Karya seni produk dan pembungkusan penuh dibangunkan daripada aset jenama, kelompok pengesahan 50 unit, kemudian penskalaan pada platform disahkan yang sama dengan perkakasan disimpan untuk jenama itu.',
+      product: 'Papan SUP tiup label peribadi — dek berjenama, dayung, pam, beg galas dan kotak bercetak.',
+      process: [
+        { title: 'Penerimaan jenama', body: 'Logo, warna dan garis panduan jenama dijadikan karya seni papan dan pembungkusan.' },
+        { title: 'Kelulusan sampel', body: 'Sampel fizikal mengesahkan kemasan, warna dan pembungkusan.' },
+        { title: 'Kelompok pengesahan', body: 'Kelompok pertama 50 unit habis dijual sebelum penskalaan.' },
+        { title: 'Penskalaan', body: 'Pengeluaran pesanan kontena pada kualiti konsisten, reka bentuk dimiliki jenama.' },
+      ],
+      result:
+        'Lini itu habis menjual kelompok pengesahannya dalam satu musim dan diskalakan kepada pesanan kontena — dengan jenama memiliki semua reka bentuk dan perkakasan.',
+      outcome: 'Disahkan dalam satu musim, diskalakan kepada pesanan kontena.',
+      customizations: [
+        'Platform papan, saiz dan warna dipetakan kepada lini jenama',
+        'Karya seni dek, bawah dan pembungkusan dibina daripada aset jenama',
+        'Dayung, pam, beg galas dan set aksesori berjenama',
+        'Kotak runcit bercetak dan susun atur label',
+        'Versi kod bar dan manual pengguna untuk pasaran sasaran',
+        'Pemilikan perkakasan dan karya seni dikekalkan untuk jenama',
+      ],
+      inspectionFocus: [
+        'Padanan versi karya seni dengan fail diluluskan',
+        'Ketepatan warna dan kemasan pada sampel fizikal',
+        'Pengesahan pembungkusan, kod bar dan manual',
+        'Kelengkapan set sepanjang kelompok pengesahan',
+        'Semakan rawak ketumpatan udara semasa pengeluaran',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama jenama dan butiran komersial tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Sambungan jenama', 'Reka bentuk pembungkusan', 'MOQ yang boleh diperluas'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Kelab Dayung & Pasukan',
+      region: 'Amerika Utara',
+      productCategory: 'Papan SUP tiup latihan',
+      projectStage: 'Kelulusan sampel → Pengeluaran armada → Pesanan semula pengembangan',
+      manufacturingScope: 'Penjenamaan kelab, pengeluaran armada, sokongan alat ganti',
+      keyRequirements: 'Penampilan pasukan seragam, belanjawan ketat, pengembangan masa hadapan yang serupa',
+      qualityFocus: 'Ketepatan karya seni, ketumpatan udara, kelengkapan set, konsistensi pesanan semula',
+      navLabel: 'Papan Pasukan Kelab',
+      metaTitle: 'Papan SUP Pasukan Kelab | Pembaharuan Armada Berjenama — iSupfactory',
+      metaDescription:
+        'Bagaimana sebuah kelab dayung mengemas kini penjenamaan dan memperbaharui armadanya dengan 25 papan latihan berjenama — grafik pasukan, sokongan alat ganti dan pesanan semula konsisten.',
+      kicker: 'Projek Kelab',
+      h1: 'Bagaimana Sebuah Kelab Dayung Menjenamakan Semula Armada Latihan 25 Papan',
+      intro: [
+        'Sebuah kelab dayung menjenamakan semula dan memerlukan peralatannya sepadan — armada pasukan bersatu untuk latihan dan regatta, tanpa stok tidak sepadan.',
+      ],
+      industry: 'Kelab Dayung & Pasukan',
+      requirement: '25 papan latihan berjenama dengan nama kelab, warna dan logo, serta alat ganti.',
+      challenge:
+        'Armada sedia ada tidak seragam dan tidak berjenama; belanjawan ketat dan pengembangan masa hadapan memerlukan stok sepadan yang serupa.',
+      solution:
+        'Penjenamaan kelab pada setiap papan, harga armada untuk volum itu, dan alat ganti serta panduan pembaikan untuk memanjangkan hayat papan.',
+      product: 'Papan SUP pasukan tersuai — bentuk latihan dengan grafik kelab, serta sirip ganti dan kit pembaikan.',
+      process: [
+        { title: 'Penerimaan kelab', body: 'Keahlian, jenis sesi dan peralatan semasa disemak.' },
+        { title: 'Pemilihan papan', body: 'Bentuk latihan dan pemula dipadankan dengan program kelab.' },
+        { title: 'Penjenamaan', body: 'Nama kelab, warna dan logo dicetak pada keseluruhan armada.' },
+        { title: 'Penghantaran & perkembangan', body: 'Armada dihantar dengan alat ganti; pesanan semula serupa untuk pengembangan.' },
+      ],
+      result:
+        'Ahli melatih pada peralatan berjenama yang seragam, dan kelab mengembangkan armada pada musim berikutnya dengan pesanan semula serupa pada kualiti yang sama.',
+      outcome: 'Armada bersatu, pesanan semula pengembangan yang serupa.',
+      customizations: [
+        'Platform latihan dan pemula dipadankan dengan program kelab',
+        'Nama kelab, warna dan logo dicetak pada keseluruhan armada',
+        'Penomboran papan dan pengumpulan saiz mengikut kumpulan latihan',
+        'Sirip ganti dan kit pembaikan sebagai aksesori armada',
+        'Spesifikasi pesanan semula dikunci untuk pengembangan masa hadapan yang serupa',
+      ],
+      inspectionFocus: [
+        'Ketepatan karya seni nama kelab, warna dan logo',
+        'Pengesahan penggelembungan dan ketumpatan udara',
+        'Kelengkapan aksesori dan kit pembaikan',
+        'Konsistensi warna sepanjang kelompok 25 papan',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama kelab dan lokasinya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Penjenamaan kelab', 'Harga armada', 'Sokongan alat ganti'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Pendidikan & Program Belia',
+      region: 'Eropah',
+      productCategory: 'Papan SUP tiup pemula & berbilang penumpang',
+      projectStage: 'Semakan program → Kelulusan sampel → Penghantaran armada',
+      manufacturingScope: 'Reka bentuk pakej, pengeluaran, alat ganti dan sokongan pembaharuan',
+      keyRequirements: 'Peralatan yang mengutamakan keselamatan, kuantiti mengikut saiz kelas, pengurusan staf terhad',
+      qualityFocus: 'Kestabilan, ketumpatan udara, kelengkapan aksesori, panduan pengguna',
+      navLabel: 'Armada Program Sekolah',
+      metaTitle: 'Program SUP Sekolah | Armada Pemula — iSupfactory',
+      metaDescription:
+        'Bagaimana sebuah sekolah melancarkan mata pelajaran pilihan sukan dayung dengan armada pemula 15 papan dan papan berbilang penumpang — peralatan yang mengutamakan keselamatan untuk pengajaran.',
+      kicker: 'Projek Sekolah',
+      h1: 'Bagaimana Sebuah Sekolah Melancarkan Armada Pemula 15 Papan untuk Pengajaran Sukan Dayung',
+      intro: [
+        'Sebuah sekolah yang melancarkan mata pelajaran pilihan sukan dayung memerlukan peralatan yang stabil dan selamat untuk pemula, bersaiz mengikut kelas, dan mudah diurus dengan staf terhad.',
+      ],
+      industry: 'Pendidikan & Program Belia',
+      requirement: 'Armada pemula mengikut saiz kelas, termasuk papan berbilang penumpang untuk pelajaran pertama.',
+      challenge:
+        'Tahap kebolehan bercampur, keperluan keselamatan ketat, kitaran perolehan sekolah dan belanjawan yang mesti meliputi kumpulan masa hadapan.',
+      solution:
+        'Papan pemula lebar berolum tinggi dan papan berbilang penumpang, harga program dipadankan dengan kuantiti kelas, dan panduan pengguna jelas untuk jurulatih.',
+      product: 'Armada SUP pemula — platform stabil dengan pembinaan diperkukuh untuk hayat program yang panjang.',
+      process: [
+        { title: 'Semakan program', body: 'Saiz kelas, kawasan air dan susunan jurulatih menentukan pakej itu.' },
+        { title: 'Pembinaan pakej', body: 'Jenis papan dan kuantiti dipadankan dengan pengajaran.' },
+        { title: 'Kelulusan sampel', body: 'Kestabilan dan pembinaan disahkan pada papan fizikal.' },
+        { title: 'Penghantaran & pembaharuan', body: 'Bekalan pukal, alat ganti dan pesanan semula untuk kumpulan baharu.' },
+      ],
+      result:
+        'Jurulatih melaporkan kemajuan sesi pertama yang lebih pantas pada platform stabil, dan program itu memperbaharui peralatan dengan pesanan semula sepadan pada tahun berikutnya.',
+      outcome: 'Lengkung pembelajaran lebih pantas, peralatan diperbaharui tahun berikutnya.',
+      customizations: [
+        'Platform pemula lebar berolum tinggi untuk sesi pertama',
+        'Papan berbilang penumpang disertakan untuk pelajaran kumpulan',
+        'Saiz papan dan kuantiti dipadankan dengan saiz kelas',
+        'Panduan pengguna jelas dan label arahan',
+        'Pembinaan diperkukuh untuk hayat program yang panjang',
+        'Spesifikasi bekalan pukal dan pesanan semula pembaharuan',
+      ],
+      inspectionFocus: [
+        'Pengesahan kestabilan dan konfigurasi dek',
+        'Penggelembungan dan ketumpatan udara pada setiap papan',
+        'Kelengkapan aksesori setiap papan dan set kelas',
+        'Ketepatan panduan pengguna dan pelabelan',
+        'Penandaan kotak dan semakan pembungkusan set kelas',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama sekolah dan wilayahnya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Armada pemula', 'Pelancaran program', 'Pesanan pembaharuan'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Pengedar & Pemborong',
+      region: 'Dua wilayah eksport',
+      productCategory: 'Papan SUP tiup julat pertengahan (6 SKU)',
+      projectStage: 'Perancangan lini → Kelulusan sampel → Bekalan berbilang pasaran',
+      manufacturingScope: 'Papan, aksesori dan pembungkusan runcit dalam satu program',
+      keyRequirements: 'Satu pemilik kualiti, penjenamaan konsisten, inventori setiap SKU dikurangkan',
+      qualityFocus: 'Ketumpatan udara, ketepatan karya seni, ketepatan kod bar dan label, padanan BOM',
+      navLabel: 'Pengembangan Lini Pengedar',
+      metaTitle: 'Pengembangan Lini SUP Pengedar | Program 6-SKU — iSupfactory',
+      metaDescription:
+        'Bagaimana seorang pengedar sukan air menambah julat SUP pertengahan pasaran penuh merentasi enam SKU — satu kilang, satu program, dieksport ke berbilang pasaran.',
+      kicker: 'Projek Pengedar',
+      h1: 'Bagaimana Seorang Pengedar Melancarkan Julat SUP 6-SKU Merentasi Dua Pasaran',
+      intro: [
+        'Seorang pengedar sukan air yang membawa kayak dan aksesori mahu julat SUP tiup sendiri — tanpa memecahkan bekalan merentasi beberapa kilang untuk papan, dayung dan pam.',
+      ],
+      industry: 'Pengedar & Pemborong',
+      requirement: 'Julat SUP pertengahan pasaran enam SKU (10′6″ hingga 12′6″ termasuk set aksesori), dengan eksport ke dua wilayah.',
+      challenge:
+        'Kilang berasingan untuk papan, dayung dan pam bermaksud penjenamaan tidak konsisten, tiga titik bekalan berasingan dan tiada pemilik kualiti tunggal untuk tuntutan jaminan.',
+      solution:
+        'Satu program meliputi papan, aksesori dan pembungkusan runcit; set aksesori dikongsi untuk mengurangkan inventori setiap SKU; dan pilihan bekalan dipadankan dengan persediaan setiap pasaran.',
+      product: 'Enam SKU runcit berjenama — platform SUP tiup dengan set lengkap dibungkus pemisah dalam kotak bercetak.',
+      process: [
+        { title: 'Perancangan lini', body: 'Lompang pasaran dan titik harga menentukan enam SKU dan kandungan bungkusan.' },
+        { title: 'Penjenamaan bersatu', body: 'Satu sistem reka bentuk digunakan pada papan, dayung, pam dan kotak.' },
+        { title: 'Harga program', body: 'Harga volum merentasi keseluruhan program, bukan setiap SKU.' },
+        { title: 'Bekalan pasaran berasingan', body: 'Terma eksport standard untuk wilayah asal, terma perkhidmatan penuh untuk pasaran kedua.' },
+      ],
+      result:
+        'Julat itu dilancarkan merentasi kedua-dua pasaran dalam satu musim; set aksesori dikongsi mengurangkan inventori pendaratan, dan isu jaminan diselesaikan melalui satu kenalan kilang.',
+      outcome: 'Pelancaran berbilang pasaran satu musim, inventori pendaratan lebih rendah, satu titik jaminan.',
+      customizations: [
+        'Enam SKU daripada 10′6″ hingga 12′6″ termasuk bungkusan set aksesori',
+        'Satu sistem reka bentuk digunakan pada papan, dayung, pam dan kotak',
+        'Set aksesori dikongsi untuk mengurangkan inventori setiap SKU',
+        'Set lengkap dibungkus pemisah dalam kotak runcit bercetak',
+        'Versi kod bar, label dan manual mengikut pasaran sasaran',
+        'Terma bekalan dan persediaan pembungkusan dipadankan dengan setiap pasaran',
+      ],
+      inspectionFocus: [
+        'Padanan BOM dengan konfigurasi setiap SKU',
+        'Ketepatan karya seni dan penjenamaan merentasi enam SKU',
+        'Ketepatan kod bar dan label mengikut pasaran',
+        'Kelengkapan set aksesori dan pembungkusan pemisah',
+        'Pengesahan ketumpatan udara sepanjang kelompok',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama pengedar dan senarai pelanggannya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Program berbilang SKU', 'Set runcit lengkap'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Jenama SUP Permulaan',
+      region: 'Amerika Utara',
+      productCategory: 'Papan SUP tiup ODM all-around',
+      projectStage: 'Konsep → Kelompok percubaan → Pesanan pelancaran',
+      manufacturingScope: 'Pembangunan ODM, grafik, pembungkusan, pengeluaran',
+      keyRequirements: 'Kelompok pertama MOQ rendah, penjajaran tarikh pelancaran, perkakasan disimpan untuk jenama',
+      qualityFocus: 'Ketumpatan udara, ketepatan karya seni, pengesahan pembungkusan',
+      navLabel: 'Pelancaran Jenama Permulaan 0→1',
+      metaTitle: 'Pelancaran Jenama SUP Permulaan | Daripada Konsep hingga Kelompok Pertama — iSupfactory',
+      metaDescription:
+        'Bagaimana sebuah permulaan SUP bergerak daripada konsep ke kelompok pertama yang habis dijual — pembangunan ODM, kelompok percubaan 10 unit, kemudian pesanan pelancaran berjenama 200 unit.',
+      kicker: 'Projek Permulaan',
+      h1: 'Daripada Konsep hingga Pelancaran 200 Papan Habis Dijual untuk Sebuah Jenama SUP Permulaan',
+      intro: [
+        'Dua pengasas dengan khalayak tetapi tanpa kilang mahu menjual papan SUP mereka sendiri — papan ODM dibangunkan mengikut spesifikasi mereka, dengan pesanan bersaiz pelancaran yang tidak menenggelamkan mereka.',
+      ],
+      industry: 'Jenama SUP Permulaan',
+      requirement: 'Pembangunan ODM pada MOQ rendah: kelompok percubaan 10 unit untuk pengesahan, kemudian 200 unit untuk pelancaran.',
+      challenge:
+        'Tiada pasukan reka bentuk, tiada pengalaman import dan pesanan pertama terlalu kecil untuk kebanyakan kilang — ditambah tarikh pelancaran terikat dengan musim hemisfera utara.',
+      solution:
+        'Pembangunan ODM daripada konsep mereka pada platform terbukti, kelompok percubaan 10 unit meliputi sampel dan pengesahan bekalan, kemudian pesanan pelancaran berjenama 200 unit dengan perkakasan disimpan untuk jenama itu.',
+      product: 'Papan SUP tiup ODM berjenama — grafik dek tersuai, pembungkusan, dan saiz kotak sedia runcit.',
+      process: [
+        { title: 'Panggilan konsep', body: 'Penunggang sasaran, titik harga dan tarikh pelancaran menetapkan platform asas.' },
+        { title: 'Kelompok percubaan', body: '10 unit membuktikan produk dan pembungkusan hujung ke hujung.' },
+        { title: 'Pesanan pelancaran', body: '200 unit dikeluarkan dengan karya seni disahkan dan spesifikasi kotak.' },
+        { title: 'Laluan penskalaan', body: 'Perkakasan disimpan untuk jenama; pesanan semula pada harga lebih baik.' },
+      ],
+      result:
+        'Kelompok pertama habis dijual dalam beberapa minggu selepas musim bermula; maklum balas daripada kelompok percubaan membetulkan isu pembungkusan sebelum pesanan besar masuk ke pengeluaran.',
+      outcome: 'Kelompok pelancaran habis dijual, pembungkusan diperbaiki sebelum penskalaan, laluan pesanan semula tersedia.',
+      customizations: [
+        'Papan ODM dibangunkan daripada konsep jenama pada platform terbukti',
+        'Grafik dek tersuai dan pembungkusan jenama',
+        'Saiz kotak sedia runcit untuk pesanan pelancaran',
+        'Set aksesori dan konfigurasi bungkusan dipadankan dengan penunggang sasaran',
+        'Perkakasan dan karya seni disimpan untuk jenama',
+        'Penjadualan pengeluaran sejajar dengan tarikh pelancaran',
+      ],
+      inspectionFocus: [
+        'Ketepatan karya seni berbanding fail diluluskan',
+        'Pengesahan ketumpatan udara pada kelompok percubaan dan pesanan pelancaran',
+        'Pengesahan pembungkusan dan kotak — termasuk pembetulan kelompok percubaan',
+        'Kelengkapan aksesori dan bungkusan',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama jenama dan butiran pelancaran tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Pembangunan ODM', 'Kelompok percubaan MOQ rendah', 'Perancangan tarikh musim'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Pengendali Armada Sewaan',
+      region: 'Amerika Utara',
+      productCategory: 'Papan SUP tiup all-around gred sewaan',
+      projectStage: 'Audit armada → Pengeluaran seragam → Pembaharuan bermusim',
+      manufacturingScope: 'Spesifikasi armada, pengeluaran, pek alat ganti, program pembaharuan',
+      keyRequirements: 'Satu papan seragam merentasi lokasi, ketahanan terhadap kegunaan sewaan kasar',
+      qualityFocus: 'Pengesahan pembinaan diperkukuh, ketumpatan udara, kelengkapan set',
+      navLabel: 'Armada Sewaan Berbilang Lokasi',
+      metaTitle: 'Pengembangan Armada Sewaan | 200 Papan, 3 Lokasi — iSupfactory',
+      metaDescription:
+        'Bagaimana seorang pengendali sewaan berbilang lokasi menggantikan stok bercampur dengan 200 papan seragam merentasi tiga lokasi — harga armada, pembaharuan bermusim dan bekalan alat ganti.',
+      kicker: 'Projek Sewaan',
+      h1: 'Menyeragamkan Armada Sewaan 200 Papan Merentasi Tiga Lokasi untuk Seorang Pengendali Armada',
+      intro: [
+        'Seorang pengendali sewaan yang mengendalikan tiga lokasi tepi air memerlukan satu armada seragam dan bukannya stok bercampur — papan yang sama di setiap lokasi, berharga untuk volum armada.',
+      ],
+      industry: 'Pengendali Armada Sewaan',
+      requirement: '200 papan gred sewaan merentasi tiga lokasi, dengan pembaharuan bermusim dan alat boleh dibaiki di lapangan.',
+      challenge:
+        'Stok bercampur yang menua merumitkan pembaikan dan penetapan harga; kegunaan sewaan kasar menuntut pembinaan diperkukuh, dan penyimpanan luar musim terbahagi kepada tiga lokasi.',
+      solution:
+        'Satu platform gred sewaan di semua lokasi dengan rel diperkukuh dan material stabil UV, harga peringkat armada pada volum 200 papan, dan pek alat ganti dengan panduan pembaikan untuk setiap lokasi.',
+      product: 'Papan SUP tiup gred sewaan — platform all-around 11′ dengan pembinaan diperkukuh dan kit pembaikan.',
+      process: [
+        { title: 'Audit armada', body: 'Volum lokasi dan carta penggunaan menentukan agihan merentasi lokasi.' },
+        { title: 'Spesifikasi seragam', body: 'Satu papan di merata tempat — pembaikan, harga dan latihan lebih mudah.' },
+        { title: 'Harga armada', body: 'Diskaun volum merentasi pesanan gabungan 200 papan.' },
+        { title: 'Alat ganti & pembaharuan', body: 'Pek alat ganti setiap lokasi, serta kitaran penggantian bermusim ditetapkan.' },
+      ],
+      result:
+        'Armada seragam mengurangkan kekeliruan pembaikan setiap lokasi, pesanan gabungan membuka harga armada, dan program 200 papan menjadi asas untuk pembaharuan bermusim.',
+      outcome: 'Operasi seragam, kos setiap unit lebih rendah, kitaran bermusim boleh diulang.',
+      customizations: [
+        'Satu platform gred sewaan di ketiga-tiga lokasi',
+        'Rel diperkukuh dan material stabil UV untuk kegunaan sewaan kasar',
+        'Agihan lokasi dan penomboran armada mengikut lokasi',
+        'Pek alat ganti setiap lokasi dengan panduan pembaikan',
+        'Kitaran penggantian bermusim ditetapkan',
+      ],
+      inspectionFocus: [
+        'Pengesahan pembinaan diperkukuh pada setiap papan',
+        'Penggelembungan dan ketumpatan udara pada setiap papan',
+        'Kelengkapan aksesori dan kit pembaikan setiap lokasi',
+        'Ketepatan penomboran armada dan pelabelan lokasi',
+        'Semakan pembungkusan untuk penghantaran lokasi berasingan',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama pengendali dan lokasi lokasinya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Armada berbilang lokasi', 'Pembinaan gred sewaan', 'Pembaharuan bermusim'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Pengedar Luar Rumah & Sukan Air',
+      region: 'Eropah',
+      productCategory: 'Papan SUP tiup touring',
+      projectStage: 'Ringkasan produk → Kelulusan sampel → Pengeluaran volum',
+      manufacturingScope: 'Semakan platform, grafik, konfigurasi aksesori, pembungkusan runcit dan pengeluaran',
+      keyRequirements: 'Prestasi touring, grafik khusus projek, set runcit lengkap',
+      qualityFocus: 'Ketumpatan udara, ketepatan grafik, kelengkapan aksesori, penandaan kotak',
+      navLabel: 'Julat SUP Touring',
+      metaTitle: 'Pembangunan Julat SUP Touring | Pengedar Luar Rumah — iSupfactory',
+      metaDescription:
+        'Bagaimana iSupfactory menyokong julat SUP touring untuk sebuah pengedar luar rumah Eropah — semakan platform, grafik khusus projek, konfigurasi aksesori dan pembungkusan runcit.',
+      kicker: 'Projek Touring',
+      h1: 'Membangunkan Julat SUP Touring untuk Seorang Pengedar Luar Rumah Eropah',
+      intro: [
+        'Projek papan SUP tiup tersuai yang meliputi semakan platform, grafik khusus projek, konfigurasi aksesori, pembungkusan runcit dan perancangan kualiti — daripada kelulusan sampel hingga persediaan penghantaran.',
+      ],
+      industry: 'Pengedar & Pemborong',
+      requirement: 'Julat SUP touring dengan grafik khusus projek, konfigurasi aksesori dan pembungkusan runcit, dikawal daripada kelulusan sampel hingga penghantaran.',
+      challenge:
+        'Pendayung touring menjangkakan kestabilan pada kelajuan tinggi dan luncuran yang boleh diramal, jadi platform, dimensi dan volum mesti disemak sebelum pengeluaran. Grafik mesti mengambil kira rel, EVA dan kedudukan injap, dan setiap set runcit mesti tiba lengkap merentasi julat.',
+      solution:
+        'Semakan platform dan dimensi untuk prestasi touring, grafik khusus projek sejajar dengan ciri papan, konfigurasi aksesori meliputi dayung, tali leash dan beg, perancangan pembungkusan runcit serta pengeluaran volum terkawal dengan titik semakan kualiti ditetapkan.',
+      product: 'Julat papan SUP tiup touring — platform prestasi dengan grafik tersuai, set aksesori lengkap dan pembungkusan sedia runcit.',
+      process: [
+        { title: 'Semakan platform', body: 'Dimensi touring, volum dan profil rel dipadankan dengan penunggang sasaran dan pasaran.' },
+        { title: 'Spesifikasi & grafik', body: 'Spesifikasi teknikal, penjajaran grafik dan BOM kelulusan pelanggan disediakan.' },
+        { title: 'Kelulusan sampel', body: 'Pembinaan, grafik dan set disahkan pada papan fizikal.' },
+        { title: 'Pengeluaran & pemeriksaan', body: 'Pengeluaran volum dengan titik semakan kualiti, pengesahan pembungkusan dan pelepasan penghantaran.' },
+      ],
+      result:
+        'Julat itu berkembang daripada kelulusan sampel ke persediaan penghantaran di bawah dokumentasi produk, grafik, BOM dan pembungkusan terkawal — sampel diluluskan menjadi rujukan untuk pengeluaran dan pemeriksaan akhir.',
+      outcome: 'Laluan sampel-ke-pengeluaran terkawal; grafik dan pembungkusan dikunci sebelum pengeluaran.',
+      customizations: [
+        'Konfigurasi platform, dimensi dan volum touring',
+        'Grafik atas, bawah dan rel khusus projek',
+        'Susun atur pad EVA dan konfigurasi warna',
+        'Sistem sirip, susun atur bungee dan set aksesori',
+        'Beg berjenama, versi manual pengguna dan pembungkusan runcit',
+        'Penandaan kotak dan keperluan kod bar untuk pasaran sasaran',
+      ],
+      inspectionFocus: [
+        'Pengesahan penggelembungan dan ketumpatan udara',
+        'Pemeriksaan injap, rel dan jahitan',
+        'Ketepatan grafik berbanding fail diluluskan',
+        'Kelengkapan aksesori dan set',
+        'Pengesahan pembungkusan runcit, kod bar dan penandaan kotak',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama pengedar dan senarai pelanggannya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Julat SUP touring', 'Grafik tersuai', 'Pembungkusan runcit'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Peruncit Luar Rumah',
+      region: 'Amerika Utara',
+      productCategory: 'Papan SUP tiup memancing',
+      projectStage: 'Semakan konsep → Kelulusan sampel → Pengeluaran program',
+      manufacturingScope: 'Konfigurasi platform, susun atur aksesori, pembungkusan dan pengeluaran',
+      keyRequirements: 'Integrasi aksesori memancing, platform stabil, set teratur',
+      qualityFocus: 'Ketumpatan udara, penambatan aksesori, ketepatan grafik, kelengkapan set',
+      navLabel: 'Program SUP Memancing',
+      metaTitle: 'Pembangunan SUP Memancing | Susun Atur Aksesori & Set — iSupfactory',
+      metaDescription:
+        'Bagaimana iSupfactory membangunkan konfigurasi SUP memancing untuk sebuah peruncit luar rumah — susun atur aksesori, set teratur dan pembungkusan sedia runcit dalam satu program terkawal.',
+      kicker: 'Projek Memancing',
+      h1: 'Pembangunan SUP Memancing untuk Sebuah Peruncit Luar Rumah — Susun Atur Aksesori dan Konfigurasi Set',
+      intro: [
+        'Projek SUP khusus memancing: platform stabil dikonfigurasikan dengan zon aksesori memancing, set teratur dan pembungkusan sedia runcit — daripada semakan konsep hingga pengeluaran program.',
+      ],
+      industry: 'Jenama Runcit & Luar Rumah',
+      requirement: 'Konfigurasi SUP memancing dengan penambatan aksesori, set teratur dan pembungkusan runcit, daripada semakan konsep hingga pengeluaran program.',
+      challenge:
+        'Papan memancing memerlukan penambatan aksesori — pemegang rod, cincin D dan zon bakul — tanpa menjejaskan kestabilan. Set mesti kekal teratur di atas papan, dan pembungkusan mesti mempersembahkan kategori itu dengan jelas di runcit.',
+      solution:
+        'Platform lebar yang stabil dengan zon aksesori ditetapkan, penempatan cincin D dan bungee untuk kelengkapan memancing, set teratur dengan kit pembaikan, dan pembungkusan runcit dibangunkan dalam satu program terkawal.',
+      product: 'Papan SUP tiup memancing — platform stabil dengan zon aksesori memancing, set teratur dan pembungkusan sedia runcit.',
+      process: [
+        { title: 'Semakan konsep', body: 'Kegunaan sasaran, kelengkapan dibawa dan struktur set menentukan konfigurasi.' },
+        { title: 'Susun atur aksesori', body: 'Cincin D, bungee dan zon penyimpanan diletakkan pada dek.' },
+        { title: 'Kelulusan sampel', body: 'Kestabilan dan penambatan aksesori disahkan pada papan fizikal.' },
+        { title: 'Pengeluaran program', body: 'Titik semakan kualiti ditetapkan, pengesahan set dan pelepasan penghantaran.' },
+      ],
+      result:
+        'Konfigurasi disahkan pada sampel diluluskan — penambatan aksesori, struktur set dan pembungkusan semuanya sejajar sebelum pengeluaran — dan program itu dihantar dengan set disahkan.',
+      outcome: 'Susun atur aksesori dan set dikunci pada peringkat sampel; set disahkan dihantar.',
+      customizations: [
+        'Platform lebar stabil dengan zon aksesori memancing',
+        'Penempatan pemegang rod, cincin D dan bungee',
+        'Susun atur dek untuk penempatan bakul dan kelengkapan memancing',
+        'Pemilihan dayung, sirip dan tali leash untuk kegunaan memancing',
+        'Set aksesori teratur dan kit pembaikan',
+        'Pembungkusan runcit untuk kategori SUP memancing',
+        'Kod bar dan penandaan kotak untuk pasaran sasaran',
+      ],
+      inspectionFocus: [
+        'Pengesahan penambatan aksesori dan penempatan cincin D',
+        'Pengesahan penggelembungan dan ketumpatan udara',
+        'Ketepatan grafik dan susun atur dek',
+        'Kelengkapan set dan konfigurasi aksesori',
+        'Pengesahan pembungkusan runcit dan penandaan kotak',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama peruncit dan butiran salurannya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Konfigurasi memancing', 'Susun atur aksesori', 'Pengaturan set'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Sekolah & Program Sukan Air',
+      region: 'Eropah',
+      productCategory: 'Papan SUP tiup yoga',
+      projectStage: 'Semakan program → Kelulusan sampel → Penghantaran armada',
+      manufacturingScope: 'Konfigurasi platform stabil, liputan dek, pengeluaran dan pembungkusan program',
+      keyRequirements: 'Kestabilan untuk latihan kumpulan, liputan dek EVA penuh, armada konsisten',
+      qualityFocus: 'Liputan dek, ketumpatan udara, ketepatan grafik, kelengkapan set',
+      navLabel: 'Program SUP Yoga',
+      metaTitle: 'Pembangunan SUP Yoga | Program Latihan — iSupfactory',
+      metaDescription:
+        'Bagaimana iSupfactory membangunkan konfigurasi SUP yoga yang stabil untuk sebuah program latihan sukan air — liputan dek penuh dan armada program konsisten.',
+      kicker: 'Projek Yoga',
+      h1: 'Membangunkan Konfigurasi SUP Yoga yang Stabil untuk Sebuah Program Latihan Sukan Air',
+      intro: [
+        'Konfigurasi SUP yoga untuk sebuah program latihan: platform lebar berolum tinggi dengan liputan dek EVA penuh, dikeluarkan sebagai armada konsisten untuk latihan kumpulan.',
+      ],
+      industry: 'Pendidikan & Program Belia',
+      requirement: 'Konfigurasi SUP yoga yang stabil dengan liputan dek penuh untuk latihan kumpulan, dalam kuantiti program.',
+      challenge:
+        'Latihan yoga menuntut platform lebar berolum tinggi yang kekal benar-benar teguh di dalam air. Kumpulan memerlukan papan konsisten, dan jurulatih memerlukan panduan jelas serta penyimpanan mudah diurus antara sesi.',
+      solution:
+        'Platform lebar berolum tinggi dengan liputan dek EVA penuh, konfigurasi armada konsisten merentasi program, dan panduan jurulatih serta label program disertakan.',
+      product: 'Papan SUP tiup yoga — platform stabil dengan liputan pad dek penuh dan armada program konsisten.',
+      process: [
+        { title: 'Semakan program', body: 'Gaya latihan, saiz kumpulan dan penyimpanan menentukan konfigurasi.' },
+        { title: 'Konfigurasi', body: 'Platform, liputan dek dan kemasan ditetapkan merentasi armada.' },
+        { title: 'Kelulusan sampel', body: 'Kestabilan dan liputan dek disahkan pada papan fizikal.' },
+        { title: 'Penghantaran armada', body: 'Kuantiti program dikeluarkan dengan pengesahan set dan pembungkusan.' },
+      ],
+      result:
+        'Armada dihantar sebagai satu konfigurasi konsisten — setiap papan sepadan dengan sampel diluluskan dari segi kestabilan, liputan dek dan kemasan — dengan panduan disertakan untuk jurulatih.',
+      outcome: 'Armada konsisten sepadan dengan sampel diluluskan; pembungkusan program disahkan.',
+      customizations: [
+        'Platform lebar berolum tinggi untuk kestabilan berdiri',
+        'Liputan dek EVA penuh merentasi kawasan boleh guna',
+        'Susun atur dek dan penempatan tali untuk latihan',
+        'Warna dan kemasan konsisten merentasi armada',
+        'Panduan jurulatih dan label program',
+        'Konfigurasi penyimpanan dan pembungkusan program',
+      ],
+      inspectionFocus: [
+        'Pemeriksaan liputan dek dan pelekatan EVA',
+        'Pengesahan penggelembungan dan ketumpatan udara',
+        'Pengesahan kestabilan pada sampel diluluskan',
+        'Konsistensi grafik dan kemasan sepanjang kelompok',
+        'Kelengkapan set dan semakan pembungkusan program',
+      ],
+      confidentiality:
+        'Menurut perjanjian, nama program dan lokasinya tidak didedahkan. Projek ini dipersembahkan secara tanpa nama untuk melindungi kerahsiaan komersial.',
+      tags: ['Konfigurasi yoga', 'Liputan dek penuh', 'Armada program'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -20179,6 +20838,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'פרויקטי ייצור SUP אמיתיים: כיצד אתרי נופש ומלונות, מותגים, מועדונים ובתי ספר הפכו דרישות מוצר ללוחות חתירה מוגמרים יחד עם iSupfactory.',
     h1: 'פרויקטים — כיצד אנחנו מפתחים מוצרי SUP עם לקוחות',
+  },
+  ms: {
+    metaTitle: 'Projek Pembangunan SUP & Kajian Kes | iSupfactory',
+    metaDescription:
+      'Projek pembuatan SUP sebenar: bagaimana resort, jenama, kelab dan sekolah mengubah keperluan produk menjadi papan dayung siap bersama iSupfactory.',
+    h1: 'Projek — Bagaimana Kami Membangunkan Produk SUP Bersama Pelanggan',
   },
 }
 

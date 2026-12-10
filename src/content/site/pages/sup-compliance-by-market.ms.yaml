@@ -1,0 +1,100 @@
+meta:
+  title: 'Pematuhan SUP Mengikut Pasaran — Keperluan CE, REACH, RoHS, BSCI, ISO 9001 | iSupfactory'
+  description: 'Panduan pematuhan untuk papan SUP tiup mengikut pasaran: CE (EU), CPSIA (USA), AS/NZS (AU), ISO 9001, BSCI, REACH dan RoHS — skop dan dokumen setiap pasaran.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Panduan Pematuhan'
+  title: 'Pematuhan SUP Mengikut Pasaran'
+  subtitle: 'Setiap pasaran sasaran mempunyai keperluan pensijilan, pelabelan dan dokumentasi tersendiri. Panduan ini memetakan landskap pematuhan untuk papan SUP tiup merentas pasaran utama — EU, Amerika Utara, Australia dan seterusnya — supaya anda boleh menentukan skop yang betul pada masa sebut harga, bukan selepas pengeluaran.'
+
+answer:
+  label: 'Jawapan pantas'
+  text: 'Untuk EU: penandaan CE adalah wajib untuk papan yang dijual di Kawasan Ekonomi Eropah — kami mengesahkan model yang bertujuan untuk pasaran EU, skop disahkan mengikut projek. Untuk USA: peraturan CPSIA dan VOC peringkat negeri terpakai. Untuk Australia: pematuhan AS/NZS 1586. Semua pasaran: ISO 9001 (kilang), BSCI (audit sosial), REACH dan RoHS (material) adalah standard merentas pengeluaran kami tanpa mengira destinasi. Skop dan kos pematuhan diperincikan dalam sebut harga anda — tiada kejutan pasca pengeluaran.'
+  verified: 'September 2026'
+
+market_cards:
+  tagline: Keperluan Mengikut Wilayah
+  title: 'Keperluan Pematuhan Mengikut Pasaran Sasaran'
+  subtitle: 'Skop pensijilan disahkan mengikut projek semasa semakan kebolehlaksanaan. Berikut menunjukkan keperluan lazim mengikut pasaran.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Kesatuan Eropah'
+      desc: 'Penandaan CE wajib. REACH (keselamatan kimia), RoHS (bahan terhad), pensijilan kilang ISO 9001. Pengujian khusus produk mengikut arahan PPE atau kraf rekreasi seperti yang berkenaan. Pelabelan dalam bahasa rasmi negara destinasi. Audit sosial BSCI tersedia.'
+    - icon: US
+      icon_bg: green
+      title: 'Amerika Syarikat'
+      desc: 'Pematuhan CPSIA (keselamatan produk pengguna). California Prop 65 dan peraturan VOC peringkat negeri untuk pelepasan PVC dan pelekat. Tiada setara CE persekutuan. Pengujian ASTM tersedia atas permintaan. Keperluan pelabelan FTC untuk asal negara dan kandungan material.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Australia & New Zealand'
+      desc: 'AS/NZS 1586 untuk kraf air tiup. Jaminan Akta Pengguna Australia. Dokumentasi import dan penilaian kesesuaian mengikut keperluan Australian Border Force. Dokumentasi keselamatan kimia setara REACH. Audit sosial BSCI tersedia.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Global / Berbilang Pasaran'
+      desc: 'Pensijilan kilang ISO 9001:2015 (diaudit setiap tahun). Audit pematuhan sosial BSCI. Pematuhan material REACH dan RoHS merentas semua pengeluaran tanpa mengira destinasi. Kebolehjejakkan peringkat kelompok dan laporan ujian tersedia untuk mana-mana pasaran. Skop pensijilan tersuai disahkan mengikut projek.'
+
+certifications_detail:
+  heading: 'Skop Pensijilan Kami'
+  body: |
+    Pensijilan berikut dipegang atau tersedia merentas pengeluaran kami. Skop pensijilan khusus untuk projek anda disahkan semasa semakan kebolehlaksanaan dan diperincikan dalam sebut harga anda.
+
+    - **ISO 9001:2015** — Sistem pengurusan kualiti kilang, diaudit setiap tahun oleh pihak ketiga berakreditasi. Meliputi keseluruhan proses pembuatan daripada pemeriksaan material ketibaan hingga pembungkusan akhir.
+    - **Penandaan CE** — Diterapkan pada model yang bertujuan untuk pasaran EU. Pengujian dan dokumentasi mengikut arahan EU yang berkenaan. Skop disahkan mengikut projek — bukan semua model memerlukan skop CE yang sama.
+    - **BSCI** — Audit Business Social Compliance Initiative. Meliputi hak buruh, keselamatan tempat kerja, pematuhan alam sekitar dan etika perniagaan. Tersedia untuk semua pasaran.
+    - **REACH** — Peraturan keselamatan kimia EU. Semua material PVC, pelekat dan salutan adalah patuh REACH. Dokumentasi bahan dan laporan ujian tersedia setiap kelompok.
+    - **RoHS** — Arahan Restriction of Hazardous Substances. Semua aksesori elektronik (pam dengan motor, aksesori LED) adalah patuh RoHS. Material papan secara semula jadi patuh.
+
+compliance_process:
+  tagline: Cara Pematuhan Berfungsi dalam Pesanan Anda
+  title: 'Pematuhan dalam Aliran Onboarding'
+  subtitle: 'Pematuhan bukan tambahan — ia diintegrasikan ke dalam setiap pintu proses onboarding.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Pintu 1: Pengesahan Skop'
+      desc: 'Semasa pertanyaan, anda menyatakan pasaran sasaran. Kami mengesahkan pensijilan, ujian dan dokumentasi mana yang terpakai untuk produk dan destinasi khusus anda. Skop pematuhan dan sebarang kos berkaitan diperincikan dalam sebut harga.'
+    - icon: 2
+      icon_bg: green
+      title: 'Pintu 3: Pensijilan Sampel'
+      desc: 'Sampel dikeluarkan mengikut skop pematuhan disahkan. Jika pengujian makmal pihak ketiga diperlukan (CE, CPSIA, AS/NZS), kami menyelaraskan pengujian melalui makmal berakreditasi. Laporan ujian dihantar bersama sampel.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Pintu 7: Pakej Dokumentasi'
+      desc: 'Setiap pesanan pengeluaran dihantar dengan pakej dokumentasi pematuhan: sijil kesesuaian, laporan ujian, rekod kebolehjejakkan kelompok, data keselamatan material dan pematuhan pelabelan. Dokumentasi adalah khusus mengikut pasaran.'
+
+faqs:
+  tagline: FAQ
+  title: 'Pematuhan SUP — Soalan Lazim'
+  items:
+    - q: 'Adakah semua papan SUP memerlukan penandaan CE?'
+      a: 'Penandaan CE diperlukan hanya untuk papan yang dijual di Kawasan Ekonomi Eropah. Kami mengesahkan model yang bertujuan untuk pasaran EU dengan skop disahkan mengikut projek. Papan yang dihantar ke pasaran bukan EU tidak membawa penandaan CE melainkan anda memintanya secara khusus.'
+    - q: 'Adakah material anda patuh REACH dan RoHS?'
+      a: 'Ya. Semua material PVC, pelekat dan salutan adalah patuh REACH. Semua aksesori elektronik (pam dengan motor, aksesori LED) adalah patuh RoHS. Material binaan papan secara semula jadi patuh RoHS. Dokumentasi bahan dan laporan ujian tersedia setiap kelompok atas permintaan.'
+    - q: 'Bolehkah anda mengendalikan pensijilan untuk pasaran yang tidak tersenarai di sini?'
+      a: 'Ya. Kami telah menghantar ke 50+ negara dan boleh menyelaraskan pensijilan serta dokumentasi untuk kebanyakan pasaran. Beritahu kami negara destinasi anda semasa pertanyaan dan kami akan mengesahkan skop pematuhan khusus serta sebarang pengujian atau dokumentasi tambahan yang diperlukan.'
+    - q: 'Bagaimanakah kos pematuhan dikendalikan?'
+      a: 'Skop pematuhan dan sebarang kos berkaitan (pengujian makmal pihak ketiga, yuran pensijilan) diperincikan dalam sebut harga anda semasa semakan kebolehlaksanaan. Tiada caj pematuhan pasca pengeluaran. Pensijilan standard (ISO 9001, BSCI) adalah peringkat kilang dan tidak menambah kos setiap unit.'
+
+cta:
+  title: 'Nyatakan Keperluan Pematuhan Anda'
+  subtitle: 'Beritahu kami pasaran sasaran anda dan kami akan mengesahkan skop pensijilan, keperluan pengujian dan pakej dokumentasi — diperincikan dalam sebut harga anda.'
+  actions:
+    - variant: primary
+      text: Mulakan Ringkasan Projek Anda
+      href: /contact#project-brief
+    - text: Sahkan pensijilan dan sistem kualiti
+      href: /proof-center
+    - text: Proses onboarding OEM
+      href: /oem-onboarding-guide

@@ -1,0 +1,85 @@
+meta:
+  title: 'Panduan Saiz & Spesifikasi SUP — Papan Kayuh Tiup | {SITE}'
+  description: 'Dimensi, kapasiti dan kegunaan disyorkan untuk setiap papan Vatrad. Cari saiz SUP tiup yang sesuai untuk keperluan anda.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Panduan Saiz & Spesifikasi
+  subtitle: Dimensi, kapasiti dan kegunaan disyorkan untuk setiap produk Vatrad.
+
+categories:
+  inflatable: SUP tiup yang direka untuk kebolehalihan tanpa mengorbankan prestasi. Padankan saiz yang betul dengan berat dan gaya kayuhan anda.
+  sup: Papan kayuh berdiri untuk touring, yoga, kecergasan dan kayuhan rekreasi. Pilih mengikut panjang dan berat penunggang.
+  accessory: Aksesori dan peralatan keselamatan untuk melengkapi papan SUP anda. Pensaizan sejagat dengan pelbagai pilihan.
+
+table:
+  headers:
+    product: Produk
+    length: Panjang
+    width: Lebar
+    weight: Berat
+    max_load: Muatan Maks
+    best_for: Sesuai Untuk
+  rows:
+    - product: 'All-Around SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8.6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Pemula, rekreasi, kayuhan keluarga di tasik dan sungai tenang
+    - product: 'All-Around SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8.2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Penunggang lebih ringan, yoga dan rekreasi umum
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10.4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Kayuhan jarak jauh, kelajuan dan touring pesisir
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11.8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Perlumbaan dan kayuhan ekspedisi jarak jauh
+    - product: 'Surf SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7.7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Menunggang ombak dan selancar mudah dikendalikan
+    - product: 'Yoga / Fitness SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Yoga, kecergasan dan rekreasi stabil
+
+how_to_choose:
+  title: Cara Memilih Saiz yang Betul
+  cards:
+    - title: Papan SUP
+      description: Pilih panjang berdasarkan berat dan kegunaan anda. Papan lebih lebar (32"+) menawarkan kestabilan lebih tinggi. Papan lebih panjang (11-12 ft) menjejak lebih baik untuk touring. Penunggang lebih berat memerlukan papan berisipadu tinggi.
+    - title: SUP Touring
+      description: Papan lebih panjang (11–12 ft) terbaik untuk menempuh jarak dan touring. Papan lebih lebar (32"+) menawarkan kestabilan lebih tinggi. Semak kapasiti berat untuk muatan jumlah termasuk kelengkapan.
+    - title: SUP All-Around
+      description: Pilih panjang mengikut berat penunggang dan kegunaan anda. Papan all-around sesuai untuk rekreasi, kecergasan dan yoga. Papan lebih kecil lebih mudah dikendalikan.
+
+cta:
+  title: 'Layari papan mengikut saiz, atau bercakap dengan jurutera'
+  subtitle: 'Bandingkan model touring, all-around dan yoga dalam julat produk kami — atau hantar campuran penunggang anda dan kami akan mengesyorkan saiz yang betul untuk projek anda.'
+  actions:
+    - variant: primary
+      text: Layari produk SUP
+      href: /products
+    - text: Lebih banyak ilmu kayuhan
+      href: /knowledge
+    - text: Cara papan dibina
+      href: /factory/process

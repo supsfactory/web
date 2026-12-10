@@ -7761,7 +7761,274 @@ export const GUIDES_HE: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE }
+export const GUIDES_MS: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Cara Memilih Papan SUP Anda',
+    intro: [
+      'Pemilihan papan SUP tiup pertama anda bergantung pada saiz papan, lebar, pembinaan dan kandungan pakej. Inilah perkara yang penting, dalam bahasa yang mudah.',
+    ],
+    sections: [
+      {
+        title: 'Panjang dan Volum',
+        body: 'Papan yang lebih panjang (11–12 ft) meluncur lebih jauh pada setiap kayuhan dan mengekalkan laluan lebih lurus — ideal untuk touring dan kayuhan jarak jauh. Papan yang lebih pendek berpusing lebih mudah. Bagi kebanyakan penunggang, papan all-around 10′6″–11′0″ ialah titik optimum.',
+      },
+      {
+        title: 'Lebar dan Kestabilan',
+        body: 'Lebar menentukan kestabilan lebih daripada apa-apa lagi. Dek selebar 32 inci memaafkan kesilapan pemula dan cukup stabil untuk yoga; papan selebar 30 inci sesuai untuk pengayuh yang lebih ringan atau lebih berpengalaman yang mahukan kelajuan dan ketangkasan.',
+      },
+      {
+        title: 'Kualiti Pembinaan',
+        body: 'Cari teras drop-stitch PVC gred tentera yang diberi rating sekurang-kurangnya 15 PSI, laminasi PVC dua lapis dan jalur rel yang diperkukuh. Semua ini menentukan betapa kaku papan terasa dan berapa lama ia bertahan dalam penggunaan harian.',
+      },
+      {
+        title: 'Apa yang Sepatutnya Ada dalam Pakej',
+        body: 'Pakej lengkap menjimatkan wang dan kerumitan: papan, dayung boleh laras 3 bahagian, pam dua tindakan dengan tolok tekanan, tali leash bergulung, sirip, beg galas perjalanan dan set pembaikan.',
+      },
+    ],
+    faqs: [
+      { q: 'Saiz papan SUP berapakah yang saya perlukan?', a: 'Kebanyakan pemula memilih papan all-around sekitar 11′0″ × 32″ × 6″ — stabil, serba boleh dan mudah diangkut. Penunggang yang lebih berat atau pengayuh yang mahu jarak jauh patut memilih saiz lebih besar.' },
+      { q: 'Adakah papan SUP tiup sekaku papan keras?', a: 'Papan tiup drop-stitch moden pada 15–20 PSI hampir menyamai kekakuan papan keras tahap permulaan, dengan kelebihan boleh dilipat ke dalam beg galas.' },
+    ],
+    related: [
+      { label: 'Layari platform SUP kami', href: '/ms/products' },
+      { label: 'Papan tiup vs papan keras', href: '/ms/inflatable-vs-hardboard' },
+      { label: 'Pembuatan OEM', href: '/ms/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Panduan Mengayuh untuk Pemula',
+    intro: [
+      'Semua yang anda perlukan untuk sesi pertama anda di atas air: meniup, berdiri pertama kali, kayuhan asas, dan cara kekal selamat sambil membina keyakinan.',
+    ],
+    sections: [
+      {
+        title: 'Tiup Mengikut Spesifikasi, Bukan Mengikut Rasa',
+        body: 'Tiup sehingga tekanan rating (lazimnya 15 PSI) menggunakan tolok tekanan pada pam anda. Papan pada 10 PSI terasa baik di atas rumput tetapi bengkok teruk di atas air. Semak tekanan pada hari panas — matahari memanaskan udara di dalam dan menaikkan tekanan.',
+      },
+      {
+        title: 'Langkah Pertama Di Atas Papan',
+        body: 'Mulakan dari pantai atau kemasukan air cetek, berlutut dahulu, kemudian berdiri satu kaki pada satu masa di atas garis tengah. Kekalkan kaki seluas bahu, lutut lentur, dan pandang ufuk — papan anda mengikut pandangan mata anda.',
+      },
+      {
+        title: 'Kayuhan Asas',
+        body: 'Jangkau ke hadapan dengan dayung, tanam bilah sepenuhnya, dan tariknya di sepanjang papan sambil memutar batang badan anda. Tukar sisi setiap beberapa kayuhan untuk terus lurus; gunakan beberapa sapuan pada satu sisi untuk berpusing.',
+      },
+      {
+        title: 'Latih Jatuh Dahulu',
+        body: 'Jatuh ke air adalah sebahagian daripada pembelajaran. Latih naik semula di air cetek: berenang ke pemegang tengah, sepak kaki anda ke permukaan, dan tarik diri anda ke atas papan dalam satu gerakan.',
+      },
+    ],
+    faqs: [
+      { q: 'Berapa lama masa untuk mempelajari SUP?', a: 'Kebanyakan orang boleh mengayuh dengan selesa di air tenang dalam sesi pertama mereka selama satu jam. Keyakinan terhadap pusingan, angin dan jarak terbina dalam beberapa sesi.' },
+      { q: 'Adakah saya perlu cergas?', a: 'Tidak — SUP sangat sesuai untuk semua orang. Anda secara semula jadi akan membina imbangan, kekuatan teras dan stamina dengan kayuhan berkala.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Papan Tiup vs Papan Keras',
+    intro: [
+      'Setiap keluarga pembinaan ini menang dalam senario berbeza. Inilah perbandingan jujur untuk pengayuh rekreasi, kelab dan pengendali sewaan.',
+    ],
+    sections: [
+      {
+        title: 'Kebolehalihan dan Penyimpanan',
+        body: 'Papan tiup dikempiskan ke dalam beg galas yang muat dalam but kereta, RV atau almari pangsapuri — dan ia pilihan utama untuk perjalanan. Papan keras memerlukan rak bumbung, ruang penyimpanan dan pengendalian lebih berhati-hati.',
+      },
+      {
+        title: 'Kekakuan dan Prestasi',
+        body: 'Papan keras premium lebih kaku dan lebih responsif pada tahap prestasi tinggi. Pada kelajuan rekreasi, papan tiup drop-stitch yang dibina baik pada 15–20 PSI berprestasi setara dengan sebahagian kecil daripada kos penyimpanan.',
+      },
+      {
+        title: 'Ketahanan',
+        body: 'Papan PVC tiup tahan calaran dok dan hentakan pantai yang akan merekahkan cangkerang keras — sebab utama armada sewaan dan resort memilih papan tiup untuk penggunaan tetamu harian.',
+      },
+      {
+        title: 'Jumlah Kos Pemilikan',
+        body: 'Kos penghantaran, penyimpanan dan penyenggaraan papan tiup lebih rendah, dan ia tahan pengendalian lebih kasar. Bagi kebanyakan pengguna dan kebanyakan armada, papan tiup menawarkan nilai all-around yang lebih baik.',
+      },
+    ],
+    faqs: [
+      { q: 'Yang manakah lebih baik untuk pemula?', a: 'Papan tiup — stabil, memaafkan kesilapan, mudah disimpan, dan cukup tahan untuk calaran yang dicipta pemula.' },
+      { q: 'Bolehkah papan SUP tiup sepantas papan keras?', a: 'Pada kelajuan rekreasi perbezaannya kecil. Papan keras hanya jelas menang dalam perlumbaan dan senario prestasi tinggi.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Tip Keselamatan di Air',
+    intro: [
+      'Sesi yang selamat ialah sesi yang menyeronokkan. Asas ini terpakai sama untuk tasik, sungai dan kayuhan pesisir pantai.',
+    ],
+    sections: [
+      {
+        title: 'Semak Angin dan Ramalan Cuaca',
+        body: 'Angin luar pesisir ialah perangkap SUP klasik: ia menolak anda menjauhi pantai lebih pantas daripada anda boleh mengayuh balik. Semak ramalan cuaca, dan apabila ragu-ragu, kekal dalam perairan terlindung.',
+      },
+      {
+        title: 'Sentiasa Pakai Tali Leash',
+        body: 'Tali leash bergulung mengekalkan papan anda dalam jangkauan jika anda jatuh — papan ialah alat apungan anda. Pilih leash yang sepadan dengan keadaan anda: bergulung untuk air tenang, lurus untuk luncur.',
+      },
+      {
+        title: 'PFD dan Keselamatan Peribadi',
+        body: 'Pakai bantuan apungan apabila keadaan memerlukannya, atau apabila peraturan mewajibkannya. Bawa wisel, beritahu seseorang laluan dan masa pulang anda, dan pertimbangkan telefon dalam poket kalis air.',
+      },
+      {
+        title: 'Kenali Had Anda',
+        body: 'Bina pengalaman di air tenang sebelum menghadapi angin atau arus. Hormati air sejuk — ia mengurangkan kekuatan dengan pantas. Dan jangan sesekali mengayuh bersendirian di kawasan terpencil atau perairan terbuka tanpa rancangan.',
+      },
+    ],
+    faqs: [
+      { q: 'Adakah saya memerlukan jaket keselamatan pada SUP?', a: 'Keperluan berbeza mengikut negara dan laluan air. Walaupun di tempat ia pilihan, leash bersama bantuan apungan ialah garis dasar yang bertanggungjawab, dan kanak-kanak patut sentiasa memakai PFD bersaiz sesuai.' },
+      { q: 'Adakah selamat mengayuh SUP di tasik?', a: 'Ya — tasik tenang ideal untuk pembelajaran. Semak arah angin, kekal kelihatan kepada lalu lintas bot, dan elakkan laluan bot yang sibuk.' },
+    ],
+    related: [
+      { label: 'Peralatan keselamatan pada platform kami', href: '/ms/products' },
+      { label: 'Kawalan kualiti kilang', href: '/ms/quality' },
+      { label: 'Pilih papan pertama anda', href: '/ms/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Cara Memilih Kilang OEM SUP Tersuai',
+    intro: [
+      'Membeli papan dayung tiup di bawah jenama anda sendiri berpusat pada satu keputusan: kilang mana yang anda percayai dengan kelompok pertama anda. Inilah cara menilai pengeluar SUP tersuai sebelum anda menghantar PO.',
+    ],
+    sections: [
+      {
+        title: 'Mulakan dengan Pesanan Percubaan, Bukan Perbincangan MOQ',
+        body: 'Kilang yang hanya bercakap tentang kuantiti minimum adalah tanda meja perdagangan, bukan kilang sebenar. Pengeluar sebenar menawarkan minimum berperingkat — penjenamaan bersama dari 5–10 unit, kelompok pilot dari 20–50 unit, siri volum standard dari 90–100+ setiap gulungan 150 m, dan projek acuan tersuai penuh pada tahap volum. Pesan kelompok kecil dahulu: ia menguji komunikasi, disiplin spesifikasi dan kualiti sampel tanpa mempertaruhkan seluruh pelancaran anda.',
+      },
+      {
+        title: 'Semak Apa yang Benar-Benar Dilakukan Secara Dalaman',
+        body: 'Pengeluaran SUP drop-stitch mempunyai empat peringkat teras: laminasi material, kimpalan, percetakan dan pemasangan. Kilang sebenar melakukan semuanya di bawah satu bumbung dan membenarkan anda mengaudit lantai pengeluaran. Jika jurujual tidak dapat menunjukkan barisan pengeluaran kepada anda, anda berkemungkinan membeli melalui orang tengah tanpa kawalan terhadap kualiti atau masa penghantaran.',
+      },
+      {
+        title: 'Sampel Mesti Menyamai Pengeluaran Besar-besaran',
+        body: 'Sampel yang disiapkan dengan tangan mudah; pengeluaran besar-besaran yang konsisten sukar. Tanya bagaimana kilang mengawal kebolehulangan: rekod kelompok material, parameter kimpalan, dan senarai semak QC yang dijalankan pada setiap papan — bukan hanya papan yang anda luluskan.',
+      },
+      {
+        title: 'Ketahui Kos Anda Sebelum PO',
+        body: 'Dapatkan gambaran kos penuh secara bertulis: harga unit mengikut kuantiti, kos perkakasan atau acuan jika anda mahu bentuk baharu, penyediaan karya seni dan percetakan, serta pembungkusan.',
+      },
+      {
+        title: 'Minta Pemeriksaan Pihak Ketiga',
+        body: 'Kilang SUP OEM yang bereputasi menyambut baik pemeriksaan pra-penghantaran — banyak jenama menempah lawatan QC pihak ketiga bagi setiap kontena. Sahkan kilang boleh mengatur pemeriksaan pada sampel dan siri pengeluaran, dan unit yang ditolak (misalnya, papan yang kehilangan lebih 5% tekanan) disingkirkan daripada kelompok.',
+      },
+      {
+        title: 'Masa Penghantaran yang Ditepati',
+        body: 'Untuk SUP tiup, jangkakan sampel dalam 7–12 hari dan pengeluaran kelompok dalam 25–35 hari selepas PO dan deposit disahkan, ditambah masa perkakasan apabila anda memesan acuan baharu. Kilang yang memetik masa jauh lebih pendek daripada semua orang memetik daripada brosur, bukan daripada jadual sebenar.',
+      },
+    ],
+    faqs: [
+      { q: 'Apakah pesanan minimum untuk papan SUP tersuai?', a: 'Minimum berperingkat adalah standard: 1–2 unit untuk sampel, 5–10 unit untuk penjenamaan bersama, 20–50 unit untuk kelompok pilot, dan 90–100+ unit setiap gulungan 150 m untuk volum standard; projek acuan tersuai penuh berjalan pada tahap volum.' },
+      { q: 'Bolehkah saya melihat sampel sebelum pengeluaran besar-besaran?', a: 'Ya — sampel sedia dalam 7–12 hari. Kebanyakan kilang mengkreditkan kos sampel dan acuan ke arah pesanan pengeluaran pertama anda setelah ia disahkan.' },
+      { q: 'Bagaimana saya mengesahkan kilang SUP itu benar?', a: 'Minta lawatan video langsung lantai pengeluaran, semak alamat premis yang beroperasi di Qingdao atau hab pembuatan lain, dan minta dokumentasi pesanan eksport terdahulu. Pesanan percubaan ialah bukti paling muktamad.' },
+      { q: 'Apakah yang patut termasuk dalam sebut harga kilang SUP?', a: 'Harga unit setiap papan, kos perkakasan atau acuan, penyediaan karya seni, pembungkusan, terma QC dan pemeriksaan, serta terma pembayaran.' },
+    ],
+    related: [
+      { label: 'Pembuatan OEM / ODM kami', href: '/ms/oem-manufacturing' },
+      { label: 'Proses pembangunan produk SUP', href: '/ms/product-development' },
+      { label: 'Kapasiti kilang dan premis', href: '/ms/factory' },
+      { label: 'Cara kami mengawal kualiti — 7 pintu pemeriksaan', href: '/ms/quality' },
+      { label: 'Panduan MOQ & penjenamaan fleksibel (PDF)', href: '/ms/oem-moq-guide' },
+      { label: 'Sahkan kami: amanah & jaminan kilang', href: '/ms/oem-trust-assurance' },
+      { label: 'Mulakan projek SUP tersuai', href: '/ms/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'SUP Label Peribadi: Apakah yang Anda Benar-Benar Dapat Daripada Kilang',
+    intro: [
+      'Label peribadi ialah cara terpantas untuk melancarkan jenama SUP: logo anda pada platform yang terbukti, tanpa kos dan risiko mereka bentuk papan dari awal. Inilah yang sebenarnya termasuk apabila bekerja dengan pengeluar SUP tersuai.',
+    ],
+    sections: [
+      {
+        title: 'Label Peribadi Bermakna Platform yang Terbukti',
+        body: 'Anda bermula daripada platform yang sudah dibina dan diuji oleh kilang — all-around, touring, yoga, race dan banyak lagi. Kilang menerapkan penjenamaan, grafik dan trim tersuai, yang mengekalkan kos rendah dan masa penghantaran pendek. Minimum berperingkat: penjenamaan bersama dari 5–10 unit, kelompok pilot dari 20–50 unit, dan 90–100+ unit setiap gulungan 150 m untuk volum label peribadi standard.',
+      },
+      {
+        title: 'Penjenamaan Melangkaui Logo',
+        body: 'Label peribadi meliputi percetakan logo anda (digital atau skrin), skema warna tersuai, pad cengkaman EVA dipotong mengikut bentuk dengan logo anda, penjenamaan aksesori (dayung, pam, leash), reka bentuk kotak runcit malah paparan titik jualan. Hantar karya seni anda dan kilang menghasilkan bukti visual sebelum pengeluaran.',
+      },
+      {
+        title: 'Apa yang Kilang Uruskan untuk Anda',
+        body: 'Kilang SUP perkhidmatan penuh menguruskan penyediaan karya seni, sumber material, pengeluaran sampel, senarai semak QC pemasangan 100 titik, ujian tekanan dan dokumentasi eksport (invois, senarai bungkusan, sijil asal). Anda menyemak bukti dan meluluskan sampel — kilang menjalankan segala-galanya yang lain.',
+      },
+      {
+        title: 'Apa yang Anda Miliki: Jenama, Pasaran, Pelanggan',
+        body: 'Dalam susunan label peribadi, kilang membina papan dan anda memiliki jenama. Pengeluar yang bereputasi tidak menjual papan mereka sendiri secara runcit di pasaran anda dan tidak menjual reka bentuk tersuai anda kepada pihak lain. Tanya tentang eksklusiviti pasaran dalam sebut harga anda.',
+      },
+      {
+        title: 'Kos: Sampel, Acuan, Penyediaan Karya Seni',
+        body: 'Jangkakan tiga jenis caj: yuran sampel (7–12 hari untuk dihasilkan), kos perkakasan apabila acuan baharu diperlukan (minimum tahap volum), dan penyediaan karya seni untuk percetakan. Kebanyakan kilang mengkreditkan kos sampel dan acuan ke arah pesanan pengeluaran pertama anda.',
+      },
+      {
+        title: 'Daripada PO hingga Kelompok Siap',
+        body: 'Siri label peribadi yang biasa: deposit 30% memulakan pengeluaran, pengeluaran kelompok siap dalam 25–35 hari selepas PO dan deposit disahkan, dengan baki diselesaikan terhadap kelompok yang diluluskan. Belanjakan siri penuh dalam pesanan pertama anda.',
+      },
+    ],
+    faqs: [
+      { q: 'Apakah pesanan minimum untuk papan SUP label peribadi?', a: 'Penjenamaan bersama dari 5–10 unit, kelompok pilot dari 20–50 unit, dan volum label peribadi standard dari 90–100+ unit setiap gulungan 150 m; projek acuan tersuai penuh berjalan pada tahap volum.' },
+      { q: 'Bolehkah saya menghantar logo dan karya seni saya sendiri?', a: 'Ya — hantar logo dan karya seni anda; kilang menghasilkan bukti visual sebelum pengeluaran supaya anda meluluskan warna, penempatan dan kemasan.' },
+      { q: 'Adakah reka bentuk SUP tersuai saya eksklusif kepada jenama saya?', a: 'Ya, dengan terma label peribadi standard. Minta klausa eksklusiviti dalam perjanjian pembelian anda; kilang seperti kami tidak menjual semula reka bentuk berjenama anda.' },
+      { q: 'Berapa lama masa pesanan SUP label peribadi?', a: 'Sampel dihantar dalam 7–12 hari; pengeluaran kelompok siap dalam 25–35 hari selepas PO dan deposit disahkan. Belanjakan 8–12 minggu untuk siri penuh yang pertama.' },
+    ],
+    related: [
+      { label: 'Penyelesaian SUP label peribadi', href: '/ms/solutions/private-label-sup' },
+      { label: 'Layari platform yang terbukti', href: '/ms/products/all-around' },
+      { label: 'Pembuatan OEM / ODM', href: '/ms/oem-manufacturing' },
+      { label: 'Mulakan projek SUP tersuai', href: '/ms/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'Membeli Armada SUP untuk Sewaan, Resort & Kelab',
+    intro: [
+      'Pembeli armada memerlukan jawapan berbeza daripada pengguna akhir: ketahanan setiap sesi, alat ganti standard, kuantiti tahap volum dan pembekal yang menghantar musim demi musim. Inilah yang perlu dirancang sebelum memesan armada pertama anda.',
+    ],
+    sections: [
+      {
+        title: 'Gunakan Satu atau Dua Spesifikasi Standard',
+        body: 'Operasi armada bergantung pada spesifikasi yang seragam: satu saiz papan (lazimnya 10′6″–11′0″ × 32″) untuk kebanyakan tetamu, satu pakej tahan lasak, satu set alat ganti. Ia memudahkan pembaikan, latihan staf, penyimpanan dan pesanan semula. Elakkan godaan untuk membeli sepuluh model berbeza.',
+      },
+      {
+        title: 'Papan Tugasan Berat Adalah Produk Berbeza',
+        body: 'Papan sewaan menempuh berpuluh-puluh sesi setiap musim. Nyatakan lapisan PVC lebih tebal, jalur rel diperkukuh dan aksesori tugasan lebih berat berbanding papan runcit. Tanya kilang bagaimana spesifikasi armada berbeza daripada versi pengguna — kilang sebenar mempunyai kedua-duanya.',
+      },
+      {
+        title: 'Sesuaikan Kuantiti dengan Permintaan',
+        body: 'Kira saiz armada anda terhadap putaran harian dan panjang musim: 20–30 papan melayan gerai kecil, 100+ untuk resort atau kelab yang sibuk. Minta panduan kuantiti daripada kilang yang sepadan dengan corak permintaan anda.',
+      },
+      {
+        title: 'Beli Alat Ganti Bersama Armada',
+        body: 'Pesan injap ganti, set pembaikan, pam, leash dan dayung dalam PO yang sama — kosnya sedikit setiap unit sekarang dan menyusahkan untuk dicari pada pertengahan musim. Minta nisbah alat ganti yang disyorkan daripada kilang (lazimnya 5–10% daripada saiz armada untuk barang habis guna).',
+      },
+      {
+        title: 'Pesan Mengikut Musim, Bukan Semasa Musim',
+        body: 'Pengeluaran berjalan selama 25–35 hari selepas PO dan deposit disahkan. Untuk mendapatkan papan di pantai menjelang musim bunga, sahkan pesanan pada lewat musim luruh supaya pengeluaran siap sebelum musim bermula.',
+      },
+      {
+        title: 'Jenamakan Armada untuk Nilai Jual Semula',
+        body: 'Papan armada boleh memaparkan logo anda, sistem penomboran sewaan dan pengekodan warna mengikut saiz. Logo cetak skrin pada siri 200+ unit menjimatkan kos, dan armada berjenama turut berfungsi sebagai pemasaran di atas air.',
+      },
+    ],
+    faqs: [
+      { q: 'SUP apakah yang terbaik untuk armada sewaan?', a: 'Papan all-around 10′6″–11′0″ × 32″ dengan pembinaan diperkukuh ialah standard industri — stabil untuk pemula, tahan untuk penggunaan harian dan mudah disenggarakan.' },
+      { q: 'Berapa banyak papan yang diperlukan oleh operasi sewaan?', a: 'Rancang 20–30 papan untuk gerai kecil, berskala mengikut putaran: 100+ unit untuk resort dan kelab yang sibuk. Alat ganti patut bernilai 5–10% daripada saiz armada.' },
+      { q: 'Bolehkah papan armada dijenamakan dengan logo kami?', a: 'Ya — logo cetak skrin, penomboran sewaan dan dek berkod warna ialah penerapan standard, amat menjimatkan kos dari 200 unit.' },
+      { q: 'Berapa lama masa pesanan armada?', a: 'Sampel dalam 7–12 hari, pengeluaran dalam 25–35 hari selepas PO dan deposit disahkan — jadi buat pesanan armada jauh sebelum musim anda bermula.' },
+    ],
+    related: [
+      { label: 'Penyelesaian resort dan kelab', href: '/ms/solutions/resort-sup' },
+      { label: 'Kajian kes armada sewaan', href: '/ms/projects/rental-fleet-multi-site' },
+      { label: 'Platform gred armada', href: '/ms/products/all-around' },
+      { label: 'Bercakap dengan pakar projek', href: '/ms/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -9015,6 +9282,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'קניית ציי SUP להשכרה, לאתרי נופש ולמועדונים',
       intro:
         'קוני ציים צריכים תשובות שונות ממשתמשי קצה: עמידות למפגש, חלקי חילוף סטנדרטיים, כמויות ברמת נפח וספק שמספק עונה אחרי עונה.',
+    },
+  ],
+  ms: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Cara Memilih Papan SUP Anda',
+      intro:
+        'Pemilihan papan SUP tiup pertama anda bergantung pada saiz, lebar, pembinaan dan kandungan pakej. Inilah perkara yang penting, dalam bahasa yang mudah.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Panduan Mengayuh untuk Pemula',
+      intro:
+        'Semua yang anda perlukan untuk sesi pertama anda di atas air: meniup, berdiri pertama kali, kayuhan asas dan cara kekal selamat.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Papan Tiup vs Papan Keras',
+      intro:
+        'Setiap keluarga pembinaan ini menang dalam senario berbeza. Inilah perbandingan jujur untuk pengayuh, kelab dan pengendali sewaan.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Tip Keselamatan di Air',
+      intro:
+        'Sesi yang selamat ialah sesi yang menyeronokkan. Asas ini terpakai sama untuk tasik, sungai dan kayuhan pesisir pantai.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Cara Memilih Kilang OEM SUP Tersuai',
+      intro:
+        'Membeli papan tiup di bawah jenama anda berpusat pada satu keputusan: kilang mana yang anda percayai dengan kelompok pertama anda. Inilah cara menilai pengeluar sebelum anda menghantar PO.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'SUP Label Peribadi: Apakah yang Anda Benar-Benar Dapat Daripada Kilang',
+      intro:
+        'Label peribadi ialah cara terpantas untuk melancarkan jenama SUP: logo anda pada platform yang terbukti. Inilah yang sebenarnya termasuk apabila bekerja dengan pengeluar SUP tersuai.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'Membeli Armada SUP untuk Sewaan, Resort & Kelab',
+      intro:
+        'Pembeli armada memerlukan jawapan berbeza daripada pengguna akhir: ketahanan setiap sesi, alat ganti standard, kuantiti tahap volum dan pembekal yang menghantar musim demi musim.',
     },
   ],
 }

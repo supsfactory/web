@@ -774,6 +774,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 יחידות', label: 'דגימה ואישור (לפני התחייבות לנפח)' },
     float2: { value: FACTS_LOCALE.he.leadTime, label: 'זמן אספקת ייצור (לאחר PO)' },
   },
+  ms: {
+    kicker: 'Pengeluar SUP Tersuai OEM / ODM — Qingdao, China',
+    titlePre: 'Pengeluar SUP Tiup &',
+    titleAccent: 'Kilang OEM/ODM',
+    titlePost: '',
+    sub: 'Papan dayung tiup tersuai — kejuruteraan, pembikinan prototaip dan pengeluaran di kilang kami di Qingdao, China.',
+    ctaPrimary: 'Mohon Sebut Harga OEM',
+    ctaSecondary: 'Bangunkan Produk SUP Anda',
+    ctaTertiary: 'Terokai Kilang Kami',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Label Peribadi · Pembangunan Produk · Pembikinan Prototaip · Pengeluaran Besar-besaran',
+    stats: [
+      { value: '12,500 m²', label: 'Kilang sendiri — Qingdao, China' },
+      { value: '120,000+', label: 'Papan dikeluarkan setiap tahun' },
+      { value: '50+', label: 'Negara eksport yang dilayani' },
+      { value: FACTS_LOCALE.ms.ndaWindow, label: 'Tempoh tindak balas NDA' },
+    ],
+    mockupLabel: 'Platform Tandatangan',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Grafik anda · warna anda · pembungkusan anda',
+    heroNote: 'Pengeluaran terus daripada kilang · Pembangunan prototaip · Pengeluaran berkawalan kualiti · Sokongan eksport',
+    float1: { value: '1–2 unit', label: 'Sampel dan pelulusan (sebelum komitmen volum)' },
+    float2: { value: FACTS_LOCALE.ms.leadTime, label: 'Masa pengeluaran (selepas PO)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -1151,6 +1175,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'המותג שלכם, לעולם לא שלנו', body: 'אנחנו מייצרים אך ורק תחת המותגים של הלקוחות שלנו ולעולם לא מתחרים בהם בשוק כלשהו.' },
     ],
     verifyLabel: 'אמתו מי אנחנו',
+    verifyHref: '/about/identity',
+  },
+  ms: {
+    kicker: 'Pengeluar, Bukan Syarikat Perdagangan',
+    title: 'Kami Mempunyai Kilang Di Sebalik Pesanan Anda',
+    sub: 'Syarikat perdagangan menjual semula keluaran kilang lain. Kami mengendalikan premisnya. Tiada margin orang tengah, tiada gudang pihak ketiga dan tiada perantara antara pesanan anda dan lantai pengeluaran.',
+    items: [
+      { title: 'Entiti undang-undang berdaftar', body: 'Qingdao Vatrad Group Co., Ltd. ialah entiti kontrak pada setiap pesanan dan setiap dokumen eksport.' },
+      { title: 'Satu kilang, satu pasukan', body: 'Kejuruteraan, QC, penjadualan pengeluaran dan dokumentasi eksport semuanya diuruskan secara dalaman di premis Laixi, Qingdao.' },
+      { title: 'Jenama anda, bukan kami', body: 'Kami mengeluarkan secara eksklusif di bawah jenama pelanggan kami dan tidak pernah bersaing dengan mereka di mana-mana pasaran.' },
+    ],
+    verifyLabel: 'Sahkan Siapa Kami',
     verifyHref: '/about/identity',
   },
 }
@@ -1714,6 +1750,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'ה-MOQ מאושר לאחר סקירת המפרט, מכיוון שהמבנה, גודל הלוח, מבנה ה-PVC, הגרפיקה, האריזה והאביזרים משפיעים על צריכת החומר.',
   },
+  ms: {
+    kicker: 'Bukti Kilang',
+    title: 'Kilang Sebenar, Didokumenkan',
+    sub: 'Angka boleh disahkan daripada premis kami di Qingdao, China — setiap angka dipautkan ke halaman tempat ia didokumenkan.',
+    cta: 'Sahkan angka ini',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Premis pengeluaran sendiri', href: '/factory' },
+      { value: FACTS.workers, label: 'Tenaga kerja kilang, dalaman', href: '/manufacturing-capabilities' },
+      { value: '120,000+', label: 'Papan dikeluarkan setiap tahun', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Negara eksport yang dilayani', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ & Masa Penghantaran', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kawalan Kualiti', href: '/quality' },
+      { label: 'Senarai Semak Audit Kilang', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ disahkan selepas semakan spesifikasi, kerana pembinaan, saiz papan, struktur PVC, karya seni, pembungkusan dan aksesori mempengaruhi penggunaan material.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -2061,6 +2115,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'מרכז ההוכחות', body: 'תעודות, דוחות בדיקה של צד שלישי, רישומי אודיט והוכחות לפרויקטים שסופקו — הכול במקום אחד.', href: '/proof-center' },
       { title: 'אימות המפעל', body: 'הצליבו את רישומי העסק הציבוריים שלנו, את ההסמכות ואת הנחיות האימות לפני שאתם מתחייבים.', href: '/verify-factory' },
       { title: 'רשימת בדיקה לאודיט מפעל', body: 'הורידו את רשימת הבדיקה שקונים משתמשים בה בעת אודיט של מפעל לוחות SUP מתנפחים — מתקן, ציוד ותהליך.', href: '/factory-audit-checklist' },
+    ],
+  },
+  ms: {
+    kicker: 'Sahkan Kami Sebelum Anda Memesan',
+    title: 'Bukti & Pengesahan Kilang',
+    sub: 'Bukti bebas bahawa premis, peralatan, sistem kualiti dan rekod eksport kami adalah sebenar — semak dan sahkan sebelum sebarang komitmen.',
+    cta: 'Lihat bukti',
+    items: [
+      { title: 'Pusat Bukti', body: 'Sijil, laporan pemeriksaan pihak ketiga, rekod audit dan bukti projek terhantar di satu tempat.', href: '/proof-center' },
+      { title: 'Sahkan Kilang', body: 'Silang semak rekod perniagaan awam kami, pensijilan dan panduan pengesahan sebelum anda komit.', href: '/verify-factory' },
+      { title: 'Senarai Semak Audit Kilang', body: 'Muat turun senarai semak pembeli yang digunakan semasa mengaudit kilang SUP tiup — premis, peralatan dan proses.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -2832,6 +2897,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Jenama Pembuatan',
+    title: 'Dikuasakan oleh Vatrad',
+    sub: 'iSupfactory ialah bahagian pembangunan produk dan pembuatan SUP milik Qingdao Vatrad Group Co., Ltd. Premis kami seluas 12,500 m² di Laixi, Qingdao mengeluarkan produk tiup sejak 2012, dengan 25+ jurutera merentasi R&D, reka bentuk acuan, makmal material dan kejuruteraan pengeluaran — purata 7+ tahun pengalaman dalam pembuatan produk tiup, dengan dua syif pengeluaran setiap hari.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Premis pembuatan Vatrad, Qingdao, China',
+    bullets: [
+      {
+        title: 'Premis 12,500 m²',
+        body: 'Sepenuhnya dalaman — daripada PVC mentah kepada papan siap, di Laixi, Qingdao.',
+      },
+      {
+        title: 'Mengeluarkan sejak 2012',
+        body: 'Dua syif pengeluaran setiap hari merentasi SUP dan produk tiup.',
+      },
+      {
+        title: '25+ jurutera',
+        body: 'Merentasi R&D, reka bentuk acuan, makmal material dan kejuruteraan pengeluaran.',
+      },
+      {
+        title: 'Purata 7+ tahun',
+        body: 'Pengalaman pembuatan produk tiup setiap jurutera.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -2867,6 +2957,7 @@ export const strip: Localized<string[]> = {
   sl: ['OEM & ODM', 'Zasebna znamka', 'Storitev vzorcev', 'Dizajn in grafika', 'QC pri vsaki seriji', 'Izvoz po vsem svetu'],
   sr: ['OEM & ODM', 'Private label', 'Услуга узорковања', 'Дизајн и графика', 'QC при свакој серији', 'Извоз широм света'],
   he: ['OEM & ODM', 'מותג פרטי', 'שירות דגימות', 'עיצוב וגרפיקה', 'QC בכל אצווה', 'ייצוא לכל העולם'],
+  ms: ['OEM & ODM', 'Label Peribadi', 'Perkhidmatan Sampel', 'Reka Bentuk & Karya Seni', 'QC pada setiap kelompok', 'Eksport ke seluruh dunia'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -3299,6 +3390,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'שווקי ייצוא באיחוד האירופי, בארה״ב, באוסטרליה ובאסיה' },
       { value: '18 PSI / 24 h', label: 'בדיקת ניפוח ואטימות 100% בכל לוח לפני האריזה' },
       { value: 'MSL Fusion', label: 'ריתוך היתוך רב-שכבתי עם מבני drop-stitch ארוגים' },
+    ],
+  },
+  ms: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.ms.moq.standardRun}`, label: 'untuk pengeluaran volum; kelompok pilot dari 20–50 unit' },
+      { value: FACTS_LOCALE.ms.sampleTime, label: 'sampel ke meja anda selepas karya seni disahkan' },
+      { value: FACTS_LOCALE.ms.leadTime, label: 'pengeluaran kelompok selepas PO dan deposit disahkan' },
+      { value: FACTS_LOCALE.ms.annualCapacity, label: 'kapasiti tahunan dalaman di premis Qingdao' },
+      { value: FACTS.warehouseM2, label: 'premis milik sendiri — daripada PVC mentah kepada papan siap' },
+      { value: FACTS.workers, label: 'pekerja dan jurutera kilang di lokasi' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'disahkan; material mematuhi REACH/RoHS' },
+      { value: FACTS.exportCountries, label: 'pasaran eksport merentasi EU, AS, AU dan Asia' },
+      { value: '18 PSI / 24 h', label: 'ujian tiupan dan kebocoran 100% pada setiap papan sebelum pembungkusan' },
+      { value: 'MSL Fusion', label: 'kimpalan lakuran berbilang lapis dengan pembinaan drop-stitch tenunan' },
     ],
   },
 }
@@ -4405,6 +4510,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Pembuatan OEM & ODM',
+    title: 'Dua Cara Membina Produk SUP Anda',
+    sub: 'OEM apabila anda membawa spesifikasi, ODM apabila anda membawa idea — ditambah label peribadi dan bekalan volum untuk jenama yang mahu platform yang terbukti.',
+    cta: 'Mohon Sebut Harga OEM',
+    items: [
+      {
+        title: 'OEM — Bina Mengikut Spesifikasi Anda',
+        body: 'OEM (Original Equipment Manufacturing): Kami mengeluarkan mengikut spesifikasi anda yang diluluskan — lukisan, dimensi, material, pembinaan dan pembungkusan anda. Anda memiliki reka bentuk, acuan dan harta intelek.',
+        short: 'Keluarkan mengikut spesifikasi anda yang diluluskan',
+        buyerState: 'Sudah ada lukisan, spesifikasi atau papan rujukan',
+        ctaLabel: 'Bina Mengikut Spesifikasi Anda',
+      },
+      {
+        title: 'ODM — Bangunkan Papan Bersama Pasukan Kejuruteraan Kami',
+        body: 'ODM (Original Design Manufacturing): Pasukan kejuruteraan kami membangunkan struktur papan, pembinaan, grafik dan pembungkusan daripada ringkasan anda — sama ada konsep pasaran, sasaran prestasi atau adaptasi platform yang terbukti. Kilang mencadangkan reka bentuk; pembeli meluluskannya sebelum pengeluaran.',
+        short: 'Bangunkan papan bersama pasukan kejuruteraan kami',
+        buyerState: 'Ada idea produk atau kedudukan pasaran',
+        ctaLabel: 'Bangunkan Papan Daripada Ringkasan Anda',
+      },
+      {
+        title: 'Label Peribadi — Jenama Anda pada Platform yang Terbukti',
+        body: 'Label Peribadi: Jenama, grafik dan pembungkusan anda pada platform sedia ada yang disahkan — tiada pembangunan acuan, tiada perubahan struktur. Laluan terpantas daripada konsep kepada penghantaran.',
+        short: 'Jenamakan platform SUP yang terbukti dengan grafik anda',
+        buyerState: 'Perlu melancarkan produk terbukti dengan pantas, berjenama',
+        ctaLabel: 'Lancarkan pada Platform yang Terbukti',
+      },
+      {
+        title: 'Bekalan Volum — Pesanan Berulang dan Armada',
+        body: 'Pengeluaran kuantiti besar untuk pengedar, pengendali sewaan dan kumpulan resort, dengan spesifikasi dikunci, kebolehjejakkan kelompok dan pembinaan konsisten merentasi pesanan semula.',
+        short: 'Konfigurasi pakej armada yang tahan lama',
+        buyerState: 'Memperoleh peralatan sewaan, sekolah atau resort',
+        ctaLabel: 'Bina Armada SUP Komersial',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -5352,6 +5493,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Keupayaan Pembuatan',
+    title: 'Enam Keupayaan Pembuatan Dalaman',
+    sub: 'Setiap proses di bawah dijalankan secara dalaman. Tiada apa yang kritikal disubkontrakkan.',
+    items: [
+      {
+        name: 'Pemotongan CNC',
+        body: 'Mesin CNC automatik memotong PVC, Hypalon dan fabrik drop-stitch dengan ketepatan kedudukan 0.1 mm, dengan penyusunan sarang dioptimumkan komputer untuk mengawal sisa material.',
+      },
+      {
+        name: 'Kimpalan Dielektrik RF',
+        body: 'Akuan kimpalan 15 kW menghasilkan jahitan kedap udara. Jalur rel dilekatkan dengan lakuran tiga lapis untuk kekuatan tepi dan rintangan hentaman.',
+      },
+      {
+        name: 'Laminasi Teras Drop-Stitch',
+        body: 'Ribuan benang poliester dalaman mengekalkan laminat atas dan bawah selari, menghasilkan platform kaku pada 12–15 PSI. Teras dilaminasi sehingga 14 ft.',
+      },
+      {
+        name: 'Grafik Dek',
+        body: 'Percetakan digital warna penuh dan percetakan skrin berbilang warna, dihasilkan daripada fail jenama anda. Pad dek EVA dalam warna anda dengan logo tersuai, potongan dan tekstur.',
+      },
+      {
+        name: 'Pemasangan dan Peralatan',
+        body: 'Setiap papan mengikut senarai semak pemasangan 100 titik yang ditandatangani ketua barisan — perkakasan, cincin D, injap, titik tali leash dan pemasangan aksesori.',
+      },
+      {
+        name: 'Pembungkusan Eksport',
+        body: 'Dibungkus vakum, berkotak dan dibungkus gred eksport, dengan kotak runcit bercetak tersedia.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -6296,6 +6468,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'עקיבות אצווה',
         body: 'כל אצוות חומר מקבלת מספר ERP ייחודי. מפרט החומרים (BOM) של כל לוח מקושר לאצוות הספק המקורית. הרישומים נשמרים 10 שנים, בהתאם ל-CE 2013/53/EU.',
+      },
+    ],
+  },
+  ms: {
+    kicker: 'Kawalan Kualiti',
+    title: 'Bagaimana Setiap Papan Disahkan',
+    sub: 'Kualiti ialah proses terdokumen, bukan sekadar janji. Inilah yang berlaku kepada pesanan anda sebelum ia dihantar.',
+    steps: [
+      {
+        title: 'Kawalan Kualiti Material Masuk',
+        body: 'Gulungan PVC, teras drop-stitch, injap, adhesive dan perkakasan dikuarantin sehingga QC meluluskan. Fabrik menjalani ujian tegangan, perambatan koyakan dan rintangan UV sebelum sebarang kelompok memasuki barisan.',
+      },
+      {
+        title: 'Titik Semakan Dalam Proses',
+        body: 'Titik semakan QC pada setiap peringkat pengeluaran, dengan sampel kimpalan dikeluarkan dan diuji peel terhadap standard kelompok.',
+      },
+      {
+        title: 'Ujian Tahanan Tekanan',
+        body: 'Setiap ruang ditiup sehingga 18.0 PSI dan ditahan selama 24 jam dengan pendaraban sensor berterusan. Sebarang ruang yang melebihi susutan tekanan 0.50 PSI dalam 24 jam ditolak dan dikembalikan untuk pemeriksaan semula jahitan.',
+      },
+      {
+        title: 'Pengesahan Struktur',
+        body: 'Pesongan di bawah beban berkadar, kekuatan tarikan cincin D (≥150 kgf setiap cincin D), penyalinan pelekat pad dek (≥3.5 N/cm) dan kedudukan injap disahkan terhadap spesifikasi sebelum pemeriksaan akhir.',
+      },
+      {
+        title: 'Pemeriksaan Akhir',
+        body: 'Senarai semak 100 titik setiap papan, ditambah pengesahan dimensi dan berat terhadap sampel yang diluluskan.',
+      },
+      {
+        title: 'Kebolehjejakkan Kelompok',
+        body: 'Setiap lot material menerima nombor ERP unik. Senarai bahan (BOM) setiap papan dipautkan semula kepada kelompok pembekal asal. Rekod disimpan 10 tahun, mengikut CE 2013/53/EU.',
       },
     ],
   },
@@ -8258,6 +8461,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Terma Komersial',
+    title: 'Terma Komersial, Dinyatakan Di Awal',
+    sub: 'Terma standard MOQ, pensampelan, pengeluaran dan penghantaran disenaraikan di bawah. Projek yang melibatkan perkakasan baharu, material khusus, ujian pematuhan atau pembungkusan tersuai disebut harga secara berasingan.',
+    cells: [
+      {
+        label: 'Pesanan minimum',
+        lines: [
+          'daripada 5–10 unit pada platform sedia ada terpilih',
+          '20–50 unit pada platform sedia ada',
+          '90–100+ unit setiap konfigurasi diluluskan, tertakluk kepada keperluan gulungan material dan pembungkusan',
+        ],
+      },
+      {
+        label: 'Masa penghantaran',
+        lines: [
+          '25–35 hari daripada PO dan deposit disahkan',
+          'Pembangunan acuan tersuai: +15–20 hari untuk pembikinan perkakasan',
+          'Pengeluaran dipercepat tersedia untuk musim puncak',
+        ],
+      },
+      {
+        label: 'Pensampelan',
+        lines: [
+          'Sampel prototaip dihantar dalam 7–12 hari',
+          'Kos sampel dikreditkan terhadap pesanan pukal',
+        ],
+      },
+      {
+        label: 'Eksport & dokumentasi',
+        lines: [
+          'Dokumentasi eksport dikendalikan secara dalaman',
+          'Pembungkusan gred eksport; kotak runcit bercetak tersedia',
+        ],
+      },
+    ],
+    certs:
+      `Pengurusan kualiti ISO 9001 · Pensijilan CE untuk model yang ditujukan ke pasaran EU (skop disahkan mengikut projek) · Pematuhan sosial BSCI (laporan audit tersedia atas permintaan) · Dokumentasi REACH dan RoHS dengan setiap pesanan.`,
+    moqTiers: [
+      {
+        stage: 'Sampel & pelulusan',
+        quantity: '1–2 unit untuk pelulusan',
+        purpose: 'Sahkan bentuk, warna, percetakan dan pembungkusan sebelum sebarang pengeluaran',
+        note: '7–12 hari; papan fizikal, bukan rendaan',
+      },
+      {
+        stage: 'Kelompok kecil penjenamaan bersama',
+        quantity: 'daripada 5–10 unit pada platform sedia ada terpilih',
+        purpose: 'Uji reka bentuk pada platform yang terbukti dengan percetakan logo di atasnya',
+        note: 'Cara terpantas mengesahkan grafik baharu',
+      },
+      {
+        stage: 'Kelompok pilot / stok awal',
+        quantity: '20–50 unit pada platform sedia ada',
+        purpose: 'Sahkan pasaran atau buka kedai anda dengan inventori sebenar',
+        note: 'Volum terendah pada platform sedia ada',
+      },
+      {
+        stage: 'Pengeluaran volum standard',
+        quantity: '90–100+ unit setiap konfigurasi diluluskan, tertakluk kepada keperluan gulungan material dan pembungkusan',
+        purpose: 'Kelompok pengeluaran tetap pada harga unit terbaik',
+        note: '90–100+ unit; bentuk baharu memerlukan acuan khusus (+15–20 hari pembikinan perkakasan)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -9449,6 +9717,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Siapa yang Kami Layani',
+    title: 'Dibina untuk Perniagaan yang Mencipta Produk SUP Mereka Sendiri',
+    sub: 'Sama ada anda melancarkan jenama papan dayung baharu atau mengembangkan lini produk luar rumah sedia ada, penyelesaian pembuatan kami boleh disesuaikan dengan perniagaan anda.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'Jenama SUP',
+        body: 'Bangunkan papan dayung tersuai yang sepadan dengan kedudukan jenama, pasaran sasaran dan strategi produk anda.',
+        points: ['Reka bentuk tersuai', 'Grafik jenama', 'Pembangunan produk', 'Label peribadi'],
+        cta: 'Terokai SUP Tersuai',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Syarikat Luar Rumah & Sukan Air',
+        body: 'Kembangkan portfolio produk anda dengan produk SUP tersuai yang direka untuk pasaran anda.',
+        points: ['Penerapan produk', 'Pelbagai model', 'Pengeluaran OEM'],
+        cta: 'Lihat SUP Tersuai',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Pengedar & Peruncit',
+        body: 'Cipta koleksi papan dayung yang berbeza dan bukannya bersaing dengan produk standard yang sama.',
+        points: ['Label peribadi', 'Pembungkusan tersuai', 'Produk sedia runcit'],
+        cta: 'Ketahui Lebih Lanjut',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Resort, Kelab & Pertubuhan',
+        body: 'Bangunkan produk dan peralatan SUP yang disesuaikan dengan persekitaran operasi dan pengguna anda.',
+        points: ['Spesifikasi tersuai', 'Penjenamaan', 'Pengeluaran pukal'],
+        cta: 'Lihat Penyelesaian',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -10274,6 +10581,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'דרישות ייצור',
         body: 'התאימו את האופן שבו הפרויקט שלכם מיוצר.',
         points: ['כמות', 'מפרט', 'שימוש'],
+      },
+    ],
+  },
+  ms: {
+    kicker: 'Keupayaan Penerapan',
+    title: 'Penyelesaian Produk SUP Tersuai Untuk Perniagaan Anda',
+    sub: 'Daripada program OEM/ODM untuk jenama hingga lini label peribadi untuk pengedar dan pasukan sumber — setiap keperluan bertukar menjadi produk yang boleh dikeluarkan.',
+    pillars: [
+      {
+        title: 'Reka Bentuk Papan',
+        body: 'Takrifkan papan seperti yang produk anda memerlukan.',
+        points: ['Bentuk', 'Saiz', 'Ketebalan', 'Pembinaan'],
+      },
+      {
+        title: 'Grafik & Penjenamaan',
+        body: 'Letakkan identiti anda pada setiap papan.',
+        points: ['Logo', 'Warna', 'Karya Seni', 'Percetakan'],
+      },
+      {
+        title: 'Aksesori',
+        body: 'Lengkapkan produk dengan bahagian yang sepadan.',
+        points: ['Dayung', 'Beg', 'Sirip', 'Pembungkusan'],
+      },
+      {
+        title: 'Keperluan Pengeluaran',
+        body: 'Sesuaikan cara projek anda dikeluarkan.',
+        points: ['Kuantiti', 'Spesifikasi', 'Penggunaan'],
       },
     ],
   },
@@ -11135,6 +11469,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Konfigurator',
+    title: 'Pembina Spesifikasi',
+    sub: 'Skrol binaan — daripada bentuk papan hingga kotak penghantarannya, setiap lapisan ditakrifkan oleh anda.',
+    scrollHint: 'Skrol untuk meneroka',
+    steps: [
+      {
+        title: 'Bentuk dan Saiz',
+        body: 'Pilih platform yang terbukti atau takrifkan garis luar tersuai — panjang, lebar, ketebalan, profil sisi dan rocker.',
+      },
+      {
+        title: 'Pembinaan',
+        body: 'Laminasi satu lapisan, dua lapisan atau fusion. Bilangan jalur sisi dan zon pengukuhan ditakrifkan mengikut kes penggunaan.',
+      },
+      {
+        title: 'Grafik Dek',
+        body: 'Karya seni dek penuh dalam warna anda, dicetak daripada fail jenama anda. Pasukan pra-cetak kami menukar konsep kasar kepada data sedia untuk pengeluaran.',
+      },
+      {
+        title: 'Pad Dek',
+        body: 'EVA dalam warna jenama anda, dengan logo tersuai, corak alur, potongan dan tekstur.',
+      },
+      {
+        title: 'Aksesori dan Pembungkusan',
+        body: 'Dayung, pam, beg, sirip dan leash — diperibadikan dan dibundel. Kotak bercetak dan sarung runcit mengikut spesifikasi anda.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -11585,6 +11947,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'דיג' },
       { key: 'kids', label: 'ילדים' },
       { key: 'multi', label: 'רב-משתתפים' },
+    ],
+  },
+  ms: {
+    all: 'Semua Platform',
+    groups: [
+      { key: 'all-around', label: 'All-Around' },
+      { key: 'race', label: 'Lumba' },
+      { key: 'surf', label: 'Surf' },
+      { key: 'touring', label: 'Touring' },
+      { key: 'yoga', label: 'Yoga' },
+      { key: 'whitewater', label: 'Arus Deras' },
+      { key: 'fishing', label: 'Memancing' },
+      { key: 'kids', label: 'Kanak-kanak' },
+      { key: 'multi', label: 'Pelbagai Penunggang' },
     ],
   },
 }
@@ -18100,6 +18476,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Platform Produk',
+    title: 'Platform SUP Tersedia Untuk Penerapan',
+    sub: 'Setiap siri ialah platform pembuatan — pilih titik mula dan kami menyesuaikan bentuk, grafik dan spesifikasi dengan produk anda.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'Klasik all-around',
+        desc: 'Papan all-around paling popular kami — kestabilan badan lebar untuk pemula, kelincahan untuk perantara dan kemudahan dibawa untuk sebarang pengembaraan. Titik mula lalai bagi kebanyakan jenama baharu.',
+        uses: ['Pemula', 'All-Around', 'Keluarga'],
+        for: ['Syarikat permulaan', 'Armada sewaan'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Teras drop-stitch gred ketenteraan · sisi diperkukuh · sirip 2+1 · set lengkap',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Edisi pereka bentuk gelombang topografi',
+        desc: 'Gelombang laut diubah menjadi kontur topografi Tiffany Blue dengan cetakan timbul mekanikal berketepatan tinggi dan set aksesori sepadan warna yang terpadu.',
+        uses: ['Lifestyle', 'Air Tenang', 'Reka Bentuk'],
+        for: ['Jenama lifestyle', 'Percutian butik'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Percetakan digital UV + cetakan timbul haba mekanikal · aksesori dikoordinasikan',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'Edisi premium terinspirasi hidupan liar',
+        desc: 'Tenaga liar bertemu keanggunan artistik — motif citah dalam merah jambu pastel, teal dan karang, dibina dengan penyambungan blok EVA pelbagai warna yang tidak pudar.',
+        uses: ['Lifestyle', 'Air Tenang', 'Reka Bentuk'],
+        for: ['Jenama lifestyle', 'Jenama media sosial'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Penyambungan blok EVA pelbagai warna + percetakan UV · binaan anti-pengelupasan',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Edisi ubur-ubur',
+        desc: 'Pemandangan mimpi bawah laut — ubur-ubur meriah, bintang laut dan terumbu karang dalam hijau pudina menyegarkan, dengan karya seni EVA yang tidak pudar dan kestabilan sisi luar biasa untuk yoga.',
+        uses: ['Yoga', 'Tropika', 'Lifestyle'],
+        for: ['Studio yoga', 'Jenama tropika'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Penyambungan blok EVA pelbagai warna + percetakan UV · pemegang disambungkan ke badan PVC',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Edisi marin 360°',
+        desc: 'Lumba-lumba melompat dan ombak biru berlapis dengan sambungan EVA terpotong teka-teki CNC dan seni sisi berterusan cetakan sutera yang membaluti dek 360°.',
+        uses: ['Marin', 'Air Tenang', 'Reka Bentuk'],
+        for: ['Jenama marin', 'Resort'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Sambungan blok warna EVA terpotong CNC + sisi cetakan sutera · padanan warna PANTONE TPG',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus Series',
+        tagline: 'Edisi kesejahteraan seni Timur',
+        desc: 'Sapuan berus Timur tradisional dengan motif teratai, koi dan pepatung — diukir laser ke dalam pad cengkaman supaya tidak pernah haus atau pudar. Dibina untuk dayungan tenang dan yoga.',
+        uses: ['Yoga', 'Meditasi', 'Air Tenang'],
+        for: ['Studio yoga', 'Jenama kesejahteraan'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'EVA terukir laser dua lapisan + percetakan UV gradien · sirip blok warna dinamik',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala Series',
+        tagline: 'Geometri suci tropika',
+        desc: 'Vitaliti tropika bertemu geometri suci — bunga raya, kolibri dan totem mandala dalam Tiffany Blue dan Oren Karang, direka kekal simetri sempurna pada tekanan penuh.',
+        uses: ['Tropika', 'Pesisir', 'Reka Bentuk'],
+        for: ['Jenama tropika', 'Kembara'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'EVA terukir laser dua lapisan + percetakan UV + sisi cetakan sutera · geometri anti-herotan',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Edisi ikan paus',
+        desc: 'Totem ikan paus biru agung dengan corak suku geometri dan garis ombak minimalis hitam-putih — untuk pendayung yang merasa terhubung dengan lautan.',
+        uses: ['Lautan', 'All-Around', 'Reka Bentuk'],
+        for: ['Jenama lautan', 'Jenama outdoor'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Percetakan digital UV + cetakan timbul mekanikal · dakwat PVC anjal pada logo bawah',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager Series',
+        tagline: 'Edisi penyu',
+        desc: 'Penghormatan kepada pengembara agung lautan — karya seni penyu geometri dalam teal gelap, turkis dan oren karang, dengan set aksesori dikoordinasikan hujung-ke-hujung.',
+        uses: ['Touring', 'Lautan', 'All-Around'],
+        for: ['Jenama touring', 'Jenama outdoor'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Penyambungan blok EVA pelbagai warna + percetakan UV · beg galas, pam dan leash sepadan warna',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze Series',
+        tagline: 'Edisi percutian pulau',
+        desc: 'Kanvas percutian pulau yang lengkap — cahaya matahari, dusun kelapa dan pemandangan pantai mengalir dari hidung papan berilustrasi mikro ke pembahagian warna EVA abstrak ke arah ekor.',
+        uses: ['Percutian', 'Lifestyle', 'Pesisir'],
+        for: ['Jenama kembara', 'Resort'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Percetakan digital UV + tampalan EVA potongan die · landskap hidung berilustrasi',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race Series',
+        tagline: 'Edisi lumba hibrid karbon',
+        desc: 'Papan lumba tiup tahap elit dengan pembinaan hibrid karbon dan rocker luncuran agresif — dibina untuk lumba kompetitif, latihan pecut dan laluan teknikal yang kekakuan dan kelajuan menentukan keputusan.',
+        uses: ['Lumba', 'Kelajuan', 'Latihan'],
+        for: ['Pasukan lumba', 'Kejurulatihan'],
+        specs: 'Matriks hibrid karbon · rocker luncuran · profil halaju tinggi diperkemas',
+        artwork: 'Pembinaan tiup hibrid karbon · rocker luncuran prestasi',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'Fishing SUP Series',
+        tagline: 'Edisi memancing kestabilan katamaran',
+        desc: 'SUP tiup khusus memancing dengan kebuk udara dua sisi (gaya katamaran) untuk kestabilan sekunder luar biasa, padatan pemegang rod, pembaris ikan di atas dek dan badan utiliti diperkukuh.',
+        uses: ['Memancing', 'Kestabilan', 'Utiliti'],
+        for: ['Jenama pancingan', 'Pemandu'],
+        specs: 'Kebuk udara dua sisi · pembaris ikan 10–80 cm · padatan pemegang rod',
+        artwork: 'Badan utiliti diperkukuh · cincin-D logam pelbagai titik',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP Series',
+        tagline: '3-dalam-1 kanak-kanak / surf / bodyboard',
+        desc: 'Papan hibrid ultra-portabel yang bertukar antara SUP kanak-kanak, papan luncur tiup dan bodyboard — dengan profil pendek, lebar dan sangat stabil serta dek tahan tusukan.',
+        uses: ['Kanak-kanak', 'Surf', 'Kembara'],
+        for: ['Jenama kanak-kanak', 'Resort'],
+        specs: 'Geometri hibrid SUP / surf / bodyboard · badan pendek lebar · dek tahan tusukan',
+        artwork: 'Geometri hibrid pelbagai guna · bahan dek tugas berat',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — Multi-Person Team Board',
+        tagline: 'Platform pasukan 6–8 penunggang',
+        desc: 'SUP pelbagai penunggang format besar untuk 6–8 penunggang: badan 16.4–17 ft, lebar 59–60 inci, ketebalan 8 inci dan penggelembungan dwi-injap, dengan 8–12 pemegang cengkaman dan sistem sirip 4+1.',
+        uses: ['Kumpulan', 'Pasukan', 'Rekreasi'],
+        for: ['Resort', 'Armada sewaan'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Penggelembungan dwi-injap · 8–12 pemegang cengkaman neoprena · sistem sirip 4+1',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: 'Memancing umpan ultra-lebar 120 cm',
+        desc: 'Papan memancing umpan ultra-lebar 120 cm dengan kompartemen potongan tengah dan tetingkap pemandangan bawah air, muatan 400 kg dan badan ala pontun untuk pelemparan mantap dan memancing dalam keadaan duduk.',
+        uses: ['Memancing', 'Utiliti', 'Kestabilan'],
+        for: ['Jenama pancingan', 'Pemancing'],
+        specs: '350 × 120 × 15 cm · muatan 400 kg · sirip tiga · tetingkap pemandangan',
+        artwork: 'Kompartemen potongan tengah · tetingkap pemandangan bawah air lutsinar · badan pontun',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -18867,6 +19460,31 @@ export const videoShowcase: Localized<{
         { t: 'משטח סיפון נגד החלקה' },
         { t: 'חומרה וחבלי bungee' },
         { t: 'ריקון אוויר, קיפול ואריזה' },
+      ],
+    },
+  },
+  ms: {
+    launch: {
+      badge: 'Pelancaran Jenama',
+      title: 'Impian untuk melancarkan jenama SUP anda sendiri?',
+      sub: 'Anda tidak memerlukan kilang sendiri untuk melancarkan jenama SUP. Kami ialah rakan kongsi pembuatan di sebalik lini anda: spesifikasi, kejuruteraan, pensampelan, QC, pembungkusan dan pengeluaran sedia dieksport — semuanya di bawah satu kontrak dengan satu pasukan yang bertanggungjawab.',
+      points: [
+        { t: 'OEM/ODM Penuh Daripada Konsep hingga Pengeluaran', d: 'Grafik papan tersuai, integrasi logo, pad dek dan pembungkusan tersuai.' },
+        { t: 'Pelancaran Fleksibel MOQ Rendah', d: 'Sokongan kelompok kecil supaya anda boleh menguji pasaran tanpa mengikat modal yang besar.' },
+        { t: 'Bundel Aksesori Lengkap', d: 'Dayung berprestasi tinggi, pam, leash dan beg kembara sedia untuk digunakan.' },
+        { t: 'Kualiti & Pensijilan Gred Perusahaan', d: 'Protokol QA/QC yang ketat, ujian tekanan dan pematuhan eksport global.' },
+      ],
+    },
+    process: {
+      badge: 'Di Dalam Kilang',
+      title: 'Bagaimana SUP tiup dilahirkan',
+      sub: 'Pernah tertanya-tanya bagaimana papan lembut menjadi keras seperti batu? Lima langkah di dalam kilang kami.',
+      points: [
+        { t: 'Pemotongan Persis & Percetakan UV' },
+        { t: 'Kimpalan Haba Kedap Udara 100%' },
+        { t: 'Pad Dek Anti-Licin' },
+        { t: 'Perkakasan & Tali Bungee' },
+        { t: 'Kempiskan, Lipat & Bungkus' },
       ],
     },
   },
@@ -19968,6 +20586,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'הדגימה המאושרת היא החוזה. כל לוח באצווה נמדד מולה.',
   },
+  ms: {
+    kicker: 'Pembangunan Produk SUP',
+    title: 'Daripada Keperluan kepada Kelompok — Pembangunan Produk Di Dalam Kilang Kami',
+    sub: 'Daripada penerimaan keperluan hingga barang siap — setiap langkah di dalam kilang kami sendiri.',
+    steps: [
+      {
+        title: 'Penerimaan Keperluan',
+        body: 'Kami mengumpulkan spesifikasi anda, pasaran sasaran, keperluan pematuhan dan ramalan volum. NDA ditandatangani sebelum sebarang pertukaran fail.',
+      },
+      {
+        title: 'Semakan Kejuruteraan',
+        body: 'Jenis papan, dimensi, layup, bahan dan perkakasan dinilai untuk kebolehdapatan pengeluaran. Anda menerima laporan bertulis dengan pendorong kos dikenal pasti.',
+      },
+      {
+        title: 'Pracetak Karya Seni',
+        body: 'Fail jenama anda ditukar kepada data cetakan sedia untuk pengeluaran. Warna dipadankan dan dibukti cetak sebelum percetakan.',
+      },
+      {
+        title: 'Prototaip',
+        body: 'Prototaip fizikal mengesahkan bentuk, kekakuan, berat dan kemasan. Dihantar dalam masa 7–12 hari.',
+      },
+      {
+        title: 'Kelulusan Sampel',
+        body: 'Anda meluluskan sampel fizikal. Tiada apa-apa memasuki pengeluaran sehingga golden sample diluluskan dan diarkibkan sebagai rujukan kelompok.',
+      },
+      {
+        title: 'Pengeluaran Kelompok',
+        body: 'Dikeluarkan di kilang kami sendiri di bawah proses QC di atas, dengan kebolehsurihan kelompok hingga ke tahap lot bahan.',
+      },
+      {
+        title: 'Penghantaran Sedia Eksport',
+        body: 'Dibungkus vakum, dikotakkan, didokumenkan dan diserahkan sedia untuk dieksport.',
+      },
+    ],
+    note: 'Sampel yang diluluskan ialah kontraknya. Setiap papan dalam kelompok diukur terhadapnya.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -20497,6 +21151,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'דיג', desc: 'פלטפורמות יציבות עם מחזיקי חכות וגוף שימושי לדיג.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'SUP לילדים', desc: 'לוחות קטנים וקלים יותר, שעוצבו עבור ילדים.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'רב-משתתפים', desc: 'לוחות צוות גדולים ל-6–8 רוכבים.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  ms: {
+    kicker: 'Papan Kami',
+    title: 'Daripada Konsep Produk hingga SUP Sedia Pengeluaran',
+    sub: 'Setiap kategori papan ialah platform pengeluaran — pilih titik permulaan anda dan kami menyesuaikan bentuk, grafik dan spesifikasi mengikut produk anda.',
+    viewLabel: 'Lihat',
+    items: [
+      { id: 'all-around', label: 'All-Around', desc: 'Papan SUP serba boleh untuk pendayung semua tahap kemahiran.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Papan jarak jauh untuk penerokaan dan pengembaraan.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Lumba', desc: 'Papan berprestasi tinggi untuk perlumbaan dan pendayungan sukan.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Jeram', desc: 'Papan tegar direka untuk jeram sungai dan gaya hidup aktif.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Yoga', desc: 'Dek luas yang direka untuk yoga dan kecergasan.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Surf', desc: 'Papan tangkas untuk menangkap ombak dan bersurf.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Pancing', desc: 'Platform stabil dengan pemegang joran dan badan serbaguna untuk memancing.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'SUP Kanak-Kanak', desc: 'Papan yang lebih kecil dan ringan, direka untuk kanak-kanak.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Berbilang Penumpang', desc: 'Papan pasukan bersaiz besar untuk 6–8 penunggang.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -21569,6 +22240,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Platform Produk',
+    title: 'Platform Asas',
+    sub: 'Platform asas, bukan produk katalog. Setiap dimensi, layup dan grafik ditentukan mengikut projek.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Platform rekreasi klasik untuk larian runcit, armada sewaan dan program luar rumah.',
+        uses: ['Larian runcit', 'Armada sewaan', 'Program luar rumah'],
+        cta: 'Permohonan Platform Ini',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Garis air yang lebih panjang, dibina untuk jarak jauh, penjejakan arah dan ekspedisi.',
+        uses: ['Jarak jauh', 'Penjejakan arah', 'Ekspedisi'],
+        cta: 'Permohonan Platform Ini',
+        href: '/contact',
+      },
+      {
+        title: 'Race',
+        body: 'Bentuk berprestasi tinggi untuk kelab, acara dan pasukan pertandingan.',
+        uses: ['Kelab', 'Acara', 'Pasukan pertandingan'],
+        cta: 'Permohonan Platform Ini',
+        href: '/contact',
+      },
+      {
+        title: 'Pelbagai Fungsi',
+        body: 'Papan tahan lama untuk kitaran penggunaan tinggi, sesuai untuk sekolah, operasi sewaan dan pembeli institusi.',
+        uses: ['Sekolah', 'Operasi sewaan', 'Pembeli institusi'],
+        cta: 'Permohonan Platform Ini',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -22429,6 +23135,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Projek Pengeluaran',
+    title: 'Pengeluaran Terkini',
+    sub: 'Projek pembuatan yang diserahkan daripada kilang kami — lengkap dengan angka yang benar-benar ditanya oleh pembeli.',
+    projects: [
+      {
+        tag: 'Kebolehsurihan Kumpulan',
+        title: 'Pelepasan Penghantaran & Serahan Dokumen Kebolehsurihan',
+        body: 'Setiap kumpulan dihantar bersama dokumen kualitinya — rekod pemeriksaan, nombor siri setiap papan dan borang pelepasan bertandatangan, disimpan dalam sistem ERP dengan kebolehsurihan 10 tahun. Foto menunjukkan rekod pelepasan dan serahan kebolehsurihan yang sebenar di kilang.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Pasukan Kelab',
+        title: 'Papan Pasukan Kelab — Platform Lumba',
+        body: 'Platform lumba dengan penyesuaian spesifikasi dan grafik kelab yang ditetapkan pada peringkat sampel, dengan perkakasan digunakan semula merentas dua musim supaya pesanan tambahan peluasan sepadan tepat dengan armada asal.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Peluasan Lini Produk',
+        title: 'Peluasan Lini Produk — SUP Tiup',
+        body: 'Jenama sukan air yang mantap menambah lini SUP tiup: semakan kejuruteraan, acuan tersuai, tiga saiz dan kumpulan pengeluaran pertama sebanyak 50 unit dengan pengesahan padanan grafik dan ujian ketelapan udara sebelum peningkatan skala — reka bentuk dan perkakasan dimiliki oleh jenama tersebut.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -23103,6 +23837,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'הסמכת CE ללוח SUP מתנפח',
         body: 'מה CE באמת מכסה, חמשת המסמכים שעליכם לדרוש וכיצד לוודא שהתעודה מציינת את הדגם שלכם.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  ms: {
+    kicker: 'Panduan Pembeli',
+    title: 'Panduan Pembuatan',
+    sub: 'Soalan yang ditanya oleh setiap jenama SUP sebelum membuat pesanan — dijawab dalam bahasa yang mudah, bersama terma sebenar kami.',
+    guides: [
+      {
+        title: 'Label Persendirian: Panduan Lengkap Langkah demi Langkah',
+        body: 'Daripada memilih kilang hingga ke pengeluaran — perjalanan lengkap enam langkah untuk jenama baharu.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'MOQ dan Harga SUP OEM',
+        body: 'Tahap MOQ daripada 1–2 sampel hingga kumpulan bersasar 90–100+ unit, enam pendorong kos dan lima cara untuk mengurangkan kos tanpa mengorbankan kualiti.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'Pensijilan CE untuk SUP Tiup',
+        body: 'Apakah yang sebenarnya diliputi oleh CE, lima dokumen yang perlu anda minta dan cara mengesahkan sijil tersebut menyatakan model anda.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -24218,6 +24974,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'הסמכת CE ללוח SUP מתנפח',
         body: 'מה CE באמת מכסה, חמשת המסמכים שעליכם לדרוש וכיצד לוודא שהתעודה מציינת את הדגם שלכם.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  ms: {
+    kicker: 'Panduan Pembuatan',
+    title: 'Daripada Kilang hingga Produk Siap',
+    sub: 'Pustaka sumber lengkap — setiap peringkat projek SUP tersuai bersama masa penghantaran, terma dan dokumentasi sebenar kami.',
+    guides: [
+      {
+        title: 'Cara Memilih Pengeluar SUP OEM',
+        body: 'Soalan audit yang membezakan kilang sebenar daripada orang tengah: pensijilan, QC, sampel dan pemilikan.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'Garis Masa Pembangunan Produk SUP',
+        body: 'Sampel dalam 7–12 hari, pengeluaran dalam 25–35 hari, perkakasan tambahan 15–20 — kalendar penuh, peringkat demi peringkat.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Maklumat yang Perlu Disediakan Sebelum Membuat Pesanan',
+        body: 'Lima butiran yang membolehkan kilang memberikan sebut harga yang tepat pada percubaan pertama — dan mengelakkan kerja semula spesifikasi.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Label Persendirian: Panduan Lengkap Langkah demi Langkah',
+        body: 'Daripada memilih kilang hingga ke pengeluaran — perjalanan lengkap enam langkah untuk jenama baharu.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'MOQ dan Harga SUP OEM',
+        body: 'Tahap MOQ daripada 1–2 sampel hingga kumpulan bersasar 90–100+ unit, enam pendorong kos dan lima cara untuk mengurangkan kos tanpa mengorbankan kualiti.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'Pensijilan CE untuk SUP Tiup',
+        body: 'Apakah yang sebenarnya diliputi oleh CE, lima dokumen yang perlu anda minta dan cara mengesahkan sijil tersebut menyatakan model anda.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -26249,6 +27042,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'FAQ',
+    title: 'FAQ Pengeluaran',
+    sub: 'Soalan yang ditanya oleh pembeli sebelum membuat pesanan — dijawab dengan terma sebenar kami.',
+    items: [
+      {
+        q: 'Apakah yang dikeluarkan oleh iSupfactory?',
+        a: 'iSupfactory ialah kilang pengeluaran SUP profesional yang mengkhusus dalam papan SUP tiup tersuai dan produk sukan air berkaitan untuk jenama dan perniagaan global — kejuruteraan, pensampelan dan pengeluaran dijalankan di kilang kami sendiri seluas 12,500 m² di Qingdao, China.',
+      },
+      {
+        q: 'Apakah perbezaan antara OEM dan ODM?',
+        a: `OEM: kami mengeluarkan mengikut spesifikasi yang diluluskan oleh anda — lukisan, dimensi, material dan pembungkusan anda. Anda memiliki reka bentuk dan harta intelek. ODM: pasukan kejuruteraan kami membangunkan papan daripada keperluan anda — sama ada konsep pasaran, sasaran prestasi atau penyesuaian platform yang terbukti — dan anda meluluskan sebelum pengeluaran. Label persendirian meletakkan jenama anda pada platform sedia ada yang telah disahkan tanpa perubahan struktur. Kedua-dua laluan OEM dan ODM melalui kilang, sistem QC dan pasukan eksport yang sama; ODM ialah laluan terpantas kepada papan berjenama, bermula pada ${FACTS_LOCALE.ms.moq.standardRun} dengan sampel dalam masa ${FACTS_LOCALE.ms.sampleTime}.`,
+      },
+      {
+        q: 'Apakah kuantiti pesanan minimum anda?',
+        a: `Kuantiti kecil co-branding bermula pada 5–10 unit; kumpulan percubaan daripada 20–50 unit. Pengeluaran bersasar standard bermula pada ${FACTS_LOCALE.ms.moq.standardRun}. Bentuk acuan tersuai dijalankan pada tahap volum, bergantung pada kerumitan.`,
+      },
+      {
+        q: 'Berapa lama tempoh pengeluaran?',
+        a: '25–35 hari daripada PO yang disahkan dan deposit. Perkakasan tersuai menambah 15–20 hari untuk pembangunan acuan. Pengeluaran dipercepat tersedia untuk pesanan musim yang mendesak.',
+      },
+      {
+        q: 'Berapa cepat saya boleh mendapatkan sampel?',
+        a: 'Sampel prototaip biasanya dihantar dalam masa 7–12 hari selepas grafik dan spesifikasi diluluskan.',
+      },
+      {
+        q: 'Apakah pensijilan yang anda pegang?',
+        a: 'ISO 9001 untuk pengurusan kualiti, pensijilan CE untuk model yang ditujukan ke pasaran EU (skop disahkan mengikut projek), dan pensijilan pematuhan sosial BSCI yang sah dengan laporan audit tersedia atas permintaan. Dokumentasi REACH dan RoHS disertakan dengan setiap pesanan.',
+      },
+      {
+        q: 'Adakah anda mengendalikan dokumentasi eksport?',
+        a: 'Ya. Dokumentasi eksport dan pembungkusan gred eksport dikendalikan secara dalaman, dan kami membekalkan jenama di 50+ negara merentas EU, AS, AU dan Asia.',
+      },
+      {
+        q: 'Adakah reka bentuk saya akan ditunjukkan kepada pelanggan lain?',
+        a: 'Tidak. Grafik, perkakasan dan fail spesifikasi kekal menjadi milik anda. Kami menandatangani NDA sebelum sebarang pertukaran fail dan kami tidak pernah menggunakan semula atau menjual semula perkakasan atau reka bentuk pelanggan.',
+      },
+      {
+        q: 'Adakah anda menjual jenama SUP anda sendiri?',
+        a: 'Tidak. Kami mengeluarkan secara eksklusif di bawah jenama pelanggan kami. Kami tidak menjual kepada pengguna akhir dan kami tidak bersaing dengan pelanggan kami di mana-mana pasaran.',
+      },
+      {
+        q: 'Bolehkah anda menyalin papan yang sudah saya jual?',
+        a: 'Ya. Hantar sampel fizikal atau spesifikasi penuh dan pasukan kejuruteraan kami akan memulangkan laporan kebolehan pengeluaran yang merangkumi material, layup, toleransi dan pendorong kos.',
+      },
+      {
+        q: 'Bolehkah anda mengeluarkan papan SUP dengan logo kami?',
+        a: 'Ya. Penjenamaan tersuai — logo, warna, grafik dan karya seni permukaan — disepadukan ke dalam reka bentuk produk dan pengeluaran mengikut spesifikasi yang dipersetujui. Anda memiliki semua fail jenama dan karya seni.',
+      },
+      {
+        q: 'Bolehkah anda membangunkan produk SUP yang benar-benar baharu?',
+        a: 'Ya. Pembangunan produk tersuai bermula daripada konsep, lakaran, spesifikasi atau keperluan pasaran anda. Kami melalui semakan spesifikasi, kejuruteraan struktur, pensampelan prototaip dan pelulusan sebelum pengeluaran besar-besaran.',
+      },
+      {
+        q: 'Material apakah yang anda gunakan untuk papan SUP tiup?',
+        a: `Papan SUP tiup dibina dengan pembinaan drop-stitch dan pilihan lapisan PVC serta ketumpatan yang sepadan dengan sasaran berat, kekakuan dan harga, dengan material yang mematuhi REACH/RoHS dan pensijilan kualiti (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Adakah anda bekerja dengan jenama SUP baharu atau syarikat permulaan?',
+        a: `Ya. Projek OEM/ODM dibangunkan mengikut keperluan produk, pasaran sasaran dan volum anda — kumpulan percubaan bermula pada 20–50 unit dan pengeluaran bersasar standard pada ${FACTS_LOCALE.ms.moq.standardRun}.`,
+      },
+      {
+        q: 'Apakah maklumat yang perlu saya sediakan untuk pertanyaan OEM SUP?',
+        a: 'Maklumat paling berguna: jenis produk, pasaran sasaran, saiz papan atau spesifikasi, pembinaan yang diingini, keperluan penjenamaan, kuantiti dianggarkan, keperluan pembungkusan dan jadual pelancaran sasaran. Pasukan kami memulangkan penilaian kejuruteraan dan sebut harga dalam masa satu hari bekerja.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -26942,6 +27802,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  ms: {
+    kicker: faq.ms.kicker,
+    title: faq.ms.title,
+    sub: faq.ms.sub,
+    items: [
+      {
+        q: 'Siapakah iSupfactory?',
+        a: 'iSupfactory ialah pengeluar SUP model OEM dan ODM di Qingdao, China, yang menyediakan pembangunan produk, prototaip, pembuatan, kawalan kualiti dan pengeluaran untuk eksport kepada jenama, pengedar dan perniagaan luar rumah.',
+      },
+      {
+        q: 'Adakah iSupfactory pengeluar OEM?',
+        a: 'Ya. iSupfactory mengeluarkan papan SUP tiup mengikut spesifikasi yang diluluskan oleh pelanggan, termasuk dimensi, material, pembinaan, grafik, aksesori dan pembungkusan. Pembangunan produk model ODM juga tersedia untuk jenama yang ingin membangunkan SUP daripada satu ringkasan keperluan.',
+      },
+      faq.ms.items[1],
+      faq.ms.items[2],
+      faq.ms.items[3],
+      faq.ms.items[5],
+      {
+        q: 'Bolehkah pembeli mengaudit kilang atau menggunakan pemeriksaan pihak ketiga?',
+        a: 'Ya. Kami mengalu-alukan audit pembeli dan bekerja secara kerap dengan SGS, TÜV, BV dan Intertek. Pemeriksaan pihak ketiga boleh diatur pada mana-mana peringkat pengeluaran — pemeriksaan material masuk, semasa proses atau pemeriksaan akhir — dan laporan pemeriksaan disediakan atas permintaan.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -27133,6 +28016,12 @@ export const cta: Localized<CtaContent> = {
     body: 'בין אם יש לכם כבר מפרט מוצר מלא ובין אם אתם עדיין מפתחים את הקונספט, הצוות שלנו יכול לעזור לכם להעריך את הצעד הבא. ספרו לנו מה אתם רוצים לבנות — נבחן את הדרישות שלכם ונדון בדרך המעשית ביותר מהקונספט ועד הייצור.',
     button: 'התחילו את פרויקט ה-SUP שלכם',
     note: 'מענה בתוך יום עסקים אחד · הסכם סודיות לפי בקשה לפני החלפת קבצים · info@isupfactory.com · +86-13305324192',
+  },
+  ms: {
+    title: 'Sedia Membangunkan Produk SUP Anda?',
+    body: "Sama ada anda sudah mempunyai spesifikasi produk yang lengkap atau masih membangunkan konsep anda, pasukan kami boleh membantu anda menilai langkah seterusnya. Beritahu kami apa yang anda mahu bina — kami akan menyemak keperluan anda dan membincangkan laluan paling praktikal daripada konsep hingga pengeluaran.",
+    button: 'Mulakan Projek SUP Anda',
+    note: 'Balasan dalam masa 1 hari bekerja · NDA atas permintaan sebelum pertukaran fail · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -28081,6 +28970,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  ms: {
+    kicker: 'Peranan Kami',
+    title: 'Lebih Daripada Sekadar Kilang SUP',
+    sub: 'Ramai pengeluar mampu mengeluarkan papan dayung standard. Peranan kami berbeza. iSupfactory ialah rakan kongsi pembangunan dan pembuatan produk SUP tersuai, membantu perniagaan bergerak daripada idea awal kepada produk yang sedia untuk pengeluaran.',
+    cards: [
+      {
+        title: 'Pembangunan Produk',
+        body: 'Ubah konsep, lakaran, spesifikasi atau keperluan pasaran anda menjadi produk SUP yang boleh dikeluarkan.',
+      },
+      {
+        title: 'Pembuatan Tersuai',
+        body: 'Sesuaikan pembinaan produk, dimensi, grafik, warna, aksesori dan pembungkusan mengikut keperluan anda.',
+      },
+      {
+        title: 'Pembangunan Prototaip',
+        body: 'Nilai produk sebelum membuat komitmen kepada pengeluaran besar-besaran melalui pembangunan dan pengujian sampel.',
+      },
+      {
+        title: 'Sokongan Pengeluaran',
+        body: 'Setelah reka bentuk diluluskan, kami menguruskan peralihan daripada prototaip kepada pengeluaran besar-besaran yang boleh diulang.',
+      },
+      {
+        title: 'Kawalan Kualiti',
+        body: 'Semakan kualiti sepanjang pengeluaran membantu memastikan produk siap memenuhi spesifikasi yang dipersetujui.',
+      },
+      {
+        title: 'Bekalan Global',
+        body: 'Sokongan pembungkusan dan dokumentasi eksport membantu memudahkan proses pemerolehan.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -28596,6 +29516,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'קובצי הגרפיקה, התבניות והמפרטים שלכם נשארים ברשותכם, ולעולם לא נעשה בהם שימוש חוזר, לא נמכר אותם ולא נציג אותם ללקוח אחר.',
+  },
+  ms: {
+    kicker: 'Siapa Kami',
+    title: 'Dibina oleh Kilang SUP, Bukan Platform Perdagangan',
+    sub: 'Kami ialah rakan kongsi pembuatan, bukan pasaran dalam talian. Peranan kami ialah membantu pelanggan mengubah idea, reka bentuk dan keperluan produk menjadi produk SUP yang boleh dikilangkan. Jenama anda milik anda. Pasaran anda dalam kawalan anda. Kami menyokong pelaksanaan pengeluaran.',
+    oursTitle: 'Kami Uruskan',
+    theirsTitle: 'Anda Kekalkan',
+    rows: [
+      { ours: 'Semakan spesifikasi dan penilaian kebolehdapatan pengeluaran', theirs: 'Nama jenama, identiti dan penempatan' },
+      { ours: 'Kejuruteraan struktur, pemilihan bahan dan pembangunan acuan', theirs: 'Harga, saluran dan jualan' },
+      { ours: 'Pra-cetak karya seni dek dan pengeluaran cetakan daripada fail jenama anda', theirs: 'Pemilikan semua fail jenama dan karya seni' },
+      { ours: 'Pembikinan prototaip, pensampelan dan dokumentasi kelulusan sampel', theirs: 'Kelulusan akhir bagi setiap sampel' },
+      { ours: 'Pengeluaran kelompok, QC dalam proses dan pemeriksaan akhir', theirs: 'Pasaran anda, pelanggan anda, data anda' },
+      { ours: 'Dokumentasi pensijilan dan pembungkusan gred eksport', theirs: 'Hubungan pelanggan akhir dan khidmat selepas jualan' },
+    ],
+    footer:
+      'Fail karya seni, perkakasan dan spesifikasi anda kekal menjadi milik anda dan tidak pernah digunakan semula, dijual semula atau ditunjukkan kepada pelanggan lain.',
   },
 }
 
@@ -30072,6 +31009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  ms: {
+    kicker: 'Tentang Kami',
+    title: 'Tentang iSupfactory',
+    sub: 'Rakan Kongsi Pembuatan SUP Tersuai Anda',
+    story: [
+      'Kami ialah kilang OEM/ODM SUP tiup yang telah bertahun-tahun membina papan untuk jenama, pengedar dan pasukan perolehan di seluruh dunia. Sepanjang perjalanan, kami sering bertemu jenis pelanggan yang sama — jenama dan pembeli dengan visi produk yang jelas tetapi tiada kilang sendiri untuk membinaunya.',
+      'Jadi kami membina iSupfactory di sekeliling mereka. Minimum berperingkat bermula daripada kelompok penjenamaan bersama 5–10 unit, sokongan kejuruteraan dan reka bentuk menyeluruh, serta pasukan pembuatan yang menganggap pesanan pertama anda sama seriusnya dengan pesanan keseratus anda. Anda bawa jenama; kami uruskan kilang.',
+    ],
+    values: [
+      {
+        title: 'Kualiti Utama',
+        body: 'Setiap papan melalui QC berbilang titik — bahan, kimpalan, percetakan, pemasangan dan pembungkusan diperiksa pada setiap peringkat pengeluaran.',
+      },
+      {
+        title: 'Pengeluar, Bukan Orang Tengah',
+        body: 'Reka bentuk, kejuruteraan acuan, prototaip, pengeluaran dan pengujian semuanya berlaku di bawah satu bumbung — tiada jurang meja perdagangan antara anda dan kilang.',
+      },
+      {
+        title: 'Fleksibel Secara Reka Bentuk',
+        body: 'MOQ berperingkat, pilihan modular dan masa tempoh yang jujur membolehkan jenama berkembang daripada pesanan percubaan kepada kelompok volum.',
+      },
+    ],
+    capabilities: ['OEM / ODM / label peribadi', 'Acuan tersuai', 'Perkhidmatan sampel', 'Reka bentuk & karya seni', 'QC berbilang titik', 'Dokumentasi eksport'],
+    stats: [
+      { value: '90–100+ unit', label: 'MOQ volum standard (bagi setiap konfigurasi diluluskan)' },
+      { value: '7–12 hari', label: 'Masa tempoh sampel' },
+      { value: '25–35 hari', label: 'Masa tempoh pengeluaran' },
+      { value: '20–50 unit', label: 'MOQ pesanan pilot' },
+    ],
+    strength: [
+      {
+        title: 'Pembangunan Produk',
+        body: 'Daripada lakaran konsep kepada lukisan pengeluaran — jurutera kami memperhalusi bentuk, rocker, ketebalan dan binaan drop-stitch untuk mencapai prestasi dan harga sasaran anda.',
+      },
+      {
+        title: 'Pembuatan OEM',
+        body: 'Bina spesifikasi tepat anda: bahan, warna, penempatan logo, aksesori dan pembungkusan, dalam kelompok volum standard daripada 90–100+ unit bagi setiap konfigurasi diluluskan.',
+      },
+      {
+        title: 'Penyelesaian ODM',
+        body: 'Mulakan daripada platform dalaman kami yang terbukti — all-around, touring, race, yoga dan banyak lagi — dan sesuaikan penjenamaan, grafik dan trim untuk pelancaran pantas berisiko rendah.',
+      },
+      {
+        title: 'Sokongan Kejuruteraan',
+        body: 'Kejuruteraan acuan, pembikinan prototaip dan lelaran sampel di bawah satu bumbung, dengan bukti visual dan kelulusan karya seni pada setiap tonggak sebelum pengeluaran besar-besaran.',
+      },
+      {
+        title: 'Pengurusan Kualiti',
+        body: 'QC berbilang titik merentasi bahan, kimpalan, percetakan, pemasangan dan pembungkusan, serta pemeriksaan atas sampel dan pra-penghantaran yang boleh anda tempah sebagai pihak ketiga.',
+      },
+      {
+        title: 'Penghantaran Global',
+        body: 'Dokumentasi eksport, pembungkusan gred eksport dan sokongan dokumentasi dalaman untuk jenama di 50+ pasaran.',
+      },
+    ],
+    partnering: {
+      title: 'Bekerjasama Dengan Perniagaan Global',
+      body: [
+        'iSupfactory bekerjasama dengan jenama SUP, pengedar, pusat peranginan, sekolah dan syarikat aktiviti luar yang memerlukan kilang papan dayung tiup yang boleh dipercayai — daripada pesanan percubaan pertama hingga program berskala kontena.',
+        'Beritahu kami pasaran dan harga sasaran anda, dan kami membalas dengan helaian spesifikasi, MOQ dan masa tempoh untuk model perniagaan khusus anda.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -30631,6 +31631,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'המותג שלכם',
     cta: 'צרו את העיצוב שלכם',
   },
+  ms: {
+    kicker: 'Reka SUP Anda',
+    title: 'Bayangkan Konsep SUP Anda Sebelum Pengeluaran',
+    sub: 'Pratonton bagaimana jenama anda akan kelihatan pada papan sebenar — pilih warna, lihat mockup dikemas kini secara langsung, kemudian hantarkan logo anda kepada kami untuk reka bentuk penuh.',
+    status: 'Pratonton Interaktif',
+    statusBody: 'Cuba palet warna sekarang, kemudian hantarkan idea anda kepada kami — pasukan kami akan mencipta mockup percuma bagi reka bentuk penuh anda.',
+    steps: [
+      { title: 'Pilih model papan', body: 'Daripada platform all-around hingga bentuk touring dan yoga — setiap satu dengan kadar realistik.' },
+      { title: 'Pilih warna', body: 'Pilih palet jenama anda dan lihat papan berubah serta-merta.' },
+      { title: 'Muat naik logo', body: 'Letakkan logo dan karya seni anda pada dek — laraskan saiz dan kedudukan.' },
+      { title: 'Jana mockup', body: 'Eksport pratonton SUP tersuai anda untuk dikongsi dengan pasukan anda.' },
+    ],
+    mockupLabel: 'Pratonton mockup langsung',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Langkah',
+    boardLabel: 'JENAMA ANDA',
+    cta: 'Cipta Reka Bentuk Anda',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -30884,6 +31902,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'כל מוצר ניתן להתאמה אישית',
     customBody: 'שום דבר לא נשלח מוכן מהמדף. כל לוח נבנה עבורכם עם הבחירות שלכם בכל שכבה.',
     customPoints: ['צורה ומידה', 'צבעים וגרפיקה על כל הלוח', 'עיצוב לוגו ומשטח EVA', 'אביזרים ואריזה'],
+  },
+  ms: {
+    kicker: 'Platform Produk',
+    title: 'Platform SUP yang Tersedia untuk Penyesuaian',
+    sub: 'Setiap model di bawah ialah platform pembuatan. Pilih satu sebagai titik permulaan dan kami akan menyesuaikan bentuk, grafik, warna dan spesifikasi kepada produk anda.',
+    customTitle: 'Setiap Produk Boleh Disesuaikan',
+    customBody: 'Tiada apa-apa dihantar siap dari rak. Setiap papan dibina untuk anda dengan pilihan anda pada setiap lapisan.',
+    customPoints: ['Bentuk & saiz', 'Warna & grafik papan penuh', 'Reka bentuk logo & pad EVA', 'Aksesori & pembungkusan'],
   },
 }
 
@@ -31232,6 +32258,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'הבקשה התקבלה',
     successBody: 'צוות המכירות שלנו ישלח את הקטלוג המלא ואת גיליון ה-MOQ אל {email} בתוך יום עסקים אחד.',
   },
+  ms: {
+    kicker: 'Katalog Produk',
+    title: 'Dapatkan katalog penuh dan helaian MOQ',
+    body: 'Semua sepuluh platform dengan spesifikasi, pilihan karya seni, peringkat MOQ, masa pensampelan dan pembungkusan — dihantar ke peti masuk anda oleh pasukan jualan kami dalam masa satu hari bekerja.',
+    emailLabel: 'E-mel kerja',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Mohon Katalog',
+    secure: 'Tiada spam. Hanya katalog dan jawapan kepada projek anda.',
+    successTitle: 'Permintaan diterima',
+    successBody: 'Pasukan jualan kami akan menghantar katalog produk penuh dan helaian MOQ ke {email} dalam masa satu hari bekerja.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -31424,6 +32461,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'הצצה לאופן שבו מוצרי SUP נולדים — מדרישות הלקוח ועד לוחות מוגמרים.',
     note: 'רוצים שהפרויקט שלכם יוצג כאן? פתחו בשיחה ונעצב אותו יחד.',
   },
+  ms: {
+    kicker: 'Projek SUP Tersuai',
+    title: 'Projek SUP Tersuai',
+    sub: 'Satu pandangan bagaimana produk SUP menjadi kenyataan — daripada keperluan klien kepada papan siap.',
+    note: 'Mahukan projek anda dipaparkan di sini? Mulakan perbualan dan mari kita reka bersama.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -31584,6 +32627,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'צרכי לקוחות',
     title: 'פתרונות SUP מותאמים לעסק שלכם',
     sub: 'בין אם אתם זקוקים ללוחות ממותגים עבור הארגון שלכם ובין אם למוצרי SUP מותאמים לעסק שלכם, אנחנו עוזרים להפוך דרישות למוצרים מוגמרים.',
+  },
+  ms: {
+    kicker: 'Keperluan Pelanggan',
+    title: 'Penyelesaian SUP Tersuai Untuk Perniagaan Anda',
+    sub: 'Sama ada anda memerlukan papan berjenama untuk organisasi anda atau produk SUP tersuai untuk perniagaan anda, kami membantu mengubah keperluan kepada produk siap.',
   },
 }
 
@@ -31808,6 +32856,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'קליטת דרישות, בדיקה הנדסית, דגימות, ייצור וייצוא — כל שלב בתוך המפעל שלנו עצמו.',
     consultTitle: 'התחילו מבדיקת מפרט',
     consultBody: 'שלחו לנו את המפרט, לוח ייחוס או שרטוטים. נחזיר לכם הערכת יכולת ייצור והצעת מחיר — ללא כל התחייבות.',
+  },
+  ms: {
+    kicker: 'Proses Pembangunan',
+    title: 'Daripada Spesifikasi kepada Produk Siap',
+    sub: 'Penerimaan keperluan, semakan kejuruteraan, pensampelan, pengeluaran dan eksport — setiap langkah di dalam kilang kami sendiri.',
+    consultTitle: 'Mulakan Dengan Semakan Spesifikasi',
+    consultBody: 'Hantarkan spesifikasi, papan rujukan atau lukisan anda kepada kami. Kami memulangkan penilaian kebolehdapatan pengeluaran dan sebut harga — tanpa sebarang obligasi.',
   },
 }
 
@@ -32455,6 +33510,27 @@ export const series: Localized<SeriesContent> = {
         title: 'סדרת Medusa Glow (The Jellyfish Edition)',
         sku: 'SUP-MG11',
         body: 'מדוזות חיוניות, כוכבי ים ושוניות אלמוגים עם הרכבת בלוקי EVA שאינו דוהה בירוק מנטה מרענן. גוף all-around באורך 11 ft להרפתקאות טרופיות וחופיות.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  ms: {
+    kicker: 'Siri Signature',
+    title: 'Papan Edisi Bertema',
+    sub: 'Edisi bertema berinspirasikan lautan sedia untuk label peribadi anda — reka bentuk sedia masuk dengan pencetakan digital UV dan penekanan mekanikal.',
+    items: [
+      {
+        title: 'Siri Leviathan Wake (The Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Totem ikan paus biru yang megah dengan corak geometri dan corak suku, dipadankan dengan garis ombak minimalis hitam-putih. Badan all-around 11 ft untuk tasik, sungai dan perairan pesisir.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Siri Medusa Glow (The Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Obor-obor yang cerah, bintang laut dan terumbu karang dengan penyambungan blok EVA yang tidak pudar dalam hijau pudina yang menyegarkan. Badan all-around 11 ft untuk pengembaraan tropika dan pesisir.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

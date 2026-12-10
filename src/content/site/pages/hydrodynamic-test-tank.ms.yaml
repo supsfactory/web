@@ -1,0 +1,115 @@
+meta:
+  title: 'Kolam Ujian Hidrodinamik — Pengujian Prestasi Papan SUP'
+  description: 'Sahkan prestasi lambung papan SUP dengan kolam ujian hidrodinamik kami. Penundaan model berskala, analisis planing, dan pengukuran rintangan untuk bentuk papan.'
+  dateModified: '2026-08'
+back_text: 'Kembali ke Pusat R&D'
+home_label: 'Utama'
+
+answer:
+  label: 'Jawapan terus'
+  text: 'Kami menguji bentuk lambung SUP di kolam pada skala model 1:3 hingga 1:5 — profil hidung, radius rail, rocker dan permukaan terendam — mengukur rintangan, kecekapan luncuran dan kestabilan sebelum membina prototaip berskala penuh. Seminggu di kolam menghasilkan data prestasi yang memerlukan berbulan-bulan percubaan dan pembetulan berskala penuh.'
+  verified: 'September 2026'
+
+hero:
+  tagline: 'Makmal 04'
+  title: 'Kolam Ujian Hidrodinamik'
+  subtitle: 'Mengesahkan prestasi sebelum prototaip berskala penuh pertama'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Kolam ujian hidrodinamik Vatrad, pengujian prestasi'
+
+intro: 'Suatu salah faham lazim ialah pengujian hidrodinamik dikhaskan untuk kapal dan kraf perlumbaan. Pada hakikatnya, prestasi papan SUP — sebuah lambung planing sepanjang 10 hingga 14 kaki — sama bergantung pada bentuk bawah airnya seperti mana-mana kraf lain. Profil hidung, radius rail, rocker dan luas permukaan terendam semuanya memberi kesan dramatik terhadap rintangan, kecekapan luncuran dan kestabilan. Di {SITE.name}, kami mengendalikan kolam ujian hidrodinamik khusus yang membolehkan kami mengukur kesan-kesan ini pada skala model — sebelum material dan perkakasan dikhususkan kepada prototaip berskala penuh.'
+
+content_html: |
+  <h2>Mengapa menguji papan SUP di kolam?</h2>
+  <p>Pengujian pada skala model (biasanya 1:3 hingga 1:5) memberi kami keupayaan untuk mengitar bentuk papan dengan pantas dan kos efektif. Seminggu di kolam boleh menjana data prestasi yang sama seperti berbulan-bulan percubaan dan pembetulan berskala penuh — dengan sebahagian kecil sahaja daripada kosnya.</p>
+
+  <h2>Spesifikasi kemudahan</h2>
+  <table>
+    <thead><tr><th>Parameter</th><th>Spesifikasi</th></tr></thead>
+    <tbody>
+      <tr><td>Dimensi kolam</td><td>35 m (L) × 3.5 m (W) × 1.8 m (D)</td></tr>
+      <tr><td>Kereta penunda</td><td>Elektrik pacuan servo, kelajuan maksimum 12 m/s (23 kn), ketepatan kelajuan ± 0.5 %</td></tr>
+      <tr><td>Penjana gelombang</td><td>Jenis flap, keadaan laut tetap &amp; tidak tetap boleh atur cara, Hs sehingga 0.3 m pada skala model</td></tr>
+      <tr><td>Instrumentasi</td><td>Dinamometer 6-komponen (rintangan, daya sisi, momen yaw), akselerometer, inklinometer, prob gelombang</td></tr>
+      <tr><td>Perolehan data</td><td>Pensampelan pada 1000 Hz setiap saluran, paparan masa nyata + suit pasca-pemprosesan</td></tr>
+      <tr><td>Pembikinan model</td><td>Pemfraisan CNC dan percetakan 3D dalaman untuk lambung model sehingga 1.8 m LOA</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Program ujian kami</h2>
+  <p>Program pembangunan papan standard di kolam kami mengikut turutan ini:</p>
+  <ol>
+    <li><strong>Pembinaan model</strong> — Model berskala 1:4 dimesin CNC daripada buih ketumpatan tinggi dan dilapisi serat kaca untuk kekukuhan. Berat dan pusat graviti dilaraskan untuk memadankan keadaan beban penuh berskala Froude.</li>
+    <li><strong>Larian rintangan</strong> — Model ditarik pada 6-10 kelajuan merangkumi julat mendayung (2–6 kn skala penuh). Rintangan total diukur dan diuraikan kepada komponen geseran dan residu menggunakan kaedah ITTC-1957.</li>
+    <li><strong>Pengukuran trim &amp; penenggelaman</strong> — Trim semasa bergerak dan penenggelanan direkodkan pada setiap kelajuan. Sasarannya ialah sudut trim yang meminimumkan permukaan terendam sambil mengekalkan hidung bebas daripada gelombang haluan.</li>
+    <li><strong>Tinjauan jejak gelombang</strong> — Potongan gelombang melintang diukur pada dua kelajuan untuk menilai rintangan pembentukan gelombang dan mengenal pasti interaksi bentuk hidung yang memperlahankan papan di dalam air.</li>
+    <li><strong>Pengendalian di gelombang (pilihan)</strong> — Larian menghadap gelombang dalam laut tetap untuk mengukur rintangan tambahan dan pecutan menegak dalam air bergelora — data di sebalik reka bentuk hidung papan touring.</li>
+    <li><strong>Analisis data &amp; cadangan</strong> — Laporan penuh diserahkan dengan carta perbandingan, lengkung rintangan/kelajuan, dan cadangan reka bentuk khusus untuk papan berskala penuh.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Keputusan Ujian Kolam Tipikal — Rintangan lwn Kelajuan (papan all-around 11''0, skala 1:4)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Rintangan skala model (N) pada kelajuan berskala Froude. Ramalan kuasa skala penuh mengikuti kaedah ramalan prestasi ITTC-1978.</p>
+  </div>
+
+  <h2>Pasukan pakar</h2>
+  <p>Kolam kami dikendalikan oleh seorang hidrodinamikis berkelulusan PhD dalam kejuruteraan naval dengan 8 tahun pengalaman kolam penunda di sebuah institut penyelidikan maritim Eropah utama. Beliau dibantu oleh seorang teknisi yang menyediakan semua model dan instrumentasi. Pasukan ini mengikut Prosedur Disyorkan ITTC (International Towing Tank Conference) bagi memastikan setiap ujian boleh diulang, boleh dijejak dan boleh dipertahankan di peringkat antarabangsa.</p>
+
+  <h2>Ujian kolam untuk pembangunan papan tersuai</h2>
+  <p>Kolam kami tidak hanya digunakan untuk papan reka bentuk dalaman — kami kerap menjalankan program ujian untuk pelanggan yang mahu mengesahkan bentuk papan tersuai atau menyiasat isu prestasi:</p>
+  <ul>
+    <li><strong>Perbandingan bentuk</strong> — Dua atau lebih bentuk papan calon diuji dalam keadaan serupa, memberikan perbandingan rintangan/kelajuan/kestabilan yang objektif untuk memandu pilihan reka bentuk anda.</li>
+    <li><strong>Pengoptimuman rail dan hidung</strong> — Variasi profil hidung dan radius rail boleh diuji dalam pelbagai konfigurasi untuk mengukur sumbangan mereka kepada pengurangan rintangan.</li>
+    <li><strong>Kajian beban penunggang</strong> — Data rintangan dipetakan merentas julat berat penunggang nominal, membolehkan anda menentukan panjang dan lebar yang betul untuk pendayung sasaran anda.</li>
+  </ul>
+
+  <h2>Mengapa menguji bersama kami?</h2>
+  <p>Kami tidak sekadar memberi anda set nombor mentah. Laporan kami menterjemahkan data kolam kepada cadangan kejuruteraan yang boleh dilaksanakan: "Naikkan rocker hidung sebanyak 10 mm untuk mengurangkan rintangan gelombang haluan pada kelajuan pelayaran", "Bulatkan rail pada stesen tengah untuk mengurangkan permukaan terendam", atau "Alihkan kawasan berdiri 50 mm ke hadapan untuk trim yang lebih baik". Anda berangkat dengan kefahaman yang jelas tentang apa yang perlu diubah dan sebabnya.</p>
+  <p>Kolam kami juga tersedia untuk ujian pihak ketiga bebas berasaskan yuran perkhidmatan. Jika anda sedang membangunkan papan dan mahu penilaian hidrodinamik yang tidak berat sebelah serta dilaksanakan secara profesional, kami mengalu-alukan pertanyaan anda.</p>
+
+cta:
+  title: 'Tempah sesi ujian kolam'
+  subtitle: 'Sama ada anda memerlukan program pembangunan penuh atau satu ujian perbandingan sahaja, kami boleh menyesuaikan diri dengan jadual anda.'
+  actions:
+    - variant: primary
+      text: Hubungi pasukan hidrodinamik kami
+      href: /contact#project-brief
+    - text: Kembali ke Pusat R&D
+      href: /randdcenter

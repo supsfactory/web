@@ -10810,6 +10810,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'דיון בתוכנית ה-SUP הבית-ספרית שלכם',
     },
   ],
+  ms: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Pengeluaran SUP Tersuai',
+      metaTitle: 'Pembangunan SUP Tersuai | Penyelesaian Papan Dayung Tersuai',
+      metaDescription:
+        'Bangunkan produk SUP tersuai bersama iSupfactory. Kami menyokong keperluan produk, penerapan, prototaip dan pembuatan untuk perniagaan dan organisasi.',
+      kicker: 'Pengeluar SUP Tersuai',
+      serviceType: 'Pembangunan Produk SUP Tersuai',
+      answer:
+        'Kami membangunkan SUP tiup, papan keras dan aksesori tersuai daripada keperluan anda — bentuk, grafik, material dan pembungkusan — melalui kejuruteraan, pensampelan dan pengeluaran. Projek tersuai bermula dari 90–100+ unit setiap gulungan 150 m (volum); sampel dihantar dalam masa 7–12 hari, dan pengeluaran mengambil masa 25–35 hari selepas PO dan deposit disahkan.',
+      h1: 'Produk SUP Tersuai Dibina Mengikut Keperluan Anda',
+      intro: [
+        'Anda memerlukan papan dayung yang dibina mengikut spesifikasi anda — bentuk, grafik, material, pembungkusan — tanpa menguruskan kilang sendiri. Kami ialah rakan kongsi pembuatan yang mengambil keperluan anda dan memulangkan produk yang siap dihantar.',
+        'Setiap projek dikendalikan oleh pakar khusus yang mengurus reka bentuk, sampel, pengeluaran dan penghantaran, supaya anda sentiasa tahu kedudukan pesanan anda.',
+      ],
+      scenario: {
+        title: 'Anda memerlukan papan yang dibina mengikut spesifikasi anda',
+        body: 'Ini keperluan produk — bukan pilihan katalog. Keutamaan bentuk anda, grafik anda, tahap kualiti anda, pembungkusan anda. Kami merekayasa, menyampel dan mengeluarkannya di platform yang terbukti, dengan fleksibiliti sejak kelompok kecil pertama.',
+      },
+      pairs: [
+        {
+          problem: 'Katalog kilang hanya menawarkan reka bentuk stok yang tidak boleh anda ubah.',
+          solution: 'Kami mengeluarkan papan tersuai dengan bentuk, grafik dan spesifikasi anda — daripada sampel pertama hingga kelompok pengeluaran penuh.',
+        },
+        {
+          problem: 'Kuantiti minimum besar mengunci anda pada inventori sebelum pasaran disahkan.',
+          solution: 'Pengeluaran volum tersuai bermula dari 90–100+ unit setiap reka bentuk, manakala kelompok pilot di platform sedia ada bermula dari 20–50 unit — jadi kelompok pertama kekal kecil sementara harga unit kekal adil.',
+        },
+        {
+          problem: 'Anda tiada pasukan reka bentuk atau kejuruteraan di pihak anda.',
+          solution: 'Pasukan reka bentuk dan kejuruteraan dalaman kami menukar idea, lakaran atau papan rujukan menjadi lukisan sedia pengeluaran.',
+        },
+        {
+          problem: 'Kualiti kilang tidak diketahui dan komunikasi lambat.',
+          solution: 'Pakar projek memegang sampel, penanda aras QC dan garis masa penghantaran dari mula hingga tamat — satu titik hubungan, kemas kini yang jelas.',
+        },
+      ],
+      steps: [
+        { title: 'Hantar projek anda', body: 'Beritahu kami keperluan anda, atau kongsi lakaran dan imej rujukan.' },
+        { title: 'Reka bentuk dan sampel', body: 'Kami membangunkan lukisan dan menghantar sampel fizikal dalam masa 7–12 hari.' },
+        { title: 'Luluskan dan keluarkan', body: 'Selepas kelulusan anda, pengeluaran mengambil masa 25–35 hari dengan QC berbilang titik.' },
+        { title: 'Hantar dan pesan semula', body: 'Eksport ke seluruh dunia dengan pembungkusan profesional, serta sokongan pesanan semula pada kualiti yang konsisten.' },
+      ],
+      caseStudy: {
+        title: 'Pengembangan produk jenama luar rumah',
+        body: 'Sebuah jenama kelengkapan luar rumah memasuki sukan dayung dengan papan touring berjenama. Kami membangunkan papan itu daripada lakaran kasar, mencapai kelulusan sampel dalam masa 15 hari dan mengeluarkan kelompok pengeluaran pertama dalam masa 25–35 hari.',
+        tags: ['Pembangunan papan', 'Grafik berjenama', 'Kelompok pengeluaran pertama'],
+      },
+      faqs: [
+        {
+          q: 'Bolehkah anda membangunkan produk SUP daripada idea saya?',
+          a: 'Ya. Kami membantu menilai keperluan anda dan membangunkan penyelesaian sedia pengeluaran — daripada konsep dan lukisan hingga sampel fizikal.',
+        },
+        {
+          q: 'Bolehkah saya terapkan grafik dan warna SUP tersuai?',
+          a: 'Ya. Grafik tersuai, warna dan elemen penjenamaan boleh dibangunkan mengikut keperluan projek.',
+        },
+        {
+          q: 'Berapakah pesanan minimum untuk pengeluaran SUP tersuai?',
+          a: 'Pengeluaran volum tersuai bermula dari 90–100+ unit setiap reka bentuk, dengan kelompok pilot dari 20–50 unit di platform sedia ada. Kuantiti lebih besar membuka harga unit yang lebih baik, dan pesanan semula mengekalkan perkakasan dan reka bentuk anda.',
+        },
+        {
+          q: 'Apa yang boleh diterapkan pada sebuah papan?',
+          a: 'Bentuk dan dimensi, pembinaan dan material, grafik dan logo, susun atur pad EVA, aksesori (dayung, pam, beg) dan pembungkusan.',
+        },
+        {
+          q: 'Adakah anda menyediakan sampel sebelum pengeluaran?',
+          a: 'Ya — sampel fizikal dihasilkan dan diluluskan sebelum sebarang kelompok pengeluaran. Masa pensampelan lazimnya 7–12 hari.',
+        },
+        {
+          q: 'Bolehkah anda mengendalikan aset jenama saya sahaja, tanpa pasukan reka bentuk penuh?',
+          a: 'Ya. Pasukan reka bentuk kami membangunkan karya seni sedia pengeluaran daripada logo, warna jenama atau konsep kasar anda.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Bincang Projek SUP Tersuai Anda',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Papan Dayung Label Peribadi',
+      metaTitle: 'Pengeluaran SUP Label Peribadi | Pengeluaran SUP Tersuai',
+      metaDescription:
+        'iSupfactory menyediakan sokongan pengeluaran SUP label peribadi untuk jenama sedia ada, membantu membangunkan produk SUP tersuai daripada spesifikasi hingga pengeluaran.',
+      kicker: 'Papan Dayung Label Peribadi',
+      serviceType: 'Pengeluaran SUP Label Peribadi',
+      answer:
+        'Label peribadi meletakkan jenama anda pada platform SUP yang terbukti dan sedia dikeluarkan tanpa perkakasan baharu. Pilih model asas, terapkan logo, warna, pembungkusan dan aksesori anda, dan pesan dari 90–100+ unit setiap gulungan 150 m (volum). Ia cara paling pantas dan berisiko paling rendah untuk dilancarkan; sampel mengambil masa 7–12 hari dan pengeluaran 25–35 hari selepas PO.',
+      h1: 'Sokongan Pengeluaran SUP Label Peribadi Untuk Jenama Anda',
+      intro: [
+        'Pengeluaran label peribadi membolehkan anda melancarkan lini papan dayung di bawah jenama anda sendiri tanpa melabur dalam perkakasan atau kilang. Logo, warna dan pembungkusan anda diletakkan pada platform yang disahkan kualitinya, dengan kuantiti yang berkembang mengikut permintaan.',
+        'Kami menyokong sisi produk supaya anda boleh fokus pada sisi jenama: reka bentuk, pembungkusan dan pengurusan pesanan semula dikendalikan oleh kami.',
+      ],
+      scenario: {
+        title: 'Anda ada jenama — dan memerlukan produk di bawahnya',
+        body: 'Identiti jenama tanpa inventori. Anda mahu lini papan dayung yang boleh dijual dengan nama anda, pada kuantiti yang sepadan dengan peringkat anda — daripada kelompok pengesahan pertama hingga armada berulang.',
+      },
+      pairs: [
+        {
+          problem: 'Penjenamaan hanya pada pelekat — produk itu masih kelihatan generik.',
+          solution: 'Integrasi jenama penuh: grafik papan, logo, susun atur pad EVA, dayung, pam, beg dan pembungkusan berjenama.',
+        },
+        {
+          problem: 'Pesanan pertama memaksa anda membeli ratusan unit yang mungkin tidak anda jual.',
+          solution: 'Mulakan dengan kelompok pilot 20–50 unit di platform standard, kemudian tingkatkan ke kelompok volum standard dari 90–100+ unit — sahkan pasaran sebelum kelompok besar.',
+        },
+        {
+          problem: 'Pembangunan reka bentuk dan pembungkusan terasa di luar jangkauan.',
+          solution: 'Aset jenama anda ditukarkan menjadi karya seni papan dan pembungkusan sedia pengeluaran oleh pasukan reka bentuk kami.',
+        },
+        {
+          problem: 'Pesanan semula hanyut dalam kualiti atau ketersediaan.',
+          solution: 'Perkakasan dan reka bentuk kekal milik anda, dan pesanan semula dijalankan di platform yang sama yang telah disahkan pada kualiti yang konsisten.',
+        },
+      ],
+      steps: [
+        { title: 'Kongsi jenama anda', body: 'Hantar logo, warna dan sebarang aset jenama sedia ada anda.' },
+        { title: 'Bangunkan karya seni', body: 'Kami mereka bentuk grafik papan, susun atur EVA dan pembungkusan di sekeliling jenama anda.' },
+        { title: 'Luluskan sampel', body: 'Sampel fizikal mengesahkan warna, kemasan dan pembungkusan.' },
+        { title: 'Keluarkan dan hantar', body: 'Pengeluaran mengikut kuantiti anda, dengan QC dan eksport dikendalikan hujung ke hujung.' },
+      ],
+      caseStudy: {
+        title: 'Jenama baharu, pesanan pengeluaran pertama',
+        body: 'Sebuah peruncit sukan melancarkan lini papan dayungnya sendiri daripada logo sahaja. Kami membangunkan keseluruhan karya seni papan dan pembungkusan, mengeluarkan kelompok pertama 50 unit untuk ujian pasaran, kemudian meningkatkan ke pesanan pengeluaran penuh dalam masa satu musim.',
+        tags: ['Pembangunan jenama', 'Reka bentuk pembungkusan', 'Pengeluaran berskala'],
+      },
+      faqs: [
+        {
+          q: 'Apakah itu pengeluaran SUP label peribadi?',
+          a: 'Pengeluaran SUP label peribadi membolehkan perniagaan menjual produk SUP di bawah jenama mereka sendiri dengan spesifikasi tersuai dan sokongan pengeluaran.',
+        },
+        {
+          q: 'Bolehkah jenama sedia ada membangunkan produk SUP baharu?',
+          a: 'Ya. iSupfactory menyokong jenama yang ingin mengembangkan ke produk SUP — pemilihan produk, penyesuaian spesifikasi, grafik tersuai dan pembuatan.',
+        },
+        {
+          q: 'Apa yang termasuk dalam program SUP label peribadi?',
+          a: 'Jenama anda pada papan itu sendiri — grafik, logo, pad EVA — ditambah dayung, pam, beg galas dan pembungkusan berjenama secara pilihan: produk lengkap yang boleh dijual di bawah nama anda.',
+        },
+        {
+          q: 'Bolehkah reka bentuk berubah antara pesanan?',
+          a: 'Ya. Sebaik sahaja aset jenama sedia pengeluaran, pesanan semula boleh menyegarkan grafik, warna atau pembungkusan pada bila-bila masa.',
+        },
+        {
+          q: 'Kami hanya ada logo. Bolehkah anda tetap membantu?',
+          a: 'Ya. Pasukan reka bentuk kami membangunkan keseluruhan karya seni papan dan pembungkusan daripada logo dan warna jenama anda.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Bincang Projek Label Peribadi Anda',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Papan Dayung Resort',
+      metaTitle: 'Peralatan SUP Tersuai untuk Resort | Papan Berjenama',
+      metaDescription:
+        'Ciptakan peralatan SUP tersuai untuk resort dan hotel dengan papan berjenama, aksesori dan sokongan pengeluaran daripada iSupfactory.',
+      kicker: 'Papan Dayung Resort',
+      serviceType: 'Peralatan SUP Resort & Hotel',
+      answer:
+        'Kami membekalkan SUP tiup berjenama untuk resort dan hotel, dibina untuk penggunaan tetamu harian: pembinaan drop-stitch bertekanan tinggi, jahitan diperkukuh dan MOQ berperingkat dari 20–50 unit pilot hingga 90–100+ untuk pelancaran armada. Papan membawa logo dan warna anda, dan kami menasihati tentang penyimpanan, penyenggaraan dan jadual pesanan semula.',
+      h1: 'Penyelesaian Peralatan SUP Tersuai Untuk Resort & Hotel',
+      intro: [
+        'Armada papan dayung resort perlu bertahan dengan penggunaan tetamu harian, disimpan dengan mudah antara musim dan membawa jenama anda. Kami membina papan tahan lama dan mesra tetamu dalam warna anda serta menyusun program armada mengikut operasi anda.',
+        'Kuantiti disyorkan daripada corak penggunaan, bukan tekaan — dan program pesanan semula mengekalkan armada segar musim demi musim.',
+      ],
+      scenario: {
+        title: 'Anda mengendalikan aktiviti air untuk tetamu',
+        body: 'Tetamu menjangkakan pengalaman air yang mengesankan, dan peralatan mewakili harta anda. Anda memerlukan papan yang cukup tahan lama untuk sewaan harian, mudah disimpan, dan berjenama sepadan dengan resort.',
+      },
+      pairs: [
+        {
+          problem: 'Armada tetamu cepat haus dengan penggunaan sewaan harian.',
+          solution: 'Pembinaan gred sewaan dengan rel diperkukuh dan material rintang UV, dibina untuk sesi berulang.',
+        },
+        {
+          problem: 'Ruang penyimpanan terhad di luar musim.',
+          solution: 'Pilihan tiup yang mesra penyimpanan yang boleh dimasukkan ke dalam satu stor apabila musim tamat.',
+        },
+        {
+          problem: 'Peralatan kelihatan generik, tidak seperti harta anda.',
+          solution: 'Grafik papan penuh, logo dan penjenamaan EVA dalam warna resort anda — termasuk aksesori berjenama.',
+        },
+        {
+          problem: 'Penggantian dan penyegaran armada tidak terselaras.',
+          solution: 'Program pesanan semula armada dengan kualiti konsisten, sokongan alat ganti dan panduan kuantiti yang jujur.',
+        },
+      ],
+      steps: [
+        { title: 'Huraikan operasi anda', body: 'Volum tetamu, garis pantai, penyimpanan dan panjang musim.' },
+        { title: 'Dapatkan pelan armada', body: 'Kami mengesyorkan jenis papan dan kuantiti berdasarkan corak penggunaan.' },
+        { title: 'Luluskan sampel berjenama', body: 'Warna dan logo anda disahkan pada papan fizikal.' },
+        { title: 'Terima dan senggarakan', body: 'Penghantaran, alat ganti dan program pesanan semula untuk musim akan datang.' },
+      ],
+      caseStudy: {
+        title: 'Armada tetamu resort pesisir pantai',
+        body: 'Sebuah resort pesisir pantai melengkapi program pantainya dengan 40 papan tiup berjenama dalam warna resort, termasuk dayung dan pam berjenama. Papan disimpan dalam satu stor di luar musim, dan armada disegarkan semula selepas musim kedua pada kualiti yang konsisten.',
+        tags: ['Armada tetamu berjenama', 'Penyimpanan tiup', 'Penyegaran bermusim'],
+      },
+      faqs: [
+        {
+          q: 'Bolehkah resort menterapkan peralatan SUP dengan logo mereka?',
+          a: 'Ya. Resort boleh menterapkan grafik, warna dan aksesori mengikut keperluan projek — penjenamaan papan penuh dalam warna harta anda.',
+        },
+        {
+          q: 'Bolehkah anda membekalkan berbilang unit SUP untuk operasi resort?',
+          a: 'Ya. Penyelesaian pengeluaran boleh dibangunkan berdasarkan keperluan armada, daripada armada permulaan hingga program penyegaran bermusim.',
+        },
+        {
+          q: 'Berapa banyak papan yang diperlukan oleh sebuah resort?',
+          a: 'Kebanyakan resort bermula dengan 20–50 papan dan meningkatkan skala mengikut permintaan. Kami mengesyorkan kuantiti berdasarkan volum tetamu dan garis pantai anda, bukan tekaan.',
+        },
+        {
+          q: 'Adakah papan tiup sesuai untuk penggunaan resort?',
+          a: 'Ya. Papan SUP tiup moden sangat tahan lama dan jauh lebih mudah disimpan dan diangkut — pilihan popular untuk resort dengan penyimpanan terhad.',
+        },
+        {
+          q: 'Bolehkah armada membawa logo dan warna kami?',
+          a: 'Ya — grafik papan penuh, percetakan logo, penjenamaan pad EVA dan aksesori berjenama semuanya sebahagian daripada program resort.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Mohon Penyelesaian SUP Resort',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Papan Pasukan SUP Tersuai',
+      metaTitle: 'Peralatan SUP Tersuai untuk Kelab & Pasukan',
+      metaDescription:
+        'iSupfactory menyediakan penyelesaian peralatan SUP tersuai untuk kelab, pasukan dan acara termasuk grafik, spesifikasi dan sokongan pengeluaran.',
+      kicker: 'Papan Pasukan SUP Tersuai',
+      serviceType: 'Peralatan SUP Kelab & Pasukan',
+      answer:
+        'Kelab dan pasukan mendapat armada tahan lama dan konsisten dalam warna mereka: peletakan logo, panjang dayung tersuai dan bundel aksesori pada satu spesifikasi papan standard, jadi pembaikan dan alat ganti kekal mudah merentas pesanan semula. MOQ bermula pada 90–100+ unit (volum); kelompok pilot dari 20–50 unit tersedia untuk mengesahkan spesifikasi terlebih dahulu.',
+      h1: 'Peralatan SUP Tersuai Untuk Kelab Dan Pasukan',
+      intro: [
+        'Kelab dayung memerlukan papan yang bertahan dengan latihan harian, kelihatan seperti pasukan dan kekal konsisten merentas pesanan semula. Kami mengeluarkan papan pasukan tersuai dengan nama dan warna kelab anda, pada harga mesra armada.',
+        'Program kelab juga merangkumi sisi praktikal: alat ganti, panduan pembaikan dan sokongan pesanan semula pada kualiti yang sama.',
+      ],
+      scenario: {
+        title: 'Kelab anda mengendalikan latihan dan sesi pasukan',
+        body: 'Papan digunakan oleh ahli setiap hari dan mewakili kelab di acara dan regatta. Anda mahu peralatan pasukan yang tahan lama dengan penjenamaan kelab, tanpa menguruskan hubungan kilang sendiri.',
+      },
+      pairs: [
+        {
+          problem: 'Papan latihan menerima penggunaan berulang yang berat.',
+          solution: 'Pembinaan diperkukuh yang dibina untuk penggunaan profesional harian, dengan panduan pembaikan dan sokongan alat ganti.',
+        },
+        {
+          problem: 'Armada kelihatan tidak sepadan dan tidak berjenama.',
+          solution: 'Nama kelab, warna dan logo dicetak pada setiap papan untuk armada pasukan yang bersatu.',
+        },
+        {
+          problem: 'Membesarkan armada bermakna memburu stok yang sepadan.',
+          solution: 'Pesanan semula dijalankan di platform yang sama yang telah disahkan, jadi papan baharu sepadan dengan yang sedia ada.',
+        },
+        {
+          problem: 'Belanjawan armada ketat.',
+          solution: 'Harga armada dan seorang kenalan khusus untuk pesanan semula, alat ganti dan soalan penyenggaraan.',
+        },
+      ],
+      steps: [
+        { title: 'Ceritakan tentang kelab anda', body: 'Bilangan ahli, jenis sesi dan peralatan semasa.' },
+        { title: 'Pilih jenis papan', body: 'Bentuk latihan, pemula dan pasukan yang sepadan dengan program anda.' },
+        { title: 'Tambah penjenamaan kelab', body: 'Nama, warna dan logo anda pada papan dan aksesori.' },
+        { title: 'Pesan dan berkembang', body: 'Bekalan armada, alat ganti dan pesanan semula yang konsisten.' },
+      ],
+      caseStudy: {
+        title: 'Penyegaran armada kelab',
+        body: 'Sebuah kelab dayung mengemas kini identiti jenamanya dan menyegarkan armadanya dengan 25 papan latihan berjenama dan alat ganti. Ahli berlatih dengan peralatan yang sepadan, dan kelab itu memperluaskan armada pada musim berikutnya dengan pesanan semula yang serupa.',
+        tags: ['Penjenamaan kelab', 'Penyegaran armada', 'Sokongan alat ganti'],
+      },
+      faqs: [
+        {
+          q: 'Bolehkah kelab SUP menterapkan papan pasukan tersuai?',
+          a: 'Ya. Kelab boleh menterapkan grafik, warna dan konfigurasi produk — nama kelab, warna dan logo pada setiap papan.',
+        },
+        {
+          q: 'Bolehkah anda menyokong pengeluaran SUP berasaskan acara?',
+          a: 'Ya. Perancangan pengeluaran boleh dibangunkan mengikut keperluan acara, termasuk papan dan aksesori edisi acara.',
+        },
+        {
+          q: 'Papan apakah yang terbaik untuk latihan kelab?',
+          a: 'Papan stabil dan tahan lama yang sesuai dengan tahap ahli anda — bentuk pemula lebar untuk pelajaran, bentuk touring untuk latihan jarak jauh.',
+        },
+        {
+          q: 'Adakah anda menawarkan harga armada untuk kelab?',
+          a: 'Ya — harga volum terpakai pada armada kelab, dengan seorang kenalan khusus untuk pesanan semula, alat ganti dan soalan penyenggaraan.',
+        },
+        {
+          q: 'Bolehkah papan yang rosak dibaiki atau diganti?',
+          a: 'Kami menyediakan alat ganti, panduan pembaikan dan sokongan pesanan semula supaya armada kekal konsisten.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Bincang Projek SUP Kelab Anda',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Program Papan Dayung Sekolah',
+      metaTitle: 'Peralatan SUP Sekolah | Papan Dayung Tersuai untuk Pendidikan',
+      metaDescription:
+        'Sediakan penyelesaian peralatan SUP yang selamat dan dipercayai untuk sekolah, kem dan organisasi dengan sokongan pengeluaran tersuai daripada iSupfactory.',
+      kicker: 'Program Papan Dayung Sekolah',
+      serviceType: 'Peralatan SUP Sekolah & Program',
+      answer:
+        'Untuk sekolah dan program pendidikan kami membekalkan papan stabil dan mesra pemula dengan panduan keselamatan bercetak, dayung berlapik dan aksesori pelindung, bersaiz mengikut bilangan kelas dan tetapan penyimpanan anda. Kelompok volum standard ialah 90–100+ unit setiap gulungan 150 m dengan kelompok pilot dari 20–50 unit; masa penghantaran menyokong kitaran perolehan sekolah.',
+      h1: 'Penyelesaian SUP Selamat Dan Dipercayai Untuk Sekolah Dan Program',
+      intro: [
+        'Sekolah mengendalikan sukan dayung secara berbeza: kelas besar, kebolehan bercampur, keperluan keselamatan ketat dan belanjawan pendidikan. Program sekolah kami menyediakan papan stabil dan mesra pemula, pilihan pakej yang sesuai dengan saiz kelas, dan panduan daripada perspektif jurulatih.',
+        'Bekalan pukal dan sokongan pesanan semula mengekalkan peralatan tersedia tahun demi tahun untuk kumpulan pelajar baharu.',
+      ],
+      scenario: {
+        title: 'Anda mengajar sukan dayung kepada pelajar',
+        body: 'Kelas besar dan tahap kebolehan berbeza-beza. Anda memerlukan papan yang stabil dan selamat untuk pemula, kuantiti yang sepadan dengan saiz kelas, dan program peralatan yang sesuai dengan belanjawan sekolah dan kitaran perolehan.',
+      },
+      pairs: [
+        {
+          problem: 'Pelajar memerlukan kestabilan maksimum di atas air.',
+          solution: 'Papan pemula lebar dan bervolum tinggi serta papan berbilang penumpang yang direka untuk memaafkan kesilapan pemula.',
+        },
+        {
+          problem: 'Saiz kelas menuntut peralatan konsisten secara besar-besaran.',
+          solution: 'Harga program pukal untuk kuantiti kelas, dengan kualiti yang sama pada setiap papan.',
+        },
+        {
+          problem: 'Jurulatih mengurus keselamatan dengan bantuan terhad.',
+          solution: 'Papan dilengkapi panduan penggunaan yang jelas, dan kami menasihati tentang kuantiti dan susun atur untuk kawasan air anda.',
+        },
+        {
+          problem: 'Peralatan mesti bertahan merentasi berbilang kumpulan pelajar.',
+          solution: 'Pembinaan diperkukuh ditambah alat ganti dan sokongan pesanan semula untuk hayat program yang panjang.',
+        },
+      ],
+      steps: [
+        { title: 'Kongsi program anda', body: 'Saiz kelas, kawasan air, susunan jurulatih dan kitaran belanjawan.' },
+        { title: 'Bina pakejnya', body: 'Jenis papan dan kuantiti yang sepadan dengan pengajaran, bukan tekaan.' },
+        { title: 'Luluskan sampel', body: 'Sahkan kestabilan, pembinaan dan kemasan pada papan fizikal.' },
+        { title: 'Hantar dan baharui', body: 'Bekalan pukal, alat ganti dan pesanan semula untuk kumpulan baharu.' },
+      ],
+      caseStudy: {
+        title: 'Program sukan air sekolah',
+        body: 'Sebuah sekolah melancarkan mata pelajaran elektif sukan dayung dengan armada pemula 15 papan dan papan berbilang penumpang untuk pelajaran pertama. Jurulatih melaporkan kemajuan sesi pertama yang lebih pantas di platform stabil, dan program itu memperbaharui peralatan dengan pesanan semula yang sepadan pada tahun berikutnya.',
+        tags: ['Armada pemula', 'Pelancaran program', 'Pesanan pembaharuan'],
+      },
+      faqs: [
+        {
+          q: 'Peralatan SUP apakah yang sesuai untuk sekolah?',
+          a: 'Pemilihan peralatan SUP bergantung pada umur pengguna, persekitaran penggunaan dan keperluan program — papan lebar dan stabil ialah pilihan standard untuk pengajaran.',
+        },
+        {
+          q: 'Bolehkah sekolah menterapkan peralatan SUP tersuai?',
+          a: 'Ya. Sekolah boleh menterapkan grafik, warna dan pakej peralatan mengikut program mereka.',
+        },
+        {
+          q: 'Papan apakah yang terbaik untuk pelajaran SUP sekolah?',
+          a: 'Papan pemula lebar dan stabil serta papan berbilang penumpang adalah ideal — volumnya memaafkan kesilapan pemula dan kekal stabil dengan beberapa penunggang.',
+        },
+        {
+          q: 'Bolehkah kuantiti sepadan dengan saiz kelas kami?',
+          a: 'Ya — harga program dibina mengikut kuantiti kelas, dan kami mengesyorkan angka berdasarkan kawasan air dan giliran anda.',
+        },
+        {
+          q: 'Adakah anda bekerja dengan garis masa perolehan sekolah?',
+          a: 'Ya. Kami merancang masa pensampelan dan masa pengeluaran mengikut kitaran belanjawan dan musim sekolah.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Bincang Program SUP Sekolah Anda',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {
