@@ -1,0 +1,82 @@
+meta:
+  title: 'Kaip pasirinkti SUP storį — inžinerinė analizė'
+  description: 'Kaip 4", 5" ir 6" pripučiamos SUP lentos skiriasi pagal standumą, svorį, stabilumą ir tiesumą, su storio patarimais.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Grįžti į tyrimus'
+
+hero:
+  tagline: 'Inžinerija'
+  title: 'Kaip pasirinkti SUP storį — inžinerinė analizė'
+  subtitle: '6 min. skaitymo'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Storis derina standumą su stabilumu: 4" (10 cm) yra standžiausia, lengviausia ir greičiausia — geriausia touring ir lenktynėms; 5" (12,7 cm) yra universalus pasirinkimas daugumai irklininkų; 6" (15,2 cm) maksimizuoja pirminį stabilumą jogai ir sunkesniems irklininkams (100+ kg). Plonesnis skerspjūvis konstrukciškai standesnis, todėl 4" lenta esant 15 PSI linksta mažiau nei 6" lenta esant 25 PSI.'
+  verified: '2026 m. rugsėjis'
+
+content_html: |
+  <h2>Trys standartiniai storiai</h2>
+
+  <h3>4" (10 cm) – Touring ir našumas</h3>
+  <ul>
+    <li>Didžiausias standumas – mažiau linkimo esant apkrovai</li>
+    <li>Lengviausia – mažiau medžiagos, mažiau oro tūrio</li>
+    <li>Puikus tiesumas – sumažintas šoninis siūbavimas</li>
+    <li>Greičiausia – sumažintas pasipriešinimas, lengvesnis slydimas</li>
+    <li>Geriausia tinka: Touring, lenktynės, fitneso irklavimas, patyrusiems irklininkams</li>
+  </ul>
+
+  <h3>5" (12,7 cm) – Universalus</h3>
+  <ul>
+    <li>Geras standumas – subalansuotas linkimo ir standumo santykis</li>
+    <li>Vidutinis svoris – standartinis medžiagų naudojimas</li>
+    <li>Geras pirminis ir antrinis stabilumas</li>
+    <li>Geriausia tinka: Poilsio irklavimas, pradedantiesiems, laisvalaikio ežerų ir upių naudojimui</li>
+  </ul>
+
+  <h3>6" (15,2 cm) – Stabilumas ir joga</h3>
+  <ul>
+    <li>Didžiausias pirminis stabilumas – didžiulis plūdumas</li>
+    <li>Sunkiausia – daugiau PVC medžiagos, didesnis oro tūris</li>
+    <li>Lėčiausia – daugiau pasipriešinimo, sunkiau išlaikyti slydimą</li>
+    <li>Geriausia tinka: Joga/fitnesas, sunkiems irklininkams (100+ kg), labai bangavimo sąlygoms</li>
+  </ul>
+
+  <h2>Inžinerinė analizė</h2>
+  <p>Pripučiamo SUP standumą lemia vidinis oro slėgis ir lentos skerspjūvio inercijos momentas. Esant 20 PSI, 4" lenta rodo maždaug 30 % mažiau linkimo esant apkrovai nei 6" lenta to paties pločio ir ilgio. Pirminis stabilumas kyla iš vandens linijos pločio ir plūdumo; antrinį stabilumą įtakoja bortų forma ir lentos plotis.</p>
+
+  <h2>Storis pagal irklininko svorį</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Irklininko svoris</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Rekomenduojamas storis</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Iki 65 kg (143 lbs)</td><td class="p-3 border">4"</td></tr>
+      <tr><td class="p-3 border">65 – 90 kg (143 – 198 lbs)</td><td class="p-3 border">5"</td></tr>
+      <tr><td class="p-3 border">90 – 115 kg (198 – 253 lbs)</td><td class="p-3 border">5" arba 6"</td></tr>
+      <tr><td class="p-3 border">Virš 115 kg (253 lbs)</td><td class="p-3 border">6"</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Storio ir PSI kompromisas</h2>
+  <p>Dažna klaida manyti, kad didesnis PSI gali kompensuoti per didelį storį. Esant 25 PSI, 6" lenta linksta labiau nei 4" lenta esant 15 PSI, nes geometrinis inercijos momentas vyrauja standumo lygtyje. Orientuotiems į našumą irklininkams plonesnė lenta esant žemesniam slėgiui pranoksta storesnę lentą esant aukštesniam slėgiui.</p>
+
+  <h2>Vatrad linija</h2>
+  <ul>
+    <li><strong>4" lentos:</strong> Cheetah Touring serija – 12' x 30" x 4" touring SUP fitnesui ir nuotoliniam irklavimui</li>
+    <li><strong>5" lentos:</strong> Cheetah All-Round serija – 10'6" x 32" x 5" poilsio naudojimui</li>
+    <li><strong>6" lentos:</strong> Cheetah Ultra-Stable serija – 10' x 34" x 6" jogai, stambiems irklininkams ir fotografijos platformoms</li>
+  </ul>
+  <p>Visos lentos naudoja 1 680 DTEX drop-stitch branduolius su 15 PSI darbiniu slėgiu ir 1,2 mm PVC laminatais.</p>
+  <p>Storis, PSI ir audinio specifikacija yra konfigūruojami individualioms linijoms — žr., kaip mes <a href="/oem-manufacturing">kuriame lentos OEM ir privačiojo prekės ženklo ženklams</a> ir susipažinkite su mūsų lentos konstrukcija <a href="/factory">gamyklos ceche</a>.</p>
+
+cta:
+  title: 'Nežinote, kuri storis jums tinka?'
+  subtitle: 'Peržiūrėkite mūsų SUP liniją arba pasitarkite su mūsų dydžių parinkimo komanda.'
+  button_text: 'Peržiūrėti SUP lentas'
+  button_link: /products

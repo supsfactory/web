@@ -8028,7 +8028,274 @@ export const GUIDES_MS: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS }
+export const GUIDES_LT: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Kaip išsirinkti savo SUP lentą',
+    intro: [
+      'Pirmosios pripučiamos SUP lentos pasirinkimą lemia lentos dydis, plotis, konstrukcija ir komplekto turinys. Štai kas iš tikrųjų svarbu — paprastais žodžiais.',
+    ],
+    sections: [
+      {
+        title: 'Ilgis ir tūris',
+        body: 'Ilgesnės lentos (11–12 ft) su kiekvienu irklo mostu slysta toliau ir laikosi tiesiau — idealu turizmui ir ilgų atstumų irklavimui. Trumpesnės lentos lengviau apsisuka. Daugumai irkluotojų universali 10′6″–11′0″ lenta yra optimalus pasirinkimas.',
+      },
+      {
+        title: 'Plotis ir stabilumas',
+        body: 'Plotis stabilumą lemia labiau nei kas nors kitas. 32 colių denis atleidžia pradedančiųjų klaidas ir yra pakankamai stabilus jogai; 30 colių lentos tinka lengvesniems ar labiau patyrusiems irkluotojams, norintiems greičio ir vikrumo.',
+      },
+      {
+        title: 'Konstrukcijos kokybė',
+        body: 'Ieškokite karinio stiprumo drop-stitch PVC šerdies, laikančios bent 15 PSI slėgį, dviejų sluoksnių PVC laminavimo ir sustiprintų bortų juostų. Visa tai lemia, kiek lenta jaučiasi standi ir kiek ilgai tarnauja kasdieniame naudojime.',
+      },
+      {
+        title: 'Kas turėtų būti komplekte',
+        body: 'Pilnas komplektas taupo pinigus ir rūpesčius: lenta, trijų dalių reguliuojamas irklas, dvipusio veikimo siurblys su slėgio matuokle, susukama leash virvė, pelekas (-ai), kelioninis krepšys ir remonto rinkinys.',
+      },
+    ],
+    faqs: [
+      { q: 'Kokio dydžio SUP lentos man reikia?', a: 'Dauguma pradedančiųjų renkasi universalią lentą maždaug 11′0″ × 32″ × 6″ — stabilią, daugiafunkcę ir lengvai transportuojamą. Sunkesni irkluotojai ar siekiantys ilgų atstumų turėtų rinktis didesnį dydį.' },
+      { q: 'Ar pripučiama SUP lenta tokia pat standi kaip kieta lenta?', a: 'Šiuolaikinė drop-stitch pripučiama lenta 15–20 PSI slėgyje standumu beveik atitinka pradinio lygio kietą lentą, o jos pranašumas — sulankstyta telpa į kelioninį krepšį.' },
+    ],
+    related: [
+      { label: 'Peržiūrėkite mūsų SUP platformas', href: '/lt/products' },
+      { label: 'Pripučiama ar kieta lenta', href: '/lt/inflatable-vs-hardboard' },
+      { label: 'OEM gamyba', href: '/lt/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Irklavimo vadovas pradedantiesiems',
+    intro: [
+      'Viskas, ko jums reikia pirmosioms treniruotėms vandenyje: pripūtimas, pirmasis atsistojimas, pagrindinis mostas ir kaip išlikti saugiems, kol auga pasitikėjimas savimi.',
+    ],
+    sections: [
+      {
+        title: 'Pripūskite pagal specifikaciją, o ne pagal pojūčius',
+        body: 'Pripūskite iki nustatyto slėgio (paprastai 15 PSI) pagal siurblio manometrą. Lenta, įpūsta iki 10 PSI, ant žolės atrodo tvirta, bet vandenyje žymiai lankstosi. Šiltomis dienomis patikrinkite slėgį — saulė kaitina viduje esantį orą ir didina slėgį.',
+      },
+      {
+        title: 'Pirmieji žingsniai ant lentos',
+        body: 'Pradėkite nuo paplūdimio ar seklumos: pirmiausia klūpėkite, tada atsistokite koja po kojos virš centrinės linijos. Laikykite kojas pečių plotyje, kelius lengvai sulenktus ir žiūrėkite į horizontą — lenta seka jūsų žvilgsnį.',
+      },
+      {
+        title: 'Pagrindinis mostas',
+        body: 'Ištieskite irklą pirmyn, visiškai panardinkite mentę ir tempkite ją išilgai lentos sukdami liemenį. Kad plauktumėte tiesiai, kas kelis mostus keiskite pusę; pasukimui atlikite kelis mostus viena puse.',
+      },
+      {
+        title: 'Pirmiausia išmokite kristi',
+        body: 'Kritimas į vandenį yra mokymosi dalis. Sekliame vandenyje treniruokite vėl užlipimą ant lentos: nuplaukite prie centrinės rankenėlės, išspirskite kojas į paviršių ir vienu judesiu užsitempkite ant lentos.',
+      },
+    ],
+    faqs: [
+      { q: 'Kiek laiko trunka išmokti SUP?', a: 'Dauguma žmonių per pirmąją valandos treniruotę ramiai vandenyje jau irkluoja patogiai. Pasitikėjimas posūkiuose, esant vėjui ir įveikiant atstumus ateina per kelias treniruotes.' },
+      { q: 'Ar reikia būti fiziškai parengusiam?', a: 'Ne — SUP yra labai prieinama. Reguliariai irkluodami natūraliai lavės jūsų pusiausvyra, liemens jėga ir ištvermė.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Pripučiama ar kieta lenta',
+    intro: [
+      'Abi konstrukcijų šeimos laimi skirtingose situacijose. Štai sąžiningas palyginimas poilsio irkluotojams, klubams ir nuomos operatoriams.',
+    ],
+    sections: [
+      {
+        title: 'Pervežimas ir saugojimas',
+        body: 'Išleidus orą pripučiamos lentos sulankstomos į krepšį, lengvai tilpstantį automobilio bagažinėje, kempingo priekaboje ar buto spintoje — jos yra pagrindinis kelionių pasirinkimas. Kietoms lentoms reikia stogo laikiklių, saugojimo vietos ir atsargesnio naudojimo.',
+      },
+      {
+        title: 'Standumas ir našumas',
+        body: 'Premium kietos lentos aukščiausio našumo lygiu yra standesnės ir reaktyvesnės. Poilsiniu greičiu gerai pagaminta drop-stitch pripučiama lenta 15–20 PSI slėgyje veikia panašiai, o saugojimo sąnaudos — ženkliai mažesnės.',
+      },
+      {
+        title: 'Ilgamogiškumas',
+        body: 'Pripučiamos PVC lentos nekreipia dėmesio į prieplaukų įbrėžimus ir kranto smūgius, kurie sutrūkdytų kietą korpusą, — svarbi priežastis, kodėl nuomos flotilės ir kurortai kasdienei svečių veiklai renkasi pripučiamas lentas.',
+      },
+      {
+        title: 'Bendros eksploatacijos sąnaudos',
+        body: 'Pripučiamas lentas pigiau pervežti, saugoti ir prižiūrėti, o šiurkštesnį naudojimą jos gerai ištveria. Daugumai vartotojų ir daugumai flotilių pripučiama lenta yra geresnė universali vertė.',
+      },
+    ],
+    faqs: [
+      { q: 'Kas geriau tinka pradedantiesiems?', a: 'Pripučiamos lentos — stabilios, atleidžiančios klaidas, lengvai saugomos ir pakankamai atsparios įbrėžimams, kuriuos sukelia pradedantieji.' },
+      { q: 'Ar pripučiama SUP lenta gali būti tokia pat greita kaip kieta?', a: 'Poilsiniu greičiu skirtumas mažas. Kietos lentos aiškiai pirmauja tik lenktynėse ir aukščiausio našumo situacijose.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Saugumo vandenyje patarimai',
+    intro: [
+      'Saugi treniruotė yra maloni treniruotė. Šie pagrindai vienodai tinka ežerams, upėms ir pakrantės irklavimui.',
+    ],
+    sections: [
+      {
+        title: 'Patikrinkite vėją ir prognozę',
+        body: 'Vėjas, pučiantis nuo kranto, yra klasikiniai SUP spąstai: jis nustumia jus tolyn nuo kranto greičiau, nei spėjate įirkluoti atgal. Pasitikrinkite orų prognozę, o abejonės atveju likite apsaugotame vandenyje.',
+      },
+      {
+        title: 'Visada dėvėkite leash virvę',
+        body: 'Susukama leash virvė kritus palaiko lentą rankos atstumu — lenta yra jūsų plūdumo priemonė. Rinkitės sąlygoms tinkančią virvę: susukamą ramiems vandenims, tiesią bangavietėms.',
+      },
+      {
+        title: 'PFD ir asmeninis saugumas',
+        body: 'Gelbėjimo liemenę dėvėkite, kai to reikalauja sąlygos arba taisyklės. Turėkite švilpuką, kam nors praneškite savo maršrutą ir numatomą grįžimo laiką, apsvarstykite telefoną vandeniui atspariame dėkle.',
+      },
+      {
+        title: 'Žinokite savo ribas',
+        body: 'Patirtį kaupkite ramiame vandenyje, kol susidursite su vėju ar srove. Gerbkite šaltą vandenį — jis greitai atima jėgas. Ir niekada neirkluokite vienas atokiose ar atviro vandens vietose be parengto plano.',
+      },
+    ],
+    faqs: [
+      { q: 'Ar ant SUP reikia gelbėjimo liemenės?', a: 'Reikalavimai skiriasi priklausomai nuo šalies ir vandens telkinio. Net ten, kur ji neprivaloma, leash virvė kartu su gelbėjimo liemene yra atsakingas minimumas, o vaikai visada turėtų dėvėti tinkamai pritaikytą PFD.' },
+      { q: 'Ar saugu irkluoti SUP ežere?', a: 'Taip — ramūs ežerai idealiai tinka mokymuisi. Pasitikrinkite vėjo kryptį, išlikite matomi laivų eismui ir venkite judrių laivybos takų.' },
+    ],
+    related: [
+      { label: 'Saugos įranga mūsų platformose', href: '/lt/products' },
+      { label: 'Gamyklos kokybės kontrolė', href: '/lt/quality' },
+      { label: 'Išsirinkite pirmąją lentą', href: '/lt/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Kaip išsirinkti OEM gamyklą individualioms SUP lentoms',
+    intro: [
+      'Pripučiamų irklo lentų pirkimas savo prekės ženklu priklauso nuo vieno sprendimo: kuriai gamyklai patikėsite pirmąją partiją. Štai kaip įvertinti individualių SUP lentų gamintoją dar prieš siunčiant PO.',
+    ],
+    sections: [
+      {
+        title: 'Pradėkite nuo bandomojo užsakymo, o ne MOQ diskusijų',
+        body: 'Jei gamykla kalba tik apie minimalius kiekius, tai prekybos tarpininko, o ne gamyklos ženklas. Tikri gamintojai siūlo pakopinius minimalius kiekius — bendras ženklinimas nuo 5–10 vnt., pilotinės partijos nuo 20–50 vnt., standartinio tūrio serijos po 90–100+ vienetų už 150 m ritinį, o pilnai individualių formų projektai gaminami pagal tūrio sluoksnį. Pirmiausia užsisakykite mažą partiją: ji išbandys bendravimą, specifikacijų drausmę ir pavyzdžių kokybę nerizikuojant viso paleidimo.',
+      },
+      {
+        title: 'Patikrinkite, kas iš tikrųjų daroma pačioje gamykloje',
+        body: 'Drop-stitch SUP gamyba turi keturis pagrindinius etapus: medžiagų laminavimą, suvirinimą, spausdinimą ir surinkimą. Tikra gamykla visus juos atlieka po vienu stogu ir leidžia jums tikrinti gamybos patalpas. Jei pardavėjas negali parodyti gamybos linijos, greičiausiai perkate per tarpininką, neturintį jokios kontrolės nei kokybei, nei terminui.',
+      },
+      {
+        title: 'Pavyzdžiai turi atitikti serijinę gamybą',
+        body: 'Rankinis pavyzdžio apdirbimas yra lengvas; nuosekli serijinė gamyba — sunki. Paklauskite, kaip gamykla užtikrina pakartojamumą: medžiagų partijų įrašai, suvirinimo parametrai ir QC kontrolinis sąrašas, taikomas kiekvienai lentai, — o ne tik tai, kurią jūs patvirtinate.',
+      },
+      {
+        title: 'Žinokite sąnaudas iki PO',
+        body: 'Visą sąnaudų vaizdą gaukite raštu: vieneto kaina pagal kiekį, įrankinės ar formos sąnaudos, jei norite naujos formos, maketų ir spaudos paruošimas bei pakavimas.',
+      },
+      {
+        title: 'Reikalaukite trečiosios šalies inspekcijos',
+        body: 'Gerą reputaciją turinčios OEM SUP gamyklos priima išankstinius siuntų patikrinimus — daugelis prekės ženklų kiekvienam konteineriui užsako trečiosios šalies QC vizitą. Įsitikinkite, kad gamykla gali organizuoti pavyzdžių ir gamybos serijų patikrinimus bei kad atmesti vienetai (pavyzdžiui, lentos, prarandančios daugiau nei 5 % slėgio) išbraukiami iš partijos.',
+      },
+      {
+        title: 'Terminai, kurie laikosi',
+        body: 'Pripučiamoms SUP lentoms tikėkitės pavyzdžių per 7–12 dienų ir partijos gamybos per 25–35 dienas nuo patvirtinto PO ir avanso, pridėjus įrankinės gamybos laiką, kai užsakote naują formą. Gamykla, nurodanti gerokai trumpesnius terminus nei visi kiti, cituoja iš brošiūros, o ne iš realaus grafiko.',
+      },
+    ],
+    faqs: [
+      { q: 'Koks yra minimalus užsakymas individualioms SUP lentoms?', a: 'Pakopiniai minimalūs kiekiai yra standartas: 1–2 vnt. pavyzdžiams, 5–10 vnt. bendram ženklinimui, 20–50 vnt. pilotinei partijai ir 90–100+ vnt. už 150 m ritinį standartiniam tūriui; pilnai individualių formų projektai gaminami pagal tūrio sluoksnį.' },
+      { q: 'Ar galiu pamatyti pavyzdį prieš serijinę gamybą?', a: 'Taip — pavyzdžiai paruošiami per 7–12 dienų. Dauguma gamyklų, patvirtinus pirmąjį gamybos užsakymą, į jį įskaito pavyzdžių ir formos sąnaudas.' },
+      { q: 'Kaip patikrinti, ar SUP gamykla tikra?', a: 'Paprašykite tiesioginės vaizdo apžvalgos po gamybos patalpas, patikrinkite veikiančios gamyklos adresą Čingdao arba kitame gamybos centre ir paprašykite ankstesnių eksporto užsakymų dokumentų. Bandomasis užsakymas yra galutinis įrodymas.' },
+      { q: 'Ką turėtų apimti SUP gamyklos kainos pasiūlymas?', a: 'Vieneto kainą už kiekvieną lentą, įrankinės ar formos sąnaudas, maketų paruošimą, pakavimą, QC ir inspekcijos sąlygas bei mokėjimo sąlygas.' },
+    ],
+    related: [
+      { label: 'Mūsų OEM / ODM gamyba', href: '/lt/oem-manufacturing' },
+      { label: 'SUP produkto plėtros procesas', href: '/lt/product-development' },
+      { label: 'Gamyklos pajėgumai ir patalpos', href: '/lt/factory' },
+      { label: 'Kaip mes kontroliuojame kokybę — 7 inspekcijos punktai', href: '/lt/quality' },
+      { label: 'MOQ ir lankstaus ženklinimo vadovas (PDF)', href: '/lt/oem-moq-guide' },
+      { label: 'Patikrinkite mus: pasitikėjimas ir gamyklos užtikrinimas', href: '/lt/oem-trust-assurance' },
+      { label: 'Pradėkite individualų SUP projektą', href: '/lt/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Privataus ženklinimo SUP: ką iš tikrųjų gaunate iš gamyklos',
+    intro: [
+      'Privatus ženklinimas yra greičiausias būdas paleisti SUP prekės ženklą: jūsų logotipas ant patikrintos platformos, be kostų ir rizikos, susijusių su lentos dizainu nuo nulio. Štai ką iš tikrųjų apima darbas su individualių SUP lentų gamintoju.',
+    ],
+    sections: [
+      {
+        title: 'Privatus ženklinimas reiškia patikrintas platformas',
+        body: 'Pradedate nuo platformų, kurias gamykla jau gamina ir bando — universalios, turistinės, jogos, lenktyninės ir daugelis kitų. Gamykla individualizuoja ženklinimą, grafiką ir apdailą, todėl sąnaudos išlieka mažos, o terminai trumpi. Minimalūs kiekiai pakopiniai: bendras ženklinimas nuo 5–10 vnt., pilotinės partijos nuo 20–50 vnt. ir 90–100+ vnt. už 150 m ritinį standartiniam privataus ženklinimo tūriui.',
+      },
+      {
+        title: 'Ženklinimas neapsiriboja logotipu',
+        body: 'Privatus ženklinimas apima jūsų logotipo spausdinimą (skaitmeninį arba šilkografinį), individualias spalvų paletes, pagal formą iškirptas EVA denio pagalvėles su jūsų logotipu, priedų ženklinimą (irklas, siurblys, leash virvė), mažmeninės pakuotės dizainą ir net pardavimo taškų stendus. Atsiųskite savo maketą, o gamykla prieš gamybą paruoš vizualų maketą.',
+      },
+      {
+        title: 'Ką gamykla tvarko už jus',
+        body: 'Visapusiškų paslaugų SUP gamykla valdo maketų paruošimą, medžiagų tiekimą, pavyzdžių gamybą, 100 punktų surinkimo QC kontrolinį sąrašą, slėgio bandymus ir eksporto dokumentaciją (sąskaitą faktūrą, pakavimo sąrašą, kilmės sertifikatą). Jūs peržiūrite maketus ir patvirtinate pavyzdį — visa kita vykdo gamykla.',
+      },
+      {
+        title: 'Kas priklauso jums: prekės ženklas, rinka, klientas',
+        body: 'Privataus ženklinimo tvarkoje lentas gamina gamykla, o prekės ženklas priklauso jums. Garbingi gamintojai neparduoda savo lentų mažmenai jūsų rinkoje ir neperduoda jūsų individualaus dizaino kitiems. Kainos pasiūlyme pasiteiraukite apie rinkos išimtinumą.',
+      },
+      {
+        title: 'Sąnaudos: pavyzdys, forma, maketų paruošimas',
+        body: 'Tikėkitės trijų rūšių mokesčių: pavyzdžio mokestis (pagaminama per 7–12 dienų), įrankinės sąnaudos, kai reikalinga nauja forma (tūrio sluoksnio minimumas), ir maketų paruošimas spausdinimui. Dauguma gamyklų įskaito pavyzdžių ir formos sąnaudas į pirmąjį gamybos užsakymą.',
+      },
+      {
+        title: 'Nuo PO iki baigtos partijos',
+        body: 'Tipinė privataus ženklinimo serija: 30 % avansas paleidžia gamybą, partijos gamyba užbaigiama per 25–35 dienas nuo patvirtinto PO ir avanso, o likutis apmokamas pagal patvirtintą partiją. Visai serijai biudžetą numatykite pirmajame užsakyme.',
+      },
+    ],
+    faqs: [
+      { q: 'Koks yra minimalus užsakymas privataus ženklinimo SUP lentoms?', a: 'Bendras ženklinimas nuo 5–10 vnt., pilotinės partijos nuo 20–50 vnt. ir standartinis privataus ženklinimo tūris 90–100+ vnt. už 150 m ritinį; pilnai individualių formų projektai gaminami pagal tūrio sluoksnį.' },
+      { q: 'Ar galiu atsiųsti savo logotipą ir maketą?', a: 'Taip — atsiųskite savo logotipą ir maketą; gamykla prieš gamybą paruoš vizualų maketą, kad patvirtintumėte spalvas, išdėstymą ir apdailą.' },
+      { q: 'Ar mano individualus SUP dizainas priklauso tik mano prekės ženklui?', a: 'Taip, taikant standartines privataus ženklinimo sąlygas. Pirkimo sutartyje paprašykite išimtinumo punkto; tokios gamyklos kaip mūsų neperparduoda jūsų ženklinto dizaino.' },
+      { q: 'Kiek laiko trunka privataus ženklinimo SUP užsakymas?', a: 'Pavyzdžiai išsiunčiami per 7–12 dienų; partijos gamyba užbaigiama per 25–35 dienas nuo patvirtinto PO ir avanso. Pirmajai pilnai serijai numatykite 8–12 savaičių.' },
+    ],
+    related: [
+      { label: 'Privataus ženklinimo SUP sprendimai', href: '/lt/solutions/private-label-sup' },
+      { label: 'Peržiūrėkite patikrintas platformas', href: '/lt/products/all-around' },
+      { label: 'OEM / ODM gamyba', href: '/lt/oem-manufacturing' },
+      { label: 'Pradėkite individualų SUP projektą', href: '/lt/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'SUP flotilių pirkimas nuomai, kurortams ir klubams',
+    intro: [
+      'Flotilių pirkėjams reikia kitokių atsakymų nei galutiniams vartotojams: atsparumas kiekvienai treniruotei, standartizuotos atsarginės dalys, tūrio lygio kiekiai ir tiekėjas, pristatantis sezoną po sezono. Štai ką reikia suplanuoti prieš užsakant pirmąją flotilę.',
+    ],
+    sections: [
+      {
+        title: 'Standartizuokite vieną ar dvi specifikacijas',
+        body: 'Flotilės veikla grindžiama standartizavimu: vienas lentos dydis (paprastai 10′6″–11′0″ × 32″) daugumai svečių, vienas atsparus komplektas, vienas atsarginių dalių rinkinys. Tai palengvina remontą, personalo mokymą, saugojimą ir pakartotinius užsakymus. Venkite pagundos pirkti dešimt skirtingų modelių.',
+      },
+      {
+        title: 'Didelės apkrovos lentos yra kitoks produktas',
+        body: 'Nuomos lenta per sezoną atlaiko dešimtis treniruočių. Nurodykite storesnius PVC sluoksnius, sustiprintas bortų juostas ir atsparesnius priedus, palyginti su mažmeninėmis lentomis. Paklauskite gamyklos, kuo flotilės specifikacija skiriasi nuo vartotojiškos versijos — tikros gamyklos turi abi.',
+      },
+      {
+        title: 'Derinkite kiekius su paklausa',
+        body: 'Flotilės dydį skaičiuokite pagal kasdieninę apyvartą ir sezono ilgį: 20–30 lentų aptarnauja mažą nuomos punktą, 100+ — judrų kurortą ar klubą. Paprašykite gamyklos kiekio rekomendacijų, atitinkančių jūsų paklausos modelį.',
+      },
+      {
+        title: 'Atsargines dalis pirkti kartu su flotile',
+        body: 'Atsarginius vožtuvus, remonto rinkinius, siurblius, leash virves ir irklus užsisakykite tame pačiame PO — vieneto kaina dabar nedidelė, o sezono viduryje jų rasti sunku. Paprašykite gamyklos rekomenduojamo atsarginių dalių santykio (paprastai 5–10 % flotilės dydžio vartojamosioms dalims).',
+      },
+      {
+        title: 'Užsisakykite pagal sezoną, o ne jo metu',
+        body: 'Gamyba trunka 25–35 dienas nuo patvirtinto PO ir avanso. Kad lentos paplūdimyje atsirastų iki pavasario, užsakymus patvirtinkite vėlų rudenį, kad gamyba baigtųsi iki sezono pradžios.',
+      },
+      {
+        title: 'Ženklinkite flotilę perpardavimo vertei',
+        body: 'Flotilės lentos gali nešioti jūsų logotipą, nuomos numeravimo sistemą ir dydžių spalvinį kodavimą. Šilkografiniai logotipai 200+ vnt. serijose kainuoja pigiai, o ženklinta flotilė vandenyje tarnauja ir kaip rinkodara.',
+      },
+    ],
+    faqs: [
+      { q: 'Kuri SUP lenta geriausiai tinka nuomos flotilei?', a: 'Universali 10′6″–11′0″ × 32″ lenta su sustiprinta konstrukcija yra pramonės standartas — stabili pradedantiesiems, atspari kasdieniniam naudojimui ir lengvai prižiūrima.' },
+      { q: 'Kiek lentų reikia nuomos verslui?', a: 'Mažam nuomos punktui planuokite 20–30 lentų, didinkite pagal apyvartą: 100+ vnt. judriems kurortams ir klubams. Atsarginės dalys turėtų sudaryti 5–10 % flotilės dydžio.' },
+      { q: 'Ar flotilės lentos gali būti pažymėtos mūsų logotipu?', a: 'Taip — šilkografiniai logotipai, nuomos numeravimas ir spalvomis koduoti deniai yra standartiniai pritaikymai, ypač ekonomiški nuo 200 vnt.' },
+      { q: 'Kiek laiko trunka flotilės užsakymas?', a: 'Pavyzdžiai per 7–12 dienų, gamyba per 25–35 dienas nuo patvirtinto PO ir avanso — todėl flotilę užsisakykite gerokai iki savo sezono pradžios.' },
+    ],
+    related: [
+      { label: 'Kurortų ir klubų sprendimai', href: '/lt/solutions/resort-sup' },
+      { label: 'Nuomos flotilės atvejų studija', href: '/lt/projects/rental-fleet-multi-site' },
+      { label: 'Flotilės lygio platformos', href: '/lt/products/all-around' },
+      { label: 'Pasikalbėkite su projekto specialistu', href: '/lt/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS, lt: GUIDES_LT }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -9326,6 +9593,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'Membeli Armada SUP untuk Sewaan, Resort & Kelab',
       intro:
         'Pembeli armada memerlukan jawapan berbeza daripada pengguna akhir: ketahanan setiap sesi, alat ganti standard, kuantiti tahap volum dan pembekal yang menghantar musim demi musim.',
+    },
+  ],
+  lt: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Kaip išsirinkti savo SUP lentą',
+      intro:
+        'Pirmosios pripučiamos SUP lentos pasirinkimą lemia lentos dydis, plotis, konstrukcija ir komplekto turinys. Štai kas iš tikrųjų svarbu — paprastais žodžiais.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Irklavimo vadovas pradedantiesiems',
+      intro:
+        'Viskas, ko jums reikia pirmosioms treniruotėms vandenyje: pripūtimas, pirmasis atsistojimas, pagrindinis mostas ir kaip išlikti saugiems, kol auga pasitikėjimas savimi.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Pripučiama ar kieta lenta',
+      intro:
+        'Abi konstrukcijų šeimos laimi skirtingose situacijose. Štai sąžiningas palyginimas poilsio irkluotojams, klubams ir nuomos operatoriams.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Saugumo vandenyje patarimai',
+      intro:
+        'Saugi treniruotė yra maloni treniruotė. Šie pagrindai vienodai tinka ežerams, upėms ir pakrantės irklavimui.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Kaip išsirinkti OEM gamyklą individualioms SUP lentoms',
+      intro:
+        'Pripučiamų irklo lentų pirkimas savo prekės ženklu priklauso nuo vieno sprendimo: kuriai gamyklai patikėsite pirmąją partiją. Štai kaip įvertinti individualių SUP lentų gamintoją dar prieš siunčiant PO.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Privataus ženklinimo SUP: ką iš tikrųjų gaunate iš gamyklos',
+      intro:
+        'Privatus ženklinimas yra greičiausias būdas paleisti SUP prekės ženklą: jūsų logotipas ant patikrintos platformos. Štai ką iš tikrųjų apima darbas su individualių SUP lentų gamintoju.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'SUP flotilių pirkimas nuomai, kurortams ir klubams',
+      intro:
+        'Flotilių pirkėjams reikia kitokių atsakymų nei galutiniams vartotojams: atsparumas kiekvienai treniruotei, standartizuotos atsarginės dalys, tūrio lygio kiekiai ir tiekėjas, pristatantis sezoną po sezono.',
     },
   ],
 }

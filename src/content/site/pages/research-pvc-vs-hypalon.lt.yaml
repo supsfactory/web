@@ -1,0 +1,81 @@
+meta:
+  title: 'PVC prieš Hypalon — pripučiamų SUP lentų audiniai | {SITE}'
+  description: 'PVC prieš Hypalon pripučiamų SUP lentų konstrukcijai: UV atsparumas, patvarumas, taisymas, svoris, kaina ir kurį audinį iš tikrųjų naudoja SUP lentos.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Grįžti į tyrimus'
+
+hero:
+  tagline: 'Medžiagos'
+  title: 'PVC prieš Hypalon — medžiagų vadovas pripučiamoms SUP lentoms'
+  subtitle: '10 min. skaitymo'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'SUP lentoms PVC laimi pagal kainą, svorį, spausinamumą ir RF suvirinimo automatizavimą — 1 680 DTEX trijų sluoksnių dengtas jūrinis PVC su UV stabilizatoriais yra pramonės standartas. Hypalon/CSM ilgiau priešinasi saulės šviesai ir cheminėms medžiagoms, bet kainuoja maždaug 3&ndash;5&times; daugiau, yra sunkesnis ir klijuojamas rankomis, todėl šiandien retai naudojamas SUP.'
+  verified: '2026 m. rugsėjis'
+
+content_html: |
+  <h2>Medžiagų apžvalga</h2>
+
+  <h3>PVC (polivinilchloridas)</h3>
+  <p>PVC yra standartinis pripučiamų SUP lentų audinys. Lentos konstrukcijai jis paprastai sutvirtinamas poliestriniu tinkleliu (1 100 – 1 680 DTEX) ir dengiamas iš abiejų pusių, tada suliejamas aplink drop-stitch branduolį. Modernios jūrinio PVC formulės su UV stabilizatoriais ir plastifikatoriais pagerina lankstumą ir atsparumą orui, o taip pastatytos lentos išlaiko 12 – 15 PSI darbinį slėgį.</p>
+
+  <h3>Hypalon (CSM – chlorosulfonuotas polietilenas)</h3>
+  <p>Hypalon yra sintetinės gumos junginys (dabar gaminamas bendriniu CSM pavadinimu, kai DuPont nutraukė Hypalon prekės ženklą). Jis garsėja išskirtiniu UV ir ozono atsparumu, todėl yra pageidaujamas audinys profesionalių ir komercinių pripučiamų valtų vamzdžiams, ilgai būnantiems tiesioginėje saulės šviesoje. Ant SUP lentų Hypalon retai naudojamas — lentos reikalauja aukšto slėgio, matmeniškai stabilių denių, kuriuos PVC ir drop-stitch konstrukcija suteikia daug mažesniu svoriu.</p>
+
+  <h2>Tiesioginis palyginimas</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Savybė</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">PVC</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hypalon (CSM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">UV atsparumas</td><td class="p-3 border">Geras (su stabilizatoriais)</td><td class="p-3 border">Puikus (gimtasis)</td></tr>
+      <tr><td class="p-3 border font-medium">Dilimo atsparumas</td><td class="p-3 border">Geras</td><td class="p-3 border">Labai geras</td></tr>
+      <tr><td class="p-3 border font-medium">Tempimo stiprumas</td><td class="p-3 border">3 000 – 5 000 N/5cm</td><td class="p-3 border">2 500 – 4 000 N/5cm</td></tr>
+      <tr><td class="p-3 border font-medium">Svoris (m&sup2;)</td><td class="p-3 border">850 – 1 200 g</td><td class="p-3 border">1 100 – 1 500 g</td></tr>
+      <tr><td class="p-3 border font-medium">Lankstumas žemoje temperatūroje</td><td class="p-3 border">-30&deg;C</td><td class="p-3 border">-20&deg;C</td></tr>
+      <tr><td class="p-3 border font-medium">Taisymas</td><td class="p-3 border">Lengvas (terminis suvirinimas arba klijai)</td><td class="p-3 border">Reikia specialių CSM klijų</td></tr>
+      <tr><td class="p-3 border font-medium">Sujungimo metodas</td><td class="p-3 border">RF suvirinimas, karšto oro suvirinimas</td><td class="p-3 border">Klijuojama rankomis (kontaktiniais klijais)</td></tr>
+      <tr><td class="p-3 border font-medium">Kaina (medžiaga)</td><td class="p-3 border">$8 – $15 / m&sup2;</td><td class="p-3 border">$20 – $40 / m&sup2;</td></tr>
+      <tr><td class="p-3 border font-medium">Gyvavimo trukmė (atogrąžų saulė)</td><td class="p-3 border">5 – 8 metai</td><td class="p-3 border">10 – 15 metų</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Kurį pasirinkti?</h2>
+
+  <h3>Rinkitės PVC, kai:</h3>
+  <ul>
+    <li>Statote pripučiamas SUP lentas (PVC + drop-stitch yra pramonės standartas)</li>
+    <li>Lentos svoris svarbus — PVC yra 15 – 25 % lengvesnis</li>
+    <li>Reikia lankstumo šaltyje žemiau -20&deg;C</li>
+    <li>Norite platesnio spalvų ir apdailos pasirinkimo</li>
+    <li>Reikia aukšto darbinio slėgio (12 – 15 PSI) standžiam, stabiliam deniui</li>
+  </ul>
+
+  <h3>Rinkitės Hypalon, kai:</h3>
+  <ul>
+    <li>Produktas bus pririštas arba saugomas tiesioginėje saulės šviesoje metų metus</li>
+    <li>Esate atogrąžų ar didelio UV poveikio aplinkoje be saugojimo galimybės</li>
+    <li>Maksimali patvarumas ir gyvavimo trukmė svarbesnė už svorį ir kainą</li>
+    <li>Statote profesionalius ar komercinius laivus, pvz., valtų vamzdžius</li>
+    <li>Dilimas nuo smėlio, betono ar prieplaukų yra pagrindinis rūpestis</li>
+  </ul>
+
+  <h2>Gamybos skirtumai</h2>
+  <p>PVC lentos gaminamos naudojant RF (radijo dažnio) arba karšto oro suvirinimą, kuris sukuria molekulinį ryšį tarp dengtų audinio sluoksnių. Tai leidžia automatizuotą, nuoseklią gamybą su dideliu pralaidumu ir tiksliu siūlių stiprumu aukšto slėgio lentoms. Hypalon surenkamas klijuojant rankomis kontaktiniais klijais; kiekviena siūlė rankomis apvyniojama ir spaudžiama, todėl Hypalon gamyba reikalauja daugiau darbo ir tinka žemo slėgio vamzdžių konstrukcijoms.</p>
+
+  <h2>Vatrad rekomendacija</h2>
+  <p>Pripučiamoms SUP lentoms modernus aukštos kokybės PVC su UV stabilizatoriais siūlo geriausią kainos, svorio, našumo ir patvarumo balansą. Vatrad kiekvieną SUP stato iš 1 680 DTEX jūrinio PVC, trijų sluoksnių dangos ir drop-stitch branduolio, patvirtinto 15 PSI slėgiui — kiekviena audinio partija prieš gamybą nepriklausomai išbandoma mūsų PVC audinių laboratorijoje. Hypalon lieka prieinamas pareikalavus komerciniams laivams ir specialiems taikymams, gaminamas atskirai per mūsų komercinės jūrinės linijos.</p>
+  <p>Medžiagų pasirinkimas formuoja jūsų linijos kainą, svorį ir patvarumą - pasakykite mums savo tikslinę rinką, ir mes <a href="/oem-manufacturing">parinksime tinkamą audinį jūsų OEM projektui</a>, išbandytą mūsų <a href="/randdcenter/quality-inspection-lab">medžiagų bandymų laboratorijoje</a>.</p>
+
+cta:
+  title: 'Reikia pagalbos renkantis medžiagas?'
+  subtitle: 'Mūsų komanda gali patarti dėl PVC ar Hypalon jūsų konkrečiam taikymui.'
+  button_text: 'Klauskite mūsų ekspertų'
+  button_link: /contact

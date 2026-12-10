@@ -11181,6 +11181,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'Bincang Program SUP Sekolah Anda',
     },
   ],
+  lt: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Individuali SUP gamyba',
+      metaTitle: 'Individuali SUP plėtra | Individualūs irklo lentų sprendimai',
+      metaDescription:
+        'Kurkite individualius SUP produktus su iSupfactory. Palaikome produkto reikalavimus, pritaikymą, prototipus ir gamybą įmonėms bei organizacijoms.',
+      kicker: 'Individualių SUP gamintojas',
+      serviceType: 'Individuali SUP produktų plėtra',
+      answer:
+        'Kuriame individualius pripučiamus SUP, kietas lentas ir priedus pagal jūsų reikalavimą — forma, grafika, medžiagos ir pakuotė — atlikdami inžineriją, pavyzdžių kūrimą ir gamybą. Individualūs projektai prasideda nuo 90–100+ vnt. vienam 150 m ritiniui (tūris); pavyzdžiai išsiunčiami per 7–12 dienų, o gamyba — 25–35 dienos po patvirtinto PU ir avanso.',
+      h1: 'Individualūs SUP produktai pagal jūsų reikalavimus',
+      intro: [
+        'Jums reikia irklo lentų, pagamintų pagal jūsų specifikaciją — forma, grafika, medžiagos, pakuotė — nevaldant nuosavos gamyklos. Mes esame gamybos partneris, kuris paima jūsų reikalavimą ir grąžina paruoštą pristatyti produktą.',
+        'Kiekvieną projektą prižiūri paskirtas specialistas, valdantis dizainą, pavyzdžius, gamybą ir pristatymą, todėl jūs visada žinote, kokioje stadijoje yra jūsų užsakymas.',
+      ],
+      scenario: {
+        title: 'Jums reikia lentų, pagamintų pagal jūsų specifikaciją',
+        body: 'Tai produkto reikalavimas — o ne katalogo pasirinkimas. Jūsų pageidaujama forma, jūsų grafika, jūsų kokybės lygis, jūsų pakuotė. Mes tai projektuojame, kuriame pavyzdžius ir gaminame patikrintose platformose, užtikrindami lankstumą nuo pirmosios mažos serijos.',
+      },
+      pairs: [
+        {
+          problem: 'Gamyklų katalogai siūlo tik standartinius dizainus, kurių negalima keisti.',
+          solution: 'Gaminame individualias lentas su jūsų formomis, grafika ir specifikacijomis — nuo pirmojo pavyzdžio iki pilnų gamybos serijų.',
+        },
+        {
+          problem: 'Dideli minimalūs kiekiai priverčia kaupti atsargas dar nepatvirtinus rinkos.',
+          solution: 'Individuali tūrio gamyba pradedama nuo 90–100+ vnt. vienam dizainui, o esamų platformų pilotinės serijos — nuo 20–50 vnt., todėl pirmosios serijos išlieka mažos, o vieneto kainos — sąžiningos.',
+        },
+        {
+          problem: 'Jūsų pusėje nėra dizaino ar inžinerijos komandos.',
+          solution: 'Mūsų vidinė dizaino ir inžinerijos komanda idėją, eskizą ar atskaitos lentą paverčia gamybai paruoštais brėžiniais.',
+        },
+        {
+          problem: 'Nežinoma gamyklos kokybė ir lėta komunikacija.',
+          solution: 'Projekto specialistas atsako už pavyzdžius, kokybės kontrolės etapus ir pristatymo terminus nuo pradžios iki galo — vienas kontaktinis asmuo, aiški informacija apie eigą.',
+        },
+      ],
+      steps: [
+        { title: 'Pateikite savo projektą', body: 'Papasakokite mums savo reikalavimus arba bendrinkite eskizus ir atskaitos vaizdus.' },
+        { title: 'Dizainas ir pavyzdys', body: 'Rengiame brėžinius ir per 7–12 dienų išsiunčiame fizinį pavyzdį.' },
+        { title: 'Patvirtinkite ir gaminkite', body: 'Po jūsų patvirtinimo gamybos terminas — 25–35 dienos su kokybės kontrole keliuose etapuose.' },
+        { title: 'Pristatymas ir pakartotiniai užsakymai', body: 'Eksportas į visą pasaulį su profesionaliu pakavimu bei pakartotinių užsakymų palaikymas išlaikant tokią pačią kokybę.' },
+      ],
+      caseStudy: {
+        title: 'Lauko įrangos prekės ženklo produktų plėtra',
+        body: 'Lauko įrangos prekės ženklas žengė į irklo sportą su ženklinta touring lenta. Sukūrėme lentą pagal apytikslų eskizą, pavyzdį patvirtinome per 15 dienų, o pirmąją gamybos seriją pagaminome per 25–35 dienas.',
+        tags: ['Lentų plėtra', 'Ženklinta grafika', 'Pirmoji gamybos serija'],
+      },
+      faqs: [
+        {
+          q: 'Ar galite sukurti SUP produktą iš mano idėjos?',
+          a: 'Taip. Padedame įvertinti jūsų reikalavimus ir sukurti gamybai paruoštą sprendimą — nuo koncepcijos ir brėžinių iki fizinio pavyzdžio.',
+        },
+        {
+          q: 'Ar galiu pritaikyti SUP grafiką ir spalvas?',
+          a: 'Taip. Individuali grafika, spalvos ir prekės ženklo elementai gali būti kuriami pagal projekto reikalavimus.',
+        },
+        {
+          q: 'Koks yra minimalus individualios SUP gamybos užsakymas?',
+          a: 'Individuali tūrio gamyba pradedama nuo 90–100+ vnt. vienam dizainui, o esamų platformų pilotinės serijos — nuo 20–50 vnt. Didesni kiekiai atveria geresnes vieneto kainas, o pakartotiniai užsakymai išsaugo jūsų įrankinę ir dizainus.',
+        },
+        {
+          q: 'Kas lentoje gali būti pritaikyta?',
+          a: 'Forma ir matmenys, konstrukcija ir medžiagos, grafika ir logotipai, EVA denio pagalvėlės išdėstymas, priedai (irklas, pompa, maišas) ir pakuotė.',
+        },
+        {
+          q: 'Ar prieš gamybą pateikiate pavyzdžių?',
+          a: 'Taip — prieš bet kurią gamybos seriją yra pagaminamas ir patvirtinamas fizinis pavyzdys. Pavyzdžių terminas paprastai 7–12 dienų.',
+        },
+        {
+          q: 'Ar galite dirbti tik su mano prekės ženklo turtais, be pilnos dizaino komandos?',
+          a: 'Taip. Mūsų dizaino komanda iš jūsų logotipo, prekės ženklo spalvų ar apytikslės koncepcijos sukuria gamybai paruoštą grafiką.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Aptarkite savo individualų SUP projektą',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Privataus ženklinimo irklo lentos',
+      metaTitle: 'Privataus ženklinimo SUP gamyba | Individuali SUP gamyba',
+      metaDescription:
+        'iSupfactory teikia privataus ženklinimo SUP gamybos pagalbą esamiems prekės ženklams, padedant kurti individualius SUP produktus nuo specifikacijų iki gamybos.',
+      kicker: 'Privataus ženklinimo irklo lentos',
+      serviceType: 'Privataus ženklinimo SUP gamyba',
+      answer:
+        'Privatus ženklinimas stato jūsų prekės ženklą ant patikrintų, gamybai paruoštų SUP platformų be naujos įrankinės. Pasirinkite bazinį modelį, pritaikykite savo logotipą, spalvas, pakuotę ir priedus bei užsisakykite nuo 90–100+ vnt. vienam 150 m ritiniui (tūris). Tai greičiausias ir mažiausiai rizikingas paleidimo kelias; pavyzdžiams reikia 7–12 dienų, o gamybai — 25–35 dienos po PU.',
+      h1: 'Privataus ženklinimo SUP gamybos pagalba jūsų prekės ženklui',
+      intro: [
+        'Privataus ženklinimo gamyba leidžia jums paleisti irklo lentų liniją su savo prekės ženklu neinvestuojant į įrankinę ar gamyklą. Jūsų logotipas, spalvos ir pakuotė atsiduria kokybiškai patikrintose platformose, o kiekiai auga kartu su paklausa.',
+        'Mes palaikome produkto pusę, kad jūs galėtumėte sutelkti dėmesį į prekės ženklą: dizainu, pakavimu ir pakartotinių užsakymų valdymu pasirūpiname mes.',
+      ],
+      scenario: {
+        title: 'Turite prekės ženklą — ir jums reikia produkto su juo',
+        body: 'Prekės ženklo tapatybė be atsargų. Jums reikia parduodamos irklo lentų linijos, nešiojančios jūsų vardą, kiekiais, atitinkančiais jūsų etapą — nuo pirmosios patvirtinimo partijos iki pasikartojančių flotilių.',
+      },
+      pairs: [
+        {
+          problem: 'Ženklinimas tik ant lipduko — produktas vis tiek atrodo bendrinis.',
+          solution: 'Visapusiškas prekės ženklo integravimas: lentos grafika, logotipas, EVA denio pagalvėlės išdėstymas, ženklintas irklas, pompa, maišas ir pakuotė.',
+        },
+        {
+          problem: 'Pirmieji užsakymai verčia pirkti šimtus vienetų, kurių galbūt neparduosite.',
+          solution: 'Pradėkite nuo 20–50 vnt. pilotinės partijos standartinėje platformoje, tada didinkite iki standartinės tūrio serijos nuo 90–100+ vnt. — patvirtinkite rinką prieš dideles partijas.',
+        },
+        {
+          problem: 'Dizaino ir pakuotės kūrimas atrodo nepasiekiamas.',
+          solution: 'Mūsų dizaino komanda jūsų prekės ženklo turtus paverčia gamybai paruošta lentos ir pakuotės grafika.',
+        },
+        {
+          problem: 'Pakartotinių užsakymų kokybė ar pasiekiamumas svyruoja.',
+          solution: 'Įrankinė ir dizainai lieka jūsų, o pakartotiniai užsakymai vykdomi tose pačiose patikrintose platformose išlaikant tokią pačią kokybę.',
+        },
+      ],
+      steps: [
+        { title: 'Bendrinkite savo prekės ženklą', body: 'Atsiųskite savo logotipą, spalvas ir bet kokius esamus prekės ženklo turtus.' },
+        { title: 'Sukurkite grafiką', body: 'Kuriame lentos grafiką, EVA išdėstymą ir pakuotę aplink jūsų prekės ženklą.' },
+        { title: 'Patvirtinkite pavyzdį', body: 'Fizinis pavyzdys patvirtina spalvas, apdailą ir pakuotę.' },
+        { title: 'Gamyba ir pristatymas', body: 'Gamyba pagal jūsų kiekį, kokybės kontrole ir eksportu pasirūpinama nuo pradžios iki galo.' },
+      ],
+      caseStudy: {
+        title: 'Naujas prekės ženklas, pirmasis gamybos užsakymas',
+        body: 'Sporto mažmenininkas paleido savo irklo lentų liniją turėdamas tik logotipą. Sukūrėme visą lentos ir pakuotės grafiką, rinkos testavimui pagaminome pirmąją 50 vnt. seriją, o per vieną sezoną išplėtėme iki pilno gamybos užsakymo.',
+        tags: ['Prekės ženklo plėtra', 'Pakuotės dizainas', 'Išplėstinė gamyba'],
+      },
+      faqs: [
+        {
+          q: 'Kas yra privataus ženklinimo SUP gamyba?',
+          a: 'Privataus ženklinimo SUP gamyba leidžia įmonėms parduoti SUP produktus su savo prekės ženklu, pritaikytomis specifikacijomis ir gamybos pagalba.',
+        },
+        {
+          q: 'Ar esami prekės ženklai gali kurti naujus SUP produktus?',
+          a: 'Taip. iSupfactory padeda prekės ženklams, norintiems plėstis į SUP produktus — produktų parinkimas, specifikacijų pritaikymas, individuali grafika ir gamyba.',
+        },
+        {
+          q: 'Kas įeina į privataus ženklinimo SUP programą?',
+          a: 'Jūsų prekės ženklas ant pačios lentos — grafika, logotipas, EVA denio pagalvėlė — papildomai ženklintas irklas, pompa, kuprinė ir pakuotė: baigtas parduodamas produktas su jūsų vardu.',
+        },
+        {
+          q: 'Ar dizainas gali keistis tarp užsakymų?',
+          a: 'Taip. Kai prekės ženklo turtai paruošti gamybai, pakartotiniai užsakymai gali bet kada atnaujinti grafiką, spalvas ar pakuotę.',
+        },
+        {
+          q: 'Turime tik logotipą. Ar vis tiek galite padėti?',
+          a: 'Taip. Mūsų dizaino komanda iš jūsų logotipo ir prekės ženklo spalvų sukuria visą lentos ir pakuotės grafiką.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Aptarkite savo privataus ženklinimo projektą',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Kurortų irklo lentos',
+      metaTitle: 'Individuali SUP įranga kurortams | Ženklintos lentos',
+      metaDescription:
+        'Sukurkite individualizuotą SUP įrangą kurortams ir viešbučiams su ženklintomis lentomis, priedais ir gamybos pagalba iš iSupfactory.',
+      kicker: 'Kurortų irklo lentos',
+      serviceType: 'Kurortų ir viešbučių SUP įranga',
+      answer:
+        'Tiekime ženklintas pripučiamas SUP lentas kurortams ir viešbučiams, sukurtas kasdieniam svečių naudojimui: aukšto slėgio drop-stitch konstrukcija, sutvirtintos siūlės ir pakopiniai MOQ — nuo 20–50 vnt. pilotų iki 90–100+ flotilės išplėtimui. Lentos nešioja jūsų logotipą ir spalvas, o mes patariame dėl laikymo, priežiūros ir pakartotinių užsakymų grafiko.',
+      h1: 'Individualūs SUP įrangos sprendimai kurortams ir viešbučiams',
+      intro: [
+        'Kurortų irklo lentų flotilės turi atlaikyti kasdienį svečių naudojimą, būti lengvai laikomos tarp sezonų ir nešioti jūsų prekės ženklą. Gaminame patvarias, svečiams patogias lentas jūsų spalvomis ir flotilės programą formuojame pagal jūsų veiklą.',
+        'Kiekiai rekomenduojami pagal naudojimo modelius, o ne spėjimus — o pakartotinių užsakymų programos palaiko flotilę šviežią sezoną po sezono.',
+      ],
+      scenario: {
+        title: 'Jūs organizuojate vandens veiklą svečiams',
+        body: 'Svečiai tikisi įsimintinos vandens patirties, o įranga atstovauja jūsų objektą. Jums reikia lentų, pakankamai patvarių kasdienei nuomai, lengvai laikomų ir ženklintų pagal kurortą.',
+      },
+      pairs: [
+        {
+          problem: 'Svečių flotilės nuo kasdienio nuomos naudojimo greitai dėvisi.',
+          solution: 'Nuomos klasės konstrukcija su sutvirtintomis briaunomis ir UV atspariomis medžiagomis, sukurta pakartotinėms sesijoms.',
+        },
+        {
+          problem: 'Laikymo vieta ne sezono metu ribota.',
+          solution: 'Laikymui patogios pripučiamos parinktys, kurios pasibaigus sezonui telpa į vieną spintą.',
+        },
+        {
+          problem: 'Įranga atrodo bendrinė, o ne kaip jūsų objektas.',
+          solution: 'Visos lentos grafika, logotipai ir EVA ženklinimas jūsų kurorto spalvomis — įskaitant ženklintus priedus.',
+        },
+        {
+          problem: 'Flotilės keitimas ir atnaujinimas nekoordinuotas.',
+          solution: 'Flotilės pakartotinių užsakymų programa su pastovia kokybe, atsarginių dalių palaikymu ir sąžiningomis kiekio rekomendacijomis.',
+        },
+      ],
+      steps: [
+        { title: 'Aprašykite savo veiklą', body: 'Svečių skaičius, pakrantė, laikymas ir sezono trukmė.' },
+        { title: 'Gaukite flotilės planą', body: 'Rekomenduojame lentų tipus ir kiekius pagal naudojimo modelius.' },
+        { title: 'Patvirtinkite ženklintą pavyzdį', body: 'Jūsų spalvos ir logotipas patvirtinami ant fizinės lentos.' },
+        { title: 'Gaukite ir prižiūrėkite', body: 'Pristatymas, atsarginės dalys ir pakartotinių užsakymų programa būsimiems sezonams.' },
+      ],
+      caseStudy: {
+        title: 'Pajūrio kurorto svečių flotilė',
+        body: 'Pajūrio kuroras savo paplūdimio programą apginklavo 40 ženklintų pripučiamų lentų kurorto spalvomis, įskaitant ženklintus irklus ir pompas. Lentos laikomos vienoje spintoje ne sezono metu, o flotilė buvo atnaujinta po antrojo sezono išlaikant tokią pačią kokybę.',
+        tags: ['Ženklinta svečių flotilė', 'Pripučiamų lentų laikymas', 'Sezoninis atnaujinimas'],
+      },
+      faqs: [
+        {
+          q: 'Ar kurortai gali individualizuoti SUP įrangą su savo logotipu?',
+          a: 'Taip. Kurortai gali individualizuoti grafiką, spalvas ir priedus pagal projekto reikalavimus — visos lentos ženklinimas jūsų objekto spalvomis.',
+        },
+        {
+          q: 'Ar galite tiekti kelis SUP vienetus kurortų veiklai?',
+          a: 'Taip. Gamybos sprendimai gali būti kuriami pagal flotilės reikalavimus — nuo pradinės flotilės iki sezoninio atnaujinimo programų.',
+        },
+        {
+          q: 'Kiek lentų reikia kurortui?',
+          a: 'Dauguma kurortų pradeda nuo 20–50 lentų ir didėja pagal paklausą. Kieklius rekomenduojame pagal jūsų svečių skaičių ir pakrantę, o ne spėjimus.',
+        },
+        {
+          q: 'Ar pripučiamos lentos tinka kurortų naudojimui?',
+          a: 'Taip. Modernios pripučiamos SUP lentos yra itin patvarios ir daug lengviau laikomos bei transportuojamos — populiarus pasirinkimas kurortams su ribotu laikymu.',
+        },
+        {
+          q: 'Ar flotilė gali nešioti mūsų logotipą ir spalvas?',
+          a: 'Taip — visos lentos grafika, logotipo spausdinimas, EVA denio pagalvėlės ženklinimas ir ženklinti priedai yra kurortų programos dalis.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Pateikite užklausą kurortų SUP sprendimui',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Individualios SUP komandų lentos',
+      metaTitle: 'Individuali SUP įranga klubams ir komandoms',
+      metaDescription:
+        'iSupfactory teikia individualius SUP įrangos sprendimus klubams, komandoms ir renginiams, įskaitant grafiką, specifikacijas ir gamybos pagalbą.',
+      kicker: 'Individualios SUP komandų lentos',
+      serviceType: 'Klubų ir komandų SUP įranga',
+      answer:
+        'Klubai ir komandos gauna patvarias, pastovias flotiles savo spalvomis: logotipo išdėstymas, individualūs irklų ilgiai ir priedų rinkiniai vienoje standartizuotoje lentos specifikacijoje, kad remontas ir atsarginės dalys pakartotiniuose užsakymuose išliktų paprasti. MOQ prasideda nuo 90–100+ vnt. (tūris); prieinamos pilotinės serijos nuo 20–50 vnt. specifikacijai pirma patvirtinti.',
+      h1: 'Individuali SUP įranga klubams ir komandoms',
+      intro: [
+        'Irklavimo klubams reikia lentų, atlaikančių kasdienes treniruotes, atrodančių kaip komanda ir išliekančių pastovias tarp pakartotinių užsakymų. Gaminame individualias komandų lentas su jūsų klubo vardu ir spalvomis flotilėms palankiomis kainomis.',
+        'Klubų programos taip pat apima praktinę pusę: atsarginės dalys, remonto patarimai ir pakartotinių užsakymų palaikymas tokios pačios kokybės.',
+      ],
+      scenario: {
+        title: 'Jūsų klubas vykdo treniruotes ir komandų sesijas',
+        body: 'Lentas kasdien naudoja nariai, o renginiuose ir regatose jos atstovauja klubui. Jums reikia patvarios komandos įrangos su klubo ženklinimu — be būtinybės patiems valdyti ryšius su gamykla.',
+      },
+      pairs: [
+        {
+          problem: 'Treniruočių lentos patiria sunkų pakartotinį naudojimą.',
+          solution: 'Sutvirtinta konstrukcija, sukurta kasdieniam profesionaliam naudojimui, su remonto patarimais ir atsarginių dalių palaikymu.',
+        },
+        {
+          problem: 'Flotilės atrodo nesuderintos ir be ženklinimo.',
+          solution: 'Klubo pavadinimas, spalvos ir logotipas atspausdinti ant kiekvienos lentos vieningai komandos flotilei.',
+        },
+        {
+          problem: 'Flotilės plėtra reiškia atitinkamų atsargų paiešką.',
+          solution: 'Pakartotiniai užsakymai vykdomi tose pačiose patikrintose platformose, todėl naujos lentos dera su esamomis.',
+        },
+        {
+          problem: 'Flotilės biudžetai yra riboti.',
+          solution: 'Flotilių kainodara ir paskirtas kontaktinis asmuo pakartotiniams užsakymams, atsarginėms dalims ir priežiūros klausimams.',
+        },
+      ],
+      steps: [
+        { title: 'Papasakokite apie klubą', body: 'Narių skaičius, sesijų tipai ir dabartinė įranga.' },
+        { title: 'Pasirinkite lentų tipus', body: 'Treniruočių, pradedančiųjų ir komandų formos, atitinkančios jūsų programą.' },
+        { title: 'Pridėkite klubo ženklinimą', body: 'Jūsų pavadinimas, spalvos ir logotipas ant lentų ir priedų.' },
+        { title: 'Užsisakykite ir augite', body: 'Flotilės tiekimas, atsarginės dalys ir pastovūs pakartotiniai užsakymai.' },
+      ],
+      caseStudy: {
+        title: 'Klubo flotilės atnaujinimas',
+        body: 'Irklavimo klubas atnaujino prekės ženklo tapatybę ir atnaujino flotilę 25 ženklintomis treniruočių lentomis ir atsarginėmis dalimis. Nariai treniruojasi su derančia įranga, o klubas kitą sezoną išplėtė flotilę identišku pakartotiniu užsakymu.',
+        tags: ['Klubo ženklinimas', 'Flotilės atnaujinimas', 'Atsarginių dalių palaikymas'],
+      },
+      faqs: [
+        {
+          q: 'Ar SUP klubai gali individualizuoti komandų lentas?',
+          a: 'Taip. Klubai gali individualizuoti grafiką, spalvas ir produktų konfigūracijas — klubo pavadinimas, spalvos ir logotipas ant kiekvienos lentos.',
+        },
+        {
+          q: 'Ar galite palaikyti renginiais pagrįstą SUP gamybą?',
+          a: 'Taip. Gamybos planavimas gali būti kuriamas pagal renginio reikalavimus, įskaitant renginio leidimo lentas ir priedus.',
+        },
+        {
+          q: 'Kokios lentos geriausios klubų treniruotėms?',
+          a: 'Stabilios, patvarios lentos, atitinkančios jūsų narių lygį — platūs pradedančiųjų formos pamokoms, touring formos distancijos treniruotėms.',
+        },
+        {
+          q: 'Ar siūlote flotilių kainodarą klubams?',
+          a: 'Taip — tūrio kainodara taikoma klubų flotilėms, su paskirtu kontaktiniu asmenimi pakartotiniams užsakymams, dalims ir priežiūros klausimams.',
+        },
+        {
+          q: 'Ar pažeistos lentos gali būti suremontuotos arba pakeistos?',
+          a: 'Teikiame atsarginių dalių, remonto patarimų ir pakartotinių užsakymų palaikymą, kad flotilė išliktų pastovi.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Aptarkite savo klubo SUP projektą',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Mokyklų irklo lentų programa',
+      metaTitle: 'Mokyklų SUP įranga | Individualios irklo lentos švietimui',
+      metaDescription:
+        'Tiekite saugius ir patikimus SUP įrangos sprendimus mokykloms, stovykloms ir organizacijoms su individualia gamybos pagalba iš iSupfactory.',
+      kicker: 'Mokyklų irklo lentų programa',
+      serviceType: 'Mokyklų ir programų SUP įranga',
+      answer:
+        'Mokykloms ir švietimo programoms tiekiame stabilias, pradedantiesiems pritaikytas lentas su atspausdinta saugos instrukcija, minkštus irklus ir apsaugos priedus, pritaikytus jūsų klasių skaičiui ir laikymo sąrankai. Standartinė tūrio partija — 90–100+ vnt. vienam 150 m ritiniui, o pilotinės serijos — nuo 20–50 vnt.; terminai atitinka mokyklų pirkimo ciklą.',
+      h1: 'Saugūs ir patikimi SUP sprendimai mokykloms ir programoms',
+      intro: [
+        'Mokyklos irklo sportą vykdo kitaip: didelės klasės, skirtingi gebėjimai, griežti saugos reikalavimai ir švietimo biudžetai. Mūsų mokyklų programa suteikia stabilias, pradedantiesiems pritaikytas lentas, paketų parinktis, atitinkančias klasių dydžius, ir patarimus iš instruktorių perspektyvos.',
+        'Masinis tiekimas ir pakartotinių užsakymų palaikymas įrangą išlaiko prieinamą metų po metų naujoms mokinių grupėms.',
+      ],
+      scenario: {
+        title: 'Jūs mokote mokinius irklo sporto',
+        body: 'Klasės didelės, o gebėjimų lygiai skiriasi. Jums reikia lentų, stabilių ir saugių pirmą kartą plaukiantiems, kiekių, atitinkančių klasių dydžius, ir įrangos programos, tilpančios į mokyklos biudžetą ir pirkimo ciklą.',
+      },
+      pairs: [
+        {
+          problem: 'Mokiniams vandenyje reikia maksimalaus stabilumo.',
+          solution: 'Plačios, didelio tūrio pradedančiųjų lentos ir kelių asmenų lentos, sukurtos atleidžiančios pradedančiųjų klaidas.',
+        },
+        {
+          problem: 'Klasių dydžiai reikalauja pastovios įrangos dideliais kiekiais.',
+          solution: 'Masinės programos kainodara klasių kiekiams, su tokia pačia kokybe kiekvienoje lentoje.',
+        },
+        {
+          problem: 'Instruktoriai saugą valdo turėdami ribotą pagalbą.',
+          solution: 'Lentos pateikiamos su aiškia naudojimo instrukcija, o mes patariame dėl kiekių ir išdėstymo jūsų vandens zonai.',
+        },
+        {
+          problem: 'Įranga turi atlaikyti kelias mokinių grupes.',
+          solution: 'Sutvirtinta konstrukcija papildyta atsarginėmis dalimis ir pakartotinių užsakymų palaikymu ilgam programos gyvenimui.',
+        },
+      ],
+      steps: [
+        { title: 'Bendrinkite savo programą', body: 'Klasių dydžiai, vandens zona, instruktorių sąranka ir biudžeto ciklas.' },
+        { title: 'Sukurkite paketą', body: 'Lentų tipai ir kiekiai, atitinkantys mokymą, o ne spėjimus.' },
+        { title: 'Patvirtinkite pavyzdį', body: 'Patikrinkite stabilumą, konstrukciją ir apdailą ant fizinės lentos.' },
+        { title: 'Pristatykite ir atnaujinkite', body: 'Masinis tiekimas, atsarginės dalys ir pakartotiniai užsakymai naujoms grupėms.' },
+      ],
+      caseStudy: {
+        title: 'Mokyklos vandens sporto programa',
+        body: 'Mokykla paleido irklo sporto pasirenkamąjį dalyką su 15 lentų pradedančiųjų flotile ir kelių asmenų lentomis pirmosioms pamokoms. Instruktoriai pranešė apie greitesnę pažangą pirmojoje sesijoje stabiliomis platformomis, o programa kitais metais atnaujino įrangą atitinkančiu pakartotiniu užsakymu.',
+        tags: ['Pradedančiųjų flotilė', 'Programos paleidimas', 'Atnaujinimo užsakymai'],
+      },
+      faqs: [
+        {
+          q: 'Kokia SUP įranga tinka mokykloms?',
+          a: 'SUP įrangos parinkimas priklauso nuo naudotojų amžiaus, naudojimo aplinkos ir programos reikalavimų — plačios, stabilios lentos yra standartinis pasirinkimas mokymui.',
+        },
+        {
+          q: 'Ar mokyklos gali individualizuoti SUP įrangą?',
+          a: 'Taip. Mokyklos gali individualizuoti grafiką, spalvas ir įrangos paketus pagal savo programą.',
+        },
+        {
+          q: 'Kokios lentos geriausios mokyklų SUP pamokoms?',
+          a: 'Plačios, stabilios pradedančiųjų lentos ir kelių asmenų lentos yra idealios — jų tūris atleidžia pradedančiųjų klaidas, o su keliais žmonėmis ant lentos jos išlieka stabilios.',
+        },
+        {
+          q: 'Ar kiekiai gali atitikti mūsų klasių dydžius?',
+          a: 'Taip — programos kainodara sudaroma pagal klasių kiekius, o skaičius rekomenduojame pagal jūsų vandens zoną ir rotaciją.',
+        },
+        {
+          q: 'Ar dirbate pagal mokyklų pirkimo terminus?',
+          a: 'Taip. Pavyzdžių ir gamybos terminus planuojame pagal mokyklos biudžeto ir sezono ciklus.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Aptarkite savo mokyklos SUP programą',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

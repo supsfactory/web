@@ -1,0 +1,79 @@
+meta:
+  title: 'Kaip veikia drop stitch — standūs pripučiamų SUP branduoliai'
+  description: 'Kaip drop stitch paverčia lankstų PVC standžiu, aukšto slėgio SUP branduoliu (15-20 PSI): konstrukcija, medžiagos, kokybės rodikliai ir taikymas.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Grįžti į tyrimus'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Drop-stitch yra audinys, kurio poliestrinių siūlų stulpeliai laiko viršutinius ir apatinius PVC sluoksnius fiksuotu atstumu, todėl oro slėgis lentą padaro standžią. Vatrad branduoliai: 1 680 DTEX, 2 siūlai kvadratiniam coliui, 1,2 mm PVC išorinis laminatas, patvirtintas 15 PSI slėgiui, patikrinta 24 valandų laikymo bandymu 18,0 PSI slėgiu.'
+  verified: '2026 m. rugsėjis'
+
+hero:
+  tagline: 'Technologija'
+  title: 'Kaip veikia drop stitch — inžinerija už pripučiamų standžių branduolių'
+  subtitle: '8 min. skaitymo'
+
+content_html: |
+  <h2>Kas yra drop stitch?</h2>
+  <p>Drop stitch (dar vadinamas „drop-stitch audiniu" arba „drop-stitch branduoliu") yra konstrukcijos metodas, kurio metu tūkstančiai atskirų poliestrinių siūlų sujungia audinio apvalkalo viršutinius ir apatinius sluoksnius. Kai apvalkalas pripūčiamas, šie siūlai veikia kaip vidinės įtempimo grandys — jie neleidžia viršutiniams ir apatiniams skydams išsipūsti į apvalią formą, versdami skydą likti plokščiu ir standžiu.</p>
+  <p>Rezultatas — lengva, pernešama konstrukcija, atlaikanti 15 – 20 PSI vidinį slėgį — palyginama su kietosios lentos standumu, bet visiškai išleidžiama orui saugojimui ir transportavimui.</p>
+
+  <h2>Kaip tai veikia: fizika</h2>
+  <p>Įprastoje pripučiamoje konstrukcijoje (kaip balionas ar čiužinys) vidinis oro slėgis vienodai spaudžia visomis kryptimis. Be vidinio suvaržymo konstrukcija tampa cilindrinė arba sferinė. Drop stitch tai išsprendžia įvesdamas tempimo sutvirtinimą:</p>
+  <ul>
+    <li>Tūkstančiai siūlų sujungia viršutinius ir apatinius audinio sluoksnius</li>
+    <li>Pripūtus oro slėgis stumia viršų ir apačią į šonus</li>
+    <li>Siūlai priešinasi šiam atskyrimui, perduodami apkrovą į tempimą išilgai siūlo ašies</li>
+    <li>Rezultatas — plokščias, standus skydas, priešinantis lenkimui</li>
+  </ul>
+
+  <h2>Konstrukcijos procesas</h2>
+  <ol>
+    <li><strong>Audimas:</strong> Poliestriniai siūlai audžiami vienu metu į du atskirus pagrindinio audinio sluoksnius (paprastai 1 100 DTEX arba 1 680 DTEX PVC dengtas poliestras). Siūlai audžiami kilpomis tarp sluoksnių 90&deg; kampu.</li>
+    <li><strong>Danga:</strong> Austas pagrindinis audinys dengiamas PVC (arba kartais TPU) naudojant peilio dengimo arba kalendravimo procesą. Tai užsandarina siūlus ir sukuria oro nepraleidžiančią membraną.</li>
+    <li><strong>Sluoksnių suklijavimas:</strong> Drop-stitch branduolys suklijuojamas su išoriniais laminuotais sluoksniais (paprastai 0,9 mm arba 1,2 mm PVC) naudojant terminį laminavimą arba klijus.</li>
+    <li><strong>Suvirinimas:</strong> Bortų juostos suvirinamos išilgai kraštų naudojant karšto oro, RF ar aukšto dažnio suvirinimą, sukuriant lentos šonines sienas.</li>
+    <li><strong>Vožtuvų montavimas:</strong> Montuojami Boston arba Halkey-Roberts vožtuvai, paprastai su slėgio atlaisvinimo mechanizmu, kad būtų išvengta per didelio pūtimo.</li>
+  </ol>
+
+  <h2>Pagrindiniai kokybės rodikliai</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametras</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Pradinis lygis</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Siūlų tankis</td><td class="p-3 border">1 siūlas / kv. col.</td><td class="p-3 border">2 siūlai / kv. col.</td></tr>
+      <tr><td class="p-3 border">Pagrindinis audinys</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">Maks. slėgis</td><td class="p-3 border">12 – 15 PSI</td><td class="p-3 border">18 – 22 PSI</td></tr>
+      <tr><td class="p-3 border">PVC storis</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Bortų konstrukcija</td><td class="p-3 border">Sulankstyta ir suklijuota</td><td class="p-3 border">Suvirinta ir sulietuota</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Taikymas</h2>
+  <ul>
+    <li><strong>SUP lentos:</strong> 4" – 6" storis, 15 – 20 PSI, 1 – 2 siūlai/kv. col.</li>
+    <li><strong>Baidarės:</strong> Drop-stitch dugnas + pripučiamos šoninės kameros, 10 – 15 PSI dugnui</li>
+    <li><strong>RID dugnai:</strong> Drop-stitch dugnai lengviems, sulankstomiems RID valtims, 12 – 18 PSI</li>
+    <li><strong>Valčių buferiai:</strong> Žemo slėgio drop stitch profiliuotiems buferiams su plokščiais paviršiais</li>
+  </ul>
+
+  <h2>Drop stitch prieš oro denį (stiklo pluošto ar medienos branduolį)</h2>
+  <p>Kietosios lentos naudoja EPS putų branduolius su stiklo pluošto ar medienos stringerių sutvirtinimu. Jos yra lengvesnės, standesnės ir reagalesnės — bet jų negalima išleisti oro. Drop stitch mainais į dalį standumo suteikia visišką pernešamumą. Daugumai poilsio vartotojų šiuolaikiniai drop-stitch SUP esant 20 PSI nepalyginsi nuo pradinio lygio kietųjų lentų pagal standumą.</p>
+
+  <h2>Kaip Vatrad naudoja drop stitch</h2>
+  <p>Vatrad savo SUP linijoje naudoja 1 680 DTEX drop-stitch branduolį su 2 siūlais kvadratiniam coliui ir 1,2 mm PVC išoriniu laminatu. Lentos patvirtintos 15 PSI slėgiui ir prieš siuntimą praeina 24 valandų slėgio laikymo bandymą 18,0 PSI slėgiu. Bortų juostos suvirinamos karštu oru su trigubu sluoksnių suliejimu, o slėgio atlaisvinimo vožtuvai yra standartiniai visuose modeliuose.</p>
+  <p>Drop-stitch yra mūsų SUP gamybos stuburas — žr. <a href="/technology/drop-stitch-core">drop-stitch branduolio technologijos puslapį</a> ir kaip branduolys suklijuojamas <a href="/factory">gamyklos gamybos linijoje</a>.</p>
+
+cta:
+  title: 'Norite sužinoti daugiau apie drop stitch?'
+  subtitle: 'Susisiekite su mumis dėl techninių specifikacijų ir OEM užklausų.'
+  button_text: 'Susisiekite su pardavimais'
+  button_link: /contact

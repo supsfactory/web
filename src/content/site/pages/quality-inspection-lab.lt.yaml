@@ -1,0 +1,145 @@
+meta:
+  title: 'Kokybės ir inspekcijos laboratorija — ISO atitinkantys SUP bandymai'
+  description: 'Nepriklausomas kokybės verifikavimas pripučiamoms SUP lentoms: tempimo bandymai, oro sulaikymo ciklai, siūlių lupimo bandymai ir medžiagų sertifikavimas.'
+  back_text: 'Grįžti į R&D centrą'
+  home_label: 'Pradžia'
+
+hero:
+  tagline: 'Laboratorija 06'
+  title: 'Kokybės ir inspekcijos laboratorija'
+  subtitle: 'Nepriklausomas verifikavimas — kiekvienas bandymas išlaikytas prieš pristatymą'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Vatrad kokybės inspekcijos laboratorijos UV bandymai'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Kiekviena lenta prieš siuntimą tikrinama pagal paskelbtas specifikacijas: 100 % pūtimo laikymo bandymas 18,0 PSI slėgiu 24 valandas (automatinis atmetimas viršijus 0,50 PSI slėgio kritimą), tempimo ir siūlių lupimo bandymai pagal ISO 1421 bei 100 punktų surinkimo kontrolinis sąrašas. Laboratorija atsiskaito generaliniam direktoriui, o ne gamybai, ir gali sustabdyti bet kurią siuntą.'
+  verified: '2026 m. rugsėjis'
+
+intro: 'Kiekviena lenta, išvykstanti iš mūsų dirbtuvių, neša patvirtinimą, kad ji išlaikė numatytus kokybės inspekcijų ir medžiagų bandymų rinkinius. Mūsų kokybės ir inspekcijos laboratorija yra nepriklausoma organizacijos funkcija — ji atsiskaito tiesiogiai generaliniam direktoriui, o ne gamybai — taip užtikrinant, kad joks komercinis spaudimas negali pažeisti inspekcijos vartų. Jei medžiagų partija ar baigta lenta neatitinka paskelbtos specifikacijos, laboratorija turi įgaliojimus sustabdyti siuntą, kol neatitikimas bus išspręstas.'
+
+content_html: |
+  <h2>Pasitikėk, bet tikrink</h2>
+  <p>Laboratorija veikia pagal kokybės vadybos sistemą, suderintą su ISO 9001 principais, o mūsų bandymų metodai paremti ISO, ASTM ir EN standartais, kai jie taikomi. Mes saugome išsamius kiekvieno atlikto bandymo įrašus, sukurdami visą atsekamumo grandinę nuo žaliavų gavimo iki galutinio lentos pristatymo.</p>
+
+  <h2>Bandymų įranga ir galimybės</h2>
+  <table>
+    <thead><tr><th>Įranga</th><th>Atliekami bandymai</th><th>Standartas / metodas</th></tr></thead>
+    <tbody>
+      <tr><td>Universalioji bandymų mašina (50 kN)</td><td>Tempimo stiprumas (audinys), lupimo atsparumas (siūlės), plėšimo plitimas</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Programuojamas oro sulaikymo bandymo stendas</td><td>1000 ciklų pūtimo/nuleidimo ištvermė, 30 min. slėgio laikymo bandymas</td><td>Vidinis (pagal ISO 6185 metodą)</td></tr>
+      <tr><td>Siūlių lupimo stovas (mechanizuotas 180° lupimas)</td><td>Suvirintos ir suklijuotos siūlės lupimo stiprumas 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Hidrostatinio slėgio bandyklė</td><td>Audinio vandens pralaidumo atsparumas (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Skaitmeninis storio matuoklis ir mikrometras</td><td>Audinio storis, suvirinimo siūlės storis, klijų plėvelės storis</td><td>ISO 2286-3</td></tr>
+      <tr><td>Klimato kamera</td><td>Temperatūros kondicionavimas (-40 °C iki +80 °C) šalčio įtrūkimų ir šiluminio senėjimo bandymams</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Spalvos spektrofotometras</td><td>Delta-E spalvos matavimas po UV poveikio</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Inspekcijos vartai — nuo medžiagos iki pristatymo</h2>
+  <p>Kiekviena lenta seka numatytą kokybės planą su privalomais inspekcijos punktais. Jokia lenta negali praleisti vartų; kiekvienus vartus turi patvirtinti kokybės inspektorius, kad prasidėtų kitas gamybos etapas.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vartai 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Gaunamų medžiagų inspekcija</p>
+            <p class="text-xs text-gray-500 mt-1">Audinio partija, drop-stitch branduolys, klijų partija, furnitūra — viskas tikrinama pagal gaunamų medžiagų specifikaciją prieš paleidžiant į gamybą.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vartai 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Proceso metu atliekama suvirinimo siūlių inspekcija</p>
+            <p class="text-xs text-gray-500 mt-1">Pirmasis suvirinimo bandyminis šablonas išbandomas (lupimas + vizualiai) kiekvienos gamybos pamainos pradžioje.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vartai 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Kameros oro bandymas</p>
+            <p class="text-xs text-gray-500 mt-1">Lenta pripūčiama iki 18,0 PSI (12–15 PSI darbinis), laikoma 24 val. Slėgio kritimas &gt; 0,50 PSI sukelia automatinį atmetimą. Duomenys registruojami pagal serijinį numerį.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vartai 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspekcija prieš pristatymą</p>
+            <p class="text-xs text-gray-500 mt-1">Patikrinama visa lenta: visos furnitūros sukimo momentai, denio pagalvėlės sukibimas, grafikos lygiavimas, jokių kosmetinių defektų. 100 punktų kontrolinis sąrašas.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vartai 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Galutinis sertifikavimas</p>
+            <p class="text-xs text-gray-500 mt-1">Sudaromos bandymų ataskaitos, peržiūrimi inspekcijos įrašai, išduodamas atitikties sertifikatas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Standartiniai kiekvienos partijos patikrinimai</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18,0 PSI kameros oro bandyme, laikoma 24 val.</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">Slėgio kritimas sukelia automatinį atmetimą</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">Kameros išbandomos oru prieš surinkimą</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Kokybės vadybos sistema</span>
+    </div>
+  </div>
+
+  <h2>Mūsų kokybės komanda</h2>
+  <p>Laboratorijoje dirba kokybės vadovas (10 metų jūrinės QA patirties, ASQ sertifikuotas kokybės inžinierius), du kokybės inspektoriai (kiekvienas su 2 lygio NDT sertifikatu vizualiniuose bandymuose) ir medžiagų technikas, atsakingas už visus fizinius bandymus. Komanda kasmet atlieka kvalifikacijos bandymus per nepriklausomą trečiosios šalies paslaugų teikėją, kad mūsų bandymų rezultatai išliktų tikslūs ir atkuriami.</p>
+
+  <h2>Nepriklausomi bandymai klientams</h2>
+  <p>Mūsų kokybės ir inspekcijos laboratorija teikia nepriklausomų bandymų paslaugas. Jei reikia patikrinti audinio specifikaciją, patvirtinti naują klijų sistemą ar gauti trečiosios šalies bandymo ataskaitą pirkimo kvalifikacijai, mes galime atlikti bandymus pagal taikomą standartą ir išduoti patvirtintą bandymo ataskaitą.</p>
+  <p>Naujausi trečiosios šalies bandymų darbų pavyzdžiai:</p>
+  <ul>
+    <li>Penkių konkurencingų klijų plėvelių produktų lupimo stiprumo palyginimas europietiškai pirkimo programai.</li>
+    <li>Pagreitinto senėjimo tyrimas (UV + terminiai ciklai) naujai oranžinio pigmento PVC formuluotei su reguliariais tarpiniais matavimais kas 500 val.</li>
+    <li>50 prototipinių vožtuvo mechanizmų oro sulaikymo patvirtinimas naujam aukšto slėgio lentos dizainui.</li>
+  </ul>
+
+  <h2>Mūsų įsipareigojimas jums</h2>
+  <p>Kai gaunate {SITE.name} lentą, jūs taip pat gaunate jos kokybės dosjė — sudėtį bandymų rezultatų, taikomų jūsų konkrečiai lentai, įrašą. Audinio partijos sertifikatas, suvirinimo siūlių lupimo bandymai, kameros oro bandymų žurnalai ir inspekcijos prieš pristatymą kontrolinis sąrašas. Kiekvienas skaičius atsekamas. Kiekvienas inspektorius identifikuojamas. Tai ne vien popieriai — tai mūsų pažadas, kad tai, ką pristatėme, yra tai, ką nurodėme.</p>
+  <p>Jei kada nors kils kokybės rūpestis, galite susisiekti su laboratorija tiesiogiai — kontaktiniai duomenys atspausdinti jūsų atitikties sertifikate. Kiekvieną užklausą priimame rimtai ir įsipareigojame atlikti formalų tyrimą per 48 valandas.</p>
+
+  <h2>Kas atsitinka, jei lenta neįveikia inspekcijos?</h2>
+  <p>Nepraėjusi inspekcijos lenta niekada tyliai nedings. Laboratorija seka fiksuotą neatitikimo darbo eigą, kad problema būtų izoliuota, ištaisyta ir užkirstas kelias jos pasikartojimui:</p>
+  <ul>
+    <li><strong>Izoliavimas</strong> — lenta pažymima, nuimama nuo linijos ir registruojama neatitikimų registre su inspektoriaus vardu ir neįveiktais kriterijais.</li>
+    <li><strong>Pertaisymas ar utilizavimas</strong> — taisytini defektai (pvz., vožtuvas, bortų suvirinimas ar denio pagalvėlės kampas) pertaisomi sertifikuoto operatoriaus, o sutaisyta vieta vėl išbandoma pagal tą patį standartą. Lentos, negalinčios atitikti specifikacijos, utilizuojamos, o ne peržengiamos į žemesnę klasę.</li>
+    <li><strong>Pakartotinė inspekcija</strong> — kiekviena pertaisyta lenta vėl praeina visą paveiktų vartų patikrą, kol gali grįžti į pakavimo liniją.</li>
+    <li><strong>Paleidimas</strong> — gamyklą palieka tik lentos su visais patvirtintais vartais. Atmetimo procentas, pagrindinė priežastis ir koreguojamasis veiksmas apibendrinami jūsų partijos kokybės ataskaitoje.</li>
+  </ul>
+
+  <h2>Kokybės dokumentacija, kurią gaunate</h2>
+  <p>Kiekviena partija siunčiama su dokumentų paketu, pagal kurį jūsų QC komanda gali atlikti auditą: partijos sertifikatas (audinio, klijų, furnitūros partijų numeriai), suvirinimo siūlių lupimo bandymų įrašai, kameros oro bandymų žurnalai pagal serijinį numerį, pasirašytas 100 punktų kontrolinis sąrašas prieš pristatymą, pakavimo sąrašas ir fotografuotas jūsų lentų įrašas prieš pakrovimą.</p>
+
+cta:
+  title: 'Užklauskite pavyzdinį QC kontrolinį sąrašą'
+  subtitle: 'Pamatykite tikslius inspekcijos vartus, bandymų metodus ir dokumentus, pagal kuriuos būtų tikrinama jūsų partija — atsiųskite savo lentos tipą ir kiekį.'
+  actions:
+    - variant: primary
+      text: Užklausti QC kontrolinį sąrašą
+      href: /contact#quality-inquiry
+    - text: 7 etapų inspekcijos sistema
+      href: /quality
+    - text: Gamyklos kokybės laboratorija ir bandymo ataskaitų atsisiuntimai
+      href: /factory/quality-lab
+    - text: Neatitinkančių gaminių kontrolės standartas
+      href: /factory/non-conforming-control

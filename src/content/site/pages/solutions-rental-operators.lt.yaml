@@ -1,0 +1,82 @@
+meta:
+  title: 'SUP nuomos įrangos tiekėjas ir flotilės sprendimai'
+  description: 'Komercinės SUP lentos, sukurtos kasdieniniam nuomos naudojimui: UV atsparus PVC, sustiprintos siūlės ir greitai džiūstančios medžiagos didelės apyvartos nuomos flotilėms.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Nuomos operatoriai
+  title: 'SUP lentos, sukurtos nuomos flotilėms'
+  subtitle: 'Parinkite flotilę, kuri atlaiko kasdieninį nuomos naudojimą: didelės apyvartos lentos su UV atspariu PVC, sustiprintomis siūlėmis ir greitai džiūstančiomis medžiagomis — sukurtos 365 dienoms naudojimo per metus.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: SUP lentos paruoštos kasdieniniam nuomos naudojimui
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Nuomos flotilės lentos gaminamos su UV atspariu jūriniu PVC, 3× stipresnėmis siūlėmis nei standartinė konstrukcija ir drop-stitch branduoliais, patvirtintais 15 PSI slėgiui — išbandytos 500+ nuomos ciklams. MOQ patvirtinamas pagal projekto konfigūraciją: pavyzdys (1–2 vnt.), bandomasis (20–50 vnt.) ir standartinė apimtis (90–100+ vnt. partijai iš 150 m ritinio); gamyba trunka 25–35 dienas po PO ir avanso, su FOB, CIF arba DDP sąlygomis.'
+  verified: '2026 m. rugsėjis'
+
+features:
+  title: Sukurta nuomos išbandymams
+  subtitle: 'Kiekviena lenta sukurta 500+ nuomos ciklams su minimalia priežiūra.'
+  items:
+    - title: '500+ nuomos ciklų'
+      description: 'Išbandyta išgyventi kasdieniniam naudojimui sūriame vandenyje, saulėje ir smėlyje.'
+      icon: 'tabler:shield-check'
+    - title: 'UV atsparus audinys'
+      description: 'Nepažysta ir nesuyra po 1 metų laikymo lauke.'
+      icon: 'tabler:sun'
+    - title: 'Sustiprintos siūlės'
+      description: 'Sustiprintos siūlių konstrukcija, sukurta kasdieninei nuomos apyvartai ir pakartotiniams pūtimo ciklams.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Greitai džiūstančios medžiagos'
+      description: 'Greitai džiūstančios medžiagos palaiko lentas paruoštas kitai nuomai tarp sesijų.'
+      icon: 'tabler:droplet'
+    - title: 'Sudėtinis sandėliavimas'
+      description: 'Vietą taupantis sudėtinis dizainas — sutalpinkite daugiau lentų toje pačioje sandėliavimo vietoje.'
+      icon: 'tabler:stack'
+    - title: 'Spalvomis pažymėti dydžiai'
+      description: 'Personalas iškart pagauna tinkamą lentą su spalvomis pažymėtais dydžiais.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Operacijų metrika
+  stats:
+    - title: Gamyklos cechas
+      amount: '12 500 m²'
+    - title: Slėgio bandymas
+      amount: '18 PSI / 24 val.'
+    - title: Surinkimo kontrolinis sąrašas
+      amount: '100 punktų'
+    - title: Dalių išsiuntimas
+      amount: '48 val.'
+
+fleet_guide:
+  title: Flotilės dydžių vadovas
+  subtitle: 'Įvertinkite, kiek lentų reikia jūsų operacijai pagal kasdieninę nuomos apyvartą.'
+  tiers:
+    - label: Mažas kioskas
+      boards: '15-20'
+      note: 'Iki 2–3 lentų apyvartos per dieną pikiniu sezonu'
+    - label: Vidutinė operacija
+      boards: '30-50'
+      note: 'Kelios paleidimo vietos ar didelis savaitgalio srautas'
+    - label: Didelis paplūdimio nuomos punktas
+      boards: '50-100'
+      note: 'Visapusiškos nuomos flotilės keliose paplūdimio stotyse'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Skaitykite toliau:</strong> nuomos lentos prasideda nuo jūsų specifikacijos — žr. mūsų <a href="/oem-manufacturing">OEM/ODM programą</a> dėl pritaikymo, mažų bandomųjų MOQ ir flotilės kainodaros. Kiekviena lenta eina per 12 500 m&sup2; <a href="/factory">gamybos liniją</a> ir yra 100 % slėgio patikrinama prieš siunčiant.</p>
+  </div>
+
+cta:
+  title: 'Apibrėžkite savo nuomos flotilę'
+  subtitle: 'Atsiųskite savo flotilės reikalavimus arba palyginkite lentų platformas savo operacijai.'
+  actions:
+    - text: 'Atsiųsti flotilės reikalavimus'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Palyginti lentų platformas'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

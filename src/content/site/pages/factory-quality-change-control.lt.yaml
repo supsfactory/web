@@ -1,0 +1,349 @@
+meta:
+  title: 'Perdirbimo parametrų pakeitimų valdymas ir validacija | iSupfactory'
+  description: 'Perdirbimo parametrų pakeitimų valdymas pagal ISO 9001: ECR, rizikos klasifikavimas, patvirtinimų matrica, validacija ir pakartotinė inspekcija SUP gamyboje.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Perdirbimo parametrų pakeitimų valdymas
+  title: Perdirbimo proceso parametrų pakeitimų valdymo ir validacijos standartas
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. joks operatorius, pamainos vadovas ar atskiras skyrius negali vietoje pakeisti patvirtinto perdirbimo parametro. Bet koks siūlomas patvirtintų perdirbimo medžiagų, proceso sąlygų, įrangos, bandymo metodų, inspekcijos kriterijų ar įgaliotų darbuotojų pakeitimas valdomas per dokumentuotą pakeitimų kontrolę — inžinerijos pakeitimo paraiška (ECR), poveikio ir rizikos įvertinimas, tarpfunkcinis patvirtinimas, validacijos planas, kontroliuojamas įgyvendinimas, pakartotinė inspekcija ir efektyvumo peržiūra, tada uždarymas ir įrašų saugojimas. Šis puslapis pristato mūsų kontroliuojamą standartą QMS-SOP-QC-CC-001 (Rev 2.0, pagrįstą ISO 9001:2015) ir už jo stovinčius inžinerijos įrodymus.'
+  actions:
+    - text: Atsisiųsti pakeitimų kontrolės SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Atsisiųsti vykdymo A priedą (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Užklausti kokybės peržiūros
+      href: /contact
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Perdirbimo parametrų pakeitimai QINGDAO VATRAD GROUP.,LTD. niekada nėra sprendžiami žodžiu ar atgaline data. Bet koks siūlomas patvirtintų perdirbimo medžiagų, proceso sąlygų, įrangos, bandymo metodų, inspekcijos kriterijų ar įgaliotų darbuotojų pakeitimas prieš įgyvendinimą turi pereiti formalią pakeitimų kontrolę: dokumentuota inžinerijos pakeitimo paraiška (ECR), poveikio ir rizikos įvertinimas, bendra Inžinerijos, Kokybės, Gamybos, Pirkimų ir Projekto peržiūra, patvirtinimas lygyje, nustatytame mūsų įgaliojimų matricos, patvirtintas validacijos planas didelės rizikos pakeitimams, kontroliuojamas bandomasis įgyvendinimas, pakartotinė inspekcija ir efektyvumo peržiūra bei uždarymas tik po dokumentų revizijos ir mokymų. Bet koks pakeitimas, paveikiantis kliento patvirtintas specifikacijas, pavyzdžius, BOM, grafiką ar priėmimo kriterijus, papildomai reikalauja rašytinio kliento patvirtinimo.'
+  verified: '2026 m. rugsėjis'
+
+stats:
+  tagline: Trumpai
+  title: Pakeitimų kontrolė skaičiais
+  stats:
+    - value: '9'
+      label: Žingsniai pakeitimų kontrolės uždaroje kilpoje
+    - value: '6'
+      label: Pakeitimų kategorijos, reikalaujančios formalios pakeitimų kontrolės
+    - value: '4'
+      label: Pagrindiniai perdirbimo procesai su kiekybiškai išreikštais parametrais
+    - value: '≥ 5'
+      label: Pavyzdinių lentų + 2 nepriklausomi KC didelės rizikos validacijai
+
+
+cc_intro:
+  tagline: Apimtis ir politika
+  title: Pagrindiniai valdymo principai
+  body: |
+    **Dokumentas:** QMS-SOP-QC-CC-001 — *Perdirbimo proceso parametrų pakeitimų valdymo standartas* (Rev 2.0, oficialus leidimas). **Gamintojas:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Standarto nuoroda:** ISO 9001:2015 Kokybės vadybos sistemos.
+
+    - **Jokių nekontroliuojamų pakeitimų.** Perdirbimo parametrų pakeitimai turi būti tvarkomi per formalią pakeitimų kontrolę. Cecho operatoriams, pamainų vadovams ar atskiram skyriui niekada neleidžiama keisti patvirtintų perdirbimo parametrų žodiniu susitarimu ar ranka rašant perdirbimo įraše.
+    - **Visapusiškas elementų padengimas.** Kontroliuojama apimtis apima oro sandarumą, vožtuvų lizdus, briaunų juostas, siūlių klijavimą, karšto oro sukietinimą ir slėgio sulaikymo bandymus — kiekvieną parametrą, galintį paveikti sandarinimą, struktūrinį patvarumą, išvaizdą, kliento priėmimą ar atsekamumą.
+    - **Kliento patvirtinimo riba.** Bet koks pakeitimas, nutolinantis produktą nuo kliento patvirtinto pavyzdžio, techninės specifikacijos, BOM, grafikos, pakavimo reikalavimų ar priėmimo kriterijų, įgyvendinamas tik su rašytiniu kliento patvirtinimu. Be jo lenta perdirbama pagal originalų reikalavimą, keičiama ar atmetama — niekada vien gamyklos vien „atpalaiduojama“.
+
+cc_scope:
+  tagline: Rizikos klasifikavimas
+  title: Pakeitimų apimtis ir rizikos klasifikavimas
+  subtitle: Bet kuris iš šių atvejų sukelia formalią pakeitimų kontrolę — tai niekada nesprendžiama įrašant pastabą perdirbimo įraše. Rizikos lygis lemia, kas tvirtina ir kiek validacijos reikalaujama.
+  headers:
+    category: Pakeitimo kategorija
+    examples: Įprasti pavyzdžiai
+    risk: Rizika
+    requirements: Kontrolės ir patvirtinimo reikalavimai
+  rows:
+    - category: 'Perdirbimo medžiagos'
+      examples: 'Klijų, valiklio, lopo medžiagos, vožtuvo tarpinės, grunto ar tiekėjo keitimas'
+      risk: 'Aukšta'
+      requirements: 'Tarpdepartamentinė peržiūra + medžiagų suderinamumo ir slėgio sulaikymo validacija + kliento patvirtinimas, kai taikoma'
+    - category: 'Proceso sąlygos'
+      examples: 'Paviršiaus paruošimas, karšto oro sukietinimo temperatūra / drėgnumas, spaustuvo slėgis, sulaikymo trukmė'
+      risk: 'Aukšta'
+      requirements: 'Inžinerijos + Kokybės patvirtinimas su nustatyto temperatūros ir drėgnumo lango validacija'
+    - category: 'Įranga ir matuokliai'
+      examples: 'Slėgio matuokliai, nuotėkio detektoriai, terminiai pistoletai, vožtuvų raktai, bandymų programinė įranga'
+      risk: 'Vidutinė/aukšta'
+      requirements: 'Kalibravimo galiojimo patikra + įrangos tinkamumo įvertinimas'
+    - category: 'Defekto apimtis'
+      examples: 'Perdirbimo zonos plėtra; paviršiaus mikro nuotėkis, išplitęs į briaunų, siūlių ar vožtuvo lizdo kritines zonas'
+      risk: 'Aukšta'
+      requirements: 'Struktūriniai laikančiosios konstrukcijos paviršiai: privalomas sustabdymas ir pakartotinis įvertinimas'
+    - category: 'Inspekcijos metodai'
+      examples: 'Nuotėkio aptikimo metodas, bandymo slėgis (18,0 PSI), sulaikymo trukmė (24 val.)'
+      risk: 'Aukšta'
+      requirements: 'Kokybės patvirtinimas + kliento techninio susitarimo patvirtinimas'
+    - category: 'Dokumentacija ir įgaliojimai'
+      examples: 'Perdirbimo instrukcija, inspekcijos lapai, NCR sprendimų logika, operatoriaus kvalifikacija'
+      risk: 'Vidutinė'
+      requirements: 'Kontroliuojama dokumentų revizija (Rev A → Rev B) + mokymų įrašai'
+
+cc_containment:
+  tagline: Privalomo stabdymo taisyklė
+  title: Nedelsiant izoliavimas, kai sąlygos tampa rimtos
+  body: |
+    > „Esamas perdirbimo metodas turi būti peržiūrėtas ir netaikomas kitiems paveiktiems produktams, kol pakeitimas neįvertintas ir nepatvirtintas, nebent dokumentuotą laikiną nukrypimą patvirtina Kokybė ir Inžinerija.“
+
+    Esamas perdirbimo metodas turi būti nedelsiant sustabdytas, kai perdirbimo pakartotinė inspekcija nuolat nepraeina, kai defektas apima struktūrines laikančiąsias zonas (vožtuvo bazę, briaunas, siūles, nosies / uodegos slėgio zonas), kai pakaitinė medžiaga dar nevaliduota arba kai esami parametrai prieštarauja kliento patvirtintai specifikacijai.
+
+    Laikini nukrypimai niekada netampa nuolatine praktika: kiekvienas turi nustatytą galiojimo langą, taikomą partijų apimtį, kiekio ribą, validacijos reikalavimus ir automatinį galiojimo pabaigos mechanizmą. Žodinė išimtis nėra išimtis — jei ji neužfiksuota dokumente su galiojimo pabaiga, jos apskritai nėra.
+
+cc_flow:
+  tagline: Standartinė 9 žingsnių uždara kilpa
+  title: Nuo pakeitimo paraiškos iki uždarymo ir saugojimo
+  subtitle: 'Viena dokumentuota kilpa kiekvienam parametro pakeitimui: pateikti, atrinkti, įvertinti, patvirtinti, validuoti, bandomai įgyvendinti, patikrinti, revizuoti, uždaryti.'
+  steps:
+    - step: '01'
+      title: Pakeitimo paraiška (ECR)
+      desc: 'Paraišką gali pateikti bet kuris skyrius, tačiau jos rėmėjas yra Inžinerijos, Kokybės ar Gamybos vadovybė. ECR atsako, kodėl pakeitimas siūlomas, kas keičiama, kas paveikta ir kaip tai bus patikrinta — su pakeitimų kontrolės numeriu, susijusiu NCR/CAPA, esamu ir siūlomu parametru, paveiktomis partijomis bei laikina ar nuolatine klasifikacija.'
+    - step: '02'
+      title: Pradinis atrinkimas ir izoliavimas
+      desc: 'Paraiška pirmiausia atrenkama dėl nedelsiamo izoliavimo: ar esamas metodas turi būti sustabdytas dabar? Jei leidžiamas laikinas nukrypimas, jis apibrėžiamas galiojimo langu, partijų apimtimi, kiekio riba ir automatine galiojimo pabaiga.'
+    - step: '03'
+      title: Poveikio ir rizikos įvertinimas
+      desc: 'Inžinerija, Kokybė, Gamyba, Pirkimai / Tiekimo grandinė ir Projektas vertina produkto našumą, priėmimo kriterijus, medžiagų suderinamumą, išvaizdą, proceso galimybes, įrangą ir matuoklius, darbuotojų kvalifikaciją, kliento reikalavimus, atitiktį ir atsekamumo apimtį.'
+    - step: '04'
+      title: Bendra peržiūra ir patvirtinimas
+      desc: 'Patvirtinimas eina pagal fiksuotą įgaliojimų matricą — ne pagal tai, „kas garsiausiai kalba“. Didelės rizikos pakeitimai reikalauja tarpdepartamentinio patvirtinimo ir, kai reikalaujama, rašytinio kliento patvirtinimo prieš bet kokius bandymus.'
+    - step: '05'
+      title: Validacijos planas
+      desc: 'Didelės rizikos pakeitimams prieš įprastinį taikymą reikalaujamas patvirtintas validacijos planas: reprezentatyvios pavyzdinės lentos, esamas ir siūlomas metodas, bandymo metodai, priėmimo kriterijai, inspekcijos etapai, atsakingi asmenys ir grafikas.'
+    - step: '06'
+      title: Kontroliuojamas bandomasis įgyvendinimas
+      desc: 'Nauji dokumentai išleidžiami, o pasenusios versijos atšaukiamos ir pažymimos OBSOLETE; naujos medžiagos ir matuokliai tikrinami ir kalibruojami; operatoriai apmokomi ir kvalifikuojami; pirmoji partija vykdoma pagal sugriežtintą inspekciją su aiškia būsenos identifikacija.'
+    - step: '07'
+      title: Pakartotinė inspekcija ir efektyvumo peržiūra
+      desc: 'Pirmojo perdirbimo sėkmės norma, pakartotinės inspekcijos išlaikymo norma, pasikartojimo dažnis ir išvaizdos priėmimas matuojami ir peržiūrimi, kad pakeitimas būtų laikomas veiksmingu — viena suremontuota lenta niekada nelaikoma proceso validacija.'
+    - step: '08'
+      title: Dokumentų revizija ir mokymai
+      desc: 'Darbo instrukcijos, inspekcijos lapai, NCR sprendimų parinktys, parametrų kortelės ir mokymo medžiaga atnaujinami iki naujos revizijos su įrašyta praktine treniruote ir operatoriaus kvalifikacija.'
+    - step: '09'
+      title: Uždarymas ir įrašų saugojimas
+      desc: 'Pakeitimas uždaromas tik peržiūrėjus ir patvirtinus validacijos įrodymus, dokumentų atnaujinimus, mokymo įrašus ir įgyvendinimo efektyvumą. Jei norimas rezultatas nepasiektas, pakeitimas revizuojamas, pratęsiamas, sustabdomas ar atšaukiamas.'
+
+cc_approval:
+  tagline: Patvirtinimų matrica
+  title: Tarpdepartamentinė įgaliojimų matrica
+  subtitle: 'Fiksuota įgaliojimų lentelė apsaugo nuo savavališkų sprendimų: kiekvienas pakeitimo tipas turi savo reikiamus tvirtintojus — nuo dokumentų lygio paaiškinimo iki kliento patvirtinimo.'
+  headers:
+    change: Pakeitimo turinys
+    engineering: Inžinerija
+    quality: Kokybė
+    production: Gamyba
+    procurement: Pirkimai
+    project: Projektas / Pardavimai
+    customer: Klientas
+  rows:
+    - change: 'Dokumentų formuluotės paaiškinimas (be įtakos parametrams)'
+      engineering: Peržiūrėti
+      quality: 'Tvirtinti'
+      production: Informuoti
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Perdirbimo operacijų sekos koregavimas'
+      engineering: 'Tvirtinti'
+      quality: 'Tvirtinti'
+      production: Kontrasignuoti
+      procurement: '—'
+      project: Informuoti
+      customer: Kai reikalaujama
+    - change: 'Naujo perdirbimo operatoriaus kvalifikavimas'
+      engineering: Peržiūrėti
+      quality: 'Tvirtinti'
+      production: 'Tvirtinti'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Įrangos / bandymų įrenginių keitimas'
+      engineering: 'Tvirtinti'
+      quality: 'Tvirtinti'
+      production: Kontrasignuoti
+      procurement: Pagal poreikį
+      project: '—'
+      customer: Kai reikalaujama
+    - change: 'Pakaitinė perdirbimo medžiaga / tiekėjas'
+      engineering: 'Tvirtinti'
+      quality: 'Tvirtinti'
+      production: Kontrasignuoti
+      procurement: Kontrasignuoti
+      project: Informuoti
+      customer: Gali reikėti
+    - change: 'Slėgio / sulaikymo / sukietinimo parametro keitimas'
+      engineering: 'Tvirtinti'
+      quality: 'Tvirtinti'
+      production: Kontrasignuoti
+      procurement: '—'
+      project: Informuoti
+      customer: Kai projektas reikalauja
+    - change: 'Briaunų / siūlių / vožtuvo lizdo perdirbimo metodo keitimas'
+      engineering: 'Tvirtinti'
+      quality: 'Tvirtinti'
+      production: Kontrasignuoti
+      procurement: Pagal poreikį
+      project: Informuoti
+      customer: Paprastai rekomenduojama
+    - change: 'Kliento specifikacijos, patvirtinimo pavyzdžio ar priėmimo kriterijų keitimas'
+      engineering: 'Tvirtinti'
+      quality: 'Tvirtinti'
+      production: Kontrasignuoti
+      procurement: '—'
+      project: Kontrasignuoti
+      customer: 'Rašytinis patvirtinimas privalomas'
+
+cc_validation:
+  tagline: Inžinerijos validacija
+  title: Validacijos ir priėmimo protokolas — įrodymai, o ne pareiškimai
+  body: |
+    Neapibrėžti priėmimo formulavimai, pavyzdžiui *„suremontuota lenta turi būti gera“, yra nepriimami.* Kontroliuojamas formulavimas:
+
+    > „Perdirbtas pavyzdys turi atitikti tuos pačius taikytinus oro sandarumo, vizualinio darbo kokybės, vožtuvo funkcijos ir projektui specifinius priėmimo kriterijus kaip atitinkanti lenta, nebent kliento patvirtintas nukrypimas specialiai apibrėžia alternatyvų kriterijų.“
+
+    Validacijos įrodymai yra kiekybiniai, o inžinerijos oro sandarumo perdirbimo pagrindinė linija apima:
+
+    - **Nuotėkio pašalinimas ir slėgio sulaikymas.** Originalus nuotėkis pašalintas be pastovių burbulų muilo vandens nuotėkio detekcijoje; lenta sulaiko standartinį 18,0 PSI bandymo slėgį 24 valandas, o grynasis slėgio kritimas ΔP ≤ 0,2 PSI po temperatūros / drėgnumo kompensavimo — griežtesnė perdirbimo validacijos riba, skirtinga nuo 0,50 PSI automatinio atmetimo slenksčio, taikomo gamybos linijos galutiniame priėmime.
+    - **Vožtuvo funkcija.** Vožtuvo šerdies sukimo momentas atitinka 15–20 N·m specifikaciją, be mikro nuotėkio prie tarpinės esant aukšto slėgio pripūtimui ir dinaminiam presavimui.
+    - **Siūlių klijavimas ir patvarumas.** Klijuoti kraštai be atsisluoksniavimo, susibalteinimo ar delaminacijos; po šilumos ir drėgnumo senėjimo ciklų klijų sluoksnis be suminkštėjimo ar trapių įtrūkimų.
+    - **Išvaizda ir darbo kokybė.** Be klijų nuotėkio pėdsakų, be EVA pažeidimų, be lentos deformacijos ir be logotipo poslinkio ar spausdinto paviršiaus įbrėžimų.
+
+cc_engineering:
+  tagline: Inžinerijos vykdymo matrica
+  title: Kiekybiškai išreikšti keturių pagrindinių perdirbimo procesų parametrai
+  subtitle: 'Kiekvienas kontroliuojamas perdirbimo procesas turi apibrėžtus parametrus, metodiką ir priėmimo kriterijus — tie patys skaičiai, kurių laikosi mūsų operatoriai ir kuriuos mūsų klientai gali patikrinti auditų metu.'
+  headers:
+    process: Perdirbimo procesas
+    parameters: Kontroliuojami parametrai
+    methodology: Bandymo metodika
+    acceptance: Priėmimo kriterijai
+  rows:
+    - process: 'Smulkios skylutės / mikro nuotėkio lopo remontas'
+      parameters: 'Valymas tirpikliu ir džiovinimas 3–5 min.; karšto oro aktyvavimas 60 °C ± 5 °C; presavimo ritinėlis ≥ 0,4 MPa'
+      methodology: 'Pripūsti iki 18 PSI; pilnas panardinimas į vandenį arba muilo tirpalo tepimas; stebėti 10 minučių'
+      acceptance: 'Nulinis burbulų išsiskyrimas; 180° krašto lupimas be atsisluoksniavimo ir be klijų nuotėkio pėdsakų'
+    - process: 'Briaunų juostos / siūlės pakartotinis klijavimas'
+      parameters: 'Griežtai kontroliuojamas dviejų komponentų klijų santykis; aplinka 22–28 °C, ≤ 65 % RH; fiksuojantis spaustuvas ≥ 4 val.'
+      methodology: '22 PSI viršslėgio bandymas 2 val.; tada kaitinimas 50 °C šiluminėje kameroje 6 val. ir 2 val. laikymas kambario temperatūroje'
+      acceptance: 'Nulinis atsiskyrimas, nuliniai įtrūkimai; grynasis slėgio kritimas ΔP ≤ 0,1 PSI; klijų sluoksnis be susibalteinimo ar trapumo'
+    - process: 'Vožtuvo bazės atsileidimas / mikro nuotėkis'
+      parameters: 'Specialaus rakto sukimo momentas 18–20 N·m; sandarinimo tarpinė lygi be deformacijos; sriegių švarumas patikrintas'
+      methodology: 'Pripūsti iki 15 PSI; 20 pripūtimo / išleidimo ciklų; stebėjimas panardinus po vandeniu'
+      acceptance: 'Nuliniai burbulai prie vožtuvo šerdies ir bazės perimetro; sukimo momentas po ciklų ≥ 16 N·m'
+    - process: 'Galutinis 24 val. slėgio sulaikymo bandymas'
+      parameters: 'Etaloninis pripūtimas 18,0 PSI; skaitmeninis matuoklis (1,0 klasė / ±0,5 %); aplinkos temperatūra ir drėgnumas įrašomi ir kompensuojami'
+      methodology: 'Skaitmeninis slėgio registratorius; nuolatinė 24 val. slėgio kreivė'
+      acceptance: 'Grynasis slėgio kritimas ΔP ≤ 0,20 PSI / 24 val. po kompensavimo; jokio lentos išsipūtimo ar deformacijos'
+
+cc_photos:
+  tagline: Gamyklos cecho viduje
+  title: Perdaryk, perbandyk, paleisk — dokumentuota kiekviename žingsnyje
+  subtitle: Nuotraukos iš mūsų Čingdao cecho rodo kiekvieną kontroliuojamą perdirbimo procesą su jo kalibruotais matuokliais, apibrėžtais parametrais ir vietos įrašais — tuos pačius įrodymus, kuriuos inspektoriai gali paprašyti bet kada.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Technikas remontuoja smulkią mikro nuotėkio skylutę pripučiamoje SUP su karšto oro pistoletu ir presavimo ritinėliu
+      title: Smulkios skylutės remontas
+      desc: 'Technikas apdoroja pažymėtą mikro nuotėkį karšto oro pistoletu, nustatytu pagal 60 °C specifikaciją, ir presavimo ritinėliu; muiluotas vanduo patvirtina nuotėkio vietą, o ant stalo esantis KC pasirašytas ECR kvitas rodo pakeitimų kontrolės vartus (Poka-Yoke Nr. 1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Technikas tepia dviejų komponentų PU klijus ant briaunos siūlės precizišku šepetėliu kontroliuojamomis klimato sąlygomis
+      title: Briaunų siūlių klijavimas
+      desc: 'Dviejų komponentų PU klijai tepami ant briaunos siūlės precizišku šepetėliu, kol lenta laikoma fiksuojančiame spaustuve; vietos termometras / higrometras rodo kontroliuojamą 24 °C / 55 % RH langą.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Skaitmeninis sukimo momento raktas, nustatytas 19 N·m, priveržia vožtuvo šerdį prie drop-stitch medžiagos
+      title: Vožtuvo bazės vientisumas
+      desc: 'Skaitmeninis sukimo momento raktas, nustatytas pagal 19 N·m specifikaciją, galutiniu priveržimu fiksuoja vožtuvo šerdį, sandarindamas bazę prie drop-stitch medžiagos — matuoklis neša žalią CALIBRATED etiketę.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Baigtos pripučiamos SUP lentos prijungtos prie skaitmeninių slėgio registratorių galutinio slėgio sulaikymo bandymų zonoje
+      title: Galutinis slėgio sulaikymo bandymas
+      desc: 'Baigtos lentos prijungiamos prie didelio tikslumo skaitmeninių slėgio registratorių; pagrindinis matuoklis rodo 18,00 PSI etaloną, o visi bandymų duomenys automatiškai įkeliami ir susiejami su sutarties atsekamumo sistema.'
+
+cc_pokayoke:
+  tagline: Apsauga nuo klaidų
+  title: 'Poka-Yoke: kietieji blokai, stabdantys nekontroliuojamą pakeitimą'
+  subtitle: Standartas vykdomas ne tik procedūromis, bet ir fizinio bei sisteminio lygio blokais, kurie padaro nekontroliuojamus pakeitimus neįmanomus įvykdyti.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: ECR vartai įrangos atblokavimui
+      desc: 'Perdirbimo stotys nuskaito KY pasirašyto ECR brūkšninį kodą, prieš atsirakinant pneumatinio pripūtimo vožtuvams ir klijų maišytuvams. Nėra patvirtinto pakeitimų kontrolės įrašo — nėra tiekimo; atgalinis patvirtinimas („pirma keisti, vėliau pasirašyti“) fiziškai užblokuotas.'
+    - icon: 2
+      icon_bg: green
+      title: Laikinų nukrypimų automatinė galiojimo pabaiga
+      desc: 'Laikini nukrypimai sistemoje turi kietąsias ribas (pavyzdžiui, ne daugiau kaip 50 lentų arba 7 kalendorinės dienos). Ribos pasiekimas užrakina partiją ir blokuoja siuntimo leidimo etiketės spausdinimą, kol pakeitimas formaliai neįvertintas.'
+    - icon: 3
+      icon_bg: purple
+      title: Minimalūs validacijos įrodymai
+      desc: 'Didelės rizikos pakeitimai reikalauja mažiausiai 5 reprezentatyvių pavyzdinių lentų, apimančių viršutines ir apatines tolerancijų ribas, visiškai patikrintų 2 nepriklausomų KC inspektorių, prieš išduodant validacijos ataskaitą — viena suremontuota lenta niekada nelaikoma proceso validacija.'
+    - icon: 4
+      icon_bg: orange
+      title: 1-į-1-iš dokumentų kontrolė
+      desc: 'Pasenusios darbo vietų kortelės fiziškai surenkamos ir anuliuojamos (perveriamos skyle) prieš išduodant naują kortelę su kontroliuojamu raudonu antspaudu — senos ir naujos versijos niekada nesidalina ta pačia darbo vieta.'
+
+cc_downloads:
+  tagline: Atsisiunčiami VKS dokumentai
+  title: Kontroliuojami dvikalbiai dokumentai (PDF)
+  subtitle: Oficialūs QINGDAO VATRAD GROUP.,LTD. EN/ZH dvikalbiai dokumentai — paruošti klientų auditams, B2B techniniams baltiesiems dokumentams ir kontroliuojamam platinimui ceche.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: Perdirbimo pakeitimų valdymo SOP (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: pakeitimų klasifikavimo lentelė, tarpdepartamentinė įgaliojimų matrica, inžinerijos validacijos parametrai, izoliavimo raudonosios linijos ir kokybės parašų blokai.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: A
+      icon_bg: green
+      title: Vykdymo A priedas (PDF)
+      desc: 'ECR duomenų struktūra, kiekybiškai išreikšta inžinerijos vykdymo matrica keturiems pagrindiniams perdirbimo procesams, Poka-Yoke blokavimo logika ir trišalio paleidimo patvirtinimo blokas.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: R
+      icon_bg: purple
+      title: Kontroliuojamo perdirbimo valdymas (puslapis)
+      desc: 'Palydimasis puslapis oro sandarumo perdirbimo sistemai: defektų klasifikacija A–G, patvirtintos metodo kortelės MC-RW-01 iki MC-RW-06 ir 7 žingsnių kontroliuojamo perdirbimo darbo eiga.'
+      link: '/factory/quality-inspection'
+      link_label: Peržiūrėti puslapį
+    - icon: N
+      icon_bg: orange
+      title: Netinkamų produktų valdymas (puslapis)
+      desc: 'ISO 9001:2015 8.7 punkto netinkamų rezultatų valdymas: NCR registravimas, izoliavimas, sprendimų įgaliojimai pagal sunkumą, kontroliuojamas perdirbimas pagal SRI instrukcijas, nepriklausoma pakartotinė inspekcija ir liudijatinio naikinimo protokolas.'
+      link: '/factory/non-conforming-control'
+      link_label: Peržiūrėti puslapį
+
+faqs:
+  tagline: DUK
+  title: Dažnai užduodami klausimai apie perdirbimo pakeitimų valdymą
+  items:
+    - q: 'Ar gamykla gali keisti perdirbimo parametrus mums nepranešusi?'
+      a: 'Ne. Bet koks siūlomas patvirtintų perdirbimo medžiagų, proceso sąlygų, įrangos, bandymo metodų, inspekcijos kriterijų ar įgaliotų darbuotojų pakeitimas pirmiausia turi pereiti dokumentuotą pakeitimų kontrolę. Pakeitimai, paveikiantys kliento patvirtintas specifikacijas, pavyzdžius, BOM, grafiką ar priėmimo kriterijus, reikalauja rašytinio kliento patvirtinimo.'
+    - q: 'Kas laikoma didelės rizikos pakeitimu?'
+      a: 'Perdirbimo medžiagų ar tiekėjų, slėgio / sulaikymo ar sukietinimo sąlygų, vožtuvų / briaunų / siūlių perdirbimo metodų, inspekcijos ar priėmimo kriterijų pakeitimai bei defekto apimties plėtra į struktūrines zonas klasifikuojami kaip didelės rizikos. Jie reikalauja tarpdepartamentinės peržiūros, patvirtinto validacijos plano ir kontroliuojamo bandomojo įgyvendinimo prieš įprastinį naudojimą.'
+    - q: 'Ar laikinas nukrypimas gali būti naudojamas neribotai?'
+      a: 'Ne. Kiekvienas laikinas nukrypimas turi nustatytą galiojimo langą, partijų apimtį, kiekio ribą ir validacijos reikalavimus su automatine galiojimo pabaiga. Ribos pasiekimas užrakina partiją ir blokuoja leidimo etiketės spausdinimą, kol pakeitimas formaliai neįvertintas.'
+    - q: 'Kaip įrodoma, kad pakeistas metodas veikia, prieš pilną naudojimą?'
+      a: 'Didelės rizikos pakeitimai reikalauja validacijos plano: mažiausiai 5 reprezentatyvios pavyzdinės lentos, apimančios tolerancijų ribas, išbandomos 2 nepriklausomų KC inspektorių pagal kiekybinius priėmimo kriterijus (nuotėkio pašalinimas, slėgio sulaikymas, vožtuvo funkcija, siūlių patvarumas, išvaizda). Leidimas validuoti nėra leidimas taikyti.'
+    - q: 'Ar mums reikia patvirtinti kiekvieną pakeitimą?'
+      a: 'Ne kiekvieną, tačiau bet koks pakeitimas, nutolinantis produktą nuo kliento patvirtinto pavyzdžio, techninės specifikacijos, BOM, grafikos, pakavimo ar priėmimo kriterijų, įgyvendinamas tik su rašytiniu kliento patvirtinimu. Be jo lentos perdirbamos pagal originalų reikalavimą, keičiamos ar atmetamos.'
+    - q: 'Kas atsitinka su senais dokumentais, kai pakeitimas patvirtintas?'
+      a: 'Senos darbo instrukcijos, parametrų kortelės ir inspekcijos lapai fiziškai surenkami ir anuliuojami (1-į-1-iš), pažymimi OBSOLETE ir pakeičiami nauja kontroliuojama revizija po mokymų. Senos ir naujos versijos niekada nesidalina ta pačia darbo vieta.'
+    - q: 'Kiek laiko saugomi pakeitimų kontrolės įrašai?'
+      a: 'Uždarymo įrašai — validacijos įrodymai, dokumentų revizijos, mokymo įrašai ir efektyvumo peržiūros — saugomi pagal mūsų įrašų saugojimo politiką (uždarymo įrašams — mažiausiai 3 metus), kad kiekvienas pakeitimas išliktų atsekamas auditams ir atsekamumo peržiūroms.'
+
+cta:
+  title: Reikia pakeitimų kontrolės dokumentų jūsų auditui?
+  desc: 'Atsisiųskite dvikalbį pakeitimų kontrolės SOP ir vykdymo A priedą arba paprašykite anonimizuoto mūsų ECR šablono ir validacijos plano pavyzdžio savo OEM/ODM projektui.'
+  actions:
+    - text: Užklausti kokybės peržiūros
+      variant: primary
+      href: /contact
+    - text: Atsisiųsti pakeitimų kontrolės SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Atsisiųsti vykdymo A priedą (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

@@ -1,0 +1,135 @@
+meta:
+  title: 'Privačiojo prekės ženklo ir didmeninė platinimo programa platintojams | {SITE}'
+  description: 'Programos tiesiogiai iš gamyklos — privatus prekės ženklas ir didmeninis platinimas platintojams ir mažmenininkams: išskirtinės teritorijos, baltojo prekės ženklo SUP gamyba ir nuolatinė sąskaitų vadyba.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Platintojai ir privatus prekės ženklas
+  title: 'Programos tiesiogiai iš gamyklos platintojams ir prekės ženklams'
+  subtitle: 'Didmeninės ir privataus prekės ženklo programos iš pripučiamų SUP gamybos įmonės. Pirkite tiesiogiai iš gamyklos kainomis, kurkite asortimentą savo prekės ženklu ir siųskite į išskirtines teritorijas 50+ šalių.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: iSupfactory gamybos ir siuntimo operacijos
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Platintojai ir prekės ženklai dirba tiesiogiai su gamykla: baltojo prekės ženklo SUP lentos gaminamos jūsų prekės ženklu, didmeninės kainos tiesiogiai iš gamyklos, išskirtinė teritorija pagal programą, 3–8 SKU atidarymui ir 45–60 dienų mokėjimo sąlygos (viskas pagal komercinę sutartį), su 100 % slėgio patikrintomis atsargomis prieš išsiuntimą. Minimalūs pradiniai kiekiai ir transporto sąlygos derinamos pagal teritoriją, siunčiama FOB Čingdao arba CIF.'
+  verified: '2026 m. rugsėjis'
+
+intro:
+  tagline: Apie programą
+  title: 'Privačiojo prekės ženklo platinimas, grindžiamas gamybos pajėgumais'
+  body: |
+    iSupfactory suprojektuoja, pagamina ir kokybiškai išbando kiekvieną pripučiamą SUP, baidarę ir priedą savo gamykloje Laixi, Čingdao. Privačiojo prekės ženklo sutartis su mumis reiškia, kad tiekimo šaltinis yra įtrauktas į jūsų prekės ženklą: jūs gaunate lenta, pagamintas jūsų vardu gamyklos, o ne perparduotas atsargas iš kito platintojo.
+
+    Kadangi mes planuojame gamybą pagal klientų prognozes, galime suplanuoti dideles serijas šiaurės pusrutulio sezono pradžiai, stabilizuoti transporto išlaidas su išankstiniais užsakymais ir atlaisvinti apyvartinį kapitalą su skaidriomis didmeninėmis sąlygomis ir suderintais mokėjimo grafikais. Inžinerija, pavyzdžių kūrimas, QC ir eksporto dokumentacija viskas tvarkoma gamykloje — grandinėje nėra tarpininko ar prekybos agento.
+
+    Ši programa yra vienas iš dviejų būdų dirbti su gamykla. Jei turite savo didmeninį prekės ženklą ir norite, kad jis būtų pagamintas jums, šis puslapis jums. Kurortai, mokymo mokyklos ir nuomos flotilės, perkantys tiesiogiai savo reikmėms, turėtų peržiūrėti OEM/ODM gamybos ir flotilės programas.
+
+wholesale_pricing:
+  tagline: Kodėl prisijungti
+  title: 'Ką gauna platintojai'
+  subtitle: 'Viskas, ko reikia jūsų prekės ženklo asortimentui paleisti jūsų rinkoje.'
+  intro: 'Platinimo partneriai gauna tą pačią gamyklos kokybę ir inžinerinį gilumą, kurią teikiame OEM/ODM prekės ženklams, supakuotą didmeniniam kanalui jų pačių etikete. Programos sąlygos — teritorijos išskirtinumas, pradinis SKU asortimentas ir mokėjimo sąlygos — patvirtinamos pagal programą komercinėje sutartyje.'
+  stats:
+    - value: '50+'
+      label: 'Šalių, į kurias siunčiama'
+    - value: '1'
+      label: 'Nuolatinis sąskaitų vadybininkas'
+    - value: '45–60'
+      label: 'Dienų mokėjimo sąlygos'
+    - value: '120 000+'
+      label: 'Lentų metinis pajėgumas'
+    - value: '3–8'
+      label: 'SKU programos atidarymui'
+    - value: '100%'
+      label: 'Patikrinta gamykloje prieš išsiuntimą'
+
+steps:
+  tagline: Kaip tai veikia
+  title: 'Kelias nuo paraiškos iki pirmo konteinerio'
+  subtitle: 'Aiškus, daugiaetapis įvedimo procesas, kad jūsų prekės ženklo programa būtų išsiųsta laiku pirmąjį sezoną.'
+  steps:
+    - step: 1
+      title: Paraiška
+      desc: 'Pateikite platintojo paraišką su savo įmonės profiliu, esama didmenine apyvarta ir teritorija.'
+    - step: 2
+      title: Teritorijos planavimas
+      desc: 'Mes patvirtiname, kurias šalis ar regionus apims jūsų prekės ženklo programa ir ar teritorija yra išskirtinė.'
+    - step: 3
+      title: Asortimento ir prekės ženklinimo planas
+      desc: 'Pasirinkite pagrindinius modelius iš gamybos katalogo, užfiksuokite specifikacijas ir patvirtinkite savo prekės ženklo grafiką gamybai.'
+    - step: 4
+      title: Pavyzdžių ir kokybės patvirtinimas
+      desc: 'Užsisakykite sertifikavimo pavyzdžius, kad išbandytumėte kokybę, pakavimą ir siuntimo apdorojimą. Pavyzdžiai patvirtinami prieš pradedant serijinę gamybą.'
+    - step: 5
+      title: Sezoninis papildymas
+      desc: 'Jūsų sąskaitų vadybininkas planuoja gamybą ir papildymą pagal jūsų prognozę ir sezono kalendorių.'
+
+benefits:
+  title: Ką gauna platintojai
+  subtitle: 'Viskas, ko reikia jūsų rinkoje sėkmei.'
+  items:
+    - 'Privatus prekės ženklas jūsų vardu (OEM baltojo prekės ženklo)'
+    - 'Išskirtinės teritorijos teisės (pagal komercinę sutartį)'
+    - 'Gamybos katalogas: SUP, priedai, dalys'
+    - 'Konkurencingos kainos tiesiogiai iš gamyklos'
+    - 'Rinkodaros ir pardavimų medžiagos (išversta)'
+    - 'Mokymo programa (produktas, pardavimai, priežiūra)'
+    - 'Mugėų parama'
+    - 'Pavyzdžių ir priešgamybinio patvirtinimo programa'
+    - 'Tiesioginio siuntimo galimybė'
+    - 'Nuolatinis platintojo sąskaitų vadybininkas'
+    - '45-60 dienų mokėjimo sąlygos (pagal komercinę sutartį)'
+
+coverage:
+  title: Dabartinis platinimas
+  subtitle: 'iSupfactory šiuo metu siunčia tiesiogiai į šias rinkas.'
+  regions:
+    - name: Europa
+      countries: 'Prancūzija, Vokietija, JK, Ispanija, Italija, Nyderlandai, Švedija, Norvegija, Lenkija, Graikija'
+    - name: Azija
+      countries: 'Japonija, Pietų Korėja, Kinija, Tailandas, Singapūras'
+    - name: Artimieji Rytai
+      countries: 'JAE, Saudo Arabija'
+    - name: Amerika
+      countries: 'JAV, Kanada, Brazilija, Meksika'
+    - name: Okeanija
+      countries: 'Australija, Naujoji Zelandija'
+    - name: Afrika
+      countries: 'Pietų Afrika, Marokas'
+
+faqs:
+  tagline: Platintojų DUK
+  title: 'Didmeninės platinimo programa — dažnai užduodami klausimai'
+  items:
+    - q: 'Koks yra minimalus užsakymas naujam platintojui?'
+      a: 'Nauji platinimo partneriai paprastai pradeda su pavyzdžių ir priešgamybinio patvirtinimo užsakymu, po kurio seka pirmasis konteineris, suplanuotas jų sezonui. Tikslūs minimumai priklauso nuo teritorijos dydžio ir pasirinkto asortimento; jūsų sąskaitų vadybininkas patvirtina pradinį kiekį asortimento ir prekės ženklinimo planavimo metu.'
+    - q: 'Ar galime parduoti lentas savo prekės ženklu?'
+      a: 'Taip. Privatus prekės ženklas yra standartinis modelis čia: lentos gaminamos jūsų prekės ženklu su jūsų grafika, pakavimu ir specifikacijomis. iSupfactory gamina tik savo klientams ir su jais nesivaržo jokioje rinkoje.'
+    - q: 'Ar teritorijos yra išskirtinės?'
+      a: 'Taip. Platintojų programos grindžiamos išskirtinėmis teritorijomis — kiekvienas didmeninis partneris aptarnauja apibrėžtą šalį ar regioną ir gauna kainas bei programos paramą tai rinkai, kaip nustatyta komercinėje sutartyje.'
+    - q: 'Ar palaikote tiesioginį siuntimą?'
+      a: 'Tiesioginio siuntimo galimybė įtraukta į programą. Pavyzdžiai, pakavimas ir apdorojimas patvirtinami pavyzdžių patvirtinimo etape, kad tiesioginio siuntimo užsakymai veiktų sklandžiai nuo pirmos dienos.'
+    - q: 'Kokius modelius galime užsisakyti?'
+      a: 'Gamybos katalogas apima pripučiamas SUP lentas universaliems, touring ir bangų formoms, pripučiamas baidares, siurblius, irklus, gelbėjimo liemenes ir priežiūros priedus, taip pat individualias formas, kuriamas su mūsų inžinerijos komanda. Dauguma partnerių pradeda su 4–8 geriausiai parduodamais SKU ir plečiasi vėlesniais sezonais.'
+    - q: 'Kaip siunčiami užsakymai?'
+      a: 'Užsakymai palieka gamyklą pagal suplanuotus reisus, galimas išankstinis užsakymas transporto išlaidoms stabilizuoti. Jūsų nuolatinis sąskaitų vadybininkas planuoja gamybą ir išsiuntimą pagal jūsų prognozę ir sezono kalendorių.'
+    - q: 'Kaip pateikti paraišką?'
+      a: 'Naudokite paraiškos formą šiame puslapyje arba susisiekite su mumis tiesiogiai. Paraiškas peržiūri platinimo komanda, o mes atsakome su tolimesniais žingsniais, įskaitant teritorijos planavimą ir sutarties projektą, per kelias darbo dienas.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Skaitykite toliau:</strong> platinimo partneriai neša lentas, pagamintas jiems jų pačių prekės ženklu — peržiūrėkite <a href="/oem-manufacturing">OEM/privačiojo prekės ženklo gamybos programą</a> ir <a href="/factory">gamyklos kokybės procesą</a>, kad galėtumėte užtikrintai pozicionuoti produktą.</p>
+  </div>
+
+cta:
+  title: 'Pasiruošę paleisti savo prekės ženklo asortimentą?'
+  subtitle: 'Pateikite paraišką į platintojų programą arba naršykite gamybos katalogą.'
+  actions:
+    - text: 'Pateikti paraišką į platintojų programą'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Naršyti gamybos katalogą'
+      href: '/products'
+      variant: 'secondary'

@@ -1,0 +1,125 @@
+meta:
+  title: 'OEM įvedimo vadovas — žingsnis po žingsnio procesas nuo pirmojo kontakto iki gamybos | iSupfactory'
+  description: 'OEM įvedimo vadovas: NDA, galimybių peržiūra, pavyzdžių gamyba, patvirtinimas, ikigamybinis planavimas, gamybos KC ir siuntimas. Žingsnis po žingsnio su terminais.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'OEM pirkėjo įvedimas'
+  title: 'Jūsų pirmasis SUP užsakymas, žingsnis po žingsnio'
+  subtitle: 'Nuo pirmojo kontakto iki pristatytų lentų OEM įvedimo procesas pas iSupfactory eina per septynis apibrėžtus etapus — kiekvienas su aiškiu terminu, dokumentuotu rezultatu ir sprendimo tašku tęsti/ne tęsti. Jokių neaiškumų, jokių paslėptų žingsnių, jokių staigmenų po avanso.'
+  actions:
+    - variant: primary
+      text: Pradėkite savo projekto aprašą
+      href: /contact#project-brief
+    - text: Palyginkite OEM, ODM ir privataus ženklinimo kelius
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Tipinis OEM įvedimas trunka 2–4 savaites pavyzdžio patvirtinimui ir 6–8 savaites pirmajai gamybos serijai nuo patvirtinto PU. Pradedate pateikdami projekto aprašą (lentų specifikacijos, tūris, atitikties poreikiai). Atsakome per vieną darbo dieną, siūlome NDA, kol bendrinsite nuosavybines detales, ir pagaminame 1–2 fizinius pavyzdžius per 7–12 dienų jūsų peržiūrai ir patvirtinimui. Kai pavyzdys užfiksuojamas, seka gamybos planavimas ir gamyba su fiksuotais KC kontroliniais taškais kiekviename etape. Kiekvienas žingsnis yra dokumentuotas ir atsekamas.'
+  verified: '2026 m. rugsėjis'
+
+process_steps:
+  tagline: Septyni etapai
+  title: 'Įvedimo eiga — septyni etapai nuo aprašo iki pristatymo'
+  subtitle: 'Kiekvienas etapas turi apibrėžtą įvestį, apibrėžtą išvestį ir iš anksto suderintą terminą. Jūs niekada neperžengiate etapo be aiškaus patvirtinimo.'
+  steps:
+    - step: '1 etapas'
+      title: 'Pradinė užklausa ir NDA (0 diena)'
+      desc: 'Pateikite projekto aprašą per /contact su savo tikslinėmis lentų specifikacijomis, užsakymo tūriu, atitikties reikalavimais ir laiko planu. NDA prieinamas iškart — kol bendrinsite bet kokias nuosavybines technines specifikacijas ar grafiką. Atsakymas per vieną darbo dieną.'
+    - step: '2 etapas'
+      title: 'Galimybių peržiūra ir kainos pasiūlymas (1–5 dienos)'
+      desc: 'Inžinerija peržiūri jūsų aprašą pagal gamybos pajėgumus, medžiagų prieinamumą ir atitikties apimtį. Gaunate išskaidytą kainos pasiūlymą su MOQ skaičiavimu, pavyzdžių mokesčiais (įskaitomais į gamybą) ir termino segmentais — ne apytikslis intervalas, o grafikas etapas po etapo.'
+    - step: '3 etapas'
+      title: 'Pavyzdžių gamyba (6–17 dienų)'
+      desc: '1–2 fizinės lentos pagamintos pagal jūsų specifikaciją: korpuso standumas, EVA traukos pagalvėlės struktūra, grafikos tikslumas, priedų prigludimas. Jūs išbandote ir įvertinate lentą prieš įsipareigodami bet kam kitam. Pavyzdžių mokesčiai įskaitomi į jūsų gamybos užsakymą pasirašius sutartį.'
+    - step: '4 etapas'
+      title: 'Pavyzdžio peržiūra ir patvirtinimas (18–21 diena)'
+      desc: 'Jūs įvertinate pavyzdį pagal savo specifikacijas — važiavimo kokybę, grafikos tikslumą, pakavimą, priedus. Pakeitimai fiksuojami patikslintame BOM ir grafikos patvirtinime. Užfiksuota specifikacija tampa gamybos atskaita visoms vėlesnėms serijoms.'
+    - step: '5 etapas'
+      title: 'Ikigamybinis planavimas (22–28 dienos)'
+      desc: 'Medžiagų pirkimas, įrankinės paruošimas, pakavimo patvirtinimas ir gamybos lango rezervavimas. Visos medžiagos tikrinamos pristatymo metu pagal užfiksuotą BOM. Gamybos grafikas su KC kontrolinių taškų datomis išduodamas prieš pradedant gamybą.'
+    - step: '6 etapas'
+      title: 'Gamyba ir KC kontroliniai taškai (29–55 dienos)'
+      desc: 'Gamyba eina per 7 etapų inspekcijos sistemą: įeinančių medžiagų inspekcija, drop-stitch audinio inspekcija, suvirinimas ir surinkimas, slėgio ir sandarumo bandymai (18,0 PSI išlaikymas, automatinis atmetimas viršijus 0,50 PSI kritimą), EVA pagalvėlių ir priedų montavimas, grafikos ir ženklinimo KC, galutinis pakavimas ir dokumentacija. Kiekvienas etapas turi tinkamumo kriterijus ir atsekamumo įrašus.'
+    - step: '7 etapas'
+      title: 'Siuntimas ir apžvalga po pristatymo (56–63 dienos)'
+      desc: 'Eksportinio lygio pakavimas, atitikties dokumentacija (CE, ISO 9001, BSCI, REACH, RoHS) ir jūrinių krovinių koordinavimas į 50+ šalių. Apžvalga po pristatymo fiksuoja pamokas ir patobulinimus kitam užsakymo ciklui.'
+
+collaboration_modes:
+  tagline: Pasirinkite savo kelią
+  title: 'Trys bendradarbiavimo modeliai, vienas įvedimo procesas'
+  subtitle: 'Kiekvienas naujas pirkėjas eina per tą patį septynių etapų įvedimą — keičiasi tik inžinerijos įsitraukimo apimtis ir intelektinės nuosavybės priklausymas.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM gamyba'
+      desc: 'Jūs pateikiate išsamų dizaino specifikaciją — korpuso forma, konstrukcija, grafika, priedai. Mes gaminame pagal jūsų specifikaciją. Visa intelektinė nuosavybė priklauso jums. Geriausiai tinka prekės ženklams su esama produktų linija ir patikrinta lentos geometrija.'
+      link_label: 'Kaip veikia OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM plėtra'
+      desc: 'Jūs pateikiate aprašą — tikslinis irkluotojo svoris, naudojimo atvejis, kainos pozicija — o mūsų inžinerijos komanda kuria lentą pagal jūsų reikalavimus. Pritaikyta platforma su jūsų ženklinimu. Geriausiai tinka prekės ženklams, ateinantiems į rinką be nuosavos dizaino galimybės.'
+      link_label: 'Kaip veikia ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Privatus ženklinimas / bendras ženklinimas'
+      desc: 'Pritaikykite savo prekės ženklą lauko sąlygomis patikrintai platformai — inžinerijos etapo nereikia. Jūsų logotipas ant nosies ar šoninių bortų nuo vos 5–10 vnt. Geriausiai tinka operatoriams ir platintojams, norintiems prekės ženklo lentų be plėtros ciklo.'
+      link_label: 'Privataus ženklinimo parinktys'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Ką paruošti prieš savo projekto aprašą'
+  body: |
+    Kuo išsamesnis jūsų aprašas, tuo greitesnis ir tikslesnis kainos pasiūlymas. Štai ką turėkite paruošę:
+
+    - **Lentų specifikacijos** — Tikslinis ilgis, plotis, storis, irkluotojo svorio intervalas ir numatytas naudojimas (turizmas, universalus, banglenčių sportas, žūklė, joga ir kt.). Jei turite atskaitos lentos matmenų arba konkurento modelį, įtraukite juos.
+    - **Dizaino failai** — Vektorinė grafika (AI, SVG ar PDF) lentų grafikai, EVA pagalvėlės logotipui ir bet kokiam antriniam ženklinimui. Jei grafika dar neparengta, nuotaikų lentos ar atskaitos vaizdai pakanka pradinei galimybių peržiūrai.
+    - **Užsakymo tūris ir laiko planas** — Jūsų tikslinis pirmojo užsakymo kiekis ir sezonų grafikas, kurio reikia laikytis. Net apytikslis intervalas („20–50 lentų iki kovo“) pakanka galimumui ir lango prieinamumui patvirtinti.
+    - **Atitikties reikalavimai** — Tikslinės rinkos (ES, Šiaurės Amerika, Australija ir kt.) ir bet kokie specifiniai sertifikavimo ar bandymų reikalavimai, viršijantys mūsų standartinę apimtį (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Biudžeto intervalas** — Indikatyvus vienai lentai skirtas biudžetas arba tikslinė galutinė savikaina padeda mums rekomenduoti tinkamą platformą ir konstrukcijos lygį. Tikslios kainos patvirtinamos po inžinerijos peržiūros — niekada anksčiau.
+
+    Jei dar neturite viso to, pateikite tai, ką turite. Likusią dalį padėsime jums parengti.
+
+evidence_review:
+  tagline: 'Įrodymai ir patikra'
+  title: 'SPECIFIKACIJOS PATIKRINTOS'
+  body: 'Visi šiame puslapyje esantys gamybos teiginiai patikrinami mūsų gamybos inžinerijos komandos Laisio, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo žurnalai teikiami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'
+
+faqs:
+  tagline: DUK
+  title: 'OEM įvedimas — dažnai užduodami klausimai'
+  items:
+    - q: 'Kiek trunka visas įvedimo procesas?'
+      a: 'Pavyzdžio patvirtinimas paprastai trunka 2–4 savaites (įskaitant pavyzdžių gamybą per 7–12 dienų ir jūsų peržiūros laikotarpį). Pirmoji gamybos serija trunka 6–8 savaites nuo patvirtinto PU ir avanso. Individuali korpuso forma prideda 15–20 dienų formų plėtrai. Kiekvienas etapas turi fiksuotą terminą, kurį suderinate iš anksto.'
+    - q: 'Ar man reikia pasirašyti NDA prieš bendrinant savo dizainą?'
+      a: 'NDA prieinamas iškart pagal prašymą — kol bendrinsite bet kokias nuosavybines technines specifikacijas ar grafiką. Gaminame išimtinai pagal mūsų klientų prekės ženklus ir niekada su jais nekonkuruojame jokioje rinkoje. Ta pati politika taikoma ir 1 lentos pavyzdžiui, ir konteinerio programai.'
+    - q: 'Koks minimalus užsakymas pirmajai OEM serijai?'
+      a: 'Įėjimo taškas yra sluoksniuotas: pirmiausia 1–2 pavyzdžiai (paruošti per 7–12 dienų), bandomasis ar pilotinis užsakymas 20–50 lentų (gamyba per 25–35 dienas), tada standartiniai tūriai 90–100+ lentų pagal patvirtintą konfigūraciją. Mažų partijų bendras ženklinimas prasideda nuo 5–10 vnt., kai nereikia plėtros etapo. Pavyzdžių mokesčiai įskaitomi į jūsų gamybos užsakymą.'
+    - q: 'Kaip tvarkoma intelektinės nuosavybės apsauga įvedimo metu?'
+      a: 'Jūsų dizainai ir specifikacijos saugomi pagal NDA, pasirašytą prieš bendrinant bet kokią nuosavybinę informaciją. Visa grafika, BOM duomenys ir techniniai failai saugomi prieigos kontroliuojamose sistemose su audito pėdsakais. OEM režime visa intelektinė nuosavybė priklauso jums. ODM režime pritaikytos platformos intelektinė nuosavybė bendrinama pagal susitarimą. Privataus ženklinimo režime intelektinė nuosavybė lieka iSupfactory, o jūs licencijuojate prekės ženklo taikymą.'
+    - q: 'Kokios kokybės garantijos taikomos pirmajam užsakymui?'
+      a: 'Kiekviena lenta — pavyzdys, bandomasis ar tūrio — praeina tą pačią 7 etapų inspekcijos sistemą: įeinančių medžiagų inspekcija, drop-stitch audinio inspekcija, suvirinimas ir surinkimas, 24 valandų slėgio ir sandarumo bandymai (18,0 PSI išlaikymas, automatinis atmetimas viršijus 0,50 PSI kritimą), EVA pagalvėlių ir priedų montavimas, grafikos ir ženklinimo KC bei galutinis pakavimas ir dokumentacija. Kokybė niekada nemažinama mažesniems užsakymams.'
+
+cta:
+  title: 'Pasirengę pradėti savo SUP projektą?'
+  subtitle: 'Atsiųskite mums savo lentų specifikacijas, tūrio tikslą ir laiko planą. Patvirtinsime galimumą, pagaminsime pavyzdžius ir pateiksime gamybos grafiką — etapas po etapo, su dokumentuota KC kiekviename žingsnyje.'
+  actions:
+    - variant: primary
+      text: Pradėkite savo projekto aprašą
+      href: /contact#project-brief
+    - text: Palyginkite OEM, ODM ir privatų ženklinimą
+      href: /oem-odm-private-label-comparison
+    - text: Patikrinkite gamyklą ir kokybės sistemą
+      href: /proof-center

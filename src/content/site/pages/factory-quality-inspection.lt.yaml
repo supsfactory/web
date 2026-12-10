@@ -1,0 +1,477 @@
+meta:
+  title: 'Individualių SUP kokybės inspekcijos standartai | OEM gamykla | iSupfactory'
+  description: 'Pripučiamų SUP OEM gamyba: medžiagų, gamybos, bandymų, pakavimo ir atsekamumo inspekcija, su oro sandarumo perdirbimo kontrole pagal ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Kokybės inspekcija ir užtikrinimas
+  title: Kokybės kontrolė individualioms pripučiamoms SUP lentoms
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. taiko projektui specifinius inspekcijos kriterijus visame medžiagų paruošimo, lentų konstrukcijos, galutinio pripūtimo bandymų, pakavimo ir siuntos paleidimo procese. Kokybės reikalavimai valdomi dinamiškai pagal patvirtintą pavyzdį, techninę specifikaciją, grafikos maketą, medžiagų sąrašą (BOM) ir suderintus pakavimo standartus kiekvienam OEM/ODM užsakymui.'
+  actions:
+    - text: Atsisiųsti kokybės užtikrinimo paketą
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Atsisiųsti pavyzdinį kokybės paketą (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Užklausti OEM kokybės informacijos
+      href: /contact
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'QINGDAO VATRAD GROUP.,LTD. valdo pripučiamų SUP kokybę per 4 etapų tikrinimo sistemą: įeinančių medžiagų kontrolė (IQC), gamybos proceso kokybės kontrolė (IPQC), galutinis lentų bandymas ir pripūtimo patikra (FQC) bei pakavimo ir siuntimo priešpaleidimas (OQC). Kiekvienas užsakymas inspekcijuojamas pagal patvirtintą pavyzdį, techninę specifikaciją, grafikos maketą, BOM ir pakavimo standartus — su oro sandarumo patikra, vizualiniais ir matmenų patikrinimais, priedų patvirtinimu ir partijų atsekamumu. Vienvietės, nepraėjusios priėmimo kriterijų, perkeliamos į kontroliuojamą sulaikymą ar izoliavimą, perdirbamos tik pagal patvirtintas instrukcijas ir prieš įgaliotą paleidimą tikrinamos iš naujo.'
+  verified: '2026 m. rugsėjis'
+
+intro: 'Mūsų kokybės sistema sukurta OEM/ODM projektams: inspekcijos kriterijai apibrėžiami kiekvienam užsakymui, dokumentuojami ir laikomasi jų gamybos bei kokybės komandų — nuo įeinančių medžiagų iki pakavimo. Tai palaiko suderintus kokybės lūkesčius tarp gamyklos ir jūsų prekės ženklo — nuo pirmo pavyzdžio iki pilnų konteinerių siuntų.'
+
+scope_note:
+  tagline: Apimtis
+  title: Projektui specifiniai inspekcijos kriterijai
+  body: |
+    Kokybės specifikacijos gali skirtis priklausomai nuo lentos konstrukcijos (pvz., vieno / dvigubo sluoksnio, audžiamojo drop-stitch, lydytos briaunos), numatomos paskirties, tikslinės rinkos reglamentų ir kliento patvirtintų parametrų. Galutinį paleidimą įgalioja griežtai pagal užsakymui sutartus dokumentuotus inspekcijos kriterijus.
+
+stages:
+  tagline: Kokybės sistema
+  title: Mūsų 4 etapų kokybės tikrinimo sistema
+  subtitle: Išsami KC kilpa nuo žaliavos atvykimo iki siuntos paleidimo.
+  steps:
+    - title: '1. Įeinančių medžiagų kontrolė (IQC)'
+      desc: 'Pagrindinės medžiagos ir pirkti komponentai tikrinami pagal patvirtintas specifikacijas ir etaloninius pavyzdžius prieš patekdami į gamybos liniją. Drop-stitch ir PVC tikrinami dėl medžiagos identifikavimo, tiekėjo partijos, svorio / tankio, storio, spalvos atitikties patvirtintiems šablonams ir paviršiaus defektų. EVA sukibimo pagalvėlės tikrinamos dėl rašto, spalvos, storio, kirpimo tikslumo ir klijų suderinamumo. Vožtuvai ir furnitūra atlieka funkcijos, sriegių, sandarumo vientisumo ir suderinamumo bandymus. Priedai ir pakavimas (siurbliai, irklai, pelekas, saugos virvės, maišai, dėžės) suderinami pagal kiekį, spalvą, ženklinimą, brūkšninių kodų tikslumą ir grafikos versiją su patvirtintu BOM.'
+    - title: '2. Gamybos proceso kokybės kontrolė (IPQC)'
+      desc: 'Kritiniai gamybos žingsniai inspekcijuojami, kad neatitiktys būtų suimamos, kol lentos nepersikėlė į kitas darbo vietas. Kirpimas ir spausdinimas tikrinami dėl skydų matmenų, grafikos išdėstymo, veidrodinės orientacijos ir kraštų švarumo pagal patvirtintus techninius brėžinius. Lentų surinkimas ir briaunų klijavimas tikrinami dėl kontūro simetrijos, siūlių persidengimo tęstinumo ir tuštumų ar oro kišenių pašalinimo didelio streso zonose. Vožtuvų ir priedų montavimas, grafika ir ženklinimas tikrinami dėl padėties, orientacijos, klijų padengimo, logotipo rašybos ir grafikos versijos.'
+    - title: '3. Galutinis lentų bandymas ir pripūtimo patikra (FQC)'
+      desc: 'Baigtos lentos prieš pakavimo patvirtinimą atlieka privalomus fizinius ir struktūrinius bandymus. Lentos pripučiamos iki projekto patvirtinto inspekcijos slėgio ir laikomos, siekiant patikrinti struktūrinį standumą ir slėgio stabilumą. Oro sandarumo patikros apima vožtuvo korpusą, briaunų siūles, nosies / uodegos kūgius ir streso jungtis, naudojant kalibruotus nuotėkio aptikimo metodus (slėgio kritimo stebėjimą arba burbulų bandymus). Kosmetinė ir matmenų inspekcija dienos šviesos standarto apšvietimu patikrina matmenis, rokerio profilį ir EVA pagalvėlių išsidėstymą (tolerancija ±2 mm).'
+    - title: '4. Pakavimas ir siuntimo priešpaleidimas (OQC)'
+      desc: 'Išsami siuntimo priešpatikra užtikrina nulinį neatitikimą SKU konfigūracijoje ar siuntimo ženkluose. Rinkinio komplektiškumas kryžmiškai tikrinamas: lenta, pelekas, saugos virvė, irklas, siurblys, maišas, remonto rinkinys ir naudotojo vadovas pagal užsakymo BOM. Pakavimo ir brūkšninių kodų patikros verifikuoja dėžių ženklus, SKU etiketes, brūkšninių kodų skaitomumą, vadovų kalbą ir dėžių struktūrinį vientisumą. Užsakymai paleidžiami tik po galutinio pakavimo audito, patvirtinto įgaliotų kokybės darbuotojų.'
+
+inspection_points:
+  tagline: Inspekcijos padengimas
+  title: Pagrindiniai inspekcijos kontrolės taškai
+  subtitle: Kiekvienas kontrolės taškas vykdomas pagal dokumentuotus priėmimo kriterijus, sutartus kiekvienam užsakymui.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Oro sandarumo patikra
+      desc: 'Baigtos lentos pripučiamos iki patvirtinto inspekcijos slėgio ir tikrinamos dėl slėgio sulaikymo, vožtuvo bazės būklės, briaunų siūlių, nosies ir uodegos zonų bei didelio streso vietų. Kur reikalauja inspekcijos procedūra, įtariamos nuotėkio zonos tiriamos patvirtintais nuotėkio aptikimo metodais.'
+    - icon: B
+      icon_bg: green
+      title: Vizualinė ir matmenų inspekcija
+      desc: 'Lentos tikrinamos tinkamame apšvietime dėl medžiagos paviršiaus būklės, spaudos defektų, spalvų variacijų, EVA išsidėstymo, raukšlių, įbrėžimų, užteršimo ir klijavimo išvaizdos. Pagrindiniai matmenys ir priedų padėtys tikrinami pagal patvirtintus brėžinius ar specifikacijas.'
+    - icon: C
+      icon_bg: purple
+      title: Priedų ir pakavimo patikra
+      desc: 'Pilna produkto konfigūracija patvirtinama prieš siuntimą: lentos modelis, peleko sistema, irklas, siurblys, saugos virvė, nešiojimo maišas, remonto rinkinys, naudotojo vadovas ir klientui specifiniai priedai — kiekvienas suderintas su patvirtintu pavyzdžiu, brėžiniais ir BOM.'
+    - icon: D
+      icon_bg: orange
+      title: Pakavimas ir siuntos paleidimas
+      desc: 'Supakuoti vienetai tikrinami dėl SKU konfigūracijos, priedų komplektiškumo, produkto etikečių, brūkšninių kodų informacijos, instrukcijų vadovo versijos, dėžių ženklinimo, pakavimo kiekio ir dėžių būklės. Siuntos paleidimas leidžiamas tik įvykdžius visus inspekcijos ir pakavimo reikalavimus.'
+
+traceability_intro:
+  tagline: Partijų atsekamumas
+  title: Projekto ir partijų atsekamumo sistema
+  body: |
+    Kiekvienas individualus SUP užsakymas valdomas pagal vieningą projekto kodą, susiejantį technines specifikacijas, patvirtintą BOM, grafikos revizijas, medžiagų partijų numerius, pakavimo nuorodas ir inspekcijos įrašus. Gamybos ir inspekcijos įrašai tvarkomi pagal taikytiną projektą ir gamybos partiją, o kiekviena partija gali būti susieta su patvirtinta produkto specifikacija, BOM, grafika ir pakavimo nuorodomis.
+
+    Tai leidžia efektyviai peržiūrėti produkto konfigūraciją, inspekcijos būseną ir paveiktą apimtį, nustačius kokybės problemą — nuo galutinio produkto iki pradinių įrašų, naudojant lentos ar dėžės identifikavimą.
+
+traceability_chain:
+  tagline: Atsekamumo grandinė
+  title: Nuo projekto kodo iki siuntos paleidimo
+  subtitle: Viena kontroliuojamų nuorodų grandinė nuo užsakymo patvirtinimo iki įgalioto išsiuntimo.
+  steps:
+    - step: '01'
+      title: Projekto kodas
+      desc: Vieninga projekto nuoroda, susiejanti kiekvieną kontroliuojamą dokumentą su užsakymu.
+    - step: '02'
+      title: Dokumentų revizijos
+      desc: Esamos specifikacijos, BOM, grafikos ir pakavimo revizijų lygiai — gamybai galioja tik patvirtintos versijos.
+    - step: '03'
+      title: Partijos ir medžiagos
+      desc: Medžiagų ir komponentų partijos įrašomos pagal gamybos partiją.
+    - step: '04'
+      title: Inspekcijos įrašai
+      desc: IQC, proceso metu atliktos, oro sandarumo, galutinės ir pakavimo inspekcijų rezultatai pagal partiją.
+    - step: '05'
+      title: Pakavimas ir paleidimas
+      desc: Pakavimo partija, NCR uždarymo būsena ir įgaliota siuntos paleidimo santrauka.
+
+traceability_sample:
+  tagline: Anonimizuotas pavyzdys
+  title: Atsekamumo kontrolės įrašas (demonstracija)
+  body: |
+    Demonstracinės reikšmės rodomos tik iliustracijai — klientų vardai, PU numeriai, individuali grafika, tiekėjų duomenys ir komercinė informacija pašalinti konfidencialumui apsaugoti.
+
+    - **Gamintojas:** QINGDAO VATRAD GROUP, LTD.
+    - **Projekto kodas:** DEMO-SUP-2026-01
+    - **SKU nuoroda:** DEMO-TR-126
+    - **Gamybos partija:** BATCH-AUG-01
+    - **Specifikacijos / BOM / grafikos revizija:** Rev B / Rev C / Rev B
+    - **Oro sandarumo įrašas:** PASS — saugomas pagal partiją
+    - **Inspekcijos būsena:** PASS
+    - **Siuntos būsena:** RELEASED
+
+quarantine_intro:
+  tagline: Neatitikčių kontrolė
+  title: Netinkamų produktų valdymas ir izoliavimas
+  body: |
+    Produktai ar komponentai, neatitinkantys apibrėžtų priėmimo kriterijų, aiškiai identifikuojami ir perkeliami į kontroliuojamo sulaikymo ar izoliavimo būseną. Jie negali keliauti į kitą gamybos etapą, pakavimą ar siuntimą, kol neužbaigtas įgaliotas sprendimas. Perdirbimas atliekamas pagal patvirtintas instrukcijas ir susiejamas su atitinkamu neatitikties įrašu; perdirbti vienetai prieš kokybės paleidimą tikrinami iš naujo pagal taikytinus projekto reikalavimus.
+
+quarantine_flow:
+  tagline: 7 žingsnių kontrolės eiga
+  title: Kas atsitinka, radus neatitiktį
+  subtitle: Nustatyti, kontroliuoti, ištaisyti, patikrinti — tada paleisti ar atmesti. Netinkamas produktas niekada negrįžta į gamybą ar pakavimą be patikros.
+  steps:
+    - step: '01'
+      title: Nustatyti
+      desc: Neatitiktis registruojama pagal paveiktą produktą, SKU, partiją ar proceso etapą.
+    - step: '02'
+      title: Pažymėti
+      desc: Paveikti vienetai aiškiai identifikuojami kontroliuojamomis būsenos etiketėmis — HOLD, QUARANTINE ar REJECTED.
+    - step: '03'
+      title: Izoliuoti
+      desc: Vienetai atskiriami fiziškai kontroliuojamoje izoliavimo zonoje arba kontroliuojami sistemoje, siekiant išvengti nenumatyto naudojimo ar siuntimo.
+    - step: '04'
+      title: Įvertinti apimtį
+      desc: Paveikta apimtis peržiūrima pagal partiją, proceso etapą, medžiagų partiją ir dokumento reviziją.
+    - step: '05'
+      title: Perdirbti / pakeisti
+      desc: Ištaisymas leidžiamas tik per patvirtintą sprendimą ir kontroliuojamą darbo instrukciją.
+    - step: '06'
+      title: Pakartotinė inspekcija
+      desc: Ištaisyti vienetai prieš paleidimą tikrinami iš naujo pagal taikytinus priėmimo kriterijus.
+    - step: '07'
+      title: Paleisti ar atmesti
+      desc: Tik įgaliotas atitinkantis produktas keliauja į pakavimą ar siuntos paleidimą.
+
+quarantine_evidence:
+  tagline: Gamyklos cecho viduje
+  title: Kontroliuojami bandymai ir izoliavimas praktikoje
+  subtitle: Nuotraukos iš mūsų cecho Čingdao rodo, kaip vietoje taikoma būsenos kontrolė ir inspekcijos įrašai.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Pripūstos pripučiamos SUP lentos gamyklos oro sandarumo bandymų zonoje, stebimos skaitmeniniu slėgio matuokliu
+      title: Oro sandarumo bandymų zona
+      desc: 'Pripūstos lentos laikomos KC bandymų zonoje pramoniniame apšvietime, o skaitmeniniai slėgio matuokliai stebi patvirtintą oro sulaikymo bandymą prie vožtuvo bazės, briaunų siūlių, nosies ir uodegos bei didelio streso vietų. Įrašai saugomi pagal partiją ir susiejami su galutine inspekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kokybės kontrolės patikros lapai ir kontroliuojamo sulaikymo būsenos etiketės gamyklos inspekcijos stotyje
+      title: Sulaikymo ir izoliavimo stotis
+      desc: 'Inspekcijos stotis su KC patikros lapais ir būsenos žymėjimu. Bet kuris vienetas, nepraėjęs priėmimo kriterijų, pažymimas, registruojamas ir perkeliamas į izoliavimą — jis negali keliauti į pakavimą, kol neužbaigtas įgaliotas sprendimas ir privaloma pakartotinė inspekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: KC technologas atlieka kontroliuojamą oro sandarumo perdirbimą pripučiamai SUP gamyklos perdirbimo stotyje
+      title: Kontroliuojamo perdirbimo stotis
+      desc: 'Oro sandarumo perdirbimas atliekamas skirtame stoties taške pagal patvirtintą metodo kortelę: defektas pažymimas, lenta lieka HOLD būsenoje, o po reikalaujamo sukietėjimo laikotarpio grįžta į bandymų zoną pakartotinei inspekcijai pagal originalius priėmimo kriterijus.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Cecho demonstracija, kaip veikia kontroliuojamas izoliavimas Čingdao gamykloje
+      title: Izoliavimo zonos demonstracija
+      desc: 'Demonstracinė nuotrauka iš cecho, rodanti, kaip vietoje veikia kontroliuojamas izoliavimas: atskirti vienetai laikomi būsenos kontrolėje, kol užbaigtas įgaliotas sprendimas.'
+
+rework_intro:
+  tagline: Perdirbimo valdymas
+  title: Kontroliuojama oro sandarumo neatitikčių ir perdirbimo valdymo sistema
+  body: |
+    QINGDAO VATRAD GROUP.,LTD. perdirbimas griežtai apibrėžiamas kaip netinkamo vieneto atkūrimas iki visiško atitikimo originaliai inžinerinei specifikacijai — o ne greitas pataisymas. Bet kuri lenta, nustatyta oro sandarumo neatitiktis, perkeliamą į kontroliuojamą sulaikymą ir susiejama su neatitikties ataskaita (NCR) prieš tolesnį apdorojimą; nuotėkio šaltinis nustatomas ir įrašomas naudojant patvirtintą diagnostikos metodą.
+
+    Perdirbimas gali vykti tik tada, kai defektas patenka į patvirtintą perdirbimo apimtį ir yra įgaliotas metodas. Perdirbimo instrukcija identifikuoja produktą, partiją, defekto vietą, patvirtintą medžiagą, metodą, reikalingas sąlygas ir pakartotinės inspekcijos apimtį. Po reikalaujamo sukietėjimo ar stabilizavimo laikotarpio lenta tikrinama iš naujo pagal tuos pačius taikytinus priėmimo kriterijus kaip atitinkanti lenta — perdirbimas niekada nemažina priėmimo standarto. Pakartotinės inspekcijos nesėkmė reikalauja atnaujinto inžinerinio ir kokybės sprendimo; pakartotinis perdirbimas be dokumentuoto patvirtinimo neleidžiamas.
+
+rework_decision:
+  tagline: Interaktyvi eiga
+  title: Perdirbimo sprendimų eiga — spustelėkite bet kurį mazgą
+  subtitle: Sekite, kaip oro sandarumo neatitiktis tvarkoma nuo nustatymo iki paleidimo ar nurašymo. Spustelėkite mazgą, kad išplėstumėte to žingsnio kontrolės reikalavimus.
+  nodes:
+    - id: detect
+      type: start
+      label: Nustatytas nuotėkis
+      detail: 'Inspekcijos metu nustatoma oro sandarumo neatitiktis — slėgio sulaikymo nesėkmė, matomas nuotėkis ar susijęs oro sistemos defektas.'
+    - id: hold
+      type: step
+      label: Linijos stabdymas · HOLD etiketė · NCR
+      detail: 'Apdorojimas sustabdomas. Lentos ID, produkto kodas, partija, darbo vieta, data ir inspektorius įrašomi; pritvirtinama HOLD / QUARANTINE etiketė ir atidaromas NCR pagal taikytiną specifikacijos reviziją.'
+    - id: locate
+      type: step
+      label: Nustatyti nuotėkio šaltinį
+      detail: 'Lenta pripučiama iki projekto patvirtinto diagnostinio slėgio, o šaltinis nustatomas patvirtintu metodu — slėgio sulaikymu, kalibruotu burbulų bandymu, akustine ar nuotėkio aptikimo įranga.'
+    - id: classify
+      type: step
+      label: Klasifikuoti defektą (A–G)
+      detail: 'Defektas klasifikuojamas pagal patvirtinimų matricą: A vožtuvo sąsaja, B vožtuvo bazės siūlė, C paviršiaus smulkioji skylutė, D vietinė briaunos siūlė, E didelis briaunos pažeidimas, F pasikartojantis nuotėkis, G struktūrinis pažeidimas.'
+    - id: authorize
+      type: decision
+      label: Perdirbimas įgaliotas?
+      yes: rework
+      no: escalate
+      detail: 'KC patvirtina defekto kategoriją, o Inžinerija peržiūri, ar lentą galima atkurti iki originalios specifikacijos. Įgaliojime registruojama metodo kortelė, medžiagos, sąlygos ir pakartotinės inspekcijos apimtis — arba nukreipiama į keitimą, atmetimą, nurašymą ar kliento nuolaidą.'
+    - id: rework
+      type: step
+      label: Kontroliuojamas perdirbimas
+      detail: 'Vykdomas tik patvirtintų defekto ribų viduje, naudojant patvirtintą metodo kortelę, medžiagų partiją ir įrangą — niekada nekeičiant matmenų, konstrukcijos, grafikos, priedų ar pakavimo reikalavimų.'
+    - id: cure
+      type: step
+      label: Sukietėjimas ir stabilizavimas
+      detail: 'Lenta lieka HOLD būsenoje per patvirtintos medžiagos ir proceso instrukcijos nustatytą sukietėjimo ir stabilizavimo laikotarpį, tada atliekama vizualinė ir darbo kokybės pirminė patikra.'
+    - id: reinspect
+      type: decision
+      label: Pakartotinė inspekcija išlaikyta?
+      yes: release
+      no: escalate
+      detail: 'Lenta pripučiama iki projekto patvirtinto pakartotinės inspekcijos slėgio ir iš naujo patikrinama originali nesėkmė bei visos potencialiai paveiktos charakteristikos — nuotėkio vieta, vožtuvas, briaunos, siūlės, didelio streso zonos, priedai ir išvaizda. Perdirbimas niekada nemažina priėmimo standarto.'
+    - id: release
+      type: release
+      label: Kokybės paleidimas
+      detail: 'Kokybė peržiūri uždarytą NCR, perdirbimo įrašą ir pakartotinės inspekcijos rezultatą bei įgalioja paleidimą. Jokia perdirbta lenta nepakuojama ir nesiunčiama be įgalioto kokybės paleidimo.'
+    - id: escalate
+      type: escalate
+      label: Eskaluoti — keitimas / nurašymas / nuolaida
+      detail: 'Jokio pakartotinio perdirbimo be dokumentuoto patvirtinimo. Lenta nukreipiama į keitimą, atmetimą, nurašymą ar rašytinę kliento nuolaidą, kai originalios specifikacijos atkurti neįmanoma.'
+
+defect_matrix:
+  tagline: Defektų klasifikavimas
+  title: Oro sandarumo defektų klasifikavimo ir patvirtinimų matrica
+  subtitle: Ne kiekvienas nuotėkis yra perdirbamas — kiekvienas defektas klasifikuojamas, o jo sprendimas patvirtinamas tinkamame lygyje — nuo KC inspektoriaus iki gamyklos direktoriaus.
+  headers:
+    category: Defekto kategorija
+    area: Įprasta zona
+    eligibility: Perdirbimo galimybė
+    approval: Reikalingas patvirtinimas
+  rows:
+    - category: 'A klasė — vožtuvo sąsaja'
+      area: 'Vožtuvo šerdis, dangtelio sandarumas, tarpiklis, siurblio sąsaja'
+      eligibility: 'Įgaliotas standartinis perdirbimas'
+      approval: 'KC inspektorius'
+    - category: 'B klasė — vožtuvo bazės siūlė'
+      area: 'Mikro nuotėkis išilgai vožtuvo krašto'
+      eligibility: 'Perdirbimas vertinamas pagal patvirtintą metodo kortelę'
+      approval: 'KC + Inžinerija'
+    - category: 'C klasė — paviršiaus smulkioji skylutė'
+      area: 'Vietinė mikro skylutė nestresuotame paviršiuje'
+      eligibility: 'Leidžiama tik atitinkant kliento specifikacijas'
+      approval: 'KC + Inžinerija'
+    - category: 'D klasė — vietinė briaunos siūlė'
+      area: 'Vietinis persidengimo nuotėkis ant briaunos juostos'
+      eligibility: 'Didelė rizika; reikalingas griežtas inžinerinis sprendimas'
+      approval: 'Inžinerija + KY vadovas'
+    - category: 'E klasė — didelis briaunos pažeidimas'
+      area: 'Nuolatinė siūlės nesėkmė didelio streso zonose'
+      eligibility: 'Standartinis perdirbimas neįgaliotas — keitimas ar pagrindinės priežasties peržiūra'
+      approval: 'KY vadovas + kliento nuolaida'
+    - category: 'F klasė — pasikartojantis nuotėkis'
+      area: 'Nenustatomas nuotėkis ar pakartotinio bandymo nesėkmė'
+      eligibility: 'Jokio pakartotinio perdirbimo; keitimas, nurašymas ar inžinerinė pagrindinės priežasties analizė'
+      approval: 'Vyresnysis KY / Inžinerija'
+    - category: 'G klasė — struktūrinis pažeidimas'
+      area: 'Medžiagų pažeidimas, delaminacija, lentos deformacija'
+      eligibility: 'Perdirbimo paleidimas neįgaliotas — keitimas, nurašymas ar rašytinė kliento nuolaida'
+      approval: 'Kokybės vadovas + kliento patvirtinimas'
+
+rework_flow:
+  tagline: 7 žingsnių uždara kilpa
+  title: Kontroliuojama perdirbimo darbo eiga — nuo nustatymo iki paleidimo ar nurašymo
+  subtitle: 'Kiekvienas oro sandarumo perdirbimas seka tą pačią kontroliuojamą kilpą: nustatyti, izoliuoti, diagnozuoti, įgalinti, perdirbti, patikrinti iš naujo, paleisti.'
+  steps:
+    - step: '01'
+      title: Nustatymas, linijos stabdymas ir izoliavimas
+      desc: 'Apdorojimas paveiktoje lentoje nedelsiant sustabdomas. Lentos ID, produkto kodas, partija, darbo vieta, data ir inspektorius įrašomi, pritvirtinama HOLD / QUARANTINE etiketė, o pagal taikytiną specifikacijos reviziją atidaromas NCR.'
+    - step: '02'
+      title: Sisteminė nuotėkio diagnostika
+      desc: 'Lenta pripučiama iki projekto patvirtinto diagnostinio slėgio, o nuotėkio šaltinis nustatomas patvirtintu metodu — slėgio sulaikymu, kalibruotu burbulų bandymu, akustine ar nuotėkio aptikimo įranga. Įtariama vieta pažymima nepažeidžiant lentos.'
+    - step: '03'
+      title: Inžinerinis sprendimas ir įgaliojimas
+      desc: 'KC patvirtina defekto kategoriją, o Inžinerija peržiūri, ar lentą galima atkurti iki originalios specifikacijos. Perdirbimo įgaliojimas, nurodantis NCR, registruoja patvirtintą metodą, medžiagas, sąlygas ir pakartotinės inspekcijos apimtį — arba priskiria keitimą, atmetimą, nurašymą ar kliento nuolaidą.'
+    - step: '04'
+      title: Kontroliuojamas perdirbimo vykdymas
+      desc: 'Perdirbimas vykdomas tik patvirtintų defekto ribų viduje, naudojant patvirtintą metodo kortelę, medžiagų partiją ir įrangą. Lentos matmenys, konstrukcija, grafika, priedų konfigūracija ir pakavimo reikalavimai niekada nekeičiami.'
+    - step: '05'
+      title: Sukietėjimo stabilizavimas ir pirminė patikra
+      desc: 'Perdirbta lenta lieka HOLD būsenoje per patvirtintos medžiagos ir proceso instrukcijos nustatytą sukietėjimo ir stabilizavimo laikotarpį, tada prieš pakartotinę inspekciją atliekama vizualinė ir darbo kokybės pirminė patikra.'
+    - step: '06'
+      title: Pakartotinė inspekcija ir įrodymieji bandymai
+      desc: 'Lenta pripučiama iki projekto patvirtinto pakartotinės inspekcijos slėgio ir iš naujo patikrinama originali nesėkmė bei visos potencialiai paveiktos charakteristikos: nuotėkio vieta ir aplinkinė zona, vožtuvas, briaunos, siūlės, didelio streso zonos, priedai ir išvaizda. Perdirbimas niekada nemažina priėmimo standarto.'
+    - step: '07'
+      title: KY paleidimas ar galutinis sprendimas
+      desc: 'Kokybė peržiūri užbaigtą NCR, perdirbimo įrašą ir pakartotinės inspekcijos rezultatą, tada įgalioja paleidimą — arba eskaluoja į keitimą, atmetimą, nurašymą ar kliento nuolaidą. Jokia perdirbta lenta nepakuojama ir nesiunčiama be įgalioto kokybės paleidimo.'
+
+quality_safeguards:
+  tagline: Kokybės apsaugos
+  title: Apsaugos nuo klaidų taisyklės, saugančios jūsų prekės ženklą
+  subtitle: Kietosios kontrolės, neleidžiančios nekontroliuojamų remonto kilpų — vienas dokumentuotas perdirbimas vienam defektui, partijų įspėjimų slenksčiai, kalibruota įranga ir kontroliuojamos bandymų sąlygos.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Vienas perdirbimas vienam defektui
+      desc: 'Viena vieta gali būti perdirbta vieną kartą pagal įgaliotą instrukciją. Jei pakartotinė inspekcija vis tiek nepereina, lenta eskaluojama keitimui, atmetimui, nurašymui ar kliento nuolaidai — pakartotinis perdirbimas be dokumentuoto patvirtinimo neleidžiamas.'
+    - icon: 2
+      icon_bg: green
+      title: Partijos įspėjimas ir linijos stabdymas
+      desc: 'Kai gamybos partijos neatitiktys viršija inžinerijos nustatytą slenkstį, linija stabdoma, o Inžinerija tiria priežastį — medžiagų partiją, proceso sąlygas ir įrašus — prieš atnaujindama gamybą.'
+    - icon: 3
+      icon_bg: purple
+      title: Kalibruota matavimo įranga
+      desc: 'Oro sandarumo bandymams naudojami slėgio matuokliai, skaitmeniniai manometrai ir laikmačiai kontroliuojami ir kalibruojami trečiųjų šalių laboratorijų galiojimo laikotarpyje, kalibravimo būsena matoma inspekcijos zonoje.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontroliuojamos bandymų sąlygos
+      desc: 'Oro sandarumo bandymų ir sukietėjimo zonos laikomos kontroliuojamoje aplinkoje, kad rezultatų neveiktų dienos ir nakties temperatūros svyravimai.'
+
+rework_boundaries:
+  tagline: Apimtis ir ribos
+  title: Ko ši sistema neapima
+  body: |
+    Perdirbimo kontrolės sistema taikoma baigtoms ar gaminamoms pripučiamoms SUP lentoms, kurioms prieš siuntos paleidimą nustatytas oro nuotėkis, slėgio sulaikymo nesėkmė ar susiję oro sistemos defektai. Ji neįgalioja pakeitimų patvirtintoje konstrukcijoje, medžiagose, grafikoje, produkto konfigūracijoje ar kliento reikalavimuose ir neapima:
+
+    - Jau išsiųstų produktų ar esančių klientų kanaluose.
+    - Struktūrinių pažeidimų ar lentos deformacijų, neįvertintų Inžinerijos.
+    - Plačiai paplitusių briaunų ar siūlių nesėkmių, branduolio medžiagų pažeidimų ar defektų, galinčių paveikti saugumą.
+    - Projektų, kuriuose perdirbimas neleidžiamas: kliento patvirtinti pavyzdžiai, sertifikavimo ar bandymų vienetai.
+    - Projektų su kliento nuosavybės procesais, specialiomis medžiagomis ar specialiais remonto reikalavimais.
+    - Pasikartojančių nenustatomų nuotėkių ar lentų, vėl nepraeinančių po perdirbimo.
+
+    Bet koks nukrypimas nuo kliento specifikacijų reikalauja dokumentuotos inžinerinės peržiūros ir, kai taikoma, rašytinio kliento patvirtinimo. Lentos, kurių negalima atkurti iki originalios specifikacijos, paleidžiamos tik pagal aiškiai išreikštą kliento nuolaidą — niekada vien gamybos sprendimu.
+
+method_cards:
+  tagline: Metodo kortelių sistema
+  title: Kontroliuojamų perdirbimo metodo kortelių indeksas
+  subtitle: 'Bendroji instrukcija valdo procesą; metodo kortelės valdo operaciją. Perdirbimo instrukcija (WI-QC-AT-001) nurodo metodo korteles MC-RW-01 iki MC-RW-06 bei MC-RW-00 privalomam nurašymui ir atmetimui.'
+  headers:
+    code: Metodo kortelė
+    defect: Defekto klasė
+    scope: Taikymo apimtis
+    controls: Pagrindinės inžinerijos kontrolės
+    approval: Patvirtinimo įgaliojimai
+  rows:
+    - code: MC-RW-01
+      defect: A klasė (vožtuvo sąsaja)
+      scope: 'Vožtuvo šerdies aptarnavimas, sandarumo valymas ir pakartotinis surinkimas'
+      controls: 'Kalibruotas sukimo momento raktas, švari tarpiklio sėdynė, jokia žala vožtuvo sriegiams'
+      approval: 'KC inspektorius'
+    - code: MC-RW-02
+      defect: B klasė (vožtuvo perimetras)
+      scope: 'Vožtuvo bazės flanšo sandarinimas ir kontroliuojamas prispaudimas'
+      controls: 'Kontroliuojamas paviršiaus paruošimas, patvirtinta klijavimo medžiaga, apvalus slėgio spaustuvas'
+      approval: 'KC + Inžinerija'
+    - code: MC-RW-03
+      defect: C klasė (paviršiaus mikro nuotėkis)
+      scope: 'Nestruktūrinės smulkiosios skylutės sandarinimas'
+      controls: 'Patvirtinti dviejų komponentų klijai, jokio nuotėkio į grafiką ar EVA'
+      approval: 'KC + Inžinerija'
+    - code: MC-RW-04
+      defect: D klasė (vietinė briaunos siūlė)
+      scope: 'Vietinės briaunos persidengimo siūlės pakartotinis klijavimas'
+      controls: 'Temperatūros kontroliuojama šiluminė aktyvacija, presavimo ritinėlis, anti-garbos spaustuvas'
+      approval: 'Inžinerija + KY vadovas'
+    - code: MC-RW-05
+      defect: B/C klasė (priedų kraštas)
+      scope: 'Peleko dėžės lopo ir priedų montavimo bazės sandarinimas'
+      controls: 'Paviršiaus sukibimo skatiniklis, profiliuotas prispaudimo blokas, nustatytas laikymo laikotarpis'
+      approval: 'KC + Inžinerija'
+    - code: MC-RW-06
+      defect: D klasė (nosies / uodegos siūlė)
+      scope: 'Didelio streso kreivumo siūlės intervencija'
+      controls: 'Didelio kirpimo patvirtinta klijavimo medžiaga, pratęstas sukietėjimo laikotarpis prieš pakartotinį bandymą'
+      approval: 'Vyr. inžinierius'
+    - code: MC-RW-00
+      defect: E/F/G klasė (kritinis / plyšimas)
+      scope: 'Privalomas nurašymas ir fizinis naikinimas'
+      controls: 'Fizinis atkirtimas, neleidžiantis susimaišymo, nurašymo įrašas, tarpdepartamentinė pagrindinės priežasties peržiūra'
+      approval: 'Gamyklos direktorius'
+
+inspector_friendly:
+  tagline: Trečiųjų šalių inspekcija
+  title: Inspektoriams palankus protokolas
+  body: |
+    Suteikiame skirtą inspekcijos zoną su kalibruotais slėgio matuokliais, standartizuotais šviesos stalais siūlių ir grafikos patikroms bei iš anksto užpildytais inspekcijos lapais, kad trečiųjų šalių agentūros (SGS, BV, Intertek, QIMA) galėtų efektyviai atlikti siuntimo priešinspekciją — taupant jūsų inspekcijos sąnaudas.
+
+    Kiekvienas lapas apibendrina taikytinas dokumentų revizijas, patvirtinto pavyzdžio nuorodą, kokybei kritiškus patikrinimus, sutartą ėminių lygį, funkcinius bandymus bei pakavimo ir brūkšninių kodų reikalavimus PU. Nurodyti kiekiai, kokybė, pakavimas ir pagrindiniai saugos punktai tikrinami pagal patvirtintas projekto nuorodas — jokio paskutinės minutės dokumentų paieškos vietoje.
+
+document_pack:
+  tagline: Kokybės dokumentacijos paketas
+  title: Atsisiųskite pavyzdinį kokybės paketą ir protokolų šablonus
+  subtitle: 'Standartiniai kontroliuojami šablonai, naudojami OEM/ODM projektuose — struktūruoti kaip 00–15 dokumentų registras (projekto indeksas, patvirtinta specifikacija, BOM, grafikos ir pakavimo nuorodos, QIP, inspekcijos įrašai, NCR, pakeitimų kontrolė, trečiosios šalies lapas, paleidimo santrauka).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Kokybės dokumentacijos paketas (PDF)
+      desc: 'Pilna 00–15 kontroliuojamų dokumentų struktūra: projekto indeksas, specifikacija, BOM, grafikos ir pakavimo nuorodos, kokybės inspekcijos planas (QIP), inspekcijos įrašai, NCR, pakeitimų kontrolė, trečiųjų šalių lapas ir siuntimo priešpaleidimo santrauka.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: T
+      icon_bg: green
+      title: Trečiosios šalies inspekcijos lapas (PDF)
+      desc: 'Vieno puslapio lapas SGS / BV / Intertek / QIMA inspektoriams: užsakymo kiekis, AQL ėminių lygis, taikytinos revizijos ir kokybei kritiški patikrinimai, įskaitant oro sandarumo įrašų patikrą, slėgio sulaikymo bandymus, rinkinio komplektiškumą, brūkšninio kodo skaitymą ir dėžių metimo bandymą.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: C
+      icon_bg: purple
+      title: Pakeitimų kontrolės protokolas (PDF)
+      desc: 'Pakeitimų kontrolės žurnalas, apimantis grafikos, kliento patvirtinto BOM ir dėžių ženklinimo revizijas — su pakeitimo santrauka, priežastimi, poveikio įvertinimu, kliento patvirtinimo būsena, veikiančia partija ir pasenusių dokumentų atšaukimu.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: R
+      icon_bg: orange
+      title: Siuntimo priešpaleidimo santrauka (PDF)
+      desc: 'Vieno puslapio paleidimo patvirtinimas: kokybės vartų verifikacija (IQC, IPQC, oro sandarumas, galutinė inspekcija, pakavimas), atvirų NCR būsena ir įgaliotas paleidimo sprendimas, pasirašytas kokybės ir operacijų.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: W
+      icon_bg: blue
+      title: Oro sandarumo perdirbimo instrukcija (PDF)
+      desc: 'Kontroliuojama darbo instrukcija WI-QC-AT-001 Rev A: apimtis ir ribos, defektų klasifikavimas, NCR ir perdirbimo įgaliojimas, kontroliuojamas vykdymas, sukietėjimas, pakartotinė inspekcija ir paleidimas pripučiamoms SUP lentoms.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: M
+      icon_bg: green
+      title: Metodo kortelių indeksas (PDF)
+      desc: 'Kontroliuojamas dokumentas SOP-QC-AT-IDX-001 Rev A: numeruota metodo kortelių sistema MC-RW-01 iki MC-RW-06 bei MC-RW-00 nurašymui ir atmetimui, susieta su oro sandarumo perdirbimo instrukcija.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: V
+      icon_bg: orange
+      title: Perdirbimo pakeitimų valdymo standartas (puslapis)
+      desc: 'Formalus ISO 9001 pakeitimų valdymas perdirbimo parametrams: ECR, rizikos klasifikavimas, tarpdepartamentinė patvirtinimų matrica, 9 žingsnių uždara kilpa, kiekybiškai išreikšta inžinerijos validacija ir Poka-Yoke apsaugos — su dvikalbiu SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Peržiūrėti puslapį
+    - icon: N
+      icon_bg: blue
+      title: Netinkamų produktų valdymas (puslapis)
+      desc: 'ISO 9001:2015 8.7 punkto netinkamų rezultatų valdymas: NCR registravimas, izoliavimas, sprendimų įgaliojimai pagal sunkumą, kontroliuojamas perdirbimas pagal SRI, nepriklausoma pakartotinė inspekcija ir liudijatinis naikinimas su SHA-256 archyvu — su dvikalbiu SOP ir nurašymo sertifikato atsisiuntimais.'
+      link: '/factory/non-conforming-control'
+      link_label: Peržiūrėti puslapį
+
+faqs:
+  tagline: DUK
+  title: Dažnai užduodami klausimai apie SUP kokybės kontrolę
+  items:
+    - q: 'Kaip QINGDAO VATRAD GROUP.,LTD. valdo pripučiamų SUP lentų kokybę?'
+      a: 'Kokybė valdoma per įeinančių medžiagų inspekciją, gamybos proceso kontrolės taškus, galutinį produkto patikrinimą, pakavimo inspekciją ir gamybos atsekamumą — kiekvieną vykdant pagal projektui patvirtintus pavyzdžius, specifikacijas ir inspekcijos kriterijus.'
+    - q: 'Kokios kokybės inspekcijos atliekamos SUP gamybos metu?'
+      a: 'Inspekcijos apima medžiagų verifikaciją, kirpimo ir spausdinimo patikras, lentų konstrukcijos inspekciją, vožtuvų montavimo patikrą, priedų inspekciją, oro sandarumo bandymus, išvaizdos inspekciją ir pakavimo verifikaciją.'
+    - q: 'Ar OEM klientai gali paprašyti SUP inspekcijos įrašų?'
+      a: 'Taip. Inspekcijos įrašai ir kokybės dokumentacija gali būti pateikti pagal projekto reikalavimus ir kliento kokybės sutartis, įskaitant pavyzdines siuntimo priešinspekcijos ataskaitas.'
+    - q: 'Kaip gamykla užtikrina OEM gamybos pastovumą?'
+      a: 'Gamybos pastovumas palaikomas per patvirtintus pavyzdžius, technines specifikacijas, gamybos kontrolės taškus, inspekcijos procedūras ir dokumentuotus kokybės kontrolės procesus, susietus su kiekvienu užsakymu.'
+    - q: 'Ar galiu organizuoti trečiųjų šalių inspekciją per SGS, BV, Intertek ar QIMA?'
+      a: 'Taip. Priimame trečiųjų šalių inspektorius su skirta inspekcijos zona, kalibruotais slėgio matuokliais, iš anksto užpildytais inspekcijos lapais ir prieinamais įrašais. Pateikite savo specifikaciją, patvirtintą pavyzdį, grafiką, pakavimo reikalavimus ir defektų kriterijus — arba naudokite mūsų trečiosios šalies inspekcijos lapo šabloną.'
+    - q: 'Kaip tvarkomi grafikos, BOM ar pakavimo pakeitimai gamybos metu?'
+      a: 'Pakeitimai registruojami mūsų pakeitimų kontrolės žurnale su paveikta dokumento revizija, pakeitimo santrauka, priežastimi, poveikio įvertinimu, kliento patvirtinimo būsena ir veikiančia partija. Pasenusios versijos atšaukiamos, kad gamyba ir inspekcija visada naudotų esamus patvirtintus dokumentus.'
+    - q: 'Ar gamykla palaiko individualius pripučiamų SUP projektus?'
+      a: 'Taip. Individualūs pripučiamų SUP OEM/ODM projektai palaikomi pagal kliento specifikacijas, grafikos reikalavimus, priedų konfigūracijas ir pakavimo poreikius, su projektui specifiniais inspekcijos kriterijais, suderintais prieš gamybą.'
+    - q: 'Ar nutekanti SUP lenta gali būti perdirbta gamykloje?'
+      a: 'Taip — kontroliuojamomis sąlygomis. Lenta perkeliamą į HOLD ir susiejama su NCR, nuotėkis nustatomas patvirtinta diagnostikos metodika, o perdirbimas vyksta tik po KC / Inžinerijos įgaliojimo ir tik perdirbimui patvirtintose defektų klasėse. Tada lenta prieš paleidimą tikrinama iš naujo pagal tuos pačius priėmimo kriterijus kaip atitinkanti lenta.'
+    - q: 'Kiek kartų gamykla gali perdirbti lentą?'
+      a: 'Viena vieta gali būti perdirbta vieną kartą pagal įgaliotą instrukciją. Jei pakartotinė inspekcija vis tiek nepereina, lenta eskaluojama keitimui, atmetimui, nurašymui ar kliento nuolaidai — pakartotinis perdirbimas be dokumentuoto patvirtinimo neleidžiamas.'
+
+cta:
+  title: Reikalingas pilnas projekto kokybės paketo pavyzdys?
+  desc: 'Paprašykite anonimizuoto trečiųjų šalių inspekcijos palaikymo paketo ir kokybės inspekcijos plano (QIP) savo OEM/ODM projektui — arba atsisiųskite pavyzdinius šablonus, kad peržiūrėtumėte dokumentacijos struktūrą, kurios tikėtis savo užsakymui.'
+  actions:
+    - text: Užklausti kokybės peržiūros
+      variant: primary
+      href: /contact
+    - text: Atsisiųsti pavyzdinį kokybės paketą (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Atsisiųsti KC protokolą ir PSI kontrolinį sąrašą
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

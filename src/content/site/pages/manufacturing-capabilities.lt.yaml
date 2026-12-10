@@ -1,0 +1,125 @@
+meta:
+  title: 'SUP gamybiniai pajėgumai | Pripučiamų irklo lentų gamykla'
+  description: 'SUP gamybos pajėgumai Čingdao: gamyklos viduje atliekama korpuso inžinerija (0,1 mm), drop-stitch apdirbimas, RF suvirinimas, spausdinimas, formavimas, 100 punktų KC ir 120 000+ lentų per metus.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Gamybiniai pajėgumai
+  title: 'SUP gamybiniai pajėgumai'
+  subtitle: 'Kiekvienas procesas — korpuso inžinerija, drop-stitch branduolio apdirbimas, RF suvirinimas, spausdinimas, formų įrankinė, surinkimas, bandymai ir pakavimas — vyksta gamyklos viduje mūsų 12 500 m² Čingdao gamykloje, todėl viena atsakinga komanda veda jūsų projektą nuo pirmo brėžinio iki išsiųsto konteinerio.'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'SUP gamyba visiškai vykdoma gamyklos viduje mūsų Čingdao gamykloje: korpuso dizainas ir matmenų inžinerija su 0,1 mm CNC tikslumu; drop-stitch medžiagų apdirbimas ir RF suvirinimas 4 automatinėse linijose; grafikos spausdinimas; EVA pagalvėlių štancavimas; individualių formų įrankinė (+15–20 dienų naujoms formoms); surinkimas pagal 100 punktų kontrolinį sąrašą; ir 18,0 PSI 24 valandų slėgio išlaikymo bandymai su automatiniu atmetimu viršijus 0,50 PSI kritimą. Metinis pajėgumas — 120 000+ lentų (~10 000 per mėnesį) iš 4 specializuotų cechų su 350+ darbuotojų, siunčiamų į 50+ šalių su jūsų prekės ženklu.'
+  verified: '2026 m. rugsėjis'
+
+capabilities:
+  tagline: Pajėgumai gamyklos viduje
+  title: 'Pajėgumų grupės, kiekviena atliekama gamykloje'
+  subtitle: 'Kiekvienas žemiau išvardytas pajėgumas atliekamas gamyklos viduje — tai sutrumpina terminus, įtvirtina kokybės kontrolę kiekviename žingsnyje ir laiko jūsų specifikaciją vienoje vietoje.'
+  groups:
+    - title: Dizainas ir inžinerija
+      items:
+        - 'Korpuso dizainas ir matmenų inžinerija'
+        - '0,1 mm CNC tikslumas'
+        - 'Individualių formų ir įrankinės dizainas'
+        - 'Pakavimas ir mažmeninė grafika'
+    - title: Gamyba
+      items:
+        - 'Drop-stitch branduolio apdirbimas'
+        - '15 kW RF suvirinimas (4 automatinės linijos)'
+        - 'Grafikos spausdinimas ir apipavidalimas'
+        - 'EVA pagalvėlių štancavimas'
+        - 'Lentų surinkimas ir apdaila'
+        - 'Priedų komplektavimas'
+    - title: Kokybė ir atitiktis
+      items:
+        - '100 punktų surinkimo kontrolinis sąrašas'
+        - '18,0 PSI · 24 valandų slėgio išlaikymas'
+        - 'ISO 2859-1 II lygio pavyzdžių ėmimas'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10 metų partijų atsekamumas'
+    - title: Paslaugos ir logistika
+      items:
+        - 'Prototipiniai pavyzdžiai per 7–12 dienų'
+        - 'Gamyba per 25–35 dienas'
+        - 'Individualios formos per +15–20 dienų'
+        - 'FOB Čingdao · CIF · DDP į 50+ šalių'
+
+table:
+  headers:
+    capability: Pajėgumas
+    in_house: Gamyklos viduje
+    standard: Ką apima standartas
+  rows:
+    - capability: 'Korpuso dizainas ir matmenų inžinerija'
+      in_house: 'Taip — gamyklos inžinerijos komanda'
+      standard: 'Suprojektuota ir patvirtinta prieš įrankinę; 0,1 mm CNC tikslumas formoms ir kirpimui'
+    - capability: 'Drop-stitch medžiagų apdirbimas'
+      in_house: 'Taip — branduolio gamyba gamykloje'
+      standard: '12–15 PSI drop-stitch tankio diapazonas, išdėstymas optimizuotas pagal lentos dydį'
+    - capability: 'RF suvirinimas ir siūlių konstrukcija'
+      in_house: 'Taip — gamykloje'
+      standard: '15 kW RF suvirinimo pajėgumas 4 automatinėse gamybos linijose'
+    - capability: 'Grafikos spausdinimas ir apipavidalimas'
+      in_house: 'Taip — dizainas ir spausdinimas gamykloje'
+      standard: 'Neribotos paletės, grafika iki pat kraštų, apipavidalinimo pagalba iš gamyklos komandos'
+    - capability: 'EVA traukos pagalvėlių štancavimas'
+      in_house: 'Taip — gamykloje'
+      standard: '45–55 Shore C pagalvėlių specifikacija, individualiai kirpti deniai ir logotipai'
+    - capability: 'Individualios formos ir įrankinė'
+      in_house: 'Taip — gamyklos formų cechas'
+      standard: 'Naujos formos įrankinė prideda 15–20 dienų; formos lieka gamyklos nuosavybė, nebent sutarta kitaip'
+    - capability: 'Lentų surinkimas ir apdaila'
+      in_house: 'Taip — gamykloje'
+      standard: '100 punktų surinkimo kontrolinis sąrašas; rankenos, D žiedai ir priedai montuojami pagal specifikaciją'
+    - capability: 'Slėgio ir apkrovos bandymai'
+      in_house: 'Taip — gamyklos bandymų stendas'
+      standard: '18,0 PSI 24 valandų slėgio išlaikymas, automatinis atmetimas viršijus 0,50 PSI kritimą'
+    - capability: 'Galutinė inspekcija ir atsekamumas'
+      in_house: 'Taip — gamyklos KC komanda'
+      standard: 'ISO 2859-1 II lygio pavyzdžių ėmimas; 10 metų ERP partijų atsekamumas pagal seriją'
+    - capability: 'Pakavimas ir eksportas'
+      in_house: 'Komplektavimas gamykloje + sertifikuota logistika'
+      standard: 'Mažmeninės dėžės, jūrai tinkamas eksportinis pakavimas ir serijiniai etiketės su jūsų prekės ženklu'
+
+faq_section:
+  tagline: DUK
+  title: SUP gamybos pajėgumų klausimai
+  questions:
+    - q: Kurie gamybos procesai vykdomi gamyklos viduje?
+      a: 'Visi pagrindiniai procesai vykdomi gamykloje: korpuso inžinerija, drop-stitch branduolio apdirbimas, RF suvirinimas, spausdinimas, EVA štancavimas, surinkimas, bandymai ir pakavimas. Priedai ir dalis žaliavų ateina iš sertifikuotų tiekėjų; galutinis komplektavimas vyksta gamykloje pilnam atsekamumui užtikrinti.'
+    - q: Koks jūsų gamybos pajėgumas?
+      a: '120 000+ lentų per metus (apytikriai 10 000 per mėnesį) 4 automatinėse linijose ir 4 specializuotuose cechuose, 12 500 m² gamykloje su 350+ darbuotojų.'
+    - q: Koks MOQ taikomas šiems pajėgumams?
+      a: 'Standartinis tūris — 90–100+ vnt. pagal patvirtintą konfigūraciją (vienas 150 m drop-stitch audinio ritinys); pilotinės serijos prasideda nuo 20–50 vnt. esamose platformose; tik logotipo užsakymai nuo 5–10 vnt.'
+    - q: Kokius terminus reikėtų planuoti?
+      a: 'Prototipiniai pavyzdžiai per 7–12 dienų; gamyba 25–35 dienos po patvirtinto PU ir avanso; individualių formų plėtra prideda 15–20 dienų įrankinei.'
+    - q: Kaip pajėgumai tampa kokybe?
+      a: 'Kiekvienas procesas maitina 7 etapų kokybės sistemą: 100 punktų surinkimo kontrolinis sąrašas, 18,0 PSI 24 valandų slėgio išlaikymas su automatiniu atmetimu viršijus 0,50 PSI kritimą, ISO 2859-1 II lygio pavyzdžių ėmimas ir 10 metų ERP partijų atsekamumas.'
+
+cta:
+  title: 'Sužinokite, kurie pajėgumai tinka jūsų projektui'
+  subtitle: 'Atsiųskite savo produkto aprašą — inžinerijos peržiūra ir pagal pajėgumus pritaikytas kainos pasiūlymas per vieną darbo dieną.'
+  actions:
+    - variant: primary
+      text: Užklausti gamybos kainos pasiūlymo
+      href: /contact#custom-oem
+    - text: Aplankykite gamyklą
+      href: /factory
+    - text: Gamyklos gamybos procesas
+      href: /factory/process
+    - text: Gamyklos pajėgumai ir terminai
+      href: /factory/capacity
+    - text: Kokybė ir bandymai
+      href: /quality
+    - text: Įrodymų centras — gamyklos įrodymai
+      href: /proof-center
+    - text: OEM ir ODM gamyba
+      href: /oem-manufacturing

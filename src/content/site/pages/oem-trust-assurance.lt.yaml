@@ -1,0 +1,166 @@
+meta:
+  title: 'OEM pasitikėjimas ir gamyklos užtikrinimas — patikrinkite mūsų gamyklą prieš užsisakydami'
+  description: 'Kaip pirkėjai patikrina iSupfactory prieš užsisakydami: oficiali registracija, gamyklos auditai, inžinieriai pagal NDA ir trečiųjų šalių inspekcijos (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Gamyba, kurią galite patikrinti'
+  title: 'OEM pasitikėjimas ir gamyklos užtikrinimas'
+  subtitle: 'Kiekvienas šios svetainės teiginys gali būti patikrintas: oficiali įmonės registracija, fizinė 12 500 m² gamykla, kurią galite aplankyti arba audituoti, tikri inžinieriai pagal NDA, VKS dokumentai, kuriuos galite atsisiųsti, ir bandymų duomenys, įrašomi pagal serijos numerį. Suprojektuota ir valdoma Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Pasitikėjimas nėra pažadas — tai dokumentacija. Mes esame registruotas Kinijos gamybos subjektas (Qingdao Vatrad Group Co., Ltd.) su fizine 12 500 m² gamykla Čingdao, 350+ darbuotojų ir 120 000+ lentų metiniu pajėgumu. Galite patikrinti registraciją, audituoti gamyklą, peržiūrėti VKS SOP, atsisiųsti kokybės įrašų pavyzdžius, suplanuoti trečiųjų šalių inspekcijas (SGS, TÜV, BV ar Intertek) ir gauti NDA pasirašytą per 4 darbo valandas. Kiekviena lenta slėgio bandoma 18,0 PSI 24 valandas su automatiniu atmetimu viršijus 0,50 PSI kritimą, o kiekviena partija saugo 10 metų ERP atsekamumą. Jei teiginio negalima dokumentuoti, mes jo nekeliame.'
+  verified: '2026 m. rugsėjis'
+
+trust_stats:
+  - value: '12 500 m²'
+    label: Gamyklos plotas
+    detail: 4 specializuoti cechai, atviri auditams
+  - value: '350+'
+    label: Darbuotojų vietoje
+    detail: 25+ inžinieriai M&R, medžiagų ir KC srityse
+  - value: '120 000+'
+    label: Per metus pagamintos lentos
+    detail: 10 000 lentų/mėnesį 4 automatizuotose linijose
+  - value: '4 valandos'
+    label: NDA pasirašymo laikas
+    detail: Standartinis NDA pasirašomas per 4 darbo valandas
+  - value: '7 etapų'
+    label: Kokybės kontrolinių taškų sistema
+    detail: Mazgas 01–7, įrašoma pagal serijos numerį
+  - value: '18,0 PSI'
+    label: '100 % slėgio bandymas'
+    detail: '24 val. išlaikymas, automatinis atmetimas viršijus 0,50 PSI kritimą'
+
+role_boundary:
+  tagline: 'Kas mes esame — ir ko mes nesame'
+  title: 'Gamykla, kurią galite patikrinti, o ne teiginys, kuriuo turite tikėti'
+  subtitle: 'Patikrinimo skirtumas tarp gamyklos ir prekybos stalo paprastas: už kiekvieno teiginio stovi dokumentas, žmogus ar mašina.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Kas mes esame — patikrinamas gamintojas'
+      desc: '· Registruotas juridinis asmuo: Qingdao Vatrad Group Co., Ltd. — registracijos detalės bendrinamos pagal NDA arba audito metu · Fizinė gamykla: 12 500 m² Laisio ekonomikos plėtros zonoje, Čingdao, su 4 specializuotais cechais, 350+ darbuotojų ir 4 automatizuotomis linijomis · Gamybos komanda: žmonės, atsakantys į jūsų klausimus, yra tie patys žmonės, kurie stato jūsų lentas · Tikri dokumentai: VKS SOP, inspekcijos standartai ir anonimizuoti kokybės įrašai prieinami atsisiuntimui · Nepriklausomas patikrinimas pageidaujamas: SGS, TÜV, BV ar Intertek inspekcijos jūsų pasirinkimu, pagal ISO 2859-1 II lygį'
+      link: '/factory'
+      link_label: 'Aplankyti gamyklos puslapį'
+    - icon: B
+      icon_bg: green
+      title: 'Ko mes nesame — prekybos stalo profilis'
+      desc: '· Jokios prekybos bendrovės: neperduodame jūsų užsakymo trečiajai gamyklai ir nepridedame tarpininkų maržų · Jokio savo prekės ženklo ant jūsų lentų: prekės ženklas, rinka ir klientas priklauso jums · Jokių miglotų minimumų: MOQ skaičiuojamas iš žaliavų ritinių fizikos ir patvirtinamas pagal projektą · Jokių sertifikatų „tik pageidavus“: sąrašas skelbiamas, o audito įrašus galima peržiūrėti · Jokių tik žodžiais duodamų teiginių: bandymo slėgis, ribos ir partijų atsekamumas dokumentuojami pagal serijos numerį'
+      link: '/oem-moq-guide'
+      link_label: 'Peržiūrėti skaidrų MOQ vadovą'
+
+trust_steps:
+  tagline: 'Tikra atvejo studija'
+  title: 'Kaip Šiaurės Europos nuomos flotilė mus patikrino prieš užsisakydama'
+  subtitle: 'Septyni patikrinimo žingsniai, kuriuos komercinio nuomos operatorius atliko prieš pateikdamas 90–100+ vnt. flotilės užsakymą — tas pats kontrolinis sąrašas atviras jums.'
+  steps:
+    - step: '01'
+      title: 'Oficialus subjekto patikrinimas'
+      desc: 'Pirkėjas paprašė Kinijos verslo registracijos ir eksporto prekybos licencijos. Juridinis asmuo už iSupfactory yra Qingdao Vatrad Group Co., Ltd., gamintojas, registruotas nuo 2012 m. Čingdao, Šandonge — patikrinta nacionaliniame registre pagal NDA.'
+    - step: '02'
+      title: 'Fizinė gamykla ir auditas vietoje'
+      desc: 'Gamyklos auditas (asmeniškai ir per vaizdo apžiūrą) patvirtino 12 500 m² gamyklą: keturis specializuotus cechus, 350+ darbuotojų, keturias automatizuotas linijas ir maždaug 10 000 lentų mėnesinę produkciją. Audito ataskaita saugoma su sutarties įrašais.'
+    - step: '03'
+      title: 'Žmonės: tikri inžinieriai, o ne pardavimų scenarijai'
+      desc: 'Pirkėjas kalbėjosi tiesiogiai su inžinerijos komanda — korpuso dizainas, medžiagų laboratorija ir KC. Projekto specifikacija ir NDA buvo apsikeista per 4 darbo valandas, o inžinerijos peržiūra grįžo per vieną darbo dieną.'
+    - step: '04'
+      title: 'Popieriai: VKS, sertifikatai ir trečiųjų šalių inspekcija'
+      desc: 'Buvo peržiūrėta ISO 9001:2015, ISO 25649 ir CE atitikties dokumentacija, BSCI/REACH/RoHS įrašai ir VKS SOP. Pirkėjas suplanavo SGS ikisiuntimo inspekciją pagal ISO 2859-1 II lygį pirmajam tūrio užsakymui — ir gavo atitikties sertifikatą kiekvienai partijai.'
+    - step: '05'
+      title: 'Duomenys: bandymų įrašai pagal serijos numerį'
+      desc: 'Pirkėjas auditavo realius bandymų įrašus: kiekviena kamera bandoma 18,0 PSI 24 valandas su automatiniu atmetimu viršijus 0,50 PSI slėgio kritimą, 100 punktų surinkimo kontroliniai sąrašai ir 10 metų ERP partijų atsekamumas. Pavyzdiniai KC įrašai buvo pateikti prieš užsakymą.'
+    - step: '06'
+      title: 'Sutartinė apsauga'
+      desc: 'Užsakymo sutartis apėmė prekės ženklo licencijavimą, suderintą teritorijos išskirtinumo laikotarpį, formų nuosavybę ir išpirkimo sąlygas bei apibrėžė duomenis ir įrašus, perduodamus su įrankine. Pirkėjas patvirtino formą gamykloje prieš gamybą.'
+    - step: '07'
+      title: 'Nuolatinis valdymas'
+      desc: 'Ketvirtinės verslo peržiūros su pardavimų viceprezidentu ir vyriausiuoju inžinieriumi, rezervuota teisė audituoti gamybos metu ir eskalacijos kelias KV direktoriui dėl bet kokių kokybės ginčų. Susitarimą bendrai pasirašė pardavimų viceprezidentas, vyriausiasis inžinierius ir KV direktorius.'
+
+trust_faqs:
+  tagline: 'DUK'
+  title: '12 rūpesčių, dėl kurių pirkėjai klausia prieš užsisakydami'
+  items:
+    - q: 'Ar iSupfactory iš tiesų yra gamykla, ar prekybos bendrovė?'
+      a: 'iSupfactory yra Qingdao Vatrad Group Co., Ltd. produktų plėtros ir SUP gamybos padalinys. Patys valdome 12 500 m² gamyklą Čingdao — dizainas, kirpimas, suvirinimas, surinkimas ir bandymai vyksta vienoje vietoje. Tarpininkų nėra: žmonės, atsakantys į jūsų klausimus, yra tie patys žmonės, kurie stato jūsų lentas.'
+    - q: 'Su kuo konkrečiai bendrausiu savo projekto metu?'
+      a: 'Su paskirtu projekto inžinieriumi ir paskirtu QC kontaktu, taip pat su skyrių vadovais, pasirašančiais jūsų dokumentus. Galite paprašyti pasikalbėti tiesiogiai su vyriausiuoju inžinieriumi, KV direktoriumi ar gamyklos direktoriumi — prieš užsakymą ir po jo. Tarp jūsų ir darbą atliekančių žmonių nėra sąskaitų vadybininkų sluoksnių.'
+    - q: 'Ar galiu aplankyti ar audituoti gamyklą?'
+      a: 'Taip. Organizuojame gamyklos vizitus Laisio ekonomikos plėtros zonoje Čingdao ir palaikome nuotolinius auditus su tiesioginiais vaizdo apžiūrėjimais. Auditus galima atlikti nepriklausomai (jūsų inspektorius ar trečioji šalis, pvz., SGS, TÜV, BV ar Intertek), o audito grafikas gali būti įrašytas į sutartį.'
+    - q: 'Ar pasirašysite NDA, kol bendrinsiu savo dizainą?'
+      a: 'Taip. Mūsų standartinis NDA pasirašomas per 4 darbo valandas nuo jūsų prašymo, prieš bendrinant bet kokią nuosavybinę specifikaciją, grafiką ar techninį failą. Prieinamos dvikalbės versijos (anglų/kinų), o dokumentą kontrasignuoja gamyklos direktorius.'
+    - q: 'Iš kur žinau, kad jūsų kokybės teiginiai realūs?'
+      a: 'Už kiekvieną šios svetainės teiginį stovi dokumentas: VKS SOP ir inspekcijos standartai yra atsisiunčiami, anonimizuoti kokybės įrašų pavyzdžiai skelbiami, o bandymų duomenys įrašomi pagal serijos numerį su 10 metų partijų ERP atsekamumu. Taip pat galite suplanuoti savo pasirinktos trečiosios šalies ikisiuntimo inspekciją.'
+    - q: 'Kas atsitiks, jei mano lentos atvyks su defektais?'
+      a: 'Kiekviena lenta bandoma prieš pakavimą, o partijos įrašai atseka pagrindinę priežastį pagal serijos numerį. Sutartis apibrėžia inspekcijos, keitimo ir perdirbimo pareigas, o KV direktorius pasirašo partijos paleidimą. Perdirbtos lentos bandomos iš naujo pilnai — niekada dalinai.'
+    - q: 'Ar tikrai galite išbandyti 100 % lentų prieš siuntimą?'
+      a: 'Taip — ir įrašai tai įrodo. Kiekviena kamera pripučiama iki 18,0 PSI ir laikoma 24 valandas su nuolatiniu jutiklių registravimu; bet kuri kamera, per 24 valandas praradusi daugiau nei 0,50 PSI, automatiškai atmetama ir tikrinama iš naujo. Bandymo įrašai susieti su kiekvieno serijos numeriu ir yra partijos dokumentacijos dalis.'
+    - q: 'Kokius sertifikatus iš tiesų turite?'
+      a: 'ISO 9001:2015 kokybės vadyba, ISO 25649 ir CE atitiktis pripučiamiems SUP produktams, taip pat objekto ir medžiagų BSCI, REACH ir RoHS atitiktis. Sertifikatų numeriai ir audito įrašai teikiami pageidaujant arba audito metu — sąrašas skelbiamas, o ne „teikiamas tik pageidavus“.'
+    - q: 'Ar mano prekės ženklas saugus — dizainas, formos ir rinka?'
+      a: 'Taip. Jūsų prekės ženklas, dizainas ir įrankinė apsaugoti NDA, prekės ženklo licencijos sąlygomis ir formų nuosavybos ar pirkimo punktais, įrašytais į sutartį. Įrankinė saugoma prekės ženklui ir yra perleidžiama. Teritorijos ir išskirtinumo sąlygos suderiamos raštu prieš gamybą.'
+    - q: 'Koks jūsų tikras MOQ?'
+      a: 'MOQ priklauso nuo projekto ir paaiškintas mūsų MOQ vadove: pavyzdžiai 1–2 vnt., bendro ženklinimo mažos partijos 5–10 vnt., pilotinės partijos 20–50 vnt. ir standartinis tūris 90–100+ vnt. pagal 150 m ritinį (maždaug 180–220 lentų). Individualių formų dizainai gaminami pagal tūrio sluoksnį. Skaičiavimas patvirtinamas prieš kainos pasiūlymą — jokių miglotų „žemo MOQ“ skaičių.'
+    - q: 'Kas atsitiks, jei gamyba vėluos?'
+      a: 'Pristatymo laikas patvirtinamas po specifikacijos, grafikos ir pakuotės peržiūros — niekada nežadamas iš anksto. Sutartis dengia planavimą, vėlavimo pranešimus ir sprendimo kelią, o ketvirtinė verslo peržiūra seka pristatymo rezultatus pagal suderintą kalendorių.'
+    - q: 'Kas pasirašo sutarties dokumentus jūsų pusėje?'
+      a: 'Užsakymus ir susitarimus bendrai pasirašo pardavimų viceprezidentas, vyriausiasis inžinierius ir KV direktorius — trys žmonės, atsakingi atitinkamai už komercines sąlygas, inžinerijos vykdymą ir kokybės paleidimą. Pasirašytus dokumentus gaunate kartu su sutarties įrašais.'
+
+governance:
+  tagline: 'Atsakomybės struktūra'
+  title: 'Paskirti pasirašytojai ir rezervuotos teisės'
+  subtitle: 'Kiekvienas įsipareigojimas susietas su paskirtu vaidmeniu — o ne su pardavimų skyriumi.'
+  body: |
+    **Bendras pasirašymas.** Užsakymus, kokybės planus ir ginčų sprendimus pasirašo trys vaidmenys: pardavimų viceprezidentas (komercinės sąlygos), vyriausiasis inžinierius (inžinerijos vykdymas) ir KV direktorius (kokybės paleidimas). Dvikalbiai SOP yra versijų kontroliuojami ir turi tą pačią parašų struktūrą.
+
+    **Rezervuotos teisės.** Pirkėjas pasilieka teisę audituoti gamybą, peržiūrėti bandymų įrašus ir sulaikyti partijos paleidimą iki inspekcijos patvirtinimo. Perdirbimas vyksta tik pagal patvirtintą pakeitimo įrašą, o paleidimą validuoja nepriklausoma KC — niekada perdirbimo operatoriai.
+
+    **Įrašai, kurie persiunčiami.** Partijų bandymų žurnalai, atitikties sertifikatai ir inspekcijos ataskaitos pristatomi su kiekviena siunta, o ERP partijų atsekamumas saugomas 10 metų. Įrankinės įrašai ir formų brėžiniai persiunčiami su įrankine, kai sutartis tai numato.
+
+trust_downloads:
+  tagline: 'Oficialūs dokumentai'
+  title: 'Patikrinimo dokumentai — atsisiųskite ir bendrinkite'
+  subtitle: 'Oficialūs Qingdao Vatrad Group Co., Ltd. dokumentai, paruošti pridėti prie jūsų tiekėjo patikrinimo bylos.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'OEM pirkėjo pasitikėjimo ir gamyklos užtikrinimo vadovas (PDF)'
+      desc: 'Oficialus B2B vadovas (II dalis, DOC-ENG-2026-EN): gamyklos patikrinimas žingsnis po žingsnio — subjekto registracija, fizinis auditas, tikri inžinieriai, VKS dokumentai, trečiųjų šalių inspekcija, sutartinė apsauga ir valdymo parašai.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'Atsisiųsti vadovą (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Lankstaus ženklinimo ir MOQ vadovas (PDF)'
+      desc: 'Oficialus B2B vadovas (I dalis, DOC-MOQ-EXP-2026-EN): inžinerinė logika, stovinti už 150 m drop-stitch ritinio išeigos (90–100 lentų), bendras ženklinimas nuo 5–10 vnt., pilotinės partijos 20–50 vnt. ir trys gamybos etapai.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Atsisiųsti MOQ vadovą (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Kokybės sistema už šių teiginių'
+      desc: 'Vienas puslapis, viską susiejantis: 7 etapų inspekcijos sistema, keturi ją reglamentuojantys standartai ir 00–15 dokumentų registras su kiekvienu SOP ir ataskaita, kuriuos galite atsisiųsti — QIP, inspekcijos standartai, atsekamumo aplankas, NCP ir perdirbimo SOP.'
+      link: '/quality'
+      link_label: 'Atraskite kokybės sistemą'
+
+evidence_review:
+  tagline: 'Įrodymai ir patikra'
+  title: 'PATIKRINTOS SPECIFIKACIJOS'
+  body: 'Visi šiame puslapyje esantys gamybos teiginiai patikrinami mūsų Gamybos inžinerijos komandos Laisio, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo įrašai teikiami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'
+
+cta:
+  title: 'Pradėkite nuo patikrinimo — tada kalbėsime apie specifikacijas'
+  subtitle: 'Atsiųskite savo NDA prašymą, paprašykite registracijos paketo arba rezervuokite audito langą. Pirmiausia — patikrinimas; pokalbis apie užsakymą seka. Užklausos pateikimas jūsų neįpareigoja užsisakyti.'
+  button_text: 'Užklausti patikrinimo paketo'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Gamyklos audito kontrolinis sąrašas
+      href: /factory-audit-checklist
+    - text: Prekės ženklo tapatybė
+      href: /about/identity

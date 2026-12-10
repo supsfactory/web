@@ -1,0 +1,109 @@
+meta:
+  title: 'Gamybos procesas — nuo žaliavos iki SUP'
+  description: 'Nuo žaliavos iki jūrai paruoštos SUP: kiekvienas Vatrad gamybos proceso žingsnis po mūsų kontrole — nuo kirpimo ir suvirinimo iki bandymų.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Procesas
+  title: Gamybos procesas
+  subtitle: Nuo žaliavos iki jūrai paruoštos SUP — kiekvienas žingsnis po mūsų kontrole
+  back_label: Atgal į gamyklą
+  back_link: /factory
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Lentos eina per penkis kontroliuojamus etapus: medžiagų inspekcija (1–2 dienos), automatinis CNC kirpimas (atliekos <5 %, 2–4 valandos vienam rinkiniui), turų terminis sandarinimas su RF stiprintomis siūlėmis (1–2 dienos vienai lentai), drop-stitch branduolio suklijavimas ir galutinė surinkimas su 100 % oro sulaikymo ir apkrovos bandymais prieš pakavimą.'
+  verified: '2026 m. rugsėjis'
+
+intro: Skirtingai nei prekės ženklai, kurie gamybą perkelia trečiosioms šalims, Vatrad nuosavai valdo visą savo gamybos grandinę. Ši vertikali integracija leidžia mums palaikyti griežtą kokybės kontrolę kiekviename etape, greitai reaguoti į individualius reikalavimus ir užtikrinti vienodą produkto kokybę partija po partijos. Štai kaip mūsų gamykloje gaminama SUP lenta.
+
+steps:
+  - step: '01'
+    title: Medžiagų priėmimas ir inspekcija
+    description: Kiekviena įeinanti PVC audinio, stiklo pluošto paklodės, dervos ir furnitūros partija tikrinama pagal specifikaciją. Audinių pavyzdžiai prieš paleidimą į gamybą išbandomi dėl tempiamojo stiprio, storio vienodumo ir UV atsparumo. Netinkamos medžiagos izoliuojamos ir grąžinamos.
+    duration: 1–2 dienos
+  - step: '02'
+    title: Automatinis PVC kirpimas
+    description: <p>Patvirtinti audiniai klojami ant automatinio CNC kirpimo staklės ir pjaunami mažesniu nei milimetro tikslumu. Kompiuterio optimizuotas išdėstymas sudėlioja skydus taip, kad atliekos būtų minimalios — paprastai mažiau nei 5 %. Iškirpti skydai pažymimi pagal SUP modelį ir kamerą, susietojami ir perduodami į suvirinimo cechą.</p>
+    duration: 2–4 valandos vienam lentos rinkiniui
+  - step: '03'
+    title: Turų terminis sandarinimas ir suvirinimas
+    description: Skydaifiksuojami ir klijuojami terminio sandarinimo mašinomis su karšto oro suvirinimu esant kontroliuojamai 200–300 °C temperatūrai. Pagrindinės siūlės stiprinamos RF dielektriniu suvirinimu, siekiant sandarių, didelio stiprio jungčių. Baigtos kameros pripučiamos iki 18,0 PSI pradiniam oro sandarumo patikrinimui prieš 24 valandų sulaikymo bandymą.
+    duration: 1–2 dienos vienai SUP lentai
+  - step: '04'
+    title: Drop-stitch branduorio suklijavimas
+    description: SUP lentų drop-stitch branduoliai suklijuojami su išoriniais PVC laminatais naudojant terminį laminavimą. Tūkstančiai vidinii poliesterinių siūlų jungia viršutinį ir apatinį sluoksnius, sudarydami standžią struktūrą esant 12-15 PSI. Briaunų juostos jungiamos trigubo sluoksnio fuzijos būdu, užtikrinant briaunų stiprumą.
+    duration: 1–2 dienos vienai lentai
+  - step: '05'
+    title: SUP spausdinimas ir dekoravimas
+    description: SUP lentų denio grafika daroma skaitmeniniu spausdinimu — visų spalvų fotokokybės dizainams, ir šilkografija — patvariems logotipams ir pasikartojantiems raštams. Spaudos sukietinamos ir padengiamos UV ir dilimo atsparumui.
+    duration: 1–2 dienos
+  - step: '06'
+    title: Galutinis surinkimas ir įranga
+    description: Vožtuvai, D žiedai, rankenos, peleko dėžės ir denio pagalvėlės montuojamos surinkimo linijoje. Kiekviena lenta seka 100 punktų surinkimo kontroliniu sąrašu su privalomu patvirtinimu kiekviename etape.
+    duration: 1–2 dienos
+  - step: '07'
+    title: Kokybės bandymai ir inspekcija
+    description: 'Kiekviena baigta lenta praeina privalomus kokybės vartus: kameros oro sulaikymo bandymą, furnitūros funkcijos patikrą, tvirtinimo elementų sukimo momento patikrinimą ir kosmetinę inspekciją. Individualūs ir prototipiniai gaminiai taip pat atlieka bandymus vandenyje, vertinant stabilumą ir valdymą.'
+    duration: 1–2 dienos
+  - step: '08'
+    title: Pakavimas ir siuntimas
+    description: Lentos išleidžiamos oras, sulankstomos pagal procedūrą, supakuojamos į patvarius pintus maišus arba mažmenines dėžes ir pakraunamos siuntimui. Kiekviena pakuotė pažymima modeliu, serijos numeriu ir gavėju. Mes koordinuojamės su krovinio ekspeditoriais dėl FCL ir LCL konteinerių siuntimų visame pasaulyje.
+    duration: 1 diena
+
+evidence_gates:
+  tagline: Inspekcijos įrodymai
+  title: 'Kiekvienas etapas palieka įrašą — nuotraukos ir ataskaitos'
+  subtitle: 'Žemiau — faktinės inspekcijos nuotraukos ir bandymo ataskaitų rinkiniai iš mūsų septynių kontroliuojamų kokybės vartų. Kiekvienas PDF yra realus dvikalbis įrašas, kurį galite atsisiųsti ir audituoti — tie patys įrašai, kurie pagrindžia kiekvieną partiją 10 metų ERP atsekamumo archyve. Peržiūrėkite visą 7 etapų eigą puslapyje /quality.'
+  items:
+    - title: 'PPM — Projekto kokybės planavimas'
+      description: 'Priešgamybinis susirinkimas patvirtina apimtį, aukso pavyzdį ir kokybės inspekcijos planą, prieš paleidžiant liniją. Neišspręsti punktai blokuoja gamybos paleidimą.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Atsisiųsti QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Priešgamybinis susirinkimas peržiūri aukso pavyzdį ir kokybės inspekcijos planą OEM SUP užsakymui
+    - title: 'IQC — įeinančių medžiagų inspekcija'
+      description: 'Kiekviena įeinanti PVC, audinio ir furnitūros partija tikrinama pagal patvirtintą specifikaciją. Netinkamos partijos izoliuojamos ir atmetamos prieš paleidimą į liniją.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IQC ataskaitas (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Įeinančių medžiagų — PVC audinio ir SUP komponentų — inspekcija gamykloje
+    - title: 'IPQC / FAI — proceso metu atliekama kontrolė'
+      description: 'Pirmasis gaminys tikrinamas pagal patvirtintus pagrindinius dydžius, ir kiekviena pamaina palaiko apvalkas patikras linijoje. FAI patvirtinimas su versija patvirtina grafiką, matmenis ir BOM.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IPQC ataskaitas (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Proceso metu atliekama inspekcija ir pirmojo gaminio patikra SUP gamybos metu
+    - title: 'Pripūtimo ir oro sandarumo bandymai'
+      description: '100 % baigtų lentų — ne pavyzdys — atlieka 24 valandų slėgio sulaikymą esant 18,0 PSI su automatiniais atmetimais, kai kritimas didesnis nei 0,50 PSI. Vienas įrašas kiekvienai kamerai.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti oro sandarumo ataskaitas (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Pripučiamos SUP kameros pripūtimo ir oro sandarumo bandymai
+    - title: 'FQC — galutinio produkto inspekcija'
+      description: 'Baigtos lentos matuojamos pagal brėžinio tolerancijas ir kosmetiškai vertinamos po D65 dienos šviesos lempomis, lyginant su patvirtintu aukso pavyzdžiu.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti FQC ataskaitas (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Baigtų SUP lentų galutinė produkto inspekcija prieš pakavimą
+    - title: 'PSI — pakavimo ir siuntimo priešinspekcija'
+      description: 'Supakuotas rinkinys 100 % tikrinamas pagal kliento patvirtintą BOM — brūkšninio kodo skaitymas (Grade ≥ B), dėžių ženklinimas ir ISTA-1A metimo bandymas prieš pakrovimą.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti PSI ataskaitas (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Siuntimo priešinspekcija, metu supakuotas SUP rinkinys tikrinamas pagal BOM
+    - title: 'Siuntos paleidimas ir atsekamumas'
+      description: 'Kokybės tarnyba patvirtina partiją tik tuomet, kai visi šeši ankstesni vartai uždaryti. Serijos numeriai susiejami su partija, o ataskaitų rinkinys perduodamas kartu su siunta.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Atsisiųsti paleidimo ataskaitas (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Siuntos paleidimo patvirtinimas ir partijos atsekamumo įrašo perdavimas
+cta:
+  title: Peržiūrėkite mūsų įrenginius ir mašinas
+  desc: Susipažinkite su pramoninio lygio įrenginiais, gaminančiais kiekvieną Vatrad SUP lentą.
+  label: Peržiūrėti įrenginius →
+  link: /factory/equipment

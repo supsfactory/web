@@ -1,0 +1,115 @@
+meta:
+  title: 'Hidrodinaminis bandymų baseinas — SUP lentų našumo bandymai'
+  description: 'Patikrinkite SUP lentos korpuso našumą mūsų hidrodinaminiame bandymų baseine. Modelių vilkimas masteliu, planavimo analizė ir pasipriešinimo matavimai lentų formoms.'
+  dateModified: '2026-08'
+back_text: 'Grįžti į mokslinių tyrimų ir plėtros centrą'
+home_label: 'Pradžia'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Baseine bandome SUP korpuso formas 1:3–1:5 modelių masteliu — nosies profilis, rail spindulys, rocker ir aptekamas paviršius — matuodami pasipriešinimą, slydimo efektyvumą ir stabilumą prieš įsipareigodami tikrojo dydžio prototipui. Savaitė baseine grąžina našumo duomenis, kurių tikrojo dydžio bandymais ir klaidomis reikėtų mėnesių.'
+  verified: '2026 m. rugsėjis'
+
+hero:
+  tagline: 'Laboratorija 04'
+  title: 'Hidrodinaminis bandymų baseinas'
+  subtitle: 'Našumo patvirtinimas prieš pirmąjį tikrojo dydžio prototipą'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Vatrad hidrodinaminio bandymų baseino našumo bandymai'
+
+intro: 'Dažnas klaidingas įsitikinimas — kad hidrodinaminiai bandymai rezervuoti laivams ir lenktyninėms konstrukcijoms. Iš tiesų SUP lentos — 10–14 pėdų planuojančio korpuso — našumas nuo povandeninės formos priklauso taip pat kaip bet kokios kitos konstrukcijos. Nosies profilis, rail spindulys, rocker ir aptekamo paviršiaus plotas visi labai stipriai veikia pasipriešinimą, slydimo efektyvumą ir stabilumą. {SITE.name} valdome tam skirtą hidrodinaminį bandymų baseiną, leidžiantį šiuos efektus įvertinti kiekybiškai modelių masteliu — dar prieš įsipareigojant medžiagas ir įrankinę tikrojo dydžio prototipui.'
+
+content_html: |
+  <h2>Kodėl bandyti SUP lentą baseine?</h2>
+  <p>Bandymai modelių masteliu (paprastai nuo 1:3 iki 1:5) leidžia mums greitai ir ekonomiškai tobulinti lentų formas. Savaitė baseine gali sugeneruoti tuos pačius našumo duomenis, kurių tikrojo dydžio bandymų ir klaidų keliu reikėtų mėnesiams — ir vos už dalį kainos.</p>
+
+  <h2>Objekto specifikacijos</h2>
+  <table>
+    <thead><tr><th>Parametras</th><th>Specifikacija</th></tr></thead>
+    <tbody>
+      <tr><td>Baseino matmenys</td><td>35 m (L) × 3,5 m (W) × 1,8 m (D)</td></tr>
+      <tr><td>Vilkimo vežimėlis</td><td>Elektrinis, varomas servavarikliais, maksimalus greitis 12 m/s (23 kn), greičio tikslumas ± 0,5 %</td></tr>
+      <tr><td>Bangų generatorius</td><td>Lūpinio tipo, programuojamos reguliarios ir nereguliarios jūros būsenos, Hs iki 0,3 m modelių masteliu</td></tr>
+      <tr><td>Matavimo prietaisai</td><td>6 komponentų dinamometras (pasipriešinimas, šoninė jėga, difento momentas), akselerometrai, inklinometrai, bangų zondai</td></tr>
+      <tr><td>Duomenų rinkimas</td><td>Diskretizavimas 1000 Hz dažniu kiekvienam kanalui, vaizdavimas realiuoju laiku + vėlesnio apdorojimo paketas</td></tr>
+      <tr><td>Modelių gamyba</td><td>Gamyklos viduje atliekamas CNC frezavimas ir 3D spausdinimas modelių korpusams iki 1,8 m LOA</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mūsų bandymų programa</h2>
+  <p>Standartinė lentų plėtros programa mūsų baseine vyksta šia seka:</p>
+  <ol>
+    <li><strong>Modelio gamyba</strong> — 1:4 mastelio modelis frezuojamas CNC iš didelio tankio putplasčio ir stiklaplastikiu dengiamas standumui. Svoris ir masės centras sureguliuojami taip, kad atitiktų pagal Froude mastelį perskaičiuotą pilno krovinio būseną.</li>
+    <li><strong>Pasipriešinimo važiavimai</strong> — Modelis velkamas 6-10 greičių, dengiančių irklavimo diapazoną (2–6 kn tikruoju dydžiu). Bendras pasipriešinimas matuojamas ir skaidomas į trinties bei liekamąsias dalis ITTC-1957 metodu.</li>
+    <li><strong>Diforento ir nusėdimo matavimas</strong> — Darbinis diforentas ir nusėdimas registruojami kiekvienu greičiu. Tikslas — toks diforento kampas, kuris minimizuoja aptekamą paviršių ir kartu laiko nosį virš priekinės bangos.</li>
+    <li><strong>Kilvaterio tyrimas</strong> — Skersiniai bangų pjūviai matuojami dviem greičiais, siekiant įvertinti bangų kūrimo pasipriešinimą ir nustatyti nosies formos sąveikas, lėtinančias lentą vandenyje.</li>
+    <li><strong>Jūringumas (pasirinktinai)</strong> — Važiavimai prieš bangas reguliariose bangose siekiant išmatuoti papildomą pasipriešinimą ir vertikalų pagretį bangotame vandenyje — duomenys, kuriais remiasi touring lentų nosies dizainas.</li>
+    <li><strong>Duomenų analizė ir rekomendacijos</strong> — Pateikiama išsami ataskaita su lyginamaisiais grafikais, pasipriešinimo/greičio kreivėmis ir konkrečiomis dizaino rekomendacijomis tikrojo dydžio lentai.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tipiniai baseino bandymų rezultatai — pasipriešinimas pagal greitį (11''0 all-around lenta, 1:4 mastelis)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Modelio mastelio pasipriešinimas (N) Froude mastelio greičiais. Tikrojo dydžio galios prognozė atliekama pagal ITTC-1978 našumo prognozės metodą.</p>
+  </div>
+
+  <h2>Ekspertų komanda</h2>
+  <p>Mūsų baseiną valdo hidrodinamikos specialistas su daktaro laipsniu laivo architektūroje ir 8 metų vilkimo baseinų patirtimi iš stambaus Europos jūrų mokslinių tyrimų instituto. Jam padeda technikas, paruošiantis visus modelius ir matavimo prietaisus. Komanda laikosi ITTC (International Towing Tank Conference) rekomenduojamų procedūrų, kad kiekvienas bandymas būtų pakartojamas, atsekamas ir tarptautiniu lygiu pagrįstas.</p>
+
+  <h2>Baseino bandymai individualiai lentų plėtrai</h2>
+  <p>Mūsų baseinas naudojamas ne tik mūsų suprojektuotoms lentoms — reguliariai vykdome bandymų programas klientams, norintiems patvirtinti individualią lentos formą ar ištirti našumo problemą:</p>
+  <ul>
+    <li><strong>Formų palyginimas</strong> — Dvi ar daugiau kandidatinių lentų formų bandoma identiškomis sąlygomis, pateikiant objektyvų pasipriešinimo/greičio/stabilumo palyginimą jūsų dizaino sprendimui pagrįsti.</li>
+    <li><strong>Rail ir nosies optimizavimas</strong> — Nosies profilio ir rail spindulio variantai gali būti bandomi įvairiose konfigūracijose, siekiant kiekybiškai įvertinti jų indėlį mažinant pasipriešinimą.</li>
+    <li><strong>Irkluotojo svorio tyrimas</strong> — Pasipriešinimo duomenys atvaizduojami visame nominaliame irkluotojo svorio diapazone, leisdami jums nustatyti tinkamą ilgį ir plotį jūsų tiksliniam irkluotojui.</li>
+  </ul>
+
+  <h2>Kodėl bandyti su mumis?</h2>
+  <p>Mes ne tiesiog atiduodame žalių skaičių rinkinį. Mūsų ataskaitos baseino duomenis paverčia praktiškai taikytinomis inžinerinėmis rekomendacijomis: "Padidinkite nosies rocker 10 mm, kad sumažintumėte priekinės bangos pasipriešinimą kreiseriniu greičiu", "Suapvalinkite rail laivo vidurio stotyje, kad sumažintumėte aptekamą paviršių" arba "Perkelkite stovėjimo zoną 50 mm į priekį geresniam diforentui". Išeinate aiškiai suprasdami, ką reikia keisti ir kodėl.</p>
+  <p>Mūsų baseinas taip pat prieinamas nepriklausomiems trečiųjų šalių bandymams pagal paslaugų už mokestį modelį. Jei kuriate lentą ir norite nešališkos, profesionaliai atliktos hidrodinaminės įvertinimo, su džiaugsmu priimame jūsų užklausą.</p>
+
+cta:
+  title: 'Užsisakykite bandymų baseino sesiją'
+  subtitle: 'Nesvarbu, ar jums reikia visos plėtros programos, ar vieno lyginamojo bandymo — galime prisitaikyti prie jūsų grafiko.'
+  actions:
+    - variant: primary
+      text: Susisiekite su mūsų hidrodinamikos komanda
+      href: /contact#project-brief
+    - text: Grįžti į mokslinių tyrimų ir plėtros centrą
+      href: /randdcenter

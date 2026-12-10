@@ -330,7 +330,7 @@ test('ms procurement MOQ/lead-time rows embed Malay facts (no English fragments)
 
 test('localized facts (FACTS_LOCALE) provide Malay shorthands for all locales', () => {
   const locales = Object.keys(FACTS_LOCALE).sort() as (keyof typeof FACTS_LOCALE)[]
-  expect(locales).toEqual(['ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'fi', 'fr', 'he', 'hr', 'hu', 'id', 'it', 'ja', 'ko', 'ms', 'nl', 'no', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'th', 'tl', 'tr'])
+  expect(locales).toEqual(['ar', 'bg', 'cs', 'da', 'de', 'el', 'en', 'es', 'fi', 'fr', 'he', 'hr', 'hu', 'id', 'it', 'ja', 'ko', 'lt', 'ms', 'nl', 'no', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sr', 'sv', 'th', 'tl', 'tr'])
   const enKeys = Object.keys(FACTS_LOCALE.en)
   for (const l of locales) {
     expect(Object.keys(FACTS_LOCALE[l]).sort()).toEqual([...enKeys].sort())

@@ -1,0 +1,74 @@
+meta:
+  title: 'OEM ir privataus ženklo gamyba | {SITE}'
+  description: 'Nuo koncepcijos iki gamybos: pritaikykite kiekvieną savo pripučiamų SUP linijos detalę. Pilnos OEM/ODM paslaugos privačio ženklo irklentėms.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: OEM/ODM gamyba
+  title: OEM ir privataus ženklo gamyba
+  subtitle: Nuo koncepcijos iki gamybos — pritaikykite kiekvieną savo pripučiamų SUP linijos detalę
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'MOQ patvirtinamas pagal projekto konfigūraciją, o ne kaip fiksuotas skaičius: kiekvienas projektas eina pavyzdžių (1–2 vnt.) ir bandomosios serijos (20–50 vnt.) etapus, o standartinė serijinė gamyba apima 90–100+ vienetų partiją iš pilno 150 m drop-stitch ritinio. Pavyzdžiai paruošiami per 7–12 dienų; standartinė gamyba trunka 25–35 dienas po patvirtinto PU ir avanso.'
+  verified: '2026 m. rugsėjis'
+
+intro: Vatrad teikia išsamias OEM ir ODM paslaugas prekės ženklams, platintojams ir valstybinėms institucijoms visame pasaulyje. Turėdami daugiau nei 10 metų eksporto patirties ir 12 500 m² ISO 9001 bei BSCI sertifikuotą gamyklą, valdome viską — nuo produkto dizaino ir presų formų kūrimo iki pilnos apimties gamybos, pakavimo ir eksporto valdymo.
+
+highlight:
+  - value: 10+
+    label: Metų OEM patirties
+    detail: Nuo 2012 m.
+  - value: 50+
+    label: Eksporto šalių
+    detail: Pasaulinis pasiekiamumas
+  - value: 200+
+    label: Įgyvendintų individualių projektų
+    detail: Visose produktų linijose
+  - value: 25–35
+    label: Standartinis gamybos laikas (dienomis)
+    detail: Po patvirtinto PU ir avanso
+
+services:
+  - title: Produktų dizainas ir inžinerija
+    description: Mūsų vidinė R&D komanda dirba su jūsų koncepcija ar specifikacija, kurdama CAD brėžinius, 3D modelius ir prototipus. Siūlome formų dizainą, korpuso formos optimizavimą ir medžiagų pasirinkimo konsultacijas.
+  - title: Individualus ženklinimas ir grafika
+    description: Visų spalvų skaitmeninis spausdinimas, šilkografija, reljefinis ženklinimas ir etikečių parinktys. Kuriame prekės ženklui būdingą denio grafiką, turų ženklinimą ir prekybai paruoštą pakavimą.
+  - title: Medžiagų ir specifikacijų pritaikymas
+    description: Rinkitės iš PVC (standartinio, ekologiško, nedegaus), Hypalon/CSM, drop-stitch ir hibridinių konstrukcijų. Individualūs turų atspalviai, audinių svoriai ir stiprinimo parinktys.
+  - title: Pakavimas ir logistika
+    description: Individualus mažmeninis pakavimas, privačio ženklo dėžės, vakuuminis pakavimas, paletizavimas ir vietoje paruoštas eksportinio lygio pakavimas.
+
+moq_table:
+  - product: Pripučiamos SUP lentos
+    standard_moq: 'Pavyzdys 1–2 | Bandomoji serija 20–50'
+    custom_moq: 'Serija 90–100+ (iš 150 m ritinio)'
+    lead_time: 25–35 dienos
+
+why_us:
+  - title: Vertikali integracija
+    description: Pačiui priklausanti gamykla, formos ir tiekimo grandinė — jokių tarpininkų, jokių subrangovų. Tai mums suteikia kokybės, sąnaudų ir pristatymo kontrolę.
+  - title: Dvigubas sertifikavimas
+    description: ISO 9001 kokybės vadybos ir BSCI socialinės atitikties sertifikavimas. Gamyklos audito ataskaitos prieinamos pagal užklausimą.
+  - title: CE atitiktis
+    description: CE sertifikavimas taikomas modeliams, skirtiems ES rinkoms (apimtis patvirtinama pagal projektą). Individualūs modeliai gali būti CE sertifikuoti per mūsų nusistovėjusį procesą.
+  - title: Projektui pritaikytas MOQ
+    description: 'MOQ patvirtinamas pagal jūsų projekto konfigūraciją — mažų serijų bendradarbavimas su prekės ženklu prasideda nuo 5–10 vienetų, standartinė apimtis — 90–100+ vienetų partijai. Padedame naujiems prekės ženklams startuoti neperkraunant atsargų.'
+
+cta:
+  title: 'Uždėkite savo prekės ženklą ant patikrintos lentos'
+  subtitle: 'Nuo specifikacijos peržiūros iki išsiųsto konteinerio — atsiųskite savo užduotį jau šiandien ir gaukite išsamią OEM pasiūlymo sąmatą per vieną darbo dieną. Patikrinkite gamyklą ir jos kokybės sistemą prieš įsipareigodami.'
+  actions:
+    - variant: primary
+      text: Gauti OEM pasiūlymo sąmatą
+      href: /contact#custom-oem
+    - text: Patikrinkite gamyklą ir kokybės sistemą
+      href: /oem-trust-assurance
+    - text: 7 etapų inspekcijos sistema
+      href: /quality
+    - text: Peržiūrėkite gamybos liniją
+      href: /factory/process

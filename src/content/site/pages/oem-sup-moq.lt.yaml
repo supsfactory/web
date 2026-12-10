@@ -1,0 +1,66 @@
+meta:
+  title: "Pripučiamų SUP MOQ — minimalūs užsakymo kiekiai paaiškinti"
+  description: "Aiškūs MOQ sluoksniai individualiai pripučiamų SUP gamybai: 5–10 bendras ženklinimas, 20–50 pilotas, 90–100+ tūris pagal ritinį. Sprendimų medis pagal pritaikymo lygį."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Tiesus atsakymas"
+    directAnswer:
+      answer: "Esamų platformų pilotinės serijos prasideda nuo 20–50 vnt.; standartinis tūrio MOQ yra 90–100+ vnt. pagal 150 m drop-stitch ritinį (~180–220 lentų)."
+      condition: "Konkretus MOQ priklauso nuo lentos formos, medžiagų ritinio, spausdinimo, pakavimo ir ar reikalinga nauja forma."
+      value: "5–10 bendras ženklinimas · 20–50 pilotas · 90–100+ tūris pagal ritinį"
+      verifiedDate: "2026 m. rugsėjis"
+      sourceType: "factory-record"
+    body: |
+      MOQ pas iSupfactory yra sluoksniuojamas pagal pritaikymo lygį, o ne vienas fiksuotas skaičius.
+      Kiekvienas sluoksnis atitinka konkretų gamybos scenarijų:
+
+      | Scenarijus | MOQ | Vienetas | Sąlyga |
+      |----------|-----|------|-----------|
+      | Esama platforma, tik logotipo perdengimas | 5–10 vnt. | pagal dizainą | Ta pati forma, tas pats medžiagų ritinys, ta pati spalvų schema |
+      | Individuali grafika / EVA / pakavimas esamoje platformoje | 20–50 vnt. | pilotinė partija | Ta pati forma; nauja grafika reikalauja vizualaus maketo |
+      | Standartinė tūrio gamyba (bet kokia platforma) | 90–100+ vnt. | pagal 150 m ritinį (~180–220 lentų) | Pagal medžiagų ritinį; keli SKU = atskiri ritiniai |
+      | Nauja forma / individuali forma | 90–100+ vnt. | gamybos serija | Formų įrankinė prideda 15–20 dienų; vienkartinis formos mokestis |
+
+  - title: "Kas laikoma „medžiagų ritiniu“?"
+    body: |
+      150 metrų drop-stitch audinio ritinys pagamina maždaug 180–220 lentų, priklausomai nuo
+      lentų matmenų (paprastai 10–11 ft). Kiekvienas atskiras SKU — t. y. kitoks dydžio, spalvų
+      derinys ar medžiagų specifikacija — reikalauja savo ritinio, o tuo pačiu ir savo MOQ.
+
+      Būtent todėl MOQ nurodomas „pagal 150 m ritinį“, o ne „pagal dizainą“: tos pačios lentos formos
+      dvi spalvų schemos yra du ritiniai, du MOQ.
+
+  - title: "Bendras ženklinimas vs pilotas vs tūris"
+    body: |
+      **Bendras ženklinimas (5–10 vnt.)**: Jūsų logotipas pritaikomas esamai platformai, kuri jau
+      gaminama kitam prekės ženklui. Jokių grafikos pakeitimų, išskyrus logotipo išdėstymą. Greičiausias
+      kelias iki prekės ženklo pavyzdžio.
+
+      **Pilotinė partija (20–50 vnt.)**: Individuali grafika, EVA traukos pagalvėlės dizainas ar pakavimas
+      esamos platformos formoje. Reikalauja vizualaus maketo patvirtinimo prieš gamybą. Idealu
+      išbandyti naują įvaizdį rinkoje.
+
+      **Tūrio gamyba (90–100+ vnt. pagal ritinį)**: Visapusė gamybos serija su bet kokia pritaikymo
+      kombinacija. Tai standartinis komercinis sluoksnis. Kiekvienas medžiagų ritinys duoda ~180–220 lentų.
+
+  - title: "Individualios formos MOQ"
+    body: |
+      Kai jūsų dizainas reikalauja naujos lentos formos (ne tik naujos grafikos esamoje formoje),
+      turi būti sukurta skirta forma. Ji eina tūrio sluoksniu (90–100+ vnt.), nes
+      formos investicijai amortizuoti reikia gamybos serijos. Įrankinė prideda 15–20 dienų prie
+      standartinio termino.
+
+      Formos nuosavybė: forma priklauso jums. Ji saugoma mūsų objekte ir naudojama išimtinai
+      jūsų gamybos serijoms.
+
+  - title: "Pavyzdžių užsakymai"
+    body: |
+      Ikigamybiniai pavyzdžiai prieinami nuo 1–2 lentų prigludimo / apdailos patvirtinimui.
+      Jie gaminami rankomis pagal jūsų specifikaciją ir paprastai užtrunka 7–12 dienų. Pavyzdžio kaina
+      įskaitoma į jūsų pirmąjį tūrio užsakymą.
+
+evidence_review:
+  tagline: 'Įrodymai ir patikra'
+  title: 'PATIKRINTOS SPECIFIKACIJOS'
+  body: 'Visi šiame puslapyje esantys gamybos teiginiai patikrinami mūsų Gamybos inžinerijos komandos Laisio, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo įrašai teikiami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'

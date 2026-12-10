@@ -43,6 +43,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   sr: `{SITE} је дивизија ${BRAND_COMPANY_NAME} за развој и производњу SUP производа — фабрика надуваних производа површине 12 500 m² у Ћингдау, Кина. SUP даске производимо по вашој спецификацији — инжењеринг, алати, узорковање, производња и извоз. Бренд, тржиште и клијент су ваши; производња је наша. Не продавамо крајњим потрошачима и не конкуришемо својим клијентима ни на једном тржишту. MOQ се потврђује после прегледа спецификације: 5–10 комада за co-branding/logo overlay на постојећим платформама, 20–50 комада за пробне серије са прилагођеном графиком и 90–100+ комада по одобреној конфигурацији за стандардну серијску производњу (с обзиром на захтеве за ролне материјала и паковање); облике са сопственим калупом производимо на нивоу серијских количина. Ролна drop-stitch материјала дужине 150 m даје различит број дасака у зависности од величине даске, конструкције и распореда кројења. Узорци су спремни за 7–12 дана; серијска производња траје 25–35 дана после потврђеног PO и депозита (израда алата за прилагођени калуп додаје 15–20 дана). Све цене, обим сертификације и рокови испоруке се потврђују по пројекту — затражите понуду за своје конкретне захтеве.`,
   he: `{SITE} היא חטיבת פיתוח המוצרים והייצור של SUP ב-${BRAND_COMPANY_NAME}, מפעל לייצור מוצרים מתנפחים בשטח של 12,500 m² בצ׳ינגדאו, סין. אנחנו בונים לוחות SUP לפי המפרט שלכם — הנדסה, כלים, דגימות, ייצור וייצוא. אתם הבעלים של המותג, השוק והלקוח; אנחנו הבעלים של הייצור. אנו לא מוכרים לצרכני קצה ולא מתחרים בלקוחותינו בשוק כלשהו. ה-MOQ מאושר לאחר סקירת המפרט: 5–10 יחידות למיתוג משותף או להוספת לוגו בלבד על פלטפורמות קיימות, 20–50 יחידות לאצוות פיילוט עם גרפיקה מותאמת אישית, ו-90–100+ יחידות לכל קונפיגורציה מאושרת לייצור סדרתי בנפח סטנדרטי (בכפוף לדרישות גלילי חומר ואריזה); עיצובי תבניות מותאמות מיוצרים בדרגת הנפח. גליל חומר drop-stitch של 150 m מניב מספר לוחות שונה בהתאם לגודל הלוח, המבנה ופריסת החיתוך. הדגימות מוכנות תוך 7–12 ימים; הייצור הסדרתי אורך 25–35 ימים לאחר PO ומקדמה מאושרים (הכנת תבנית ייעודית מוסיפה 15–20 ימים). כל המחירים, היקף ההסמכות וזמני האספקה מאושרים לפי פרויקט — בקשו הצעת מחיר לדרישות הספציפיות שלכם.`,
   ms: `{SITE} ialah bahagian pembangunan produk dan pembuatan SUP milik ${BRAND_COMPANY_NAME}, sebuah kilang pembuatan produk tiup seluas 12,500 m² di Qingdao, China. Kami membina papan SUP mengikut spesifikasi anda — kejuruteraan, perkakasan, pensampelan, pengeluaran dan eksport. Anda memiliki jenama, pasaran dan pelanggan; kami memiliki pembuatannya. Kami tidak menjual kepada pengguna akhir dan kami tidak bersaing dengan pelanggan kami di mana-mana pasaran. MOQ disahkan selepas semakan spesifikasi: 5–10 unit untuk penjenamaan bersama/tindanan logo pada platform sedia ada, 20–50 unit untuk kelompok pilot dengan grafik tersuai, dan 90–100+ unit setiap konfigurasi diluluskan untuk pengeluaran volum standard (tertakluk kepada keperluan gulungan material dan pembungkusan); bentuk acuan tersuai dikeluarkan pada tahap volum. Satu gulungan material drop-stitch sepanjang 150 m menghasilkan bilangan papan yang berbeza bergantung pada saiz papan, pembinaan dan susunan penyarangan. Sampel sedia dalam 7–12 hari; pengeluaran pukal 25–35 hari selepas PO dan deposit disahkan (perkakasan acuan tersuai menambah 15–20 hari). Semua harga, skop pensijilan dan masa penghantaran disahkan mengikut projek — minta sebut harga untuk keperluan khusus anda.`,
+  lt: `{SITE} yra ${BRAND_COMPANY_NAME} SUP produktų plėtros ir gamybos padalinys — 12 500 m² pripučiamų gaminių gamykla Čingdao, Kinijoje. Statome SUP lentas pagal jūsų specifikaciją — inžinerija, įrankinė, pavyzdžių kūrimas, gamyba ir eksportas. Prekės ženklas, rinka ir klientas priklauso jums; gamyba priklauso mums. Neparduodame galutiniams vartotojams ir nekonkuruojame su savo klientais jokioje rinkoje. MOQ patvirtinamas po specifikacijos peržiūros: 5–10 vnt. bendram ženklinimui ar logotipo perdengimui ant esamų platformų, 20–50 vnt. pilotinėms partijoms su individualia grafika ir 90–100+ vnt. už kiekvieną patvirtintą konfigūraciją standartinėje serijinėje gamyboje (atsižvelgiant į medžiagų ritinių ir pakavimo reikalavimus); individualių formų dizainai gaminami pagal tūrio sluoksnį. Vienas 150 m drop-stitch medžiagų ritinys duoda skirtingą lentų skaičių priklausomai nuo lentos dydžio, konstrukcijos ir iškarpymo išdėstymo. Pavyzdžiai paruošiami per 7–12 dienų; serijinė gamyba — 25–35 dienos nuo patvirtinto PU ir avanso (individualios formos įrankinė prideda 15–20 dienų). Visos kainos, sertifikavimo apimtis ir terminai patvirtinami pagal projektą — pateikite užklausą dėl kainos pasiūlymo pagal jūsų konkrečius reikalavimus.`,
 }
 
 export const LLM_FACT_BLOCK =
@@ -400,6 +401,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'Sirip dan aksesori', body: 'Konfigurasi sirip, dayung, pam, tali pengikat dan beg dipadankan dengan pakej anda.' },
     { title: 'Pembungkusan dan paparan', body: 'Kotak runcit, pembungkusan penghantaran kalis laut dan paparan titik jualan di bawah jenama anda.' },
   ],
+  lt: [
+    { title: 'Lentos dydis ir forma', body: 'Ilgis, plotis, storis ir rocker, suderinti pagal jūsų siekiamas charakteristikas ir rinką.' },
+    { title: 'Medžiagos ir konstrukcija', body: 'PVC sluoksniai, drop-stitch tankis, standikliai ir sutvirtinimai pagal jūsų kainos tašką.' },
+    { title: 'Spalvos ir grafika', body: 'Neribotos spalvų kombinacijos su jūsų pačių grafika arba su mūsų dizaino komandos pagalba.' },
+    { title: 'Logotipas ir ženklinimas', body: 'Skaitmeninis ar šilkografinis logotipo padengimas, su vizualiu maketu prieš gamybą.' },
+    { title: 'EVA ir denis', body: 'Individualiai iškirpti denio pagalvėlių dizainai, logotipai ir denio spalvos ant kiekvienos lentos.' },
+    { title: 'Pelekai ir priedai', body: 'Pelekų konfigūracijos, irklai, siurbliai, saugos raišteliai ir krepšiai, suderinti su jūsų rinkiniu.' },
+    { title: 'Pakavimas ir demonstravimas', body: 'Mažmeninės prekybos dėžės, jūrų transportui tinkamas siuntų pakavimas ir pardavimo vietos stendai su jūsų prekės ženklu.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -612,6 +622,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'Syarikat runcit dan luar rumah', body: 'Program penambahan stok bermusim dengan spesifikasi stabil, pengeluaran demi pengeluaran.' },
     { title: 'Resort dan pengendali sewaan', body: 'Armada tugas berat dengan pengukuhan, alat ganti dan penyenggaraan yang distandarkan.' },
     { title: 'Kelab, sekolah dan acara', body: 'Papan berjenama untuk program, pertandingan dan armada korporat.' },
+  ],
+  lt: [
+    { title: 'SUP prekės ženklai', body: 'Paleiskite savo produktų liniją su pakopiniais minimaliais kiekiais jau nuo 5–10 vnt. bendro ženklinimo gamybos.' },
+    { title: 'Platintojai ir pakartotiniai pardavėjai', body: 'Didelės apimties katalogai su jūrų transportui tinkamu pakavimu ir eksporto valdymu.' },
+    { title: 'Mažmeninės prekybos ir lauko laisvalaikio įmonės', body: 'Sezoninio atsargų papildymo programos su stabiliomis specifikacijomis iš partijos į partiją.' },
+    { title: 'Kurortai ir nuomos operatoriai', body: 'Intensyvaus naudojimo flotilės su sutvirtinimais, atsarginėmis dalimis ir standartizuota priežiūra.' },
+    { title: 'Klubai, mokyklos ir renginiai', body: 'Lentos su jūsų prekės ženklu programoms, varžyboms ir įmonių flotilėms.' },
   ],
 }
 
@@ -856,6 +873,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/ms/knowledge', title: '', excerpt: '' },
     { url: '/ms/gallery', title: 'Galeri', excerpt: 'Galeri kilang dan produk iSupfactory: bengkel, makmal kualiti, pengujian fabrik dan papan SUP dalam pengeluaran.' },
   ],
+  lt: [
+    { url: '/lt', title: 'iSupfactory — Pripučiamų SUP OEM ir ODM gamyba', excerpt: 'SUP OEM/ODM gamykla Čingdao: produktų plėtra, individuali gamyba, privatus ženklinimas ir kokybės kontrolė irklo lentų prekės ženklams.' },
+    { url: '/lt/products', title: 'Pripučiamų SUP produktai', excerpt: 'Premium pripučiamos SUP lentos: 11 ft serijos lentos, žūklės SUP, mini SUP, milžiniškos komandų lentos ir daugiau — sukurtos OEM/ODM pritaikymui.' },
+    { url: '/lt/solutions', title: 'Sprendimai', excerpt: 'OEM/ODM SUP gamybos programos: individuali SUP plėtra, privatus ženklinimas, kurortų ir klubų flotilės, nuomos operatoriai ir mažmeninės prekybos partneriai.' },
+    { url: '/lt/projects', title: '', excerpt: '' },
+    { url: '/lt/knowledge', title: '', excerpt: '' },
+    { url: '/lt/gallery', title: 'Galerija', excerpt: 'iSupfactory gamyklos ir produktų galerija: dirbtuvės, kokybės laboratorijos, audinių bandymai ir gamyboje esančios SUP lentos.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -894,6 +919,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   sr: 'Често постављана питања о производњи надуваних SUP дасака OEM/ODM — материјали, сертификати, минималне количине поруџбине и велепродајна испорука.',
   he: 'שאלות נפוצות על ייצור לוחות SUP מתנפחים OEM/ODM — חומרים, הסמכות, כמויות הזמנה מינימליות ואספקה סיטונאית.',
   ms: 'Soalan lazim tentang pembuatan SUP tiup OEM/ODM — material, pensijilan, kuantiti pesanan minimum dan bekalan borong.',
+  lt: 'Dažnai užduodami klausimai apie pripučiamų SUP OEM/ODM gamybą — medžiagas, sertifikatus, minimalius užsakymo kiekius ir didmeną.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =

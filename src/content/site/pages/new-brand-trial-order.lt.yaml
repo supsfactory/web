@@ -1,0 +1,176 @@
+meta:
+  title: 'Paleiskite savo SUP prekės ženklą su žemo MOQ bandomuoju užsakymu | iSupfactory'
+  description: 'Paleiskite pripučiamų SUP prekės ženklą su žemo MOQ bandomuoju užsakymu: pavyzdžiai per 7–12 dienų, pilotinės 20–50 lentų serijos, gamyba per 25–35 dienas. Ženklinimas ir KC tvarkomi.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'start a SUP brand'
+    - 'SUP brand launch'
+    - 'low MOQ SUP'
+    - 'SUP trial order'
+    - 'startup SUP brand'
+    - 'small batch SUP branding'
+    - 'inflatable SUP private label'
+
+hero:
+  tagline: 'Naujiems ir augantiems SUP prekės ženklams'
+  title: 'Paleiskite savo SUP prekės ženklą su žemo MOQ bandomuoju užsakymu'
+  subtitle: 'SUP prekės ženklui paleisti konteinerio nereikia. Patvirtinkite savo lentą, grafiką ir rinką su vienu pavyzdžiu, tada išbandykite pardavimus bandomuoju 20–50 lentų užsakymu — dar prieš įsipareigodami pilnos gamybos apimtims. Ženklinimą, kokybės kontrolę ir eksporto logistiką tvarko Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Pradėkite savo paleidimą su pavyzdžiu
+      href: /contact#custom-oem
+    - text: Peržiūrėkite visą MOQ ir terminų sistemą
+      href: /sup-oem-moq-lead-time
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Taip — pripučiamų SUP prekės ženklą galite paleisti su žemo MOQ bandomuoju užsakymu. Įėjimo taškas yra sluoksniuotas, o ne „viskas arba nieko“: pirmiausia užsisakykite 1–2 pavyzdžius (paruošti per 7–12 dienų), kad užfiksuotumėte korpusą, grafiką ir pakuotę; tada pateikite bandomąjį 20–50 lentų užsakymą (gamyba per 25–35 dienas), kad išbandytumėte realius pardavimus; galiausiai, formatui pasiteisinus, pereikite prie standartinių 90–100+ lentų serijų pagal kiekvieną 150 m drop-stitch audinio ritinį. Mažų partijų bendras ženklinimas prasideda nuo vos 5–10 vnt. operatoriams, norintiems ženklintų lentų be jokios plėtros stadijos. Jūsų pirmasis konteineris ateina tik tada, kai duomenys sako, kad laikas.'
+  verified: '2026 m. rugsėjis'
+
+trial_included:
+  tagline: Ką apima bandomasis užsakymas
+  title: 'Viskas, ko reikia paleidimui — be perteklinės naštos'
+  subtitle: 'Bandomasis užsakymas — ne sumažinta sąskaita. Tai tas pats gamyklos procesas, pritaikytas startuojančiam prekės ženklui. Štai ką apima kiekviena bandomoji programa.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: B
+      icon_bg: blue
+      title: 'Lentos platforma ir konstrukcija'
+      desc: 'Lauko sąlygomis patikrintos turizmo ir universalaus korpuso formos su drop-stitch konstrukcija, trigubo sluoksnio borto juostos fuzija ir 12–15 PSI standumu — tos pačios platformos, kurias naudoja mūsų didelio tūrio klientai, sandėlyje turimais dydžiais nuo 10 ft iki 11 ft 6 in.'
+    - icon: L
+      icon_bg: green
+      title: 'Jūsų ženklinimas, pritaikytas realiai'
+      desc: 'Viso paviršiaus skaitmeninė ar šilkografijos grafika, EVA traukos pagalvėlė su jūsų logotipu ir antrinis ženklinimas ant nosies ar šoninių bortų. Mažų partijų bendras ženklinimas naudoja iSupfactory centrinį ženklinimą su jūsų logotipu ant nosies ar bortų.'
+    - icon: P
+      icon_bg: purple
+      title: 'Pakavimo parinktys, tinkančios augti'
+      desc: 'Pradėkite su universaliais kartoniniais dėžėmis ir brūkšninių kodų lipdukais, vėlesnėms serijoms atnaujinkite į visaspalves 5 sluoksnių prekės ženklo mažmenines dėžes. Individualus pakavimas turi atskirą spaustuvės minimumą; likusios dėžės saugomos ir atiduodamos pagal grafiką.'
+    - icon: Q
+      icon_bg: orange
+      title: 'Gamyklos lygio kokybės kontrolė'
+      desc: 'Kiekviena lenta praeina tą patį 100 punktų surinkimo kontrolinį sąrašą ir 24 valandų slėgio bei sandarumo bandymus (18,0 PSI išlaikymas, automatinis atmetimas viršijus 0,50 PSI kritimą), taikomus bet kokiam užsakymui — pavyzdžiui ar konteineriui.'
+    - icon: D
+      icon_bg: blue
+      title: 'Eksportas ir dokumentacija'
+      desc: 'CE, ISO 9001, BSCI, REACH ir RoHS atitikties dokumentacija, eksportinio lygio pakavimas ir jūrų freightų koordinavimas į 50+ šalių — nuo 1 lentos pavyzdžio iki pilnų programų.'
+    - icon: T
+      icon_bg: green
+      title: 'Laiko planas, pagal kurį galima planuoti'
+      desc: 'Pavyzdžiai per 7–12 dienų, bandomoji gamyba per 25–35 dienas po patvirtinto PU ir avanso bei patvirtinti gamybos langai priešsezoniniams užsakymams — kad paleidimas įvyktų sezone, o ne po jo.'
+
+trial_steps:
+  tagline: Paleidimo kelynas
+  title: 'Nuo idėjos iki pirmųjų pardavimų per šešis vartus'
+  subtitle: 'Tipinis pirmasis paleidimas trunka 8–12 savaičių nuo aprašo iki pristatyto bandomojo užsakymo naudojant esamas platformas — ilgiau, kai individualus korpusas prideda formų plėtrą. Kiekvieni vartai turi datą, kurią sutariate iš anksto.'
+  steps:
+    - step: '1 vartai'
+      title: 'Produkto aprašas ir inžinerijos peržiūra (0–2 dienos)'
+      desc: 'Bendrinate tikslinį lentos modelį, užsakymo kiekį, grafiką ir pakavimo intenciją. Inžinerijos peržiūra užbaigiama per vieną darbo dieną; NDA prieinamas prieš bendrinate savo nuosavybines specifikacijas.'
+    - step: '2 vartai'
+      title: 'Specifikacija, MOQ ir pasiūlymas (3–7 dienos)'
+      desc: 'Detalus kainos pasiūlymas su tiksliu MOQ skaičiavimu, pavyzdžių mokesčiais ir terminų segmentais. Pavyzdžių mokesčiai įskaitomi į jūsų gamybos užsakymą pasirašius sutartį.'
+    - step: '3 vartai'
+      title: 'Pavyzdžiai per 7–12 dienų'
+      desc: '1–2 fizinės lentos patvirtina korpuso standumą, EVA traukos pagalvėlės faktūrą, grafikos tikslumą ir priedų suderinimą. Jūs išbandote lentą vandenyje prieš įsipareigodami kam nors daugiau.'
+    - step: '4 vartai'
+      title: 'Bandomasis 20–50 lentų užsakymas (25–35 dienos)'
+      desc: 'Gamyba esamose korpuso platformose su sandėlyje turimomis medžiagomis ir supaprastinta pakuote — minimalus komercinis testas, atspindintis realias atsargų sąlygas.'
+    - step: '5 vartai'
+      title: 'Pardavimų ir atsiliepimų langas'
+      desc: 'Svarbiausi vartai yra jūsų rinkoje, o ne mūsų gamykloje: nuomininkai ir klientai patvirtina lentos formatą, grafiką ir kainos tašką, kol jūs didinate apimtis.'
+    - step: '6 vartai'
+      title: 'Perėjimas prie didelio tūrio serijų (90–100+ lentų)'
+      desc: 'Formatui pasiteisinus, standartinės 150 m ritinių serijos suteikia pilną gamybos efektyvumą, prekės ženklo pakavimą ir tūrio kainas. Konteinerių programa yra tikslas, o ne reikalavimas.'
+
+trial_budget:
+  tagline: Orientaciniai biudžeto intervalai
+  title: 'Kiek kainuoja paleidimas — orientacinės kainų ribos'
+  subtitle: 'Orientacinės ribos, EXW Čingdao (Kinija), standartiniam turizmo ar universalaus korpuso modeliui sandėlyje turimais dydžiais. Galutinis pasiūlymas priklauso nuo korpuso formos, PVC, grafikos padengimo, pakavimo, priedų ir kiekio — patvirtinamas pagal jūsų konfigūraciją prieš bet kokį įsipareigojimą.'
+  headers:
+    stage: Užsakymo etapas
+    price: Orientacinė kaina už lentą
+    notes: Pastabos
+  rows:
+    - stage: 'Pavyzdžiai (1–2 lentos)'
+      price: 'USD 250–350'
+      notes: 'Fizinis pavyzdys su jūsų grafika. Pavyzdžių mokesčiai įskaitomi į gamybos užsakymą pasirašius sutartį.'
+    - stage: 'Bandomasis / pilotinis užsakymas (20–50 lentų)'
+      price: 'USD 180–260'
+      notes: 'Esamos korpuso platformos, sandėlyje turimos medžiagos ir supaprastinta pakuotė. Standartinis žemo MOQ paleidimo kelias.'
+    - stage: 'Standartinis tūris (90–100+ lentų pagal 150 m ritinį)'
+      price: 'USD 150–220'
+      notes: 'Pilni 150 m audinio ritiniai, individualūs Pantone PVC variantai, prekės ženklo pakavimas ir tūrio kainos.'
+    - stage: 'Individualus korpusas ir įrankinė (papildoma)'
+      price: 'Kainuojama pagal projektą'
+      notes: 'Individuali korpuso forma prideda 15–20 dienų formų plėtros bendrame grafike; įrankinė detalizuojama ir kainuojama vieną kartą.'
+
+derisk:
+  tagline: Paleiskite be rizikos
+  title: 'Keturi būdai, kaip bandomasis užsakymas sumažina jūsų paleidimo riziką'
+  subtitle: 'Dažniausiai nauji prekės ženklai žlunga dėl atsargų, o ne dėl produkto kokybės. Bandomasis užsakymas sukurtas taip, kad išvengiamos klaidos taptų neįmanomos.'
+  features:
+    - icon: I
+      icon_bg: blue
+      title: 'Jokių sunkių atsargų įsipareigojimų'
+      desc: 'Jūsų pirmojo sezono rizika lieka žemiau 50 lentų. Jei formatą reikia pakoreguoti, koreguojate prieš didelius pinigus, o ne po jų.'
+    - icon: C
+      icon_bg: green
+      title: 'Pinigų srautas išlieka valdomas'
+      desc: 'Mažesni užsakymai reiškia mažesnius avansus, etapiniai mokėjimus ir jokio paguldyto kapitalo sandėlyje. Tūrio kainos laukia, kol jos iš tikrųjų uždirbtos.'
+    - icon: Q
+      icon_bg: purple
+      title: 'Kokybė niekada nemažinama'
+      desc: '20 lentų bandomasis užsakymas eina per tą patį 100 punktų kontrolinį sąrašą ir slėgio bandymus kaip konteinerių programa — jokių „kokybės atidėjimo“ kompromisų.'
+    - icon: G
+      icon_bg: orange
+      title: 'Garantuotas kelias prie didelio tūrio'
+      desc: 'Kiekvienas bandomasis užsakymas turi patvirtintą kelią prie tūrio: išsaugoti pavyzdžių įskaitymai, užfiksuota grafika ir BOM bei gamybos langai, rezervuoti jūsų tęsimui.'
+
+scale_path:
+  tagline: Po bandomojo užsakymo
+  title: 'Kas vyksta po sėkmingo bandomojo užsakymo'
+  subtitle: 'Bandomasis užsakymas sąmoningai suprojektuotas kaip ilgesnio bendradarbiavimo pirmasis žingsnis. Šį kelią sutariame dar prieš išsiunčiant pirmąją lentą.'
+  steps:
+    - step: '1 etapas'
+      title: 'Bandomasis užsakymas pristatytas ir peržiūrėtas'
+      desc: '20–50 lentos atkeliauja sezone, pardavimų duomenys grįžta iš jūsų kanalo — nuomos, mažmeninės prekybos ar tiesioginio.'
+    - step: '2 etapas'
+      title: 'Atsiliepimai ir patobulinimai'
+      desc: 'Spalvų variantai, grafika, pakavimas ir priedų rinkinys koreguojami pagal realų rinkos atsaką. Grafika ir BOM užfiksuojami tęsimui.'
+    - step: '3 etapas'
+      title: 'Didelio tūrio serija (90–100+ lentų)'
+      desc: 'Standartinės 150 m ritinių serijos su pilnu gamybos efektyvumu, prekės ženklo mažmenine pakuote ir tūrio kainomis — pavyzdžių įskaitymai jau pritaikyti.'
+    - step: '4 etapas'
+      title: 'Konteinerių apimties programos'
+      desc: '300+ lentų programos su etapiniais siuntimais, individualiomis Pantone medžiagomis ir visu plėtros konvejeriu — ta pati gamykla, jau visu pajėgumu.'
+
+trial_faqs:
+  tagline: DUK
+  title: 'Dažnai užduodami klausimai apie paleidimą su bandomuoju užsakymu'
+  items:
+    - q: 'Ar tikrai galiu paleisti SUP prekės ženklą be konteinerio užsakymo?'
+      a: 'Taip. Įėjimo taškas yra sluoksniuotas: 1–2 pavyzdžiai patvirtina lentą (paruošti per 7–12 dienų), bandomasis 20–50 lentų užsakymas patvirtina rinką (gamyba per 25–35 dienas), o 90–100+ lentų didelio tūrio serijos seka tik tada, kai pardavimai įrodo formatą. Mažų partijų bendras ženklinimas prasideda nuo vos 5–10 vnt., kai norite ženklintų lentų be jokios plėtros stadijos.'
+    - q: 'Kiek laiko trunka pilnas paleidimas nuo pradžios iki galo?'
+      a: 'Naudojant esamas korpuso platformas, tipinis pirmasis paleidimas trunka 8–12 savaičių nuo produkto aprašo iki pristatyto bandomojo užsakymo: pavyzdžiai per 7–12 dienų, bandomoji gamyba per 25–35 dienas po patvirtinto PU ir avanso. Individualus korpusas prideda 15–20 dienų formų plėtros.'
+    - q: 'Ką kaina apima — o ko neapima?'
+      a: 'Orientacinės ribos yra EXW Čingdao pačioms lentoms, įskaitant ženklinimo pritaikymą ir standartinę KC. Jos orientacinės: galutinis pasiūlymas patvirtinamas pagal jūsų konfigūraciją — korpusą, PVC, grafikos padengimą, pakavimą ir priedus — prieš bet kokį įsipareigojimą. Freightai, muito mokesčiai ir deklaravimas paskirties vietoje kainuojami atskirai.'
+    - q: 'Ar turiu pirkti 100 ar 500 lentų, kad gaučiau savo logotipą ant lentų?'
+      a: 'Ne. Mažų partijų bendras ženklinimas patalpina jūsų logotipą ant nosies ar šoninių bortų jau nuo 5–10 vnt., o 20–50 lentų bandomieji užsakymai palaiko pilną grafikos pritaikymą tos pačios kokybės kaip didelio tūrio gamyba. Su kiekiu keičiasi vieneto kaina, o ne prieinamumas.'
+    - q: 'Kas atsitiks, jei po bandomojo užsakymo norėsiu pakeisti dizainą?'
+      a: 'Pokyčiai tarp bandomojo užsakymo ir didelio tūrio yra normalūs ir laukiami — tam bandomasis užsakymas ir yra. Spalvų variantai, grafika, pakavimas ir priedai pakartotinai kainuojami pagal naują konfigūraciją, tada užfiksuojami su grafikos ir BOM patvirtinimu prieš didelio tūrio seriją. Formų mokesčiai šilkografijai netaikomi pakartotiniams užsakymams su ta pačia grafikos apimtimi.'
+    - q: 'Ar pasirašote NDA prieš man bendrinant dizainus?'
+      a: 'Taip. Konfidencialumo sutartis (NDA) prieinama prieš jums bendrinant nuosavybines technines specifikacijas ar grafiką. Gaminame išimtinai pagal savo klientų prekės ženklus ir niekada su jais nekonkuruojame jokioje rinkoje — ta pati politika taikoma ir 1 lentos pavyzdžiui, ir konteinerių programai.'
+
+cta:
+  title: 'Pasirengę paleisti savo SUP prekės ženklą?'
+  subtitle: 'Atsiųskite mums savo tikslinį lentos modelį, pirmojo sezono kiekį ir ženklinimo idėjas. Patvirtinsime tikslią pavyzdžių ir bandomojo užsakymo kelią su detalizuotomis išlaidomis ir dienos grafiku — jokių įsipareigojimų, kol nepasirašysite.'
+  actions:
+    - variant: primary
+      text: Pradėkite savo paleidimą
+      href: /contact#custom-oem
+    - text: Pirmiausia supraskite individualių SUP MOQ ir terminus
+      href: /sup-oem-moq-lead-time
+    - text: Lankstaus ženklinimo ir MOQ vadovas
+      href: /oem-moq-guide
+    - text: Patikrinkite gamyklą ir kokybės sistemą
+      href: /oem-trust-assurance

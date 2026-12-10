@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms' | 'lt', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -618,6 +618,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18.0 PSI · ditahan 24 jam',
     pressureReject: 'susutan tekanan >0.50 PSI/24 jam (penolakan automatik)',
+  },
+  lt: {
+    moq: {
+      existingPlatform: '5–10 vnt. (tik logotipas ant esamos formos, tas pats medžiagų ritinys)',
+      trialStandard: '20–50 vnt. (individuali grafika arba nedidelis specifikacijos pakeitimas, tas pats medžiagų ritinys)',
+      standardRun: '90–100+ vnt. pagal patvirtintą konfigūraciją, atsižvelgiant į medžiagų ritinių ir pakavimo reikalavimus',
+      customMould: '90–100+ vnt. (naujai formai reikalinga individuali forma; įrankinės gamyba prideda 15–20 dienų)',
+    },
+    leadTime: '25–35 dienos',
+    leadTimeDetail: '25–35 dienos nuo patvirtinto pirkimo užsakymo (PU) ir avanso; individualios formos kūrimas prideda 15–20 dienų įrankių gamybai.',
+    sampleTime: '7–12 dienų',
+    annualCapacity: '120 000+ vnt.',
+    ndaWindow: '4 darbo valandos',
+    assemblyChecklist: '100',
+    pressureTest: '18,0 PSI · laikoma 24 valandas',
+    pressureReject: 'slėgio kritimas >0,50 PSI/24 val. (automatinis atmetimas)',
   },
 }
 

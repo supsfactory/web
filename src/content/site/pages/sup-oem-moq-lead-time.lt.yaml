@@ -1,0 +1,219 @@
+meta:
+  title: 'Individualių SUP MOQ ir terminai: nuo 1 pavyzdžio iki konteinerio apimties serijų'
+  description: 'Individualių SUP MOQ ir terminų pakopos: pavyzdžiai per 7–12 dienų, bandomieji užsakymai 20–50 lentų, standartinė apimtis 90–100+ vienam 150 m ritiniui, gamyba per 25–35 dienas.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'Individualių SUP MOQ ir terminai'
+  title: 'Nuo 1 pavyzdžio iki konteinerio apimties serijų — MOQ ir terminai, paaiškinti'
+  subtitle: 'Paprastu žodžiu išdėstyti užsakymo kiekio pakopos ir gamybos terminai individualiems pripučiamiems SUP: ką galite užsisakyti kiekviename etape, kiek iš tikrųjų trunka kiekvienas etapas ir kaip pavyzdys, bandomasis ir apimties užsakymas telpa į vieną projektą. Sukurta ir valdoma Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Gaukite projekto MOQ ir terminų išdėstymą
+      href: /contact#moq-guide
+    - text: MOQ ir lankstaus prekės ženklinimo vadovas
+      href: /oem-moq-guide
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'MOQ ir terminai yra projekto specifiniai, bet sistema yra fiksuota. Kiekvienas individualaus SUP projektas eina per tas pačias pakopas: pavyzdžių kūrimas (1–2 lentos, paruoštos per 7–12 dienų), bandomieji užsakymai (20–50 lentos) ir standartinės apimties serijos (90–100+ lentų vienam 150 m drop-stitch audinio ritiniui). Gamybos terminas yra 25–35 dienos nuo patvirtinto PO ir avanso; jei jūsų projektui reikia savito korpuso, formos kūrimas prideda 15–20 dienų prieš gamybą. Taigi tipinis pirmasis projektas atrodo taip: pavyzdžiai maždaug per 1–2 savaites, bandomosios lentos per 4–6 savaites, o pirma pilna serija išsiunčiama maždaug po 6–8 savaičių nuo užsakymo patvirtinimo.'
+  verified: '2026 m. rugsėjis'
+
+moq_lead_table:
+  tagline: Sistema
+  title: 'Individualių SUP MOQ ir terminų pakopos viename žvilgsnyje'
+  subtitle: 'Kiekvienas etapas patvirtina kitą. Jūs niekada nešokate tiesiai nuo brėžinio prie konteinerio — jūs patvirtinate korpusą, grafiką ir pakavimą kiekvienoje pakopoje prieš įsipareigodami daugiau lentų.'
+  headers:
+    stage: Užsakymo etapas
+    quantity: Tipinis kiekis
+    lead_time: Terminas
+    best_for: Geriausiai tinka
+  rows:
+    - stage: 'Pavyzdžių kūrimas'
+      quantity: '1–2 lentos'
+      lead_time: '7–12 dienų'
+      best_for: 'Korpuso standumo, EVA sukibimo pagalvėlės tekstūros, grafikos tikslumo ir priedų tinkamumo patvirtinimui. Taikomi pavyzdžių mokesčiai, kurie įskaitomi į jūsų gamybos užsakymą pasirašius sutartį.'
+    - stage: 'Bandomasis užsakymas'
+      quantity: '20–50 lentos'
+      lead_time: '25–35 dienos'
+      best_for: 'Priešsezoniniam komerciniam testavimui, rinkos patvirtinimui ir pirmajam pardavimui naudojant esamas korpuso platformas, sandėlio medžiagas ir supaprastintą pakavimą.'
+    - stage: 'Standartinės apimties serija'
+      quantity: '90–100+ lentų vienam 150 m ritiniui'
+      lead_time: '25–35 dienos'
+      best_for: 'Pilnai gamybos efektyvumui su išsamiais 150 m audinio ritiniais — jokio audinio sujungimo, vienoda pluošto įtampa ir nuskaityta linijos sąranka. Individualių formų formos veikia šioje pakopoje.'
+    - stage: 'Didelės apimties programa'
+      quantity: '300+ lentos'
+      lead_time: '25–35 dienos partijai, etapuoti siuntimai'
+      best_for: 'Konteinerio apimties programoms ir sezoninėms flotilėms, suplanuotoms keliose gamybos partijose, kad jūsų sandėlis ir pinigų srautas išliktų valdomi.'
+
+moq_drivers:
+  tagline: Kas lemia jūsų MOQ
+  title: 'Šeši veiksniai, nulemiantys jūsų minimalų kiekį'
+  subtitle: 'MOQ nėra atsitiktinis skaičius, kurį pasirenka pardavimų komanda. Jis apskaičiuojamas iš visos produkto architektūros — šie komponentai vertinami kartu prieš kainos pasiūlymą.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Korpuso forma ir įrankinė'
+      desc: 'Esamos gamyklos profilio formos leidžia bandomuosius užsakymus nuo 20 lentų. Savitas korpusas reikalauja atskirų CAD pjovimo formų ir EVA karšto presavimo įrankinės, o įrankinės kūrimas prideda 15–20 dienų prie grafiko.'
+    - icon: C
+      icon_bg: green
+      title: 'Spalvų variantai ir PVC'
+      desc: 'Standartinės sandėlio spalvos gaminamos bandomaisiais kiekiais, o patentuotos Pantone dažytos PVC lakštai reikalauja atskirų cheminio dažymo serijų su savomis žaliavų minimumais.'
+    - icon: A
+      icon_bg: purple
+      title: 'Grafika ir spaudos aprėptis'
+      desc: 'Nosies logotipą galima spausti šilkografija mažomis serijomis, o viso paviršiaus ar kelių skydų grafika reikalauja skaitmeninės spaudos paruošimo ir aprėpties bandymų, kas padidina praktinį partijos dydį.'
+    - icon: B
+      icon_bg: orange
+      title: 'Prekės ženklo pakavimas'
+      desc: 'Individualios 5 sluoksnių mažmeninės dovanų dėžės turi nepriklausomą ofsetinės spaudos minimumą. Užsisakykite mažiau dėžių, o mes saugosime perteklių ir išduosime jį pagal jūsų suplanuotus siuntimus.'
+    - icon: G
+      icon_bg: blue
+      title: 'Priedų rinkiniai'
+      desc: 'Standartiniai aliuminio ar nailono irklai, siurliai ir maišai seka sub-pakopų tiekėjų partijas. Pilnai prekės ženklo anglies irklai ir individualūs siurliai seka savus gamybos minimumus.'
+    - icon: S
+      icon_bg: green
+      title: 'Sezono ir mokėjimų planavimas'
+      desc: 'Užsakymai, pateikti priešsezoniniame lange, gauna patvirtintus gamybos lankus. Etapuotų siuntimų grafikai 300+ lentų programoms patvirtinami sutartyje, o ne po gamybos.'
+
+moq_timeline:
+  tagline: Visas laiko grafikas
+  title: 'Nuo produkto užduoties iki išsiųstų lentų: diena po dienos'
+  subtitle: 'Visas tipinės individualios SUP programos grafikas. Esamos korpuso platformos suspaudžiamos į kairiąją šio grafiko pusę; savitas korpusas prideda formos kūrimo etapą.'
+  steps:
+    - step: '0 diena'
+      title: 'Pateikite savo produkto užduotį'
+      desc: 'Lentos modelis, tikslinis kiekis, spalvų variantai, grafika ir pakavimo reikalavimai. Inžinerinė peržiūra užbaigiama per vieną darbo dieną.'
+    - step: '1–2 dienos'
+      title: 'Inžinerinė peržiūra ir galimybės'
+      desc: 'Mūsų inžinerijos komanda tikrina korpuso geometriją, medžiagas ir atitikties kelią bei patvirtina, ar projektas tinka esamoms platformoms, ar reikia naujos įrankinės.'
+    - step: '3–7 dienos'
+      title: 'Specifikacija ir išsamus kainos pasiūlymas'
+      desc: 'Jūs gaunate visą specifikaciją su MOQ skaičiavimu, terminų segmentais ir išsamiais kaštais — įskaitant bet kokius formos mokesčius — prieš bet kokius įsipareigojimus.'
+    - step: '7–12 dienų'
+      title: 'Pavyzdžių kūrimas (1–2 lentos)'
+      desc: 'Fizinis pavyzdys pagaminamas ir išbandomas: korpuso standumas, EVA sukibimo pagalvėlės tekstūra, grafikos tikslumas ir priedų tinkamumas. Pavyzdžių mokesčiai įskaitomi į gamybos užsakymą pasirašant.'
+    - step: '+15–20 dienų'
+      title: 'Individualios formos kūrimas (tik savitiems korpusams)'
+      desc: 'Tik projektams su nauja korpuso forma: CNC pjovimo formos, EVA karšto presavimo įrankinė ir formų išbandymai užbaigiami, kol gali prasidėti apimties gamyba.'
+    - step: '25–35 dienos'
+      title: 'Gamyba po patvirtinto PO ir avanso'
+      desc: 'Pilni 150 m audinio ritiniai, Pantone medžiagos, prekės ženklo pakavimas ir 100 punktų surinkimas. Kiekviena lenta eina per 24 valandų slėgio ir oro nepraleidžiamumo bandymus.'
+    - step: '300+ lentos'
+      title: 'Etapuotų siuntimų planavimas'
+      desc: 'Didelės programos siunčiamos per suplanuotas partijas, kad atitiktų sezoninį pardavimą, sandėlio pajėgumą ir mokėjimo etapus.'
+    - step: '0–90 diena'
+      title: 'Tipinis pirmojo užsakymo horizontas'
+      desc: 'Nuo užduoties iki pristatytos pirmosios serijos: maždaug 6–8 savaitės naudojant esamas platformas, 8–12 savaičių su individualia forma. Kelių ritinių ir konteinerių programos pratęsiamos daugiau pagal dizainą.'
+
+expedite:
+  tagline: Laikykite grafiką trumpą
+  title: 'Kas palaiko trumpą terminą'
+  subtitle: 'Trys svirtys leidžia suspausti laiko grafiką nepakeičiant ritinio fizikos pagrindų.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Pavyzdžiai pagal nutylėjimą greiti'
+      desc: 'Pavyzdžių kūrimas trunka 7–12 dienų kiekvienam projektui. Naudokite pavyzdžių ratą specifikacijai užfiksuoti, kad gamyba niekada nelauktų vėlavusių grafikos sprendimų.'
+    - icon: P
+      icon_bg: green
+      title: 'Gamybos lankai patvirtinami iš anksto'
+      desc: 'Priešsezoniniai užsakymai užrakina patvirtintus gamybos lankus. Keli klientai rezervuojantys tą patį lanką yra būtent tai, kodėl ankstesni avansai gauna ankstesnes linijas.'
+    - icon: T
+      icon_bg: purple
+      title: 'Skaidrūs etapų vartai'
+      desc: 'Kiekvienas vartai — pavyzdžio patvirtinimas, BOM užfiksavimas, grafikos užfiksavimas, PO ir avansas — suderiami sutartyje su data. Jūs visada žinote, kurią dieną laikrodis prasideda iš naujo.'
+
+scenarios:
+  tagline: Trys realistiniai įėjimo taškai
+  title: 'Kuris kelias tinka jūsų projektui?'
+  subtitle: 'Ta pati gamykla, trys skirtingi keliai. Pasirinkite scenarijų, artimiausią jūsų situacijai, ir naudokite jį susisiekdami su mumis.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Pradedančioji įmonė: patvirtinkite prieš įsipareigodami'
+      desc: 'Užsisakykite pirmiausia 1–2 pavyzdžius (7–12 dienų), išbandykite važiavimo kokybę ir fotografiją, tada sudėkite 20–50 lentų bandomąjį užsakymą pardavimui išbandyti prieš bet kokią pilną seriją. Bendra pirmojo sezono rizika lieka žemiau 50 lentų.'
+    - icon: B
+      icon_bg: blue
+      title: 'Kurortas ar nuomos operatorius: bandomasis, tada plėtra'
+      desc: '20–50 lentų bandomasis užsakymas su supaprastintu pakavimu padeda per priešsezonį. Kai naudojimo duomenys grįš, pleiskitės į standartines 90–100+ lentų serijas su prekės ženklo pakavimu.'
+    - icon: C
+      icon_bg: green
+      title: 'Įsitvirtinęs prekės ženklas: pilnai individualios konteinerių programos'
+      desc: 'Esami prekės ženklai užsako 90–100+ lentų vienam 150 m ritiniui su savitais korpusais ir viso paviršiaus prekės ženklinimu. Individualios formos įrankinė prideda 15–20 dienų; 300+ lentų programos siunčiamos etapuotais grafikais.'
+
+moq_quality:
+  tagline: QC ir atitiktis
+  title: 'Ta pati kokybės sistema bet kokiam užsakymo dydžiui'
+  subtitle: '1 lentos pavyzdys ir 300+ lentų programa eina per tuos pačius kokybės vartus ir tą pačią atitikties dokumentaciją. „Žemas MOQ" niekada nereiškia „žemas standartas".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Atitikties dokumentai bet kokiam mastui'
+      desc: 'CE, ISO 9001, BSCI, REACH ir RoHS sertifikavimo dokumentacija teikiama su kiekvienu užsakymu — įskaitant atskirus pavyzdžius — su sertifikatų numeriais pareikalavus.'
+    - icon: A
+      icon_bg: green
+      title: '100 punktų surinkimo kontrolinis sąrašas'
+      desc: 'Kiekviena lenta praeina tą patį 100 punktų surinkimo kontrolinį sąrašą nepriklausomai nuo partijos dydžio: medžiagos, suvirinimas, vožtuvai, bortai, pelekeliai ir priedų tinkamumas tikrinami eilutė po eilutės.'
+    - icon: P
+      icon_bg: purple
+      title: '24 valandų slėgio ir oro nepraleidžiamumo bandymai'
+      desc: 'Kiekviena lenta pripūčiama iki 18,0 PSI ir laikoma 24 valandas. Slėgio kritimas virš 0,50 PSI sukelia automatinį atmetimą — tie patys vartai pavyzdžiui ir konteineriui.'
+    - icon: R
+      icon_bg: orange
+      title: 'RF suvirinimo ir bortų suliejimo patvirtinimas'
+      desc: 'Trigubo sluoksnio bortų juostos suliejimas ir RF suvirinimo siūlės vizualiai ir matmeniškai patvirtinamos pagal patvirtintą pavyzdį prieš bet kurią gamybos seriją.'
+    - icon: B
+      icon_bg: blue
+      title: 'ERP partijų atsekamumas (10 metų)'
+      desc: 'Kiekviena lenta neša serijiniais numeriais pažymėtus gamybos įrašus — medžiagas, operatorius, bandymus ir inspekcijos rezultatus — saugomus 10 metų ir prieinamus auditui.'
+    - icon: I
+      icon_bg: green
+      title: 'Paruošta trečiosios šalies inspekcijai'
+      desc: 'Partijos gamyba paruošta trečiosios šalies inspekcijai bet kuriame etape. Dauguma klientų taip pat naudoja mūsų 7 etapų inspekcijos sistemą arba inspekciją prieš siuntimą apimties programose.'
+
+moq_faqs:
+  tagline: DUK
+  title: 'Dažnai užduodami klausimai apie MOQ ir terminus'
+  items:
+    - q: 'Koks yra minimalus užsakymo kiekis individualiam SUP?'
+      a: 'Tai priklauso nuo jūsų projekto etapo: pavyzdžiai yra 1–2 lentos, bendro prekės ženklo mažos partijos prasideda nuo 5–10 vnt., bandomieji užsakymai trunka 20–50 lentų, o standartinė apimties gamyba trunka 90–100+ lentų vienam 150 m drop-stitch audinio ritiniui. Individualių formų formos veikia apimties pakopoje. Mes patvirtiname tikslią jūsų konfigūracijos skaičiavimą prieš kainos pasiūlymą.'
+    - q: 'Kiek laiko užtrunka pripučiamo SUP pavyzdys?'
+      a: 'Pavyzdžių kūrimas trunka 7–12 dienų. Pavyzdys patikrina korpuso standumą, EVA sukibimo pagalvėlės tekstūrą, grafikos tikslumą ir priedų tinkamumą. Taikomi pavyzdžių mokesčiai, kurie įskaitomi į jūsų gamybos užsakymą pasirašius sutartį.'
+    - q: 'Kiek trunka gamyba po užsakymo patvirtinimo?'
+      a: 'Gamybos terminas yra 25–35 dienos nuo patvirtinto PO ir avanso. Jei jūsų projekte yra savitas korpusas, individualios formos kūrimas prideda 15–20 dienų įrankinės prieš gamybą.'
+    - q: 'Ar MOQ apskaičiuojamas užsakymui, modeliui ar spalvų variantui?'
+      a: 'MOQ gali būti taikomas modeliui, spalvų variantui, grafikos versijai, pakavimo konfigūracijai ar bendram užsakymui. Kadangi skirtingi drop-stitch storiai ir PVC spalvos ateina iš atskirų žaliavų ritinių, 50 lentų, padalintų į 5 spalvas, sukuria 5 atskirus audinio ritinių poreikius. Mes patvirtiname skaičiavimą pagal jūsų SKU matricą.'
+    - q: 'Ar galiu pradėti tik nuo 1–2 lentų rinkai išbandyti?'
+      a: 'Taip. 1–2 lentų pavyzdžio užsakymas yra pigiausias įmanomas patvirtinimas: korpuso standumas, grafika ir priedų tinkamumas patvirtinami prieš bet kokį finansinį įsipareigojimą serijai. Iš ten jūs pereinate prie 20–50 lentų bandomojo užsakymo komerciniam patvirtinimui.'
+    - q: 'Ar 300+ lentų programa gali būti siunčiama keliose partijose?'
+      a: 'Taip. Didelės apimties programos gali būti suplanuotos kaip etapuoti siuntimai per gamybos partijas, kad sezoninės flotilės atvyktų prireikus, o pinigų srautas ir sandėlio vietos išliktų valdomi. Grafikai patvirtinami sutartyje, o ne po gamybos.'
+
+evidence_review:
+  tagline: 'Įrodymai ir verifikavimas'
+  title: 'PATVIRTINTOS SPECIFIKACIJOS'
+  body: 'Visi šiame puslapyje esantys gamybos teiginiai patvirtinti mūsų gamybos inžinerijos komandos Laixi, Čingdao gamykloje. Sertifikatai, QC inspekcijos įrašai, slėgio ir konstrukciniai bandymų pranešimai bei partijų atsekamumo įrašai prieinami pareikalavus. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'
+
+cta:
+  title: 'Gauti jūsų projektui specifinį MOQ ir terminus?'
+  subtitle: 'Atsiųskite mums savo lentos modelį, tikslinį pirmojo sezono kiekį ir prekės ženklinimo reikalavimus. Mūsų inžinerijos komanda patvirtins, ar tinka pavyzdžio, bandomasis ar apimties kelias — su tiksliu MOQ skaičiavimu ir dienos po dienos grafiku. Užklausos pateikimas jūsų neįsipareigoja užsisakyti.'
+  actions:
+    - variant: primary
+      text: Užklausti MOQ ir terminų išdėstymo
+      href: /contact#moq-guide
+    - text: Matuokite pagal lankstaus prekės ženklinimo vadovą
+      href: /oem-moq-guide
+    - text: Paleiskite naują prekės ženklą su žemo MOQ bandomuoju užsakymu
+      href: /new-brand-trial-order
+    - text: Patikrinkite gamyklą ir kokybės sistemą
+      href: /oem-trust-assurance

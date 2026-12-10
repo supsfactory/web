@@ -1,0 +1,100 @@
+meta:
+  title: 'Apie Vatrad — jūrinių gaminių gamybos padalinys'
+  description: 'Vatrad yra Qingdao Vatrad Group jūrinių gaminių gamybos padalinys, įkurtas 2012 m. Čingdao, Kinijoje — gamykla, stovinti už kiekvieno iSupfactory individualaus projekto.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Apie Vatrad
+  title: 'Vatrad — jūrinių gaminių gamybos padalinys už {SITE}'
+  subtitle: 'Įkurtas 2012 m. Čingdao, Kinijoje, Vatrad gamina pripučiamus vandens transporto įrenginius ir SUP lentas, esančias už iSupfactory individualių projektų — 12 500 m² gamykla, 350+ darbuotojų ir 120 000+ vnt. metinis pajėgumas.'
+  actions:
+    - text: 'Pradėti individualų projektą'
+      href: /contact
+      variant: primary
+    - text: 'Peržiūrėti gamyklą'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> yra <strong>Qingdao Vatrad Group Co., Ltd.</strong> jūrinių gaminių gamybos padalinys, įsikūręs Laisi, Čingdao, Šandongo provincijos, Kinijos ekonomikos plėtros zonoje. Įmonė, įkurta 2012 m., pradėjo kaip specializuota vandens transporto įrenginių dirbtuvė, atsidavusi jūrinei amatininkystei, ir yra išaugusi į sertifikuotą gamyklą, aptarnaujančią OEM ir ODM klientus daugiau nei 50 šalių.</p>
+  <p>iSupfactory yra Vatrad gamyklos B2B individualios plėtros padalinys. Kiekvienas iSupfactory projektas — nuo pirmojo pavyzdžio ar mažos apimties bendro ženklinimo partijos iki visos privataus ženklinimo produktų linijos — gaminamas tose pačiose patalpose, tų pačių komandų ir pagal tą pačią čia aprašytą kokybės sistemą.</p>
+  <p>Gamykla užima 12 500 m² su atskiromis cechais PVC kirpimui, drop-stitch branduolio surinkimui, aukšto dažnio suvirinimui, lentų surinkimui ir bandymų zona oro sulaikymo, slėgio laikymo ir siūlių stiprumo patikroms. Gamybos pajėgumas viršija 120 000 pripučiamų vienetų per metus, o objektas veikia pagal ISO 9001 kokybės vadybą su CE, BSCI, REACH ir USCG patvirtintu eksportuojamų produktų atitikimu.</p>
+  <p>Dažiau nei 350 kvalifikuotų darbuotojų ir 14+ mokslinių tyrimų bei plėtros (R&D) inžinierių palaiko dvi SUP prekės ženklams svarbias darbo kryptis: inžineriją (korpuso dizainas, medžiagų parinkimas, prototipų kūrimas) ir gamybą (grafikos taikymas, surinkimas, inspekcija, eksportinis pakavimas). Vidaus R&D centras su PVC audinio laboratorija ir bandymų baseinu tvarko individualias formas ir konstrukcijos validaciją prieš prasidedant serijinei gamybai.</p>
+stats:
+  title: Vatrad skaičiais
+  stats:
+    - title: Įkurta
+      amount: 2012
+    - title: Kompleksas
+      amount: '12 500 m²'
+    - title: Aptarnaujamos šalys
+      amount: '50+'
+    - title: Metinis pajėgumas
+      amount: '120 000+ vnt.'
+    - title: Darbuotojai
+      amount: '350+'
+    - title: R&D inžinieriai
+      amount: '14+'
+values_section:
+  title: Kaip gamykla dirba su prekės ženklais
+  subtitle: 'Trys principai, formuojantys kiekvieną Vatrad gamyklos pagamintą projektą.'
+  columns: 3
+  items:
+    - title: Inžinerija prieš gamybą
+      description: 'Kiekvienas projektas prasideda nuo reikalavimų, brėžinių ir fizinio pavyzdžio — korpuso forma, drop-stitch klasė, grafikos išdėstymas ir pakavimas patvirtinami prieš bet kurią gamybos partiją, o ne atrandami linijoje.'
+      icon: 'tabler:settings'
+    - title: Viena komanda, vienas kompleksas
+      description: 'Dizainas, kirpimas, suvirinimas, surinkimas ir bandymai vyksta viename 12 500 m² komplekse. Jokių prekybos bendrovių tarpininkavimo: žmonės, atsakantys į jūsų klausimus, yra tie patys žmonės, kurie stato jūsų lentas.'
+      icon: 'tabler:building-factory-2'
+    - title: Mažos pirmosios partijos
+      description: 'Mažos apimties bendro ženklinimo partijos prasideda nuo 5–10 vnt., o standartinės apimties gamyba vyksta 90–100+ vnt. partijomis (vienas 150 m drop-stitch ritinys), kad prekės ženklai patikrintų rinką prieš didindami apimtį — su įrankine ir grafika, išsaugomais pakartotiniams užsakymams.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Ką gamykla pristato
+  subtitle: 'Gamybos paslaugos, prieinamos iSupfactory klientams.'
+  columns: 2
+  items:
+    - title: Individuali SUP plėtra
+      description: 'Reikalavimų vertinimas, specifikavimas, medžiagų parinkimas, grafika, prototipų kūrimas, pavyzdžio patvirtinimas ir gamyba individualiems pripučiamiems SUP produktams.'
+      icon: 'tabler:bulb'
+    - title: Privataus ženklinimo gamyba
+      description: 'Jūsų logotipas, spalvos ir pakavimas ant patikrintų komercinės klasės platformų — lenta, denio pagalvėlė, priedai ir dėžės visos neša jūsų tapatybę, be jokio gamyklos ženklinimo.'
+      icon: 'tabler:tag'
+    - title: OEM / ODM gamyba
+      description: 'Visapusiška OEM ir ODM pripučiamų SUP gamyba pagal kliento brėžinius arba bendrai sukurtus dizainus, įskaitant individualias formas naujiems lentų profiliams.'
+      icon: 'tabler:package'
+    - title: Flotilių tiekimas
+      description: 'Prekės ženklo lentų flotilės kurortams, klubams, mokykloms ir nuomos operatoriams, su atitinkančiais priedais ir flotilėms pritaikytomis gamybos partijomis.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Sertifikavimas ir atitiktis
+  subtitle: 'Gamykla siunčia į ES, JAV ir Azijos bei Ramiojo vandenyno regioną pagal dokumentuotą atitikties sistemą.'
+  columns: 2
+  items:
+    - title: CE sertifikavimas
+      description: 'Pripučiamų SUP ir vandens transporto įrenginių produktų linijos atitinka ES saugos direktyvas, su kiekvienai rinkai teikiama dokumentacija.'
+      icon: 'tabler:certificate'
+    - title: ISO 9001 kokybės sistema
+      description: 'Gamybos objektas veikia pagal ISO 9001 kokybės vadybos sistemą, apimančią įeinančių medžiagų, gamybos metu atliekamą ir galutinę inspekciją.'
+      icon: 'tabler:badge-check'
+    - title: BSCI socialinis atitikimas
+      description: 'Socialinė atsakomybė audituota pagal BSCI, apimant darbo sąlygas ir gamyklos atitikimą.'
+      icon: 'tabler:shield-check'
+    - title: REACH medžiagų atitiktis
+      description: 'Medžiagos atitinka ES REACH reglamentą dėl cheminio saugumo.'
+      icon: 'tabler:flask'
+    - title: USCG patvirtinimas
+      description: 'JAV pakrantės apsaugos (US Coast Guard) patvirtinta pripučiamų vandens transporto įrenginių produktų linijų gamyba.'
+      icon: 'tabler:anchor'
+    - title: Produktų bandymai
+      description: 'Plūdumo, apkrovos talpos, siūlių stiprumo, UV atsparumo, dilimo atsparumo ir slėgio laikymo bandymai kiekvienoje gamybos linijoje.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Kurkite savo SUP projektą su Vatrad gamykla'
+  subtitle: 'Atsiųskite savo reikalavimus — lentos tipą, dydį, kiekį ir grafiką — ir gaukite išsamų kainos pasiūlymą per vieną darbo dieną.'
+  actions:
+    - text: Prekės ženklo tapatybė
+      href: /about/identity

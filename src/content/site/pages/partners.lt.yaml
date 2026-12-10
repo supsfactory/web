@@ -1,0 +1,83 @@
+meta:
+  title: 'Partnerystės — platinimas ir didmena | {SITE}'
+  description: 'Gamybos partnerystės su iSupfactory: platinimas, didmeninis tiekimas, OEM/privataus ženklinimo programos ir specifikacijų pagalba irklo lentų verslams visame pasaulyje.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Partnerystės ir platinimas
+  title: 'Gamybos partnerystės ir platinimas'
+  subtitle: "Mes gaminame jūrinės prekybos platintojams, prekybos atstovams, mažmeninės prekybos prekės ženklams ir organizacijoms 50+ šalių. Jūs apibrėžiate produktą — mes jį suprojektuojame, pagaminame pavyzdį ir gaminame su jūsų prekės ženklu."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Vatrad pasaulinis partnerių ir platintojų tinklas
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Partnerystės sąlygos prasideda nuo pavyzdžio (1–2 vnt.) ir pilotinių partijų (20–50 vnt., pavyzdžiai per 7–12 dienų), tada plečiamos iki standartinių tūrio OEM serijų 90–100+ vnt. vienai partijai iš pilno 150 m drop-stitch ritinio, arba investuojama į individualias formas privataus ženklinimo produktams. MOQ patvirtinamas pagal projekto konfigūraciją. Platinimo programos turi išskirtines teritorijas, gamyklos kainų didmeną ir 45–60 dienų mokėjimo sąlygas, siunčiama FOB Čingdao arba CIF.'
+  verified: '2026 m. rugsėjis'
+content_programs:
+  tagline: Partnerių programos
+  title: 'Partnerystės modeliai, statyti ant gamybos'
+  subtitle: 'Nesvarbu, ar esate platintojas, prekybos atstovas, ar prekės ženklo partneris — programa statoma apie jūsų produkto reikalavimus ir gamybos planą.'
+  columns: 3
+  items:
+    - title: 'Platintojų programa'
+      description: 'Platinimo susitarimai su tiesiogine prieiga prie gamyklos, specifikacijų pagalba ir pastovi pakartotinių užsakymų kokybė teritorijose. Minimalus įsipareigojimas pagal teritorijos dydį.'
+      icon: tabler:world
+    - title: 'Prekybos atstovų programa'
+      description: 'Produktų specifikacijos, pavyzdžių patvirtinimas, garantijos pagalba ir patikimi pakartotiniai užsakymai mažmeninėms vietoms ir internetinėms parduotuvėms.'
+      icon: tabler:building-store
+    - title: 'OEM/ODM partnerystė'
+      description: 'Visapusiškos OEM ir ODM gamybos paslaugos su individualiu ženklinimu, pakavimu ir produkto specifikacijomis. Nuo koncepcijos iki konteinerio.'
+      icon: tabler:certificate
+    - title: 'Prekės ženklo partnerystė'
+      description: 'Privatus ženklinimas ir modelių plėtra įsitvirtinusiems prekės ženklams jūrinės ir lauko rekreacijos srityje.'
+      icon: tabler:stars
+    - title: 'Vyriausybinės ir institucinės programos'
+      description: 'Prioritetinių tiekėjų programos vyriausybinėms agentūroms, pakrančių apsaugai, karinėms struktūroms ir humanitarinėms organizacijoms. Dokumentacija, paruošta viešiesiems pirkimams.'
+      icon: tabler:building-community
+    - title: 'Kurortų ir nuomos partneris'
+      description: 'Flotilės kainodara, pastovi kokybė ir individualus ženklinimas kurortams, nardymo centrams ir nuomos operatoriams visame pasaulyje.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Kodėl bendradarbiauti su mumis
+  title: 'Kodėl partneriai renkasi Vatrad'
+  subtitle: 'Mūsų partneriai dirba su realiais gamybos pajėgumais, pastovia kokybe ir greitai reaguojančia inžinerijos pagalba.'
+  list:
+    - 'Tiesioginė prieiga prie gamyklos: Dirbkite tiesiogiai su mūsų gamybos komanda — be tarpininkų. Greitesni atsakymai, pilnas matomumas į gamybą ir inžinerijos atsakymai iš žmonių, kurie stato lentas.'
+    - 'Parengta pritaikymui: Žymėkite savo produktus individualiomis spalvomis, logotipais, pakavimu ir specifikacijomis. MOQ patvirtinamas pagal projekto konfigūraciją — pavyzdžio, piloto ir tūrio etapai.'
+    - 'Garantuota kokybė: ISO 9001 sertifikuota gamyba su CE, BSCI ir REACH atitiktimi. Kiekvienas produktas slėgio bandomas prieš siuntimą.'
+    - 'Pasaulinė logistika: Siuntimas iš Čingdao, Kinijos su FOB, CIF ir DDP parinktimis. JAV sandėlis Montclair, Kalifornijoje, Šiaurės Amerikos platinimui.'
+    - 'Techninė dokumentacija: Produktų katalogai, fotografija ir techninė dokumentacija, padedanti priimti specifikacijų ir pakartotinių užsakymų sprendimus.'
+    - 'Specifikacijų ir KC pagalba: Pavyzdžių kūrimas prieš didelę gamybą, techninė pagalba jūsų klientams ir garantinio serviso koordinavimas.'
+content_process:
+  tagline: Kaip tapti partneriu
+  title: 'Partnerystės procesas'
+  subtitle: 'Paprastas procesas — nuo paraiškos iki jūsų pirmosios gamybos serijos.'
+  items:
+    - title: '1 žingsnis: Pateikite paraišką'
+      description: 'Užpildykite mūsų partnerių paraiškos formą su savo įmonės profiliu, tikslbine rinka ir produktais, kuriais domitės.'
+    - title: '2 žingsnis: Kvalifikacinė peržiūra'
+      description: 'Mūsų komanda peržiūri jūsų paraišką ir per 3 darbo dienas susisieks su jumis aptarti reikalavimų.'
+    - title: '3 žingsnis: Susitarimas ir sąranka'
+      description: 'Pasirašykite partnerystės susitarimą, sukurkite savo paskyrą ir gaukite produktų pavyzdžius, specifikacijas ir suderintas sąlygas.'
+    - title: '4 žingsnis: Pavyzdžiai ir gamyba'
+      description: 'Patvirtinkite fizinius pavyzdžius, patvirtinkite specifikacijas ir MOQ, o gamyba vyks su jūsų prekės ženklu.'
+cta:
+  title: 'Aptarkite partnerystę'
+  subtitle: 'Atsiųskite savo reikalavimus, o mūsų komanda atsakys per 3 darbo dienas.'
+  actions:
+    - variant: primary
+      text: Atsiųskite savo reikalavimus
+      href: /contact
+    - text: Peržiūrėkite mūsų produktus
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Skaitykite toliau:</strong> partnerių programos dalijasi vienu <a href="/oem-manufacturing">OEM/ODM gamybos varikliu</a> — sąlygos, bandomieji MOQ ir pritaikymas apibrėžiami ten — o visa gamyba eina per <a href="/factory">12 500 m&sup2; gamyklą</a>.</p>
+  </div>

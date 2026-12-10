@@ -1,0 +1,52 @@
+meta:
+  title: "Pripučiamų SUP sertifikavimas — CE, REACH, RoHS ir atitikties vadovas"
+  description: "Pripučiamų SUP gamybos sertifikavimo apimtis: CE (ES modeliams), BSCI, ISO 9001, REACH, RoHS. Sertifikatų numeriai teikiami pagal projektą pageidaujant."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Tiesus atsakymas"
+    directAnswer:
+      answer: "iSupfactory turi BSCI, ISO 9001, ISO 25649, CE, REACH ir RoHS sertifikatus. CE taikomas modeliams, skirtiems ES rinkoms — o ne universaliai „visiems produktams“."
+      condition: "Sertifikavimo apimtis priklauso nuo tikslinės rinkos ir produkto konfigūracijos. Sertifikatų numeriai, galiojimas ir išdavusios institucijos teikiami pagal projektą pageidaujant."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "2026 m. rugsėjis"
+      sourceType: "certificate"
+    body: |
+      Sertifikavimas — pagrindinis pirkimo klausimas, todėl jį reikia nurodyti tiksliai.
+      Bendri teiginiai, pvz., „CE visiems produktams“, gali sukelti pasitikėjimo problemų,
+      jei pirkėjas vėliau atranda, kad apimtis yra siauresnė, nei tikėtasi.
+
+  - title: "Sertifikavimo detalės"
+    body: |
+      | Sertifikavimas | Apimtis | Institucija | Taikoma |
+      |---------------|-------|-----------|------------|
+      | BSCI | Socialinės atsakomybės auditas | amfori BSCI | Gamybos objektas |
+      | ISO 9001 | Kokybės vadybos sistema | Sertifikavimo organas (teikiamas pageidaujant) | Gamybos objektas |
+      | ISO 25649 | Pripučiamų vandens transporto priemonių sauga | ISO | Taikomi SUP modeliai pagal rinką |
+      | CE | ES rinkos atitiktis (EN ISO 6185 / 10087 / 10240) | ES notifikuota institucija | Modeliai, skirti ES rinkai |
+      | REACH | ES cheminė sauga | ECHA | Gamyboje naudojamos medžiagos |
+      | RoHS | Pavojingų medžiagų ribojimas | ES direktyva | Elektroniniai priedai (siurbliai) |
+
+  - title: "Svarbios apimties pastabos"
+    body: |
+      - **CE** taikomas modeliams, sukonfigūruotiems pardavimui ES rinkoje. Lenta, pagaminta JAV ar
+        Australijos platinimui, neturi CE ženklo, nebent to prašoma atskirai.
+      - **ISO 9001** dengia gamybos objekto kokybės vadybos sistemą, o ne atskirų
+        produktų sertifikavimą.
+      - **REACH** atitiktis dengia gamyboje naudojamas medžiagas — dokumentacija prieinama
+        importuotojams, kurie privalo registruoti medžiagas.
+      - Sertifikatų numeriai, galiojimo datos ir išdavusios institucijos teikiami pagal projektą
+        pageidaujant. Sertifikatų numerių neskelbiame viešai saugumo sumetimais.
+      - Trečiųjų šalių inspekcija prieinama per SGS, TÜV, BV ar Intertek bet kuriai siuntai.
+
+  - title: "Kaip paprašyti sertifikavimo dokumentų"
+    body: |
+      Užklausos proceso metu nurodykite savo tikslines rinkas, ir mes patvirtinsime, kurie
+      sertifikatai taikomi jūsų konkrečiai produkto konfigūracijai. Sertifikatų kopijos
+      (su paslėptomis komercinėmis detalėmis, kur reikia) teikiamos kaip projekto
+      dokumentacijos paketo dalis.
+
+evidence_review:
+  tagline: 'Įrodymai ir patvirtinimas'
+  title: 'PATIKRINTOS SPECIFIKACIJOS'
+  body: 'Visi šiame puslapyje pateikti gamybos teiginiai patikrinti mūsų Gamybos inžinerijos komandos Laisi, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo įrašai prieinami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'

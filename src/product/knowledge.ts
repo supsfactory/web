@@ -3863,6 +3863,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  lt: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Kaip kuriamos individualios SUP lentos',
+      metaTitle: 'Kaip kuriamos individualios SUP lentos | iSupfactory',
+      metaDescription:
+        'Kaip individuali SUP keliauja nuo idėjos iki gamyklos: specifikacija, dizainas, prototipavimas, pavyzdžių kūrimas ir gamyba — paaiškinta žingsnis po žingsnio.',
+      kicker: 'Žinių centras',
+      h1: 'Kaip kuriamos individualios SUP lentos',
+      intro:
+        'Prieš individualiai irklo lentai iškeliaujant pas jūsų klientus, ji praeina nustatytą plėtros kelią. Žinodami kiekvieną etapą, galite teisingai pateikti užduotį gamyklai, nustatyti realius terminus ir išvengti klasikinių klaidų, kurias daro pirmąjį kartą perkantys pirkėjai.',
+      sections: [
+        {
+          title: '1 žingsnis: apibrėžkite reikalavimą',
+          body: [
+            'Kiekvienas plėtros projektas prasideda nuo naudojimo atvejo: kas važiuoja lenta, kur ir kaip dažnai. Nuomos flotilės lenta skiriasi nuo prekės ženklo paleidimo lentos ar mokyklos lentos — stabilumo, patvarumo ir kainos tikslai keičiasi pagal atsakymą.',
+            'Užrašykite kiekį, tikslinę kainą ir būtinas savybes prieš susisiekdami su gamykla. Aiškūs reikalavimai lemia geresnį pirmąjį kainos pasiūlymą ir trumpesnį susirašinėjimą.',
+          ],
+        },
+        {
+          title: '2 žingsnis: užfiksuokite specifikaciją',
+          body: [
+            'Specifikacija reikalavimą paverčia į išmatuojamas vertes: ilgis, plotis, storis, tūris, medžiagos (drop-stitch tankis, audinio svoris), peleko konfigūracija, svorio riba ir pakavimas.',
+            'Tai dokumentas, pagal kurį abi pusės rengia kainos pasiūlymus. Pakitimai vėlesniuose proceso etapuose yra lėtesni ir brangesni — užfiksuota specifikacija yra pigiausia, ką galite kontroliuoti.',
+          ],
+        },
+        {
+          title: '3 žingsnis: dizainas ir grafika',
+          body: [
+            'Užfiksavus specifikaciją prasideda dizaino darbai: formos derinimas, spalvų schemos, logotipo išdėstymas, denio pagalvėlės grafika ir priedų derinimas (pavadėlis, irklas, pelekas, maišas).',
+            'Gamintojai gali parengti skaitmeninius maketus, kad patvirtintumėte išvaizdą dar prieš gaminant bet kokį fizinį pavyzdį — pigiau ir greičiau nei tobulinti fiziniame produkte.',
+          ],
+        },
+        {
+          title: '4 žingsnis: prototipas ir pavyzdys',
+          body: [
+            'Pavyzdys yra pirmasis fizinis įrodymas. Pripučiamoms lentoms tai reiškia rankomis surinktą arba pilotinės partijos lentą, kurią galite išbandyti vandenyje ir palyginti su specifikacija.',
+            'Išbandykite pavyzdį taip, kaip jį naudos jūsų galutinis vartotojas: stabilumas, standumas, eiga tiesia kryptimi, svoris ir grafikos patvarumas. Vienas kruopštus pavyzdžių etapas paprastai atskleidžia daugumą problemų dar prieš gamybą.',
+          ],
+        },
+        {
+          title: '5 žingsnis: gamyba ir pristatymas',
+          body: [
+            'Patvirtinus pavyzdį, gamyba vykdoma partijomis su kokybės kontrolės patikros taškais. Gamyklos inspekcija prieš siuntimą — nuotraukos, vaizdo įrašai ar trečiosios šalies inspekcija — apsaugo partiją, kurią gausite.',
+            'Geras projekto grafikas skaičiuojamas atgal nuo jūsų paleidimo datos, o ne pirmyn nuo užsakymo.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Pripučiamos SUP konstrukcija paaiškinta',
+      metaTitle: 'Pripučiamos SUP konstrukcija: medžiagos ir sluoksniai | iSupfactory',
+      metaDescription:
+        'Iš ko pagaminta pripučiama SUP — PVC sluoksniai, drop-stitch audinys, bortai ir kokybės rodikliai — kad galėtumėte tiksliau aprašyti lentas savo projektui.',
+      kicker: 'Žinių centras',
+      h1: 'Pripučiamos SUP konstrukcija paaiškinta',
+      intro:
+        'Dauguma individualių SUP projektų šiandien yra pripučiamos lentos. Jos lengvesnės, patogiau saugomos ir siunčiamos, atlaidesnės pradedantiesiems. Šis vadovas paaiškina konstrukciją, kad galėtumėte drąsiai reikalauti kokybės.',
+      sections: [
+        {
+          title: 'Pagrindas: drop-stitch audinys',
+          body: [
+            'Pripučiama lenta statoma aplink drop-stitch audinį: tūkstančiai poliestero siūlų, jungiančių viršutinį ir apatinį PVC sluoksnius. Pripūtus lentą šie siūlai palaiko pastovų storį — būtent tai suteikia iSUP formą ir standumą.',
+            'Didesnis siūlų tankis (dygsnių kvadratiniam coliui) reiškia standesnę ir stabilesnę lentą tuo pačiu slėgiu. Biudžetinės lentos naudoja mažesnį tankį; premium lentos — didesnį.',
+          ],
+        },
+        {
+          title: 'PVC sluoksniai ir bortai',
+          body: [
+            'Audinys yra įterptas tarp PVC sluoksnių, kurie apsaugo jį nuo dilimo, UV spindulių ir smūgių. Sunkesnis PVC (daugiau milų ar mm) geriau atsparus pradūrimui, tačiau prideda svorio.',
+            'Bortai — lentos kraštai — kasdieniame naudojime sugeria daugiausia smūgių. Dviejų ar trijų sluoksnių bortų konstrukcija yra stiprus patvarumo ir tinkamumo nuomai rodiklis.',
+          ],
+        },
+        {
+          title: 'Kas prideda svorio ir kas prideda stiprumo',
+          body: [
+            'Svoris yra kompromisas: storesnis PVC prideda patvarumo ir svorio; lengvesni sluoksnių deriniai tinka irkluotojams, kurie neša savo lentas toli. Tai vienas aiškiausių būdų, kaip individuali specifikacija priderinama prie pirkėjo realybės.',
+            'Kokybės rodikliai, kurių reikia klausti: pripūtimo slėgio įvertinimas, siūlių konstrukcija, vožtuvo tipas ir drop-stitch tankis. Patikimos gamyklos skelbia šiuos skaičius.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Kaip organizacijos renkasi SUP įrangą',
+      metaTitle: 'Kaip kurortai, klubai ir mokyklos renkasi SUP įrangą',
+      metaDescription:
+        'Kaip kurortai, klubai ir mokyklos renkasi SUP įrangą: flotilės dydžio nustatymas, lentų tipai, patvarumas, saugojimas ir biudžetas ilgai trunkančiai programai.',
+      kicker: 'Žinių centras',
+      h1: 'Kaip organizacijos renkasi SUP įrangą',
+      intro:
+        'Kurortai, klubai ir mokyklos perka kitaip nei vartotojų prekės ženklai: įranga turi atlaikyti kasdienį naudojimą, tarnauti skirtingų įgūdžių lygiams ir tilpti į programos biudžetą. Ši sistema apima sprendimus, kurie iš tiesų svarbūs.',
+      sections: [
+        {
+          title: 'Nustatykite flotilės dydį pagal naudojimą',
+          body: [
+            'Skaičiuokite, kiek irkluotojų vienu metu bus vandenyje, o ne kiek turite svečių. Kurortas, nuomojantis lentas pamainomis, reikalauja mažiau lentų nei mokykla, vedanti vienu metu vykstančias pamokas — ir daugiau atsarginių.',
+            'Gera praktinė taisyklė: po vieną lentą kiekvienam vienu metu vandenyje esančiam irkluotojui, pridėjus 10–15 % atsarginio pajėgumo priežiūrai ir augimui.',
+          ],
+        },
+        {
+          title: 'Derinkite lentų tipus su įgūdžių lygiais',
+          body: [
+            'Pradedantiesiems naudingos platesnės ir talpesnės lentos, kurios jaučiasi stabilios; patyrę irkluotojai labiau mėgsta siauresnes lentas, kuriomis irkluojama greičiau. Mišri flotilė — daugiausia pradedantiesiems pritaikytų lentų ir kelios sportinės lentos — tinka daugumai programų.',
+            'Kelių asmenų lentos įsitvirtina mokyklose ir grupinėse veiklose: su jomis instruktoriai gali mokyti, ir pamokų rotacijoje jos gali pakeisti kelias vienvietes lentas.',
+          ],
+        },
+        {
+          title: 'Patvarumas yra biudžeto sprendimas',
+          body: [
+            'Nuomos lygio konstrukcija iš pradžių kainuoja daugiau ir sutaupo pinigų per du–tris sezonus. Klauskite apie bortų sutvirtinimą, PVC storį ir kokią garantiją gamykla suteikia flotilės užsakymams.',
+            'Taip pat planuokite saugojimą ir pripūtimą: kompresoriai, stovai ir pakavimo procedūros nulemia, kiek kasdienio darbo reikalauja programa. Flotilėms tinkantys tiekėjai įtraukia tai į paketą.',
+          ],
+        },
+        {
+          title: 'Suplanuokite programą, o ne tik užsakymą',
+          body: [
+            'Geriausi įrangos užsakymai yra programos plano dalis: instruktorių mokymai, priežiūros procedūros ir susidėvėjusių lentų keitimo ciklas. Organizacijos, planuojančios programą, atnaujina įrangą pagal grafiką; tos, kurios to nedaro, perka avarinius pakaitalus už visą kainą.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -4061,5 +4185,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'Panduan praktikal tentang pembangunan produk SUP tersuai, pembinaan papan tiup dan pemilihan peralatan SUP untuk resort, kelab dan sekolah.',
     h1: 'Pusat Pengetahuan — Pembangunan Produk, Dijelaskan',
+  },
+  lt: {
+    metaTitle: 'Žinių centras: SUP produktų plėtros vadovai | iSupfactory',
+    metaDescription:
+      'Praktiniai vadovai apie individualią SUP produktų plėtrą, pripučiamų lentų konstrukciją ir SUP įrangos pasirinkimą kurortams, klubams ir mokykloms.',
+    h1: 'Žinių centras — produktų plėtra paaiškinta',
   },
 }

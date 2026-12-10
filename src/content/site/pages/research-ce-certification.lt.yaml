@@ -1,0 +1,69 @@
+meta:
+  title: 'Kaip veikia CE sertifikavimas pripučiamoms SUP lentoms'
+  description: 'Kaip veikia CE sertifikavimas pripučiamiems SUP, valtims ir baidarėms: direktyvos (2013/53/EU RCD, APSR 2016/425), bandymai, notifikuotosios institucijos ir techniniai failai.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Grįžti į tyrimus'
+
+hero:
+  tagline: 'Atitiktis'
+  title: 'Kaip veikia CE sertifikavimas pripučiamiems SUP ir baidarėms'
+  subtitle: '7 min. skaitymo'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Pripučiami SUP patenka po ES poilsio laivų direktyva 2013/53/EU, kai korpuso ilgis didesnis kaip 2,5 m, arba po Bendrosios produktų saugos direktyva, kai jie mažesni. Sertifikavimas kainuoja maždaug 13 000&ndash;31 000 EUR ir trunka 8&ndash;14 savaičių pirmajam produktui: techninis failas, tipų bandymai notifikuotosios institucijos, gamyklos auditas, tada atitikties deklaracija.'
+  verified: '2026 m. rugsėjis'
+
+content_html: |
+  <h2>Kas yra CE sertifikavimas?</h2>
+  <p>CE ženklinimas (Conformit&eacute; Europ&eacute;enne) rodo, kad produktas atitinka ES sveikatos, saugos ir aplinkosaugos reikalavimus. Pripučiamiems vandens transporto priemonėms taikoma reglamentavimo sistema priklauso nuo produktų kategorijos.</p>
+
+  <h2>Taikytinos direktyvos</h2>
+
+  <h3>Poilsio laivų direktyva (2013/53/EU)</h3>
+  <p>Pagrindinė direktyva daugumai pripučiamų valčių, SUP ir baidarių. Ji taikoma poilsio laivams nuo 2,5 m iki 24 m korpuso ilgio, iš dalies baigtoms valtims (OEM tiekimui) ir asmeniniams vandens transporto priemonėms.</p>
+
+  <h3>Asmens apsaugos priemonių reglamentas (2016/425)</h3>
+  <p>Gelbėjimo liemenės, plūdumo pagalbinės priemonės ir saugos įranga, tiekiama su vandens transporto priemonėmis, turi atitikti ASPR reikalavimus, įskaitant tipų patikrinimą (Modulis B) notifikuotosios institucijos ir gamybos kokybės užtikrinimą (Modulis D arba E).</p>
+
+  <h2>Sertifikavimo procesas</h2>
+  <ol>
+    <li>Produkto klasifikavimas: nustatykite laivo dizaino kategoriją (A – D pagal ISO 8666)</li>
+    <li>Taikomi standartai: EN ISO 6185 (1 – 4 dalys), EN ISO 10087 (HIN), EN ISO 14945 (gamintojo plokštelė)</li>
+    <li>Techninio failo rengimas: dizaino brėžiniai, medžiagų sąrašas, medžiagų sertifikatai, rizikos vertinimas</li>
+    <li>Tipų bandymai: plūdumas, stabilumas, keliamoji galia, medžiagų bandymai, siūlių stiprumas, oro sulaikymas</li>
+    <li>Gamyklos gamybos kontrolė: notifikuotosios institucijos gamybos procesų auditas</li>
+    <li>Atitikties deklaracija: gamintojas pasirašo AD ir uždeda CE ženklą</li>
+  </ol>
+
+  <h2>Notifikuotosios institucijos pripučiamoms vandens transporto priemonėms</h2>
+  <p>Dažniausios NI: Bureau Veritas (Prancūzija), DNV GL (Vokietija), RINA (Italija), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Vokietija).</p>
+
+  <h2>Grafikas ir kaštai</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Etapas</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Trukmė</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tipinė kaina (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Techninio failo rengimas</td><td class="p-3 border">2 – 4 savaitės</td><td class="p-3 border">2 000 – 5 000</td></tr>
+      <tr><td class="p-3 border">Tipų bandymai</td><td class="p-3 border">4 – 8 savaitės</td><td class="p-3 border">8 000 – 20 000</td></tr>
+      <tr><td class="p-3 border">Gamyklos auditas</td><td class="p-3 border">1 – 2 dienos (vietoje)</td><td class="p-3 border">3 000 – 6 000</td></tr>
+      <tr><td class="p-3 border">Iš viso (pirmasis produktas)</td><td class="p-3 border">8 – 14 savaičių</td><td class="p-3 border">13 000 – 31 000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ką tai reiškia pirkėjams</h2>
+  <p>Pirkdami CE sertifikuotas pripučiamas lentas visada patikrinkite, ar CE ženklas yra ant gamintojo plokštelės, ar egzistuoja galiojanti AD, ar nurodytas notifikuotosios institucijos numeris ir ar naudotojo vadove yra saugos instrukcijos jūsų kalba. Visi Vatrad produktai turi CE sertifikavimą su visu atsekamumu iki notifikuotosios institucijos audito ataskaitų.</p>
+  <p>Sertifikavimas yra kiekvienos gamybos serijos dalis mūsų Čingdao gamykloje — žr. <a href="/factory">gamyklos kokybės ir bandymų darbo eigą</a> ir kaip mes palaikome <a href="/oem-manufacturing">CE atitiktį OEM/privačiojo prekės ženklo partneriams</a>.</p>
+
+cta:
+  title: 'Reikia CE sertifikavimo pagalbos?'
+  subtitle: 'Mes tvarkome sertifikavimą OEM partneriams visame pasaulyje.'
+  button_text: 'Pradėti sertifikavimo procesą'
+  button_link: /contact

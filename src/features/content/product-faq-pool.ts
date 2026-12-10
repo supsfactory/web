@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms' | 'lt', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -545,6 +545,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Bagaimana kualiti dikawal sebelum penghantaran?',
       a: 'Setiap papan melalui senarai semak pemasangan 100 titik dan ujian tekanan 18.0 PSI · ditahan 24 jam sebelum pembungkusan; unit dengan susutan tekanan melebihi 0.50 PSI/24 jam ditolak secara automatik.',
+    },
+  ],
+  lt: [
+    {
+      q: 'Koks yra minimalus užsakymo kiekis šios lentos pritaikymui?',
+      a: 'MOQ yra 90–100+ vnt. pagal patvirtintą konfigūraciją, atsižvelgiant į medžiagų ritinių ir pakavimo reikalavimus, viename 150 m ritinyje standartinės apimties gamybai, pilotinės serijos nuo 20–50 vnt. ir 90–100+ vnt. individualiai formai.',
+    },
+    {
+      q: 'Kiek laiko trunka pavyzdžių kūrimas ir gamyba?',
+      a: 'Pavyzdžiai paruošiami per 7–12 dienų; serijinė gamyba užbaigiama per 25–35 dienas po patvirtinto pirkimo užsakymo (PU) ir avanso.',
+    },
+    {
+      q: 'Ar galiu keisti spalvas, grafiką ir logotipą?',
+      a: 'Taip — grafika, spalvos, EVA denio pagalvėlė, logotipas, pakavimas ir priedai visi pritaikomi kiekvienoje platformoje. Atsiųskite savo logotipą ir prieš gamybą paruošime vizualų maketą.',
+    },
+    {
+      q: 'Kaip kontroliuojama kokybė prieš pristatymą?',
+      a: 'Kiekviena lenta prieš pakavimą praeina 100 punktų surinkimo kontrolinį sąrašą ir 18,0 PSI slėgio bandymą · laikoma 24 valandas; vienetai, kurių slėgio kritimas viršija 0,50 PSI/24 val., atmetami automatiškai.',
     },
   ],
 }

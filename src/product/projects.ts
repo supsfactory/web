@@ -20646,6 +20646,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['Konfigurasi yoga', 'Liputan dek penuh', 'Armada program'],
     },
   ],
+  lt: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Nuomos flotilės operatoriai',
+      region: 'Viduržemio jūros regionas — Ispanija, Italija, Graikija',
+      productCategory: 'Nuomos klasės pripučiama SUP (10′6″ + 11′0″)',
+      projectStage: 'Flotilės įvertinimas → Pavyzdžio patvirtinimas → Etapuotas pristatymas 3 partijomis',
+      manufacturingScope: 'Flotilės specifikacija, sutvirtinta konstrukcija, etapuota gamyba, atsarginių dalių tiekimas',
+      keyRequirements: 'Ilgaamžės nuomos lentos, etapuotas pristatymas įvairiuose punktuose, žemesnis ankstyvų keitimų rodiklis',
+      qualityFocus: 'Sutvirtinta konstrukcija, oro sandarumas, flotilės grafika, komplekto pilnumas',
+      navLabel: 'Pakrantės nuomos flotilė',
+      metaTitle: 'Pakrantės nuomos flotilė | 320 lentų per 120 dienų — iSupfactory',
+      metaDescription:
+        'Kaip Viduržemio jūros regiono nuomos operatorius sukūrė 320 lentų pakrantės flotilę Ispanijoje, Italijoje ir Graikijoje — trys etapuotos partijos per 120 dienų, su maždaug 20–25 % ankstyvų keitimų sumažėjimu.',
+      kicker: 'Pakrantės nuomos projektas',
+      h1: 'Kaip Viduržemio jūros regiono nuomos operatorius per 120 dienų sukūrė 320 lentų pakrantės flotilę',
+      intro: [
+        'Pakrantės nuomos operatoriui, valdančiam punktus Ispanijoje, Italijoje ir Graikijoje, reikėjo ilgaamžės flotilės didelės apyvartos vasaros sezonui — pristatytos trimis partijomis, tiksliai kiekvieno punkto atidarymo metu.',
+      ],
+      industry: 'Nuomos flotilės operatoriai',
+      requirement: '320 nuomos lentų dviejų dydžių — 10′6″ ir 11′0″ — pakrančių punktuose trijose šalyse, pristatytos trimis etapuotomis partijomis per 120 dienų.',
+      challenge:
+        'Kasdienė nuomos apyvarta lentas nualina greitai, o operatoriaus ankstyvų keitimų rodiklis siekė 20–25 %. Punktai trijose šalyse atsidarė skirtingomis datomis, todėl vienkartinis pristatymas netiko — kaip ir vieno dydžio flotilė.',
+      solution:
+        'Dvi ilgaamžės nuomos platformos dydžiais, apimančiais daugumą nuomininkų, sutvirtinta konstrukcija didelės apyvartos krūviams ir trys gamybos partijos, suplanuotos atvykti kiekvieno punkto atidarymo metu — su atsarginių dalių rinkiniais ir remonto instrukcijomis kiekvienam punktui.',
+      product: 'Nuomos klasės pripučiama SUP — 10′6″ ir 11′0″ platformos su sutvirtintais bortais ir UV atspariomis medžiagomis, rinkiniai kiekvienam punktui.',
+      process: [
+        { title: 'Flotilės įvertinimas', body: 'Punktų atidarymo datos ir apyvartos apimtys nustatė du dydžius ir partijų paskirstymą.' },
+        { title: 'Lentų parinkimas', body: '10′6″ ir 11′0″ nuomos platformos parinktos dėl nuomininkų aprėpties ir ilgaamžiškumo.' },
+        { title: 'Etapuota gamyba', body: 'Trys partijos suplanuotos pagal kiekvieno punkto atidarymo datą.' },
+        { title: 'Pristatymas ir palaikymas', body: 'Flotilė išsiųsta partijomis su atsarginių dalių rinkiniais ir remonto instrukcijomis kiekvienam punktui.' },
+      ],
+      result:
+        'Visos trys partijos atvyko per 120 dienų, suderintos su kiekvieno punkto atidarymu. Sutvirtintos platformos, tikimasi, sumažins ankstyvų keitimų rodiklį maždaug 20–25 %, o atsarginių dalių rinkiniai padengs lauko remontą tarp sezonų.',
+      outcome: '320 lentų · 120 dienų · 3 partijos · apytiksl. −20–25 % ankstyvų keitimų.',
+      metrics: [
+        { value: '320', label: 'lentų dviejų dydžių' },
+        { value: '120', label: 'dienų nuo užsakymo iki paskutinės partijos' },
+        { value: '3', label: 'etapuoti pristatymai, po vieną kiekvienam punkto atidarymui' },
+        { value: '−20–25 %', label: 'apytikslis ankstyvų keitimų rodiklis' },
+      ],
+      takeaways: [
+        'Etapuotos partijos leidžia flotilei atvykti tiksliai tada, kai atsidaro kiekvienas punktas — jokių nenaudojamų atsargų, jokio vėlyvo starto.',
+        'Du dydžiai (10′6″ ir 11′0″) apėmė daugumą nuomininkų nesuskaidydami flotilės.',
+        'Būtent sutvirtinta konstrukcija judina ankstyvų keitimų skaičių, o ne vien kaina.',
+        'Atsarginių dalių rinkiniai kiekvienam punktui laikė lentas eksploatacijoje tarp pilnų sezonų.',
+      ],
+      customizations: [
+        '10′6″ ir 11′0″ nuomos platformos, pritaikytos nuomininkų profiliams',
+        'Sutvirtinti bortai ir UV atsparios medžiagos didelės apyvartos naudojimui',
+        'Flotilės grafika ir numeracija kiekvienam punktui',
+        'Trijų partijų gamybos grafikas, suderintas su punktų atidarymais',
+        'Atsarginių dalių rinkiniai ir remonto instrukcijos kiekvienam punktui',
+        'Pakavimas atskiroms vietoms ir pristatymo patikrinimas kiekvienai partijai',
+      ],
+      inspectionFocus: [
+        'Sutvirtintos konstrukcijos patikrinimas kiekvienai lentai',
+        'Pripūtimo ir oro sandarumo patikra kiekvienoje lentoje',
+        'Flotilės grafikos ir punktų numeracijos tikslumas',
+        'Aksesuarų ir atsarginių dalių rinkinių pilnumas kiekvienam punktui',
+        'Pakavimo patikrinimai pristatymui į atskiras vietas keliomis partijomis',
+      ],
+      confidentiality:
+        'Pagal susitarimą operatoriaus vardas ir punktų vietos neatskleidžiamos. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Etapuotas flotilės pristatymas', 'Nuomos klasės konstrukcija', 'Žemesnis keitimų rodiklis'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Platintojai ir didmenininkai',
+      region: 'Europa',
+      productCategory: 'Privačiojo prekės ženklo pripučiama SUP (2 SKU)',
+      projectStage: 'Asortimento planavimas → Pavyzdžio patvirtinimas → Apimties pristatymas per 90 dienų',
+      manufacturingScope: 'Privačiojo prekės ženklo ženklinimas, mažmeninės prekybos pakuotė, didelės apimties gamyba, pakartotinių užsakymų palaikymas',
+      keyRequirements: 'Du rinkoje įrodyti SKU pagal paties platintojo prekės ženklą, ES mažmeninės prekybos pakuotė, sezonų datų suderinimas',
+      qualityFocus: 'Grafikos tikslumas, brūkšninis kodas ir etiketė kiekvienai rinkai, komplekto pilnumas, oro sandarumas',
+      navLabel: 'Platintojo privatusis prekės ženklas',
+      metaTitle: 'ES platintojo privatusis prekės ženklas | 1 200 lentų per 90 dienų — iSupfactory',
+      metaDescription:
+        'Kaip Europos platintojas per 90 dienų paleido 1 200 lentų privačiojo prekės ženklo SUP liniją — du SKU, ES mažmeninės prekybos pakuotė ir Q4 pakartotinis užsakymas ta pačia užfiksuota specifikacija.',
+      kicker: 'Privačiojo prekės ženklo projektas',
+      h1: 'Kaip Europos platintojas per 90 dienų paleido 1 200 lentų privačiojo prekės ženklo SUP liniją',
+      intro: [
+        'Europos platintojas vasaros sezonui norėjo savo prekės ženklo SUP linijos lentynoje — dviejų rinkoje įrodytų SKU, pilnos mažmeninės prekybos pakuotės, o savų ryšių su gamykla jis neturėjo.',
+      ],
+      industry: 'Platintojai ir didmenininkai',
+      requirement: '1 200 prekės ženklo lentų dviejuose SKU — 10′6″ all-around ir 12′6″ touring — su ES mažmeninės prekybos pakuote, pristatytos per 90 dienų.',
+      challenge:
+        'Vasaros prekybos langas yra fiksuotas, todėl visos 1 200 lentos ir jų pakuotės turėjo atvykti kartu ir laiku. Privačiojo prekės ženklo pakuotė — brūkšniniai kodai, etiketės, vadovai — turėjo atitikti ES mažmeninės prekybos reikalavimus, o platintojas neturėjo SUP gamyklos patirties, į kurią galėtų atsiremti.',
+      solution:
+        'Dvi rinkoje įrodytos platformos parinktos mažmeniniam asortimentui, visa privačiojo prekės ženklo grafika ir ES mažmeninės prekybos pakuotė tvarkyti vienoje programoje, o gamyba suplanuota taip, kad abu SKU būtų išsiųsti kartu per 90 dienų langą — su užfiksuota specifikacija švariam pakartotiniam užsakymui.',
+      product: 'Privačiojo prekės ženklo pripučiama SUP — 10′6″ all-around ir 12′6″ touring, su prekės ženklo irklu, siurbliu, kuprine ir atspausdintomis mažmeninėmis dėžėmis.',
+      process: [
+        { title: 'Asortimento planavimas', body: 'Parinkti du SKU — 10′6″ all-around ir 12′6″ touring — mažmeninei aprėpčiai.' },
+        { title: 'Pavyzdžio patvirtinimas', body: 'Grafika, pakuotė ir apdaila patvirtinti ant fizinių lentų.' },
+        { title: 'Gamyba per 90 dienų', body: 'Apimtis suplanuota taip, kad abu SKU būtų išsiųsti kartu sezonų langui.' },
+        { title: 'Q4 pakartotinis užsakymas', body: 'Pakartotinis užsakymas atliktas ta pačia užfiksuota specifikacija.' },
+      ],
+      result:
+        'Visos 1 200 lentos su pilna mažmenine pakuote išsiųstos per 90 dienų, laiku vasaros prekybos langui. Linija buvo išparduota, o platintojas grįžo ketvirtąjį ketvirtį su pakartotiniu užsakymu ta pačia užfiksuota specifikacija.',
+      outcome: '1 200 lentų · 90 dienų · 2 SKU · Q4 pakartotinis užsakymas.',
+      metrics: [
+        { value: '1 200', label: 'lentų viename paleidime' },
+        { value: '90', label: 'dienų iki pilno pristatymo' },
+        { value: '2', label: 'mažmeniniai SKU, abu laiku langui' },
+        { value: 'Q4', label: 'pakartotinis užsakymas ta pačia specifikacija' },
+      ],
+      takeaways: [
+        'Pradėti nuo dviejų įrodytų SKU laiko atsargų riziką žemai, bet vis tiek užpildo mažmeninį asortimentą.',
+        'Viena programa, apimanti lentas, priedus ir pakavimą, pašalina įprastą paleidimo gedimo tašką.',
+        'Fiksuota sezono data diktuoja grafiką — gamybos planavimas turi ją laikyti nediskutuotina.',
+        'Specifikacijos užfiksavimas paleidimo metu padaro pakartotinius užsakymus švarius ir pastovius.',
+      ],
+      customizations: [
+        '10′6″ all-around ir 12′6″ touring platformos mažmeniniam asortimentui',
+        'Privačiojo prekės ženklo denio, apačios ir pakuotės grafika',
+        'Prekės ženklo irklas, siurblys ir kuprinė kiekvienam SKU',
+        'Atspausdintos mažmeninės dėžės, brūkšniniai kodai, etiketės ir naudotojo vadovas ES mažmeninei prekybai',
+        'BOM ir specifikacija užfiksuoti pakartotinių užsakymų pastovumui',
+        'Partijomis pristatymas, suderintas su mažmeninės prekybos paleidimo langu',
+      ],
+      inspectionFocus: [
+        'Grafikos tikslumas pagal patvirtintus privačiojo prekės ženklo failus',
+        'Brūkšninio kodo, etiketės ir vadovo patikrinimas kiekvienai rinkai',
+        'Komplekto pilnumas kiekvienam SKU visoje 1 200 lentų partijoje',
+        'Oro sandarumo atsitiktinės patikros gamybos metu',
+        'Dėžių ir pakavimo patikrinimas kiekvienam SKU',
+      ],
+      confidentiality:
+        'Pagal susitarimą platintojo vardas ir jo mažmeniniai klientai neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Privatusis prekės ženklas', '2-SKU mažmeninis asortimentas', 'Pristatymas sezono lange'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Kurortai ir svetingumo sektorius',
+      region: 'Europa / Šiaurės Amerika',
+      productCategory: 'All-around pripučiama SUP',
+      projectStage: 'Pavyzdžio patvirtinimas → Didelės apimties gamyba → Flotilės atnaujinimas',
+      manufacturingScope: 'Grafika, priedai, pakavimas ir flotilės gamyba',
+      keyRequirements: 'Nuomos ilgaamžiškumas, kompaktiškas laikymas, pilnas objekto prekės ženklinimas',
+      qualityFocus: 'Oro sandarumas, grafikos tikslumas, priedų pilnumas, dėžių žymėjimas',
+      navLabel: 'Prabangaus kurorto SUP flotilė',
+      metaTitle: 'Prabangaus kurorto SUP flotilė | 100 prekės ženklo lentų — iSupfactory',
+      metaDescription:
+        'Kaip prabangus kurortas aprūpino savo paplūdimio programą 100 prekės ženklo SUP lentų — individuali grafika, nuomos klasės konstrukcija ir sezoninis flotilės valdymas.',
+      kicker: 'Kurorto projektas',
+      h1: 'Kaip prabangus kurortas suvienodino 100 lentų prekės ženklo SUP flotilę',
+      intro: [
+        'Prabangus kurortas norėjo, kad jo paplūdimio programa jaustųsi kaip objekto dalis — prekės ženklo lentos kurorto paletėje, pakankamai ilgaamžės kasdieniam svečių naudojimui ir lengvai saugomos tarp sezonų.',
+      ],
+      industry: 'Kurortai ir svetingumo sektorius',
+      requirement: '100 prekės ženklo SUP lentų svečių nuomai, objekto paletės spalvomis.',
+      challenge:
+        'Kasdienis nuomos naudojimas greitai nualina universalias flotiles, o ne sezono laikymo vietos yra ribotos. Kurortui reikėjo lentų, atlaikančių intensyvų naudojimą, kompaktiškai saugomų ir nešančių pilną objekto prekės ženklą.',
+      solution:
+        'Nuomos klasės pripučiama konstrukcija su sutvirtintais bortais ir UV atspariomis medžiagomis, visa lentos grafika kurorto spalvomis ir prekės ženklo irklai bei siurbliai kaip flotilės paketo dalis.',
+      product: 'Individuali pripučiama SUP — 11′ all-around platforma, prekės ženklo denio grafika ir priedai.',
+      process: [
+        { title: 'Flotilės konsultacija', body: 'Svečių skaičius, pakrantės linija ir sezono trukmė nustatė flotilės dydį ir lentų mišinį.' },
+        { title: 'Prekės ženklo pavyzdys', body: 'Spalvos ir logotipas patvirtinti ant fizinės lentos prieš gamybą.' },
+        { title: 'Gamyba ir kokybės kontrolė', body: '100 lentų pagaminta su kokybės kontrole keliais taškais visoje partijoje.' },
+        { title: 'Pristatymas ir atnaujinimas', body: 'Sezoninis pristatymas, atsarginės dalys ir atnaujinimo programa vėlesniems sezonams.' },
+      ],
+      result:
+        'Flotilė paleista laiku sezonui, lentos ne sezono metu saugomos viename kambaryje, o svečių atsiliepimai apie prekės ženklo įrangą paskatino flotilės plėtrą kitais metais.',
+      outcome: 'Laiku paleistas sezonas, 100 % prekės ženklo flotilė, plėtra kitą sezoną.',
+      customizations: [
+        'Lentos platforma, dydis ir konstrukcija parinkti kasdieniam nuomos naudojimui',
+        'Visos lentos denio grafika objekto paletės spalvomis',
+        'Bortų prekės ženklinimas ir logotipo vieta patvirtinti ant fizinio pavyzdžio',
+        'Prekės ženklo irklas, siurblys ir priedų rinkinys kiekvienai lentai',
+        'Flotilės numeracija ir spalvų kodavimas visoje partijoje',
+        'Kompaktiško saugojimo konfigūracija ir sezoninio atnaujinimo apimtis',
+      ],
+      inspectionFocus: [
+        'Pripūtimo ir oro sandarumo patikra kiekvienoje lentoje',
+        'Vožtuvo ir sutvirtintų bortų būklė',
+        'Grafikos tikslumas ir spalvų atitiktis patvirtintam pavyzdžiui',
+        'Priedų ir rinkinio pilnumas kiekvienai lentai',
+        'Dėžių žymėjimas ir flotilės etiketės prieš siuntimo patvirtinimą',
+      ],
+      confidentiality:
+        'Pagal susitarimą kurorto vardas ir prekės ženklo elementai neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Prekės ženklo svečių flotilė', 'Nuomos klasės konstrukcija', 'Sezoninis atnaujinimas'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Mažmeninės prekybos ir lauko prekės ženklai',
+      region: 'Europa',
+      productCategory: 'All-around pripučiama SUP (privatusis prekės ženklas)',
+      projectStage: 'Pavyzdžio patvirtinimas → Patvirtinamoji partija → Mastelio didinimas',
+      manufacturingScope: 'Produkto ir pakuotės grafika, pavyzdžių kūrimas, gamyba, įrankinės išsaugojimas',
+      keyRequirements: 'Parduodama linija be nuosavo SUP dizaino ar gamybos',
+      qualityFocus: 'Grafikos versijų valdymas, pakuotės tikslumas, komplekto pilnumas',
+      navLabel: 'Privačiojo prekės ženklo paleidimas',
+      metaTitle: 'Privačiojo prekės ženklo SUP paleidimas | Prekės ženklo plėtra — iSupfactory',
+      metaDescription:
+        'Kaip esamas lauko prekės ženklas išplėtė veiklą į SUP su privačiojo prekės ženklo produktų linija — nuo logotipo iki pirmo konteinerio, su keičiamo mastelio MOQ.',
+      kicker: 'Privačiojo prekės ženklo projektas',
+      h1: 'Kaip lauko prekės ženklas paleido privačiojo prekės ženklo SUP liniją nuo logotipo iki pirmo konteinerio',
+      intro: [
+        'Sporto mažmenininkas su tvirtu prekės ženklu norėjo plėstis į irklavimo sportą nekurdamas gamyklos ryšių — parduodamą SUP liniją savo vardu.',
+      ],
+      industry: 'Mažmeninės prekybos ir lauko prekės ženklai',
+      requirement: 'Privačiojo prekės ženklo SUP linija — logotipas, spalvos ir pakuotė įrodytose platformose, pirmoji partija 50 vnt.',
+      challenge:
+        'Jokios vidinės SUP dizaino komandos, jokios gamybos patirties ir pirmasis užsakymas pakankamai mažas, kad būtų galima išbandyti rinką prieš didinant mastelį.',
+      solution:
+        'Visa produkto ir pakuotės grafika sukurta pagal prekės ženklo elementus, 50 vnt. patvirtinamoji partija, tada mastelio didinimas tose pačiose patikrintose platformose su įrankine, išsaugota prekės ženklui.',
+      product: 'Privačiojo prekės ženklo pripučiama SUP — prekės ženklo denis, irklas, siurblys, kuprinė ir atspausdintos dėžės.',
+      process: [
+        { title: 'Prekės ženklo priėmimas', body: 'Logotipas, spalvos ir prekės ženklo gairės paverstos lentos ir pakuotės grafika.' },
+        { title: 'Pavyzdžio patvirtinimas', body: 'Fizinis pavyzdys patvirtino apdailą, spalvas ir pakuotę.' },
+        { title: 'Patvirtinamoji partija', body: 'Pirmoji 50 vnt. partija išparduota prieš didinant mastelį.' },
+        { title: 'Mastelio didinimas', body: 'Konteinerio užsakymo gamyba pastovia kokybe, dizainai priklauso prekės ženklui.' },
+      ],
+      result:
+        'Linija per vieną sezoną išpardavė savo patvirtinamąją partiją ir išaugo iki konteinerio užsakymo — prekės ženklui priklausant visiems dizainams ir įrankinei.',
+      outcome: 'Patvirtinta per vieną sezoną, išauginta iki konteinerio užsakymų.',
+      customizations: [
+        'Lentų platformos, dydžiai ir spalvos suderinti su prekės ženklo linija',
+        'Denio, apačios ir pakuotės grafika sukurta iš prekės ženklo elementų',
+        'Prekės ženklo irklas, siurblys, kuprinė ir priedų rinkinys',
+        'Atspausdintos mažmeninės dėžės ir etikečių išdėstymas',
+        'Brūkšninio kodo ir naudotojo vadovo versija tiksliniai rinkai',
+        'Įrankinės ir grafikos nuosavybė išsaugota prekės ženklui',
+      ],
+      inspectionFocus: [
+        'Grafikos versijos atitiktis patvirtintiems failams',
+        'Spalvų ir apdailos tikslumas fiziniame pavyzdyje',
+        'Pakuotės, brūkšninio kodo ir vadovo patikrinimas',
+        'Komplekto pilnumas visoje patvirtinamojoje partijoje',
+        'Oro sandarumo atsitiktinės patikros gamybos metu',
+      ],
+      confidentiality:
+        'Pagal susitarimą prekės ženklo vardas ir komercinės detalės neatskleidžiamos. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Prekės ženklo plėtra', 'Pakuotės dizainas', 'Keičiamo mastelio MOQ'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Irklavimo klubai ir komandos',
+      region: 'Šiaurės Amerika',
+      productCategory: 'Treniruočių pripučiama SUP',
+      projectStage: 'Pavyzdžio patvirtinimas → Flotilės gamyba → Plėtros pakartotinis užsakymas',
+      manufacturingScope: 'Klubo prekės ženklinimas, flotilės gamyba, atsarginių dalių palaikymas',
+      keyRequirements: 'Vienoda komandos išvaizda, ribotas biudžetas, identiška būsima plėtra',
+      qualityFocus: 'Grafikos tikslumas, oro sandarumas, komplekto pilnumas, pakartotinių užsakymų pastovumas',
+      navLabel: 'Klubo komandos lentos',
+      metaTitle: 'Klubo komandos SUP lentos | Prekės ženklo flotilės atnaujinimas — iSupfactory',
+      metaDescription:
+        'Kaip irklavimo klubas atnaujino prekės ženklą ir flotilę su 25 prekės ženklo treniruočių lentomis — komandos grafika, atsarginių dalių palaikymas ir pastovūs pakartotiniai užsakymai.',
+      kicker: 'Klubo projektas',
+      h1: 'Kaip irklavimo klubas suteikė naują prekės ženklą 25 lentų treniruočių flotilei',
+      intro: [
+        'Irklavimo klubas atnaujino prekės ženklą ir reikėjo, kad įranga atitiktų — vieninga komandos flotilė treniruotėms ir regatoms, be nesuderintų atsargų.',
+      ],
+      industry: 'Irklavimo klubai ir komandos',
+      requirement: '25 prekės ženklo treniruočių lentos su klubo vardu, spalvomis ir logotipu, taip pat atsarginės dalys.',
+      challenge:
+        'Esama flotilė buvo nesuderinta ir be prekės ženklo; biudžetai buvo riboti, o būsimai plėtrai reikėjo identiškų atitinkančių atsargų.',
+      solution:
+        'Klubo prekės ženklinimas kiekvienoje lentoje, flotilės kainodara tokiam kiekiui ir atsarginės dalys su remonto instrukcijomis lentos gyvenimui prailginti.',
+      product: 'Individuali komandos SUP — treniruočių forma su klubo grafika, taip pat keičiami pelekai ir remonto rinkiniai.',
+      process: [
+        { title: 'Klubo priėmimas', body: 'Peržiūrėta narystė, užsiėmimų tipai ir esama įranga.' },
+        { title: 'Lentų parinkimas', body: 'Treniruočių ir pradedančiųjų formos pritaikytos klubo programai.' },
+        { title: 'Prekės ženklinimas', body: 'Klubo vardas, spalvos ir logotipas atspausdinti visoje flotilėje.' },
+        { title: 'Pristatymas ir augimas', body: 'Flotilė pristatyta su atsarginėmis dalimis; identiškas pakartotinis užsakymas plėtrai.' },
+      ],
+      result:
+        'Nariai treniruojasi su suderinta prekės ženklo įranga, o klubas kitą sezoną išplėtė flotilę identišku pakartotiniu užsakymu ta pačia kokybe.',
+      outcome: 'Vieninga flotilė, identiškas plėtros pakartotinis užsakymas.',
+      customizations: [
+        'Treniruočių ir pradedančiųjų platformos pritaikytos klubo programai',
+        'Klubo vardas, spalvos ir logotipas atspausdinti visoje flotilėje',
+        'Lentų numeracija ir dydžių grupavimas pagal treniruočių grupes',
+        'Keičiami pelekai ir remonto rinkiniai kaip flotilės priedai',
+        'Pakartotinio užsakymo specifikacija užfiksuota identiškai būsimai plėtrai',
+      ],
+      inspectionFocus: [
+        'Klubo vardo, spalvų ir logotipo grafikos tikslumas',
+        'Pripūtimo ir oro sandarumo patikrinimas',
+        'Priedų ir remonto rinkinio pilnumas',
+        'Spalvų pastovumas visoje 25 lentų partijoje',
+      ],
+      confidentiality:
+        'Pagal susitarimą klubo vardas ir vieta neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Klubo prekės ženklinimas', 'Flotilės kainodara', 'Atsarginių dalių palaikymas'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Švietimas ir jaunimo programos',
+      region: 'Europa',
+      productCategory: 'Pradedančiųjų ir kelių asmenų pripučiama SUP',
+      projectStage: 'Programos peržiūra → Pavyzdžio patvirtinimas → Flotilės pristatymas',
+      manufacturingScope: 'Paketo dizainas, gamyba, atsarginės dalys ir atnaujinimo palaikymas',
+      keyRequirements: 'Saugai prioritetą teikianti įranga, kiekiai pagal klasės dydį, valdymas su ribotu personalu',
+      qualityFocus: 'Stabilumas, oro sandarumas, priedų pilnumas, naudotojo gairės',
+      navLabel: 'Mokyklos programos flotilė',
+      metaTitle: 'Mokyklos SUP programa | Pradedančiųjų flotilė — iSupfactory',
+      metaDescription:
+        'Kaip mokykla paleido irklavimo sporto pasirenkamąjį dalyką su 15 lentų pradedančiųjų flotile ir kelių asmenų lentomis — saugai prioritetą teikianti įranga mokymui.',
+      kicker: 'Mokyklos projektas',
+      h1: 'Kaip mokykla paleido 15 lentų pradedančiųjų flotilę irklavimo sporto mokymui',
+      intro: [
+        'Mokyklai, paleidžiančiai irklavimo sporto pasirenkamąjį dalyką, reikėjo įrangos, kuri būtų stabili ir saugi pirmą kartą irkluojantiems, pritaikyta klasių dydžiams ir lengvai valdoma su ribotu personalu.',
+      ],
+      industry: 'Švietimas ir jaunimo programos',
+      requirement: 'Pradedančiųjų flotilė pagal klasės dydžius, įskaitant kelių asmenų lentas pirmoms pamokoms.',
+      challenge:
+        'Mišrūs įgūdžių lygiai, griežti saugos reikalavimai, mokyklos pirkimo ciklai ir biudžetas, kuris turi padengti būsimas mokinių laidas.',
+      solution:
+        'Platos didelio tūrio pradedančiųjų lentos ir kelių asmenų lentos, programos kainodara pritaikyta klasės kiekiams ir aiškios naudotojo gairės instruktoriams.',
+      product: 'Pradedančiųjų SUP flotilė — stabilios platformos su sutvirtinta konstrukcija ilgam programos gyvenimui.',
+      process: [
+        { title: 'Programos peržiūra', body: 'Klasių dydžiai, vandens telkinys ir instruktorių sąranka nustatė paketą.' },
+        { title: 'Paketo sudarymas', body: 'Lentų tipai ir kiekiai pritaikyti mokymui.' },
+        { title: 'Pavyzdžio patvirtinimas', body: 'Stabilumas ir konstrukcija patikrinti ant fizinės lentos.' },
+        { title: 'Pristatymas ir atnaujinimas', body: 'Pristatymas dideliais kiekiais, atsarginės dalys ir pakartotiniai užsakymai naujoms laidoms.' },
+      ],
+      result:
+        'Instruktoriai pranešė apie greitesnę pažangą pirmose sesijose su stabiliomis platformomis, o programa kitais metais atnaujino įrangą su atitinkančiu pakartotiniu užsakymu.',
+      outcome: 'Greitesnė mokymosi kreivė, atnaujinta įranga kitais metais.',
+      customizations: [
+        'Platos didelio tūrio pradedančiųjų platformos pirmoms sesijoms',
+        'Kelių asmenų lentos įtrauktos grupinėms pamokoms',
+        'Lentų dydis ir kiekis pritaikyti prie klasių dydžių',
+        'Aiškios naudotojo gairės ir instrukcijų etiketės',
+        'Sutvirtinta konstrukcija ilgam programos gyvenimui',
+        'Didelio kiekio tiekimo ir atnaujinimo pakartotinio užsakymo specifikacija',
+      ],
+      inspectionFocus: [
+        'Stabilumo ir denio konfigūracijos patikrinimas',
+        'Pripūtimo ir oro sandarumo patikra kiekvienoje lentoje',
+        'Priedų pilnumas kiekvienai lentai ir klasės rinkiniui',
+        'Naudotojo gairių ir žymėjimo tikslumas',
+        'Dėžių žymėjimo ir klasės rinkinių pakavimo patikros',
+      ],
+      confidentiality:
+        'Pagal susitarimą mokyklos vardas ir regionas neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Pradedančiųjų flotilė', 'Programos paleidimas', 'Atnaujinimo užsakymai'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Platintojai ir didmenininkai',
+      region: 'Du eksporto regionai',
+      productCategory: 'Vidutinės klasės pripučiama SUP (6 SKU)',
+      projectStage: 'Asortimento planavimas → Pavyzdžio patvirtinimas → Tiekimas į kelias rinkas',
+      manufacturingScope: 'Lentos, priedai ir mažmeninės prekybos pakuotė vienoje programoje',
+      keyRequirements: 'Vienas kokybės atsakingasis, pastovus prekės ženklinimas, sumažintos atsargos kiekvienam SKU',
+      qualityFocus: 'Oro sandarumas, grafikos tikslumas, brūkšninio kodo ir etikečių tikslumas, BOM atitiktis',
+      navLabel: 'Platintojo asortimento plėtra',
+      metaTitle: 'Platintojo SUP asortimento plėtra | 6-SKU programa — iSupfactory',
+      metaDescription:
+        'Kaip vandens sporto platintojas pridėjo visą vidutinės klasės SUP asortimentą šešiuose SKU — viena gamykla, viena programa, eksportuojama į kelias rinkas.',
+      kicker: 'Platintojo projektas',
+      h1: 'Kaip platintojas paleido 6-SKU SUP asortimentą dviejose rinkose',
+      intro: [
+        'Vandens sporto platintojas, tiekiantis kajakus ir priedus, norėjo savo pripučiamo SUP asortimento — nesuskaidydamas tiekimo tarp kelių gamyklų lentoms, irklams ir siurbliams.',
+      ],
+      industry: 'Platintojai ir didmenininkai',
+      requirement: 'Šešių SKU vidutinės klasės SUP asortimentas (nuo 10′6″ iki 12′6″ plius priedų rinkiniai), su eksportu į du regionus.',
+      challenge:
+        'Atskiros gamyklos lentoms, irklams ir siurbliams reiškė nepastovų prekės ženklinimą, tris atskirus tiekimo taškus ir jokio vieno kokybės atsakingojo garantiniams reikalavimams.',
+      solution:
+        'Viena programa, apimanti lentas, priedus ir mažmeninės prekybos pakuotę; bendri priedų rinkiniai atsargoms pagal SKU sumažinti; ir tiekimo parinktys, pritaikytos kiekvienos rinkos sąrankai.',
+      product: 'Šeši prekės ženklo mažmeniniai SKU — pripučiamos SUP platformos su pilnais rinkiniais, supakuotais su pertvaromis atspausdintose dėžėse.',
+      process: [
+        { title: 'Asortimento planavimas', body: 'Rinkos spragos ir kainų taškai nustatė šešis SKU ir paketų turinį.' },
+        { title: 'Suvienytas prekės ženklinimas', body: 'Viena dizaino sistema pritaikyta lentoms, irklams, siurbliams ir dėžėms.' },
+        { title: 'Programos kainodara', body: 'Kiekio kainodara visai programai, o ne kiekvienam SKU.' },
+        { title: 'Tiekimas į atskiras rinkas', body: 'Standartinės eksporto sąlygos pagrindiniam regionui, visų paslaugų sąlygos antrajai rinkai.' },
+      ],
+      result:
+        'Asortimentas paleistas abejose rinkose per vieną sezoną; bendri priedų rinkiniai sumažino atvežtas atsargas, o garantiniai klausimai buvo sprendžiami per vieną gamyklos kontaktą.',
+      outcome: 'Vieno sezono paleidimas keliose rinkose, mažesnės atvežtos atsargos, vienas garantijos taškas.',
+      customizations: [
+        'Šeši SKU nuo 10′6″ iki 12′6″ plius priedų rinkinių paketai',
+        'Viena dizaino sistema pritaikyta lentoms, irklams, siurbliams ir dėžėms',
+        'Bendri priedų rinkiniai atsargoms pagal SKU sumažinti',
+        'Pilni rinkiniai, supakuoti su pertvaromis atspausdintose mažmeninėse dėžėse',
+        'Brūkšninio kodo, etiketės ir vadovo versijos kiekvienai tiksliniai rinkai',
+        'Tiekimo sąlygos ir pakavimo sąranka pritaikytos kiekvienai rinkai',
+      ],
+      inspectionFocus: [
+        'BOM atitiktis kiekvienai SKU konfigūracijai',
+        'Grafikos ir prekės ženklinimo tikslumas visiems šešiems SKU',
+        'Brūkšninio kodo ir etikečių tikslumas kiekvienai rinkai',
+        'Priedų rinkinio pilnumas ir pakavimas su pertvaromis',
+        'Oro sandarumo patikrinimas visoje partijoje',
+      ],
+      confidentiality:
+        'Pagal susitarimą platintojo vardas ir klientų sąrašas neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Kelių SKU programa', 'Pilni mažmeniniai rinkiniai'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Startuolių SUP prekės ženklai',
+      region: 'Šiaurės Amerika',
+      productCategory: 'ODM all-around pripučiama SUP',
+      projectStage: 'Koncepcija → Bandomoji partija → Paleidimo užsakymas',
+      manufacturingScope: 'ODM plėtra, grafika, pakavimas, gamyba',
+      keyRequirements: 'Pirmoji partija su žemu MOQ, paleidimo datos suderinimas, įrankinė išsaugota prekės ženklui',
+      qualityFocus: 'Oro sandarumas, grafikos tikslumas, pakuotės patikrinimas',
+      navLabel: 'Startuolio prekės ženklo 0→1 paleidimas',
+      metaTitle: 'Startuolio SUP prekės ženklo paleidimas | Nuo koncepcijos iki pirmosios partijos — iSupfactory',
+      metaDescription:
+        'Kaip SUP startuolis nuėjo nuo koncepcijos iki išparduotos pirmosios partijos — ODM plėtra, 10 vnt. bandomoji partija, tada 200 vnt. prekės ženklo paleidimo užsakymas.',
+      kicker: 'Startuolio projektas',
+      h1: 'Nuo koncepcijos iki išparduoto 200 lentų paleidimo startuolio SUP prekės ženklui',
+      intro: [
+        'Du įkūrėjai turėjo auditoriją, bet neturėjo gamyklos ir norėjo parduoti savo SUP — ODM lenta, sukurta pagal jų specifikaciją, su paleidimo dydžio užsakymu, kuris jų nepaskandintų.',
+      ],
+      industry: 'Startuolių SUP prekės ženklai',
+      requirement: 'ODM plėtra su žemu MOQ: 10 vnt. bandomoji partija patikrinimui, tada 200 vnt. paleidimui.',
+      challenge:
+        'Jokios dizaino komandos, jokios importo patirties ir pirmasis užsakymas per mažas daugumai gamyklų — plius paleidimo data, susieta su šiaurės pusrutulio sezonu.',
+      solution:
+        'ODM plėtra pagal jų koncepciją įrodytoje platformoje, 10 vnt. bandomoji partija, apimanti pavyzdžius ir tiekimo patikrinimą, tada 200 vnt. prekės ženklo paleidimo užsakymas su įrankine, išsaugota prekės ženklui.',
+      product: 'Prekės ženklo ODM pripučiama SUP — individuali denio grafika, pakuotė ir mažmeninei prekybai paruoštos dėžės dydis.',
+      process: [
+        { title: 'Koncepcijos pokalbis', body: 'Tikslinis vartotojas, kainų taškas ir paleidimo data nustatė pagrindinę platformą.' },
+        { title: 'Bandomoji partija', body: '10 vnt. įrodė produktą ir pakuotę nuo pradžios iki galo.' },
+        { title: 'Paleidimo užsakymas', body: '200 vnt. pagaminta su patikrinta grafika ir dėžių specifikacija.' },
+        { title: 'Mastelio kelias', body: 'Įrankinė išsaugota prekės ženklui; pakartotiniai užsakymai geresnėmis kainomis.' },
+      ],
+      result:
+        'Pirmoji partija išparduota per kelias savaites nuo sezono pradžios; atsiliepimai iš bandomosios partijos išsprendė pakuotės problemą, kol didelis užsakymas nepateko į gamybą.',
+      outcome: 'Išparduota paleidimo partija, pakuotė sutvarkyta prieš mastelio didinimą, pakartotinių užsakymų kelias paruoštas.',
+      customizations: [
+        'ODM lenta sukurta pagal prekės ženklo koncepciją įrodytoje platformoje',
+        'Individuali denio grafika ir prekės ženklo pakuotė',
+        'Mažmeninei prekybai paruoštos dėžės dydis paleidimo užsakymui',
+        'Priedų rinkinys ir komplekto konfigūracija pritaikyti prie tikslinio vartotojo',
+        'Įrankinė ir grafika išsaugoti prekės ženklui',
+        'Gamybos planavimas, suderintas su paleidimo data',
+      ],
+      inspectionFocus: [
+        'Grafikos tikslumas pagal patvirtintus failus',
+        'Oro sandarumo patikrinimas bandomojoje partijoje ir paleidimo užsakyme',
+        'Pakuotės ir dėžių patikrinimas — įskaitant bandomosios partijos pataisymą',
+        'Priedų ir komplekto pilnumas',
+      ],
+      confidentiality:
+        'Pagal susitarimą prekės ženklo vardas ir paleidimo detalės neatskleidžiamos. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['ODM plėtra', 'Bandomoji partija su žemu MOQ', 'Sezono datų planavimas'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Nuomos flotilės operatoriai',
+      region: 'Šiaurės Amerika',
+      productCategory: 'Nuomos klasės all-around pripučiama SUP',
+      projectStage: 'Flotilės auditas → Vienoda gamyba → Sezoninis atnaujinimas',
+      manufacturingScope: 'Flotilės specifikacija, gamyba, atsarginių dalių rinkiniai, atnaujinimo programa',
+      keyRequirements: 'Vienoda lenta visose vietose, atsparumas nuomos krūviams',
+      qualityFocus: 'Sutvirtintos konstrukcijos patikrinimas, oro sandarumas, komplekto pilnumas',
+      navLabel: 'Kelių vietų nuomos flotilė',
+      metaTitle: 'Nuomos flotilės plėtra | 200 lentų, 3 vietos — iSupfactory',
+      metaDescription:
+        'Kaip kelių vietų nuomos operatorius pakeitė mišrias atsargas 200 vienodų lentų trijose vietose — flotilės kainodara, sezoninis atnaujinimas ir atsarginių dalių tiekimas.',
+      kicker: 'Nuomos projektas',
+      h1: 'Kaip 200 lentų nuomos flotilė suvienodinta trijose vietose flotilės operatoriui',
+      intro: [
+        'Nuomos operatoriui, valdančiam tris pakrantės vietas, vietoj mišrių atsargų reikėjo vienos vienodos flotilės — ta pati lenta kiekvienoje vietoje, kainuojanti pagal flotilės apimtį.',
+      ],
+      industry: 'Nuomos flotilės operatoriai',
+      requirement: '200 nuomos klasės lentų trijose vietose, su sezoniniu atnaujinimu ir lauke remontuojamomis dalimis.',
+      challenge:
+        'Senėjančios mišrios atsargos komplikavo remontą ir kainodarą; nuomos krūviai reikalauja sutvirtintos konstrukcijos, o ne sezono saugojimas padalytas tarp trijų vietų.',
+      solution:
+        'Viena nuomos klasės platforma visose vietose su sutvirtintais bortais ir UV atspariomis medžiagomis, flotilės lygio kainodara 200 lentų apimčiai ir atsarginių dalių rinkinys su remonto instrukcija kiekvienai vietai.',
+      product: 'Nuomos klasės pripučiama SUP — 11′ all-around platforma su sutvirtinta konstrukcija ir remonto rinkiniais.',
+      process: [
+        { title: 'Flotilės auditas', body: 'Vietų apimtys ir naudojimo diagramos nustatė paskirstymą tarp vietų.' },
+        { title: 'Vienoda specifikacija', body: 'Viena lenta visur — paprastesnis remontas, kainodara ir mokymai.' },
+        { title: 'Flotilės kainodara', body: 'Kiekio nuolaida visam bendram 200 lentų užsakymui.' },
+        { title: 'Dalys ir atnaujinimas', body: 'Atsarginių dalių rinkiniai kiekvienai vietai ir apibrėžtas sezoninis keitimo ciklas.' },
+      ],
+      result:
+        'Vienoda flotilė sumažino remonto sumaištį kiekvienoje vietoje, sujungtas užsakymas atrakino flotilės kainodarą, o 200 lentų programa tapo sezoninio atnaujinimo pagrindu.',
+      outcome: 'Vienodos operacijos, mažesnė vieneto savikaina, kartojamas sezoninis ciklas.',
+      customizations: [
+        'Viena nuomos klasės platforma visose trijose vietose',
+        'Sutvirtinti bortai ir UV atsparios medžiagos nuomos krūviams',
+        'Vietų paskirstymas ir flotilės numeracija pagal kiekvieną vietą',
+        'Atsarginių dalių rinkiniai su remonto instrukcija kiekvienai vietai',
+        'Apibrėžtas sezoninis keitimo ciklas',
+      ],
+      inspectionFocus: [
+        'Sutvirtintos konstrukcijos patikrinimas kiekvienai lentai',
+        'Pripūtimo ir oro sandarumo patikra kiekvienoje lentoje',
+        'Priedų ir remonto rinkinio pilnumas kiekvienai vietai',
+        'Flotilės numeracijos ir vietų žymėjimo tikslumas',
+        'Pakavimo patikros pristatymui į atskiras vietas',
+      ],
+      confidentiality:
+        'Pagal susitarimą operatoriaus vardas ir vietų adresai neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Kelių vietų flotilė', 'Nuomos klasės konstrukcija', 'Sezoninis atnaujinimas'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Lauko ir vandens sporto platintojai',
+      region: 'Europa',
+      productCategory: 'Touring pripučiama SUP',
+      projectStage: 'Produkto užduotis → Pavyzdžio patvirtinimas → Didelės apimties gamyba',
+      manufacturingScope: 'Platformos peržiūra, grafika, priedų konfigūracija, mažmeninės prekybos pakuotė ir gamyba',
+      keyRequirements: 'Touring charakteristikos, projekto grafika, pilnas mažmeninis rinkinys',
+      qualityFocus: 'Oro sandarumas, grafikos tikslumas, priedų pilnumas, dėžių žymėjimas',
+      navLabel: 'Touring SUP asortimentas',
+      metaTitle: 'Touring SUP asortimento kūrimas | Lauko sporto platintojas — iSupfactory',
+      metaDescription:
+        'Kaip iSupfactory palaikė touring SUP asortimentą Europos lauko sporto platintojui — platformos peržiūra, projekto grafika, priedų konfigūracija ir mažmeninės prekybos pakuotė.',
+      kicker: 'Touring projektas',
+      h1: 'Touring SUP asortimento kūrimas Europos lauko sporto platintojui',
+      intro: [
+        'Individualaus pripučiamos SUP projektas, apimantis platformos peržiūrą, projekto grafiką, priedų konfigūraciją, mažmeninę pakuotę ir kokybės planavimą — nuo pavyzdžio patvirtinimo iki siuntos paruošimo.',
+      ],
+      industry: 'Platintojai ir didmenininkai',
+      requirement: 'Touring SUP asortimentas su projekto grafika, priedų konfigūracija ir mažmenine pakuote, valdomas nuo pavyzdžio patvirtinimo iki siuntos.',
+      challenge:
+        'Touring irkluotojai tikisi stabilumo dideliu greičiu ir nuspėjamo slydimo, todėl platforma, matmenys ir tūris turėjo būti peržiūrėti prieš gamybą. Grafika turėjo derėti prie bortų, EVA ir vožtuvų vietų, o kiekvienas mažmeninis rinkinys turėjo atvykti pilnas visame asortimente.',
+      solution:
+        'Platformos ir matmenų peržiūra touring charakteristikoms, projekto grafika, suderinta su lentos elementais, priedų konfigūracija, apimanti irklą, leash ir maišą, mažmeninės pakuotės planavimas ir valdoma didelės apimties gamyba su apibrėžtais kokybės kontrolės taškais.',
+      product: 'Touring pripučiama SUP asortimentas — sportinė platforma su individualia grafika, pilnu priedų rinkiniu ir mažmeninei prekybai paruošta pakuote.',
+      process: [
+        { title: 'Platformos peržiūra', body: 'Touring matmenys, tūris ir bortų profilis pritaikyti prie tikslinio vartotojo ir rinkos.' },
+        { title: 'Specifikacija ir grafika', body: 'Paruošta techninė specifikacija, grafikos suderinimas ir kliento patvirtintas BOM.' },
+        { title: 'Pavyzdžio patvirtinimas', body: 'Konstrukcija, grafika ir rinkinys patvirtinti ant fizinės lentos.' },
+        { title: 'Gamyba ir inspekcija', body: 'Didelės apimties gamyba su kokybės kontrolės taškais, pakavimo patikrinimu ir siuntos patvirtinimu.' },
+      ],
+      result:
+        'Asortimentas nuėjo nuo pavyzdžio patvirtinimo iki siuntos paruošimo su valdoma produkto, grafikos, BOM ir pakavimo dokumentacija — patvirtintas pavyzdys tapo atskaitos tašku gamybai ir galutinei inspekcijai.',
+      outcome: 'Valdomas kelias nuo pavyzdžio iki gamybos; grafika ir pakavimas užfiksuoti prieš gamybą.',
+      customizations: [
+        'Touring platformos, matmenų ir tūrio konfigūracija',
+        'Projekto viršaus, apačios ir bortų grafika',
+        'EVA pagalvėlių išdėstymas ir spalvų konfigūracija',
+        'Pelekų sistema, bungee išdėstymas ir priedų rinkinys',
+        'Prekės ženklo maišas, naudotojo vadovo versija ir mažmeninė pakuotė',
+        'Dėžių žymėjimas ir brūkšninio kodo reikalavimai tiksliniai rinkai',
+      ],
+      inspectionFocus: [
+        'Pripūtimo ir oro sandarumo patikrinimas',
+        'Vožtuvo, bortų ir siūlių inspekcija',
+        'Grafikos tikslumas pagal patvirtintus failus',
+        'Priedų ir rinkinio pilnumas',
+        'Mažmeninės pakuotės, brūkšninio kodo ir dėžių žymėjimo patikrinimas',
+      ],
+      confidentiality:
+        'Pagal susitarimą platintojo vardas ir klientų sąrašas neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Touring SUP asortimentas', 'Individuali grafika', 'Mažmeninė pakuotė'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Lauko sporto mažmenininkai',
+      region: 'Šiaurės Amerika',
+      productCategory: 'Žūklės pripučiama SUP',
+      projectStage: 'Koncepcijos peržiūra → Pavyzdžio patvirtinimas → Programos gamyba',
+      manufacturingScope: 'Platformos konfigūracija, priedų išdėstymas, pakavimas ir gamyba',
+      keyRequirements: 'Žvejybos priedų integracija, stabili platforma, sutvarkytas rinkinys',
+      qualityFocus: 'Oro sandarumas, priedų tvirtinimas, grafikos tikslumas, rinkinio pilnumas',
+      navLabel: 'Žūklės SUP programa',
+      metaTitle: 'Žūklės SUP kūrimas | Priedų išdėstymas ir rinkinys — iSupfactory',
+      metaDescription:
+        'Kaip iSupfactory sukūrė žūklės SUP konfigūraciją lauko sporto mažmenininkui — priedų išdėstymas, sutvarkytas rinkinys ir mažmeninei prekybai paruoštas pakavimas vienoje valdomoje programoje.',
+      kicker: 'Žūklės projektas',
+      h1: 'Žūklės SUP kūrimas lauko sporto mažmenininkui — priedų išdėstymas ir rinkinio konfigūracija',
+      intro: [
+        'Žūklės pobūdžio SUP projektas: stabili platforma, sukonfigūruota su žvejybos priedų zonomis, sutvarkytas rinkinys ir mažmeninei prekybai paruoštas pakavimas — nuo koncepcijos peržiūros iki programos gamybos.',
+      ],
+      industry: 'Mažmeninės prekybos ir lauko prekės ženklai',
+      requirement: 'Žūklės SUP konfigūracija su priedų tvirtinimu, sutvarkytu rinkiniu ir mažmenine pakuote, nuo koncepcijos peržiūros iki programos gamybos.',
+      challenge:
+        'Žūklės lentoms reikia priedų tvirtinimo — meškerių laikiklių, D žiedų ir talpų zonų — nekenkiant stabilumui. Rinkinys turėjo likti sutvarkytas ant lentos, o pakuotė turėjo aiškiai pristatyti kategoriją mažmeninėje prekyboje.',
+      solution:
+        'Plati, stabili platforma su apibrėžtomis priedų zonomis, D žiedų ir bungee išdėstymas žvejybos įrangai, sutvarkytas rinkinys su remonto rinkiniu ir mažmeninė pakuotė, sukurta vienoje valdomoje programoje.',
+      product: 'Žūklės pripučiama SUP — stabili platforma su žvejybos priedų zonomis, sutvarkytu rinkiniu ir mažmeninei prekybai paruošta pakuote.',
+      process: [
+        { title: 'Koncepcijos peržiūra', body: 'Tikslinis naudojimas, vežama įranga ir rinkinio struktūra nustatė konfigūraciją.' },
+        { title: 'Priedų išdėstymas', body: 'D žiedai, bungee ir saugojimo zonos išdėstyti ant denio.' },
+        { title: 'Pavyzdžio patvirtinimas', body: 'Stabilumas ir priedų tvirtinimas patikrinti ant fizinės lentos.' },
+        { title: 'Programos gamyba', body: 'Apibrėžti kokybės kontrolės taškai, rinkinio patikrinimas ir siuntos patvirtinimas.' },
+      ],
+      result:
+        'Konfigūracija patvirtinta patvirtintame pavyzdyje — priedų tvirtinimas, rinkinio struktūra ir pakuotė visi suderinti prieš gamybą — o programa išsiųsta su patikrintais rinkiniais.',
+      outcome: 'Priedų išdėstymas ir rinkinys užfiksuoti pavyzdžio etape; išsiųsti patikrinti rinkiniai.',
+      customizations: [
+        'Stabili plati platforma su žvejybos priedų zonomis',
+        'Meškerių laikiklių, D žiedų ir bungee išdėstymas',
+        'Denio išdėstymas talpoms ir žvejybos reikmenims',
+        'Irklų, peleko ir leash parinkimas žūklei',
+        'Sutvarkytas priedų rinkinys ir remonto rinkinys',
+        'Mažmeninė pakuotė žūklės SUP kategorijai',
+        'Brūkšninis kodas ir dėžių žymėjimas tiksliniai rinkai',
+      ],
+      inspectionFocus: [
+        'Priedų tvirtinimo ir D žiedų išdėstymo patikrinimas',
+        'Pripūtimo ir oro sandarumo patikrinimas',
+        'Grafikos ir denio išdėstymo tikslumas',
+        'Rinkinio pilnumas ir priedų konfigūracija',
+        'Mažmeninės pakuotės ir dėžių žymėjimo patikrinimas',
+      ],
+      confidentiality:
+        'Pagal susitarimą mažmenininko vardas ir kanalų detalės neatskleidžiamos. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Žūklės konfigūracija', 'Priedų išdėstymas', 'Rinkinio tvarkymas'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Vandens sporto mokyklos ir programos',
+      region: 'Europa',
+      productCategory: 'Jogos pripučiama SUP',
+      projectStage: 'Programos peržiūra → Pavyzdžio patvirtinimas → Flotilės pristatymas',
+      manufacturingScope: 'Stabilios platformos konfigūracija, denio danga, gamyba ir programos pakavimas',
+      keyRequirements: 'Stabilumas grupinėms pratyboms, pilna EVA denio danga, pastovi flotilė',
+      qualityFocus: 'Denio danga, oro sandarumas, grafikos tikslumas, rinkinio pilnumas',
+      navLabel: 'Jogos SUP programa',
+      metaTitle: 'Jogos SUP kūrimas | Mokymo programa — iSupfactory',
+      metaDescription:
+        'Kaip iSupfactory sukūrė stabilią jogos SUP konfigūraciją vandens sporto mokymo programai — pilna denio danga ir pastovi programos flotilė.',
+      kicker: 'Jogos projektas',
+      h1: 'Stabilios jogos SUP konfigūracijos kūrimas vandens sporto mokymo programai',
+      intro: [
+        'Jogos SUP konfigūracija mokymo programai: plati, didelio tūrio platforma su pilna EVA denio danga, pagaminta kaip pastovi flotilė grupinėms pratyboms.',
+      ],
+      industry: 'Švietimas ir jaunimo programos',
+      requirement: 'Stabili jogos SUP konfigūracija su pilna denio danga grupinėms pratyboms, programos kiekiais.',
+      challenge:
+        'Jogos pratybos reikalauja plačios, didelio tūrio platformos, kuri vandenyje išlieka uoliai stabili. Grupėms reikia pastovių lentų, o instruktoriams — aiškių gairių ir valdomo saugojimo tarp sesijų.',
+      solution:
+        'Plati, didelio tūrio platforma su pilna EVA denio danga, pastovi flotilės konfigūracija visoje programoje ir instruktorių gairės bei programos etiketės įtrauktos.',
+      product: 'Jogos pripučiama SUP — stabili platforma su pilna denio pagalvėlių danga ir pastovia programos flotile.',
+      process: [
+        { title: 'Programos peržiūra', body: 'Pratybų stilius, grupės dydis ir saugojimas nustatė konfigūraciją.' },
+        { title: 'Konfigūracija', body: 'Platforma, denio danga ir apdaila nustatytos visai flotilei.' },
+        { title: 'Pavyzdžio patvirtinimas', body: 'Stabilumas ir denio danga patikrinti ant fizinės lentos.' },
+        { title: 'Flotilės pristatymas', body: 'Programos kiekiai pagaminti su rinkinio ir pakavimo patikrinimu.' },
+      ],
+      result:
+        'Flotilė išsiųsta kaip viena pastovi konfigūracija — kiekviena lenta atitinka patvirtintą pavyzdį pagal stabilumą, denio dangą ir apdailą — su instruktoriams įtrauktomis gairėmis.',
+      outcome: 'Pastovi flotilė, atitinkanti patvirtintą pavyzdį; programos pakavimas patikrintas.',
+      customizations: [
+        'Plati, didelio tūrio platforma stovėjimo stabilumui',
+        'Pilna EVA denio danga visame naudojamoje srityje',
+        'Denio išdėstymas ir diržų išdėstymas pratyboms',
+        'Pastovi spalva ir apdaila visoje flotilėje',
+        'Instruktorių gairės ir programos etiketės',
+        'Saugojimo ir programos pakavimo konfigūracija',
+      ],
+      inspectionFocus: [
+        'Denio dangos ir EVA sukibimo inspekcija',
+        'Pripūtimo ir oro sandarumo patikrinimas',
+        'Stabilumo patikrinimas ant patvirtinto pavyzdžio',
+        'Grafikos ir apdailos pastovumas visoje partijoje',
+        'Rinkinio pilnumas ir programos pakavimo patikros',
+      ],
+      confidentiality:
+        'Pagal susitarimą programos vardas ir vieta neatskleidžiami. Šis projektas pateikiamas anonimiškai komercinio konfidencialumo apsaugai.',
+      tags: ['Jogos konfigūracija', 'Pilna denio danga', 'Programos flotilė'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -20844,6 +21503,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'Projek pembuatan SUP sebenar: bagaimana resort, jenama, kelab dan sekolah mengubah keperluan produk menjadi papan dayung siap bersama iSupfactory.',
     h1: 'Projek — Bagaimana Kami Membangunkan Produk SUP Bersama Pelanggan',
+  },
+  lt: {
+    metaTitle: 'SUP plėtros projektai ir atvejų studijos | iSupfactory',
+    metaDescription:
+      'Tikri SUP gamybos projektai: kaip kurortai, prekės ženklai, klubai ir mokyklos kartu su iSupfactory pavertė produktų reikalavimus baigtomis irklo lentomis.',
+    h1: 'Projektai — kaip kuriame SUP produktus su klientais',
   },
 }
 

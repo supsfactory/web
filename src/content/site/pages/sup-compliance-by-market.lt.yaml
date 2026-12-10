@@ -1,0 +1,100 @@
+meta:
+  title: 'SUP atitiktis pagal rinką — CE, REACH, RoHS, BSCI, ISO 9001 reikalavimai | iSupfactory'
+  description: 'Atitikties vadovas pripučiamoms SUP lentoms pagal rinkas: CE (ES), CPSIA (JAV), AS/NZS (AU), ISO 9001, BSCI, REACH ir RoHS — apimtis ir dokumentai kiekvienai rinkai.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Atitikties vadovas'
+  title: 'SUP atitiktis pagal rinką'
+  subtitle: 'Kiekviena tikslinė rinka turi atskirus sertifikavimo, ženklinimo ir dokumentacijos reikalavimus. Šis vadovas susieja atitikties kraštovaizdį pripučiamoms SUP lentoms didžiosiose rinkose — ES, Šiaurės Amerika, Australija ir kitur — kad galėtumėte nurodyti tinkamą apimtį kainos pasiūlymo metu, o ne po gamybos.'
+
+answer:
+  label: 'Greitas atsakymas'
+  text: 'ES: CE ženklinimas yra privalomas lentoms, parduodamoms Europos ekonominėje erdvėje — mes sertifikuojame modelius, skirtus ES rinkoms, apimtis patvirtinama pagal projektą. JAV: taikomi CPSIA ir valstijų lygio VOC reglamentai. Australijai: AS/NZS 1586 atitiktis. Visos rinkos: ISO 9001 (gamykla), BSCI (socialinis auditas), REACH ir RoHS (medžiagos) yra standartiniai visoje mūsų gamyboje nepriklausomai nuo krypties. Atitikties apimtis ir kaštai išdėstyti jūsų kainos pasiūlyme — jokių staigmenų po gamybos.'
+  verified: '2026 m. rugsėjis'
+
+market_cards:
+  tagline: Reikalavimai pagal regionus
+  title: 'Atitikties reikalavimai pagal tikslinę rinką'
+  subtitle: 'Sertifikavimo apimtis patvirtinama pagal projektą galimybių peržiūros metu. Toliau pateikiami tipiniai reikalavimai pagal rinkas.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Europos Sąjunga'
+      desc: 'CE ženklinimas privalomas. REACH (cheminis saugumas), RoHS (ribojamosios medžiagos), ISO 9001 gamyklos sertifikavimas. Produktų specifiniai bandymai pagal ASPR ar poilsio laivų direktyvą, kaip taikoma. Ženklinimas paskirties šalies oficialiąja kalba. BSCI socialinis auditas prieinamas.'
+    - icon: US
+      icon_bg: green
+      title: 'Jungtinės Valstijos'
+      desc: 'CPSIA atitiktis (vartotojų produktų sauga). Kalifornijos Prop 65 ir valstijų lygio VOC reglamentai PVC ir klijų išmetimams. Nėra federalinio CE atitikmens. ASTM bandymai prieinami pareikalavus. FTC ženklinimo reikalavimai kilmės šaliai ir medžiagų sudėčiai.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Australija ir Naujoji Zelandija'
+      desc: 'AS/NZS 1586 pripučiamiems vandens transporto priemonėms. Australijos vartotojų teisės garantijos. Importo dokumentacija ir atitikties vertinimas pagal Australijos pasienio pajėgų reikalavimus. REACH atitikmens cheminio saugumo dokumentacija. BSCI socialinis auditas prieinamas.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Pasaulinė / daugiarinkė'
+      desc: 'ISO 9001:2015 gamyklos sertifikavimas (audituojamas kasmet). BSCI socialinio atitikimo auditas. REACH ir RoHS medžiagų atitiktis visoje gamyboje nepriklausomai nuo krypties. Partijų lygio atsekamumas ir bandymų ataskaitos prieinamos bet kuriai rinkai. Individuali sertifikavimo apimtis patvirtinama pagal projektą.'
+
+certifications_detail:
+  heading: 'Mūsų sertifikavimo apimtis'
+  body: |
+    Toliau nurodyti sertifikatai yra turimi arba prieinami visoje mūsų gamyboje. Konkreti jūsų projekto sertifikavimo apimtis patvirtinama galimybių peržiūros metu ir išdėstoma jūsų kainos pasiūlyme.
+
+    - **ISO 9001:2015** — Gamyklos kokybės vadybos sistema, kasmet audituojama akredituotos trečiosios šalies. Apima visą gamybos procesą nuo gaunamų medžiagų inspekcijos iki galutinio pakavimo.
+    - **CE ženklinimas** — Taikomas modeliams, skirtiems ES rinkoms. Bandymai ir dokumentacija pagal taikytiną ES direktyvą. Apimtis patvirtinama pagal projektą — ne visiems modeliams reikia tos pačios CE apimties.
+    - **BSCI** — Verslo socialinio atitikimo iniciatyvos auditas. Apima darbo teises, darbo vietų saugą, aplinkosaugos atitiktį ir verslo etiką. Prieinamas visoms rinkoms.
+    - **REACH** — ES cheminio saugumo reglamentas. Visos PVC, klijų ir dangų medžiagos atitinka REACH. Medžiagų dokumentacija ir bandymų ataskaitos prieinamos pagal partiją.
+    - **RoHS** — Pavojingų medžiagų ribojimo direktyva. Visi elektroniniai priedai (siurliai su varikliais, LED priedai) atitinka RoHS. Lentų medžiagos natūraliai atitinka.
+
+compliance_process:
+  tagline: Kaip atitiktis veikia jūsų užsakyme
+  title: 'Atitiktis įvedimo eigoje'
+  subtitle: 'Atitiktis nėra priedas — ji integruota į kiekvieną įvedimo proceso vartus.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: '1 vartai: apimties patvirtinimas'
+      desc: 'Užklausos metu jūs nurodote tikslines rinkas. Mes patvirtiname, kurie sertifikatai, bandymai ir dokumentacija taikomi jūsų konkrečiam produktui ir krypčiai. Atitikties apimtis ir susiję kaštai išdėstyti kainos pasiūlyme.'
+    - icon: 2
+      icon_bg: green
+      title: '3 vartai: pavyzdžių sertifikavimas'
+      desc: 'Pavyzdžiai gaminami pagal patvirtintą atitikties apimtį. Jei reikalingi trečiosios šalies laboratorijos bandymai (CE, CPSIA, AS/NZS), mes koordinuojame bandymus per akredituotas laboratorijas. Bandymų ataskaitos pristatomos su pavyzdžiu.'
+    - icon: 3
+      icon_bg: purple
+      title: '7 vartai: dokumentacijos paketas'
+      desc: 'Kiekvienas gamybos užsakymas siunčiamas su atitikties dokumentacijos paketu: atitikties sertifikatai, bandymų ataskaitos, partijų atsekamumo įrašai, medžiagų saugos duomenys ir ženklinimo atitiktis. Dokumentacija yra rinkai specifinė.'
+
+faqs:
+  tagline: DUK
+  title: 'SUP atitiktis — dažnai užduodami klausimai'
+  items:
+    - q: 'Ar visoms SUP lentoms reikia CE ženklinimo?'
+      a: 'CE ženklinimas reikalingas tik lentoms, parduodamoms Europos ekonominėje erdvėje. Mes sertifikuojame modelius, skirtus ES rinkoms, su apimtimi, patvirtinta pagal projektą. Lentos, siunčiamos į ne ES rinkas, neturi CE ženklinimo, nebent konkrečiai to paprašote.'
+    - q: 'Ar jūsų medžiagos atitinka REACH ir RoHS?'
+      a: 'Taip. Visos PVC, klijų ir dangų medžiagos atitinka REACH. Visi elektroniniai priedai (siurliai su varikliais, LED priedai) atitinka RoHS. Lentų konstrukcijos medžiagos natūraliai atitinka RoHS. Medžiagų dokumentacija ir bandymų ataskaitos prieinamos pagal partiją pareikalavus.'
+    - q: 'Ar galite tvarkyti sertifikavimą rinkai, kurios čia nėra?'
+      a: 'Taip. Mes siuntėme į 50+ šalių ir galime koordinuoti sertifikavimą bei dokumentaciją daugumai rinkų. Pasakykite mums savo paskirties šalį užklausos metu, ir mes patvirtinsime konkrečią atitikties apimtį bei papildomus bandymus ar dokumentaciją.'
+    - q: 'Kaip tvarkomi atitikties kaštai?'
+      a: 'Atitikties apimtis ir susiję kaštai (trečiosios šalies laboratorijos bandymai, sertifikavimo mokesčiai) išdėstyti jūsų kainos pasiūlyme galimybių peržiūros metu. Jokių atitikties mokesčių po gamybos. Standartiniai sertifikatai (ISO 9001, BSCI) yra gamyklos lygio ir neprideda kaštų vienetui.'
+
+cta:
+  title: 'Nurodykite savo atitikties reikalavimus'
+  subtitle: 'Pasakykite mums savo tikslines rinkas, ir mes patvirtinsime sertifikavimo apimtį, bandymų reikalavimus ir dokumentacijos paketą — išdėstytą jūsų kainos pasiūlyme.'
+  actions:
+    - variant: primary
+      text: Pradėti savo projekto užduotį
+      href: /contact#project-brief
+    - text: Patikrinkite sertifikatus ir kokybės sistemą
+      href: /proof-center
+    - text: OEM įvedimo procesas
+      href: /oem-onboarding-guide

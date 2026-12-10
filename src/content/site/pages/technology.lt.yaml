@@ -1,0 +1,45 @@
+meta:
+  title: 'Technologijos — Drop Stitch ir jūrinis PVC | {SITE}'
+  description: 'Vatrad technologijos: drop stitch konstrukcija, jūrinis PVC, dvigubo sluoksnio korpusai ir aukštas slėgis. Inovacijos iš profesionalaus pripučiamų SUP gamintojo.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Technologijos
+  title: Sukurta našumui
+  subtitle: Kiekviena Vatrad pripučiama SUP yra sukonstruota su drop-stitch konstrukcija ir jūrinės klasės PVC — tikslios medžiagos ir gamybos metodai, išbandyti reiklioms jūrinėms aplinkoms.
+
+sections:
+  - title: Drop-stitch branduolys
+    description: Tūkstančiai vidinių poliesterio siūlų jungia viršutinį ir apatinį sluoksnius, sukurdami standžią struktūrą esant 12–15 PSI. Tai ta pati technologija, naudojama profesionaliose irklavimo lentose ir pripučiamose lenktyninėse SUP.
+    imageAlt: DS branduolio diagrama
+  - title: Jūrinės klasės PVC
+    description: Daugiasluoksnis laminuotas PVC audinys, skirtas jūrinėms aplinkoms. Kiekvienas sluoksnis yra lydytai suvirintas, o ne klijuotas, pašalinant atsisluoksniavimo riziką. Išbandytas atsparumui UV, jūros vandens korozijai ir dilimui.
+    imageAlt: PVC sluoksnis
+  - title: Karinės klasės PVC
+    description: Naudojamas visuose SUP modeliuose, aukščiausios kokybės PVC suteikia puikų UV ir cheminį atsparumą. Išlaiko lankstumą ekstremaliose temperatūrose ir priešinasi degradacijai.
+    imageAlt: PVC
+  - title: Oro denies
+    description: Aukšto slėgio pripučiama drop-stitch konstrukcija, suteikianti išskirtinį standumą stovėjimui, žvejybai ir jogai. Sumažina paruošimo laiką, bendrą svorį ir saugojimo tūrį.
+    imageAlt: Oro denies
+
+related:
+  title: Susiję
+  links:
+    - text: R&D centras
+      url: /randdcenter
+    - text: Kokybės bandymai
+      url: /quality
+    - text: Saugos standartai
+      url: /quality
+    - text: Garantija
+      url: /warranty
+    - text: Turizmas ir poilsis
+      url: /tourism-recreation
+    - text: Vadovai
+      url: /knowledge
+    - text: Produktai
+      url: /products

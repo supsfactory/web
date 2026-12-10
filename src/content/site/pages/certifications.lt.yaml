@@ -1,0 +1,513 @@
+meta:
+  title: 'Individualių SUP kokybės kontrolė: 7 etapų inspekcija | iSupfactory'
+  description: 'Kaip kontroliuojamas kiekvienas individualus SUP užsakymas: 7 inspekcijos vartai nuo gamybos planavimo iki siuntos paleidimo, su atsisiunčiamomis dvikalbėmis ataskaitomis.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Individualių projektų kokybės kontrolė
+  title: 'Individualių pripučiamų SUP projektų kokybės kontrolė'
+  subtitle: 'Kokybė tikrinama pagal kiekvieno projekto patvirtintą pavyzdį, techninę specifikaciją, grafiką, medžiagų sąrašą ir pakavimo reikalavimus — ne pagal bendrą teiginį. Nuo įeinančių medžiagų iki siuntos paleidimo mūsų inspekcijos procesas struktūruotas patikrinti produkto atitiktį nustatytuose gamybos etapuose. Veikia pagal QINGDAO VATRAD GROUP — 12 500 m² pripučiamų SUP gamyklą už Vatrad.'
+stats:
+  - value: 100 %
+    label: Vnt. išbandyti dėl slėgio
+  - value: '7'
+    label: kontroliuojami inspekcijos vartai
+  - value: 18,0 PSI
+    label: 24 valandų slėgio laikymas
+  - value: ISO 9001
+    label: Sertifikuota kokybė
+quality_basis:
+  tagline: Kokybės bazė
+  title: 'Kas apibrėžia produkto priėmimą'
+  subtitle: 'Galutiniai priėmimo kriterijai nustatomi prieš gamybos paleidimą. Šie kontroliuojami projekto dokumentai apibrėžia, kas gaminama, kaip tikrinamos esminės detalės ir ką būtina patikrinti prieš siuntimą — patvirtinami su pirkėju ir užfiksuojami kokybės inspekcijos plane (QIP). Bet kokia keitimo užklausa eina per dokumentuotą pakeitimų valdymą, niekada ne tyliai per liniją.'
+  items:
+    - title: 'Patvirtintas pavyzdys'
+      description: 'Fizinė atskaitos lenta, patvirtinta pirkėjo. Kiekviena baigta lenta lyginama su ja pagal matmenis, profilį, standumą ir apdailą.'
+      icon: tabler:medal
+    - title: 'Techninė specifikacija'
+      description: 'Medžiagos, konstrukcija ir matmenų brėžiniai, pririšti prie revizijos numerio. FAI patikrina pirmąjį gaminį pagal būtent šią reviziją.'
+      icon: tabler:file-check
+    - title: 'Patvirtinta grafika'
+      description: 'Grafika, spaudos spalvos ir išdėstymas patvirtinami ir versijomis užfiksuojami prieš kirpimą, kad kiekvienas denis būtų siunčiamas prekės ženklo patvirtinta išvaizda.'
+      icon: tabler:palette
+    - title: 'Kliento patvirtintas BOM'
+      description: 'Medžiagų sąrašas — lenta, irklas, siurblys, saugos virvė, maišas, instrukcija — patvirtintas pirkėjo. PSI tikrina 100 % komplekto pilnumo pagal šį BOM.'
+      icon: tabler:list-checks
+    - title: 'Pakavimo ir žymėjimo reikalavimai'
+      description: 'Dėžių konstrukcija, žymėjimas, brūkšniniai kodai, etikečių turinys ir siuntimo ženklai užfiksuoti raštu. Brūkšninių kodų skaitomumas ir žymėjimo tikslumas tikrinami PSI metu.'
+      icon: tabler:package
+tests:
+  - title: Slėgio bandymai
+    description: Pripučiamos kameros veikiamos slėgių, viršijančių rekomenduojamas eksploatacijos ribas, ilgą laiką. Tai patikrina medžiagos ir siūlių sandarumą ir struktūrinį vientisumą, užtikrindama, kad produktas atlaikys numatytą naudojimą ir galimą perpūtimą be gedimų ar nuotėkių.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Pripučiama SUP kamera slėgio bandyme sandarumui patikrinti
+  - title: Smūgių bandymai
+    description: Produktai veikiami kontroliuojamų smūgių iš įvairių svorių ir kampų. Tai įvertina medžiagos atsparumą pradūrimams, plyšimams ir pažeidimams nuo susidūrimų su vandens kliūtimis, demonstruodama patvarumą ir ilgaamžiškumą.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Smūgių bandymų stendas vertina pripučiamos valties medžiagos atsparumą pradūrimui
+  - title: UV atsparumo bandymai
+    description: Medžiagų pavyzdžiai veikiami pagreitinta UV spinduliuote, siekiant patikrinti, ar jie nengels, netrūkinės ir nepraras stiprumo laikui bėgant. Kiekviena PVC partija prieš naudojimą gamyboje tikrinama dėl saulės sukeliamos degradacijos.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: PVC medžiagų pavyzdžiai pagreitintoje UV spinduliuotėje atsparumo bandyme
+  - title: Dilimo atsparumo bandymai
+    description: Medžiagų pavyzdžiai trinami į abrazyvinius paviršius nustatytą ciklų skaičių kontroliuojamu slėgiu. Tai matuoja medžiagos gebėjimą atlaikyti nusidėvėjimą nuo pakartotinio naudojimo, kontakto su smėliu, akmenimis ar kitais paviršiais, užtikrindama ilgalaikį patvarumą.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Dilimo bandymų mašina trina PVC audinio pavyzdį, matuodama nusidėvėjimo atsparumą
+  - title: Žemos temperatūros našumo bandymai
+    description: Produktai bandomi šaltoje aplinkoje, siekiant įvertinti funkcionalumą ir patvarumą įvairiomis temperatūros sąlygomis, užkertant kelią standumui ar trūkinėjimui šaltame vandenyje. Būtina valtims, skirtoms žiemos ar aukštų platumų naudojimui.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Pripučiamas produktas šaltame kambaryje žemos temperatūros našumo bandymui
+  - title: Plūdumo ir apkrovos talpos bandymai
+    description: Produktai bandomi su įvairiais svoriais, siekiant nustatyti maksimalią laikomąją talpą ir užtikrinti, kad jie saugiai išlaikys naudotojus ir įrangą. Kiekvieno modelio deklaruota talpa patikrinama prieš paleidimą.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Plūdumo ir apkrovos talpos bandymas su svoriais ant pripučiamo vandens transporto įrenginio
+  - title: Manevringumo bandymai
+    description: Produktai bandomi dėl reakcijos į irklavimo ar variklio įvedimus, vertinant posūkio spindulį ir valdymo lengvumą. Bandymai vandenyje patvirtina, kad realus valdymas atitinka dizaino specifikacijas.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: Manevringumo bandymai vandenyje su pripučiamomis SUP ir valčių korpusais
+  - title: Vandens nepralaidumo bandymai
+    description: Visiškai surinkti produktai panardinami arba veikiami vandens purslų, siekiant patikrinti nuotėkius pro siūles, vožtuvus ar medžiagas. Kiekviena valtis prieš siuntimą praeina privalomą vandens nepralaidumo patikrą.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Panardinimo vandens nepralaidumo bandymas tikrina siūles ir vožtuvus dėl nuotėkių
+qc_flow:
+  tagline: 7 etapų inspekcijos eiga
+  title: 'Septyni kontroliuojami kokybės vartai nuo pradžios iki galo'
+  subtitle: 'Kiekvienas žemiau esantis vartas apibrėžtas projekto kokybės inspekcijos plane su inspekcijos objektu, metodu, priėmimo kriterijais ir įrašo išvestimi. Dvikalbės ataskaitų rinkiniai yra realūs kontroliuojami įrašai — atverkite bet kurį, kad pamatytumėte tikrąją struktūrą.'
+  obj_label: Inspekcijos objektas
+  method_label: Inspekcijos metodas
+  criteria_label: Priėmimo kriterijai
+  record_label: Įrašo išvestis
+  stages:
+    - stage: ETAPAS 01
+      title: 'Projekto kokybės planavimas (PPM)'
+      summary: 'Gamybos išvakarėse vykstantis susirinkimas užfiksuoja apimtį, bazes ir inspekcijos planą prieš linijos paleidimą.'
+      checks:
+        - 'Produkto pavadinimas, vidinis kodas, kliento SKU, užsakymo numeris ir partijos apibrėžtis registruojami.'
+        - 'Lentos tipas, drop-stitch branduolys, medžiagos, briaunos juostos, EVA, vožtuvai ir peleko sistema nurodomi.'
+        - 'Grafikos failo pavadinimas, versija, spalvos, logotipo pozicija ir spaudos plotas užfiksuojami ir patvirtinami.'
+        - 'BOM — kiekvienas komplekto elementas su kiekiu, spalva, dalies numeriu ir keitimo taisyklėmis — patvirtinamas kliento.'
+        - 'Pakavimas, žymėjimas, brūkšniniai kodai, instrukcijų kalba ir trečiųjų šalių inspekcijos sutartys užfiksuojamos raštu.'
+      object: 'Projekto apimtis pagal kliento reikalavimus — medžiagos, matmenys, grafika, pakavimas, tikslinė rinka ir taikytini standartai.'
+      method: 'Gamybos išvakarėse vykstantis susirinkimas su pardavimų, inžinerijos ir KC atstovais; aukso pavyzdžio patvirtinimas; užsakymui išduodamas kokybės inspekcijos planas (QIP).'
+      criteria: 'Visos penkios bazės patvirtintos ir užfiksuotos prieš serijinės gamybos pradžią. Neišspręsti punktai blokuoja gamybos paleidimą.'
+      record: 'QIP ir PIM protokolas, patvirtinto pavyzdžio įrašai.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Gamybos išvakarėse vykstantis susirinkimas peržiūri aukso pavyzdį ir OEM SUP užsakymo kokybės inspekcijos planą
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Atsisiųsti QIP (PDF)'
+    - stage: ETAPAS 02
+      title: 'Įeinančių medžiagų inspekcija (IQC)'
+      summary: 'Žaliavos tikrinamos pagal patvirtintą tiekėjo specifikaciją prieš patekdamos į gamybą.'
+      checks:
+        - 'Drop-stitch audinys, PVC ritiniai, briaunų medžiaga ir EVA denio pagalvėlės tikrinamos su patvirtintu pavyzdžiu — spalva, storis, svoris ir paviršiaus defektai.'
+        - 'Vožtuvai, peleko dėžės, D žiedai, rankenos ir furnitūra tikrinami dėl tipo, dydžio, apdailos, rūdžių ir teisingos funkcijos.'
+        - 'Siurbliai, irklai, saugos virvės, maišai ir remonto rinkiniai tikrinami dėl modelio, spalvos ir projekto konfigūracijos.'
+        - 'Tiekėjų sertifikatai (COA), medžiagų deklaracijos ir REACH/RoHS atitikties dokumentai peržiūrimi kiekvienai partijai.'
+        - 'Netinkamos partijos izoliuojamos ir grąžinamos, kol jokia medžiaga nepasiekia linijos.'
+      object: 'Drop-stitch audinys, PVC ritiniai, vožtuvai, pelekai, priedai ir pakavimo medžiagos pagal patvirtintą specifikaciją ir tiekėjų bandymų sertifikatus.'
+      method: 'Vizualiniai, matmenų ir svorio patikros; partijų mėginių ėmimas pagal AQL; medžiagų sertifikatų peržiūra; patvirtintų tiekėjų sąrašo laikymasis.'
+      criteria: 'Atitinka patvirtintą specifikaciją ir sertifikatus. Netinkamos partijos izoliuojamos ir atmetamos prieš paleidimą į liniją.'
+      record: 'IQC bandymų ataskaitos su partijų nuorodomis ir sprendimais.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Įeinančių medžiagų inspekcija — PVC audinys ir SUP komponentai gamykloje
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IQC ataskaitas (PDF)'
+    - stage: ETAPAS 03
+      title: 'Gamybos metu atliekama kontrolė ir pirmasis gaminys (IPQC / FAI)'
+      summary: 'Konstrukcijos metodai ir kontrolės taškai parenkami pagal patvirtintą lentų platformą ir projekto konfigūraciją. Pirmasis gaminys tikrinamas pagal užfiksuotas bazes; kiekviena pamaina linijoje atlieka apžvalgines patikras.'
+      checks:
+        - 'Pirmasis gaminys patvirtinamas pagal patvirtintą pavyzdį, techninį brėžinį, BOM, grafikos ir pakavimo failus prieš serijinės gamybos pradžią.'
+        - 'Matuojami lentos matmenys, kontūras ir simetrija; patvirtinama rašalo ir logotipo kryptis, pozicija, spalvos ir revizija.'
+        - 'Siūlės ir briaunų tęstinumas tikrinami dėl tarpų, atsiskyrimo, raukšlių, taršos ar nepakankamo suderinimo linijoje.'
+        - 'Vožtuvų, D žiedų, rankenų ir peleko dėžių montavimas tikrinamas dėl pozicijos, kiekio ir tinkamumo pagal kliento patvirtintą BOM.'
+        - 'FAI patvirtinimas versijomis užfiksuoja grafiką, matmenis ir BOM; nukrypimai nukreipiami į perdirbimo sprendimų eigą — niekada į pataisymą vietoje.'
+      object: 'Pirmasis gaminys ir gamybos metu surinkti mazgai — siūlės, briaunos, peleko dėžė, vožtuvo bazė, grafikos pozicija, furnitūros sukimo momentas.'
+      method: 'Pirmojo gaminio inspekcija pirmajame vienete; apžvalginės patikros kiekvienoje pamainoje; suvirinimo stiprumas ir siūlių suderinimas tikrinami tiesiogiai linijoje.'
+      criteria: 'FAI patvirtinimas versijomis užfiksuoja grafiką, matmenis ir BOM. Nukrypimai nukreipiami į perdirbimo sprendimų eigą — niekada į pataisymą vietoje.'
+      record: 'FAI įrašas, pamainų apžvalgos žurnalai, perdirbimo ir sprendimų pastabos.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Gamybos metu atliekama inspekcija ir pirmojo gaminio patikra SUP gamybos metu
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IPQC ataskaitas (PDF)'
+    - stage: ETAPAS 04
+      title: 'Pūtimo ir oro sandarumo bandymai'
+      summary: 'Kiekviena baigta lenta prieš pakavimą atlieka pūtimo ir oro sandarumo patikrą — 100 % vienetų, o ne pavyzdys.'
+      checks:
+        - 'Lentos paviršius, briaunos ir vožtuvo zona tikrinami dėl adatos skylių, įtrūkimų, nenormalių įlinkių ar atsiskyrimo prieš pūtimą.'
+        - 'Kameros pripučiamos su kalibruotu skaitmeniniu slėgio matuokliu iki projekto bandymo slėgio ir užregistruojamas pradinis rodmuo.'
+        - 'Vožtuvo šerdis, vožtuvo bazė ir briaunų siūlės tikrinamos visu perimetru — nosis, uodega ir lenkti plotai.'
+        - '24 valandų slėgio laikymas su nuolatiniu registravimu; automatinis atmetimas virš leistino slėgio kritimo.'
+        - 'Nepraeinusios bandymo lentos izoliuojamos, perdirbamos pagal nurodymus ir visiškai iš naujo bandomos — ne tik vėl patikrinamos taisymo vietoje.'
+      object: '100 % pripučiamų kamer — visos siūlės nuotėkio aptikimas, vožtuvų vientisumas ir slėgio išlaikymas.'
+      method: 'Visos siūlės nuotėkio aptikimas, po to 24 valandų slėgio laikymas esant 18,0 PSI; automatinis atmetimas virš 0,50 PSI kritimo.'
+      criteria: 'Nulis nuotėkio taškų ir slėgio kritimas ne didesnis kaip 0,50 PSI kiekvienoje kameroje; nepraeinusius vienetus izoliuojami ir perdirbami arba nurašomi.'
+      record: 'Oro sandarumo bandymų ataskaitos, po vieną kiekvienai kamerai, susietos su partija.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Pripučiamos SUP kameros pūtimo ir oro sandarumo bandymas
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti oro sandarumo ataskaitas (PDF)'
+    - stage: ETAPAS 05
+      title: 'Galutinė produkto inspekcija (FQC)'
+      summary: 'Baigtos lentos matuojamos ir kosmetiškai vertinamos pagal patvirtintą aukso pavyzdį.'
+      checks:
+        - 'Pagrindiniai matmenys — ilgis, plotis ir storis — matuojami darbiniame slėgyje pagal brėžinio tolerancijas.'
+        - 'Patikrinami lentos kontūras, rockeris ir simetrija; jokių nenormalių deformacijų, sukimo ar išlinkimų po pūtimo.'
+        - 'Kosmetika vertinama po D65 dienos šviesos lempomis: įbrėžimai, dėmės, klijų žymės, burbulai, raukšlės, spalvos nuokrypiai.'
+        - 'Funkcinės patikros: vožtuvo atidarymas / uždarymas ir kamščio tinkamumas, peleko įstatymas ir fiksavimas, D žiedai, rankenos ir irklo funkcija.'
+        - 'Konfigūracija tikrinama pagal kliento patvirtintą BOM ir SKU — priedai, etiketės, brūkšniniai kodai ir serijos numeriai.'
+      object: 'Baigta lenta pagal aukso pavyzdį — matmenys, rockeris, profilis, kosmetika, peleko dėžės tinkamumas ir priedų pilnumas.'
+      method: 'Matmenų tikrinimas pagal brėžinio tolerancijas; kosmetika vertinama po D65 dienos šviesos lempomis; peleko dėžės ir furnitūros tinkamumo bandymai.'
+      criteria: 'Matmenys tolerancijose (pvz., 3508 × 814 × 150,3 mm), kosmetikos klasė pagal patvirtintą pavyzdį, visi priedai vietoje.'
+      record: 'FQC ataskaitos su inspektoriaus parašu ir sprendimu.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Galutinė baigtų SUP lentų produkto inspekcija prieš pakavimą
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti FQC ataskaitas (PDF)'
+    - stage: ETAPAS 06
+      title: 'Pakavimo ir ikisiuntimo inspekcija (PSI)'
+      summary: 'Sudėtas komplektas tikrinamas dėl pilnumo, žymėjimo tikslumo ir siuntimo parengties.'
+      checks:
+        - '100 % komplekto pilnumas pagal BOM: lenta, irklas, siurblys, saugos virvė, maišas, remonto rinkinys ir instrukcija — po vieną rinkinį.'
+        - 'Trapūs elementai apsaugoti (siurblio ir mentės maišeliai), lenta sulankstyta pagal pakavimo SOP, priedai atitinka modelį ir spalvą.'
+        - 'Dėžių grafika, prekės ženklas, įspėjimai ir kalbos versijos tikrinami pagal patvirtintą grafikos reviziją.'
+        - 'Brūkšninio kodo tipas, numeris, pozicija ir nuskaitymas patikrinti; siuntimo ženklai, SKU, PU, dėžės numeris ir kiekis teisingi.'
+        - 'Dėžės dydis, bruto / neto svoris ir vidinis pakavimas atitinka pakavimo specifikaciją; metimo bandymo rezultatas registruojamas, kai reikalaujama.'
+      object: 'Sudėtas komplektas — lenta, irklas, siurblys, saugos virvė, maišas, instrukcija — pagal kliento patvirtintą BOM ir pakavimo specifikaciją.'
+      method: '100 % komplekto pilnumas pagal BOM; brūkšninio kodo nuskaitymas (klasė ≥ B); dėžių žymėjimo tikslumas; ISTA-1A metimo bandymas sudėtoms dėžėms.'
+      criteria: '100 % komplekto atitiktis BOM, skaitomi brūkšniniai kodai, teisingas žymėjimas ir metimui atsparus pakavimas prieš pakrovimą.'
+      record: 'PSI kontroliniai sąrašai ir pakavimo įrašai kiekvienai dėžei.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Ikisiuntimo inspekcija tikrina sudėtą SUP komplektą pagal BOM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti PSI ataskaitas (PDF)'
+    - stage: ETAPAS 07
+      title: 'Siuntos paleidimas ir atsekamumas'
+      summary: 'Kokybė patvirtina partiją tik tada, kai visi šeši ankstesni vartai uždaryti ir kiekvienas įrašas baigtas.'
+      checks:
+        - 'Gamybos partija, užsakymo numeris, SKU, kiekis ir dėžių skaičius atitinka pakavimo sąrašą ir komercinę sąskaitą.'
+        - 'Specifikacijos, BOM, grafikos ir pakavimo failai visi dabartinėje patvirtintoje revizijoje.'
+        - 'IQC, FAI, gamybos metu atliktos, oro sandarumo, FQC ir PSI įrašai baigti paleidžiamai partijai.'
+        - 'Visi neatitikimai išspręsti, perdirbti, iš naujo patikrinti ir uždaryti — jokių atvirų punktų paleidime.'
+        - 'Atsekamumo laukai registruojami kiekvienai partijai: projekto kodas, PU, SKU, grafikos / BOM / pakavimo revizijos, gamybos data, inspektoriaus ir įrašų numeriai.'
+      object: 'Partijos paleidimo įgaliojimas — visi vartai uždaryti, įrašai baigti, serijos numeriai susieti su partija.'
+      method: 'Visų šešių ankstesnių įrašų vartų peržiūra kokybės; partijos atsekamumo rinkinys surenkamas; įrašai perduodami kartu su siunta.'
+      criteria: 'Visus vartus patvirtino KY; partijos įrašai ir atsekamumo rinkinys perduodami pirkėjui arba laikomi pagal NDA pageidavus.'
+      record: 'Siuntos paleidimo įgaliojimas ir partijos atsekamumo rinkinys.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Siuntos paleidimo patvirtinimas ir partijos atsekamumo įrašų perdavimas
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Atsisiųsti paleidimo ataskaitas (PDF)'
+system_map:
+  tagline: Kokybės sistema
+  title: 'Viena sistema, keturi kontroliuojami standartai'
+  subtitle: 'Septyni aukščiau esantys vartai veikia pagal keturis dokumentuotus standartus, kiekvieną paskelbtą kaip kontroliuojamą procedūrą, kurią galite atsisiųsti ir audituoti. Kartu jie sudaro VKS, stovintį už kiekvieno OEM/ODM užsakymo — inspekcijos kriterijai, pakeitimų valdymas, neatitiktys ir laboratoriniai bandymai.'
+  items:
+    - title: 'Inspekcijos ir paleidimo standartai'
+      description: 'Projekto QIP valdo kiekvieną vartą: inspekcijos objektas, metodas, priėmimo kriterijai ir įrašo išvestis kiekvienam užsakymui. Apima 4 etapų KC sistemą, atsekamumo grandinę, izoliavimo eigą, defektų matricą ir 00–15 dokumentų registrą.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Inspekcijos standartai ir VKS atsisiuntimai'
+    - title: 'Perdirbimo pakeitimų valdymas'
+      description: 'Jokių perdirbimo parametrų keitimų be dokumentuotos kontrolės: izoliavimas, rizikos klasifikavimas, 9 žingsnių keitimo ciklas, patvirtinimų matrica ir validacija. Bet koks patvirtintų specifikacijų, pavyzdžių, BOM ar priėmimo kriterijų keitimas reikalauja rašytino kliento patvirtinimo.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Pakeitimų valdymo standartas'
+    - title: 'Netinkamų produktų valdymas'
+      description: 'Uždara 7 žingsnių kilpa pagal ISO 9001:2015 8.7 punktą: nustatyti, izoliuoti, spręsti pagal NCR, perdirbti ar atmesti, iš naujo patikrinti, paleisti, koreguoti. Apima sunkumo įgaliojimus, SUP defektų sprendimų matricą ir liudijatinį naikinimą.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Netinkamų produktų valdymo standartas'
+    - title: 'Laboratoriniai bandymai ir įranga'
+      description: 'Kokybės laboratorija veikia nepriklausomai nuo gamybos: tempimo, slėgio mažėjimo, UV orų poveikio, suvirinimo lupimo, nuotėkio aptikimo ir temperatūros kameros — su kalibravimu ir bandymų procedūromis, stovinčiomis už mūsų paskelbtų teiginių.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Kokybės laboratorija ir bandymų įranga'
+    - title: 'Medžiagų bandymų laboratorija (R&D)'
+      description: 'R&D centras atlieka nepriklausomus medžiagų bandymus PVC/Hypalon formulėms, pagreitintam senėjimui ir sertifikavimo palaikymui, maitindamas standartus, kuriuos naudoja gamyba.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'R&D medžiagų bandymų laboratorija'
+intelligence_cards:
+  tagline: Dokumentacija ir atsekamumas
+  title: 'Kokybės įrašai, palaikantys projekto atsekamumą'
+  subtitle: 'Inspekcijos įrašai saugomi pagal gamybos partijas ir susiejami su taikytina projekto dokumentacija — specifikacijos revizija, grafikos revizija, BOM ir pakavimo reikalavimai. Siekiant apsaugoti klientų konfidencialumą, šio puslapio pavyzdžiai anonimizuoti: rodomi tik struktūriniai laukai (projekto kodas, produktas / SKU, partija, inspekcijos etapas, inspekcijos punktas, priėmimo kriterijai, rezultatas, inspektoriaus, data ir paleidimo būsena).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Įeinančių medžiagų inspekcijos įrašas
+      desc: 'Įrodo, kad žaliavos, drop-stitch audiniai, PVC ritiniai ir komponentai tikrinami pagal patvirtintą specifikaciją prieš gamybos paleidimą.'
+      metrics:
+        - { label: Etapas, value: '02 · IQC' }
+        - { label: Partijos nuoroda, value: 'LOT-DEMO-DS-0814' }
+        - { label: Rezultatas, value: 'Praeita · Patvirtinta gamybai' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Peržiūrėti anonimizuotą pavyzdį (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: Pirmojo gaminio inspekcijos (FAI) įrašas
+      desc: 'Demonstruoja versijų fiksavimą (grafika, matmenys, BOM specifikacijos) prieš įeinant į visą serijinę gamybą.'
+      metrics:
+        - { label: Etapas, value: '03 · IPQC' }
+        - { label: Pavyzdžio kodas, value: 'SN-DEMO-FAI-001' }
+        - { label: Rezultatas, value: 'Praeita · FAI patvirtintas' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Peržiūrėti anonimizuotą pavyzdį (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Pūtimo ir oro sandarumo bandymo įrašas
+      desc: 'Patikrina 100 % visos siūlės nuotėkio aptikimą, vožtuvų vientisumą ir slėgio išlaikymą pagal projekto kokybės planą.'
+      metrics:
+        - { label: Etapas, value: '04 · Oro sandarumas' }
+        - { label: Bandymo sąlyga, value: 'Pagal projekto planą (18,0 PSI)' }
+        - { label: Rezultatas, value: 'Praeita · Patvirtinta galutinei inspekcijai' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Peržiūrėti anonimizuotą pavyzdį (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Galutinės produkto inspekcijos ataskaita
+      desc: 'Patvirtina baigtą lentą pagal patvirtintą pavyzdį — matmenys, rockeris, kosmetika (D65 šviesa) ir peleko dėžės tinkamumas.'
+      metrics:
+        - { label: Etapas, value: '05 · FQC' }
+        - { label: Matmuo, value: '3508 × 814 × 150,3 mm' }
+        - { label: Rezultatas, value: 'Praeita · Patvirtinta pakavimui' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Peržiūrėti anonimizuotą pavyzdį (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Pakavimo ir ikisiuntimo kontrolinis sąrašas
+      desc: 'Užtikrina 100 % komplekto pilnumą, brūkšninių kodų skaitomumą (klasė ≥ B), dėžių žymėjimo tikslumą ir ISTA-1A metimo saugumą.'
+      metrics:
+        - { label: Etapas, value: '06 · PSI' }
+        - { label: Komplektas, value: '100 % atitinka BOM' }
+        - { label: Rezultatas, value: 'Praeita · Patvirtinta siuntimui' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Peržiūrėti anonimizuotą pavyzdį (PDF)'
+doc_register:
+  tagline: Kontroliuojamų dokumentų registras
+  title: 'Kiekvienas siuntą pagrindžiantis dokumentas, sąraše'
+  subtitle: 'Kiekvienas užsakymas sugeneruoja struktūruotą 00–15 dokumentų registrą — projekto indeksas, patvirtinta specifikacija, BOM, grafikos ir pakavimo nuorodos, QIP, inspekcijos įrašai, NCR, pakeitimų valdymas, trečiųjų šalių aptarimas ir paleidimo santrauka. Atsisiųskite viešus dokumentus, kad pamatytumėte tikslią struktūrą ir kriterijus, pagal kuriuos kontroliuojame.'
+  items:
+    - title: '00 · Projekto kokybės inspekcijos planas (QIP)'
+      description: 'Kokybės sutartis kiekvienam užsakymui: vartai, inspekcijos apimtis, metodai, priėmimo kriterijai ir įrašai, kuriuos gausite.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Atsisiųsti QIP (PDF)'
+    - title: '01 · Kokybės inspekcijos standartai'
+      description: 'Visas inspekcijos ir užtikrinimo standartas, taikomas individualiems pripučiamiems SUP užsakymams.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'Atsisiųsti standartus (PDF)'
+    - title: '02 · Kokybės dokumentų paketas'
+      description: 'Visa dokumentų struktūra, kurią gauna projektas, viename apžvalgos pakete.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'Atsisiųsti paketą (PDF)'
+    - title: '03 · IQC bandymų ataskaitos'
+      description: 'Įeinančių medžiagų inspekcijos ataskaitos — audiniai, PVC ritiniai, vožtuvai ir komponentai.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IQC ataskaitas (PDF)'
+    - title: '04 · IPQC bandymų ataskaitos'
+      description: 'Gamybos metu atliktos inspekcijos ir pirmojo gaminio ataskaitos pagal užfiksuotą reviziją.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IPQC ataskaitas (PDF)'
+    - title: '05 · Oro sandarumo bandymų ataskaitos'
+      description: '100 % siūlių nuotėkio aptikimas, vožtuvų vientisumas ir slėgio laikymo įrašai.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti oro sandarumo ataskaitas (PDF)'
+    - title: '06 · FQC bandymų ataskaitos'
+      description: 'Galutinė lentų inspekcija pagal patvirtintą pavyzdį — matmenys, kosmetika, peleko dėžė.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti FQC ataskaitas (PDF)'
+    - title: '07 · PSI bandymų ataskaitos'
+      description: 'Pakavimo ir ikisiuntimo inspekcija — 100 % komplekto pilnumas, brūkšninio kodo klasė, metimo saugumas.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti PSI ataskaitas (PDF)'
+    - title: '08 · Siuntos paleidimo ataskaitos'
+      description: 'Paleidimo įgaliojimas, pasirašomas uždarius visus vartus, su partijos rinkiniu.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Atsisiųsti paleidimo ataskaitas (PDF)'
+    - title: '09 · Atsekamumo ir NCR rinkinys'
+      description: 'Partijos atsekamumas, susietas su specifikacija / grafika / BOM, plius neatitikčių valdymo įrašai.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Atsisiųsti rinkinį (PDF)'
+    - title: '10 · Netinkamų produktų valdymo SOP (ISO 8.7)'
+      description: 'Kontroliuojama procedūra netinkamų produktų izoliavimui, sprendimui, perdirbimui ir paleidimui.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'Atsisiųsti SOP (PDF)'
+    - title: '11 · Perdirbimo pakeitimų valdymo SOP ir priedas'
+      description: 'Pakeitimų valdymo procedūra ir jos vykdymo priedas — izoliavimas, patvirtinimas ir validacija.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Atsisiųsti SOP (PDF)'
+    - title: '12 · Ikisiuntimo paleidimo santrauka'
+      description: 'Dvikalbė paleidimo santrauka, su kuria siunčiama kiekviena partija, siejanti registrą į visumą.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'Atsisiųsti santrauką (PDF)'
+    - title: '13 · Trečiųjų šalių inspekcijos aptarimo šablonas'
+      description: 'Aptarimo šablonas, kurį inspektoriai naudoja ikisiuntimo inspekcijai paskelbti, suplanuoti ir apie ją pranešti.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Atsisiųsti šabloną (PDF)'
+    - title: '14 · PSI kontrolinis sąrašas'
+      description: 'Cecho ikisiuntimo kontrolinis sąrašas — komplekto pilnumas, brūkšninio kodo klasė, žymėjimas ir metimo saugumas.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Atsisiųsti kontrolinį sąrašą (PDF)'
+    - title: '15 · OEM projekto galimybių ir kokybės vadovas'
+      description: 'Kaip projektas eina nuo užklausos iki patvirtinto aukso pavyzdžio — inžinerijos ir kokybės žingsniai prieš serijinę gamybą.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Atsisiųsti vadovą (PDF)'
+traceability:
+  tagline: Partijos lygio atsekamumas
+  title: 'Keturi klausimai, į kuriuos atsako kiekviena partija'
+  subtitle: 'Kokybės įrašai saugomi pagal gamybos partijas ir susiejami su taikytina produkto specifikacija, grafika, BOM ir pakavimo reikalavimais. Tai palaiko tyrimą ir kontroliuojamą veiksmą, jei nustatoma kokybės problema. Pirkėjo audito metu mūsų kokybės komanda cecho vietoje atsako į šiuos keturis klausimus — kiekvienas atsakymas nurodo į kontroliuojamą įrašą.'
+  items:
+    - title: 'Kas buvo pagaminta?'
+      description: 'Produktas, modelis, konfigūracija ir revizija susiejami su užsakymo numeriu ir patvirtinta specifikacijos revizija.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Peržiūrėti atsekamumo rinkinį (PDF)'
+    - title: 'Kokios medžiagos buvo naudotos?'
+      description: 'Kiekviena partiją maitinanti medžiagų partija registruojama su savo tiekėju, sertifikatu ir IQC sprendimu.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Peržiūrėti atsekamumo rinkinį (PDF)'
+    - title: 'Kas inspektavo ir kada?'
+      description: 'Kiekvienas įrašas neša inspektoriaus vaidmenį, datą, naudotus įrankius ir rezultatą — jokių anoniminių patvirtinimų.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Peržiūrėti atsekamumo rinkinį (PDF)'
+    - title: 'Kaip partija buvo paleista?'
+      description: 'Paleidimą įgalioja tik kokybė, uždarius visus vartus; sprendimas dokumentuojamas įraše.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Peržiūrėti atsekamumo rinkinį (PDF)'
+non_conformance:
+  tagline: Netinkamų produktų valdymas
+  title: 'Radus defektą: izoliuoti, spręsti, dokumentuoti'
+  subtitle: 'Produktai ar komponentai, neatitinkantys nustatytų priėmimo kriterijų, nustatomi ir perkeliami į kontroliuojamą sulaikymą. Perdirbimas ar keitimas leidžiamas tik per taikytiną kokybės procedūrą, po kurio atliekama pakartotinė inspekcija prieš įgaliotą paleidimą.'
+  items:
+    - title: 'Aptikti ir atskirti'
+      description: 'Nepraeinę vienetai pažymimi raudonomis etiketėmis ir perkeliami į izoliavimo stotį — jokio tolesnio apdorojimo ar pakavimo iki sprendimo.'
+      icon: tabler:alert-triangle
+    - title: 'Sprendimas pagal NCR'
+      description: 'Kokybė išduoda neatitikties ataskaitą (NCR) ir nukreipia vienetą į perdirbimą, pakartotinę inspekciją, atmetimą ar nurašymą pagal sprendimų matricą.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Netinkamų produktų valdymo standartas'
+    - title: 'Patikrinti ir paleisti'
+      description: 'Perdirbti vienetai iš naujo tikrinami pagal tuos pačius kriterijus; NCR uždaromas tik po sėkmingos pakartotinės patikros.'
+      icon: tabler:shield-check
+    - title: 'Nurašymo kontrolė'
+      description: 'Nurašyta medžiaga naikinama su pasirašytu nurašymo sertifikatu, kad ji niekada negalėtų grįžti į atsargas ar rinką.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Nurašymo ir naikinimo sertifikatas (PDF)'
+    - title: 'Pagrindinės priežasties grįžtamasis ryšys'
+      description: 'Pasikartojantys defektai sukelia koreguojamąjį veiksmą su atsakingu procesu ar tiekėju — uždara kilpa, o ne popieriai.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Perdirbimo pakeitimų valdymo SOP (PDF)'
+third_party:
+  tagline: Pirkėjo paskirtos ir nepriklausomos inspekcijos palaikymas
+  title: 'Jūsų inspektorius laukiamas ceche'
+  subtitle: 'Pirkėjo paskirta ir nepriklausoma trečiųjų šalių inspekcija (SGS, TÜV, Bureau Veritas, muito tarpininkai) gali būti aptariama prieš gamybos paleidimą. Inspekcijos apimtis, mėginių ėmimo lygis, priėmimo kriterijai, laikas ir ataskaitų reikalavimai turėtų būti patvirtinti prieš gamybos pradžią. Kai taikoma, koordinuojame prieigą prie atitinkamų gamybos, galutinės inspekcijos ir pakavimo etapų pagal suderintą inspekcijos planą.'
+  items:
+    - title: 'Inspekcijų planavimas'
+      description: 'Vidaus ar trečiųjų šalių inspekcijos gali būti organizuojamos bet kuriame iš septynių vartų, jūsų inspekcijos planui taikant kaip priėmimo bazę.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Inspekcijos standartai ir VKS atsisiuntimai'
+    - title: 'Ikisiuntimo aptarimo šablonas'
+      description: 'Aptarimo šablonas, kurį inspektoriai naudoja ikisiuntimo inspekcijai mūsų objekte paskelbti, suplanuoti ir apie ją pranešti.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Atsisiųsti aptarimo šabloną (PDF)'
+    - title: 'PSI kontrolinis sąrašas'
+      description: 'Cecho naudojamas ikisiuntimo kontrolinis sąrašas — komplekto pilnumas, brūkšninio kodo klasė, žymėjimas ir metimo saugumas.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Atsisiųsti PSI kontrolinį sąrašą (PDF)'
+    - title: 'Visas kokybės dokumentų paketas'
+      description: 'Vienas rinkinys, apimantis visą dokumentų sistemą — QIP, vartų įrašai, atsekamumas ir NCR valdymas.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Atsisiųsti dokumentų paketą (PDF)'
+    - title: 'OEM projekto galimybių ir kokybės vadovas'
+      description: 'Kaip projektas eina nuo užklausos iki patvirtinto aukso pavyzdžio — inžinerijos ir kokybės žingsniai prieš serijinę gamybą.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Atsisiųsti projekto vadovą (PDF)'
+content_certifications:
+  tagline: Sertifikatai ir standartai
+  title: 'Sertifikuota kokybė, pripažinta visame pasaulyje'
+  subtitle: 'Sertifikatai vertingi tiek, kiek jie apima. Žemiau — sertifikavimo apimtis, sertifikato turėtojas ir kaip patikrinti ar paprašyti dokumentų jūsų projektui.'
+  items:
+    - title: 'CE ženklinimas'
+      description: 'CE atitikties dokumentacija prieinama taikytinoms ES rinkos konfigūracijoms pagal Direktyvą 2013/53/ES (poilsio laivai); apimtis patvirtinama pagal projektą. Sertifikatų numeriai ir bandymų ataskaitos teikiami pageidaujant.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Kokybės vadybos sistema sertifikuota pagal ISO 9001:2015, apimanti pripučiamų vandens transporto įrenginių ir jūrinės įrangos dizainą, gamybą ir platinimą. Sertifikavimo apimtis ir audito ataskaita teikiami pageidaujant.'
+      icon: tabler:clipboard-check
+    - title: 'BSCI socialinis atitikimas'
+      description: 'Patikrinta pagal BSCI (Business Social Compliance Initiative), apimant darbo sąlygas ir gamyklos atitikimą. Audito ataskaita teikiama pageidaujant.'
+      icon: tabler:heart-handshake
+    - title: 'REACH medžiagų atitiktis'
+      description: 'Medžiagos atitinka ES REACH reglamentą dėl cheminio saugumo. Medžiagų deklaracijos teikiamos su gamybos dokumentacija kiekvienai siuntai.'
+      icon: tabler:flask
+    - title: 'RoHS atitiktis'
+      description: 'Dokumentuota ribojamų pavojingų medžiagų atitiktis pagal RoHS taikytiniems komponentams ir medžiagoms.'
+      icon: tabler:flame
+    - title: 'Medžiagų bandymai'
+      description: 'Audiniai bandomi dėl tempimo stiprumo, plėšimo atsparumo, UV degradacijos ir šalčio trūkinėjimo. Kiekviena gamybos partija paimama ir tikrinama pagal paskelbtą bandymo protokolą.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: DUK
+  title: Dažnai užduodami klausimai apie mūsų kokybės sistemą
+  items:
+    - q: 'Ar galiu atsisiųsti faktines inspekcijos ataskaitas?'
+      a: 'Taip. Septyni šio puslapio dvikalbiai ataskaitų rinkiniai — QIP, IQC, IPQC/FAI, oro sandarumas, FQC, PSI ir siuntos paleidimas — yra realūs kontroliuojami įrašai, pašalinus konfidencialius laukus. Jie rodo tikslią struktūrą, metodus ir priėmimo kriterijus, naudojamus kiekvienam užsakymui.'
+    - q: 'Kaip septyni vartai siejasi su mano projektu?'
+      a: 'Kiekvienas projektas gauna kokybės inspekcijos planą (QIP), apibrėžiantį jūsų produktui ir rinkai taikytinus vartus, inspekcijos apimtį kiekviename varte ir įrašus, kuriuos gausite. Atsisiųskite QIP pavyzdį šiame puslapyje, kad pamatytumėte struktūrą.'
+    - q: 'Ar šie inspekcijos įrašų pavyzdžiai realūs?'
+      a: 'Taip. Pavyzdžiai atitinka mūsų faktinę kontroliuojamų įrašų struktūrą — dokumento antraštė, inspekcijos kontrolinis sąrašas, priėmimo kriterijai, metodas, rezultatai, inspektoriaus vaidmuo ir paleidimo sprendimas. Visos identifikuojančios reikšmės pakeistos demonstracinėmis reikšmėmis (DEMO-* kodai), todėl jokie kliento, grafikos, užsakymo ar kainodaros duomenys neatskleidžiami.'
+    - q: 'Kodėl pavyzdžiai anonimizuoti?'
+      a: 'Pirkėjo konfidencialumas svarbiausia. Klientų vardai, grafika, užsakymų detalės, tiekėjų informacija ir kainodara apsaugoti struktūriškai. Anonimizacija leidžia bet kuriam potencialiam pirkėjui patikrinti mūsų įrašų struktūrą ir atsekamumą neatskleidžiant kito kliento verslo.'
+    - q: 'Ar galime gauti pilnas inspekcijos ataskaitas savo projektui?'
+      a: 'Taip. Patvirtintiems projektams bendriname su jūsų užsakymu susijusią kokybės dokumentaciją — kokybės inspekcijos planą, įeinančių medžiagų, gamybos metu atliktas, oro sandarumo, galutines ir pakavimo inspekcijos ataskaitas bei siuntos paleidimo įgaliojimą — susietą su jūsų partijos atsekamumu. Jautrūs komerciniai duomenys lieka pagal NDA, kaip sutarta.'
+    - q: 'Ką apima partijos lygio inspekcijos įrašas?'
+      a: 'Kiekvienas įrašas sieja gamybos partiją su taikytina specifikacijos ar brėžinio revizija, registruoja kiekvieną inspekcijos punktą pagal jo priėmimo kriterijus su naudotu metodu ir įrankiu ir užbaigia su inspektoriaus vaidmeniu, rezultato būsena ir kokybės pasirašytu paleidimo sprendimu.'
+evidence_review:
+  tagline: 'Įrodymai ir patvirtinimas'
+  title: 'PATIKRINTOS SPECIFIKACIJOS'
+  body: 'Visi šiame puslapyje pateikti gamybos teiginiai patikrinti mūsų gamybos inžinerijos komandos Laisi, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo įrašai teikiami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'
+
+cta:
+  title: 'Reikia kokybės reikalavimų jūsų SUP projektui?'
+  subtitle: 'Pasidalykite savo produkto kategorija, tiksline rinka, įvertintu kiekiu ir bet kokiais inspekcijos, dokumentacijos ar pakavimo reikalavimais. Peržiūrėsime taikytinus projekto įvestis ir patarsime kitą žingsnį pavyzdžių kūrimui ar gamybos planavimui. NDA aptarimas prieinamas prieš bendrinant neviešas specifikacijas, grafiką ar kokybės reikalavimus.'
+  actions:
+    - variant: primary
+      text: Užklausti projekto kokybės peržiūros
+      href: /contact#quality-inquiry
+    - text: Aplankykite mūsų kokybės inspekcijos laboratoriją
+      href: /randdcenter/quality-inspection-lab
+    - text: Inspekcijos standartai ir VKS atsisiuntimai
+      href: /factory/quality-inspection
+    - text: Netinkamų produktų valdymo standartas
+      href: /factory/non-conforming-control

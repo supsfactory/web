@@ -798,6 +798,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 unit', label: 'Sampel dan pelulusan (sebelum komitmen volum)' },
     float2: { value: FACTS_LOCALE.ms.leadTime, label: 'Masa pengeluaran (selepas PO)' },
   },
+  lt: {
+    kicker: 'Individualių SUP OEM / ODM gamintojas — Čingdao, Kinija',
+    titlePre: 'Pripučiamų SUP gamintojas ir',
+    titleAccent: 'OEM/ODM gamykla',
+    titlePost: '',
+    sub: 'Individualios pripučiamos irklo lentos — inžinerija, prototipų kūrimas ir gamyba mūsų gamykloje Čingdao, Kinijoje.',
+    ctaPrimary: 'Užklausti OEM kainos pasiūlymo',
+    ctaSecondary: 'Plėtokite savo SUP produktą',
+    ctaTertiary: 'Susipažinkite su mūsų gamykla',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Privatus ženklinimas · Produktų plėtra · Prototipų kūrimas · Serijinė gamyba',
+    stats: [
+      { value: '12 500 m²', label: 'Nuosava gamykla — Čingdao, Kinija' },
+      { value: '120 000+', label: 'Per metus pagamintos lentos' },
+      { value: '50+', label: 'Aptarnaujamos eksporto šalys' },
+      { value: FACTS_LOCALE.lt.ndaWindow, label: 'NDA atsakymo laikas' },
+    ],
+    mockupLabel: 'Išskirtinė platforma',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Jūsų grafika · jūsų spalvos · jūsų pakuotė',
+    heroNote: 'Gamyba tiesiai iš gamyklos · Prototipų plėtra · Kokybės kontroliuojama gamyba · Eksporto parama',
+    float1: { value: '1–2 vnt.', label: 'Pavyzdys ir patvirtinimas (prieš įsipareigojant tūriui)' },
+    float2: { value: FACTS_LOCALE.lt.leadTime, label: 'Gamybos terminas (po PU)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -1187,6 +1211,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'Jenama anda, bukan kami', body: 'Kami mengeluarkan secara eksklusif di bawah jenama pelanggan kami dan tidak pernah bersaing dengan mereka di mana-mana pasaran.' },
     ],
     verifyLabel: 'Sahkan Siapa Kami',
+    verifyHref: '/about/identity',
+  },
+  lt: {
+    kicker: 'Gamintojas, o ne prekybos bendrovė',
+    title: 'Mes valdome gamyklą, gaminančią jūsų užsakymą',
+    sub: 'Prekybos bendrovė perparduoda kitų gamyklų produkciją. Mes patys valdome šį objektą. Nėra tarpininkų maržos, trečiųjų šalių sandėlio ar tarpininko tarp jūsų užsakymo ir gamybos linijos.',
+    items: [
+      { title: 'Registruotas juridinis asmuo', body: 'Qingdao Vatrad Group Co., Ltd. yra sutarties šalis kiekviename užsakyme ir kiekviename eksporto dokumente.' },
+      { title: 'Viena gamykla, viena komanda', body: 'Inžinerija, QC, gamybos planavimas ir eksporto dokumentacija visa valdoma pačių Laisi, Čingdao gamykloje.' },
+      { title: 'Jūsų prekės ženklas, niekada mūsiškis', body: 'Gaminame išimtinai pagal mūsų klientų prekės ženklus ir niekada nekonkuruojame su jais jokioje rinkoje.' },
+    ],
+    verifyLabel: 'Patikrinkite, kas mes esame',
     verifyHref: '/about/identity',
   },
 }
@@ -1768,6 +1804,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'MOQ disahkan selepas semakan spesifikasi, kerana pembinaan, saiz papan, struktur PVC, karya seni, pembungkusan dan aksesori mempengaruhi penggunaan material.',
   },
+  lt: {
+    kicker: 'Gamyklos įrodymai',
+    title: 'Tikra gamykla, dokumentuota',
+    sub: 'Patikrinami skaičiai iš mūsų Čingdao, Kinijos gamyklos — kiekviena figūra susieta su puslapiu, kuriame ji dokumentuota.',
+    cta: 'Patikrinkite šią figūrą',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Nuosavas gamybos objektas', href: '/factory' },
+      { value: FACTS.workers, label: 'Gamyklos darbuotojai, vidaus', href: '/manufacturing-capabilities' },
+      { value: '120 000+', label: 'Per metus pagamintos lentos', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Aptarnaujamos eksporto šalys', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ ir terminai', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kokybės kontrolė', href: '/quality' },
+      { label: 'Gamyklos audito kontrolinis sąrašas', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ patvirtinamas po specifikacijos peržiūros, nes konstrukcija, lentos dydis, PVC struktūra, grafika, pakavimas ir priedai veikia medžiagų suvartojimą.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -2126,6 +2180,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'Pusat Bukti', body: 'Sijil, laporan pemeriksaan pihak ketiga, rekod audit dan bukti projek terhantar di satu tempat.', href: '/proof-center' },
       { title: 'Sahkan Kilang', body: 'Silang semak rekod perniagaan awam kami, pensijilan dan panduan pengesahan sebelum anda komit.', href: '/verify-factory' },
       { title: 'Senarai Semak Audit Kilang', body: 'Muat turun senarai semak pembeli yang digunakan semasa mengaudit kilang SUP tiup — premis, peralatan dan proses.', href: '/factory-audit-checklist' },
+    ],
+  },
+  lt: {
+    kicker: 'Patikrinkite mus prieš užsakydami',
+    title: 'Gamyklos įrodymai ir patikra',
+    sub: 'Nepriklausomi įrodymai, kad mūsų objektas, įranga, kokybės sistema ir eksporto įrašai yra tikri — peržiūrėkite ir patikrinkite prieš bet kokį įsipareigojimą.',
+    cta: 'Peržiūrėti įrodymus',
+    items: [
+      { title: 'Įrodymų centras', body: 'Sertifikatai, trečiųjų šalių inspekcijos ataskaitos, audito įrašai ir pristatytų projektų įrodymai vienoje vietoje.', href: '/proof-center' },
+      { title: 'Gamyklos patikra', body: 'Kryžmiškai patikrinkite mūsų viešus verslo įrašus, sertifikatus ir patikros gaires prieš įsipareigodami.', href: '/verify-factory' },
+      { title: 'Gamyklos audito kontrolinis sąrašas', body: 'Atsisiųskite pirkėjų naudojamą kontrolinį sąrašą, audituojant pripučiamų SUP gamyklą — objektas, įranga ir procesas.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -2922,6 +2987,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Gamybos prekės ženklas',
+    title: 'Pagal Vatrad',
+    sub: 'iSupfactory yra Qingdao Vatrad Group Co., Ltd. priklausančios SUP produktų plėtros ir gamybos padalinys. Mūsų 12 500 m² gamykla Laisi, Čingdao nuo 2012 metų gamina pripučiamus gaminius — joje dirba 25+ inžinierių R&D, formų dizaino, medžiagų laboratorijos ir gamybos inžinerijos srityse, vidutiniškai su 7+ metų pripučiamų gaminių gamybos patirtimi, dirbant dvi gamybos pamainas kasdien.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Vatrad gamybos objektas, Čingdao, Kinija',
+    bullets: [
+      {
+        title: '12 500 m² gamykla',
+        body: 'Visa vienoje vietoje — nuo žaliavinio PVC iki baigtos lentos, Laisi, Čingdao.',
+      },
+      {
+        title: 'Gaminama nuo 2012 metų',
+        body: 'Dvi gamybos pamainos kasdien — SUP ir pripučiami gaminiai.',
+      },
+      {
+        title: '25+ inžinierių',
+        body: 'R&D, formų dizaino, medžiagų laboratorijos ir gamybos inžinerijos srityse.',
+      },
+      {
+        title: 'Vidutiniškai 7+ metai',
+        body: 'Pripučiamų gaminių gamybos patirties kiekvienam inžinieriui.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -2958,6 +3048,7 @@ export const strip: Localized<string[]> = {
   sr: ['OEM & ODM', 'Private label', 'Услуга узорковања', 'Дизајн и графика', 'QC при свакој серији', 'Извоз широм света'],
   he: ['OEM & ODM', 'מותג פרטי', 'שירות דגימות', 'עיצוב וגרפיקה', 'QC בכל אצווה', 'ייצוא לכל העולם'],
   ms: ['OEM & ODM', 'Label Peribadi', 'Perkhidmatan Sampel', 'Reka Bentuk & Karya Seni', 'QC pada setiap kelompok', 'Eksport ke seluruh dunia'],
+  lt: ['OEM & ODM', 'Privatus ženklinimas', 'Pavyzdžių paslauga', 'Dizainas ir grafika', 'QC kiekvienoje partijoje', 'Eksportas visame pasaulyje'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -3404,6 +3495,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'pasaran eksport merentasi EU, AS, AU dan Asia' },
       { value: '18 PSI / 24 h', label: 'ujian tiupan dan kebocoran 100% pada setiap papan sebelum pembungkusan' },
       { value: 'MSL Fusion', label: 'kimpalan lakuran berbilang lapis dengan pembinaan drop-stitch tenunan' },
+    ],
+  },
+  lt: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.lt.moq.standardRun}`, label: 'serijinei gamybai; pilotinės partijos nuo 20–50 vnt.' },
+      { value: FACTS_LOCALE.lt.sampleTime, label: 'pavyzdžiai ant jūsų stalo po grafikos patvirtinimo' },
+      { value: FACTS_LOCALE.lt.leadTime, label: 'partinė gamyba po patvirtinto PU ir avanso' },
+      { value: FACTS_LOCALE.lt.annualCapacity, label: 'metinis vidinis pajėgumas Čingdao gamykloje' },
+      { value: FACTS.warehouseM2, label: 'nuosava gamykla — nuo žaliavinio PVC iki baigtos lentos' },
+      { value: FACTS.workers, label: 'gamyklos darbuotojai ir inžinieriai vietoje' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'sertifikuota; medžiagos atitinka REACH/RoHS' },
+      { value: FACTS.exportCountries, label: 'eksporto rinkos ES, JAV, Australijoje ir Azijoje' },
+      { value: '18 PSI / 24 h', label: '100 % pūtimo ir sandarumo bandymas kiekvienai lentai prieš pakavimą' },
+      { value: 'MSL Fusion', label: 'daugiasluoksnis lydytinis suvirinimas su austomis drop-stitch konstrukcijomis' },
     ],
   },
 }
@@ -4546,6 +4651,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'OEM ir ODM gamyba',
+    title: 'Du būdai kurti jūsų SUP produktą',
+    sub: 'OEM, kai atsinešate specifikaciją, ODM, kai atsinešate idėją — taip pat privatus ženklinimas ir tūrio tiekimas prekės ženklams, norintiems patikrintos platformos.',
+    cta: 'Užklausti OEM kainos pasiūlymo',
+    items: [
+      {
+        title: 'OEM — gamyba pagal jūsų specifikaciją',
+        body: 'OEM (Original Equipment Manufacturing): gaminame pagal jūsų patvirtintą specifikaciją — jūsų brėžiniai, matmenys, medžiagos, konstrukcija ir pakavimas. Dizainas, formos ir intelektinė nuosavybė priklauso jums.',
+        short: 'Gaminame pagal jūsų patvirtintą specifikaciją',
+        buyerState: 'Jau turite brėžinių, specifikacijų ar atskaitos lentą',
+        ctaLabel: 'Gamyba pagal jūsų specifikaciją',
+      },
+      {
+        title: 'ODM — kurkite lentą su mūsų inžinerijos komanda',
+        body: 'ODM (Original Design Manufacturing): mūsų inžinerijos komanda kuria lentos struktūrą, konstrukciją, grafiką ir pakavimą pagal jūsų aprašą — ar tai rinkos koncepcija, našumo tikslas ar patikrintos platformos pritaikymas. Gamykla siūlo dizainą; pirkėjas jį patvirtina prieš gamybą.',
+        short: 'Kurkite lentą su mūsų inžinerijos komanda',
+        buyerState: 'Turite produkto idėją ar rinkos pozicionavimą',
+        ctaLabel: 'Kurti lentą pagal jūsų aprašą',
+      },
+      {
+        title: 'Privatus ženklinimas — jūsų prekės ženklas patikrintoje platformoje',
+        body: 'Privatus ženklinimas: jūsų prekės ženklas, grafika ir pakavimas patikrintoje esamoje platformoje — be formų kūrimo, be konstrukcijos pakeitimų. Greičiausias kelias nuo koncepcijos iki pristatymo.',
+        short: 'Suženklinti patikrintą SUP platformą savo grafika',
+        buyerState: 'Reikia greitai paleisti patikrintą produktą su savo prekės ženklu',
+        ctaLabel: 'Paleiskite patikrintoje platformoje',
+      },
+      {
+        title: 'Tūrio tiekimas — pasikartojantys ir flotilės užsakymai',
+        body: 'Didelio kiekio gamyba platintojams, nuomos operatoriams ir kurortų grupėms, su užfiksuotomis specifikacijomis, partijų atsekamumu ir vientisa konstrukcija pakartotiniuose užsakymuose.',
+        short: 'Konfigūruokite patvarius flotilės paketus',
+        buyerState: 'Perkate nuomos, mokyklos ar kurorto įrangą',
+        ctaLabel: 'Sukurkite komercinę SUP flotilę',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -5524,6 +5665,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Gamybiniai pajėgumai',
+    title: 'Šeši vidaus gamybos pajėgumai',
+    sub: 'Kiekvienas žemiau esantis procesas vykdomas vietoje. Nieko esminio nepatikima subrangovams.',
+    items: [
+      {
+        name: 'CNC pjovimas',
+        body: 'Automatinės CNC mašinos pjauna PVC, Hypalon ir drop-stitch audinį su 0,1 mm padėties tikslumu, kompiuteriu optimizuojant iškarpymą medžiagų atliekoms valdyti.',
+      },
+      {
+        name: 'RF dielektrinis suvirinimas',
+        body: '15 kW suvirinimo presai gamina hermetiškus siūles. Briaunų juostos sujungiamos trigubu sluoksnių lydymu dėl briaunos stiprumo ir smūgių atsparumo.',
+      },
+      {
+        name: 'Drop-stitch branduolio laminavimas',
+        body: 'Tūkstančiai vidinių poliestero siūlų laiko viršutinį ir apatinį laminatus lygiagrečiai, sukurdami standžią platformą esant 12–15 PSI. Branduoliai laminuojami iki 14 ft.',
+      },
+      {
+        name: 'Denio grafika',
+        body: 'Visaspalvė skaitmeninė spausdinimo ir daugiaspalvė šilkografija, gaminama iš jūsų prekės ženklo failų. EVA denio pagalvėlės jūsų spalvomis su individualiais logotipais, iškirpimais ir tekstūromis.',
+      },
+      {
+        name: 'Surinkimas ir aprūpinimas',
+        body: 'Kiekviena lenta eina pagal 100 punktų surinkimo kontrolinį sąrašą, patvirtintą linijos vadovo — furnitūra, D žiedai, vožtuvai, pavadėlio taškai ir priedų montavimas.',
+      },
+      {
+        name: 'Eksportinis pakavimas',
+        body: 'Vakuuminis pakavimas, dėžėse ir eksporto klasės pakavimas, prireikus — su spausdintomis mažmeninėmis dėžėmis.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -6499,6 +6671,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'Kebolehjejakkan Kelompok',
         body: 'Setiap lot material menerima nombor ERP unik. Senarai bahan (BOM) setiap papan dipautkan semula kepada kelompok pembekal asal. Rekod disimpan 10 tahun, mengikut CE 2013/53/EU.',
+      },
+    ],
+  },
+  lt: {
+    kicker: 'Kokybės kontrolė',
+    title: 'Kaip patikrinama kiekviena lenta',
+    sub: 'Kokybė yra dokumentuotas procesas, o ne pažadas. Štai kas nutinka jūsų užsakymui prieš išsiunčiant.',
+    steps: [
+      {
+        title: 'Įeinančių medžiagų QC',
+        body: 'PVC ritiniai, drop-stitch branduoliai, vožtuvai, klijai ir furnitūra izoliuojami iki QC patvirtinimo. Audiniai prieš į liniją patenkančią partiją išbandomi tempiamuoju, plėšimo ir UV atsparumo bandymais.',
+      },
+      {
+        title: 'Kontrolės taškai gamybos metu',
+        body: 'QC kontrolės taškai kiekvienoje gamybos stadijoje, imant suvirinimo pavyzdžius ir juos lupimo bandymu lyginant su partijos standartu.',
+      },
+      {
+        title: 'Slėgio laikymo bandymas',
+        body: 'Kiekviena kamera pripučiama iki 18,0 PSI ir laikoma 24 valandas su nuolatiniu jutiklių registravimu. Bet kuri kamera, per 24 valandas prarandanti daugiau nei 0,50 PSI, atmetama ir grąžinama siūlių pakartotinei inspekcijai.',
+      },
+      {
+        title: 'Struktūrinis patvirtinimas',
+        body: 'Progį esant apibrėžtai apkrovai, D žiedo tempimo stipris (≥150 kgf kiekvienam D žiedui), denio pagalvėlės sukibimo lupimas (≥3,5 N/cm) ir vožtuvo įsodinimas patvirtinami pagal specifikaciją prieš galutinę inspekciją.',
+      },
+      {
+        title: 'Galutinė inspekcija',
+        body: '100 punktų kontrolinis sąrašas kiekvienai lentai, taip pat matmenų ir svorio patikrinimas pagal patvirtintą pavyzdį.',
+      },
+      {
+        title: 'Partijų atsekamumas',
+        body: 'Kiekviena medžiagų partija gauna unikalų ERP numerį. Kiekvienos lentos medžiagų sąrašas (BOM) siejamas su originalia tiekėjo partija. Įrašai saugomi 10 metų pagal CE 2013/53/EU.',
       },
     ],
   },
@@ -8526,6 +8729,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Komercinės sąlygos',
+    title: 'Komercinės sąlygos, deklaruojamos iš karto',
+    sub: 'Standartinės MOQ, pavyzdžių kūrimo, gamybos ir pristatymo sąlygos išvardytos žemiau. Projektai, susiję su nauja įrankine, specialiomis medžiagomis, atitikties bandymais ar individualiu pakavimu, įkainojami atskirai.',
+    cells: [
+      {
+        label: 'Minimalus užsakymas',
+        lines: [
+          'nuo 5–10 vnt. pasirinktose esamose platformose',
+          '20–50 vnt. esamose platformose',
+          '90–100+ vnt. pagal patvirtintą konfigūraciją, atsižvelgiant į medžiagų ritinių ir pakavimo reikalavimus',
+        ],
+      },
+      {
+        label: 'Terminas',
+        lines: [
+          '25–35 dienos nuo patvirtinto PU ir avanso',
+          'Individualios formos kūrimas: +15–20 dienų įrankinei',
+          'Pagreitinta gamyba prieinama sezono pikui',
+        ],
+      },
+      {
+        label: 'Pavyzdžių kūrimas',
+        lines: [
+          'Prototipo pavyzdžiai išsiunčiami per 7–12 dienų',
+          'Pavyzdžio kaina įskaitoma į didelį užsakymą',
+        ],
+      },
+      {
+        label: 'Eksportas ir dokumentacija',
+        lines: [
+          'Eksporto dokumentacija tvarkoma vietoje',
+          'Eksporto klasės pakavimas; prireikus — spausdintos mažmeninės dėžės',
+        ],
+      },
+    ],
+    certs:
+      `ISO 9001 kokybės vadyba · CE sertifikavimas modeliams, skirtiems ES rinkoms (apimtis patvirtinama pagal projektą) · BSCI socialinis atitikimas (audito ataskaita prieinama pageidaujant) · REACH ir RoHS dokumentacija su kiekvienu užsakymu.`,
+    moqTiers: [
+      {
+        stage: 'Pavyzdys ir patvirtinimas',
+        quantity: '1–2 vnt. patvirtinimui',
+        purpose: 'Patvirtinkite formą, spalvas, spausdinimą ir pakavimą prieš bet kokią gamybą',
+        note: '7–12 dienų; fizinė lenta, o ne vizualizacija',
+      },
+      {
+        stage: 'Maža bendro ženklinimo partija',
+        quantity: 'nuo 5–10 vnt. pasirinktose esamose platformose',
+        purpose: 'Išbandykite dizainą patikrintoje platformoje su logotipo perdengimu',
+        note: 'Greičiausias būdas patvirtinti naują grafiką',
+      },
+      {
+        stage: 'Pilotinė partija / pradinės atsargos',
+        quantity: '20–50 vnt. esamose platformose',
+        purpose: 'Patvirtinkite rinką arba atidarykite savo parduotuvę su realiomis atsargomis',
+        note: 'Mažiausias kiekis esamose platformose',
+      },
+      {
+        stage: 'Standartinės apimties gamyba',
+        quantity: '90–100+ vnt. pagal patvirtintą konfigūraciją, atsižvelgiant į medžiagų ritinių ir pakavimo reikalavimus',
+        purpose: 'Reguliarios gamybos partijos geriausia vieneto kaina',
+        note: '90–100+ vnt.; naujai formai reikalinga individuali forma (+15–20 dienų įrankinei)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -9756,6 +10024,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Kam mes tarnaujame',
+    title: 'Sukurta verslams, kuriantiems savo SUP produktus',
+    sub: 'Nesvarbu, ar paleidžiate naują irklo lentų prekės ženklą, ar plečiate esamą lauko produktų liniją — mūsų gamybos sprendimus galima pritaikyti jūsų verslui.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'SUP prekės ženklai',
+        body: 'Kurkite individualias irklo lentas, atitinkančias jūsų prekės ženklo pozicionavimą, tikslinę rinką ir produktų strategiją.',
+        points: ['Individualūs dizainai', 'Prekės ženklo grafika', 'Produktų plėtra', 'Privatus ženklinimas'],
+        cta: 'Susipažinkite su individualiu SUP',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Lauko ir vandens sporto įmonės',
+        body: 'Plėskite savo produktų portfelį individualiais SUP produktais, suprojektuotais jūsų rinkai.',
+        points: ['Produktų pritaikymas', 'Keli modeliai', 'OEM gamyba'],
+        cta: 'Peržiūrėti individualų SUP',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Platintojai ir mažmenininkai',
+        body: 'Kurkite išskirtines irklo lentų kolekcijas, o ne konkuruokite su tais pačiais standartiniais produktais.',
+        points: ['Privatus ženklinimas', 'Individualus pakavimas', 'Mažmenai paruošti produktai'],
+        cta: 'Sužinoti daugiau',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Kurortai, klubai ir organizacijos',
+        body: 'Kurkite SUP produktus ir įrangą, pritaikytą jūsų eksploatacijos aplinkai ir naudotojams.',
+        points: ['Individualios specifikacijos', 'Prekės ženklinimas', 'Didelio kiekio gamyba'],
+        cta: 'Peržiūrėti sprendimus',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -10608,6 +10915,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'Keperluan Pengeluaran',
         body: 'Sesuaikan cara projek anda dikeluarkan.',
         points: ['Kuantiti', 'Spesifikasi', 'Penggunaan'],
+      },
+    ],
+  },
+  lt: {
+    kicker: 'Pritaikymo galimybės',
+    title: 'Individualūs SUP produktų sprendimai jūsų verslui',
+    sub: 'Nuo OEM/ODM programų prekės ženklams iki privačio ženklinimo linijų platintojams ir tiekimo komandoms — kiekvienas reikalavimas virsta gaminamu produktu.',
+    pillars: [
+      {
+        title: 'Lentos dizainas',
+        body: 'Apibrėžkite lentą taip, kaip to reikalauja jūsų produktas.',
+        points: ['Forma', 'Dydis', 'Storis', 'Konstrukcija'],
+      },
+      {
+        title: 'Grafika ir prekės ženklinimas',
+        body: 'Uždėkite savo tapatybę ant kiekvienos lentos.',
+        points: ['Logotipas', 'Spalvos', 'Grafika', 'Spausdinimas'],
+      },
+      {
+        title: 'Priedai',
+        body: 'Užbaikite produktą derančiomis dalimis.',
+        points: ['Irklas', 'Krepšys', 'Pelekas', 'Pakavimas'],
+      },
+      {
+        title: 'Gamybos reikalavimai',
+        body: 'Pritaikykite, kaip gaminamas jūsų projektas.',
+        points: ['Kiekis', 'Specifikacija', 'Taikymas'],
       },
     ],
   },
@@ -11497,6 +11831,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Konfigūratorius',
+    title: 'Specifikacijų kūrėjas',
+    sub: 'Slinkite per kūrimą — nuo lentos formos iki dėžės, kurioje ji išsiunčiama, kiekvieną sluoksnį apibrėžiate jūs.',
+    scrollHint: 'Slinkite ir tyrinėkite',
+    steps: [
+      {
+        title: 'Forma ir dydis',
+        body: 'Pasirinkite patikrintą platformą arba apibrėžkite individualų kontūrą — ilgis, plotis, storis, briaunos profilis ir rocker.',
+      },
+      {
+        title: 'Konstrukcija',
+        body: 'Vieno sluoksnio, dviejų sluoksnių arba fusion klojimas. Briaunų juostų skaičius ir sutvirtinimo zonos apibrėžiamos pagal naudojimo atvejį.',
+      },
+      {
+        title: 'Denio grafika',
+        body: 'Visą denį dengianti grafika jūsų spalvomis, spausdinama iš jūsų prekės ženklo failų. Mūsų spaudos paruošimo komanda paverčia preliminarias koncepcijas gamybai paruoštais duomenimis.',
+      },
+      {
+        title: 'Denio pagalvėlė',
+        body: 'EVA jūsų prekės ženklo spalvomis, su individualiais logotipais, griovelių raštais, iškirpimais ir tekstūromis.',
+      },
+      {
+        title: 'Priedai ir pakavimas',
+        body: 'Irklai, siurbliai, krepšiai, pelekas ir pavadėliai — individualizuoti ir sudėti į rinkinius. Spausdintos dėžės ir mažmeninės įvyniojimo juostos pagal jūsų specifikaciją.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -11961,6 +12323,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'Memancing' },
       { key: 'kids', label: 'Kanak-kanak' },
       { key: 'multi', label: 'Pelbagai Penunggang' },
+    ],
+  },
+  lt: {
+    all: 'Visos platformos',
+    groups: [
+      { key: 'all-around', label: 'Universalios' },
+      { key: 'race', label: 'Lenktyninės' },
+      { key: 'surf', label: 'Surf' },
+      { key: 'touring', label: 'Turistinės' },
+      { key: 'yoga', label: 'Jogos' },
+      { key: 'whitewater', label: 'Kalnų upių' },
+      { key: 'fishing', label: 'Žūklės' },
+      { key: 'kids', label: 'Vaikų' },
+      { key: 'multi', label: 'Daugiavietės' },
     ],
   },
 }
@@ -18693,6 +19069,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Produktų platformos',
+    title: 'SUP platformos, parengtos pritaikymui',
+    sub: 'Kiekviena serija yra gamybos platforma — pasirinkite atskaitos tašką, o mes pritaikysime formą, grafiką ir specifikacijas jūsų produktui.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'Universalusis klasikas',
+        desc: 'Mūsų populiariausia universali lenta — plataus korpuso stabilumas pradedantiesiems, manevringumas pažengusiems ir perkeliamumas bet kokiai kelionei. Numatytasis atskaitos taškas daugumai naujų prekės ženklų.',
+        uses: ['Pradedantiesiems', 'All-Around', 'Šeimai'],
+        for: ['Nauji prekės ženklai', 'Nuomos flotilės'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Karinės klasės drop-stitch branduolys · sutvirtintos briaunos · 2+1 pelekas · pilnas rinkinys',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Topografinių bangų dizainerio edicija',
+        desc: 'Vandenyno bangos, paverstos Tiffany Blue topografiniais kontūrais, su didelio tikslumo mechanišku reljefu ir vientimu spalvomis suderintu priedų rinkiniu.',
+        uses: ['Lifestyle', 'Ramus vanduo', 'Dizainerių'],
+        for: ['Lifestyle prekės ženklai', 'Butikinės kelionės'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV skaitmeninė spausda + mechaniškas šiluminis reljefas · suderinti priedai',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'Laukinės gamtos įkvėpta premium edicija',
+        desc: 'Žvėries jėga sutinka menišką eleganciją — gepardo motyvas pastelinėmis rožine, žydra ir koralo spalvomis, pagamintas nesusidėvinčiu kelių spalvų EVA blokų jungimu.',
+        uses: ['Lifestyle', 'Ramus vanduo', 'Dizainerių'],
+        for: ['Lifestyle prekės ženklai', 'Socialinių tinklų prekės ženklai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Kelių spalvų EVA blokų jungimas + UV spausdinimas · delaminacijai atspari konstrukcija',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Medūzų edicija',
+        desc: 'Po vandeniu sapnuojamas reginys — gyvos medūzos, jūrų žvaigždės ir koralų rifai gaivioje mėtų žalumoje, su nesusidėvinčia EVA grafika ir išskirtiniu šoniniu stabilumu jogai.',
+        uses: ['Joga', 'Tropikai', 'Lifestyle'],
+        for: ['Jogos studijos', 'Tropiniai prekės ženklai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Kelių spalvų EVA blokų jungimas + UV spausdinimas · rankena įtvirtinta prie PVC korpuso',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Jūrinė 360° edicija',
+        desc: 'Šokantys delfinai ir sluoksniuotos viduramžių mėlynos bangos su CNC dėlionės formos EVA jungimu ir nuolatine šilkografijos briaunų grafika, apjuosiančia denį 360°.',
+        uses: ['Jūrinė', 'Ramus vanduo', 'Dizainerių'],
+        for: ['Jūriniai prekės ženklai', 'Kurortai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC pjaustyta EVA spalvų blokų jungimas + šilkografijos briaunos · PANTONE TPG spalvų atitikimas',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus Series',
+        tagline: 'Rytų menų gerovės edicija',
+        desc: 'Tradicinė Rytų teptuko technika su lotoso, koi ir laumžirgių motyvais — lazerio gravuota į sukibimo pagalvėlę, kad niekada nesidėvėtų ir neblykštų. Sukurta ramiai irklavimo eigai ir jogai.',
+        uses: ['Joga', 'Meditacija', 'Ramus vanduo'],
+        for: ['Jogos studijos', 'Gerovės prekės ženklai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dviejų sluoksnių lazerio graviuota EVA + gradiento UV spausdinimas · dinamiški spalvų blokų pelekas',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala Series',
+        tagline: 'Tropinė šventoji geometrija',
+        desc: 'Tropinis gyvybingumas sutinka šventąją geometriją — hibiskai, kolibriai ir mandalos totemai Tiffany Blue ir koralo oranžine spalvomis, sukurti išlikti tobulai simetriškiems esant pilnam slėgiui.',
+        uses: ['Tropikai', 'Pakrantė', 'Dizainerių'],
+        for: ['Tropiniai prekės ženklai', 'Kelionės'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Dviejų sluoksnių lazerio graviuota EVA + UV spausdinimas + šilkografijos briaunos · antideformacinė geometrija',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Banginio edicija',
+        desc: 'Didingas mėlynasis banginis totemas su geometriniais genčių raštais ir minimalistinėmis juodai baltomis bangų linijomis — irklautojams, kurie jaučia ryšį su vandenynu.',
+        uses: ['Vandenynas', 'All-Around', 'Dizainerių'],
+        for: ['Vandenyno prekės ženklai', 'Lauko prekės ženklai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV skaitmeninė spausda + mechaniškas reljefas · tamprūs PVC dažai ant apatinio logotipo',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager Series',
+        tagline: 'Jūrų vėžlio edicija',
+        desc: 'Oda vandenyno didžiausiajai keliautojai — geometrinė jūrų vėžlio grafika gilia žydra, turkio ir koralo oranžine spalvomis, su nuo pradžios iki galo suderintu priedų rinkiniu.',
+        uses: ['Turizmas', 'Vandenynas', 'All-Around'],
+        for: ['Turizmo prekės ženklai', 'Lauko prekės ženklai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Kelių spalvų EVA blokų jungimas + UV spausdinimas · spalvų atitinkanti kuprinė, siurblys ir pavadėlis',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze Series',
+        tagline: 'Salos atostogų edicija',
+        desc: 'Išsamus salos atostogų drobė — saulė, kokosų giraitės ir paplūdimio scenos, tekančios iš mikroiliustruoto priekio į abstrakčius EVA spalvų blokus link uodegos.',
+        uses: ['Atostogos', 'Lifestyle', 'Pakrantė'],
+        for: ['Kelionių prekės ženklai', 'Kurortai'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV skaitmeninė spausda + iškirpta EVA mozaika · iliustruotas priekio peizažas',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race Series',
+        tagline: 'Karbono hibridinė lenktynių edicija',
+        desc: 'Aukščiausio lygio pripučiama lenktyninė lenta su karbono hibridine konstrukcija ir agresyviu slydimo rocker — sukurta konkurencinėms lenktynėms, sprinto treniruotėms ir techniniams maršrutams, kuriuose rezultatą lemia standumas ir greitis.',
+        uses: ['Lenktynės', 'Greitis', 'Treniruotės'],
+        for: ['Lenktynių komandos', 'Trenerystė'],
+        specs: 'Karbono hibridinė matrica · slydimo rocker · suplonintas didelio greičio profilis',
+        artwork: 'Karbono hibridinė pripučiama konstrukcija · našumo slydimo rocker',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'Fishing SUP Series',
+        tagline: 'Katamarano stabilumo žūklės edicija',
+        desc: 'Žūklei skirta pripučiama SUP su dvipuse oro kamera (katamarano stilius) išskirtiniam antriniam stabilumui, meškerės laikikliais, žuvų matuokle ant denio ir sutvirtintu universaliu korpusu.',
+        uses: ['Žūklė', 'Stabilumas', 'Universalumas'],
+        for: ['Žūklės prekės ženklai', 'Gidai'],
+        specs: 'Dvipusė oro kamera · 10–80 cm žuvų matuoklė · meškerės laikikliai',
+        artwork: 'Sutvirtintas universalus korpusas · kelių taškų metaliniai D žiedai',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP Series',
+        tagline: '3 viename: vaikų / surf / bodyboard',
+        desc: 'Ultra perkeliamas hibridinė lenta, persijungianti tarp vaikų SUP, pripučiamos banglentės ir bodyboard — trumpu, plačiu ir itin stabiliu profiliu bei dūrims atspariu deniu.',
+        uses: ['Vaikams', 'Surf', 'Kelionės'],
+        for: ['Vaikų prekės ženklai', 'Kurortai'],
+        specs: 'Hibridinė SUP / surf / bodyboard geometrija · trumpas platus korpusas · dūrims atsparus denis',
+        artwork: 'Universali hibridinė geometrija · itin patvari denio medžiaga',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — Multi-Person Team Board',
+        tagline: '6–8 raitelių komandos platforma',
+        desc: 'Didelio formato daugiavietė SUP 6–8 raiteliams: 16.4–17 ft korpusas, 59–60 colų plotis, 8 colių storis ir dvivalvis pripūtimas, su 8–12 rankenų ir 4+1 peleko sistema.',
+        uses: ['Grupė', 'Komanda', 'Poilsis'],
+        for: ['Kurortai', 'Nuomos flotilės'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Dvivalvis pripūtimas · 8–12 neopreninių rankenų · 4+1 peleko sistema',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: 'Itin platus 120 cm masalo žvejybos variantas',
+        desc: 'Itin plati 120 cm masalo žvejybos lenta su centriniu iškirptu skyriumi ir povandeniniu apžvalgos langu, 400 kg keliamąja galia ir pontoninio tipo korpusu, užtikrinančiu uolitą metimą ir žvejybą sėdint.',
+        uses: ['Žūklė', 'Universalumas', 'Stabilumas'],
+        for: ['Žūklės prekės ženklai', 'Žvejai'],
+        specs: '350 × 120 × 15 cm · 400 kg apkrova · tripelekė · apžvalgos langas',
+        artwork: 'Centrinis iškirptas skyrius · permatomas povandeninis apžvalgos langas · pontoninis korpusas',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -19485,6 +20078,31 @@ export const videoShowcase: Localized<{
         { t: 'Pad Dek Anti-Licin' },
         { t: 'Perkakasan & Tali Bungee' },
         { t: 'Kempiskan, Lipat & Bungkus' },
+      ],
+    },
+  },
+  lt: {
+    launch: {
+      badge: 'Prekės ženklo paleidimas',
+      title: 'Sapnuojate paleisti savo SUP prekės ženklą?',
+      sub: 'Jums nereikia savo gamyklos, kad paleistumėte SUP prekės ženklą. Mes esame gamybos partneris, stovintis už jūsų linijos: specifikacija, inžinerija, pavyzdžiai, QC, pakuotė ir eksportui parengta gamyba — viskas pagal vieną sutartį su viena atsakinga komanda.',
+      points: [
+        { t: 'Pilnas OEM/ODM kelias nuo koncepto iki gamybos', d: 'Tinkintos lentų grafikos, logotipo integravimas, denio pagalvėlės ir tinkinta pakuotė.' },
+        { t: 'Lankstus paleidimas su žemu MOQ', d: 'Mažų partijų palaikymas, kad galėtumėte išbandyti rinką nesurišdami didelio kapitalo.' },
+        { t: 'Išsamūs priedų rinkiniai', d: 'Didelio našumo irklai, siurbliai, pavadėliai ir kelioniniai krepšiai — paruošti naudoti.' },
+        { t: 'Įmonės lygio kokybė ir sertifikavimas', d: 'Griežti QA/QC protokolai, slėgio bandymai ir atitiktis pasaulinio eksporto reikalavimams.' },
+      ],
+    },
+    process: {
+      badge: 'Gamyklos viduje',
+      title: 'Kaip gimsta pripučiama SUP',
+      sub: 'Ar kada nors svarstėte, kaip minkšta lenta virsta kieta kaip akmuo? Penki žingsniai mūsų gamyklos viduje.',
+      points: [
+        { t: 'Tikslus pjaustymas ir UV spausdinimas' },
+        { t: '100 % oro nepralaidus karštasis suvirinimas' },
+        { t: 'Neslystanti denio pagalvėlė' },
+        { t: 'Tvirtinimo detalės ir bungee virvės' },
+        { t: 'Išleisti orą, sulankstyti ir supakuoti' },
       ],
     },
   },
@@ -20622,6 +21240,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'Sampel yang diluluskan ialah kontraknya. Setiap papan dalam kelompok diukur terhadapnya.',
   },
+  lt: {
+    kicker: 'SUP produktų kūrimas',
+    title: 'Nuo užduoties iki partijos — produktų kūrimas mūsų gamykloje',
+    sub: 'Nuo reikalavimų priėmimo iki gatavų gaminių — kiekvienas žingsnis mūsų pačių gamykloje.',
+    steps: [
+      {
+        title: 'Reikalavimų priėmimas',
+        body: 'Renkame jūsų specifikaciją, tikslinę rinką, atitikties reikalavimus ir apimčių prognozę. NDA pasirašoma prieš bet kokį failų apsikeitimą.',
+      },
+      {
+        title: 'Inžinerinė peržiūra',
+        body: 'Lentos tipas, matmenys, layup, medžiagos ir furnitūra vertinami pagal gamybinį tinkamumą. Gaunate rašytinę ataskaitą su nustatytais kaštų veiksniais.',
+      },
+      {
+        title: 'Grafikos parengimas spaudai',
+        body: 'Jūsų prekės ženklo failai paverčiami gamybai paruoštais spaudos duomenimis. Spalvos suderinamos ir patikrinamos prieš spausdinant.',
+      },
+      {
+        title: 'Prototipas',
+        body: 'Fizinis prototipas patvirtina formą, standumą, svorį ir apdailą. Pristatomas per 7–12 dienų.',
+      },
+      {
+        title: 'Pavyzdžio patvirtinimas',
+        body: 'Jūs patvirtinate fizinį pavyzdį. Niekas neprasideda gamyboje, kol auksinis pavyzdys nėra patvirtintas ir archyvuotas kaip partijos etalonas.',
+      },
+      {
+        title: 'Partijos gamyba',
+        body: 'Gaminama mūsų pačių gamykloje pagal aukščiau aprašytą QC procesą, su partijos atsekamumu iki medžiagos partijos lygio.',
+      },
+      {
+        title: 'Eksportui parengtas pristatymas',
+        body: 'Supakuota vakuuminiu būdu, įdėta į dėžes, dokumentuota ir perduota paruošta eksportui.',
+      },
+    ],
+    note: 'Patvirtintas pavyzdys yra sutartis. Kiekviena partijos lenta matuojama pagal jį.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -21168,6 +21822,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'Pancing', desc: 'Platform stabil dengan pemegang joran dan badan serbaguna untuk memancing.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'SUP Kanak-Kanak', desc: 'Papan yang lebih kecil dan ringan, direka untuk kanak-kanak.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'Berbilang Penumpang', desc: 'Papan pasukan bersaiz besar untuk 6–8 penunggang.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  lt: {
+    kicker: 'Mūsų lentos',
+    title: 'Nuo produkto koncepto iki gamybai parengto SUP',
+    sub: 'Kiekviena lentų kategorija yra gamybos platforma — pasirinkite savo pradžios tašką, o mes pritaikysime formą, grafiką ir specifikacijas jūsų produktui.',
+    viewLabel: 'Žiūrėti',
+    items: [
+      { id: 'all-around', label: 'All-Around', desc: 'Universalios SUP lentos irkluotojams visų įgūdžių lygių.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Ilgų distancijų lentos tyrinėjimams ir nuotykiams.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Lenktynės', desc: 'Didelio našumo lentos lenktynėms ir sportiniam irklavimui.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Kalnų upės', desc: 'Atsparios lentos, sukurtos upės slenksčiams ir aktyviam gyvenimo būdui.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Joga', desc: 'Erdvūs deniai, sukurti jogai ir fitnesui.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Serfas', desc: 'Vikrios lentos bangų gaudymui ir serfingui.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Žvejyba', desc: 'Stabilios platformos su meškerių laikikliais ir universaliu korpusu žvejybai.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'Vaikų SUP', desc: 'Mažesnės ir lengvesnės lentos, sukurtos vaikams.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Kelių asmenų', desc: 'Didelio formato komandinės lentos 6–8 asmenims.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -22275,6 +22946,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Produktų platformos',
+    title: 'Bazinės platformos',
+    sub: 'Bazinės platformos, o ne katalogo produktai. Kiekvienas matmuo, sluoksnių sandara ir grafika nustatomi pagal projektą.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Klasikinės rekreacinės platformos mažmeninėms linijoms, nuomos flotilėms ir lauko programoms.',
+        uses: ['Mažmeninės linijos', 'Nuomos flotilės', 'Lauko programos'],
+        cta: 'Užklausti šios platformos',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Ilgesnės vandens linijos, sukurtos distancijai, kurso išlaikymui ir ekspediciniam naudojimui.',
+        uses: ['Distancija', 'Kurso išlaikymas', 'Ekspedicija'],
+        cta: 'Užklausti šios platformos',
+        href: '/contact',
+      },
+      {
+        title: 'Race',
+        body: 'Sportinės formos klubams, renginiams ir varžybų komandoms.',
+        uses: ['Klubai', 'Renginiai', 'Varžybų komandos'],
+        cta: 'Užklausti šios platformos',
+        href: '/contact',
+      },
+      {
+        title: 'Universalios paskirties',
+        body: 'Atsparios, didelei eksploatacijai skirtos lentos mokykloms, nuomos verslui ir instituciniams pirkėjams.',
+        uses: ['Mokyklos', 'Nuomos operacijos', 'Instituciniai pirkėjai'],
+        cta: 'Užklausti šios platformos',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -23163,6 +23869,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Gamybos projektai',
+    title: 'Naujausia gamyba',
+    sub: 'Iš mūsų gamyklos įvykdyti gamybos projektai — su skaičiais, kurių pirkėjai iš tiesų klausia.',
+    projects: [
+      {
+        tag: 'Partijų atsekamumas',
+        title: 'Siuntos paleidimas ir atsekamumo dokumentų perdavimas',
+        body: 'Kiekviena partija išsiunčiama su jos kokybės dokumentais — inspekcijos įrašais, kiekvienos lentos serijiniais numeriais ir pasirašytu paleidimo perdavimu, archyvuojamais 10 metų ERP atsekamumo sistemoje. Nuotraukoje matote realų paleidimo ir atsekamumo perdavimo įrašą gamykloje.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Klubo komanda',
+        title: 'Klubo komandos lentos — lenktynių platforma',
+        body: 'Lenktynių platforma su specifikacijos patikslinimais ir klubo grafika, patvirtinta pavyzdžio etape; įrankinė pakartotinai naudota du sezonus, kad papildomas užsakymas tiksliai atitiktų originalią flotilę.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Prekės ženklo linijos plėtra',
+        title: 'Prekės ženklo linijos plėtra — pripučiama SUP',
+        body: 'Nusistovėjęs vandens sporto prekės ženklas pridėjo pripučiamų SUP liniją: inžinerinė peržiūra, individuali forma, trys dydžiai ir 50 vnt. pirmoji gamybos partija su grafikos atitikties ir oro sandarumo patikra prieš didinant apimtis — dizainai ir įrankinė priklauso prekės ženklui.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -23859,6 +24593,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'Pensijilan CE untuk SUP Tiup',
         body: 'Apakah yang sebenarnya diliputi oleh CE, lima dokumen yang perlu anda minta dan cara mengesahkan sijil tersebut menyatakan model anda.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  lt: {
+    kicker: 'Pirkėjų vadovai',
+    title: 'Gamybos vadovai',
+    sub: 'Klausimai, kurių klausia kiekvienas SUP prekės ženklas prieš užsakydamas — atsakyti paprasta kalba, su mūsų tikromis sąlygomis.',
+    guides: [
+      {
+        title: 'Privatus prekės ženklas: išsamus nuoseklus vadovas',
+        body: 'Nuo gamyklos pasirinkimo iki gamybos — visas šešių žingsnių kelias naujiems prekės ženklams.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ ir kainodara',
+        body: 'MOQ lygmenys nuo 1–2 pavyzdžių iki 90–100+ vnt. apimties partijų, šeši kaštų veiksniai ir penki būdai sumažinti kaštus nepakenkiant kokybei.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE sertifikavimas pripučiamai SUP',
+        body: 'Ką iš tiesų apima CE, penki dokumentai, kurių reikia reikalauti, ir kaip patikrinti, kad sertifikate nurodytas jūsų modelis.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -25011,6 +25767,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'Pensijilan CE untuk SUP Tiup',
         body: 'Apakah yang sebenarnya diliputi oleh CE, lima dokumen yang perlu anda minta dan cara mengesahkan sijil tersebut menyatakan model anda.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  lt: {
+    kicker: 'Gamybos vadovai',
+    title: 'Nuo gamyklos iki gatavo produkto',
+    sub: 'Išsamus įsigijimo vadovas — kiekviena individualaus SUP projekto stadija su mūsų tikrais terminais, sąlygomis ir dokumentacija.',
+    guides: [
+      {
+        title: 'Kaip pasirinkti SUP OEM gamintoją',
+        body: 'Audito klausimai, padedantys atskirti tikrą gamyklą nuo tarpininko: sertifikavimas, QC, pavyzdžiai ir nuosavybė.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'SUP produkto plėtros grafikas',
+        body: 'Pavyzdys per 7–12 dienų, gamyba per 25–35 dienas, įrankinė dar 15–20 — visas kalendorius, etapas po etapo.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Informacija, kurią paruošti prieš užsakant',
+        body: 'Penki duomenys, leidžiantys gamyklai iš karto pateikti tikslų kainos pasiūlymą — ir išvengti specifikacijos pertvarkymo.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Privatus prekės ženklas: išsamus nuoseklus vadovas',
+        body: 'Nuo gamyklos pasirinkimo iki gamybos — visas šešių žingsnių kelias naujiems prekės ženklams.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ ir kainodara',
+        body: 'MOQ lygmenys nuo 1–2 pavyzdžių iki 90–100+ vnt. apimties partijų, šeši kaštų veiksniai ir penki būdai sumažinti kaštus nepakenkiant kokybei.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE sertifikavimas pripučiamai SUP',
+        body: 'Ką iš tiesų apima CE, penki dokumentai, kurių reikia reikalauti, ir kaip patikrinti, kad sertifikate nurodytas jūsų modelis.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -27109,6 +27902,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'DUK',
+    title: 'Gamybos DUK',
+    sub: 'Klausimai, kurių pirkėjai klausia prieš pateikdami užsakymą — atsakyti pagal mūsų tikras sąlygas.',
+    items: [
+      {
+        q: 'Ką gamina iSupfactory?',
+        a: 'iSupfactory yra profesionali SUP gamybos gamykla, specializuojanti individualių pripučiamų SUP lentų ir susijusių vandens sporto produktų gamyboje pasaulio prekės ženklams ir įmonėms — inžinerija, pavyzdžių kūrimas ir gamyba vykdoma mūsų pačių 12 500 m² gamykloje Čingdao, Kinijoje.',
+      },
+      {
+        q: 'Kuo skiriasi OEM nuo ODM?',
+        a: `OEM: mes gaminame pagal jūsų patvirtintą specifikaciją — jūsų brėžiniai, matmenys, medžiagos ir pakavimas. Dizaino ir intelektinės nuosavybės teisės priklauso jums. ODM: mūsų inžinerijos komanda kuria lentą pagal jūsų užduotį — ar tai rinkos konceptas, našumo tikslas, ar patikrintos platformos pritaikymas — o jūs viską patvirtinate prieš gamybą. Privatus prekės ženklas uždeda jūsų prekės ženklą ant esamos patvirtintos platformos be konstrukcinių pakeitimų. Tiek OEM, tiek ODM maršrutai eina per tą pačią gamyklą, kokybės kontrolės sistemą ir eksporto komandą; ODM yra greičiausias kelias iki prekės ženklo lentos, pradedant nuo ${FACTS_LOCALE.lt.moq.standardRun} su pavyzdžiais per ${FACTS_LOCALE.lt.sampleTime}.`,
+      },
+      {
+        q: 'Koks yra jūsų minimalus užsakymo kiekis?',
+        a: `Mažos co-branding partijos prasideda nuo 5–10 vnt.; bandomosios partijos nuo 20–50 vnt. Standartinė serijinė gamyba prasideda nuo ${FACTS_LOCALE.lt.moq.standardRun}. Individualių formų kontūrai gaminami serijinės apimties lygiu, atsižvelgiant į sudėtingumą.`,
+      },
+      {
+        q: 'Kiek laiko trunka gamyba?',
+        a: '25–35 dienos nuo patvirtinto pirkimo užsakymo ir avanso. Individuali įrankinė prideda 15–20 dienų formos kūrimui. Pagreitinta gamyba įmanoma skubiems sezoniniams užsakymams.',
+      },
+      {
+        q: 'Kaip greitai galiu gauti pavyzdį?',
+        a: 'Prototipų pavyzdžiai paprastai išsiunčiami per 7–12 dienų nuo patvirtintos grafikos ir specifikacijos.',
+      },
+      {
+        q: 'Kokius sertifikatus turite?',
+        a: 'ISO 9001 kokybės vadovavimui, CE sertifikavimas modeliams, skirtiems ES rinkoms (apimtis patvirtinama pagal projektą), ir galiojantis BSCI socialinio atitikties sertifikatas su audito ataskaita, prieinama pareikalavus. REACH ir RoHS dokumentacija pateikiama su kiekvienu užsakymu.',
+      },
+      {
+        q: 'Ar tvarkote eksporto dokumentus?',
+        a: 'Taip. Eksporto dokumentai ir eksportinio lygio pakavimas tvarkomi viduje, o mes tiekiame prekės ženklams 50+ šalių visoje ES, JAV, AU ir Azijoje.',
+      },
+      {
+        q: 'Ar mano dizainas bus rodomas kitiems klientams?',
+        a: 'Ne. Grafikos, įrankinė ir specifikacijos failai lieka jūsų nuosavybė. Pasirašome NDA prieš bet kokį failų apsikeitimą ir niekada nenaudojame bei iš naujo neparduodame klientų įrankinės ar dizainų.',
+      },
+      {
+        q: 'Ar parduodate savo SUP prekės ženklą?',
+        a: 'Ne. Mes gaminame išimtinai pagal mūsų klientų prekės ženklus. Neparduodame galutiniams vartotojams ir nekonkuruojame su savo klientais jokioje rinkoje.',
+      },
+      {
+        q: 'Ar galite atkurti lentą, kurią jau parduodate?',
+        a: 'Taip. Atsiųskite fizinį pavyzdį arba visą specifikaciją, ir mūsų inžinerijos komanda grąžins gamybos galimybių ataskaitą su medžiagomis, sluoksnių sandara, tolerancijomis ir kaštų veiksniais.',
+      },
+      {
+        q: 'Ar galite gaminti SUP lentas su mūsų logotipu?',
+        a: 'Taip. Individualus prekės ženklas — logotipai, spalvos, grafika ir paviršiaus dizainas — integruojamas į produkto dizainą ir gamybą pagal sutartas specifikacijas. Visi prekės ženklo ir grafikos failai priklauso jums.',
+      },
+      {
+        q: 'Ar galite sukurti visiškai naują SUP produktą?',
+        a: 'Taip. Individualus produktų kūrimas prasideda nuo jūsų koncepto, eskizų, specifikacijų ar rinkos reikalavimų. Einame per specifikacijos peržiūrą, konstrukcinę inžineriją, prototipų pavyzdžių kūrimą ir patvirtinimą prieš serijinę gamybą.',
+      },
+      {
+        q: 'Kokias medžiagas naudojate pripučiamoms SUP lentoms?',
+        a: `Pripučiamos SUP lentos gaminamos su drop-stitch konstrukcija ir pasirinktiniais PVC sluoksniais bei tankiais, atitinkančiais svorio, standumo ir kainos tikslus, su REACH/RoHS atitinkančiomis medžiagomis ir kokybės sertifikavimu (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Ar dirbate su naujais ar startuoliams SUP prekės ženklais?',
+        a: `Taip. OEM/ODM projektai vystomi pagal jūsų produkto reikalavimus, tikslinę rinką ir apimtį — bandomosios partijos prasideda nuo 20–50 vnt., o standartinė serijinė gamyba nuo ${FACTS_LOCALE.lt.moq.standardRun}.`,
+      },
+      {
+        q: 'Kokią informaciją turėčiau pateikti OEM SUP užklausai?',
+        a: 'Naudingiausia informacija: produkto tipas, tikslinė rinka, lentos dydis ar specifikacijos, pageidaujama konstrukcija, prekės ženklo reikalavimai, numatomas kiekis, pakavimo reikalavimai ir tikslinis paleidimo grafikas. Mūsų komanda per vieną darbo dieną grąžina inžinerinį įvertinimą ir kainos pasiūlymą.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -27825,6 +28685,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  lt: {
+    kicker: faq.lt.kicker,
+    title: faq.lt.title,
+    sub: faq.lt.sub,
+    items: [
+      {
+        q: 'Kas yra iSupfactory?',
+        a: 'iSupfactory yra SUP OEM ir ODM gamintojas Čingdao, Kinijoje, teikiantis produktų plėtrą, prototipų kūrimą, gamybą, kokybės kontrolę ir eksportuojamą produkciją prekės ženklams, platintojams ir lauko verslams.',
+      },
+      {
+        q: 'Ar iSupfactory yra OEM gamintojas?',
+        a: 'Taip. iSupfactory gamina pripučiamas SUP lentas pagal kliento patvirtintas specifikacijas, įskaitant matmenis, medžiagas, konstrukciją, grafiką, priedus ir pakavimą. ODM produktų plėtra taip pat prieinama prekės ženklams, norintiems sukurti SUP pagal užduotį.',
+      },
+      faq.lt.items[1],
+      faq.lt.items[2],
+      faq.lt.items[3],
+      faq.lt.items[5],
+      {
+        q: 'Ar pirkėjai gali atlikti gamyklos auditą arba naudotis trečiųjų šalių inspekcija?',
+        a: 'Taip. Esame atviri pirkėjų auditams ir nuolat dirbame su SGS, TÜV, BV ir Intertek. Trečiųjų šalių inspekcija gali būti organizuojama bet kuriame gamybos etape — įeinančių medžiagų, vykdomojo arba galutinės inspekcijos — o inspekcijos ataskaitos pateikiamos pareikalavus.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -28022,6 +28905,12 @@ export const cta: Localized<CtaContent> = {
     body: "Sama ada anda sudah mempunyai spesifikasi produk yang lengkap atau masih membangunkan konsep anda, pasukan kami boleh membantu anda menilai langkah seterusnya. Beritahu kami apa yang anda mahu bina — kami akan menyemak keperluan anda dan membincangkan laluan paling praktikal daripada konsep hingga pengeluaran.",
     button: 'Mulakan Projek SUP Anda',
     note: 'Balasan dalam masa 1 hari bekerja · NDA atas permintaan sebelum pertukaran fail · info@isupfactory.com · +86-13305324192',
+  },
+  lt: {
+    title: 'Pasirengę plėtoti savo SUP produktą?',
+    body: 'Nesvarbu, ar jau turite išsamią produkto specifikaciją, ar vis dar tobulinate savo konceptą — mūsų komanda gali padėti įvertinti kitą žingsnį. Papasakokite, ką norite sukurti — peržiūrėsime jūsų reikalavimus ir aptarsime praktiškiausią kelią nuo koncepto iki gamybos.',
+    button: 'Pradėkite savo SUP projektą',
+    note: 'Atsakymas per vieną darbo dieną · NDA pageidavimu prieš apsikeičiant failais · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -29001,6 +29890,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  lt: {
+    kicker: 'Mūsų vaidmuo',
+    title: 'Daugiau nei SUP gamykla',
+    sub: 'Daugelis gamintojų gali pagaminti standartinę irklo lentą. Mūsų vaidmuo kitoks. iSupfactory yra individualių SUP produktų plėtros ir gamybos partneris, padedantis įmonėms pereiti nuo pirminės idėjos iki gamybai parengto produkto.',
+    cards: [
+      {
+        title: 'Produktų plėtra',
+        body: 'Paverskite savo konceptą, eskizus, specifikacijas ar rinkos reikalavimus į gamybą tinkamą SUP produktą.',
+      },
+      {
+        title: 'Individuali gamyba',
+        body: 'Pritaikykite produkto konstrukciją, matmenis, grafiką, spalvas, priedus ir pakavimą pagal savo reikalavimus.',
+      },
+      {
+        title: 'Prototipų kūrimas',
+        body: 'Įvertinkite produktą prieš įsipareigodami serijinei gamybai — per pavyzdžių kūrimą ir bandymus.',
+      },
+      {
+        title: 'Gamybos palaikymas',
+        body: 'Kai dizainas patvirtinamas, valdome perėjimą nuo prototipo iki pakartojamos serijinės gamybos.',
+      },
+      {
+        title: 'Kokybės kontrolė',
+        body: 'Kokybės patikros visos gamybos metu padeda užtikrinti, kad gatavi produktai atitiktų sutartas specifikacijas.',
+      },
+      {
+        title: 'Pasaulinis tiekimas',
+        body: 'Pagalba su pakavimu ir eksporto dokumentais palengvina įsigijimo procesą.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -29533,6 +30453,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'Fail karya seni, perkakasan dan spesifikasi anda kekal menjadi milik anda dan tidak pernah digunakan semula, dijual semula atau ditunjukkan kepada pelanggan lain.',
+  },
+  lt: {
+    kicker: 'Kas mes esame',
+    title: 'Sukurta SUP gamyklos, o ne prekybos platformos',
+    sub: 'Mes esame gamybos partneris, o ne prekyvietė. Mūsų vaidmuo — padėti klientams paversti idėjas, dizainus ir produkto reikalavimus gamybai tinkamais SUP produktais. Jūsų prekės ženklas priklauso jums. Jūs valdote savo rinką. Mes palaikome gamybos vykdymą.',
+    oursTitle: 'Mes tvarkome',
+    theirsTitle: 'Jūs išlaikote',
+    rows: [
+      { ours: 'Specifikacijos peržiūra ir gamybos galimybių įvertinimas', theirs: 'Prekės ženklo pavadinimas, tapatybė ir pozicionavimas' },
+      { ours: 'Konstrukcinė inžinerija, medžiagų parinkimas, formų kūrimas', theirs: 'Kainodara, kanalai ir pardavimai' },
+      { ours: 'Denio grafikos paruošimas spaudai ir spausdinimas pagal jūsų prekės ženklo failus', theirs: 'Visų prekės ženklo ir grafikos failų nuosavybė' },
+      { ours: 'Prototipų ir pavyzdžių kūrimas bei pavyzdžių patvirtinimo dokumentacija', theirs: 'Galutinis kiekvieno pavyzdžio patvirtinimas' },
+      { ours: 'Partijų gamyba, vykdomoji QC ir galutinė inspekcija', theirs: 'Jūsų rinka, jūsų klientai, jūsų duomenys' },
+      { ours: 'Sertifikavimo dokumentacija ir eksportinio lygio pakavimas', theirs: 'Ryšiai su galutiniais klientais ir pardavimų aptarnavimas' },
+    ],
+    footer:
+      'Jūsų grafikos, įrankinės ir specifikacijos failai lieka jūsų nuosavybė ir niekada nėra naudojami iš naujo, parduodami ar rodomi kitam klientui.',
   },
 }
 
@@ -31072,6 +32009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  lt: {
+    kicker: 'Apie mus',
+    title: 'Apie iSupfactory',
+    sub: 'Jūsų individualios SUP gamybos partneris',
+    story: [
+      'Mes esame pripučiamų SUP OEM/ODM gamykla, kuri metų metus gamina lentas prekės ženklams, platintojams ir įsigijimo komandoms visame pasaulyje. Pakeliame nuolat sutikdavome tą patį klientų tipą — prekės ženklus ir pirkėjus, turinčius aiškų produkto viziją, bet neturinčius savo gamyklos, kurioje jį pagaminti.',
+      'Todėl iSupfactory sukūrėme būtent jiems. Pakopiniai minimalūs kiekiai nuo 5–10 vnt. co-branding partijų, išsamus inžinerijos ir dizaino palaikymas bei gamybos komanda, kuri jūsų pirmąjį užsakymą vertina taip pat rimtai kaip šimtąjį. Jūs atsinešate prekės ženklą; mes valdome gamyklą.',
+    ],
+    values: [
+      {
+        title: 'Kokybė pirmiausia',
+        body: 'Kiekviena lenta praeina daugiataškį QC — medžiagos, suvirinimas, spausdinimas, surinkimas ir pakavimas tikrinami kiekvienoje gamybos stadijoje.',
+      },
+      {
+        title: 'Gamintojas, o ne tarpininkas',
+        body: 'Dizainas, formų inžinerija, prototipai, gamyba ir bandymai vyksta po vienu stogu — tarp jūsų ir gamyklos nėra prekybos tarpininko.',
+      },
+      {
+        title: 'Lankstumas iš prigimties',
+        body: 'Pakopiniai MOQ, moduliniai pasirinkimai ir sąžiningi terminai leidžia prekės ženklams augti nuo bandomųjų užsakymų iki serijinių partijų.',
+      },
+    ],
+    capabilities: ['OEM / ODM / privatus prekės ženklas', 'Individualios formos', 'Pavyzdžių paslauga', 'Dizainas ir grafika', 'Daugiataškis QC', 'Eksporto dokumentacija'],
+    stats: [
+      { value: '90–100+ vnt.', label: 'Standartinės apimties MOQ (pagal kiekvieną patvirtintą konfigūraciją)' },
+      { value: '7–12 dienų', label: 'Pavyzdžio terminas' },
+      { value: '25–35 dienos', label: 'Gamybos terminas' },
+      { value: '20–50 vnt.', label: 'Bandomojo užsakymo MOQ' },
+    ],
+    strength: [
+      {
+        title: 'Produktų plėtra',
+        body: 'Nuo koncepto eskizų iki gamybos brėžinių — mūsų inžinieriai tobulina formą, lenkimą, storį ir drop-stitch konstrukciją, kad pasiektų jūsų tikslinį našumą ir kainą.',
+      },
+      {
+        title: 'OEM gamyba',
+        body: 'Kurkite tiksliai pagal savo specifikaciją: medžiagos, spalvos, logotipo vieta, priedai ir pakavimas, standartinės apimties partijomis nuo 90–100+ vnt. pagal kiekvieną patvirtintą konfigūraciją.',
+      },
+      {
+        title: 'ODM sprendimai',
+        body: 'Pradėkite nuo mūsų patikrintų vidinių platformų — all-around, touring, race, joga ir daugiau — ir pritaikykite prekės ženklą, grafiką ir apdailą greitam, mažos rizikos paleidimui.',
+      },
+      {
+        title: 'Inžinerijos palaikymas',
+        body: 'Formų inžinerija, prototipų kūrimas ir pavyzdžių tobulinimas po vienu stogu, su vizualiais maketais ir grafikos patvirtinimais prieš kiekvieną etapą iki serijinės gamybos.',
+      },
+      {
+        title: 'Kokybės valdymas',
+        body: 'Daugiataškis QC medžiagų, suvirinimo, spausdinimo, surinkimo ir pakavimo srityse, taip pat pavyzdžių ir ikipristatymo inspekcijos, kurias galite užsisakyti kaip trečioji šalis.',
+      },
+      {
+        title: 'Pasaulinis pristatymas',
+        body: 'Eksporto dokumentacija, eksportinio lygio pakavimas ir vidinė dokumentacijos pagalba prekės ženklams 50+ rinkų.',
+      },
+    ],
+    partnering: {
+      title: 'Bendradarbiavimas su pasaulio įmonėmis',
+      body: [
+        'iSupfactory bendradarbiauja su SUP prekės ženklais, platintojais, kurortais, mokyklomis ir lauko įmonėmis, kuriems reikia patikimos pripučiamų irklo lentų gamyklos — nuo pirmojo bandomojo užsakymo iki konteinerių apimties programų.',
+        'Papasakokite apie savo rinką ir tikslinę kainą, o mes atsakysime su specifikacijos lapu, MOQ ir terminais, pritaikytais jūsų verslo modeliui.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -31649,6 +32649,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'JENAMA ANDA',
     cta: 'Cipta Reka Bentuk Anda',
   },
+  lt: {
+    kicker: 'Suprojektuokite savo SUP',
+    title: 'Pamatykite savo SUP konceptą prieš gamybą',
+    sub: 'Peržiūrėkite, kaip jūsų prekės ženklas atrodys ant realios lentos — pasirinkite spalvą, stebėkite, kaip maketas atnaujinamas tiesiogiai, tada atsiųskite mums savo logotipą pilnam dizainui.',
+    status: 'Interaktyvi peržiūra',
+    statusBody: 'Išbandykite paletę dabar, tada atsiųskite mums savo idėją — mūsų komanda sukurs nemokamą viso jūsų dizaino maketą.',
+    steps: [
+      { title: 'Pasirinkite lentos modelį', body: 'Nuo all-around platformų iki touring ir jogos formų — kiekviena su realiomis proporcijomis.' },
+      { title: 'Pasirinkite spalvas', body: 'Pasirinkite savo prekės ženklo paletę ir stebėkite, kaip lenta keičiasi akimirksniu.' },
+      { title: 'Įkelkite logotipą', body: 'Įdėkite savo logotipą ir grafiką ant denio — derinkite dydį ir padėtį.' },
+      { title: 'Sukurkite maketą', body: 'Eksportuokite savo individualaus SUP peržiūrą, kad galėtumėte pasidalinti su komanda.' },
+    ],
+    mockupLabel: 'Tiesioginė maketo peržiūra',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Žingsnis',
+    boardLabel: 'JŪSŲ PREKĖS ŽENKLAS',
+    cta: 'Sukurkite savo dizainą',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -31910,6 +32928,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'Setiap Produk Boleh Disesuaikan',
     customBody: 'Tiada apa-apa dihantar siap dari rak. Setiap papan dibina untuk anda dengan pilihan anda pada setiap lapisan.',
     customPoints: ['Bentuk & saiz', 'Warna & grafik papan penuh', 'Reka bentuk logo & pad EVA', 'Aksesori & pembungkusan'],
+  },
+  lt: {
+    kicker: 'Produktų platformos',
+    title: 'SUP platformos, prieinamos pritaikymui',
+    sub: 'Kiekvienas žemiau esantis modelis yra gamybos platforma. Pasirinkite vieną kaip pradžios tašką, o mes pritaikysime formą, grafiką, spalvas ir specifikacijas jūsų produktui.',
+    customTitle: 'Kiekvieną produktą galima pritaikyti',
+    customBody: 'Niekas nesiunčiama kaip gaminys iš lentynos. Kiekviena lenta gaminama jums pagal jūsų pasirinkimus kiekviename sluoksnyje.',
+    customPoints: ['Forma ir dydis', 'Spalvos ir visos lentos grafika', 'Logotipo ir EVA pagalvėlės dizainas', 'Priedai ir pakavimas'],
   },
 }
 
@@ -32269,6 +33295,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'Permintaan diterima',
     successBody: 'Pasukan jualan kami akan menghantar katalog produk penuh dan helaian MOQ ke {email} dalam masa satu hari bekerja.',
   },
+  lt: {
+    kicker: 'Produktų katalogas',
+    title: 'Gaukite visą katalogą ir MOQ lentelę',
+    body: 'Visos dešimt platformų su specifikacijomis, grafikos parinktimis, MOQ lygmenimis, pavyzdžių terminais ir pakavimu — išsiųsta į jūsų pašto dėžutę mūsų pardavimų komandos per vieną darbo dieną.',
+    emailLabel: 'Darbo el. paštas',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Užklausti katalogo',
+    secure: 'Jokio šlamšto. Tik katalogas ir atsakymai apie jūsų projektą.',
+    successTitle: 'Užklausa gauta',
+    successBody: 'Mūsų pardavimų komanda per vieną darbo dieną išsiųs visą produktų katalogą ir MOQ lentelę adresu {email}.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -32467,6 +33504,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'Satu pandangan bagaimana produk SUP menjadi kenyataan — daripada keperluan klien kepada papan siap.',
     note: 'Mahukan projek anda dipaparkan di sini? Mulakan perbualan dan mari kita reka bersama.',
   },
+  lt: {
+    kicker: 'Individualūs SUP projektai',
+    title: 'Individualūs SUP projektai',
+    sub: 'Pogledas į tai, kaip gimsta SUP produktai — nuo kliento reikalavimų iki galutinių lentų.',
+    note: 'Norite, kad jūsų projektas būtų rodomas čia? Pradėkite pokalbį ir susiprojektuokime jį kartu.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -32632,6 +33675,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'Keperluan Pelanggan',
     title: 'Penyelesaian SUP Tersuai Untuk Perniagaan Anda',
     sub: 'Sama ada anda memerlukan papan berjenama untuk organisasi anda atau produk SUP tersuai untuk perniagaan anda, kami membantu mengubah keperluan kepada produk siap.',
+  },
+  lt: {
+    kicker: 'Klientų poreikiai',
+    title: 'Individualūs SUP sprendimai jūsų verslui',
+    sub: 'Nesvarbu, ar jums reikia prekės ženklo lentų savo organizacijai, ar individualių SUP produktų savo verslui — mes padedame paversti reikalavimus gaminiais.',
   },
 }
 
@@ -32863,6 +33911,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'Penerimaan keperluan, semakan kejuruteraan, pensampelan, pengeluaran dan eksport — setiap langkah di dalam kilang kami sendiri.',
     consultTitle: 'Mulakan Dengan Semakan Spesifikasi',
     consultBody: 'Hantarkan spesifikasi, papan rujukan atau lukisan anda kepada kami. Kami memulangkan penilaian kebolehdapatan pengeluaran dan sebut harga — tanpa sebarang obligasi.',
+  },
+  lt: {
+    kicker: 'Plėtros procesas',
+    title: 'Nuo specifikacijos iki gatavo produkto',
+    sub: 'Reikalavimų priėmimas, inžinerinė peržiūra, pavyzdžių kūrimas, gamyba ir eksportas — kiekvienas žingsnis mūsų pačių gamykloje.',
+    consultTitle: 'Pradėkite nuo specifikacijos peržiūros',
+    consultBody: 'Atsiųskite mums savo specifikaciją, atskaitos lentą ar brėžinius. Grąžinsime gamybos galimybių įvertinimą ir kainos pasiūlymą — be jokių įsipareigojimų.',
   },
 }
 
@@ -33531,6 +34586,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Siri Medusa Glow (The Jellyfish Edition)',
         sku: 'SUP-MG11',
         body: 'Obor-obor yang cerah, bintang laut dan terumbu karang dengan penyambungan blok EVA yang tidak pudar dalam hijau pudina yang menyegarkan. Badan all-around 11 ft untuk pengembaraan tropika dan pesisir.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  lt: {
+    kicker: 'Signature serija',
+    title: 'Tematinių leidimų lentos',
+    sub: 'Vandenyno įkvėpti tematiniai leidimai, paruošti jūsų privačiam prekės ženklui — paruošti dizainai su UV skaitmeniniu spausdinimu ir mechaniniu reljefu.',
+    items: [
+      {
+        title: 'Leviathan Wake serija (The Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Iškilmingas mėlyno banginio totemas su geometriniais ir gentiniais raštais, derinamas su minimalistinėmis juodai baltomis bangų linijomis. All-around korpusas 11 ft ežerams, upėms ir pakrančių vandeniui.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Medusa Glow serija (The Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Ryškios medūzos, jūros žvaigždės ir koralų rifai su nenusblukusiu EVA blokų sujungimu gaivioje mėtų žalumo spalvoje. All-around korpusas 11 ft tropinėms ir pakrančių avantiūroms.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

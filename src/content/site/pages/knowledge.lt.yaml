@@ -1,0 +1,111 @@
+meta:
+  title: 'Žinios — pripučiamų SUP ir OEM vadovai | {SITE}'
+  description: 'Vatrad žinių bazė: vadovai apie pripučiamas SUP, irklo lentų medžiagas, lentų pasirinkimą ir pramonės įžvalgas prekės ženklams ir profesionalams.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Žinių centras'
+  title: 'SUP žinių centras'
+  subtitle: |
+    Struktūruota žinių bazė, apimanti pripučiamų SUP technologijas,
+    saugumą vandenyje, lentų inžineriją ir nuotykių planavimą.
+  taglineSection: 'Tyrinėkite. Mokykitės. Vykti pasitikėdami savimi.'
+
+clusters:
+  tagline: 'Žinių klasteriai'
+  title: 'Tyrinėkite pagal temą'
+  subtitle: 'Gilūs panirimai į technologijas, saugumą ir įgūdžius, stovinčius už kiekvieno Vatrad produkto.'
+  items:
+    - title: 'SUP pirkimo vadovai'
+      description: 'Nuo pirmosios lentos pasirinkimo iki pažangių turizmo technikų — viskas apie irklavimą stovint.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Kaip išsirinkti savo pirmąją pripučiamą SUP'
+        - 'SUP dydžių ir svorio talpos vadovas'
+        - 'Geriausia SUP pradedantiesiems, turizmui, jogai ir lenktynėms'
+        - 'Dažnos SUP pirkimo klaidos, kurių reikia vengti'
+        - 'Pripučiamos ir kietosios lentos palyginimas'
+    - title: 'SUP inžinerija ir technologijos'
+      description: 'Techniniai vadovai apie pripučiamas SUP lentas — medžiagos, konstrukciniai metodai ir gamybos procesai.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Gilus panirimas į drop-stitch technologiją'
+        - 'Karinio lygio PVC specifikacijos'
+        - 'Fuzijos laminavimas ar klijavimas'
+        - 'EVA putų technologija ir grafikos metodai'
+        - 'SUP vožtuvų tipai ir peleko sistemos'
+    - title: 'SUP saugumas ir priežiūra'
+      description: 'Esminės saugumo žinios kiekvienam irkluotojui — nuo gelbėjimo liemenės pasirinkimo iki orų skaitymo, lentų priežiūros ir remonto.'
+      icon: 'tabler:shield'
+      topics:
+        - 'SUP saugumo kontrolinis sąrašas ir gelbėjimo liemenės reikalavimai'
+        - 'Daugiakameris saugumas nutolusiuose vandenyse'
+        - 'SUP pripūtimo PSI vadovas'
+        - 'Lentų saugojimas ir žiemos priežiūra'
+        - 'Pripučiamų lentų remonto technikos'
+    - title: 'SUP įgūdžiai ir technikos'
+      description: 'Irklavimo technikos, turizmo įgūdžiai ir fitneso treniruotės visiems lygmenims.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Pradedančiųjų irklavimo technikos'
+        - 'Pažengusių irklo mastrybė'
+        - 'Turizmo ir ekspedicijų planavimas'
+        - 'SUP fitneso ir lenktynių treniruotės'
+        - 'Kalnų upių ir slenksčių įveikimo įgūdžiai'
+    - title: 'SUP gyvenimo būdas ir specialūs naudojimo atvejai'
+      description: 'Specializuotos SUP veiklos — joga, žūklė, šunys, šeimos ir kelionių patarimai.'
+      icon: 'tabler:heart'
+      topics:
+        - 'SUP joga ir meditacija vandenyje'
+        - 'Žūklė iš pripučiamos SUP'
+        - 'Irklavimas su šunimis ir vaikais'
+        - 'Kelionės su savo SUP lėktuvu ir automobiliu'
+        - 'SUP priedai ir būtina įranga'
+    - title: 'SUP palyginimai ir nuorodos'
+      description: 'Palyginimai vienas šalia kito, padedantys priimti pagrįstus sprendimus.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP ar kajakas — kas jums tinka?'
+        - 'PVC ir Hypalon medžiagų palyginimas'
+        - 'Vienos kameros ar daugiakameris saugumas'
+        - 'SUP lentų medžiagos paaiškintos'
+        - 'UV spausdinimas arba EVA blokų grafika'
+
+featured_guides:
+  tagline: 'Paryškinti vadovai'
+  title: 'Populiariausi žinių ištekliai'
+  items:
+    - title: 'SUP pagrindai'
+      href: '/knowledge'
+    - title: 'Pripučiama ar kietoji lenta'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Saugumo vandenyje vadovas'
+      href: '/guides/safety-tips'
+    - title: 'Medžiagų nuoroda'
+      href: '/knowledge'
+    - title: 'SUP pirkimo vadovas'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'SUP dydžių vadovas'
+      href: '/size-guide'
+    - title: 'SUP technologijų centras'
+      href: '/technology'
+    - title: 'SUP priežiūra'
+      href: '/knowledge'
+    - title: 'Turizmo vadovas'
+      href: '/products/touring'
+    - title: 'Irklavimo technikos'
+      href: '/knowledge'
+
+cta:
+  title: 'Pradėkite tyrinėti'
+  subtitle: 'Pasinerkite į mūsų žinių bazę ir gaukite informacijos, reikalingos jūsų kitam nuotykiui vandenyje.'
+  actions:
+    - variant: primary
+      text: 'Naršyti visus vadovus'
+      href: '/knowledge'
+    - text: 'Tyrinėti žinių grafą'
+      href: '/knowledge'

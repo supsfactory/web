@@ -1,0 +1,123 @@
+meta:
+  title: 'SUP konstrukcijų palyginimas — vienasluoksnis prieš dvisluisį prieš drop-stitch PVC | iSupfactory'
+  description: 'Pripučiamų SUP konstrukcijų palyginimas: vienasluoksnis PVC, dvisluis PVC ir drop-stitch branduolys — standumas, svoris, patvarumas, kaina ir geriausias naudojimo atvejis.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Konstrukcijų vadovas'
+  title: 'SUP konstrukcijų palyginimas'
+  subtitle: 'Trys konstrukcijų tipai, viena gamybos linija. Supraskite standumo, svorio, patvarumo ir kaštų kompromisus tarp vienasluoksnio PVC, dvigubo sluoksnio PVC ir drop-stitch branduolio SUP lentų — ir kuris atitinka jūsų tikslinį raitelį bei rinkos poziciją.'
+
+answer:
+  label: 'Greitas palyginimas'
+  text: 'Vienasluoksnis PVC yra lengviausias ir pigiausias — geriausia laisvalaikio raiteliams ir kainai jautrioms rinkoms. Dvigubo sluoksnio PVC prideda antrą PVC odą standumui ir patvarumui esant vidutiniam svoriui — pramonės standartinis pasirinkimas nuomos flotilėms ir vidutinės klasės prekės ženklams. Drop-stitch branduolys su PVC apvalkalu suteikia didžiausią standumą ir slėgio toleranciją — pageidaujama našumui, bangoms ir sunkiems raiteliams. Visos trys konstrukcijos gaminamos toje pačioje gamybos linijoje su tais pačiais QC vartais; skirtumas yra medžiagos ir laminavimo žingsniai.'
+  verified: '2026 m. rugsėjis'
+
+comparison_table:
+  tagline: Vienas šalia kito
+  title: 'Konstrukcijų tipų palyginimas'
+  headers:
+    - 'Požymis'
+    - 'Vienasluoksnis PVC'
+    - 'Dvigubo sluoksnio PVC'
+    - 'Drop-stitch branduolys + PVC apvalkalas'
+  rows:
+    - - 'Standumas (PSI reitingas)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Svoris (11 ft lenta)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Patvarumas'
+      - 'Geras — poilsio naudojimui'
+      - 'Labai geras — nuomai ir komerciniam naudojimui'
+      - 'Puikus — našumui ir sunkiems raiteliams'
+    - - 'Konstrukcijos sluoksniai'
+      - '1 PVC sluoksnis + drop-stitch branduolys'
+      - '2 PVC sluoksniai + drop-stitch branduolys'
+      - 'Sustiprintas drop-stitch + PVC apvalkalas + bortų juosta'
+    - - 'Tipinis naudojimo atvejis'
+      - 'Pradinis lygis, laisvalaikis, kainai jautrios rinkos'
+      - 'Universalus, nuoma, klubai, vidutinės klasės prekės ženklai'
+      - 'Touring, bangos, sunkūs raiteliai, premium prekės ženklai'
+    - - 'Santykinė kaina'
+      - 'Žemiausia'
+      - 'Vidutinė'
+      - 'Aukštesnė'
+    - - 'Suvirinimo metodas'
+      - 'RF termiškai užsandarintos siūlės'
+      - 'RF termiškai užsandarintos siūlės + laminavimas'
+      - 'RF termiškai užsandarintos siūlės + sustiprinti bortai'
+    - - 'Slėgio bandymo standartas'
+      - '18,0 PSI laikymo bandymas'
+      - '18,0 PSI laikymo bandymas'
+      - '18,0 PSI laikymo bandymas (reitinguojamas aukščiau)'
+
+use_cases:
+  tagline: Kuri konstrukcija kuriam pirkėjui
+  title: 'Priderinkite konstrukciją prie savo tikslinės rinkos'
+  subtitle: 'Konstrukcijos pasirinkimas nėra tik kainos sprendimas — jis apibrėžia raitelio patirtį, garantijos rizikos profilį ir prekės ženklo pozicionavimą, kurį galite išlaikyti.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Vienasluoksnė įvažiavimui ir apimčiai'
+      desc: 'Lengviausia lenta žemiausiu kainos tašku. Ideali prekės ženklams, nukreiptiems į pirmą kartą perkantiems, didžiosioms prekybos ir internetinėms rinkoms, kur kaina yra pagrindinis pirkimo veiksnys. Priimtinas standumas lygiam vandeniui esant vidutiniam PSI. Žemesnis garantinių pretenzijų dažnis, kai naudojama reitinguoto slėgio diapazone.'
+      link_label: 'Žr. OEM pradinio lygio lentas'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Dvigubo sluoksnio nuomai ir komerciniam naudojimui'
+      desc: 'Darbinė konstrukcija nuomos flotilėms, klubams, kurortams ir mokyklų programoms. Papildomas PVC sluoksnis atsparus smūgiams, UV poveikiui ir kasdienei apyvartai, kuri sunaikina vienasluoksnes lentas komercinėse sąlygose. Didesnė slėgio tolerancija reiškia standesnę važiavimo savybę sunkesniems raiteliams. Populiariausia konstrukcijos pakopa pasaulyje.'
+      link_label: 'Nuomos ir kurortų sprendimai'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-stitch branduolys našumui'
+      desc: 'Maksimalus standumas touring, bangų, žvejybos ir sunkių raitelių taikymams. Sustiprinta bortų konstrukcija ir aukštesnis PSI reitingas suteikia kietos lentos tipo našumą pernešamame pakete. Pageidaujama našumo prekės ženklų ir patyrusių irklininkų. Aukštesnė medžiagų kaina, bet stipresnis prekės ženklo pozicionavimas ir žemesnis garantijų dažnis vienetui.'
+      link_label: 'Našumo lentų plėtra'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Pagrindiniai veiksniai už konstrukcijos tipo'
+  body: |
+    Konstrukcijos tipas yra vienas kintamasis lentos našume. Trys papildomi veiksniai svarbūs tiek pat ar daugiau:
+
+    - **Drop-stitch tankis** — Siūlai colyje nulemia, kaip tolygiai lenta laiko formą esant slėgiui. Mes naudojame 96 siūlus/colyje standartiškai ir 140 siūlų/colyje našumo gaminiams. Didesnis tankis = plokštesnė lenta = geresnis slydimas.
+    - **PVC klasė ir storis** — Ne visas PVC vienodas. Iš Korėjos importuotas 0,7 mm PVC turi didesnį plėšimo stiprumą ir UV atsparumą nei plonesnės alternatyvos. Mes nurodome medžiagų klasę pagal projektą.
+    - **Bortų konstrukcija** — Vienasluoksniai bortai yra dažniausias pigių lentų gedimo taškas. Dvigubo sluoksnio ir sustiprinta bortų juosta dramatiškai sumažina bortų pragaro riziką. Visos mūsų lentos naudoja sustiprintus bortus nepriklausomai nuo konstrukcijos pakopos.
+
+faqs:
+  tagline: DUK
+  title: 'SUP konstrukcija — dažnai užduodami klausimai'
+  items:
+    - q: 'Kurį konstrukcijos tipą turėčiau pasirinkti savo prekės ženklui?'
+      a: 'Tai priklauso nuo jūsų tikslinės rinkos ir kainos pozicionavimo. Pradinis lygis ir didžioji prekyba: vienasluoksnis. Nuomos flotilės, klubai ir vidutinės klasės prekės ženklai: dvigubo sluoksnio. Našumas, touring ir premium: drop-stitch branduolys. Dauguma prekės ženklų pradeda su dvigubu sluoksniu kaip geriausiu kainos, patvarumo ir raitelio patirties balansu. Mes rekomenduojame pagal jūsų konkrečią rinką galimybių peržiūros metu.'
+    - q: 'Ar galiu siūlyti kelias konstrukcijos pakopas vienu prekės ženklu?'
+      a: 'Taip — daugelis prekės ženklų siūlo dvi ar tris pakopas. Mes gaminame visas tris konstrukcijas toje pačioje linijoje su tais pačiais QC vartais, todėl galite maišyti konstrukcijų tipus viename užsakyme. Korpuso forma ir grafika gali būti identiškos visose pakopose; keičiasi tik konstrukcija ir medžiagos.'
+    - q: 'Koks yra slėgio bandymo standartas visoms konstrukcijoms?'
+      a: 'Kiekviena lenta nepriklausomai nuo konstrukcijos tipo praeina 18,0 PSI laikymo bandymą su automatiniu atmetimu viršijus 0,50 PSI slėgio kritimą per 24 valandas. Vienasluoksnės lentos reitinguojamos 12–15 PSI važiavimo slėgiui, dvigubo sluoksnio — 15–18 PSI, o drop-stitch branduolys — 18–25 PSI. Bandomasis slėgis viršija reitinguotąjį slėgį visiems tipams.'
+    - q: 'Kaip konstrukcija veikia garantines pretenzijas?'
+      a: 'Vienasluoksnės lentos turi šiek tiek aukštesnį garantinių pretenzijų dažnį komercinėje/nuomos apyvartoje dėl bortų ir pragaro poveikio. Dvigubo sluoksnio ir drop-stitch branduolio konstrukcijos turi žymiai mažesnį pretenzijų dažnį. Mes pateikiame pakopų garantijų duomenis iš mūsų gamybos įrašų kainos pasiūlymo fazėje.'
+
+cta:
+  title: 'Reikia pagalbos renkantis tinkamą konstrukciją?'
+  subtitle: 'Pasakykite mums savo tikslinį raitelį, kainos tašką ir rinką — mes rekomenduosime konstrukcijos pakopą ir pateiksime pavyzdines lentas jūsų įvertinimui.'
+  actions:
+    - variant: primary
+      text: Pradėti savo projekto užduotį
+      href: /contact#project-brief
+    - text: Žr. OEM gamybos detales
+      href: /oem-manufacturing
+    - text: Palyginkite OEM, ODM ir privatų prekės ženklą
+      href: /oem-odm-private-label-comparison

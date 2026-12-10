@@ -7497,6 +7497,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  lt: [
+    {
+      slug: 'all-around',
+      navLabel: 'All-Around platformos',
+      metaTitle: 'Individualios All-Around SUP lentos — pripučiamų OEM gamintojas | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos All-Around SUP lentos, gaminamos po jūsų prekės ženklu — plataus korpuso stabilumas, OEM/ODM tūris nuo 90–100+ vnt., pavyzdžiai per 7–12 dienų. Tiesiai iš gamyklos Čingdao, Kinijoje.',
+      kicker: 'Serija · All-Around',
+      h1: 'Individualios All-Around SUP lentos — numatytoji pradinė platforma naujiems prekės ženklams',
+      intro: [
+        'Universali lenta yra SUP kategorijos pagrindas: pakankamai plati, kad pradedantiesiems atrodytų stabili, pakankamai manevringa, kad išlaikytų vidutinio lygio irkluotojų susidomėjimą, ir pakankamai lengva, kad ją galėtumėte nešti bet kur. Dauguma naujų prekės ženklų ir nuomos flotilių pradeda būtent čia.',
+        'Gaminame universalias platformas po jūsų prekės ženklu — serijiniam tūriui nuo 90–100+ vnt. pagal 150 m medžiagų ritinį, o pilotinėms partijoms nuo 20–50 vnt. Forma, šonai, sluoksnių sandara, spalvos, visos lentos grafika ir pakavimas nustatomi atskirai kiekvienam projektui.',
+      ],
+      faqs: [
+        {
+          q: 'Ar galiu užsisakyti individualią All-Around SUP lentą savo prekės ženklui?',
+          a: 'Taip. Kiekviena universali platforma yra gamybos bazė — jūs nustatote matmenis (dažniausiai nuo 10′6″ iki 11′6″), plotį, storį, sluoksnių sandarą (vienasluoksnę, dviejų sluoksnių arba fusion), šonų konfigūraciją, EVA denio pagalvėlę, visos lentos grafiką ir pakavimą. Individualių formų gamyba pradedama nuo 90–100+ vnt. kiekvienai formai; standartinis serijinis tūris — nuo 90–100+ vnt. pagal 150 m medžiagų ritinį.',
+        },
+        {
+          q: 'Koks MOQ taikomas All-Around SUP lentoms?',
+          a: 'Standartinės serijos pradedamos nuo 90–100+ vnt. pagal 150 m medžiagų ritinį; pilotinės partijos standartinėse platformose — nuo 20–50 vnt.; visiškai individualių formų gamyba — nuo 90–100+ vnt. kiekvienai formai. Pavyzdžiai išsiunčiami per 7–12 dienų, o serijinė gamyba trunka 25–35 dienas po patvirtinto PO ir avanso.',
+        },
+        {
+          q: 'Ką apima mažmenai paruoštas paketas?',
+          a: 'Visas paketas: pripučiama lenta su drop-stitch branduoliu, reguliuojamo ilgio irklas, rankinis siurblys (arba dviejų pakopų elektrinis), remonto rinkinys, nešiojama kuprinė ir spausdinta kartoninė dėžė. Priedai gali būti keičiami arba tobulinami pagal jūsų tikslinę rinką.',
+        },
+        {
+          q: 'Kokio kietumo EVA denio pagalves gaminate?',
+          a: 'Denio sukibimo pagalvėlės būna 45–55 Shore C — vidutiniškai minkštos, malonios pėdai ir nesukietėjančios saulėje. Storis, grioveliai, kontūrinės iškirptos vietos ir logotipo išdėstymas nustatomi atskirai kiekvienam projektui.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Lenktyninės platformos',
+      metaTitle: 'Individualios lenktyninės SUP lentos — pripučiamos lenktyninės platformos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos lenktyninės SUP lentos klubams, renginiams ir prekės ženklams — drop-stitch lenktyniniai korpusai, OEM tūris nuo 90–100+ vnt., CE patvirtinta gamyba. Tiesiai iš gamyklos.',
+      kicker: 'Serija · Race',
+      h1: 'Individualios lenktyninės SUP lentos — lenktyniniai korpusai, gaminami jūsų prekės ženklui',
+      intro: [
+        'Lenktyninės lentos keičia stabilumą į greitį: ilgesni ir siauresni profiliai su tobulesnėmis nosies formomis ir žemu rockeriu, sukurti displacement irklavimui. Pripučiamos versijos atitinka kietųjų lenktyninių lentų charakteristikas pernešamoje platformoje.',
+        'Gaminame lenktynines platformas prekės ženklams, klubams ir renginių organizatoriams — su itin tiksliais drop-stitch branduoliais, lenktyninės specifikacijos sluoksnių sandaromis ir greičiui pritaikytais korpusais, statistiškai patikrintais mūsų hidrodinaminiame bandymų baseine.',
+      ],
+      faqs: [
+        {
+          q: 'Kokius lenktyninių SUP matmenis galite gaminti?',
+          a: 'Tipinės lenktyninės platformos svyruoja nuo 12′6″ × 28″ 12′6 lenktynių klasėms iki 14′ × 23″–25″ unlimited/Touring lenktynių formatams. Plotis, rockeris ir nosies profiliai nustatomi pagal tikslinę irkluotojų grupę ir patvirtinami fiziniu pavyzdžiu.',
+        },
+        {
+          q: 'Ar lenktyninėms lentoms reikia specialios konstrukcijos?',
+          a: 'Taip — lenktyninės lentos naudoja lengvesnį, tankiai austą drop-stitch branduolį, skirtą aukštesniam slėgiui (18–20 PSI), ir standesnį šonų sutvirtinimą, kad dideliame greityje būtų išlaikyta korpuso forma. Sluoksnių sandaros pasirinkimai (vienas arba du sluoksniai) suderina svorį ir standumą — juos nustatome kartu su jumis kiekvienam projektui.',
+        },
+        {
+          q: 'Ar klubai gali užsisakyti lenktynines lentas savo komandai?',
+          a: 'Taip. Klubų ir komandų programos užsako nuo 90–100+ vnt. (serijinis tūris) su klubo grafika ir gali viename užsakyme derinti lenktynines ir treniruojamąsias platformas. Flotilės kainos taikomos bendram tūriui.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Surf platformos',
+      metaTitle: 'Individualios Surf SUP lentos — pripučiamos hibridinės Surf platformos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos Surf SUP lentos — hibridiniai surf profiliai su suapvalintais šonais ir aukštesniu rockeriu, gaminami po jūsų prekės ženklu nuo 90–100+ vnt. Čingdao, Kinijoje.',
+      kicker: 'Serija · Surf',
+      h1: 'Individualios Surf SUP lentos — hibridinės surf platformos bangų jojimui',
+      intro: [
+        'Surf SUP lentos atneša bangų charakteristikas į pernešamą platformą: trumpesnis ilgis, aukštesnis rockeris, suapvalinti šonai ir įdubusios nosys, išlaikančios liniją ant bangos paviršiaus. Pripučiamos surf formos — atlaidžiausias būdas pradėti irklavimą bangose.',
+        'Gaminame Surf platformas po jūsų prekės ženklu su bangoms pritaikytais formavimo ir konstrukcijos sprendimais — nuo soft-top stiliaus pilnų paketų iki didelio našumo sluoksnių sandarų.',
+      ],
+      faqs: [
+        {
+          q: 'Kokius Surf SUP dydžius galite gaminti?',
+          a: 'Dažnos Surf platformos būna nuo 8′6″ iki 10′6″, o plotis — apie 30″–34″. Ilgis, rockeris ir šonų profilis nustatomi pagal raitelio svorį ir bangų tipą bei patvirtinami fiziniu pavyzdžiu prieš gamybą.',
+        },
+        {
+          q: 'Ar pripučiamos surf lentos pakankamai tvirtos nuomai?',
+          a: 'Su sutvirtintais šonais ir atspariu UV PVC mūsų Surf platformos atlaiko nuomos ir mokymo naudojimą banglenčių mokyklose. Nuomos flotilės paprastai derina universalias ir surf formas — flotilės kainos taikomos mišriam tūriui.',
+        },
+        {
+          q: 'Ar galite sukurti mūsų prekės ženklo grafiką ant surf lentų?',
+          a: 'Taip. Visos lentos denio grafika, apačios menas, EVA sukibimo pagalvėlės ir pakavimas gaminami pagal jūsų maketus arba kuriami iš jūsų prekės ženklo elementų mūsų dizaino komandos.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Touring platformos',
+      metaTitle: 'Individualios Touring SUP lentos — tolimų atstumų platformos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos Touring SUP lentos tolimiems atstumams irkluoti — 12′6″+ displacement korpusai, kelių dienų išvykų galimybės, OEM tūris nuo 90–100+ vnt., tiesiai iš gamyklos.',
+      kicker: 'Serija · Touring',
+      h1: 'Individualios Touring SUP lentos — sukurtos atstumams, kroviniams ir ilgoms kelionėms',
+      intro: [
+        'Touring lentos yra ilgos ir efektyvios: smailios nosys slydimui, vidutinis tūris stabilumui atviriame vandenyje ir pakankamas korpuso ilgis įrangai pervežti kelių dienų išvykose. Tai tolimų atstumų irkluotojų ir ekspedicijų organizatorių pasirinkta platforma.',
+        'Gaminame Touring platformas po jūsų prekės ženklu su displacement formavimu, krovinio tvirtinimo taškais ir denio erdve bei su karbonui pritaikyta priedų ekosistema (bungei tinklai, D žiedai, laikikliai).',
+      ],
+      faqs: [
+        {
+          q: 'Kokius Touring SUP dydžius gaminate?',
+          a: 'Touring platformos paprastai būna nuo 12′6″ iki 14′, o plotis — 28″–32″. Ilgesni 14′ korpusai teikia pirmenybę slydimui; platesnės versijos prideda stabilumo krovinio atžvilgiu. Specifikacijos patvirtinamos fiziniu pavyzdžiu prieš serijinę gamybą.',
+        },
+        {
+          q: 'Ar Touring lentos komplektuojamos su krovinio ir tvirtinimo parinktimis?',
+          a: 'Taip — bungei krovinio tinklai, D žiedų sistemos, meškerių laikikliai ir priedų bėgių sistemos nustatomi atskirai kiekvienam projektui. Touring paketai dažnai derina lentas su kuprinės tipo maišais ir aukšto slėgio siurbliais.',
+        },
+        {
+          q: 'Ar tiekiate Touring lentas organizatoriams ir nuomos operatoriams?',
+          a: 'Taip. Organizatoriai ir operatoriai gali eksploatuoti atskiras Touring flotiles nuo 20–50 vnt. (pilotinės partijos) su flotilės kainomis, atsarginėmis dalimis ir nustatytu sezoniniu atnaujinimo ciklu.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Yoga platformos',
+      metaTitle: 'Individualios Yoga SUP lentos — plačios stabilios platformos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos Yoga SUP lentos — itin plačios stabilios platformos su minkštais deniais studijoms, kurortams ir instruktoriams. OEM tūris nuo 90–100+ vnt., tiesiai iš gamyklos.',
+      kicker: 'Serija · Yoga',
+      h1: 'Individualios Yoga SUP lentos — itin plačios platformos praktikai vandenyje',
+      intro: [
+        'Yoga lentos sukurtos ramybei: itin didelis plotis ir tūris suteikia stabilią platformą, itin minkšti deniai — malonų paviršių rankoms ir pėdoms, o žemi profiliai laiko lentą arti vandens. Jos tarnauja studijoms, kurortams ir instruktoriams, vedantiems vandens jogos programas.',
+        'Gaminame Yoga platformas po jūsų prekės ženklu su plačiausiais stabiliais profiliais, premium EVA deniais ir programos masto parinktimis studijoms ir kurortų flotilėms.',
+      ],
+      faqs: [
+        {
+          q: 'Kas daro SUP lentą gerą jogai?',
+          a: 'Pirmiausia stabilumas: itin didelis plotis (33″–36″) ir tūris palaiko lentą plokščią ir pastovią. Minkštas EVA denis saugo rankas, kelius ir pėdas, o žemo profilio šonai mažina svyravimus lipant ant lentos ir nulipant nuo jos.',
+        },
+        {
+          q: 'Ar kurortai gali užsisakyti Yoga lentas kaip flotilės dalį?',
+          a: 'Taip. Kurortai dažnai derina Yoga platformas su universaliojomis svečių lentomis. Bendras flotilės tūris suteikia teisę gauti flotilės kainas, o prekės ženklo grafika kurorto spalvų paletėje taikoma visam užsakymui.',
+        },
+        {
+          q: 'Ar Yoga lentos komplektuojamos su pilnu paketu?',
+          a: 'Taip — pripučiama lenta, irklas, siurblys, kuprinė ir remonto rinkinys arba supaprastintas rinkinys laikymui vietoje (lenta + irklas + elektrinis siurblys) — pagal jūsų programos poreikius.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Whitewater platformos',
+      metaTitle: 'Individualios Whitewater SUP lentos — upių ir slenksčių platformos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos Whitewater SUP lentos upėms ir slenksčiams — trumpi manevringi korpusai su sutvirtinta, smūgiams atsparia konstrukcija. OEM tūris nuo 90–100+ vnt. Čingdao, Kinijoje.',
+      kicker: 'Serija · Whitewater',
+      h1: 'Individualios Whitewater SUP lentos — upės korpusai, sukurti atlaikyti smūgius',
+      intro: [
+        'Whitewater lentos yra trumpos, plačios ir tvirtos: manevringi korpusai, paklūstantys kiekvienam posūkiui, didelis atsparumas smūgiams šonų smūgiams ir itin tvirta konstrukcija seklioms upės vagoms ir uolėtiems įplaukimo taškams.',
+        'Gaminame Whitewater platformas po jūsų prekės ženklu su sutvirtintomis siūlėmis, smūgiams atspariais šonais ir upėms pritaikytomis formomis — sukurtas mokykloms, gidams ir upių turų organizatoriams, vedantiems kasdienes pamokas ir išvykas.',
+      ],
+      faqs: [
+        {
+          q: 'Kokios konstrukcijos reikia Whitewater lentoms?',
+          a: 'Sutvirtinti šonai ir papildomai sustiprinta siūlių konstrukcija sugeria šonų smūgius; storas PVC ir daugiasluoksnės sandaros atsparios upės vagos keliamiems pradūrimams. Dviejų kamerų dizainai prideda plūdumo atsargų nutolusiose upėse.',
+        },
+        {
+          q: 'Ar tiekiate upių turų organizatoriams ir gidų mokykloms?',
+          a: 'Taip. Organizatoriai ir gidų mokyklos eksploatuoja Whitewater flotiles nuo 20–50 vnt. (pilotinės partijos) su flotilės kainomis, itin tvirtais remonto rinkiniais ir atsarginiais peleko bei vožtuvo komponentais — būdinga intensyviai naudojamoms upių programoms.',
+        },
+        {
+          q: 'Ar Whitewater lentos gali turėti prekės ženklo grafiką?',
+          a: 'Taip — visos lentos grafika, logotipo išdėstymas ir komandos spalvos gaminamos pagal jūsų maketus. Plyšimui atsparūs spaudos sluoksniai išlaiko ženklinimą nepažeistą esant sunkiam naudojimui.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Žūklės platformos',
+      metaTitle: 'Individualios žūklės SUP lentos — OEM ir privatus ženklinimas | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos žūklės SUP lentos su stabilumu, keliamąja galia ir priedų tvirtinimo taškais — OEM / privataus ženklinimo tūris nuo 90–100+ vnt., tiesiai iš gamyklos Čingdao, Kinijoje.',
+      kicker: 'Serija · Fishing',
+      h1: 'Individualios žūklės SUP lentos — sukurtos pagal žvejo poreikius',
+      intro: [
+        'Žūklės lentos yra stabilios platformos masalo metimui: plačios ir didelio tūrio, kad išlaikytų žveją su įranga, su tvirtinimo sistemomis meškerių laikikliams, šaldytuvams ir žvejybos įrangai bei tyli konstrukcija ramiam artėjimui.',
+        'Gaminame žūklės platformas po jūsų prekės ženklu su žvejams pritaikytomis savybėmis, nustatomomis atskirai kiekvienam projektui — nuo savaitgalio paketų iki pilnų turnyrinių konfigūracijų.',
+      ],
+      faqs: [
+        {
+          q: 'Kokias žūklės SUP funkcijas galima nustatyti?',
+          a: 'Tvirtinimo gardai meškerių laikikliams ir priedams, įrangos bėgiai, šaldytuvų diržai, inkaravimo taškai ir didelės keliamosios galios lentos iki 500 lbs žvejui su įranga. Paketai gali apimti prekės ženklo irklus, siurblus ir maišus.',
+        },
+        {
+          q: 'Koks MOQ taikomas žūklės SUP OEM užsakymams?',
+          a: 'Standartinės serijos pradedamos nuo 90–100+ vnt. pagal 150 m medžiagų ritinį; pilotinės partijos — nuo 20–50 vnt. standartinėse platformose; individualios įrankinės gamyba — nuo 90–100+ vnt. kiekvienai formai. Pavyzdžiai išsiunčiami per 7–12 dienų; gamyba trunka 25–35 dienas po patvirtinto PO ir avanso.',
+        },
+        {
+          q: 'Ar gaminate žūklės lentos nuomos ir gidavimo paslaugoms?',
+          a: 'Taip. Gidavimo ir nuomos operatoriai eksploatuoja žūklės flotiles su flotilės kainomis, atsarginėmis dalimis ir remonto rinkiniais, pritaikytais kasdienio naudojimo programoms.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Vaikų platformos',
+      metaTitle: 'Individualios vaikų SUP lentos — mažos lengvos platformos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos vaikų SUP lentos — trumpesnės ir lengvesnės platformos su vaikams draugiškais deniais, sukurtos saugumui ir pramogai. OEM tūris nuo 90–100+ vnt., tiesiai iš gamyklos.',
+      kicker: 'Serija · Kids',
+      h1: 'Individualios vaikų SUP lentos — mažos, lengvos ir sukurtos pirmiesiems irklavimams',
+      intro: [
+        'Vaikų lentos proporcingos jauniems raiteliams: trumpesni korpusai, lengvesnis svoris, siauresnis plotis, pritaikytas mažam kūnui, ir minkšti deniai, atleidžiantys kritimus. Tai pradinis taškas šeimos prekės ženklams, mokykloms ir nuomos flotilėms, aptarnaujančioms vaikus.',
+        'Gaminame vaikų platformas po jūsų prekės ženklu standartiniais ir jaunesniųjų dydžiais, su šeimai pritaikytomis paketo parinktimis.',
+      ],
+      faqs: [
+        {
+          q: 'Kokių dydžių būna vaikų SUP lentos?',
+          a: 'Tipinės vaikų platformos svyruoja nuo 7′ iki 9′6″, jų plotis — nuo 26″ iki 30″, o svoris — apie 7–9 kg (15–20 lbs). Dydis derinamas prie vaiko amžiaus ir svorio bei patvirtinamas fiziniu pavyzdžiu prieš gamybą.',
+        },
+        {
+          q: 'Ar tiekiate mokykloms ir jaunimo programoms?',
+          a: 'Taip — mūsų vaikų platformos yra įprasta mokyklų ir jaunimo programų flotilių sudedamoji dalis, užsakoma kartu su jaunesniųjų irklais ir pradedančiųjų priedais su programos kainomis.',
+        },
+        {
+          q: 'Ar vaikų lentos gali turėti prekės ženklo ir personažų grafiką?',
+          a: 'Taip. Visos lentos spalvų deriniai, personažų menas ir logotipo išdėstymas kuriami pagal jūsų maketus arba prekės ženklo kryptį — spausdinami tais pačiais plyšimui atspariais sluoksniais kaip ir suaugusiųjų lentos.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Daugiavietės platformos',
+      metaTitle: 'Individualios daugiavietės SUP lentos — Tandem ir šeimos OEM | iSupfactory',
+      metaDescription:
+        'Individualios pripučiamos daugiavietės SUP lentos šeimos poilsiui ir grupės pamokoms — tandemų, Yard ir vakarėlių platformos. OEM tūris nuo 90–100+ vnt., tiesiai iš gamyklos.',
+      kicker: 'Serija · Multi-Person',
+      h1: 'Individualios daugiavietės SUP lentos — tandemai, Yard ir vakarėlių platformos',
+      intro: [
+        'Daugiavietės lentos atveria SUP grupėms: tandemai su papildomomis irklo pozicijomis, Yard lentos poilsiui ir vakarėlių platformos, pervežančios kelis raitelius. Jos sudaro nuomos pajamų pagrindą kurortams, paplūdimiams ir ežerų operatoriams.',
+        'Gaminame daugiavietes platformas po jūsų prekės ženklu su stabilumo ir tūrio profiliais, kurių reikia kiekvienam naudojimo atvejui.',
+      ],
+      faqs: [
+        {
+          q: 'Kokių tipų daugiavietes lentas gaminate?',
+          a: 'Tandemai (du irkluotojai, ~13′–14′), Yard lentos (trumpos, plačios poilsio platformos) ir didelio tūrio vakarėlių platformos 3–6 raiteliams. Kiekvienas tipas nustatomas pagal keliamąją galią, svorį ir numatytą naudojimą.',
+        },
+        {
+          q: 'Ar daugiavietės lentos yra gera nuomos investicija?',
+          a: 'Taip — jos uždirba aukštesnius valandinius įkainius su mažesne įrangos kaina vienam raiteliui ir laiko grupes kartu, o ne skiria jas po atskiras lentas. Nuomos operatoriai dažnai derina daugiavietes lentas su universaliomis flotilėmis.',
+        },
+        {
+          q: 'Kokia yra vakarėlių platformos keliamoji galia?',
+          a: 'Keliamoji galia priklauso nuo matmenų ir tūrio: tipinės Yard ir vakarėlių platformos atlaiko 400–700 lbs ir perveža 3–6 raitelius, atsižvelgiant į dydį ir konfigūraciją. Specifikacijos patvirtinamos fiziniu pavyzdžiu prieš serijinę gamybą.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

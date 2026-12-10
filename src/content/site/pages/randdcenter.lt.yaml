@@ -1,0 +1,131 @@
+meta:
+  title: 'R&D centras — pripučiamų SUP inžinerija | {SITE}'
+  description: 'Moksliniai tyrimai ir plėtra — PVC audinių bandymai, korpuso inžinerija, RF suvirinimas, hidrodinaminiai bandymai ir kokybės kontrolė. Teikiamos individualios R&D paslaugos.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: R&D centras
+  title: Mokslinių tyrimų ir plėtros centras
+  subtitle: Susitelkę į pažangą
+
+intro:
+  - Vatrad mokslinių tyrimų ir plėtros (R&D) centras yra varomoji jėga už mūsų misijos revoliucionizuoti vandens sporto įrangą. Mes suteikiame galimybių vandens sporto entuziastams visame pasaulyje naudotis saugesniais, patogesniais ir malonesniais produktais per nuolatinę inovaciją pripučiamose irklo lentose (SUP) ir valtyse. Mūsų pašvęsta inžinierių, dizainerių ir aistringų vandens sporto ekspertų komanda formuoja pramonės ateitį, nuolat keldama kokybės, našumo ir tvarumo kartelę.
+  - Mūsų R&D padalinys po vienu stogu sujungia medžiagotyrininkus, laivo architektus ir gamybos inžinierius. Nuo audinio formuliavimo ir korpuso modeliavimo iki suvirinimo proceso kūrimo ir natūralaus dydžio jūrų išbandymų, kiekvieną produkto plėtros etapą skatina duomenys ir patvirtina bandymai.
+
+mission:
+  tagline: Mūsų misija
+  title: 'Inovacijos: vandens sporto ateitis'
+  pillars:
+    - icon: lightning
+      title: Technologinė pažanga
+      desc: Naujų medžiagų, dizainų ir gamybos metodų kūrimas siekiant puikaus produkto našumo ir ilgaamžiškumo.
+    - icon: design
+      title: Vartotojui orientuotas dizainas
+      desc: Giliai suprantant ir viršijant vartotojų poreikius per ergonomišką ir intuityvų produktų dizainą.
+    - icon: globe
+      title: Tvarios praktikos
+      desc: Minimizuojant mūsų pėdsaką aplinkai naudojant ekologiškas medžiagas ir procesus.
+    - icon: shield
+      title: Nepriekaištinga sauga
+      desc: Užtikrinant aukščiausius saugos standartus per griežtus bandymus ir sertifikavimą.
+
+pillars:
+  - title: Technologinė pažanga
+    desc: Kuriant naujas medžiagas, dizainus ir gamybos procesus siekiant puikaus produkto našumo ir ilgaamžiškumo.
+    icon: tech
+  - title: Pažangios medžiagos
+    desc: Tiriant moderniausias PVC, Hypalon, kompozitų ir tvarias alternatyvas geresnėms produkto savybėms.
+    icon: materials
+  - title: Tvarumas
+    desc: 'Pagrindinis įsipareigojimas: esame pasišventę aplinkosaugai per tvarią gamybą ir perdirbamas medžiagas.'
+    icon: sustainability
+
+capabilities:
+  tagline: Galimybės
+  title: R&D galimybės
+  subtitle: 'Keturios pagrindinės sritys, suteikiančios mums visapusišką produktų plėtros kontrolę — nuo žaliavų tyrimų iki galutinio sertifikavimo.'
+  groups:
+    - title: Medžiagotyra ir audinių technologijos
+      items:
+        - PVC ir Hypalon formulių analizė bei optimizavimas
+        - UV stabilizavimo, liepsną slopinančių ir antimikrobinių priedų kūrimas
+        - Daugiasluoksnių audinių laminavimas ir sukibimo inžinerija
+        - Pagreitinto senėjimo bandymai (UV, šiluminiai, drėgmės, druskos rūko)
+    - title: Korpuso inžinerija ir hidrodinamika
+      items:
+        - Parametrinis 3D korpuso dizainas ir CFD optimizavimas
+        - Baigtinių elementų analizė konstrukcinėms ir smūgio apkrovoms
+        - Mažo mastelio modelių velkamojo baseino bandymai ir našumo patvirtinimas
+        - Individualus korpuso kūrimas specialiems misijos profiliams
+    - title: Suvirinimo ir sujungimo technologijos
+      items:
+        - RF dielektrinio suvirinimo proceso kūrimas ir optimizavimas
+        - Karšto oro, karšto pleišto ir ultragarso suvirinimo metodai
+        - Klijų sujungimas ir siūlių juostų kvalifikavimas
+        - Suvirinimo stiprumo modeliavimas ir tarnavimo laiko prognozė
+    - title: Bandymai, sertifikavimas ir atitiktis
+      items:
+        - Kokybės vadyba ir CE atitikties bandymai
+        - Nepriklausomi trečiosios šalies bandymai ir sertifikavimo pagalba
+        - Individualių bandymų protokolų kūrimas pirkimo kvalifikacijai
+        - Eksploatacijos gedimų analizė ir pagrindinių priežasčių tyrimas
+
+rd_numbers:
+  tagline: Inovacijos
+  title: R&D skaičiais
+  stats:
+    - value: '14'
+      label: R&D inžinierių ir mokslininkų
+    - value: '8'
+      label: Aktyvių patentų ir paraiškų
+    - value: '6'
+      label: Specializuotų laboratorijų
+    - value: 12 m.
+      label: Vidutinė komandos patirtis
+
+rd_services:
+  tagline: Individualios R&D paslaugos
+  title: R&D paslaugos partneriams
+  services:
+    - title: Individuali medžiagų kūrimo plėtra
+      desc: Mes kuriame individualias audinių formules, laminatų struktūras ir klijų sistemas, pritaikytas jūsų eksploatacijos aplinkai ir našumo tikslams.
+    - title: OEM / ODM produktų inžinerija
+      desc: Mes kuriame individualias audinių formules, laminatų struktūras ir klijų sistemas, pritaikytas jūsų eksploatacijos aplinkai ir našumo tikslams.
+    - title: Trečiosios šalies bandymai ir sertifikavimas
+      desc: Naudokitės mūsų ISO atitinkančiomis bandymų įrengomis nepriklausomiems medžiagų bandymams, produktų patvirtinimui ir sertifikavimo pagalbai.
+  cta: Aptarkite savo R&D reikalavimus →
+  cta_link: /contact
+
+vision:
+  tagline: Mūsų vizija
+  title: Formuojame vandens sporto ateitį
+  body: Vatrad siekia pirmauti pripučiamų valčių ir SUP pramonėje per nuolatines inovacijas, nepajudinamą kokybę ir tvirtą įsipareigojimą saugai ir tvarumui — galiausiai praturtindamas vandens sporto entuziastų patirtis visame pasaulyje. Vatrad R&D centras yra vieta, kur aistra susitinka su inovacijomis, nustatant naujus vandens sporto pramonės standartus.
+
+labs_section:
+  tagline: Laboratorijos
+  title: Mūsų laboratorijos
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: PVC audinių laboratorija
+      description: Nuolatiniai PVC ir Hypalon vamzdžių audinių tyrimai ir bandymai dėl tempimo stiprumo, UV atsparumo, dilimo ir žemos temperatūros lankstumo, siekiant užtikrinti ilgalaikį patikimumą jūrinėse aplinkose.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Korpuso inžinerijos studija
+      description: CAD pagrįstas HDPE, aliuminio ir stiklo pluošto korpusų dizainas ir baigtinių elementų analizė. Kiekvienas korpusas skaitmeniniu būdu modeliuojamas įtempių pasiskirstymui ir smūgio atsparumui, kol pagaminamas pirmasis prototipas.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: RF suvirinimo centras
+      description: Specializuota radijo dažnio suvirinimo įmonė su tikslia temperatūros ir slėgio kontrole, gaminanti didelio stiprumo, oro nepraleidžiančias siūles, atitinkančias jūrinės pramonės standartus pripučiamiems laivams.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hidrodinaminio bandymų baseinas
+      description: Mažo mastelio modelių bandymai mūsų vidaus bandymų baseine korpuso formai, glisavimo našumui, stabilumui ir kuro efektyvumui optimizuoti įvairiomis apkrovos ir jūros sąlygomis.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Prototipų dirbtuvės
+      description: Natūralaus dydžio prototipų kūrimo ir įrangos įrengimo padalinys, kur nauji modeliai gaminami, įrengiami ir bandomi jūroje. Kiekvienas prototipas praeina mažiausiai 20 valandų bandymų vandenyje programą prieš gamybos patvirtinimą.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Kokybės ir inspekcijos laboratorija
+      description: Specializuota kokybės užtikrinimo laboratorija, atliekanti tempimo bandymus, oro sulaikymo ciklus, siūlių lupimo bandymus ir medžiagų sertifikavimą, siekiant užtikrinti, kad kiekviena valtis, paliekanti dirbtuves, atitiktų mūsų paskelbtas specifikacijas.
+      href: /randdcenter/quality-inspection-lab

@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM vs ODM vs privataus ženklinimo SUP gamyba — palyginimo vadovas'
+  description: 'OEM vs ODM vs privataus ženklinimo SUP gamybos palyginimas: apibrėžimai, nuosavybė, MOQ įėjimo taškai, terminai, įrankinė, intelektinės nuosavybės taisyklės ir tinkamiausi scenarijai.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Pasirinkite savo bendradarbiavimo kelią'
+  title: 'OEM vs ODM vs privatus ženklinimas — kuris modelis tinka jūsų projektui?'
+  subtitle: 'Trys būdai dirbti su SUP gamykla, kiekvienas su skirtingais nuosavybės, investicijų ir greičio kompromisais. Šis vadovas paaiškina skirtumus, kad galėtumėte pasirinkti tinkamą kelią dar prieš pirmąją užklausą.'
+
+answer:
+  label: 'Greitas palyginimas'
+  text: 'OEM: dizainas ir specifikacija priklauso jums — mes gaminame pagal jūsų brėžinius. ODM: mūsų inžinerijos komanda kuria lentą pagal jūsų aprašą — jūs patvirtinate prieš gamybą. Privatus ženklinimas: jūsų prekės ženklas patikrintoje esamoje platformoje be struktūrinių pakeitimų — greičiausias kelias į rinką. Visi trys keliai eina per tą pačią gamyklą, KC sistemą ir eksporto komandą Čingdao, Kinijoje.'
+  verified: '2026 m. rugsėjis'
+
+comparison_table:
+  tagline: 'Vienas šalia kito'
+  title: 'OEM / ODM / privataus ženklinimo palyginimas'
+  subtitle: 'Pagrindiniai skirtumai dizaino nuosavybės, MOQ, įrankinės, terminų ir intelektinės nuosavybės srityse.'
+  headers:
+    dimension: Matmuo
+    oem: OEM gamyba
+    odm: ODM plėtra
+    pl: Privatus ženklinimas
+  rows:
+    - dimension: 'Kas kuria lentą?'
+      oem: 'Jūs pateikiate specifikaciją, brėžinius ar atskaitos lentą'
+      odm: 'Gamyklos inžinerijos komanda kuria pagal jūsų aprašą'
+      pl: 'Esama gamyklos platforma — dizaino darbų nereikia'
+    - dimension: 'Dizaino nuosavybė ir intelektinė nuosavybė'
+      oem: 'Visi dizainai, formos ir intelektinė nuosavybė priklauso jums'
+      odm: 'Galutinis patvirtintas dizainas priklauso jums; gamykla saugo plėtros proceso intelektinę nuosavybę'
+      pl: 'Platformos dizainas priklauso gamyklai; jūsų prekės ženklas ir grafika — jums'
+    - dimension: 'Forma / įrankinė'
+      oem: 'Naujoms formoms reikalinga individuali forma — vienkartinis įrankinės mokestis, +15–20 dienų'
+      odm: 'Priklausomai nuo specifikacijos gali reikėti individualios formos — tas pats įrankinės terminas'
+      pl: 'Naujos formos nereikia — naudojama esamos platformos įrankinė'
+    - dimension: 'Minimalus užsakymo kiekis'
+      oem: '90–100+ vnt. pagal patvirtintą konfigūraciją'
+      odm: '90–100+ vnt. pagal patvirtintą konfigūraciją; pilotinės partijos nuo 20–50'
+      pl: '5–10 vnt. (bendras ženklinimas) arba 20–50 (pilotinė partija esamoje platformoje)'
+    - dimension: 'Tipinis terminas'
+      oem: '25–35 dienos + 15–20 dienų įrankinė, jei nauja forma'
+      odm: '25–35 dienos + plėtros iteracijos laikas (priklauso nuo sudėtingumo)'
+      pl: '25–35 dienos (be įrankinės delsos)'
+    - dimension: 'Pritaikymo lygis'
+      oem: 'Visiškas — forma, konstrukcija, medžiagos, grafika, pakavimas'
+      odm: 'Visiškas — gamykla siūlo, jūs patvirtinate kiekvieną elementą'
+      pl: 'Tik grafika ir pakavimas — be struktūrinių pakeitimų'
+    - dimension: 'Pavyzdžių procesas'
+      oem: '1–2 prototipo pavyzdžiai per 7–12 dienų po specifikacijos patvirtinimo'
+      odm: '1–2 prototipo pavyzdžiai per 7–12 dienų po dizaino patvirtinimo'
+      pl: '1–2 pavyzdžiai per 7–12 dienų — platforma jau patikrinta'
+    - dimension: 'Geriausiai tinka'
+      oem: 'Pirkėjams su esamais dizainais, atskaitos lentomis ar išsamiomis specifikacijomis'
+      odm: 'Pirkėjams su produkto idėjomis ar rinkos reikalavimais, bet be išsamios specifikacijos'
+      pl: 'Pirkėjams, kuriems greitai reikia prekės ženklo lentų be produktų plėtros'
+
+scenario_cards:
+  tagline: 'Kada pasirinkti kiekvieną kelią'
+  title: 'Realūs scenarijai'
+  subtitle: 'Dažnos pirkėjų situacijos ir rekomenduojamas bendradarbiavimo modelis.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Turite išsamias specifikacijas ir jums priklauso dizainas'
+      desc: 'Turite CAD brėžinių, atskaitos lentą arba išsamų specifikacijos lapą su matmenimis, medžiagomis, konstrukcija ir pakavimo reikalavimais. Rinkitės OEM — gaminame tiksliai pagal jūsų specifikaciją.'
+      link: '/factory/oem-capability'
+      link_label: 'OEM gamybos detalės'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Turite produkto koncepciją, bet ne inžinerijos specifikaciją'
+      desc: 'Žinote tikslinę rinką, kainos poziciją ir našumo reikalavimus, bet jums reikia inžinerijos pagalbos kuriant lentą. Rinkitės ODM — mūsų komanda kuria pagal jūsų aprašą, o jūs patvirtinate prieš gamybą.'
+      link: '/odm-manufacturing'
+      link_label: 'ODM plėtros detalės'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Jums greitai reikia prekės ženklo lentų, be produktų plėtros'
+      desc: 'Jūs esate platintojas, kurortas ar nuomos operatorius, norintis savo logotipo ant kokybiškų lentų be investicijų į produktų plėtrą. Rinkitės privatų ženklinimą — greičiausias kelias nuo koncepcijos iki pristatymo.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Privataus ženklinimo detalės'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Valdote kurorto, klubo ar nuomos flotilę'
+      desc: 'Jums reikalingos patvarios, dažnai naudojamos SUP pakuotės su partijų pastovumu, atsarginėmis dalimis ir spalvų valdymu pakartotiniuose užsakymuose. Rinkitės mūsų komercinės flotilės programą.'
+      link: '/solutions/resort-sup'
+      link_label: 'Komercinės flotilės detalės'
+
+ip_rules:
+  tagline: 'Intelektinės nuosavybės apsauga'
+  title: 'Kaip mes saugome jūsų dizainus ir prekės ženklą'
+  subtitle: 'Nepriklausomai nuo bendradarbiavimo modelio, jūsų grafika, įrankinė ir specifikacijos failai lieka jūsų nuosavybe.'
+  body: |
+    **NDA prieš failų apsikeitimą.** Pasirašome konfidencialumo sutartį prieš bet kokį techninių failų apsikeitimą — standartinis atsakymo laikas yra per 4 darbo valandas.
+
+    **Jokio dizaino pakartotinio naudojimo.** Jūsų grafika, įrankinė ir specifikacijos failai niekada bendrinami su kitais klientais ar parduodami jiems. OEM formos yra išimtinai jūsų. ODM dizainus prieš gamybą patvirtinate jūs. Privataus ženklinimo platformos yra bendros struktūros, bet jūsų grafika ir ženklinimas yra išskirtiniai.
+
+    **Tik B2B.** Gaminame išimtinai pagal mūsų klientų prekės ženklus. Neparduodame galutiniams vartotojams ir nekonkuruojame su savo klientais jokioje rinkoje.
+
+    **Formų nuosavybė.** Individualios formos, apmokėtos pirkėjo, priklauso pirkėjui. Mes jas saugome ir prižiūrime, bet negalime naudoti kitiems klientams be rašytinio įgaliojimo.
+
+faqs:
+  tagline: 'DUK'
+  title: 'Dažni klausimai apie OEM, ODM ir privatų ženklinimą'
+  items:
+    - q: 'Ar galiu vėliau pereiti iš privataus ženklinimo į OEM?'
+      a: 'Taip. Daugelis klientų pradeda nuo privataus ženklinimo ar pilotinės partijos rinkai patikrinti, o tada investuoja į individualią įrankinę pilnai OEM programai, kai paklausa įrodyta. Ta pati gamykla ir KC sistema palaiko abu kelius.'
+    - q: 'Ar ODM reiškia, kad gamykla valdo mano prekės ženklą?'
+      a: 'Ne. Pagal ODM jūsų prekės ženklas, grafika ir pakavimas priklauso jums. Gamykla kuria lentos konstrukciją pagal jūsų aprašą, o jūs patvirtinate dizainą prieš gamybą. Gamykla pasilieka plėtros proceso intelektinę nuosavybę, bet patvirtinta produkto specifikacija yra jūsų.'
+    - q: 'Ar privatus ženklinimas yra žemesnės kokybės nei OEM?'
+      a: 'Ne. Visi trys keliai eina per tą pačią gamyklą, tą pačią KC sistemą ir tą pačią eksporto komandą. Privačiai ženklinamos lentos gaminamos patikrintose, validuotose platformose su pilnais 18 PSI / 24 val. slėgio bandymais ir tuo pačiu 100 punktų surinkimo kontroliniu sąrašu.'
+    - q: 'Ką daryti, jei nesu tikras, kurį modelį rinktis?'
+      a: 'Susisiekite su mumis ir papasakokite savo situaciją — mūsų inžinerijos komanda rekomenduos praktiškiausią kelią pagal jūsų produkto reikalavimus, laiko planą ir tūrio tikslus. Jokių įsipareigojimų nereikia prieš specifikacijos peržiūrą.'
+    - q: 'Ar galiu gauti pavyzdžių prieš įsipareigodamas bet kuriam modeliui?'
+      a: 'Taip. 1–2 prototipo pavyzdžiai išsiunčiami per 7–12 dienų. Pavyzdžio kaina įskaitoma į jūsų didelį užsakymą. Tai leidžia įvertinti konstrukciją ir kokybę prieš bet kokį tūrio įsipareigojimą.'
+
+cta:
+  title: 'Pasirengę aptarti savo SUP projektą?'
+  subtitle: 'Papasakokite apie savo produkto reikalavimus, rinką ir tūrio tikslus — rekomenduosime praktiškiausią bendradarbiavimo kelią.'
+  button: 'Pradėkite savo SUP projektą'
+  note: 'Atsakymas per vieną darbo dieną · NDA prieinamas prieš failų apsikeitimą'

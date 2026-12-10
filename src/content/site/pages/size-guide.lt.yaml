@@ -1,0 +1,85 @@
+meta:
+  title: 'SUP dydžių ir specifikacijų vadovas — pripučiamos irklo lentos | {SITE}'
+  description: 'Matmenys, keliamosios galios ir rekomenduojami naudojimai kiekvienai Vatrad lentai. Raskite tinkamą pripučiamo SUP dydį savo reikmėms.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Dydžių ir specifikacijų vadovas
+  subtitle: Matmenys, keliamosios galios ir rekomenduojami naudojimai kiekvienam Vatrad produktui.
+
+categories:
+  inflatable: Pripučiami SUP, sukurti pernešamumui nepakenkiant našumui. Parinkite tinkamą dydį pagal savo svorį ir irklavimo stilių.
+  sup: Stovimosios irklo lentos touring, jogai, fitnesui ir poilsio irklavimui. Rinkitės pagal ilgį ir raitelio svorį.
+  accessory: Priedai ir saugos įranga, papildanti jūsų SUP lentą. Universalūs dydžiai su keliais variantais.
+
+table:
+  headers:
+    product: Produktas
+    length: Ilgis
+    width: Plotis
+    weight: Svoris
+    max_load: Maks. apkrova
+    best_for: Geriausiai tinka
+  rows:
+    - product: 'Universalus SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8,6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Pradedantiesiems, poilsis, šeimų irklavimas ežeruose ir ramiomis upėmis
+    - product: 'Universalus SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8,2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Lengvesniems raiteliams, jogai ir bendram poilsio naudojimui
+    - product: 'Touring SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10,4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Nuotoliniam irklavimui, greičiui ir pakrančių touring
+    - product: 'Touring SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11,8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Lenktynėms ir ilgo nuotolio ekspediciniam irklavimui
+    - product: 'Bangų SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7,7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Bangų važiavimui ir manevringam serfingui
+    - product: 'Jogos / fitneso SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Jogai, fitnesui ir stabiliam poilsio naudojimui
+
+how_to_choose:
+  title: Kaip pasirinkti tinkamą dydį
+  cards:
+    - title: SUP lentos
+      description: Rinkitės ilgį pagal savo svorį ir numatomą naudojimą. Platesnės lentos (32"+) suteikia daugiau stabilumo. Ilgesnės lentos (11-12 ft) geriau laiko kryptį touring. Sunkesniems irklininkams reikia didesnio tūrio lentų.
+    - title: Touring SUP
+      description: Ilgesnės lentos (11–12 ft) geriausiai tinka nuotoliniui irklavimui ir touring. Platesnės lentos (32"+) suteikia daugiau stabilumo. Patikrinkite keliamąją galią bendrajai apkrovai su įranga.
+    - title: Universalūs SUP
+      description: Rinkitės ilgį pagal raitelio svorį ir numatomą naudojimą. Universalios lentos tinka poilsio, fitneso ir jogos naudojimui. Mažesnės lentos yra manevringesnės.
+
+cta:
+  title: 'Naršykite lentas pagal dydį arba pasikalbėkite su inžinieriumi'
+  subtitle: 'Palyginkite touring, universalius ir jogos modelius visame mūsų produktų asortimente — arba atsiųskite savo raitelių sudėtį, ir mes rekomenduosime tinkamus dydžius jūsų projektui.'
+  actions:
+    - variant: primary
+      text: Naršyti SUP produktus
+      href: /products
+    - text: Daugiau irklavimo žinių
+      href: /knowledge
+    - text: Kaip gaminamos lentos
+      href: /factory/process

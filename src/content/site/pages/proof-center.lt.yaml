@@ -1,0 +1,169 @@
+meta:
+  title: 'Įrodymų centras — kiekvieno gamybos teiginio pagrindimas'
+  description: 'Įrodymų aplankas, patvirtinantis iSupfactory teiginius: subjektų ryšiai, sertifikatai su apimtimi, įrengimų sąrašas, partijų atsekamumas ir inspekcijos dokumentacija.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Gamyklos įrodymų centras'
+  title: 'Įrodymų centras — viskas, ką teigiame, sukaupta čia'
+  subtitle: 'Vienas puslapis, susiejantis kiekvieną šio tinklalapio teiginį su jo įrodymu: registruotas subjektas už gamyklos, sertifikatai su apimtimi, įrenginiai, atliekantys darbą, ir partijų įrašai, išliekantys po kiekvienos gamybos serijos.'
+  actions:
+    - { variant: primary, text: 'Užklausti verifikavimo paketą', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Susipažinti su kokybės sistema', href: '/quality' }
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Ryšys tarp teiginio ir įrodymo yra toks: kiekvienas šio tinklalapio teiginys paremtas registracija, sertifikatu, įrenginiu, dokumentu ar bandymo įrašu — ir kiekvieną iš jų galima peržiūrėti. iSupfactory yra Qingdao Vatrad Group Co., Ltd. (registruotos Čingdao nuo 2012 m.) SUP produktų plėtros ir gamybos padalinys. 12 500 m² gamykla turi ISO 9001:2015 kokybės vadybą, ISO 25649 atitikimą, CE atitikties dokumentaciją, BSCI socialinį atitikimą (audito ataskaita pareikalavus) ir REACH/RoHS medžiagų dokumentaciją kiekvienam užsakymui. Kiekviena pripučiama kamera bandoma 18,0 PSI slėgiu 24 valandas su automatiniu atmetimu viršijus 0,50 PSI kritimą, o partijų įrašai saugomi 10 metų ERP atsekamumo sistemoje. Popierinis pėdsakas yra paskelbtas arba bendrinamas, o pati gamykla atvira auditui.'
+  verified: '2026 m. rugsėjis'
+
+entities:
+  tagline: 'Kas stovi už gamyklos'
+  title: 'Viena gamybos operacija, vienas juridinis subjektas'
+  subtitle: 'Pardavimų pusė, gamybos padalinys ir juridinis subjektas visi nusiveda prie vienos operacijos, kurią galite patikrinti nuo tinklalapio iki įmonių registro.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — viešasis tinklalapis'
+      desc: 'SUP OEM/ODM ir privačiojo prekės ženklo produktų linija su viešąja dokumentacija: katalogas, MOQ vadovas, kokybės sistemos puslapiai ir atvejų studijos. Pavadinimas, su kuriuo deratės, yra pavadinimas, kurį tikrinate.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Tinklalapio subjekto puslapis'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — gamybos padalinys'
+      desc: 'Jūrinės gamybos padalinys už gamyklos: SUP lentos, pripučiamos valtys ir RID gaminami toje pačioje Čingdao gamykloje. Produktų ir kokybės dokumentacija išduodama šiuo pavadinimu.'
+      link: '/factory'
+      link_label: 'Susipažinti su gamykla'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — juridinis subjektas'
+      desc: 'Registruotas gamintojas (nuo 2012 m.), valdantis 12 500 m² gamyklą Laixi ekonomikos plėtros zonoje, Čingdao. Registracijos duomenys, eksporto prekybos licencija ir audito įrašai bendrinami pagal NDA arba audito metu.'
+      link: '/oem-trust-assurance'
+      link_label: 'Peržiūrėti verifikavimo atvejų studiją'
+
+proof_stats:
+  - value: '12 500 m²'
+    label: 'Vienas gamyklos cechas'
+    detail: '4 specializuoti cechai, atviri auditams'
+  - value: '350+'
+    label: 'Darbuotojų vietoje'
+    detail: '25+ inžinieriai R&D, medžiagų ir QC srityse'
+  - value: '120 000+'
+    label: 'Lentų per metus'
+    detail: '~10 000 lentų/mėnesį 4 automatinėse linijose'
+  - value: '50+'
+    label: 'Aptarnaujamų šalių'
+    detail: 'Europa, Amerika, APAC, Artimieji Rytai'
+  - value: '7 etapų'
+    label: 'Inspekcijos vartų sistema'
+    detail: 'Mazgai 01–07, registruojami pagal serijinį numerį'
+  - value: '10 metų'
+    label: 'ERP partijų atsekamumas'
+    detail: 'Partijų įrašai saugomi ir susiejami pagal partiją'
+
+certifications:
+  tagline: 'Sertifikatai ir apimtis'
+  title: 'Ką turime, ką tai apima, kaip tai patikrinama'
+  subtitle: 'Paskelbtas sąrašas — niekada „tik pagal užklausą“. Sertifikatų numeriai ir audito įrašai pateikiami pareikalavus arba audito metu.'
+  headers:
+    certificate: 'Sertifikatas / standartas'
+    scope: 'Apimtis'
+    verify: 'Kaip patikrinti'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'SUP dizaino ir gamybos kokybės vadyba'
+      verify: 'Sertifikato numeris ir audito įrašai pareikalavus arba audito metu'
+    - certificate: 'ISO 25649'
+      scope: 'Pripučiamų laivų sauga ir konstrukcinis atitikimas (Europa)'
+      verify: 'Atitikties dokumentacija kiekvienai produktų šeimai'
+    - certificate: 'CE'
+      scope: 'ES atitiktis pripučiamiems SUP produktams'
+      verify: 'CE dokumentacija pridedama prie užsakymų'
+    - certificate: 'BSCI'
+      scope: 'Socialinis įrengimo ir darbuotojų atitikimas'
+      verify: 'Audito ataskaita prieinama pareikalavus'
+    - certificate: 'REACH & RoHS'
+      scope: 'Ribojamosios medžiagos ir medžiagų dokumentacija'
+      verify: 'Medžiagų dokumentacija su kiekvienu užsakymu'
+    - certificate: 'Trečiosios šalies inspekcija (pasirinktinai)'
+      scope: 'SGS, TÜV, BV ar Intertek inspekcija prieš siuntimą'
+      verify: 'ISO 2859-1 II lygis, planuojama jūsų pasirinkimu'
+
+evidence_gates:
+  tagline: 'Kur gyvena įrodymai'
+  title: 'Įrodymų aplankai — atverti inspekcijai'
+  subtitle: 'Kiekvienas aplankas yra gyvas puslapis, kurį galite peržiūrėti dabar, plius failai, keliaujantys su jūsų užsakymu.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Įrangos ir įrengimų sąrašas'
+      desc: 'Pjovimas, suvirinimas, laminavimas, spausdinimas ir surinkimas bei QC laboratorija — įrenginiai su pavadinimais, specifikacijomis ir ką kiekvienas iš jų daro. Paprašykite gyvo apžiūrėjimo.'
+      link: '/factory/equipment'
+      link_label: 'Atidaryti įrangos sąrašą'
+    - icon: P
+      icon_bg: green
+      title: 'Inspekcijos vartų nuotraukos ir ataskaitos'
+      desc: 'Septyni inspekcijos vartai su gamyklos cecho nuotraukomis ir dvikalbėmis ataskaitų nuorodomis — kas tikrinama, kuriuo metodu, pagal kokį kriterijų, kur registruojama.'
+      link: '/factory/process'
+      link_label: 'Atidaryti inspekcijos vartus'
+    - icon: Q
+      icon_bg: orange
+      title: 'QC laboratorija ir bandymo procedūros'
+      desc: 'Universalioji tempimo bandymų mašina (ASTM D751), siūlių lupimo bandyklė (ISO 6185), oro sulaikymo stendai ir ksenono lanko atmosferos poveikio kamera — įrenginiai, tikrinantys audinius ir kameras.'
+      link: '/factory/quality-lab'
+      link_label: 'Atidaryti laboratoriją'
+    - icon: T
+      icon_bg: purple
+      title: 'Atsekamumo pavyzdys ir karantinas'
+      desc: 'Faktinė grandinė nuo žaliavinio ritinio iki išsiųstos lentos, 7 žingsnių karantino procedūra neatitinkančioms atsargoms ir defektų matrica, nulemianti tolesnį tvarkymą.'
+      link: '/factory/quality-inspection'
+      link_label: 'Atidaryti atsekamumo failą'
+
+traceability:
+  tagline: 'Partija, sekama nuo ritinio iki lentos'
+  title: 'Kaip iš tikrųjų atrodo atsekamumas'
+  body: |
+    Kiekvienai partijai suteikiamas **10 metų ERP partijos kodas**. Grandinė, registruojama vienoje partijoje:
+
+    - **Gaunamasis ritinys** — medžiagų sertifikatas, ritinio numeris, audinio partija išbandyta (tempimas, plėšimas, siūlė)
+    - **Pjovimas** — CNC išdėstymo užduotis pagal dizaino failą, atliekų procentas registruojamas
+    - **Suvirinimas ir laminavimas** — linija, operatorius, įrenginio parametrai kiekvienai kamerai
+    - **Surinkimas** — lentos serijinis numeris, vožtuvo tipas, denio pagalvėlės partija
+    - **Bandymas** — 18,0 PSI × 24 val. laikymas kiekvienai kamerai, automatinis atmetimas viršijus 0,50 PSI kritimą
+    - **Paleidimas** — 100 punktų kontrolinis sąrašas kiekvienai lentai, QA direktoriaus patvirtinimas kiekvienai partijai
+    - **Toliau** — atitikties sertifikatas su siunta; audito teisė rezervuota sutartyje
+
+    Paprašykite pavyzdinio QC įrašo prieš savo pirmąjį užsakymą — tai toks pat formatas, kurį gausite su savo siunta.
+
+faqs:
+  tagline: 'DUK'
+  title: 'Įrodymų klausimai, kurių klausia pirkėjai'
+  items:
+    - q: 'Ar šis puslapis skirtas tik verifikavimui ir nepakeičia deramo atidumo?'
+      a: 'Teisingai — šis puslapis parodo, kur kiekvienas teiginys gali būti patikrintas: subjekto registracija, sertifikatai, įrenginiai, įrašai ir auditui atvira gamykla. Jūsų įprasti deramo atidumo žingsniai (registracijos patikra, auditas, trečiosios šalies inspekcija) vis dar taikomi ir yra laukiami.'
+    - q: 'Kuris subjektas turi būti mano užsakymo dokumentuose?'
+      a: 'Užsakymai sudaromi su Qingdao Vatrad Group Co., Ltd., veikiančia kaip Vatrad (gamybos padalinys), o iSupfactory yra SUP produktų linija. Sutarties dokumentus pasirašo pardavimų viceprezidentas, vyriausiasis inžinierius ir QA direktorius.'
+    - q: 'Ar galiu gauti sertifikatų kopijas prieš užsisakydamas?'
+      a: 'Taip — sertifikatų numeriai ir audito įrašai pateikiami pareikalavus arba audito metu. Sąrašas yra paskelbtas, niekada „tik pagal užklausą".'
+    - q: 'Kaip pats patikrinsiu partijos bandymo įrašus?'
+      a: 'Kiekviena kamera bandoma 18,0 PSI slėgiu 24 valandas su automatiniu atmetimu viršijus 0,50 PSI kritimą; bandymų žurnalai susieti su serijiniais numeriais ir siunčiami su atitikties sertifikatu kiekvienai partijai. SGS, TÜV, BV ar Intertek inspekcija prieš siuntimą pagal ISO 2859-1 II lygį gali būti planuojama jūsų pasirinkimu.'
+    - q: 'Ar sertifikatai apima ir priedus?'
+      a: 'REACH/RoHS medžiagų dokumentacija taikoma lentoms ir priedams, tiekiamiems tame pačiame užsakyme, o QC kontroliniai sąrašai apima visą rinkinį — lentą, irklą, siurblį, saugos virvę ir maišą.'
+    - q: 'Kas atsitinka su įrodymais po užsakymo?'
+      a: 'ERP partijų atsekamumas saugomas 10 metų. VKS procedūros ir inspekcijos standartai lieka atsisiunčiami, o pirkėjas rezervuoja audito teisę gamybos metu pagal sutartį.'
+
+cta:
+  title: 'Pirmiausia patikrinkite — tada kalbėkime apie specifikacijas'
+  subtitle: 'Paprašykite registracijos paketo, sertifikatų kopijų arba audito lanko. Verifikavimas pirmiausia; pokalbis apie užsakymą eina paskui. Užklausos pateikimas jūsų neįsipareigoja užsisakyti.'
+  button_text: 'Užklausti verifikavimo paketą'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Prekės ženklo tapatybė
+      href: /about/identity
+    - text: Gamyklos audito kontrolinis sąrašas
+      href: /factory-audit-checklist

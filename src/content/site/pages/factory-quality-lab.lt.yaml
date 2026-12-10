@@ -1,0 +1,129 @@
+meta:
+  title: 'Kokybės laboratorija — bandymai ir kokybės užtikrinimas | {SITE}'
+  description: 'Nepriklausoma kokybės laboratorija su ISO 9001 procesais Vatrad: kiekvienas vienetas išbandomas prieš siuntimą, siekiant garantuoti pripučiamų SUP lentų kokybę.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: Kokybės kontrolės laboratorija
+  title: Bandymų laboratorija ir kokybės užtikrinimas
+  subtitle: Nepriklausoma kokybės laboratorija su ISO 9001 procesais — kiekvienas vienetas išbandomas prieš siuntimą
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: '100 % vienetų slėgio išbandomi esant 18,0 PSI 24 valandas, su automatiniais atmetimais, kai slėgio kritimas didesnis nei 0,50 PSI. Žaliavų audinių partijos verifikuojamos pagal ASTM D751 ir ISO 4674, o suvirinimų lupimo bandymai atliekami kas 50 vienetų su galutiniu AQL 2,5 ėmimu pagal ISO 2859.'
+  verified: '2026 m. rugsėjis'
+
+intro: Vatrad valdo skirtą kokybės kontrolės laboratoriją, veikiančią nepriklausomai nuo gamybos. Kiekviena žaliavų partija ir kiekviena baigta SUP lenta prieš paleidimą pereina dokumentuotus inspekcijos protokolus. Mūsų KC komanda atsiskaito tiesiogiai vadovybei, užtikrindama nešališkus kokybės sprendimus.
+
+highlights:
+  - value: 100 %
+    label: Vienetų, išbandytų slėgiu
+    detail: Kiekviena kamera, kiekviena lenta
+  - value: 24 val.
+    label: Oro sulaikymo bandymo trukmė
+    detail: Esant 18,0 PSI darbiniam slėgiui
+  - value: '&lt;5 %'
+    label: Didžiausias leistinas slėgio kritimas
+    detail: Per 24 valandų sulaikymo laikotarpį
+  - value: AQL 2.5
+    label: Esminio defekto slenkstis
+    detail: Pagal ISO 2859 ėmimą
+
+test_procedures:
+  - title: Žaliavų inspekcija
+    description: Kiekviena įeinanti PVC, Hypalon, drop-stitch audinio ir furnitūros partija prieš priėmimą išbandoma. Verifikuojamas tempiamasis stipris (ASTM D751), atsparumas plyšimui (ISO 4674) ir UV atsparumas. Netinkamos medžiagos izoliuojamos ir grąžinamos.
+    standards:
+      - ASTM D751 (tempimasis)
+      - ISO 4674 (plyšimas)
+      - ISO 4892 (UV)
+  - title: Gamybos proceso KC kontrolės taškai
+    description: Gamybos operatoriai kiekviename etape atlieka savikontrolę. KC auditoriai visos pamainos metu atlieka atsitiktinį ėmimą. Suvirinimų lupimo bandymai atliekami kas 50 vienetų. Matmenų patikros — kas 20-asis skydas.
+    standards:
+      - ASTM D751 (lupimas)
+      - Vidinis 100 punktų kontrolinis sąrašas
+      - ISO 2859 ėmimas
+  - title: 48 valandų oro sulaikymo bandymas
+    description: Kiekviena turų kamera pripučiama iki 18,0 PSI ir laikoma 24 valandas. Slėgio jutikliai registruoja nuolat su temperatūros kompensavimu. Bet kuri kamera, kurios slėgio kritimas viršija 0,50 PSI, sukelia automatinę partijos pakartotinę inspekciją.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: Apkrovos ir balanso bandymai
+    description: Baigtos lentos išbandomos esant didžiausiai darbinei apkrovai dėl stabilumo, laisvo borto ir valdymo. Kiekviena lenta prieš galutinio inspekcijos patvirtinimo atlieka bandymus vandenyje.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: Universalioji bandymų mašina (tempimo)
+    spec: 5 kN, atitinka ASTM D751
+  - name: Slėgio kritimo testeris
+    spec: Daugiakanalis, 0–50 psi, duomenų registravimas
+  - name: UV senėjimo kamera
+    spec: ISO 4892, 1 000 h ciklai
+  - name: Storumo matuoklis (skaitmeninis)
+    spec: 0,01 mm raiška
+  - name: Lupimo testeris (suvirinimas)
+    spec: Mechaninis, 50 N galia
+  - name: Temperatūros kamera
+    spec: -40 °C iki +100 °C
+  - name: Nuotėkio aptikimo rezervuaras
+    spec: 6 m × 2 m, apšviestas
+
+lab_evidence:
+  tagline: Bandymo ataskaitų rinkiniai
+  title: 'Atsisiųskite faktines laboratorinių bandymų ataskaitas'
+  subtitle: 'Tie patys dvikalbiai kontroliuojami įrašai, prieš kurių uždaro mūsų kokybės komanda — struktūra, metodai, kriterijai ir rezultatai, pašalinus konfidencialius laukus. Kiekvienas rinkinys atitinka vieną iš septynių inspekcijos vartų.'
+  items:
+    - title: 'IQC — įeinančių medžiagų ataskaitos'
+      description: 'Audinių, PVC ritinių, vožtuvų ir komponentų verifikacija pagal patvirtintą specifikaciją.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IQC ataskaitas (PDF)'
+    - title: 'IPQC — proceso ir pirmojo gaminio ataskaitos'
+      description: 'Pirmojo gaminio ir proceso metu atliktos inspekcijos įrašai pagal patvirtintą reviziją.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti IPQC ataskaitas (PDF)'
+    - title: 'Oro sandarumas — slėgio ir nuotėkio įrašai'
+      description: '100 % siūlių nuotėkio aptikimas, vožtuvų vientisumas ir 24 val. slėgio sulaikymo patikra.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti oro sandarumo ataskaitas (PDF)'
+    - title: 'FQC — galutinių lentų bandymo ataskaitos'
+      description: 'Galutinė inspekcija pagal patvirtintą pavyzdį — matmenys, kosmetika ir peleko dėžė.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti FQC ataskaitas (PDF)'
+    - title: 'PSI — pakavimo ir siuntimo priešataskaitos'
+      description: 'Rinkinio komplektiškumas, brūkšninio kodo klasė, dėžių ženklinimas ir metimo saugos įrašai.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Atsisiųsti PSI ataskaitas (PDF)'
+    - title: 'Siuntos paleidimo ir atsekamumo rinkinys'
+      description: 'Paleidimo įgaliojimas ir partijų atsekamumas, susietas su specifikacija, grafika ir BOM.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Atsisiųsti paleidimo ataskaitas (PDF)'
+    - title: 'Pilnas kokybės rinkinys'
+      description: 'Vienas paketas, apimantis visą dokumentacijos sistemą — QIP, vartų įrašus, atsekamumą ir NCR kontrolę.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Atsisiųsti dokumentacijos paketą (PDF)'
+
+cta:
+  title: 'Audituokite laboratoriją, stovinčią už jūsų užsakymo'
+  subtitle: 'Laboratorija veikia nepriklausomai nuo gamybos ir atsiskaito tiesiogiai vadovybei. Peržiūrėkite bandymo ataskaitas, susipažinkite su inspekcijos standartais arba paprašykite tiesioginės laboratorijos apžiūros gamybos planavimo metu.'
+  actions:
+    - variant: primary
+      text: Užklausti projekto kokybės peržiūros
+      href: /contact#quality-inquiry
+    - text: 7 etapų inspekcijos sistema
+      href: /quality
+    - text: Inspekcijos standartai ir VKS atsisiuntimai
+      href: /factory/quality-inspection
+    - text: Aplankykite R&D medžiagų bandymų laboratoriją
+      href: /randdcenter/quality-inspection-lab

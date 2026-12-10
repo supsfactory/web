@@ -1,0 +1,108 @@
+meta:
+  title: 'SUP produktų plėtra — individualus dizainas, prototipas ir gamyba'
+  description: 'SUP produktų plėtra nuo koncepcijos iki konteinerio: specifikacija, inžinerija, prototipai, bandymai, įrankinė ir serijinė gamyba specializuotoje SUP gamykloje.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Produktų plėtra
+  title: 'Individuali SUP produktų plėtra — nuo koncepcijos iki konteinerio'
+  subtitle: 'Šeši etapai jūsų produkto idėją paverčia gamybai paruoštomis SUP lentomis — specifikacija, inžinerija, prototipai, bandymai, įrankinė ir serijinė gamyba, viskas vienoje gamykloje su viena atsakinga kokybės sistema.'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'SUP produktų plėtra iSupfactory gamykloje vyksta šešiais etapais — produkto specifikacija, konstrukcinė inžinerija, prototipų pavyzdžių kūrimas, bandymai ir patvirtinimas, individuali įrankinė ir serijinė gamyba. Pirmas fizinis pavyzdys išsiunčiamas per 7–12 dienų po specifikacijos patvirtinimo; gamyba trunka 25–35 dienas po patvirtinto PO ir avanso; naujos formos kūrimas prideda 15–20 dienų.'
+  verified: '2026 m. rugsėjis'
+
+stages:
+  title: 'Šeši SUP produktų plėtros etapai'
+  subtitle: 'Kiekvienas etapas turi aiškų rezultatą, todėl jūs visada žinote, kokia yra jūsų projekto padėtis — ir kas ateina toliau.'
+  items:
+    - title: '1. Idėja ir produkto specifikacija'
+      description: 'Lentos geometrija, raitelio svorio diapazonas, tūris, konstrukcijos tikslai ir priedų rinkinys. Nuorodinės lentos, eskizo ar konkurento specifikacijos pakanka pradėti.'
+      icon: 'tabler:bulb'
+    - title: '2. Inžinerija ir 3D dizainas'
+      description: 'Konstrukcinė inžinerija, drop-stitch storis ir PVC klasės parinkimas, taip pat gamybos galimybių peržiūra ir kainos pasiūlymas — pateikiami per vieną darbo dieną.'
+      icon: 'tabler:blueprint'
+    - title: '3. Prototipų pavyzdžių kūrimas'
+      description: 'Jūsų pirmas fizinis pavyzdys išsiunčiamas per 7–12 dienų, dokumentuotas su patvirtinimo lapu, apimančiu konstrukciją, spaudos spalvas ir slėgio bandymų rezultatus.'
+      icon: 'tabler:tools'
+    - title: '4. Bandymai ir patvirtinimas'
+      description: 'Slėgio laikymo, siūlių stiprumo ir matmenų patikros palyginti su patvirtintu pavyzdžiu, su paruošta CE ir REACH dokumentacija jūsų tikslinėms rinkoms.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Įrankinė ir serijinė gamyba'
+      description: 'Individualios formos kūrimas per 15–20 dienų prireikus; gamyba trunka 25–35 dienas su kokybės kontrolės punktais proceso metu ir partijų atsekamumu.'
+      icon: 'tabler:settings'
+    - title: '6. Pristatymas ir mastelis'
+      description: 'FOB, CIF ar DDP logistika į 50+ šalių — tada pakartotiniai užsakymai jūsų įtvirtintoje linijoje su stabiliais terminais ir patvirtintu grafikos maketu archyve.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Kodėl plėtra gamykloje geriau nei tarpininkaujama projekto užduotis'
+  subtitle: 'Plėtros darbas, atliekamas gamybos įmonės viduje, keičia tai, ką jūs gaunate kiekviename etape.'
+  items:
+    - title: 'Jokių dizaino perdavimo spragų'
+      description: 'Inžinerijos ir braižymo komanda dirba tame pačiame aukšte su suvirinimo linija — braižinio pakeitimas patenka į gamybą tą pačią savaitę, o ne po komercinio susirašinėjimo ribos.'
+      icon: 'tabler:handshake'
+    - title: 'Pavyzdžiai, atitinkantys gamybą'
+      description: 'Pavyzdžių ir gamybos serijos naudoja tuos pačius įrenginius, medžiagas ir kokybės kontrolės postus, todėl patvirtintas pavyzdys yra tai, ką jūs realiai gaunate konteinerio mastu.'
+      icon: 'tabler:stack-2'
+    - title: 'Inžinerija, kuri nieko neparduoda'
+      description: 'Sprendimai priimami pagal tikslinę kainą, svorį ir patvarumą — o ne pagal papildomų pardavimų maržas, nes tai gamykla, o gamyba yra vienintelis pajamų šaltinis.'
+      icon: 'tabler:scale'
+    - title: 'Konfidencialumas kaip nuolatinė sutartis'
+      description: 'NDA pasirašomas prieš bet kokį failų apsikeitimą, o jūsų grafikos, įrankinės ir specifikacijos failai lieka jūsų nuosavybė — niekada nenaudojami iš naujo, neparduodami ir nerodomi kitam klientui.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Pirkėjų vadovai"
+  title: 'Visa supirkimo biblioteka'
+  subtitle: 'Kiekvienas individualaus SUP projekto etapas, paaiškintas su mūsų realiais terminais, sąlygomis ir dokumentacija.'
+  items:
+    - title: 'Privačius prekės ženklas: išsamus nuoseklus vadovas'
+      body: 'Nuo gamyklos pasirinkimo iki pristatyto konteinerio — visa šešių žingsnių kelionė naujiems prekės ženklams.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Kaip pasirinkti SUP OEM gamintoją'
+      body: 'Audito klausimai, skiriantys tikrą gamyklą nuo prekybininko: sertifikatai, kokybės kontrolė, pavyzdžiai ir nuosavybė.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'SUP produktų plėtros laiko grafikas'
+      body: 'Pavyzdys per 7–12 dienų, gamyba per 25–35 dienas, įrankinė prideda 15–20 — visas kalendorius, etapas po etapo.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Informacija, kurią paruošti prieš užsakymą'
+      body: 'Penki duomenys, leidžiantys gamyklai pateikti tikslią kainos pasiūlymą iš pirmo karto — ir išvengti specifikacijos perdarymo.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'SUP OEM MOQ ir kainodara'
+      body: 'MOQ lygiai tarp pavyzdžio (1–2), bandomosios serijos (20–50) ir apimties (90–100+ vienam 150 m ritiniui) etapų, šeši kaštų veiksniai ir penki būdai sumažinti kainą nepakenkiant kokybei.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'CE sertifikavimas pripučiamam SUP'
+      body: 'Ką iš tikrųjų apima CE, penki dokumentai, kurių reikia reikalauti, ir kaip patikrinti, kad sertifikate nurodytas jūsų modelis.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Siuntimas: FOB prieš CIF prieš DDP'
+      body: 'Ką kiekvienas inkotermas apima ir kainuoja, 4–6 savaičių jūrų transporto grafikas ir kuri sąlyga tinka jūsų verslui.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: 'Dažnai užduodami klausimai'
+  title: 'Dažniausiai užduodami klausimai apie SUP plėtrą'
+  questions:
+    - q: Ar galite sukurti SUP produktą iš idėjos?
+      a: 'Taip. Mes palaikome visą kelią — nuo produkto specifikacijos ir inžinerijos iki prototipų kūrimo, pritaikymo ir serijinės gamybos pagal jūsų reikalavimus. Eskizo, nuorodinės lentos ar net konkurento specifikacijos pakanka inžinerinei peržiūrai pradėti.'
+    - q: Kiek kainuoja SUP produktų plėtra?
+      a: 'Specifikacijos peržiūra ir inžinerinis įvertinimas yra nemokami ir pateikiami per vieną darbo dieną. Prototipų pavyzdžių kūrimas įkainojamas pagal projektą po specifikacijos patvirtinimo; gamybos kaina priklauso nuo medžiagų, apimties ir to, ar reikalinga individuali įrankinė.'
+    - q: Kiek laiko trunka SUP produktų plėtra?
+      a: 'Pirmas pavyzdys išsiunčiamas per 7–12 dienų po specifikacijos patvirtinimo, po 3–7 dienas kiekvienam pataisymo ratui. Gamyba trunka 25–35 dienas po PO ir avanso. Individualios formos kūrimas prideda 15–20 dienų iš pradžių, o jūrų transportas prideda 4–6 savaites daugumai krypčių.'
+    - q: Kas eina pirmiau — pavyzdys ar gamyba?
+      a: 'Visada pavyzdys. Fizinis prototipas pagaminamas, išmatuojamas ir patvirtinamas pagal specifikaciją prieš pradedant bet kurią gamybos seriją. Mes negaminame didelės apimties serijų nepatvirtintais dizainais.'
+    - q: Ar pasirašote NDA produktų plėtrai?
+      a: 'Taip. NDA pasirašomas prieš bet kokį failų apsikeitimą, o jūsų dizainai, grafika ir įrankinė išlieka jūsų nuosavybe visos plėtros ir gamybos metu.'
+    - q: Ar galite apsaugoti mano SUP dizainą ir specifikacijas?
+      a: 'Klientų dizainai, specifikacijos ir produkto koncepcijos tvarkomi konfidencialiai plėtros ir gamybos metu. Jūsų įrankinės failai niekada nenaudojami iš naujo, neparduodami ir nerodomi kitam klientui.'
+
+cta:
+  title: 'Pradėkite savo SUP produkto projektą'
+  subtitle: 'Atsiųskite eskizą, nuorodinę lentą ar specifikaciją — inžinerinė peržiūra ir kainos pasiūlymas per vieną darbo dieną.'

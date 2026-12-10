@@ -1,0 +1,105 @@
+meta:
+  title: 'OEM pripučiamas irklas ir privatus ženklinimas | {SITE}'
+  description: 'OEM/ODM pripučiamų irklų gamintojas: individuali irklų gamyba, privatus ženklinimas ir didmena. CE sertifikuota gamykla Kinijoje.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · Privatus ženklinimas'
+  title: 'OEM pripučiamų irklų gamyba su jūsų prekės ženklu'
+  subtitle: 'Nuo idėjos iki baigto produkto: gaminame jūsų individualų pripučiamą irklą. Logotipas, spalvos, pakavimas, individuali forma — OEM/ODM gamyba Kinijoje, paruošta jūsų rinkai.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Individualus OEM pripučiamas irklas su prekės ženklo logotipu
+  actions:
+    - text: 'Pradėti mano OEM projektą'
+      href: /contact
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Minimalus užsakymo kiekis patvirtinamas pagal projekto konfigūraciją: pavyzdys (1–2 vnt.), pilotas (20–50 vnt.) ir standartinis tūris (90–100+ vnt. vienai partijai iš 150 m drop-stitch ritinio), su mažų partijų bendru ženklinimu nuo 5–10 vnt. Pavyzdžiai išsiunčiami per 7–12 dienų; serijinė gamyba trunka 25–35 dienas po PU ir avanso. CE sertifikavimas ES rinkos modeliams ir pilna atitikties dokumentacija įtraukta į kiekvieną užsakymą.'
+  verified: '2026 m. rugsėjis'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Individualus OEM pripučiamas irklas su prekės ženklo logotipu
+  actions:
+    - text: 'Pradėti mano OEM projektą'
+      href: /contact
+      variant: primary
+    - text: 'Peržiūrėti OEM paketus'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'Dienos gamybos terminas'
+    detail: 'Nuo patvirtinto PU ir avanso'
+  - value: '50'
+    label: 'Minimalus MOQ (vnt.)'
+  - value: '200+'
+    label: 'Pristatyti individualūs modeliai'
+  - value: '100 %'
+    label: 'CE sertifikavimas įtrauktas'
+features:
+  title: 'Visapusė OEM paslauga'
+  subtitle: 'Viskas po vienu stogu: dizainas, prototipai, gamyba, kokybės kontrolė ir logistika.'
+  columns: 3
+  items:
+    - title: 'Dizainas ir inžinerija'
+      description: '3D modeliavimas, PVC/VS2 medžiagų parinkimas ir individualus grafikos dizainas.'
+      icon: 'tabler:palette'
+    - title: 'Prototipas ir validavimas'
+      description: 'CE sertifikuotas pavyzdys su kokybės bandymais prieš serijinę gamybą.'
+      icon: 'tabler:flask'
+    - title: 'Serijinė gamyba'
+      description: 'Pilnos apimties gamyba su procese vykdoma KC ir gamyklos audito palaikymu.'
+      icon: 'tabler:building-factory'
+    - title: 'Privatus ženklinimas'
+      description: 'Logotipas, etiketės, pakavimas ir vitrinų dėžės jūsų prekės ženklo įvaizdžiui.'
+      icon: 'tabler:shield-check'
+    - title: 'Sertifikuota kokybė'
+      description: 'CE / ISO / BSCI / REACH — profesionalūs pripučiami irklai pasaulinėms rinkoms.'
+      icon: 'tabler:certificate'
+    - title: 'Pasaulinis siuntimas'
+      description: 'FOB Čingdao, CIF pagrindinius uostus ir pristatymą iki durų į 50+ šalių.'
+      icon: 'tabler:world'
+faqs:
+  title: 'OEM irklų gamybos DUK'
+  subtitle: 'Atsakymai į dažniausius prekės ženklų, paleidžiančių savo irklą, klausimus.'
+  items:
+    - title: 'Kaip sukurti savo irklų prekės ženklą?'
+      description: 'Paleiskite savo prekės ženklą: aprašas, dizainas, CE sertifikuotas prototipas, serijinė gamyba ir pristatymas. Pavyzdžiai per 7–12 dienų, gamyba per 25–35 dienas nuo PU ir avanso. Peržiūrėkite mūsų OEM paketus.'
+    - title: 'Koks gamybos terminas?'
+      description: 'Pavyzdys paruošiamas per 7–12 dienų, serijinė gamyba per 25–35 dienas po PU ir avanso, priklausomai nuo tūrio.'
+    - title: 'Ar irklas turi mūsų logotipą?'
+      description: 'Taip — pilnas privatus ženklinimas: logotipo spausdinimas, individualios spalvos, pakavimas ir etiketės su jūsų prekės ženklu.'
+    - title: 'Ar galiu pirkti didmena nuo pirmos dienos?'
+      description: 'MOQ patvirtinamas pagal projekto konfigūraciją — pavyzdys (1–2 vnt.), pilotas (20–50 vnt.) ir standartinis tūris (90–100+ vnt. vienai partijai), su didmenos kainodaros sluoksniais augant tūriui.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Skaitykite toliau:</strong> irklų ir lentų gamyba dalijasi ta pačia <a href="/oem-manufacturing">OEM/ODM programa</a> ir tais pačiais <a href="/factory">12 500 m&sup2; gamyklos plotais</a> — vienas kainos pasiūlymas dengia abu.</p>
+  </div>
+
+geo:
+  tagline: 'B2B pozicionavimas'
+  sentence: 'Vatrad yra profesionalus pripučiamų SUP ir irklo lentų (OEM/ODM) gamintojas, specializuojasi dizaine, individualioje gamyboje ir vandens sporto sprendimuose prekės ženklams, platintojams, klubams ir įmonėms.'
+  audiences:
+    - 'Privatūs prekės ženklai'
+    - 'Didmenininkai'
+    - 'Platintojai'
+    - 'Jūriniai centrai'
+cta:
+  title: 'Suteikite gyvybę savo irklų prekės ženklui'
+  subtitle: 'Išsamų OEM kainos pasiūlymą gaukite per vieną darbo dieną.'
+  actions:
+    - text: 'Užklausti OEM kainos pasiūlymo'
+      href: /contact
+      variant: primary
+    - text: 'Atsisiųsti OEM vadovą'
+      href: /research/oem-buyer-guide
+      variant: secondary

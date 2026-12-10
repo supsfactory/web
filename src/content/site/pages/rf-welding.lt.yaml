@@ -1,0 +1,99 @@
+meta:
+  title: 'RF suvirinimo centras — SUP dielektrinis siūlių sujungimas | {SITE}'
+  description: 'Radijo dažnio suvirinimo technologija, užtikrinanti atitinkančias oro nepraleidžiančias SUP lentos siūles. Lupimo bandymai, oro sulaikymo patvirtinimas ir individualios siūlių specifikacijos.'
+  dateModified: '2026-08'
+back_text: 'Grįžti į R&D centrą'
+home_label: 'Pradžia'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Mes naudojame 15 kW dielektrinius RF presus, kurie molekuliškai sujungia PVC siūles esant 200–600 °C karšto oro ekvivalentams, tada patvirtiname kiekvieną suvirinimą: lupimo bandymai pagal ASTM D751, oro sulaikymo laikymai 18,0 PSI slėgiu, siūlės dokumentuojamos ir atsekamos pagal vienetą.'
+  verified: '2026 m. rugsėjis'
+
+hero:
+  tagline: 'Laboratorija 03'
+  title: 'RF suvirinimo centras'
+  subtitle: 'Dielektrinio sujungimo technologija siūlėms, atlaikančioms slėgį'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Vatrad RF suvirinimo dielektrinio sujungimo procesas'
+
+intro: 'Pripučiama SUP lenta yra tik tokia patikima, kokios yra jos siūlės. Vienas silpnas suvirinimas gali pažeisti visą kamerą — o po kojomis kameros gedimas nėra nepatogumas; tai saugos rizika. {SITE.name} gamykloje mes investavome į specialų radijo dažnio (RF) suvirinimo centrą, kuris sujungia pramoninės klasės dielektrinius suvirinimo presus su griežta proceso kontrole ir bandymais po suvirinimo. Kiekviena mūsų gaminama siūlė yra dokumentuota, atsekama ir sertifikuota kaip atitinkanti ar viršijanti tarptautinio pripučiamų laivų standarto reikalavimus.'
+
+content_html: |
+  <h2>Mokslas už siūlės</h2>
+  <p>RF suvirinimas naudoja aukšto dažnio elektromagnetinę energiją (paprastai 27,12 MHz) sužadinant polines molekules PVC dengtame audinyje, generuojant šilumą tiksliai medžiagų sąlytyje. Skirtingai nuo karšto oro ar karšto pleišto suvirinimo, RF suvirinimas sukuria tikrą molekulinį ryšį — du audinio sluoksniai susilieja į vieną vientisą medžiagą suvirinimo zonoje, sukuriant jungtį, kuri tokia pat stipri kaip pagrindinė medžiaga.</p>
+
+  <h2>Suvirinimo įranga ir proceso kontrolė</h2>
+  <p>Mūsų suvirinimo centras įrengtas su:</p>
+  <table>
+    <thead><tr><th>Įrenginys</th><th>Galia / pajėgumas</th><th>Taikymas</th></tr></thead>
+    <tbody>
+      <tr><td>Dielektrinis RF presas 1</td><td>15 kW, plokštelė 2000 × 600 mm</td><td>Pagrindinės lentos siūlės, bortų juostų ir denio jungtys</td></tr>
+      <tr><td>Dielektrinis RF presas 2</td><td>10 kW, plokštelė 1500 × 500 mm</td><td>Nosies kūgio suvirinimai, rankenų lopai, vožtuvų lopai</td></tr>
+      <tr><td>CNC valdomas RF suvirintuvas</td><td>8 kW, XY stalas 2500 × 1200 mm</td><td>Lenktos bortų siūlės, logotipų/skydų reljefas, tikslus lopų darbas</td></tr>
+      <tr><td>Automatinis karšto pleišto suvirintuvas</td><td>Kintama temperatūra, daugiausiai 1,2 m/min</td><td>Atsarginis metodas specialioms CSM medžiagoms</td></tr>
+    </tbody>
+  </table>
+  <p>Kiekvienas RF presas turi uždaro ciklo temperatūros ir slėgio stebėjimą. Suvirinimo parametrai — galia, presavimo laikas, aušinimo laikas, elektrodo slėgis — programuojami pagal medžiagos tipą ir įrašomi mūsų gamybos vykdymo sistemoje (MES) visiškam atsekamumui.</p>
+
+  <h2>Suvirinimo kokybės bandymai — kiekviena siūlė, kiekviena lenta</h2>
+  <p>Suvirinimo vientisumas patikrinamas per privalomą keturių bandymų protokolą:</p>
+  <ol>
+    <li><strong>Vizualinė inspekcija</strong> — 100 % siūlių vizualiai tikrinamos dėl perdegimo, netinkamo išlygiavimo, užteršimo ar nepilno susiliejimo. Atmetimo riba: 0,5 % linijinių metrų.</li>
+    <li><strong>Lupimo bandymas</strong> — 25 mm pločio juosta išpjaunama iš bandymo šablono, suvirinto su kiekviena gamybos partija. Mažiausia lupimo jėga: 120 N/25 mm PVC 1100 dtex audiniui.</li>
+    <li><strong>Oro sulaikymo bandymas</strong> — Kiekviena baigta lenta pripūčiama iki 18,0 PSI ir laikoma 24 valandas. Slėgio kritimas neturi viršyti 0,50 PSI.</li>
+    <li><strong>Terminio ciklavimo bandymas</strong> — Bandymų šablonai ciklualuoja nuo -20 °C iki +60 °C 50 ciklų, tada vėl lupimo bandomi. Priimtinas stiprumo praradimas: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Lupimo stiprumo palyginimas — RF prieš karšto oro suvirinimą (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF siūlė</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Karštas oras</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Standarto min.</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">RF suvirinimas nuosekliai pasiekia 90-95 % pagrindinės medžiagos stiprumo, gerokai viršijant minimumą.</p>
+  </div>
+
+  <h2>Profesinė kompetencija</h2>
+  <p>Mūsų suvirinimo komandai vadovauja vyresnysis proceso inžinierius su 11 metų patirties dielektriniame dengtų tekstilės medžiagų suvirinime. Kiekvienas operatorius baigia 6 mėnesių vidaus sertifikavimo programą, kad galėtų dirbti su gamybos siūlėmis. Persertifikavimas reikalingas kasmet, įskaitant praktinį suvirinimo bandymą, vertinamą pagal mūsų vidaus A klasės standartą (lupimo stiprumas ≥ 160 N/25 mm).</p>
+
+  <h2>Individualūs suvirinimo sprendimai unikaliems reikalavimams</h2>
+  <p>Mes suprantame, kad viena suvirinimo specifikacija netinka kiekvienam taikymui. Mūsų RF suvirinimo centras reguliariai kuria individualias siūlių konfigūracijas klientams su specialiais reikalavimais:</p>
+  <ul>
+    <li><strong>Daugiasluoksniai sutvirtinimo lopai</strong> — didelio dilimo zonoms, tokioms kaip bortų juostos ir nosies gaubtai, mes kuriame daugiapakopius RF suvirinimus, integruojančius dilimui atsparų išorinį sluoksnį nepakenkiant lankstumui.</li>
+    <li><strong>Aukšto slėgio lentų siūlės</strong> — lentoms, patvirtintoms aukštesniam kaip 15 PSI slėgiui, mes patvirtiname suvirinimo geometriją esant padidintam darbiniam slėgiui ir dokumentuojame ribą bandymo ataskaitoje.</li>
+    <li><strong>Spalvos keitimo skydų suvirinimas</strong> — dviejų spalvų audinio skydai (pvz., oranžinis denis + pilkas bortas) suvirinami su paslėptu persidengimu, kad būtų išlaikyta prekės ženklo estetika be matomos jungties linijos.</li>
+  </ul>
+
+  <h2>Mūsų įsipareigojimas jums</h2>
+  <p>Kiekviena mūsų pristatyta lenta neša mūsų suvirinimo kokybės garantiją: jei bet kuri siūlė sugenda įprastoje eksploatacijoje garantijos laikotarpiu, mes sutaisome arba pakeis paveiktą kamerą nemokamai, o pagrindinių priežasčių tyrimas atliekamas, kad būtų išvengta pasikartojimo. Tai ne vien garantija — tai įsipareigojimas nuolatiniam tobulėjimui, grindžiamam realiais operaciniais duomenimis.</p>
+  <p>Rinkdamiesi {SITE.name}, jūs renkatės siūles, kurios sukurtos, išbandytos ir dokumentuotos — o ne tik suvirintos. Tai skirtumas tarp lentos, kuri plūduriuoja, ir lentos, kuri atlieka.</p>
+
+cta:
+  title: 'Aptarkite savo suvirinimo reikalavimus'
+  subtitle: 'Individualios siūlių specifikacijos, medžiagų suderinamumas ar proceso patvirtinimas.'
+  actions:
+    - variant: primary
+      text: Susisiekite su mūsų suvirinimo komanda
+      href: /contact#project-brief
+    - text: Grįžti į R&D centrą
+      href: /randdcenter

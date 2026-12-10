@@ -1,0 +1,114 @@
+meta:
+  title: 'Pradėkite savo SUP projektą — nuo užduoties iki pristatytų lentų | iSupfactory'
+  description: 'Pradėkite savo individualų SUP projektą: pateikite užduotį, gaukite NDA apsaugą, gaukite pavyzdžius per 7–12 dienų, patvirtinkite ir pleiskitės iki gamybos. Žingsnis po žingsnio su laiko grafikais.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Pradėkite čia'
+  title: 'Pradėkite savo SUP projektą'
+  subtitle: 'Nesvarbu, ar paleidžiate naują prekės ženklą, plečiate produktų liniją ar supirkite prekės ženklo lentas savo operacijai — kiekvienas projektas prasideda taip pat: projekto užduotis, NDA, pavyzdys ir aiškus kelias į gamybą. Štai kas atsitinka po to, kai paspausite „Pradėti".'
+  actions:
+    - variant: primary
+      text: Pradėti savo projekto užduotį
+      href: /contact#project-brief
+    - text: Sužinokite, kaip veikia procesas
+      href: /how-it-works
+
+answer:
+  label: 'Kas vyksta toliau'
+  text: 'Pateikę projekto užduotį, atsakymą gausite per vieną darbo dieną. NDA prieinamas prieš dalijantis bet kokiais nuosavybės duomenimis. Inžinerija peržiūri jūsų užduotį ir pateikia išsamų kainos pasiūlymą su MOQ, pavyzdžių mokesčiais ir vartų po vartų laiko grafiku — paprastai 7–12 dienų pavyzdžiams ir 6–8 savaitės pirmajai gamybai nuo patvirtinto PO. Pavyzdžių mokesčiai įskaitomi į jūsų gamybos užsakymą. Jokių įsipareigojimų, kol nepasirašysite.'
+  verified: '2026 m. rugsėjis'
+
+process_steps:
+  tagline: Procesas
+  title: 'Nuo užduoties iki pristatytų lentų — penki žingsniai'
+  subtitle: 'Kiekvienas žingsnis turi apibrėžtą laiko grafiką, dokumentuotą rezultatą ir tęsti/stabdyti kontrolinį tašką. Jūs tęsiate tik tada, kai esate pasiruošę.'
+  steps:
+    - step: '1 žingsnis'
+      title: 'Pateikite savo projekto užduotį'
+      desc: 'Papasakokite apie savo lentą — tikslines specifikacijas, apimtį, atitikties poreikius ir laiko grafiką. Užduotis užtrunka 5–10 minučių. Jei nesate tikri dėl kiekvienos detalės, pasidalinkite tuo, ką turite, o mes nukreipsime likusią dalį. NDA prieinamas prieš dalijantis nuosavybės dizainais.'
+    - step: '2 žingsnis'
+      title: 'NDA ir galimybių peržiūra (1–5 dienos)'
+      desc: 'Mes pasirašome NDA pareikalavus, tada inžinerija peržiūri jūsų užduotį pagal gamybos galimybes, medžiagų prieinamumą ir atitikties apimtį. Gausite išsamų kainos pasiūlymą su MOQ skaičiavimu, pavyzdžių mokesčiais ir vartų po vartų laiko grafiku.'
+    - step: '3 žingsnis'
+      title: 'Pavyzdys ir patvirtinimas (7–21 dienos)'
+      desc: '1–2 fizinės lentos pagamintos pagal jūsų specifikaciją. Jūs išbandote ir įvertinate — korpuso standumą, grafikos tikslumą, priedų tinkamumą. Pataisymai įrašomi į peržiūrėtą BOM. Užfiksuotas pavyzdys tampa gamybos nuoroda. Pavyzdžių mokesčiai įskaitomi į gamybą.'
+    - step: '4 žingsnis'
+      title: 'Priešgamybinis planavimas (7 dienos)'
+      desc: 'Medžiagų supirkimas, įrankinės sąranka, pakavimo patvirtinimas ir gamybos lanko rezervavimas. Visos medžiagos tikrinamos gavimo metu pagal užfiksuotą BOM. Gamybos grafikas su QC vartų datomis išduodamas prieš pradedant gamybą.'
+    - step: '5 žingsnis'
+      title: 'Gamyba, QC ir siuntimas (4–6 savaitės)'
+      desc: 'Gamyba eina per 7 etapų inspekcijos vartų sistemą su tinkamumo kriterijais kiekvienuose vartuose. Eksportinio lygio pakavimas, atitikties dokumentacija ir jūrų transporto koordinavimas į 50+ šalių. Po pristatymo peržiūra fiksuoja patobulinimus kitam užsakymui.'
+
+collaboration_types:
+  tagline: Pasirinkite savo kelią
+  title: 'Trys būdai dirbti su iSupfactory'
+  subtitle: 'Kiekvienas projektas eina per tą patį procesą — keičiasi tik inžinerijos apimtis ir tai, kur yra IP nuosavybė.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM gamyba'
+      desc: 'Jūs pateikiate dizainą. Mes gaminame pagal jūsų specifikaciją. Jūs turite visą IP. Geriausia prekės ženklams su patikrinta lentų geometrija.'
+      link_label: 'Peržiūrėti OEM detales'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM plėtra'
+      desc: 'Jūs pateikiate užduotį. Mes kuriame lentą. Priderinta platforma su jūsų prekės ženklu. Geriausia prekės ženklams, įeinantiems į rinką be vidaus dizaino.'
+      link_label: 'Peržiūrėti ODM detales'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Privatus prekės ženklas / bendras prekės ženklinimas'
+      desc: 'Jūsų prekės ženklas ant patikrintos platformos. Nėra inžinerijos etapo. Nuo 5–10 vnt. Geriausia operatoriams ir platintojams.'
+      link_label: 'Peržiūrėti privačiojo prekės ženklo variantus'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Ką paruošti prieš savo užduotį'
+  body: |
+    Išsami užduotis pagreitina procesą. Štai kas padeda:
+
+    - **Lentų specifikacijos** — Tikslinis ilgis, plotis, storis, raitelio svoris, naudojimo atvejis. Nuorodinės lentos matmenys ar konkurentų modeliai yra naudingi.
+    - **Dizaino failai** — Vektorinė grafika (AI, SVG, PDF) grafikai ir logotipams. Jei nėra paruošta, nuotaikų lentos ar nuorodiniai vaizdai tinka pradiniam galimybių vertinimui.
+    - **Apimtis ir laiko grafikas** — Tikslinis kiekis ir sezono grafikas. Net apytikslis diapazonas („20–50 lentos iki kovo") pakanka pradėti.
+    - **Atitikties poreikiai** — Tikslinės rinkos ir bet kokie konkretūs sertifikavimo reikalavimai, viršijantys CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Biudžeto diapazonas** — Orientacinis vienai lentai biudžetas arba tikslinė galutinė kaina padeda mums rekomenduoti tinkamą platformą.
+
+    **Neturite visko paruošę?** Pateikite tai, ką turite. Mes nukreipsime likusią dalį.
+
+faqs:
+  tagline: DUK
+  title: 'SUP projekto pradžia — dažnai užduodami klausimai'
+  items:
+    - q: 'Koks yra minimalus užsakymas pradėti?'
+      a: 'Įėjimo taškas yra pakopinis: pirmiausia 1–2 pavyzdžiai (7–12 dienų), bandomasis užsakymas 20–50 lentų (25–35 dienos), tada standartinės apimties serijos 90–100+ lentų pagal patvirtintą konfigūraciją. Privačiojo prekės ženklo bendras ženklinimas prasideda nuo 5–10 vnt. be plėtros etapo.'
+    - q: 'Kiek laiko užtrunka gauti pavyzdžius?'
+      a: 'Fiziniai pavyzdžiai gaminami per 7–12 dienų nuo patvirtintos specifikacijos ir avanso. Naudojant esamas korpuso platformas, visas ciklas nuo užduoties iki pristatyto bandomojo užsakymo paprastai trunka 8–12 savaičių. Savitas korpusas prideda 15–20 dienų formos kūrimo.'
+    - q: 'Ar mano dizainas apsaugotas?'
+      a: 'Taip. NDA prieinamas iškart — prieš dalijantis bet kokia nuosavybės informacija. Mes gaminame tik pagal savo klientų prekės ženklus ir niekada su jais nesivaržome. Visi techniniai failai saugomi prieigos kontroliuojamose sistemose su audito pėdsakais.'
+    - q: 'Ko klausia projekto užduoties forma?'
+      a: 'Užduotis klausia jūsų verslo tipo, įmonės pavadinimo, tikslinių lentų specifikacijų, užsakymo kiekio diapazono, laiko grafiko ir bet kokių atitikties reikalavimų. Tai užtrunka maždaug 5–10 minučių. Galite pridėti dizaino failus (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) iki 10 MB. Jei nesate tikri dėl kokio nors laukelio, praleiskite jį — mes susisieksime.'
+    - q: 'Kas atsitinka pateikus užduotį?'
+      a: 'Atsakymą gausite per vieną darbo dieną. Inžinerija peržiūri jūsų užduotį ir pateikia išsamų kainos pasiūlymą su MOQ, pavyzdžių mokesčiais ir vartų po vartų laiko grafiku. Jokių įsipareigojimų nereikalaujama, kol neperžiūrėsite ir nepasirašysite sutarties. Pavyzdžių mokesčiai įskaitomi į jūsų gamybos užsakymą.'
+
+cta:
+  title: 'Pasiruošę pradėti?'
+  subtitle: 'Pateikite savo projekto užduotį — lentų specifikacijas, apimtį ir laiko grafiką — ir mes patvirtinsime galimybes, pagaminsime pavyzdžius ir pateiksime gamybos grafiką su dokumentuota QC kiekviename žingsnyje.'
+  actions:
+    - variant: primary
+      text: Pradėti savo projekto užduotį
+      href: /contact#project-brief
+    - text: Skaityti visą įvedimo vadovą
+      href: /oem-onboarding-guide
+    - text: Patikrinkite gamyklą ir kokybės sistemą
+      href: /proof-center

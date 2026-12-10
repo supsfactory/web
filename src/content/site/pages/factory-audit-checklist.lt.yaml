@@ -1,0 +1,105 @@
+meta:
+  title: 'Gamyklos audito kontrolinis sąrašas — ką patikrinti prieš renkantis SUP gamintoją | iSupfactory'
+  description: 'Gamyklos audito kontrolinis sąrašas pripučiamų SUP pirkėjams: kokybės sistema, pajėgumas, medžiagų atsekamumas, slėgio bandymai, socialinis atitikimas ir dokumentacija.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Deramas patikrinimas'
+  title: 'Gamyklos audito kontrolinis sąrašas'
+  subtitle: 'Prieš įsipareigodami SUP gamintojui, patikrinkite pagrindus. Šis kontrolinis sąrašas apima aštuonias sritis, kurias profesionalus pirkėjas turėtų audituoti — nuo kokybės vadybos ir gamybos pajėgumo iki medžiagų atsekamumo ir socialinio atitikimo. Kiekvienas šio sąrašo punktas yra tai, ką galime pademonstruoti su įrašais, o ne tik teiginiais.'
+
+answer:
+  label: 'Greitas atsakymas'
+  text: 'Aštuonios audito sritys, svarbiausios iš visų: (1) Kokybės vadybos sistema — ISO 9001 sertifikavimas ir faktiniai vartas po varto inspekcijos įrašai, o ne tik sertifikatas ant sienos. (2) Gamybos pajėgumas — realūs produkcijos skaičiai, o ne lentelė. (3) Medžiagų atsekamumas — partijos lygio įeinančių medžiagų inspekcija ir bandymų ataskaitos. (4) Slėgio ir struktūros bandymai — dokumentuoti laikymo bandymų protokolai. (5) Suvirinimo ir surinkimo kontrolės — RF suvirinimo parametrai ir siūlių inspekcija. (6) Socialinis atitikimas — BSCI ar lygiavertis auditas. (7) Dokumentacija ir atsekamumas — partijų įrašai, inspekcijos žurnalai, atitikties sertifikatai. (8) Pagalba po pristatymo — garantijos procesas, atsarginės dalys, komunikacijos reakcija.'
+  verified: '2026 m. rugsėjis'
+
+audit_areas:
+  tagline: Aštuonios audito sritys
+  title: 'Ką patikrinti — aštuonios audito sritys'
+  subtitle: 'Kiekviena sritis apima klausimus, kurių klausti, įrašus, kurių prašyti, ir pavojaus ženklus, kurių saugotis.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Kokybės vadybos sistema'
+      desc: 'Prašykite: ISO 9001 sertifikato (akredituota įstaiga, galiojantis), vidaus audito grafiko, CAPA (koreguojamųjų ir prevencinių veiksmų) žurnalo, inspekcijos vartų procedūrų. Pavojaus ženklas: tik sertifikatas, be vartų lygio inspekcijos įrašų ar CAPA proceso.'
+    - icon: C
+      icon_bg: green
+      title: '2. Gamybos pajėgumas'
+      desc: 'Prašykite: mėnesinės produkcijos skaičių pagal produktų tipus, gamybos grafiko su dabartiniu apkrovimu, įrankinės pajėgumo (formų, CNC staklių, RF suvirinimo įrenginių skaičiaus). Pavojaus ženklas: tik lentelinis pajėgumas, be apkrovimo duomenų ar gamybos grafiko.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Medžiagų atsekamumas'
+      desc: 'Prašykite: įeinančių medžiagų inspekcijos įrašų, PVC ir drop-stitch tiekėjų sertifikatų, partijų atsekamumo nuo žaliavos iki baigtos lentos, REACH/RoHS medžiagų deklaracijų. Pavojaus ženklas: nėra partijos lygio atsekamumo, medžiagų sertifikatai neprieinami.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Slėgio ir struktūros bandymai'
+      desc: 'Prašykite: slėgio bandymo protokolo (PSI, trukmė, praėjimo / atmetimo kriterijai), naujausių gamybos partijų bandymų žurnalų, struktūros bandymų įrašų (metimas, smūgis, briaunų įtempiai). Pavojaus ženklas: „tik vizualinė apžiūra“ arba jokio dokumentuoto bandymo protokolo su kiekybiniais praėjimo / atmetimo kriterijais.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Suvirinimo ir surinkimo kontrolės'
+      desc: 'Prašykite: RF suvirinimo parametrų įrašų (temperatūra, slėgis, laikymo laikas), siūlių inspekcijos kriterijų ir atmetimo rodiklių, surinkimo sekos dokumentacijos. Pavojaus ženklas: nėra suvirinimo parametrų žurnalų, didelis siūlių atmetimo rodiklis be CAPA.'
+    - icon: S
+      icon_bg: green
+      title: '6. Socialinis atitikimas'
+      desc: 'Prašykite: BSCI ar SMETA audito ataskaitos (galiojanti, visa apimtis), darbo laiko ir darbo užmokesčio įrašų, sveikatos ir saugos inspekcijos ataskaitų, aplinkosaugos atitikties dokumentacijos. Pavojaus ženklas: nėra trečiųjų šalių socialinio audito arba auditas su esminėmis neišspręstomis neatitiktimis.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentacija ir atsekamumas'
+      desc: 'Prašykite: partijų gamybos įrašų, inspekcijos žurnalų kiekvienam vartui, atitikties sertifikatų, pakavimo sąrašų su partijų nuorodomis, garantinių pretenzijų sekimo sistemos. Pavojaus ženklas: nėra partijos lygio dokumentacijos, garantinės pretenzijos nesekamos ir neanalizuojamos.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Pagalba po pristatymo'
+      desc: 'Prašykite: garantijos sąlygų ir pretenzijų proceso, vidutinio pretenzijų išsprendimo laiko, atsarginių dalių prieinamumo, komunikacijos atsakymo laiko įsipareigojimo, pasibaigusio pristatymo peržiūros proceso. Pavojaus ženklas: nėra dokumentuoto garantijos proceso, lėta ar nepastovi komunikacija po pristatymo.'
+
+our_position:
+  heading: 'Mūsų pozicija kiekvienoje audito srityje'
+  body: |
+    Mes ne tik deklaruojame atitikimą — mes teikiame įrašus. Štai mūsų pozicija kiekvienoje iš aštuonių audito sričių:
+
+    - **Kokybės vadyba**: ISO 9001:2015 sertifikuota, audituojama kasmet akredituotos trečiosios šalies. 7 etapų inspekcijos vartų sistema su dokumentuotais praėjimo / atmetimo kriterijais kiekviename varte. CAPA žurnalas tvarkomas ir peržiūrimas kas ketvirtį.
+    - **Gamybos pajėgumas**: 120 000+ lentų metinis pajėgumas, maždaug 10 000 mėnesinė produkcija. Gamybos grafikas prieinamas peržiūrai gamyklos vizito metu. 4 automatinės gamybos linijos, CNC kirpimas, RF suvirinimas ir slėgio bandymų laboratorija.
+    - **Medžiagų atsekamumas**: partijos lygio atsekamumas nuo įeinančios medžiagos iki baigtos lentos. PVC ir drop-stitch tiekėjų sertifikatai bylose. REACH ir RoHS medžiagų deklaracijos prieinamos kiekvienai partijai.
+    - **Slėgio bandymai**: 18,0 PSI laikymo bandymas su automatiniu atmetimu virš 0,50 PSI kritimo per 24 valandas. Bandymų žurnalai prieinami kiekvienai gamybos partijai. Struktūros ir smūgio bandymai pagal konstrukcijos tipą.
+    - **Suvirinimo kontrolės**: RF suvirinimo parametrai registruojami kiekvienai gamybos partijai. Siūlių inspekcija 3 varbe su dokumentuotais atmetimo rodikliais. CAPA inicijuojama, kai atmetimo rodikliai viršija ribą.
+    - **Socialinis atitikimas**: patikrinta pagal BSCI. Darbo laiko, darbo užmokesčio ir saugos įrašai prieinami apžiūrai gamyklos vizito metu.
+    - **Dokumentacija**: partijų gamybos įrašai, inspekcijos žurnalai kiekvienam vartui, atitikties sertifikatai ir pakavimo sąrašai su partijų nuorodomis siunčiami su kiekvienu užsakymu. Garantinių pretenzijų sekimo sistema tvarkoma.
+    - **Pagalba po pristatymo**: garantijos sąlygos dokumentuojamos sutartyje. Vidutinis pretenzijų išsprendimas — per 14 darbo dienų. Atsarginės dalys iš atsargų. Pasibaigusio pristatymo peržiūra siūloma kiekvienam pirmajam užsakymui.
+
+evidence_review:
+  tagline: 'Įrodymai ir patvirtinimas'
+  title: 'SPECIFIKACIJOS PATIKRINTOS'
+  body: 'Visi šiame puslapyje pateikti gamybos ir kokybės teiginiai patikrinti mūsų gamybos inžinerijos komandos Laisi, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo žurnalai teikiami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'
+
+faqs:
+  tagline: DUK
+  title: 'Gamyklos auditas — dažnai užduodami klausimai'
+  items:
+    - q: 'Ar galiu aplankyti gamyklą vietos auditui?'
+      a: 'Taip. Maloniai kviečiame į gamyklos vizitus ir galime organizuoti struktūruotą auditą, apimantį visas aštuonias sritis. Įprastas vizitas apima gamybos cecho apžiūrą, KC vartų stebėjimą, medžiagų sandėlio inspekciją, dokumentų peržiūrą ir klausimų sesiją su kokybės vadovu. Planuokite visą dieną. Susisiekite su mumis vizitui suplanuoti.'
+    - q: 'Ar teikiate audito dokumentaciją prieš vizitą?'
+      a: 'Taip. Prieš vizitą galime bendrinti ISO 9001 sertifikatą, BSCI ataskaitą, gamybos pajėgumo santrauką, slėgio bandymo protokolą ir pavyzdinius inspekcijos įrašus — kad galėtumėte pasiruošti tikslinius klausimus. Pilni partijų įrašai prieinami vietoje vizito metu.'
+    - q: 'Kokių trečiųjų šalių inspekcijų naudojate?'
+      a: 'Dirbame su SGS, Intertek ir TUV trečiųjų šalių inspekcijoms ir sertifikavimui. Trečiųjų šalių ikisiuntimo inspekcija prieinama pageidaujant bet kuriam užsakymui. Inspekcijos apimtis ir išlaidos patvirtinamos kainos pasiūlymo etape.'
+    - q: 'Iš kur žinau, kad jūsų kokybės sistema iš tiesų vykdoma, o ne tik dokumentuota?'
+      a: 'Kiekviena lenta praeina 7 inspekcijos vartus su kiekybiniais praėjimo / atmetimo kriterijais — o ne vizualinius kontrolinius sąrašus. Slėgio bandymų duomenys, suvirinimo parametrai ir atmetimo rodikliai registruojami kiekvienai partijai ir prieinami jūsų peržiūrai. CAPA paleidžiama automatiškai esant rezultatams už specifikacijos ribų. Skatiname jus audituoti gyvą procesą gamyklos vizito metu.'
+
+cta:
+  title: 'Suplanuokite gamyklos auditą'
+  subtitle: 'Paprašykite audito dokumentacijos arba suplanuokite vizitą vietoje. Mes teikiame įrašus — jūs patikrinte procesą.'
+  actions:
+    - variant: primary
+      text: Paprašyti audito dokumentacijos
+      href: /contact#project-brief
+    - text: Patikrinkite sertifikavimą ir kokybės sistemą
+      href: /proof-center
+    - text: OEM įvedimo procesas
+      href: /oem-onboarding-guide

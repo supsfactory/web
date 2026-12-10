@@ -1,0 +1,93 @@
+meta:
+  title: 'Gamyklos įranga — kirpimas, suvirinimas ir spausdinimas'
+  description: 'Pramoninės klasės Vatrad gamybos įranga: PVC kirpimas, RF suvirinimas, skaitmeninis spausdinimas, surinkimas ir pripučiamų SUP lentų bandymai.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Įranga
+  title: Gamybos įranga ir staklės
+  subtitle: Pramoninės klasės įranga kirpimo, suvirinimo, spausdinimo ir surinkimo srityse
+  back_label: Grįžti į gamyklą
+  back_link: /factory
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Mūsų 12 500 m² gamykloje veikia CNC valdomas automatinis kirpimas (0,1 mm tikslumas, mažiau nei 5 % atliekų), karšto oro sandarinimas esant 200–600 °C bei 15 kW RF dielektrinis suvirinimas pagrindinėms siūlėms, drop-stitch branduolio laminavimo presai iki 14 ft ir KC laboratorija, kuri kiekvieną kamerą bando dėl slėgio, atlieka ASTM D751 tempimo patikras ir ISO 6185 siūlių lupimo patikras.'
+  verified: '2026 m. rugsėjis'
+
+categories:
+  - title: Kirpimas ir medžiagų paruošimas
+    items:
+      - name: Automatinė PVC kirpimo mašina
+        spec: CNC valdoma, 6,5 m × 2,5 m, 0,1 mm tikslumas
+        desc: Kompiuteriu valdoma automatinė kirpimo mašina PVC, Hypalon ir drop-stitch audiniams. Išdėstymo programinė įranga optimizuoja medžiagų naudojimą iki mažiau nei 5 % atliekų.
+      - name: Audinio tiesimo mašina
+        spec: 3 m didžiausias plotis, įtempio valdomas padavimas
+        desc: Kloja audinį vienu ar keliais sluoksniais kontroliuojamu įtempimu, kad būtų išvengta deformacijos prieš kirpimą.
+
+  - title: Cilindrų suvirinimas ir sujungimas
+    items:
+      - name: Terminio sandarinimo mašina
+        spec: Karšto oro suvirinimas, reguliuojama 200–600 °C, 0,5–5 m/min
+        desc: Karšto oro terminio sandarinimo mašina PVC ir Hypalon cilindrų siūlėms sujungti ir suvirinti. Naudojama cilindrų kamerų ir plutų jungčių fiksavimui, sandarinimui ir lydymui.
+      - name: Dielektrinis RF presas
+        spec: 15 kW, plokštė 2000 × 600 mm
+        desc: Radijo dažnio suvirinimo presas pagrindinėms išilginėms siūlėms, traneco ir cilindro jungtims bei didelių kamerų gamybai.
+      - name: CNC valdomas RF suvirintuvas
+        spec: 8 kW, XY stalas 2500 × 1200 mm
+        desc: Programuojamas lenktų siūlių suvirinimas sudėtingoms geometrijoms, logotipų reljefavimui ir tiksliai lopomųjai.
+
+  - title: SUP lentų gamyba
+    items:
+      - name: Drop-stitch branduolio laminavimo presas
+        spec: Didelio formato presas lentų branduoliams iki 14 ft LOA
+        desc: Tikslus drop-stitch branduolių laminavimas su išoriniais PVC laminatais. Kiekvienas sluoksnis slėgiu sujungiamas vientisai kokybei ir stiprumui.
+      - name: Drošlų staklės CNC (5 ašės)
+        spec: 3 m × 2 m × 1 m darbinis plotas, vandens aušinamas velenas
+        desc: Peleko dėžių, rankenų išpjovimų ir individualių lentų komponentų apdirbimas.
+
+  - title: SUP spausdinimas ir dekoravimas
+    items:
+      - name: Skaitmeninis spausdintuvas
+        spec: Didelės raiškos inkjet, iki 2 m spaudos plotis
+        desc: Tiesioginis ant audinio skaitmeninis spausdinimas visaspalvei SUP denio grafikai. Spausdina individualius raštus, gradientus ir foto kokybės vaizdus su UV atspariais vandens pagrindo rašalais.
+      - name: Šilkografijos mašina
+        spec: Rankinė ir pusiau automatinė, daugiaspalvis registravimas
+        desc: Šilkografija SUP lentų logotipams, prekės ženklo ženklams ir pasikartojantiems raštams. Teikia patvarius, nepermatomus atspaudus su ryškiu spalvų sodrumu.
+
+  - title: Surinkimas ir įranga
+    items:
+      - name: Lentų surinkimo stotis
+        spec: Modulinė reguliuojama, daugiastotė išdėstymas
+        desc: Peleko dėžių, rankenų, D žiedų, vožtuvų ir denio pagalvėlių surinkimas ant SUP lentų.
+      - name: Vožtuvų montavimo presas
+        spec: Pneumatinis, reguliuojamas slėgis
+        desc: Tikslus Halkey-Roberts ir Leafield vožtuvų montavimas ir sandarinimas.
+      - name: Denio pagalvėlių laminatorius
+        spec: 3 m × 1,5 m, temperatūros valdomas
+        desc: EVA putų denio pagalvėlių terminis laminavimas prie SUP lentų viršaus su vientisu sukibimo stiprumu.
+
+  - title: Bandymai ir kokybės kontrolė
+    items:
+      - name: Universalus tempimo bandymų stendas
+        spec: 50 kN,  / ASTM D751
+        desc: Trūkimo jėgos, trūkimo tempimo ir plėšimo plitimo bandymai audinių partijoms.
+      - name: Oro sulaikymo bandymų stendas
+        spec: Programuojamas, 30 min. slėgio laikymas
+        desc: Automatizuotas slėgio laikymo bandymas kiekvienai cilindrų kameroi prieš surinkimą.
+      - name: Siūlių lupimo bandymų stendas
+        spec: Mechaninis 180° lupimas 100 mm/min greičiu
+        desc: Suvirintų ir klijuotų siūlių lupimo stiprumo bandymai pagal ISO 6185.
+      - name: Ksenono lankinės orų poveikio kamera
+        spec: 2000 h poveikis
+        desc: UV atsparumo bandymai spalvos pokyčiui ir stiprumo išlaikymui.
+
+cta:
+  title: Domitės gamyklos apžiūra?
+  desc: Maloniai kviečiame lankytojus į mūsų Čingdao kompleksą. Pamatykite mūsų įrangą ir procesus gyvai.
+  label: Suplanuoti vizitą →
+  link: /contact

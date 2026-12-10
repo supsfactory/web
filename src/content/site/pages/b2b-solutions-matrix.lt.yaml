@@ -1,0 +1,134 @@
+meta:
+  title: 'B2B klientų sprendimų matrica | {SITE}'
+  description: 'Išsami Vatrad B2B klientų sprendimų matrica, apimanti 24 klientų tipus — nuo lauko pramogų startupų iki jūrų apsaugos institucijų.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: B2B klientų sprendimai
+  title: '24 B2B sprendimai, pritaikyti jūsų verslui'
+  subtitle: 'Nuo startupų įkūrėjų iki pasaulinių platintojų — raskite tikslų Vatrad sprendimą, sukurtą jūsų verslo modeliui, pramonei ir tikslams.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Vatrad gamykla ir gamybos kompleksas
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Viena gamykla aptarnauja visus B2B kelius: OEM/ODM gamyba su projekto patvirtintu MOQ (pavyzdys 1–2 vnt., pilotas 20–50, standartinis tūris 90–100+ už 150 m ritinį; bendras ženklinimas nuo 5–10 vnt.), privatus ženklinimas ant patikrintų platformų, didmeninė prekyba ir flotilių programos kurortams, klubams ir mokykloms. Kiekvienas kliento tipas atitinka konkretų sprendimų rinkinį — pavyzdžiai per 7–12 dienų, gamyba per 25–35 dienas po PU ir avanso.'
+  verified: '2026 m. rugsėjis'
+
+solutions:
+  title: Klientų sprendimų matrica
+  subtitle: 'Kiekvienas kliento tipas, jų pagrindinis poreikis ir jiems sukurtas Vatrad sprendimų puslapis.'
+  items:
+    - clientType: Lauko pramogų startupo įkūrėjas
+      need: Prekės ženklo kūrimas
+      solutionPage: Kurkite savo SUP prekės ženklą
+      link: /solutions/private-label-sup
+    - clientType: Lauko pramogų prekės ženklo vadovas
+      need: Lauko prekės ženklo plėtra į vandens sportą
+      solutionPage: Išplėskite lauko prekės ženklą į vandens sportą
+      link: /solutions/private-label-sup
+    - clientType: Banglentininkų parduotuvės savininkas
+      need: Banglentių verslo atnaujinimas
+      solutionPage: Įveskite pripučiamą technologiją į banglentių verslą
+      link: /products/surf
+    - clientType: Amazon pardavėjas
+      need: El. prekybos augimas
+      solutionPage: Produktų išskirtinumas ir greitas tiekimas
+      link: /solutions/private-label-sup
+    - clientType: Žūklės įrangos prekės ženklas
+      need: Žūklės SUP
+      solutionPage: Kurkite savo žūklės SUP prekės ženklą
+      link: /products/fishing
+    - clientType: Jogos ir gerovės prekės ženklas
+      need: Gerovės vandens produktai
+      solutionPage: SUP jogos įrangos sprendimai
+      link: /products/yoga
+    - clientType: Kūrėjo prekės ženklas
+      need: Įtakingo asmenybės prekės ženklas
+      solutionPage: Kūrėjo edicijos SUP startupas
+      link: /solutions/private-label-sup
+    - clientType: Irklavimo klubo įkūrėjas
+      need: Klubo flotilė
+      solutionPage: Komercinė SUP flotilė
+      link: /solutions/club-sup
+    - clientType: Nuomos verslo savininkas
+      need: Nuomos operacijos
+      solutionPage: Patvarių nuomos flotilių sprendimas
+      link: /solutions/rental-operators
+    - clientType: Kurortų pramogų vadovas
+      need: Viešbučio patirtis
+      solutionPage: Kurortų vandens pramogų paketas
+      link: /solutions/resort-sup
+    - clientType: Vandens sporto akademija
+      need: Mokymai ir švietimas
+      solutionPage: SUP akademijos įrangos programa
+      link: /solutions/school-sup
+    - clientType: Kruizinių laivų ir jachtų bendrovė
+      need: Jachtų patirtis
+      solutionPage: Prabangus kilnojamasis SUP paketas
+      link: /product-development
+    - clientType: Lauko pramogų mažmeninės prekybos pirkėjas
+      need: Mažmeninės prekybos kanalas
+      solutionPage: Mažmeninės prekybos privataus ženklinimo programa
+      link: /solutions/retail-partners
+    - clientType: Platintojas ir importuotojas
+      need: Regioninis platinimas
+      solutionPage: Regioninis OEM ir tiekimo grandinės partneris
+      link: /solutions/distributors
+    - clientType: Korporacijos projektų pirkėjas
+      need: Korporacijų renginiai
+      solutionPage: Korporacijų SUP renginių paketas
+      link: /contact
+    - clientType: Vandens sporto prekės ženklo vadovas
+      need: Vandens sporto prekės ženklo plėtra
+      solutionPage: Išplėskite savo vandens sporto portfelį
+      link: /solutions/private-label-sup
+    - clientType: Naminių gyvūnų nuotykių prekės ženklo savininkas
+      need: Naminių gyvūnų lauko pramogos
+      solutionPage: Naminiams gyvūnams pritaikyta irklo lentų programa
+      link: /product-development
+    - clientType: Paplūdimio pramogų operatorius
+      need: Paplūdimio pramogos
+      solutionPage: Išsamūs paplūdimio pramogų įrangos sprendimai
+      link: /solutions/rental-operators
+    - clientType: Vandens parko plėtotojas
+      need: Teminės pramogos
+      solutionPage: Komercinė vandens parko SUP flotilė
+      link: /solutions/resort-sup
+    - clientType: Privataus salos ir prabangaus klubo savininkas
+      need: Aukščiausio lygio gyvenimo būdas
+      solutionPage: Premium individuali SUP kolekcija
+      link: /product-development
+    - clientType: Turizmo valdybos ir viešojo parko operatorius
+      need: Viešieji turizmo projektai
+      solutionPage: Krypties vandens sporto paketas
+      link: /solutions/rental-operators
+    - clientType: Vaikų nuotybių ir vasaros stovyklų operatorius
+      need: Jaunimo švietimas
+      solutionPage: Vaikų tyrinėjimų SUP programa
+      link: /solutions/school-sup
+    - clientType: Vandens gelbėjimo ir saugos organizacija
+      need: Profesionalus gelbėjimas
+      solutionPage: Profesionali vandens gelbėjimo SUP sistema
+      link: /product-development
+    - clientType: Jūrų apsaugos ir tyrimų institucija
+      need: Aplinkosaugos tyrimai
+      solutionPage: Ekologinių tyrimų ir stebėsenos SUP platforma
+      link: /product-development
+
+cta:
+  title: 'Nežinote, kuris sprendimas tinka jūsų verslui?'
+  subtitle: 'Papasakokite apie savo projektą mūsų B2B komandai ir mes rekomenduosime tinkamą konfigūraciją ir kainodarą.'
+  actions:
+    - variant: primary
+      text: Pasikalbėkite su mūsų B2B komanda
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Atsisiųsti katalogą
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Kiekvienas šios matricos kelias prasideda nuo tų pačių dviejų dalykų: mūsų <a href="/oem-manufacturing">OEM/ODM gamybos programos</a> ir <a href="/factory">jos užnugarioje stovinčios gamyklos</a> — vienas 12 500 m&sup2; kompleksas, vienas kokybės standartų rinkinys, aptarnaujami visi kanalai.</p>
+  </div>

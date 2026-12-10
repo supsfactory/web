@@ -1,0 +1,104 @@
+meta:
+  title: 'Individuali ir privataus prekės ženklo SUP gamyba mažmenininkams | {SITE}'
+  description: 'Individuali ir privataus prekės ženklo SUP gamyba mažmenės prekės ženklams: lentų specifikacijos, prekės ženklo grafika, mažas bandomasis MOQ ir gamyklos QC — nuo pavyzdžio iki serijos.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Mažmenės prekės ženklai
+  title: 'Individuali SUP gamyba mažmenės prekės ženklams'
+  subtitle: 'Mažmenės prekės ženklai paleidžia savo irklo lentų liniją su mūsų gamykla: lentų specifikacijos kuriamos pagal jūsų reikalavimus, jūsų prekės ženklas ant produkto ir gamybos QC tvarkoma nuo pradžios iki galo.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Vatrad SUP lentos, pagamintos mažmenės prekės ženklui
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'MOQ patvirtinamas pagal projekto konfigūraciją: mažmenės prekės ženklai pradeda su pavyzdžiu (1–2 vnt.) arba bandomąja partija (20–50 vnt., pavyzdžiai per 7–12 dienų), plečiasi iki standartinės apimties OEM serijos 90–100+ vnt. pagal dizainą (25–35 dienos po PO ir avanso) arba investuoja į individualią formą visiškai savitiems linijoms (įrankinė prideda 15–20 dienų). Kiekviena lenta prieš siuntimą išbandoma slėgiu, su FOB, CIF arba DDP sąlygomis iš Čingdao.'
+  verified: '2026 m. rugsėjis'
+
+margin_section:
+  title: 'Gamybos etapai mažmenės prekės ženklams'
+  subtitle: 'Pradėkite su pavyzdžiu, patvirtinkite bandomąja partija, pleiskitės iki standartinės apimties serijos arba investuokite į individualią formą — MOQ ir terminus nustato gamybos kelias, o ne spėlionės.'
+  items:
+    - tier: 'Pavyzdžio etapas'
+      moq: '1–2 vnt.'
+      margin_note: 'Pavyzdžio terminas 7–12 dienų'
+      features:
+        - 'Grafikos kūrimas iš jūsų prekės ženklo turto'
+        - 'Fizinis pavyzdys patvirtinimui'
+        - 'Standartinės platformos QC'
+    - tier: 'Bandomasis etapas'
+      moq: '20–50 vnt.'
+      margin_note: 'Rinkos patvirtinimas su sandėlio platformomis'
+      features:
+        - 'Pilna lentos grafika, logotipas ir EVA išdėstymas'
+        - 'Pakartotiniai užsakymai tose pačiose patvirtintose platformose'
+        - 'Eksporto dokumentacija įtraukta'
+    - tier: 'Individuali forma'
+      moq: 'Patvirtinama pagal projekto konfigūraciją'
+      margin_note: 'Įrankinė prideda 15–20 dienų'
+      features:
+        - 'Naujos lentos formos ir formos kūrimas'
+        - 'Pilna specifikacijų kontrolė'
+        - 'Prioritetinis gamybos paskirstymas'
+
+product_line:
+  title: Visapusė produktų linija
+  subtitle: 'Gamybos platforma kiekvienam segmentui jūsų parduotuvėje.'
+  items:
+    - name: Universalioji serija
+      description: 'Universali forma — dažniausia pradinė platforma'
+    - name: Touring serija
+      description: 'Vandens stumiamasis korpusas nuotoliniam irklavimui'
+    - name: Jogo serija
+      description: 'Plati, stabili platforma sveikatingumo segmentui'
+    - name: Vaikų serija
+      description: 'Trumpos, lengvos lentos jaunesniems irklininkams'
+    - name: Lenktynių serija
+      description: 'Greiti korpusai entuziastų segmentui'
+    - name: Priedai
+      description: 'Irklai, liemenės, siurliai ir maišai linijai užbaigti'
+
+catalog:
+  title: Mažmenininkų partnerių ištekliai
+  subtitle: 'Specifikacijos, užsakymo detalės ir produktų dokumentacija.'
+  items:
+    - name: '2026 produktų katalogas'
+      desc: 'Visas asortimentas su specifikacijomis ir užsakymo informacija'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Mažmenininkų partnerio vadovas'
+      desc: 'Specifikacijų vadovas, užsakymo procesas ir QC standartai'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Produktų ir techniniai ištekliai'
+      desc: 'Aukštos raiškos produktų nuotraukos, gyvenimo būdo vaizdai ir techninė dokumentacija'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Gamybos pagalba
+  subtitle: 'Ką jūsų gamybos partneris teikia aplink užsakymą.'
+  items:
+    - 'Fizinis pavyzdys prieš serijinę gamybą'
+    - 'Tolerancijos ir QC: kiekviena lenta prieš siuntimą išbandoma slėgiu'
+    - 'Specifikacijų pagalba — formos, grafika, EVA išdėstymas, priedai'
+    - 'Serijos terminas 25–35 dienos po patvirtinto PO'
+    - 'Atsarginės dalys ir remonto patarimai jūsų klientams'
+    - 'Eksportas ir dokumentacija: FOB/CIF/DDP iš Čingdao'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Skaitykite toliau:</strong> žr. visą <a href="/oem-manufacturing">OEM/ODM gamybos programą</a> — projekto patvirtinti MOQ pavyzdžio, bandomuosiuose ir apimties etapuose, privataus prekės ženklo ženklinimas ir CE atitiktis — arba skaitykite <a href="/oem-moq-guide">MOQ ir lankstaus prekės ženklinimo vadovą</a>, arba apžiūrėkite <a href="/factory">gamyklą</a>, kad pamatytumėte, kaip vykdomas mažmenai paruoštas QC.</p>
+  </div>
+
+cta:
+  title: 'Aptarkite savo mažmenės produktų liniją'
+  subtitle: 'Atsiųskite savo reikalavimus — mūsų komanda atsako per vieną darbo dieną.'
+  actions:
+    - text: 'Atsiųsti savo reikalavimus'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Peržiūrėti produktų platformas'
+      href: '/products'
+      variant: 'secondary'

@@ -1,0 +1,103 @@
+meta:
+  title: 'OEM pirkėjo vadovas: SUP lentų supirkimas iš Azijos | iSupfactory'
+  description: 'Pripučiamų SUP lentų supirkimas iš Azijos: gamyklos audito kontrolinis sąrašas, QC protokolai, atitiktis, MOQ derėjimasis, siuntimo sąlygos ir rizikos.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Grįžti į tyrimus'
+
+hero:
+  tagline: 'Supirkimas'
+  title: 'OEM pirkėjo vadovas — pripučiamų SUP lentų supirkimas iš Azijos'
+  subtitle: '12 min. skaitymo'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Minimalus užsakymo kiekis patvirtinamas pagal projekto konfigūraciją, o ne kaip fiksuotas skaičius: pavyzdžių kūrimas (1–2 vnt.) patvirtina gamybą, bandomieji užsakymai (20–50 vnt.) išbando rinką esamose platformose, standartinė apimties gamyba trunka 90–100+ vnt. partijai iš pilno 150 m drop-stitch ritinio, o mažų partijų bendro prekės ženklo projektai prasideda nuo 5–10 vnt. Pavyzdžiai išsiunčiami per 7–12 dienų; serijinė gamyba trunka 25–35 dienas po patvirtinto PO ir avanso, plius 15–20 dienų, kai reikalinga nauja įrankinė.'
+  verified: '2026 m. rugsėjis'
+
+content_html: |
+  <h2>1. Išankstinis kvalifikavimas: ko ieškoti gamykloje</h2>
+
+  <h3>Atitikties sertifikatai</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Kokybės vadybos sistema</li>
+    <li><strong>CE sertifikavimas</strong> – Patikrinkite notifikuotosios institucijos numerį</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Socialinio atitikimo auditai</li>
+    <li><strong>REACH / RoHS</strong> – Medžiagų atitikties deklaracijos</li>
+  </ul>
+
+  <h3>Gamybos galimybės</h3>
+  <ul>
+    <li>Drop-stitch branduolio audimas gamykloje arba užsakomas šalies</li>
+    <li>PVC dengimo / laminavimo linija</li>
+    <li>RF ir karšto oro suvirinimo įranga</li>
+    <li>Formų gamyba gamykloje (CNC apdirbimas)</li>
+    <li>Bandymų laboratorija (slėgio bandymai, UV senėjimas, tempimo bandymai)</li>
+  </ul>
+
+  <h3>Patirties patikrinimas</h3>
+  <ul>
+    <li>Metai pripučiamų vandens transporto priemonių gamyboje (mažiausiai 5+ metai)</li>
+    <li>Inžinierių skaičius įmonėje</li>
+    <li>Esami OEM/ODM klientai (paprašykite rekomendacijų)</li>
+    <li>Eksporto kryptys – ar jie jau siunčia į jūsų tikslinę rinką?</li>
+  </ul>
+
+  <h2>2. Kokybės kontrolės protokolai</h2>
+  <p>Gaunamų medžiagų QC: tempimo stiprumas (ASTM D751 arba ISO 1421), plėšimo atsparumas (ASTM D2261 arba ISO 4674), sukibimo stiprumas, UV senėjimo patikros.</p>
+  <p>Proceso metu atliekama QC: siūlių stiprumo stebėjimas kas 50 vnt., vožtuvų sukimo momento patikra, drop-stitch siūlų tankio patikros, matmenų patikros pagal CAD brėžinius.</p>
+  <p>Galutinė inspekcija: 100 % pūtimo laikymo bandymas (24 valandos, daugiausiai 0,50 PSI kritimas), vizualinė inspekcija, vožtuvų funkcijos bandymas, atsitiktiniai pavyzdžių bandymai (AQL 2,5 arba 4,0 pagal ISO 2859).</p>
+
+  <h2>3. Atitikties dokumentacijos kontrolinis sąrašas</h2>
+  <ul>
+    <li>Atitikties deklaracija (AD), nurodanti teisingą ES direktyvą</li>
+    <li>CE sertifikatas iš notifikuotosios institucijos</li>
+    <li>Bandymo ataskaita iš akredituotos laboratorijos</li>
+    <li>Medžiagų saugos duomenų lapai (MSDS)</li>
+    <li>REACH atitikties deklaracija</li>
+    <li>Medžiagų sąrašas su tiekėjų atsekamumu</li>
+    <li>Gamyklos inspekcijos ataskaita</li>
+  </ul>
+
+  <h2>4. MOQ derėjimasis</h2>
+  <p>Pripučiamų SUP lentų MOQ nustatomi pagal gamybos kelią ir projekto konfigūraciją, o ne atsitiktinai. Visi Vatrad OEM/ODM projektai seka tris atskirus kiekio etapus — pavyzdys, bandomasis ir apimtis — o visa skaičiavimo logika paaiškinta mūsų <a href="/oem-moq-guide">MOQ ir lankstaus prekės ženklinimo vadove</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Gamybos kelias</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Laiko grafikas</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Pavyzdžių kūrimas (pagal dizainą)</td><td class="p-3 border">1 – 2 vnt.</td><td class="p-3 border">Pavyzdžiai per 7 – 12 dienų</td></tr>
+      <tr><td class="p-3 border font-medium">Bandomasis užsakymas (esamos platformos)</td><td class="p-3 border">20 – 50 vnt.</td><td class="p-3 border">Rinkos patvirtinimas su sandėlio medžiagomis</td></tr>
+      <tr><td class="p-3 border font-medium">Standartinė apimties partija (pagal dizainą)</td><td class="p-3 border">90 – 100+ vnt.</td><td class="p-3 border">25 – 35 dienos po PO ir avanso</td></tr>
+      <tr><td class="p-3 border font-medium">Pilnai individuali forma / privačius prekės ženklas</td><td class="p-3 border">Patvirtinama pagal projekto konfigūraciją</td><td class="p-3 border">Prideda 15 – 20 dienų įrankinei</td></tr>
+    </tbody>
+  </table>
+  <p>Pavyzdžių, bandomųjų ir apimties gamybos kiekiai skiriasi: pavyzdžių kūrimas (1–2 vnt.) patvirtina gamybą, bandomieji užsakymai (20–50 vnt.) išbando rinką esamose platformose, o standartinė apimties gamyba trunka 90–100+ vnt. partijai iš pilno 150 m drop-stitch ritinio — su apimties kainodaros pakopomis didėjant užsakymo dydžiui. Gaukite MOQ skaičiavimą, terminą ir mokėjimo sąlygas savo konkrečiai lentai raštu, prieš įsipareigodami tiekėjui.</p>
+
+  <h2>5. Logistika ir siuntimas</h2>
+  <p>Dažniausi inkotermas: <strong>FOB</strong> (Gamykla pristato iki išvykimo uosto – dažniausias), <strong>EXW</strong> (Pirkėjas organizuoja visą siuntimą nuo gamyklos durų), <strong>CIF</strong> (Gamykla moka transporto ir draudimo išlaidas iki paskirties uosto).</p>
+  <p>Pripučiami produktai yra lengvi ir didelės apimties – tūrinis svoris (DIM) dažnai lemia siuntimo kainą. Paprašykite vakuuminio pakavimo, kad sumažintumėte tūrį 50–60 %. Jūrų transportas iš Kinijos į ES paprastai trunka 25–35 dienas, o į JAV vakarų pakrantę – 7–12 dienų — papildomai prie 25–35 dienų gamybos termino.</p>
+
+  <h2>6. Dažniausios klaidos</h2>
+  <ul>
+    <li><strong>Nėra gamyklos audito:</strong> Visada atlikite arba užsakykite trečiosios šalies auditą (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Tik žodinės specifikacijos:</strong> Išsamus techninės specifikacijos lapas, pasirašytas abiejų šalių</li>
+    <li><strong>Pavyzdžių patvirtinimo praleidimas:</strong> Rašytinis pavyzdžių patvirtinimas prieš serijinę gamybą</li>
+    <li><strong>Nėra QC gamybos metu:</strong> Trečiosios šalies inspekcija gamybos metu (DUPRO) ir prieš siuntimą (PSI)</li>
+    <li><strong>Atitikties ignoravimas:</strong> Patikrinkite CE ženklinimą (Direktyva 2013/53/EU) ir rinkai būdingą dokumentaciją prieš gamybą</li>
+  </ul>
+
+  <h2>7. Kodėl Vatrad</h2>
+  <p>Vatrad gamina OEM/ODM pripučiamas SUP lentas nuo 2012 m. Turėdami 12 500 m&sup2; ISO 9001 sertifikuotą gamyklą, 25+ inžinierius ir CE sertifikavimą modeliams, skirtiems ES rinkoms (apimtis patvirtinama pagal projektą), mes atitinkame kiekvieną šio vadovo kriterijų. Siūlome bandomuosius MOQ naujiems partneriams ir visus atitikties dokumentacijos paketus.</p>
+  <p>Peržiūrėkite mūsų <a href="/oem-manufacturing">pripučiamų SUP OEM/ODM gamybos paslaugas</a> arba apžiūrėkite <a href="/factory">12 500 m&sup2; gamyklos cechą</a>, kad pamatytumėte įrangą ir QC procesus už kiekvieno aukščiau esančio žingsnio.</p>
+
+cta:
+  title: 'Pasiruošę pradėti supirkimą?'
+  subtitle: 'Susisiekite su mūsų OEM komanda, kad aptartumėte savo projekto reikalavimus.'
+  button_text: 'Užklausti kainos pasiūlymą'
+  button_link: /contact

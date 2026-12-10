@@ -1,0 +1,347 @@
+meta:
+  title: 'Gamykla ir gamyba — pripučiamų SUP OEM'
+  description: 'Apsilankykite Vatrad gamykloje: 12 500 m² kompleksas su kirpimu, RF suvirinimu, spausdinimu, surinkimu ir kokybės laboratorija pripučiamų SUP OEM/ODM gamybai.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Gamykla
+  title: Gamykla ir gamyba
+  subtitle: 12 500 m2 SUP gamykla Čingdao, Kinijoje — individuali SUP gamyba nuo žaliavos PVC iki baigtos pripučiamos irklo lentos
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Sertifikuota pripučiamų SUP gamykla Čingdao, Kinijoje: ISO 9001, ISO 25649, BSCI, CE, REACH ir RoHS. 12 500 m² kompleksas su 4 specializuotais cechais, 350+ darbuotojų, 120 000+ lentų pagaminama per metus (10 000 lentų per mėnesį 4 automatinėse linijose). Kiekviena lenta slėgio bandoma esant 18,0 PSI 24 valandas, praeina 100 punktų surinkimo kontrolinį sąrašą ir turi 10 metų medžiagų atsekamumą.'
+  verified: '2026 m. rugsėjis'
+
+intro:
+  - Kaip **Qingdao Vatrad Group Co., Ltd.** gamybos padalinys Vatrad valdo kiekvieną pripučiamų SUP gamybos etapą — nuo žaliavų PVC medžiagų atvykimo iki galutinės ikipristatymo baigtos irklo lentos inspekcijos. Mūsų gamybos kompleksas Čingdao ekonomikos plėtros zonoje užima 12 500 kvadratinių metrų ir talpina atskirus cechus PVC kirpimui, drop-stitch branduolio klijavimui, SUP skaitmeniniam spausdinimui, galutiniam surinkimui ir kokybės bandymams.
+  - Sujungdami dizainą, inžineriją, prototipų kūrimą, gamybą ir bandymus po vienu stogu pašaliname sutartinės gamybos neefektyvumą ir išlaikome tiesioginę kontrolę surinkimo kokybei, medžiagų parinkimui ir pristatymo terminams. Kiekviena SUP, paliekanti mūsų cechą, pastatyta mūsų žmonių, ant mūsų įrangos, pagal mūsų standartus.
+
+stats:
+  - value: 12 500 m2
+    label: Gamybos plotas
+  - value: 350+
+    label: Kvalifikuoti darbuotojai
+  - value: 120 000+
+    label: SUP pagaminama per metus
+  - value: ISO 9001
+    label: Sertifikuota kokybė
+
+intelligence_tagline: Gamyklos duomenys
+intelligence_title: Susipažinkite su mūsų gamybos pajėgumais
+
+intelligence_cards:
+  - title: Gamybos pajėgumas
+    icon: C
+    icon_bg: blue
+    desc: '12 500 m² kompleksas, pagaminantis 120 000+ SUP per metus SUP lentų ir saugos įrangos linijose. 350+ darbuotojų, 2 pamainos.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: pavyzdys 1–2 / pilotas 20–50 / tūris 90–100+'
+      - label: Terminas
+        value: '25–35 dienos'
+    link: /factory/capacity
+    link_label: Visos pajėgumo detalės →
+  - title: Kokybės laboratorija ir bandymai
+    icon: Q
+    icon_bg: green
+    desc: 'Nepriklausoma KC laboratorija su 4 bandymų etapais: žaliavų inspekcija (tempimo, plėšimo, UV), 24 val. slėgio laikymas esant 18,0 PSI, siūlių lupimo bandymai ir lenkiamumo standumo patikra kiekvienai lentai.'
+    metrics:
+      - label: Laboratorijos įranga
+        value: 'Tempimo bandymų stendas, temperatūros kamera, nuotėkio baseinas'
+      - label: Standartai
+        value: 'VKS: ISO 9001; Rinka: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Laboratorijos procedūros ir įranga →'
+  - title: OEM/ODM pajėgumas
+    icon: O
+    icon_bg: purple
+    desc: 'Visapusiškos OEM/ODM paslaugos: individualus formų dizainas, privataus ženklinimo pakavimas, individualios lentų spalvos, denio grafika (skaitmeninis ir šilkografijos spausdinimas) ir eksportui paruoštas pakavimas.'
+    metrics:
+      - label: Sertifikavimas
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Eksporto rinkos
+        value: '50+ šalių'
+    link: /factory/oem-capability
+    link_label: 'Visos OEM paslaugos →'
+  - title: Kokybės inspekcijos standartai
+    icon: I
+    icon_bg: orange
+    desc: 'Projektui specifiniai kokybės inspekcijos kriterijai IQC, IPQC, FQC ir OQC srityse: oro sandarumo patikra, vizualinės ir matmenų patikros, priedų patvirtinimas, partijų atsekamumas ir ikisiuntimo paleidimo patvirtinimas — taip pat kontroliuojamas oro sandarumo neatitikčių ir perdirbimo valdymas.'
+    metrics:
+      - label: Apimtis
+        value: 'Medžiagos → galutinis pakavimas'
+      - label: Atsisiuntimai
+        value: 'KC protokolas, PSI ataskaita ir perdirbimo dokumentai (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Inspekcijos standartai ir atsisiuntimai →'
+  - title: Perdirbimo pakeitimų valdymo standartas
+    icon: C
+    icon_bg: blue
+    desc: 'Formalus ISO 9001 pakeitimų valdymas perdirbimo parametrams: ECR, rizikos klasifikavimas, kryžminis skyrių patvirtinimų matrica, 9 žingsnių uždara kilpa, kiekybiškai įvertinta inžinerijos validacija (18,0 PSI, 24 val. laikymas, ΔP ≤ 0,2 PSI) ir Poka-Yoke apsaugos — su dvikalbiu SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokumentas
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Atsisiuntimai
+        value: 'Pakeitimų valdymo SOP ir vykdymo priedas (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Pakeitimų valdymo standartas ir atsisiuntimai →'
+  - title: Netinkamų produktų valdymas
+    icon: N
+    icon_bg: purple
+    desc: 'ISO 9001:2015 8.7 punkto netinkamų rezultatų valdymas: NCR registracija, izoliavimas ir sulaikymas, sprendimas pagal sunkumą (linijos patvirtinimas / KC vadovas + techninis inžinierius / MRB), kontroliuojamas perdirbimas pagal SRI nurodymus, nepriklausoma 100 % pakartotinė inspekcija ir liudijatinis naikinimas — nurašymo vaizdo įrašas saugomas pagal SHA-256.'
+    metrics:
+      - label: Standartas
+        value: 'ISO 9001:2015 8.7 punktas'
+      - label: Nurašymo sertifikatas
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Netinkamų produktų valdymas ir atsisiuntimai →'
+  - title: 7 etapų kokybės kontrolės eiga
+    icon: Q
+    icon_bg: green
+    desc: 'Visa projekto kokybės kontrolės eiga vartas po varto: kokybės planavimas (PPM) → įeinančių medžiagų inspekcija → gamybos metu atliekama kontrolė ir pirmasis gaminys → pūtimas ir oro sandarumas → galutinė inspekcija → pakavimas ir PSI → siuntos paleidimas ir atsekamumas. Kiekvienas vartas rodo, kas tikrinama, kaip vertinama ir kuri dvikalbė ataskaita sugeneruojama.'
+    metrics:
+      - label: Vartai
+        value: '01 → 07'
+      - label: Atsisiuntimai
+        value: 'Ataskaitų rinkiniai kiekvienam vartui (PDF)'
+    link: /quality
+    link_label: 'Peržiūrėti 7 etapų eigą →'
+
+workshops_section:
+  tagline: Cechai
+  title: Gamybos cechai
+  workshops:
+    - title: PVC kirpimas ir medžiagų paruošimas
+      description: Automatinės CNC kirpimo mašinos apdoroja PVC, Hypalon ir drop-stitch audinius su milimetro dalies tikslumu. Kompiuteriu optimizuotas išdėstymas mažina medžiagų atliekas ir užtikrina, kad kiekvienas skydas atitiktų matmenų specifikaciją prieš suvirinimą.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: CNC PVC kirpimo mašina ruošia pripučiamų SUP audinio skydus Čingdao gamykloje
+    - title: Cylindrų suvirinimas ir terminis sandarinimas
+      description: Atskiras suvirinimo cecho su terminio sandarinimo mašinomis ir RF dielektriniais presais. Karšto oro terminio sandarinimo įrenginiai jungia ir lydo PVC cilindrų kameras, o RF suvirinimas sukuria didelio stiprumo oro nepralaidžias siūles, viršijančias reikalavimus.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: RF suvirinimo mašina sandarina pripučiamos valties cilindrų kameras Čingdao gamykloje
+    - title: Drop-stitch branduolio klijavimas
+      description: SUP lentų drop-stitch branduoliai klijavimo būdu sujungiami su išoriniais PVC laminatais naudojant terminį laminavimą. Tūkstančiai vidinių poliestero siūlų jungia viršutinius ir apatinius sluoksnius, sukurdami standžią struktūrą esant 12-15 PSI. Briaunų juostos sujungiamos trigubu sluoksnių lydymu briaunų stiprumui.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Pripučiamų SUP gamybos linija su drop-stitch branduolio klijavimo įranga Čingdao gamykloje
+    - title: SUP spausdinimas ir dekoravimas
+      description: SUP lentos dekoruojamos skaitmeniniu spausdinimu visospalvei grafikai ir šilkografija logotipams bei pasikartojantiems raštams. Skaitmeniniai spausdintuvai kuria foto kokybės denio dizainus, o šilkografija teikia patvarius, ryškius prekės ženklo ženklus.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Gamybos skyriaus vidus Čingdao pripučiamų SUP gamykloje
+    - title: Galutinis surinkimas ir įrengimas
+      description: Surinkimo linija, kurioje vožtuvai, D žiedai, rankenos, peleko dėžės ir denio pagalvėlės montuojamos ant kiekvienos SUP lentos. Kiekviena lenta seka 100 punktų surinkimo kontrolinį sąrašą, patvirtintą komandos vadovo.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Gamybos skyrius su surinkimo darbo vietomis Čingdao gamykloje
+    - title: Kokybės bandymai ir inspekcija
+      description: Kiekviena baigta lenta prieš siuntimą atlieka privalomus oro sulaikymo bandymus, siūlių lupimo patikrą ir visų sistemų patikrą. Mūsų kokybės laboratorija veikia nepriklausomai nuo gamybos ir atsiskaito tiesiogiai vadovybei.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Pripučiamos SUP slėgio bandymas dėl oro sulaikymo prieš siuntimą Čingdao gamykloje
+
+equipment_section:
+  tagline: Įranga
+  title: Pagrindinė gamybos įranga
+  view_full: Peržiūrėti visą įrangos sąrašą →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automatinė PVC kirpimo mašina
+      spec: CNC valdoma, 0,1 mm tikslumas
+    - name: Terminio sandarinimo mašina
+      spec: Karštas oras, 200 °C–300 °C, cilindrų sujungimui
+    - name: RF dielektrinis suvirinimo presas
+      spec: 15 kW, oro nepralaidžių siūlių suvirinimas
+    - name: Drop-stitch branduolio laminavimo presas
+      spec: SUP branduoliai iki 14 ft
+    - name: Skaitmeninis spausdintuvas
+      spec: Visaspalvė SUP denio grafika
+    - name: Šilkografijos mašina
+      spec: Daugiaspalvis logotipų spausdinimas
+
+qc_section:
+  tagline: Kokybės kontrolė
+  title: Bandymų ir kokybės užtikrinimo procesas
+  subtitle: Kiekviena lenta prieš siuntimą atlieka privalomus bandymus. Mūsų kokybės laboratorija veikia nepriklausomai nuo gamybos ir atsiskaito tiesiogiai vadovybei.
+  steps:
+    - step: '1'
+      title: Žaliavų inspekcija
+      desc: PVC, Hypalon ir drop-stitch audiniai prieš partijos patekimą į gamybą atlieka tempimo bandymus, plėšimo plitimo ir UV atsparumo patikras.
+    - step: '2'
+      title: 24 valandų oro sulaikymo bandymas
+      desc: Kiekviena cilindrų kamera pripučiama iki 18,0 PSI ir laikoma 24 valandas. Slėgio kritimas virš 0,50 PSI sukelia automatinį atmetimą ir siūlių pakartotinę inspekciją.
+    - step: '3'
+      title: Apkrovos ir balanso bandymai
+      desc: Baigtos lentos pripučiamos iki darbinio slėgio ir tikrinamos dėl simetriško išsiplėtimo, standumo esant 15 PSI ir stabilumo apkrovai. Kiekviena lenta bandoma vandenyje mūsų bandymų baseine prieš galutinę inspekciją.
+
+oem_section:
+  tagline: OEM projektai
+  title: Prekės ženklų ir OEM partnerystės atvejų studijos
+  subtitle: Nuo koncepcijos iki gamybos — kaip padedame pasauliniams prekės ženklams paleisti ir plėsti jų pripučiamų SUP linijas.
+  cases:
+    - challenge: Europos lauko prekybos mažmenininkui reikėjo privataus ženklinimo SUP linijos su unikalia denio grafika, ekologišku PVC ir mažmeninei prekybai paruoštu pakavimu — viskas pristatyta per 60 dienų.
+      solution: Sukūrėme individualius skaitmeninio spaudos failus, parinkome REACH atitinkantį PVC ir suspaudėme pavyzdžių kūrimą nuo 3 raundų iki 1, dizaino komandai dirbant vietoje mūsų Čingdao gamykloje.
+      result: 25–35 dienų gamyba nuo pasirašyto PU, pirmasis pristatymas 60 dienų lange. 2 400 vnt. 4 SKU. Pakartotinis užsakymas pateiktas dar nepristaičius pirmosios partijos.
+      disclaimer: 'Anonimizuota projekto santrauka — projekto tipas ir apimtis reprezentatyvūs; specifiniai rezultatai nepriklausomai nepatikrinami.'
+    - challenge: JAV vandens sporto startupui reikėjo didelio našumo drop-stitch SUP su individualiu profiliu, bendro ženklinimo pakavimu ir BSCI sertifikavimu mažmeninės prekybos vietai.
+      solution: Prisitaikėme esamą SUP formą su pakeistu kontūru, sukūrėme bendro ženklinimo pakavimo grafiką ir pateikėme visą BSCI audito dokumentaciją.
+      result: Sėkmingai išdėstyta pas pagrindinius JAV lauko prekybos mažmenininkus, užtikrinant stiprią apimtį — daugiau nei 5 000 vnt. parduota pirmais metais ir 98 % realizacijos rodiklis.
+      disclaimer: 'Anonimizuota projekto santrauka — projekto tipas ir apimtis reprezentatyvūs; specifiniai rezultatai nepriklausomai nepatikrinami.'
+    - challenge: Australijos platintojui reikėjo CE sertifikuoto SUP asortimento su individualiomis spalvomis ir atitikties Australijos standartams.
+      solution: Pagaminome gamybos išvakarėse pavyzdžius su 4 spalvų variantais ir koordinavome trečiųjų šalių atitikties bandymus.
+      result: 3 modelių SUP asortimentas paleistas AU/NZ rinkoje. Vėliau laimėtas valstybinis konkursas 12 patrulių SUP.
+      disclaimer: 'Anonimizuota projekto santrauka — projekto tipas ir apimtis reprezentatyvūs; specifiniai rezultatai nepriklausomai nepatikrinami.'
+
+faq_section:
+  tagline: DUK
+  title: B2B ir OEM dažnai užduodami klausimai
+  questions:
+    - q: Koks yra minimalus užsakymo kiekis (MOQ) OEM pripučiamoms SUP lentoms?
+      a: 'MOQ patvirtinamas pagal projekto konfigūraciją, o ne fiksuotą skaičių — korpusas ir įrankinė, spalvų variantai ir PVC, grafika, pakavimas ir priedai. Standartinės apimties gamyba vyksta 90–100+ vnt. partijomis iš pilno 150 m drop-stitch ritinio, mažos apimties bendras ženklinimas prasideda nuo 5–10 vnt., o kiekvienas projektas eina per pavyzdžio (1–2 vnt.) ir piloto (20–50 vnt.) etapus. Žr. mūsų MOQ ir lankstaus ženklinimo vadovą su visa skaičiavimo logika.'
+    - q: Ar Vatrad turi BSCI sertifikavimą?
+      a: Taip. Mūsų gamykla palaiko galiojantį BSCI socialinio atitikimo sertifikavimą (audito ataskaita teikiama pageidaujant). Taip pat turime ISO 9001 kokybės vadybai. CE sertifikavimas taikomas modeliams, skirtiems ES rinkoms; apimtis patvirtinama pagal projektą. REACH ir RoHS atitikties dokumentacija teikiama su kiekvienu OEM užsakymu.
+    - q: Koks yra įprastinis OEM užsakymo terminas?
+      a: Standartinis terminas yra 25–35 dienos nuo patvirtinto PU ir avanso didmeninei OEM gamybai. Individualių formų plėtra prideda 15–20 dienų įrankinei. Pagreitinta gamyba prieinama skubiems užsakymams ir sezonų pikams. Prototipų pavyzdžiai paprastai paruošiami per 7–12 dienų.
+    - q: Ar tvarkote eksporto dokumentaciją?
+      a: Taip. Mūsų komanda vidaus tvarko eksporto dokumentaciją ir muito formalumus, o mes tiekiame į 50+ šalių ES, JAV, AU ir Azijos rinkose.
+
+b2b_moq: 'MOQ patvirtinamas pagal projekto konfigūraciją: pavyzdys 1–2, pilotas 20–50, tūris 90–100+ (už 150 m ritinį); mažos apimties bendras ženklinimas nuo 5–10 vnt.'
+
+production_flow:
+  tagline: Gamybos eiga
+  title: Nuo medžiagos iki baigtos lentos
+  subtitle: Kiekviena lenta pereina 6 gamybos etapus su KC kontrolės taškais kiekviename žingsnyje. Jokių trumpesnių kelių, jokių praleistų inspekcijų.
+  stages:
+    - stage: '01'
+      title: Medžiagų gavimas ir įeinanti KC
+      description: 'Visos įeinančios medžiagos registruojamos pagal partijos numerį mūsų ERP sistemoje. PVC audinio ritiniai, drop-stitch branduoliai, vožtuvai, klijai ir furnitūra izoliuojami iki KC patvirtinimo.'
+      qc_check: 'Tempimo stiprumas (ASTM D751), plėšimo atsparumas (ISO 4674), storio matuoklis, klijų klampa, vizualinis defektų skenavimas'
+      qc_threshold: '100 % partijų išbandyta. Atmesti, jei tempimas < 90 % specifikacijos, plėšimas < specifikacijos minimumo arba bet koks vizualinis defektas'
+      responsibility: Įeinančių medžiagų KC komanda (3 inspektoriai)
+    - stage: '02'
+      title: CNC kirpimas ir medžiagų paruošimas
+      description: 'Kompiuteriu optimizuotas išdėstymas talpina skydus PVC atsargose, kad būtų mažiausiai atliekų. Automatinės CNC kirpimo mašinos išlaiko 0,1 mm pozicijos tikslumą.'
+      qc_check: 'Matmenų patikra pagal CAD DXF failus, briaunų kokybės inspekcija, skydų skaičiaus patvirtinimas'
+      qc_threshold: 'Kiekvienas 20-asis skydas išmatuojamas. Tolerancija ±0,5 mm. Atmesti partiją, jei >2 % už tolerancijos ribų'
+      responsibility: Kirpimo cecho vadovas
+    - stage: '03'
+      title: Suvirinimas ir drop-stitch klijavimas
+      description: 'Drop-stitch branduoliai sujungiami su išoriniais PVC laminatais terminiu laminavimu. Cilindrų kameros suvirinamos RF arba karšto oro būdu. Briaunų juostos sujungiamos trigubu sluoksnių lydymu.'
+      qc_check: 'Lupimo bandymas kas 50 vienetų (ASTM D751), suvirinimo pločio matavimas, karšto oro temperatūros žurnalų peržiūra, vizualinė siūlių inspekcija po kontrastinga šviesa'
+      qc_threshold: 'Lupimo stiprumas mažiausiai 8 N/cm. Suvirinimo pločio tolerancija ±1 mm. Bet koks matomas kanalėlis = atmetimas'
+      responsibility: Suvirinimo KC (2 inspektoriai pamainoje)
+    - stage: '04'
+      title: Surinkimas ir įranga
+      description: 'Lentos keliasi į galutinį surinkimą, kur sudedami visi komponentai: denio ir korpuso skydai suliejami, vožtuvai įmontuojami, D žiedai, rankenos, peleko dėžės ir nešiojimo maišo įrengimas. Kiekvienas vienetas seka 100 punktų surinkimo kontrolinį sąrašą.'
+      qc_check: '100 punktų kontrolinio sąrašo patvirtinimas kiekvienam vienetui, vožtuvo funkcijos bandymas (10 atidarymo / uždarymo ciklų), furnitūros sukimo momento patikra, vizualinė inspekcija'
+      qc_threshold: 'Nulio defektų politika saugai kritiškiems elementams (vožtuvai, D žiedai, rankenos). Smulkioji kosmetika: AQL 2,5 (ISO 2859)'
+      responsibility: Surinkimo komandos vadovas + linijos KC
+    - stage: '05'
+      title: Slėgio bandymai ir kokybės sulaikymas
+      description: 'Kiekviena kamera pripučiama iki 18,0 PSI (12–15 PSI nominalios SUP) ir laikoma 24 valandas. Slėgio jutikliai registruoja nuolat. Kameros, viršijančios 0,50 PSI slėgio kritimą, atmetamos ir siunčiamos siūlių pakartotinei inspekcijai.'
+      qc_check: '24 val. slėgio laikymo žurnalas, jutiklių kalibravimas tikrinamas kasdien, temperatūros kompensuotas slėgio rodmuo, siūlių pakartotinis bandymas po remonto'
+      qc_threshold: 'Daugiausia 0,50 PSI slėgio kritimas per 24 val. pastovioje temperatūroje. Bet kuri kamera, viršijanti šią ribą = 100 % visos gamybos partijos pakartotinis bandymas'
+      responsibility: Kokybės laboratorija (nepriklausoma nuo gamybos, atsiskaito vadovybei)
+    - stage: '06'
+      title: Galutinė inspekcija ir pakavimas
+      description: 'Galutinė vizualinė ir funkcinė inspekcija. Paviršiaus defektai, spalvų pastovumas, etikečių / BIN patikra, pakuotės vientisumas ir priedų pilnumas. Vienetai vakuumuojami, dėžuojami ir kraunami ant palečių konteineriui.'
+      qc_check: 'Pilna vizualinė inspekcija, priedų kontrolinis sąrašas pagal SKU, pakuotės metimo bandymas (1 m, atsitiktinis pavyzdys), etikečių / brūkšninių kodų nuskaitymo patikra'
+      qc_threshold: 'AQL 2,5 esminiams defektams, AQL 4,0 smulkiems. Nulinė tolerancija saugos defektams. 100 % vienetų vizualiai apžiūrima'
+      responsibility: Galutinės KC komanda (4 inspektoriai) + pakavimo komandos vadovas
+
+workforce:
+  tagline: Mūsų žmonės
+  title: Darbuotojai ir kompetencijos
+  engineers: 25+
+  engineers_detail: 'Inžinieriai R&D, formų dizaino, medžiagų laboratorijos ir gamybos inžinerijos srityse. Vidutiniškai 7+ metai pripučiamų gaminių gamyboje.'
+  shift_pattern: '2 pamainos per dieną (07:00–15:30, 15:30–00:00). Pasirenkama naktinė pamaina skubiems užsakymams.'
+  training: 'Mėnesinis KC mokymas, kas ketvirtį saugos pratybos, kasmetinis įgūdžių vertinimas. Nauji darbuotojai atlieka 40 valandų įvedimą prieš dirbdami gamybos linijoje.'
+  departments:
+    - name: R&D ir inžinerija
+      count: 25+
+      role: Produkto dizainas, formų inžinerija, medžiagų laboratorija
+    - name: Kirpimas ir medžiagų paruošimas
+      count: 15
+      role: CNC kirpimas, skydų paruošimas, medžiagų tvarkymas
+    - name: Suvirinimas ir laminavimas
+      count: 40
+      role: RF suvirinimas, karšto oro suvirinimas, drop-stitch klijavimas
+    - name: SUP branduolio klijavimas
+      count: 30
+      role: Drop-stitch laminavimas, terminis klijavimas, briaunų juostų lydymas
+    - name: Surinkimas ir įranga
+      count: 35
+      role: Galutinis surinkimas, furnitūros montavimas, sistemų patikra
+    - name: Kokybės kontrolė
+      count: 12
+      role: Įeinanti KC, gamybos metu atliekama KC, galutinė inspekcija, laboratoriniai bandymai
+    - name: Logistika ir pakavimas
+      count: 20
+      role: Pakavimas, konteinerių krovimas, eksporto dokumentacija
+    - name: Vadovybė ir administracija
+      count: 15
+      role: Pardavimai, pirkimai, personalas, finansai, atitiktis
+
+material_traceability:
+  tagline: Atsekamumas
+  title: Medžiagų sekimas ir partijų kontrolė
+  description: Kiekviena žaliavų partija gauna unikalų partijos numerį mūsų ERP sistemoje. Nuo atvykimo per gamybą iki baigto produkto kiekvienos lentos medžiagų sąrašas siejasi su pirminiu tiekėjo partija. Tai įgalina visapusį aukštyn nukreiptą atsekamumą bet kuriai kokybės ar atitikties užklausai.
+  system: Individualus ERP (Qingdao Vatrad Group vidaus sistema) + fiziniai partijų žymekliai ant kiekvieno darbo užsakymo
+  coverage: 100 % gamybos medžiagų — PVC, Hypalon, drop-stitch audinys, klijai, vožtuvai, furnitūra, pakavimas
+  records_retained: 10 metų (pagal CE 2013/53/ES reikalavimą)
+  suppliers:
+    - material: Jūrinės klasės PVC
+      source: Kinijos ir Korėjos tiekėjai
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japonijos tiekėjas
+      certified: ISO 9001, REACH
+    - material: Drop-stitch audinys
+      source: Vidaus audimas + išorinis partneris
+      certified: Vidaus KC + tiekėjo ISO 9001
+    - material: Vožtuvai ir furnitūra
+      source: Kinijos OEM tiekėjai
+      certified: ISO 9001, medžiagų sertifikatai kiekvienai partijai
+
+qc_dashboard:
+  tagline: KC skaičiais
+  title: Kokybės kontrolės rodikliai
+  subtitle: Realūs praėjimo / atmetimo duomenys iš mūsų gamybos linijos. Mūsų kokybės laboratorija veikia nepriklausomai nuo gamybos ir atsiskaito tiesiogiai vadovybei.
+  stats:
+    - value: 100 %
+      label: Vnt. išbandyti dėl slėgio
+      detail: Kiekviena lenta, kiekviena kamera, kiekviena partija
+    - value: '<5 %'
+      label: Didžiausias leistinas slėgio kritimas
+      detail: Per 24 val. esant 18,0 PSI
+    - value: AQL 2,5
+      label: Esminių defektų riba
+      detail: Pagal ISO 2859 mėginių ėmimo standartą
+    - value: 24h
+      label: Slėgio laikymo trukmė
+      detail: Kiekviena lenta, kiekviena kamera
+    - value: 18 PSI
+      label: Bandymo slėgis vs nominalusis
+      detail: Saugos atsarga kiekvienai kamerai
+    - value: 0 %
+      label: Tolerancija saugos defektams
+      detail: Vožtuvai, D žiedai, siūlės, plūdumas
+
+process_cta:
+  title: Peržiūrėkite mūsų gamybos procesą
+  desc: Sekite SUP kiekvieną gamybos etapą — nuo žaliavos iki jūrai parengtos lentos.
+  label: Peržiūrėti gamybos procesą →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Įrodymai ir patvirtinimas'
+  title: 'Gamyklos įrodymai — patikrinta'
+  body: 'Visi šiame puslapyje pateikti gamybos teiginiai patikrinti mūsų gamybos inžinerijos komandos Laisi, Čingdao gamykloje. Sertifikatai, KC inspekcijos įrašai, slėgio ir struktūros bandymų ataskaitos bei partijų atsekamumo įrašai teikiami pageidaujant. Specifikacijos paskutinį kartą patikrintos 2026 m. rugsėjį.'
+
+cta:
+  title: 'Susipažinkite su mūsų gamykla'
+  actions:
+    - text: Gamyklos audito kontrolinis sąrašas
+      href: /factory-audit-checklist

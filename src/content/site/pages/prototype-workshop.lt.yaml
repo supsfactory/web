@@ -1,0 +1,102 @@
+meta:
+  title: 'SUP prototipų dirbtuvės — pavyzdinių lentų gamyba'
+  description: 'Nuo CAD iki išbandytos pavyzdinės lentos per 7–12 dienų. Mūsų prototipų dirbtuvės gamina, bando ir patvirtina individualius SUP pavyzdžius. Pradėkite savo prototipo projektą jau šiandien.'
+  dateModified: '2026-08'
+back_text: 'Grįžti į R&D centrą'
+home_label: 'Pradžia'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'CAD modelį paverčiame važiuojama, išbandyta pavyzdine lenta per 7–12 dienų: pripučiamų prototipų kūrimas, bandymai banguotame vandenyje, bortų ir nosies iteracijos, tada gamybos įrankinės įsipareigojimas. Pilnai individualioms formoms reikia 15–20 dienų įrankinės papildomai prie standartinio 25–35 dienų serijinio termino.'
+  verified: '2026 m. rugsėjis'
+
+hero:
+  tagline: 'Laboratorija 05'
+  title: 'Prototipų dirbtuvės'
+  subtitle: 'Nuo CAD modelio iki išbandytos pavyzdinės lentos — pagaminta, įrengta ir patikrinta'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Vatrad prototipų dirbtuvių SUP lentos gamyba'
+
+intro: 'CAD modelis, kad ir koks išsamus būtų, negali parodyti, kaip lenta iš tikrųjų jausis, kol ji nėra pripūsta, ant jos nestovima ir su ja neirkliejama. Todėl mūsų prototipų dirbtuvės sukurtos tam, kad inžinerijos duomenis kuo greičiau ir tiksliau paverstų fizine, važiuojama lenta. Kiekvienas naujas {SITE.name} modelis — ir kiekvienas reikšmingas individualus gaminys — praeina per šias dirbtuves prieš įsipareigojant gamybos įrankinei.'
+
+content_html: |
+  <h2>Kur dizainas tampa realybe</h2>
+  <p>Dirbtuvės įrengtos vienalaikiam skydų, drop-stitch branduolių ir bortų gamybai. Šis lygiagretaus darbo eigos požiūris sutrumpina prototipo terminą iki 7–12 dienų nuo inžinerinio paleidimo. Kai jūsų reikmės reikalauja specializuoto sprendimo, per mažiau nei tris savaites galime pereiti nuo koncepcijos iki bandymų vandenyje.</p>
+
+  <h2>Dirbtuvių galimybės</h2>
+  <table>
+    <thead><tr><th>Darbo vieta</th><th>Įranga</th><th>Paskirtis</th></tr></thead>
+    <tbody>
+      <tr><td>Skydų pjovimas</td><td>CNC audinių pjovimo staklės, išdėstymo programinė įranga, skydų šablonų biblioteka</td><td>Tikslus denio, korpuso ir bortų skydų pjovimas bet kokio dydžio lentai</td></tr>
+      <tr><td>Branduolio surinkimas</td><td>Drop-stitch branduolio laminavimo stalas, klijų tepimo volai</td><td>Drop-stitch branduolio suklijavimas tarp PVC sluoksnių su tolygu klijų padengimu</td></tr>
+      <tr><td>Suvirinimas</td><td>RF suvirinimo presas, karšto oro sukabinimo stotis, pūtimo bandymo stovas</td><td>Pilno dydžio lentos konstrukcijų siūlių suvirinimas su vožtuvais, rankenomis ir peleko dėžėmis</td></tr>
+      <tr><td>Montavimas ir apdaila</td><td>Denio pagalvėlės tepimo įranga, grafikos laminavimo stalas, furnitūros darbo stalas</td><td>Pilnas įrengimas: denio pagalvėlės, logotipai, rankenos laikiklis, saugos virvės kištukas, peleko dėžės</td></tr>
+      <tr><td>Matavimo įrenginių zona</td><td>Slėgio matuokliai, duomenų registratorius, lankstumo matavimo stendas</td><td>Pavyzdžių bandymai: pūtimo ciklai, denio linkimas, oro sulaikymo matavimas</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Prototipo kelias — žingsnis po žingsnio</h2>
+  <ol>
+    <li><strong>Inžinerijos perdavimas</strong> — Dizaino paketą (3D modelis, FEA ataskaita, medžiagų sąrašas, skydų išdėstymo planas) formaliai peržiūri dirbtuvių vadovas ir projekto inžinierius. Bet kokios gamybos abejonės pažymimos ir išsprendžiamos prieš pradedant pjovimą.</li>
+    <li><strong>Skydų gamyba</strong> — Lenta gaminama pagal inžinerinę specifikaciją. Skydai pjaunami CNC, drop-stitch branduolys laminuojamas tarp PVC sluoksnių, o denis ir korpusas surenkami su patvirtinta medžiagų struktūra.</li>
+    <li><strong>Suvirinimas</strong> — Skydai suvirinami RF būdu į pilną lentos formą. Kamera pripūčiama iki bandomojo slėgio ir paliekama 24 valandoms pradiniam stabilizavimui.</li>
+    <li><strong>Surinkimas ir apdaila</strong> — Denio pagalvėlė, grafika, rankena, saugos virvės kištukas ir peleko dėžės sumontuojamos. Visi įrengimai sumontuojami ir patikrinami pagal specifikaciją.</li>
+    <li><strong>Statiniai bandymai</strong> — Prieš lentai paliečiant vandenį, ji praeina: pūtimo ciklus, oro sulaikymo laikymo bandymą, denio linkimo matavimą esant darbiniam slėgiui ir furnitūros sukimo momento patikras.</li>
+    <li><strong>Bandymų vandenyje programa</strong> — 10 valandų bandymų vandenyje, išsamiai aprašyta žemiau.</li>
+    <li><strong>Prototipo peržiūra</strong> — Sušaukiamas formalus patvirtinimo susirinkimas su inžinerijos, gamybos ir kokybės komandomis. Visi reikalingi dizaino pakeitimai dokumentuojami ir įtraukiami į gamybos paleidimą.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10 valandų bandymų vandenyje programa — bandymų grafikas</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 val.</span>
+        <span class="flex-1">Stabilumo patikra — stovėjimo pusiausvyra ramybėje, šoninės apkrovos tolerancija</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 val.</span>
+        <span class="flex-1">Irklavimo išbandymas — slydimas, tiesumas ir sukimas 3 greičiais; irklo yrių komfortas</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 val.</span>
+        <span class="flex-1">Raitelio svorio bandymas — stabilumas ir lankstumas esant 60 / 80 / 100 / 120 kg raiteliams</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 val.</span>
+        <span class="flex-1">Bangų bandymas — pakartotinės važiavos per valtų keliamas bangas; nosies purslai, bortų linkimas</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 val.</span>
+        <span class="flex-1">Ištvermės važiavimas — nuolatinis irklavimas su periodinėmis slėgio patikromis; oro sulaikymo registravimas</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 val.</span>
+        <span class="flex-1">Galutinė inspekcija — povandeninės siūlių, furnitūros ir grafikos apžiūra po bandymų; išvadų dokumentavimas</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Individualus prototipų kūrimas unikalioms reikmėms</h2>
+  <p>Prototipų dirbtuvės yra vieta, kur sprendžiame problemas, kurių standartinės serijinės lentos negali išspręsti. Naujausi pavyzdžiai:</p>
+  <ul>
+    <li>14'' touring lenta europietiškam ištvermės irklavimo prekės ženklui, su įdubusiu krovinių deniu ir sustiprinta nosimi — suprojektuota, įrengta ir išbandyta mūsų gamykloje.</li>
+    <li>10'6'' jogos lenta su viso ilgio sukibimo deniu ir papildomu storiumi standumui, patvirtinta per 4 savaičių nuomos sezono išbandymą.</li>
+    <li>Baltojo prekės ženklo flotilės lenta su individualia denio grafika ir dvigubomis rankenomis, kur prototipas buvo naudojamas patvirtinti spalvą, logotipo išdėstymą ir pakavimą, kol klientas įsipareigojo konteineriui.</li>
+  </ul>
+
+  <h2>Mūsų prototipų komanda</h2>
+  <p>Dirbtuvėse dirba aštuoni universalūs gamybos technikai, kiekvienas apmokytas bent dviejose iš trijų pagrindinių sričių (pjovimas, suvirinimas, montavimas). Komandos vadovas yra meistras su 16 metų patirtimi nuo individualių unikalių gaminių iki serijinės gamybos. Kiekvienam prototipui skiriamas atskiras projekto inžinierius, kuris viso gamybos ir bandymų proceso metu yra vienintelis kliento kontaktinis asmuo.</p>
+
+  <h2>Kliento įsitraukimas</h2>
+  <p>Mes aktyviai skatiname savo klientus dalyvauti svarbiausiuose prototipo gamybos etapuose — ypač pradinės įrangos peržiūroje ir bandymuose vandenyje. Jūsų operacinis grįžtamasis ryšys šiuose etapuus yra neįkainojamas tobulinant lentą prieš jos patekimą į gamybą. Mes negaminame izoliuoti; mes gaminame kartu su jumis.</p>
+  <p>Bandymų vandenyje programa taip pat yra galimybė jūsų komandai susipažinti su lentos valdymu ir priežiūros reikalavimais, užtikrinant sklandų perėjimą prie gamybos, kai bus pristatytos galutinės lentos.</p>
+
+cta:
+  title: 'Pradėkite savo prototipo projektą'
+  subtitle: 'Papasakokite mums apie reikalingą lentą ir mes pasiūlysime prototipo kūrimo planą.'
+  actions:
+    - variant: primary
+      text: Susisiekite su mūsų prototipų komanda
+      href: /contact#project-brief
+    - text: Grįžti į R&D centrą
+      href: /randdcenter

@@ -1,0 +1,242 @@
+meta:
+  title: 'Netinkamų SUP valdymas ir perdirbimas | OEM gamykla | iSupfactory'
+  description: 'Netinkamų produktų valdymas (ISO 9001:2015 8.7 punktas): NCR izoliavimas, kontroliuojamas perdirbimas pagal SRI, nepriklausoma pakartotinė inspekcija ir liudijatinis naikinimas.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Netinkamų produktų valdymas
+  title: Netinkamų produktų izoliavimo, perdirbimo ir pakartotinės inspekcijos procesas
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. netinkama lenta niekada neplaukia toliau. Bet kuris produktas ar komponentas, nepraėjęs nustatytų priėmimo kriterijų, yra nustatomas, registruojamas neatitikties ataskaitoje (NCR), žymimas ir atskiriamas, vertinamas paveikta apimtis ir sprendžiamas tinkamame įgaliojimų lygyje. Leidžiamas perdirbimas vyksta pagal kontroliuojamas instrukcijas, pataisyti vienetai iš naujo tikrinami pagal originalius priėmimo kriterijus — įskaitant visapusį pakartotinį bandymą, kai reikalaujama — o produktas siunčiamas tik po įgalioto kokybės patvirtinimo. Šis puslapis pristato mūsų kontroliuojamą standartą pagal ISO 9001:2015 8.7 punktą ir už jo stovinčius atsekamumo įrodymus.'
+  actions:
+    - text: Atsisiųsti netinkamų produktų valdymo SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Atsisiųsti nurašymo ir naikinimo sertifikatą (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Užklausti kokybės peržiūros
+      href: /contact
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'QINGDAO VATRAD GROUP.,LTD. netinkami produktai niekada nėra slepiami, neformaliai perdirbami ar paleidžiami be patikros. Kiekviena nustatyta neatitiktis registruojama su paveiktu produktu, partija ar komponentu ir susiejama su NCR. Vienetas pažymimas (HOLD / QUARANTINE / REJECTED), fiziškai atskiriamas, o paveikta apimtis vertinama pagal partiją, medžiagų partiją, proceso etapą ir dokumento reviziją. Sprendimas priimamas įgaliojimų lygyje, atitinkančiame defekto sunkumą: smulkios problemos tvirtinamos linijos lygyje, esminės problemos reikalauja KC vadovo + techninio inžinieriaus sprendimo su kontroliuojama perdirbimo instrukcija ir 100 % nepriklausoma pakartotine inspekcija, o kritinės problemos reikalauja medžiagų peržiūros tarybos (MRB) sprendimo su rašytiniu kliento nuolaidos patvirtinimu, kai reikalaujama — kitaip privalomas liudijatinis naikinimas. Perdirbti vienetai iš naujo tikrinami pagal originalius priėmimo kriterijus, oro sandarumo remontai gauna visą naują slėgio bandymo ciklą, o siuntos paleidimas vyksta tik po įgalioto kokybės patvirtinimo. Pasikartojančios ar sisteminės problemos sukelia pagrindinės priežasties koreguojamąjį veiksmą (CAPA).'
+  verified: '2026 m. rugsėjis'
+
+stats:
+  tagline: Trumpai
+  title: Neatitikčių valdymas skaičiais
+  stats:
+    - value: '7'
+      label: Žingsniai nuo nustatymo iki koreguojamojo veiksmo
+    - value: '100 %'
+      label: Kiekvienos perdirbtos lentos pakartotinė inspekcija, kurią atlieka nepriklausoma KY
+    - value: '24 val.'
+      label: Visas slėgio pakartotinis bandymas oro sandarumo remontams
+    - value: '≥ 5 metai'
+      label: Liudijatinio naikinimo įrodymų saugojimas (SHA-256 archyvas)
+
+nc_intro:
+  tagline: Netinkamų produktų valdymas
+  title: Kas atsitinka, kai produktas neatitinka kriterijų
+  body: |
+    Produktai ar komponentai, neatitinkantys nustatytų priėmimo kriterijų, nustatomi ir kontroliuojami, kad būtų išvengta nenumatyto naudojimo, tolesnio apdorojimo ar siuntimo. Taikytini priėmimo kriterijai grindžiami patvirtintu pavyzdžiu, technine specifikacija, grafika, medžiagų sąrašu, pakavimo reikalavimais ir projekto inspekcijos planu.
+
+    Netinkami vienetai vertinami nustatant paveiktą apimtį ir tinkamą sprendimą. Priklausomai nuo problemos, vienetas gali būti sulaikytas, perdirbtas pagal kontroliuojamas instrukcijas, pakeistas, atmestas arba kitaip apdorotas per patvirtintą procesą. Perdirbti ar pataisyti vienetai prieš paleidimą tikrinami iš naujo. Siuntos paleidimas leidžiamas tik baigus atitinkamus kokybės įrašus ir produktui atitinkant taikytinus priėmimo kriterijus.
+
+nc_flow:
+  tagline: Standartinė 7 žingsnių uždara kilpa
+  title: Nuo nustatymo iki koreguojamojo veiksmo
+  subtitle: 'Viena kontroliuojama kilpa kiekvienai neatitikčiai: nustatyti, izoliuoti, peržiūrėti, perdirbti ar pakeisti, iš naujo patikrinti, paleisti ar atmesti, tobulinti.'
+  steps:
+    - step: '01'
+      title: Nustatyti
+      desc: 'Kiekviena nustatyta neatitiktis registruojama su paveiktu produktu, partija ar komponentu ir vertinama pagal taikytinus projekto reikalavimus. Aptikimas gali įvykti įeinančiose medžiagose, gamybos metu atliekamoje kontrolėje, galutiniuose bandymuose, pakavime ar kliento / trečiosios šalies inspekcijoje.'
+    - step: '02'
+      title: Izoliuoti
+      desc: 'Vienetai aiškiai identifikuojami ir perkeliami į kontroliuojamo sulaikymo ar izoliavimo būseną, kad būtų išvengta nenumatyto naudojimo, tolesnio apdorojimo ar siuntimo. HOLD / QUARANTINE / REJECTED etiketės neša NCR numerį, SKU, partiją, kiekį, defekto apibūdinimą ir datą.'
+    - step: '03'
+      title: Peržiūrėti
+      desc: 'Vertinama paveikta apimtis ir tinkamas sprendimas: vienas vienetas, pamainos partija, visa partija ar kelios partijos — bendrų medžiagų partijų, grafikos revizijų, proceso etapų ir dokumentų revizijų atžvilgiu. Prireikus taikomas papildomas izoliavimas ar sugriežtinta inspekcija.'
+    - step: '04'
+      title: Perdirbimas ar keitimas
+      desc: 'Leidžiamas perdirbimas vyksta pagal patvirtintas instrukcijas, identifikuojančias paveiktą vienetą, metodą, medžiagas, inspekcijos taškus ir pakartotinės inspekcijos reikalavimus. Nepatvirtinti produkto specifikacijos, grafikos, priedų konfigūracijos ar pakavimo keitimai niekada neleidžiami. Keičiami vienetai grįžta į taikytinus inspekcijos vartus.'
+    - step: '05'
+      title: Pakartotinė inspekcija
+      desc: 'Perdirbti ar pataisyti vienetai iš naujo tikrinami pagal taikytinus priėmimo kriterijus. Originali nepraėjusi charakteristika ir bet kokios susijusios charakteristikos, kurias galėjo paveikti perdirbimas, patvirtinamos prieš paleidimą — nepriklausomos KC, su visiškai nauju 24 val. slėgio bandymo ciklu oro sandarumo remontams.'
+    - step: '06'
+      title: Paleisti ar atmesti
+      desc: 'Produktas paleidžiamas tik baigus reikiamą pakartotinę inspekciją ir įgaliotiems kokybės darbuotojams patvirtinus atitiktį taikytiniems projekto reikalavimams. Vienetai, kurių negalima privedinti prie atitikties, atmetami, keičiami, grąžinami ar sprendžiami pagal kontroliuojamas procedūras — įskaitant liudijatinį fizinį naikinimą.'
+    - step: '07'
+      title: Koreguojamasis veiksmas
+      desc: 'Pasikartojančios, reikšmingos ar sisteminės neatitiktys peržiūrimos dėl pagrindinės priežasties ir koreguojamojo veiksmo (CAPA). Patobulinimai gali apimti darbo instrukcijų, medžiagų kontrolės, inspekcijos taškų, mokymo, tiekėjų valdymo ar dokumentų kontrolės atnaujinimus.'
+
+nc_pillars:
+  tagline: Pirkėjo pasitikėjimo atramos
+  title: Trys kontrolės, saugančios jūsų prekės ženklą
+  subtitle: 'Procesas sukurtas aplink klausimus, kurių iš tiesų klausia užsienio pirkėjai: ar problemos bus slepiamos, ar perdirbimas neišsprūs iš kontrolės ir ar sutaisytos lentos bus iš naujo patikrintos.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Tik kontroliuojamos instrukcijos
+      desc: 'Perdirbimas griežtai reglamentuotas įgaliotų standartinių perdirbimo instrukcijų (SRI). Nepatvirtinti lauko pakeitimai, specifikacijų keitimas ar grafikos modifikavimas be rašytinio įgaliojimo griežtai draudžiami.'
+    - icon: 2
+      icon_bg: green
+      title: Nepriklausoma pakartotinė inspekcija
+      desc: 'Perdirbtos lentos atlieka 100 % pakartotinę inspekciją KY inspektorių, pagal originalius priėmimo kriterijus. Oro sandarumo remontai reikalauja visiškai naujo, pilno 24 val. slėgio bandymo ciklo — niekada dalinės pakartotinės patikros.'
+    - icon: 3
+      icon_bg: purple
+      title: Įgaliotas patvirtinimas ir atsekamumas
+      desc: 'Siuntos paleidimas leidžiamas tik po išsamios NCR dokumentacijos ir įgalioto KC patvirtinimo, partijos būsenai persikeliant iš HOLD į RELEASED. Sisteminiai ar pasikartojantys nukrypimai automatiškai paleidžia pagrindinės priežasties CAPA darbo eigas.'
+
+nc_photos:
+  tagline: Gamyklos cecho viduje
+  title: Izoliavimas, perdirbimas ir pakartotinė inspekcija praktikoje
+  subtitle: Nuotraukos iš mūsų cecho Čingdao rodo, kaip netinkamos lentos fiziškai atskiriamos, perdirbamos pagal kontroliuojamas instrukcijas ir iš naujo patikrinamos prieš bet kokį paleidimo sprendimą.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Pripūstos pripučiamos SUP lentos gamyklos oro sandarumo bandymų zonoje, stebimos skaitmeniniais slėgio matuokliais
+      title: Pakartotinės inspekcijos vartai
+      desc: 'Po perdirbimo kiekviena lenta grįžta į KC bandymų zoną nepriklausomam pakartotiniam patikrinimui: pripučiama ir stebima skaitmeniniais slėgio matuokliais pagal projekto patvirtintus priėmimo kriterijus — niekada dalinė patikra.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kokybės kontrolės patikros lapai ir kontroliuojamo sulaikymo būsenos etiketės gamyklos inspekcijos stotyje
+      title: Sulaikymo ir izoliavimo stotis
+      desc: 'Inspekcijos stotis su KC patikros lapais ir būsenos žymėjimu. Bet kuris vienetas, nepraėjęs priėmimo kriterijų, pažymimas HOLD / QUARANTINE, registruojamas NCR ir fiziškai atskiriamas — jis negali keliauti į pakavimą, kol nebaigtas įgaliotas sprendimas ir privaloma pakartotinė inspekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: KC technologas atlieka kontroliuojamą oro sandarumo perdirbimą pripučiamai SUP gamyklos perdirbimo stotyje
+      title: Kontroliuojamo perdirbimo stotis
+      desc: 'Perdirbimas atliekamas skirtame stoties taške pagal patvirtintą SRI instrukciją: defektas pažymimas, lenta lieka HOLD būsenoje, o po reikalaujamo sukietėjimo laikotarpio grįžta į bandymų zoną pakartotinei inspekcijai pagal originalius priėmimo kriterijus.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Cecho demonstracija, kaip atliekamos kokybės kontrolės patikros Čingdao gamykloje
+      title: Cecho KC demonstracija
+      desc: 'Demonstracinė nuotrauka iš cecho, rodanti praktikoje taikomas kokybės kontrolės patikras, patvirtinančias inspekcijos ir būsenos valdymo įrašus, nurodytus visame šiame puslapyje.'
+
+nc_severity:
+  tagline: Defektų sunkumas ir įgaliojimai
+  title: Sunkumo klasifikavimas ir sprendimų įgaliojimai
+  subtitle: Ne kiekviena neatitiktis tvarkoma tame pačiame lygyje — sprendimų įgaliojimai didėja kartu su defekto sunkumu, nuo linijos lygio patvirtinimo iki medžiagų peržiūros tarybos ir kliento nuolaidos.
+  headers:
+    severity: Sunkumas
+    examples: Įprasti pavyzdžiai
+    authority: Sprendimų įgaliojimai ir kontrolė
+    control: Paleidimo sąlyga
+  rows:
+    - severity: 'Smulkus'
+      examples: 'Dėžės kampo įlinkis, lengvas nekritiškas priedų išsidėstymo nuokrypis'
+      authority: 'Skyriaus KC vadovas + linijos prižiūrėtojas patvirtina vietoje, keičia ar paleidžia'
+      control: 'Registruojama NCR; jokios įtakos produkto funkcijai ar kliento reikalavimams'
+    - severity: 'Esminis'
+      examples: 'Lėtas vožtuvo nuotėkis, EVA poslinkis už tolerancijos (>2 mm), trūkstamas priedas'
+      authority: 'KC vadovas + techninis inžinierius išduoda kontroliuojamą perdirbimo instrukciją (SRI)'
+      control: '100 % nepriklausomas pakartotinis originalaus nepraėjusio ir paveiktų charakteristikų bandymas prieš paleidimą'
+    - severity: 'Kritinis'
+      examples: 'Drop-stitch kameros pažeidimas, briaunos burbulas ar įtrūkimas esant aukštam slėgiui, kliento logotipo klaida spausdinime ar spalvos nuokrypis'
+      authority: 'Medžiagų peržiūros tarybos (MRB) sprendimas; rašytinė kliento nuolaida, kai reikalaujama'
+      control: 'Jokio paleidimo be įgaliotos nuolaidos; kitaip privalomas liudijatinis fizinis naikinimas'
+
+nc_matrix:
+  tagline: Inžinerijos protokolo matrica
+  title: SUP defektų sprendimų ir pakartotinės inspekcijos matrica
+  subtitle: Standartiniai inžinerijos protokolai, taikomi dažniausiai pasitaikantiems gamybos nukrypimams — tie patys kiekybiški parametrai, kuriuos klientai gali patikrinti auditų metu.
+  headers:
+    defect: Defekto kategorija
+    protocol: Kontroliuojamo sprendimo protokolas
+    validation: Nepriklausoma pakartotinė inspekcija ir validacija
+  rows:
+    - defect: 'Lėtas vožtuvo nuotėkis'
+      protocol: 'Izoliuoti lentą. Išardyti vožtuvo šerdį su kalibruotu sukimo momento įrankiu (25 N·m), išvalyti vidinius sriegius, pakeisti silikoninį O žiedą ir iš naujo prisukti.'
+      validation: 'Panardinti į burbulų tirpalą; iš naujo pripūsti iki 18 PSI visam 24 val. slėgio kritimo pakartotiniam bandymui (ΔP ≤ 0,05 PSI).'
+    - defect: 'Briaunų siūlių oro burbulai'
+      protocol: 'Izoliuoti pamainos partiją. Atskirti burbulo zoną su šilumos pagalbos antgaliu, išvalyti paviršių tirpikliu, tepti dviejų komponentų PU klijais esant 5 bar slėgiui.'
+      validation: '100 % siūlių vizualinė ir liečiamoji inspekcija; struktūros įrodomasis slėgio bandymas (18,0 PSI) plius 24 val. oro sandarumo laikymas.'
+    - defect: 'EVA pagalvėlės poslinkis'
+      protocol: 'Šilumos pagalbos lupimas su temperatūrą reguliuojančiu įrankiu (80 °C). Iš naujo suderinti naudojant tikslų akrilinį pozicionavimo šabloną.'
+      validation: 'Tarpų tolerancijos patikra (≤ ±1,5 mm), deimantinio rašto simetrijos patikra, 100 % briaunų sukibimo adherencijos bandymas.'
+    - defect: 'Ženklinimo / logotipo klaida'
+      protocol: 'Nedelsiant stabdyti spaudos liniją. Sulaikyti visus atspausdintus skydus. Peržiūrėti vektorinę reviziją su klientu; jokių nepatvirtintų pakeitimų.'
+      validation: 'Spektrofotometrinė spalvos patikra (ΔE ≤ 1,5); 100 % vizualinis teksto suderinimo patikrinimas pagal kliento pasirašytą vektorinį pagrindinį PDF.'
+    - defect: 'Pakavimo neatitiktis / trūkstamas SKU'
+      protocol: 'Izoliuoti eksporto paletę. Išpakuoti ir atlikti 100 % detalizuotą BOM patikrą (siurblys, pelekas, saugos virvė, irklas, remonto mėgintuvėlis).'
+      validation: 'Nuolatinė dinaminė elektroninė checkweigher patikra linijoje (±30 g nuokrypa); optinis 2D brūkšninio kodo skaitytuvo patikrinimas.'
+
+nc_scrap:
+  tagline: Nulinė rinkos nuotėkio rizika
+  title: Liudijatinis nurašymas ir naikinimas — nulinio defekto anti-divergencijos protokolas
+  body: |
+    Užsienio prekės ženklų partneriams reikia tikrumo, kad nepraėjusios lentos niekada nepasieks antrinės mažmeninės prekybos, pilkųjų rinkų ar el. prekybos kanalų. Lentos, kurių negalima privedinti prie atitikties, naikinamos pagal liudijatinį, įrašomą protokolą:
+
+    **1. Furnitūros ir priedų kirpimas.** Vadovaujant KY direktoriui, hidraulinės žirklės pašalina visus 316 nerūdijančio plieno D žiedus, rankenos juostas ir lagamano sagtis. Pūtimo vožtuvo mazgas ir peleko dėžės bazė (US-Box / įsparnantis pelekas) iškerpami lentos šaknyje, pašalinant bet kokius naudotinus komponentus.
+
+    **2. Drop-stitch pjaustymas ir briaunų dalijimas.** Vidinis drop-stitch branduolys kryžmai perkertamas per lentą ir denį su giliais kryžminiais pjūviais (≥ 50 cm per pjūvį), o sustiprintos šoninės briaunos perkertamos mažiausiai 4 segmentais — negrįžtamai sunaikinant sandarinimo galimybę ir plūdumą.
+
+    **3. Vaizdo ir nuotraukų archyvas.** Naikinimas įrašomas kaip nekarpytas 1080p vaizdo įrašas su serijinio brūkšninio kodo, kirpimo proceso, branduolio pjaustymo ir galutinės pasvertos nurašymo krūvos artimaisiais vaizdais. Vaizdo įrašas hešuojamas (SHA-256) ir archyvuojamas kontroliuojamame serveryje mažiausiai 5 metus.
+
+    **4. Sertifikuota atliekų šalinimas.** Visi PVC ir drop-stitch fragmentai sveriami, registruojami išrašų knygoje ir vežami tik kvalifikuotų polimerų perdirbimo partnerių — jokios liekanos nepalieka objekto jokiu kitu kanalu.
+
+    > **Prekės ženklo apsaugos garantija:** QINGDAO VATRAD GROUP CO., LTD. garantuoja 100 % neperdirbamų, specifikacijos neatitinkančių vandens transporto įrenginių naikinimą. Nulinis gamyklos antros rūšies ar pažeistų lentų kiekis kada nors pateks į antrinę mažmeninę prekybą, pilkąsias rinkas ar el. prekybos kanalus. Nurašymo ir naikinimo sertifikatas (VAT-QA-SCRAP-CERT-2026) registruoja produktą, partiją, MRB išvadą, liudijatines nuotraukas ir dvigubą KY direktoriaus bei gamyklos direktoriaus patvirtinimą.
+
+nc_downloads:
+  tagline: Atsisiunčiami VKS dokumentai
+  title: Kontroliuojami dvikalbiai dokumentai (PDF)
+  subtitle: Oficialūs QINGDAO VATRAD GROUP.,LTD. EN/ZH dvikalbiai dokumentai — struktūruoti pagal ISO 9001:2015 8.7 punktą ir paruošti klientų auditams, B2B techniniams baltiesiems dokumentams ir kontroliuojamam platinimui ceche.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: Netinkamų produktų valdymo SOP (PDF)
+      desc: 'Pagal ISO 9001:2015 8.7 punktą parengtas dvikalbis SOP: 8 etapų uždara kontrolės kilpa, SUP defektų sprendimų matrica, NCR duomenų struktūra ir kliento kokybės įsipareigojimas.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: S
+      icon_bg: orange
+      title: Nurašymo ir naikinimo sertifikatas (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: produkto ir partijos atsekamumas, MRB išvada, 4 žingsnių fizinio naikinimo protokolas, liudijatinių nuotraukų laukai ir dvigubas patvirtinimo blokas.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Atsisiųsti PDF
+    - icon: R
+      icon_bg: green
+      title: Kontroliuojamo perdirbimo valdymas (puslapis)
+      desc: 'Palydimasis puslapis patvirtintoms oro sandarumo perdirbimo metodo kortelėms MC-RW-01 iki MC-RW-06 ir 7 žingsnių kontroliuojamai perdirbimo darbo eigai.'
+      link: '/factory/quality-inspection'
+      link_label: Peržiūrėti puslapį
+    - icon: C
+      icon_bg: purple
+      title: Perdirbimo pakeitimų valdymo standartas (puslapis)
+      desc: 'Formalus ISO 9001 pakeitimų valdymas perdirbimo parametrams: ECR, rizikos klasifikavimas, patvirtinimų matrica, validacijos planas ir Poka-Yoke apsaugos — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Peržiūrėti puslapį
+
+faqs:
+  tagline: DUK
+  title: Kokybės ir defektų valdymo DUK pasaulio pirkėjams
+  items:
+    - q: 'Kaip garantuojate, kad perdirbtos lentos atitinka visus saugos standartus?'
+      a: 'Kiekviena perdirbta lenta yra traktuojama kaip naujas vienetas ir turi nuo nulio atlikti tokį patį visą bandymo ciklą — oro sandarumo remontams tai visiškas 24 val. slėgio bandymas. Paleidimo validaciją atlieka nepriklausomi KC inspektoriai, o ne perdirbimo operatoriai.'
+    - q: 'Ar gamykla siųs lentas su smulkiais kosmetiniais nuokrypiais mums nepranešusi?'
+      a: 'Niekada. Bet kuris nuokrypis, paveikiantis kliento patvirtintus aukso pavyzdžius, logotipo grafiką, spalvų variantus ar pakavimą, reikalauja formalios rašytinės nuolaidos sutarties, pasirašytos kliento, prieš siuntos paleidimą.'
+    - q: 'Kas atsitinka, jei perdirbta lenta nepraeina pakartotinės inspekcijos?'
+      a: 'Lenta nepaleidžiama. Ji grįžta į naują sprendimo peržiūrą, o jei jos negalima privedinti prie atitikties, ji keičiama, atmetama ar naikinama pagal liudijatinį nurašymo protokolą. To paties defekto klasės pakartotinė nesėkmė paleidžia pagrindinės priežasties CAPA.'
+    - q: 'Ar nepraėusios lentos gali būti parduodamos kaip gamyklos antros rūšies ar per kitus kanalus?'
+      a: 'Ne. Neperdirbamos, specifikacijos neatitinkančios lentos fiziškai naikinamos pagal liudijatinį nurašymo protokolą — furnitūra nukirpta, branduolys ir briaunos perkirstos, vaizdo įrašas su SHA-256 hešu archyvuojamas mažiausiai 5 metus. Nurašymo ir naikinimo sertifikatą pasirašo KY direktorius ir gamyklos direktorius.'
+    - q: 'Kaip vertinama paveikta apimtis, radus defektą?'
+      a: 'Apimtis peržiūrima pagal produkto identifikavimą, gamybos partiją, medžiagų ar komponentų partiją, proceso etapą ir taikytiną dokumento reviziją. Jei ta pati medžiagų partija, grafikos revizija ar darbo vieta yra susijusi, paveikti produktai izoliuojami ir atitinkamai tikrinami.'
+    - q: 'Ar jums reikia mūsų patvirtinimo prieš darant nuolaidą?'
+      a: 'Taip. Bet koks priėmimas pagal dokumentuotą nuolaidą, paveikiantis kliento reikalavimus — patvirtintus pavyzdžius, specifikaciją, grafiką, pakavimą ar priėmimo kriterijus — reikalauja rašytinio kliento patvirtinimo prieš paleidimą. Be jo produktas perdirbamas pagal originalų reikalavimą, keičiamas ar atmetamas.'
+    - q: 'Kokią dokumentaciją gauname dėl neatitikties?'
+      a: 'NCR įrašas apima NCR numerį, aptikimo etapą, produktą / SKU, partiją, taikytinas dokumentų revizijas, defekto apibūdinimą, izoliavimą, sprendimą, perdirbimo instrukcijos nuorodą, pakartotinės inspekcijos rezultatą bei paleidimo ar uždarymo patvirtinimą — prieinama pagal jūsų projekto kokybės sutartį.'
+
+cta:
+  title: Kokybės rūpesčiai valdomi per kontroliuojamą procesą
+  desc: 'Pasidalykite savo projektui specifiniais kokybės, inspekcijos ar dokumentacijos reikalavimais užklausos metu — galime peržiūrėti taikytinus kontrolės taškus prieš pavyzdžių kūrimą ar gamybos planavimą.'
+  actions:
+    - text: Aptarti kokybės reikalavimus
+      variant: primary
+      href: /contact
+    - text: Atsisiųsti netinkamų produktų valdymo SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Atsisiųsti nurašymo sertifikatą (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

@@ -1,0 +1,94 @@
+meta:
+  title: 'SUP korpuso inžinerija — CAD ir FEA lentų dizainas'
+  description: 'SUP lentų inžinerijos studija: CAD lentų dizainas, baigtinių elementų analizė (FEA) drop-stitch konstrukcijoms ir individualūs korpuso profiliai OEM projektams.'
+back_text: 'Atgal į R&D centrą'
+home_label: 'Pradžia'
+
+hero:
+  tagline: '02 laboratorija'
+  title: 'Lentų inžinerijos studija'
+  subtitle: 'Skaitmeninis modeliavimas, struktūrinis intelektas, individualus lentų dizainas'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatrad SUP lentų inžinerijos CAD dizaino darbo vieta'
+
+answer:
+  label: 'Tiesus atsakymas'
+  text: 'Individualios SUP lentos projektuojamos vietoje su SolidWorks 3D paviršių modeliavimu, ANSYS FEA ir CFD — kiekviena lenta modeliuojama dėl įtempių pasiskirstymo ir denio standumo su privalomu saugos koeficientu ≥ 2,5 prieš prototipavimą. Individualaus profilio prototipas parengiamas per 7–12 dienų; pilnas individualus presų formų įrankis prideda 15–20 dienų prie 25–35 dienų gamybos laiko, o MOQ patvirtinamas pagal projekto konfigūraciją (žr. mūsų MOQ vadovą).'
+  verified: '2026 m. rugsėjis'
+
+intro: 'SUP lentos forma — jos rokeris, briaunos profilis, nosies ir uodegos tūris — lemia, kaip ji irkluojama, sukasi ir laiko kryptį. {SITE.name} mūsų Lentų inžinerijos studija jungia CAD paviršių modeliavimą, drop-stitch konstrukcijų baigtinių elementų analizę (FEA) ir gamybos patirtį, kad pateiktume lentas, optimizuotas jų numatomam naudojimui: universalam stabilumui, turistiniam slydimui ar bangų sporto charakteristikoms. Kiekviena individuali lenta prasideda nuo jūsų specifikacijos, o ne nuo bendro formos iš katalogo.'
+
+content_html: |
+  <h2>Kur stiprumas susitinka su hidrodinamika</h2>
+  <p>Pripučiama SUP lenta yra drop-stitch konstrukcija: tūkstančiai poliesterinių siūlų jungia viršutinį ir apatinį PVC sluoksnius, laikydami denį plokščią esant 12–15 PSI, o briaunos ir nosies geometrija valdo, kaip lenta sąveikauja su vandeniu. Mes projektuojame 3D formą, modeliuojame pripūstą konstrukciją ir validuojame rezultatą vietoje, prieš iškerpant pirmąjį pavyzdį.</p>
+
+  <h2>Dizaino įrankiai ir standartai</h2>
+  <p>Mūsų skaitmeninė inžinerijos aplinka apima:</p>
+  <table>
+    <thead><tr><th>Galimybė</th><th>Programinė įranga / įrankis</th><th>Taikymas</th></tr></thead>
+    <tbody>
+      <tr><td>3D parametrinis modeliavimas</td><td>SolidWorks Professional</td><td>Lentos paviršius, rokerio linija, briaunos profilis, rankenos ir peleko integracija</td></tr>
+      <tr><td>Baigtinių elementų analizė</td><td>ANSYS Mechanical</td><td>Drop-stitch branduolio įtempių kartografavimas, denio standumas veikiant apkrovai, rankenos taško stiprinimas</td></tr>
+      <tr><td>Skaičiuojamoji skysčių dinamika</td><td>Ansys Fluent</td><td>Hidrodinaminio pasipriešinimo prognozė, planavimo trimo optimizavimas</td></tr>
+      <tr><td>Laminavimo inžinerija</td><td>ESAComp</td><td>PVC sluoksnių klojimas, audinio svorio parinkimas, svorio įvertinimas</td></tr>
+      <tr><td>Formų paviršių peržiūra</td><td>Moldex3D</td><td>Suvirinimo įrankio geometrijos peržiūra RF suvirinimui</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mūsų inžinerijos darbo eiga</h2>
+  <p>Kiekvienas lentų dizainas — ar tai standartinis modelis, ar visiškai individualus projektas — seka griežtą penkių etapų procesą:</p>
+  <ol>
+    <li><strong>Koncepcijos ir reikalavimų rinkimas</strong> — Apibrėžiame žygio svorio diapazoną, numatomą naudojimą (universalus, turistinis, bangų sportas, joga, nuomos parkas), ilgio, pločio ir storio tikslus bei specialias funkcijas (krovinio sistemos, denio pagalvėlės, tvirtinimo taškai).</li>
+    <li><strong>3D paviršių modeliavimas ir tūrio skaičiavimas</strong> — Lentos forma modeliuojama SolidWorks ir tikrinama dėl tūrio pasiskirstymo, irklavimo stūmos ir stabilumo pagal tikslinį žygio svorį.</li>
+    <li><strong>Struktūrinė FEA</strong> — Pripūsta lenta analizuojama veikiant stovėjimo apkrovai — statinei (žygio centre, 100 kg) ir dinaminei (bangos smūgiui į briauną). Peržiūrimos įtempių izolinijos; saugos koeficientas ≥ 2,5 yra privalomas.</li>
+    <li><strong>CFD pasipriešinimo optimizavimas</strong> — Korpusas modeliuojamas trimis apkrovos sąlygomis ir penkiais greičiais. Sušlapintas paviršius, trimo kampas ir liekamoji varža palaipsniui mažinami.</li>
+    <li><strong>Dizaino peržiūra ir paleidimas</strong> — Visą inžinerijos paketą (3D modelį, FEA ataskaitą, CFD ataskaitą, svorio įvertinimą, skydų klojimo planą) prieš paleidimą į prototipų cechą peržiūri mūsų vyresnysis inžinierius.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">FEA rezultatai — 11''0 universali lenta (32'' pločio, 6'' storio)</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2.8 : 1</span>
+        <span class="text-gray-500">Saugos koeficientas esant 120 kg stovėjimo apkrovai</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Denio nuolinkis esant 15 PSI be apkrovos</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3.2 mm</span>
+        <span class="text-gray-500">Didžiausias denio lankstumas veikiant 120 kg žygiui</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Analizės slėgis — platformos darbinis reitingas</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Individualizavimas: jūsų lenta, jūsų taisyklės</h2>
+  <p>Nėra dviejų prekės ženklų su identiškais reikalavimais. Nuomos parkui reikia plačios, stabilios universalios lentos su sustiprintomis briaunomis; turistiniam prekės ženklui reikia ilgesnės stūmos nosies su krovinio tvirtinimais; bangų sportui skirtai linijai reikia susiaurintos uodegos ir rokerio profilio. Mes neįspraudžiame jūsų asortimento į esamas formas — projektuojame nuo jūsų specifikacijos aukštyn.</p>
+  <p>Naujausių individualių lentų inžinerijos projektų pavyzdžiai:</p>
+  <ul>
+    <li>14'' turistinė SUP ištvermės irklavimo prekės ženklui, su stūmos nosimi ir įleista krovinio denio dalimi (+15 % vandens linijos ilgio slydimui).</li>
+    <li>10'6'' plati universali lenta kurorto parkui, su dvigubo sluoksnio šoninėmis briaunomis ir 220 lb keliamosios galios reitingu.</li>
+    <li>9'' bangų sporto SUP su susiaurinta uodega ir progresyviu rokeriu, sukurta specialiai bangų sporto mokyklos linijai.</li>
+  </ul>
+
+  <h2>Mūsų inžinieriai</h2>
+  <p>Studijai vadovauja vyresnysis produktų inžinierius su 14 metų patirties pripučiamų produktų dizaine, jam padeda du mechanikos inžinieriai, specializuoti FEA ir CFD srityse. Visi trys turi aukštąjį inžinerijos išsilavinimą iš tarptautiniu mastu pripažintų universitetų, o komanda dirba tiesiogiai su mūsų gamybos cechu, kad kiekvienas dizainas būtų gaminamas konteinerių apimtimi.</p>
+
+  <h2>Bendradarbiaukite su mumis prie savo kitos lentos</h2>
+  <p>Nuo pirmo koncepcijos eskizo iki galutinės įtempių ataskaitos mūsų Lentų inžinerijos studija yra jūsų partneris, kuriantis lentą, kuri ne tik surinkta — bet ir suprojektuota inžineriškai. Modeliavimo valandas investuojame iš anksto, kad kiekviena suvirinimo siūlė, kiekvienas laminato sluoksnis ir kiekviena briaunos kreivė būtų savo vietoje dėl priežasties.</p>
+  <p>Nesvarbu, ar jums reikia nedidelio esamo modelio patobulinimo, ar visiškai naujo dizaino nuo balto lapo — esame pasirengę aptarti jūsų reikalavimus.</p>
+
+cta:
+  title: 'Pradėkite savo lentų dizaino konsultaciją'
+  subtitle: 'Papasakokite apie savo tikslinius irkluotojus ir naudojimo atvejį, o mes pasiūlysime inžinerijos kelią.'
+  actions:
+    - variant: primary
+      text: Susisiekite su mūsų inžinerijos komanda
+      href: /contact#project-brief
+    - text: Atgal į R&D centrą
+      href: /randdcenter
