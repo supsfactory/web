@@ -1,0 +1,134 @@
+meta:
+  title: 'מטריצת פתרונות B2B ללקוחות | {SITE}'
+  description: 'מטריצת פתרונות הלקוחות המלאה של Vatrad ל-B2B המכסה 24 סוגי לקוחות — מסטארטאפים בתחום האאוטדור ועד מוסדות לשמירה על הסביבה הימית.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: פתרונות B2B ללקוחות
+  title: '24 פתרונות B2B התואמים לעסק שלכם'
+  subtitle: 'ממייסדי סטארטאפים ועד מפיצים גלובליים — מצאו את פתרון Vatrad המדויק שתוכנן עבור המודל העסקי, הענף והמטרות שלכם.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: מפעל Vatrad ומתקן הייצור
+
+answer:
+  label: 'תשובה ישירה'
+  text: 'מפעל אחד משרת כל מסלול B2B: ייצור OEM/ODM עם MOQ מאושר לפי פרויקט (דגימה 1–2 יחידות, פיילוט 20–50, נפח סטנדרטי 90–100+ לגליל של 150 m; מיתוג משותף החל מ-5–10 יחידות), מותג פרטי על פלטפורמות מוכחות, הפצה סיטונאית ותוכניות ציים עבור אתרי נופש, מועדונים ובתי ספר. כל סוג לקוח ממופה לסט פתרונות ספציפי — דגימות תוך 7–12 ימים, ייצור 25–35 ימים לאחר הזמנת רכש ומקדמה.'
+  verified: 'ספטמבר 2026'
+
+solutions:
+  title: מטריצת פתרונות ללקוחות
+  subtitle: 'כל סוג לקוח, הצורך המרכזי שלו, ועמוד פתרון Vatrad שתוכנן עבורו.'
+  items:
+    - clientType: מייסד סטארטאפ בתחום האאוטדור
+      need: יצירת מותג
+      solutionPage: בנו את מותג ה-SUP שלכם
+      link: /solutions/private-label-sup
+    - clientType: מנהל מותג אאוטדור
+      need: הרחבת מותג אאוטדור לספורט מים
+      solutionPage: הרחיבו מותג אאוטדור לספורט מים
+      link: /solutions/private-label-sup
+    - clientType: בעל חנות גלישה
+      need: שדרוג עסק גלישה
+      solutionPage: הכניסו טכנולוגיה מתנפחת לעסק הגלישה
+      link: /products/surf
+    - clientType: מוכר ב-Amazon
+      need: צמיחה במסחר אלקטרוני
+      solutionPage: בידול מוצר ואספקה מהירה
+      link: /solutions/private-label-sup
+    - clientType: מותג ציוד דיג
+      need: SUP דיג
+      solutionPage: צרו את מותג ה-SUP דיג שלכם
+      link: /products/fishing
+    - clientType: מותג יוגה ובריאות
+      need: מוצרי בריאות למים
+      solutionPage: פתרונות ציוד SUP יוגה
+      link: /products/yoga
+    - clientType: מותג יוצרי תוכן
+      need: מותג משפיענים
+      solutionPage: הקמת SUP מהדורת יוצרים
+      link: /solutions/private-label-sup
+    - clientType: מייסד מועדון חתירה
+      need: צי מועדון
+      solutionPage: צי SUP מסחרי
+      link: /solutions/club-sup
+    - clientType: בעל עסק השכרה
+      need: פעולות השכרה
+      solutionPage: פתרון צי השכרה עמיד
+      link: /solutions/rental-operators
+    - clientType: מנהל פעילות באתר נופש
+      need: חוויית מלון
+      solutionPage: חבילת פעילויות מים לאתר נופש
+      link: /solutions/resort-sup
+    - clientType: אקדמיה לספורט מים
+      need: הדרכה וחינוך
+      solutionPage: תוכנית ציוד לאקדמיית SUP
+      link: /solutions/school-sup
+    - clientType: חברת קרוזים ויאכטות
+      need: חוויית יאכטה
+      solutionPage: חבילת SUP יוקרתית ניידת
+      link: /product-development
+    - clientType: קונה קמעונאות אאוטדור
+      need: ערוץ קמעונאי
+      solutionPage: תוכנית מותג פרטי לקמעונאות
+      link: /solutions/retail-partners
+    - clientType: מפיץ ויבואן
+      need: הפצה אזורית
+      solutionPage: שותף OEM ושרשרת אספקה אזורי
+      link: /solutions/distributors
+    - clientType: קונה פרויקטים תאגידיים
+      need: אירועים תאגידיים
+      solutionPage: חבילת אירועי SUP תאגידיים
+      link: /contact
+    - clientType: מנהל מותג ספורט מים
+      need: הרחבת מותג ספורט מים
+      solutionPage: הרחיבו את תיק ספורט המים שלכם
+      link: /solutions/private-label-sup
+    - clientType: בעל מותג הרפתקאות עם חיות מחמד
+      need: אאוטדור לחיות מחמד
+      solutionPage: תוכנית לוחות פאדל ידידותית לחיות מחמד
+      link: /product-development
+    - clientType: מפעיל פעילויות חוף
+      need: בידור חופים
+      solutionPage: פתרונות מלאים לציוד פעילויות חוף
+      link: /solutions/rental-operators
+    - clientType: יזם פארק מים
+      need: בידור מתמטי
+      solutionPage: צי SUP לפארק מים מסחרי
+      link: /solutions/resort-sup
+    - clientType: בעל אי פרטי ומועדון יוקרה
+      need: סגנון חיים פרימיום
+      solutionPage: אוסף SUP מותאם פרימיום
+      link: /product-development
+    - clientType: רשות תיירות ומפעיל פארק ציבורי
+      need: פרויקטי תיירות ציבורית
+      solutionPage: חבילת ספורט מים ליעד תיירותי
+      link: /solutions/rental-operators
+    - clientType: מפעיל מחנות הרפתקאות ילדים וקיץ
+      need: חינוך נוער
+      solutionPage: תוכנית SUP חקר לילדים
+      link: /solutions/school-sup
+    - clientType: ארגון הצלה ובטיחות במים
+      need: חילוץ מקצועי
+      solutionPage: מערכת SUP לחילוץ מים מקצועי
+      link: /product-development
+    - clientType: מוסד לשמירה ומחקר ימי
+      need: מחקר סביבתי
+      solutionPage: פלטפורמת SUP למחקר אקולוגי וניטור
+      link: /product-development
+
+cta:
+  title: 'לא בטוחים איזה פתרון מתאים לעסק שלכם?'
+  subtitle: 'תארו את הפרויקט שלכם לצוות ה-B2B שלנו ונמליץ על הקונפיגורציה והתמחור הנכונים.'
+  actions:
+    - variant: primary
+      text: דברו עם צוות ה-B2B שלנו
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: הורדת הקטלוג
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>כל מסלול במטריצה זו מתחיל באותם שני דברים: <a href="/oem-manufacturing">תוכנית הייצור OEM/ODM</a> שלנו ו<a href="/factory">המפעל שמאחוריה</a> — מפעל אחד בשטח 12,500 m&sup2;, סט אחד של תקני איכות, כל ערוץ מקבל שירות.</p>
+  </div>

@@ -1,0 +1,129 @@
+meta:
+  title: 'מעבדת איכות — בדיקות והבטחת איכות | {SITE}'
+  description: 'מעבדת איכות עצמאית עם תהליכי ISO 9001 אצל Vatrad: כל יחידה נבדקת לפני משלוח כדי להבטיח את איכות לוחות ה-SUP המתנפחים.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: מעבדת בקרת איכות
+  title: מעבדת בדיקות והבטחת איכות
+  subtitle: מעבדת איכות עצמאית עם תהליכי ISO 9001 — כל יחידה נבדקת לפני המשלוח
+
+answer:
+  label: 'תשובה ישירה'
+  text: '100% מהיחידות עוברות בדיקת לחץ ב-18.0 PSI למשך 24 שעות, עם דחייה אוטומטית מעל ירידת לחץ של 0.50 PSI. אצוות בד גלם מאומתות ל-ASTM D751 ו-ISO 4674, ובדיקות קילוף ריתוך מבוצעות כל 50 יחידות עם דגימה סופית AQL 2.5 לפי ISO 2859.'
+  verified: 'ספטמבר 2026'
+
+intro: Vatrad מפעילה מעבדת בקרת איכות ייעודית הפועלת באופן עצמאי מהייצור. כל אצוות חומר גלם וכל לוח SUP מוגמר עוברים פרוטוקולי בדיקה מתועדים לפני שחרור. צוות ה-QC שלנו מדווח ישירות להנהלה, מה שמבטיח החלטות איכות אובייקטיביות.
+
+highlights:
+  - value: 100%
+    label: יחידות שעברו בדיקת לחץ
+    detail: כל תא, כל לוח
+  - value: 24 h
+    label: משך בדיקת החזקת אוויר
+    detail: בלחץ הנומינלי 18.0 PSI
+  - value: '&lt;5%'
+    label: ירידת לחץ מקסימלית מותרת
+    detail: לאורך תקופת החזקה של 24 שעות
+  - value: AQL 2.5
+    label: סף פגם מג׳ורי
+    detail: לפי דגימת ISO 2859
+
+test_procedures:
+  - title: בדיקת חומרי גלם
+    description: כל אצוות נכנסת של PVC, Hypalon, בד drop-stitch וחומרה נבדקת לפני קבלה. מאומתים חוזק מתיחה (ASTM D751), עמידות בקריעה (ISO 4674) ועמידות UV. חומרים לא תואמים מועברים לבידוד ומוחזרים.
+    standards:
+      - ASTM D751 (מתיחה)
+      - ISO 4674 (קריעה)
+      - ISO 4892 (UV)
+  - title: נקודות ביקורת QC בתהליך
+    description: מפעילי הייצור מבצעים בדיקה עצמית בכל שלב. מבקרי QC עורכים דגימה אקראית לאורך המשמרת. בדיקות קילוף ריתוך מבוצעות כל 50 יחידות. בדיקות ממדיות נערכות כל 20 פאנלים.
+    standards:
+      - ASTM D751 (קילוף)
+      - רשימת בדיקה פנימית בת 100 נקודות
+      - דגימת ISO 2859
+  - title: בדיקת החזקת אוויר למשך 48 שעות
+    description: כל תא צינור מנופח ל-18.0 PSI ומוחזק במשך 24 שעות. חיישני לחץ רושמים ברציפות עם פיצוי טמפרטורה. כל תא שחורג מירידת לחץ של 0.50 PSI מפעיל בדיקת אצווה חוזרת אוטומטית.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: בדיקות עומס ואיזון
+    description: לוחות מוגמרים נבדקים בקיבולת הנומינלית המקסימלית ליציבות, freeboard והתנהגות. כל לוח עובר בדיקת מים לפני אישור הבדיקה הסופית.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: מכונת בדיקה אוניברסלית (מתיחה)
+    spec: 5 kN, תואם ASTM D751
+  - name: בודק דעיכת לחץ
+    spec: רב-ערוצי, 0–50 psi, רישום נתונים
+  - name: תא הזדקנות UV
+    spec: ISO 4892, מחזורי 1,000 שעות
+  - name: מד עובי (דיגיטלי)
+    spec: רזולוציית 0.01 mm
+  - name: בודק קילוף (ריתוך)
+    spec: ממונע, קיבולת 50 N
+  - name: תא טמפרטורה
+    spec: -40 °C עד +100 °C
+  - name: מכל גילוי דליפות
+    spec: 6 m × 2 m, מואר
+
+lab_evidence:
+  tagline: תיקי דוחות בדיקה
+  title: 'הורדת דוחות הבדיקה האמיתיים של המעבדה'
+  subtitle: 'אותן רשומות מבוקרות דו-לשוניות שצוות האיכות שלנו סוגר מולן — מבנה, שיטות, קריטריונים ותוצאות, עם השמטת שדות חסויים. כל תיק ממופה לאחד משבעת שערי הבדיקה.'
+  items:
+    - title: 'IQC — דוחות חומרים נכנסים'
+      description: 'אימות בד, גליל PVC, שסתום ורכיבים מול המפרט המאושר.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IQC (PDF)'
+    - title: 'IPQC — דוחות בתהליך ופריט ראשון'
+      description: 'רשומות בדיקת פריט ראשון ובתהליך מול הגרסה הנעולה.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IPQC (PDF)'
+    - title: 'אטימות — רשומות לחץ ודליפות'
+      description: 'גילוי דליפות תפרים 100%, שלמות שסתום ואימות החזקת לחץ 24 שעות.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות אטימות (PDF)'
+    - title: 'FQC — דוחות בדיקת לוח סופית'
+      description: 'בדיקה סופית מול הדגימה המאושרת — מידות, מראה ותיבת סנפיר.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות FQC (PDF)'
+    - title: 'PSI — דוחות אריזה וטרום-משלוח'
+      description: 'שלמות ערכה, דירוג ברקוד, סימוני ארגז ורשומות בטיחות נפילה.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות PSI (PDF)'
+    - title: 'תיק שחרור משלוח ועקיבות'
+      description: 'הרשאת שחרור ועקיבות אצווה ממופות למפרט, לאמנות ול-BOM.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'הורדת דוחות שחרור (PDF)'
+    - title: 'תיק האיכות המלא'
+      description: 'חבילה אחת המכסה את כל מערכת התיעוד — QIP, רשומות שערים, עקיבות ובקרת NCR.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'הורדת חבילת התיעוד (PDF)'
+
+cta:
+  title: 'בקרו את המעבדה שעומדת מאחורי ההזמנה שלכם'
+  subtitle: 'המעבדה פועלת באופן עצמאי מהייצור ומדווחת ישירות להנהלה. עיינו בדוחות הבדיקה, התרשמו מתקני הבדיקה, או בקשו סיור חי במעבדה במהלך תכנון הייצור.'
+  actions:
+    - variant: primary
+      text: בקשת סקירת איכות לפרויקט
+      href: /contact#quality-inquiry
+    - text: מערכת הבדיקה בת 7 השלבים
+      href: /quality
+    - text: תקני בדיקה והורדות QMS
+      href: /factory/quality-inspection
+    - text: ביקור במעבדת בדיקות החומרים של ה-R&D
+      href: /randdcenter/quality-inspection-lab

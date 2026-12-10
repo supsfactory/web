@@ -1,0 +1,14 @@
+meta:
+  title: 'חדשות — עדכוני יצרן SUP וימייה | {SITE}'
+  description: 'החדשות האחרונות מ-Vatrad: עדכוני מפעל, דגמי SUP מתנפחים חדשים, הסמכות והכרזות מענף הימייה.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: חדשות
+  subtitle: החדשות האחרונות מ-Vatrad — השקות מוצרים, עדכוני חברה, מדריכים וסיפורים מהמים
+news_list:
+  limit: 100

@@ -1,0 +1,145 @@
+meta:
+  title: 'מעבדת איכות ובדיקות — בדיקות SUP תואמות ISO'
+  description: 'אימות איכות עצמאי ללוחות SUP ניפחים: בדיקות מתיחה, מחזורי אטימות אוויר, בדיקות קילוף תפרים והסמכת חומרים.'
+  back_text: 'חזרה למרכז המו״פ'
+  home_label: 'דף הבית'
+
+hero:
+  tagline: 'מעבדה 06'
+  title: 'מעבדת איכות ובדיקות'
+  subtitle: 'אימות עצמאי — כל בדיקה עוברת לפני האספקה'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'בדיקות UV במעבדת הבדיקות והאיכות של Vatrad'
+
+answer:
+  label: 'תשובה ישירה'
+  text: 'כל לוח נבדק מול מפרטים מפורסמים לפני השילוח: בדיקת החזקת ניפוח ל-100% מהלוחות ב-18.0 PSI למשך 24 שעות (דחייה אוטומטית מעל ירידת לחץ של 0.50 PSI), בדיקות מתיחה וקילוף תפרים לפי ISO 1421, ורשימת בדיקה של 100 נקודות להרכבה. המעבדה מדווחת למנהל הכללי, לא לייצור, ויכולה לעצור כל משלוח.'
+  verified: 'ספטמבר 2026'
+
+intro: 'כל לוח שיוצא מהסדנה שלנו נושא עמו את האישור שעבר סט מוגדר של בדיקות איכות ובדיקות חומרים. מעבדת האיכות והבדיקות שלנו היא יחידה עצמאית בארגון — היא מדווחת ישירות למנהל הכללי, לא לייצור — וכך מובטח ששום לחץ מסחרי לא יוכל לפגוע בשער הבדיקה. אם אצוות חומר או לוח גמור אינם עומדים במפרט המפורסם, למעבדה יש את הסמכות לעצור את המשלוח עד שחוסר ההתאמה נפתר.'
+
+content_html: |
+  <h2>תנו אמון, אך אמתו</h2>
+  <p>המעבדה פועלת תחת מערכת ניהול איכות מיושרת עם עקרונות ISO 9001, ושיטות הבדיקה שלנו מבוססות על תקני ISO, ASTM ו-EN בכל מקום שבו הם חלים. אנו מנהלים רשומות מפורטות של כל בדיקה שבוצעה, ויוצרים שרשרת עקיבות מלאה מקבלת חומר הגלם ועד מסירת הלוח הסופי.</p>
+
+  <h2>ציוד בדיקות ויכולות</h2>
+  <table>
+    <thead><tr><th>ציוד</th><th>בדיקות המבוצעות</th><th>תקן / שיטה</th></tr></thead>
+    <tbody>
+      <tr><td>מכונת בדיקות אוניברסלית (50 kN)</td><td>חוזק מתיחה (בד), התנגדות קילוף (תפרים), התפשטות קריעה</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>מתקן בדיקת אטימות אוויר (מתוכנת)</td><td>סיבולת ניפוח/רוקן של 1000 מחזורים, בדיקת החזקת לחץ של 30 דקות</td><td>פנימי (לפי שיטת ISO 6185)</td></tr>
+      <tr><td>מתקן קילוף תפרים (קילוף ממונע של 180°)</td><td>חוזק קילוף של תפרים מרותכים ומודבקים ב-100 mm/דקה</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>בודק עמוד הידרוסטטי</td><td>עמידות בד לחדירת מים (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>מד עובי דיגיטלי ומיקרומטר</td><td>עובי בד, עובי ריתוך, עובי נייר דבק</td><td>ISO 2286-3</td></tr>
+      <tr><td>תא סביבתי</td><td>התניה תרמית (-40 °C עד +80 °C) לבדיקות סדיקה בקור והזדקנות בחום</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>ספקטרופוטומטר צבע</td><td>מדידת צבע Delta-E לאחר חשיפה ל-UV</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>שערי הבדיקה — מהחומר ועד האספקה</h2>
+  <p>כל לוח עוקב אחר תוכנית איכות מוגדרת עם נקודות בדיקה חובה. אף לוח לא יכול לדלג על שער; כל שער חייב להיות מאושר על ידי מפקח איכות לפני ששלב הייצור הבא מתחיל.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">שער 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">בדיקת חומרים נכנסים</p>
+            <p class="text-xs text-gray-500 mt-1">אצוות בד, ליבת drop stitch, אצוות דבק, חומרה — הכול נבדק מול מפרט הקליטה לפני השחרור לייצור.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">שער 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">בדיקת ריתוך בתהליך</p>
+            <p class="text-xs text-gray-500 mt-1">דגימת ריתוך ראשונה נבדקת (קילוף + חזותי) בתחילת כל משמרת ייצור.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">שער 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">בדיקת אוויר לתא</p>
+            <p class="text-xs text-gray-500 mt-1">הלוח מלחץ ל-18.0 PSI (12–15 PSI עבודה), מוחזק 24 שעות. ירידת לחץ מעל 0.50 PSI — דחייה אוטומטית. הנתונים נרשמים לפי מספר סידורי.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">שער 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">בדיקה טרום-אספקה</p>
+            <p class="text-xs text-gray-500 mt-1">הלוח המלא נבדק: כל הרכיבים מהודקים במומנט, הדבקת משטח סיפון, יישור גרפיקה, ללא פגמים אסתטיים. רשימת בדיקה של 100 נקודות.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">שער 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">הסמכה סופית</p>
+            <p class="text-xs text-gray-500 mt-1">דוחות הבדיקות מאוגדים, רשומות הבדיקה נסקרות, מונפקת תעודת התאמה.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>בדיקות סטנדרטיות בכל אצווה</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18.0 PSI בבדיקת אוויר לתא, מוחזק 24 שעות</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5%</span>
+      <span class="text-xs text-gray-500">ירידת לחץ מפעילה דחייה אוטומטית</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100%</span>
+      <span class="text-xs text-gray-500">התאים נבדקים באוויר לפני ההרכבה</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">מערכת ניהול איכות</span>
+    </div>
+  </div>
+
+  <h2>צוות האיכות שלנו</h2>
+  <p>המעבדה מאוישת במנהל איכות (10 שנים באבטחת איכות ימית, מהנדס איכות מוסמך ASQ), שני מפקחי איכות (לכל אחד הסמכת NDT Level 2 בבדיקה חזותית) וטכנאי חומרים האחראי על כל הבדיקות הפיזיות. הצוות עובר בדיקות מיומנות שנתיות באמצעות ספק עצמאי של צד שלישי כדי להבטיח שתוצאות הבדיקות שלנו יישארו מדויקות וניתנות לשחזור.</p>
+
+  <h2>בדיקות עצמאיות ללקוחות</h2>
+  <p>מעבדת האיכות והבדיקות שלנו זמינה לשירותי בדיקה עצמאיים. אם אתם צריכים לאמת מפרט בד, לתקף מערכת דבק חדשה או להשיג דוח בדיקה של צד שלישי להסמכת רכש, אנו יכולים לבצע את הבדיקות לפי התקן החל ולהנפיק דוח בדיקה מוסמך.</p>
+  <p>דוגמאות לעבודות בדיקה אחרונות של צד שלישי:</p>
+  <ul>
+    <li>השוואת חוזק קילוף של חמישה מוצרי נייר דבק מתחרים עבור תוכנית רכש אירופית.</li>
+    <li>מחקר הזדקנות מואץ (UV + מחזוריות תרמית) לנוסחת PVC חדשה בפיגמנט כתום, עם מדידות ביניים סדירות במרווחי 500 שעות.</li>
+    <li>תיקוף אטימות אוויר של 50 הרכבות שסתום לאב-טיפוס עבור עיצוב לוח חדש בלחץ גבוה.</li>
+  </ul>
+
+  <h2>המחויבות שלנו כלפיכם</h2>
+  <p>כאשר אתם מקבלים לוח של {SITE.name}, אתם מקבלים גם את תיק האיכות שלו — רשומה מאוגדת של תוצאות הבדיקות החלות על הלוח הספציפי שלכם. תעודת אצוות בד, בדיקות קילוף ריתוך, יומני בדיקת אוויר לתא ורשימת בדיקה טרום-אספקה. כל מספר ניתן לאיתור. כל מפקח מזוהה. זו לא סתם ניירת — זו ההבטחה שלנו שמה שסיפקנו הוא מה שפרסמנו.</p>
+  <p>אם אי פעם תהיה לכם חשש לאיכות, אתם יכולים לפנות ישירות למעבדה — פרטי הקשר מודפסים על תעודת ההתאמה שלכם. אנו מתייחסים ברצינות לכל פנייה ומתחייבים לחקירה רשמית בתוך 48 שעות.</p>
+
+  <h2>מה קורה אם לוח נכשל בבדיקה?</h2>
+  <p>לוח כושל לעולם לא נעלם בשקט. המעבדה עוקבת אחר תהליך קבוע לטיפול באי-התאמות כך שהבעיה מוכלת, מתוקנת ומנועה מלחזור:</p>
+  <ul>
+    <li><strong>בידוד</strong> — הלוח מתויג, מוסר מהקו ונרשם בפנקס אי-ההתאמות עם שם המפקח והקריטריונים שנכשלו.</li>
+    <li><strong>תיקון או גריטה</strong> — פגמים הניתנים לתיקון (למשל שסתום, ריתוך דופן או פינת משטח סיפון) מתוקנים על ידי מפעיל מוסמך והאזור המתוקן נבדק מחדש לאותו תקן. לוחות שאינם יכולים לעמוד במפרט נגרסים, לא מורדים בדרגה.</li>
+    <li><strong>בדיקה חוזרת</strong> — כל לוח מתוקן עובר שוב את מלוא השער שהושפע לפני שהוא יכול לחזור לקו האריזה.</li>
+    <li><strong>שחרור</strong> — רק לוחות שכל שעריהם מאושרים עוזבים את המפעל. שיעור הדחייה, הגורם השורשי והפעולה המתקנת מסוכמים בדוח האיכות של האצווה שלכם.</li>
+  </ul>
+
+  <h2>תיעוד האיכות שאתם מקבלים</h2>
+  <p>כל אצווה נשלחת עם חבילת מסמכים שצוות בקרת האיכות שלכם יכול לבדוק מולה: תעודת האצווה (מספרי לוט של בד, דבק וחומרה), רשומות בדיקות קילוף ריתוך, יומני בדיקת אוויר לתא לפי מספר סידורי, רשימת הבדיקה החתומה של 100 הנקודות טרום-האספקה, רשימת אריזה ורשומה מצולמת של הלוחות שלכם לפני הטעינה.</p>
+
+cta:
+  title: 'בקשו רשימת בדיקה לדוגמה'
+  subtitle: 'ראו את שערי הבדיקה, שיטות הבדיקה והמסמכים המדויקים שאצווה שלכם תיבדק מולם — שלחו את סוג הלוח ואת הכמות.'
+  actions:
+    - variant: primary
+      text: בקשו את רשימת הבדיקה
+      href: /contact#quality-inquiry
+    - text: מערכת הבדיקות בת 7 השלבים
+      href: /quality
+    - text: מעבדת האיכות של המפעל והורדות דוחות בדיקה
+      href: /factory/quality-lab
+    - text: תקן בקרה על מוצרים לא תואמים
+      href: /factory/non-conforming-control

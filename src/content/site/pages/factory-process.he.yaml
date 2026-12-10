@@ -1,0 +1,109 @@
+meta:
+  title: 'תהליך הייצור — מחומר גלם ועד SUP'
+  description: 'מחומר גלם ועד SUP מוכן לים: כל שלב בתהליך הייצור של Vatrad תחת שליטתנו, מהחיתוך והריתוך ועד הבדיקות.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: תהליך
+  title: תהליך הייצור
+  subtitle: מחומר גלם ועד SUP מוכן לים — כל שלב תחת שליטתנו
+  back_label: חזרה למפעל
+  back_link: /factory
+
+answer:
+  label: 'תשובה ישירה'
+  text: 'הלוחות עוברים חמישה שלבים מבוקרים: בדיקת חומרים (1–2 ימים), חיתוך אוטומטי CNC (פחת מתחת ל-5%, 2–4 שעות לערכה), איטום חום של צינורות עם תפרים מחוזקי RF (1–2 ימים ללוח), הדבקת ליבת drop-stitch והרכבה סופית עם בדיקות החזקת אוויר ועומס של 100% לפני האריזה.'
+  verified: 'ספטמבר 2026'
+
+intro: בשונה ממותגים המאצילים את הייצור למפעלי צד שלישי, Vatrad היא הבעלים והמפעילה של שרשרת הייצור המלאה שלה. אינטגרציה אנכית זו מאפשרת לנו לשמור על בקרת איכות קפדנית בכל שלב, להגיב מהר לדרישות מותאמות ולספק איכות מוצר עקבית אצווה אחר אצווה. כך נבנה לוח SUP במתקן שלנו.
+
+steps:
+  - step: '01'
+    title: קליטת חומרים ובדיקתם
+    description: כל אצוות בד PVC נכנסת, מזוג פיברגלס, שרף וחומרה נבדקת מול המפרט. דגימות בד נבדקות לחוזק מתיחה, אחידות עובי ועמידות UV לפני שחרור לייצור. חומרים לא תואמים מבודדים ומוחזרים.
+    duration: 1–2 ימים
+  - step: '02'
+    title: חיתוך PVC אוטומטי
+    description: <p>הבדים המאושרים נפרשים על מכונת החיתוך האוטומטית CNC ונחתכים בדיוק תת-מילימטרי. קינון ממוחשב מסדר את הפאנלים לצמצום הפחת — בדרך כלל מתחת ל-5%. הפאנלים החתוכים מתויגים לפי דגם SUP ותא, ואז נאגדים להעברה לבית המלאכה לריתוך.</p>
+    duration: 2–4 שעות לערכת לוח
+  - step: '03'
+    title: איטום וריתוך צינורות בחום
+    description: הפאנלים מעוגנים ומודבקים באמצעות מכונות איטום חום עם ריתוך באוויר חם בטמפרטורות מבוקרות של 200–300 °C. התפרים הראשיים מחוזקים בריתוך RF דיאלקטרי לחיבורים אטומים וחזקים. התאים המושלמים מנופחים ל-18.0 PSI לבדיקת אטימות ראשונית לפני החזקת הניפוח בת 24 השעות.
+    duration: 1–2 ימים ללוח SUP
+  - step: '04'
+    title: הדבקת ליבת drop-stitch
+    description: ליבות ה-drop-stitch של לוחות SUP מודבקות לשכבות PVC חיצוניות בלמינציה בחום. אלפי חוטי פוליאסטר פנימיים מחברים את השכבות העליונה והתחתונה ויוצרים מבנה קשיח בלחץ 12-15 PSI. רצועות הדופן מודבקות בהיתוך תלת-שכבתי לחוזק שוליים.
+    duration: 1–2 ימים ללוח
+  - step: '05'
+    title: הדפסה ועיטור SUP
+    description: גרפיקת סיפון לוחות SUP מיושמת בהדפסה דיגיטלית לעיצובים בצבע מלא באיכות צילום, ובדפוס משי ללוגואים עמידים ודוגמאות חוזרות. ההדפסים מקובעים ונאטמים לעמידות ב-UV ובשחיקה.
+    duration: 1–2 ימים
+  - step: '06'
+    title: הרכבה סופית והתקנה
+    description: שסתומים, טבעות D, ידיות, תיבות סנפיר ומשטחי סיפון מותקנים על קו ההרכבה. כל לוח עוקב אחר רשימת בדיקה בת 100 נקודות עם אישור חובה בכל שלב.
+    duration: 1–2 ימים
+  - step: '07'
+    title: בדיקות איכות וביקורת
+    description: 'כל לוח שהושלם עובר שער איכות חובה: בדיקת החזקת אוויר לתאים, בדיקת תפקוד חומרה, אימות מומנט מהדקים ובדיקה קוסמטית. בילדים מותאמים ואבות-טיפוס מקבלים גם הפלגות מבחן במים הכוללות יציבות ותפעול.'
+    duration: 1–2 ימים
+  - step: '08'
+    title: אריזה ומשלוח
+    description: הלוחות מרוקנים מאוויר, מקופלים לפי נוהל, נארזים בשקי בד עמידים או בארגזים קמעונאיים ונטענים למשלוח. כל חבילה מתויגת בדגם, מספר סידורי ויעד. אנו מתאמים עם משלחים בינלאומיים משלוחי מכולות FCL ו-LCL לכל העולם.
+    duration: יום אחד
+
+evidence_gates:
+  tagline: ראיות בדיקה
+  title: 'כל שלב משאיר רשומה — תמונות ודוחות'
+  subtitle: 'להלן תמונות הבדיקה ותיקי דוחות הבדיקה בפועל משבעת שערי האיכות המבוקרים שלנו. כל PDF הוא רשומה דו-לשונית אמיתית שאפשר להוריד ולבקר — אותן רשומות שגובות כל אצווה בארכיון העקיבות של מערכת ה-ERP בן 10 השנים. ראו את הזרימה המלאה בת 7 השלבים ב-/quality.'
+  items:
+    - title: 'PPM — תכנון איכות פרויקט'
+      description: 'פגישת הטרום-ייצור נועלת היקף, דגימת זהב ותוכנית בדיקת איכות לפני שהקו מתחיל. פריטים שלא נפתרו חוסמים שחרור לייצור.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'הורדת QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: פגישת טרום-ייצור הסוקרת את דגימת הזהב ותוכנית בדיקת האיכות עבור הזמנת SUP OEM
+    - title: 'IQC — בדיקת חומרים נכנסים'
+      description: 'כל אצוות PVC, בד וחומרה נכנסת נבדקת מול המפרט המאושר. אצוות לא תואמות מבודדות ונדחות לפני שחרור לקו.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: בדיקת חומרים נכנסים של בד PVC ורכיבי SUP במפעל
+    - title: 'IPQC / FAI — בקרה בתהליך'
+      description: 'הפריט הראשון מאומת מול קווי הבסיס הנעולים וכל משמרת מקיימת בדיקות סיור בקו. אישור FAI נועל גרסה לאמנות, מידות ו-BOM.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IPQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: בדיקה בתהליך ובדיקת פריט ראשון במהלך ייצור SUP
+    - title: 'בדיקת ניפוח ואטימות'
+      description: '100% מהלוחות שהושלמו — לא דגימה — עוברים החזקת לחץ של 24 שעות ב-18.0 PSI עם דחייה אוטומטית מעל ירידה של 0.50 PSI. רשומה אחת לכל תא.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות אטימות (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: בדיקת ניפוח ואטימות אוויר של תא SUP מתנפח
+    - title: 'FQC — בדיקת מוצר סופי'
+      description: 'לוחות גמורים נמדדים מול סובלנויות שרטוט ומדורגים קוסמטית תחת מנורות אור יום D65 מול דגימת הזהב המאושרת.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות FQC (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: בדיקת מוצר סופי של לוחות SUP גמורים לפני האריזה
+    - title: 'PSI — בדיקת אריזה וטרום-משלוח'
+      description: 'הערכה הארוזה נבדקת 100% מול ה-BOM שאושר על ידי הלקוח — סריקת ברקוד (דרגה ≥ B), סימוני ארגז ובדיקת נפילה ISTA-1A לפני העמסה.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות PSI (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: בדיקת טרום-משלוח המשווה את ערכת ה-SUP הארוזה מול ה-BOM
+    - title: 'שחרור משלוח ועקיבות'
+      description: 'האיכות מאשררת את האצווה רק כאשר כל ששת השערים הקודמים סגורים. המספרים הסידוריים ממופים לאצווה והתיק נמסר יחד עם המשלוח.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'הורדת דוחות שחרור (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: אישור שחרור משלוח ומסירת רשומת עקיבות אצווה
+cta:
+  title: ראו את הציוד והמכונות שלנו
+  desc: חקרו את הציוד ברמה תעשייתית שמאחורי כל לוח SUP של Vatrad.
+  label: צפו בציוד ←
+  link: /factory/equipment

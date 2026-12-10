@@ -1,0 +1,514 @@
+meta:
+  title: 'בקרת איכות SUP מותאם: בדיקה בת 7 שלבים | iSupfactory'
+  description: 'כיצד כל הזמנת SUP מותאמת נשלטת: 7 שערי בדיקה מתכנון טרום-ייצור ועד שחרור משלוח, עם דוחות דו-לשוניים להורדה.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: בקרת איכות לפרויקטים מותאמים
+  title: 'בקרת איכות לפרויקטים של SUP מתנפח מותאם'
+  subtitle: 'האיכות נבדקת מול הדגימה המאושרת, המפרט הטכני, האמנות, רשימת החומרים ודרישות האריזה של כל פרויקט — לא מול טענה כללית. מחומרים נכנסים ועד שחרור משלוח, תהליך הבדיקה שלנו מובנה כדי לאמת התאמת מוצר בשלבי ייצור מוגדרים. בחסות QINGDAO VATRAD GROUP, מפעל ה-SUP המתנפח בשטח 12,500 m² שמאחורי Vatrad.'
+stats:
+  - value: 100%
+    label: יחידות שנבדקו בלחץ
+  - value: '7'
+    label: שערי בדיקה מבוקרים
+  - value: 18.0 PSI
+    label: החזקת לחץ של 24 שעות
+  - value: ISO 9001
+    label: איכות מוסמכת
+quality_basis:
+  tagline: בסיס האיכות
+  title: 'מה מגדיר קבלת מוצר'
+  subtitle: 'קריטריוני הקבלה הסופיים נקבעים לפני שחרור לייצור. מסמכי פרויקט מבוקרים אלה מגדירים מה ייוצר, כיצד פרטי מפתח מאומתים ומה חייב להיבדק לפני המשלוח — מאושרים עם הקונה ומוקפאים בתוכנית בדיקת האיכות (QIP). כל בקשת שינוי עוברת דרך בקרת שינויים מתועדת, לעולם לא בשקט דרך הקו.'
+  items:
+    - title: 'דגימה מאושרת'
+      description: 'לוח הייחוס הפיזי שאושר על ידי הקונה. כל לוח גמור נבדק מולו — מידות, פרופיל, קשיחות וגימור.'
+      icon: tabler:medal
+    - title: 'מפרט טכני'
+      description: 'חומרים, מבנה ושרטוטים ממדיים נעולים למספר גרסה. ה-FAI מאמת את הפריט הראשון מול גרסה מדויקת זו.'
+      icon: tabler:file-check
+    - title: 'אמנות מאושרת'
+      description: 'אמנות, צבעי הדפסה ומיקום מאושרים ונעולים לגרסה לפני החיתוך, כך שכל סיפון נשלח במראה שהמותג אישר.'
+      icon: tabler:palette
+    - title: 'BOM מאושר על ידי הלקוח'
+      description: 'רשימת חומרים — לוח, משוט, משאבה, leash, תיק, מדריך — מאושרת על ידי הקונה. ה-PSI בודק 100% שלמות ערכה מול BOM זה.'
+      icon: tabler:list-checks
+    - title: 'דרישות אריזה ותיוג'
+      description: 'מבנה ארגז, סימונים, ברקודים, תוכן תוויות וסימוני משלוח נקבעים בכתב. קריאות ברקוד ודיוק סימון מאומתים ב-PSI.'
+      icon: tabler:package
+tests:
+  - title: בדיקת לחץ
+    description: תאים מתנפחים נחשפים ללחצים העולים על גבולות ההפעלה המומלצים שלהם לפרקי זמן ממושכים. בדיקה זו מאמתת את האטימות ואת שלמות המבנה של החומר והתפרים, ומבטיחה שהמוצר יעמוד בשימוש המיועד ובניפוח יתר אפשרי מבלי להיכשל או לדלוף.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: תא SUP מתנפח תחת בדיקת לחץ לאימות אטימות
+  - title: בדיקת התנגשות
+    description: מוצרים נחשפים להתנגשויות מבוקרות ממשקלים וזוויות שונים. בדיקה זו מעריכה את עמידות החומר לניקוב, קריעה ונזק מהתנגשות במכשולים במים, ומדגימה עמידות ואורך חיים.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: מתקן בדיקת התנגשות המעריך עמידות חומר סירה מתנפחת לניקוב
+  - title: בדיקת עמידות ב-UV
+    description: דגימות חומר נחשפות לקרינת UV מואצת כדי לאמת שאינן מצהיבות, נסדקות או מאבדות חוזק לאורך זמן. כל אצוות PVC נבדקת מפני פגיעה סולארית לפני השימוש בה בייצור.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: דגימות חומר PVC תחת קרינת UV מואצת בבדיקת עמידות
+  - title: בדיקת עמידות בשחיקה
+    description: דגימות חומר נשפשפות מול משטחים שוחקים מספר מחזורים מוגדר תחת לחץ מבוקר. בדיקה זו מודדת את יכולת החומר לעמוד בשחיקה משימוש חוזר, מגע בחול, סלעים או משטחים אחרים, ומבטיחה עמידות לטווח ארוך.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: מכונת בדיקת שחיקה השופשפת דגימת בד PVC למדידת עמידות בשחיקה
+  - title: בדיקת ביצועים בטמפרטורה נמוכה
+    description: מוצרים נבדקים בסביבות קרות כדי להעריך תפקוד ועמידות בתנאי טמפרטורה שונים, למניעת נוקשות או סדקים במים קרים יותר. חיוני לסירות המיועדות לשימוש בחורף או בקווי רוחב גבוהים.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: מוצר מתנפח בתוך חדר קור לבדיקת ביצועים בטמפרטורה נמוכה
+  - title: בדיקת ציפה וכושר נשיאה
+    description: מוצרים נבדקים עם משקלים שונים כדי לקבוע את כושר הנשיאה המרבי שלהם ולהבטיח שיתמכו בבטחה במשתמשים ובציוד. כושר הנשיאה המדורג של כל דגם מאומת לפני שחרור.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: בדיקת ציפה וכושר נשיאה עם משקולות על כלי שיט מתנפח
+  - title: בדיקת יכולת תמרון
+    description: מוצרים נבדקים לתגובתם לקלט חתירה או מנוע, תוך הערכת רדיוס הפנייה וקלות התפעול. הפלגות מבחן במים מאמתות שהתפעול בעולם האמיתי תואם למפרט העיצוב.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: בדיקת יכולת תמרון במים של גופי SUP מתנפח וסירות
+  - title: בדיקת אטימות למים
+    description: מוצרים מורכבים במלואם נטבלים או נחשפים לתרסיס מים כדי לבדוק דליפות דרך תפרים, שסתומים או חומרים. כל סירה עוברת בדיקת אטימות חובה לפני המשלוח.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: בדיקת טבילה לאטימות הבודקת תפרים ושסתומים לדליפות
+qc_flow:
+  tagline: זרימת הבדיקה בת 7 השלבים
+  title: 'שבעה שערי איכות מבוקרים, מקצה לקצה'
+  subtitle: 'כל שער להלן מוגדר בתוכנית בדיקת האיכות של הפרויקט עם אובייקט הבדיקה, השיטה, קריטריוני הקבלה ופלט הרשומה שלו. תיקי הדוחות הדו-לשוניים הם רשומות מבוקרות אמיתיות — פתחו כל אחד מהם כדי לראות את המבנה בפועל.'
+  obj_label: אובייקט בדיקה
+  method_label: שיטת בדיקה
+  criteria_label: קריטריוני קבלה
+  record_label: פלט רשומה
+  stages:
+    - stage: שלב 01
+      title: 'תכנון איכות פרויקט (PPM)'
+      summary: 'פגישת טרום-הייצור נועלת היקף, קווי בסיס ותוכנית בדיקה לפני שהקו מתחיל.'
+      checks:
+        - 'שם מוצר, קוד פנימי, SKU של הלקוח, מספר הזמנה והגדרת אצווה נרשמים.'
+        - 'סוג לוח, ליבת drop-stitch, חומרים, רצועות דופן, EVA, שסתומים ומערכת סנפיר מוגדרים.'
+        - 'שם קובץ האמנות, גרסה, צבעים, מיקום הלוגו ואזור ההדפסה נעולים ומאושרים.'
+        - 'BOM — כל פריט לערכה עם כמות, צבע, מספר חלק וכללי החלפה — מאושר על ידי הלקוח.'
+        - 'אריזה, תיוג, ברקודים, שפת המדריכים והסדרי בדיקת צד שלישי נקבעים בכתב.'
+      object: 'היקף הפרויקט מול דרישות הלקוח — חומרים, מידות, אמנות, אריזה, שוק יעד ותקנים חלים.'
+      method: 'פגישת טרום-ייצור עם מכירות, הנדסה ובקרת איכות; אישור דגימת זהב; הנפקת תוכנית בדיקת איכות (QIP) להזמנה.'
+      criteria: 'כל חמשת קווי הבסיס מאושרים ומוקפאים לפני תחילת הייצור הסדרתי. פריטים שלא נפתרו חוסמים שחרור לייצור.'
+      record: 'QIP + פרוטוקולי PPM, רשומות דגימה מאושרת.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: פגישת טרום-ייצור הסוקרת את דגימת הזהב ותוכנית בדיקת האיכות עבור הזמנת SUP OEM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'הורדת QIP (PDF)'
+    - stage: שלב 02
+      title: 'בדיקת חומרים נכנסים (IQC)'
+      summary: 'חומרי גלם מאומתים מול מפרט הספק המאושר לפני שהם נכנסים לייצור.'
+      checks:
+        - 'בד drop-stitch, גלילי PVC, חומר דופן ומשטחי EVA נבדקים מול הדגימה המאושרת — צבע, עובי, משקל ופגמי פני שטח.'
+        - 'שסתומים, תיבות סנפיר, טבעות D, ידיות וחומרה נבדקים לסוג, מידה, גימור, חלודה ותפקוד תקין.'
+        - 'משאבות, משוטים, leash, תיקים וערכות תיקון מאומתים לדגם, צבע וקונפיגורציית פרויקט.'
+        - 'תעודות ספק (COA), הצהרות חומרים ומסמכי עמידה ב-REACH/RoHS נסקרים לפי אצווה.'
+        - 'אצוות לא תואמות מוכנסות לבידוד ומוחזרות לפני שחומר כלשהו מגיע לקו.'
+      object: 'בד drop-stitch, גלילי PVC, שסתומים, סנפירים, אביזרים וחומרי אריזה מול המפרט המאושר ותעודות הבדיקה של הספק.'
+      method: 'בדיקות חזותיות, ממדיות ומשקל; דגימת אצווה לפי AQL; סקירת תעודות חומר; אכיפת רשימת ספקים מאושרת.'
+      criteria: 'עומד במפרט המאושר ובתעודות. אצוות לא תואמות מבודדות ונדחות לפני שחרור לקו.'
+      record: 'דוחות בדיקת IQC עם הפניות אצווה והחלטות טיפול.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: בדיקת חומרים נכנסים של בד PVC ורכיבי SUP במפעל
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IQC (PDF)'
+    - stage: שלב 03
+      title: 'בקרה בתהליך ופריט ראשון (IPQC / FAI)'
+      summary: 'שיטות המבנה ונקודות הבדיקה נבחרות בהתאם לפלטפורמת הלוח המאושרת ולקונפיגורציית הפרויקט. הפריט הראשון נבדק מול קווי הבסיס הנעולים; כל משמרת מקיימת בדיקות סיור בקו.'
+      checks:
+        - 'הפריט הראשון מאומת מול דגימה מאושרת, שרטוט טכני, BOM, קבצי אמנות ואריזה לפני תחילת הייצור הסדרתי.'
+        - 'מידות הלוח, קו המתאר והסימטריה נמדדים; כיוון הדיו והלוגו, מיקום, צבעים וגרסה מאושרים.'
+        - 'רציפות תפרים ודפנות נבדקת לפערים, היפרדות שכבות, קמטים, זיהום או חוסר יישור בקו.'
+        - 'התקנת שסתום, טבעת D, ידית ותיבת סנפיר נבדקת למיקום, כמות והתאמה מול ה-BOM שאושר על ידי הלקוח.'
+        - 'אישור ה-FAI נועל גרסה לאמנות, מידות ו-BOM; סטיות מנותבות לזרימת החלטת התיקון — לעולם לא תיקון על הקו.'
+      object: 'הפריט הראשון והרכבות בתהליך — תפרים, דפנות, תיבת סנפיר, בסיס שסתום, מיקום אמנות, מומנט חומרה.'
+      method: 'בדיקת פריט ראשון על היחידה הראשונה; בדיקות סיור לפי משמרת; חוזק ריתוך ויישור תפרים מאומתים בקו.'
+      criteria: 'אישור ה-FAI נועל גרסה לאמנות, מידות ו-BOM. סטיות מנותבות לזרימת החלטת התיקון — לעולם לא תיקון על הקו.'
+      record: 'רשומת FAI, יומני סיור משמרת, הערות תיקון וטיפול.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: בדיקה בתהליך ובדיקת פריט ראשון במהלך ייצור SUP
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IPQC (PDF)'
+    - stage: שלב 04
+      title: 'בדיקת ניפוח ואטימות אוויר'
+      summary: 'כל לוח שהושלם עובר ניפוח ואימות אטימות אוויר לפני אריזה — 100% מהיחידות, לא דגימה.'
+      checks:
+        - 'פני הלוח, הדפנות ואזור השסתום נבדקים לנקבים, סדקים, קפלים חריגים או היפרדות שכבות לפני הניפוח.'
+        - 'התאים מנופחים עם מד לחץ דיגיטלי מכויל ללחץ הבדיקה של הפרויקט והקריאה הראשונית נעולה.'
+        - 'ליבת השסתום, בסיס השסתום ותפרי הדופן נבדקים סביב ההיקף המלא — חרטום, ירכתיים ואזורים מעוקלים.'
+        - 'החזקת לחץ של 24 שעות עם רישום רציף; דחייה אוטומטית מעל ירידת הלחץ המותרת.'
+        - 'לוחות שנכשלו מוכנסים לבידוד, מתוקנים תחת הוראה ונבדקים מחדש במלואם — לא רק נבדקים שוב בנקודת התיקון.'
+      object: '100% מהתאים המנופחים — גילוי דליפות לאורך כל התפר, שלמות שסתום ושמירת ירידת לחץ.'
+      method: 'גילוי דליפות לאורך כל התפר ולאחריו החזקת לחץ של 24 שעות ב-18.0 PSI; דחייה אוטומטית מעל ירידה של 0.50 PSI.'
+      criteria: 'אפס נקודות דליפה וירידת לחץ בטווח 0.50 PSI לכל תא; יחידות שנכשלו מבודדות ומתוקנות או נגרסות.'
+      record: 'דוחות בדיקת אטימות, אחד לכל תא, מקושרים לאצווה.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: בדיקת ניפוח ואטימות אוויר של תא SUP מתנפח
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות אטימות (PDF)'
+    - stage: שלב 05
+      title: 'בדיקת מוצר סופי (FQC)'
+      summary: 'לוחות גמורים נמדדים ומדורגים קוסמטית מול דגימת הזהב המאושרת.'
+      checks:
+        - 'מידות מפתח — אורך, רוחב ועובי — נמדדות בלחץ עבודה מול סובלנויות השרטוט.'
+        - 'קו המתאר, ה-rocker והסימטריה של הלוח מאומתים; אין עיוות חריג, פיתול או התקפלות לאחר הניפוח.'
+        - 'מראה מדורג תחת מנורות אור יום D65: שריטות, כתמים, סימני דבק, בועות, קמטים, סטיית צבע.'
+        - 'בדיקות פונקציונליות: פתיחה/סגירה והתאמת מכסה של שסתום, הכנסה ונעילה של סנפיר, טבעות D, ידיות ותפקוד המשוט.'
+        - 'קונפיגורציה מאומתת מול ה-BOM וה-SKU שאושרו על ידי הלקוח — אביזרים, תוויות, ברקודים ומספרים סידוריים.'
+      object: 'לוח גמור מול דגימת זהב — מידות, rocker, פרופיל, מראה, התאמת תיבת סנפיר ושלמות אביזרים.'
+      method: 'אימות ממדי מול סובלנויות שרטוט; מראה מדורג תחת מנורות אור יום D65; בדיקות התאמה של תיבת סנפיר וחומרה.'
+      criteria: 'מידות בטווח הסובלנות (למשל 3508 × 814 × 150.3 mm), דירוג מראה לפי הדגימה המאושרת, כל האביזרים קיימים.'
+      record: 'דוחות FQC עם חתימת הבודק והחלטת טיפול.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: בדיקת מוצר סופי של לוחות SUP גמורים לפני האריזה
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות FQC (PDF)'
+    - stage: שלב 06
+      title: 'בדיקת אריזה וטרום-משלוח (PSI)'
+      summary: 'הערכה הארוזה נבדקת לשלמות, דיוק סימון ומוכנות משלוח.'
+      checks:
+        - 'שלמות ערכה 100% מול BOM: לוח, משוט, משאבה, leash, תיק, ערכת תיקון ומדריך — ערכה אחת בכל פעם.'
+        - 'חלקים שבירים מוגנים (שקיות משאבה ולהב), הלוח מקופל לפי SOP האריזה, אביזרים תואמים לדגם ולצבע.'
+        - 'גרפיקת ארגז, מותג, אזהרות וגרסאות שפה מאומתים מול גרסת האמנות המאושרת.'
+        - 'סוג ברקוד, מספר, מיקום וסריקה מאומתים; סימוני משלוח, SKU, PO, מספר ארגז וכמות נכונים.'
+        - 'גודל ארגז, משקל סגולי/נטו ואריזה פנימית תואמים למפרט האריזה; תוצאת בדיקת נפילה נרשמת בעת הצורך.'
+      object: 'ערכה ארוזה — לוח, משוט, משאבה, leash, תיק, מדריך — מול ה-BOM ומפרט האריזה שאושרו על ידי הלקוח.'
+      method: 'שלמות ערכה 100% מול BOM; סריקת ברקוד (דרגה ≥ B); דיוק סימון ארגז; בדיקת נפילה ISTA-1A על ארגזים ארוזים.'
+      criteria: 'התאמת ערכה 100% ל-BOM, ברקודים קריאים, סימונים נכונים ואריזה עמידה לנפילה לפני העמסה.'
+      record: 'רשימות בדיקת PSI ורשומות אריזה לכל ארגז.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: בדיקת טרום-משלוח המשווה את ערכת ה-SUP הארוזה מול ה-BOM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות PSI (PDF)'
+    - stage: שלב 07
+      title: 'שחרור משלוח ועקיבות'
+      summary: 'האיכות מאשררת את האצווה רק כאשר כל ששת השערים הקודמים סגורים וכל רשומה שלמה.'
+      checks:
+        - 'אצוות ייצור, מספר הזמנה, SKU, כמות ומספר ארגזים תואמים לרשימת האריזה ולחשבונית המסחרית.'
+        - 'קבצי מפרט, BOM, אמנות ואריזה כולם בגרסה המאושרת הנוכחית.'
+        - 'רשומות IQC, FAI, בתהליך, אטימות, FQC ו-PSI שלמות עבור האצווה המשוחררת.'
+        - 'כל אי-התאמות נפתרו, תוקנו, נבדקו מחדש ונסגרו — אין פריטים פתוחים בשחרור.'
+        - 'שדות עקיבות נרשמים לכל אצווה: קוד פרויקט, PO, SKU, גרסאות אמנות/BOM/אריזה, תאריך ייצור, בודק ומספרי רשומה.'
+      object: 'אישור שחרור לאצווה — כל השערים סגורים, רשומות שלמות, מספרים סידוריים ממופים לאצווה.'
+      method: 'סקירת שערים של כל שש הרשומות הקודמות על ידי האיכות; הרכבת תיק עקיבות אצווה; הרשומות נמסרות יחד עם המשלוח.'
+      criteria: 'כל השערים מאושרים על ידי QA; רשומות האצווה ותיק העקיבות נמסרים לקונה או נשמרים תחת NDA לפי בקשה.'
+      record: 'אישור שחרור משלוח ותיק עקיבות אצווה.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: אישור שחרור משלוח ומסירת רשומת עקיבות אצווה
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'הורדת דוחות שחרור (PDF)'
+system_map:
+  tagline: מערכת האיכות
+  title: 'מערכת אחת, ארבעה תקנים מבוקרים'
+  subtitle: 'שבעת השערים לעיל פועלים על ארבעה תקנים מתועדים, שכל אחד מהם מפורסם כנוהל מבוקר שאפשר להוריד ולבקר. יחד הם מרכיבים את ה-QMS מאחורי כל הזמנת OEM/ODM — קריטריוני בדיקה, בקרת שינויים, אי-התאמות ובדיקות מעבדה.'
+  items:
+    - title: 'תקני בדיקה ושחרור'
+      description: 'תוכנית ה-QIP של הפרויקט מניעה כל שער: אובייקט בדיקה, שיטה, קריטריוני קבלה ופלט רשומה לכל הזמנה. כולל את מסגרת ה-QC בת 4 השלבים, שרשרת העקיבות, זרימת הבידוד, מטריצת הפגמים ורישום התיעוד 00–15.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'תקני בדיקה והורדות QMS'
+    - title: 'בקרת שינויים בתיקון'
+      description: 'אף פרמטר תיקון אינו משתנה ללא בקרה מתועדת: בלימה, סיווג סיכון, לולאת שינוי בת 9 שלבים, מטריצת אישור ואימות. כל שינוי במפרטים, דגימות, BOM-ים או קריטריוני קבלה מאושרים דורש אישור לקוח בכתב.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'תקן בקרת שינויים'
+    - title: 'בקרת מוצר לא תואם'
+      description: 'לולאה סגורה בת 7 שלבים תחת סעיף 8.7 של ISO 9001:2015: זיהוי, בידוד, החלטת טיפול לפי NCR, תיקון או דחייה, בדיקה חוזרת, שחרור, תיקון שורש. כולל סמכות חומרה, מטריצת טיפול בפגמי SUP והשמדה בנוכחות עדים.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'תקן בקרת מוצר לא תואם'
+    - title: 'בדיקות מעבדה וציוד'
+      description: 'מעבדת האיכות פועלת בנפרד מהייצור: מתיחה, דעיכת לחץ, הזדקנות UV, קילוף ריתוך, גילוי דליפות וחדרי טמפרטורה — עם הכיול ונהלי הבדיקה שמאחורי הטענות שאנו מפרסמים.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'מעבדת איכות וציוד בדיקה'
+    - title: 'מעבדת בדיקת חומרים (מו״פ)'
+      description: 'מרכז המו״פ מפעיל בדיקות חומר עצמאיות לתרכובות PVC/Hypalon, הזדקנות מואצת ותמיכה בהסמכה, שמזינות את התקנים בהם משתמש הייצור.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'מעבדת בדיקות חומרים של המו״פ'
+intelligence_cards:
+  tagline: תיעוד ועקיבות
+  title: 'רשומות איכות התומכות בעקיבות פרויקט'
+  subtitle: 'רשומות בדיקה מתוחזקות לפי אצוות ייצור ומקושרות לתיעוד הפרויקט החל — גרסת מפרט, גרסת אמנות, BOM ודרישות אריזה. להגנת סודיות הלקוח, הדגימות בעמוד זה מצונזרות: מוצגים רק שדות מבניים (קוד פרויקט, מוצר/SKU, אצווה, שלב בדיקה, פריט בדיקה, קריטריוני קבלה, תוצאה, בודק, תאריך ומצב שחרור).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: רשומת בדיקת חומרים נכנסים
+      desc: 'מוכיחה שחומרי גלם, בדי drop-stitch, גלילי PVC ורכיבים מאומתים מול המפרט המאושר לפני שחרור לייצור.'
+      metrics:
+        - { label: שלב, value: '02 · IQC' }
+        - { label: הפניית אצווה, value: 'LOT-DEMO-DS-0814' }
+        - { label: תוצאה, value: 'עבר · מאושר לייצור' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'צפייה בדגימה מצונזרת (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: רשומת בדיקת פריט ראשון (FAI)
+      desc: 'מדגימה נעילת גרסה (אמנות, מידות, מפרטי BOM) לפני כניסה לייצור סדרתי מלא.'
+      metrics:
+        - { label: שלב, value: '03 · IPQC' }
+        - { label: קוד דגימה, value: 'SN-DEMO-FAI-001' }
+        - { label: תוצאה, value: 'עבר · FAI אושר' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'צפייה בדגימה מצונזרת (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: רשומת בדיקת ניפוח ואטימות אוויר
+      desc: 'מאמתת גילוי דליפות לאורך 100% מהתפר, שלמות שסתום ושמירת ירידת לחץ לפי תוכנית האיכות של הפרויקט.'
+      metrics:
+        - { label: שלב, value: '04 · אטימות' }
+        - { label: תנאי בדיקה, value: 'לפי תוכנית הפרויקט (18.0 PSI)' }
+        - { label: תוצאה, value: 'עבר · מאושר לבדיקה סופית' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'צפייה בדגימה מצונזרת (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: דוח בדיקת מוצר סופי
+      desc: 'מאמת לוח גמור מול הדגימה המאושרת למידות, rocker, מראה (אור D65) והתאמת תיבת סנפיר.'
+      metrics:
+        - { label: שלב, value: '05 · FQC' }
+        - { label: מידה, value: '3508 × 814 × 150.3 mm' }
+        - { label: תוצאה, value: 'עבר · מאושר לאריזה' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'צפייה בדגימה מצונזרת (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: 'רשימת בדיקה לאריזה וטרום-משלוח'
+      desc: 'מבטיחה שלמות ערכה 100%, קריאות ברקוד (דרגה ≥ B), דיוק סימון ארגז ובטיחות נפילה ISTA-1A.'
+      metrics:
+        - { label: שלב, value: '06 · PSI' }
+        - { label: ערכה, value: 'התאמה 100% ל-BOM' }
+        - { label: תוצאה, value: 'עבר · מאושר למשלוח' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'צפייה בדגימה מצונזרת (PDF)'
+doc_register:
+  tagline: רישום מסמכים מבוקרים
+  title: 'כל מסמך מאחורי משלוח, רשום'
+  subtitle: 'כל הזמנה מייצרת רישום תיעוד מובנה 00–15 — אינדקס פרויקט, מפרט מאושר, הפניות BOM, אמנות ואריזה, QIP, רשומות בדיקה, NCR, בקרת שינויים, תדפיס צד שלישי ותמצית שחרור. הורידו את המסמכים הציבוריים כדי לראות את המבנה והקריטריונים המדויקים שאנו בוקרים מולם.'
+  items:
+    - title: '00 · תוכנית בדיקת איכות פרויקט (QIP)'
+      description: 'החוזה לפי הזמנה לאיכות: שערים, היקף בדיקה, שיטות, קריטריוני קבלה והרשומות שתקבלו.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'הורדת QIP (PDF)'
+    - title: '01 · תקני בדיקת איכות'
+      description: 'תקן הבדיקה והבטחת האיכות המלא המיושם על הזמנות SUP מתנפח מותאם.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'הורדת תקנים (PDF)'
+    - title: '02 · חבילת תיעוד איכות'
+      description: 'מבנה המסמכים המלא שפרויקט מקבל, בחבילת סקירה אחת.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'הורדת חבילה (PDF)'
+    - title: '03 · דוחות IQC'
+      description: 'דוחות בדיקת חומרים נכנסים — בד, גלילי PVC, שסתומים ורכיבים.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IQC (PDF)'
+    - title: '04 · דוחות IPQC'
+      description: 'בדיקות בתהליך ודוחות פריט ראשון מול הגרסה הנעולה.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות IPQC (PDF)'
+    - title: '05 · דוחות בדיקת אטימות'
+      description: 'גילוי דליפות תפר 100%, שלמות שסתום ורשומות החזקת לחץ.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות אטימות (PDF)'
+    - title: '06 · דוחות FQC'
+      description: 'בדיקת לוח סופית מול הדגימה המאושרת — מידות, מראה, תיבת סנפיר.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות FQC (PDF)'
+    - title: '07 · דוחות PSI'
+      description: 'בדיקת אריזה וטרום-משלוח — שלמות ערכה 100%, דרגת ברקוד, בטיחות נפילה.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'הורדת דוחות PSI (PDF)'
+    - title: '08 · דוחות שחרור משלוח'
+      description: 'אישור שחרור הנחתם כשכל השערים סגורים, יחד עם תיק האצווה.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'הורדת דוחות שחרור (PDF)'
+    - title: '09 · תיק עקיבות ו-NCR'
+      description: 'עקיבות אצווה ממופה למפרט/אמנות/BOM, בתוספת רשומות בקרת אי-התאמות.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'הורדת תיק (PDF)'
+    - title: '10 · נוהל בקרת מוצר לא תואם (ISO 8.7)'
+      description: 'הנוהל המבוקר לבידוד, החלטת טיפול, תיקון ושחרור של מוצרים לא תואמים.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'הורדת נוהל (PDF)'
+    - title: '11 · נוהל בקרת שינויים בתיקון + נספח'
+      description: 'נוהל בקרת השינויים ונספח הביצוע שלו — בלימה, אישור ואימות.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'הורדת נוהל (PDF)'
+    - title: '12 · תמצית שחרור טרום-משלוח'
+      description: 'תמצית השחרור הדו-לשונית שכל אצווה נשלחת איתה, הקושרת את הרישום יחד.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'הורדת תמצית (PDF)'
+    - title: '13 · תבנית תדפיס בדיקת צד שלישי'
+      description: 'תבנית התדפיס שבה משתמשים הבודקים להכרזה, תכנון ודיווח של בדיקת טרום-משלוח.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'הורדת תבנית (PDF)'
+    - title: '14 · רשימת בדיקת PSI'
+      description: 'רשימת הבדיקה לטרום-משלוח בשטח — שלמות ערכה, דרגת ברקוד, סימונים ובטיחות נפילה.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'הורדת רשימת בדיקה (PDF)'
+    - title: '15 · מדריך היתכנות ואיכות לפרויקט OEM'
+      description: 'כיצד פרויקט עובר מפנייה לדגימת זהב מאושרת — שלבי הנדסה ואיכות לפני ייצור סדרתי.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'הורדת מדריך (PDF)'
+traceability:
+  tagline: עקיבות ברמת אצווה
+  title: 'ארבע שאלות שכל אצווה עונה עליהן'
+  subtitle: 'רשומות איכות מתוחזקות לפי אצוות ייצור ומקושרות למפרט המוצר, האמנות, ה-BOM ודרישות האריזה החלים. זה תומך בחקירה ובפעולה מבוקרת אם מזוהה בעיית איכות. במהלך ביקורת קונה, צוות האיכות שלנו עונה על ארבע שאלות אלה בשטח — כל תשובה מפנה לרשומה מבוקרת.'
+  items:
+    - title: 'מה יוצר?'
+      description: 'מוצר, דגם, קונפיגורציה וגרסה קשורים למספר ההזמנה ולגרסת המפרט המאושרת.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'צפייה בתיק העקיבות (PDF)'
+    - title: 'אילו חומרים נכנסו?'
+      description: 'כל אצוות חומר שמזינה את הייצור נרשמת עם הספק, התעודה והחלטת ה-IQC שלה.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'צפייה בתיק העקיבות (PDF)'
+    - title: 'מי בדק, ומתי?'
+      description: 'כל רשומה נושאת את תפקיד הבודק, התאריך, הכלים בהם נעשה שימוש והתוצאה — אין אישורים אנונימיים.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'צפייה בתיק העקיבות (PDF)'
+    - title: 'כיצד האצווה שוחררה?'
+      description: 'שחרור מאושר על ידי האיכות בלבד כאשר כל השערים סגורים; החלטת הטיפול מתועדת ברשומה.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'צפייה בתיק העקיבות (PDF)'
+non_conformance:
+  tagline: בקרת מוצרים לא תואמים
+  title: 'כשמזוהה פגם: בלמו, החליטו, תעדו'
+  subtitle: 'מוצרים או רכיבים שאינם עומדים בקריטריוני הקבלה המוגדרים מזוהים ומוכנסים להחזקה מבוקרת. תיקון או החלפה מותרים רק דרך הליך האיכות החל, ואחריהם בדיקה חוזרת לפני שחרור מאושר.'
+  items:
+    - title: 'זיהוי והפרדה'
+      description: 'יחידות שנכשלו מסומנות בתג אדום ומועברות לתחנת הבידוד — אין עיבוד או אריזה נוספים עד להחלטת הטיפול.'
+      icon: tabler:alert-triangle
+    - title: 'החלטת טיפול לפי NCR'
+      description: 'האיכות מנפיקה דוח אי-התאמה ומנתבת את היחידה לתיקון, בדיקה חוזרת, דחייה או גריסה לפי מטריצת הטיפול.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'תקן בקרת מוצר לא תואם'
+    - title: 'אימות ושחרור'
+      description: 'יחידות מתוקנות נבדקות מחדש מול אותם קריטריונים; ה-NCR נסגר רק לאחר שהאימות החוזר עובר.'
+      icon: tabler:shield-check
+    - title: 'בקרת גריסה'
+      description: 'חומר גרוס מושמד עם תעודת גריסה חתומה, כך שלעולם לא יחזור למלאי או לשוק.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'תעודת גריסה והשמדה (PDF)'
+    - title: 'משוב שורש'
+      description: 'פגמים חוזרים מפעילים פעולה מתקנת עם התהליך או הספק האחראי — לולאה סגורה, לא ניירת.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'נוהל בקרת שינויים בתיקון (PDF)'
+third_party:
+  tagline: תמיכה בבדיקות קונה ובדיקות עצמאיות
+  title: 'הבודק שלכם מוזמן לשטח'
+  subtitle: 'בדיקות צד שלישי מטעם הקונה או עצמאיות (SGS, TÜV, Bureau Veritas, מכסנים) ניתנות לדיון לפני שחרור לייצור. היקף הבדיקה, רמת הדגימה, קריטריוני הקבלה, העיתוי ודרישות הדיווח צריכים להיקבע לפני תחילת הייצור. במקום שבו זה חל, אנו מתאמים גישה לשלבי הייצור, הבדיקה הסופית והאריזה הרלוונטיים בהתאם לתוכנית הבדיקה שהוסכמה.'
+  items:
+    - title: 'תזמון בדיקות'
+      description: 'בדיקות פנימיות או של צד שלישי ניתנות לתיאום בכל אחד משבעת השערים, כאשר תוכנית הבדיקה שלכם מיושמת כבסיס הקבלה.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'תקני בדיקה והורדות QMS'
+    - title: 'תבנית תדפיס טרום-משלוח'
+      description: 'תבנית התדפיס שבה משתמשים הבודקים להכרזה, תכנון ודיווח של בדיקת טרום-משלוח במתקן שלנו.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'הורדת תבנית תדפיס (PDF)'
+    - title: 'רשימת בדיקת PSI'
+      description: 'רשימת הבדיקה לטרום-משלוח המשמשת בשטח — שלמות ערכה, דרגת ברקוד, סימונים ובטיחות נפילה.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'הורדת רשימת PSI (PDF)'
+    - title: 'חבילת תיעוד איכות מלאה'
+      description: 'תיק אחד המכסה את מערכת התיעוד המלאה — QIP, רשומות שערים, עקיבות ובקרת NCR.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'הורדת חבילת תיעוד (PDF)'
+    - title: 'מדריך היתכנות ואיכות לפרויקט OEM'
+      description: 'כיצד פרויקט עובר מפנייה לדגימת זהב מאושרת — שלבי ההנדסה והאיכות לפני ייצור סדרתי.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'הורדת מדריך פרויקט (PDF)'
+content_certifications:
+  tagline: הסמכות ותקנים
+  title: 'איכות מוסמכת, מוכרת עולמית'
+  subtitle: 'הסמכות שוות רק כמו מה שהן מכסות. להלן היקף ההסמכה, בעל התעודה וכיצד לאמת או לבקש את המסמכים לפרויקט שלכם.'
+  items:
+    - title: 'סימון CE'
+      description: 'תיעוד התאמת CE זמין לקונפיגורציות רלוונטיות לשוק האיחוד האירופי לפי הנחיה 2013/53/EU (כלי שיט לפנאי); ההיקף מאושר לפי פרויקט. מספרי תעודות ודוחות בדיקה זמינים לפי בקשה.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'מערכת ניהול איכות מוסמכת ל-ISO 9001:2015, המכסה תכנון, ייצור והפצה של כלי שיט מתנפחים וציוד ימי. היקף ההסמכה ודוח הביקורת זמינים לפי בקשה.'
+      icon: tabler:clipboard-check
+    - title: 'עמידה חברתית BSCI'
+      description: 'מבוקר לפי BSCI (Business Social Compliance Initiative), מכסה תנאי עבודה ועמידת מפעל. דוח הביקורת זמין לפי בקשה.'
+      icon: tabler:heart-handshake
+    - title: 'עמידת חומרים REACH'
+      description: 'חומרים עומדים בתקנת REACH של האיחוד האירופי לבטיחות כימית. הצהרות חומרים מצורפות לתיעוד הייצור של כל משלוח.'
+      icon: tabler:flask
+    - title: 'עמידות RoHS'
+      description: 'עמידה בחומרים מסוכנים מוגבלים מתועדת לפי RoHS עבור רכיבים וחומרים רלוונטיים.'
+      icon: tabler:flame
+    - title: 'בדיקות חומרים'
+      description: 'בדים נבדקים לחוזק מתיחה, עמידות בקריעה, פגיעת UV וביצועים בסדקי קור. כל אצוות ייצור נדגמת ומאומתת לפי פרוטוקול הבדיקה המפורסם.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: שאלות נפוצות
+  title: שאלות נפוצות על מערכת האיכות שלנו
+  items:
+    - q: 'האם אפשר להוריד את דוחות הבדיקה האמיתיים?'
+      a: 'כן. שבעת תיקי הדוחות הדו-לשוניים בעמוד זה — QIP, IQC, IPQC/FAI, אטימות, FQC, PSI ושחרור משלוח — הם רשומות מבוקרות אמיתיות שמהן הוסרו השדות החסויים. הם מציגים את המבנה, השיטות וקריטריוני הקבלה המדויקים המיושמים על כל הזמנה.'
+    - q: 'כיצד שבעת השערים ממופים לפרויקט שלי?'
+      a: 'כל פרויקט מקבל תוכנית בדיקת איכות (QIP) המגדירה את השערים החלים על המוצר והשוק שלכם, את היקף הבדיקה בכל שער ואת הרשומות שתקבלו. הורידו את דוגמת ה-QIP בעמוד זה כדי לראות את המבנה.'
+    - q: 'האם דגימות רשומות הבדיקה האלה אמיתיות?'
+      a: 'כן. הדגימות עוקבות אחר מבנה הרשומות המבוקרות האמיתי שלנו — כותרת מסמך, רשימת בדיקה, קריטריוני קבלה, שיטה, תוצאות, תפקיד הבודק והחלטת שחרור. כל הערכים המזהים הוחלפו בערכי הדגמה (קודי DEMO-*), כך שאינם חושפים נתוני לקוח, אמנות, הזמנה או תמחור.'
+    - q: 'מדוע הדגימות מצונזרות?'
+      a: 'סודיות הקונה קודמת לכל. שמות לקוחות, אמנות, פרטי הזמנות, מידע ספקים ותמחור מוגנים מעיקרון. הצנזורה מאפשרת לכל קונה פוטנציאלי לאמת את מבנה הרשומות והעקיבות שלנו מבלי לחשוף את העסק של לקוח אחר.'
+    - q: 'האם נוכל לקבל דוחות בדיקה מלאים לפרויקט שלנו?'
+      a: 'כן. לפרויקטים מאושרים אנו משתפים את תיעוד האיכות החל על ההזמנה שלכם — תוכנית בדיקת איכות, דוחות בדיקת חומרים נכנסים, בתהליך, אטימות, בדיקה סופית ואריזה, ואישור שחרור משלוח — מקושרים לעקיבות האצווה שלכם. נתונים מסחריים רגישים נשארים תחת NDA כפי שהוסכם.'
+    - q: 'מה מכילה רשומת בדיקה ברמת אצווה?'
+      a: 'כל רשומה מקשרת את אצוות הייצור לגרסת המפרט או השרטוט החל, רושמת כל פריט בדיקה מול קריטריוני הקבלה שלו עם השיטה והכלי בהם נעשה שימוש, ונסגרת עם תפקיד הבודק, מצב התוצאה והחלטת השחרור החתומה על ידי האיכות.'
+evidence_review:
+  tagline: 'ראיות ואימות'
+  title: 'מפרטים מאומתים'
+  body: 'כל טענות הייצור בעמוד זה מאומתות על ידי צוות הנדסת הייצור שלנו במפעל לאישי, צ׳ינגדאו. תעודות, רשומות בדיקת QC, דוחות בדיקות לחץ ומבנה, ורשומות עקיבות אצווה זמינות לפי בקשה. המפרטים אומתו לאחרונה בספטמבר 2026.'
+
+cta:
+  title: 'צריכים דרישות איכות לפרויקט ה-SUP שלכם?'
+  subtitle: 'שתפו את קטגוריית המוצר, שוק היעד, הכמות המשוערת וכל דרישות בדיקה, תיעוד או אריזה. נסקור את תשומות הפרויקט החלות ונמליץ על הצעד הבא לפיתוח דגימה או תכנון ייצור. דיון NDA זמין לפני שיתוף מפרטים, אמנות או דרישות איכות שאינם ציבוריים.'
+  actions:
+    - variant: primary
+      text: בקשו סקירת איכות לפרויקט
+      href: /contact#quality-inquiry
+    - text: בקרו במעבדת בדיקות האיכות שלנו
+      href: /randdcenter/quality-inspection-lab
+    - text: תקני בדיקה והורדות QMS
+      href: /factory/quality-inspection
+    - text: תקן בקרת מוצר לא תואם
+      href: /factory/non-conforming-control
+

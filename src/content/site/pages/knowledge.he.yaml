@@ -1,0 +1,111 @@
+meta:
+  title: 'מרכז הידע — מדריכי SUP מתנפח ו-OEM | {SITE}'
+  description: 'מרכז הידע של Vatrad: מדריכים על לוחות SUP מתנפחים, חומרי לוחות פאדל, בחירת לוח ותובנות ענף למותגים ולאנשי מקצוע.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'מרכז הידע'
+  title: 'מרכז הידע ל-SUP'
+  subtitle: |
+    בסיס ידע מובנה המכסה טכנולוגיית SUP מתנפח,
+    בטיחות במים, הנדסת לוחות ותכנון הרפתקאות.
+  taglineSection: 'חקרו. למדו. צאו לדרך בביטחון.'
+
+clusters:
+  tagline: 'אשכולות ידע'
+  title: 'עיינו לפי נושא'
+  subtitle: 'צלילות עומק אל הטכנולוגיה, הבטיחות והמיומנויות שמאחורי כל מוצר של Vatrad.'
+  items:
+    - title: 'מדריכי קנייה ל-SUP'
+      description: 'מבחירת הלוח הראשון שלכם ועד טכניקות touring מתקדמות — הכל על חתירה עומדת.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'כיצד לבחור את לוח ה-SUP המתנפח הראשון שלכם'
+        - 'מדריך מידות וכושר נשיאה ל-SUP'
+        - 'לוח ה-SUP הטוב ביותר למתחילים, touring, יוגה ותחרויות'
+        - 'טעויות קנייה נפוצות ב-SUP שכדאי להימנע מהן'
+        - 'השוואת לוח מתנפח מול לוח קשיח'
+    - title: 'הנדסה וטכנולוגיה ל-SUP'
+      description: 'מדריכים טכניים על לוחות SUP מתנפחים — חומרים, שיטות בנייה ותהליכי ייצור.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'צלילת עומק לטכנולוגיית drop-stitch'
+        - 'מפרטי PVC בדרגה צבאית'
+        - 'למינציה בהתכה מול הדבקה'
+        - 'טכנולוגיית קצף EVA ושיטות אמנות'
+        - 'סוגי שסתומי SUP ומערכות סנפירים'
+    - title: 'בטיחות ותחזוקה ב-SUP'
+      description: 'ידע בטיחות חיוני לכל חותר — מבחירת אפוד ועד קריאת מזג אוויר, טיפול בלוח ותיקונים.'
+      icon: 'tabler:shield'
+      topics:
+        - 'רשימת בדיקת בטיחות SUP ודרישות אפוד'
+        - 'בטיחות רב-תאים למים מרוחקים'
+        - 'מדריך PSI לניפוח SUP'
+        - 'אחסון לוחות וטיפול חורפי'
+        - 'טכניקות תיקון ללוחות מתנפחים'
+    - title: 'מיומנויות וטכניקות SUP'
+      description: 'טכניקות חתירה, מיומנויות touring ואימוני כושר לכל הרמות.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'טכניקות חתירה למתחילים'
+        - 'שליטה מתקדמת בתנועת המשוט'
+        - 'תכנון טיולים ומסעות'
+        - 'אימוני כושר ותחרויות SUP'
+        - 'מיומנויות מים לבנים ורפטינג בנהרות'
+    - title: 'אורח חיים ושימושים מיוחדים ב-SUP'
+      description: 'פעילויות SUP מתמחות — יוגה, דיג, כלבים, משפחות וטיפים לטיולים.'
+      icon: 'tabler:heart'
+      topics:
+        - 'יוגה ומדיטציה על המים ב-SUP'
+        - 'דיג מלוח SUP מתנפח'
+        - 'חתירה עומדת עם כלבים וילדים'
+        - 'טיולים עם ה-SUP שלכם בטיסה וברכב'
+        - 'אביזרי SUP וציוד חיוני'
+    - title: 'השוואות ומקורות ל-SUP'
+      description: 'השוואות זו מול זו שיעזרו לכם לקבל החלטות מושכלות.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP מול קיאק — מה מתאים לכם?'
+        - 'השוואת חומרים PVC מול Hypalon'
+        - 'בטיחות תא יחיד מול רב-תאים'
+        - 'חומרי לוחות SUP מוסברים'
+        - 'הדפסת UV מול אמנות בלוק EVA'
+
+featured_guides:
+  tagline: 'מדריכים מומלצים'
+  title: 'משאבי הידע הפופולריים ביותר'
+  items:
+    - title: 'יסודות ה-SUP'
+      href: '/knowledge'
+    - title: 'מתנפח מול לוח קשיח'
+      href: '/inflatable-vs-hardboard'
+    - title: 'מדריך בטיחות במים'
+      href: '/guides/safety-tips'
+    - title: 'מקור חומרים'
+      href: '/knowledge'
+    - title: 'מדריך קניית SUP'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'מדריך מידות SUP'
+      href: '/size-guide'
+    - title: 'מרכז הטכנולוגיה ל-SUP'
+      href: '/technology'
+    - title: 'תחזוקת SUP'
+      href: '/knowledge'
+    - title: 'מדריך touring'
+      href: '/products/touring'
+    - title: 'טכניקות חתירה'
+      href: '/knowledge'
+
+cta:
+  title: 'התחילו לחקור'
+  subtitle: 'צללו אל בסיס הידע שלנו וקבלו את המידע שאתם צריכים להרפתקה הבאה שלכם במים.'
+  actions:
+    - variant: primary
+      text: 'עיינו בכל המדריכים'
+      href: '/knowledge'
+    - text: 'חקרו את גרף הידע'
+      href: '/knowledge'

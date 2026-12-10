@@ -1,0 +1,45 @@
+meta:
+  title: 'טכנולוגיה — Drop Stitch ו-PVC ימי | {SITE}'
+  description: 'טכנולוגיות Vatrad: מבנה drop stitch, PVC ימי, בילדים דו-שכבתיים ולחץ גבוה. חדשנות מיצרן מקצועי של SUP מתנפח.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: טכנולוגיה
+  title: בנוי לביצועים
+  subtitle: כל לוח SUP מתנפח של Vatrad מהונדס עם מבנה drop-stitch ו-PVC בדרגה ימית — חומרים ושיטות ייצור מדויקים הנבדקים לסביבות ימיות תובעניות.
+
+sections:
+  - title: ליבת Drop-Stitch
+    description: אלפי חוטי פוליאסטר פנימיים מחברים בין השכבה העליונה לתחתונה ויוצרים מבנה קשיח בלחץ 12-15 PSI. זו אותה טכנולוגיה הנמצאת בשימוש בלוחות פאדל מקצועיים ובלוחות SUP מרוץ מתנפחים.
+    imageAlt: דיאגרמת ליבת DS
+  - title: PVC בדרגה ימית
+    description: בד PVC מלמינט רב-שכבתי מדורג לסביבות ימיות. כל שכבה מותכת בריתוך ולא מודבקת, מה שמבטל סיכוני היפרדות שכבות. נבדק לעמידות בפני UV, קורוזיה של מי ים ושחיקה.
+    imageAlt: שכבת PVC
+  - title: PVC בדרגה צבאית
+    description: בשימוש בכל דגמי ה-SUP, PVC פרימיום מספק עמידות מעולה בפני UV וכימיקלים. שומר על גמישות בטמפרטורות קיצוניות ועמיד בפני התדרדרות.
+    imageAlt: PVC
+  - title: רצפת Air Deck
+    description: מבנה drop-stitch מתנפח בלחץ גבוה המספק קשיחות יוצאת דופן לעמידה, דיג ויוגה. מקצר זמן הכנה, משקל כולל ונפח אחסון.
+    imageAlt: Air Deck
+
+related:
+  title: נושאים קשורים
+  links:
+    - text: מרכז R&D
+      url: /randdcenter
+    - text: בדיקות איכות
+      url: /quality
+    - text: תקני בטיחות
+      url: /quality
+    - text: אחריות
+      url: /warranty
+    - text: תיירות ופנאי
+      url: /tourism-recreation
+    - text: מדריכים
+      url: /knowledge
+    - text: מוצרים
+      url: /products

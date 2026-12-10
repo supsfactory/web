@@ -1,0 +1,81 @@
+meta:
+  title: 'PVC מול Hypalon — בדים ללוחות SUP ניפחים | {SITE}'
+  description: 'PVC מול Hypalon לבניית לוחות SUP ניפחים: עמידות ל-UV, עמידות, יכולת תיקון, משקל, עלות, ובאיזה בד לוחות SUP משתמשים בפועל.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'חזרה למרכז הידע'
+
+hero:
+  tagline: 'חומרים'
+  title: 'PVC מול Hypalon — מדריך חומרים ללוחות SUP ניפחים'
+  subtitle: '10 דק׳ קריאה'
+
+answer:
+  label: 'תשובה ישירה'
+  text: 'עבור לוחות SUP, PVC מנצח בעלות, במשקל, ביכולת הדפסה ובאוטומציה ניתנת לריתוך RF — PVC ימי בציפוי תלת-שכבתי של 1,680 DTEX עם מייצבי UV הוא הסטנדרט הענפי. Hypalon/CSM עמיד זמן רב יותר לשמש ולכימיקלים, אך עולה בערך פי 3&ndash;5&times;, כבד יותר ומודבק בעבודת יד — מה שהופך אותו לנדיר בלוחות SUP כיום.'
+  verified: 'ספטמבר 2026'
+
+content_html: |
+  <h2>סקירת חומרים</h2>
+
+  <h3>PVC (פוליוויניל כלוריד)</h3>
+  <p>PVC הוא הבד הסטנדרטי ללוחות SUP ניפחים. לבניית לוחות הוא בדרך כלל מחוזק ברשת פוליאסטר (1,100 – 1,680 DTEX) ומצופה משני הצדדים, ולאחר מכן מרותך בהתכה סביב ליבת drop stitch. נוסחאות PVC ימי מודרניות כוללות מייצבי UV ופלסטיפיירים לשיפור הגמישות ועמידות מזג האוויר, ולוחות הבנויים כך מחזיקים לחצי עבודה של 12 – 15 PSI.</p>
+
+  <h3>Hypalon (CSM – פוליאתילן כלורוסולפוני)</h3>
+  <p>Hypalon הוא תרכובת גומי סינתטית (המיוצרת כיום באופן גנרי כ-CSM לאחר ש-DuPont הפסיקה את השימוש בסימן המסחרי Hypalon). הוא נודע בעמידות יוצאת דופן ל-UV ולאוזון, מה שהופך אותו לבד המועדף לצינורות סירות ניפחות מקצועיות ומסחריות ששוהות תקופות ארוכות בשמש ישירה. בלוחות SUP, Hypalon כמעט ואינו בשימוש — לוחות דורשים סיפונים בלחץ גבוה ויציבים ממדית, שבניית PVC ו-drop stitch מספקת בשבריר מהמשקל.</p>
+
+  <h2>השוואה פנים אל פנים</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">מאפיין</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">PVC</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Hypalon (CSM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">עמידות ל-UV</td><td class="p-3 border">טובה (עם מייצבים)</td><td class="p-3 border">מעולה (מובנית)</td></tr>
+      <tr><td class="p-3 border font-medium">עמידות לשחיקה</td><td class="p-3 border">טובה</td><td class="p-3 border">טובה מאוד</td></tr>
+      <tr><td class="p-3 border font-medium">חוזק מתיחה</td><td class="p-3 border">3,000 – 5,000 N/5cm</td><td class="p-3 border">2,500 – 4,000 N/5cm</td></tr>
+      <tr><td class="p-3 border font-medium">משקל (ל-m&sup2;)</td><td class="p-3 border">850 – 1,200 g</td><td class="p-3 border">1,100 – 1,500 g</td></tr>
+      <tr><td class="p-3 border font-medium">גמישות בקור (טמפרטורה נמוכה)</td><td class="p-3 border">-30&deg;C</td><td class="p-3 border">-20&deg;C</td></tr>
+      <tr><td class="p-3 border font-medium">יכולת תיקון</td><td class="p-3 border">קלה (ריתוך חום או דבק)</td><td class="p-3 border">דורש דבק CSM מיוחד</td></tr>
+      <tr><td class="p-3 border font-medium">שיטת חיבור</td><td class="p-3 border">ריתוך RF, ריתוך באוויר חם</td><td class="p-3 border">הדבקה ידנית (דבק מגע)</td></tr>
+      <tr><td class="p-3 border font-medium">עלות (חומר)</td><td class="p-3 border">$8 – $15 / m&sup2;</td><td class="p-3 border">$20 – $40 / m&sup2;</td></tr>
+      <tr><td class="p-3 border font-medium">תוחלת חיים (שמש טרופית)</td><td class="p-3 border">5 – 8 שנים</td><td class="p-3 border">10 – 15 שנים</td></tr>
+    </tbody>
+  </table>
+
+  <h2>מה לבחור?</h2>
+
+  <h3>בחרו PVC כאשר:</h3>
+  <ul>
+    <li>אתם בונים לוחות SUP ניפחים (PVC + drop stitch הוא הסטנדרט הענפי)</li>
+    <li>משקל הלוח חשוב — PVC קל ב-15 – 25%</li>
+    <li>אתם צריכים גמישות במזג קר מתחת ל--20&deg;C</li>
+    <li>אתם רוצים מגוון רחב יותר של אפשרויות צבע וגימור</li>
+    <li>אתם צריכים לחץ עבודה גבוה (12 – 15 PSI) לסיפון קשיח ויציב</li>
+  </ul>
+
+  <h3>בחרו Hypalon כאשר:</h3>
+  <ul>
+    <li>המוצר יעגן או יאוחסן בשמש ישירה למשך שנים</li>
+    <li>אתם נמצאים בסביבה טרופית או עתירת UV ללא אפשרות אחסון</li>
+    <li>עמידות ותוחלת חיים מקסימליות חשובות יותר ממשקל ועלות</li>
+    <li>אתם בונים כלי שיט מקצועיים או מסחריים כגון צינורות סירות</li>
+    <li>שחיקה מחול, בטון או מזחים היא חשש מרכזי</li>
+  </ul>
+
+  <h2>הבדלים בייצור</h2>
+  <p>לוחות PVC מיוצרים בריתוך RF (תדר רדיו) או בריתוך אוויר חם, היוצר קשר מולקולרי בין שכבות הבד המצופה. זה מאפשר ייצור אוטומטי ועקבי בתפוקה גבוהה, וחוזק תפרים מדויק בלוחות בלחץ גבוה. Hypalon מורכב בהדבקה ידנית עם דבק מגע; כל תפר מגולגל ונלחץ בעבודת יד, מה שהופך את ייצור ה-Hypalon לאינטנסיבי יותר בעבודה ומתאים לבניית צינורות בלחץ נמוך.</p>
+
+  <h2>ההמלצה של Vatrad</h2>
+  <p>עבור לוחות SUP ניפחים, PVC איכותי מודרני עם מייצבי UV מציע את האיזון הטוב ביותר בין עלות, משקל, ביצועים ועמידות. Vatrad בונה כל לוח SUP ב-PVC ימי של 1,680 DTEX, בציפוי תלת-שכבתי ועם ליבת drop stitch בדירוג 15 PSI — כאשר כל אצוות בד נבדקת באופן עצמאי במעבדת בדי ה-PVC שלנו לפני הייצור. Hypalon נותר זמין לפי בקשה לכלי שיט מסחריים וליישומים מיוחדים, ומיוצר בנפרד דרך הקו הימי המסחרי שלנו.</p>
+  <p>בחירת החומר מעצבת את העלות, המשקל והעמידות של קו המוצרים שלכם - ספרו לנו מהו שוק היעד שלכם ואנו <a href="/oem-manufacturing">נפרט את הבד הנכון לפרויקט ה-OEM שלכם</a>, בדיקות ב<a href="/randdcenter/quality-inspection-lab">מעבדת בדיקות החומרים</a> שלנו.</p>
+
+cta:
+  title: 'צריכים עזרה בבחירת חומרים?'
+  subtitle: 'הצוות שלנו יכול לייעץ לגבי PVC מול Hypalon ליישום הספציפי שלכם.'
+  button_text: 'שאלו את המומחים שלנו'
+  button_link: /contact

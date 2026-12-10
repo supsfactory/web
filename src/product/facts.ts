@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -586,6 +586,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18,0 PSI · задржавање 24 h',
     pressureReject: 'пад притиска >0,50 PSI/24 h (аутоматско одбијање)',
+  },
+  he: {
+    moq: {
+      existingPlatform: '5–10 יחידות (לוגו בלבד על צורה קיימת, גליל חומר זהה)',
+      trialStandard: '20–50 יחידות (גרפיקה מותאמת או שינוי מפרט קל, גליל חומר זהה)',
+      standardRun: '90–100+ יחידות לכל תצורה מאושרת, בכפוף לדרישות גליל החומר והאריזה',
+      customMould: '90–100+ יחידות (צורה חדשה דורשת תבנית ייעודית; ייצור הכלים מוסיף 15–20 ימים)',
+    },
+    leadTime: '25–35 ימים',
+    leadTimeDetail: '25–35 ימים מאישור הזמנת הרכש (PO) והמקדמה; פיתוח תבנית ייעודית מוסיף 15–20 ימים לייצור הכלים.',
+    sampleTime: '7–12 ימים',
+    annualCapacity: '120,000+ יחידות',
+    ndaWindow: '4 שעות עבודה',
+    assemblyChecklist: '100 נקודות',
+    pressureTest: '18.0 PSI · החזקה של 24 שעות',
+    pressureReject: 'ירידת לחץ >0.50 PSI/24 שעות (דחייה אוטומטית)',
   },
 }
 

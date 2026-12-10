@@ -1,0 +1,105 @@
+meta:
+  title: 'משוט מתנפח OEM ומותג פרטי | {SITE}'
+  description: 'יצרן משוטים מתנפחים OEM/ODM: ייצור משוטים מותאם, מותג פרטי ומכירה סיטונאית. מפעל מוסמך CE בסין.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · מותג פרטי'
+  title: 'ייצור משוטים מתנפחים OEM תחת המותג שלכם'
+  subtitle: 'מרעיון למוצר מוגמר: אנחנו מייצרים את המשוט המתנפח המותאם שלכם. לוגו, צבעים, אריזה, תבנית מותאמת — ייצור OEM/ODM בסין, מוכן לשוק שלכם.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: משוט מתנפח OEM מותאם עם לוגו מותג
+  actions:
+    - text: 'התחילו את פרויקט ה-OEM שלי'
+      href: /contact
+
+answer:
+  label: 'תשובה ישירה'
+  text: 'כמות ההזמנה המינימלית מאושרת לפי קונפיגורציית הפרויקט: דגימה (1–2 יחידות), פיילוט (20–50 יחידות) ונפח סטנדרטי (90–100+ יחידות לכל אצווה מגליל drop-stitch של 150 מ׳), עם מיתוג משותף באצוות קטנות מ-5–10 יחידות. דגימות נשלחות בתוך 7–12 ימים; ייצור בכמות רץ 25–35 ימים לאחר הזמנת רכש ומקדמה. הסמכת CE לדגמי שוק האיחוד האירופי ותיעוד עמידה מלא כלולים בכל הזמנה.'
+  verified: 'ספטמבר 2026'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: משוט מתנפח OEM מותאם עם לוגו מותג
+  actions:
+    - text: 'התחילו את פרויקט ה-OEM שלי'
+      href: /contact
+      variant: primary
+    - text: 'ראו חבילות OEM'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'ימי זמן אספקת ייצור'
+    detail: 'מהזמנת רכש ומקדמה מאושרות'
+  - value: '50'
+    label: 'MOQ מינימלי (יחידות)'
+  - value: '200+'
+    label: 'דגמים מותאמים שסופקו'
+  - value: '100%'
+    label: 'הסמכת CE כלולה'
+features:
+  title: 'שירות OEM מלא'
+  subtitle: 'הכל תחת קורת גג אחת: עיצוב, אבות-טיפוס, ייצור, בקרת איכות ולוגיסטיקה.'
+  columns: 3
+  items:
+    - title: 'עיצוב והנדסה'
+      description: 'מידול תלת-ממדי, בחירת חומרים PVC/VS2 ועיצוב גרפי מותאם.'
+      icon: 'tabler:palette'
+    - title: 'אב-טיפוס ואימות'
+      description: 'דגימה מוסמכת CE עם בדיקות איכות לפני ייצור המוני.'
+      icon: 'tabler:flask'
+    - title: 'ייצור המוני'
+      description: 'ייצור בקנה מידה מלא עם QC בקו ותמיכת אודיט מפעל.'
+      icon: 'tabler:building-factory'
+    - title: 'מותג פרטי'
+      description: 'לוגו, תוויות, אריזה וארגזי תצוגה בדמות המותג שלכם.'
+      icon: 'tabler:shield-check'
+    - title: 'איכות מוסמכת'
+      description: 'CE / ISO / BSCI / REACH — משוטים מתנפחים מקצועיים לשווקים גלובליים.'
+      icon: 'tabler:certificate'
+    - title: 'משלוח גלובלי'
+      description: 'FOB צ׳ינגדאו, CIF לנמלים מרכזיים ומסירה עד הדלת ל-50+ מדינות.'
+      icon: 'tabler:world'
+faqs:
+  title: 'שאלות נפוצות על ייצור משוטים OEM'
+  subtitle: 'תשובות לשאלות הנפוצות ביותר ממותגים שמשיקים משוט משלהם.'
+  items:
+    - title: 'כיצד אני יוצר מותג משוטים משלי?'
+      description: 'השיקו את המותג שלכם: תקציר, עיצוב, אב-טיפוס מוסמך CE, ייצור המוני ומסירה. דגימות בתוך 7–12 ימים, ייצור בתוך 25–35 ימים מהזמנת רכש ומקדמה. חקרו את חבילות ה-OEM שלנו.'
+    - title: 'מהו זמן האספקה לייצור?'
+      description: 'הדגימה מוכנה בתוך 7–12 ימים, ייצור בכמות בתוך 25–35 ימים לאחר הזמנת רכש ומקדמה, בהתאם לנפח.'
+    - title: 'האם המשוט נושא את הלוגו שלנו?'
+      description: 'כן — מותג פרטי מלא: הדפסת לוגו, צבעים מותאמים, אריזה ותוויות במותג שלכם.'
+    - title: 'האם אני יכול לקנות בכמות סיטונאית מהיום הראשון?'
+      description: 'ה-MOQ מאושר לפי קונפיגורציית הפרויקט — דגימה (1–2 יחידות), פיילוט (20–50 יחידות) ונפח סטנדרטי (90–100+ יחידות לכל אצווה), עם דרגות תמחור סיטונאי ככל שהנפח גדל.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>המשיכו לקרוא:</strong> ייצור משוטים ולוחות חולקים את אותה <a href="/oem-manufacturing">תוכנית OEM/ODM</a> ואת אותה <a href="/factory">רצפת מפעל של 12,500 מ״ר</a> — הצעת מחיר אחת מכסה את שניהם.</p>
+  </div>
+
+geo:
+  tagline: 'מיצוב B2B'
+  sentence: 'Vatrad הוא יצרן מקצועי של SUP מתנפחים ולוחות פאדל (OEM/ODM), המתמחה בעיצוב, ייצור מותאם ופתרונות ספורט מים עבור מותגים, מפיצים, מועדונים ועסקים.'
+  audiences:
+    - 'מותגים פרטיים'
+    - 'סיטונאים'
+    - 'מפיצים'
+    - 'מרכזי ספורט ימי'
+cta:
+  title: 'החיו את מותג המשוטים שלכם'
+  subtitle: 'קבלו הצעת מחיר OEM מפורטת בתוך יום עסקים אחד.'
+  actions:
+    - text: 'בקשת הצעת מחיר OEM'
+      href: /contact
+      variant: primary
+    - text: 'הורדת מדריך ה-OEM'
+      href: /research/oem-buyer-guide
+      variant: secondary

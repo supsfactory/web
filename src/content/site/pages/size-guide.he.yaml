@@ -1,0 +1,85 @@
+meta:
+  title: 'מדריך גדלים ומפרטים ל-SUP — לוחות חתירה ניפחים | {SITE}'
+  description: 'ממדים, כושר נשיאה ושימושים מומלצים לכל לוח של Vatrad. מצאו את גודל לוח ה-SUP הניפח המתאים לצרכים שלכם.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: מדריך גדלים ומפרטים
+  subtitle: ממדים, כושר נשיאה ושימושים מומלצים לכל מוצר של Vatrad.
+
+categories:
+  inflatable: לוחות SUP ניפחים שתוכננו לניידות מבלי להתפשר על ביצועים. התאימו את הגודל הנכון למשקל שלכם ולסגנון החתירה שלכם.
+  sup: לוחות חתירה בעמידה ל-touring, ליוגה, לכושר ולחתירה פנאית. בחרו לפי אורך ולפי משקל הרוכב.
+  accessory: אביזרים וציוד בטיחות המשלימים את לוח ה-SUP שלכם. מידות אוניברסליות עם מספר אפשרויות.
+
+table:
+  headers:
+    product: מוצר
+    length: אורך
+    width: רוחב
+    weight: משקל
+    max_load: עומס מקסימלי
+    best_for: מתאים במיוחד
+  rows:
+    - product: 'לוח SUP all-around (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8.6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: מתחילים, פנאי, חתירה משפחתית באגמים ובנחלים שקטים
+    - product: 'לוח SUP all-around (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8.2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: רוכבים קלים יותר, יוגה ופנאי כללי
+    - product: 'לוח touring (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10.4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: חתירת מרחקים, מהירות וטיולים לאורך החוף
+    - product: 'לוח touring (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11.8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: תחרויות וחתירת משלחות למרחקים ארוכים
+    - product: 'לוח SUP לגלישה (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7.7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: רכיבה על גלים וגלישה זריזה
+    - product: 'לוח SUP ליוגה / כושר (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: יוגה, כושר ופנאי יציב
+
+how_to_choose:
+  title: כיצד לבחור את הגודל הנכון
+  cards:
+    - title: לוחות SUP
+      description: בחרו אורך לפי המשקל שלכם ולפי השימוש המיועד. לוחות רחבים (32"+) מציעים יותר יציבות. לוחות ארוכים (11-12 ft) מחזיקים התמדה טובה יותר לטיולים. חותרים כבדים יותר צריכים לוחות בנפח גבוה יותר.
+    - title: לוחות touring
+      description: לוחות ארוכים (11–12 ft) הם הטובים ביותר לכיסוי מרחקים ולטיולים. לוחות רחבים (32"+) מציעים יותר יציבות. בדקו את כושר הנשיאה לעומס הכולל כולל ציוד.
+    - title: לוחות all-around
+      description: בחרו אורך לפי משקל הרוכב ולפי השימוש המיועד. לוחות all-around מתאימים לפנאי, לכושר וליוגה. לוחות קטנים יותר זריזים יותר.
+
+cta:
+  title: 'עיינו בלוחות לפי גודל, או שוחחו עם מהנדס'
+  subtitle: 'השוו דגמי touring, all-around ויוגה בכל טווח המוצרים שלנו — או שלחו את פילוח הרוכבים שלכם ונמליץ על הגדלים הנכונים לפרויקט שלכם.'
+  actions:
+    - variant: primary
+      text: עיינו במוצרי SUP
+      href: /products
+    - text: עוד ידע על חתירה
+      href: /knowledge
+    - text: כיצד נבנים הלוחות
+      href: /factory/process

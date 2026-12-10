@@ -1,0 +1,49 @@
+badge: מחקר עדכני
+heading: מרכז הידע
+description: מחקר טכני מעמיק על חומרי SUP וכלי שיט מתנפחים, מבנה, תקני בטיחות וייצור
+topics:
+  - slug: drop-stitch-technology
+    category: טכנולוגיה
+    readTime: 8 דק׳ קריאה
+  - slug: pvc-vs-hypalon
+    category: חומרים
+    readTime: 10 דק׳ קריאה
+  - slug: ce-certification-guide
+    category: עמידה בתקנות
+    readTime: 7 דק׳ קריאה
+  - slug: sup-thickness-guide
+    category: הנדסה
+    readTime: 6 דק׳ קריאה
+  - slug: oem-buyer-guide
+    category: רכש
+    readTime: 12 דק׳ קריאה
+  - slug: sup-manufacturing-process
+    category: ייצור
+    readTime: 10 דק׳ קריאה
+  - slug: eva-foam-technology
+    category: חומרים
+    readTime: 7 דק׳ קריאה
+  - slug: uv-printing-vs-eva-block
+    category: טכנולוגיה
+    readTime: 6 דק׳ קריאה
+  - slug: fusion-lamination-vs-glue
+    category: ייצור
+    readTime: 8 דק׳ קריאה
+  - slug: sup-valve-types
+    category: הנדסה
+    readTime: 6 דק׳ קריאה
+  - slug: fin-systems-guide
+    category: הנדסה
+    readTime: 7 דק׳ קריאה
+  - slug: board-hull-design
+    category: הנדסה
+    readTime: 9 דק׳ קריאה
+  - slug: quality-testing-standards
+    category: עמידה בתקנות
+    readTime: 8 דק׳ קריאה
+  - slug: sup-paddle-technology
+    category: ציוד
+    readTime: 7 דק׳ קריאה
+  - slug: military-grade-pvc-specs
+    category: חומרים
+    readTime: 8 דק׳ קריאה
