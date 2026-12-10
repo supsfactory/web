@@ -1,0 +1,66 @@
+meta:
+  title: "Piepūšamo SUP MOQ — minimālie pasūtījuma daudzumi izskaidroti"
+  description: "Skaidri MOQ slāņi pielāgotu piepūšamo SUP ražošanai: 5–10 kopīgajam zīmolam, 20–50 pilotam, 90–100+ apjomam uz rulli. Lēmumu koks pēc pielāgošanas līmeņa."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Tieša atbilde"
+    directAnswer:
+      answer: "Esošas platformas pilotpartijas sākas no 20–50 gab.; standarta apjoma MOQ ir 90–100+ gab. uz 150 m drop-stitch ruļļa (~180–220 dēļi)."
+      condition: "Konkrētais MOQ ir atkarīgs no dēļa formas, materiālu ruļļa, drukas, iepakojuma un tā, vai ir vajadzīga jauna forma."
+      value: "5–10 kopīgais zīmols · 20–50 pilots · 90–100+ apjoms uz rulli"
+      verifiedDate: "2026. gada septembris"
+      sourceType: "factory-record"
+    body: |
+      MOQ iSupfactory ir slāņots pēc pielāgošanas līmeņa, nevis viens vienots skaitlis.
+      Katrs slānis atbilst konkrētam ražošanas scenārijam:
+
+      | Scenārijs | MOQ | Vienība | Nosacījums |
+      |----------|-----|------|-----------|
+      | Esoša platforma, tikai logotipa uzlikšana | 5–10 gab. | uz dizainu | Tā pati forma, tas pats materiālu rullis, tā pati krāsu shēma |
+      | Pielāgota grafika / EVA / iepakojums uz esošas platformas | 20–50 gab. | pilotpartija | Tā pati forma; jaunai grafikai vajadzīgs vizuāls apstiprinājums |
+      | Standarta apjoma ražošana (jebkura platforma) | 90–100+ gab. | uz 150 m ruļļa (~180–220 dēļi) | Uz materiālu rulli; vairāki SKU = atsevišķi ruļļi |
+      | Jauna forma / pielāgots veidnis | 90–100+ gab. | ražošanas partija | Veidņu izstrāde pievieno 15–20 dienas; vienreizēja veidņa maksa |
+
+  - title: "Ko nozīmē „materiālu rullis”?"
+    body: |
+      150 metrus garš drop-stitch auduma rullis dod aptuveni 180–220 dēļus atkarībā no
+      dēļa izmēriem (parasti 10–11 pēdas). Katram atšķirīgam SKU — citam izmēram, krāsu
+      kombinācijai vai materiālu specifikācijai — ir vajadzīgs savs rullis un tāpēc savs MOQ.
+
+      Tāpēc MOQ tiek norādīts „uz 150 m rulli”, nevis „uz dizainu”: vienas un tās pašas
+      dēļa formas divas krāsu shēmas ir divi ruļļi, divi MOQ.
+
+  - title: "Kopīgais zīmols, pilots vai apjoms"
+    body: |
+      **Kopīgais zīmols (5–10 gab.)**: Jūsu logotips uzliks esošai platformai, kas jau tiek
+      ražota cita zīmola vajadzībām. Nekādu grafikas izmaiņu, izņemot logotipa izvietojumu.
+      Ātrākais ceļš uz zīmolotu paraugu.
+
+      **Pilotpartija (20–50 gab.)**: Pielāgota grafika, EVA palikšņa dizains vai iepakojums
+      uz esošas platformas formas. Pirms ražošanas vajadzīgs vizuāla parauga apstiprinājums.
+      Ideāls jauna izskata tirgus testēšanai.
+
+      **Apjoma ražošana (90–100+ gab. uz rulli)**: Pilna ražošanas partija ar jebkuru
+      pielāgošanas kombināciju. Šis ir standarta komercslānis. Katrs materiālu rullis dod ~180–220 dēļus.
+
+  - title: "Pielāgota veidņa MOQ"
+    body: |
+      Kad jūsu dizainam ir vajadzīga jauna dēļa forma (ne tikai jauna grafika uz esošas
+      formas), ir jāizveido atsevišķs veidnis. Tas notiek apjoma slānī (90–100+ gab.), jo
+      veidņu investīcijai vajadzīga ražošanas partija amortizācijai. Izstrāde pievieno 15–20
+      dienas standarta izpildes termiņam.
+
+      Veidņa īpašumtiesības: veidnis pieder jums. Tas tiek glabāts mūsu objektā un izmantots
+      tikai jūsu ražošanas partijām.
+
+  - title: "Paraugu pasūtījumi"
+    body: |
+      Pirmsražošanas paraugi ir pieejami 1–2 dēļu apjomā formas un apdares apstiprināšanai.
+      Tie tiek izgatavoti rokā pēc jūsu specifikācijas un parasti aizņem 7–12 dienas. Parauga
+      maksa tiek ieskaitīta jūsu pirmajā apjoma pasūtījumā.
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'PĀRBAUDĪTĀS SPECIFIKĀCIJAS'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, kvalitātes kontroles inspekciju ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības ieraksti ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'

@@ -1,0 +1,93 @@
+meta:
+  title: 'Rūpnīcas iekārtas — griešana, metināšana un druka'
+  description: 'Rūpnieciskās klases Vatrad ražošanas iekārtas: PVC griešana, RF metināšana, digitālā druka, montāža un testēšana piepūšamajiem SUP dēļiem.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Iekārtas
+  title: Ražošanas iekārtas un mašīnas
+  subtitle: Rūpnieciskās klases iekārtas griešanā, metināšanā, drukā un montāžā
+  back_label: Atpakaļ uz rūpnīcu
+  back_link: /factory
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Mūsu 12 500 m² rūpnīcā darbojas CNC vadāma automātiskā griešana (0,1 mm precizitāte, mazāk nekā 5 % atkritumu), karstā gaisa lodēšana pie 200–600 °C un 15 kW RF dielektriskā metināšana galvenajām šuvēm, drop-stitch kodola laminēšanas preses līdz 14 pēdām, kā arī KV laboratorija, kas spiediena testē katru kameru, veic ASTM D751 stiprības pārbaudes un ISO 6185 šuvju lobīšanas pārbaudi.'
+  verified: '2026. gada septembris'
+
+categories:
+  - title: Griešana un materiālu sagatavošana
+    items:
+      - name: Automātiskā PVC griešanas mašīna
+        spec: CNC vadība, 6,5 m × 2,5 m, 0,1 mm precizitāte
+        desc: Ar datoru vadāma automātiskā griešanas mašīna PVC, Hypalon un drop-stitch audumiem. Izkārtojuma programmatūra optimizē materiālu izmantošanu līdz zem 5 % atkritumu.
+      - name: Auduma izklājējs
+        spec: Maks. platums 3 m, spriegumā vadāta padeve
+        desc: Izklāj audumu vienā vai vairākos slāņos ar kontrolētu spriegumu, lai novērstu deformāciju pirms griešanas.
+
+  - title: Cauruļu metināšana un savienošana
+    items:
+      - name: Termiskās lodēšanas mašīna
+        spec: Karstā gaisa metināšana, mainīga 200–600 °C, 0,5–5 m/min
+        desc: Karstā gaisa termiskās lodēšanas mašīna PVC un Hypalon cauruļu šuvju lodēšanai un metināšanai. Izmanto piestiprināšanai, noslēgšanai un cauruļu kameru un peldoņu savienojumu kušināšanai.
+      - name: Dielektriskā RF prese
+        spec: 15 kW, plātne 2000 × 600 mm
+        desc: Radiofrekvences metināšanas prese galvenajām garenajām šuvēm, transcaurules savienojumiem un lielo kameru izgatavošanai.
+      - name: CNC vadāms RF metinātājs
+        spec: 8 kW, XY galds 2500 × 1200 mm
+        desc: Programmējama izliekto šuvju metināšana sarežģītām ģeometrijām, logotipa reljefa izveidei un precīzai plāksteru darbam.
+
+  - title: SUP dēļu ražošana
+    items:
+      - name: Drop-stitch kodola laminēšanas prese
+        spec: Lielformāta prese dēļu kodoliem līdz 14 pēdām LOA
+        desc: Precīza drop-stitch kodolu laminēšana uz ārējiem PVC laminātiem. Katrs slānis tiek spiedienā līmēts vienmērīgai kvalitātei un stiprībai.
+      - name: CNC frēze (5 asi)
+        spec: 3 m × 2 m × 1 m darba zona, ūdensdzesēts vārpstas dzinējs
+        desc: Spuru kastu, rokturu izgriezumu un pielāgoto dēļa komponentu apstrāde.
+
+  - title: SUP druka un noformējums
+    items:
+      - name: Digitālais printeris
+        spec: Augstas izšķirtspējas tintes printeris, līdz 2 m drukas platums
+        desc: Tieša uz auduma digitālā druka pilnkrās SUP klāja grafikai. Drukā pielāgotus rakstus, pārejas un foto kvalitātes attēlus ar UV izturīgām ūdens bāzes tintēm.
+      - name: Sietadrukas mašīna
+        spec: Manuāla un pusautomātiska, daudzkrāsu precizitāte
+        desc: Sietadruka SUP dēļu logotipiem, zīmola zīmēm un atkārtojošiem rakstiem. Nodrošina izturīgas, necaurspīdīgas drukas ar košu krāsu piesātinājumu.
+
+  - title: Montāža un aprīkošana
+    items:
+      - name: Dēļu montāžas stacija
+        spec: Modulāra regulējama, daudzstaciju izkārtojums
+        desc: Spuru kastu, rokturu, D-gredzenu, vārstu un klāja palikņu montāža uz SUP dēļiem.
+      - name: Vārstu uzstādīšanas prese
+        spec: Pneimatiska, regulējams spiediens
+        desc: Precīza Halkey-Roberts un Leafield vārstu uzstādīšana un noslēgšana.
+      - name: Klāja palikņa laminators
+        spec: 3 m × 1,5 m, temperatūras vadība
+        desc: EVA putu klāja palikņu termiskā laminēšana uz SUP dēļu augšpusēm ar vienmērīgu līmes stiprību.
+
+  - title: Testēšana un kvalitātes kontrole
+    items:
+      - name: Universālais stiprības testers
+        spec: 50 kN, / ASTM D751
+        desc: Plīšanas spēka, pagarinājuma plīšanas brīdī un plīšanas izplatības testēšana audumu partijām.
+      - name: Gaisa noturības testa iekārta
+        spec: Programmējama, 30 min spiediena noturība
+        desc: Automatizēts spiediena noturības tests katrai cauruļu kamerai pirms montāžas.
+      - name: Šuvju lobīšanas testers
+        spec: Motorizēta 180° lobīšana pie 100 mm/min
+        desc: Metinājumu un līmēto šuvju lobīšanas stiprības testēšana saskaņā ar ISO 6185.
+      - name: Ksenona loka novecotāja kamera
+        spec: 2000 h iedarbība
+        desc: UV izturības testēšana krāsu izmaiņām un stiprības saglabāšanai.
+
+cta:
+  title: Interesē rūpnīcas apmeklējums?
+  desc: Mēs laipni gaidām apmeklētājus mūsu Cindao objektā. Apskatiet mūsu iekārtas un procesus klātienē.
+  label: Vienoties par apmeklējumu →
+  link: /contact

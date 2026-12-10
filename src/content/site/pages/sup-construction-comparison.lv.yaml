@@ -1,0 +1,123 @@
+meta:
+  title: 'SUP konstrukciju salīdzinājums — vienslāņu vs divslāņu vs drop-stitch PVC | iSupfactory'
+  description: 'Piepūšamo SUP konstrukciju salīdzinājums: vienslāņa PVC, divslāņa PVC un drop-stitch kodols — stingrums, svars, izturība, cena un labākais lietojums.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Konstrukcijas ceļvedis'
+  title: 'SUP konstrukciju salīdzinājums'
+  subtitle: 'Trīs konstrukciju veidi, viena ražošanas līnija. Izprotiet stingruma, svara, izturības un izmaksu attiecības starp vienslāņa PVC, divslāņa PVC un drop-stitch kodola SUP dēļiem — un kurš no tiem atbilst jūsu mērķa braucējam un tirgus pozīcijai.'
+
+answer:
+  label: 'Ātrs salīdzinājums'
+  text: 'Vienslāņa PVC ir vieglākais un pieejamākais — vislabāk ikdienas braucējiem un cenu jutīgiem tirgiem. Divslāņa PVC pievieno otru PVC kārtu stingrumam un izturībai ar vidēju svaru — nozares standarta izvēle nomas flotēm un vidējā līmeņa zīmoliem. Drop-stitch kodols ar PVC apvalku nodrošina augstāko stingrumu un spiediena toleranci — priekšroka veiktspējai, sērfam un smagākiem braucējiem. Visas trīs konstrukcijas tiek ražotas vienā ražošanas līnijā ar tiem pašiem QC kontroles punktiem; atšķiras materiāli un laminācijas soļi.'
+  verified: '2026. gada septembris'
+
+comparison_table:
+  tagline: Līdzās
+  title: 'Konstrukciju veidu salīdzinājums'
+  headers:
+    - 'Parametrs'
+    - 'Vienslāņa PVC'
+    - 'Divslāņa PVC'
+    - 'Drop-stitch kodols + PVC apvalks'
+  rows:
+    - - 'Stingrums (PSI vērtējums)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Svars (11 ft dēlis)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Izturība'
+      - 'Laba — atpūtas lietošanai'
+      - 'Ļoti laba — noma un komerciālai lietošanai'
+      - 'Izcila — veiktspējai un smagam braucējam'
+    - - 'Konstrukcijas slāņi'
+      - '1 PVC slānis + drop-stitch kodols'
+      - '2 PVC slāņi + drop-stitch kodols'
+      - 'Pastiprināts drop-stitch + PVC apvalks + malas lenta'
+    - - 'Tipisks lietojums'
+      - 'Iesācēju, ikdienas, cenu jutīgi tirgi'
+      - 'Universāls, noma, klubi, vidējā līmeņa zīmoli'
+      - 'Tūrisms, sērfs, smagi braucēji, premium zīmoli'
+    - - 'Relatīvās izmaksas'
+      - 'Zemākās'
+      - 'Vidējas'
+      - 'Augstākas'
+    - - 'Metināšanas metode'
+      - 'RF termiski noslēgtas šuves'
+      - 'RF termiski noslēgtas šuves + laminācija'
+      - 'RF termiski noslēgtas šuves + pastiprinātas malas'
+    - - 'Spiediena testa standarts'
+      - '18,0 PSI noturēšanas tests'
+      - '18,0 PSI noturēšanas tests'
+      - '18,0 PSI noturēšanas tests (vērtēts augstāk)'
+
+use_cases:
+  tagline: Kura konstrukcija kuram pircējam
+  title: 'Piemērojiet konstrukciju savam mērķa tirgum'
+  subtitle: 'Konstrukcijas izvēle nav tikai izmaksu lēmums — tā nosaka braucēja pieredzi, garantijas riska profilu un zīmola pozicionējumu, ko varat uzturēt.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Vienslānis ieejai un apjomam'
+      desc: 'Vieglākais dēlis zemākajā cenas punktā. Ideāls zīmoliem, kas mērķē pircējus pirmajai pirkuma reizei, lielajiem mazumtirdzniecības tīkliem un tiešsaistes platformām, kur cena ir galvenais pirkuma virzītājs. Pieņemams stingrums līdzena ūdens airēšanai pie mērena PSI. Zemāks garantijas prasību līmenis, ja lieto noteiktā spiediena diapazonā.'
+      link_label: 'Skatīt OEM iesācēju dēļus'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Divslānis nomai un komerciālai lietošanai'
+      desc: 'Darba zirga konstrukcija nomas flotēm, klubiem, kūortiem un skolu programmām. Papildu PVC slānis iztur triecienus, UV iedarbību un ikdienas apkopi, kas komerciālos apstākļos iznīcina vienslāņa dēļus. Augstāka spiediena tolerance nozīmē stingrāku braucienu smagākiem braucējiem. Populārākais konstrukcijas līmenis pasaulē.'
+      link_label: 'Nomas un kūortu risinājumi'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-stitch kodols veiktspējai'
+      desc: 'Maksimāls stingrums tūrismam, sērfam, makšķerēšanai un smagiem braucējiem. Pastiprinātā malu konstrukcija un augstāks PSI vērtējums sniedz cietā dēļa veiktspēju pārnēsājamā formā. Priekšroka veiktspējas zīmoliem un pieredzējušiem airētājiem. Augstākas materiālu izmaksas, bet spēcīgāks zīmola pozicionējums un zemāks garantijas līmenis uz vienību.'
+      link_label: 'Veiktspējas dēļu izstrāde'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Galvenie faktori ārpus konstrukcijas veida'
+  body: |
+    Konstrukcijas veids ir viens no dēļa veiktspējas mainīgajiem. Trīs papildu faktori ir tikpat vai vairāk svarīgi:
+
+    - **Drop-stitch blīvums** — Diegi uz collu nosaka, cik vienmērīgi dēlis tur formu zem spiediena. Mēs izmantojam 96 diegi/collu standartam un 140 diegi/collu veiktspējas versijām. Lielāks blīvums = plakanāks dēlis = labāka slīdēšana.
+    - **PVC kvalitāte un biezums** — Ne visi PVC ir vienādi. No Korejas importētais 0,7 mm PVC ir ar augstāku plīšanas izturību un UV pretestību nekā plānākas alternatīvas. Materiālu pakāpi norādām katram projektam.
+    - **Malu konstrukcija** — Vienslāņa malas ir izplatītākais bojājumu punkts lētajos dēļos. Divslāņu un pastiprinātā malas lenta krasi samazina malu piesišanas risku. Visiem mūsu dēļiem ir pastiprinātas malas neatkarīgi no konstrukcijas līmeņa.
+
+faqs:
+  tagline: BUJ
+  title: 'SUP konstrukcija — bieži uzdotie jautājumi'
+  items:
+    - q: 'Kuru konstrukcijas veidu man izvēlēties savam zīmolam?'
+      a: 'Tas atkarīgs no jūsu mērķa tirgus un cenu pozicionējuma. Iesācēju un lielie mazumtirdzniecības tīkli: vienslānis. Nomas flotes, klubi un vidējā līmeņa zīmoli: divslānis. Veiktspēja, tūrisms un premium: drop-stitch kodols. Vairums zīmolu sāk ar divslāni kā labāko izmaksu, izturības un braucēja pieredzes līdzsvaru. Mēs iesakām, pamatojoties uz jūsu konkrēto tirgu, izpētāmības izskatīšanas laikā.'
+    - q: 'Vai varu piedāvāt vairākus konstrukcijas līmeņus vienā zīmolā?'
+      a: 'Jā — daudzi zīmoli piedāvā divus vai trīs līmeņus. Mēs ražojam visas trīs konstrukcijas vienā līnijā ar tiem pašiem QC kontroles punktiem, tāpēc varat sajaukt konstrukciju veidus vienā pasūtījumā. Korpusa forma un grafika var būt identiski visos līmeņos; mainās tikai konstrukcija un materiāli.'
+    - q: 'Kāds ir spiediena testa standarts visām konstrukcijām?'
+      a: 'Katrs dēlis neatkarīgi no konstrukcijas veida iziet 18,0 PSI noturēšanas testu ar automātisku noraidījumu virs 0,50 PSI spiediena krišanas 24 stundu laikā. Vienslāņa dēļi ir vērtēti 12–15 PSI braukšanas spiedienam, divslāņa 15–18 PSI un drop-stitch kodols 18–25 PSI. Testa spiediens pārsniedz vērtēto spiedienu visiem veidiem.'
+    - q: 'Kā konstrukcija ietekmē garantijas prasības?'
+      a: 'Vienslāņa dēļiem komerciālā/nomas lietošanā garantijas prasību līmenis ir nedaudz augstāks malu un piesišanas iedarbības dēļ. Divslāņu un drop-stitch kodola konstrukcijām prasību līmenis ir ievērojami zemāks. Piedāvājuma fāzē snedzam garantijas datus par katru līmeni no mūsu ražošanas ierakstiem.'
+
+cta:
+  title: 'Nepieciešama palīdzība, izvēloties pareizo konstrukciju?'
+  subtitle: 'Pasakiet savu mērķa braucēju, cenas punktu un tirgu — mēs ieteiksim konstrukcijas līmeni un nodrošināsim parauga dēļus jūsu novērtēšanai.'
+  actions:
+    - variant: primary
+      text: Sāciet savu projekta aprakstu
+      href: /contact#project-brief
+    - text: Skatīt OEM ražošanas detaļas
+      href: /oem-manufacturing
+    - text: Salīdziniet OEM, ODM un privāto zīmolu
+      href: /oem-odm-private-label-comparison

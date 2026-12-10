@@ -1,0 +1,347 @@
+meta:
+  title: 'Rūpnīca un ražošana — piepūšamo SUP OEM'
+  description: 'Apskati Vatrad rūpnīcu: 12 500 m² liels objekts ar griešanu, RF metināšanu, druku, montāžu un kvalitātes laboratoriju piepūšamo SUP OEM/ODM ražošanai.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Rūpnīca
+  title: Rūpnīca un ražošana
+  subtitle: 12 500 m2 liela SUP rūpnīca Cindao, Ķīnā — pielāgota SUP ražošana no neapstrādāta PVC materiāla līdz gatavam piepūšamam airu dēlim
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Sertificēta piepūšamo SUP rūpnīca Cindao, Ķīnā: ISO 9001, ISO 25649, BSCI, CE, REACH un RoHS. 12 500 m² liels objekts 4 specializētās darbnīcās, 350+ darbinieki, 120 000+ dēļu gadā (10 000 dēļu mēnesī uz 4 automatizētām līnijām). Katrs dēlis tiek spiediena testēts pie 18,0 PSI 24 stundas, iziet 100 punktu montāžas kontrolsarakstu un nes 10 gadu materiālu izsekojamību.'
+  verified: '2026. gada septembris'
+
+intro:
+  - Kā **Qingdao Vatrad Group Co., Ltd.** ražošanas nodaļa Vatrad kontrolē katru piepūšamo SUP ražošanas posmu — no neapstrādātu PVC materiālu ierašanās līdz gatavā airu dēļa gala inspekcijai pirms piegādes. Mūsu ražošanas objekts Cindao ekonomikas attīstības zonā aizņem 12 500 kvadrātmetrus un ietver atsevišķas darbnīcas PVC griešanai, drop-stitch kodola līmēšanai, SUP digitālajai drukai, gala montāžai un kvalitātes testēšanai.
+  - Apvienojot dizainu, inženieriju, prototipu izgatavošanu, ražošanu un testēšanu zem viena jumta, mēs novēršam līgumražošanas neefektivitāti un saglabājam tiešu kontroli pār būvēšanas kvalitāti, materiālu izvēli un piegādes termiņiem. Katrs SUP, kas pamet mūsu darbnīcu, ir būvēts ar mūsu cilvēkiem, uz mūsu iekārtām, pēc mūsu standartiem.
+
+stats:
+  - value: 12 500 m2
+    label: Ražošanas platība
+  - value: 350+
+    label: Kvalificēti darbinieki
+  - value: 120 000+
+    label: Gadā saražoti SUP
+  - value: ISO 9001
+    label: Sertificēta kvalitāte
+
+intelligence_tagline: Rūpnīcas ieskats
+intelligence_title: Iepazīstiet mūsu ražošanas spējas
+
+intelligence_cards:
+  - title: Ražošanas jauda
+    icon: C
+    icon_bg: blue
+    desc: '12 500 m² liels objekts, kas ražo 120 000+ SUP gadā SUP dēļu un drošības aprīkojuma līnijās. 350+ darbinieki, 2 maiņas.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: paraugs 1–2 / pilots 20–50 / apjoms 90–100+'
+      - label: Izpildes laiks
+        value: '25–35 dienas'
+    link: /factory/capacity
+    link_label: Pilna informācija par jaudu →
+  - title: Kvalitātes laboratorija un testēšana
+    icon: Q
+    icon_bg: green
+    desc: 'Neatkarīga KV laboratorija ar 4 testēšanas posmiem: izejvielu inspekcija (stiprība, plīšana, UV), 24 h spiediena noturība pie 18,0 PSI, šuvju lobīšanas testēšana un lieces stingrības pārbaude katram dēlim.'
+    metrics:
+      - label: Laboratorijas iekārtas
+        value: 'Stiprības testers, temperatūras kamera, noplūžu tvertne'
+      - label: Standarti
+        value: 'VKS: ISO 9001; Tirgus: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Laboratorijas procedūras un iekārtas →'
+  - title: OEM/ODM spējas
+    icon: O
+    icon_bg: purple
+    desc: 'Pilna apjoma OEM/ODM pakalpojumi: pielāgota formu dizains, privātā zīmola iepakojums, pielāgotas dēļu krāsas, klāja grafika (digitālā un sietadruka) un eksportam gatavs iepakojums.'
+    metrics:
+      - label: Sertifikācija
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Eksporta tirgi
+        value: '50+ valstis'
+    link: /factory/oem-capability
+    link_label: 'Pilnie OEM pakalpojumi →'
+  - title: Kvalitātes inspekcijas standarti
+    icon: I
+    icon_bg: orange
+    desc: 'Projektam specifiski kvalitātes inspekcijas kritēriji IQC, IPQC, FQC un OQC ietvaros: hermētiskuma pārbaude, vizuālās un izmēru pārbaudes, piederumu apstiprināšana, partijas izsekojamība un pirmsnosūtīšanas izlaides parakstīšana — kā arī kontrolēta hermētiskuma neatbilstību un pārstrādes pārvaldība.'
+    metrics:
+      - label: Aptvere
+        value: 'Materiāli → gala iepakojums'
+      - label: Lejupielādes
+        value: 'KV protokols, PSI atskaite un pārstrādes dokumenti (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Inspekcijas standarti un lejupielādes →'
+  - title: Pārstrādes izmaiņu vadības standarts
+    icon: C
+    icon_bg: blue
+    desc: 'Formāla ISO 9001 izmaiņu vadība pārstrādes parametriem: ECR, risku klasifikācija, starpnodaļu apstiprinājumu matrica, 9 soļu slēgtais cikls, kvantificēta inženierijas validācija (18,0 PSI, 24 h noturība, ΔP ≤ 0,2 PSI) un Poka-Yoke aizsardzība — ar divvalodu SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokuments
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Lejupielādes
+        value: 'Izmaiņu vadības SOP un izpildes pielikums (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Izmaiņu vadības standarts un lejupielādes →'
+  - title: Neatbilstošo produktu vadība
+    icon: N
+    icon_bg: purple
+    desc: 'ISO 9001:2015 punkta 8.7 neatbilstošo izlaides produktu vadība: NCR reģistrācija, izolācija un aizturēšana, dispozīcija pēc smaguma (līnijas paraksts / KV vadītājs + tehniskais inženieris / MRB), kontrolēta pārstrāde pēc SRI instrukcijām, neatkarīga 100 % atkārtota inspekcija un novērota iznīcināšana — norakstīšanas video glabāts ar SHA-256.'
+    metrics:
+      - label: Standarts
+        value: 'ISO 9001:2015 punkts 8.7'
+      - label: Norakstīšanas sertifikāts
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Neatbilstību vadība un lejupielādes →'
+  - title: 7 posmu kvalitātes kontroles plūsma
+    icon: Q
+    icon_bg: green
+    desc: 'Pilnā projekta kvalitātes kontroles plūsma posms pa posmam: kvalitātes plānošana (PPM) → ienākošo materiālu inspekcija → procesa kontrole un pirmais izstrādājums → pūšana un hermētiskums → gala inspekcija → iepakojums un PSI → nosūtīšanas izlaide un izsekojamība. Katrs posms rāda, kas tiek pārbaudīts, kā tas tiek vērtēts un kura divvalodu atskaite tiek izgatavota.'
+    metrics:
+      - label: Posmi
+        value: '01 → 07'
+      - label: Lejupielādes
+        value: 'Atskaišu mapes katram posmam (PDF)'
+    link: /quality
+    link_label: 'Apskatīt 7 posmu plūsmu →'
+
+workshops_section:
+  tagline: Darbnīcas
+  title: Ražošanas darbnīcas
+  workshops:
+    - title: PVC griešana un materiālu sagatavošana
+      description: Automātiskās CNC griešanas mašīnas apstrādā PVC, Hypalon un drop-stitch audumus ar precizitāti zem milimetra. Datora optimizēta izkārtojuma plānošana samazina materiālu atkritumus un nodrošina, ka katrs panels atbilst izmēru specifikācijai pirms metināšanas.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: CNC PVC griešanas mašīna sagatavo piepūšamo SUP auduma paneļus Cindao rūpnīcā
+    - title: Cauruļu metināšana un termiskā lodēšana
+      description: Atsevišķa metināšanas darbnīca ar termiskās lodēšanas mašīnām un RF dielektriskajām presēm. Karstā gaisa lodētāji savieno un kušina PVC cauruļu kameras, savukārt RF metinājumi veido augstas stiprības hermētiskas šuves, kas pārsniedz prasības.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: RF metināšanas mašīna lodē piepūšamās laivas cauruļu kameras Cindao rūpnīcā
+    - title: Drop-stitch kodola līmēšana
+      description: SUP dēļu drop-stitch kodoli tiek līmēti pie ārējiem PVC laminātiem, izmantojot termisko laminēšanu. Tūkstošiem iekšēju poliestera diegu savieno augšējo un apakšējo slāni, radot stingru struktūru pie 12–15 PSI. Malu joslas tiek trīsslāņu kūstoši savienotas malu stiprībai.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Piepūšamo SUP ražošanas līnija ar drop-stitch kodola līmēšanas iekārtām Cindao rūpnīcā
+    - title: SUP druka un noformējums
+      description: SUP dēļi tiek noformēti ar digitālo druku pilnkrās grafikai un sietadruku logotipiem un atkārtojošiem rakstiem. Digitālie printeri rada foto kvalitātes klāja dizainu, savukārt sietadruka nodrošina izturīgas, košas zīmola zīmes.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Ražošanas nodaļas interjers Cindao piepūšamo SUP rūpnīcā
+    - title: Gala montāža un aprīkošana
+      description: Montāžas līnija, kurā vārsti, D-gredzeni, rokturi, spuru kastes un klāja palikņi tiek uzstādīti uz katra SUP dēļa. Katrs dēlis seko 100 punktu montāžas kontrolsarakstam, ko paraksta komandas vadītājs.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Ražošanas nodaļa ar montāžas darba vietām Cindao rūpnīcā
+    - title: Kvalitātes testēšana un inspekcija
+      description: Katrs pabeigtais dēlis iziet obligāto gaisa noturības testēšanu, šuvju lobīšanas pārbaudi un pilnu sistēmu pārbaudi pirms nosūtīšanas. Mūsu kvalitātes laboratorija darbojas neatkarīgi no ražošanas un ziņo tieši vadībai.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Piepūšamā SUP spiediena tests gaisa noturības pārbaudei pirms nosūtīšanas Cindao rūpnīcā
+
+equipment_section:
+  tagline: Iekārtas
+  title: Galvenās ražošanas iekārtas
+  view_full: Skatīt pilnu iekārtu sarakstu →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automātiskā PVC griešanas mašīna
+      spec: CNC vadība, 0,1 mm precizitāte
+    - name: Termiskās lodēšanas mašīna
+      spec: Karstais gaiss, 200°C–300 °C, cauruļu lodēšanai
+    - name: RF dielektriskā metināšanas prese
+      spec: 15 kW, hermētisku šuvju metināšana
+    - name: Drop-stitch kodola laminēšanas prese
+      spec: SUP kodoli līdz 14 pēdām
+    - name: Digitālais printeris
+      spec: Pilnkrās SUP klāja grafika
+    - name: Sietadrukas mašīna
+      spec: Daudzkrāsu logotipu druka
+
+qc_section:
+  tagline: Kvalitātes kontrole
+  title: Testēšanas un kvalitātes nodrošināšanas process
+  subtitle: Katrs dēlis iziet obligātu testēšanu pirms nosūtīšanas. Mūsu kvalitātes laboratorija darbojas neatkarīgi no ražošanas un ziņo tieši vadībai.
+  steps:
+    - step: '1'
+      title: Izejvielu inspekcija
+      desc: PVC, Hypalon un drop-stitch audumi iziet stiprības testēšanu, plīšanas izplatīšanos un UV izturības pārbaudi, pirms jebkura partija nonāk ražošanā.
+    - step: '2'
+      title: 24 stundu gaisa noturības tests
+      desc: Katra cauruļu kamera tiek piepūsta līdz 18,0 PSI un turēta 24 stundas. Spiediena kritums virs 0,50 PSI izraisa automātisku noraidīšanu un šuvju atkārtotu inspekciju.
+    - step: '3'
+      title: Slodzes un līdzsvara testēšana
+      desc: Pabeigtie dēļi tiek piepūsti līdz nominālajam spiedienam un pārbaudīti uz simetrisku piepūšanu, stingrību pie 15 PSI un stabilitāti zem slodzes. Katrs dēlis tiek slapjā testēts mūsu testēšanas baseinā pirms gala inspekcijas.
+
+oem_section:
+  tagline: OEM projekti
+  title: Zīmolu un OEM partnerību prakses studijas
+  subtitle: No koncepta līdz ražošanai — kā mēs palīdzam globāliem zīmoliem palaist un mērogot viņu piepūšamo SUP līnijas.
+  cases:
+    - challenge: Eiropas āra preču mazumtirgotājam bija vajadzīga privātā zīmola SUP līnija ar unikālu klāja grafiku, ekoloģiski draudzīgu PVC un mazumtirdzniecībai gatavu iepakojumu — viss piegādāts 60 dienās.
+      solution: Izstrādājām pielāgotus digitālās drukas failus, sagādājām REACH atbilstošu PVC un saspiedām paraugu izgatavošanu no 3 kārtām uz 1, izvietojot dizaina komandu mūsu Cindao rūpnīcā.
+      result: 25–35 dienu ražošana no parakstīta PP, ar pirmo piegādi 60 dienu ierašanās logā. 2 400 gab. 4 SKU apjomā. Atkārtots pasūtījums iziets, pirms pirmā partija tika pilnībā piegādāta.
+      disclaimer: 'Anonimizēts projekta kopsavilkums — projekta tips un apjoms ir reprezentatīvi; konkrēti rezultāti nav neatkarīgi pārbaudāmi.'
+    - challenge: ASV ūdens sporta startapam bija vajadzīgs augstas veiktspējas drop-stitch SUP ar pielāgotu formu, kopīga zīmola iepakojumu un BSCI sertifikāciju mazumtirdzniecības izvietošanai.
+      solution: Pielāgojām esošo SUP formu ar mainītu kontūru, izstrādājām kopīga zīmola iepakojuma grafiku un sniedzām pilnu BSCI audita dokumentāciju.
+      result: Veiksmīgi izvietots pie galvenajiem ASV āra preču mazumtirgotājiem, radot spēcīgu impulsu ar vairāk nekā 5 000 pārdotiem gabaliem 1. gadā un 98 % pārdošanas ātrumu.
+      disclaimer: 'Anonimizēts projekta kopsavilkums — projekta tips un apjoms ir reprezentatīvi; konkrēti rezultāti nav neatkarīgi pārbaudāmi.'
+    - challenge: Austrālijas izplatītājam bija vajadzīga CE sertificēta SUP gamma ar pielāgotām krāsām un atbilstība Austrālijas standartiem.
+      solution: Izgatavojuši ražošanas priekšparaugus ar 4 krāsu variantiem un koordinējām trešās puses atbilstības testēšanu.
+      result: 3 modeļu SUP gamma palaista AU/NZ tirgū. Tam sekoja uzvara valsts konkursā uz 12 patruliešu SUP.
+      disclaimer: 'Anonimizēts projekta kopsavilkums — projekta tips un apjoms ir reprezentatīvi; konkrēti rezultāti nav neatkarīgi pārbaudāmi.'
+
+faq_section:
+  tagline: BUJ
+  title: B2B un OEM bieži uzdotie jautājumi
+  questions:
+    - q: Kāds ir minimālais pasūtījuma daudzums (MOQ) OEM piepūšamajiem SUP dēļiem?
+      a: 'MOQ tiek apstiprināts pēc projekta konfigurācijas, nevis fiksēta skaitļa — korpusa un formu izgatavošana, krāsu varianti un PVC, grafika, iepakojums un piederumi. Standarta apjoma ražošana ir 90–100+ gab. partijā no pilna 150 m drop-stitch ruļļa, neliela apjoma kopīgā zīmola ražošana sākas no 5–10 gab., un katrs projekts iziet parauga (1–2 gab.) un pilota (20–50 gab.) posmus. Skatiet mūsu MOQ un elastīgās zīmoldarības ceļvedi par pilnu aprēķina loģiku.'
+    - q: Vai Vatrad ir BSCI sertifikācija?
+      a: Jā. Mūsu rūpnīca uztur derīgu BSCI sociālās atbilstības sertifikāciju (audita atskaite pieejama pēc pieprasījuma). Mums ir arī ISO 9001 kvalitātes vadībai. CE sertifikācija attiecas uz modeļiem, kas paredzēti ES tirgiem; apjoms tiek apstiprināts katram projektam. REACH un RoHS atbilstības dokumentācija tiek sniegta ar katru OEM pasūtījumu.
+    - q: Kāds ir tipiskais OEM pasūtījuma izpildes termiņš?
+      a: Standarta izpildes termiņš ir 25–35 dienas no apstiprināta PP un avansa apjoma OEM ražošanai. Pielāgotu formu izstrāde pievieno 15–20 dienas formu izgatavošanai. Paātrinātā ražošana ir pieejama steidzamiem pasūtījumiem un sezonas pieplūdumiem. Prototipu paraugi parasti ir gatavi 7–12 dienu laikā.
+    - q: Vai jūs nodrošināt eksporta dokumentāciju?
+      a: Jā. Mūsu komanda pārvalda eksporta dokumentāciju un muitas formalitātes iekšēji, un mēs piegādājam uz 50+ valstīm ES, ASV, AU un Āzijas tirgos.
+
+b2b_moq: 'MOQ apstiprināts pēc projekta konfigurācijas: paraugs 1–2, pilots 20–50, apjoms 90–100+ (uz 150 m rulli); neliela apjoma kopīgais zīmols no 5–10 gab.'
+
+production_flow:
+  tagline: Ražošanas plūsma
+  title: No materiāla līdz gatavam dēlim
+  subtitle: Katrs dēlis iziet 6 ražošanas posmus ar KV kontrolpunktiem katrā solī. Nekādu saīsinājumu, nekādu izlaistu inspekciju.
+  stages:
+    - stage: '01'
+      title: Materiālu saņemšana un ienākošā KV
+      description: 'Visi ienākošie materiāli tiek reģistrēti pēc partijas numura mūsu ERP sistēmā. PVC auduma ruļļi, drop-stitch kodoli, vārsti, līmes un furnitūra tiek izolēti līdz KV apstiprinājumam.'
+      qc_check: 'Stiprība (ASTM D751), plīšanas izturība (ISO 4674), biezuma mērītājs, līmes viskozitāte, vizuālo defektu skenēšana'
+      qc_threshold: '100 % partiju testētas. Noraidīt, ja stiprība < 90 % no specifikācijas, plīšana < min. specifikācijas vai jebkurš vizuāls defekts'
+      responsibility: Ienākošās KV komanda (3 inspektori)
+    - stage: '02'
+      title: CNC griešana un materiālu sagatavošana
+      description: 'Datora optimizēts izkārtojums izvieto paneļus uz PVC krājumiem, lai samazinātu atkritumus. Automātiskās CNC griešanas mašīnas uztur 0,1 mm pozicionēšanas precizitāti.'
+      qc_check: 'Izmēru pārbaude pret CAD DXF failiem, malu kvalitātes inspekcija, paneļu skaita pārbaude'
+      qc_threshold: 'Katrs 20. panelis izmērīts. Tolerance ±0,5 mm. Noraidīt partiju, ja >2 % ārpus tolerances'
+      responsibility: Griešanas darbnīcas vadītājs
+    - stage: '03'
+      title: Metināšana un drop-stitch līmēšana
+      description: 'Drop-stitch kodoli tiek līmēti pie ārējiem PVC laminātiem ar termisko laminēšanu. Cauruļu kameras tiek RF metinātas vai lodētas ar karstu gaisu. Malu joslas tiek trīsslāņu kūstoši savienotas.'
+      qc_check: 'Lobīšanas tests katrus 50 gab. (ASTM D751), metinājuma platuma mērīšana, karstā gaisa temperatūras žurnāla pārskats, vizuāla šuvju inspekcija pret gaismu'
+      qc_threshold: 'Lobīšanas stiprība vismaz 8 N/cm. Metinājuma platuma tolerance ±1 mm. Jebkura redzama kanālveida defekta gadījumā = noraidīt'
+      responsibility: Metināšanas KV (2 inspektori maiņā)
+    - stage: '04'
+      title: Montāža un aprīkošana
+      description: 'Dēļi nonāk gala montāžā, kur saplūst visas komponentes: klāja un korpusa paneļi savienoti, vārsti uzstādīti, D-gredzeni, rokturi, spuru kastes un pārnēsāšanas somas piemērotas. Katra vienība seko 100 punktu montāžas kontrolsarakstam.'
+      qc_check: '100 punktu kontrolsaraksta parakstīšana katrai vienībai, vārsta funkcijas tests (10 atvēršanas/aizvēršanas cikli), furnitūras cieņas pārbaude, vizuālā inspekcija'
+      qc_threshold: 'Nulles defektu politika drošībai kritiskajiem vienumiem (vārsti, D-gredzeni, rokturi). Nelieli vizuālie: AQL 2,5 (ISO 2859)'
+      responsibility: Montāžas komandas vadītājs + līnijas KV
+    - stage: '05'
+      title: Spiediena testēšana un kvalitātes aizturēšana
+      description: 'Katras kameras tiek piepūstas līdz 18,0 PSI (12–15 PSI nominālā SUP) un turētas 24 stundas. Spiediena sensori reģistrē nepārtraukti. Kameras, kas pārsniedz 0,50 PSI spiediena kritumu, tiek noraidītas un nosūtītas šuvju atkārtotai inspekcijai.'
+      qc_check: '24 h spiediena noturības žurnāls, sensoru kalibrēšana pārbaudīta katru dienu, temperatūras kompensēts spiediena rādījums, šuvju atkārtots tests pēc labošanas'
+      qc_threshold: 'Maks. 0,50 PSI spiediena kritums 24 h laikā pie stabilitātes temperatūras. Jebkura kamera, kas to pārsniedz = 100 % atkārtots tests visai ražošanas partijai'
+      responsibility: Kvalitātes laboratorija (neatkarīga no ražošanas, ziņo vadībai)
+    - stage: '06'
+      title: Gala inspekcija un iepakošana
+      description: 'Gala vizuālā un funkcionālā inspekcija. Virsmas defekti, krāsu konsistence, etiķešu/BIN pārbaude, iepakojuma integritāte un piederumu pilnīgums. Vienības tiek vakuuma iepakotas, kastēs un paletēs konteineru iekraušanai.'
+      qc_check: 'Pilna vizuālā inspekcija, piederumu kontrolsaraksts katram SKU, iepakojuma kritiena tests (1 m, izlases veidā), etiķešu/svītrkodu skenēšanas pārbaude'
+      qc_threshold: 'AQL 2,5 lielajiem defektiem, AQL 4,0 nelielajiem. Nulles tolerance drošības defektiem. 100 % vienību vizuāli pārbaudītas'
+      responsibility: Gala KV komanda (4 inspektori) + Iepakošanas komandas vadītājs
+
+workforce:
+  tagline: Mūsu cilvēki
+  title: Darbaspēks un kompetences
+  engineers: 25+
+  engineers_detail: 'Inženieri R&D, formu dizaina, materiālu laboratorijas un ražošanas inženierijas jomās. Vidēji 7+ gadi piepūšamo izstrādājumu ražošanā.'
+  shift_pattern: '2 maiņas/dienā (07:00–15:30, 15:30–00:00). Neobligātā nakts maiņa steidzamiem pasūtījumiem.'
+  training: 'Ikmēneša KV apmācības, ceturkšņa drošības mācības, ikgadēja prasmju vērtēšana. Jaunie darbinieki iziet 40 stundu ievadīšanu, pirms sāk strādāt ražošanas līnijā.'
+  departments:
+    - name: R&D un inženierija
+      count: 25+
+      role: Produkta dizains, formu inženierija, materiālu laboratorija
+    - name: Griešana un materiālu sagatavošana
+      count: 15
+      role: CNC griešana, paneļu sagatavošana, materiālu pārvietošana
+    - name: Metināšana un laminēšana
+      count: 40
+      role: RF metināšana, karstā gaisa lodēšana, drop-stitch līmēšana
+    - name: SUP kodola līmēšana
+      count: 30
+      role: Drop-stitch laminēšana, termiskā līmēšana, malu joslu savienošana
+    - name: Montāža un aprīkošana
+      count: 35
+      role: Gala montāža, furnitūras uzstādīšana, sistēmu pārbaude
+    - name: Kvalitātes kontrole
+      count: 12
+      role: Ienākošā KV, procesa KV, gala inspekcija, laboratorijas testēšana
+    - name: Loģistika un iepakošana
+      count: 20
+      role: Iepakojums, konteineru iekraušana, eksporta dokumentācija
+    - name: Vadība un administrācija
+      count: 15
+      role: Pārdošana, iepirkumi, personāla vadība, finanses, atbilstība
+
+material_traceability:
+  tagline: Izsekojamība
+  title: Materiālu izsekošana un partiju vadība
+  description: Katra izejvielu partija saņem unikālu partijas numuru mūsu ERP sistēmā. No ierašanās caur ražošanu līdz gatavajam produktam katra dēļa materiālu saraksts (BOM) saista to ar sākotnējo piegādātāja partiju. Tas nodrošina pilnu izsekojamību uz augšup jebkuram kvalitātes vai atbilstības pieprasījumam.
+  system: Pielāgots ERP (Qingdao Vatrad Group iekšējā sistēma) + fiziskas partiju etiķetes uz katra darba uzdevuma
+  coverage: 100 % ražošanas materiālu — PVC, Hypalon, drop-stitch audums, līmes, vārsti, furnitūra, iepakojums
+  records_retained: 10 gadi (saskaņā ar CE 2013/53/ES prasību)
+  suppliers:
+    - material: Jūras klases PVC
+      source: Ķīnas un Korejas piegādātāji
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Japānas piegādātājs
+      certified: ISO 9001, REACH
+    - material: Drop-stitch audums
+      source: Pašu aušana + ārējais partneris
+      certified: Iekšējā KV + piegādātāja ISO 9001
+    - material: Vārsti un furnitūra
+      source: Ķīnas OEM piegādātāji
+      certified: ISO 9001, materiālu sertifikāti katrai partijai
+
+qc_dashboard:
+  tagline: KV skaitļos
+  title: Kvalitātes kontroles rādītāji
+  subtitle: Reāli izturēja/neizturēja dati no mūsu ražošanas līnijas. Mūsu kvalitātes laboratorija darbojas neatkarīgi no ražošanas un ziņo tieši vadībai.
+  stats:
+    - value: 100 %
+      label: Gab. ar spiediena testu
+      detail: Katrs dēlis, katra kamera, katra partija
+    - value: '<5 %'
+      label: Maks. atļautais spiediena kritums
+      detail: 24 h laikā pie 18,0 PSI
+    - value: AQL 2,5
+      label: Lielo defektu robežvērtība
+      detail: Saskaņā ar ISO 2859 izlases standartu
+    - value: 24h
+      label: Spiediena noturības ilgums
+      detail: Katrs dēlis, katra kamera
+    - value: 18 PSI
+      label: Testa spiediens pret nominālo
+      detail: Drošības rezerve katrai kamerai
+    - value: 0 %
+      label: Tolerance drošības defektiem
+      detail: Vārsti, D-gredzeni, šuves, peldspēja
+
+process_cta:
+  title: Apskatiet mūsu ražošanas procesu
+  desc: Sekojiet SUP caur katru ražošanas posmu — no izejvielas līdz jūrai gatavam dēlim.
+  label: Skatīt ražošanas procesu →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'Rūpnīcas pierādījumi — pārbaudīti'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu Ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, KV inspekcijas ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības ieraksti ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'
+
+cta:
+  title: 'Iepazīstiet mūsu rūpnīcu'
+  actions:
+    - text: Rūpnīcas audita kontrolsaraksts
+      href: /factory-audit-checklist

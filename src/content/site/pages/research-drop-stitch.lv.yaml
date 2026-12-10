@@ -1,0 +1,79 @@
+meta:
+  title: 'Kā darbojas drop stitch — piepūšamo SUP stingrie kodoli'
+  description: 'Kā drop stitch pārvērš elastīgo PVC stingrā, augsta spiediena SUP kodolā (15-20 PSI): konstrukcija, materiāli, kvalitātes rādītāji un lietojumi.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Atpakaļ uz pētījumiem'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Drop-stitch ir audums, kura poliestera diegu pīlāri tur augšējos un apakšējos PVC slāņus fiksētā attālumā, tāpēc gaisa spiediens padara dēli stingru. Vatrad kodoli: 1 680 DTEX, 2 diegi uz kvadrātcollu, 1,2 mm PVC ārējais lamināts, nominālais spiediens 15 PSI, validēts ar 24 stundu noturēšanas testu 18,0 PSI.'
+  verified: '2026. gada septembris'
+
+hero:
+  tagline: 'Tehnoloģija'
+  title: 'Kā darbojas drop stitch — inženierija aiz piepūšamajiem stingrajiem kodoliem'
+  subtitle: '8 min. lasīšanas'
+
+content_html: |
+  <h2>Kas ir drop stitch?</h2>
+  <p>Drop stitch (saukts arī par „drop-stitch audumu“ vai „drop-stitch kodolu“) ir konstrukcijas metode, kurā tūkstošiem atsevišķu poliestera diegu savieno auduma čaulas augšējo un apakšējo slāni. Kad čaula tiek piepūsta, šie diegi darbojas kā iekšējie sprieguma elementi — tie neļauj augšējam un apakšējam panelim izliekties uz āru apaļā formā, piespiežot paneli palikt plakanam un stingram.</p>
+  <p>Rezultāts ir viegla, pārnēsājama konstrukcija, kas iztur 15 – 20 PSI iekšējo spiedienu — salīdzināma ar cietā dēļa stingrību, taču pilnībā izpūšama uzglabāšanai un transportēšanai.</p>
+
+  <h2>Kā tas darbojas: fizika</h2>
+  <p>Parastā piepūšamā konstrukcijā (piemēram, balonā vai gaisa matracī) iekšējais gaisa spiediens spiež vienādi visos virzienos. Bez iekšējas saites konstrukcija kļūst cilindriska vai sfēriska. Drop stitch to atrisina, ieviešot stiepes pastiprinājumu:</p>
+  <ul>
+    <li>Tūkstošiem diegu savieno auduma augšējo un apakšējo slāni</li>
+    <li>Piepūšot gaisa spiediens mēdz izspiest augšējo un apakšējo slāni vienu no otra</li>
+    <li>Diegi pretojas šai atdalīšanai, pārnesot slodzi stiepē gar diega asi</li>
+    <li>Rezultāts ir plakans, stingrs panelis, kas pretojas liekšanai</li>
+  </ul>
+
+  <h2>Konstrukcijas process</h2>
+  <ol>
+    <li><strong>Aust:</strong> Poliestera diegi tiek vienlaikus austi divos atsevišķos pamatauduma slāņos (parasti 1 100 DTEX vai 1 680 DTEX PVC pārklāts poliesters). Diegi tiek aplaisti starp slāņiem 90&deg; leņķī.</li>
+    <li><strong>Pārklājums:</strong> Austo pamataudums tiek pārklāts ar PVC (vai reizēm TPU), izmantojot naža pārklājuma vai kalandrēšanas procesu. Tas noslēdz diegus un rada hermētisko membrānu.</li>
+    <li><strong>Slāņu līmēšana:</strong> Drop-stitch kodols tiek pielīmēts pie ārējiem laminētajiem slāņiem (parasti 0,9 mm vai 1,2 mm PVC) ar termisko laminēšanu vai līmi.</li>
+    <li><strong>Metināšana:</strong> Sānu joslas tiek sametinātas gar malām ar karstā gaisa metināšanu, RF metināšanu vai augstfrekvences metināšanu, veidojot dēļa sānu sienas.</li>
+    <li><strong>Vārstu uzstādīšana:</strong> Boston vai Halkey-Roberts vārsti tiek uzstādīti, parasti ar pārspiediena atgaisošanas mehānismu, lai novērstu pārpūšanos.</li>
+  </ol>
+
+  <h2>Galvenie kvalitātes rādītāji</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parametrs</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Iesācēju līmenis</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Diegu blīvums</td><td class="p-3 border">1 diegs / kv. coll.</td><td class="p-3 border">2 diegi / kv. coll.</td></tr>
+      <tr><td class="p-3 border">Pamataudums</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">Maksimālais spiediens</td><td class="p-3 border">12 – 15 PSI</td><td class="p-3 border">18 – 22 PSI</td></tr>
+      <tr><td class="p-3 border">PVC biezums</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Sānu joslu konstrukcija</td><td class="p-3 border">Salocītas un salīmētas</td><td class="p-3 border">Sametinātas un fūzijā savienotas</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Lietojumi</h2>
+  <ul>
+    <li><strong>SUP dēļi:</strong> 4" – 6" biezums, 15 – 20 PSI, 1 – 2 diegi/kv. coll.</li>
+    <li><strong>Kajaki:</strong> Drop-stitch pamatne + piepūšamās sānu kameras, 10 – 15 PSI pamatne</li>
+    <li><strong>RIB pamatnes:</strong> Drop-stitch pamatnes vieglajiem, salokāmajiem RIB dingijiem, 12 – 18 PSI</li>
+    <li><strong>Laivu buferi:</strong> Zema spiediena drop stitch formas buferiem ar plakanām virsmām</li>
+  </ul>
+
+  <h2>Drop stitch pret gaisa klāju (stikla šķiedras vai koka kodols)</h2>
+  <p>Cietie dēļi izmanto EPS putuplasta kodolus ar stikla šķiedras vai koka garenisku stiprinājumu. Tie ir vieglāki, stingrāki un reaģējošāki — taču tos nevar izpūst. Drop stitch upurē daļu stingrības pilnas pārnēsāšanas labad. Vairumam atpūtas lietotāju mūsdienu drop-stitch SUP pie 20 PSI stingrībā ir neatšķirami no iesācēju cietajiem dēļiem.</p>
+
+  <h2>Kā Vatrad izmanto drop stitch</h2>
+  <p>Vatrad visā SUP klāstā izmanto 1 680 DTEX drop-stitch kodolu ar 2 diegiem uz kvadrātcollu un 1,2 mm PVC ārējo laminātu. Dēļi ir paredzēti 15 PSI spiedienam un pirms nosūtīšanas iziet 24 stundu spiediena noturēšanas testu 18,0 PSI. Sānu joslas tiek sametinātas ar karsto gaisu ar trīsslāņu fūziju, un pārspiediena vārsti ir standarts visiem modeļiem.</p>
+  <p>Drop-stitch ir mūsu SUP ražošanas mugurkauls — skatiet <a href="/technology/drop-stitch-core">drop-stitch kodola tehnoloģijas lapu</a> un to, kā kodols tiek savienots <a href="/factory">rūpnīcas ražošanas līnijā</a>.</p>
+
+cta:
+  title: 'Vai vēlaties uzzināt vairāk par drop stitch?'
+  subtitle: 'Sazinieties ar mums tehniskajām specifikācijām un OEM pieprasījumiem.'
+  button_text: 'Sazinieties ar pārdošanu'
+  button_link: /contact

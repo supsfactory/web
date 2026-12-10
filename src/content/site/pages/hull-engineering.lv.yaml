@@ -1,0 +1,94 @@
+meta:
+  title: 'SUP korpusa inženierija — CAD un FEA dēļu dizains'
+  description: 'SUP dēļu inženierijas studija: CAD dēļu dizains, drop-stitch struktūru galīgo elementu analīze (FEA) un pielāgoti korpusa profili OEM projektiem.'
+back_text: 'Atgriezties R&D centrā'
+home_label: 'Sākums'
+
+hero:
+  tagline: 'Lab 02'
+  title: 'Dēļu inženierijas studija'
+  subtitle: 'Ciparu simulācija, strukturālā inteliģence, pielāgots dēļu dizains'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatrad SUP dēļu inženierijas CAD dizaina darba vieta'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Pielāgotie SUP dēļi tiek projektēti uz vietas ar SolidWorks 3D virsmu modelēšanu, ANSYS FEA un CFD — katrs dēlis tiek simulēts uz spriegumu sadali un klāja stingrību ar obligātu drošības koeficientu ≥ 2,5 pirms prototipa izgatavošanas. Pielāgota profila prototipa izgatavošana aizņem 7–12 dienas; pilnībā pielāgots veidņu rīku komplekts pievieno 15–20 dienas 25–35 dienu ražošanas ciklam, ar MOQ, ko apstiprina projekta konfigurācija (skatiet mūsu MOQ ceļvedi).'
+  verified: '2026. gada septembris'
+
+intro: 'SUP dēļa forma — tā rokers, malas profils, deguna un aizmugures tilpums — nosaka, kā tas airējas, griežas un tur virzienu. {SITE.name} mūsu Dēļu inženierijas studija apvieno CAD virsmu modelēšanu, drop-stitch struktūru galīgo elementu analīzi (FEA) un ražošanas pieredzi, lai piegādātu dēļus, kas optimizēti to paredzētajam lietojumam: universālai stabilitātei, tūringa slīdēšanai vai sērfinga veiktspējai. Katrs pielāgotais dēlis sākas no jūsu specifikācijas, nevis no vispārējas formas no kataloga.'
+
+content_html: |
+  <h2>Kur stiprums satiek hidrodinamiku</h2>
+  <p>Piepūšamais SUP dēlis ir drop-stitch struktūra: tūkstošiem poliestera diegu savieno augšējo un apakšējo PVC kārtu, noturot klāju plakanu pie 12–15 PSI, savukārt malu un deguna ģeometrija nosaka, kā dēlis mijiedarbojas ar ūdeni. Mēs projektējam 3D formu, simulējam piepūsto struktūru un validējam rezultātu uz vietas, pirms tiek izgriezts kaut viens paraugs.</p>
+
+  <h2>Dizaina rīki un standarti</h2>
+  <p>Mūsu ciparu inženierijas vide ietver:</p>
+  <table>
+    <thead><tr><th>Iespēja</th><th>Programmatūra / rīks</th><th>Piemērojums</th></tr></thead>
+    <tbody>
+      <tr><td>3D parametriskā modelēšana</td><td>SolidWorks Professional</td><td>Dēļa virsma, rokera līnija, malas profils, roktura un spuru integrācija</td></tr>
+      <tr><td>Galīgo elementu analīze</td><td>ANSYS Mechanical</td><td>Drop-stitch kodola spriegumu kartēšana, klāja stingrība slodzē, roktura punkta pastiprinājums</td></tr>
+      <tr><td>Skaitļiskā šķidrumu dinamika</td><td>Ansys Fluent</td><td>Hidrodinamiskās pretestības prognozēšana, glisēšanas trim optimizācija</td></tr>
+      <tr><td>Laminātu inženierija</td><td>ESAComp</td><td>PVC slāņu kārtošana, auduma svara izvēle, svara novērtējums</td></tr>
+      <tr><td>Veidnes virsmas izskatīšana</td><td>Moldex3D</td><td>Metināšanas rīka ģeometrijas izskatīšana RF metināšanai</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mūsu inženierijas darba plūsma</h2>
+  <p>Katrs dēļa dizains — vai tas būtu standarta modelis vai pilnībā pielāgots projekts — seko stingram piecu posmu procesam:</p>
+  <ol>
+    <li><strong>Koncepcija un prasību apkopošana</strong> — Mēs definējam braucēja svara diapazonu, paredzēto lietojumu (universālais, tūrings, sērfings, joga, nomas flote), garuma, platuma un biezuma mērķus, kā arī īpašās iezīmes (kravu sistēmas, klāja paklājiņi, nostiprināšanas punkti).</li>
+    <li><strong>3D virsmu modelēšana un tilpuma aprēķins</strong> — Dēļa forma tiek modelēta SolidWorks un pārbaudīta uz tilpuma sadali, izspiedumu un stabilitāti pret mērķa braucēja svaru.</li>
+    <li><strong>Strukturālā FEA</strong> — Piepūštais dēlis tiek analizēts stāvslodzē: statiskajā (braucējs centrā, 100 kg) un dinamiskajā (viļņa trieciens malā). Spriegumu kontūras tiek izskatītas; drošības koeficients ≥ 2,5 ir obligāts.</li>
+    <li><strong>CFD pretestības optimizācija</strong> — Korpuss tiek simulēts trīs slodzes apstākļos un piecos ātrumos. Samērcētā virsma, trim leņķis un atlikusī pretestība tiek iteratīvi samazināta.</li>
+    <li><strong>Dizaina izskatīšana un izlaide</strong> — Pilno inženierijas pakotni (3D modelis, FEA pārskats, CFD pārskats, svara novērtējums, paneļu izkārtojuma plāns) izskata mūsu vecākais inženieris, pirms tā tiek nodota prototipu darbnīcai.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">FEA rezultāti — 11''0 universālais dēlis (32'' plats, 6'' biezs)</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2,8 : 1</span>
+        <span class="text-gray-500">Drošības koeficients pie 120 kg stāvslodzes</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Klāja novirze pie 15 PSI bez slodzes</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3,2 mm</span>
+        <span class="text-gray-500">Maksimālā klāja locīšanās pie 120 kg braucēja</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Analīzes spiediens — platformas darba reitings</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Pielāgošana: jūsu dēlis, jūsu noteikumi</h2>
+  <p>Nav divu zīmolu ar identiskām prasībām. Nomas flotei vajag platu, stabilu universālo dēli ar pastiprinātām malām; tūringa zīmolam vajag garāku izspieduma degunu ar kravu nostiprinājumiem; sērfingam orientētai līnijai vajag sakļautu aizmuguri un rokera profilu. Mēs nepiespiežam jūsu diapazonu iepriekš esošās formās — mēs projektējam no jūsu specifikācijas uz augšu.</p>
+  <p>Piemēri no nesenajiem pielāgoto dēļu inženierijas projektiem:</p>
+  <ul>
+    <li>14'' tūringa SUP izturīgas airēšanas zīmolam, ar izspieduma degunu un iedziļinātu kravu klāju (+15 % ūdenslīnijas garums slīdēšanai).</li>
+    <li>10'6'' plats universālais dēlis kūrorta flotei, ar divslāņu sānu malām un 220 mārciņu nominālo ietilpību.</li>
+    <li>9'' sērfinga SUP ar sakļautu aizmuguri un progresīvu rokeru, izstrādāts īpašai sērfinga skolas līnijai.</li>
+  </ul>
+
+  <h2>Mūsu inženieri</h2>
+  <p>Studiju vada vecākais produktu inženieris ar 14 gadu pieredzi piepūšamo produktu dizainā, viņu atbalsta divi mehāniskie inženieri ar specializāciju FEA un CFD. Visiem trim ir inženierzinātņu grādi no starptautiski atzītām universitātēm, un komanda strādā tieši ar mūsu ražošanas cehu, lai nodrošinātu, ka katrs dizains ir izgatavojams konteineru mērogā.</p>
+
+  <h2>Sadarbojieties ar mums pie nākamā dēļa</h2>
+  <p>No pirmā koncepta skičas līdz gala spriegumu pārskatam mūsu Dēļu inženierijas studija ir jūsu partneris dēļa radīšanā, kas nav vienkārši uzbūvēts — bet izrēķināts. Mēs ieguldām simulācijas stundas jau pašā sākumā, lai katra metinājuma šuve, katrs lamināta slānis un katra malas līkne būtu tur ar iemeslu.</p>
+  <p>Vai jums vajag nelielu esošā modeļa modifikāciju vai pilnībā jaunu dizainu no nulles — mēs esam gatavi apspriest jūsu prasības.</p>
+
+cta:
+  title: 'Sāciet savu dēļu dizaina konsultāciju'
+  subtitle: 'Pastāstiet mums par saviem mērķa braucējiem un lietojuma gadījumu, un mēs piedāvāsim inženierijas ceļu.'
+  actions:
+    - variant: primary
+      text: Sazinieties ar mūsu inženierijas komandu
+      href: /contact#project-brief
+    - text: Atgriezties R&D centrā
+      href: /randdcenter

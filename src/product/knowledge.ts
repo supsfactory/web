@@ -3987,6 +3987,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  lv: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Kā tiek izstrādāti pielāgoti SUP dēļi',
+      metaTitle: 'Kā tiek izstrādāti pielāgoti SUP dēļi | iSupfactory',
+      metaDescription:
+        'Kā pielāgots SUP ceļo no idejas līdz rūpnīcai: specifikācija, dizains, prototips, paraugu izgatavošana un ražošana — izskaidrots soli pa solim.',
+      kicker: 'Zināšanu centrs',
+      h1: 'Kā tiek izstrādāti pielāgoti SUP dēļi',
+      intro:
+        'Pirms pielāgotais airu dēlis tiek nosūtīts jūsu klientiem, tas iziet noteiktu izstrādes ceļu. Zinot katru posmu, jūs varat rūpnīcai pareizi formulēt uzdevumu, noteikt reālus termiņus un izvairīties no klasiskajām kļūdām, kuras pieļauj pircēji, kas pērk pirmo reizi.',
+      sections: [
+        {
+          title: '1. solis: definējiet prasību',
+          body: [
+            'Katrs izstrādes projekts sākas ar lietojuma gadījumu: kas ar dēli brauc, kur un cik bieži. Nomas flotes dēlis atšķiras no zīmola palaišanas dēļa vai skolas dēļa — stabilitātes, izturības un cenas mērķi mainās līdzi atbildei.',
+            'Pierakstiet daudzumu, mērķa cenu un obligātās īpašības, pirms sazinieties ar rūpnīcu. Skaidras prasības dod labāku pirmo piedāvājumu un īsāku saraksti.',
+          ],
+        },
+        {
+          title: '2. solis: fiksējiet specifikāciju',
+          body: [
+            'Specifikācija pārvērš prasību izmērāmās vērtībās: garums, platums, biezums, tilpums, materiāli (drop-stitch blīvums, auduma svars), spuru konfigurācija, svara robeža un iepakojums.',
+            'Šis ir dokuments, pēc kura abas puses gatavo piedāvājumus. Izmaiņas vēlākos procesa posmos ir lēnākas un dārgākas — fiksēta specifikācija ir lētākais, ko jūs varat kontrolēt.',
+          ],
+        },
+        {
+          title: '3. solis: dizains un grafika',
+          body: [
+            'Pēc specifikācijas fiksēšanas sākas dizaina darbi: formas pielāgošana, krāsu shēmas, logotipa izvietojums, EVA palikņa grafika un piederumu saderināšana (pavade, airs, spura, soma).',
+            'Ražotāji var sagatavot digitālus maketus, lai jūs apstiprinātu izskatu vēl pirms jebkāda fiziska parauga izgatavošanas — lētāk un ātrāk nekā pilnveidošana uz fiziska produkta.',
+          ],
+        },
+        {
+          title: '4. solis: prototips un paraugs',
+          body: [
+            'Paraugs ir pirmais fiziskais apstiprinājums. Piepūšamajiem dēļiem tas nozīmē ar rokām saliktu vai pilotpartijas dēli, kuru varat izmēģināt ūdenī un salīdzināt ar specifikāciju.',
+            'Izmēģiniet paraugu tā, kā to izmantos jūsu gala lietotājs: stabilitāte, stingrība, eja taisnā virzienā, svars un grafikas noturība. Viens rūpīgs paraugu posms parasti atklāj vairumu problēmu vēl pirms ražošanas.',
+          ],
+        },
+        {
+          title: '5. solis: ražošana un piegāde',
+          body: [
+            'Pēc parauga apstiprināšanas ražošana notiek partijās ar kvalitātes kontroles pārbaudes punktiem. Rūpnīcas inspekcija pirms nosūtīšanas — fotogrāfijas, videoieraksti vai trešās puses inspekcija — aizsargā partiju, kuru saņemsiet.',
+            'Labs projekta grafiks tiek rēķināts atpakaļ no jūsu palaišanas datuma, nevis uz priekšu no pasūtījuma.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Piepūšamās SUP konstrukcija izskaidrota',
+      metaTitle: 'Piepūšamās SUP konstrukcija: materiāli un slāņi | iSupfactory',
+      metaDescription:
+        'No kā ir izgatavots piepūšamais SUP — PVC slāņi, drop-stitch audums, malas un kvalitātes rādītāji — lai jūs varētu savam projektam precīzāk aprakstīt dēļus.',
+      kicker: 'Zināšanu centrs',
+      h1: 'Piepūšamās SUP konstrukcija izskaidrota',
+      intro:
+        'Vairums pielāgoto SUP projektu šodien ir piepūšamie dēļi. Tie ir vieglāki, ērtāk uzglabājami un sūtāmi un iecietīgāki pret iesācējiem. Šis ceļvedis izskaidro konstrukciju, lai jūs varētu pārliecināti prasīt kvalitāti.',
+      sections: [
+        {
+          title: 'Pamats: drop-stitch audums',
+          body: [
+            'Piepūšamā dēļa pamatā ir drop-stitch audums: tūkstošiem poliestera diegu, kas savieno augšējo un apakšējo PVC slāni. Uzpūšot dēli, šie diegi uztur nemainīgu biezumu — tieši tie piešķir iSUP formu un stingrību.',
+            'Lielāks diegu blīvums (diegu uz kvadrātcollu) nozīmē stingrāku un stabilāku dēli pie tā paša spiediena. Budžeta dēļi izmanto zemāku blīvumu; premium dēļi — augstāku.',
+          ],
+        },
+        {
+          title: 'PVC slāņi un malas',
+          body: [
+            'Audums tiek ielikts starp PVC slāņiem, kas to sargā no dilšanas, UV starojuma un triecieniem. Smagāks PVC (vairāk milu vai mm) labāk iztur caurduršanu, taču pievieno svaru.',
+            'Malas — dēļa šķautnes — ikdienas lietošanā uzņem visvairāk triecienu. Divslāņu vai trīsslāņu malu konstrukcija ir spēcīgs izturības un nomas piemērotības rādītājs.',
+          ],
+        },
+        {
+          title: 'Kas pievieno svaru un kas pievieno stiprību',
+          body: [
+            'Svars ir kompromiss: biezāks PVC pievieno izturību un svaru; vieglākas slāņu kombinācijas der airētājiem, kas nes savus dēļus tālu. Šis ir viens no skaidrākajiem veidiem, kā pielāgoto specifikāciju saderina ar pircēja realitāti.',
+            'Kvalitātes rādītāji, par kuriem jājautā: uzpūšanas spiediena vērtējums, šuvju konstrukcija, vārsta tips un drop-stitch blīvums. Uzticamas rūpnīcas publicē šos skaitļus.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Kā organizācijas izvēlas SUP aprīkojumu',
+      metaTitle: 'Kā kūorti, klubi un skolas izvēlas SUP aprīkojumu',
+      metaDescription:
+        'Kā kūorti, klubi un skolas izvēlas SUP aprīkojumu: flotes izmēra noteikšana, dēļu tipi, izturība, uzglabāšana un budžets ilglaicīgai programmai.',
+      kicker: 'Zināšanu centrs',
+      h1: 'Kā organizācijas izvēlas SUP aprīkojumu',
+      intro:
+        'Kūorti, klubi un skolas pērk citādi nekā patērētāju zīmoli: aprīkojumam jāiztur ikdienas lietošana, jākalpo dažādiem prasmju līmeņiem un jāietilpst programmas budžetā. Šī sistēma aptver lēmumus, kas ir patiesi svarīgi.',
+      sections: [
+        {
+          title: 'Noteiciet flotes izmēru pēc lietojuma',
+          body: [
+            'Rēķiniet, cik airētāju vienlaikus būs ūdenī, nevis cik jums ir viesu. Kūorts, kas izīrē dēļus maiņās, prasa mazāk dēļu nekā skola, kas vada vienlaicīgas nodarbības — un vairāk rezerves dēļu.',
+            'Labs praktisks likums: pa vienam dēlim katram vienlaikus ūdenī esošam airētājam, pieskaitot 10–15 % rezerves jaudu apkopei un izaugsmei.',
+          ],
+        },
+        {
+          title: 'Saderiniet dēļu tipus ar prasmju līmeņiem',
+          body: [
+            'Iesācējiem noder plašāki un tilpumaināki dēļi, kas šķiet stabili; pieredzējušiem airētājiem vairāk patīk šaurāki dēļi, ar kuriem ātrāk airē. Jaukta flote — pārsvarā iesācējiem piemēroti dēļi un daži sporta dēļi — der vairākumam programmu.',
+            'Vairāku personu dēļi iegūst vietu skolās un grupu nodarbībās: ar tiem instruktors var mācīt, un nodarbību rotācijā tie var aizstāt vairākus vienvietīgos dēļus.',
+          ],
+        },
+        {
+          title: 'Izturība ir budžeta lēmums',
+          body: [
+            'Nomas līmeņa konstrukcija sākotnēji maksā vairāk un ietaupa naudu divos–trīs sezonos. Jautājiet par malu pastiprinājumu, PVC biezumu un to, kādu garantiju rūpnīca sniedz flotes pasūtījumiem.',
+            'Plānojiet arī uzglabāšanu un uzpūšanu: kompresori, statņi un iepakojanas procedūras nosaka, cik ikdienas darba prasa programma. Flotei piemēroti piegādātāji iekļauj to paketē.',
+          ],
+        },
+        {
+          title: 'Izplānojiet programmu, ne tikai pasūtījumu',
+          body: [
+            'Labākie aprīkojuma pasūtījumi ir daļa no programmas plāna: instruktoru apmācība, apkopes procedūras un nolietoto dēļu nomaiņas cikls. Organizācijas, kas plāno programmu, atjauno aprīkojumu pēc grafika; tās, kas to nedara, pērk avārijas aizvietojumus par pilnu cenu.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -4191,5 +4315,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'Praktiniai vadovai apie individualią SUP produktų plėtrą, pripučiamų lentų konstrukciją ir SUP įrangos pasirinkimą kurortams, klubams ir mokykloms.',
     h1: 'Žinių centras — produktų plėtra paaiškinta',
+  },
+  lv: {
+    metaTitle: 'Zināšanu centrs: SUP produktu izstrādes ceļveži | iSupfactory',
+    metaDescription:
+      'Praktiski ceļveži par pielāgotu SUP produktu izstrādi, piepūšamo dēļu konstrukciju un SUP aprīkojuma izvēli kūortiem, klubiem un skolām.',
+    h1: 'Zināšanu centrs — produktu izstrāde izskaidrota',
   },
 }

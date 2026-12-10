@@ -1,0 +1,82 @@
+meta:
+  title: 'SUP nomas aprīkojuma piegādātājs un flotes risinājumi'
+  description: 'Komerciālie SUP dēļi, izstrādāti ikdienas nomas lietošanai: UV izturīgs PVC, pastiprinātas šuves un ātri žūstoši materiāli augstas rotācijas nomas flotēm.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Nomas operatori
+  title: 'SUP dēļi, izstrādāti nomas flotēm'
+  subtitle: 'Specificējiet floti, kas izdzīvo ikdienas nomas lietošanai: augstas rotācijas dēļi ar UV izturīgu PVC, pastiprinātām šuvēm un ātri žūstošiem materiāliem — izstrādāti 365 dienu lietošanai gadā.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: 'SUP dēļi sakārtoti un gatavi ikdienas nomas lietošanai'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Nomas flotes dēļi tiek būvēti ar UV izturīgu jūras PVC, šuvēm, kas ir 3× stiprākas par standarta konstrukciju, un drop-stitch kodoliem ar nominālu spiedienu 15 PSI — testēti 500+ nomas cikliem. MOQ tiek apstiprināts atbilstoši projekta konfigurācijai: paraugs (1–2 gab.), pilots (20–50 gab.) un standarta apjoms (90–100+ gab. partijā no 150 m ruļļa); ražošana ilgst 25–35 dienas pēc pirkuma pasūtījuma (PO) un avansa maksājuma, ar FOB, CIF vai DDP nosacījumiem.'
+  verified: '2026. gada septembris'
+
+features:
+  title: 'Izstrādāti nomas nodilumam'
+  subtitle: 'Katrs dēlis ir izstrādāts 500+ nomas cikliem ar minimālu uzturēšanu.'
+  items:
+    - title: '500+ nomas cikli'
+      description: 'Testēts, lai izdzīvotu ikdienas lietošanā sālsūdenī, saulē un smiltīs.'
+      icon: 'tabler:shield-check'
+    - title: 'UV izturīgs audums'
+      description: 'Bez izbalēšanas vai degradācijas pēc 1 gada uzglabāšanas ārpus telpām.'
+      icon: 'tabler:sun'
+    - title: 'Pastiprinātas šuves'
+      description: 'Pastiprinātas šuvju konstrukcija, būvēta ikdienas nomas rotācijai un atkārtotiem piepūšanas cikliem.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Ātri žūstoši materiāli'
+      description: 'Ātri žūstoši materiāli uztur dēļus gatavus nākamajai nomai starp sesijām.'
+      icon: 'tabler:droplet'
+    - title: 'Sakraujama uzglabāšana'
+      description: 'Vietu taupošs, sakraujams dizains — tajā pašā uzglabāšanas telpā ievietosiet vairāk dēļu.'
+      icon: 'tabler:stack'
+    - title: 'Krāsu kodēti izmēri'
+      description: 'Personāls uzreiz satver pareizo dēli ar krāsu kodētu izmēru sistēmu.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: 'Operāciju rādītāji'
+  stats:
+    - title: 'Rūpnīcas grīda'
+      amount: '12 500 m²'
+    - title: 'Spiediena tests'
+      amount: '18 PSI / 24 h'
+    - title: 'Montāžas kontrolsaraksts'
+      amount: '100 punkti'
+    - title: 'Rezerves daļu nosūtīšana'
+      amount: '48 h'
+
+fleet_guide:
+  title: 'Flotes izmēru ceļvedis'
+  subtitle: 'Novērtējiet, cik daudz dēļu nepieciešams jūsu operācijai pēc ikdienas nomas rotācijas.'
+  tiers:
+    - label: 'Mazs kiosks'
+      boards: '15-20'
+      note: 'Līdz 2–3 dēļu rotācijām dienā maksimālajā sezonā'
+    - label: 'Vidēja izmēra operācija'
+      boards: '30-50'
+      note: 'Vairāki starta punkti vai liela nedēļas nogužu plūsma'
+    - label: 'Liela pludmales noma'
+      boards: '50-100'
+      note: 'Pilna servisa nomas flotes vairākās pludmales stacijās'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Lasiet tālāk:</strong> nomas dēļi sākas ar jūsu specifikāciju — skatiet mūsu <a href="/oem-manufacturing">OEM/ODM programmu</a> pielāgošanai, zemiem izmēģinājuma MOQ un flotes cenām. Katrs dēlis iziet 12 500 m&sup2; <a href="/factory">ražošanas līniju</a> un pirms nosūtīšanas tiek 100 % spiediena testēts.</p>
+  </div>
+
+cta:
+  title: 'Specificējiet savu nomas floti'
+  subtitle: 'Nosūtiet savas flotes prasības vai salīdziniet dēļu platformas savai operācijai.'
+  actions:
+    - text: 'Nosūtīt flotes prasības'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Salīdzināt dēļu platformas'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

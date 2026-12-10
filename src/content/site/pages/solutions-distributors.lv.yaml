@@ -1,0 +1,135 @@
+meta:
+  title: 'Privātais zīmols un vairumtirdzniecības izplatīšana izplatītājiem | {SITE}'
+  description: 'Programmas privātā zīmola un vairumtirdzniecības izplatīšanai tieši no rūpnīcas izplatītājiem un mazumtirgotājiem: ekskluzīvi reģioni, white-label SUP ražošana un veltīta kontu pārvaldība.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Izplatītāji un privātais zīmols
+  title: 'Programmas tieši no rūpnīcas izplatītājiem un zīmoliem'
+  subtitle: 'Vairumtirdzniecības un privātā zīmola programmas no piepūšamo SUP ražošanas rūpnīcas. Pērciet par cenām tieši no rūpnīcas, veidojiet klāstu ar savu zīmolu un piegādājiet uz ekskluzīviem reģioniem vairāk nekā 50 valstīs.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: iSupfactory ražošanas un piegādes operācijas
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Izplatītāji un zīmoli sadarbojas tieši ar rūpnīcu: white-label SUP dēļi, kas ražoti ar jūsu zīmolu, vairumtirdzniecības cenas tieši no rūpnīcas, ekskluzīvs reģions katrai programmai, 3–8 SKU atklāšanai un 45–60 dienu maksājumu termiņi (viss atkarīgs no komercvienojuma), ar 100 % spiediena testētu krājumu pirms nosūtīšanas. Minimālie sākuma apjomi un kravu nosacījumi tiek vienoti katram reģionam, piegādes FOB Qingdao vai CIF.'
+  verified: '2026. gada septembris'
+
+intro:
+  tagline: Par programmu
+  title: 'Privātā zīmola izplatīšana, balstīta ražošanas jaudā'
+  body: |
+    iSupfactory projektē, ražo un kvalitātes testē katru piepūšamo SUP, kajaku un piederumu savā rūpnīcā Laixi, Cindao. Privātā zīmola vienošanās ar mums nozīmē, ka piegādes avots ir iebūvēts jūsu zīmolā: jūs saņemat dēļus, kas ražoti ar jūsu vārdu rūpnīcā, nevis pārdotu krājumu no cita izplatītāja.
+
+    Tā kā mēs plānojam ražošanu ap savu klientu prognozēm, mēs varam ieplānot lielas partijas ziemeļu puslodes sezonas sākumam, stabilizēt kravu izmaksas ar priekšpasūtījumiem un atbrīvot apgrozāmos līdzekļus ar caurspīdīgiem vairumtirdzniecības nosacījumiem un vienotiem maksājumu grafikiem. Inženierija, paraugu izgatavošana, kvalitātes kontrole un eksporta dokumentācija viss tiek veikts iekšēji — ķēdē nav neviena starpnieka vai tirdzniecības brokeri.
+
+    Šī programma ir viens no diviem veidiem, kā strādāt ar rūpnīcu. Ja jūs pārvaldāt savu vairumtirdzniecības zīmolu un vēlaties, lai tas tiktu ražots jums, šī lapa ir domāta jums. Kurortiem, apmācību skolām un nomas flotes, kas pērk tieši savām vajadzībām, tā vietā jāizskata OEM/ODM ražošanas un flotes programmas.
+
+wholesale_pricing:
+  tagline: Kāpēc pievienoties
+  title: 'Ko saņem izplatītāji'
+  subtitle: 'Viss, kas nepieciešams zīmola klāsta atklāšanai jūsu tirgū.'
+  intro: 'Izplatīšanas partneri saņem to pašu rūpnīcas kvalitāti un inženierijas dziļumu, ko nodrošinām OEM/ODM zīmoliem, iepakotu vairumtirdzniecības kanālam ar savu etiķeti. Programmas nosacījumi — reģiona ekskluzivitāte, sākuma SKU klāsts un maksājumu termiņi — tiek apstiprināti katrai programmai komercvienojumā.'
+  stats:
+    - value: '50+'
+      label: 'Valstis, uz kurām piegādājam'
+    - value: '1'
+      label: 'Veltīts kontu menedžeris'
+    - value: '45–60'
+      label: 'Dienu maksājumu termiņi'
+    - value: '120 000+'
+      label: 'Dēļu gada jauda'
+    - value: '3–8'
+      label: 'SKU programmas atklāšanai'
+    - value: '100%'
+      label: 'Rūpnīcā testēts pirms nosūtīšanas'
+
+steps:
+  tagline: Kā tas darbojas
+  title: 'Ceļš no pieteikuma līdz pirmajam konteinerim'
+  subtitle: 'Skaidrs, daudzpakāpju iesākšanas process, lai jūsu zīmola programma tiktu nosūtīta laikus savā pirmajā sezonā.'
+  steps:
+    - step: 1
+      title: Pieteikties
+      desc: 'Iesniedziet izplatītāja pieteikumu ar savu uzņēmuma profilu, esošo vairumtirdzniecības apgrozījumu un reģionu.'
+    - step: 2
+      title: Reģionu kartēšana
+      desc: 'Mēs apstiprinām, kuras valstis vai reģionus segs jūsu zīmola programma un vai reģions ir ekskluzīvs.'
+    - step: 3
+      title: 'Klāsta un zīmola plāns'
+      desc: 'Izvēlieties pamata modeļus no ražošanas kataloga, fiksējiet specifikācijas un pabeidziet savu zīmola grafiku ražošanai.'
+    - step: 4
+      title: 'Paraugu un kvalitātes apstiprināšana'
+      desc: 'Pasūtiet sertifikācijas paraugus, lai testētu kvalitāti, iepakojumu un drop-ship apstrādi. Paraugi tiek apstiprināti pirms masveida ražošanas sākuma.'
+    - step: 5
+      title: 'Sezonas papildināšana'
+      desc: 'Jūsu kontu menedžeris plāno ražošanu un papildināšanu ap jūsu prognozi un sezonas kalendāru.'
+
+benefits:
+  title: 'Ko saņem izplatītāji'
+  subtitle: 'Viss, kas nepieciešams, lai gūtu panākumus jūsu tirgū.'
+  items:
+    - 'Privātais zīmols ar jūsu zīmolu (OEM white-label)'
+    - 'Ekskluzīvas reģiona tiesības (saskaņā ar komercvienojumu)'
+    - 'Ražošanas katalogs: SUP, piederumi, rezerves daļas'
+    - 'Konkurentspējīgas cenas tieši no rūpnīcas'
+    - 'Mārketinga un pārdošanas materiāli (iztulkoti)'
+    - 'Apmācību programma (produkts, pārdošana, uzturēšana)'
+    - 'Atbalsts tirdzniecības izstādēs'
+    - 'Paraugu un pirmsražošanas apstiprināšanas programma'
+    - 'Drop-ship iespējas'
+    - 'Veltīts izplatītāja kontu menedžeris'
+    - '45-60 dienu maksājumu termiņi (atkarībā no komercvienojuma)'
+
+coverage:
+  title: 'Pašreizējā izplatīšana'
+  subtitle: 'iSupfactory šobrīd piegādā tieši uz šiem tirgiem.'
+  regions:
+    - name: 'Eiropa'
+      countries: 'Francija, Vācija, Lielbritānija, Spānija, Itālija, Nīderlande, Zviedrija, Norvēģija, Polija, Grieķija'
+    - name: 'Āzija'
+      countries: 'Japāna, Dienvidkoreja, Ķīna, Taizeme, Singapūra'
+    - name: 'Tuvie Austrumi'
+      countries: 'APE, Saūda Arābija'
+    - name: 'Amerika'
+      countries: 'ASV, Kanāda, Brazīlija, Meksika'
+    - name: 'Okeānija'
+      countries: 'Austrālija, Jaunzēlande'
+    - name: 'Āfrika'
+      countries: 'Dienvidāfrika, Maroka'
+
+faqs:
+  tagline: 'Izplatītāju BUJ'
+  title: 'Vairumtirdzniecības izplatīšanas programma — bieži uzdotie jautājumi'
+  items:
+    - q: 'Kāds ir minimālais pasūtījums jaunam izplatītājam?'
+      a: 'Jaunie izplatīšanas partneri parasti sāk ar paraugu un pirmsražošanas apstiprināšanas pasūtījumu, kam seko pirmais konteineris, ieplānots viņu sezonai. Precīzie minimumi ir atkarīgi no reģiona lieluma un izvēlētā klāsta; jūsu kontu menedžeris apstiprina sākuma apjomu klāsta un zīmola plānošanas laikā.'
+    - q: 'Vai varam pārdod dēļus ar savu zīmolu?'
+      a: 'Jā. Privātais zīmols šeit ir standarta modelis: dēļi tiek ražoti ar jūsu zīmolu, jūsu grafiku, iepakojumu un specifikācijām. iSupfactory ražo tikai saviem klientiem un nekonkurē ar tiem nevienā tirgū.'
+    - q: 'Vai reģioni ir ekskluzīvi?'
+      a: 'Jā. Izplatītāju programmas ir balstītas uz ekskluzīviem reģioniem — katrs vairumtirdzniecības partneris sedz noteiktu valsti vai reģionu un saņem cenas un programmas atbalstu šim tirgum, kā noteikts komercvienojumā.'
+    - q: 'Vai atbalstāt drop-shipping?'
+      a: 'Drop-ship iespējas ir iekļautas programmā. Paraugi, iepakojums un apstrāde tiek validēti paraugu apstiprināšanas posmā, lai drop-ship pasūtījumi darbotos nevainojami no pirmās dienas.'
+    - q: 'Kādus modeļus varam pasūtīt?'
+      a: 'Ražošanas katalogs ietver piepūšamos SUP dēļus visos universālajos, tūrisma un sērfa formātos, piepūšamos kajakus, sūkņus, airus, glābšanas vestes un kopšanas piederumus, kā arī pielāgotas formas, ko izstrādā ar mūsu inženieru komandu. Vairums partneru sāk ar 4–8 vislabāk pārdodamajiem SKU un paplašina klāstu vēlākajās sezonās.'
+    - q: 'Kā pasūtījumi tiek nosūtīti?'
+      a: 'Pasūtījumi atstāj rūpnīcu plānotajos reisos, un pieejama priekšpasūtīšana kravu izmaksu stabilizēšanai. Jūsu veltītais kontu menedžeris plāno ražošanu un nosūtīšanu ap jūsu prognozi un sezonas kalendāru.'
+    - q: 'Kā pieteikties?'
+      a: 'Izmantojiet pieteikuma formu šajā lapā vai sazinieties ar mums tieši. Pieteikumus izskata izplatīšanas komanda, un mēs atbildam ar nākamajiem soļiem, tostarp reģionu kartēšanu un vienošanās projektu, dažu darba dienu laikā.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Lasiet tālāk:</strong> izplatīšanas partneri pārdod dēļus, kas ražoti viņiem ar viņu pašu zīmolu — izskatiet <a href="/oem-manufacturing">OEM/privātā zīmola ražošanas programmu</a> un <a href="/factory">rūpnīcas kvalitātes procesu</a>, lai varētu paļāvīgi pozicionēt produktu.</p>
+  </div>
+
+cta:
+  title: 'Gatavi atklāt savu zīmola klāstu?'
+  subtitle: 'Piesakieties izplatītāju programmai vai pārlūkojiet ražošanas katalogu.'
+  actions:
+    - text: 'Pieteikties izplatītāju programmai'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Pārlūkot ražošanas katalogu'
+      href: '/products'
+      variant: 'secondary'

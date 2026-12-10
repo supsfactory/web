@@ -1,0 +1,145 @@
+meta:
+  title: 'Kvalitātes un inspekcijas laboratorija — ISO atbilstoša SUP testēšana'
+  description: 'Neatkarīga kvalitātes pārbaude piepūšamajiem SUP dēļiem: stiepes testēšana, gaisa noturības cikli, šuvju lobīšanas testi un materiālu sertifikācija.'
+  back_text: 'Atpakaļ uz R&D centru'
+  home_label: 'Sākums'
+
+hero:
+  tagline: 'Laboratorija 06'
+  title: 'Kvalitātes un inspekcijas laboratorija'
+  subtitle: 'Neatkarīga pārbaude — katrs tests iziets pirms piegādes'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Vatrad kvalitātes inspekcijas laboratorijas UV testēšana'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Katrs dēlis pirms nosūtīšanas tiek inspicēts pret publicētajām specifikācijām: 100 % piepūšanas noturības tests 18,0 PSI 24 stundas (automātiska noraidīšana, ja spiediena kritums pārsniedz 0,50 PSI), stiepes un šuvju lobīšanas testēšana saskaņā ar ISO 1421 un 100 punktu montāžas kontrolsaraksts. Laboratorija atskaitas pārvaldes direktoram, nevis ražošanai, un var apturēt jebkuru sūtījumu.'
+  verified: '2026. gada septembris'
+
+intro: 'Katrs dēlis, kas pamet mūsu darbnīcu, nēsā līdzi apstiprinājumu, ka tas ir izgājis noteiktu kvalitātes inspekciju un materiālu testu kopu. Mūsu kvalitātes un inspekcijas laboratorija ir neatkarīga struktūrvienība organizācijā — tā atskaitas tieši pārvaldes direktoram, nevis ražošanai — tāpēc nekāds komerciāls spiediens nevar ietekmēt inspekcijas vārtus. Ja materiāla partija vai gatavs dēlis neatbilst publicētajai specifikācijai, laboratorijai ir pilnvaras apturēt nosūtīšanu, līdz neatbilstība ir novērsta.'
+
+content_html: |
+  <h2>Uzticies, bet pārbaudi</h2>
+  <p>Laboratorija darbojas saskaņā ar kvalitātes vadības sistēmu, kas balstīta ISO 9001 principos, un mūsu testēšanas metodes balstās uz ISO, ASTM un EN standartiem, ja vien tie ir piemērojami. Mēs glabājam detalizētus ierakstus par katru veikto testu, radot pilnu izsekojamības ķēdi no izejmateriāla saņemšanas līdz gala dēļa piegādei.</p>
+
+  <h2>Testēšanas iekārtas un iespējas</h2>
+  <table>
+    <thead><tr><th>Iekārta</th><th>Veiktie testi</th><th>Standarts / metode</th></tr></thead>
+    <tbody>
+      <tr><td>Universālā testēšanas mašīna (50 kN)</td><td>Stiepes stiprums (audums), lobīšanas pretestība (šuves), plīšanas izplatība</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Gaisa noturības testēšanas stends (programmējams)</td><td>1000 ciklu piepūšanas/atpūšanas izturība, 30 min spiediena noturēšanas tests</td><td>Iekšējā (pēc ISO 6185 metodes)</td></tr>
+      <tr><td>Šuvju lobīšanas ierīce (motorizēta 180° lobīšana)</td><td>Metinājumu un līmēto šuvju lobīšanas stiprums pie 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Hidrostatiskā spiediena testers</td><td>Auduma pretestība ūdens iekļūšanai (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Ciparu biezuma mērītājs un mikrometrs</td><td>Auduma biezums, metinājuma biezums, līmes plēves biezums</td><td>ISO 2286-3</td></tr>
+      <tr><td>Vides kamera</td><td>Temperatūras kondicionēšana (-40 °C līdz +80 °C) aukstās plaisāšanas un siltuma novecošanas testiem</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Krāsas spektrofotometrs</td><td>Delta-E krāsas mērīšana pēc UV iedarbības</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Inspekcijas vārti — no materiāla līdz piegādei</h2>
+  <p>Katrs dēlis seko noteiktam kvalitātes plānam ar obligātiem inspekcijas punktiem. Neviens dēlis nevar izlaist vārtus; katrus vārtus jāapstiprina kvalitātes inspektoram, pirms sākas nākamais ražošanas posms.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vārti 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Ienākošā materiāla inspekcija</p>
+            <p class="text-xs text-gray-500 mt-1">Auduma partija, drop-stitch kodols, līmes partija, aprīkojums — viss tiek pārbaudīts pret ienākošo specifikāciju pirms nodošanas ražošanai.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vārti 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Metinājumu inspekcija procesā</p>
+            <p class="text-xs text-gray-500 mt-1">Pirmā metinājuma paraugs tiek testēts (lobīšana + vizuāli) katras ražošanas maiņas sākumā.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vārti 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Kameras gaisa tests</p>
+            <p class="text-xs text-gray-500 mt-1">Dēlis tiek piepūsts līdz 18,0 PSI (12–15 PSI darba spiediens), turēts 24 h. Spiediena kritums &gt; 0,50 PSI izraisa automātisku noraidīšanu. Dati tiek reģistrēti pēc sērijas numura.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vārti 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Inspekcija pirms piegādes</p>
+            <p class="text-xs text-gray-500 mt-1">Tiek inspicēts pilns dēlis: visi stiprinājumi ar momentu, klāja paliktņa līmējums, grafikas līdzinājums, bez kosmētiskiem defektiem. 100 punktu kontrolsaraksts.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Vārti 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Noslēguma sertifikācija</p>
+            <p class="text-xs text-gray-500 mt-1">Testu atskaites apkopotas, inspekcijas ieraksti izskatīti, izsniegts atbilstības sertifikāts.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Standarta pārbaudes katrai partijai</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18,0 PSI kameras gaisa testā, turēts 24 h</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">Spiediena kritums izraisa automātisku noraidīšanu</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">Kameras tiek gaisa testētas pirms montāžas</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Kvalitātes vadības sistēma</span>
+    </div>
+  </div>
+
+  <h2>Mūsu kvalitātes komanda</h2>
+  <p>Laboratorijā strādā kvalitātes vadītājs (10 gadi jūras QA jomā, ASQ sertificēts kvalitātes inženieris), divi kvalitātes inspektori (katram 2. līmeņa NDT sertifikāts vizuālajā testēšanā) un materiālu tehniķis, kas atbild par visu fizisko testēšanu. Komanda katru gadu iziet prasmju testēšanu pie neatkarīga trešās puses pakalpojumu sniedzēja, lai mūsu testu rezultāti paliktu precīzi un atkārtojami.</p>
+
+  <h2>Neatkarīga testēšana klientiem</h2>
+  <p>Mūsu kvalitātes un inspekcijas laboratorija piedāvā arī neatkarīgus testēšanas pakalpojumus. Ja jums jāpārbauda auduma specifikācija, jāvalidē jauna līmēšanas sistēma vai jāsaņem trešās puses testa atskaite iepirkuma kvalifikācijai, mēs varam veikt testus atbilstoši piemērojamajam standartam un izsniegt sertificētu testa atskaiti.</p>
+  <p>Neseno trešo pušu testēšanas darbu piemēri:</p>
+  <ul>
+    <li>Piecu konkurējošu līmes plēvju produktu lobīšanas stipruma salīdzinājums Eiropas iepirkuma programmai.</li>
+    <li>Paātrinātās novecošanas pētījums (UV + termiskie cikli) jaunai oranži pigmentētai PVC formulai ar regulāriem starpmērījumiem ik pēc 500 h.</li>
+    <li>Gaisa noturības validācija 50 prototipa vārstu mezgliem jaunam augsta spiediena dēļa dizainam.</li>
+  </ul>
+
+  <h2>Mūsu saistības pret jums</h2>
+  <p>Kad jūs saņemat {SITE.name} dēli, jūs saņemat arī tā kvalitātes mapi — apkopotu ierakstu kopu par testu rezultātiem, kas attiecas uz jūsu konkrēto dēli. Auduma partijas sertifikāts, metinājumu lobīšanas testi, kameras gaisa testu žurnāli un inspekcijas kontrolsaraksts pirms piegādes. Katrs skaitlis ir izsekojams. Katrs inspektors ir identificēts. Šī nav tikai papīru kaudze — tas ir mūsu solījums, ka piegādātais ir tas, ko esam specificējuši.</p>
+  <p>Ja jums jebkad rodas kvalitātes bažas, varat sazināties ar laboratoriju tieši — kontaktinformācija ir norādīta uz jūsu atbilstības sertifikāta. Katru jautājumu uztveram nopietni un apņemamies veikt formālu izmeklēšanu 48 stundu laikā.</p>
+
+  <h2>Kas notiek, ja dēlis neiziet inspekciju?</h2>
+  <p>Norisināts dēlis nekad nepazūd klusi. Laboratorija seko fiksētai neatbilstību darbplūsmai, lai problēma tiktu ierobežota, novērsta un nepieļauta atkārtoti:</p>
+  <ul>
+    <li><strong>Izolācija</strong> — dēlis tiek atzīmēts, noņemts no līnijas un ierakstīts neatbilstību reģistrā ar inspektora vārdu un neizpildītajiem kritērijiem.</li>
+    <li><strong>Pārstrāde vai norakstīšana</strong> — novēršamie defekti (piem., vārsts, sānu joslas metinājums vai klāja paliktņa stūris) tiek pārstrādāti ar sertificēta operatora palīdzību, un salabotā zona tiek atkārtoti testēta pēc tā paša standarta. Dēļi, kas nevar atbilst specifikācijai, tiek norakstīti, nevis degradēti.</li>
+    <li><strong>Atkārtota inspekcija</strong> — katrs pārstrādātais dēlis atkārtoti iziet visus skartos vārtus, pirms tas var atgriezties iepakošanas līnijā.</li>
+    <li><strong>Izlaišana</strong> — rūpnīcu pamet tikai dēļi ar visu vārtu apstiprinājumu. Noraidījumu līmenis, pamatcēlonis un koriģējošā darbība tiek apkopoti jūsu partijas kvalitātes atskaitē.</li>
+  </ul>
+
+  <h2>Kvalitātes dokumentācija, ko saņemat</h2>
+  <p>Katra partija tiek nosūtīta ar dokumentu komplektu, pret kuru jūsu kvalitātes kontroles komanda var veikt auditu: partijas sertifikāts (auduma, līmes, aprīkojuma partijas numuri), metinājumu lobīšanas testu ieraksti, kameras gaisa testu žurnāli pēc sērijas numura, parakstītais 100 punktu kontrolsaraksts pirms piegādes, iepakojuma saraksts un jūsu dēļu fotogrāfiju ieraksts pirms iekraušanas.</p>
+
+cta:
+  title: 'Pieprasiet kvalitātes kontroles kontrolsaraksta paraugu'
+  subtitle: 'Skatiet precīzos inspekcijas vārtus, testēšanas metodes un dokumentus, pret kuriem tiktu pārbaudīta jūsu partija — nosūtiet savu dēļa tipu un daudzumu.'
+  actions:
+    - variant: primary
+      text: Pieprasīt kvalitātes kontroles kontrolsarakstu
+      href: /contact#quality-inquiry
+    - text: 7 posmu inspekcijas sistēma
+      href: /quality
+    - text: Rūpnīcas kvalitātes laboratorija un testu atskaišu lejupielādes
+      href: /factory/quality-lab
+    - text: Neatbilstību vadības standarts
+      href: /factory/non-conforming-control

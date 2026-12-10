@@ -1,0 +1,69 @@
+meta:
+  title: 'Kā darbojas CE sertifikācija piepūšamajiem SUP dēļiem'
+  description: 'Kā darbojas CE sertifikācija piepūšamajiem SUP, laivām un kajakiem: direktīvas (2013/53/EU RCD, PPE 2016/425), testēšana, paziņotās iestādes un tehniskie faili.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Atpakaļ uz pētījumiem'
+
+hero:
+  tagline: 'Atbilstība'
+  title: 'Kā darbojas CE sertifikācija piepūšamajiem SUP un kajakiem'
+  subtitle: '7 min. lasīšanas'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Piepūšamie SUP ietilpst ES Atpūtas peldošo līdzekļu direktīvā 2013/53/EU, ja korpusa garums pārsniedz 2,5 m, vai Vispārējās produktu drošības direktīvā, ja tie ir mazāki. Sertifikācija pirmajam produktam izmaksā aptuveni 13 000&ndash;31 000 EUR un prasa 8&ndash;14 nedēļas: tehniskais fails, tipa testēšana paziņotajā iestādē, rūpnīcas audits un pēc tam atbilstības deklarācija.'
+  verified: '2026. gada septembris'
+
+content_html: |
+  <h2>Kas ir CE sertifikācija?</h2>
+  <p>CE marķējums (Conformit&eacute; Europ&eacute;enne) norāda, ka produkts atbilst ES veselības, drošības un vides prasībām. Piepūšamajiem peldošajiem līdzekļiem piemērojamais regulējuma ietvars ir atkarīgs no produktu kategorijas.</p>
+
+  <h2>Piemērojamās direktīvas</h2>
+
+  <h3>Atpūtas peldošo līdzekļu direktīva (2013/53/EU)</h3>
+  <p>Galvenā direktīva vairumam piepūšamo laivu, SUP un kajaku. Tā attiecas uz atpūtas peldošajiem līdzekļiem ar korpusa garumu no 2,5 m līdz 24 m, daļēji pabeigtām laivām (OEM piegādei) un personīgajiem peldošajiem līdzekļiem.</p>
+
+  <h3>Personīgo aizsardzības līdzekļu regula (2016/425)</h3>
+  <p>Dzīvības vestēm, peldēšanas palīglīdzekļiem un drošības ekipējumam, kas tiek piegādāts kopā ar peldošajiem līdzekļiem, jāatbilst personīgo aizsardzības līdzekļu (PAL) regulas prasībām, tostarp tipa pārbaudei (B modulis) paziņotajā iestādē un ražošanas kvalitātes nodrošināšanai (D vai E modulis).</p>
+
+  <h2>Sertifikācijas process</h2>
+  <ol>
+    <li>Produkta klasifikācija: nosaka peldošā līdzekļa dizaina kategoriju (A – D saskaņā ar ISO 8666)</li>
+    <li>Piemērojamie standarti: EN ISO 6185 (1.–4. daļa), EN ISO 10087 (HIN), EN ISO 14945 (ražotāja plāksne)</li>
+    <li>Tehniskā faila sagatavošana: dizaina zīmējumi, materiālu saraksts, materiālu sertifikāti, riska novērtējums</li>
+    <li>Tipa testēšana: peldēspēja, stabilitāte, kravnesība, materiālu testēšana, šuvju stiprums, gaisa noturība</li>
+    <li>Rūpnīcas ražošanas kontrole: paziņotās iestādes audits ražošanas procesos</li>
+    <li>Atbilstības deklarācija: ražotājs paraksta atbilstības deklarāciju (AD) un piestiprina CE marķējumu</li>
+  </ol>
+
+  <h2>Paziņotās iestādes piepūšamajiem peldošajiem līdzekļiem</h2>
+  <p>Starptautiskās paziņotās iestādes ietver Bureau Veritas (Francija), DNV GL (Vācija), RINA (Itālija), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Vācija).</p>
+
+  <h2>Laika grafiks un izmaksas</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Posms</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Ilgums</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tipiskās izmaksas (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Tehniskā faila sagatavošana</td><td class="p-3 border">2 – 4 nedēļas</td><td class="p-3 border">2 000 – 5 000</td></tr>
+      <tr><td class="p-3 border">Tipa testēšana</td><td class="p-3 border">4 – 8 nedēļas</td><td class="p-3 border">8 000 – 20 000</td></tr>
+      <tr><td class="p-3 border">Rūpnīcas audits</td><td class="p-3 border">1 – 2 dienas (klātienē)</td><td class="p-3 border">3 000 – 6 000</td></tr>
+      <tr><td class="p-3 border">Kopā (pirmais produkts)</td><td class="p-3 border">8 – 14 nedēļas</td><td class="p-3 border">13 000 – 31 000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Ko tas nozīmē pircējiem</h2>
+  <p>Pērkot CE sertificētus piepūšamos dēļus, vienmēr pārbaudiet, ka CE marķējums ir uz ražotāja plāksnes, ka pastāv derīga atbilstības deklarācija, ka ir norādīts paziņotās iestādes numurs un ka lietošanas instrukcija ietver drošības norādījumus jūsu vietējā valodā. Visiem Vatrad produktiem ir CE sertifikācija ar pilnu izsekojamību līdz paziņotās iestādes audita atskaitēm.</p>
+  <p>Sertifikācija ir daļa no katras ražošanas kārtas mūsu Cindao rūpnīcā — skatiet <a href="/factory">rūpnīcas kvalitātes un testēšanas darbplūsmu</a> un to, kā mēs atbalstām <a href="/oem-manufacturing">CE atbilstību OEM/privātā zīmola partneriem</a>.</p>
+
+cta:
+  title: 'Vajag atbalstu CE sertifikācijā?'
+  subtitle: 'Mēs veicam sertifikāciju OEM partneriem visā pasaulē.'
+  button_text: 'Sākt sertifikācijas procesu'
+  button_link: /contact

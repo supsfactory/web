@@ -1,0 +1,99 @@
+meta:
+  title: 'RF metināšanas centrs — SUP dielektriskā šuvju savienošana | {SITE}'
+  description: 'Augstfrekvences metināšanas tehnoloģija, kas nodrošina atbilstošas hermētiskas SUP dēļu šuves. Lobīšanas testēšana, gaisa noturības validācija un pielāgotas šuvju specifikācijas.'
+  dateModified: '2026-08'
+back_text: 'Atpakaļ uz R&D centru'
+home_label: 'Sākums'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Mēs izmantojam 15 kW dielektriskās RF preses, kas molekulāri savieno PVC šuves ar 200–600 °C karstā gaisa ekvivalentiem, un pēc tam validējam katru metinājumu: lobīšanas testi saskaņā ar ASTM D751, gaisa noturības testi 18,0 PSI spiedienā, ar šuvēm, kas ir dokumentētas un izsekojamas katram izstrādājumam.'
+  verified: '2026. gada septembris'
+
+hero:
+  tagline: 'Laboratorija 03'
+  title: 'RF metināšanas centrs'
+  subtitle: 'Dielektriskās savienošanas tehnoloģija metinājumiem, kas iztur spiedienu'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-jungle-mandala-1.webp'
+  image_alt: 'Vatrad RF metināšanas dielektriskās savienošanas process'
+
+intro: 'Piepūšamais SUP dēlis ir tikpat uzticams, cik tā šuves. Viens vājš metinājums var apdraudēt visu kameru — un zem kājām kameras avārija nav nepatikšana; tā ir drošības bīstamība. {SITE.name} esam ieguldījuši veltītā augstfrekvences (RF) metināšanas centrā, kas apvieno rūpnieciska līmeņa dielektriskās metināšanas preses ar stingru procesa vadību un pēcmetināšanas testēšanu. Katra mūsu ražotā šuve ir dokumentēta, izsekojama un sertificēta, lai atbilstu vai pārsniegtu starptautiskā standarta prasības piepūšamajiem peldošajiem līdzekļiem.'
+
+content_html: |
+  <h2>Zinātne aiz šuves</h2>
+  <p>RF metināšana izmanto augstfrekvences elektromagnētisko enerģiju (parasti 27,12 MHz), lai ierosinātu polārās molekulas PVC pārklātā audumā, radot siltumu precīzi materiālu saskares zonā. Atšķirībā no karstā gaisa vai karstā ķīļa metināšanas RF metināšana rada īstu molekulāru saiti — abi auduma slāņi metinājuma zonā saplūst viendabīgā materiālā, radot savienojumu, kas ir tikpat stiprs kā pamatmateriāls.</p>
+
+  <h2>Metināšanas iekārtas un procesa vadība</h2>
+  <p>Mūsu metināšanas centrs ir aprīkots ar:</p>
+  <table>
+    <thead><tr><th>Mašīna</th><th>Jauda / ietilpība</th><th>Lietojums</th></tr></thead>
+    <tbody>
+      <tr><td>Dielektriskā RF prese 1</td><td>15 kW, plātne 2000 × 600 mm</td><td>Galvenās dēļa šuves, sānu joslu un klāja savienojumi</td></tr>
+      <tr><td>Dielektriskā RF prese 2</td><td>10 kW, plātne 1500 × 500 mm</td><td>Degala konusa metinājumi, roktura ielāpi, vārstu ielāpi</td></tr>
+      <tr><td>CNC vadāms RF metinātājs</td><td>8 kW, XY galds 2500 × 1200 mm</td><td>Izliektās sānu joslu šuves, logotipu/panelu reljefs, precīza ielāpu darbi</td></tr>
+      <tr><td>Karstā ķīļa automātiskais metinātājs</td><td>Regulējama temperatūra, maks. 1,2 m/min</td><td>Rezerves metode specializētiem CSM materiāliem</td></tr>
+    </tbody>
+  </table>
+  <p>Katra RF prese ir aprīkota ar slēgtas cilpas temperatūras un spiediena uzraudzību. Metināšanas parametri — jauda, presēšanas laiks, dzesēšanas laiks, elektroda spiediens — tiek programmēti katram materiāla tipam un reģistrēti mūsu ražošanas izpildes sistēmā (MES) pilnīgai izsekojamībai.</p>
+
+  <h2>Metinājumu kvalitātes testi — katra šuve, katrs dēlis</h2>
+  <p>Metinājumu integritāti pārbauda ar obligātu četru testu protokolu:</p>
+  <ol>
+    <li><strong>Vizuālā inspekcija</strong> — 100 % šuvju tiek vizuāli inspicētas uz caursadedzinājumu, nobīdi, piesārņojumu vai nepilnīgu saplūšanu. Noraidījuma slieksnis: 0,5 % lineāro metru.</li>
+    <li><strong>Lobīšanas tests</strong> — 25 mm plata sloksne tiek izgriezta no testa parauga, kas sametināts ar katru ražošanas partiju. Minimālā lobīšanās spēka vērtība: 120 N/25 mm PVC 1100 dtex.</li>
+    <li><strong>Gaisa noturības tests</strong> — Katrs pabeigtais dēlis tiek piepūsts līdz 18,0 PSI un turēts 24 stundas. Spiediena kritums nedrīkst pārsniegt 0,50 PSI.</li>
+    <li><strong>Termiskā ciklošanas tests</strong> — Paraugi tiek ciklēti no -20 °C līdz +60 °C 50 ciklus, pēc tam atkārtoti lobīšanas testēti. Pieņemamais stipruma zudums: &lt; 10 %.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Lobīšanas stipruma salīdzinājums — RF pret karstā gaisa metināšanu (PVC 1100 dtex)</p>
+    <div class="space-y-3">
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">RF metinājums</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:92%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">184 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Karstais gaiss</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-gray-400 rounded" style="width:65%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">130 N</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="w-24 text-xs font-medium">Standarta min.</span>
+        <div class="flex-1 h-6 bg-gray-200 dark:bg-gray-700 rounded">
+          <div class="h-full bg-green-500 rounded" style="width:48%"></div>
+        </div>
+        <span class="text-xs font-bold w-12 text-right">96 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">RF metināšana pastāvīgi sasniedz 90-95 % no pamatmateriāla stipruma — ievērojami virs minimuma.</p>
+  </div>
+
+  <h2>Profesionālā kompetence</h2>
+  <p>Mūsu metināšanas komandu vada vecākais procesa inženieris ar 11 gadu pieredzi pārklātu tekstilu dielektriskajā metināšanā. Katrs operators pabeidz 6 mēnešu iekšējas sertifikācijas programmu, pirms tam tiek ļauts strādāt pie ražošanas šuvēm. Atkārtota sertifikācija ir nepieciešama katru gadu, ietverot praktisko metināšanas testu, ko vērtē pret mūsu iekšējo A klases standartu (lobīšanas stiprums ≥ 160 N/25 mm).</p>
+
+  <h2>Pielāgoti metināšanas risinājumi unikālām prasībām</h2>
+  <p>Mēs saprotam, ka viena metināšanas specifikācija neder katram lietojumam. Mūsu RF metināšanas centrs regulāri izstrādā pielāgotas šuvju konfigurācijas klientiem ar īpašām prasībām:</p>
+  <ul>
+    <li><strong>Daudzslāņu pastiprinājuma ielāpi</strong> — augstas nodiluma zonām, piemēram, sānu joslām un degala galiem, mēs izstrādājam daudzpieeju RF metinājumus, kas integrē nodilumizturīgu ārējo slāni, nezaudējot elastību.</li>
+    <li><strong>Augsta spiediena dēļu šuves</strong> — dēļiem ar nominālo spiedienu virs 15 PSI mēs validējam metinājuma ģeometriju paaugstinātā darba spiedienā un dokumentējam robežu testa atskaitē.</li>
+    <li><strong>Krāsu maiņas panelu metināšana</strong> — divkrāsu auduma paneļi (piem., oranžs klājs + pelēkas sānu joslas), sametināti ar slēptu pārklājumu, lai saglabātu zīmola estētiku bez redzamas savienojuma līnijas.</li>
+  </ul>
+
+  <h2>Mūsu saistības pret jums</h2>
+  <p>Katrs mūsu piegādātais dēlis nēsā mūsu metinājumu kvalitātes garantiju: ja kāda šuve normālā ekspluatācijā neizdodas garantijas periodā, mēs bez maksas salabojam vai nomainām skarto kameru un veicam pamatcēloņa izmeklēšanu, lai novērstu atkārtošanos. Šī nav vienkārši garantija — tā ir uzticēšanās nepārtrauktai pilnveidei, ko virza reālās ekspluatācijas dati.</p>
+  <p>Izvēloties {SITE.name}, jūs izvēlaties šuves, kas ir izprojektētas, testētas un dokumentētas — ne vien sametinātas. Tā ir atšķirība starp dēli, kas peld, un dēli, kas strādā.</p>
+
+cta:
+  title: 'Apspriediet savas metināšanas prasības'
+  subtitle: 'Pielāgotas šuvju specifikācijas, materiālu saderība vai procesa validācija.'
+  actions:
+    - variant: primary
+      text: Sazinieties ar mūsu metināšanas komandu
+      href: /contact#project-brief
+    - text: Atpakaļ uz R&D centru
+      href: /randdcenter

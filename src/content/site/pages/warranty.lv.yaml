@@ -1,0 +1,113 @@
+meta:
+  title: 'OEM ražošanas garantija un produktu kvalitātes nodrošināšana | {SITE}'
+  description: 'OEM ražošanas garantijas noteikumi piepūšamajiem SUP un jūras produktiem, ko ražo iSupfactory: segtie defekti, termiņš, dokumentētie partijas ieraksti un kā prasības tiek izskatītas.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'OEM garantija'
+headline: 'OEM ražošanas garantija un produktu kvalitātes nodrošināšana'
+subtitle: 'Katrs mūsu ražotais dēlis tiek būvēts pret apstiprinātu paraugu un dokumentētiem partijas ierakstiem. Šī garantija nosaka, ko mēs garantējam uz produktiem, ko ražojam ar jūsu zīmolu, un kā prasības tiek vērtētas pret šiem ierakstiem.'
+seo:
+  headline: 'OEM ražošanas garantija un produktu kvalitātes nodrošināšana | iSupfactory'
+  description: 'Ražošanas garantija uz piepūšamajiem SUP dēļiem un citiem jūras produktiem, ko ražo iSupfactory: 5 gadu segums galvenajam caurules audumam, šuvēm un drop-stitch kodola strukturālajai integritātei, kā arī piepūšanas vārstiem un rūpnīcā uzstādītajiem piederumiem.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    Šī ražošanas garantija attiecas uz piepūšamajiem SUP dēļiem, kajakiem un jūras piepūšamajiem produktiem, ko ražo iSupfactory — Qingdao Vatrad Group Co., Ltd. jūras ražošanas nodaļa — OEM, ODM un privātā zīmola programmās. Stāšanās spēkā datums ir pārbaudāmais partijas ražošanas vai nosūtīšanas datums, kas vienots pirkuma pasūtījumā. Pircējs (zīmola īpašnieks) nosaka gala lietotāja garantijas politiku savam tirgum; šī garantija ir rūpnīcas galvojums uz precēm tādām, kādas tās ir ražotas.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Ražošanas garantijas segums un termiņš</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 gadi</h3>
+        <p class="text-sm text-gray-600 mt-1">Galvenā caurules auduma integritāte (CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 gadi</h3>
+        <p class="text-sm text-gray-600 mt-1">Stiklšķiedras korpusa strukturālā integritāte (ja piemērojams)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 gadi</h3>
+        <p class="text-sm text-gray-600 mt-1">Piepūšamās caurules šuvju gaisa noturēšanas spēja</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 gadi</h3>
+        <p class="text-sm text-gray-600 mt-1">Piepūšanas vārsta darbība</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 gads</h3>
+        <p class="text-sm text-gray-600 mt-1">Rūpnīcā uzstādītie piederumi un palīgfittings</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 gads*</h3>
+        <p class="text-sm text-gray-600 mt-1">Komerciāla, nomas vai flotes lietošana — visi komponenti</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Komerciāla, valsts, čartera, nomas vai mācību lietošana saīsina garantiju līdz 1 gadam. Sacīkšu vai konkurences lietošana garantiju pilnībā atceļ, izņemot gadījumu, kad sacīkšu specifiska konfigurācija ir tieši segta pirkuma līgumā.</p>
+  </div>
+
+  <h2>Kas ir segts</h2>
+  <h3>Galvenais caurules audums (5 gadi)</h3>
+  <p>Rūpnīca garantē galveno caurules audumu pret porainības pasliktināšanos, kas būtiski apdraud produkta spēju uzturēt darbības spiedienu. Tas attiecas uz CSM (Hypalon) pārklātu audumu un visiem pārējiem ražošanā izmantotajiem caurules auduma materiāliem.</p>
+
+  <h3>Stiklšķiedras korpusa strukturālā integritāte (5 gadi)</h3>
+  <p>Produktiem ar stiklšķiedras pastiprinātas plastmasas (FRP) korpusu pamatkompozīta struktūra ir garantēta pret struktūras bojājumiem materiālu vai izpildes defektu dēļ.</p>
+
+  <h3>Piepūšamās caurules šuvju gaisa noturēšanas spēja (5 gadi)</h3>
+  <p>Piepūšamo cauruļu šuves, kas savienotas ražošanas laikā, ir garantētas pret ražošanas defektiem, kas izraisa būtisku gaisa noplūdi caur šuvi. Periodiska inspekcija un atbilstoša spiediena uzturēšana ir seguma nosacījumi.</p>
+
+  <h3>Piepūšanas vārsta darbība (5 gadi)</h3>
+  <p>Gaisa piepūšanas vārsti, kas sākotnēji uzstādīti ražošanas laikā, ir garantēti pret ražošanas defektiem materiālos vai izpildē, kas neļauj vārstam turēt gaisu kā projektēts.</p>
+
+  <h3>Rūpnīcā uzstādītie piederumi (1 gads)</h3>
+  <p>Komponenti un fittings, kas uzstādīti rūpnīcā, ir garantēti pret materiālu un izpildes defektiem uz vienu gadu. Tas neietver trešo pušu vienumus, ko sedz tikai to ražotāju garantijas.</p>
+
+  <h2>Kas nav segts</h2>
+  <ul>
+    <li>Kosmētiski trūkumi, tostarp krāsas maiņa, notraipīšana, izbalēšana, krītoša virsma vai jebkādas izskata izmaiņas</li>
+    <li>Piesišana, griezumi, plīsumi vai citi fiziski bojājumi</li>
+    <li>Matu plaisas, kreveles, berze, skrāpējumi vai pasliktināšanās no berzes vai kontakta</li>
+    <li>Degradācija no UV gaismas iedarbības, laikapstākļiem vai atmosfēras apstākļiem</li>
+    <li>Bojājumi no kontakta ar degvielu, šķīdinātājiem, skābēm, sārmiem vai ķīmiskām vielām</li>
+    <li>Bojājumi no nevērības, nepareizas lietošanas, ļaunprātīgas izmantošanas, negadījuma vai normālas nodilšanas</li>
+    <li>Želkota vai krāsas virsmas problēmas (pūšanās, matu plaisas, krāsas maiņa, izbalēšana)</li>
+    <li>Bojājumi no trieciena, slodzes, nepareiza atbalsta vai transportēšanas ar piekabi</li>
+    <li>Bojājumi no nepareizas piepūšanas/atlaišanas vai neapstiprinātu piepūšanas ierīču lietošanas</li>
+    <li>Trešo pušu aprīkojums, komponenti vai sistēmas (sedz to ražotāji)</li>
+  </ul>
+
+  <h2>Ražotāja pienākums un līdzeklis</h2>
+  <p>Rūpnīcas vienīgais un eksklusīvais pienākums ir remontēt vai aizstāt pēc savas izvēles jebkuru komponentu, kas atzīts par defektīvu materiālos vai izpildē un sedzams ar šo garantiju. Remontus vai aizstāšanu veic rūpnīca vai tās norādītā autorizētā servisa iestāde. Remontēti vai aizstāti komponenti ir garantēti tikai atlikušajai sākotnējās garantijas perioda daļai.</p>
+
+  <h2>Garantijas nosacījumi</h2>
+  <ul>
+    <li><strong>Partijas atsauce:</strong> prasībām jānorāda pirkuma pasūtījums, partijas numurs vai sēriju diapazons, lai rūpnīca varētu izvilkt atbilstošos inspekcijas ierakstus.</li>
+    <li><strong>Specifikācijas bāze:</strong> prasības tiek vērtētas pret apstiprināto paraugu, tehnisko specifikāciju, grafiku un BOM, kas tika sasaldēti partijai — tām pašām bāzēm, ko izmantoja ražošanā.</li>
+    <li><strong>Uzturēšana:</strong> produkts jāuztur saskaņā ar publicētajām kopšanas vadlīnijām, tostarp periodisku inspekciju un atbilstoša spiediena uzturēšanu.</li>
+    <li><strong>Sadarbība:</strong> prasītājam pilnībā un savlaicīgi jāsadarbojas ar rūpnīcu visos ar garantijas prasībām saistītajos jautājumos, tostarp skarto vienību inspekcijā.</li>
+    <li><strong>Pircēja garantijas politika:</strong> pircējs kā zīmola īpašnieks nosaka gala lietotāja garantijas programmu savā tirgū. Šī ražošanas garantija ir tas, ko rūpnīca parād uz precēm tādām, kādas tās ir ražotas.</li>
+  </ul>
+
+  <h2>Komerciāla lietošana</h2>
+  <p>Ja produkts tiek izmantots komerciāliem, valsts, bezpeļņas, čartera, nomas, mācību vai jebkādiem citiem mērķiem, izņemot privātu atpūtas lietošanu, visu komponentu garantijas periods tiek saīsināts līdz vienam (1) gadam no spēkā stāšanās datuma. Lietošana sacīkstēs, ātruma vai izturības konkurencē garantiju pilnībā atceļ, izņemot gadījumu, kad sacīkšu specifiska konfigurācija ir tieši segta pirkuma līgumā.</p>
+
+  <h2>Kā iesniegt garantijas prasību</h2>
+  <p>Sazinieties ar iSupfactory, norādot pirkuma pasūtījumu vai partijas atsauci un detalizētu problēmas aprakstu, ietverot dēļu sērijas numurus, ja pieejami. Rūpnīca izskatīs prasību pret partijas ierakstiem un sniegs norādījumus inspekcijai un servksam.</p>
+  <p>Garantijas servisa jautājumiem sazinieties ar mums caur mūsu <a href="/contact" class="text-sky-600 underline">kontaktu lapu</a>, norādot pasūtījuma numuru un produkta detaļas.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">Atbalstīts ar dokumentētu kvalitātes sistēmu</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">Katrs dēlis tiek testēts pirms iepakošanas — <a href="/factory/quality-inspection" class="text-sky-600 underline">7 posmu inspekcijas vārti</a> reģistrē rezultātus pēc sērijas numura, un partijas uztur 10 gadu ERP izsekojamību. Garantijas prasības tiek vērtētas pret šiem partijas ierakstiem, nevis minējumiem. Skatiet <a href="/quality" class="text-sky-600 underline">pilno kvalitātes sistēmu</a> un lejupielādējiet faktiskās <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">galīgās inspekcijas atskaites</a>.</p>
+  </div>
+
+  <h2>Trešo pušu vienumi</h2>
+  <p>Aprīkojumu, komponentus vai sistēmas, ko ražojušas trešās puses (pat ja uzstādījis rūpnīca), sedz tikai to ražotāju piedāvātā garantija. Rūpnīca skaidri atrunas jebkādu garantijas atbildību par šādiem trešo pušu vienumiem.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    Šis garantijas paziņojums ir rūpnīcas ražošanas garantijas noteikumu kopsavilkums OEM, ODM un privātā zīmola programmām. Pilns pirkuma līgums regulē visus garantijas noteikumus un nosacījumus. Specifikācijas var mainīties bez brīdinājuma. iSupfactory ir Qingdao Vatrad Group ražošanas nodaļa.
+  </p>

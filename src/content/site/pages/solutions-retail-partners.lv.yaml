@@ -1,0 +1,104 @@
+meta:
+  title: 'Pielāgotā un privātā zīmola SUP ražošana mazumtirgotājiem | {SITE}'
+  description: 'Pielāgotā un privātā zīmola SUP ražošana mazumtirdzniecības zīmoliem: dēļu specifikācijas, zīmola grafika, zems izmēģinājuma MOQ un rūpnīcas QC — no parauga līdz partijai.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Mazumtirdzniecības zīmoli
+  title: 'Pielāgotā SUP ražošana mazumtirdzniecības zīmoliem'
+  subtitle: 'Mazumtirdzniecības zīmoli palaiž savu airu dēļu līniju ar mūsu rūpnīcu: dēļu specifikācijas tiek izstrādātas no jūsu prasībām, jūsu zīmols uz produkta un ražošanas QC tiek nodrošināta no sākuma līdz galam.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Vatrad SUP dēļi, kas ražoti mazumtirdzniecības zīmolam
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'MOQ tiek apstiprināts pēc projekta konfigurācijas: mazumtirdzniecības zīmoli sāk ar paraugu (1–2 gab.) vai pilotpartiju (20–50 gab., paraugi 7–12 dienu laikā), palielina apjomu līdz standarta OEM partijai 90–100+ gab. katrā dizainā (25–35 dienas pēc pirkuma pasūtījuma (PP) un avansa) vai investē pielāgotā formā pilnībā savām līnijām (formu izgatavošana pievieno 15–20 dienas). Katrs dēlis pirms nosūtīšanas tiek testēts ar spiedienu, ar FOB, CIF vai DDP nosacījumiem no Cindao.'
+  verified: '2026. gada septembris'
+
+margin_section:
+  title: 'Ražošanas posmi mazumtirdzniecības zīmoliem'
+  subtitle: 'Sāciet ar paraugu, validējiet ar pilotpartiju, palieliniet apjomu līdz standarta partijai vai investējiet pielāgotā formā — MOQ un izpildes termiņus nosaka ražošanas ceļš, nevis minēšana.'
+  items:
+    - tier: 'Parauga posms'
+      moq: '1–2 gab.'
+      margin_note: 'Parauga izpildes termiņš 7–12 dienas'
+      features:
+        - 'Grafikas izstrāde no jūsu zīmola materiāliem'
+        - 'Fizisks paraugs apstiprināšanai'
+        - 'Standarta platformas QC'
+    - tier: 'Pilota posms'
+      moq: '20–50 gab.'
+      margin_note: 'Tirgus validācija noliktavā esošajās platformās'
+      features:
+        - 'Pilna dēļa grafika, logotips un EVA izkārtojums'
+        - 'Atkārtoti pasūtījumi tajās pašās pārbaudītajās platformās'
+        - 'Eksporta dokumentācija iekļauta'
+    - tier: 'Pielāgota forma'
+      moq: 'Apstiprināts pēc projekta konfigurācijas'
+      margin_note: 'Formu izgatavošana pievieno 15–20 dienas'
+      features:
+        - 'Jauna dēļa forma un formu izstrāde'
+        - 'Pilna specifikācijas kontrole'
+        - 'Prioritāra ražošanas alokcija'
+
+product_line:
+  title: Pilnīga produktu līnija
+  subtitle: 'Ražošanas platforma katram segmentam jūsu veikalā.'
+  items:
+    - name: Universālā sērija
+      description: 'Universāla forma — visizplatītākā sākuma platforma'
+    - name: Tūrisma sērija
+      description: 'Izšķirošās glāšanas korpusa forma tālai airēšanai'
+    - name: Jogas sērija
+      description: 'Plaša, stabila platforma wellness segmentam'
+    - name: Bērnu sērija
+      description: 'Īsi, viegli dēļi jaunākiem airētājiem'
+    - name: Sacīkšu sērija
+      description: 'Ātri korpusi entuziastu segmentam'
+    - name: Piederumi
+      description: 'Airi, vestes, sūkņi un somas līnijas pabeigšanai'
+
+catalog:
+  title: Mazumtirdzniecības partneru resursi
+  subtitle: 'Specifikācijas, pasūtījuma detaļas un produktu dokumentācija.'
+  items:
+    - name: '2026. gada produktu katalogs'
+      desc: 'Pilns sortiments ar specifikācijām un pasūtīšanas informāciju'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Mazumtirdzniecības partnera ceļvedis'
+      desc: 'Specifikāciju ceļvedis, pasūtīšanas process un QC standarti'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Produktu un tehniskie resursi'
+      desc: 'Augstas izšķirtspējas produktu fotogrāfijas, dzīvesveida attēli un tehniskā dokumentācija'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Ražošanas atbalsts
+  subtitle: 'Ko jūsu ražošanas partneris nodrošina ap pasūtījumu.'
+  items:
+    - 'Fizisks paraugs pirms sērijveida ražošanas'
+    - 'Tolerances un QC: katrs dēlis pirms nosūtīšanas tiek testēts ar spiedienu'
+    - 'Specifikāciju atbalsts — formas, grafika, EVA izkārtojums, piederumi'
+    - 'Partijas izpildes termiņš 25–35 dienas pēc apstiprināta PP'
+    - 'Rezerves daļas un remonta norādījumi jūsu klientiem'
+    - 'Eksports un dokumentācija: FOB/CIF/DDP no Cindao'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Lasiet tālāk:</strong> skatiet pilnu <a href="/oem-manufacturing">OEM/ODM ražošanas programmu</a> — projekta apstiprinātus MOQ paraugu, pilota un apjoma posmos, privātā zīmola marķējumu un CE atbilstību — vai lasiet <a href="/oem-moq-guide">MOQ un elastīgā zīmolmarķējuma ceļvedi</a>, vai apskatiet <a href="/factory">rūpnīcu</a>, lai redzētu, kā tiek veikta mazumtirdzniecībai gatava QC.</p>
+  </div>
+
+cta:
+  title: 'Apspriediet savu mazumtirdzniecības produktu līniju'
+  subtitle: 'Nosūtiet savas prasības — mūsu komanda atbild vienas darba dienas laikā.'
+  actions:
+    - text: 'Nosūtīt savas prasības'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Skatīt produktu platformas'
+      href: '/products'
+      variant: 'secondary'

@@ -1,0 +1,52 @@
+meta:
+  title: "Piepūšamo SUP sertifikācija — CE, REACH, RoHS un atbilstības ceļvedis"
+  description: "Piepūšamo SUP ražošanas sertifikācijas apjoms: CE (ES modeļiem), BSCI, ISO 9001, REACH, RoHS. Sertifikātu numuri pieejami pēc pieprasījuma katram projektam."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Tieša atbilde"
+    directAnswer:
+      answer: "iSupfactory ir BSCI, ISO 9001, ISO 25649, CE, REACH un RoHS sertifikāti. CE attiecas uz modeļiem, kas paredzēti ES tirgiem — ne vispārēji uz „visiem produktiem”."
+      condition: "Sertifikācijas apjoms atšķiras atkarībā no mērķa tirgus un produkta konfigurācijas. Sertifikātu numuri, derīgums un izsniedzējas iestādes ir pieejami pēc pieprasījuma katram projektam."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "2026. gada septembris"
+      sourceType: "certificate"
+    body: |
+      Sertifikācija ir svarīgs iepirkuma jautājums, un to nepieciešams norādīt precīzi.
+      Vispārīgi apgalvojumi kā „CE visiem produktiem” var radīt uzticēšanās problēmas,
+      ja pircējs vēlāk atklāj, ka apjoms ir šaurāks nekā gaidīts.
+
+  - title: "Sertifikācijas detaļas"
+    body: |
+      | Sertifikācija | Apjoms | Iestāde | Attiecas uz |
+      |---------------|-------|-----------|------------|
+      | BSCI | Sociālās atbildības audits | amfori BSCI | Ražošanas objekts |
+      | ISO 9001 | Kvalitātes vadības sistēma | Sertificējošā institūcija (pieejama pēc pieprasījuma) | Ražošanas objekts |
+      | ISO 25649 | Piepūšamo ūdens transportlīdzekļu drošība | ISO | Piemērojamie SUP modeļi atkarībā no tirgus |
+      | CE | ES tirgus atbilstība (EN ISO 6185 / 10087 / 10240) | ES notificētā iestāde | Modeļi, kas paredzēti ES tirgum |
+      | REACH | ES ķīmiskā drošība | ECHA | Ražošanā izmantotie materiāli |
+      | RoHS | Bīstamo vielu ierobežojums | ES direktīva | Elektroniskie piederumi (sūkņi) |
+
+  - title: "Svarīgas piezīmes par apjomu"
+    body: |
+      - **CE** attiecas uz modeļiem, kas konfigurēti pārdošanai ES tirgū. Dēlis, kas izgatavots
+        ASV vai Austrālijas izplatīšanai, nenes CE marķējumu, ja vien tas nav īpaši pieprasīts.
+      - **ISO 9001** aptver ražošanas objekta kvalitātes vadības sistēmu, nevis atsevišķu
+        produktu sertifikāciju.
+      - **REACH** atbilstība aptver ražošanā izmantotos materiālus — dokumentācija ir pieejama
+        importētājiem, kuriem jāreģistrē vielas.
+      - Sertifikātu numuri, derīguma termiņi un izsniedzējas iestādes ir pieejami pēc pieprasījuma
+        katram projektam. Mēs nepublicējam sertifikātu numurus publiski drošības apsvērumu dēļ.
+      - Trešo pušu inspekcija pieejama caur SGS, TÜV, BV vai Intertek jebkurai sūtījuma partijai.
+
+  - title: "Kā pieprasīt sertifikācijas dokumentus"
+    body: |
+      Pieprasījuma procesa laikā norādiet savus mērķa tirgus, un mēs apstiprināsim, kuras
+      sertifikācijas attiecas uz jūsu konkrēto produkta konfigurāciju. Sertifikātu kopijas
+      (ar nomaskētām komercdetaļām, ja nepieciešams) tiek sniegtas kā daļa no projekta
+      dokumentācijas paketes.
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'PĀRBAUDĪTĀS SPECIFIKĀCIJAS'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu Ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, KV inspekcijas ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības ieraksti ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'

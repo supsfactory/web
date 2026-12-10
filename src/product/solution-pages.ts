@@ -11552,6 +11552,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'Aptarkite savo mokyklos SUP programą',
     },
   ],
+  lv: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Pielāgota SUP ražošana',
+      metaTitle: 'Pielāgota SUP izstrāde | Pielāgoti airu dēļu risinājumi',
+      metaDescription:
+        'Izstrādājiet pielāgotus SUP produktus ar iSupfactory. Atbalstām produkta prasības, pielāgošanu, prototipus un ražošanu uzņēmumiem un organizācijām.',
+      kicker: 'Pielāgoto SUP ražotājs',
+      serviceType: 'Pielāgota SUP produktu izstrāde',
+      answer:
+        'Izstrādājam pielāgotus piepūšamos SUP, cietos dēļus un piederumus pēc jūsu prasības — forma, grafika, materiāli un iepakojums — ar inženieriju, paraugu izgatavošanu un ražošanu. Pielāgoti projekti sākas no 90–100+ gab. uz 150 m rulli (apjoms); paraugus nosūtām 7–12 dienu laikā, un ražošana ilgst 25–35 dienas pēc apstiprināta pirkuma pasūtījuma (PP) un avansa.',
+      h1: 'Pielāgoti SUP produkti pēc jūsu prasībām',
+      intro: [
+        'Jums vajadzīgi airu dēļi, kas izgatavoti pēc jūsu specifikācijas — forma, grafika, materiāli, iepakojums — nevadot pašiem savu rūpnīcu. Mēs esam ražošanas partneris, kas pieņem jūsu prasību un nodod gatavu piegādājamu produktu.',
+        'Katru projektu vada atbildīgs speciālists, kas pārvalda dizainu, paraugus, ražošanu un piegādi, tāpēc jūs vienmēr zināt, kādā posmā atrodas jūsu pasūtījums.',
+      ],
+      scenario: {
+        title: 'Jums vajadzīgi dēļi, kas izgatavoti pēc jūsu specifikācijas',
+        body: 'Šī ir produkta prasība — nevis kataloga izvēle. Jūsu vēlamā forma, jūsu grafika, jūsu kvalitātes līmenis, jūsu iepakojums. Mēs to izprojektējam, izgatavojam paraugus un ražojam pārbaudītās platformās ar elastību jau no pirmās mazās partijas.',
+      },
+      pairs: [
+        {
+          problem: 'Rūpnīcu katalogi piedāvā tikai standarta dizainus, ko nevar mainīt.',
+          solution: 'Ražojam pielāgotus dēļus ar jūsu formām, grafiku un specifikācijām — no pirmā parauga līdz pilnām ražošanas partijām.',
+        },
+        {
+          problem: 'Lieli minimālie apjomi piesaista krājumus vēl pirms tirgus apstiprināšanas.',
+          solution: 'Pielāgota apjoma ražošana sākas no 90–100+ gab. uz dizainu, savukārt pilotpartijas esošajās platformās — no 20–50 gab., tāpēc pirmās partijas paliek mazas, bet vienības cena — taisnīga.',
+        },
+        {
+          problem: 'Jūsu pusē nav dizaina vai inženierijas komandas.',
+          solution: 'Mūsu iekšējā dizaina un inženierijas komanda ideju, skiču vai atsauces dēli pārvērš ražošanai gatavos rasējumos.',
+        },
+        {
+          problem: 'Nezināma rūpnīcas kvalitāte un lēna komunikācija.',
+          solution: 'Projekta speciālists atbild par paraugiem, kvalitātes kontroles posmiem un piegādes termiņiem no sākuma līdz beigām — viens kontaktpunkts, skaidra informācija par norisi.',
+        },
+      ],
+      steps: [
+        { title: 'Iesniedziet savu projektu', body: 'Pastāstiet mums savas prasības vai dalieties ar skiču un atsauces attēliem.' },
+        { title: 'Dizains un paraugs', body: 'Izstrādājam rasējumus un 7–12 dienu laikā nosūtām fizisku paraugu.' },
+        { title: 'Apstipriniet un ražojiet', body: 'Pēc jūsu apstiprinājuma ražošana ilgst 25–35 dienas ar kvalitātes kontroli vairākos posmos.' },
+        { title: 'Piegāde un atkārtoti pasūtījumi', body: 'Eksports visā pasaulē ar profesionālu iepakojumu, kā arī atkārtotu pasūtījumu atbalsts nemainīgā kvalitātē.' },
+      ],
+      caseStudy: {
+        title: 'Āra zīmola produkta paplašināšana',
+        body: 'Āra ekipējuma zīmols ienāca airēšanas sportā ar zīmolotu touring dēli. Izstrādājām dēli no aptuvenas skices, parauga apstiprinājumu sasniedzām 15 dienu laikā un pirmo ražošanas partiju izgatavojām 25–35 dienās.',
+        tags: ['Dēļu izstrāde', 'Zīmolota grafika', 'Pirmā ražošanas partija'],
+      },
+      faqs: [
+        {
+          q: 'Vai varat izstrādāt SUP produktu no manas idejas?',
+          a: 'Jā. Palīdzam novērtēt jūsu prasības un izstrādāt ražošanai gatavu risinājumu — no koncepcijas un rasējumiem līdz fiziskam paraugam.',
+        },
+        {
+          q: 'Vai varu pielāgot SUP grafiku un krāsas?',
+          a: 'Jā. Pielāgotu grafiku, krāsas un zīmola elementus var izstrādāt atbilstoši projekta prasībām.',
+        },
+        {
+          q: 'Kāds ir minimālais pasūtījums pielāgotai SUP ražošanai?',
+          a: 'Pielāgota apjoma ražošana sākas no 90–100+ gab. uz dizainu, ar pilotpartijām no 20–50 gab. esošajās platformās. Lielāki daudzumi atver labāku vienības cenu, un atkārtoti pasūtījumi saglabā jūsu formas un dizainus.',
+        },
+        {
+          q: 'Ko uz dēļa var pielāgot?',
+          a: 'Formu un izmērus, konstrukciju un materiālus, grafiku un logotipus, EVA palikšņa izvietojumu, piederumus (airs, sūknis, soma) un iepakojumu.',
+        },
+        {
+          q: 'Vai pirms ražošanas nodrošināt paraugus?',
+          a: 'Jā — pirms jebkuras ražošanas partijas tiek izgatavots un apstiprināts fizisks paraugs. Parauga izgatavošanas laiks parasti ir 7–12 dienas.',
+        },
+        {
+          q: 'Vai varat strādāt tikai ar maniem zīmola līdzekļiem, bez pilnas dizaina komandas?',
+          a: 'Jā. Mūsu dizaina komanda no jūsu logotipa, zīmola krāsām vai aptuvenas koncepcijas izstrādā ražošanai gatavu grafiku.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Apspriediet savu pielāgoto SUP projektu',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Privātā zīmola airu dēļi',
+      metaTitle: 'Privātā zīmola SUP ražošana | Pielāgota SUP ražošana',
+      metaDescription:
+        'iSupfactory sniedz privātā zīmola SUP ražošanas atbalstu esošiem zīmoliem, palīdzot izstrādāt pielāgotus SUP produktus no specifikācijām līdz ražošanai.',
+      kicker: 'Privātā zīmola airu dēļi',
+      serviceType: 'Privātā zīmola SUP ražošana',
+      answer:
+        'Privātā zīmola programma novieto jūsu zīmolu uz pārbaudītām, ražošanai gatavām SUP platformām bez jaunas formu izgatavošanas. Izvēlieties bāzes modeli, piemērojiet savu logotipu, krāsas, iepakojumu un piederumus un pasūtiet no 90–100+ gab. uz 150 m rulli (apjoms). Šis ir ātrākais un mazāk riskantākais palaišanas ceļš; paraugi aizņem 7–12 dienas, un ražošana ilgst 25–35 dienas pēc pirkuma pasūtījuma (PP).',
+      h1: 'Privātā zīmola SUP ražošanas atbalsts jūsu zīmolam',
+      intro: [
+        'Privātā zīmola ražošana ļauj jums uzsākt airu dēļu līniju ar savu zīmolu, neinvestējot formu izgatavošanā vai rūpnīcā. Jūsu logotips, krāsas un iepakojums nonāk kvalitātē pārbaudītās platformās, un daudzumi aug līdzi pieprasījumam.',
+        'Mēs atbalstām produkta pusi, lai jūs varētu koncentrēties uz zīmolu: dizainu, iepakojumu un atkārtotu pasūtījumu pārvaldību uzņemamies mēs.',
+      ],
+      scenario: {
+        title: 'Jums ir zīmols — un tam vajadzīgs produkts',
+        body: 'Zīmola identitāte bez krājumiem. Jums vajadzīga pārdodama airu dēļu līnija, kas nes jūsu vārdu, daudzumā, kas atbilst jūsu posmam — no pirmās pārbaudes partijas līdz atkārtotām flotēm.',
+      },
+      pairs: [
+        {
+          problem: 'Zīmola marķējums tikai uz uzlīmes — produkts joprojām izskatās vispārīgs.',
+          solution: 'Pilnīga zīmola integrācija: dēļa grafika, logotips, EVA palikšņa izvietojums, zīmolots airs, sūknis, soma un iepakojums.',
+        },
+        {
+          problem: 'Pirmie pasūtījumi liek iegādāties simtiem vienību, ko varbūt nepārdosiet.',
+          solution: 'Sāciet ar 20–50 gab. pilotpartiju standarta platformā, pēc tam palieliniet līdz standarta apjoma partijai no 90–100+ gab. — apstipriniet tirgu pirms lielajām partijām.',
+        },
+        {
+          problem: 'Dizaina un iepakojuma izstrāde šķiet nepieejama.',
+          solution: 'Mūsu dizaina komanda jūsu zīmola līdzekļus pārvērš ražošanai gatavā dēļa un iepakojuma grafikā.',
+        },
+        {
+          problem: 'Atkārtotu pasūtījumu kvalitāte vai pieejamība svārstās.',
+          solution: 'Formas un dizaini paliek jūsu, un atkārtotie pasūtījumi notiek tajās pašās pārbaudītajās platformās nemainīgā kvalitātē.',
+        },
+      ],
+      steps: [
+        { title: 'Dalieties ar savu zīmolu', body: 'Nosūtiet savu logotipu, krāsas un visus esošos zīmola līdzekļus.' },
+        { title: 'Izstrādājiet grafiku', body: 'Veidojam dēļa grafiku, EVA izvietojumu un iepakojumu ap jūsu zīmolu.' },
+        { title: 'Apstipriniet paraugu', body: 'Fizisks paraugs apstiprina krāsas, apdari un iepakojumu.' },
+        { title: 'Ražojiet un piegādājiet', body: 'Ražošana atbilstoši jūsu daudzumam, ar kvalitātes kontroli un eksportu no sākuma līdz beigām.' },
+      ],
+      caseStudy: {
+        title: 'Jauns zīmols, pirmais ražošanas pasūtījums',
+        body: 'Sporta mazumtirgotājs uzsāka savu airu dēļu līniju tikai ar logotipu. Izstrādājām pilnu dēļa un iepakojuma grafiku, tirgus testēšanai izgatavojām pirmo 50 gab. partiju un vienas sezonas laikā palielinājām apjomu līdz pilnam ražošanas pasūtījumam.',
+        tags: ['Zīmola izstrāde', 'Iepakojuma dizains', 'Palielinātā ražošana'],
+      },
+      faqs: [
+        {
+          q: 'Kas ir privātā zīmola SUP ražošana?',
+          a: 'Privātā zīmola SUP ražošana ļauj uzņēmumiem pārdot SUP produktus ar savu zīmolu, pielāgotām specifikācijām un ražošanas atbalstu.',
+        },
+        {
+          q: 'Vai esoši zīmoli var izstrādāt jaunus SUP produktus?',
+          a: 'Jā. iSupfactory atbalsta zīmolus, kas vēlas paplašināties SUP produktos — produktu izvēle, specifikāciju pielāgošana, pielāgota grafika un ražošana.',
+        },
+        {
+          q: 'Kas ietilpst privātā zīmola SUP programmā?',
+          a: 'Jūsu zīmols uz paša dēļa — grafika, logotips, EVA paliktnis — papildus zīmolots airs, sūknis, mugursoma un iepakojums: pilnīgs pārdodams produkts ar jūsu vārdu.',
+        },
+        {
+          q: 'Vai dizains var mainīties starp pasūtījumiem?',
+          a: 'Jā. Kad zīmola līdzekļi ir ražošanai gatavi, atkārtoti pasūtījumi jebkurā laikā var atjaunot grafiku, krāsas vai iepakojumu.',
+        },
+        {
+          q: 'Mums ir tikai logotips. Vai joprojām varat palīdzēt?',
+          a: 'Jā. Mūsu dizaina komanda no jūsu logotipa un zīmola krāsām izstrādā pilnu dēļa un iepakojuma grafiku.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Apspriediet savu privātā zīmola projektu',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Kūortu airu dēļi',
+      metaTitle: 'Pielāgots SUP ekipējums kūortiem | Zīmoloti dēļi',
+      metaDescription:
+        'Izveidojiet pielāgotu SUP ekipējumu kūortiem un viesnīcām ar zīmolotiem dēļiem, piederumiem un ražošanas atbalstu no iSupfactory.',
+      kicker: 'Kūortu airu dēļi',
+      serviceType: 'Kūortu un viesnīcu SUP ekipējums',
+      answer:
+        'Piegādājam zīmolotus piepūšamos SUP kūortiem un viesnīcām, veidotus viesu ikdienas lietošanai: augsta spiediena drop-stitch konstrukcija, pastiprinātas šuves un pakāpeniski MOQ apjomi — no 20–50 gab. pilotvienībām līdz 90–100+ gab. flotes izvēršanai. Dēļi nes jūsu logotipu un krāsas, un mēs konsultējam par glabāšanu, apkopi un atkārtotu pasūtījumu grafiku.',
+      h1: 'Pielāgoti SUP ekipējuma risinājumi kūortiem un viesnīcām',
+      intro: [
+        'Kūortu airu dēļu flotēm jāiztur viesu ikdienas lietošana, tās jāglabā viegli starp sezonām un jānes jūsu zīmols. Ražojam izturīgus, viesiem draudzīgus dēļus jūsu krāsās un veidojam flotes programmu ap jūsu darbību.',
+        'Daudzumus iesakām pēc lietošanas modeļiem, nevis minējumiem — un atkārtotu pasūtījumu programmas uztur floti svaigu sezonu pēc sezonas.',
+      ],
+      scenario: {
+        title: 'Jūs organizējat ūdens aktivitātes viesiem',
+        body: 'Viesi sagaida neaizmirstamu ūdens pieredzi, un ekipējums pārstāv jūsu objektu. Jums vajadzīgi dēļi, kas pietiekami izturīgi ikdienas nomai, viegli glabājami un zīmoloti atbilstoši kūortam.',
+      },
+      pairs: [
+        {
+          problem: 'Viesu flotes ikdienas nomas lietošanā ātri nodilst.',
+          solution: 'Nomai paredzēta konstrukcija ar pastiprinātām malām un UV izturīgiem materiāliem, veidota atkārtotām sesijām.',
+        },
+        {
+          problem: 'Glabāšanas vieta ārpus sezonas ir ierobežota.',
+          solution: 'Glabāšanai ērtas piepūšamās iespējas, ko sezonas beigās var salikt vienā skapī.',
+        },
+        {
+          problem: 'Ekipējums izskatās vispārīgs, nevis kā jūsu objekts.',
+          solution: 'Pilna dēļa grafika, logotipi un EVA marķējums jūsu kūorta krāsās — ieskaitot zīmolotus piederumus.',
+        },
+        {
+          problem: 'Flotes nomaiņa un atjaunināšana ir nesaskaņota.',
+          solution: 'Flotes atkārtoto pasūtījumu programma ar nemainīgu kvalitāti, rezerves daļu atbalstu un godīgiem daudzumu ieteikumiem.',
+        },
+      ],
+      steps: [
+        { title: 'Aprakstiet savu darbību', body: 'Viesu skaits, krasta līnija, glabāšana un sezonas garums.' },
+        { title: 'Saņemiet flotes plānu', body: 'Iesakām dēļu tipus un daudzumus pēc lietošanas modeļiem.' },
+        { title: 'Apstipriniet zīmolotu paraugu', body: 'Jūsu krāsas un logotips apstiprināti uz fiziska dēļa.' },
+        { title: 'Saņemiet un uzturiet', body: 'Piegāde, rezerves daļas un atkārtotu pasūtījumu programma nākamajām sezonām.' },
+      ],
+      caseStudy: {
+        title: 'Piekrastes kūorta viesu flote',
+        body: 'Piekrastes kūorts aprīkoja savu pludmales programmu ar 40 zīmolotiem piepūšamajiem dēļiem kūorta krāsās, ieskaitot zīmolotus airus un sūkņus. Dēļi ārpus sezonas tiek glabāti vienā skapī, un flote pēc otrās sezonas tika atjaunināta nemainīgā kvalitātē.',
+        tags: ['Zīmolota viesu flote', 'Piepūšamo dēļu glabāšana', 'Sezonas atjauninājums'],
+      },
+      faqs: [
+        {
+          q: 'Vai kūorti var pielāgot SUP ekipējumu ar savu logotipu?',
+          a: 'Jā. Kūorti var pielāgot grafiku, krāsas un piederumus atbilstoši projekta prasībām — pilns dēļa marķējums jūsu objekta krāsās.',
+        },
+        {
+          q: 'Vai varat piegādāt vairākas SUP vienības kūortu darbībai?',
+          a: 'Jā. Ražošanas risinājumus var veidot atbilstoši flotes prasībām — no sākuma flotes līdz sezonas atjauninājuma programmām.',
+        },
+        {
+          q: 'Cik daudz dēļu vajag kūortam?',
+          a: 'Vairums kūortu sāk ar 20–50 dēļiem un palielina apjomu atbilstoši pieprasījumam. Daudzumus iesakām pēc jūsu viesu skaita un krasta līnijas, nevis minējumiem.',
+        },
+        {
+          q: 'Vai piepūšamie dēļi ir piemēroti kūortu lietošanai?',
+          a: 'Jā. Mūsdienu piepūšamie SUP dēļi ir ļoti izturīgi un daudz vieglāk glabājami un transportējami — populāra izvēle kūortiem ar ierobežotu glabāšanas telpu.',
+        },
+        {
+          q: 'Vai flote var nest mūsu logotipu un krāsas?',
+          a: 'Jā — pilna dēļa grafika, logotipa druka, EVA marķējums un zīmoloti piederumi ir daļa no kūortu programmas.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Iesniedziet pieprasījumu kūortu SUP risinājumam',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Pielāgoti SUP komandas dēļi',
+      metaTitle: 'Pielāgots SUP ekipējums klubiem un komandām',
+      metaDescription:
+        'iSupfactory sniedz pielāgotus SUP ekipējuma risinājumus klubiem, komandām un pasākumiem, ieskaitot grafiku, specifikācijas un ražošanas atbalstu.',
+      kicker: 'Pielāgoti SUP komandas dēļi',
+      serviceType: 'Klubu un komandu SUP ekipējums',
+      answer:
+        'Klubi un komandas saņem izturīgas, nemainīgas flotes savās krāsās: logotipa izvietojums, pielāgoti airu garumi un piederumu komplekti uz vienas standarta dēļa specifikācijas, lai remonts un rezerves daļas atkārtotajos pasūtījumos paliktu vienkārši. MOQ sākas no 90–100+ gab. (apjoms); pieejamas pilotpartijas no 20–50 gab., lai vispirms apstiprinātu specifikāciju.',
+      h1: 'Pielāgots SUP ekipējums klubiem un komandām',
+      intro: [
+        'Airēšanas klubiem vajadzīgi dēļi, kas iztur ikdienas treniņus, izskatās kā viena komanda un paliek nemainīgi atkārtotajos pasūtījumos. Ražojam pielāgotus komandas dēļus ar jūsu kluba nosaukumu un krāsām flotei draudzīgās cenās.',
+        'Klubu programmas ietver arī praktisko pusi: rezerves daļas, remonta padomi un atkārtotu pasūtījumu atbalsts tajā pašā kvalitātē.',
+      ],
+      scenario: {
+        title: 'Jūsu klubs rīko treniņus un komandu sesijas',
+        body: 'Dēļus ikdienā lieto biedri, un tie pārstāv klubu pasākumos un regatēs. Jums vajadzīgs izturīgs komandas ekipējums ar kluba marķējumu — bez nepieciešamības pašiem pārvaldīt sakarus ar rūpnīcu.',
+      },
+      pairs: [
+        {
+          problem: 'Treniņu dēļi piedzīvo smagu atkārtotu lietošanu.',
+          solution: 'Pastiprināta konstrukcija, veidota ikdienas profesionālai lietošanai, ar remonta padomiem un rezerves daļu atbalstu.',
+        },
+        {
+          problem: 'Flotes izskatās nesaderīgas un bez marķējuma.',
+          solution: 'Kluba nosaukums, krāsas un logotips uzdrukāti uz katra dēļa vienotai komandas flotei.',
+        },
+        {
+          problem: 'Flotes paplašināšana nozīmē atbilstošu krājumu meklēšanu.',
+          solution: 'Atkārtotie pasūtījumi notiek tajās pašās pārbaudītajās platformās, tāpēc jaunie dēļi sader ar esošajiem.',
+        },
+        {
+          problem: 'Flotes budžeti ir ierobežoti.',
+          solution: 'Flotes cenas un atbildīgais kontaktpunkts atkārtotiem pasūtījumiem, daļām un apkopes jautājumiem.',
+        },
+      ],
+      steps: [
+        { title: 'Pastāstiet par klubu', body: 'Biedru skaits, sesiju tipi un pašreizējais ekipējums.' },
+        { title: 'Izvēlieties dēļu tipus', body: 'Treniņu, iesācēju un komandas formas, kas atbilst jūsu programmai.' },
+        { title: 'Pievienojiet kluba marķējumu', body: 'Jūsu nosaukums, krāsas un logotips uz dēļiem un piederumiem.' },
+        { title: 'Pasūtiet un augiet', body: 'Flotes piegāde, rezerves daļas un nemainīgi atkārtoti pasūtījumi.' },
+      ],
+      caseStudy: {
+        title: 'Kluba flotes atjauninājums',
+        body: 'Airēšanas klubs atjaunoja zīmola identitāti un atjaunināja floti ar 25 zīmolotiem treniņu dēļiem un rezerves daļām. Biedri trenējas ar saderīgu ekipējumu, un klubs nākamajā sezonā paplašināja floti ar identisku atkārtotu pasūtījumu.',
+        tags: ['Kluba marķējums', 'Flotes atjauninājums', 'Rezerves daļu atbalsts'],
+      },
+      faqs: [
+        {
+          q: 'Vai SUP klubi var pielāgot komandas dēļus?',
+          a: 'Jā. Klubi var pielāgot grafiku, krāsas un produktu konfigurācijas — kluba nosaukums, krāsas un logotips uz katra dēļa.',
+        },
+        {
+          q: 'Vai varat atbalstīt pasākumu balstītu SUP ražošanu?',
+          a: 'Jā. Ražošanas plānošanu var veidot atbilstoši pasākuma prasībām, ieskaitot pasākuma edīcijas dēļus un piederumus.',
+        },
+        {
+          q: 'Kuri dēļi ir labākie klubu treniņiem?',
+          a: 'Stabīli, izturīgi dēļi, kas atbilst jūsu biedru līmenim — platas iesācēju formas nodarbībām, touring formas distances treniņiem.',
+        },
+        {
+          q: 'Vai piedāvājat flotes cenas klubiem?',
+          a: 'Jā — apjoma cenas attiecas uz klubu flotēm, ar atbildīgo kontaktpunktu atkārtotiem pasūtījumiem, daļām un apkopes jautājumiem.',
+        },
+        {
+          q: 'Vai bojātos dēļus var salabot vai nomainīt?',
+          a: 'Nodrošinām rezerves daļas, remonta padomus un atkārtotu pasūtījumu atbalstu, lai flote paliktu nemainīga.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Apspriediet savu kluba SUP projektu',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Skolu airu dēļu programma',
+      metaTitle: 'Skolas SUP ekipējums | Pielāgoti airu dēļi izglītībai',
+      metaDescription:
+        'Nodrošiniet drošus un uzticamus SUP ekipējuma risinājumus skolām, nometnēm un organizācijām ar pielāgotu ražošanas atbalstu no iSupfactory.',
+      kicker: 'Skolu airu dēļu programma',
+      serviceType: 'Skolu un programmu SUP ekipējums',
+      answer:
+        'Skolām un izglītības programmām piegādājam stabīlus, iesācējiem draudzīgus dēļus ar uzdrukātu drošības norādījumu, mīkstinātus airus un aizsargpiederumus, pielāgotus jūsu klašu skaitam un glabāšanas apstākļiem. Standarta apjoma partija ir 90–100+ gab. uz 150 m rulli ar pilotpartijām no 20–50 gab.; izpildes termiņi atbilst skolu iepirkumu ciklam.',
+      h1: 'Droši un uzticami SUP risinājumi skolām un programmām',
+      intro: [
+        'Skolas airēšanas sportu organizē citādi: lielas klases, atšķirīgas prasmes, stingras drošības prasības un izglītības budžeti. Mūsu skolu programma nodrošina stabīlus, iesācējiem draudzīgus dēļus, komplektu iespējas, kas atbilst klašu izmēriem, un padomus no instruktoru skatpunkta.',
+        'Apjoma piegāde un atkārtotu pasūtījumu atbalsts uztur ekipējumu pieejamu gadu pēc gada jaunām skolēnu grupām.',
+      ],
+      scenario: {
+        title: 'Jūs mācat skolēniem airēšanas sportu',
+        body: 'Klases ir lielas un prasmju līmeņi atšķiras. Jums vajadzīgi dēļi, kas ir stabīli un droši iesācējiem, daudzumi, kas atbilst klašu izmēriem, un ekipējuma programma, kas iekļaujas skolas budžetā un iepirkumu ciklā.',
+      },
+      pairs: [
+        {
+          problem: 'Skolēniem ūdenī vajadzīga maksimāla stabilitāte.',
+          solution: 'Plati, liela apjoma iesācēju dēļi un vairāku personu dēļi, kas piedod iesācēju kļūdas.',
+        },
+        {
+          problem: 'Klašu izmēri prasa nemainīgu ekipējumu lielos daudzumos.',
+          solution: 'Apjoma programmu cenas klašu daudzumiem ar vienādu kvalitāti uz katra dēļa.',
+        },
+        {
+          problem: 'Instruktori drošību nodrošina ar ierobežotu palīdzību.',
+          solution: 'Dēļi tiek piegādāti ar skaidru lietošanas norādījumu, un mēs konsultējam par daudzumiem un izvietojumu jūsu ūdens zonai.',
+        },
+        {
+          problem: 'Ekipējumam jāiztur vairākas skolēnu grupas.',
+          solution: 'Pastiprināta konstrukcija ar rezerves daļām un atkārtotu pasūtījumu atbalstu ilgam programmas mūžam.',
+        },
+      ],
+      steps: [
+        { title: 'Dalieties ar savu programmu', body: 'Klašu izmēri, ūdens zona, instruktoru struktūra un budžeta cikls.' },
+        { title: 'Izveidojiet komplektu', body: 'Dēļu tipi un daudzumi, kas atbilst mācībām, nevis minējumiem.' },
+        { title: 'Apstipriniet paraugu', body: 'Pārbaudiet stabilitāti, konstrukciju un apdari uz fiziska dēļa.' },
+        { title: 'Piegādājiet un atjaunojiet', body: 'Apjoma piegāde, rezerves daļas un atkārtoti pasūtījumi jaunām grupām.' },
+      ],
+      caseStudy: {
+        title: 'Skolas ūdens sporta programma',
+        body: 'Skola uzsāka airēšanas sporta izvēles kursu ar 15 dēļu iesācēju floti un vairāku personu dēļiem pirmajām nodarbībām. Instruktori ziņoja par ātrāku pirmās sesijas progresu uz stabīlām platformām, un programma nākamajā gadā atjaunoja ekipējumu ar atbilstošu atkārtotu pasūtījumu.',
+        tags: ['Iesācēju flote', 'Programmas uzsākšana', 'Atjauninājuma pasūtījumi'],
+      },
+      faqs: [
+        {
+          q: 'Kāds SUP ekipējums ir piemērots skolām?',
+          a: 'SUP ekipējuma izvēle atkarīga no lietotāju vecuma, lietošanas vides un programmas prasībām — plati, stabīli dēļi ir standarta izvēle mācībām.',
+        },
+        {
+          q: 'Vai skolas var pielāgot SUP ekipējumu?',
+          a: 'Jā. Skolas var pielāgot grafiku, krāsas un ekipējuma komplektus atbilstoši savai programmai.',
+        },
+        {
+          q: 'Kuri dēļi ir labākie skolas SUP nodarbībām?',
+          a: 'Plati, stabīli iesācēju dēļi un vairāku personu dēļi ir ideāli — to apjoms piedod iesācēju kļūdas, un tie paliek stabili arī ar vairākiem braucējiem uz dēļa.',
+        },
+        {
+          q: 'Vai daudzumi var atbilst mūsu klašu izmēriem?',
+          a: 'Jā — programmu cenas veido ap klašu daudzumiem, un skaitļus iesakām pēc jūsu ūdens zonas un rotācijas.',
+        },
+        {
+          q: 'Vai strādājat pēc skolu iepirkumu termiņiem?',
+          a: 'Jā. Paraugu un ražošanas termiņus plānojam ap skolas budžeta un sezonas cikliem.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Apspriediet savu skolas SUP programmu',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

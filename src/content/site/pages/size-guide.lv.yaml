@@ -1,0 +1,85 @@
+meta:
+  title: 'SUP izmēru un specifikāciju ceļvedis — piepūšamie airu dēļi | {SITE}'
+  description: 'Izmēri, ietilpības un ieteicamie lietojumi katram Vatrad dēlim. Atrodiet pareizo piepūšamā SUP izmēru savām vajadzībām.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Izmēru un specifikāciju ceļvedis
+  subtitle: Izmēri, ietilpības un ieteicamie lietojumi katram Vatrad produktam.
+
+categories:
+  inflatable: Piepūšamie SUP, izstrādāti pārnēsājamībai, nezaudējot veiktspēju. Piemērojiet pareizo izmēru savam svaram un airēšanas stilam.
+  sup: Stāvairu dēļi tūrismam, jogai, fitnesam un atpūtas airēšanai. Izvēlieties pēc garuma un braucēja svara.
+  accessory: Piederumi un drošības ekipējums jūsu SUP dēļa papildināšanai. Universāli izmēri ar vairākām opcijām.
+
+table:
+  headers:
+    product: Produkts
+    length: Garums
+    width: Platums
+    weight: Svars
+    max_load: Maks. slodze
+    best_for: Labākais
+  rows:
+    - product: 'Universālais SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8,6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Iesācējiem, atpūtai, ģimenes airēšanai ezeros un mierīgās upēs
+    - product: 'Universālais SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8,2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Vieglākiem braucējiem, jogai un vispārējai atpūtai
+    - product: 'Tūrisma SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10,4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Tālām distancēm, ātrumam un piekrastes tūrismam
+    - product: 'Tūrisma SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11,8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Sacīkstēm un tālu ekspedīciju airēšanai
+    - product: 'Sērfa SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7,7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Viļņu braukšanai un manevrējamai sērfošanai
+    - product: 'Jogas / fitnesa SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Jogai, fitnesam un stabilai atpūtai
+
+how_to_choose:
+  title: Kā izvēlēties pareizo izmēru
+  cards:
+    - title: SUP dēļi
+      description: Izvēlieties garumu atbilstoši savam svaram un paredzētajam lietojumam. Platāki dēļi (32"+) piedāvā vairāk stabilitātes. Garāki dēļi (11-12 ft) labāk tur kursu tūrismā. Smagākiem airētājiem vajadzīgi lielāka tilpuma dēļi.
+    - title: Tūrisma SUP
+      description: Garāki dēļi (11–12 ft) ir labākie distancei un tūrismam. Platāki dēļi (32"+) piedāvā vairāk stabilitātes. Pārbaudiet svaru ietilpību pilnai slodzei, ieskaitot ekipējumu.
+    - title: Universālie SUP
+      description: Izvēlieties garumu pēc braucēja svara un paredzētā lietojuma. Universālie dēļi der atpūtai, fitnesam un jogai. Mazāki dēļi ir manevrējamāki.
+
+cta:
+  title: 'Pārlūkojiet dēļus pēc izmēra vai runājiet ar inženieri'
+  subtitle: 'Salīdziniet tūrisma, universālos un jogas modeļus mūsu produktu klāstā — vai nosūtiet savu braucēju salikumu, un mēs ieteiksim pareizos izmērus jūsu projektam.'
+  actions:
+    - variant: primary
+      text: Pārlūkot SUP produktus
+      href: /products
+    - text: Vairāk airēšanas zināšanu
+      href: /knowledge
+    - text: Kā tiek būvēti dēļi
+      href: /factory/process

@@ -1,0 +1,114 @@
+meta:
+  title: 'Sāciet savu SUP projektu — no apraksta līdz piegādātiem dēļiem | iSupfactory'
+  description: 'Sāciet savu pielāgoto SUP projektu: iesniedziet aprakstu, saņemiet NDA aizsardzību, saņemiet paraugus 7–12 dienu laikā, apstipriniet un pārejiet uz ražošanu. Soli pa solim ar laika grafiku.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Sāciet šeit'
+  title: 'Sāciet savu SUP projektu'
+  subtitle: 'Neatkarīgi no tā, vai palaižat jaunu zīmolu, paplašināt produktu līniju vai iepērkat zīmola dēļus savai darbībai — katrs projekts sākas vienādi: projekta apraksts, NDA, paraugs un skaidrs ceļš uz ražošanu. Lūk, kas notiek pēc tam, kad noklikšķināt uz „Sākt“.'
+  actions:
+    - variant: primary
+      text: Sāciet savu projekta aprakstu
+      href: /contact#project-brief
+    - text: Uzziniet, kā darbojas process
+      href: /how-it-works
+
+answer:
+  label: 'Kas notiek tālāk'
+  text: 'Pēc projekta apraksta iesniegšanas jūs saņemat atbildi vienas darba dienas laikā. NDA ir pieejams, pirms dalāties ar jebkādām īpašuma detaļām. Inženierija izskata jūsu aprakstu un atgriežas ar detalizētu piedāvājumu ar MOQ, paraugu maksām un laika grafiku pa posmiem — parasti 7–12 dienas paraugiem un 6–8 nedēļas pirmajai ražošanai no apstiprināta pirkuma pasūtījuma (PP). Paraugu maksas tiek ieskaitītas jūsu ražošanas pasūtījumā. Nekādu saistību, līdz parakstāt.'
+  verified: '2026. gada septembris'
+
+process_steps:
+  tagline: Process
+  title: 'No apraksta līdz piegādātiem dēļiem — pieci soļi'
+  subtitle: 'Katram solim ir noteikts izpildes laiks, dokumentēts rezultāts un izpildes/noturēšanas kontroles punkts. Jūs turpināt tikai tad, kad esat gatavi.'
+  steps:
+    - step: '1. solis'
+      title: 'Iesniedziet savu projekta aprakstu'
+      desc: 'Pastāstiet par savu dēli — mērķa specifikācijas, apjoms, atbilstības vajadzības un laika grafiks. Apraksta aizpildīšana aizņem 5–10 minūtes. Ja neesat pārliecināts par katru detaļu, dalieties ar to, kas jums ir, un pārējā mēs norādīsim. NDA ir pieejams, pirms dalāties ar īpašuma dizainiem.'
+    - step: '2. solis'
+      title: 'NDA un izpētāmības izskatīšana (1–5 dienas)'
+      desc: 'Parakstām NDA pēc pieprasījuma, pēc tam inženierija izskata jūsu aprakstu pret ražošanas iespējām, materiālu pieejamību un atbilstības apjomu. Jūs saņemat detalizētu piedāvājumu ar MOQ aprēķinu, paraugu maksām un laika grafiku pa posmiem.'
+    - step: '3. solis'
+      title: 'Paraugs un apstiprināšana (7–21 dienas)'
+      desc: '1–2 fiziski dēļi, kas ražoti pēc jūsu specifikācijas. Jūs izmēģināt un novērtējat — korpusa stingumu, grafikas precizitāti, piederumu atbilstību. Korekcijas tiek fiksētas labotā BOM. Saldinātais paraugs kļūst par ražošanas atsauci. Paraugu maksas tiek ieskaitītas ražošanā.'
+    - step: '4. solis'
+      title: 'Ražošanas priekšplānošana (7 dienas)'
+      desc: 'Materiālu iepirkums, formu sagatavošana, iepakojuma apstiprināšana un ražošanas slota rezervācija. Visi materiāli tiek ienākoši pārbaudīti pret apstiprināto BOM. Ražošanas grafiks ar QC kontroles punktu datumiem tiek izsniegts pirms ražošanas sākuma.'
+    - step: '5. solis'
+      title: 'Ražošana, QC un nosūtīšana (4–6 nedēļas)'
+      desc: 'Ražošana norit caur 7 posmu inspekcijas kontroles sistēmu ar izpildes/noraidījuma kritērijiem katrā kontrolpunktā. Eksporta klases iepakojums, atbilstības dokumentācija un okeāna kravu koordinācija uz 50+ valstīm. Pēcpiegādes pārskats fiksē uzlabojumus nākamajam pasūtījumam.'
+
+collaboration_types:
+  tagline: Izvēlieties savu ceļu
+  title: 'Trīs veidi, kā sadarboties ar iSupfactory'
+  subtitle: 'Katrs projekts iet caur to pašu procesu — mainās tikai inženierijas apjoms un tas, kur atrodas intelektuālā īpašuma piederība.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM ražošana'
+      desc: 'Jūs sniedzat dizainu. Mēs ražojam pēc jūsu specifikācijas. Jums pieder viss intelektuālais īpašums. Visklabāk zīmoliem ar pārbaudītu dēļu ģeometriju.'
+      link_label: 'Skatīt OEM detaļas'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM izstrāde'
+      desc: 'Jūs sniedzat aprakstu. Mēs izstrādājam dēli. Pielāgota platforma ar jūsu zīmolu. Visklabāk zīmoliem, kas ieiet tirgū bez sava dizaina komandas.'
+      link_label: 'Skatīt ODM detaļas'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Privātais zīmols / kopīgais zīmols'
+      desc: 'Jūsu zīmols uz pārbaudītas platformas. Bez inženierijas posma. Jau no 5–10 gab. Visklabāk operatoriem un izplatītājiem.'
+      link_label: 'Skatīt privātā zīmola iespējas'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Ko sagatavot pirms apraksta'
+  body: |
+    Pilnīgs apraksts paātrina procesu. Lūk, kas palīdz:
+
+    - **Dēļu specifikācijas** — mērķa garums, platums, biezums, braucēja svars, lietojuma gadījums. Noder atsauces dēļa izmēri vai konkurentu modeļi.
+    - **Dizaina faili** — vektoru grafika (AI, SVG, PDF) grafikai un logotipiem. Ja nav gatavi, piemēroti ir noskaņojumu dēļi vai atsauces attēli sākotnējai izpētāmībai.
+    - **Apjoms un laika grafiks** — mērķa daudzums un sezonas grafiks. Pat aptuvens diapazons („20–50 dēļi līdz martam") ir pietiekams, lai sāktu.
+    - **Atbilstības vajadzības** — mērķa tirgi un jebkādas specifiskas sertifikācijas prasības papildus CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Budžeta diapazons** — indikatīvs budžets uz dēli vai mērķa izmaksas ar piegādi palīdz mums ieteikt pareizo platformu.
+
+    **Viss vēl nav gatavs?** Iesniedziet to, kas jums ir. Pārējā mēs norādīsim.
+
+faqs:
+  tagline: BUJ
+  title: 'SUP projekta sākšana — bieži uzdotie jautājumi'
+  items:
+    - q: 'Kāds ir minimālais pasūtījums, ar ko sākt?'
+      a: 'Ieejas punkts ir slāņots: vispirms 1–2 paraugi (7–12 dienas), izmēģinājuma pasūtījums 20–50 dēļi (25–35 dienas), pēc tam standarta apjoma partijas 90–100+ dēļi pēc apstiprinātas konfigurācijas. Privātā zīmola kopīgā zīmola programma sākas no 5–10 gab. bez izstrādes posma.'
+    - q: 'Cik ilgi tiek gatavoti paraugi?'
+      a: 'Fiziskie paraugi tiek izgatavoti 7–12 dienu laikā no apstiprinātas specifikācijas un avansa. Izmantojot esošās korpusa platformas, pilns cikls no apraksta līdz piegādātam izmēģinājuma pasūtījumam parasti aizņem 8–12 nedēļas. Individuāls korpuss pievieno 15–20 dienas formu izstrādei.'
+    - q: 'Vai mans dizains ir aizsargāts?'
+      a: 'Jā. NDA ir pieejams nekavējoties — pirms dalāties ar jebkādu īpašuma informāciju. Mēs ražojam tikai ar saviem klientu zīmoliem un nekad ar tiem nekonkurējam. Visi tehniskie faili tiek glabāti piekļuves kontrolētās sistēmās ar audita ierakstiem.'
+    - q: 'Ko prasa projekta apraksta forma?'
+      a: 'Apraksts prasa jūsu biznesa tipu, uzņēmuma nosaukumu, mērķa dēļu specifikācijas, pasūtījuma daudzuma diapazonu, laika grafiku un jebkādas atbilstības prasības. Aizpildīšana aizņem aptuveni 5–10 minūtes. Varat pievienot dizaina failus (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) līdz 10 MB. Ja kāds lauks nav skaidrs, izlaidiet to — mēs pārjautāsim.'
+    - q: 'Kas notiek pēc apraksta iesniegšanas?'
+      a: 'Jūs saņemat atbildi vienas darba dienas laikā. Inženierija izskata jūsu aprakstu un atgriežas ar detalizētu piedāvājumu ar MOQ, paraugu maksām un laika grafiku pa posmiem. Saistības nav vajadzīgas, līdz izskatāt un parakstāt līgumu. Paraugu maksas tiek ieskaitītas jūsu ražošanas pasūtījumā.'
+
+cta:
+  title: 'Gatavi sākt?'
+  subtitle: 'Iesniedziet savu projekta aprakstu — dēļu specifikācijas, apjoms un laika grafiks — un mēs apstiprināsim izpētāmību, izgatavosim paraugus un nodrošināsim ražošanas grafiku ar dokumentētu QC katrā solī.'
+  actions:
+    - variant: primary
+      text: Sāciet savu projekta aprakstu
+      href: /contact#project-brief
+    - text: Lasiet pilno ievadīšanas ceļvedi
+      href: /oem-onboarding-guide
+    - text: Pārbaudiet rūpnīcu un kvalitātes sistēmu
+      href: /proof-center

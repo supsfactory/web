@@ -1,0 +1,92 @@
+meta:
+  title: 'Piepūšamo SUP OEM Ziemeļamerikai — iSupfactory rūpnīca Cindao'
+  description: 'Piepūšamo SUP OEM ASV un Kanādas zīmoliem: paraugs 7–12 dienu laikā, ražošana 25–35 dienu laikā, jūras krava 4–6 nedēļas uz ASV/Kanādas ostām. FOB, CIF vai DDP.'
+  dateModified: '2026-08-11'
+  keywords:
+    - 'SUP manufacturer USA'
+    - 'inflatable SUP OEM North America'
+    - 'custom SUP factory for American brands'
+    - 'SUP OEM Canada'
+    - 'private label SUP shipping to US'
+
+hero:
+  tagline: 'Ziemeļamerika'
+  title: 'Piepūšamo SUP OEM Ziemeļamerikai — no Cindao uz jūsu noliktavu'
+  subtitle: 'Paraugs 7–12 dienu laikā, ražošana 25–35 dienu laikā, jūras krava 4–6 nedēļas uz ASV vai Kanādas ostām. FOB Cindao, CIF vai DDP — tā pati rūpnīca, tā pati QC un tas pats sešu posmu izstrādes process, kas katram iSupfactory klientam.'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Ziemeļamerikas zīmoli pasūta piepūšamos SUP no iSupfactory ar standarta nosacījumiem: MOQ tiek apstiprināts pēc projekta konfigurācijas: paraugu partijas 1–2 gab. validē izgatavošanu, pilotpartijas 20–50 gab. testē tirgu esošajās platformās, un standarta apjoma ražošana ir 90–100+ gab. katrā dizainā no pilna 150 m drop-stitch ruļļa. Pirmais paraugs tiek nosūtīts 7–12 dienas pēc specifikācijas apstiprināšanas, ražošana norit 25–35 dienas pēc apstiprināta pirkuma pasūtījuma un avansa, un jūras krava pievieno 4–6 nedēļas līdz ASV vai Kanādas ostām. DDP aptver muitas apstrādi un piegādi uz jūsu noliktavu.'
+  verified: '2026. gada septembris'
+
+stats:
+  tagline: 'Ēsumā'
+  title: 'Ziemeļamerikas importa pamati'
+  items:
+    - value: '7–12 dienas'
+      label: 'Pirmais paraugs pēc specifikācijas apstiprināšanas'
+    - value: '25–35 dienas'
+      label: 'Ražošana pēc PP un avansa'
+    - value: '4–6 nedēļas'
+      label: 'Jūras krava uz ASV/Kanādas ostām'
+    - value: '50+'
+      label: 'Valstis, uz kurām nosūtīts no rūpnīcas'
+
+why_north_america:
+  tagline: 'Kāpēc pircēji ASV un Kanādā'
+  title: 'Uzbūvēts Ziemeļamerikas importam'
+  subtitle: 'Rūpnīca atbild uz jautājumiem, ko ASV un Kanādas zīmoli uzdod pirms sava pirmā konteinera.'
+  items:
+    - title: 'DDP paredzamai gala izmaksai'
+      description: 'DDP ietver muitas apstrādi un piegādi uz jūsu noliktavu — nodevas, nodokļus un kravu vienā kopējā summā. Populārākā izvēle pirmo reizi importētājiem.'
+    - title: 'Dokumentācija jūsu mērķa tirgum'
+      description: 'CE, REACH un muitas dokumentācija tiek sagatavota jūsu mērķa tirgiem līdzās apstiprinātajam paraugam, tāpēc jūsu produkta fails ir gatavs eksportam.'
+    - title: 'FOB Cindao ar savu pārvadātāju'
+      description: 'Regulāri importējat? Ņemiet FOB Cindao un izmantojiet savu loģistikas partneri — mēs iekraujam un dokumentējam konteineru, jūs kontrolējat pārējo.'
+    - title: 'Viena rūpnīca, viena kvalitātes sistēma'
+      description: 'Izstrāde, paraugu izgatavošana, ražošana un QC notiek 12 500 m² rūpnīcā — bez starpnieku riņķojumiem, bez paraugiem, ko ražošana nespēj atkārtot.'
+
+process_notes:
+  tagline: 'Kā tas darbojas'
+  title: 'No specifikācijas līdz konteineram'
+  subtitle: 'Tie paši seši posmi neatkarīgi no tā, vai pērkat divus konteinerus gadā vai divdesmit: specifikācija, inženierija, paraugi, testēšana, formu izgatavošana, ražošana — pēc tam FOB, CIF vai DDP piegāde.'
+  items:
+    - title: '1. Nosūtiet savu specifikāciju'
+      description: 'Pietiek ar atsauces dēli, skiču vai konkurenta specifikāciju. Inženierijas izskatīšana un piedāvājums tiek atgriezti vienas darba dienas laikā.'
+    - title: '2. Apstipriniet paraugu'
+      description: 'Jūsu pirmais fiziskais paraugs tiek nosūtīts 7–12 dienu laikā ar apstiprināšanas lapu, kas aptver konstrukciju, drukas krāsas un spiediena testa rezultātus.'
+    - title: '3. Ražošana un eksports'
+      description: 'Partijas tiek pabeigtas 25–35 dienās ar QC kontroles punktiem procesa laikā. Iepakojuma saraksts, rēķins un konosaments dodas ceļā pirms kuģa.'
+    - title: '4. Piegāde uz jūsu noliktavu'
+      description: '4–6 nedēļas jūras kravas uz ASV vai Kanādas ostām — ar DDP mēs nodrošinām muitas apstrādi un piegādi līdz jūsu durvīm.'
+
+faq_section:
+  tagline: BUJ
+  title: 'Ziemeļamerikas importa jautājumi'
+  questions:
+    - q: Cik ilgi ilgst jūras krava uz ASV vai Kanādu?
+      a: 'Rēķiniet ar 4–6 nedēļām no Cindao ostas līdz ASV vai Kanādas ostām atkarībā no galamērķa un kuģu grafika. DDP projekti ietver pilnu laika grafiku no durvīm līdz durvīm.'
+    - q: Vai nosūtāt DDP uz ASV un Kanādu?
+      a: 'Jā. DDP ietver okeāna kravu, muitas apstrādi, nodevas un nodokļus, kā arī piegādi uz jūsu noliktavu — viena paredzama kopējā cena. Pieejami arī FOB Cindao un CIF.'
+    - q: 'Kāds ir MOQ privātā zīmola SUP importam?'
+      a: 'MOQ tiek apstiprināts pēc projekta konfigurācijas: paraugu izstrāde aptver 1–2 gab., pilotpartijas ir 20–50 gab. esošajās platformās, un standarta apjoma ražošana ir 90–100+ gab. katrā dizainā no pilna 150 m drop-stitch ruļļa.'
+    - q: 'Kādu dokumentāciju sniedzat importam?'
+      a: 'Apstiprinātais paraugs tiek nosūtīts ar jūsu mērķa tirgiem sagatavotu CE un REACH dokumentāciju, un katrs konteiners tiek nosūtīts ar iepakojuma sarakstu, rēķinu un konosamentu.'
+    - q: 'Kādus ASV atbilstības dokumentus sniedzat SUP?'
+      a: 'Pieaugušo piepūšamie SUP nav bērnu produkti, tāpēc CPSIA patēriņa preču noteikumi parasti neattiecas. California Prop 65 ir vērtējuma jautājums atkarībā no jūsu marķējuma izvēles — mūsu REACH/RoHS materiālu dokumentācija katrā pasūtījumā to atbalsta. USCG atbilstošu dokumentāciju var atbalstīt tur, kur to prasa jūsu produktu kategorija, un jūsu nosauktais projekta inženieris apstiprina precīzos dokumentus, ko pieprasa jūsu jurists vai mazumtirgotājs, pirms ražošanas sākuma.'
+    - q: Vai varu apmeklēt rūpnīcu pirms pasūtīšanas?
+      a: 'Jā. 12 500 m² rūpnīca Cindao ir atvērta klientiem — virtuālos rūpnīcas apmeklējumus var organizēt tiešsaistē, un klātienes vizītēs pavada caur ražošanas līnijām un QC stacijām.'
+    - q: 'Kā sākt projektu no ASV vai Kanādas?'
+      a: 'Nosūtiet atsauces dēli, skiču vai specifikāciju. Inženierijas izskatīšana un piedāvājums tiek atgriezti vienas darba dienas laikā, un NDA tiek parakstīts pirms jebkādas failu apmaiņas.'
+
+cta:
+  title: 'Sāciet savu Ziemeļamerikas projektu'
+  subtitle: 'Nosūtiet skiču, atsauces dēli vai specifikāciju — inženierijas izskatīšana un piedāvājums vienas darba dienas laikā.'
+  actions:
+    - variant: primary
+      text: Pieprasiet OEM piedāvājumu
+      href: /contact#custom-oem
+    - text: Pārbaudiet rūpnīcu un kvalitātes sistēmu
+      href: /oem-trust-assurance
+    - text: '7 posmu inspekcijas sistēma'
+      href: /quality

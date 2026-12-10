@@ -1,0 +1,45 @@
+meta:
+  title: 'Tehnoloģijas — Drop Stitch un jūras PVC | {SITE}'
+  description: 'Vatrad tehnoloģijas: drop stitch konstrukcija, jūras PVC, divslāņu būve un augsts spiediens. Inovācijas no profesionāla piepūšamo SUP ražotāja.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Tehnoloģijas
+  title: Uzbūvēts veiktspējai
+  subtitle: 'Katrs Vatrad piepūšamais SUP ir konstruēts ar drop-stitch konstrukciju un jūras klases PVC — precīziem materiāliem un ražošanas metodēm, kas testētas prasīgām jūras vidēm.'
+
+sections:
+  - title: Drop-stitch kodols
+    description: 'Tūkstošiem iekšēju poliestera diegu savieno augšējo un apakšējo slāni, radot stingru struktūru pie 12-15 PSI. Tā ir pati tehnoloģija, ko izmanto profesionālos airu dēļos un piepūšamajās sacīkšu SUP.'
+    imageAlt: DS kodola diagramma
+  - title: Jūras klases PVC
+    description: 'Daudzslāņu laminēts PVC audums, kas vērtēts jūras vidēm. Katrs slānis tiek sapludināts, nevis līmēts, izslēdzot delaminācijas riskus. Testēts UV izturībai, sālsūdens korozijai un berzei.'
+    imageAlt: PVC slānis
+  - title: Militārās klases PVC
+    description: 'Tiek izmantots visos SUP modeļos; premium PVC nodrošina izcilu UV un ķīmisko izturību. Saglabā elastību ekstremālās temperatūrās un pretojas degradācijai.'
+    imageAlt: PVC
+  - title: Piepūšamais Air Deck klājs
+    description: 'Augsta spiediena piepūšama drop-stitch konstrukcija, kas nodrošina izcilu stingumu stāvēšanai, makšķerēšanai un jogai. Samazina sagatavošanas laiku, kopējo svaru un uzglabāšanas tilpumu.'
+    imageAlt: Air Deck
+
+related:
+  title: Saistītie
+  links:
+    - text: Pētniecības un attīstības centrs
+      url: /randdcenter
+    - text: Kvalitātes testēšana
+      url: /quality
+    - text: Drošības standarti
+      url: /quality
+    - text: Garantija
+      url: /warranty
+    - text: Tūrisms un atpūta
+      url: /tourism-recreation
+    - text: Ceļveži
+      url: /knowledge
+    - text: Produkti
+      url: /products

@@ -1,0 +1,102 @@
+meta:
+  title: 'SUP prototipu darbnīca — parauga dēļu būvēšana'
+  description: 'No CAD modeļa līdz testētam parauga dēlim 7–12 dienu laikā. Mūsu prototipu darbnīca būvē, testē un apstiprina pielāgotus SUP paraugus. Sāciet savu prototipa projektu jau šodien.'
+  dateModified: '2026-08'
+back_text: 'Atpakaļ uz R&D centru'
+home_label: 'Sākums'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Mēs pārvēršam CAD modeli braukājamā, testētā parauga dēlī 7–12 dienu laikā: piepūšamo prototipu izgatavošana, izmēģinājumi ūdenī viļņos, sānu joslu un degala iterācijas, pēc tam ražošanas formu izgatavošanas apņemšanās. Pilnībā pielāgotas formas prasa 15–20 dienas formu izgatavošanai papildus standarta 25–35 dienu apjoma izpildes termiņam.'
+  verified: '2026. gada septembris'
+
+hero:
+  tagline: 'Laboratorija 05'
+  title: 'Prototipu darbnīca'
+  subtitle: 'No CAD modeļa līdz testētam parauga dēlim — uzbūvēts, aprīkots un pārbaudīts'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Vatrad prototipu darbnīcas SUP dēļu izgatavošana'
+
+intro: 'Cik detalizēts tas arī būtu, CAD modelis nevar parādīt, kā dēlis patiesībā jutīsies, līdz tas tiek piepūsts, uz tā nostājas un ar to airē. Tāpēc mūsu prototipu darbnīca ir izveidota, lai inženierijas datus pēc iespējas ātrāk un precīzāk pārvērstu fiziskā, braukājamā dēlī. Katrs jaunais {SITE.name} modelis — un katra nozīmīgā pielāgotā būve — iziet caur šo darbnīcu, pirms tiek apņemta ražošanas formu izgatavošana.'
+
+content_html: |
+  <h2>Kur dizains kļūst par realitāti</h2>
+  <p>Darbnīca ir aprīkota vienlaicīgai panelu, drop-stitch kodolu un sānu joslu izgatavošanai. Šī paralēlās darbplūsmas pieeja saīsina prototipa izpildes laiku līdz 7–12 dienām no inženierijas atbrīvošanas. Kad jūsu lietojums prasa specializētu risinājumu, varam nonākt no koncepcijas līdz validācijai ūdenī mazāk nekā trīs nedēļu laikā.</p>
+
+  <h2>Darbnīcas iespējas</h2>
+  <table>
+    <thead><tr><th>Darba vieta</th><th>Iekārtas</th><th>Mērķis</th></tr></thead>
+    <tbody>
+      <tr><td>Panelu griešana</td><td>CNC auduma griezējs, izkārtojuma programmatūra, paneļu šablonu bibliotēka</td><td>Precīza klāja, korpusa un sānu panelu griešana jebkura izmēra dēlim</td></tr>
+      <tr><td>Kodola montāža</td><td>Drop-stitch kodola laminēšanas galds, līmes uzklāšanas rullīši</td><td>Drop-stitch kodola sasaiste starp PVC slāņiem ar vienmērīgu līmes klājumu</td></tr>
+      <tr><td>Metināšana</td><td>RF metināšanas prese, karstā gaisa piestiprināšanas stacija, piepūšanas testēšanas ierīce</td><td>Pilna izmēra dēļu konstrukciju šuvju metināšana ar vārstiem, rokturiem un spuru kastēm</td></tr>
+      <tr><td>Aprīkošana un nobeigums</td><td>Klāja paliktņa uzklājējs, grafikas laminēšanas galds, aprīkojuma darbgalds</td><td>Pilnīga aprīkošana: klāja palikšņi, logotipi, roktura stiprinājums, saites pieslēgs, spuru kastes</td></tr>
+      <tr><td>Instrumentācijas nodalījums</td><td>Spiediena mērītāji, datu reģistrators, elastības mērīšanas stends</td><td>Paraugu testēšana: piepūšanas cikli, klāja izliekuma mērīšana, gaisa noturības mērīšana</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Prototipa ceļš — soli pa solim</h2>
+  <ol>
+    <li><strong>Inženierijas nodošana</strong> — Dizaina paketi (3D modelis, FEA atskaite, materiālu saraksts, paneļu izkārtojuma plāns) formāli izskata darbnīcas vadītājs un projekta inženieris. Visas ražošanas bažas tiek atzīmētas un atrisinātas pirms griešanas sākuma.</li>
+    <li><strong>Panelu ražošana</strong> — Dēlis tiek būvēts atbilstoši inženierijas specifikācijai. Paneļi tiek griezti ar CNC, drop-stitch kodols tiek laminēts starp PVC slāņiem, un klājs ar korpusu tiek montēts ar apstiprināto materiālu kārtu.</li>
+    <li><strong>Metināšana</strong> — Paneļi tiek RF sametināti pilnā dēļa formā. Kamera tiek piepūsta līdz testēšanas spiedienam un atstāta 24 h sākotnējai stabilizācijai.</li>
+    <li><strong>Montāža un nobeigums</strong> — Klāja paliktnis, grafika, rokturis, saites pieslēgs un spuru kastes tiek uzstādītas. Visi stiprinājumi tiek uzstādīti un pārbaudīti pret specifikāciju.</li>
+    <li><strong>Statiskie testi</strong> — Pirms dēlis saskaras ar ūdeni, tam tiek veikti: piepūšanas cikli, gaisa noturības tests, klāja izliekuma mērīšana nominālajā spiedienā un stiprinājumu momenta pārbaudes.</li>
+    <li><strong>Testēšanas programma ūdenī</strong> — 10 stundas testēšanas ūdenī, sīkāk aprakstītas zemāk.</li>
+    <li><strong>Prototipa izskatīšana</strong> — Notiek formāla apstiprināšanas sanāksme ar inženierijas, ražošanas un kvalitātes komandām. Visas nepieciešamās dizaina izmaiņas tiek dokumentētas un iekļautas ražošanas laidienā.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10 stundu testēšanas programma ūdenī — testēšanas grafiks</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Stabilitātes pārbaude — stāvošs līdzsvars mierā, sānu slodzes tolerance</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Airēšanas izmēģinājums — slīdēšana, kursa noturēšana un griešanās 3 ātrumos; aira vēziena ērtība</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Braucēja slodzes tests — stabilitāte un elastība ar 60 / 80 / 100 / 120 kg braucējiem</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Viļņu tests — atkārtoti braucieni caur kuģu saceltajiem viļņiem; degala šļakatas, sānu joslu izliekums</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Izturības brauciens — nepārtraukta airēšana ar periodiskām spiediena pārbaudēm; gaisa noturības reģistrēšana</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Noslēguma inspekcija — pēc izmēģinājumiem šuvju, stiprinājumu un grafikas pārbaude; atziņu dokumentēšana</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Pielāgota prototipu izgatavošana unikāliem lietojumiem</h2>
+  <p>Prototipu darbnīca ir vieta, kur mēs risinām problēmas, kuras standarta ražošanas dēļi nespēj atrisināt. Nesenie piemēri:</p>
+  <ul>
+    <li>14'' tūrisma dēlis Eiropas izturības airēšanas zīmolam ar iegultu kravu klāju un pastiprinātu degalu — prototips uzbūvēts, aprīkots un testēts mūsu objektā.</li>
+    <li>10'6'' jogas dēlis ar pilna garuma neslīdošu klāju un papildu biezumu stingrībai, validēts 4 nedēļu nomas sezonas izmēģinājumā.</li>
+    <li>Privātā zīmola flotes dēlis ar pielāgotu klāja grafiku un diviem rokturiem, kur prototips tika izmantots krāsas, logotipa novietojuma un iepakojuma validācijai, pirms klients apņēmās konteineru.</li>
+  </ul>
+
+  <h2>Mūsu prototipu komanda</h2>
+  <p>Darbnīcā strādā astoņi daudzpusīgi ražošanas tehniķi, katrs apmācīts vismaz divās no trim pamatdisciplīnām (griešana, metināšana, aprīkošana). Komandas vadītājs ir meistars ar 16 gadu pieredzi — no pielāgotiem individuāliem darbiem līdz ražošanas sērijām. Katram prototipam tiek piešķirts atsevišķs projekta inženieris, kas visu būvēšanas un testēšanas procesa laiku ir vienīgais kontaktpunkts klientam.</p>
+
+  <h2>Klienta iesaiste</h2>
+  <p>Mēs aktīvi aicinām savus klientus piedalīties galvenajos prototipa būvēšanas posmos — īpaši sākotnējā aprīkojuma izskatīšanā un testēšanā ūdenī. Jūsu operatīvā atsauksme šajos posmos ir nenovērtējama dēļa noregulēšanā pirms tam, kad tas nonāk ražošanā. Mēs nebūvējam slēgtā telpā; mēs būvējam sadarbībā ar jums.</p>
+  <p>Testēšanas programma ūdenī ir arī iespēja jūsu komandai iepazīties ar dēļa vadāmību un apkopes prasībām, nodrošinot vienmērīgu pāreju uz ražošanu, kad tiek piegādāti gala dēļi.</p>
+
+cta:
+  title: 'Sāciet savu prototipa projektu'
+  subtitle: 'Pastāstiet par vajadzīgo dēli, un mēs piedāvāsim prototipa izstrādes plānu.'
+  actions:
+    - variant: primary
+      text: Sazinieties ar mūsu prototipu komandu
+      href: /contact#project-brief
+    - text: Atpakaļ uz R&D centru
+      href: /randdcenter

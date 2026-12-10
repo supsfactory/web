@@ -1,0 +1,81 @@
+meta:
+  title: 'Pārbaudiet mūsu SUP rūpnīcu | Apmeklējiet, auditējiet un inspicējiet Cindao'
+  description: 'Kā pārbaudīt SUP rūpnīcu, pirms apņematies: ieplānojiet rūpnīcas apmeklējumu, veiciet trešās puses auditu vai inspekciju un izskatiet QC ierakstus, partijas izsekojamību un sertifikātus Cindao, Ķīnā.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'verify SUP factory'
+    - 'SUP factory visit Qingdao'
+    - 'SUP factory audit'
+    - 'third-party SUP inspection'
+    - 'inflatable paddle board factory verification'
+
+hero:
+  tagline: Rūpnīcas pārbaude
+  title: 'Pārbaudiet SUP rūpnīcu, pirms apņematies'
+  subtitle: 'Rūpnīcu nedrīkst pieņemt uz ticību. Ieplānojiet apmeklējumu, veiciet neatkarīgu auditu vai inspekciju un izskatiet sertifikātus, QC ierakstus un partijas izsekojamību pirms pirmā pasūtījuma — viss tas ir atvērts nopietniem pircējiem.'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'iSupfactory rūpnīca ir 12 500 m² objekts Cindao, Šandunas provincē, Ķīnā ar 350+ darbiniekiem, 4 automatizētām ražošanas līnijām un 4 specializētām darbnīcām. Pircēji to var pārbaudīt četros veidos: apmeklēt rūpnīcu visu gadu, kopīgi organizēt vai pieprasīt auditus (BSCI, ISO 9001), veikt trešās puses inspekciju (SGS, TÜV, BV, Intertek; ISO 2859-1 II līmeņa izlase) vai izskatīt dokumentētus pierādījumus — sertifikātus, 100 punktu montāžas kontrolsarakstus, 18,0 PSI 24 stundu spiediena noturēšanas atskaites un 10 gadu ERP partijas izsekojamību pēc sērijas etiķetes.'
+  verified: '2026. gada septembris'
+
+features:
+  title: 'Veidi, kā pārbaudīt rūpnīcu'
+  subtitle: 'Četri pārbaudes maršruti, katru organizē jūsu projekta specialists — izvēlieties vienu vai apvienojiet tās.'
+  items:
+    - title: 'Ieplānojiet rūpnīcas apmeklējumu'
+      description: 'Mēs uzņemam pircēju apmeklējumus Cindao visu gadu, ar transfēru no lidostas un rūpnīcas apmeklējumu, kas organizēts ap jūsu datumiem. NDA laipni gaidīts jebkurā laikā.'
+      icon: 'tabler:map-pin'
+    - title: 'Trešās puses audits'
+      description: 'BSCI un ISO 9001 audita atskaites ir pieejamas pēc pieprasījuma, un kopīgi organizēti auditi ir gaidīti, lai varat apstaigāt ražotni kopā ar auditoru.'
+      icon: 'tabler:clipboard-check'
+    - title: 'Neatkarīga inspekcija'
+      description: 'Pirmsnosūtīšanas vai ražošanas laika inspekcija ar SGS, TÜV, BV vai Intertek saskaņā ar ISO 2859-1 II līmeņa izlasi — par jūsu izmaksām, ko organizējam mēs, ar atskaiti tieši jums.'
+      icon: 'tabler:zoom-check'
+    - title: 'Dokumentācijas izskatīšana'
+      description: 'Sertifikātu kopijas, ienākošās/procesa/galīgās inspekcijas ieraksti, spiediena noturēšanas testu atskaites un partijas izsekojamības faili tiek dalīti, pirms apņematies.'
+      icon: 'tabler:file-search'
+    - title: 'Tiešraides video apstaigāšana'
+      description: 'Vēl nevarat ceļot? Mēs apstaigājam ražošanas telpu tiešsaistes zvanā — drop-stitch apstrāde, metināšana, drukāšana, montāža, testēšana un iepakošana — pirms jūs izvietojat pasūtījumu.'
+      icon: 'tabler:device-camera-phone'
+
+faq_section:
+  tagline: 'Pārbaudes jautājumi'
+  title: 'Rūpnīcas pārbaudes un inspekcijas jautājumi un atbildes'
+  questions:
+    - q: 'Kur atrodas rūpnīca?'
+      a: 'Rūpnīca atrodas Cindao, Šandunas provincē, Ķīnā — 12 500 m² objekts ar 350+ darbiniekiem, 4 automatizētām līnijām un 4 specializētām darbnīcām. Adrese un karte tiek dalītas ar pārbaudītiem pircējiem, kad organizējam apmeklējumu, un norādītā adrese parādās līgumos, BSCI auditā un eksporta dokumentācijā.'
+    - q: 'Ko rūpnīca ražo?'
+      a: 'Piepūšamos SUP dēļus — no korpusa inženierijas un drop-stitch kodola apstrādes līdz grafikai, montāžai, testēšanai un eksporta iepakošanai. Visi galvenie SUP procesi norit zem viena jumta.'
+    - q: 'Kuri procesi tiek veikti pašu spēkiem?'
+      a: 'Korpusa dizains, dimensiju inženierija, drop-stitch kodola apstrāde, RF metināšana, grafikas drukāšana, EVA palikšņu izgriešana, pielāgotu formu izgatavošana, montāža, testēšana un iepakošana notiek pašu spēkiem. Piederumi un dažas izejvielas nāk no sertificētiem piegādātājiem un tiek komplektētas rūpnīcā izsekojamībai.'
+    - q: 'Vai pircēji var apmeklēt rūpnīcu?'
+      a: 'Jā. Pircēju apmeklējumi Cindao tiek uzņemti visu gadu. Transfērs no Cindao Dziaodunas starptautiskās lidostas un pilna rūpnīcas apstaigāšana tiek organizēta ar jūsu projekta specialistu.'
+    - q: 'Vai pircēji var organizēt trešās puses inspekciju?'
+      a: 'Jā. SGS, TÜV, BV un Intertek inspekcijas ir laipni gaidītas pirms vai ražošanas laikā. Pirmsnosūtīšanas inspekcija izmanto ISO 2859-1 II līmeņa izlasi, un atskaite tiek nosūtīta jums tieši no inspekcijas iestādes.'
+    - q: 'Vai pircēji var pieprasīt QC dokumentāciju?'
+      a: 'Jā. Sertifikātu kopijas, ienākošās/procesa/galīgās inspekcijas ieraksti, 18,0 PSI 24 stundu spiediena noturēšanas atskaites un 100 punktu montāžas kontrolsaraksts tiek izsniegti katrai partijai pēc pieprasījuma.'
+    - q: 'Kā tiek pārvaldīta partijas izsekojamība?'
+      a: 'Katram dēlim ir sērijas etiķete. Partijas tiek reģistrētas 10 gadu ERP ierakstā, kas saista auduma rulli, materiālus, ražošanas datumu, operatorus un testu rezultātus ar katru sērijas numuru.'
+    - q: 'Kā tiek izmantots apstiprinātais paraugs?'
+      a: 'Apstiprinātais paraugs kļūst par ražošanas atsauci. Materiāli, izmēri, grafika, piederumi un apdare tiek saskaņoti ar to katrā QC kontroles punktā, lai ražošana atbilstu tam, ko esat apstiprinājis.'
+    - q: 'Kā tiek kontrolēta ražošanas kvalitāte?'
+      a: '7 posmu kvalitātes sistēma (mezgli 01–07) vada ienākošo materiālu, procesa un galīgās inspekcijas kontroles punktus, ar 18,0 PSI 24 stundu spiediena noturēšanas testēšanu (automātisks noraidījums virs 0,50 PSI krišanas) un līnijas beigu izlaišanu saskaņā ar ISO 2859-1 II līmeņa izlasi.'
+
+cta:
+  title: 'Vispirms pārbaudiet, pēc tam apņemieties'
+  subtitle: 'Rezervējiet objekta apstaigāšanu vai pieprasiet pārbaudes dokumentus — projekta specialists atbild vienas darba dienas laikā.'
+  actions:
+    - variant: primary
+      text: 'Ieplānojiet rūpnīcas pārbaudes zvanu'
+      href: /contact
+    - text: 'Pierādījumu centrs — rūpnīcas pierādījumi'
+      href: /proof-center
+    - text: Rūpnīcas audita kontrolsaraksts
+      href: /factory-audit-checklist
+    - text: 'OEM uzticēšanās un rūpnīcas garantijas'
+      href: /oem-trust-assurance
+    - text: 'Kvalitāte un testēšana'
+      href: /quality
+    - text: 'Rūpnīca un ražošana'
+      href: /factory

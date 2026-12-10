@@ -1,0 +1,169 @@
+meta:
+  title: 'Pierādījumu centrs — katram ražošanas apgalvojumam pamatojums'
+  description: 'Pierādījumu mape aiz iSupfactory apgalvojumiem: subjektu attiecības, sertifikāti ar darbības jomu, iekārtu saraksts, partijas izsekojamība un inspekcijas dokumentācija.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Rūpnīcas pierādījumu centrs'
+  title: 'Pierādījumu centrs — viss, ko apgalvojam, glabājas šeit'
+  subtitle: 'Viena lapa, kas saista katru šīs vietnes apgalvojumu ar tā pierādījumu: reģistrētais subjekts aiz rūpnīcas, sertifikāti ar darbības jomu, mašīnas, kas veic darbu, un partijas ieraksti, kas izdzīvo katru ražošanas kārtu.'
+  actions:
+    - { variant: primary, text: 'Pieprasīt pārbaudes paketi', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Iepazīstieties ar kvalitātes sistēmu', href: '/quality' }
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Apgalvojuma un pierādījuma ķēde ir šāda: katru apgalvojumu šajā vietnē pamato reģistrācija, sertifikāts, mašīna, dokuments vai testa ieraksts — un katru no tiem var izskatīt. iSupfactory ir Qingdao Vatrad Group Co., Ltd. SUP produktu izstrādes un ražošanas nodaļa (reģistrēta Cindao kopš 2012. gada). 12 500 m² rūpnīcai ir ISO 9001:2015 kvalitātes vadība, ISO 25649 atbilstība, CE atbilstības dokumentācija, BSCI sociālās atbilstības audita atskaite (pieejama pēc pieprasījuma) un REACH/RoHS materiālu dokumentācija katram pasūtījumam. Katra piepūšamā kamera tiek testēta 18,0 PSI 24 stundas ar automātisku noraidīšanu, ja spiediena kritums pārsniedz 0,50 PSI, un partijas ieraksti tiek glabāti 10 gadu ERP izsekojamībā. Dokumentācija ir publicēta vai nododama, un pati rūpnīca ir atvērta auditam.'
+  verified: '2026. gada septembris'
+
+entities:
+  tagline: 'Kas stāv aiz rūpnīcas'
+  title: 'Viena ražošanas operācija, viens juridiskais subjekts'
+  subtitle: 'Pārdošanas puse, ražošanas nodaļa un juridiskais subjekts visi izsekojami līdz vienai operācijai, ko varat pārbaudīt no vietnes līdz uzņēmumu reģistram.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — publiskā vietne'
+      desc: 'SUP OEM/ODM un privātā zīmola produktu līnija ar savu publisko dokumentāciju: katalogs, MOQ ceļvedis, kvalitātes sistēmas lapas un prakses studijas. Nosaukums, ar kuru vienojaties, ir nosaukums, ko pārbaudāt.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Vietnes subjekta lapa'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — ražošanas nodaļa'
+      desc: 'Jūras ražošanas nodaļa aiz rūpnīcas: SUP dēļi, piepūšamās laivas un RIG tiek ražoti tajā pašā objektā Cindao. Produktu un kvalitātes dokumentācija tiek izsniegta šajā vārdā.'
+      link: '/factory'
+      link_label: 'Iepazīstieties ar rūpnīcu'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — juridiskais subjekts'
+      desc: 'Reģistrētais ražotājs (kopš 2012. gada), kas pārvalda 12 500 m² rūpnīcu Laisi ekonomikas attīstības zonā, Cindao. Reģistrācijas dati, eksporta tirdzniecības licence un audita ieraksti tiek sniegti saskaņā ar NDA vai audita laikā.'
+      link: '/oem-trust-assurance'
+      link_label: 'Skatiet pārbaudes prakses studiju'
+
+proof_stats:
+  - value: '12 500 m²'
+    label: 'Viena rūpnīcas telpa'
+    detail: '4 specializētas darbnīcas, atvērtas auditam'
+  - value: '350+'
+    label: 'Strādnieki objektā'
+    detail: '25+ inženieri R&D, materiālos un kvalitātes kontrolē'
+  - value: '120 000+'
+    label: 'Dēļi gadā'
+    detail: '~10 000 dēļi mēnesī 4 automatizētās līnijās'
+  - value: '50+'
+    label: 'Apkalpotās valstis'
+    detail: 'Eiropa, Amerika, APAC, Tuvie Austrumi'
+  - value: '7 posmu'
+    label: 'Inspekcijas vārtu sistēma'
+    detail: 'Mezgls 01–07, reģistrēts pēc sērijas numura'
+  - value: '10 gadi'
+    label: 'ERP partijas izsekojamība'
+    detail: 'Partijas ieraksti tiek glabāti un sasaistīti pēc partijas'
+
+certifications:
+  tagline: 'Sertifikāti un darbības joma'
+  title: 'Ko mēs turam, ko tas aptver, kā to pārbauda'
+  subtitle: 'Publicētais saraksts — nekad „pieejams tikai pēc pieprasījuma”. Sertifikātu numuri un audita ieraksti tiek sniegti pēc pieprasījuma vai audita laikā.'
+  headers:
+    certificate: 'Sertifikāts / standarts'
+    scope: 'Darbības joma'
+    verify: 'Kā pārbaudīt'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Kvalitātes vadība SUP dizainam un ražošanai'
+      verify: 'Sertifikāta numurs un audita ieraksti pēc pieprasījuma vai audita laikā'
+    - certificate: 'ISO 25649'
+      scope: 'Piepūšamo peldošo līdzekļu drošība un konstrukcijas atbilstība (Eiropa)'
+      verify: 'Atbilstības dokumentācija katrai produktu saimei'
+    - certificate: 'CE'
+      scope: 'ES atbilstība piepūšamajiem SUP produktiem'
+      verify: 'CE dokumentācija tiek pievienota pasūtījumiem'
+    - certificate: 'BSCI'
+      scope: 'Sociālā atbilstība objektam un darbiniekiem'
+      verify: 'Audita atskaite pieejama pēc pieprasījuma'
+    - certificate: 'REACH & RoHS'
+      scope: 'Ierobežotās vielas un materiālu dokumentācija'
+      verify: 'Materiālu dokumentācija ar katru pasūtījumu'
+    - certificate: 'Trešo pušu inspekcija (opcija)'
+      scope: 'SGS, TÜV, BV vai Intertek pirmsnosūtīšanas inspekcija'
+      verify: 'ISO 2859-1 II līmenis, plānota pēc jūsu izvēles'
+
+evidence_gates:
+  tagline: 'Kur glabājas pierādījumi'
+  title: 'Pierādījumu mapes — atvērtas apskatei'
+  subtitle: 'Katra mape ir dzīva lapa, ko varat izskatīt jau tagad, plus faili, kas ceļo līdzi jūsu pasūtījumam.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Iekārtu un mašīnu saraksts'
+      desc: 'Griešana, metināšana, laminēšana, druka un montāža, kā arī kvalitātes kontroles laboratorija — mašīnas ar nosaukumiem, specifikācijām un to, ko katra dara. Pieprasiet tiešsaides apaļo gājienu.'
+      link: '/factory/equipment'
+      link_label: 'Atvērt iekārtu sarakstu'
+    - icon: P
+      icon_bg: green
+      title: 'Inspekcijas vārtu fotogrāfijas un atskaites'
+      desc: 'Septiņi inspekcijas vārti ar rūpnīcas fotogrāfijām un divvalodu atskaišu saitēm — kas tiek pārbaudīts, ar kādu metodi, pret kādu kritēriju, kur reģistrēts.'
+      link: '/factory/process'
+      link_label: 'Atvērt inspekcijas vārtus'
+    - icon: Q
+      icon_bg: orange
+      title: 'Kvalitātes kontroles laboratorija un testēšanas procedūras'
+      desc: 'Universālā stiepes testēšanas iekārta (ASTM D751), šuvju lobīšanas testers (ISO 6185), gaisa noturības stendi un ksenona loku laikapstākļu kamera — mašīnas, kas pārbauda audumus un kameras.'
+      link: '/factory/quality-lab'
+      link_label: 'Atvērt laboratoriju'
+    - icon: T
+      icon_bg: purple
+      title: 'Izsekojamības paraugs un karantīna'
+      desc: 'Konkrētā ķēde no izejmateriāla ruļļa līdz nosūtītam dēlim, 7 soļu karantīnas plūsma neatbilstošajiem krājumiem un defektu matrica, kas nosaka rīkojumu.'
+      link: '/factory/quality-inspection'
+      link_label: 'Atvērt izsekojamības mapi'
+
+traceability:
+  tagline: 'Partija, kas izsekojama no ruļļa līdz dēlim'
+  title: 'Kā izsekojamība izskatās patiesībā'
+  body: |
+    Katra partija saņem **10 gadu ERP partijas kodu**. Ķēde, kas tiek reģistrēta vienas partijas ietvaros:
+
+    - **Ienākošais rullis** — materiāla sertifikāts, ruļļa numurs, auduma partija testēta (stiepe, plīšana, šuve)
+    - **Griešana** — CNC izkārtojuma darbs pret dizaina failu, atkritumu procents reģistrēts
+    - **Metināšana un laminēšana** — līnija, operators, mašīnas parametri katrai kamerai
+    - **Montāža** — dēļa sērijas numurs, vārsta tips, klāja paliktņa partija
+    - **Tests** — 18,0 PSI × 24 h noturēšana katrai kamerai, automātiska noraidīšana, ja spiediena kritums pārsniedz 0,50 PSI
+    - **Izlaišana** — 100 punktu kontrolsaraksts katram dēlim, kvalitātes vadītāja paraksts katrai partijai
+    - **Tālāk** — atbilstības sertifikāts kopā ar sūtījumu; audita tiesības rezervētas līgumā
+
+    Pieprasiet kvalitātes kontroles ieraksta paraugu pirms savā pirmā pasūtījuma — tas ir tajā pašā formātā, ko saņemat kopā ar sūtījumu.
+
+faqs:
+  tagline: 'BUJ'
+  title: 'Pierādījumu jautājumi, ko uzdod pircēji'
+  items:
+    - q: 'Vai šī lapa ir tikai pārbaudei un neaizstāj pienācīgo izpēti?'
+      a: 'Pareizi — šī lapa rāda, kur katru apgalvojumu var pārbaudīt: subjekta reģistrācija, sertifikāti, mašīnas, ieraksti un auditam atvērta rūpnīca. Jūsu parastie pienācīgās izpētes soļi (reģistrācijas pārbaude, audits, trešo pušu inspekcija) joprojām attiecas un ir gaidīti.'
+    - q: 'Kuram subjektam jābūt manā pasūtījuma dokumentācijā?'
+      a: 'Pasūtījumi tiek veikti ar Qingdao Vatrad Group Co., Ltd., kas darbojas kā Vatrad (ražošanas nodaļa), un iSupfactory ir SUP produktu līnija. Līguma dokumentus paraksta pārdošanas viceprezidents, galvenais inženieris un kvalitātes vadītājs.'
+    - q: 'Vai varu saņemt sertifikātu kopijas pirms pasūtīšanas?'
+      a: 'Jā — sertifikātu numuri un audita ieraksti tiek sniegti pēc pieprasījuma vai audita laikā. Saraksts ir publicēts, nekad „pieejams tikai pēc pieprasījuma”.'
+    - q: 'Kā man pašam pārbaudīt partijas testu ierakstus?'
+      a: 'Katra kamera tiek testēta 18,0 PSI 24 stundas ar automātisku noraidīšanu, ja spiediena kritums pārsniedz 0,50 PSI; testu žurnāli ir saistīti ar sērijas numuriem un tiek nosūtīti kopā ar atbilstības sertifikātu katrai partijai. SGS, TÜV, BV vai Intertek pirmsnosūtīšanas inspekciju saskaņā ar ISO 2859-1 II līmeni var plānot pēc jūsu izvēles.'
+    - q: 'Vai sertifikāti attiecas arī uz piederumiem?'
+      a: 'REACH/RoHS materiālu dokumentācija attiecas uz dēļiem un piederumiem, kas piegādāti vienā pasūtījumā, un kvalitātes kontroles kontrolsaraksti aptver pilnu komplektu — dēlis, airs, sūknis, saite un soma.'
+    - q: 'Kas notiek ar pierādījumiem pēc pasūtījuma?'
+      a: 'ERP partijas izsekojamība tiek glabāta 10 gadus. VKS SOP un inspekcijas standarti paliek lejupielādējami, un pircējs rezervē audita tiesības ražošanas laikā saskaņā ar līgumu.'
+
+cta:
+  title: 'Vispirms pārbaudiet — tad runāsim par specifikācijām'
+  subtitle: 'Pieprasiet reģistrācijas paketi, sertifikātu kopijas vai audita slotu. Pārbaude nāk vispirms; saruna par pasūtījumu seko. Pieprasījuma iesniegšana jūs neapliek ar pasūtījuma saistībām.'
+  button_text: 'Pieprasīt pārbaudes paketi'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Zīmola identitāte
+      href: /about/identity
+    - text: Rūpnīcas audita kontrolsaraksts
+      href: /factory-audit-checklist

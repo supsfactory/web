@@ -1,0 +1,74 @@
+meta:
+  title: 'OEM un privātā zīmola ražošana | {SITE}'
+  description: 'No koncepta līdz ražošanai: pielāgojiet katru sava piepūšamā SUP līnijas detaļu. Pilns OEM/ODM serviss privātā zīmola airu dēļu zīmoliem.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: OEM/ODM ražošana
+  title: OEM un privātā zīmola ražošana
+  subtitle: No koncepta līdz ražošanai — pielāgojiet katru sava piepūšamā SUP līnijas detaļu
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'MOQ tiek apstiprināts atbilstoši projekta konfigurācijai, nevis fiksētam skaitlim: katrs projekts iziet parauga (1–2 vienības) un pilotpartijas (20–50 vienības) posmus, un standarta sērijas ražošana ir 90–100+ vienības partijā no pilna 150 m drop-stitch ruļļa. Paraugi ir gatavi 7–12 dienu laikā; standarta ražošana ilgst 25–35 dienas pēc apstiprināta PP un priekšapmaksas.'
+  verified: '2026. gada septembris'
+
+intro: Vatrad piedāvā visaptverošus OEM un ODM pakalpojumus zīmoliem, izplatītājiem un valsts iestādēm visā pasaulē. Ar vairāk nekā 10 gadu eksporta pieredzi un 12 500 m² lielu ISO 9001 un BSCI sertificētu rūpnīcu mēs nodrošinām visu — sākot no produktu dizaina un veidņu izstrādes līdz pilna apjoma ražošanai, iepakojumam un eksporta vadībai.
+
+highlight:
+  - value: 10+
+    label: Gadi OEM pieredzē
+    detail: Kopš 2012. gada
+  - value: 50+
+    label: Eksporta valstis
+    detail: Globāla pieejamība
+  - value: 200+
+    label: Nodoti pielāgoti projekti
+    detail: Visās produktu līnijās
+  - value: 25–35
+    label: Standarta izpildes laiks (dienas)
+    detail: Pēc apstiprināta PP un priekšapmaksas
+
+services:
+  - title: Produktu dizains un inženierija
+    description: Mūsu iekšējā pētniecības un attīstības (R&D) komanda strādā ar jūsu konceptu vai specifikāciju, lai izstrādātu CAD rasējumus, 3D modeļus un prototipus. Mēs piedāvājam veidņu dizainu, korpusa formas optimizāciju un materiālu izvēles konsultācijas.
+  - title: Pielāgota zīmolrakstīšana un grafika
+    description: Pilnkrāsas digitālā druka, sietdruka, reljefspiede un etiķešu opcijas. Mēs izstrādājam zīmolam pielāgotu klāja grafiku, balonu zīmolrakstīšanu un mazumtirdzniecībai gatavu iepakojumu.
+  - title: Materiālu un specifikāciju pielāgošana
+    description: Izvēlieties starp PVC (standarta, videi draudzīgs, ugunsnedegošs), Hypalon/CSM, drop-stitch un hibrīda konstrukcijām. Pielāgotas balonu krāsas, auduma blīvumi un pastiprinājumu opcijas.
+  - title: Iepakojums un loģistika
+    description: Pielāgots mazumtirdzniecības iepakojums, privātā zīmola kastes, vakuuma iepakošana, paletizēšana un eksporta klases iepakojums, sagatavots uz vietas.
+
+moq_table:
+  - product: Piepūšamie SUP dēļi
+    standard_moq: 'Paraugs 1–2 | Pilotpartija 20–50'
+    custom_moq: 'Apjoms 90–100+ (uz 150 m rulli)'
+    lead_time: 25–35 dienas
+
+why_us:
+  - title: Vertikālā integrācija
+    description: Mēs paši esam rūpnīcas, veidņu un piegādes ķēdes īpašnieki — nav starpnieku, nav apakšizpildītāju. Tas mums dod kontroli pār kvalitāti, izmaksām un piegādi.
+  - title: Dubulta sertifikācija
+    description: ISO 9001 kvalitātes vadības un BSCI sociālās atbilstības sertifikācija. Rūpnīcas audita ziņojumi pieejami pēc pieprasījuma.
+  - title: CE atbilstība
+    description: CE sertifikācija attiecas uz modeļiem, kas paredzēti ES tirgiem (apjoms apstiprināts projekta ietvaros). Pielāgotus modeļus var sertificēt pēc CE, izmantojot mūsu izveidoto procesu.
+  - title: Projektam specifisks MOQ
+    description: 'MOQ tiek apstiprināts atbilstoši jūsu projekta konfigurācijai — mazapjoma kopzīmola (co-branding) projekti sākas ar 5–10 vienībām, standarta sērijas ražošana ir 90–100+ vienības partijā. Mēs palīdzam jaunajiem zīmoliem uzsākt darbību, nepārslogojot krājumus.'
+
+cta:
+  title: 'Novietojiet savu zīmolu uz pārbaudīta dēļa'
+  subtitle: 'No specifikācijas izskatīšanas līdz nosūtītam konteineram — atsūtiet savu uzdevuma aprakstu jau šodien un saņemiet detalizētu OEM piedāvājumu vienas darbdienas laikā. Pārbaudiet rūpnīcu un tās kvalitātes sistēmu, pirms apņematies.'
+  actions:
+    - variant: primary
+      text: Pieprasīt OEM piedāvājumu
+      href: /contact#custom-oem
+    - text: Pārbaudīt rūpnīcu un kvalitātes sistēmu
+      href: /oem-trust-assurance
+    - text: 7 posmu inspekcijas sistēma
+      href: /quality
+    - text: Apskatīt ražošanas līniju
+      href: /factory/process

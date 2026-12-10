@@ -1,0 +1,219 @@
+meta:
+  title: 'Pielāgotā SUP MOQ un izpildes laiks: no 1 parauga līdz konteineru apjoma partijām'
+  description: 'Pielāgotā SUP MOQ un izpildes laika līmeņi: paraugi 7–12 dienu laikā, izmēģinājuma pasūtījumi 20–50 dēļi, standarta apjoms 90–100+ uz 150 m ruļļa, ražošana 25–35 dienu laikā.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'Pielāgotā SUP MOQ un izpildes laiks'
+  title: 'No 1 parauga līdz konteineru apjoma partijām — MOQ un izpildes laiks, izskaidrots'
+  subtitle: 'Vienkāršā valodā izklāstīti pasūtījuma daudzumu līmeņi un ražošanas termiņi pielāgotajiem piepūšamajiem SUP: ko varat pasūtīt katrā posmā, cik ilgi katrs posms tiešām aizņem un kā paraugs, pilots un apjoma pasūtījums iekļaujas vienā projektā. Projektē un apkalpo Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: 'Saņemiet projekta MOQ un izpildes laika sadalījumu'
+      href: /contact#moq-guide
+    - text: MOQ un elastīgā zīmolmarķējuma ceļvedis
+      href: /oem-moq-guide
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'MOQ un izpildes laiks ir atkarīgi no projekta, bet struktūra ir fiksēta. Katrs pielāgotā SUP projekts iet cauri tiem pašiem slāņotajiem posmiem: paraugu izstrāde (1–2 dēļi, gatavi 7–12 dienu laikā), izmēģinājuma un pilota pasūtījumi (20–50 dēļi) un standarta apjoma partijas (90–100+ dēļi uz katru 150 m drop-stitch auduma rulli). Ražošanas termiņš ir 25–35 dienas no apstiprināta pirkuma pasūtījuma un avansa; ja projektam nepieciešama individuāla korpusa forma, formu izstrāde pievieno 15–20 dienas pirms ražošanas sākuma. Tāpēc tipisks pirmais projekts izskatās šādi: paraugi aptuveni 1–2 nedēļu laikā, pilota dēļi 4–6 nedēļu laikā un pirmā pilnā partija tiek nosūtīta aptuveni 6–8 nedēļas pēc pasūtījuma apstiprināšanas.'
+  verified: '2026. gada septembris'
+
+moq_lead_table:
+  tagline: Struktūra
+  title: 'Pielāgotā SUP MOQ un izpildes laika līmeņi īsumā'
+  subtitle: 'Katrs posms validē nākamo. Nekad nelēkat tieši no zīmuma uz konteineru — katrā līmenī apstiprināt korpusu, grafiku un iepakojumu, pirms apņematies uz vairāk dēļiem.'
+  headers:
+    stage: Pasūtījuma posms
+    quantity: Tipiskais daudzums
+    lead_time: Izpildes laiks
+    best_for: Kam labāk der
+  rows:
+    - stage: 'Paraugu izstrāde'
+      quantity: '1–2 dēļi'
+      lead_time: '7–12 dienas'
+      best_for: 'Korpusa stinguma, EVA palikšņa tekstūras, grafikas precizitātes un piederumu atbilstības validācija. Paraugu maksas tiek piemērotas un ieskaitītas jūsu ražošanas pasūtījumā pēc līguma parakstīšanas.'
+    - stage: 'Izmēģinājuma / pilota pasūtījums'
+      quantity: '20–50 dēļi'
+      lead_time: '25–35 dienas'
+      best_for: 'Pirmssezonas komerciālā testēšana, tirgus validācija un pārdošanas sākšana, izmantojot esošās korpusa platformas, noliktavas materiālus un vienkāršotu iepakojumu.'
+    - stage: 'Standarta apjoma partija'
+      quantity: '90–100+ dēļi uz 150 m rulli'
+      lead_time: '25–35 dienas'
+      best_for: 'Pilna ražošanas efektivitāte ar pilniem 150 m auduma ruļļiem — bez auduma savienošanas, vienmērīga šķiedru saspringuma un amortizēta līnijas iestatījuma. Pielāgotu formu dēļi tiek ražoti šajā līmenī.'
+    - stage: 'Lielapjoma programma'
+      quantity: '300+ dēļi'
+      lead_time: '25–35 dienas katrā partijā, posmainas nosūtīšanas'
+      best_for: 'Konteineru apjoma programmas un sezonas flotes, plānotas vairākās ražošanas partijās, lai jūsu noliktava un naudas plūsma paliktu pārvaldāmas.'
+
+moq_drivers:
+  tagline: Kas nosaka jūsu MOQ
+  title: 'Seši faktori, kas izlemj jūsu minimālo daudzumu'
+  subtitle: 'MOQ nav nejaušs skaitlis, ko izvēlas pārdošanas komanda. To aprēķina no pilnas produktu arhitektūras — šie komponenti tiek vērtēti kopā pirms piedāvājuma.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Korpusa forma un formu izgatavošana'
+      desc: 'Esošās rūpnīcas formas ļauj pilota pasūtījumus no 20 dēļiem. Individuālam korpusam vajag īpašus CAD griešanas nažus un EVA karstās preses formas, un formu izstrāde pievieno 15–20 dienas grafikam.'
+    - icon: C
+      icon_bg: green
+      title: 'Krāsu varianti un PVC'
+      desc: 'Standarta noliktavas krāsas tiek ražotas pilota daudzumos, savukārt patentētās Pantone krāsotās PVC lapas prasa īpašas ķīmiskās krāsošanas partijas ar savām izejvielu minimālajām vērtībām.'
+    - icon: A
+      icon_bg: purple
+      title: 'Grafika un drukas pārklājums'
+      desc: 'Deguna logotipu var izdrukāt ar sietu druku mazās partijās, savukārt pilsvirsmas vai vairāku paneļu grafikai vajag digitālās drukas sagatavošanu un pārklājuma testēšanu, kas palielina praktisko partijas izmēru.'
+    - icon: B
+      icon_bg: orange
+      title: 'Zīmola iepakojums'
+      desc: 'Pielāgotām 5 slāņu mazumtirdzniecības dāvanu kastēm ir neatkarīgs ofseta drukas minimums. Pasūtot mazāk kastu, mēs uzglabājam pārpalikumu un izlaižam to pa jūsu plānotajām nosūtīšanām.'
+    - icon: G
+      icon_bg: blue
+      title: 'Piederumu komplekti'
+      desc: 'Standarta alumīnija vai neilona airi, sūkņi un somas seko apakšlīmeņa piegādātāju partijām. Pilnībā zīmolā marķēti oglekļa airi un pielāgoti sūkņi seko saviem ražošanas minimumiem.'
+    - icon: S
+      icon_bg: green
+      title: 'Sezonas un maksājumu plānošana'
+      desc: 'Pirmssezonas logā izvietotie pasūtījumi saņem apstiprinātus ražošanas slotus. Posmainie nosūtīšanas grafiki 300+ dēļu programmām tiek apstiprināti līgumā, nevis pēc ražošanas.'
+
+moq_timeline:
+  tagline: Pilns laika grafiks
+  title: 'No produkta apraksta līdz nosūtītiem dēļiem: dienu pa dienai'
+  subtitle: 'Pilns grafiks tipiskai pielāgotā SUP programmai. Esošās korpusa platformas saspiežas šī grafika kreisajā pusē; individuāls korpuss pievieno formu izstrādes posmu.'
+  steps:
+    - step: '0. diena'
+      title: 'Iesniedziet savu produkta aprakstu'
+      desc: 'Dēļa modelis, mērķa daudzums, krāsu varianti, grafika un iepakojuma prasības. Inženierijas izskatīšana tiek pabeigta vienas darba dienas laikā.'
+    - step: '1.–2. diena'
+      title: 'Inženierijas izskatīšana un izpētāmība'
+      desc: 'Mūsu inženieru komanda pārbauda korpusa ģeometriju, materiālus un atbilstības ceļu un apstiprina, vai projekts iederas esošajās platformās vai vajag jaunas formas.'
+    - step: '3.–7. diena'
+      title: 'Specifikācija un detalizēts piedāvājums'
+      desc: 'Jūs saņemat pilnu specifikāciju ar MOQ aprēķinu, izpildes laika posmiem un detalizētām izmaksām — tostarp jebkādas formu maksas — pirms jebkādām saistībām.'
+    - step: '7.–12. diena'
+      title: 'Paraugu izstrāde (1–2 dēļi)'
+      desc: 'Fizisks paraugs tiek uzbūvēts un testēts: korpusa stingrums, EVA palikšņa tekstūra, grafikas precizitāte un piederumu atbilstība. Paraugu maksas tiek ieskaitītas ražošanas pasūtījumā pēc parakstīšanas.'
+    - step: '+15–20 dienas'
+      title: 'Pielāgotu formu izstrāde (tikai individuāliem korpusiem)'
+      desc: 'Tikai projektiem ar jaunu korpusa formu: CNC griešanas naži, EVA karstās preses formas un formu izmēģinājumi tiek pabeigti, pirms var sākties apjoma ražošana.'
+    - step: '25–35 dienas'
+      title: 'Ražošana pēc apstiprināta PP un avansa'
+      desc: 'Pilni 150 m auduma ruļļi, Pantone materiāli, zīmola iepakojums un 100 punktu montāža. Katrs dēlis iziet 24 stundu spiediena un hermētiskuma testēšanu.'
+    - step: '300+ dēļi'
+      title: 'Posmaina nosūtīšanas plānošana'
+      desc: 'Lielās programmas tiek nosūtītas pa plānotām partijām, lai atbilstu sezonas pārdošanai, noliktavas jaudai un maksājumu posmiem.'
+    - step: '0.–90. diena'
+      title: 'Tipiskais pirmā pasūtījuma horizonts'
+      desc: 'No apraksta līdz piegādātajai pirmajai partijai: aptuveni 6–8 nedēļas ar esošajām platformām, 8–12 nedēļas ar pielāgotu formu. Vairāku ruļļu un konteineru programmas pēc pieņēmuma ir garākas.'
+
+expedite:
+  tagline: 'Turiet grafiku īsu'
+  title: 'Kas notur izpildes laiku ciešu'
+  subtitle: 'Trīs sviras ļauj saspiest laika grafiku, nemainot ruļļu fizikas pamatus.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Paraugi pēc noklusējuma ir ātri'
+      desc: 'Paraugu izstrāde aizņem 7–12 dienas katrā projektā. Izmantojiet parauga kārtu specifikācijas sasaldēšanai, lai ražošana nekad negaida novēlotus grafikas lēmumus.'
+    - icon: P
+      icon_bg: green
+      title: 'Ražošanas sloti tiek apstiprināti jau sākumā'
+      desc: 'Pirmssezonas pasūtījumi fiksē apstiprinātus ražošanas slotus. Tieši tas, ka vairāki klienti rezervē to pašu slotu, ir iemesls, kāpēc agrāki avansi saņem agrākas līnijas.'
+    - icon: T
+      icon_bg: purple
+      title: 'Caurskatāmi posmu kontroles punkti'
+      desc: 'Katrs kontroles punkts — parauga apstiprināšana, BOM sasaldēšana, grafikas sasaldēšana, PP un avanss — tiek vienots līgumā ar datumu. Vienmēr zināt, kurā dienā pulkstenis sākas no jauna.'
+
+scenarios:
+  tagline: 'Trīs reālistiski ieejas punkti'
+  title: 'Kurš maršruts der jūsu projektam?'
+  subtitle: 'Tā pati rūpnīca, trīs dažādi ieejas ceļi. Izvēlieties scenāriju, kas vistuvāk jūsu situācijai, un izmantojiet to, sazinoties ar mums.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Jaunais zīmols: validējiet, pirms apņematies'
+      desc: 'Pasūtiet vispirms 1–2 paraugus (7–12 dienas), testējiet braukšanas kvalitāti un fotografēšanu, pēc tam izvietojiet 20–50 dēļu izmēģinājuma pasūtījumu, lai testētu pārdošanu pirms pilnas partijas. Kopējā pirmās sezonas ekspozīcija paliek zem 50 dēļiem.'
+    - icon: B
+      icon_bg: blue
+      title: 'Kūorts vai nomas operators: vispirms pilots, pēc tam apjoms'
+      desc: '20–50 dēļu pilota pasūtījums ar vienkāršotu iepakojumu izved jūs cauri pirmssezonai. Kad izmantošanas dati ir atgriezušies, palieliniet apjomu līdz standarta 90–100+ dēļu partijām ar zīmola iepakojumu.'
+    - icon: C
+      icon_bg: green
+      title: 'Esošs zīmols: pilnībā pielāgotas konteineru programmas'
+      desc: 'Esošie zīmoli pasūta 90–100+ dēļus uz 150 m ruļļa ar individuāliem korpusiem un pilsvirsmas zīmolmarķējumu. Pielāgotu formu izgatavošana pievieno 15–20 dienas; 300+ dēļu programmas tiek nosūtītas posmainos grafikos.'
+
+moq_quality:
+  tagline: 'QC un atbilstība'
+  title: 'Tā pati kvalitātes sistēma pie jebkura pasūtījuma izmēra'
+  subtitle: '1 dēļa paraugs un 300+ dēļu programma iet cauri tiem pašiem kvalitātes vārtiem un tai pašai atbilstības dokumentācijai. „Zems MOQ" nekad nenozīmē „zems standarts".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Atbilstības dokumenti jebkurā apmērā'
+      desc: 'CE, ISO 9001, BSCI, REACH un RoHS sertifikācijas dokumentācija tiek sniegta ar katru pasūtījumu — tostarp atsevišķiem paraugiem — ar sertifikātu numuriem pēc pieprasījuma.'
+    - icon: A
+      icon_bg: green
+      title: '100 punktu montāžas kontrolsaraksts'
+      desc: 'Katrs dēlis iziet to pašu 100 punktu montāžas kontrolsarakstu neatkarīgi no partijas izmēra: materiāli, metināšana, vārsti, malas, spuras un piederumu atbilstība tiek pārbaudīta rindu pa rindai.'
+    - icon: P
+      icon_bg: purple
+      title: '24 stundu spiediena un hermētiskuma testēšana'
+      desc: 'Katrs dēlis tiek piepūsts līdz 18,0 PSI un turēts 24 stundas. Spiediena krišana virs 0,50 PSI izraisa automātisku noraidījumu — tas pats vārts paraugam un konteineram.'
+    - icon: R
+      icon_bg: orange
+      title: 'RF metināšanas un malu saplūšanas pārbaude'
+      desc: 'Trīsslāņu malas joslas saplūšana un RF metināšanas šuves tiek vizuāli un dimensiju pārbaudītas pret apstiprināto paraugu, pirms sākas jebkura ražošanas partija.'
+    - icon: B
+      icon_bg: blue
+      title: 'ERP partijas izsekojamība (10 gadi)'
+      desc: 'Katram dēlim ir sērijas numurēti ražošanas ieraksti — materiāli, operatori, testi un inspekcijas rezultāti — kas tiek glabāti 10 gadus un pieejami auditam.'
+    - icon: I
+      icon_bg: green
+      title: 'Gatavs trešo pušu inspekcijai'
+      desc: 'Partijas ražošana ir gatava trešo pušu inspekcijai jebkurā posmā. Vairums klientu izmanto arī mūsu 7 posmu inspekcijas sistēmu vai pirmsnosūtīšanas inspekciju apjoma programmās.'
+
+moq_faqs:
+  tagline: BUJ
+  title: 'Bieži uzdotie jautājumi par MOQ un izpildes laiku'
+  items:
+    - q: 'Kāds ir minimālais pasūtījuma daudzums pielāgotam SUP?'
+      a: 'Tas atkarīgs no jūsu projekta posma: paraugi ir 1–2 dēļi, kopīgā zīmola mazs vairumtirdzniecības sākums no 5–10 gab., izmēģinājuma un pilota pasūtījumi 20–50 dēļi, un standarta apjoma ražošana ir 90–100+ dēļi uz katru 150 m drop-stitch auduma rulli. Pielāgoto formu dēļi tiek ražoti apjoma līmenī. Precīzo aprēķinu jūsu konfigurācijai apstiprinām pirms piedāvājuma.'
+    - q: 'Cik ilgi tiek gatavots piepūšamā SUP paraugs?'
+      a: 'Paraugu izstrāde aizņem 7–12 dienas. Paraugs pārbauda korpusa stingumu, EVA palikšņa tekstūru, grafikas precizitāti un piederumu atbilstību. Paraugu maksas tiek piemērotas un ieskaitītas jūsu ražošanas pasūtījumā pēc līguma parakstīšanas.'
+    - q: 'Cik ilgi ilgst ražošana pēc pasūtījuma apstiprināšanas?'
+      a: 'Ražošanas termiņš ir 25–35 dienas no apstiprināta pirkuma pasūtījuma un avansa. Ja projektā ir individuāls korpuss, pielāgotas formas izstrāde pievieno 15–20 dienas formu izgatavošanai pirms ražošanas sākuma.'
+    - q: 'Vai MOQ tiek aprēķināts uz pasūtījumu, modeli vai krāsu variantu?'
+      a: 'MOQ var attiekties uz modeli, krāsu variantu, grafikas versiju, iepakojuma konfigurāciju vai kopējo pasūtījumu. Tā kā dažādi drop-stitch biezumi un PVC krāsas nāk no atšķirīgiem izejvielu ruļļiem, 50 dēļu pasūtījums, kas sadalīts 5 krāsās, rada 5 atsevišķas auduma ruļļu prasības. Aprēķinu apstiprinām pret jūsu SKU matricu.'
+    - q: 'Vai varu sākt tikai ar 1–2 dēļiem, lai testētu tirgu?'
+      a: 'Jā. 1–2 dēļu parauga pasūtījums ir lētākā iespējamā validācija: korpusa stingrums, grafika un piederumu atbilstība tiek apstiprinātas pirms jebkādas finansiālas saistības uz partiju. No turienes pārejat uz 20–50 dēļu izmēģinājuma pasūtījumu komerciālai validācijai.'
+    - q: 'Vai 300+ dēļu programmu var nosūtīt vairākās partijās?'
+      a: 'Jā. Lielapjoma programmas var tikt plānotas kā posmainas nosūtīšanas pa ražošanas partijām, lai sezonas flotes ierodas, kad vajag, un naudas plūsma un noliktavas telpa paliek pārvaldāma. Grafiki tiek apstiprināti līgumā, nevis pēc ražošanas.'
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'APSTIPRINĀTĀS SPECIFIKĀCIJAS'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu Ražošanas inženierijas komanda Laisi rūpnīcā Cindao. Sertifikāti, QC inspekcijas ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības ieraksti ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'
+
+cta:
+  title: 'Saņemiet savam projektam specifisko MOQ un izpildes laiku'
+  subtitle: 'Nosūtiet mums savu dēļa modeli, mērķa pirmās sezonas daudzumu un zīmola prasības. Mūsu inženieru komanda apstiprinās, vai der parauga, izmēģinājuma vai apjoma maršruts — ar precīzo MOQ aprēķinu un grafiku dienu pa dienai. Pieprasījuma iesniegšana nerada saistības uz pasūtījumu.'
+  actions:
+    - variant: primary
+      text: 'Pieprasiet MOQ un izpildes laika sadalījumu'
+      href: /contact#moq-guide
+    - text: 'Salīdziniet ar elastīgā zīmolmarķējuma ceļvedi'
+      href: /oem-moq-guide
+    - text: 'Palaidiet jaunu zīmolu ar zema MOQ izmēģinājuma pasūtījumu'
+      href: /new-brand-trial-order
+    - text: 'Pārbaudiet rūpnīcu un kvalitātes sistēmu'
+      href: /oem-trust-assurance

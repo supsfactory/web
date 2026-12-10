@@ -1,0 +1,125 @@
+meta:
+  title: 'SUP ražošanas spējas | Piepūšamo airu dēļu rūpnīca'
+  description: 'SUP ražošanas spējas Cindao: pašu korpusa inženierija (0,1 mm), drop-stitch apstrāde, RF metināšana, druka, formu izgatavošana, 100 punktu kvalitātes kontrole un 120 000+ dēļu gadā.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Ražošanas spējas
+  title: 'SUP ražošanas spējas'
+  subtitle: 'Katrs process — korpusa inženierija, drop-stitch kodola apstrāde, RF metināšana, druka, formu izgatavošana, montāža, testēšana un iepakošana — notiek mūsu 12 500 m² Cindao rūpnīcā, tāpēc viena atbildīga komanda vada jūsu projektu no pirmā zīmējuma līdz nosūtītam konteineram.'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'SUP ražošana pilnībā notiek mūsu Cindao rūpnīcā: korpusa projektēšana un izmēru inženierija ar 0,1 mm CNC precizitāti; drop-stitch materiālu apstrāde un RF metināšana 4 automatizētās līnijās; grafikas drukāšana; EVA palikšņu griešana; pielāgotu formu izgatavošana (+15–20 dienas jaunām formām); montāža pēc 100 punktu kontrolsaraksta; un 18,0 PSI 24 stundu spiediena noturēšanas tests ar automātisku noraidīšanu, ja kritums pārsniedz 0,50 PSI. Gada jauda ir 120 000+ dēļu (~10 000 mēnesī) 4 specializētās darbnīcās ar 350+ darbiniekiem, nosūtīti uz 50+ valstīm ar jūsu zīmolu.'
+  verified: '2026. gada septembris'
+
+capabilities:
+  tagline: Pašu spējas
+  title: 'Spēju grupas, katra veikta rūpnīcā'
+  subtitle: 'Katru zemāk uzskaitīto spēju veicam paši rūpnīcā, kas saīsina izpildes termiņus, fiksē kvalitātes kontroli katrā solī un uztur jūsu specifikāciju vienā vietā.'
+  groups:
+    - title: Dizains un inženierija
+      items:
+        - 'Korpusa projektēšana un izmēru inženierija'
+        - '0,1 mm CNC precizitāte'
+        - 'Pielāgotu formu un piederumu projektēšana'
+        - 'Iepakojums un mazumtirdzniecības grafika'
+    - title: Ražošana
+      items:
+        - 'Drop-stitch kodola apstrāde'
+        - '15 kW RF metināšana (4 automatizētas līnijas)'
+        - 'Grafikas drukāšana un noformējums'
+        - 'EVA palikšņu griešana'
+        - 'Dēļu montāža un noslīpēšana'
+        - 'Piederumu komplektēšana'
+    - title: Kvalitāte un atbilstība
+      items:
+        - '100 punktu montāžas kontrolsaraksts'
+        - '18,0 PSI · 24 stundu spiediena noturēšana'
+        - 'ISO 2859-1 II līmeņa izlase'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10 gadu partijas izsekojamība'
+    - title: Pakalpojumi un loģistika
+      items:
+        - 'Prototipa paraugi 7–12 dienās'
+        - 'Ražošana 25–35 dienās'
+        - 'Pielāgotas formas +15–20 dienās'
+        - 'FOB Cindao · CIF · DDP uz 50+ valstīm'
+
+table:
+  headers:
+    capability: Spēja
+    in_house: Pašu spēkos
+    standard: Ko ietver standarts
+  rows:
+    - capability: 'Korpusa projektēšana un izmēru inženierija'
+      in_house: 'Jā — pašu inženierijas komanda'
+      standard: 'Izstrādāts un validēts pirms formu izgatavošanas; 0,1 mm CNC precizitāte formām un griešanai'
+    - capability: 'Drop-stitch materiālu apstrāde'
+      in_house: 'Jā — pašu kodola ražošana'
+      standard: '12–15 PSI drop-stitch blīvuma diapazons, izkārtojums optimizēts pēc dēļa izmēra'
+    - capability: 'RF metināšana un šuvju konstrukcija'
+      in_house: 'Jā — pašu spēkos'
+      standard: '15 kW RF metināšanas jauda 4 automatizētās ražošanas līnijās'
+    - capability: 'Grafikas drukāšana un noformējums'
+      in_house: 'Jā — pašu dizains un druka'
+      standard: 'Neierobežotas krāsu paletes, grafika bez malām, noformējuma atbalsts no rūpnīcas komandas'
+    - capability: 'EVA palikšņu griešana'
+      in_house: 'Jā — pašu spēkos'
+      standard: '45–55 Shore C palikšņa specifikācija, pielāgoti griezti klāji un logotipi'
+    - capability: 'Pielāgotas formas un piederumi'
+      in_house: 'Jā — pašu formu darbnīca'
+      standard: 'Jaunas formas izgatavošana pievieno 15–20 dienas; formas paliek rūpnīcas īpašumā, ja vien nav vienots citādi'
+    - capability: 'Dēļu montāža un noslīpēšana'
+      in_house: 'Jā — pašu spēkos'
+      standard: '100 punktu montāžas kontrolsaraksts; rokturi, D-gredzeni un piederumi uzstādīti pēc specifikācijas'
+    - capability: 'Spiediena un slodzes testēšana'
+      in_house: 'Jā — pašu testēšanas stends'
+      standard: '18,0 PSI 24 stundu spiediena noturēšana, automātiska noraidīšana, ja kritums pārsniedz 0,50 PSI'
+    - capability: 'Gala inspekcija un izsekojamība'
+      in_house: 'Jā — pašu KV komanda'
+      standard: 'ISO 2859-1 II līmeņa izlase; 10 gadu ERP partijas izsekojamība pēc sērijas numura'
+    - capability: 'Iepakošana un eksports'
+      in_house: 'Komplektēšana pašu spēkos + sertificēta loģistika'
+      standard: 'Mazumtirdzniecības kastes, jūras transportam piemērots eksporta iepakojums un sēriju etiķetes ar jūsu zīmolu'
+
+faq_section:
+  tagline: BUJ
+  title: Jautājumi par SUP ražošanas spējām
+  questions:
+    - q: Kuri ražošanas procesi notiek pašu spēkos?
+      a: 'Visi pamatprocesi notiek pašu spēkos: korpusa inženierija, drop-stitch kodola apstrāde, RF metināšana, druka, EVA griešana, montāža, testēšana un iepakošana. Piederumi un daļa izejvielu nāk no sertificētiem piegādātājiem; gala komplektēšana notiek rūpnīcā pilnai izsekojamībai.'
+    - q: Kāda ir jūsu ražošanas jauda?
+      a: '120 000+ dēļu gadā (apmēram 10 000 mēnesī) 4 automatizētās līnijās un 4 specializētās darbnīcās 12 500 m² rūpnīcā ar 350+ darbiniekiem.'
+    - q: Kāds MOQ attiecas uz šīm spējām?
+      a: 'Standarta apjoms ir 90–100+ gab. pēc apstiprinātas konfigurācijas (viens 150 m drop-stitch auduma rullis); pilotpartijas sākas no 20–50 gab. uz esošām platformām; pasūtījumi tikai ar logotipu no 5–10 gab.'
+    - q: Kādus izpildes termiņus plānot?
+      a: 'Prototipa paraugi 7–12 dienās; ražošana 25–35 dienās pēc apstiprināta PP un avansa; pielāgotu formu izstrāde pievieno 15–20 dienas izgatavošanai.'
+    - q: Kā spējas pārvēršas kvalitātē?
+      a: 'Katrs process piebaro 7 posmu kvalitātes sistēmu: 100 punktu montāžas kontrolsaraksts, 18,0 PSI 24 stundu spiediena noturēšana ar automātisku noraidīšanu, ja kritums pārsniedz 0,50 PSI, ISO 2859-1 II līmeņa izlase un 10 gadu ERP partijas izsekojamība.'
+
+cta:
+  title: 'Uzziniet, kuras spējas der jūsu projektam'
+  subtitle: 'Nosūtiet savu produkta aprakstu — inženierijas izskatīšana un spējām pielāgots piedāvājums vienas darba dienas laikā.'
+  actions:
+    - variant: primary
+      text: Pieprasīt ražošanas piedāvājumu
+      href: /contact#custom-oem
+    - text: Iepazīstieties ar rūpnīcu
+      href: /factory
+    - text: Rūpnīcas ražošanas process
+      href: /factory/process
+    - text: Rūpnīcas jauda un izpildes termiņi
+      href: /factory/capacity
+    - text: Kvalitāte un testēšana
+      href: /quality
+    - text: Pierādījumu centrs — rūpnīcas pierādījumi
+      href: /proof-center
+    - text: OEM un ODM ražošana
+      href: /oem-manufacturing

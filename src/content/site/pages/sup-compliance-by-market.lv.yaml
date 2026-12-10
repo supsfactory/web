@@ -1,0 +1,100 @@
+meta:
+  title: 'SUP atbilstība pēc tirgiem — CE, REACH, RoHS, BSCI, ISO 9001 prasības | iSupfactory'
+  description: 'Atbilstības ceļvedis piepūšamajiem SUP dēļiem pēc tirgiem: CE (ES), CPSIA (ASV), AS/NZS (AU), ISO 9001, BSCI, REACH un RoHS — apjoms un dokumenti katram tirgum.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Atbilstības ceļvedis'
+  title: 'SUP atbilstība pēc tirgiem'
+  subtitle: 'Katram mērķa tirgum ir atšķirīgas sertifikācijas, marķējuma un dokumentācijas prasības. Šis ceļvedis kartē piepūšamo SUP dēļu atbilstības ainavu galvenajos tirgos — ES, Ziemeļamerikā, Austrālijā un citur — lai jūs varētu norādīt pareizo apjomu piedāvājuma laikā, nevis pēc ražošanas.'
+
+answer:
+  label: 'Ātrā atbilde'
+  text: 'ES: CE marķējums ir obligāts dēļiem, kas tiek pārdoti Eiropas Ekonomikas zonā — mēs sertificējam modeļus, kas paredzēti ES tirgiem, apjoms tiek apstiprināts katram projektam. ASV: attiecas CPSIA un štata līmeņa VOC regulējumi. Austrālijai: AS/NZS 1586 atbilstība. Visiem tirgiem: ISO 9001 (rūpnīca), BSCI (sociālais audits), REACH un RoHS (materiāli) ir standarta mūsu ražošanā neatkarīgi no galamērķa. Atbilstības apjoms un izmaksas tiek detalizētas jūsu piedāvājumā — nekādu pēcražošanas pārsteigumu.'
+  verified: '2026. gada septembris'
+
+market_cards:
+  tagline: Prasības pēc reģiona
+  title: 'Atbilstības prasības pēc mērķa tirgus'
+  subtitle: 'Sertifikācijas apjoms tiek apstiprināts katram projektam izpētāmības izskatīšanas laikā. Tālāk parādītas tipiskās prasības pēc tirgus.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Eiropas Savienība'
+      desc: 'CE marķējums obligāts. REACH (ķīmiskā drošība), RoHS (ierobežotās vielas), ISO 9001 rūpnīcas sertifikācija. Produktu specifiska testēšana atbilstoši PPE vai izklaides kuģu direktīvai, ja piemērojama. Marķējums galamērķa valsts oficiālajā valodā. BSCI sociālais audits pieejams.'
+    - icon: US
+      icon_bg: green
+      title: 'Amerikas Savienotās Valstis'
+      desc: 'CPSIA atbilstība (patēriņa preču drošība). Kalifornijas Prop 65 un štata līmeņa VOC regulējumi PVC un līmes emisijām. Nav federāla CE ekvivalenta. ASTM testēšana pieejama pēc pieprasījuma. FTC marķējuma prasības izcelsmes valstij un materiālu saturam.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Austrālija un Jaunzēlande'
+      desc: 'AS/NZS 1586 piepūšamajiem ūdens transportlīdzekļiem. Australian Consumer Law garantijas. Importa dokumentācija un atbilstības novērtējana atbilstoši Australian Border Force prasībām. REACH ekvivalenta ķīmiskās drošības dokumentācija. BSCI sociālais audits pieejams.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Globāli / vairāki tirgi'
+      desc: 'ISO 9001:2015 rūpnīcas sertifikācija (auditēta katru gadu). BSCI sociālās atbilstības audits. REACH un RoHS materiālu atbilstība visā ražošanā neatkarīgi no galamērķa. Partijas līmeņa izsekojamība un testu atskaites pieejamas jebkuram tirgum. Pielāgots sertifikācijas apjoms tiek apstiprināts katram projektam.'
+
+certifications_detail:
+  heading: 'Mūsu sertifikācijas apjoms'
+  body: |
+    Tālāk norādītie sertifikāti mūsu ražošanā ir vai nu esoši, vai pieejami. Konkrētais sertifikācijas apjums jūsu projektam tiek apstiprināts izpētāmības izskatīšanas laikā un detalizēts jūsu piedāvājumā.
+
+    - **ISO 9001:2015** — Rūpnīcas kvalitātes vadības sistēma, ko katru gadu auditē akreditēta trešā puse. Aptver pilnu ražošanas procesu no ienākošās materiālu inspekcijas līdz galīgajam iepakojumam.
+    - **CE marķējums** — Piemērots modeļiem, kas paredzēti ES tirgiem. Testēšana un dokumentācija atbilstoši piemērojamai ES direktīvai. Apjoms tiek apstiprināts katram projektam — ne visiem modeļiem nepieciešams vienāds CE apjoms.
+    - **BSCI** — Business Social Compliance Initiative audits. Aptver darba tiesības, darba vietu drošību, vides atbilstību un biznesa ētiku. Pieejams visiem tirgiem.
+    - **REACH** — ES ķīmiskās drošības regulējums. Visi PVC, līmju un pārklājumu materiāli ir REACH atbilstīgi. Vielu dokumentācija un testu atskaites pieejamas katrai partijai.
+    - **RoHS** — Ierobežoto bīstamo vielu direktīva. Visi elektroniskie piederumi (sūkņi ar motoriem, LED piederumi) ir RoHS atbilstīgi. Dēļu materiāli ir dabiski atbilstīgi.
+
+compliance_process:
+  tagline: Kā atbilstība darbojas jūsu pasūtījumā
+  title: 'Atbilstība ievadīšanas plūsmā'
+  subtitle: 'Atbilstība nav papildinājums — tā ir iestrādāta katrā ievadīšanas procesa kontrolpunktā.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: '1. kontroles punkts: apjoma apstiprināšana'
+      desc: 'Pieprasījuma laikā jūs norādāt mērķa tirgus. Mēs apstiprinām, kuras sertifikācijas, testi un dokumentācija attiecas uz jūsu konkrēto produktu un galamērķi. Atbilstības apjoms un saistītās izmaksas tiek detalizētas piedāvājumā.'
+    - icon: 2
+      icon_bg: green
+      title: '3. kontroles punkts: parauga sertifikācija'
+      desc: 'Paraugi tiek ražoti atbilstoši apstiprinātajam atbilstības apjomam. Ja nepieciešama trešās puses laboratorijas testēšana (CE, CPSIA, AS/NZS), mēs koordinējam testēšanu caur akreditētām laboratorijām. Testu atskaites tiek piegādātas kopā ar paraugu.'
+    - icon: 3
+      icon_bg: purple
+      title: '7. kontroles punkts: dokumentācijas pakete'
+      desc: 'Katrs ražošanas pasūtījums tiek nosūtīts ar atbilstības dokumentācijas paketi: atbilstības sertifikāti, testu atskaites, partijas izsekojamības ieraksti, materiālu drošības dati un marķējuma atbilstība. Dokumentācija ir specifiska katram tirgum.'
+
+faqs:
+  tagline: BUJ
+  title: 'SUP atbilstība — bieži uzdotie jautājumi'
+  items:
+    - q: 'Vai visiem SUP dēļiem vajadzīgs CE marķējums?'
+      a: 'CE marķējums ir vajadzīgs tikai dēļiem, kas tiek pārdoti Eiropas Ekonomikas zonā. Mēs sertificējam modeļus, kas paredzēti ES tirgiem, ar apjomu, kas apstiprināts katram projektam. Dēļi, kas nosūtīti uz tirgiem ārpus ES, nesatur CE marķējumu, ja vien jūs to īpaši neprasāt.'
+    - q: 'Vai jūsu materiāli ir REACH un RoHS atbilstīgi?'
+      a: 'Jā. Visi PVC, līmju un pārklājumu materiāli ir REACH atbilstīgi. Visi elektroniskie piederumi (sūkņi ar motoriem, LED piederumi) ir RoHS atbilstīgi. Dēļu konstrukcijas materiāli ir dabiski RoHS atbilstīgi. Vielu dokumentācija un testu atskaites ir pieejamas katrai partijai pēc pieprasījuma.'
+    - q: 'Vai varat nodrošināt sertifikāciju tirgum, kas šeit nav uzskaitīts?'
+      a: 'Jā. Esam nosūtījuši 50+ valstīs un varam koordinēt sertifikāciju un dokumentāciju vairumam tirgu. Pasakiet savu galamērķa valsti pieprasījuma laikā, un mēs apstiprināsim konkrēto atbilstības apjomu un jebkādu papildu testēšanu vai dokumentāciju.'
+    - q: 'Kā tiek apstrādātas atbilstības izmaksas?'
+      a: 'Atbilstības apjoms un saistītās izmaksas (trešās puses laboratorijas testēšana, sertifikācijas maksas) tiek detalizētas jūsu piedāvājumā izpētāmības izskatīšanas laikā. Nekādu atbilstības maksu pēc ražošanas. Standarta sertifikācijas (ISO 9001, BSCI) ir rūpnīcas līmenī un nepievieno izmaksas uz vienību.'
+
+cta:
+  title: 'Norādiet savas atbilstības prasības'
+  subtitle: 'Pasakiet savus mērķa tirgus, un mēs apstiprināsim sertifikācijas apjomu, testēšanas prasības un dokumentācijas paketi — detalizēti jūsu piedāvājumā.'
+  actions:
+    - variant: primary
+      text: Sāciet savu projekta aprakstu
+      href: /contact#project-brief
+    - text: Pārbaudiet sertifikātus un kvalitātes sistēmu
+      href: /proof-center
+    - text: OEM ievadīšanas process
+      href: /oem-onboarding-guide

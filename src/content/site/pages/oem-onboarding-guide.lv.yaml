@@ -1,0 +1,125 @@
+meta:
+  title: 'OEM ievadīšanas ceļvedis — soli pa solim process no pirmā kontakta līdz ražošanai | iSupfactory'
+  description: 'OEM ievadīšanas ceļvedis: NDA, izpētāmības izskatīšana, paraugu ražošana, apstiprināšana, pirmsražošanas plānošana, ražošanas kvalitātes kontrole un piegāde. Soli pa solim ar laika grafikiem.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'OEM pircēja ievadīšana'
+  title: 'Jūsu pirmais SUP pasūtījums, soli pa solim'
+  subtitle: 'No pirmā kontakta līdz piegādātajiem dēļiem OEM ievadīšanas process iSupfactory iziet septiņus noteiktus posmus — katram ar skaidru laika grafiku, dokumentētu rezultātu un turpināt/pārtraukt kontrolpunktu. Nekādu neskaidrību, nekādu slēptu soļu, nekādu pārsteigumu pēc avansa.'
+  actions:
+    - variant: primary
+      text: Sāciet savu projekta aprakstu
+      href: /contact#project-brief
+    - text: Salīdziniet OEM, ODM un privātā zīmola ceļus
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Tipiska OEM ievadīšana aizņem 2–4 nedēļas parauga apstiprināšanai un 6–8 nedēļas pirmajai ražošanas partijai no apstiprināta PP. Jūs sākat, iesniedzot projekta aprakstu (dēļa specifikācijas, apjoms, atbilstības vajadzības). Mēs atbildam vienas darba dienas laikā, piedāvājam NDA, pirms dalāties ar īpašām detaļām, un izgatavojam 1–2 fiziskus paraugus 7–12 dienās jūsu izvērtējumam un apstiprināšanai. Kad paraugs ir fiksēts, seko ražošanas plānošana un ražošana ar fiksētiem kvalitātes kontroles posmiem katrā stadijā. Katrs solis ir dokumentēts un izsekojams.'
+  verified: '2026. gada septembris'
+
+process_steps:
+  tagline: Septiņi posmi
+  title: 'Ievadīšanas plūsma — septiņi posmi no apraksta līdz piegādei'
+  subtitle: 'Katram posmam ir noteikta ievade, noteikta izvade un laika grafiks, par kuru vienojaties jau iepriekš. Jūs nekad nepārejat tālāk bez skaidra apstiprinājuma.'
+  steps:
+    - step: '1. posms'
+      title: 'Sākotnējais pieprasījums un NDA (0. diena)'
+      desc: 'Iesniedziet projekta aprakstu caur /contact ar savām mērķa dēļa specifikācijām, pasūtījuma apjomu, atbilstības prasībām un laika grafiku. NDA ir pieejams nekavējoties — pirms dalāties ar jebkādām īpašām tehniskajām specifikācijām vai grafiku. Atbilde vienas darba dienas laikā.'
+    - step: '2. posms'
+      title: 'Izpētāmības izskatīšana un piedāvājums (1.–5. diena)'
+      desc: 'Inženierija izskata jūsu aprakstu pret ražošanas spējām, materiālu pieejamību un atbilstības apjomu. Jūs saņemat detalizētu piedāvājumu ar MOQ aprēķinu, parauga maksām (ieskaitītas ražošanā) un izpildes laika posmiem — ne aptuvenu diapazonu, bet grafiku posms pa posmam.'
+    - step: '3. posms'
+      title: 'Paraugu ražošana (6.–17. diena)'
+      desc: '1–2 fiziski dēļi, izgatavoti pēc jūsu specifikācijas: korpusa stingrība, EVA palikšņa struktūra, grafikas precizitāte, piederumu atbilstība. Jūs izmēģināt un izvērtējat dēli, pirms apņematies ko vairāk. Paraugu maksas tiek ieskaitītas ražošanas pasūtījumā līguma parakstīšanas brīdī.'
+    - step: '4. posms'
+      title: 'Parauga izvērtēšana un apstiprināšana (18.–21. diena)'
+      desc: 'Jūs izvērtējat paraugu pret savām specifikācijām — brauciena kvalitāte, grafikas precizitāte, iepakojums, piederumi. Labojumi tiek fiksēti labotā BOM un grafikas apstiprinājumā. Fiksētā specifikācija kļūst par ražošanas atsauci visām turpmākajām partijām.'
+    - step: '5. posms'
+      title: 'Pirmsražošanas plānošana (22.–28. diena)'
+      desc: 'Materiālu iepirkums, formu iestatīšana, iepakojuma apstiprināšana un ražošanas loga rezervēšana. Visi materiāli tiek ienākoši inspicēti pret fiksēto BOM. Ražošanas grafiks ar kvalitātes kontroles posmu datumiem tiek izsniegts pirms ražošanas sākuma.'
+    - step: '6. posms'
+      title: 'Ražošana un kvalitātes kontroles posmi (29.–55. diena)'
+      desc: 'Ražošana iziet 7 posmu inspekcijas sistēmu: ienākošo materiālu inspekcija, drop-stitch auduma inspekcija, metināšana un montāža, spiediena un hermētiskuma testēšana (18,0 PSI noturēšana, automātiska noraidīšana, ja kritums pārsniedz 0,50 PSI), EVA palikšņu un piederumu uzstādīšana, grafikas un zīmola kvalitātes kontrole, gala iepakošana un dokumentācija. Katram posmam ir izturēja/noraidījuma kritēriji un izsekojamības ieraksti.'
+    - step: '7. posms'
+      title: 'Piegāde un pēcpiegādes izvērtējums (56.–63. diena)'
+      desc: 'Eksporta kvalitātes iepakošana, atbilstības dokumentācija (CE, ISO 9001, BSCI, REACH, RoHS) un jūras kravu koordinācija uz 50+ valstīm. Pēcpiegādes izvērtējums fiksē mācības un uzlabojumus nākamajam pasūtījumu ciklam.'
+
+collaboration_modes:
+  tagline: Izvēlieties savu ceļu
+  title: 'Trīs sadarbības modeļi, viens ievadīšanas process'
+  subtitle: 'Katrs jaunais pircējs iziet to pašu septiņu posmu ievadīšanu — mainās tikai inženierijas iesaistes apjoms un intelektuālā īpašuma piederība.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM ražošana'
+      desc: 'Jūs sniedzat pilnu dizaina specifikāciju — korpusa formu, konstrukciju, grafiku, piederumus. Mēs ražojam pēc jūsu specifikācijas. Viss intelektuālais īpašums pieder jums. Vislabāk zīmoliem ar esošu produktu līniju un pārbaudītu dēļu ģeometriju.'
+      link_label: 'Kā darbojas OEM'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM izstrāde'
+      desc: 'Jūs sniedzat aprakstu — mērķa braucēja svaru, lietojumu, cenas punktu — un mūsu inženieru komanda izstrādā dēli no jūsu prasībām. Pielāgota platforma ar jūsu zīmolu. Vislabāk zīmoliem, kas ienāk tirgū bez pašu dizaina spējām.'
+      link_label: 'Kā darbojas ODM'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Privātais zīmols / kopīgais zīmols'
+      desc: 'Piemērojiet savu zīmolu laukā pārbaudītai platformai — inženierijas posms nav vajadzīgs. Jūsu logotips uz deguna vai sānu malām jau no 5–10 gab. Vislabāk operatoriem un izplatītājiem, kas vēlas zīmola dēļus bez izstrādes cikla.'
+      link_label: 'Privātā zīmola iespējas'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Ko sagatavot pirms projekta apraksta'
+  body: |
+    Jo pilnīgāks jūsu apraksts, jo ātrāks un precīzāks piedāvājums. Lūk, kas jābūt gatavam:
+
+    - **Dēļa specifikācijas** — Mērķa garums, platums, biezums, braucēja svara diapazons un paredzētais lietojums (tūrisms, universāls, sērfs, makšķerēšana, joga u. c.). Ja jums ir atsauces dēļa izmēri vai konkurenta modelis, iekļaujiet tos.
+    - **Dizaina faili** — Vektoru grafika (AI, SVG vai PDF) dēļa grafikai, EVA palikšņa logotipam un jebkādam sekundārajam zīmola risinājumam. Ja grafika vēl nav gatava, noskaņojuma dēlis vai atsauces attēli pietiek sākotnējai izpētāmībai.
+    - **Pasūtījuma apjoms un laika grafiks** — Jūsu mērķa daudzums pirmajam pasūtījumam un sezonas grafiks, kas jāsasniegs. Pat aptuvens diapazons („20–50 dēļi līdz martam”) pietiek izpētāmības un logu pieejamības apstiprināšanai.
+    - **Atbilstības prasības** — Mērķa tirgi (ES, Ziemeļamerika, Austrālija u. c.) un jebkādas specifiskas sertifikācijas vai testēšanas prasības ārpus mūsu standarta apjoma (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Budžeta diapazons** — Orientējošais budžets uz dēli vai mērķa gala izmaksas palīdz mums ieteikt pareizo platformu un konstrukcijas līmeni. Precīzas cenas tiek apstiprinātas pēc inženierijas izskatīšanas — nekad pirms.
+
+    Ja jums vēl nav visa šī, iesniedziet to, kas ir. Pārējā ceļā vadīsim mēs.
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'PĀRBAUDĪTĀS SPECIFIKĀCIJAS'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, kvalitātes kontroles inspekcijas ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības žurnāli ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'
+
+faqs:
+  tagline: BUJ
+  title: 'OEM ievadīšana — bieži uzdotie jautājumi'
+  items:
+    - q: 'Cik ilgi ilgst pilnais ievadīšanas process?'
+      a: 'Parauga apstiprināšana parasti aizņem 2–4 nedēļas (ieskaitot paraugu ražošanu 7–12 dienās un jūsu izvērtēšanas periodu). Pirmā ražošanas partija aizņem 6–8 nedēļas no apstiprināta PP un avansa. Pielāgota korpusa forma pievieno 15–20 dienas formu izstrādei. Katram posmam ir fiksēts laika grafiks, par kuru vienojaties jau iepriekš.'
+    - q: 'Vai pirms sava dizaina dalīšanas man jāparaksta NDA?'
+      a: 'NDA ir pieejams nekavējoties pēc pieprasījuma — pirms dalāties ar jebkādām īpašām tehniskajām specifikācijām vai grafiku. Mēs ražojam tikai sava klientu zīmolos un nekad nekonkurējam ar tiem nevienā tirgū. Tā pati politika attiecas gan uz viena dēļa paraugu, gan uz konteineru programmu.'
+    - q: 'Kāds ir minimālais pasūtījums pirmajai OEM partijai?'
+      a: 'Ieejas punkts ir slāņots: vispirms 1–2 paraugi (gatavi 7–12 dienās), izmēģinājuma vai pilotpasūtījums 20–50 dēļi (ražošana 25–35 dienās), pēc tam standarta apjoma partijas 90–100+ dēļu uz apstiprinātu konfigurāciju. Mazo partiju kopīgais zīmolds sākas no 5–10 gab., ja izstrādes posms nav vajadzīgs. Paraugu maksas tiek ieskaitītas ražošanas pasūtījumā.'
+    - q: 'Kā ievadīšanas laikā tiek risināta intelektuālā īpašuma aizsardzība?'
+      a: 'Jūsu dizaini un specifikācijas ir aizsargāti ar NDA, ko paraksta pirms jebkādas īpašas informācijas dalīšanas. Visa grafika, BOM dati un tehniskie faili tiek glabāti piekļuves kontrolētās sistēmās ar auditēšanas pierakstiem. OEM režīmā viss intelektuālais īpašums pieder jums. ODM režīmā pielāgotās platformas intelektuālais īpašums tiek koplietots pēc vienošanās. Privātā zīmola režīmā intelektuālais īpašums paliek iSupfactory, un jūs licencējat zīmola risinājuma lietojumu.'
+    - q: 'Kādas kvalitātes garantijas attiecas uz pirmo pasūtījumu?'
+      a: 'Katrs dēlis — paraugs, izmēģinājums vai apjoms — iziet to pašu 7 posmu inspekcijas sistēmu: ienākošo materiālu inspekcija, drop-stitch auduma inspekcija, metināšana un montāža, 24 stundu spiediena un hermētiskuma testēšana (18,0 PSI noturēšana, automātiska noraidīšana, ja kritums pārsniedz 0,50 PSI), EVA palikšņu un piederumu uzstādīšana, grafikas un zīmola kvalitātes kontrole un gala iepakošana ar dokumentāciju. Kvalitāte mazākiem pasūtījumiem nekad netiek pazemināta.'
+
+cta:
+  title: 'Gatavi sākt savu SUP projektu?'
+  subtitle: 'Nosūtiet mums savas dēļa specifikācijas, apjoma mērķi un laika grafiku. Mēs apstiprināsim izpētāmību, izgatavosim paraugus un sniegsim ražošanas grafiku — posms pa posmam, ar dokumentētu kvalitātes kontroli katrā solī.'
+  actions:
+    - variant: primary
+      text: Sāciet savu projekta aprakstu
+      href: /contact#project-brief
+    - text: Salīdziniet OEM, ODM un privāto zīmolu
+      href: /oem-odm-private-label-comparison
+    - text: Pārbaudiet rūpnīcu un kvalitātes sistēmu
+      href: /proof-center

@@ -21305,6 +21305,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['Jogos konfigūracija', 'Pilna denio danga', 'Programos flotilė'],
     },
   ],
+  lv: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Nomas flotes operatori',
+      region: 'Vidusjūras reģions — Spānija, Itālija, Grieķija',
+      productCategory: 'Nomas klases piepūšams SUP (10′6″ + 11′0″)',
+      projectStage: 'Flotes izvērtējums → Parauga apstiprināšana → Pakāpeniska piegāde 3 partijās',
+      manufacturingScope: 'Flotes specifikācija, pastiprināta konstrukcija, pakāpeniska ražošana, rezerves daļu piegāde',
+      keyRequirements: 'Ilgmūžīgi nomas dēļi, pakāpeniska piegāde dažādos punktos, zemāks priekšlaicīgas aizstāšanas rādītājs',
+      qualityFocus: 'Pastiprināta konstrukcija, gaisa necaurlaidība, flotes grafika, komplekta pilnīgums',
+      navLabel: 'Piekrastes nomas flote',
+      metaTitle: 'Piekrastes nomas flote | 320 dēļu 120 dienās — iSupfactory',
+      metaDescription:
+        'Kā Vidusjūras reģiona nomas operators izveidoja 320 dēļu piekrastes floti Spānijā, Itālijā un Grieķijā — trīs pakāpeniskas partijas 120 dienās, ar aptuveni 20–25 % priekšlaicīgas aizstāšanas samazinājumu.',
+      kicker: 'Piekrastes nomas projekts',
+      h1: 'Kā Vidusjūras reģiona nomas operators 120 dienās izveidoja 320 dēļu piekrastes floti',
+      intro: [
+        'Piekrastes nomas operatoram, kas pārvalda punktus Spānijā, Itālijā un Grieķijā, bija nepieciešama ilgmūžīga flote intensīvai vasaras sezonai — piegādāta trijās partijās, precīzi katra punkta atklāšanas laikā.',
+      ],
+      industry: 'Nomas flotes operatori',
+      requirement: '320 nomas dēļu divos izmēros — 10′6″ un 11′0″ — piekrastes punktos trijās valstīs, piegādāti trijās pakāpeniskās partijās 120 dienās.',
+      challenge:
+        'Ikdienas nomas cikls dēļus nodilstina ātri, un operatora priekšlaicīgas aizstāšanas rādītājs sasniedza 20–25 %. Punkti trijās valstīs tika atvērti dažādos datumos, tāpēc vienreizēja piegāde nederēja — tāpat kā viena izmēra flote.',
+      solution:
+        'Divas ilgmūžīgas nomas platformas izmēros, kas aptver vairumu nomnieku, pastiprināta konstrukcija lielai slodzei un trīs ražošanas partijas, plānotas ierasties katra punkta atklāšanas laikā — ar rezerves daļu komplektiem un remonta instrukcijām katram punktam.',
+      product: 'Nomas klases piepūšams SUP — 10′6″ un 11′0″ platformas ar pastiprinātiem bortiem un UV izturīgiem materiāliem, komplekti katram punktam.',
+      process: [
+        { title: 'Flotes izvērtējums', body: 'Punktu atklāšanas datumi un apgrozījuma apjomi noteica divus izmērus un partiju sadali.' },
+        { title: 'Dēļu izvēle', body: '10′6″ un 11′0″ nomas platformas izvēlētas nomnieku seguma un ilgmūžības dēļ.' },
+        { title: 'Pakāpeniska ražošana', body: 'Trīs partijas ieplānotas pēc katra punkta atklāšanas datuma.' },
+        { title: 'Piegāde un atbalsts', body: 'Flote nosūtīta partijās ar rezerves daļu komplektiem un remonta instrukcijām katram punktam.' },
+      ],
+      result:
+        'Visas trīs partijas ieradās 120 dienu laikā, saskaņotas ar katra punkta atklāšanu. Pastiprinātās platformas, kā paredzēts, samazinās priekšlaicīgas aizstāšanas rādītāju aptuveni par 20–25 %, un rezerves daļu komplekti segs lauka remontu starp sezonām.',
+      outcome: '320 dēļu · 120 dienas · 3 partijas · aptuveni −20–25 % priekšlaicīgu aizstāšanu.',
+      metrics: [
+        { value: '320', label: 'dēļu divos izmēros' },
+        { value: '120', label: 'dienu no pasūtījuma līdz pēdējai partijai' },
+        { value: '3', label: 'pakāpeniskas piegādes, pa vienai katra punkta atklāšanai' },
+        { value: '−20–25 %', label: 'aptuvenais priekšlaicīgas aizstāšanas rādītājs' },
+      ],
+      takeaways: [
+        'Pakāpeniskas partijas ļauj flotei ierasties tieši tad, kad atveras katrs punkts — nevienu neizmantotu krājumu, nevienu novēlotu startu.',
+        'Divi izmēri (10′6″ un 11′0″) aptvēra vairumu nomnieku, nesadalot floti daļās.',
+        'Tieši pastiprinātā konstrukcija, nevis tikai cena, nosaka priekšlaicīgas aizstāšanas rādītāju.',
+        'Rezerves daļu komplekti katram punktam uzturēja dēļus ekspluatācijā starp pilnām sezonām.',
+      ],
+      customizations: [
+        '10′6″ un 11′0″ nomas platformas, pielāgotas nomnieku profiliem',
+        'Pastiprināti borti un UV izturīgi materiāli intensīvai lietošanai',
+        'Flotes grafika un numerācija katram punktam',
+        'Trīs partiju ražošanas grafiks, saskaņots ar punktu atklāšanām',
+        'Rezerves daļu komplekti un remonta instrukcijas katram punktam',
+        'Iepakojums atsevišķām vietām un piegādes pārbaude katrai partijai',
+      ],
+      inspectionFocus: [
+        'Pastiprinātās konstrukcijas pārbaude katram dēlim',
+        'Piepūšanas un gaisa necaurlaidības pārbaude katrā dēlī',
+        'Flotes grafikas un punktu numerācijas precizitāte',
+        'Piederumu un rezerves daļu komplektu pilnīgums katram punktam',
+        'Iepakojuma pārbaudes piegādei uz atsevišķām vietām vairākās partijās',
+      ],
+      confidentiality:
+        'Pēc vienošanās operatora nosaukums un punktu atrašanās vietas netiek atklāti. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Pakāpeniska flotes piegāde', 'Nomas klases konstrukcija', 'Zemāks aizstāšanas rādītājs'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Izplatītāji un vairumtirgotāji',
+      region: 'Eiropa',
+      productCategory: 'Privātā zīmola piepūšams SUP (2 SKU)',
+      projectStage: 'Sortimenta plānošana → Parauga apstiprināšana → Apjoma piegāde 90 dienu laikā',
+      manufacturingScope: 'Privātā zīmola marķējums, mazumtirdzniecības iepakojums, liela apjoma ražošana, atkārtotu pasūtījumu atbalsts',
+      keyRequirements: 'Divi tirgū pierādīti SKU ar paša izplatītāja zīmolu, ES mazumtirdzniecības iepakojums, sezonu datumu saskaņošana',
+      qualityFocus: 'Grafikas precizitāte, svītrkods un etiķete katram tirgum, komplekta pilnīgums, gaisa necaurlaidība',
+      navLabel: 'Izplatītāja privātais zīmols',
+      metaTitle: 'ES izplatītāja privātais zīmols | 1 200 dēļu 90 dienās — iSupfactory',
+      metaDescription:
+        'Kā Eiropas izplatītājs 90 dienu laikā palaida 1 200 dēļu privātā zīmola SUP līniju — divi SKU, ES mazumtirdzniecības iepakojums un Q4 atkārtots pasūtījums ar to pašu fiksēto specifikāciju.',
+      kicker: 'Privātā zīmola projekts',
+      h1: 'Kā Eiropas izplatītājs 90 dienu laikā palaida 1 200 dēļu privātā zīmola SUP līniju',
+      intro: [
+        'Eiropas izplatītājs vasaras sezonam vēlējās savas zīmola SUP līnijas veikalu plauktos — divus tirgū pierādītus SKU ar pilnu mazumtirdzniecības iepakojumu, bet paša sakaru ar rūpnīcu viņam nebija.',
+      ],
+      industry: 'Izplatītāji un vairumtirgotāji',
+      requirement: '1 200 zīmola dēļu divos SKU — 10′6″ all-around un 12′6″ touring — ar ES mazumtirdzniecības iepakojumu, piegādāti 90 dienu laikā.',
+      challenge:
+        'Vasaras tirdzniecības logs ir fiksēts, tāpēc visiem 1 200 dēļiem un to iepakojumiem bija jāierodas kopā un savlaicīgi. Privātā zīmola iepakojumam — svītrkodi, etiķetes, rokasgrāmatas — bija jāatbilst ES mazumtirdzniecības prasībām, un izplatītājam nebija SUP rūpnīcas pieredzes, uz ko balstīties.',
+      solution:
+        'Divas tirgū pierādītas platformas izvēlētas mazumtirdzniecības sortimentam, visa privātā zīmola grafika un ES mazumtirdzniecības iepakojums apstrādāti vienā programmā, un ražošana ieplānota tā, lai abi SKU tiktu nosūtīti kopā 90 dienu logā — ar fiksētu specifikāciju tīram atkārtotam pasūtījumam.',
+      product: 'Privātā zīmola piepūšams SUP — 10′6″ all-around un 12′6″ touring, ar zīmola airu, sūkni, mugursomu un drukātām mazumtirdzniecības kastēm.',
+      process: [
+        { title: 'Sortimenta plānošana', body: 'Izvēlēti divi SKU — 10′6″ all-around un 12′6″ touring — mazumtirdzniecības segumam.' },
+        { title: 'Parauga apstiprināšana', body: 'Grafika, iepakojums un apdare apstiprināti uz fiziskiem dēļiem.' },
+        { title: 'Ražošana 90 dienu laikā', body: 'Apjoms ieplānots tā, lai abi SKU tiktu nosūtīti kopā sezonu logam.' },
+        { title: 'Q4 atkārtots pasūtījums', body: 'Atkārtots pasūtījums izpildīts ar to pašu fiksēto specifikāciju.' },
+      ],
+      result:
+        'Visi 1 200 dēļi ar pilnu mazumtirdzniecības iepakojumu nosūtīti 90 dienu laikā, savlaicīgi vasaras tirdzniecības logam. Līnija tika izpārdota, un izplatītājs atgriezās ceturtajā ceturksnī ar atkārtotu pasūtījumu ar to pašu fiksēto specifikāciju.',
+      outcome: '1 200 dēļu · 90 dienas · 2 SKU · Q4 atkārtots pasūtījums.',
+      metrics: [
+        { value: '1 200', label: 'dēļu vienā laidienā' },
+        { value: '90', label: 'dienu līdz pilnai piegādei' },
+        { value: '2', label: 'mazumtirdzniecības SKU, abi savlaicīgi sezonas logam' },
+        { value: 'Q4', label: 'atkārtots pasūtījums ar to pašu specifikāciju' },
+      ],
+      takeaways: [
+        'Sākšana ar diviem pierādītiem SKU tur krājumu risku zemu, bet tomēr aizpilda mazumtirdzniecības sortimentu.',
+        'Viena programma, kas aptver dēļus, piederumus un iepakojumu, novērš parasto palaišanas kļūmes punktu.',
+        'Fiksēts sezonas datums diktē grafiku — ražošanas plānošanai tas jāuztur nediscutējams.',
+        'Specifikācijas fiksēšana palaišanas brīdī padara atkārtotus pasūtījumus tīrus un pastāvīgus.',
+      ],
+      customizations: [
+        '10′6″ all-around un 12′6″ touring platformas mazumtirdzniecības sortimentam',
+        'Privātā zīmola klājuma, apakšas un iepakojuma grafika',
+        'Zīmola airs, sūknis un mugursoma katram SKU',
+        'Drukātas mazumtirdzniecības kastes, svītrkodi, etiķetes un lietotāja rokasgrāmata ES mazumtirdzniecībai',
+        'BOM un specifikācija fiksēti atkārtotu pasūtījumu pastāvībai',
+        'Piegāde partijās, saskaņota ar mazumtirdzniecības palaišanas logu',
+      ],
+      inspectionFocus: [
+        'Grafikas precizitāte pēc apstiprinātiem privātā zīmola failiem',
+        'Svītrkoda, etiķetes un rokasgrāmatas pārbaude katram tirgum',
+        'Komplekta pilnīgums katram SKU visā 1 200 dēļu partijā',
+        'Gaisa necaurlaidības nejaušas pārbaudes ražošanas laikā',
+        'Kastu un iepakojuma pārbaude katram SKU',
+      ],
+      confidentiality:
+        'Pēc vienošanās izplatītāja nosaukums un viņa mazumtirdzniecības klienti netiek atklāti. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Privātais zīmols', '2-SKU mazumtirdzniecības sortiments', 'Piegāde sezonu logā'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Kūorti un viesmīlības nozare',
+      region: 'Eiropa / Ziemeļamerika',
+      productCategory: 'All-around piepūšams SUP',
+      projectStage: 'Parauga apstiprināšana → Liela apjoma ražošana → Flotes atjaunošana',
+      manufacturingScope: 'Grafika, piederumi, iepakojums un flotes ražošana',
+      keyRequirements: 'Nomas ilgmūžība, kompakta uzglabāšana, pilns objekta zīmola marķējums',
+      qualityFocus: 'Gaisa necaurlaidība, grafikas precizitāte, piederumu pilnīgums, kastu marķējums',
+      navLabel: 'Greznā kūorta SUP flote',
+      metaTitle: 'Greznā kūorta SUP flote | 100 zīmola dēļu — iSupfactory',
+      metaDescription:
+        'Kā grezns kūorts apgādāja savu pludmales programmu ar 100 zīmola SUP dēļiem — individuāla grafika, nomas klases konstrukcija un sezonāla flotes pārvaldība.',
+      kicker: 'Kūorta projekts',
+      h1: 'Kā grezns kūorts vienveidīgoja 100 dēļu zīmola SUP floti',
+      intro: [
+        'Grezns kūorts vēlējās, lai tā pludmales programma justos kā objekta daļa — zīmola dēļi kūorta paletē, pietiekami ilgmūžīgi ikdienas viesu lietošanai un viegli uzglabājami starp sezonām.',
+      ],
+      industry: 'Kūorti un viesmīlības nozare',
+      requirement: '100 zīmola SUP dēļu viesu nomai, objekta paletes krāsās.',
+      challenge:
+        'Ikdienas nomas lietojums ātri nodilstina universālas flotes, un vietas uzglabāšanai ārpus sezonas ir ierobežotas. Kūortam bija vajadzīgi intensīvu lietojumu izturi, kompakta uzglabājami dēļi ar pilnu objekta zīmolu.',
+      solution:
+        'Nomas klases piepūšama konstrukcija ar pastiprinātiem bortiem un UV izturīgiem materiāliem, visa dēļa grafika kūorta krāsās un zīmola airi un sūkņi kā flotes paketes daļa.',
+      product: 'Individuāls piepūšams SUP — 11′ all-around platforma, zīmola klājuma grafika un piederumi.',
+      process: [
+        { title: 'Flotes konsultācija', body: 'Viesu skaits, krasta līnija un sezonas ilgums noteica flotes izmēru un dēļu sastāvu.' },
+        { title: 'Zīmola paraugs', body: 'Krāsas un logotips apstiprināti uz fiziska dēļa pirms ražošanas.' },
+        { title: 'Ražošana un kvalitātes kontrole', body: '100 dēļi saražoti ar kvalitātes kontroli vairākos punktos visā partijā.' },
+        { title: 'Piegāde un atjaunošana', body: 'Sezonāla piegāde, rezerves daļas un atjaunošanas programma vēlākām sezonām.' },
+      ],
+      result:
+        'Flote palaista savlaicīgi sezonam, dēļi ārpus sezonas tiek uzglabāti vienā telpā, un viesu atsauksmes par zīmola aprīkojumu veicināja flotes paplašināšanu nākamajā gadā.',
+      outcome: 'Savlaicīgi palaists sezonas, 100 % zīmola flote, paplašinājums nākamajā sezonā.',
+      customizations: [
+        'Dēļa platforma, izmērs un konstrukcija izvēlēti ikdienas nomas lietošanai',
+        'Visa dēļa klājuma grafika objekta paletes krāsās',
+        'Bortu zīmola marķējums un logotipa vieta apstiprināti uz fiziska parauga',
+        'Zīmola airs, sūknis un piederumu komplekts katram dēlim',
+        'Flotes numerācija un krāsu kodējums visā partijā',
+        'Kompaktas uzglabāšanas konfigurācija un sezonālās atjaunošanas apjoms',
+      ],
+      inspectionFocus: [
+        'Piepūšanas un gaisa necaurlaidības pārbaude katrā dēlī',
+        'Vārsta un pastiprināto bortu stāvoklis',
+        'Grafikas precizitāte un krāsu atbilstība apstiprinātam paraugam',
+        'Piederumu un komplekta pilnīgums katram dēlim',
+        'Kastu marķējums un flotes etiķetes pirms nosūtīšanas apstiprinājuma',
+      ],
+      confidentiality:
+        'Pēc vienošanās kūorta nosaukums un zīmola elementi netiek atklāti. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Zīmola viesu flote', 'Nomas klases konstrukcija', 'Sezonāla atjaunošana'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Mazumtirdzniecības un āra zīmoli',
+      region: 'Eiropa',
+      productCategory: 'All-around piepūšams SUP (privātais zīmols)',
+      projectStage: 'Parauga apstiprināšana → Apstiprinājuma partija → Mēroga palielināšana',
+      manufacturingScope: 'Produkta un iepakojuma grafika, paraugu izgatavošana, ražošana, formu glabāšana',
+      keyRequirements: 'Pārdodama līnija bez paša SUP dizaina vai ražošanas',
+      qualityFocus: 'Grafikas versiju vadība, iepakojuma precizitāte, komplekta pilnīgums',
+      navLabel: 'Privātā zīmola palaišana',
+      metaTitle: 'Privātā zīmola SUP palaišana | Zīmola paplašināšana — iSupfactory',
+      metaDescription:
+        'Kā esošs āra zīmols paplašināja darbību SUP jomā ar privātā zīmola produktu līniju — no logotipa līdz pirmajam konteineram, ar mērogojamu MOQ.',
+      kicker: 'Privātā zīmola projekts',
+      h1: 'Kā āra zīmols palaida privātā zīmola SUP līniju no logotipa līdz pirmajam konteineram',
+      intro: [
+        'Sporta mazumtirgotājs ar spēcīgu zīmolu vēlējās paplašināties airēšanas sportā, neradot rūpnīcas sakarus — pārdodamu SUP līniju ar savu vārdu.',
+      ],
+      industry: 'Mazumtirdzniecības un āra zīmoli',
+      requirement: 'Privātā zīmola SUP līnija — logotips, krāsas un iepakojums pierādītās platformās, pirmā partija 50 gab.',
+      challenge:
+        'Nekādas iekšējas SUP dizaina komandas, nekādas ražošanas pieredzes, un pirmais pasūtījums pietiekami mazs, lai izmēģinātu tirgu pirms mēroga palielināšanas.',
+      solution:
+        'Visa produkta un iepakojuma grafika izveidota pēc zīmola elementiem, 50 gab. apstiprinājuma partija, pēc tam mēroga palielināšana tajās pašās pārbaudītajās platformās ar formu glabāšanu zīmolam.',
+      product: 'Privātā zīmola piepūšams SUP — zīmola klājums, airs, sūknis, mugursoma un drukātas kastes.',
+      process: [
+        { title: 'Zīmola uzņemšana', body: 'Logotips, krāsas un zīmola vadlīnijas pārvērstas dēļa un iepakojuma grafikā.' },
+        { title: 'Parauga apstiprināšana', body: 'Fizisks paraugs apstiprināja apdari, krāsas un iepakojumu.' },
+        { title: 'Apstiprinājuma partija', body: 'Pirmā 50 gab. partija izpārdota pirms mēroga palielināšanas.' },
+        { title: 'Mēroga palielināšana', body: 'Konteinera pasūtījuma ražošana ar pastāvīgu kvalitāti, dizaini pieder zīmolam.' },
+      ],
+      result:
+        'Līnija viena sezonas laikā izpārdeva savu apstiprinājuma partiju un izauga līdz konteinera pasūtījumam — visiem dizainiem un formām piederot zīmolam.',
+      outcome: 'Apstiprināta viena sezonas laikā, izaudzis līdz konteinera pasūtījumiem.',
+      customizations: [
+        'Dēļu platformas, izmēri un krāsas saskaņoti ar zīmola līniju',
+        'Klājuma, apakšas un iepakojuma grafika izveidota no zīmola elementiem',
+        'Zīmola airs, sūknis, mugursoma un piederumu komplekts',
+        'Drukātas mazumtirdzniecības kastes un etiķešu izvietojums',
+        'Svītrkoda un lietotāja rokasgrāmatas versija mērķa tirgum',
+        'Formu un grafikas īpašums saglabāts zīmolam',
+      ],
+      inspectionFocus: [
+        'Grafikas versijas atbilstība apstiprinātiem failiem',
+        'Krāsu un apdares precizitāte fiziskā paraugā',
+        'Iepakojuma, svītrkoda un rokasgrāmatas pārbaude',
+        'Komplekta pilnīgums visā apstiprinājuma partijā',
+        'Gaisa necaurlaidības nejaušas pārbaudes ražošanas laikā',
+      ],
+      confidentiality:
+        'Pēc vienošanās zīmola nosaukums un komerciālās detaļas netiek atklātas. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Zīmola paplašināšana', 'Iepakojuma dizains', 'Mērogojams MOQ'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Airēšanas klubi un komandas',
+      region: 'Ziemeļamerika',
+      productCategory: 'Treniņu piepūšams SUP',
+      projectStage: 'Parauga apstiprināšana → Flotes ražošana → Paplašinājuma atkārtots pasūtījums',
+      manufacturingScope: 'Kluba zīmola marķējums, flotes ražošana, rezerves daļu atbalsts',
+      keyRequirements: 'Vienāds komandas izskats, ierobežots budžets, identiska nākamā paplašināšana',
+      qualityFocus: 'Grafikas precizitāte, gaisa necaurlaidība, komplekta pilnīgums, atkārtotu pasūtījumu pastāvība',
+      navLabel: 'Kluba komandas dēļi',
+      metaTitle: 'Kluba komandas SUP dēļi | Zīmola flotes atjaunošana — iSupfactory',
+      metaDescription:
+        'Kā airēšanas klubs atjaunoja zīmolu un floti ar 25 zīmola treniņu dēļiem — komandas grafika, rezerves daļu atbalsts un pastāvīgi atkārtoti pasūtījumi.',
+      kicker: 'Kluba projekts',
+      h1: 'Kā airēšanas klubs piešķīra jaunu zīmolu 25 dēļu treniņu flotei',
+      intro: [
+        'Airēšanas klubs atjaunoja zīmolu, un aprīkojumam bija jāatbilst — vienota komandas flote treniņiem un regatēm, bez nesaskaņotiem krājumiem.',
+      ],
+      industry: 'Airēšanas klubi un komandas',
+      requirement: '25 zīmola treniņu dēļi ar kluba nosaukumu, krāsām un logotipu, kā arī rezerves daļas.',
+      challenge:
+        'Esoša flote bija nesaskaņota un bez zīmola; budžeti bija ierobežoti, un nākamajai paplašināšanai bija vajadzīgi identiski atbilstoši krājumi.',
+      solution:
+        'Kluba zīmola marķējums katrā dēlī, flotes cenas noteikšana tādam daudzumam un rezerves daļas ar remonta instrukcijām dēļa mūža pagarināšanai.',
+      product: 'Individuāls komandas SUP — treniņu forma ar kluba grafiku, kā arī nomaināmas spuras un remonta komplekti.',
+      process: [
+        { title: 'Kluba uzņemšana', body: 'Pārskatīta dalība, nodarbību tipi un esošais aprīkojums.' },
+        { title: 'Dēļu izvēle', body: 'Treniņu un iesācēju formas pielāgotas kluba programmai.' },
+        { title: 'Zīmola marķējums', body: 'Kluba nosaukums, krāsas un logotips nodrukāti visā flotē.' },
+        { title: 'Piegāde un izaugsme', body: 'Flote piegādāta ar rezerves daļām; identisks atkārtots pasūtījums paplašināšanai.' },
+      ],
+      result:
+        'Biedri trenējas ar saskaņotu zīmola aprīkojumu, un klubs nākamajā sezonā paplašināja floti ar identisku atkārtotu pasūtījumu tādā pašā kvalitātē.',
+      outcome: 'Vienota flote, identisks paplašinājuma atkārtots pasūtījums.',
+      customizations: [
+        'Treniņu un iesācēju platformas pielāgotas kluba programmai',
+        'Kluba nosaukums, krāsas un logotips nodrukāti visā flotē',
+        'Dēļu numerācija un izmēru grupēšana pēc treniņu grupām',
+        'Nomaināmas spuras un remonta komplekti kā flotes piederumi',
+        'Atkārtota pasūtījuma specifikācija fiksēta identiskai nākamajai paplašināšanai',
+      ],
+      inspectionFocus: [
+        'Kluba nosaukuma, krāsu un logotipa grafikas precizitāte',
+        'Piepūšanas un gaisa necaurlaidības pārbaude',
+        'Piederumu un remonta komplekta pilnīgums',
+        'Krāsu pastāvība visā 25 dēļu partijā',
+      ],
+      confidentiality:
+        'Pēc vienošanās kluba nosaukums un atrašanās vieta netiek atklāti. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Kluba zīmola marķējums', 'Flotes cenas noteikšana', 'Rezerves daļu atbalsts'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Izglītība un jaunatnes programmas',
+      region: 'Eiropa',
+      productCategory: 'Iesācēju un vairāku personu piepūšams SUP',
+      projectStage: 'Programmas pārskatīšana → Parauga apstiprināšana → Flotes piegāde',
+      manufacturingScope: 'Paketes dizains, ražošana, rezerves daļas un atjaunošanas atbalsts',
+      keyRequirements: 'Aprīkojums ar drošības prioritāti, daudzumi pēc klases izmēra, pārvaldāmība ar ierobežotu personālu',
+      qualityFocus: 'Stabilitāte, gaisa necaurlaidība, piederumu pilnīgums, lietotāja vadlīnijas',
+      navLabel: 'Skolas programmas flote',
+      metaTitle: 'Skolas SUP programma | Iesācēju flote — iSupfactory',
+      metaDescription:
+        'Kā skola palaida airēšanas sporta izvēles mācību priekšmetu ar 15 dēļu iesācēju floti un vairāku personu dēļiem — aprīkojums ar drošības prioritāti mācībām.',
+      kicker: 'Skolas projekts',
+      h1: 'Kā skola palaida 15 dēļu iesācēju floti airēšanas sporta mācībām',
+      intro: [
+        'Skolai, kas palaiž airēšanas sporta izvēles mācību priekšmetu, bija vajadzīgs aprīkojums, kas ir stabils un drošs pirmo reizi airējošiem, pielāgots klašu izmēriem un viegli pārvaldāms ar ierobežotu personālu.',
+      ],
+      industry: 'Izglītība un jaunatnes programmas',
+      requirement: 'Iesācēju flote pēc klašu izmēriem, ieskaitot vairāku personu dēļus pirmajām stundām.',
+      challenge:
+        'Jaukti prasmju līmeņi, stingras drošības prasības, skolas iepirkuma cikli un budžets, kam jāsedz nākamās audzēkņu paaudzes.',
+      solution:
+        'Plati, liela tilpuma iesācēju dēļi un vairāku personu dēļi, programmas cenas noteikšana pielāgota klašu daudzumiem un skaidras lietotāja vadlīnijas instruktoriem.',
+      product: 'Iesācēju SUP flote — stabilas platformas ar pastiprinātu konstrukciju ilgam programmas mūžam.',
+      process: [
+        { title: 'Programmas pārskatīšana', body: 'Klašu izmēri, ūdenskrātuve un instruktoru iekārta noteica paketi.' },
+        { title: 'Paketes sastādīšana', body: 'Dēļu tipi un daudzumi pielāgoti mācībām.' },
+        { title: 'Parauga apstiprināšana', body: 'Stabilitāte un konstrukcija pārbaudītas uz fiziska dēļa.' },
+        { title: 'Piegāde un atjaunošana', body: 'Piegāde lielos daudzumos, rezerves daļas un atkārtoti pasūtījumi jaunajām paaudzēm.' },
+      ],
+      result:
+        'Instruktori ziņoja par ātrāku progresu pirmajās nodarbībās ar stabilām platformām, un programma nākamajā gadā atjaunoja aprīkojumu ar atbilstošu atkārtotu pasūtījumu.',
+      outcome: 'Ātrāka mācīšanās līkne, atjaunināts aprīkojums nākamajā gadā.',
+      customizations: [
+        'Platas, liela tilpuma iesācēju platformas pirmajām nodarbībām',
+        'Vairāku personu dēļi iekļauti grupu stundām',
+        'Dēļu izmērs un daudzums pielāgoti klašu izmēriem',
+        'Skaidras lietotāja vadlīnijas un instrukciju etiķetes',
+        'Pastiprināta konstrukcija ilgam programmas mūžam',
+        'Lielu daudzumu piegādes un atjaunošanas atkārtota pasūtījuma specifikācija',
+      ],
+      inspectionFocus: [
+        'Stabilitātes un klājuma konfigurācijas pārbaude',
+        'Piepūšanas un gaisa necaurlaidības pārbaude katrā dēlī',
+        'Piederumu pilnīgums katram dēlim un klases komplektam',
+        'Lietotāja vadlīniju un marķējuma precizitāte',
+        'Kastu marķējuma un klašu komplektu iepakojuma pārbaudes',
+      ],
+      confidentiality:
+        'Pēc vienošanās skolas nosaukums un reģions netiek atklāts. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Iesācēju flote', 'Programmas palaišana', 'Atjaunošanas pasūtījumi'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Izplatītāji un vairumtirgotāji',
+      region: 'Divi eksporta reģioni',
+      productCategory: 'Vidējās klases piepūšams SUP (6 SKU)',
+      projectStage: 'Sortimenta plānošana → Parauga apstiprināšana → Piegāde vairākos tirgos',
+      manufacturingScope: 'Dēļi, piederumi un mazumtirdzniecības iepakojums vienā programmā',
+      keyRequirements: 'Viens kvalitātes atbildīgais, pastāvīgs zīmola marķējums, samazināti krājumi katram SKU',
+      qualityFocus: 'Gaisa necaurlaidība, grafikas precizitāte, svītrkoda un etiķešu precizitāte, BOM atbilstība',
+      navLabel: 'Izplatītāja sortimenta paplašināšana',
+      metaTitle: 'Izplatītāja SUP sortimenta paplašināšana | 6-SKU programma — iSupfactory',
+      metaDescription:
+        'Kā ūdenssporta izplatītājs pievienoja pilnu vidējās klases SUP sortimentu sešos SKU — viena rūpnīca, viena programma, eksportēta vairākos tirgos.',
+      kicker: 'Izplatītāja projekts',
+      h1: 'Kā izplatītājs palaida 6-SKU SUP sortimentu divos tirgos',
+      intro: [
+        'Ūdenssporta izplatītājs, kas piegādā kajakus un piederumus, vēlējās savu piepūšamā SUP sortimentu — nesadalot piegādi starp vairākām rūpnīcām dēļiem, airiem un sūkņiem.',
+      ],
+      industry: 'Izplatītāji un vairumtirgotāji',
+      requirement: 'Sešu SKU vidējās klases SUP sortiments (no 10′6″ līdz 12′6″ plus piederumu komplekti), ar eksportu uz diviem reģioniem.',
+      challenge:
+        'Atsevišķas rūpnīcas dēļiem, airiem un sūkņiem nozīmēja nepastāvīgu zīmola marķējumu, trīs atsevišķus piegādes punktus un nevienu kvalitātes atbildīgo garantijas prasībām.',
+      solution:
+        'Viena programma, kas aptver dēļus, piederumus un mazumtirdzniecības iepakojumu; kopīgi piederumu komplekti krājumu samazināšanai pa SKU; un piegādes varianti, pielāgoti katra tirgus iekārtai.',
+      product: 'Seši zīmola mazumtirdzniecības SKU — piepūšamas SUP platformas ar pilniem komplektiem, iepakoti ar starpsienām drukātās kastēs.',
+      process: [
+        { title: 'Sortimenta plānošana', body: 'Tirgus spraugas un cenu punkti noteica sešus SKU un paketņu saturu.' },
+        { title: 'Vienots zīmola marķējums', body: 'Viena dizaina sistēma pielāgota dēļiem, airiem, sūkņiem un kastēm.' },
+        { title: 'Programmas cenas noteikšana', body: 'Daudzuma cenas noteikšana visai programmai, nevis katram SKU.' },
+        { title: 'Piegāde uz atsevišķiem tirgiem', body: 'Standarta eksporta nosacījumi galvenajam reģionam, visu pakalpojumu nosacījumi otrajam tirgum.' },
+      ],
+      result:
+        'Sortiments palaists abos tirgos viena sezonas laikā; kopīgie piederumu komplekti samazināja ievestos krājumus, un garantijas jautājumi tika risināti caur vienu rūpnīcas kontaktu.',
+      outcome: 'Palaišana viena sezonā vairākos tirgos, mazāki ievestie krājumi, viens garantijas punkts.',
+      customizations: [
+        'Seši SKU no 10′6″ līdz 12′6″ plus piederumu komplektu paketes',
+        'Viena dizaina sistēma pielāgota dēļiem, airiem, sūkņiem un kastēm',
+        'Kopīgi piederumu komplekti krājumu samazināšanai pa SKU',
+        'Pilni komplekti, iepakoti ar starpsienām drukātās mazumtirdzniecības kastēs',
+        'Svītrkoda, etiķetes un rokasgrāmatas versijas katram mērķa tirgum',
+        'Piegādes nosacījumi un iepakojuma iekārta pielāgoti katram tirgum',
+      ],
+      inspectionFocus: [
+        'BOM atbilstība katrai SKU konfigurācijai',
+        'Grafikas un zīmola marķējuma precizitāte visiem sešiem SKU',
+        'Svītrkoda un etiķešu precizitāte katram tirgum',
+        'Piederumu komplekta pilnīgums un iepakojums ar starpsienām',
+        'Gaisa necaurlaidības pārbaude visā partijā',
+      ],
+      confidentiality:
+        'Pēc vienošanās izplatītāja nosaukums un klientu saraksts netiek atklāts. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Vairāku SKU programma', 'Pilni mazumtirdzniecības komplekti'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'Startējošie SUP zīmoli',
+      region: 'Ziemeļamerika',
+      productCategory: 'ODM all-around piepūšams SUP',
+      projectStage: 'Koncepcija → Izmēģinājuma partija → Palaišanas pasūtījums',
+      manufacturingScope: 'ODM izstrāde, grafika, iepakojums, ražošana',
+      keyRequirements: 'Pirmā partija ar zemu MOQ, palaišanas datuma saskaņošana, formas saglabātas zīmolam',
+      qualityFocus: 'Gaisa necaurlaidība, grafikas precizitāte, iepakojuma pārbaude',
+      navLabel: 'Startējošā zīmola 0→1 palaišana',
+      metaTitle: 'Startējošā SUP zīmola palaišana | No koncepcijas līdz pirmajai partijai — iSupfactory',
+      metaDescription:
+        'Kā SUP starts veica ceļu no koncepcijas līdz izpārdotai pirmajai partijai — ODM izstrāde, 10 gab. izmēģinājuma partija, pēc tam 200 gab. zīmola palaišanas pasūtījums.',
+      kicker: 'Starta projekts',
+      h1: 'No koncepcijas līdz izpārdotajai 200 dēļu palaišanai startējošam SUP zīmolam',
+      intro: [
+        'Diviem dibinātājiem bija auditorija, bet nebija rūpnīcas, un viņi vēlējās pārdot savu SUP — ODM dēlis, izveidots pēc viņu specifikācijas, ar palaišanas izmēra pasūtījumu, kas viņus nenoslīcinātu.',
+      ],
+      industry: 'Startējošie SUP zīmoli',
+      requirement: 'ODM izstrāde ar zemu MOQ: 10 gab. izmēģinājuma partija pārbaudei, pēc tam 200 gab. palaišanai.',
+      challenge:
+        'Nekādas dizaina komandas, nekādas importa pieredzes, un pirmais pasūtījums pārāk mazs lielākajai daļai rūpnīcu — plus palaišanas datums, kas saistīts ar ziemeļu puslodes sezonu.',
+      solution:
+        'ODM izstrāde pēc viņu koncepcijas pierādītā platformā, 10 gab. izmēģinājuma partija, kas ietver paraugus un piegādes pārbaudi, pēc tam 200 gab. zīmola palaišanas pasūtījums ar formu glabāšanu zīmolam.',
+      product: 'Zīmola ODM piepūšams SUP — individuāla klājuma grafika, iepakojums un mazumtirdzniecībai gatavu kastu izmērs.',
+      process: [
+        { title: 'Koncepcijas saruna', body: 'Mērķa patērētājs, cenu punkts un palaišanas datums noteica pamata platformu.' },
+        { title: 'Izmēģinājuma partija', body: '10 gab. pierādīja produktu un iepakojumu no sākuma līdz galam.' },
+        { title: 'Palaišanas pasūtījums', body: '200 gab. saražoti ar pārbaudītu grafiku un kastu specifikāciju.' },
+        { title: 'Mēroga ceļš', body: 'Formas saglabātas zīmolam; atkārtoti pasūtījumi labākās cenās.' },
+      ],
+      result:
+        'Pirmā partija izpārdota dažu nedēļu laikā no sezonas sākuma; atsauksmes no izmēģinājuma partijas atrisināja iepakojuma problēmu, kamēr lielais pasūtījums vēl nebija nonācis ražošanā.',
+      outcome: 'Izpārdota palaišanas partija, iepakojums sakārtots pirms mēroga palielināšanas, atkārtotu pasūtījumu ceļš sagatavots.',
+      customizations: [
+        'ODM dēlis izveidots pēc zīmola koncepcijas pierādītā platformā',
+        'Individuāla klājuma grafika un zīmola iepakojums',
+        'Mazumtirdzniecībai gatavu kastu izmērs palaišanas pasūtījumam',
+        'Piederumu komplekts un komplekta konfigurācija pielāgoti mērķa patērētājam',
+        'Formas un grafika saglabāti zīmolam',
+        'Ražošanas plānošana, saskaņota ar palaišanas datumu',
+      ],
+      inspectionFocus: [
+        'Grafikas precizitāte pēc apstiprinātiem failiem',
+        'Gaisa necaurlaidības pārbaude izmēģinājuma partijā un palaišanas pasūtījumā',
+        'Iepakojuma un kastu pārbaude — ieskaitot izmēģinājuma partijas labojumu',
+        'Piederumu un komplekta pilnīgums',
+      ],
+      confidentiality:
+        'Pēc vienošanās zīmola nosaukums un palaišanas detaļas netiek atklātas. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['ODM izstrāde', 'Izmēģinājuma partija ar zemu MOQ', 'Sezonu datumu plānošana'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Nomas flotes operatori',
+      region: 'Ziemeļamerika',
+      productCategory: 'Nomas klases all-around piepūšams SUP',
+      projectStage: 'Flotes audits → Vienota ražošana → Sezonāla atjaunošana',
+      manufacturingScope: 'Flotes specifikācija, ražošana, rezerves daļu komplekti, atjaunošanas programma',
+      keyRequirements: 'Vienāds dēlis visās vietās, izturība pret nomas slodzēm',
+      qualityFocus: 'Pastiprinātās konstrukcijas pārbaude, gaisa necaurlaidība, komplekta pilnīgums',
+      navLabel: 'Vairāku vietu nomas flote',
+      metaTitle: 'Nomas flotes paplašināšana | 200 dēļu, 3 vietas — iSupfactory',
+      metaDescription:
+        'Kā vairāku vietu nomas operators nomainīja jauktus krājumus pret 200 vienādiem dēļiem trijās vietās — flotes cenas noteikšana, sezonāla atjaunošana un rezerves daļu piegāde.',
+      kicker: 'Nomas projekts',
+      h1: 'Kā 200 dēļu nomas flote vienveidīgota trijās vietās flotes operatoram',
+      intro: [
+        'Nomas operatoram, kas pārvalda trīs piekrastes vietas, jaukto krājumu vietā bija vajadzīga viena vienota flote — tas pats dēlis katrā vietā, ar cenu pēc flotes apjoma.',
+      ],
+      industry: 'Nomas flotes operatori',
+      requirement: '200 nomas klases dēļu trijās vietās, ar sezonālu atjaunošanu un laukā remontējamām daļām.',
+      challenge:
+        'Novecojoši jaukti krājumi sarežģīja remontu un cenu noteikšanu; nomas slodzes prasa pastiprinātu konstrukciju, un uzglabāšana ārpus sezonas sadalīta starp trijām vietām.',
+      solution:
+        'Viena nomas klases platforma visās vietās ar pastiprinātiem bortiem un UV izturīgiem materiāliem, flotes līmeņa cenas noteikšana 200 dēļu apjomam un rezerves daļu komplekts ar remonta instrukciju katrai vietai.',
+      product: 'Nomas klases piepūšams SUP — 11′ all-around platforma ar pastiprinātu konstrukciju un remonta komplektiem.',
+      process: [
+        { title: 'Flotes audits', body: 'Vietu apjomi un lietojuma diagramas noteica sadali starp vietām.' },
+        { title: 'Vienota specifikācija', body: 'Viens dēlis visur — vienkāršāks remonts, cenu noteikšana un apmācība.' },
+        { title: 'Flotes cenas noteikšana', body: 'Daudzuma atlaide visam kopīgajam 200 dēļu pasūtījumam.' },
+        { title: 'Daļas un atjaunošana', body: 'Rezerves daļu komplekti katrai vietai un definēts sezonāls nomaiņas cikls.' },
+      ],
+      result:
+        'Vienota flote samazināja remonta jucekli katrā vietā, apvienotais pasūtījums atvēra flotes cenu noteikšanu, un 200 dēļu programma kļuva par sezonālās atjaunošanas pamatu.',
+      outcome: 'Vienotas operācijas, mazāka vienības pašizmaks, atkārtojams sezonāls cikls.',
+      customizations: [
+        'Viena nomas klases platforma visās trijās vietās',
+        'Pastiprināti borti un UV izturīgi materiāli nomas slodzēm',
+        'Vietu sadale un flotes numerācija pēc katras vietas',
+        'Rezerves daļu komplekti ar remonta instrukciju katrai vietai',
+        'Definēts sezonāls nomaiņas cikls',
+      ],
+      inspectionFocus: [
+        'Pastiprinātās konstrukcijas pārbaude katram dēlim',
+        'Piepūšanas un gaisa necaurlaidības pārbaude katrā dēlī',
+        'Piederumu un remonta komplekta pilnīgums katrai vietai',
+        'Flotes numerācijas un vietu marķējuma precizitāte',
+        'Iepakojuma pārbaudes piegādei uz atsevišķām vietām',
+      ],
+      confidentiality:
+        'Pēc vienošanās operatora nosaukums un vietu adreses netiek atklāti. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Vairāku vietu flote', 'Nomas klases konstrukcija', 'Sezonāla atjaunošana'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Āra un ūdenssporta izplatītāji',
+      region: 'Eiropa',
+      productCategory: 'Touring piepūšams SUP',
+      projectStage: 'Produkta uzdevums → Parauga apstiprināšana → Liela apjoma ražošana',
+      manufacturingScope: 'Platformas pārskatīšana, grafika, piederumu konfigurācija, mazumtirdzniecības iepakojums un ražošana',
+      keyRequirements: 'Touring īpašības, projekta grafika, pilns mazumtirdzniecības komplekts',
+      qualityFocus: 'Gaisa necaurlaidība, grafikas precizitāte, piederumu pilnīgums, kastu marķējums',
+      navLabel: 'Touring SUP sortiments',
+      metaTitle: 'Touring SUP sortimenta veidošana | Āra sporta izplatītājs — iSupfactory',
+      metaDescription:
+        'Kā iSupfactory atbalstīja touring SUP sortimentu Eiropas āra sporta izplatītājam — platformas pārskatīšana, projekta grafika, piederumu konfigurācija un mazumtirdzniecības iepakojums.',
+      kicker: 'Touring projekts',
+      h1: 'Touring SUP sortimenta veidošana Eiropas āra sporta izplatītājam',
+      intro: [
+        'Individuāla piepūšama SUP projekts, kas aptver platformas pārskatīšanu, projekta grafiku, piederumu konfigurāciju, mazumtirdzniecības iepakojumu un kvalitātes plānošanu — no parauga apstiprināšanas līdz sūtījuma gatavībai.',
+      ],
+      industry: 'Izplatītāji un vairumtirgotāji',
+      requirement: 'Touring SUP sortiments ar projekta grafiku, piederumu konfigurāciju un mazumtirdzniecības iepakojumu, pārvaldīts no parauga apstiprināšanas līdz sūtījumam.',
+      challenge:
+        'Touring airētāji sagaida stabilitāti lielā ātrumā un paredzamu slīdēšanu, tāpēc platforma, izmēri un tilpums bija jāpārskata pirms ražošanas. Grafikai bija jāsader ar bortiem, EVA un vārstu vietām, un katram mazumtirdzniecības komplektam bija jāierodas pilnam visā sortimentā.',
+      solution:
+        'Platformas un izmēru pārskatīšana touring īpašībām, projekta grafika, saskaņota ar dēļa elementiem, piederumu konfigurācija, kas ietver airu, leash un somu, mazumtirdzniecības iepakojuma plānošana un kontrolēta liela apjoma ražošana ar definētiem kvalitātes kontroles punktiem.',
+      product: 'Touring piepūšams SUP sortiments — sporta platforma ar individuālu grafiku, pilnu piederumu komplektu un mazumtirdzniecībai gatavu iepakojumu.',
+      process: [
+        { title: 'Platformas pārskatīšana', body: 'Touring izmēri, tilpums un bortu profils pielāgoti mērķa patērētājam un tirgum.' },
+        { title: 'Specifikācija un grafika', body: 'Sagatavota tehniskā specifikācija, grafikas saskaņošana un klienta apstiprināts BOM.' },
+        { title: 'Parauga apstiprināšana', body: 'Konstrukcija, grafika un komplekts apstiprināti uz fiziska dēļa.' },
+        { title: 'Ražošana un inspekcija', body: 'Liela apjoma ražošana ar kvalitātes kontroles punktiem, iepakojuma pārbaudi un sūtījuma apstiprinājumu.' },
+      ],
+      result:
+        'Sortiments veica ceļu no parauga apstiprināšanas līdz sūtījuma gatavībai ar kontrolētu produkta, grafikas, BOM un iepakojuma dokumentāciju — apstiprināts paraugs kļuva par atsauces punktu ražošanai un gala inspekcijai.',
+      outcome: 'Kontrolēts ceļš no parauga līdz ražošanai; grafika un iepakojums fiksēti pirms ražošanas.',
+      customizations: [
+        'Touring platformas, izmēru un tilpuma konfigurācija',
+        'Projekta augšas, apakšas un bortu grafika',
+        'EVA paliktņu izvietojums un krāsu konfigurācija',
+        'Spuru sistēma, bungee izvietojums un piederumu komplekts',
+        'Zīmola soma, lietotāja rokasgrāmatas versija un mazumtirdzniecības iepakojums',
+        'Kastu marķējums un svītrkoda prasības mērķa tirgum',
+      ],
+      inspectionFocus: [
+        'Piepūšanas un gaisa necaurlaidības pārbaude',
+        'Vārsta, bortu un šuvju inspekcija',
+        'Grafikas precizitāte pēc apstiprinātiem failiem',
+        'Piederumu un komplekta pilnīgums',
+        'Mazumtirdzniecības iepakojuma, svītrkoda un kastu marķējuma pārbaude',
+      ],
+      confidentiality:
+        'Pēc vienošanās izplatītāja nosaukums un klientu saraksts netiek atklāts. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Touring SUP sortiments', 'Individuāla grafika', 'Mazumtirdzniecības iepakojums'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Āra sporta mazumtirgotāji',
+      region: 'Ziemeļamerika',
+      productCategory: 'Makšķerēšanas piepūšams SUP',
+      projectStage: 'Koncepcijas pārskatīšana → Parauga apstiprināšana → Programmas ražošana',
+      manufacturingScope: 'Platformas konfigurācija, piederumu izvietojums, iepakojums un ražošana',
+      keyRequirements: 'Makšķerēšanas piederumu integrācija, stabila platforma, kārtīgs komplekts',
+      qualityFocus: 'Gaisa necaurlaidība, piederumu stiprinājums, grafikas precizitāte, komplekta pilnīgums',
+      navLabel: 'Makšķerēšanas SUP programma',
+      metaTitle: 'Makšķerēšanas SUP veidošana | Piederumu izvietojums un komplekts — iSupfactory',
+      metaDescription:
+        'Kā iSupfactory izveidoja makšķerēšanas SUP konfigurāciju āra sporta mazumtirgotājam — piederumu izvietojums, kārtīgs komplekts un mazumtirdzniecībai gatavs iepakojums vienā kontrolētā programmā.',
+      kicker: 'Makšķerēšanas projekts',
+      h1: 'Makšķerēšanas SUP veidošana āra sporta mazumtirgotājam — piederumu izvietojums un komplekta konfigurācija',
+      intro: [
+        'Makšķerēšanas rakstura SUP projekts: stabila platforma, konfigurēta ar makšķerēšanas piederumu zonām, kārtīgs komplekts un mazumtirdzniecībai gatavs iepakojums — no koncepcijas pārskatīšanas līdz programmas ražošanai.',
+      ],
+      industry: 'Mazumtirdzniecības un āra zīmoli',
+      requirement: 'Makšķerēšanas SUP konfigurācija ar piederumu stiprinājumu, kārtīgu komplektu un mazumtirdzniecības iepakojumu, no koncepcijas pārskatīšanas līdz programmas ražošanai.',
+      challenge:
+        'Makšķerēšanas dēļiem vajadzīgs piederumu stiprinājums — makšķeru turētāji, D gredzeni un uzglabāšanas zonas — nekaitējot stabilitātei. Komplektam bija jāpaliek kārtīgam uz dēļa, un iepakojumam skaidri jāprezentē kategorija mazumtirdzniecībā.',
+      solution:
+        'Plata, stabila platforma ar definētām piederumu zonām, D gredzenu un bungee izvietojums makšķerēšanas aprīkojumam, kārtīgs komplekts ar remonta komplektu un mazumtirdzniecības iepakojums, izveidots vienā kontrolētā programmā.',
+      product: 'Makšķerēšanas piepūšams SUP — stabila platforma ar makšķerēšanas piederumu zonām, kārtīgu komplektu un mazumtirdzniecībai gatavu iepakojumu.',
+      process: [
+        { title: 'Koncepcijas pārskatīšana', body: 'Mērķa lietojums, vedamais aprīkojums un komplekta struktūra noteica konfigurāciju.' },
+        { title: 'Piederumu izvietojums', body: 'D gredzeni, bungee un uzglabāšanas zonas izvietotas uz klājuma.' },
+        { title: 'Parauga apstiprināšana', body: 'Stabilitāte un piederumu stiprinājums pārbaudīti uz fiziska dēļa.' },
+        { title: 'Programmas ražošana', body: 'Definēti kvalitātes kontroles punkti, komplekta pārbaude un sūtījuma apstiprinājums.' },
+      ],
+      result:
+        'Konfigurācija apstiprināta apstiprinātā paraugā — piederumu stiprinājums, komplekta struktūra un iepakojums visi saskaņoti pirms ražošanas — un programma nosūtīta ar pārbaudītiem komplektiem.',
+      outcome: 'Piederumu izvietojums un komplekts fiksēti parauga posmā; nosūtīti pārbaudīti komplekti.',
+      customizations: [
+        'Stabila plata platforma ar makšķerēšanas piederumu zonām',
+        'Makšķeru turētāju, D gredzenu un bungee izvietojums',
+        'Klājuma izvietojums uzglabāšanai un makšķerēšanas piederumiem',
+        'Airu, spuras un leash izvēle makšķerēšanai',
+        'Kārtīgs piederumu komplekts un remonta komplekts',
+        'Mazumtirdzniecības iepakojums makšķerēšanas SUP kategorijai',
+        'Svītrkods un kastu marķējums mērķa tirgum',
+      ],
+      inspectionFocus: [
+        'Piederumu stiprinājuma un D gredzenu izvietojuma pārbaude',
+        'Piepūšanas un gaisa necaurlaidības pārbaude',
+        'Grafikas un klājuma izvietojuma precizitāte',
+        'Komplekta pilnīgums un piederumu konfigurācija',
+        'Mazumtirdzniecības iepakojuma un kastu marķējuma pārbaude',
+      ],
+      confidentiality:
+        'Pēc vienošanās mazumtirgotāja nosaukums un kanālu detaļas netiek atklātas. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Makšķerēšanas konfigurācija', 'Piederumu izvietojums', 'Komplekta kārtība'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Ūdenssporta skolas un programmas',
+      region: 'Eiropa',
+      productCategory: 'Jogas piepūšams SUP',
+      projectStage: 'Programmas pārskatīšana → Parauga apstiprināšana → Flotes piegāde',
+      manufacturingScope: 'Stabilas platformas konfigurācija, klājuma segums, ražošana un programmas iepakojums',
+      keyRequirements: 'Stabilitāte grupu nodarbībām, pilns EVA klājuma segums, pastāvīga flote',
+      qualityFocus: 'Klājuma segums, gaisa necaurlaidība, grafikas precizitāte, komplekta pilnīgums',
+      navLabel: 'Jogas SUP programma',
+      metaTitle: 'Jogas SUP veidošana | Mācību programma — iSupfactory',
+      metaDescription:
+        'Kā iSupfactory izveidoja stabilu jogas SUP konfigurāciju ūdenssporta mācību programmai — pilns klājuma segums un pastāvīga programmas flote.',
+      kicker: 'Jogas projekts',
+      h1: 'Stabilas jogas SUP konfigurācijas veidošana ūdenssporta mācību programmai',
+      intro: [
+        'Jogas SUP konfigurācija mācību programmai: plata, liela tilpuma platforma ar pilnu EVA klājuma segumu, saražota kā pastāvīga flote grupu nodarbībām.',
+      ],
+      industry: 'Izglītība un jaunatnes programmas',
+      requirement: 'Stabila jogas SUP konfigurācija ar pilnu klājuma segumu grupu nodarbībām, programmas daudzumos.',
+      challenge:
+        'Jogas nodarbības prasa platu, liela tilpuma platformu, kas ūdenī paliek stingri stabila. Grupām vajadzīgi pastāvīgi dēļi, un instruktoriem — skaidras vadlīnijas un kontrolēta uzglabāšana starp nodarbībām.',
+      solution:
+        'Plata, liela tilpuma platforma ar pilnu EVA klājuma segumu, pastāvīga flotes konfigurācija visā programmā un instruktoru vadlīnijas un programmas etiķetes iekļautas.',
+      product: 'Jogas piepūšams SUP — stabila platforma ar pilnu klājuma paliktņu segumu un pastāvīgu programmas floti.',
+      process: [
+        { title: 'Programmas pārskatīšana', body: 'Nodarbību stils, grupas izmērs un uzglabāšana noteica konfigurāciju.' },
+        { title: 'Konfigurācija', body: 'Platforma, klājuma segums un apdare noteiktas visai flotei.' },
+        { title: 'Parauga apstiprināšana', body: 'Stabilitāte un klājuma segums pārbaudīti uz fiziska dēļa.' },
+        { title: 'Flotes piegāde', body: 'Programmas daudzumi saražoti ar komplekta un iepakojuma pārbaudi.' },
+      ],
+      result:
+        'Flote nosūtīta kā viena pastāvīga konfigurācija — katrs dēlis atbilst apstiprinātam paraugam pēc stabilitātes, klājuma seguma un apdares — ar instruktoriem iekļautām vadlīnijām.',
+      outcome: 'Pastāvīga flote, kas atbilst apstiprinātam paraugam; programmas iepakojums pārbaudīts.',
+      customizations: [
+        'Plata, liela tilpuma platforma stāvēšanas stabilitātei',
+        'Pilns EVA klājuma segums visā lietojamajā platībā',
+        'Klājuma izvietojums un siksnas izvietojums nodarbībām',
+        'Pastāvīga krāsa un apdare visā flotē',
+        'Instruktoru vadlīnijas un programmas etiķetes',
+        'Uzglabāšanas un programmas iepakojuma konfigurācija',
+      ],
+      inspectionFocus: [
+        'Klājuma seguma un EVA saķeres inspekcija',
+        'Piepūšanas un gaisa necaurlaidības pārbaude',
+        'Stabilitātes pārbaude uz apstiprināta parauga',
+        'Grafikas un apdares pastāvība visā partijā',
+        'Komplekta pilnīgums un programmas iepakojuma pārbaudes',
+      ],
+      confidentiality:
+        'Pēc vienošanās programmas nosaukums un atrašanās vieta netiek atklāti. Šis projekts ir publicēts anonīmi, aizsargājot komercnoslēpumu.',
+      tags: ['Jogas konfigurācija', 'Pilns klājuma segums', 'Programmas flote'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -21509,6 +22168,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'Tikri SUP gamybos projektai: kaip kurortai, prekės ženklai, klubai ir mokyklos kartu su iSupfactory pavertė produktų reikalavimus baigtomis irklo lentomis.',
     h1: 'Projektai — kaip kuriame SUP produktus su klientais',
+  },
+  lv: {
+    metaTitle: 'SUP izstrādes projekti un prakses studijas | iSupfactory',
+    metaDescription:
+      'Īsti SUP ražošanas projekti: kā kūorti, zīmoli, klubi un skolas kopā ar iSupfactory pārvērta produktu prasības gatavos airu dēļos.',
+    h1: 'Projekti — kā mēs izstrādājam SUP produktus ar klientiem',
   },
 }
 

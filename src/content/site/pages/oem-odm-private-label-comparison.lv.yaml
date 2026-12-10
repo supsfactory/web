@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM pret ODM un privāto zīmolu SUP ražošana — salīdzinājuma ceļvedis'
+  description: 'OEM, ODM un privātā zīmola SUP ražošanas salīdzinājums: definīcijas, īpašumtiesības, MOQ ieejas punkti, izpildes termiņi, formas, intelektuālā īpašuma noteikumi un piemērotākie scenāriji.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Izvēlieties savu sadarbības ceļu'
+  title: 'OEM, ODM vai privātais zīmols — kurš modelis der jūsu projektam?'
+  subtitle: 'Trīs veidi, kā sadarboties ar SUP rūpnīcu, katrs ar atšķirīgām īpašumtiesību, ieguldījumu un ātruma attiecībām. Šis ceļvedis izskaidro atšķirības, lai jūs varētu izvēlēties pareizo ceļu pirms pirmā pieprasījuma.'
+
+answer:
+  label: 'Ātrs salīdzinājums'
+  text: 'OEM: dizains un specifikācija pieder jums — mēs ražojam pēc jūsu zīmējumiem. ODM: mūsu inženieru komanda izstrādā dēli no jūsu apraksta — jūs apstiprināt pirms ražošanas. Privātais zīmols: jūsu zīmols uz pārbaudītas esošas platformas bez strukturālām izmaiņām — ātrākais ceļš uz tirgu. Visi trīs ceļi iziet caur to pašu rūpnīcu, kvalitātes sistēmu un eksporta komandu Cindao, Ķīnā.'
+  verified: '2026. gada septembris'
+
+comparison_table:
+  tagline: 'Blakus salīdzinājums'
+  title: 'OEM / ODM / privātā zīmola salīdzinājums'
+  subtitle: 'Galvenās atšķirības dizaina īpašumtiesībās, MOQ, formās, izpildes laikā un intelektuālajā īpašumā.'
+  headers:
+    dimension: Dimensija
+    oem: OEM ražošana
+    odm: ODM izstrāde
+    pl: Privātais zīmols
+  rows:
+    - dimension: 'Kas projektē dēli?'
+      oem: 'Jūs sniedzat specifikāciju, zīmējumus vai atsauces dēli'
+      odm: 'Rūpnīcas inženieru komanda izstrādā no jūsu apraksta'
+      pl: 'Esoša rūpnīcas platforma — dizaina darbs nav vajadzīgs'
+    - dimension: 'Dizaina īpašumtiesības un intelektuālais īpašums'
+      oem: 'Jums pieder visi dizaini, formas un intelektuālais īpašums'
+      odm: 'Jums pieder gala apstiprinātais dizains; rūpnīcai paliek izstrādes procesa intelektuālais īpašums'
+      pl: 'Rūpnīcai pieder platformas dizains; jums pieder jūsu zīmols un grafika'
+    - dimension: 'Formas un piederumi'
+      oem: 'Jaunām formām nepieciešama pielāgota forma — vienreizēja forma maksa, 15–20 papildu dienas'
+      odm: 'Atkarībā no specifikācijas var būt nepieciešama pielāgota forma — tas pats formu laiks'
+      pl: 'Nav jaunas formas — tiek izmantota esošās platformas formas'
+    - dimension: 'Minimālais pasūtījuma daudzums'
+      oem: '90–100+ gab. uz apstiprinātu konfigurāciju'
+      odm: '90–100+ gab. uz apstiprinātu konfigurāciju; pilotpartijas no 20–50'
+      pl: '5–10 gab. (kopīgais zīmols) vai 20–50 (pilotpartija uz esošas platformas)'
+    - dimension: 'Tipiskais izpildes laiks'
+      oem: '25–35 dienas + 15–20 dienas formām, ja jauna forma'
+      odm: '25–35 dienas + izstrādes atkārtojumu laiks (atkarībā no sarežģītības)'
+      pl: '25–35 dienas (bez formu kavēšanās)'
+    - dimension: 'Pielāgošanas līmenis'
+      oem: 'Pilns — forma, konstrukcija, materiāli, grafika, iepakojums'
+      odm: 'Pilns — rūpnīca piedāvā, jūs apstiprināt katru elementu'
+      pl: 'Tikai grafika un iepakojums — bez strukturālām izmaiņām'
+    - dimension: 'Paraugu process'
+      oem: '1–2 prototipa paraugi 7–12 dienās pēc specifikācijas apstiprināšanas'
+      odm: '1–2 prototipa paraugi 7–12 dienās pēc dizaina apstiprināšanas'
+      pl: '1–2 paraugi 7–12 dienās — platforma jau validēta'
+    - dimension: 'Vislabāk der'
+      oem: 'Pircējiem ar esošiem dizainiem, atsauces dēļiem vai detalizētām specifikācijām'
+      odm: 'Pircējiem ar produktu idejām vai tirgus prasībām, bet bez detalizētas specifikācijas'
+      pl: 'Pircējiem, kam ātri vajag zīmola dēļus bez produktu izstrādes'
+
+scenario_cards:
+  tagline: 'Kad izvēlēties katru ceļu'
+  title: 'Scenāriji no dzīves'
+  subtitle: 'Biežas pircēju situācijas un ieteiktais sadarbības modelis.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Jums ir pilnīgas specifikācijas un jums pieder dizains'
+      desc: 'Jums ir CAD zīmējumi, atsauces dēlis vai detalizēta specifikācijas lapa ar izmēriem, materiāliem, konstrukciju un iepakojuma prasībām. Izvēlieties OEM — mēs ražojam tieši pēc jūsu specifikācijas.'
+      link: '/factory/oem-capability'
+      link_label: 'OEM ražošanas detaļas'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Jums ir produkta koncepcija, bet nav inženierijas specifikācijas'
+      desc: 'Jūs zināt mērķa tirgu, cenas punktu un veiktspējas prasības, bet nepieciešams inženierijas atbalsts dēļa izstrādei. Izvēlieties ODM — mūsu komanda izstrādā no jūsu apraksta, jūs apstiprināt pirms ražošanas.'
+      link: '/odm-manufacturing'
+      link_label: 'ODM izstrādes detaļas'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Jums ātri vajag zīmola dēļus, bez produktu izstrādes'
+      desc: 'Jūs esat izplatītājs, kūorts vai nomas operators, kas vēlas savu logotipu uz kvalitātes dēļiem, neieguldot produktu izstrādē. Izvēlieties privāto zīmolu — ātrākais ceļš no koncepcijas līdz piegādei.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Privātā zīmola detaļas'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Jūs pārvaldāt kūorta, kluba vai nomas floti'
+      desc: 'Jums vajag izturīgas, biežas lietošanas SUP paketes ar partijas viendabīgumu, rezerves daļām un krāvu pārvaldību starp atkārtotiem pasūtījumiem. Izvēlieties mūsu Komerciālās flotes programmu.'
+      link: '/solutions/resort-sup'
+      link_label: 'Komerciālās flotes detaļas'
+
+ip_rules:
+  tagline: 'Intelektuālā īpašuma aizsardzība'
+  title: 'Kā mēs aizsargājam jūsu dizainu un zīmolu'
+  subtitle: 'Neatkarīgi no sadarbības modeļa jūsu grafika, formas un specifikācijas faili paliek jūsu īpašumā.'
+  body: |
+    **NDA pirms failu apmaiņas.** Mēs parakstām konfidencialitātes līgumu pirms jebkādas tehnisko failu apmaiņas — standarta atbildes laiks ir 4 darba stundu laikā.
+
+    **Bez dizaina atkārtotas izmantošanas.** Jūsu grafika, formas un specifikācijas faili nekad netiek nodoti citiem klientiem vai pārdoti tiem. OEM formas ir tikai jūsu. ODM dizainus apstiprināt jūs pirms ražošanas. Privātā zīmola platformas ir kopīgas struktūras, taču jūsu grafika un zīmola risinājums ir ekskluzīvs.
+
+    **Tikai B2B.** Mēs ražojam tikai sava klientu zīmolos. Mēs nepārdodam gala patērētājiem un nekonkurējam ar saviem klientiem nevienā tirgū.
+
+    **Formu īpašumtiesības.** Pielāgotas formas, par kurām maksā pircējs, pieder pircējam. Mēs tās glabājam un uzturam, bet nevaram izmantot citiem klientiem bez rakstiska atļaujuma.
+
+faqs:
+  tagline: 'BUJ'
+  title: 'Bieži uzdotie jautājumi par OEM, ODM un privāto zīmolu'
+  items:
+    - q: 'Vai vēlāk varu pāriet no privātā zīmola uz OEM?'
+      a: 'Jā. Daudzi klienti sāk ar privātā zīmola vai pilotpartiju, lai validētu tirgu, un pēc tam iegulda pielāgotās formās pilnai OEM programmai, kad pieprasījums ir pierādīts. To pašu rūpnīca un kvalitātes sistēma atbalsta abus ceļus.'
+    - q: 'Vai ODM nozīmē, ka rūpnīcai pieder mans zīmols?'
+      a: 'Nē. Ar ODM jums pieder jūsu zīmols, grafika un iepakojums. Rūpnīca izstrādā dēļa struktūru no jūsu apraksta, un jūs apstiprināt dizainu pirms ražošanas. Rūpnīcai paliek izstrādes procesa intelektuālais īpašums, bet apstiprinātā produkta specifikācija ir jūsu.'
+    - q: 'Vai privātais zīmols ir zemākas kvalitātes nekā OEM?'
+      a: 'Nē. Visi trīs ceļi iziet caur to pašu rūpnīcu, to pašu kvalitātes sistēmu un to pašu eksporta komandu. Privātā zīmola dēļi tiek būvēti uz pārbaudītām, validētām platformām ar pilnu 18 PSI / 24 h spiediena testēšanu un to pašu 100 punktu montāžas kontrolsarakstu.'
+    - q: 'Ko darīt, ja nezinu, kuru modeli izvēlēties?'
+      a: 'Sazinieties ar mums un pastāstiet par savu situāciju — mūsu inženieru komanda ieteiks praktiskāko ceļu, pamatojoties uz jūsu produktu prasībām, laika grafiku un apjoma mērķiem. Nav nepieciešama saistība pirms specifikācijas izskatīšanas.'
+    - q: 'Vai varu saņemt paraugus, pirms apņemos ar kādu modeli?'
+      a: 'Jā. 1–2 prototipa paraugi tiek nosūtīti 7–12 dienās. Parauga maksa tiek ieskaitīta jūsu apjoma pasūtījumā. Tas ļauj novērtēt konstrukciju un kvalitāti pirms jebkādu apjoma saistību.'
+
+cta:
+  title: 'Gatavi apspriest savu SUP projektu?'
+  subtitle: 'Pastāstiet par savām produktu prasībām, tirgu un apjoma mērķiem — mēs ieteiksim praktiskāko sadarbības ceļu.'
+  button: 'Sāciet savu SUP projektu'
+  note: 'Atbilde vienas darba dienas laikā · NDA pieejams pirms failu apmaiņas'

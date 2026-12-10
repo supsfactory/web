@@ -1,0 +1,14 @@
+meta:
+  title: 'Ziņas — SUP ražotājs un jūrniecības atjauninājumi | {SITE}'
+  description: 'Jaunākās ziņas no Vatrad: rūpnīcas atjauninājumi, jaunie piepūšamo SUP modeļi, sertifikāti un jūrniecības nozares paziņojumi.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Ziņas
+  subtitle: Jaunākais no Vatrad — produktu palaišanas, uzņēmuma atjauninājumi, ceļveži un stāsti no ūdens
+news_list:
+  limit: 100

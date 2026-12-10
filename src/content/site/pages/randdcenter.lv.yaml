@@ -1,0 +1,131 @@
+meta:
+  title: 'R&D centrs — piepūšamo SUP inženierija | {SITE}'
+  description: 'Pētniecība un izstrāde — PVC audumu testēšana, korpusa inženierija, RF metināšana, hidrodinamiskā testēšana un kvalitātes kontrole. Pieejami pielāgoti R&D pakalpojumi.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: R&D centrs
+  title: R & D centrs
+  subtitle: Fokuss uz progresu
+
+intro:
+  - Vatrad pētniecības un izstrādes (R&D) centrs ir dzinējspēks aiz mūsu misijas revolucionizēt ūdenssporta ekipējumu. Ar neatlaidīgu inovāciju piepūšamajos airu dēļos (SUP) un laivās mēs ļaujam ūdenssporta entuziastiem visā pasaulē izmantot drošākus, ērtākus un patīkamākus produktus. Mūsu veltītā inženieru, dizaineru un aizrautīgu ūdenssporta ekspertu komanda veido nozares nākotni, pastāvīgi ceļot joslu kvalitātei, veiktspējai un ilgtspējai.
+  - Mūsu R&D objekts zem viena jumta apvieno materiālu zinātniekus, kuģu arhitektus un ražošanas inženierus. No audumu formulēšanas un korpusa simulācijas līdz metināšanas procesu izstrādei un pilna mēroga jūras izmēģinājumiem katru produkta izstrādes posmu vada dati un apstiprina testēšana.
+
+mission:
+  tagline: Mūsu misija
+  title: Ūdenssporta nākotnes inovācijas
+  pillars:
+    - icon: lightning
+      title: Tehnoloģiskais progress
+      desc: Jaunu materiālu, dizainu un ražošanas sistēmu pilnveide virzībai uz augstāku produktu veiktspēju un ilgmūžību.
+    - icon: design
+      title: Lietotājam centrēts dizains
+      desc: Lietotāju vajadzību dziļa izpratne un pārsniegšana ar ergonomisku un intuitīvu produktu dizainu.
+    - icon: globe
+      title: Ilgtspējīga prakse
+      desc: Mūsu vides pēdu mazināšana, izmantojot videi draudzīgus materiālus un procesus.
+    - icon: shield
+      title: Neiekompromitēta drošība
+      desc: Augstāko drošības standartu nodrošināšana ar stingru testēšanu un sertifikāciju.
+
+pillars:
+  - title: Tehnoloģiskais progress
+    desc: Jaunu materiālu, dizainu un ražošanas procesu pilnveide, lai sniegtu augstāku produktu veiktspēju un ilgmūžību.
+    icon: tech
+  - title: Progresīvi materiāli
+    desc: Modernāko PVC, Hypalon, kompozītu un ilgtspējīgu alternatīvu izpēte uzlabotām produktu īpašībām.
+    icon: materials
+  - title: Ilgtspēja
+    desc: 'Pamatsvētība: esam veltīti vides aprūpei ar ilgtspējīgu ražošanu un pārstrādājamiem materiāliem.'
+    icon: sustainability
+
+capabilities:
+  tagline: Iespējas
+  title: R&D iespējas
+  subtitle: Četras pamatdisciplīnas, kas dod mums pilnu kontroli pār produkta izstrādi — no izejmateriālu pētniecības līdz gala sertifikācijai.
+  groups:
+    - title: Materiālu zinātne un audumu tehnoloģijas
+      items:
+        - PVC un Hypalon formulu analīze un optimizācija
+        - UV stabilizācijas, liesmas aiztures un pretmikrobu piedevu izstrāde
+        - Daudzslāņu audumu laminēšana un līmēšanas inženierija
+        - Paātrinātās novecošanas testēšana (UV, termiskā, mitrums, sāls migla)
+    - title: Korpusa inženierija un hidrodinamika
+      items:
+        - Parametriskais 3D korpusa dizains un CFD optimizācija
+        - Galīgo elementu analīze konstrukcijas un trieciena slodzēm
+        - Mazo mērogu modeļu vilkšanas baseina testēšana un veiktspējas validācija
+        - Pielāgota korpusa izstrāde īpašiem lietojuma profiliem
+    - title: Metināšanas un savienošanas tehnoloģijas
+      items:
+        - RF dielektriskās metināšanas procesa izstrāde un optimizācija
+        - Karstā gaisa, karstā ķīļa un ultraskaņas metināšanas metodes
+        - Līmēšana un šuvju lentu kvalifikācija
+        - Metinājumu stipruma modelēšana un kalpošanas laika prognozēšana
+    - title: Testēšana, sertifikācija un atbilstība
+      items:
+        - Kvalitātes vadība un CE atbilstības testēšana
+        - Neatkarīga trešo pušu testēšana un sertifikācijas atbalsts
+        - Pielāgotu testu protokolu izstrāde iepirkumu kvalifikācijai
+        - Ekspluatācijas avāriju analīze un pamatcēloņu izmeklēšana
+
+rd_numbers:
+  tagline: Inovācijas
+  title: R&D skaitļos
+  stats:
+    - value: '14'
+      label: R&D inženieri un zinātnieki
+    - value: '8'
+      label: Aktīvi patenti un pieteikumi
+    - value: '6'
+      label: Specializētas laboratorijas
+    - value: 12 gadi
+      label: Vidējā komandas pieredze
+
+rd_services:
+  tagline: Pielāgota R&D
+  title: R&D pakalpojumi partneriem
+  services:
+    - title: Pielāgota materiālu izstrāde
+      desc: Mēs izstrādājam pielāgotas audumu formulas, laminātu kārtas un līmēšanas sistēmas, kas pielāgotas jūsu lietošanas videi un veiktspējas mērķiem.
+    - title: OEM / ODM produktu inženierija
+      desc: Mēs izstrādājam pielāgotas audumu formulas, laminātu kārtas un līmēšanas sistēmas, kas pielāgotas jūsu lietošanas videi un veiktspējas mērķiem.
+    - title: Trešo pušu testēšana un sertifikācija
+      desc: Izmantojiet mūsu ISO atbilstošās testēšanas iekārtas neatkarīgai materiālu testēšanai, produktu validācijai un sertifikācijas atbalstam.
+  cta: Apspriediet savas R&D prasības →
+  cta_link: /contact
+
+vision:
+  tagline: Mūsu vīzija
+  title: Ūdenssporta nākotnes veidošana
+  body: Vatrad tiecas būt līderis piepūšamo laivu un SUP nozarē ar nepārtrauktu inovāciju, nelokāmu kvalitāti un stingru uzticēšanos drošībai un ilgtspējai — galu galā bagātinot ūdenssporta entuziastu pieredzi visā pasaulē. Vatrad R&D centrs ir vieta, kur aizrautība satiek inovāciju, noteicot jaunus standartus ūdenssporta nozarei.
+
+labs_section:
+  tagline: Laboratorijas
+  title: Mūsu laboratorijas
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: PVC audumu laboratorija
+      description: Nepārtraukta PVC un Hypalon cauruļu audumu izpēte un testēšana — stiepes stiprums, UV izturība, berze un zemas temperatūras elastība, lai nodrošinātu ilgtermiņa uzticamību jūras vidē.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Korpusa inženierijas studija
+      description: CAD balstīts dizains un galīgo elementu analīze HDPE, alumīnija un stikla šķiedras korpusiem. Katrs korpuss tiek digitāli simulēts spriegumu sadalei un triecienizturībai, pirms tiek uzbūvēts pirmais prototips.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: RF metināšanas centrs
+      description: Veltīta augstfrekvences metināšanas iekārta ar precīzu temperatūras un spiediena vadību, kas rada augsta stipruma, hermētiskas šuves, kas atbilst jūras nozares standartiem piepūšamajiem peldošajiem līdzekļiem.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hidrodinamikas testēšanas baseins
+      description: Mazo mērogu modeļu testēšana mūsu iekšējā testēšanas baseinā, lai optimizētu korpusa formu, glisēšanas veiktspēju, stabilitāti un degvielas efektivitāti dažādās slodzes un jūras apstākļu kombinācijās.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Prototipu darbnīca
+      description: Pilna mēroga prototipu izgatavošanas un aprīkošanas vieta, kur jaunie modeļi tiek būvēti, aprīkoti un izmēģināti jūrā. Katrs prototips iziet vismaz 20 stundu testēšanas programmu ūdenī, pirms saņem ražošanas apstiprinājumu.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Kvalitātes un inspekcijas laboratorija
+      description: Veltīta kvalitātes nodrošināšanas laboratorija, kas veic stiepes testēšanu, gaisa noturības ciklus, šuvju lobīšanas testus un materiālu sertifikāciju, lai nodrošinātu, ka katra no darbnīcas izietā laiva atbilst mūsu publicētajām specifikācijām.
+      href: /randdcenter/quality-inspection-lab

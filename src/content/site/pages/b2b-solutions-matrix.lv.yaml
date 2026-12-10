@@ -1,0 +1,134 @@
+meta:
+  title: 'B2B klientu risinājumu matrica | {SITE}'
+  description: 'Pilnā Vatrad B2B klientu risinājumu matrica, kas aptver 24 klientu tipus — no āra darbības startapiem līdz jūras vides aizsardzības institūcijām.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: B2B klientu risinājumi
+  title: '24 B2B risinājumi, kas atbilst jūsu biznesam'
+  subtitle: 'No startapu dibinātājiem līdz globālajiem izplatītājiem — atrodiet tieši to Vatrad risinājumu, kas izstrādāts jūsu biznesa modelim, nozarei un mērķiem.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Vatrad rūpnīca un ražošanas objekts
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Viena rūpnīca apkalpo katru B2B ceļu: OEM/ODM ražošana ar projektā apstiprinātu MOQ (paraugs 1–2 gab., pilots 20–50, standarta apjoms 90–100+ uz 150 m rulli; kopīgais zīmols no 5–10 gab.), privātais zīmols uz pārbaudītām platformām, vairumtirdzniecības izplatīšana un flotes programmas kūortiem, klubiem un skolām. Katrs klienta tips atbilst konkrētam risinājumu kopumam — paraugi 7–12 dienās, ražošana 25–35 dienās pēc PP un avansa.'
+  verified: '2026. gada septembris'
+
+solutions:
+  title: Klientu risinājumu matrica
+  subtitle: 'Katrs klienta tips, to pamatvajadzība un Vatrad risinājumu lapa, kas izstrādāta viņiem.'
+  items:
+    - clientType: Āra darbību startapa dibinātājs
+      need: Zīmola izveide
+      solutionPage: Izveidojiet savu SUP zīmolu
+      link: /solutions/private-label-sup
+    - clientType: Āra darbību zīmola vadītājs
+      need: Āra zīmola paplašināšana ūdens sportā
+      solutionPage: Paplašiniet āra zīmolu ūdens sportā
+      link: /solutions/private-label-sup
+    - clientType: Sērfa veikala īpašnieks
+      need: Sērfa biznesa modernizācija
+      solutionPage: Ieviešiet piepūšamo tehnoloģiju sērfa biznesā
+      link: /products/surf
+    - clientType: Amazon pārdevējs
+      need: E-komercijas izaugsme
+      solutionPage: Produktu diferenciācija un ātra piegāde
+      link: /solutions/private-label-sup
+    - clientType: Makšķerēšanas piederumu zīmols
+      need: Makšķerēšanas SUP
+      solutionPage: Izveidojiet savu makšķerēšanas SUP zīmolu
+      link: /products/fishing
+    - clientType: Jogas un labsajūtas zīmols
+      need: Labsajūtas ūdens produkti
+      solutionPage: SUP jogas aprīkojuma risinājumi
+      link: /products/yoga
+    - clientType: Satura veidotāja zīmols
+      need: Ietekmētāja zīmols
+      solutionPage: Satura veidotāja SUP startaps
+      link: /solutions/private-label-sup
+    - clientType: Airēšanas kluba dibinātājs
+      need: Kluba flote
+      solutionPage: Komerciālā SUP flote
+      link: /solutions/club-sup
+    - clientType: Nomas biznesa īpašnieks
+      need: Nomas operācijas
+      solutionPage: Izturīgas nomas flotes risinājums
+      link: /solutions/rental-operators
+    - clientType: Kūorta aktivitāšu vadītājs
+      need: Viesnīcas pieredze
+      solutionPage: Kūorta ūdens aktivitāšu pakete
+      link: /solutions/resort-sup
+    - clientType: Ūdens sporta akadēmija
+      need: Apmācība un izglītība
+      solutionPage: SUP akadēmijas aprīkojuma programma
+      link: /solutions/school-sup
+    - clientType: Kruīza un jahtu uzņēmums
+      need: Jahtu pieredze
+      solutionPage: Luksusa pārvietojamā SUP pakete
+      link: /product-development
+    - clientType: Āra preču mazumtirgotājs
+      need: Mazumtirdzniecības kanāls
+      solutionPage: Mazumtirdzniecības privātā zīmola programma
+      link: /solutions/retail-partners
+    - clientType: Izplatītājs un importētājs
+      need: Reģionālā izplatīšana
+      solutionPage: Reģionālais OEM un piegādes ķēdes partneris
+      link: /solutions/distributors
+    - clientType: Korporatīvo projektu pircējs
+      need: Korporatīvie pasākumi
+      solutionPage: Korporatīvo SUP pasākumu pakete
+      link: /contact
+    - clientType: Ūdens sporta zīmola vadītājs
+      need: Ūdens sporta zīmola paplašināšana
+      solutionPage: Paplašiniet savu ūdens sporta portfeli
+      link: /solutions/private-label-sup
+    - clientType: Mājdzīvnieku piedzīvojumu zīmola īpašnieks
+      need: Mājdzīvnieki brīvā dabā
+      solutionPage: Mājdzīvniekiem draudzīga airu dēļa programma
+      link: /product-development
+    - clientType: Pludmales atpūtas operators
+      need: Pludmales izklaide
+      solutionPage: Pilnīgi pludmales aktivitāšu aprīkojuma risinājumi
+      link: /solutions/rental-operators
+    - clientType: Ūdensparka izstrādātājs
+      need: Tēmas izklaide
+      solutionPage: Komerciālā ūdensparka SUP flote
+      link: /solutions/resort-sup
+    - clientType: Privātās salas un luksusa kluba īpašnieks
+      need: Augstākā līmeņa dzīvesveids
+      solutionPage: Premium pielāgotā SUP kolekcija
+      link: /product-development
+    - clientType: Tūrisma pārvaldes un publiskā parka operators
+      need: Publiskie tūrisma projekti
+      solutionPage: Galamērķa ūdens sporta pakete
+      link: /solutions/rental-operators
+    - clientType: Bērnu piedzīvojumu un vasaras nometnes operators
+      need: Jauniešu izglītība
+      solutionPage: Bērnu izpētes SUP programma
+      link: /solutions/school-sup
+    - clientType: Ūdens glābšanas un drošības organizācija
+      need: Profesionālā glābšana
+      solutionPage: Profesionālā ūdens glābšanas SUP sistēma
+      link: /product-development
+    - clientType: Jūras vides aizsardzības un pētniecības institūcija
+      need: Vides pētniecība
+      solutionPage: Ekoloģiskās pētniecības un monitoringu SUP platforma
+      link: /product-development
+
+cta:
+  title: 'Neesat pārliecināts, kurš risinājums der jūsu biznesam?'
+  subtitle: 'Aprakstiet savu projektu mūsu B2B komandai, un mēs ieteiksim pareizo konfigurāciju un cenas.'
+  actions:
+    - variant: primary
+      text: Runājiet ar mūsu B2B komandu
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Lejupielādēt katalogu
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Katrs šīs matricas ceļš sākas ar divām lietām: mūsu <a href="/oem-manufacturing">OEM/ODM ražošanas programma</a> un <a href="/factory">rūpnīca aiz tās</a> — viens 12 500 m&sup2; liels objekts, viens kvalitātes standartu kopums, apkalpoti visi kanāli.</p>
+  </div>

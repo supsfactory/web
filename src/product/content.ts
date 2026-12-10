@@ -822,6 +822,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 vnt.', label: 'Pavyzdys ir patvirtinimas (prieš įsipareigojant tūriui)' },
     float2: { value: FACTS_LOCALE.lt.leadTime, label: 'Gamybos terminas (po PU)' },
   },
+  lv: {
+    kicker: 'Pielāgotu SUP OEM / ODM ražotājs — Cindao, Ķīna',
+    titlePre: 'Piepūšamo SUP ražotājs un',
+    titleAccent: 'OEM/ODM rūpnīca',
+    titlePost: '',
+    sub: 'Pielāgoti piepūšamie airu dēļi — inženierizstrāde, prototipi un ražošana mūsu rūpnīcā Cindao, Ķīnā.',
+    ctaPrimary: 'Pieprasīt OEM piedāvājumu',
+    ctaSecondary: 'Izstrādājiet savu SUP produktu',
+    ctaTertiary: 'Iepazīstiet mūsu rūpnīcu',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Privātā zīmola · Produktu izstrāde · Prototipi · Sērijveida ražošana',
+    stats: [
+      { value: '12 500 m²', label: 'Pašu rūpnīca — Cindao, Ķīna' },
+      { value: '120 000+', label: 'Gadā saražoti dēļi' },
+      { value: '50+', label: 'Eksporta valstis' },
+      { value: FACTS_LOCALE.lv.ndaWindow, label: 'NDA atbildes laiks' },
+    ],
+    mockupLabel: 'Flagveida platforma',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Jūsu grafika · jūsu krāsas · jūsu iepakojums',
+    heroNote: 'Ražošana tieši no rūpnīcas · Prototipu izstrāde · Kvalitātes kontrolēta ražošana · Eksporta atbalsts',
+    float1: { value: '1–2 gab.', label: 'Paraugs un apstiprinājums (pirms apjoma saistībām)' },
+    float2: { value: FACTS_LOCALE.lv.leadTime, label: 'Ražošanas termiņš (pēc PP)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -1223,6 +1247,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'Jūsų prekės ženklas, niekada mūsiškis', body: 'Gaminame išimtinai pagal mūsų klientų prekės ženklus ir niekada nekonkuruojame su jais jokioje rinkoje.' },
     ],
     verifyLabel: 'Patikrinkite, kas mes esame',
+    verifyHref: '/about/identity',
+  },
+  lv: {
+    kicker: 'Ražotājs, nevis tirdzniecības uzņēmums',
+    title: 'Rūpnīca aiz jūsu pasūtījuma pieder mums',
+    sub: 'Tirdzniecības uzņēmums pārpārdedz citu rūpnīcu produkciju. Mēs paši vadām šo ražotni. Nav starpnieka uzcenojuma, trešo pušu noliktavas vai starppersonas starp jūsu pasūtījumu un ražošanas cehu.',
+    items: [
+      { title: 'Reģistrēta juridiska persona', body: 'Qingdao Vatrad Group Co., Ltd. ir līgumslēdzēja puse katrā pasūtījumā un katrā eksporta dokumentā.' },
+      { title: 'Viena rūpnīca, viena komanda', body: 'Inženiertehniskie darbi, kvalitātes kontrole, ražošanas plānošana un eksporta dokumentācija — viss tiek pārvaldīts pašu spēkiem Laisi rūpnīcā Cindao.' },
+      { title: 'Jūsu zīmols, nekad mūsu', body: 'Mēs ražojam tikai ar mūsu klientu zīmoliem un nekad nekonkurējam ar tiem nevienā tirgū.' },
+    ],
+    verifyLabel: 'Pārbaudiet, kas mēs esam',
     verifyHref: '/about/identity',
   },
 }
@@ -1822,6 +1858,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'MOQ patvirtinamas po specifikacijos peržiūros, nes konstrukcija, lentos dydis, PVC struktūra, grafika, pakavimas ir priedai veikia medžiagų suvartojimą.',
   },
+  lv: {
+    kicker: 'Rūpnīcas apstiprinājums',
+    title: 'Īsta rūpnīca, dokumentēta',
+    sub: 'Pārbaudāmi skaitļi no mūsu rūpnīcas Cindao, Ķīnā — katrs rādītājs ir saistīts ar lapu, kurā tas ir dokumentēts.',
+    cta: 'Pārbaudiet šo rādītāju',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Pašu ražošanas objekts', href: '/factory' },
+      { value: FACTS.workers, label: 'Rūpnīcas darbinieki — pašu', href: '/manufacturing-capabilities' },
+      { value: '120 000+', label: 'Gadā saražoti dēļi', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Eksporta valstis', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ un izpildes termiņi', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kvalitātes kontrole', href: '/quality' },
+      { label: 'Rūpnīcas audita kontrolsaraksts', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ tiek apstiprināts pēc specifikācijas izskatīšanas, jo konstrukcija, dēļa izmērs, PVC uzbūve, grafika, iepakojums un piederumi ietekmē materiālu patēriņu.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -2191,6 +2245,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'Įrodymų centras', body: 'Sertifikatai, trečiųjų šalių inspekcijos ataskaitos, audito įrašai ir pristatytų projektų įrodymai vienoje vietoje.', href: '/proof-center' },
       { title: 'Gamyklos patikra', body: 'Kryžmiškai patikrinkite mūsų viešus verslo įrašus, sertifikatus ir patikros gaires prieš įsipareigodami.', href: '/verify-factory' },
       { title: 'Gamyklos audito kontrolinis sąrašas', body: 'Atsisiųskite pirkėjų naudojamą kontrolinį sąrašą, audituojant pripučiamų SUP gamyklą — objektas, įranga ir procesas.', href: '/factory-audit-checklist' },
+    ],
+  },
+  lv: {
+    kicker: 'Pārbaudiet mūs pirms pasūtīšanas',
+    title: 'Rūpnīcas pierādījumi un pārbaude',
+    sub: 'Neatkarīgi pierādījumi, ka mūsu objekts, aprīkojums, kvalitātes sistēma un eksporta ieraksti ir īsti — izpētiet un pārbaudiet tos pirms jebkādām saistībām.',
+    cta: 'Apskatīt pierādījumus',
+    items: [
+      { title: 'Pierādījumu centrs', body: 'Sertifikāti, trešo pušu inspekcijas atskaites, audita ieraksti un piegādāto projektu pierādījumi vienā vietā.', href: '/proof-center' },
+      { title: 'Pārbaudīt rūpnīcu', body: 'Salīdziniet mūsu publiskos uzņēmuma ierakstus, sertifikācijas un pārbaudes norādes, pirms apņematies.', href: '/verify-factory' },
+      { title: 'Rūpnīcas audita kontrolsaraksts', body: 'Lejupielādējiet pircēja kontrolsarakstu, ko izmanto, auditējot piepūšamo SUP rūpnīcu — objekts, aprīkojums un process.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -3012,6 +3077,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Ražošanas zīmols',
+    title: 'Ar Vatrad atbalstu',
+    sub: 'iSupfactory ir Qingdao Vatrad Group Co., Ltd. SUP produktu izstrādes un ražošanas nodaļa. Mūsu 12 500 m² lielā rūpnīca Laisi, Cindao kopš 2012. gada ražo piepūšamos izstrādājumus — tajā strādā 25+ inženieri pētniecības un izstrādes (R&D), formu projektēšanas, materiālu laboratorijas un ražošanas inženierijas jomā ar vidēji 7+ gadu pieredzi piepūšamo izstrādājumu ražošanā, darbojoties divās ražošanas maiņās katru dienu.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Vatrad ražošanas objekts, Cindao, Ķīna',
+    bullets: [
+      {
+        title: '12 500 m² rūpnīca',
+        body: 'No izejvielas PVC līdz gatavam dēlim — viss vienā vietā, Laisi, Cindao.',
+      },
+      {
+        title: 'Ražo kopš 2012. gada',
+        body: 'Divas ražošanas maiņas katru dienu — SUP un piepūšamie izstrādājumi.',
+      },
+      {
+        title: '25+ inženieri',
+        body: 'Pētniecībā un izstrādē (R&D), formu projektēšanā, materiālu laboratorijā un ražošanas inženierijā.',
+      },
+      {
+        title: 'Vidēji 7+ gadi',
+        body: 'Piepūšamo izstrādājumu ražošanas pieredze katram inženierim.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -3049,6 +3139,7 @@ export const strip: Localized<string[]> = {
   he: ['OEM & ODM', 'מותג פרטי', 'שירות דגימות', 'עיצוב וגרפיקה', 'QC בכל אצווה', 'ייצוא לכל העולם'],
   ms: ['OEM & ODM', 'Label Peribadi', 'Perkhidmatan Sampel', 'Reka Bentuk & Karya Seni', 'QC pada setiap kelompok', 'Eksport ke seluruh dunia'],
   lt: ['OEM & ODM', 'Privatus ženklinimas', 'Pavyzdžių paslauga', 'Dizainas ir grafika', 'QC kiekvienoje partijoje', 'Eksportas visame pasaulyje'],
+  lv: ['OEM & ODM', 'Privātais zīmols', 'Paraugu izgatavošana', 'Dizains un grafika', 'QC katrai partijai', 'Eksports uz visu pasauli'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -3509,6 +3600,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'eksporto rinkos ES, JAV, Australijoje ir Azijoje' },
       { value: '18 PSI / 24 h', label: '100 % pūtimo ir sandarumo bandymas kiekvienai lentai prieš pakavimą' },
       { value: 'MSL Fusion', label: 'daugiasluoksnis lydytinis suvirinimas su austomis drop-stitch konstrukcijomis' },
+    ],
+  },
+  lv: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.lv.moq.standardRun}`, label: 'sērijveida ražošanai; izmēģinājuma partijas no 20–50 gab.' },
+      { value: FACTS_LOCALE.lv.sampleTime, label: 'paraugi jūsu galda pēc grafikas apstiprināšanas' },
+      { value: FACTS_LOCALE.lv.leadTime, label: 'partijas ražošana pēc apstiprināta PP un avansa' },
+      { value: FACTS_LOCALE.lv.annualCapacity, label: 'gada ražošanas jauda pašu rūpnīcā Cindao' },
+      { value: FACTS.warehouseM2, label: 'pašu rūpnīca — no izejvielas PVC līdz gatavam dēlim' },
+      { value: FACTS.workers, label: 'rūpnīcas darbinieki un inženieri uz vietas' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'sertificēta; materiāli atbilst REACH/RoHS' },
+      { value: FACTS.exportCountries, label: 'eksporta tirgi ES, ASV, Austrālijā un Āzijā' },
+      { value: '18 PSI / 24 h', label: '100 % piepūšanas un noplūdes tests katram dēlim pirms iepakošanas' },
+      { value: 'MSL Fusion', label: 'daudzslāņu fužijas metināšana ar austām drop-stitch konstrukcijām' },
     ],
   },
 }
@@ -4687,6 +4792,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'OEM un ODM ražošana',
+    title: 'Divi veidi, kā izveidot jūsu SUP produktu',
+    sub: 'OEM, ja jums jau ir specifikācija; ODM, ja jums ir ideja — kā arī privātais zīmols un apjoma piegāde zīmoliem, kas vēlas pārbaudītas platformas.',
+    cta: 'Pieprasīt OEM piedāvājumu',
+    items: [
+      {
+        title: 'OEM — ražošana pēc jūsu specifikācijas',
+        body: 'OEM (Original Equipment Manufacturing): ražojam pēc jūsu apstiprinātas specifikācijas — jūsu rasējumi, izmēri, materiāli, konstrukcija un iepakojums. Dizains, formas un intelektuālais īpašums pieder jums.',
+        short: 'Ražojam pēc jūsu apstiprinātas specifikācijas',
+        buyerState: 'Jums jau ir rasējumi, specifikācijas vai atskaites dēlis',
+        ctaLabel: 'Ražošana pēc jūsu specifikācijas',
+      },
+      {
+        title: 'ODM — izstrādājiet dēli kopā ar mūsu inženieru komandu',
+        body: 'ODM (Original Design Manufacturing): mūsu inženieru komanda izstrādā dēļa uzbūvi, konstrukciju, grafiku un iepakojumu pēc jūsu apraksta — vai tas būtu tirgus koncepts, veiktspējas mērķis vai pārbaudītas platformas pielāgojums. Rūpnīca piedāvā dizainu; pircējs to apstiprina pirms ražošanas.',
+        short: 'Izstrādājiet dēli kopā ar mūsu inženieru komandu',
+        buyerState: 'Jums ir produkta ideja vai pozicionējums tirgū',
+        ctaLabel: 'Izstrādāt dēli pēc jūsu apraksta',
+      },
+      {
+        title: 'Privātais zīmols — jūsu zīmols pārbaudītā platformā',
+        body: 'Privātais zīmols: jūsu zīmols, grafika un iepakojums esošā pārbaudītā platformā — bez formu izstrādes un bez konstrukcijas izmaiņām. Ātrākais ceļš no koncepta līdz piegādei.',
+        short: 'Apzīmējiet pārbaudīto SUP platformu ar savu grafiku',
+        buyerState: 'Jāpalaiž pārbaudīts produkts ātri un ar jūsu zīmolu',
+        ctaLabel: 'Palaidiet pārbaudītā platformā',
+      },
+      {
+        title: 'Apjoma piegāde — atkārtoti un flotes pasūtījumi',
+        body: 'Lielapjoma ražošana izplatītājiem, nomas operatoriem un kūortu grupām ar fiksētām specifikācijām, partiju izsekojamību un vienotu konstrukciju atkārtotos pasūtījumos.',
+        short: 'Konfigurējiet izturīgus flotes komplektus',
+        buyerState: 'Iegādājaties nomas, skolas vai kūorta aprīkojumu',
+        ctaLabel: 'Izveidojiet komercijas SUP floti',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -5696,6 +5837,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Ražošanas spējas',
+    title: 'Sešas pašu ražošanas spējas',
+    sub: 'Katrs zemāk esošais processes notiek pašu rūpnīcā. Neko būtisku neuzticam apakšuzņēmējiem.',
+    items: [
+      {
+        name: 'CNC griešana',
+        body: 'Automātiskās CNC mašīnas griež PVC, Hypalon un drop-stitch audumu ar 0,1 mm pozīcijas precizitāti, ar datoroptimizētu izkārtojumu materiālu atkritumu kontrolei.',
+      },
+      {
+        name: 'RF dielektriskā metināšana',
+        body: '15 kW metināšanas preses nodrošina hermētiskas šuves. Šķautņu joslas tiek savienotas ar trīsslāņu fužijas saistījumu šķautnes izturībai un triecienizturībai.',
+      },
+      {
+        name: 'Drop-stitch kodola laminēšana',
+        body: 'Tūkstoši iekšēju poliestera diegu notur augšējo un apakšējo laminātu paralēli, radot stingru platformu pie 12–15 PSI. Kodoli tiek laminēti līdz 14 ft.',
+      },
+      {
+        name: 'Klājuma grafika',
+        body: 'Pilnkrāsu digitālā druka un daudzkrāsu sietspieķe, ko izgatavo no jūsu zīmola failiem. EVA klājuma paliktni jūsu krāsās ar pielāgotiem logotipiem, izgriezumiem un faktūrām.',
+      },
+      {
+        name: 'Montāža un aprīkošana',
+        body: 'Katrs dēlis iziet 100 punktu montāžas kontrolsarakstu, ko apstiprina līnijas vadītājs — furnitūra, D-gredzeni, vārsti, auklas piestiprināšanas punkti un piederumu uzstādīšana.',
+      },
+      {
+        name: 'Eksporta iepakojums',
+        body: 'Vakuuma iepakojums, kastes un eksporta klases iepakojums; pieejami arī drukāti mazumtirdzniecības kartona iepakojumi.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -6702,6 +6874,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'Partijų atsekamumas',
         body: 'Kiekviena medžiagų partija gauna unikalų ERP numerį. Kiekvienos lentos medžiagų sąrašas (BOM) siejamas su originalia tiekėjo partija. Įrašai saugomi 10 metų pagal CE 2013/53/EU.',
+      },
+    ],
+  },
+  lv: {
+    kicker: 'Kvalitātes kontrole',
+    title: 'Kā tiek pārbaudīts katrs dēlis',
+    sub: 'Kvalitāte ir dokumentēts process, nevis solījums. Lūk, kas notiek ar jūsu pasūtījumu pirms nosūtīšanas.',
+    steps: [
+      {
+        title: 'Ienākošo materiālu kvalitātes kontrole',
+        body: 'PVC ruļļi, drop-stitch kodoli, vārsti, līmes un furnitūra tiek novietoti karantīnā līdz kvalitātes kontroles apstiprinājumam. Audumi pirms jebkuras partijas nonākšanas līnijā tiek testēti uz stiepes izturību, plīšanas izplatību un UV izturību.',
+      },
+      {
+        title: 'Kontrolpunkti ražošanas laikā',
+        body: 'Kvalitātes kontroles punkti katrā ražošanas stadijā — metinājumu paraugi tiek ņemti un lobīšanas testā salīdzināti ar partijas standartu.',
+      },
+      {
+        title: 'Spiediena noturēšanas tests',
+        body: 'Katra kamera tiek piepūsta līdz 18,0 PSI un noturēta 24 stundas ar nepārtrauktu sensoru reģistrēšanu. Jebkura kamera, kas 24 stundās zaudē vairāk par 0,50 PSI, tiek noraidīta un atgriezta atkārtotai šuvju inspekcijai.',
+      },
+      {
+        title: 'Strukturālā pārbaude',
+        body: 'Izlieci nominālajā slodzē, D-gredzena izraušanas spēku (≥150 kgf uz katru D-gredzenu), klājuma paliktņa līmēšanas lobīšanos (≥3,5 N/cm) un vārsta novietojumu pārbauda pret specifikāciju pirms galīgās inspekcijas.',
+      },
+      {
+        title: 'Galīgā inspekcija',
+        body: '100 punktu kontrolsaraksts katram dēlim, kā arī izmēru un svara pārbaude pret apstiprinātu paraugu.',
+      },
+      {
+        title: 'Partijas izsekojamība',
+        body: 'Katra materiālu partija saņem unikālu ERP numuru. Katra dēļa materiālu saraksts (BOM) ir saistīts ar sākotnējo piegādātāja partiju. Ieraksti tiek glabāti 10 gadus saskaņā ar CE 2013/53/EU.',
       },
     ],
   },
@@ -8794,6 +8997,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Komerciālie nosacījumi',
+    title: 'Komerciālie nosacījumi, pausti jau sākumā',
+    sub: 'Standarta MOQ, paraugu izgatavošanas, ražošanas un piegādes nosacījumi ir uzskaitīti zemāk. Projekti, kas ietver jaunu formu izgatavošanu, specializētus materiālus, atbilstības testēšanu vai pielāgotu iepakojumu, tiek aprēķināti atsevišķi.',
+    cells: [
+      {
+        label: 'Minimālais pasūtījums',
+        lines: [
+          'no 5–10 gab. izvēlētās esošajās platformās',
+          '20–50 gab. esošajās platformās',
+          '90–100+ gab. pēc apstiprinātas konfigurācijas, ņemot vērā materiālu ruļļu un iepakojuma prasības',
+        ],
+      },
+      {
+        label: 'Izpildes termiņš',
+        lines: [
+          '25–35 dienas no apstiprināta pirkuma pasūtījuma (PP) un avansa',
+          'Pielāgotas formas izstrāde: +15–20 dienas formu izgatavošanai',
+          'Paātrināta ražošana pieejama sezonas pieauguma laikā',
+        ],
+      },
+      {
+        label: 'Paraugu izgatavošana',
+        lines: [
+          'Prototipa paraugi tiek nosūtīti 7–12 dienu laikā',
+          'Parauga izmaksas tiek ieskaitītas lielajā pasūtījumā',
+        ],
+      },
+      {
+        label: 'Eksports un dokumentācija',
+        lines: [
+          'Eksporta dokumentācija tiek kārtota pašu spēkiem',
+          'Eksporta klases iepakojums; pieejami drukāti mazumtirdzniecības kartona iepakojumi',
+        ],
+      },
+    ],
+    certs:
+      `ISO 9001 kvalitātes vadība · CE sertifikācija modeļiem, kas paredzēti ES tirgiem (apjoms tiek apstiprināts katram projektam) · BSCI sociālā atbilstība (audita atskaite pieejama pēc pieprasījuma) · REACH un RoHS dokumentācija ar katru pasūtījumu.`,
+    moqTiers: [
+      {
+        stage: 'Paraugs un apstiprinājums',
+        quantity: '1–2 gab. apstiprināšanai',
+        purpose: 'Apstipriniet formu, krāsas, druku un iepakojumu pirms jebkuras ražošanas',
+        note: '7–12 dienas; fizisks dēlis, nevis vizualizācija',
+      },
+      {
+        stage: 'Maza kopzīmola partija',
+        quantity: 'no 5–10 gab. izvēlētās esošajās platformās',
+        purpose: 'Izmēģiniet dizainu pārbaudītā platformā ar logotipa pārdruku',
+        note: 'Ātrākais veids, kā apstiprināt jaunu grafiku',
+      },
+      {
+        stage: 'Izmēģinājuma partija / sākotnējie krājumi',
+        quantity: '20–50 gab. esošajās platformās',
+        purpose: 'Pārbaudiet tirgu vai atveriet savu veikalu ar reāliem krājumiem',
+        note: 'Mazākais apjoms esošajās platformās',
+      },
+      {
+        stage: 'Standarta apjoma ražošana',
+        quantity: '90–100+ gab. pēc apstiprinātas konfigurācijas, ņemot vērā materiālu ruļļu un iepakojuma prasības',
+        purpose: 'Regulāras ražošanas partijas ar labāko vienības cenu',
+        note: '90–100+ gab.; jaunai formai nepieciešama atsevišķa forma (+15–20 dienas formu izgatavošanai)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -10063,6 +10331,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Kam mēs kalpojam',
+    title: 'Radīts uzņēmumiem, kas veido savus SUP produktus',
+    sub: 'Neatkarīgi no tā, vai palaižat jaunu airu dēļu zīmolu vai paplašināt esošu āra produktu līniju, mūsu ražošanas risinājumus var pielāgot jūsu uzņēmumam.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'SUP zīmoli',
+        body: 'Izstrādājiet pielāgotus airu dēļus, kas atbilst jūsu zīmola pozicionējumam, mērķa tirgum un produktu stratēģijai.',
+        points: ['Pielāgoti dizaini', 'Zīmola grafika', 'Produktu izstrāde', 'Privātais zīmols'],
+        cta: 'Iepazīstieties ar pielāgoto SUP',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Āra un ūdens sporta uzņēmumi',
+        body: 'Paplašiniet savu produktu portfeli ar pielāgotiem SUP produktiem, kas izstrādāti jūsu tirgum.',
+        points: ['Produktu pielāgošana', 'Vairāki modeļi', 'OEM ražošana'],
+        cta: 'Apskatīt pielāgoto SUP',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Izplatītāji un mazumtirgotāji',
+        body: 'Izveidojiet atšķirīgas airu dēļu kolekcijas, nevis konkurējiet ar tiem pašiem standarta produktiem.',
+        points: ['Privātais zīmols', 'Pielāgots iepakojums', 'Mazumtirdzniecībai gatavi produkti'],
+        cta: 'Uzzināt vairāk',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Kūorti, klubi un organizācijas',
+        body: 'Izstrādājiet SUP produktus un aprīkojumu, kas pielāgots jūsu ekspluatācijas videi un lietotājiem.',
+        points: ['Pielāgotas specifikācijas', 'Zīmolozīmēšana', 'Lielapjoma ražošana'],
+        cta: 'Apskatīt risinājumus',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -10942,6 +11249,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'Gamybos reikalavimai',
         body: 'Pritaikykite, kaip gaminamas jūsų projektas.',
         points: ['Kiekis', 'Specifikacija', 'Taikymas'],
+      },
+    ],
+  },
+  lv: {
+    kicker: 'Pielāgošanas iespējas',
+    title: 'Pielāgoti SUP produktu risinājumi jūsu uzņēmumam',
+    sub: 'No OEM/ODM programmām zīmoliem līdz privātā zīmola līnijām izplatītājiem un iepirkumu komandām — katra prasība pārvēršas ražojamā produktā.',
+    pillars: [
+      {
+        title: 'Dēļa dizains',
+        body: 'Definējiet dėli tā, kā to prasa jūsu produkts.',
+        points: ['Forma', 'Izmērs', 'Biezums', 'Konstrukcija'],
+      },
+      {
+        title: 'Grafika un zīmolozīmēšana',
+        body: 'Novietojiet savu identitāti uz katra dēļa.',
+        points: ['Logotips', 'Krāsas', 'Grafika', 'Druka'],
+      },
+      {
+        title: 'Piederumi',
+        body: 'Pabeidziet produktu ar saderīgām detaļām.',
+        points: ['Airs', 'Maks', 'Spura', 'Iepakojums'],
+      },
+      {
+        title: 'Ražošanas prasības',
+        body: 'Pielāgojiet to, kā jūsu projekts tiek ražots.',
+        points: ['Daudzums', 'Specifikācija', 'Lietojums'],
       },
     ],
   },
@@ -11859,6 +12193,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Konfigurators',
+    title: 'Specifikāciju veidotājs',
+    sub: 'Pārskatiet būvējumu — no dēļa formas līdz kartona kastei, kurā to nosūta; katru slāni definējat jūs.',
+    scrollHint: 'Ritiniet, lai izpētītu',
+    steps: [
+      {
+        title: 'Forma un izmērs',
+        body: 'Izvēlieties pārbaudītu platformu vai definējiet pielāgotu kontūru — garums, platums, biezums, šķautnes profils un rocker.',
+      },
+      {
+        title: 'Konstrukcija',
+        body: 'Vienslāņa, divslāņa vai fužijas likums. Šķautņu joslu skaits un pastiprinājuma zonas tiek definētas atbilstoši lietojumam.',
+      },
+      {
+        title: 'Klājuma grafika',
+        body: 'Visu klājumu sedzoša grafika jūsu krāsās, kas tiek drukāta no jūsu zīmola failiem. Mūsu drukas sagatavošanas komanda pārvērš aptuvenus konceptus ražošanai gatavos datos.',
+      },
+      {
+        title: 'Klājuma paliktnis',
+        body: 'EVA jūsu zīmola krāsās ar pielāgotiem logotipiem, rievu rakstiem, izgriezumiem un faktūrām.',
+      },
+      {
+        title: 'Piederumi un iepakojums',
+        body: 'Airi, sūkņi, maks, spuras un auklas — pielāgoti un komplektēti. Drukātas kastes un mazumtirdzniecības uzdrākas pēc jūsu specifikācijas.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -12337,6 +12699,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'Žūklės' },
       { key: 'kids', label: 'Vaikų' },
       { key: 'multi', label: 'Daugiavietės' },
+    ],
+  },
+  lv: {
+    all: 'Visas platformas',
+    groups: [
+      { key: 'all-around', label: 'All-around' },
+      { key: 'race', label: 'Sacīkšu' },
+      { key: 'surf', label: 'Surf' },
+      { key: 'touring', label: 'Touring' },
+      { key: 'yoga', label: 'Jogas' },
+      { key: 'whitewater', label: 'Kalnu upju' },
+      { key: 'fishing', label: 'Makšķerēšanas' },
+      { key: 'kids', label: 'Bērnu' },
+      { key: 'multi', label: 'Vairāku personu' },
     ],
   },
 }
@@ -19286,6 +19662,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Produktu platformas',
+    title: 'SUP platformas, kas pieejamas pielāgošanai',
+    sub: 'Katra sērija ir ražošanas platforma — izvēlieties sākuma punktu, un mēs pielāgosim formu, grafiku un specifikācijas jūsu produktam.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'Universālais klasiķis',
+        desc: 'Mūsu populārākais universālais dēlis — plata korpusa stabilitāte iesācējiem, manevrētspēja vidējiem lietotājiem un pārvadājamība jebkuram piedzīvojumam. Noklusējuma sākuma punkts vairumam jaunu zīmolu.',
+        uses: ['Iesācējiem', 'All-around', 'Ģimenei'],
+        for: ['Jaunuzņēmumi', 'Nomas flotes'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Militārās klases drop-stitch kodols · pastiprinātas šķautnes · 2+1 spuras · pilns komplekts',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Topogrāfisko viļņu dizaineru edīcija',
+        desc: 'Okeāna viļņi, pārvērsti Tiffany Blue topogrāfiskos kontūros, ar augstas precizitātes mehānisku reljefu un vienotu, krāsām saderīgu piederumu komplektu.',
+        uses: ['Lifestyle', 'Mierīgs ūdens', 'Dizaineriem'],
+        for: ['Lifestyle zīmoli', 'Butiku ceļojumi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitālā druka + mehāniskais siltuma reljefs · saderīgi piederumi',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'No dabas iedvesmota premium edīcija',
+        desc: 'Nevaldāmā dabas spēka un mākslinieciskās elegances satikšanās — geparda motīvs pasteļrozos, tirkīza un koraļļu toņos, izgatavots ar nenobalējošu daudzkrāsu EVA bloku salikumu.',
+        uses: ['Lifestyle', 'Mierīgs ūdens', 'Dizaineriem'],
+        for: ['Lifestyle zīmoli', 'Sociālo tīklu zīmoli'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Daudzkrāsu EVA bloku salikums + UV druka · delaminācijai noturīga konstrukcija',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Medūzu edīcija',
+        desc: 'Zemūdens pasauļu aina — dzīvas medūzas, jūras zvaigznes un koraļļu rifi svaigā piparmētras zaļumā, ar nenobalējošu EVA grafiku un izcilu sānisku stabilitāti jogai.',
+        uses: ['Joga', 'Tropi', 'Lifestyle'],
+        for: ['Jogas studijas', 'Tropu zīmoli'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Daudzkrāsu EVA bloku salikums + UV druka · rokturis nostiprināts pie PVC korpusa',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Jūras 360° edīcija',
+        desc: 'Lēcoši delfīni un slāņaini viduslaiku zili viļņi ar CNC puzles griezuma EVA salikumu un nepārtrauktu sietspieķes šķautņu mākslu, kas apjož klājumu 360°.',
+        uses: ['Jūras', 'Mierīgs ūdens', 'Dizaineriem'],
+        for: ['Jūras zīmoli', 'Kūorti'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC griezuma EVA krāsu bloku salikums + sietspieķes šķautnes · PANTONE TPG krāsu atbilstība',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL11',
+        name: 'Flowing Lotus Series',
+        tagline: 'Austrumu mākslas labbūtības edīcija',
+        desc: 'Tradicionālās Austrumu otas tehnika ar lotosa, koi un spāru motīviem — ar lāzera gravējumu rievojuma paliktnī, lai tas nekad nenodilst un nebalē. Radīts mierīgai airēšanai un jogai.',
+        uses: ['Joga', 'Meditācija', 'Mierīgs ūdens'],
+        for: ['Jogas studijas', 'Labbūtības zīmoli'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Divslāņu lāzera gravēta EVA + gradienta UV druka · dinamiskas krāsu bloku spuras',
+        image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'all-around',
+        sku: 'SUP-JM11',
+        name: 'Jungle Mandala Series',
+        tagline: 'Tropu svētā ģeometrija',
+        desc: 'Tropu dzīvīgā enerģija satiekas ar svēto ģeometriju — hibiski, kolibri un mandalas totēmi Tiffany Blue un koraļļu oranžā krāsā, konstruēti tā, lai pilnīgā spiedienā saglabātu ideālu simetriju.',
+        uses: ['Tropi', 'Piekraste', 'Dizaineriem'],
+        for: ['Tropu zīmoli', 'Ceļojumi'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Divslāņu lāzera gravēta EVA + UV druka + sietspieķes šķautnes · pretdeformācijas ģeometrija',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-10.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'race',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Vaļa edīcija',
+        desc: 'Majestātisks zilā vaļa totēms ar ģeometriskiem cilšu rakstiem un minimālistiskām melni baltām viļņu līnijām — airētājiem, kas jūt saikni ar okeānu.',
+        uses: ['Okeāns', 'All-around', 'Dizaineriem'],
+        for: ['Okeāna zīmoli', 'Āra zīmoli'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitālā druka + mehāniskais reljefs · elastīgas PVC krāsas apakšas logotipā',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'all-around',
+        sku: 'SUP-OV11',
+        name: 'Ocean Voyager Series',
+        tagline: 'Jūras bruņurupuča edīcija',
+        desc: 'Tribūte okeāna lielākajam klejotājam — ģeometriska jūras bruņurupuča grafika dziļi tirkīza, turkīza un koraļļu oranžā krāsā ar no sākuma līdz galam saderīgu piederumu komplektu.',
+        uses: ['Touring', 'Okeāns', 'All-around'],
+        for: ['Touring zīmoli', 'Āra zīmoli'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Daudzkrāsu EVA bloku salikums + UV druka · krāsām saderīgs mugursoms, sūknis un aukla',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-12.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB11',
+        name: 'Tropical Breeze Series',
+        tagline: 'Salas atpūtas edīcija',
+        desc: 'Pilnīgs salas atvaļinājuma audekls — saule, kokosriekstu birztalas un pludmales ainas, kas plūst no mikroilustrētā priekšgala abstraktos EVA krāsu blokos pret asti.',
+        uses: ['Atvaļinājums', 'Lifestyle', 'Piekraste'],
+        for: ['Ceļojumu zīmoli', 'Kūorti'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV digitālā druka + štancēta EVA mozaīka · ilustrēta priekšgala ainava',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RHEO01',
+        name: 'RHEO Race Series',
+        tagline: 'Oglekļa hibrīda sacīkšu edīcija',
+        desc: 'Elites līmeņa piepūšams sacīkšu dēlis ar oglekļa hibrīda konstrukciju un agresīvu slīdes rocker — radīts komercsacīkstēm, sprinta treniņiem un tehniskiem maršrutiem, kur rezultātu izšķir stingums un ātrums.',
+        uses: ['Sacīkstes', 'Ātrums', 'Treniņi'],
+        for: ['Sacīkšu komandas', 'Trenerība'],
+        specs: 'Oglekļa hibrīda matrica · slīdes rocker · aerodinamisks augsta ātruma profils',
+        artwork: 'Oglekļa hibrīda piepūšamā konstrukcija · veiktspējas slīdes rocker',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-11.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH01',
+        name: 'Fishing SUP Series',
+        tagline: 'Katamarāna stabilitātes makšķerēšanas edīcija',
+        desc: 'Makšķerēšanai paredzēts piepūšams SUP ar divpusēju gaisa kameru (katamarāna tipa) izcilai sekundārai stabilitātei, makšķerkātu turētājiem, zivju mērlentu uz klājuma un pastiprinātu utilitāro korpusu.',
+        uses: ['Makšķerēšana', 'Stabilitāte', 'Utilitārais'],
+        for: ['Makšķerēšanas zīmoli', 'Gidi'],
+        specs: 'Divpusēja gaisa kamera · 10–80 cm zivju mērlenta · makšķerkātu turētāji',
+        artwork: 'Pastiprināts utilitārais korpuss · vairākpunktu metāla D-gredzeni',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'kids',
+        sku: 'SUP-MINI01',
+        name: 'Mini SUP Series',
+        tagline: '3 vienā: bērnu / surf / bodyboard',
+        desc: 'Ultrapārvadājams hibrīddēlis, kas pārslēdzas starp bērnu SUP, piepūšamu sērfdēli un bodyboard — ar īsu, platu, ļoti stabilu profilu un caurdurumiem noturīgu klājumu.',
+        uses: ['Bērniem', 'Surf', 'Ceļojumi'],
+        for: ['Bērnu zīmoli', 'Kūorti'],
+        specs: 'Hibrīda SUP / surf / bodyboard ģeometrija · īss plats korpuss · caurdurumiem noturīgs klājums',
+        artwork: 'Daudzfunkcionāla hibrīda ģeometrija · īpaši izturīgs klājuma materiāls',
+        image: 'https://assets.isupfactory.com/site/products/2026/mini/mini-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi',
+        sku: 'SUP-GNT01',
+        name: 'Giant SUP — Multi-Person Team Board',
+        tagline: '6–8 braucēju komandas platforma',
+        desc: 'Lielformāta vairāku personu SUP 6–8 braucējiem: 16,4–17 ft korpuss, 59–60 collu platums, 8 collu biezums un divvārstu piepūšana, ar 8–12 rokturiem un 4+1 spuru sistēmu.',
+        uses: ['Grupa', 'Komanda', 'Atpūta'],
+        for: ['Kūorti', 'Nomas flotes'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Divvārstu piepūšana · 8–12 neoprēna rokturi · 4+1 spuru sistēma',
+        image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'fishing',
+        sku: 'SUP-LSK01',
+        name: 'Utility SUP — Lure Skiff',
+        tagline: 'Ultra plats 120 cm mānekļu makšķerēšanas dēlis',
+        desc: 'Ultra plats 120 cm mānekļu makšķerēšanas dēlis ar centrālu izgriezuma nodalījumu un zemūdens apskates logu, 400 kg kravnesību un pontontipa korpusu, kas nodrošina klinšcietu stabilitāti metieniem un makšķerēšanai sēdus.',
+        uses: ['Makšķerēšana', 'Utilitārais', 'Stabilitāte'],
+        for: ['Makšķerēšanas zīmoli', 'Makšķernieki'],
+        specs: '350 × 120 × 15 cm · 400 kg slodze · trīs spuras · apskates logs',
+        artwork: 'Centrāls izgriezuma nodalījums · caurspīdīgs zemūdens apskates logs · pontona korpuss',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -20103,6 +20696,31 @@ export const videoShowcase: Localized<{
         { t: 'Neslystanti denio pagalvėlė' },
         { t: 'Tvirtinimo detalės ir bungee virvės' },
         { t: 'Išleisti orą, sulankstyti ir supakuoti' },
+      ],
+    },
+  },
+  lv: {
+    launch: {
+      badge: 'Zīmola palaišana',
+      title: 'Sapņojat par sava SUP zīmola palaišanu?',
+      sub: 'Lai palaistu SUP zīmolu, jums nav nepieciešama sava rūpnīca. Mēs esam ražošanas partneris aiz jūsu līnijas: specifikācija, inženierija, paraugi, kvalitātes kontrole, iepakojums un eksportam gatava ražošana — viss pēc viena līguma ar vienu atbildīgu komandu.',
+      points: [
+        { t: 'Pilns OEM/ODM ceļš no koncepta līdz ražošanai', d: 'Pielāgota dēļu grafika, logotipa integrācija, klājuma paliktņi un pielāgots iepakojums.' },
+        { t: 'Elastīga palaišana ar zemu MOQ', d: 'Mazu partiju atbalsts, lai jūs varētu pārbaudīt tirgu, nesaistot lielu kapitālu.' },
+        { t: 'Pilnīgi piederumu komplekti', d: 'Augstas veiktspējas airi, sūkņi, auklas un ceļasomi — gatavi lietošanai.' },
+        { t: 'Uzņēmuma līmeņa kvalitāte un sertifikācija', d: 'Stingri QA/QC protokoli, spiediena testi un atbilstība globālā eksporta prasībām.' },
+      ],
+    },
+    process: {
+      badge: 'Rūpnīcas iekšienē',
+      title: 'Kā rodas piepūšams SUP',
+      sub: 'Vai esat kādreiz prātojuši, kā mīksts dēlis kļūst kā akmens ciet? Pieci soļi mūsu rūpnīcas iekšienē.',
+      points: [
+        { t: 'Precīza griešana un UV druka' },
+        { t: '100 % gaisnecaurīgs karstais metinājums' },
+        { t: 'Neslīdošs klājuma paliktnis' },
+        { t: 'Furnitūra un bungee auklas' },
+        { t: 'Izlaist gaisu, salocīt un iepakot' },
       ],
     },
   },
@@ -21276,6 +21894,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'Patvirtintas pavyzdys yra sutartis. Kiekviena partijos lenta matuojama pagal jį.',
   },
+  lv: {
+    kicker: 'SUP produktu izstrāde',
+    title: 'No uzdevuma līdz partijai — produktu izstrāde mūsu rūpnīcā',
+    sub: 'No prasību uzņemšanas līdz gatavajiem izstrādājumiem — katrs solis mūsu pašu rūpnīcā.',
+    steps: [
+      {
+        title: 'Prasību uzņemšana',
+        body: 'Ievācam jūsu specifikāciju, mērķa tirgu, atbilstības prasības un apjoma prognozi. NDA tiek parakstīts pirms jebkādas failu apmaiņas.',
+      },
+      {
+        title: 'Inženiertehniskā izvērtēšana',
+        body: 'Dēļa tips, izmēri, layup, materiāli un furnitūra tiek izvērtēti pēc ražošanai piemērotības. Saņemat rakstisku atskaiti ar identificētiem izmaksu faktoriem.',
+      },
+      {
+        title: 'Grafikas sagatavošana drukai',
+        body: 'Jūsu zīmola faili tiek pārveidoti ražošanai gatavos drukas datos. Krāsas tiek saskaņotas un pārbaudītas pirms drukāšanas.',
+      },
+      {
+        title: 'Prototips',
+        body: 'Fiziskais prototips apstiprina formu, stingrumu, svaru un apdaru. Piegādāts 7–12 dienu laikā.',
+      },
+      {
+        title: 'Parauga apstiprināšana',
+        body: 'Jūs apstiprināt fizisko paraugu. Nekas neiet ražošanā, līdz zelta paraugs ir apstiprināts un arhivēts kā partijas etalons.',
+      },
+      {
+        title: 'Partijas ražošana',
+        body: 'Ražots mūsu pašu rūpnīcā saskaņā ar iepriekš aprakstīto QC procesu, ar partijas izsekojamību līdz materiāla partijas līmenim.',
+      },
+      {
+        title: 'Eksportam gatava piegāde',
+        body: 'Vakuumā iepakots, kastēs salikts, dokumentēts un nodots eksportam gatavs.',
+      },
+    ],
+    note: 'Apstiprinātais paraugs ir līgums. Katrs partijas dēlis tiek mērīts pēc tā.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -21839,6 +22493,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'Žvejyba', desc: 'Stabilios platformos su meškerių laikikliais ir universaliu korpusu žvejybai.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'Vaikų SUP', desc: 'Mažesnės ir lengvesnės lentos, sukurtos vaikams.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'Kelių asmenų', desc: 'Didelio formato komandinės lentos 6–8 asmenims.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  lv: {
+    kicker: 'Mūsu dēļi',
+    title: 'No produkta koncepta līdz ražošanai gatavam SUP',
+    sub: 'Katra dēļu kategorija ir ražošanas platforma — izvēlieties savu sākuma punktu, un mēs pielāgojam formu, grafiku un specifikācijas jūsu produktam.',
+    viewLabel: 'Skatīt',
+    items: [
+      { id: 'all-around', label: 'All-Around', desc: 'Universāli SUP dēļi airētājiem visos prasmju līmeņos.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Tālu distanču dēļi izpētei un piedzīvojumiem.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Sacīkstes', desc: 'Augstas veiktspējas dēļi sacīkstēm un sportiskai airēšanai.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Strauju ūdeņi', desc: 'Izturīgi dēļi, konstruēti upes straujumiem un aktīvam dzīvesveidam.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Joga', desc: 'Plaši klāji, paredzēti jogai un fitnesam.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Sērfs', desc: 'Veikli dēļi viļņu ķeršanai un sērfošanai.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Makšķerēšana', desc: 'Stabilas platformas ar makšķeru turētājiem un utilitāru korpusu zvejai.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'Bērnu SUP', desc: 'Mazāki, vieglāki dēļi, radīti bērniem.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Vairākvietu', desc: 'Liela formāta komandas dēļi 6–8 braucējiem.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -22981,6 +23652,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Produktu platformas',
+    title: 'Bāzes platformas',
+    sub: 'Bāzes platformas, ne kataloga produkti. Katrs izmērs, slāņu uzbūve un grafika tiek noteikta atbilstoši projektam.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Klasisks rekreatīvās platformas mazumtirdzniecības līnijām, nomas flotēm un āra programmām.',
+        uses: ['Mazumtirdzniecības līnijas', 'Nomas flotes', 'Āra programmas'],
+        cta: 'Pieprasīt šo platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Garāki ūdenslīniju dēļi, radīti distancei, kursa noturēšanai un ekspedīciju lietošanai.',
+        uses: ['Distance', 'Kursa noturēšana', 'Ekspedīcijas'],
+        cta: 'Pieprasīt šo platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Race',
+        body: 'Augstas veiktspējas formas klubiem, pasākumiem un sacīkšu komandām.',
+        uses: ['Klubi', 'Pasākumi', 'Sacīkšu komandas'],
+        cta: 'Pieprasīt šo platformu',
+        href: '/contact',
+      },
+      {
+        title: 'Daudzfunkcionālas',
+        body: 'Izturīgi, augstas noslodzes dēļi skolām, nomas operācijām un institucionāliem pircējiem.',
+        uses: ['Skolas', 'Nomas operācijas', 'Institucionālie pircēji'],
+        cta: 'Pieprasīt šo platformu',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -23897,6 +24603,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Ražošanas projekti',
+    title: 'Nesenā ražošana',
+    sub: 'Ražošanas projekti, kas piegādāti no mūsu rūpnīcas — ar skaitļiem, par kuriem pircēji patiesi jautā.',
+    projects: [
+      {
+        tag: 'Partijas izsekojamība',
+        title: 'Sūtījuma izlaišana un izsekojamības dokumentu nodošana',
+        body: 'Katra partija tiek nosūtīta kopā ar tās kvalitātes dokumentiem — inspekcijas ierakstiem, katra dēļa sērijas numuriem un parakstīto izlaišanas nodošanu, kas tiek glabāti 10 gadu ERP izsekojamības sistēmā. Fotogrāfijā redzams īstais izlaišanas un izsekojamības nodošanas ieraksts rūpnīcā.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Kluba komanda',
+        title: 'Kluba komandas dēļi — sacīkšu platforma',
+        body: 'Sacīkšu platforma ar specifikācijas precizējumiem un kluba grafiku, kas apstiprināta parauga posmā; formas tika atkārtoti izmantotas divas sezonas, lai paplašinājuma atkārtotais pasūtījums precīzi atbilstu sākotnējai flotei.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Zīmola līnijas paplašinājums',
+        title: 'Zīmola līnijas paplašinājums — piepūšamā SUP',
+        body: 'Etabēts ūdenssporta zīmols pievienoja piepūšamo SUP līniju: inženierijas izskatīšana, pielāgota forma, trīs izmēri un 50 gab. pirmā ražošanas partija ar grafikas atbilstības un gaisa hermētiskuma pārbaudi pirms apjoma palielināšanas — dizaini un formas pieder zīmolam.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -24615,6 +25349,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'CE sertifikavimas pripučiamai SUP',
         body: 'Ką iš tiesų apima CE, penki dokumentai, kurių reikia reikalauti, ir kaip patikrinti, kad sertifikate nurodytas jūsų modelis.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  lv: {
+    kicker: 'Pircēju ceļveži',
+    title: 'Ražošanas ceļveži',
+    sub: 'Jautājumi, ko uzdod katrs SUP zīmols pirms pasūtīšanas — atbildēti vienkāršā valodā, ar mūsu īstajiem nosacījumiem.',
+    guides: [
+      {
+        title: 'Privātais zīmols: pilnīgais soli pa solim ceļvedis',
+        body: 'No rūpnīcas izvēles līdz ražošanai — pilnīgais sešu soļu ceļš jauniem zīmoliem.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ un cenas',
+        body: 'MOQ līmeņi no 1–2 paraugiem līdz 90–100+ gab. apjoma partijām, seši izmaksu faktori un pieci veidi, kā samazināt izmaksas, neupurojot kvalitāti.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE sertifikācija piepūšamajai SUP',
+        body: 'Ko CE patiesi aptver, pieci dokumenti, ko prasīt, un kā pārbaudīt, ka sertifikātā norādīts jūsu modelis.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -25804,6 +26560,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'CE sertifikavimas pripučiamai SUP',
         body: 'Ką iš tiesų apima CE, penki dokumentai, kurių reikia reikalauti, ir kaip patikrinti, kad sertifikate nurodytas jūsų modelis.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  lv: {
+    kicker: 'Ražošanas ceļveži',
+    title: 'No rūpnīcas līdz gatavajam produktam',
+    sub: 'Pilnīgā iepirkumu bibliotēka — katrs pielāgotā SUP projekta posms ar mūsu īstajiem izpildes termiņiem, nosacījumiem un dokumentāciju.',
+    guides: [
+      {
+        title: 'Kā izvēlēties SUP OEM ražotāju',
+        body: 'Audita jautājumi, kas atšķir īstu rūpnīcu no starpnieka: sertifikācija, kvalitātes kontrole, paraugi un īpašums.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'SUP produkta izstrādes laika grafiks',
+        body: 'Paraugs 7–12 dienu laikā, ražošana 25–35 dienu laikā, formu izgatavošana vēl 15–20 — pilns kalendārs, posms pēc posma.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Informācija, ko sagatavot pirms pasūtīšanas',
+        body: 'Pieci dati, kas ļauj rūpnīcai uzreiz sniegt precīzu piedāvājumu — un izvairīties no specifikācijas pārstrādes.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Privātais zīmols: pilnīgais soli pa solim ceļvedis',
+        body: 'No rūpnīcas izvēles līdz ražošanai — pilnīgais sešu soļu ceļš jauniem zīmoliem.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ un cenas',
+        body: 'MOQ līmeņi no 1–2 paraugiem līdz 90–100+ gab. apjoma partijām, seši izmaksu faktori un pieci veidi, kā samazināt izmaksas, neupurojot kvalitāti.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE sertifikācija piepūšamajai SUP',
+        body: 'Ko CE patiesi aptver, pieci dokumenti, ko prasīt, un kā pārbaudīt, ka sertifikātā norādīts jūsu modelis.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -27969,6 +28762,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'BUJ',
+    title: 'Ražošanas BUJ',
+    sub: 'Jautājumi, ko pircēji uzdod pirms pasūtījuma veikšanas — atbildēti ar mūsu īstajiem nosacījumiem.',
+    items: [
+      {
+        q: 'Ko ražo iSupfactory?',
+        a: 'iSupfactory ir profesionāla SUP ražošanas rūpnīca, kas specializējas pielāgotu piepūšamo SUP dēļu un saistīto ūdenssporta produktu ražošanā globāliem zīmoliem un uzņēmumiem — inženierija, paraugu izgatavošana un ražošana notiek mūsu pašu 12 500 m² rūpnīcā Cindao, Ķīnā.',
+      },
+      {
+        q: 'Kāda ir atšķirība starp OEM un ODM?',
+        a: `OEM: mēs ražojam pēc jūsu apstiprinātas specifikācijas — jūsu zīmējumi, izmēri, materiāli un iepakojums. Dizaina un intelektuālā īpašuma tiesības pieder jums. ODM: mūsu inženieru komanda izstrādā dēli pēc jūsu apraksta — vai tas būtu tirgus koncepts, veiktspējas mērķis vai pārbaudītas platformas pielāgojums — un jūs visu apstiprināt pirms ražošanas. Privātais zīmols novieto jūsu zīmolu uz esošas apstiprinātas platformas bez konstrukcijas izmaiņām. Gan OEM, gan ODM ceļi iet caur to pašu rūpnīcu, kvalitātes kontroles sistēmu un eksporta komandu; ODM ir ātrākais ceļš līdz dēlim ar jūsu zīmolu, sākot no ${FACTS_LOCALE.lv.moq.standardRun} ar paraugiem ${FACTS_LOCALE.lv.sampleTime} laikā.`,
+      },
+      {
+        q: 'Kāds ir jūsu minimālais pasūtījuma daudzums?',
+        a: `Mazie kopzīmola (co-branding) apjomi sākas ar 5–10 gab.; pilotpartijas — no 20–50 gab. Standarta apjoma ražošana sākas no ${FACTS_LOCALE.lv.moq.standardRun}. Pielāgoto formu kontūri tiek ražoti apjoma līmenī atkarībā no sarežģītības.`,
+      },
+      {
+        q: 'Cik ilgi ilgst ražošana?',
+        a: '25–35 dienas no apstiprināta pirkuma pasūtījuma (PP) un avansa maksājuma. Pielāgoto formu izgatavošana pievieno 15–20 dienas formas izstrādei. Paātrinātā ražošana ir pieejama steidzamiem sezonas pasūtījumiem.',
+      },
+      {
+        q: 'Cik ātri varu saņemt paraugu?',
+        a: 'Prototipu paraugi parasti tiek nosūtīti 7–12 dienu laikā pēc apstiprinātas grafikas un specifikācijas.',
+      },
+      {
+        q: 'Kādi jums ir sertifikāti?',
+        a: 'ISO 9001 kvalitātes vadībai, CE sertifikācija modeļiem, kas paredzēti ES tirgiem (apjoms apstiprināts katram projektam), un derīgs BSCI sociālās atbilstības sertifikāts ar audita atskaiti, kas pieejama pēc pieprasījuma. REACH un RoHS dokumentācija tiek sniegta ar katru pasūtījumu.',
+      },
+      {
+        q: 'Vai nodrošināt eksporta dokumentāciju?',
+        a: 'Jā. Eksporta dokumentācija un eksporta līmeņa iepakojums tiek veikts mūsu pašu spēkiem, un mēs apkalpojam zīmolus 50+ valstīs — ES, ASV, Austrālijā un Āzijā.',
+      },
+      {
+        q: 'Vai mans dizains tiks rādīts citiem klientiem?',
+        a: 'Nē. Grafikas, formu un specifikāciju faili paliek jūsu īpašumā. NDA tiek parakstīts pirms jebkādas failu apmaiņas, un mēs nekad neatkārtoti neizmantojam un nepārdodam klientu formas vai dizainus.',
+      },
+      {
+        q: 'Vai pārdodat savu SUP zīmolu?',
+        a: 'Nē. Mēs ražojam tikai ar mūsu klientu zīmoliem. Nepārdodam gala patērētājiem un nekonkurējam ar saviem klientiem nevienā tirgū.',
+      },
+      {
+        q: 'Vai varat atkārtot dēli, kuru jau pārdodu?',
+        a: 'Jā. Atsūtiet fizisku paraugu vai pilnu specifikāciju, un mūsu inženieru komanda atgriezīsies ar ražošanas izpētāmības atskaiti — materiāliem, slāņu uzbūvi, tolerancēm un izmaksu faktoriem.',
+      },
+      {
+        q: 'Vai varat ražot SUP dēļus ar mūsu logotipu?',
+        a: 'Jā. Pielāgotā zīmola identitāte — logotipi, krāsas, grafika un virsmas dizains — tiek iekļauta produkta dizainā un ražošanā atbilstoši vienotajām specifikācijām. Visi zīmola un grafikas faili pieder jums.',
+      },
+      {
+        q: 'Vai varat izstrādāt pilnīgi jaunu SUP produktu?',
+        a: 'Jā. Pielāgota produkta izstrāde sākas no jūsu koncepta, skiču, specifikācijām vai tirgus prasībām. Mēs ejam cauri specifikācijas izskatīšanai, konstrukcijas inženierijai, prototipu paraugu izgatavošanai un apstiprināšanai pirms sērijveida ražošanas.',
+      },
+      {
+        q: 'Kādus materiālus izmantojat piepūšamajiem SUP dēļiem?',
+        a: `Piepūšamie SUP dēļi tiek būvēti ar drop-stitch konstrukciju un izvēles PVC slāņiem un blīvumiem, kas atbilst svara, stingrības un cenas mērķiem, ar REACH/RoHS atbilstošiem materiāliem un kvalitātes sertifikāciju (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Vai strādājat ar jauniem vai topošiem SUP zīmoliem?',
+        a: `Jā. OEM/ODM projekti tiek izstrādāti atbilstoši jūsu produkta prasībām, mērķa tirgum un apjomam — pilotpartijas sākas no 20–50 gab., bet standarta apjoma ražošana no ${FACTS_LOCALE.lv.moq.standardRun}.`,
+      },
+      {
+        q: 'Kādu informāciju man vajadzētu sniegt OEM SUP pieprasījumam?',
+        a: 'Visnoderīgākā informācija: produkta tips, mērķa tirgus, dēļa izmērs vai specifikācijas, vēlamā konstrukcija, zīmola prasības, paredzamais daudzums, iepakojuma prasības un mērķa palaišanas grafiks. Mūsu komanda vienas darba dienas laikā atgriežas ar inženierijas novērtējumu un piedāvājumu.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -28708,6 +29568,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  lv: {
+    kicker: faq.lv.kicker,
+    title: faq.lv.title,
+    sub: faq.lv.sub,
+    items: [
+      {
+        q: 'Kas ir iSupfactory?',
+        a: 'iSupfactory ir SUP OEM un ODM ražotājs Cindao, Ķīnā, kas sniedz produktu izstrādi, prototipu izgatavošanu, ražošanu, kvalitātes kontroli un eksporta ražošanu zīmoliem, izplatītājiem un āra biznesa uzņēmumiem.',
+      },
+      {
+        q: 'Vai iSupfactory ir OEM ražotājs?',
+        a: 'Jā. iSupfactory ražo piepūšamos SUP dēļus pēc klienta apstiprinātām specifikācijām, tostarp izmēriem, materiāliem, konstrukciju, grafiku, piederumiem un iepakojumu. ODM produktu izstrāde arī ir pieejama zīmoliem, kas vēlas izstrādāt SUP pēc apraksta.',
+      },
+      faq.lv.items[1],
+      faq.lv.items[2],
+      faq.lv.items[3],
+      faq.lv.items[5],
+      {
+        q: 'Vai pircēji var veikt rūpnīcas auditu vai izmantot trešo pušu inspekciju?',
+        a: 'Jā. Mēs atbalstām pircēju auditus un regulāri strādājam ar SGS, TÜV, BV un Intertek. Trešo pušu inspekciju var organizēt jebkurā ražošanas posmā — ienākošo materiālu, procesa vai gala inspekcijas — un inspekcijas atskaites tiek sniegtas pēc pieprasījuma.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -28911,6 +29794,12 @@ export const cta: Localized<CtaContent> = {
     body: 'Nesvarbu, ar jau turite išsamią produkto specifikaciją, ar vis dar tobulinate savo konceptą — mūsų komanda gali padėti įvertinti kitą žingsnį. Papasakokite, ką norite sukurti — peržiūrėsime jūsų reikalavimus ir aptarsime praktiškiausią kelią nuo koncepto iki gamybos.',
     button: 'Pradėkite savo SUP projektą',
     note: 'Atsakymas per vieną darbo dieną · NDA pageidavimu prieš apsikeičiant failais · info@isupfactory.com · +86-13305324192',
+  },
+  lv: {
+    title: 'Gatavi izstrādāt savu SUP produktu?',
+    body: 'Neatkarīgi no tā, vai jums jau ir pilnīga produkta specifikācija, vai jūs joprojām pilnveidojat savu konceptu, mūsu komanda var palīdzēt izvērtēt nākamo soli. Pastāstiet, ko vēlaties būvēt — mēs izskatīsim jūsu prasības un apspriedīsim praktiskāko ceļu no koncepta līdz ražošanai.',
+    button: 'Sāciet savu SUP projektu',
+    note: 'Atbilde vienas darba dienas laikā · NDA pēc pieprasījuma pirms failu apmaiņas · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -29921,6 +30810,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  lv: {
+    kicker: 'Mūsu loma',
+    title: 'Vairāk nekā SUP rūpnīca',
+    sub: 'Daudzi ražotāji var saražot standarta airu dēli. Mūsu loma ir citāda. iSupfactory ir pielāgoto SUP produktu izstrādes un ražošanas partneris, kas palīdz uzņēmumiem pāriet no sākotnējās idejas līdz ražošanai gatavam produktam.',
+    cards: [
+      {
+        title: 'Produktu izstrāde',
+        body: 'Pārvērtiet savu konceptu, skiču, specifikāciju vai tirgus prasības ražošanai piemērotā SUP produktā.',
+      },
+      {
+        title: 'Pielāgotā ražošana',
+        body: 'Pielāgojiet produkta konstrukciju, izmērus, grafiku, krāsas, piederumus un iepakojumu atbilstoši savām prasībām.',
+      },
+      {
+        title: 'Prototipu izstrāde',
+        body: 'Izvērtējiet produktu pirms saistīšanās ar sērijveida ražošanu — ar paraugu izgatavošanu un testēšanu.',
+      },
+      {
+        title: 'Ražošanas atbalsts',
+        body: 'Kad dizains ir apstiprināts, mēs pārvaldām pāreju no prototipa uz atkārtojamu sērijveida ražošanu.',
+      },
+      {
+        title: 'Kvalitātes kontrole',
+        body: 'Kvalitātes pārbaudes visā ražošanas laikā palīdz nodrošināt, ka gatavie produkti atbilst vienotajām specifikācijām.',
+      },
+      {
+        title: 'Globāla piegāde',
+        body: 'Atbalsts ar iepakojumu un eksporta dokumentāciju palīdz vienkāršot iepirkumu procesu.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -30470,6 +31390,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'Jūsų grafikos, įrankinės ir specifikacijos failai lieka jūsų nuosavybė ir niekada nėra naudojami iš naujo, parduodami ar rodomi kitam klientui.',
+  },
+  lv: {
+    kicker: 'Kas mēs esam',
+    title: 'Uzbūvēta SUP rūpnīcas, nevis tirdzniecības platforma',
+    sub: 'Mēs esam ražošanas partneris, nevis tirgus vieta. Mūsu loma ir palīdzēt klientiem pārvērst idejas, dizainu un produkta prasības ražošanai piemērotos SUP produktos. Jūsu zīmols pieder jums. Jūs kontrolējat savu tirgu. Mēs nodrošinām ražošanas izpildi.',
+    oursTitle: 'Mēs pārvaldām',
+    theirsTitle: 'Jūs paturat',
+    rows: [
+      { ours: 'Specifikācijas izskatīšana un ražošanas izpētāmības novērtējums', theirs: 'Zīmola nosaukums, identitāte un pozicionēšana' },
+      { ours: 'Konstrukcijas inženierija, materiālu izvēle, formu izstrāde', theirs: 'Cenas, kanāli un pārdošana' },
+      { ours: 'Klāja grafikas pirmsdrukas sagatavošana un druka no jūsu zīmola failiem', theirs: 'Visu zīmola un grafikas failu īpašums' },
+      { ours: 'Prototipu un paraugu izgatavošana un paraugu apstiprināšanas dokumentācija', theirs: 'Gala apstiprinājums katram paraugam' },
+      { ours: 'Partijas ražošana, procesa kvalitātes kontrole un gala inspekcija', theirs: 'Jūsu tirgus, jūsu klienti, jūsu dati' },
+      { ours: 'Sertifikācijas dokumentācija un eksporta līmeņa iepakojums', theirs: 'Saziņa ar gala klientiem un pēcpārdošanas atbalsts' },
+    ],
+    footer:
+      'Jūsu grafikas, formu un specifikāciju faili paliek jūsu īpašumā un nekad netiek atkārtoti izmantoti, pārdoti vai rādīti citam klientam.',
   },
 }
 
@@ -32072,6 +33009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  lv: {
+    kicker: 'Par mums',
+    title: 'Par iSupfactory',
+    sub: 'Jūsu pielāgotās SUP ražošanas partneris',
+    story: [
+      'Mēs esam piepūšamo SUP OEM/ODM rūpnīca, kas jau gadus ilgi ražo dēļus zīmoliem, izplatītājiem un iepirkumu komandām visā pasaulē. Ceļā mēs nemitīgi sastapām to pašu klientu tipu — zīmolus un pircējus ar skaidru produkta vīziju, bet bez savas rūpnīcas, kurā to uzbūvēt.',
+      'Tāpēc mēs uzbūvējām iSupfactory tieši ap viņiem. Pakāpeniski minimālie daudzumi sākot no 5–10 gab. kopzīmola partijām, pilns inženierijas un dizaina atbalsts un ražošanas komanda, kas jūsu pirmo pasūtījumu uztver tikpat nopietni kā simto. Jūs atnesat zīmolu; mēs pārvaldām rūpnīcu.',
+    ],
+    values: [
+      {
+        title: 'Kvalitāte pirms visa',
+        body: 'Katrs dēlis iziet daudpunktu kvalitātes kontroli — materiāli, metināšana, druka, montāža un iepakojums tiek pārbaudīti katrā ražošanas posmā.',
+      },
+      {
+        title: 'Ražotājs, nevis starpnieks',
+        body: 'Dizains, formu inženierija, prototipi, ražošana un testēšana notiek zem viena jumta — starp jums un rūpnīcu nav tirdzniecības starpnieka.',
+      },
+      {
+        title: 'Elastība pēc būtības',
+        body: 'Pakāpeniski MOQ, modulāras opcijas un godīgi izpildes termiņi ļauj zīmoliem augt no izmēģinājuma pasūtījumiem līdz apjoma partijām.',
+      },
+    ],
+    capabilities: ['OEM / ODM / privātais zīmols', 'Pielāgotas formas', 'Paraugu pakalpojums', 'Dizains un grafika', 'Daudpunktu kvalitātes kontrole', 'Eksporta dokumentācija'],
+    stats: [
+      { value: '90–100+ gab.', label: 'Standarta apjoma MOQ (katrā apstiprinātā konfigurācijā)' },
+      { value: '7–12 dienas', label: 'Parauga izpildes termiņš' },
+      { value: '25–35 dienas', label: 'Ražošanas termiņš' },
+      { value: '20–50 gab.', label: 'Pilotpasūtījuma MOQ' },
+    ],
+    strength: [
+      {
+        title: 'Produktu izstrāde',
+        body: 'No koncepta skiču līdz ražošanas zīmējumiem — mūsu inženieri pilnveido formu, lieci, biezumu un drop-stitch konstrukciju, lai sasniegtu jūsu mērķa veiktspēju un cenu.',
+      },
+      {
+        title: 'OEM ražošana',
+        body: 'Būvējiet precīzi pēc savas specifikācijas: materiāli, krāsas, logotipa novietojums, piederumi un iepakojums, standarta apjoma partijās no 90–100+ gab. katrā apstiprinātā konfigurācijā.',
+      },
+      {
+        title: 'ODM risinājumi',
+        body: 'Sāciet no mūsu pārbaudītajām iekšējām platformām — all-around, touring, race, joga un citām — un pielāgojiet zīmolizu, grafiku un apdari ātrai, zema riska palaišanai.',
+      },
+      {
+        title: 'Inženierijas atbalsts',
+        body: 'Formu inženierija, prototipu izgatavošana un paraugu pilnveidošana zem viena jumta, ar vizuāliem maketiem un grafikas apstiprinājumiem pie katra atskaites punkta pirms sērijveida ražošanas.',
+      },
+      {
+        title: 'Kvalitātes vadība',
+        body: 'Daudpunktu kvalitātes kontrole materiālos, metināšanā, drukā, montāžā un iepakojumā, kā arī paraugu un pirmsnosūtīšanas inspekcijas, kuras varat pasūtīt kā trešā puse.',
+      },
+      {
+        title: 'Globāla piegāde',
+        body: 'Eksporta dokumentācija, eksporta līmeņa iepakojums un iekšējs dokumentācijas atbalsts zīmoliem 50+ tirgos.',
+      },
+    ],
+    partnering: {
+      title: 'Partnerība ar globāliem uzņēmumiem',
+      body: [
+        'iSupfactory sadarbojas ar SUP zīmoliem, izplatītājiem, kūortiem, skolām un āra uzņēmumiem, kuriem ir vajadzīga uzticama piepūšamo airu dēļu rūpnīca — no pirmā izmēģinājuma pasūtījuma līdz konteineru apjoma programmām.',
+        'Pastāstiet par savu tirgu un mērķa cenu, un mēs atbildēsim ar specifikācijas lapu, MOQ un izpildes termiņiem, kas piemēroti jūsu biznesa modelim.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -32667,6 +33667,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'JŪSŲ PREKĖS ŽENKLAS',
     cta: 'Sukurkite savo dizainą',
   },
+  lv: {
+    kicker: 'Dizainējiet savu SUP',
+    title: 'Ieraudziet savu SUP konceptu pirms ražošanas',
+    sub: 'Priekšskatiet, kā jūsu zīmols izskatīsies uz īsta dēļa — izvēlieties krāsu, vērojiet, kā makets atjaunojas reāllaikā, un pēc tam atsūtiet mums savu logotipu pilnam dizainam.',
+    status: 'Interaktīvs priekšskatījums',
+    statusBody: 'Izmēģiniet paleti tagad un pēc tam atsūtiet mums savu ideju — mūsu komanda izveidos bezmaksas maketu jūsu pilnajam dizainam.',
+    steps: [
+      { title: 'Izvēlieties dēļa modeli', body: 'No all-around platformām līdz touring un jogas formām — katra ar reālistiskām proporcijām.' },
+      { title: 'Izvēlieties krāsas', body: 'Izvēlieties savas zīmola paleti un vērojiet, kā dēlis mainās uzreiz.' },
+      { title: 'Augšupielādējiet logotipu', body: 'Novietojiet savu logotipu un grafiku uz klāja — pielāgojiet izmēru un novietojumu.' },
+      { title: 'Izveidojiet maketu', body: 'Eksportējiet sava pielāgotā SUP priekšskatījumu, lai dalītos ar to ar savu komandu.' },
+    ],
+    mockupLabel: 'Reāllaika maketa priekšskatījums',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Solis',
+    boardLabel: 'JŪSU ZĪMOLS',
+    cta: 'Izveidojiet savu dizainu',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -32936,6 +33954,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'Kiekvieną produktą galima pritaikyti',
     customBody: 'Niekas nesiunčiama kaip gaminys iš lentynos. Kiekviena lenta gaminama jums pagal jūsų pasirinkimus kiekviename sluoksnyje.',
     customPoints: ['Forma ir dydis', 'Spalvos ir visos lentos grafika', 'Logotipo ir EVA pagalvėlės dizainas', 'Priedai ir pakavimas'],
+  },
+  lv: {
+    kicker: 'Produktu platformas',
+    title: 'SUP platformas, kas pieejamas pielāgošanai',
+    sub: 'Katrs zemāk esošais modelis ir ražošanas platforma. Izvēlieties vienu kā sākumpunktu, un mēs pielāgosim formu, grafiku, krāsas un specifikācijas jūsu produktam.',
+    customTitle: 'Katru produktu var pielāgot',
+    customBody: 'Nekas netiek sūtīts no plaukta. Katrs dēlis tiek būvēts jums ar jūsu izvēli katrā slānī.',
+    customPoints: ['Forma un izmērs', 'Krāsas un visa dēļa grafika', 'Logotipa un EVA paklājiņa dizains', 'Piederumi un iepakojums'],
   },
 }
 
@@ -33306,6 +34332,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'Užklausa gauta',
     successBody: 'Mūsų pardavimų komanda per vieną darbo dieną išsiųs visą produktų katalogą ir MOQ lentelę adresu {email}.',
   },
+  lv: {
+    kicker: 'Produktu katalogs',
+    title: 'Saņemiet pilnu katalogu un MOQ tabulu',
+    body: 'Visas desmit platformas ar specifikācijām, grafikas opcijām, MOQ līmeņiem, paraugu termiņiem un iepakojumu — mūsu pārdošanas komanda nosūtīs uz jūsu e-pastu vienas darba dienas laikā.',
+    emailLabel: 'Darba e-pasts',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Pieprasīt katalogu',
+    secure: 'Neviena surogātpasta. Tikai katalogs un atbildes par jūsu projektu.',
+    successTitle: 'Pieprasījums saņemts',
+    successBody: 'Mūsu pārdošanas komanda vienas darba dienas laikā nosūtīs pilnu produktu katalogu un MOQ tabulu uz adresi {email}.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -33510,6 +34547,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'Pogledas į tai, kaip gimsta SUP produktai — nuo kliento reikalavimų iki galutinių lentų.',
     note: 'Norite, kad jūsų projektas būtų rodomas čia? Pradėkite pokalbį ir susiprojektuokime jį kartu.',
   },
+  lv: {
+    kicker: 'Pielāgotie SUP projekti',
+    title: 'Pielāgotie SUP projekti',
+    sub: 'Ieskats tajā, kā rodas SUP produkti — no klienta prasībām līdz gatavajiem dēļiem.',
+    note: 'Vēlaties, lai jūsu projekts tiktu rādīts šeit? Sāciet sarunu un izdosim to kopā.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -33680,6 +34723,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'Klientų poreikiai',
     title: 'Individualūs SUP sprendimai jūsų verslui',
     sub: 'Nesvarbu, ar jums reikia prekės ženklo lentų savo organizacijai, ar individualių SUP produktų savo verslui — mes padedame paversti reikalavimus gaminiais.',
+  },
+  lv: {
+    kicker: 'Klientu vajadzības',
+    title: 'Pielāgotie SUP risinājumi jūsu uzņēmumam',
+    sub: 'Neatkarīgi no tā, vai jums ir vajadzīgi zīmola dēļi savai organizācijai vai pielāgoti SUP produkti savam uzņēmumam — mēs palīdzam pārvērst prasības gatavos produktos.',
   },
 }
 
@@ -33918,6 +34966,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'Reikalavimų priėmimas, inžinerinė peržiūra, pavyzdžių kūrimas, gamyba ir eksportas — kiekvienas žingsnis mūsų pačių gamykloje.',
     consultTitle: 'Pradėkite nuo specifikacijos peržiūros',
     consultBody: 'Atsiųskite mums savo specifikaciją, atskaitos lentą ar brėžinius. Grąžinsime gamybos galimybių įvertinimą ir kainos pasiūlymą — be jokių įsipareigojimų.',
+  },
+  lv: {
+    kicker: 'Izstrādes process',
+    title: 'No specifikācijas līdz gatavajam produktam',
+    sub: 'Prasību uzņemšana, inženieru izskatīšana, paraugu izgatavošana, ražošana un eksports — katrs solis mūsu pašu rūpnīcā.',
+    consultTitle: 'Sāciet ar specifikācijas izskatīšanu',
+    consultBody: 'Atsūtiet mums savu specifikāciju, atskaites dēli vai zīmējumus. Mēs atgriezīsimies ar ražošanas izpētāmības novērtējumu un cenas piedāvājumu — bez nekādiem saistību pienākumiem.',
   },
 }
 
@@ -34607,6 +35662,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Medusa Glow serija (The Jellyfish Edition)',
         sku: 'SUP-MG11',
         body: 'Ryškios medūzos, jūros žvaigždės ir koralų rifai su nenusblukusiu EVA blokų sujungimu gaivioje mėtų žalumo spalvoje. All-around korpusas 11 ft tropinėms ir pakrančių avantiūroms.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  lv: {
+    kicker: 'Signature sērija',
+    title: 'Tematisko izdevumu dēļi',
+    sub: 'No okeāna iedvesmoti tematiskie izdevumi, gatavi jūsu privātajam zīmolam — gatavi dizaini ar UV digitālo druku un mehānisku reljefu.',
+    items: [
+      {
+        title: 'Leviathan Wake sērija (The Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Majestātisks zilā vaļa totēms ar ģeometriskiem un cilšu rakstiem, apvienots ar minimalistiskām melnbaltām viļņu līnijām. All-around 11 ft korpuss ezeriem, upēm un piekrastes ūdeņiem.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Medusa Glow sērija (The Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Spilgtas medūzas, jūras zvaigznes un koraļļu rifi ar neblāvošu EVA bloku salikumu svaigā piparmētras zaļumā. All-around 11 ft korpuss tropu un piekrastes piedzīvojumiem.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

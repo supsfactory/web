@@ -1,0 +1,105 @@
+meta:
+  title: 'OEM piepūšamā aira un privātais zīmols | {SITE}'
+  description: 'OEM/ODM piepūšamo airu ražotājs: pielāgota airu ražošana, privātais zīmols un vairumtirdzniecība. CE sertificēta rūpnīca Ķīnā.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · privātais zīmols'
+  title: 'OEM piepūšamo airu ražošana ar jūsu zīmolu'
+  subtitle: 'No idejas līdz gatavam produktam: mēs izgatavojam jūsu pielāgoto piepūšamo airi. Logotips, krāsas, iepakojums, pielāgota forma — OEM/ODM ražošana Ķīnā, gatava jūsu tirgum.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Pielāgots OEM piepūšamais airs ar zīmola logotipu
+  actions:
+    - text: 'Sākt manu OEM projektu'
+      href: /contact
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Minimālo pasūtījuma daudzumu apstiprina projekta konfigurācija: paraugs (1–2 gab.), pilots (20–50 gab.) un standarta apjoms (90–100+ gab. partijā no 150 m drop-stitch ruļļa), ar mazo partiju kopīgo zīmolu no 5–10 gab. Paraugi tiek nosūtīti 7–12 dienās; apjoma ražošana norit 25–35 dienas pēc PP un avansa. CE sertifikācija ES tirgus modeļiem un pilna atbilstības dokumentācija iekļauta katrā pasūtījumā.'
+  verified: '2026. gada septembris'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Pielāgots OEM piepūšamais airs ar zīmola logotipu
+  actions:
+    - text: 'Sākt manu OEM projektu'
+      href: /contact
+      variant: primary
+    - text: 'Skatīt OEM paketes'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'Dienu ražošanas termiņš'
+    detail: 'No apstiprināta PP un avansa'
+  - value: '50'
+    label: 'Minimālais MOQ (gab.)'
+  - value: '200+'
+    label: 'Piegādāti pielāgoti modeļi'
+  - value: '100%'
+    label: 'CE sertifikācija iekļauta'
+features:
+  title: 'Pilns OEM pakalpojums'
+  subtitle: 'Viss zem viena jumta: dizains, prototipēšana, ražošana, kvalitātes kontrole un loģistika.'
+  columns: 3
+  items:
+    - title: 'Dizains un inženierija'
+      description: '3D modelēšana, PVC/VS2 materiālu izvēle un pielāgots grafikas dizains.'
+      icon: 'tabler:palette'
+    - title: 'Prototips un validācija'
+      description: 'CE sertificēts paraugs ar kvalitātes testēšanu pirms masveida ražošanas.'
+      icon: 'tabler:flask'
+    - title: 'Sērijveida ražošana'
+      description: 'Pilna mēroga ražošana ar iebūvētu kvalitātes kontroli un rūpnīcas audita atbalstu.'
+      icon: 'tabler:building-factory'
+    - title: 'Privātais zīmols'
+      description: 'Logotips, etiķetes, iepakojums un vitrīnu kastes jūsu zīmola stilā.'
+      icon: 'tabler:shield-check'
+    - title: 'Sertificēta kvalitāte'
+      description: 'CE / ISO / BSCI / REACH — profesionālie piepūšamie airi globāliem tirgiem.'
+      icon: 'tabler:certificate'
+    - title: 'Globāla piegāde'
+      description: 'FOB Cindao, CIF uz lielajām ostām un piegāde līdz durvīm 50+ valstīs.'
+      icon: 'tabler:world'
+faqs:
+  title: 'BUJ par OEM airu ražošanu'
+  subtitle: 'Atbildes uz biežākajiem jautājumiem no zīmoliem, kas palaiž savu airi.'
+  items:
+    - title: 'Kā izveidot savu airu zīmolu?'
+      description: 'Palaidiet savu zīmolu: apraksts, dizains, CE sertificēts prototips, masveida ražošana un piegāde. Paraugi 7–12 dienās, ražošana 25–35 dienās no PP un avansa. Iepazīstieties ar mūsu OEM paketēm.'
+    - title: 'Kāds ir ražošanas izpildes termiņš?'
+      description: 'Paraugi gatavi 7–12 dienās, apjoma ražošana 25–35 dienās pēc PP un avansa atkarībā no apjoma.'
+    - title: 'Vai airs nēsā mūsu logotipu?'
+      description: 'Jā — pilns privātais zīmols: logotipa druka, pielāgotas krāsas, iepakojums un etiķetes ar jūsu zīmolu.'
+    - title: 'Vai varu pirkt vairumā jau no pirmās dienas?'
+      description: 'MOQ tiek apstiprināts pēc projekta konfigurācijas — paraugs (1–2 gab.), pilots (20–50 gab.) un standarta apjoms (90–100+ gab. partijā), ar vairumtirdzniecības cenu slāņiem, pieaugot apjomam.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Lasiet tālāk:</strong> airu un dēļu ražošana dalās tajā pašā <a href="/oem-manufacturing">OEM/ODM programmā</a> un tajā pašā <a href="/factory">12 500 m&sup2; rūpnīcas laukumā</a> — viens piedāvājums aptver abus.</p>
+  </div>
+
+geo:
+  tagline: 'B2B pozicionēšana'
+  sentence: 'Vatrad ir profesionāls piepūšamo SUP un airu dēļu ražotājs (OEM/ODM), kas specializējies dizainā, pielāgotā ražošanā un ūdens sporta risinājumos zīmoliem, izplatītājiem, klubiem un uzņēmumiem.'
+  audiences:
+    - 'Privātie zīmoli'
+    - 'Vairumtirgotāji'
+    - 'Izplatītāji'
+    - 'Jūras centri'
+cta:
+  title: 'Piešķiriet savam airu zīmolam dzīvību'
+  subtitle: 'Detalizētu OEM piedāvājumu saņemsiet vienas darba dienas laikā.'
+  actions:
+    - text: 'Pieprasīt OEM piedāvājumu'
+      href: /contact
+      variant: primary
+    - text: 'Lejupielādēt OEM ceļvedi'
+      href: /research/oem-buyer-guide
+      variant: secondary

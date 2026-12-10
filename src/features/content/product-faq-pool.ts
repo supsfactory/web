@@ -6,7 +6,7 @@ export interface FaqEntry {
   a: string
 }
 
-export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms' | 'lt', FaqEntry[]> = {
+export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms' | 'lt' | 'lv', FaqEntry[]> = {
   en: [
     {
       q: 'What is the minimum order to customize this board?',
@@ -563,6 +563,24 @@ export const PRODUCT_FAQ_POOL: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 
     {
       q: 'Kaip kontroliuojama kokybė prieš pristatymą?',
       a: 'Kiekviena lenta prieš pakavimą praeina 100 punktų surinkimo kontrolinį sąrašą ir 18,0 PSI slėgio bandymą · laikoma 24 valandas; vienetai, kurių slėgio kritimas viršija 0,50 PSI/24 val., atmetami automatiškai.',
+    },
+  ],
+  lv: [
+    {
+      q: 'Kāds ir minimālais pasūtījuma daudzums šī dēļa pielāgošanai?',
+      a: 'MOQ ir 90–100+ gab. pēc apstiprinātas konfigurācijas, ņemot vērā materiālu ruļļu un iepakojuma prasības, vienā 150 m rullī standarta apjoma ražošanai, pilotpartijas no 20–50 gab. un 90–100+ gab. pielāgotai formai.',
+    },
+    {
+      q: 'Cik ilgi notiek paraugu izgatavošana un ražošana?',
+      a: 'Paraugi tiek sagatavoti 7–12 dienu laikā; sērijveida ražošana tiek pabeigta 25–35 dienu laikā pēc apstiprināta pirkuma pasūtījuma (PP) un avansa.',
+    },
+    {
+      q: 'Vai varu mainīt krāsas, grafiku un logotipu?',
+      a: 'Jā — grafika, krāsas, EVA paliktnis, logotips, iepakojums un piederumi ir pielāgojami katrai platformai. Atsūtiet mums savu logotipu, un pirms ražošanas sagatavosim vizuālu maketu.',
+    },
+    {
+      q: 'Kā tiek kontrolēta kvalitāte pirms piegādes?',
+      a: 'Katrs dēlis pirms iepakojuma iziet 100 punktu montāžas kontrolsarakstu un 18,0 PSI spiediena testu · noturēts 24 stundas; vienības, kuru spiediena kritums pārsniedz 0,50 PSI/24 h, tiek automātiski noraidītas.',
     },
   ],
 }

@@ -1,0 +1,111 @@
+meta:
+  title: 'PVC audumu laboratorija — materiālu testēšana SUP dēļiem'
+  description: 'Materiālu testēšana no šķiedras līdz gatavam dēlim: stiepes stiprums, UV izturība, zemas temperatūras elastība un berzes izturība SUP PVC audumiem.'
+  back_text: 'Atpakaļ uz R&D centru'
+  home_label: 'Sākums'
+
+hero:
+  tagline: 'Laboratorija 01'
+  title: 'PVC audumu laboratorija'
+  subtitle: 'Zinātniska materiālu testēšana — no šķiedras līdz gatavam dēlim'
+  image: 'https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp'
+  image_alt: 'Vatrad PVC audumu materiālu testēšanas laboratorija'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Dēļi tiek būvēti no 1 680 DTEX jūras PVC ar trīs slāņu pārklājumu un drop-stitch kodolu, kas paredzēts 12–15 PSI spiedienam. Katra ienākošā auduma partija tiek neatkarīgi testēta mūsu laboratorijā: stiepes stiprums (ISO 1421), UV noturība pēc 2 000 stundu ksenona loka iedarbības (ISO 4892), berzes izturība un zemas temperatūras elastība — neviena partija neiet ražošanā tikai pēc piegādātāja datu lapām.'
+  verified: '2026. gada septembris'
+
+intro: 'Dēļa audums ir vissvarīgākais materiāls piepūšamajā SUP. Tam jāiztur pastāvīga UV iedarbība, atkārtoti piepūšanas cikli, berze pret piestātnēm un smilšainām izkāpšanas vietām un galējas temperatūras svārstības — viss, saglabājot konstrukcijas integritāti gadiem ilgi. {SITE.name} PVC audumu laboratorija ir pilnībā veltīta audumu, ko izmantojam katrā dēlī, raksturošanai, validācijai un nepārtrauktai pilnveidei.'
+
+content_html: |
+  <h2>Katras piepūšamās SUP pamats</h2>
+  <p>Mēs nepamatojamies tikai uz piegādātāju datu lapām. Katra PVC un drop-stitch kodola auduma partija, kas nonāk mūsu darbnīcā, tiek neatkarīgi testēta uz vietas. Tas garantē, ka publicētā materiālu specifikācija ir materiāla veiktspēja, ko jūs saņemat — partiju pēc partijas, gadu pēc gada.</p>
+
+  <h2>Standartizēta testēšanas iekārta</h2>
+  <p>Mūsu audumu laboratorija ir aprīkota ar rūpnieciska līmeņa instrumentiem, kas atbilst ISO, ASTM un EN testēšanas metodēm:</p>
+  <table>
+    <thead><tr><th>Iekārta</th><th>Mērāmie parametri</th><th>Standarts</th></tr></thead>
+    <tbody>
+      <tr><td>Universālais stiepes testers (50 kN)</td><td>Plīšanas spēks, izstiepums plīšanas brīdī, plīšanas izplatība</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Ksenona loka laikapstākļu kamera</td><td>UV izturība (krāsas izmaiņa, stipruma saglabāšana pēc 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Zemas temperatūras elastības testers</td><td>Plaisāšanas punkts no -30 °C līdz -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Taber berzes testers</td><td>Svara zudums pēc 1000 cikliem (CS-10 ritenis)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Biezuma mērītājs (ciparu, 0,001 mm izšķirtspēja)</td><td>Vienmērība pa ruļļa platumu</td><td>ISO 2286-3</td></tr>
+      <tr><td>Hidrostatiskā spiediena testers</td><td>Pretestība ūdens iekļūšanai</td><td>ISO 811</td></tr>
+    </tbody>
+  </table>
+  <p class="text-sm text-gray-500">* Viss aprīkojums tiek kalibrēts katru gadu trešo pušu akreditētās laboratorijās.</p>
+
+  <h2>No datiem līdz lēmumam: tipiska testēšanas darbplūsma</h2>
+  <p>Kad ierodas jauns auduma kandidāts, tas iziet standartizētu septiņu soļu kvalifikācijas procesu:</p>
+  <ol>
+    <li><strong>Piegādes inspekcija</strong> — vizuāla virsmas defektu, adatu caurumu un izmēru atbilstības pārbaude.</li>
+    <li><strong>Biezuma kartēšana</strong> — 20 punktu mērījumi pa rulli; pieņemšanai nepieciešams CV &lt; 3 %.</li>
+    <li><strong>Stiepes testēšana</strong> — 5 paraugi ķēdes un šķērsvirziena virzienos. Minimāli 3500 N/50 mm 1100 dtex PVC.</li>
+    <li><strong>UV kondicionēšana</strong> — 1000 h iedarbība ksenona loka kamerā; nepieciešama minimāli 80 % stipruma saglabāšana.</li>
+    <li><strong>Aukstās plaisāšanas tests</strong> — 4 h -35 °C temperatūrā, pēc tam 180° liekšana pāri 25 mm mandrelei. Bez redzamām plaisām.</li>
+    <li><strong>Berzes izturība</strong> — 1000 cikli, svara zudums ≤ 0,05 g.</li>
+    <li><strong>Apstiprināšana</strong> — audums tiek laists ražošanā tikai pēc visu septiņu vārtu iziešanas.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tipisks PVC 1100 dtex — stiepes stipruma saglabāšana pēc UV iedarbības</p>
+    <div class="flex items-end gap-3 h-40">
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
+        <span class="text-xs mt-1">0 h 100 %</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
+        <span class="text-xs mt-1">500 h 95 %</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
+        <span class="text-xs mt-1">1000 h 88 %</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
+        <span class="text-xs mt-1">2000 h 82 %</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
+        <span class="text-xs mt-1">Konkurents ~65 %</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Mūsu PVC 1100 dtex audums pēc 2000 h ksenona loka iedarbības saglabā &gt; 80 % stiepes stipruma, salīdzinot ar tipiskajām nozares pakāpēm, kas nokrītas zem 70 %.</p>
+  </div>
+
+  <h2>Mūsu profesionālā komanda</h2>
+  <p>Laboratorijā strādā divi pilna laika materiālu inženieri, katram ir polimēru zinātnes vai tekstila inženierijas grāds un vismaz sešu gadu nozares pieredze. Viņus atbalsta trīs tehniķi, kas veic ikdienas testēšanu un datu reģistrēšanu. Komanda regulāri piedalās Starptautiskās standartizācijas organizācijas (ISO) organizētajos starplaboratoriju apļa testos, lai validētu mūsu testēšanas metožu precizitāti.</p>
+
+  <h2>Grūtāko materiālu izaicinājumu risināšana</h2>
+  <p>Katra airēšanas vide ir atšķirīga. Dēlim, kas darbojas tropos, ir radikāli atšķirīgi UV un temperatūras apstākļi nekā dēlim Ziemeļvalstu ezerā vai tuksneša ūdenskrātuvē. Mūsu audumu laboratorija palīdz jums izvēlēties — vai izstrādāt — auduma specifikāciju, kas optimizēta jūsu lietošanas profilam.</p>
+  <p>Nesenie pielāgotie risinājumi:</p>
+  <ul>
+    <li>Paaugstinātas berzes izturības PVC maisījums nomas flotei, kuras dēļi regulāri saskaras ar smilšainām pludmalēm un betona palaišanas rampām (+40 % berzes kalpošanas laiks).</li>
+    <li>Zemas temperatūras formulējums Kanādas ziemas uzglabāšanas tirgotāja programmai, testēts līdz -50 °C bez trausluma.</li>
+    <li>Krāsas stabilizēts oranžs klājs meklēšanas un glābšanas treniņu flotei, kas saglabā redzamību pēc 3 gadu ilgas tropu saules iedarbības.</li>
+  </ul>
+  <p>Mēs nepārdodam „no plaukta“ ņemus audumus un neceram, ka tie darbosies. Mēs testējam, validējam un rekomendējam — vai izveidojam — jūsu konkrētā misijas profilam pielāgotu risinājumu. Tā ir {SITE.name} atšķirība.</p>
+
+  <h2>Kā mēs jūs apkalpojam</h2>
+  <p>Kad jūs mums atnesat materiālu izaicinājumu, šeit ir tas, ko varat sagaidīt:</p>
+  <ol>
+    <li><strong>Konsultācija</strong> — mēs apspriežam jūsu lietošanas vidi, veiktspējas mērķus un budžetu.</li>
+    <li><strong>Piedāvājums</strong> — tiek sagatavots testēšanas plāns ar skaidriem izturēšanas/neizturēšanas kritērijiem un laika grafiku.</li>
+    <li><strong>Izpilde</strong> — mūsu laboratorija veic testus un sagatavo detalizētu atskaiti ar neapstrādātiem datiem un salīdzinošu analīzi.</li>
+    <li><strong>Rekomendācija</strong> — mēs sniedzam auduma specifikāciju, iekļaujot alternatīvas, ja vairāki materiāli atbilst jūsu prasībām.</li>
+    <li><strong>Sekojums</strong> — pēc piegādes mēs paliekam pieejami, lai atbalstītu jautājumus par materiālu ekspluatācijā.</li>
+  </ol>
+  <p>Mūsu mērķis nav vienkārši pārdot jums dēli. Mērķis ir nodrošināt, lai saņemtais dēlis droši darbotos apstākļos, kādos jūs to izmantojat — un tas sākas ar audumu.</p>
+
+cta:
+  title: 'Vajag pielāgotu auduma specifikāciju?'
+  subtitle: 'Sazinieties ar mūsu materiālu inženierijas komandu, lai apspriestu jūsu prasības.'
+  actions:
+    - variant: primary
+      text: Sazinieties ar mūsu laboratorijas komandu
+      href: /contact#project-brief
+    - text: Atpakaļ uz R&D centru
+      href: /randdcenter

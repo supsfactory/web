@@ -1,0 +1,100 @@
+meta:
+  title: 'Par Vatrad — jūras ražošanas nodaļa'
+  description: 'Vatrad ir Qingdao Vatrad Group jūras ražošanas nodaļa, dibināta 2012. gadā Cindao, Ķīnā — rūpnīca aiz katra iSupfactory pielāgotā projekta.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Par Vatrad
+  title: 'Vatrad — jūras ražošanas nodaļa aiz {SITE}'
+  subtitle: 'Dibināta 2012. gadā Cindao, Ķīnā, Vatrad būvē piepūšamos ūdens transportlīdzekļus un SUP dēļus iSupfactory pielāgoto projektu pamatā — 12 500 m² liela rūpnīca, 350+ darbinieku un 120 000+ gab. gada jaudas.'
+  actions:
+    - text: 'Sākt pielāgotu projektu'
+      href: /contact
+      variant: primary
+    - text: 'Apskatīt rūpnīcu'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> ir <strong>Qingdao Vatrad Group Co., Ltd.</strong> jūras ražošanas nodaļa, kura atrodas Laisi ekonomikas attīstības zonā Cindao, Šandunas province, Ķīnā. Uzņēmums, dibināts 2012. gadā, sāka darbību kā specializēta ūdens transportlīdzekļu darbnīca, kas bija veltīta jūras amata meistarībai, un ir izaugusi par sertificētu rūpnīcu, kas apkalpo OEM un ODM klientus vairāk nekā 50 valstīs.</p>
+  <p>iSupfactory ir Vatrad rūpnīcas B2B pielāgotās izstrādes nodaļa. Katrs iSupfactory projekts — no pirmā parauga vai nelielas kopīga zīmola partijas līdz pilnai privātā zīmola produktu līnijai — tiek ražots tajā pašā objektā, ar tiem pašiem komandām un zem tās pašas šeit aprakstītās kvalitātes sistēmas.</p>
+  <p>Rūpnīca aizņem 12 500 m² ar atsevišķām darbnīcām PVC griešanai, drop-stitch kodola montāžai, augstfrekvences metināšanai, dēļu montāžai un testēšanas zonai hermētiskuma, spiediena noturības un šuvju izturības pārbaudēm. Ražošanas jauda pārsniedz 120 000 piepūšamo izstrādājumu gadā, un objekts darbojas saskaņā ar ISO 9001 kvalitātes vadību, kā arī CE, BSCI, REACH un USCG apstiprinātu atbilstību eksportējamajiem produktiem.</p>
+  <p>Vairāk nekā 350 kvalificēti darbinieki un 14+ pētniecības un izstrādes (R&D) inženieri atbalsta divus darba virzienus, kas ir svarīgi SUP zīmoliem: inženieriju (korpusa dizains, materiālu izvēle, prototipi) un ražošanu (grafikas uzklāšana, montāža, inspekcija, eksporta iepakošana). Rūpnīcas iekšējais R&D centrs ar PVC auduma laboratoriju un testēšanas baseinu nodrošina pielāgoto formu un konstrukcijas validāciju pirms sērijveida ražošanas uzsākšanas.</p>
+stats:
+  title: Vatrad skaitļos
+  stats:
+    - title: Dibināts
+      amount: 2012
+    - title: Objekts
+      amount: '12 500 m²'
+    - title: Apkalpotās valstis
+      amount: '50+'
+    - title: Gada jauda
+      amount: '120 000+ gab.'
+    - title: Darbinieki
+      amount: '350+'
+    - title: R&D inženieri
+      amount: '14+'
+values_section:
+  title: Kā rūpnīca sadarbojas ar zīmoliem
+  subtitle: 'Trīs principi, kas veido katru Vatrad rūpnīcas būvēto projektu.'
+  columns: 3
+  items:
+    - title: Inženierija pirms ražošanas
+      description: 'Katrs projekts sākas ar prasībām, zīmējumiem un fizisku paraugu — korpusa forma, drop-stitch klase, grafikas izvietojums un iepakojums tiek validēti pirms jebkuras ražošanas partijas, nevis atklāti uz līnijas.'
+      icon: 'tabler:settings'
+    - title: Viena komanda, viens objekts
+      description: 'Dizains, griešana, metināšana, montāža un testēšana notiek vienā 12 500 m² objektā. Nekādu tirdzniecības uzņēmumu starpnieku: cilvēki, kas atbild uz jūsu jautājumiem, ir tie paši cilvēki, kas būvē jūsu dēļus.'
+      icon: 'tabler:building-factory-2'
+    - title: Mazas pirmās partijas
+      description: 'Neliela apjoma kopīgā zīmola ražošana sākas no 5–10 gab., un standarta apjoma ražošana ir 90–100+ gab. partijā (viens 150 m drop-stitch rullis), tāpēc zīmoli validē tirgu pirms mērogošanas — ar formu izgatavošanu un grafiku saglabāšanu atkārtotiem pasūtījumiem.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Ko rūpnīca piegādā
+  subtitle: 'Ražošanas pakalpojumi, kas pieejami iSupfactory klientiem.'
+  columns: 2
+  items:
+    - title: Pielāgoto SUP izstrāde
+      description: 'Prasību izvērtēšana, specifikācija, materiālu izvēle, grafika, prototipi, parauga apstiprināšana un ražošana pielāgotajiem piepūšamajiem SUP produktiem.'
+      icon: 'tabler:bulb'
+    - title: Privātā zīmola ražošana
+      description: 'Jūsu logotips, krāsas un iepakojums uz pārbaudītām komerciālās klases platformām — dēlis, klāja paliktnis, piederumi un kastes visi nes jūsu identitāti, bez rūpnīcas zīmola.'
+      icon: 'tabler:tag'
+    - title: OEM / ODM ražošana
+      description: 'Pilna piepūšamo SUP OEM un ODM ražošana no klientu zīmējumiem vai kopīgi izstrādātiem dizainiem, tostarp pielāgotas formas jaunām dēļu formām.'
+      icon: 'tabler:package'
+    - title: Flotes piegāde
+      description: 'Zīmola dēļu flotes kūortiem, klubiem, skolām un nomas operatoriem, ar atbilstošiem piederumiem un flotei draudzīgām ražošanas partijām.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Sertifikācija un atbilstība
+  subtitle: 'Rūpnīca nosūta produktus uz ES, ASV un Āzijas un Klusā okeāna reģionu saskaņā ar dokumentētu atbilstības sistēmu.'
+  columns: 2
+  items:
+    - title: CE sertifikācija
+      description: 'Piepūšamo SUP un ūdens transportlīdzekļu produktu līnijas atbilst ES drošības direktīvām, ar dokumentāciju katram tirgum.'
+      icon: 'tabler:certificate'
+    - title: ISO 9001 kvalitātes sistēma
+      description: 'Ražošanas objekts darbojas saskaņā ar ISO 9001 kvalitātes vadības sistēmu, kas aptver ienākošo materiālu, procesa laika un gala inspekciju.'
+      icon: 'tabler:badge-check'
+    - title: BSCI sociālā atbilstība
+      description: 'Sociālā atbildība auditēta saskaņā ar BSCI, aptverot darba apstākļus un rūpnīcas atbilstību.'
+      icon: 'tabler:shield-check'
+    - title: REACH materiālu atbilstība
+      description: 'Materiāli atbilst ES REACH regulai par ķīmisko drošību.'
+      icon: 'tabler:flask'
+    - title: USCG apstiprinājums
+      description: 'ASV Krasta apsardzes (USCG) apstiprināta ražošana piepūšamo ūdens transportlīdzekļu produktu līnijām.'
+      icon: 'tabler:anchor'
+    - title: Produktu testēšana
+      description: 'Peldspējas, kravnesības, šuvju izturības, UV izturības, berzes izturības un spiediena noturības testēšana katrā ražošanas līnijā.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Būvējiet savu SUP projektu ar Vatrad rūpnīcu'
+  subtitle: 'Nosūtiet savas prasības — dēļa tips, izmērs, daudzums un grafika — un saņemiet detalizētu piedāvājumu vienas darba dienas laikā.'
+  actions:
+    - text: Zīmola identitāte
+      href: /about/identity

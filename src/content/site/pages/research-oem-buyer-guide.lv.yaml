@@ -1,0 +1,103 @@
+meta:
+  title: 'OEM pircēja ceļvedis: SUP dēļu iepirkums no Āzijas | iSupfactory'
+  description: 'Piepūšamo SUP dēļu iepirkums no Āzijas: rūpnīcas audita kontrolsaraksts, kvalitātes kontroles protokoli, atbilstība, MOQ vienošanās, piegādes nosacījumi un lamati.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Atpakaļ uz pētījumiem'
+
+hero:
+  tagline: 'Iepirkums'
+  title: 'OEM pircēja ceļvedis — piepūšamo SUP dēļu iepirkums no Āzijas'
+  subtitle: '12 min. lasīšanas'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Minimālo pasūtījuma daudzumu apstiprina projekta konfigurācija, nevis fiksēts skaitlis: paraugu izstrāde (1–2 gab.) validē būvi, pilotpasūtījumi (20–50 gab.) testē tirgu esošajās platformās, standarta apjoma ražošana katrā partijā ir 90–100+ gab. no pilna 150 m drop-stitch ruļļa, un mazo partiju kopīgā zīmola ražošana sākas no 5–10 gab. Paraugi tiek nosūtīti 7–12 dienu laikā; apjoma ražošana norit 25–35 dienas pēc apstiprināta pirkuma pasūtījuma un avansa, plus 15–20 dienas, ja nepieciešama jauna formu izgatavošana.'
+  verified: '2026. gada septembris'
+
+content_html: |
+  <h2>1. Iepriekšēja kvalifikācija: ko meklēt rūpnīcā</h2>
+
+  <h3>Atbilstības sertifikāti</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Kvalitātes vadības sistēma</li>
+    <li><strong>CE sertifikācija</strong> – Pārbaudiet paziņotās iestādes numuru</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Sociālās atbilstības auditācijas</li>
+    <li><strong>REACH / RoHS</strong> – Materiālu atbilstības deklarācijas</li>
+  </ul>
+
+  <h3>Ražošanas spējas</h3>
+  <ul>
+    <li>Drop-stitch kodola aušana uz vietas vai ārpakalpojums</li>
+    <li>PVC pārklājuma / laminēšanas līnija</li>
+    <li>RF metināšanas un karstā gaisa metināšanas iekārtas</li>
+    <li>Formu izgatavošana uz vietas (CNC apstrāde)</li>
+    <li>Testēšanas laboratorija (spiediena testēšana, UV novecošana, stiepes testēšana)</li>
+  </ul>
+
+  <h3>Pieredzes pārbaude</h3>
+  <ul>
+    <li>Gadi piepūšamo peldošo līdzekļu ražošanā (vismaz 5+ gadi)</li>
+    <li>Inženieru skaits štatā</li>
+    <li>Esošie OEM/ODM klienti (pieprasiet atsauksmes)</li>
+    <li>Eksporta galamērķi – vai tie jau sūta uz jūsu mērķa tirgu?</li>
+  </ul>
+
+  <h2>2. Kvalitātes kontroles protokoli</h2>
+  <p>Ienākošā materiāla kvalitātes kontrole: stiepes stiprums (ASTM D751 vai ISO 1421), plīšanas pretestība (ASTM D2261 vai ISO 4674), līmējuma stiprums, UV novecošanas izlases pārbaudes.</p>
+  <p>Kvalitātes kontrole procesā: šuvju stipruma uzraudzība ik pēc 50 gab., vārstu momenta pārbaude, drop-stitch diegu blīvuma pārbaudes, izmēru pārbaudes pret CAD zīmējumiem.</p>
+  <p>Noslēguma inspekcija: 100 % piepūšanas noturības tests (24 stundas, maks. 0,50 PSI kritums), vizuālā inspekcija, vārstu funkciju tests, izlases testēšana (AQL 2.5 vai 4.0 saskaņā ar ISO 2859).</p>
+
+  <h2>3. Atbilstības dokumentācijas kontrolsaraksts</h2>
+  <ul>
+    <li>Atbilstības deklarācija ar atsauci uz pareizo ES direktīvu</li>
+    <li>CE sertifikāts no paziņotās iestādes</li>
+    <li>Testa atskaite no akreditētas laboratorijas</li>
+    <li>Materiālu drošības datu lapas (MSDS)</li>
+    <li>REACH atbilstības deklarācija</li>
+    <li>Materiālu saraksts ar piegādātāju izsekojamību</li>
+    <li>Rūpnīcas inspekcijas atskaite</li>
+  </ul>
+
+  <h2>4. MOQ vienošanās</h2>
+  <p>Piepūšamo SUP dēļu MOQ nosaka ražošanas ceļš un projekta konfigurācija, nevis minēšana. Visi Vatrad OEM/ODM projekti seko trīs atšķirīgiem daudzuma posmiem — paraugs, pilots un apjoms — un pilno aprēķina loģiku izskaidro mūsu <a href="/oem-moq-guide">MOQ un elastīgās zīmoldarības ceļvedis</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Ražošanas ceļš</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Laika grafiks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Paraugu izstrāde (katram dizainam)</td><td class="p-3 border">1 – 2 gab.</td><td class="p-3 border">Paraugi 7 – 12 dienu laikā</td></tr>
+      <tr><td class="p-3 border font-medium">Pilotpasūtījums (esošās platformas)</td><td class="p-3 border">20 – 50 gab.</td><td class="p-3 border">Tirgus validācija ar noliktavas materiāliem</td></tr>
+      <tr><td class="p-3 border font-medium">Standarta apjoma partija (katram dizainam)</td><td class="p-3 border">90 – 100+ gab.</td><td class="p-3 border">25 – 35 dienas pēc pirkuma pasūtījuma un avansa</td></tr>
+      <tr><td class="p-3 border font-medium">Pilnībā pielāgota forma / privātais zīmols</td><td class="p-3 border">Apstiprina projekta konfigurācija</td><td class="p-3 border">Pievieno 15 – 20 dienas formu izgatavošanai</td></tr>
+    </tbody>
+  </table>
+  <p>Paraugu, pilotu un apjoma ražošanas daudzumi ir atšķirīgi: paraugu izstrāde (1–2 gab.) validē būvi, pilotpasūtījumi (20–50 gab.) testē tirgu esošajās platformās, un standarta apjoma ražošana katrā partijā ir 90–100+ gab. no pilna 150 m drop-stitch ruļļa — ar apjoma cenu līmeņiem, kas aug līdzi pasūtījuma lielumam. Iegūstiet MOQ aprēķinu, izpildes termiņu un maksājuma nosacījumus savam konkrētajam dēlim rakstiski, pirms apņematies piegādātājam.</p>
+
+  <h2>5. Loģistika un piegāde</h2>
+  <p>Biežākie Incoterms nosacījumi: <strong>FOB</strong> (rūpnīca piegādā līdz izkraušanas ostai – izplatītākais), <strong>EXW</strong> (pircējs organizē visu piegādi no rūpnīcas durvīm), <strong>CIF</strong> (rūpnīca sedz kravu un apdrošināšanu līdz galamērķa ostai).</p>
+  <p>Piepūšamie produkti ir zema svara un liela tilpuma – tilpuma svars (DIM) bieži nosaka piegādes izmaksas. Pieprasiet vakuuma iepakojumu, lai samazinātu tilpumu par 50–60 %. Jūras pārvadājumi no Ķīnas uz ES parasti ilgst 25–35 dienas un 7–12 dienas uz ASV rietumu krastu — papildus 25–35 dienu ražošanas termiņam.</p>
+
+  <h2>6. Biežākie lamati</h2>
+  <ul>
+    <li><strong>Bez rūpnīcas audita:</strong> Vienmēr veiciet vai pasūtiet trešās puses auditu (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Tikai mutvārdu specifikācijas:</strong> Detalizēta tehniskās specifikācijas lapa, ko parakstījušas abas puses</li>
+    <li><strong>Paraugu apstiprināšanas izlaišana:</strong> Rakstisks paraugu apstiprinājums pirms apjoma ražošanas</li>
+    <li><strong>Bez kvalitātes kontroles ražošanas laikā:</strong> Trešo pušu inspekcija ražošanas laikā (DUPRO) un pirms nosūtīšanas (PSI)</li>
+    <li><strong>Atbilstības ignorēšana:</strong> Pārbaudiet CE marķējumu (direktīva 2013/53/EU) un tirgus specifisko dokumentāciju pirms ražošanas</li>
+  </ul>
+
+  <h2>7. Kāpēc Vatrad</h2>
+  <p>Vatrad ražo OEM/ODM piepūšamos SUP dēļus kopš 2012. gada. Ar 12 500 m&sup2; ISO 9001 sertificētu objektu, 25+ inženieriem un CE sertifikāciju modeļiem, kas paredzēti ES tirgiem (apjoms apstiprināts katram projektam), mēs atbilstam katram šī ceļveža kritērijam. Piedāvājam izmēģinājuma MOQ jauniem partneriem un pilnas atbilstības dokumentācijas paketes.</p>
+  <p>Izskatiet mūsu <a href="/oem-manufacturing">piepūšamo SUP OEM/ODM ražošanas pakalpojumus</a> vai apmeklējiet <a href="/factory">12 500 m&sup2; rūpnīcas telpu</a>, lai redzētu iekārtas un kvalitātes kontroles procesus aiz katra soļa iepriekš.</p>
+
+cta:
+  title: 'Gatavi sākt iepirkumu?'
+  subtitle: 'Sazinieties ar mūsu OEM komandu, lai apspriestu jūsu projekta prasības.'
+  button_text: 'Pieprasīt piedāvājumu'
+  button_link: /contact

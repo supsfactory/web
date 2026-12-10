@@ -1,0 +1,164 @@
+meta:
+  title: 'Piepūšamo SUP OEM ražotājs | Pielāgota airu dēļu ražošana'
+  description: 'Piepūšamo SUP OEM rūpnīca: izgatavojiet jūsu esošo dizainu — inženierijas izskatīšana, paraugi 7–12 dienās, ražošana 25–35 dienās, CE/ISO/BSCI atbilstība.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP OEM manufacturer'
+    - 'OEM inflatable SUP'
+    - 'custom SUP production'
+    - 'SUP factory in China'
+    - 'custom paddle board factory'
+
+hero:
+  tagline: OEM ražošana
+  title: 'Pielāgota SUP OEM ražošana — jūsu specifikācija, mūsu rūpnīca'
+  subtitle: 'Jūs atnesat dizainu, zīmējumu vai pārbaudītu platformu — mēs to izgatavojam konteineru mērogā. Inženierijas izskatīšana vienas darba dienas laikā, paraugi 7–12 dienās, ražošana 25–35 dienas pēc apstiprināta PP un avansa, nosūtīti ar jūsu zīmolu.'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'OEM ražošana notiek pēc jūsu specifikācijas. MOQ tiek apstiprināts pēc projekta konfigurācijas, nevis fiksēta skaitļa: standarta apjoma ražošana ir 90–100 gab. partijā no 150 m drop-stitch auduma ruļļa, pilotpartijas sākas no 20–50 gab. uz esošām platformām, un katrs projekts pirms apjoma iziet parauga posmu (1–2 gab.). Paraugi tiek nosūtīti 7–12 dienās; ražošana norit 25–35 dienas pēc apstiprināta PP un avansa, plus 15–20 dienas, ja nepieciešama jauna formu izgatavošana.'
+  verified: '2026. gada septembris'
+
+features:
+  title: OEM iespējas
+  subtitle: 'Viss, kas vajadzīgs, lai jūsu esošo specifikāciju, zīmējumu vai platformu pārvērstu nosūtītā konteinerā.'
+  items:
+    - title: Ražošana pēc jūsu specifikācijas
+      description: 'Jūsu zīmējumi, izmēri, materiālu klases un grafika tiek realizēti tā, kā iesniegti — mūsu inženieri pirms piedāvājuma izskata specifikāciju ražošanas piemērotībai.'
+      icon: 'tabler:file-check'
+    - title: Platformu pielāgošana
+      description: 'Pārbaudītās ražošanas platformas var pielāgot ar jūsu formas izmaiņām, malu specifikāciju, vārstu izkārtojumu un piederumiem — bez pilnas formu izstrādes.'
+      icon: 'tabler:arrows-diff'
+    - title: Pielāgotas formas
+      description: 'Jaunas dēļu formas no jūsu zīmējumiem vai CAD — formu dizains un inženierija pašu spēkiem. Formu izgatavošana pievieno 15–20 dienas jūsu projekta izpildes laikam.'
+      icon: 'tabler:shapes'
+    - title: Prototips un paraugs
+      description: 'Fiziskais paraugs tiek izgatavots un apstiprināts pirms jebkuras apjoma partijas, parasti 7–12 dienu laikā, ar izmēģinājumiem uz ūdens jaunām formām.'
+      icon: 'tabler:tools'
+    - title: Ražošana konteineru mērogā
+      description: 'Standarta apjoma partijas 90–100 gab. uz dizainu (viens pilns 150 m auduma rullis), pilotpartijas no 20–50 gab., izpildes laiks 25–35 dienas pēc apstiprināta PP.'
+      icon: 'tabler:package'
+    - title: CE un tirgus atbilstība
+      description: 'CE atbilstības dokumentācija pieejama piemērojamām ES tirgus konfigurācijām — apjoms apstiprināts katram projektam. ISO 9001, BSCI, REACH un RoHS dokumentācija sagatavota katram tirgum, uz kuru sūtāt.'
+      icon: 'tabler:certificate'
+    - title: Inspekcija un izsekojamība
+      description: '18,0 PSI 24 stundu spiediena noturēšanas tests ar automātisku noraidīšanu, ja kritums pārsniedz 0,50 PSI, 100 punktu montāžas kontrolsaraksts un 10 gadu ERP partijas izsekojamība.'
+      icon: 'tabler:shield-check'
+    - title: Globālā loģistika
+      description: 'FOB Cindao, CIF un DDP uz vairāk nekā 50 valstīm, ar eksporta iepakošanu un muitas formalitātēm, ko kārto mūsu loģistikas komanda.'
+      icon: 'tabler:world'
+
+customization:
+  tagline: Būvēts pēc jūsu specifikācijas
+  title: OEM specifikācijas punkti
+  subtitle: 'Šie ir specifikācijas punkti, ko kontrolējat OEM projektā — jūsu specifikācijas dokuments ir ražošanas līgums:'
+  items:
+    - 'Dēļa izmēri — garums, platums, biezums, rocker un tilpums pēc jūsu zīmējumiem vai mērķa braucējiem'
+    - 'Materiālu struktūra — PVC slāņu skaits un klase, drop-stitch blīvums, stingrinātāji un malu pastiprinājumi'
+    - 'Grafika un krāsas — jūsu grafikas piemērošana ar neierobežotām paletēm vai atbalsts no mūsu dizaina komandas'
+    - 'EVA paliktnis — pielāgoti griezti klāja palikšņi, logotipi un klāja krāsas uz katra dēļa'
+    - 'Rokturi un D-gredzeni — izvietojums, skaits un aprīkojuma specifikācija jūsu lietojumam'
+    - 'Spuru sistēmas — vienas, divu vai triju spuru konfigurācijas un spuru kastes pēc jūsu specifikācijas'
+    - 'Airi, sūkņi, drošības saites un piederumi — jūsu pakete, jūsu zīmols'
+    - 'Iepakojums un mazumtirdzniecības noformējums — mazumtirdzniecības kastes, jūras transportam piemērots iepakojums un pārdošanas vitrīnas ar jūsu zīmolu'
+    - 'Etiķetes un atbilstības zīmes — sēriju etiķetes, logotipi un katram tirgum sagatavota dokumentācija jūsu eksporta reģionam'
+
+faq_section:
+  tagline: BUJ
+  title: OEM ražošanas jautājumi
+  questions:
+    - q: Kā sākt OEM projektu ar savu dizainu?
+      a: 'Nosūtiet savus zīmējumus, atsauces dēli vai rakstisku specifikāciju. Mūsu inženierijas izskatīšana apstiprina ražošanas piemērotību un vienas darba dienas laikā atgriežas ar piedāvājumu — tā ir mūsu standarta saistība, un pirms jebkādas failu apmaiņas pēc vajadzības tiek parakstīts NDA.'
+    - q: Kāds ir MOQ piepūšamajam SUP OEM?
+      a: 'MOQ tiek apstiprināts pēc projekta konfigurācijas — korpusa un formām, krāsu variantiem un PVC, grafikas, iepakojuma un piederumiem. Standarta apjoma ražošana ir 90–100 gab. partijā (viens 150 m drop-stitch rullis), bet pilotpartijas sākas no 20–50 gab. uz esošām platformām. Pilno aprēķina loģiku lasiet mūsu MOQ un elastīgā zīmola ceļvedī.'
+    - q: Kāds ir tipiskais OEM pasūtījuma izpildes laiks?
+      a: 'Ražošana norit 25–35 dienas no apstiprināta PP un avansa. Pielāgotu formu izstrāde pievieno 15–20 dienas. Prototipa paraugi parasti tiek nosūtīti 7–12 dienu laikā.'
+    - q: 'Vai varat ražot tikai no maniem esošajiem zīmējumiem?'
+      a: 'Jā. OEM būvē no jūsu specifikācijas tādu, kāda tā ir — dizains pieder jums. Mūsu inženieri izskata zīmējumus ražošanas izdarībai, atzīmē specifikāciju konfliktus pirms formu vai griešanas darbu sākuma, un apstiprinātais paraugs kļūst par ražošanas atsauci.'
+    - q: Vai pirms ražošanas sniedzat paraugus?
+      a: 'Jā. Fiziskais paraugs tiek izgatavots un apstiprināts pirms jebkuras ražošanas partijas, parasti 7–12 dienu laikā, un tas ir atsauce visām turpmākajām kvalitātes kontroles pārbaudēm.'
+    - q: 'Kādus sertifikātus tur rūpnīca?'
+      a: 'ISO 9001:2015 kvalitātes vadība (visā rūpnīcā), BSCI sociālā atbilstība (amfori objekta audits), CE atbilstības dokumentācija piemērojamām ES tirgus konfigurācijām (apjoms apstiprināts katram projektam), REACH (materiāli) un RoHS (elektroniskie piederumi). Pilna atbilstības dokumentācija tiek sniegta ar katru OEM sūtījumu, sagatavota jūsu mērķa tirgiem.'
+    - q: Kā notiek kvalitātes kontrole OEM partijā?
+      a: 'Ražošana norit ar daudpunktu kvalitātes kontroli — ienākošo materiālu, procesa un gala inspekcija — ar 18,0 PSI 24 stundu spiediena noturēšanas testu (automātiska noraidīšana, ja kritums pārsniedz 0,50 PSI), 100 punktu montāžas kontrolsarakstu un 10 gadu ERP partijas izsekojamību pēc sērijas numura.'
+    - q: Kādi ir jūsu piegādes nosacījumi?
+      a: 'FOB Cindao, CIF uz lielajiem globālajiem ostiem vai DDP kvalificētiem partneriem. Sūtām uz 50+ valstīm ES, ASV, Austrālijas un Āzijas tirgos.'
+
+process:
+  title: OEM process — no specifikācijas līdz nosūtītam konteineram
+  subtitle: 'Septiņi kontrolēti posmi, ko vada viena rūpnīcas komanda, lai katrs solis no jūsu pirmās specifikācijas līdz iepakotam konteineram paliktu dokumentēts un grafikā.'
+  steps:
+    - phase: '01'
+      title: Specifikācijas izskatīšana un piedāvājums
+      period: 1 darba diena
+      items:
+        - 'Dalieties ar saviem zīmējumiem, specifikāciju vai atsauces dēļiem — mūsu inženieri pārbauda ražošanas piemērotību.'
+        - 'Detalizētu piedāvājumu un projekta plānu saņemat vienas darba dienas laikā.'
+    - phase: '02'
+      title: Inženierijas apstiprināšana
+      period: 1. nedēļa
+      items:
+        - 'Korpusa izmēri, drop-stitch klase, PVC specifikācijas un malu konstrukcija tiek apstiprinātas pret jūsu dokumentu.'
+        - 'Formu vai platformu lēmumi tiek fiksēti — pielāgotu formu izgatavošana pēc vajadzības sākas šeit.'
+    - phase: '03'
+      title: Prototips un paraugs
+      period: 7–12 dienas
+      items:
+        - 'Fiziskais paraugs tiek izgatavots un nosūtīts jūsu izvērtējumam — ar izmēģinājumiem uz ūdens jaunām formām.'
+        - 'Paraugi (1–2 gab.) validē jūsu specifikāciju pirms jebkādu apjoma saistību.'
+    - phase: '04'
+      title: Testēšana un validācija
+      period: Paralēli
+      items:
+        - 'Gaisa noturības, spiediena, šuvju stiprības, slodzes un UV pārbaudes katrai ražošanas līnijai.'
+        - 'CE, ISO 9001, BSCI, REACH un RoHS dokumentācija sagatavota jūsu eksporta tirgiem.'
+    - phase: '05'
+      title: Apstiprināšana un fiksēšana
+      period: Pēc parauga apstiprināšanas
+      items:
+        - 'Jūs apstiprināt paraugu un grafiku; PP un avansa maksājums fiksē ražošanas logu.'
+        - 'Pirmsražošanas plāns apstiprina datumus, daudzumus, iepakojumu un iekraušanas ostu.'
+    - phase: '06'
+      title: Ražošana
+      period: 25–35 dienas
+      items:
+        - 'Ražošana norit ar daudpunktu kvalitātes kontroli — ienākošo materiālu, procesa un gala inspekcija.'
+        - 'No pilotpasūtījumiem (20–50 gab.) uz esošām platformām līdz pilnām 150 m ruļļu partijām (90–100+ gab.) standarta apjoma ražošanai.'
+    - phase: '07'
+      title: Iepakošana un nosūtīšana
+      period: 1 diena + tranzīts
+      items:
+        - 'Eksporta iepakošana ar modeļu sēriju etiķetēm, pēc tam FOB Cindao, CIF vai DDP uz 50+ valstīm.'
+        - 'Muitas dokumentācija, izsekošana un atkārtotu pasūtījumu atbalsts iekļauts katrā posmā.'
+
+geo:
+  tagline: Ar ko mēs strādājam
+  title: OEM partneri visā SUP nozarē
+  sentence: 'Katram OEM projektam iSupfactory pievieno komandu, kas jau ir būvējusi dēļus tāda paša biznesa tipa klientiem — lūk, kam mēs kalpojam.'
+  audiences:
+    - 'SUP zīmoli'
+    - 'Brīvā dabas un ūdens sporta uzņēmumi'
+    - 'Izplatītāji un mazumtirgotāji'
+    - 'Kūorti, klubi un organizācijas'
+
+cta:
+  title: 'Gatavi uzsākt savu SUP līniju?'
+  subtitle: 'Detalizētu OEM piedāvājumu saņemsiet vienas darba dienas laikā — nosūtiet savu specifikāciju vai zīmējumus.'
+  actions:
+    - variant: primary
+      text: Pieprasīt OEM piedāvājumu
+      href: /contact#custom-oem
+    - text: Pārbaudiet rūpnīcu un kvalitātes sistēmu
+      href: /oem-trust-assurance
+    - text: 7 posmu inspekcijas sistēma
+      href: /quality
+    - text: MOQ un elastīgā zīmola ceļvedis
+      href: /oem-moq-guide
+    - text: Pielāgotā SUP MOQ un izpildes laika sadalījums
+      href: /sup-oem-moq-lead-time
+    - text: Palaidiet jaunu zīmolu ar izmēģinājuma pasūtījumu
+      href: /new-brand-trial-order
+    - text: SUP konstrukciju salīdzinājums
+      href: /sup-construction-comparison
+    - text: SUP atbilstība pēc tirgiem
+      href: /sup-compliance-by-market

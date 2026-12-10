@@ -1,0 +1,109 @@
+meta:
+  title: 'Ražošanas process — no izejvielas līdz SUP'
+  description: 'No izejvielas līdz jūras gatavam SUP: katrs Vatrad ražošanas procesa solis mūsu kontrolē — no griešanas un metināšanas līdz testēšanai.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Process
+  title: Ražošanas process
+  subtitle: No izejvielas līdz jūras gatavam SUP — katrs solis mūsu kontrolē
+  back_label: Atpakaļ uz rūpnīcu
+  back_link: /factory
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Dēļi iziet piecus kontrolētus posmus: materiālu inspekcija (1–2 dienas), automatizēta CNC griešana (<5 % atkritumu, 2–4 stundas uz komplektu), balonu termiskā hermetizēšana ar RF pastiprinātām šuvēm (1–2 dienas uz dēli), drop-stitch kodola līmēšana un gala montāža ar 100 % gaisa noturības un slodzes testēšanu pirms iepakošanas.'
+  verified: '2026. gada septembris'
+
+intro: Atšķirībā no zīmoliem, kas ražošanu uztic trešo pušu rūpnīcām, Vatrad pieder un tiek pārvaldīta visa tā ražošanas ķēde. Šī vertikālā integrācija ļauj mums uzturēt stingru kvalitātes kontroli katrā posmā, ātri reaģēt uz pielāgotām prasībām un nodrošināt nemainīgu produktu kvalitāti no partijas partijā. Tālāk ir parādīts, kā mūsu rūpnīcā tiek izgatavots SUP dēlis.
+
+steps:
+  - step: '01'
+    title: Materiālu saņemšana un inspekcija
+    description: Katra ienākošā PVC auduma, stiklšķiedras paklāja, sveķu un furnitūras partija tiek pārbaudīta pret specifikāciju. Auduma paraugi pirms izlaides ražošanā tiek testēti uz stiepes izturību, biezuma viendabīgumu un UV noturību. Neatbilstošie materiāli tiek izolēti un atgriezti.
+    duration: 1–2 dienas
+  - step: '02'
+    title: Automatizēta PVC griešana
+    description: <p>Apstiprinātie audumi tiek uzklāti uz automātiskās CNC griešanas mašīnas un sagriezti ar milimetra daļu precizitāti. Datoroptimizētā izkārtošana sarindo paneļus tā, lai minimizētu atkritumus — parasti zem 5 %. Sagrieztie paneļi tiek marķēti pēc SUP modeļa un kameras un sasegti pārvadāšanai uz metināšanas darbnīcu.</p>
+    duration: 2–4 stundas uz dēļa komplektu
+  - step: '03'
+    title: Balonu termiskā hermetizēšana un metināšana
+    description: Paneļi tiek piestiprināti un savienoti, izmantojot termiskās hermetizēšanas mašīnas ar karstā gaisa metināšanu kontrolētā 200–300 °C temperatūrā. Galvenās šuves tiek pastiprinātas ar RF dielektrisko metināšanu, iegūstot hermētiskus, augstas stiprības savienojumus. Pabeigtās kameras tiek piepūstas līdz 18,0 PSI sākotnējai hermētiskuma pārbaudei pirms 24 stundu noturības testa.
+    duration: 1–2 dienas uz SUP dēli
+  - step: '04'
+    title: Drop-stitch kodola līmēšana
+    description: SUP dēļu drop-stitch kodoli tiek pielīmēti pie ārējām PVC lamināta kārtām, izmantojot termisko laminēšanu. Tūkstoši iekšējo poliestera diegu savieno augšējo un apakšējo slāni, radot stingru struktūru pie 12–15 PSI. Malu joslas tiek trīsslāņu fūzijas savienotas malu stiprībai.
+    duration: 1–2 dienas uz dēli
+  - step: '05'
+    title: SUP druka un noformējums
+    description: SUP dēļu klāja grafika tiek uzklāta ar digitālo druku pilnkrāsas fotokvalitātes dizainiem un ar sietdruku izturīgiem logotipiem un atkārtojošiem rakstiem. Drukas tiek sacietinātas un aizzīmogotas UV un berzes noturībai.
+    duration: 1–2 dienas
+  - step: '06'
+    title: Gala montāža un aprīkojuma uzstādīšana
+    description: Vārsti, D-gredzeni, rokturi, spuru kastes un klāja palikņi tiek uzstādīti montāžas līnijā. Katrs dēlis seko 100 punktu montāžas kontrolsarakstam ar obligātu parakstu katrā posmā.
+    duration: 1–2 dienas
+  - step: '07'
+    title: Kvalitātes testēšana un inspekcija
+    description: 'Katrs pabeigtais dēlis iziet obligātos kvalitātes vārtus: kameras gaisa noturības tests, furnitūras funkcionalitātes pārbaude, stiprinājumu momenta verifikācija un kosmētiskā inspekcija. Pielāgotie un prototipa dēļi papildus saņem pārbaudes ūdenī, ietverot stabilitāti un vadāmību.'
+    duration: 1–2 dienas
+  - step: '08'
+    title: Iepakošana un nosūtīšana
+    description: Dēļi tiek izlaisti no gaisa, salocīti atbilstoši procedūrai, iepakoti izturīgos auduma maisos vai mazumtirdzniecības kastēs un iekrauti nosūtīšanai. Katra pakotne ir marķēta ar modeli, sērijas numuru un galamērķi. Mēs sadarbojamies ar kravu pārvadātājiem FCL un LCL konteineru sūtījumiem visā pasaulē.
+    duration: 1 diena
+
+evidence_gates:
+  tagline: Inspekcijas pierādījumi
+  title: 'Katrs posms atstāj ierakstu — fotogrāfijas un ziņojumi'
+  subtitle: 'Tālāk ir faktiskās inspekcijas fotogrāfijas un testēšanas ziņojumu mapes no mūsu septiņiem kontrolētajiem kvalitātes vārtiem. Katrs PDF ir īsts divvalodu ieraksts, ko varat lejupielādēt un auditēt — tie paši ieraksti, kas apliecina katru partiju 10 gadu ERP izsekojamības arhīvā. Skatiet pilnu 7 posmu plūsmu lapā /quality.'
+  items:
+    - title: 'PPM — Projekta kvalitātes plānošana'
+      description: 'Ražošanas pirmsapspriede fiksē apjomu, zelta paraugu un Kvalitātes inspekcijas plānu (QIP), pirms līnija sāk darbu. Neatrisinātie vienumi bloķē ražošanas izlaidi.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Lejupielādēt QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Ražošanas pirmsapspriede, izskatot zelta paraugu un kvalitātes inspekcijas plānu OEM SUP pasūtījumam
+    - title: 'IQC — Ienākošo materiālu inspekcija'
+      description: 'Katra ienākošā PVC, auduma un furnitūras partija tiek pārbaudīta pret apstiprināto specifikāciju. Neatbilstošās partijas tiek izolētas un noraidītas pirms izlaides uz līniju.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt IQC ziņojumus (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Ienākošo materiālu inspekcija — PVC audums un SUP komponentes rūpnīcā
+    - title: 'IPQC / FAI — Procesa kontrole'
+      description: 'Pirmais paraugizstrādājums tiek pārbaudīts pret fiksētajām bāzes vērtībām, un katra maiņa uztur patruļpārbaudes līnijā. FAI apstiprinājums piesaista versiju grafikai, izmēriem un BOM.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt IPQC ziņojumus (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Procesa inspekcija un pirmā paraugizstrādājuma pārbaude SUP ražošanas laikā
+    - title: 'Piepūšanas un hermētiskuma testēšana'
+      description: '100 % pabeigto dēļu — ne parauga — saņem 24 stundu spiediena noturēšanu pie 18,0 PSI ar automātisku noraidījumu virs 0,50 PSI krituma. Viens ieraksts uz katru kameru.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt hermētiskuma ziņojumus (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Piepūšamā SUP kameras piepūšanas un hermētiskuma testēšana
+    - title: 'FQC — Gala produkta inspekcija'
+      description: 'Pabeigtie dēļi tiek mērīti pret rasējuma tolerancēm un kosmētiski vērtēti zem D65 dienasgaismas lampām pret apstiprināto zelta paraugu.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt FQC ziņojumus (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Gala produkta inspekcija pabeigtajiem SUP dēļiem pirms iepakošanas
+    - title: 'PSI — Iepakošanas un pirmsnosūtīšanas inspekcija'
+      description: 'Iepakotais komplekts tiek 100 % pārbaudīts pret klienta apstiprināto BOM — svītrkoda skenēšana (vērtējums ≥ B), kartona marķējumi un ISTA-1A kritumtests pirms iekraušanas.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt PSI ziņojumus (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Pirmsnosūtīšanas inspekcija, pārbaudot iepakoto SUP komplektu pret BOM
+    - title: 'Nosūtīšanas izlaide un izsekojamība'
+      description: 'Kvalitāte paraksta partiju tikai tad, kad visi seši iepriekšējie vārti ir slēgti. Sērijas numuri tiek saistīti ar partiju, un mape tiek nodota kopā ar sūtījumu.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Lejupielādēt izlaides ziņojumus (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Nosūtīšanas izlaides paraksts un partijas izsekojamības ieraksta nodošana
+cta:
+  title: Apskatiet mūsu aprīkojumu un mašīnas
+  desc: Atklājiet rūpnieciskās klases aprīkojumu, kas atrodas aiz katra Vatrad SUP dēļa.
+  label: Apskatīt aprīkojumu →
+  link: /factory/equipment

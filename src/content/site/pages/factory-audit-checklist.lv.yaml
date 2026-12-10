@@ -1,0 +1,105 @@
+meta:
+  title: 'Rūpnīcas audita kontrolsaraksts — ko pārbaudīt, izvēloties SUP ražotāju | iSupfactory'
+  description: 'Rūpnīcas audita kontrolsaraksts piepūšamo SUP pircējiem: kvalitātes sistēma, jauda, materiālu izsekojamība, spiediena testēšana, sociālā atbilstība un dokumentācija.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Pamatpārbaude'
+  title: 'Rūpnīcas audita kontrolsaraksts'
+  subtitle: 'Pirms jūs izvēlaties SUP ražotāju, pārbaudiet pamatus. Šis kontrolsaraksts aptver astoņas jomas, kuras profesionālam pircējam vajadzētu auditēt — no kvalitātes vadības un ražošanas jaudas līdz materiālu izsekojamībai un sociālajai atbilstībai. Katrs šī saraksta punkts ir kaut kas, ko varam pierādīt ar ierakstiem, ne tikai apgalvojumiem.'
+
+answer:
+  label: 'Ātra atbilde'
+  text: 'Astoņas audita jomas, kas ir vissvarīgākās: (1) Kvalitātes vadības sistēma — ISO 9001 sertifikācija un īstie posmu inspekcijas ieraksti, ne tikai sertifikāts pie sienas. (2) Ražošanas jauda — reālie izlaides skaitļi, ne nosaukumjadba. (3) Materiālu izsekojamība — partiju līmeņa ienākošā inspekcija un testu atskaites. (4) Spiediena un struktūras testēšana — dokumentēti noturības testu protokoli. (5) Metināšanas un montāžas vadība — RF metināšanas parametri un šuvju inspekcija. (6) Sociālā atbilstība — BSCI vai līdzvērtīgs audits. (7) Dokumentācija un izsekojamība — partiju ieraksti, inspekcijas žurnāli, atbilstības sertifikāti. (8) Atbalsts pēc piegādes — garantijas process, rezerves daļas, komunikācijas atsaucība.'
+  verified: '2026. gada septembris'
+
+audit_areas:
+  tagline: Astoņas audita jomas
+  title: 'Ko pārbaudīt — astoņas audita jomas'
+  subtitle: 'Katra joma ietver jautājumus, ko uzdot, ierakstus, ko pieprasīt, un brīdinājuma zīmes, ko vērot.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Kvalitātes vadības sistēma'
+      desc: 'Pieprasiet: ISO 9001 sertifikātu (akreditēta institūcija, spēkā esošs), iekšējā audita grafiku, CAPA (koriģējošo un preventīvo darbību) žurnālu, inspekcijas posmu procedūras. Brīdinājuma zīme: tikai sertifikāts, bez posmu līmeņa inspekcijas ierakstiem vai CAPA procesa.'
+    - icon: C
+      icon_bg: green
+      title: '2. Ražošanas jauda'
+      desc: 'Pieprasiet: mēneša izlaides skaitļus pēc produkta tipa, ražošanas grafiku ar pašreizējo noslodzi, formu jaudu (formu skaits, CNC mašīnas, RF metinātāji). Brīdinājuma zīme: tikai nosaukumjadba, bez noslodzes datiem vai ražošanas grafika.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Materiālu izsekojamība'
+      desc: 'Pieprasiet: ienākošo materiālu inspekcijas ierakstus, PVC un drop-stitch piegādātāju sertifikātus, partiju izsekojamību no izejvielas līdz gatavam dēlim, REACH/RoHS vielu deklarācijas. Brīdinājuma zīme: nav partiju līmeņa izsekojamības, materiālu sertifikāti nav pieejami.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Spiediena un struktūras testēšana'
+      desc: 'Pieprasiet: spiediena testa protokolu (PSI, ilgums, izturēja/neizturēja kritēriji), testu žurnālus nesenajām ražošanas partijām, struktūras testu ierakstus (krišana, trieciens, malu slodze). Brīdinājuma zīme: „tikai vizuālā inspekcija" vai nav dokumentēta testa protokola ar kvantitatīviem kritērijiem.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Metināšanas un montāžas vadība'
+      desc: 'Pieprasiet: RF metināšanas parametru ierakstus (temperatūra, spiediens, turēšanas laiks), šuvju inspekcijas kritērijus un noraidījumu procentus, montāžas secības dokumentāciju. Brīdinājuma zīme: nav metināšanas parametru žurnālu, augsts šuvju noraidījumu procents bez CAPA.'
+    - icon: S
+      icon_bg: green
+      title: '6. Sociālā atbilstība'
+      desc: 'Pieprasiet: BSCI vai SMETA audita atskaiti (spēkā esošu, pilna apjoma), darba laika un algas ierakstus, veselības un drošības inspekcijas atskaites, vides atbilstības dokumentāciju. Brīdinājuma zīme: nav trešās puses sociālā audita vai audits ar neatrisinātām būtiskām neatbilstībām.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentācija un izsekojamība'
+      desc: 'Pieprasiet: partiju ražošanas ierakstus, inspekcijas žurnālus katram posmam, atbilstības sertifikātus, iepakojuma sarakstus ar partiju atsaucēm, garantijas prasību izsekošanas sistēmu. Brīdinājuma zīme: nav partiju līmeņa dokumentācijas, garantijas prasības netiek izsekotas vai analizētas.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Atbalsts pēc piegādes'
+      desc: 'Pieprasiet: garantijas nosacījumus un prasību procesu, vidējo prasību risināšanas laiku, rezerves daļu pieejamību, komunikācijas atbildes laika saistības, pēcpiegādes pārskata procesu. Brīdinājuma zīme: nav dokumentēta garantijas procesa, lēna vai nekonsistenti komunikācija pēc piegādes.'
+
+our_position:
+  heading: 'Mūsu pozīcija katrā audita jomā'
+  body: |
+    Mēs ne tikai apgalvojam atbilstību — mēs sniedzam ierakstus. Šeit ir mūsu pozīcija katrā no astoņām audita jomām:
+
+    - **Kvalitātes vadība**: ISO 9001:2015 sertificēta, auditēta katru gadu ar akreditētu trešo pušu. 7 posmu inspekcijas sistēma ar dokumentētiem izturēja/neizturēja kritērijiem katrā posmā. CAPA žurnāls tiek uzturēts un pārskatīts katru ceturksni.
+    - **Ražošanas jauda**: 120 000+ dēļu gada jauda, apm. 10 000 mēneša izlaide. Ražošanas grafiks pieejams izskatīšanai rūpnīcas apmeklējuma laikā. 4 automatizētas ražošanas līnijas, CNC griešana, RF metināšana un spiediena testēšanas laboratorija.
+    - **Materiālu izsekojamība**: partiju līmeņa izsekojamība no ienākošā materiāla līdz gatavam dēlim. PVC un drop-stitch piegādātāju sertifikāti arhīvā. REACH un RoHS vielu deklarācijas pieejamas katrai partijai.
+    - **Spiediena testēšana**: 18,0 PSI noturības tests ar automātisku noraidīšanu virs 0,50 PSI krituma 24 stundās. Testu žurnāli pieejami katrai ražošanas partijai. Struktūras un trieciena testēšana atbilstoši konstrukcijas tipam.
+    - **Metināšanas vadība**: RF metināšanas parametri reģistrēti katrai ražošanas partijai. Šuvju inspekcija 3. posmā ar dokumentētiem noraidījumu procentiem. CAPA uzsākts, ja noraidījumu procents pārsniedz robežvērtību.
+    - **Sociālā atbilstība**: auditēta saskaņā ar BSCI. Darba laika, algas un drošības ieraksti pieejami inspekcijai rūpnīcas apmeklējuma laikā.
+    - **Dokumentācija**: partiju ražošanas ieraksti, inspekcijas žurnāli katram posmam, atbilstības sertifikāti un iepakojuma saraksti ar partiju atsaucēm tiek nosūtīti ar katru pasūtījumu. Garantijas prasību izsekošanas sistēma tiek uzturēta.
+    - **Atbalsts pēc piegādes**: garantijas nosacījumi dokumentēti katrā līgumā. Vidējais prasību risināšanas laiks — zem 14 darba dienām. Rezerves daļas pieejamas no krājumiem. Pēcpiegādes pārskats tiek piedāvāts katram pirmajam pasūtījumam.
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'SPECIFIKĀCIJAS PĀRBAUDĪTAS'
+  body: 'Visus ražošanas un kvalitātes apgalvojumus šajā lapā ir pārbaudījusi mūsu ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, KV inspekcijas ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības žurnāli ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'
+
+faqs:
+  tagline: BUJ
+  title: 'Rūpnīcas audits — bieži uzdotie jautājumi'
+  items:
+    - q: 'Vai varu apmeklēt rūpnīcu auditam uz vietas?'
+      a: 'Jā. Mēs laipni gaidām rūpnīcas apmeklējumus un varam organizēt strukturētu auditu, kas aptver visas astoņas jomas. Tipiskais apmeklējums ietver ražošanas ceha apskati, KV posmu novērošanu, materiālu noliktas inspekciju, dokumentu pārskatīšanu un jautājumus ar kvalitātes vadītāju. Ieplānojiet pilnu dienu. Sazinieties ar mums, lai vienotos par laiku.'
+    - q: 'Vai jūs sniedzat audita dokumentāciju pirms apmeklējuma?'
+      a: 'Jā. Mēs varam dalīties ar ISO 9001 sertifikātu, BSCI atskaiti, ražošanas jaudas kopsavilkumu, spiediena testa protokolu un paraugu inspekcijas ierakstiem pirms jūsu apmeklējuma — lai jūs varētu sagatavot mērķētus jautājumus. Pilnie partiju ieraksti ir pieejami uz vietas apmeklējuma laikā.'
+    - q: 'Kādas trešo pušu inspekcijas jūs izmantojat?'
+      a: 'Mēs sadarbojamies ar SGS, Intertek un TUV trešo pušu inspekcijām un sertifikācijai. Trešās puses pirmsnosūtīšanas inspekcija ir pieejama pēc pieprasījuma jebkuram pasūtījumam. Inspekcijas apjoms un izmaksas tiek apstiprinātas piedāvājuma posmā.'
+    - q: 'No kurienes zināt, ka jūsu kvalitātes sistēma tiešām tiek ievērota, ne tikai dokumentēta?'
+      a: 'Katrs dēlis iziet 7 inspekcijas posmus ar kvantitatīviem izturēja/neizturēja kritērijiem — ne vizuālos kontrolsarakstus. Spiediena testa dati, metināšanas parametri un noraidījumu procenti tiek reģistrēti katrai partijai un pieejami jūsu izskatīšanai. CAPA tiek uzsākts automātiski, ja rezultāti ir ārpus specifikācijas. Mēs aicinām jūs auditēt dzīvo procesu rūpnīcas apmeklējuma laikā.'
+
+cta:
+  title: 'Vienojieties par rūpnīcas auditu'
+  subtitle: 'Pieprasiet audita dokumentāciju vai vienojieties par apmeklējumu uz vietas. Mēs sniedzam ierakstus — jūs pārbaudāt procesu.'
+  actions:
+    - variant: primary
+      text: Pieprasīt audita dokumentāciju
+      href: /contact#project-brief
+    - text: Pārbaudīt sertifikāciju un kvalitātes sistēmu
+      href: /proof-center
+    - text: OEM ievadīšanas process
+      href: /oem-onboarding-guide

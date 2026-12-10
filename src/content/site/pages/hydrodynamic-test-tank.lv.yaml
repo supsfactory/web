@@ -1,0 +1,115 @@
+meta:
+  title: 'Hidrodinamiskais testēšanas baseins — SUP dēļu veiktspējas testēšana'
+  description: 'Validējiet SUP dēļu korpusa veiktspēju mūsu hidrodinamiskajā testēšanas baseinā. Modeļu mēroga vilkšanas testi, planēšanas analīze un pretestības mērīšana dažādām dēļu formām.'
+  dateModified: '2026-08'
+back_text: 'Atpakaļ uz R&D centru'
+home_label: 'Sākums'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Mēs baseinā testējam SUP korpusu formas 1:3 līdz 1:5 modeļu mērogā — deguna profilu, malas rādiusu, rocker izliekumu un slapjo virsmu —, mērot pretestību, slīdēšanas efektivitāti un stabilitāti, pirms ķerties pie pilna izmēra prototipa. Nedēļa baseinā sniedz veiktspējas datus, kuru iegūšana pilnā mērogā ar mēģinājumu un kļūdu ceļu prasītu mēnešus.'
+  verified: '2026. gada septembris'
+
+hero:
+  tagline: '04. laboratorija'
+  title: 'Hidrodinamiskais testēšanas baseins'
+  subtitle: 'Veiktspējas validācija pirms pirmā pilnmēroga prototipa'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Veiktspējas testēšana Vatrad hidrodinamiskajā testēšanas baseinā'
+
+intro: 'Bieža maldība ir doma, ka hidrodinamiskā testēšana rezervēta kuģiem un sacīkšu laivām. Patiesībā SUP dēļa — planējošā 10 līdz 14 pēdu gara korpusa — veiktspēja tikpat stipri atkarīga no zemūdens formas kā jebkuram citam peldlīdzeklim. Deguna profils, malas rādiuss, rocker izliekums un slapjās virsmas laukums būtiski ietekmē pretestību, slīdēšanas efektivitāti un stabilitāti. {SITE.name} mēs darbinām īpašu hidrodinamisko testēšanas baseinu, kas ļauj šos efektus kvantificēt modeļu mērogā — pirms auduma un formu izgatavošanas līdzekļu ieguldīšanas pilna izmēra prototipā.'
+
+content_html: |
+  <h2>Kāpēc testēt SUP dēli baseinā?</h2>
+  <p>Testēšana modeļu mērogā (parasti no 1:3 līdz 1:5) ļauj mums ātri un izmaksu efektīvi atkārtoti pilnveidot dēļu formas. Nedēļa baseinā var sniegt tos pašus veiktspējas datus, kuru iegūšana pilnā mērogā ar mēģinājumu un kļūdu ceļu prasītu mēnešus — un tikai par daļu no izmaksām.</p>
+
+  <h2>Iekārtas specifikācijas</h2>
+  <table>
+    <thead><tr><th>Parametrs</th><th>Specifikācija</th></tr></thead>
+    <tbody>
+      <tr><td>Baseina izmēri</td><td>35 m (garums) × 3.5 m (platums) × 1.8 m (dziļums)</td></tr>
+      <tr><td>Vilkšanas vagoniņš</td><td>Elektrisks ar servopiedziņu, maksimālais ātrums 12 m/s (23 kn), ātruma precizitāte ± 0.5 %</td></tr>
+      <tr><td>Viļņu ģenerators</td><td>Aizplūstošā vārstu tipa, programmējami regulāri un neregulāri jūras stāvokļi, Hs līdz 0.3 m modeļu mērogā</td></tr>
+      <tr><td>Instrumentācija</td><td>6 komponentu dinamometrs (pretestība, sānu spēks, griezes moments), akselerometri, inklinometri, viļņu zondes</td></tr>
+      <tr><td>Datu ieguve</td><td>Paraugošana 1000 Hz uz kanālu, reāllaika attēlošana + pēcapstrādes programmu komplekts</td></tr>
+      <tr><td>Modeļu izgatavošana</td><td>Pašu CNC frēzēšana un 3D drukāšana modeļu korpusiem līdz 1.8 m LOA</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mūsu testēšanas programma</h2>
+  <p>Standarta dēļu izstrādes programma mūsu baseinā norit šādā secībā:</p>
+  <ol>
+    <li><strong>Modeļa izgatavošana</strong> — 1:4 mēroga modelis tiek apstrādāts ar CNC no augsta blīvuma putuplasta un pārklāts ar stiklšķiedru stingrībai. Svars un masas centrs tiek pielāgoti tā, lai atbilstu pēc Fruda skaitļa pārrēķinātam pilnas slodzes stāvoklim.</li>
+    <li><strong>Pretestības braucieni</strong> — Modelis tiek vilkts 6-10 ātrumos, kas aptver airēšanas diapazonu (2–6 kn pilnā mērogā). Kopējā pretestība tiek mērīta un sadalīta berzes un atlikuma sastāvdaļās, izmantojot ITTC-1957 metodi.</li>
+    <li><strong>Trimmas un iegrimšanas mērīšana</strong> — Brauciena trimma un iegrimšana tiek reģistrēta pie katra ātruma. Mērķis ir trimmas leņķis, kas minimizē slapjo virsmu, vienlaikus turot degunu brīvu no priekšgala viļņa.</li>
+    <li><strong>Viļņu pēdu izpēte</strong> — Šķērsvirziena viļņu griezumi tiek mērīti pie diviem ātrumiem, lai novērtētu viļņu veidošanās pretestību un identificētu deguna formas mijiedarbības, kas palēnina dēli ūdenī.</li>
+    <li><strong>Jūrīguma testi (pēc izvēles)</strong> — Braucieni pret regulāriem viļņiem, lai izmērītu pievienoto pretestību un vertikālo paātrinājumu viļņu šūpošanā — tie ir dati, kas pamato tūrisma dēļu deguna dizainu.</li>
+    <li><strong>Datu analīze un ieteikumi</strong> — Tiek sniegta pilna atskaite ar salīdzinošām diagrammām, pretestības/ātruma līknēm un konkrētiem dizaina ieteikumiem pilna izmēra dēlim.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tipiski baseina testu rezultāti — pretestība pret ātrumu (11''0 universāls dēlis, 1:4 mērogs)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Pretestība modeļu mērogā (N) pie pēc Fruda skaitļa pārrēķinātiem ātrumiem. Pilna mēroga jaudas prognoze seko ITTC-1978 veiktspējas prognozēšanas metodei.</p>
+  </div>
+
+  <h2>Ekspertu komanda</h2>
+  <p>Mūsu baseinu vada hidrodinamikas speciālists ar doktora grādu kuģu būvniecībā un 8 gadu vilkšanas baseina pieredzi vadošā Eiropas jūras pētniecības institūtā. Viņu atbalsta tehniķis, kas sagatavo visus modeļus un instrumentāciju. Komanda ievēro ITTC (International Towing Tank Conference) ieteiktās procedūras, lai katrs tests būtu atkārtojams, izsekojams un starptautiski aizstāvēts.</p>
+
+  <h2>Baseina testēšana pielāgotu dēļu izstrādei</h2>
+  <p>Mūsu baseinu izmanto ne tikai mūsu pašu projektēto dēļu testēšanai — mēs regulāri veicam testēšanas programmas klientiem, kas vēlas validēt pielāgotu dēļa formu vai izpētīt veiktspējas problēmu:</p>
+  <ul>
+    <li><strong>Formu salīdzināšana</strong> — Divas vai vairākas kandidātu dēļu formas tiek testētas identiskos apstākļos, sniedzot objektīvu pretestības/ātruma/stabilitātes salīdzinājumu, kas palīdz pieņemt pareizu dizaina lēmumu.</li>
+    <li><strong>Malas un deguna optimizācija</strong> — Deguna profila un malas rādiusa variantus var testēt dažādās konfigurācijās, lai kvantificētu to ieguldījumu pretestības samazinājumā.</li>
+    <li><strong>Braucēja slodzes izpēte</strong> — Pretestības dati tiek attēloti pa visu noteikto braucēja svara diapazonu, ļaujot jums noteikt pareizo garumu un platumu jūsu mērķa airētājam.</li>
+  </ul>
+
+  <h2>Kāpēc testēt pie mums?</h2>
+  <p>Mēs nesniedzam tikai neapstrādātu skaitļu kopu. Mūsu atskaites pārvērš baseina datus praktiskos inženierijas ieteikumos: „Palieliniet deguna rocker izliekumu par 10 mm, lai samazinātu priekšgala viļņa pretestību platsbrauciena ātrumā”, „Noapaļojiet malu vidusdaļā, lai samazinātu slapjo virsmu” vai „Pārvietojiet stāvēšanas zonu 50 mm uz priekšu labākai trimmai”. Jūs aizietat ar skaidru izpratni par to, ko mainīt un kāpēc.</p>
+  <p>Mūsu baseins ir pieejams arī neatkarīgai trešo pušu testēšanai par samaksu. Ja jūs izstrādājat dēli un vēlaties objektīvu, profesionāli veiktu hidrodinamisko novērtējumu, mēs gaidām jūsu pieprasījumu.</p>
+
+cta:
+  title: 'Rezervējiet baseina testēšanas sesiju'
+  subtitle: 'Neatkarīgi no tā, vai jums nepieciešama pilna izstrādes programma vai viens salīdzinošs tests, mēs varam pielāgoties jūsu grafikam.'
+  actions:
+    - variant: primary
+      text: Sazinieties ar mūsu hidrodinamikas komandu
+      href: /contact#project-brief
+    - text: Atpakaļ uz R&D centru
+      href: /randdcenter

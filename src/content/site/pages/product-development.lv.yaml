@@ -1,0 +1,108 @@
+meta:
+  title: 'SUP produktu izstrāde — pielāgots dizains, prototips un ražošana'
+  description: 'SUP produktu izstrāde no koncepcijas līdz konteinerim: specifikācija, inženierija, prototipi, testēšana, formu izgatavošana un sērijveida ražošana specializētā SUP rūpnīcā.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Produktu izstrāde
+  title: 'Pielāgota SUP produktu izstrāde — no koncepcijas līdz konteinerim'
+  subtitle: 'Seši posmi pārvērš jūsu produkta ideju ražošanai gatavos SUP dēļos — specifikācija, inženierija, prototipi, testēšana, formu izgatavošana un sērijveida ražošana, viss vienā rūpnīcā ar vienu atbildīgu kvalitātes sistēmu.'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'SUP produktu izstrāde iSupfactory rūpnīcā norit sešos posmos — produkta specifikācija, konstrukcijas inženierija, prototipu paraugu izgatavošana, testēšana un validācija, pielāgota formu izgatavošana un sērijveida ražošana. Pirmais fiziskais paraugs tiek nosūtīts 7–12 dienu laikā pēc specifikācijas apstiprināšanas; ražošana norit 25–35 dienas pēc apstiprināta pirkuma pasūtījuma un avansa; jaunas formas izstrāde pievieno 15–20 dienas.'
+  verified: '2026. gada septembris'
+
+stages:
+  title: 'Seši SUP produktu izstrādes posmi'
+  subtitle: 'Katram posmam ir skaidrs rezultāts, tāpēc jūs vienmēr zināt, kādā stadijā ir jūsu projekts — un kas seko nākamais.'
+  items:
+    - title: '1. Ideja un produkta specifikācija'
+      description: 'Dēļa ģeometrija, braucēja svara diapazons, tilpums, konstrukcijas mērķi un piederumu komplekts. Sākšanai pietiek ar atsauces dēli, skici vai konkurenta specifikāciju.'
+      icon: 'tabler:bulb'
+    - title: '2. Inženierija un 3D dizains'
+      description: 'Konstrukcijas inženierija, drop-stitch biezums un PVC pakāpes izvēle, kā arī ražošanas pielāgojamības izskatīšana un piedāvājums — vienas darba dienas laikā.'
+      icon: 'tabler:blueprint'
+    - title: '3. Prototipu paraugu izgatavošana'
+      description: 'Jūsu pirmais fiziskais paraugs tiek nosūtīts 7–12 dienu laikā, dokumentēts ar apstiprinājuma lapu, kas aptver konstrukciju, drukas krāsas un spiediena testu rezultātus.'
+      icon: 'tabler:tools'
+    - title: '4. Testēšana un validācija'
+      description: 'Spiediena noturība, šuvju stiprums un izmēru pārbaudes pret apstiprināto paraugu, sagatavojot CE un REACH dokumentāciju jūsu mērķa tirgiem.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Formu izgatavošana un sērijveida ražošana'
+      description: 'Pielāgotas formas izstrāde 15–20 dienu laikā, ja nepieciešams; ražošana norit 25–35 dienas ar kvalitātes kontroles punktiem procesā un partijas izsekojamību.'
+      icon: 'tabler:settings'
+    - title: '6. Piegāde un mērogošana'
+      description: 'FOB, CIF vai DDP loģistika uz 50+ valstīm — pēc tam atkārtoti pasūtījumi jūsu izveidotajā līnijā ar stabiliem izpildes termiņiem un apstiprinātu grafiku arhīvā.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Kāpēc izstrāde rūpnīcā pārspēj starpniekotu projektu'
+  subtitle: 'Izstrādes darbi ražošanas uzņēmumā maina to, ko jūs saņemat katrā posmā.'
+  items:
+    - title: 'Bez dizaina nodošanas atstarpēm'
+      description: 'Inženierijas un rasējumu komanda strādā tajā pašā stāvā, kur metināšanas līnija — rasējuma izmaiņas nonāk ražošanā tai pašā nedēļā, nevis pēc komerciālas apmaiņas riņķa.'
+      icon: 'tabler:handshake'
+    - title: 'Paraugi, kas atbilst ražošanai'
+      description: 'Paraugu partija un ražošanas partija izmanto tās pašas mašīnas, materiālus un kvalitātes kontroles punktus, tāpēc apstiprinātais paraugs ir tieši tas, ko jūs konteinera apjomā patiesībā saņemat.'
+      icon: 'tabler:stack-2'
+    - title: 'Inženierija, kas neko nepārdod'
+      description: 'Lēmumi tiek pieņemti pret mērķa izmaksām, svaru un izturību — nevis pret papildpārdošanas maržām, jo šī ir rūpnīca, un ražošana ir vienīgais ieņēmumu avots.'
+      icon: 'tabler:scale'
+    - title: 'Konfidencialitāte kā pastāvīgs līgums'
+      description: 'NDA tiek parakstīts pirms jebkādas failu apmaiņas, un jūsu grafika, formas un specifikāciju faili paliek jūsu īpašumā — nekad netiek atkārtoti izmantoti, pārdoti vai rādīti citam klientam.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Pircēju ceļveži"
+  title: 'Pilnā iepirkumu bibliotēka'
+  subtitle: 'Katrs pielāgota SUP projekta posms, izskaidrots ar mūsu reālajiem izpildes termiņiem, nosacījumiem un dokumentāciju.'
+  items:
+    - title: 'Privātais zīmols: pilnais soļu ceļvedis'
+      body: 'No rūpnīcas izvēles līdz piegādātam konteinerim — pilns sešu soļu ceļš jauniem zīmoliem.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Kā izvēlēties SUP OEM ražotāju'
+      body: 'Audita jautājumi, kas atšķir īstu rūpnīcu no tirgotāja: sertifikāti, kvalitātes kontrole, paraugi un īpašums.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'SUP produktu izstrādes laika grafiks'
+      body: 'Paraugs 7–12 dienu laikā, ražošana 25–35 dienās, formu izgatavošana vēl 15–20 — pilns kalendārs, posmu pa posmam.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Informācija, ko sagatavot pirms pasūtīšanas'
+      body: 'Piecas detaļas, kas ļauj rūpnīcai jau pirmajā reizē sniegt precīzu piedāvājumu — un izvairīties no specifikācijas pārstrādes.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'SUP OEM MOQ un cenas'
+      body: 'MOQ līmeņi posmos — paraugs (1–2), pilots (20–50) un apjoms (90–100+ uz 150 m rulli), seši izmaksu faktori un pieci veidi, kā samazināt izmaksas, nesamazinot kvalitāti.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'CE sertifikācija piepūšamajiem SUP'
+      body: 'Ko CE patiesībā aptver, pieci dokumenti, ko pieprasīt, un kā pārbaudīt, vai sertifikāts norāda jūsu modeli.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Piegāde: FOB, CIF vai DDP'
+      body: 'Ko katrs incoterms aptver un maksā, 4–6 nedēļu jūras kravu grafiks un kurš nosacījums der jūsu biznesam.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: BUJ
+  title: 'Bieži uzdotie jautājumi par SUP izstrādi'
+  questions:
+    - q: Vai jūs varat izstrādāt SUP produktu no idejas?
+      a: 'Jā. Mēs atbalstām pilnu ceļu — no produkta specifikācijas un inženierijas līdz prototipu izstrādei, pielāgošanai un sērijveida ražošanai atbilstoši jūsu prasībām. Inženierijas izskatīšanas sākšanai pietiek ar skici, atsauces dēli vai pat konkurenta specifikāciju.'
+    - q: Cik maksā SUP produktu izstrāde?
+      a: 'Specifikācijas izskatīšana un inženierijas novērtējums ir bez maksas un tiek sniegti vienas darba dienas laikā. Prototipu paraugu izgatavošana tiek aprēķināta katram projektam pēc specifikācijas fiksēšanas; ražošanas cenas atkarīgas no materiāliem, apjoma un tā, vai nepieciešama pielāgota formu izgatavošana.'
+    - q: Cik ilgi ilgst SUP produktu izstrāde?
+      a: 'Pirmais paraugs tiek nosūtīts 7–12 dienu laikā pēc specifikācijas apstiprināšanas, ar 3–7 dienām katrai labošanas kārtai. Ražošana norit 25–35 dienas pēc pirkuma pasūtījuma un avansa. Pielāgotas formas izstrāde sākumā pievieno 15–20 dienas, un jūras pārvadājumi vairumam galamērķu pievieno 4–6 nedēļas.'
+    - q: Kas nāk vispirms — paraugs vai ražošana?
+      a: 'Vienmēr paraugs. Fizisks prototips tiek izgatavots, izmērīts un apstiprināts pret specifikāciju, pirms sākas jebkura ražošana. Mēs neražojam apjoma partijas no neapstiprinātiem dizainiem.'
+    - q: Vai jūs parakstāt NDA produktu izstrādei?
+      a: 'Jā. NDA tiek parakstīts pirms jebkādas failu apmaiņas, un jūsu dizaini, grafika un formas visu izstrādes un ražošanas laiku paliek jūsu īpašumā.'
+    - q: Vai jūs varat aizsargāt manu SUP dizainu un specifikācijas?
+      a: 'Klientu dizaini, specifikācijas un produkta koncepcijas tiek apstrādāti konfidenciāli izstrādes un ražošanas laikā. Jūsu formu faili nekad netiek atkārtoti izmantoti, pārdoti vai rādīti citam klientam.'
+
+cta:
+  title: 'Sāciet savu SUP produktu projektu'
+  subtitle: 'Nosūtiet skici, atsauces dēli vai specifikāciju — inženierijas izskatīšana un piedāvājums vienas darba dienas laikā.'

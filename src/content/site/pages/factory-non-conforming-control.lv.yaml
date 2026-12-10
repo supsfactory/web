@@ -1,0 +1,242 @@
+meta:
+  title: 'Neatbilstošo SUP vadība un pārstrāde | OEM rūpnīca | iSupfactory'
+  description: 'Neatbilstošo produktu vadība (ISO 9001:2015 punkts 8.7): NCR izolācija, kontrolēta pārstrāde pēc SRI, neatkarīga atkārtota inspekcija un novērota iznīcināšana.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Neatbilstošo produktu vadība
+  title: Neatbilstošo produktu izolācijas, pārstrādes un atkārtotas inspekcijas process
+  subtitle: 'Pie QINGDAO VATRAD GROUP.,LTD. neatbilstošs dēlis nekad netiek laists tālāk. Jebkurš produkts vai komponente, kas neiztur noteiktos pieņemšanas kritērijus, tiek identificēta, reģistrēta Neatbilstības ziņojumā (NCR), marķēta un atdalīta, izvērtēta skartā apjoma ziņā un dispozicionēta atbilstošā pilnvaru līmenī. Atļautā pārstrāde seko kontrolētām instrukcijām, izlabotie vienumi tiek atkārtoti pārbaudīti pret sākotnējiem pieņemšanas kritērijiem — tostarp pilnībā atkārtota testēšana, ja nepieciešams — un produkts tiek nosūtīts tikai pēc atļauta kvalitātes paraksta. Šī lapa piedāvā mūsu kontrolēto standartu saskaņā ar ISO 9001:2015 punktu 8.7 un tā aiz esošajiem izsekojamības pierādījumiem.'
+  actions:
+    - text: Lejupielādēt NCP vadības SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Lejupielādēt norakstīšanas un iznīcināšanas sertifikātu (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Pieprasīt kvalitātes izskatīšanu
+      href: /contact
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Neatbilstošie produkti QINGDAO VATRAD GROUP.,LTD. nekad netiek slēpti, neformāli pārstrādāti vai izlaisti bez pārbaudes. Katra identificētā neatbilstība tiek reģistrēta pret skarto produktu, partiju vai komponenti un saistīta ar NCR. Vienums tiek marķēts (HOLD / QUARANTINE / REJECTED), fiziski atdalīts, un skartais apjoms tiek izvērtēts pēc partijas, materiālu partijas, procesa posma un dokumenta revīzijas. Dispozīcija tiek izlemta pilnvaru līmenī, kas atbilst defekta smagumam: nelielas problēmas tiek parakstītas līnijas līmenī, būtiskas problēmas prasa KV vadītāja + tehniskā inženiera dispozīciju ar kontrolētu pārstrādes instrukciju un 100 % neatkarīgu atkārtotu inspekciju, un kritiskas problēmas prasa Materiālu izskatīšanas padomes (MRB) lēmumu ar rakstisku klienta piekrišanu, ja nepieciešams — pretējā gadījumā obligātu novērotu iznīcināšanu. Pārstrādātie vienumi tiek atkārtoti pārbaudīti pret sākotnējiem pieņemšanas kritērijiem, hermētiskuma labojumi saņem pilnīgi jaunu spiediena testa ciklu, un nosūtīšanas izlaide notiek tikai pēc atļauta kvalitātes paraksta. Atkārtotas vai sistēmiskas problēmas izraisa pamata cēloņa koriģējošo darbību (CAPA).'
+  verified: '2026. gada septembris'
+
+stats:
+  tagline: Īsumā
+  title: Neatbilstību vadība skaitļos
+  stats:
+    - value: '7'
+      label: Soļi no identificēšanas līdz koriģējošai darbībai
+    - value: '100 %'
+      label: Katra pārstrādātā dēļa atkārtota inspekcija neatkarīgai kvalitātes nodrošināšanai (QA)
+    - value: '24h'
+      label: Pilnīgs spiediena atkārtots tests hermētiskuma labojumiem
+    - value: '≥ 5 gadi'
+      label: Novērotās iznīcināšanas pierādījumu glabāšana (SHA-256 glabātava)
+
+nc_intro:
+  tagline: Neatbilstošo produktu vadība
+  title: Kas notiek, kad produkts neatbilst kritērijiem
+  body: |
+    Produkti vai komponentes, kas neatbilst noteiktajiem pieņemšanas kritērijiem, tiek identificētas un kontrolētas, lai novērstu neparedzētu izmantošanu, tālāku apstrādi vai nosūtīšanu. Piemērojamie pieņemšanas kritēriji balstās uz apstiprināto paraugu, tehnisko specifikāciju, grafiku, materiālu sarakstu (BOM), iepakojuma prasībām un projekta inspekcijas plānu.
+
+    Neatbilstošie vienumi tiek izvērtēti, lai noteiktu skarto apjomu un atbilstošo dispozīciju. Atkarībā no problēmas vienums var tikt aizturēts, pārstrādāts pēc kontrolētām instrukcijām, aizstāts, noraidīts vai citādi apstrādāts caur apstiprinātu procesu. Pārstrādātie vai izlabotie vienumi tiek atkārtoti pārbaudīti pirms izlaides. Nosūtīšanas izlaide ir atļauta tikai pēc tam, kad attiecīgie kvalitātes ieraksti ir pabeigti un produkts atbilst piemērojamajiem pieņemšanas kritērijiem.
+
+nc_flow:
+  tagline: Standarta 7 soļu slēgtais cikls
+  title: No identificēšanas līdz koriģējošai darbībai
+  subtitle: 'Viens kontrolēts cikls katrai neatbilstībai: identificēt, izolēt, izskatīt, pārstrādāt vai aizstāt, atkārtoti pārbaudīt, izlaist vai noraidīt, uzlabot.'
+  steps:
+    - step: '01'
+      title: Identificēt
+      desc: 'Katra identificētā neatbilstība tiek reģistrēta pret skarto produktu, partiju vai komponenti un izvērtēta pret piemērojamajām projekta prasībām. Detektēšana var notikt ienākošajos materiālos, procesa kontrolē, gala testēšanā, iepakošanā vai klienta/trešās puses inspekcijā.'
+    - step: '02'
+      title: Izolēt
+      desc: 'Vienumi tiek skaidri identificēti un novietoti kontrolētā aizturēšanas vai izolācijas statusā, lai novērstu neparedzētu izmantošanu, tālāku apstrādi vai nosūtīšanu. HOLD / QUARANTINE / REJECTED etiķetes nes NCR numuru, SKU, partiju, daudzumu, defekta aprakstu un datumu.'
+    - step: '03'
+      title: Izskatīt
+      desc: 'Skartais apjoms un atbilstošā dispozīcija tiek izvērtēta: viena vienība, maiņas partija, pilna partija vai vairākas partijas — kopīgo materiālu partiju, grafikas revīziju, procesa posmu un dokumentu revīziju robežās. Papildu ierobežošana vai pastiprināta inspekcija tiek piemērota, ja nepieciešams.'
+    - step: '04'
+      title: Pārstrādāt vai aizstāt
+      desc: 'Atļautā pārstrāde seko apstiprinātām instrukcijām, kas identificē skarto vienumu, metodi, materiālus, inspekcijas punktus un atkārtotas inspekcijas prasības. Neapstiprinātas izmaiņas produkta specifikācijā, grafikā, piederumu konfigurācijā vai iepakojumā nekad nav atļautas. Aizstāšanas vienumi atgriežas piemērojamajos inspekcijas posmos.'
+    - step: '05'
+      title: Atkārtota inspekcija
+      desc: 'Pārstrādātie vai izlabotie vienumi tiek atkārtoti pārbaudīti pret piemērojamajiem pieņemšanas kritērijiem. Sākotnējā neizturētā īpašība un jebkuras saistītās īpašības, ko potenciāli varēja ietekmēt pārstrāde, tiek pārbaudītas pirms izlaides — ar neatkarīgu KV un ar pilnīgi jaunu 24 h spiediena testa ciklu hermētiskuma labojumiem.'
+    - step: '06'
+      title: Izlaist vai noraidīt
+      desc: 'Produkts tiek izlaists tikai pēc tam, kad nepieciešamā atkārtotā inspekcija ir pabeigta un atļautais kvalitātes personāls apstiprina atbilstību piemērojamajām projekta prasībām. Vienumi, ko nevar novest līdz atbilstībai, tiek noraidīti, aizstāti, atgriezti vai dispozicionēti saskaņā ar kontrolētām procedūrām — tostarp novērota fiziska iznīcināšana.'
+    - step: '07'
+      title: Koriģējošā darbība
+      desc: 'Atkārtotas, būtiskas vai sistēmiskas neatbilstības tiek izskatītas pamata cēloņa un koriģējošās darbības (CAPA) ziņā. Uzlabojumi var ietvert darba instrukciju, materiālu vadības, inspekcijas punktu, apmācības, piegādātāju vadības vai dokumentu vadības atjauninājumus.'
+
+nc_pillars:
+  tagline: Pircēja uzticēšanās balsti
+  title: Trīs vadības mehānismi, kas aizsargā jūsu zīmolu
+  subtitle: 'Process ir veidots ap jautājumiem, ko ārzemju pircēji tiešām uzdod: vai problēmas tiks slēptas, vai pārstrāde izies no kontroles un vai salabotie dēļi tiks atkārtoti pārbaudīti.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Tikai kontrolētas instrukcijas
+      desc: 'Pārstrāde stingri tiek pārvaldīta ar atļautām Standarta pārstrādes instrukcijām (SRI). Neapstiprinātas labošanas uz vietas, specifikāciju mainīšana vai grafikas modifikācija bez rakstiska atļaujuma ir stingri aizliegta.'
+    - icon: 2
+      icon_bg: green
+      title: Neatkarīga atkārtota inspekcija
+      desc: 'Pārstrādātie dēļi iziet 100 % atkārtotu inspekciju kvalitātes nodrošināšanas inspektoriem pret sākotnējiem pieņemšanas kritērijiem. Hermētiskuma labojumi prasa pilnīgi jaunu, pilnu 24 h spiediena testa ciklu — nekad daļēju pārbaudi.'
+    - icon: 3
+      icon_bg: purple
+      title: Atļauts paraksts un izsekojamība
+      desc: 'Nosūtīšanas izlaide ir atļauta tikai pēc pilnīgas NCR dokumentācijas un atļauta KV paraksta, ar partijas statusu mainoties no HOLD uz RELEASED. Sistēmiskas vai atkārtotas novirzes automātiski izraisa pamata cēloņa CAPA plūsmas.'
+
+nc_photos:
+  tagline: Rūpnīcas cehā
+  title: Izolācija, pārstrāde un atkārtota inspekcija praksē
+  subtitle: Fotogrāfijas no mūsu darbnīcas Cindao rāda, kā neatbilstošie dēļi tiek fiziski atdalīti, pārstrādāti pēc kontrolētām instrukcijām un atkārtoti pārbaudīti pirms jebkura izlaides lēmuma.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Piepūstie piepūšamie SUP dēļi rūpnīcas hermētiskuma testēšanas zonā ar digitālajiem spiediena mērītājiem
+      title: Atkārtotas inspekcijas posms
+      desc: 'Pēc pārstrādes katrs dēlis atgriežas KV testēšanas zonā neatkarīgai atkārtotai pārbaudei: piepūsts un monitorēts ar digitālajiem spiediena mērītājiem pret projektā apstiprinātajiem pieņemšanas kritērijiem — nekad daļēja pārbaude.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kvalitātes kontroles pārbaudes lapas un kontrolētās aizturēšanas statusa etiķetes rūpnīcas inspekcijas stacijā
+      title: Aizturēšanas un izolācijas stacija
+      desc: 'Inspekcijas stacija ar KV pārbaudes lapām un statusa marķēšanu. Jebkurš vienums, kas neiztur pieņemšanas kritērijus, tiek marķēts HOLD / QUARANTINE, reģistrēts NCR un fiziski atdalīts — tas nevar nonākt iepakošanā, līdz atļautā dispozīcija un obligātā atkārtotā inspekcija ir pabeigtas.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: KV tehniķis veic kontrolētu hermētiskuma pārstrādi piepūšamajam SUP rūpnīcas pārstrādes stacijā
+      title: Kontrolētās pārstrādes stacija
+      desc: 'Pārstrāde tiek veikta atsevišķā stacijā saskaņā ar apstiprinātu SRI instrukciju: defekts tiek atzīmēts, dēlis paliek HOLD statusā, un pēc nepieciešamā sacietēšanas perioda tas atgriežas testēšanas zonā atkārtotai inspekcijai pret sākotnējiem pieņemšanas kritērijiem.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Darbnīcas demonstrācija kvalitātes kontroles pārbaudēm Cindao rūpnīcā
+      title: Darbnīcas KV demonstrācija
+      desc: 'Demonstrācijas fotogrāfija no darbnīcas, kas rāda praksē pielietotās kvalitātes kontroles pārbaudes, atbalstot inspekcijas un statusa vadības ierakstus, uz kuriem atsaucas šī lapa.'
+
+nc_severity:
+  tagline: Defekta smagums un pilnvaras
+  title: Smaguma klasifikācija un dispozīcijas pilnvaras
+  subtitle: Ne katru neatbilstību apstrādā vienā līmenī — dispozīcijas pilnvaras mērogojas atbilstoši defekta smagumam, no līnijas līmeņa paraksta līdz Materiālu izskatīšanas padomei un klienta piekrišanai.
+  headers:
+    severity: Smagums
+    examples: Tipiskie piemēri
+    authority: Dispozīcijas pilnvaras un vadība
+    control: Izlaides nosacījums
+  rows:
+    - severity: 'Neliels'
+      examples: 'Kastes stūra krokojums, neliela nekritiska piederumu nobīde'
+      authority: 'Nodaļas KV vadītājs + līnijas uzraugs paraksta uz vietas, aizstāt vai izlaist'
+      control: 'Reģistrēts NCR; nav ietekmes uz produkta funkciju vai klienta prasībām'
+    - severity: 'Būtisks'
+      examples: 'Lēna vārsta noplūde, EVA nobīde ārpus tolerances (>2 mm), trūkstošs piederums'
+      authority: 'KV vadītājs + tehniskais inženieris izsniedz kontrolētu pārstrādes instrukciju (SRI)'
+      control: '100 % neatkarīga atkārtota testēšana sākotnēji neizturētajām un skartajām īpašībām pirms izlaides'
+    - severity: 'Kritisks'
+      examples: 'Drop-stitch kameras bojājums, malas burbulis vai plaisa pie augsta spiediena, klienta logotipa kļūda drukā vai krāsu novirze'
+      authority: 'Materiālu izskatīšanas padomes (MRB) lēmums; rakstiska klienta piekrišana, ja nepieciešams'
+      control: 'Nav izlaides bez atļautas piekrišanas; pretējā gadījumā obligāta novērota fiziska iznīcināšana'
+
+nc_matrix:
+  tagline: Inženierijas protokolu matrica
+  title: SUP defektu dispozīciju un atkārtotas inspekcijas matrica
+  subtitle: Standarta inženierijas protokoli, kas piemēroti visizplatītākajām ražošanas novirzēm — tie paši kvantificētie parametri, ko klienti var pārbaudīt auditu laikā.
+  headers:
+    defect: Defekta kategorija
+    protocol: Kontrolētais dispozīcijas protokols
+    validation: Neatkarīga atkārtota inspekcija un validācija
+  rows:
+    - defect: 'Lēna vārsta noplūde'
+      protocol: 'Izolēt dēli. Izjaukt vārsta kodolu ar kalibrētu momenta atslēgu (25 N·m), notīrīt iekšējo vītni, nomainīt silikona O-gredzenu un atkārtoti pievilkt ar momentu.'
+      validation: 'Iegremdēt ziepju šķīdumā; atkārtoti piepūst līdz 18 PSI pilnam 24 h spiediena krituma atkārtotajam testam (ΔP ≤ 0,05 PSI).'
+    - defect: 'Gaisa burbuļi malu šuvēs'
+      protocol: 'Izolēt maiņas partiju. Nodelaminēt burbuļu zonu ar termiskās palīdzības sprauslu, attīrīt virsmu ar šķīdinātāju, uzklāt divkomponentu PU līmi zem 5 bar spiediena.'
+      validation: '100 % šuvju vizuālā un taustes inspekcija; struktūras pierādījuma spiediena tests (18,0 PSI) plus 24 h hermētiskuma noturība.'
+    - defect: 'EVA palikņa nobīde'
+      protocol: 'Termiski palīdzēta lobīšana ar temperatūras regulētu rīku (80°C). Atkārtoti izlīdzināt ar precīzu akrila pozicionēšanas ierīci.'
+      validation: 'Atstarpes tolerances pārbaude (≤ ±1,5 mm), rombu raksta simetrijas pārbaude, 100 % malu līmēšanas adhēzijas tests.'
+    - defect: 'Zīmola / logotipa drukas kļūda'
+      protocol: 'Nekavējoties apturēt drukas līniju. Aizturēt visus izdrukātos paneļus. Izskatīt vektoru revīziju ar klientu; nulles neapstiprinātu izmaiņu.'
+      validation: 'Spektrofotometra krāsu pārbaude (ΔE ≤ 1,5); 100 % vizuāla teksta līdzinājuma pārbaude pret klienta parakstīto vektora galveno PDF.'
+    - defect: 'Iepakojuma neatbilstība / trūkstošs SKU'
+      protocol: 'Izolēt eksporta paleti. Atkārtoti izpakot un veikt 100 % detalizētu BOM pārbaudi (sūknis, spura, aukla, airs, remonta caurule).'
+      validation: 'Līnijas dinamiska elektroniska svēršanas validācija (±30 g robeža); optiska 2D svītrkoda skenera pārbaude.'
+
+nc_scrap:
+  tagline: Nulles tirgus noplūde
+  title: Novērota norakstīšana un iznīcināšana — nulles defektu pret novirzīšanu protokols
+  body: |
+    Ārzemju zīmolu partneriem ir vajadzīga pārliecība, ka neizturējušie dēļi nekad nesasniegs sekundāro mazumtirdzniecību, pelēkos tirgus vai e-komercijas kanālus. Dēļi, ko nevar novest līdz atbilstībai, tiek iznīcināti saskaņā ar novērotu, reģistrētu protokolu:
+
+    **1. Furnitūras un piederumu griešana.** Zem kvalitātes vadības direktora uzraudzības hidrauliskā griezējs noņem visus 316 nerūsējošā tērauda D-gredzenus, pārnēsāšanas rokturu lentes un bagāžas sprādzes. Pūšanas vārsta mezgls un spuru kastes pamatne (US-Box / ieklikšķināma spura) tiek izgriezti pie dēļa pamatnes, likvidējot jebkuras glābjamas komponentes.
+
+    **2. Drop-stitch griešana un malu sekcēšana.** Iekšējais drop-stitch kodols tiek šķērszāģēts cauri dēlim un klājam ar dziļām krustzāģa šķēlēm (≥ 50 cm uz griezumu), un pastiprinātās sānu malas tiek pārgrieztas vismaz 4 segmentos — neatgriezeniski iznīcinot noslēgšanas spēju un peldspēju.
+
+    **3. Video un foto glabātava.** Iznīcināšana tiek ierakstīta kā negriezts 1080p video ar tuvplāniem sērijas svītrkodu, griešanas procesu, kodola šķēlēm un gala svērto lūžņu kaudzi. Video tiek jaukts ar jaucējsummu (SHA-256) un arhivēts kontrolētā serverī vismaz 5 gadus.
+
+    **4. Sertificēta atkritumu apsaimniekošana.** Visi PVC un drop-stitch fragmenti tiek nosvērti, reģistrēti izejas grāmatā un transportēti tikai ar kvalificētiem polimēru pārstrādes partneriem — nekādi atlikumi neatstāj objektu caur citu kanālu.
+
+    > **Zīmola aizsardzības garantija:** QINGDAO VATRAD GROUP CO., LTD. garantē 100 % nepārstrādājamo ārpus specifikācijas ūdens transportlīdzekļu iznīcināšanu. Nekādi rūpnīcas sekundārie izstrādājumi vai kompromitēti dēļi nekad neiekļūs sekundārajā mazumtirdzniecībā, pelēkajos tirgos vai e-komercijas kanālos. Norakstīšanas un iznīcināšanas sertifikāts (VAT-QA-SCRAP-CERT-2026) reģistrē produktu, partiju, MRB secinājumu, novērotāju fotogrāfijas un dubulto parakstu no kvalitātes vadības direktora un rūpnīcas vadītāja.
+
+nc_downloads:
+  tagline: Lejupielādējami VKS dokumenti
+  title: Kontrolēti divvalodu dokumenti (PDF)
+  subtitle: 'Oficiālie EN/ZH divvalodu dokumenti no QINGDAO VATRAD GROUP.,LTD. — strukturēti saskaņā ar ISO 9001:2015 punktu 8.7 un gatavi klientu auditiem, B2B tehniskajiem baltajām grāmatām un kontrolētai izplatīšanai cehā.'
+  features:
+    - icon: N
+      icon_bg: blue
+      title: Neatbilstošo produktu vadības SOP (PDF)
+      desc: 'Uz ISO 9001:2015 punkta 8.7 balstīts divvalodu SOP: 8 posmu slēgtā cikla vadība, SUP defektu dispozīciju matrica, NCR datu struktūra un klienta kvalitātes saistības.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: S
+      icon_bg: orange
+      title: Norakstīšanas un iznīcināšanas sertifikāts (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: produkta un partijas izsekojamība, MRB secinājums, 4 soļu fiziskās iznīcināšanas protokols, novērotāju foto lauki un dubultā paraksta bloks.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: R
+      icon_bg: green
+      title: Kontrolētās pārstrādes pārvaldība (lapa)
+      desc: 'Pavadlapa apstiprinātajām hermētiskuma pārstrādes metožu kartēm MC-RW-01 līdz MC-RW-06 un 7 soļu kontrolētajai pārstrādes plūsmai.'
+      link: '/factory/quality-inspection'
+      link_label: Skatīt lapu
+    - icon: C
+      icon_bg: purple
+      title: Pārstrādes izmaiņu vadības standarts (lapa)
+      desc: 'Formāla ISO 9001 izmaiņu vadība pārstrādes parametriem: ECR, risku klasifikācija, apstiprinājumu matrica, validācijas plāns un Poka-Yoke aizsardzība — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Skatīt lapu
+
+faqs:
+  tagline: BUJ
+  title: Kvalitātes un defektu vadības BUJ globāliem pircējiem
+  items:
+    - q: 'Kā jūs garantējat, ka pārstrādātie dēļi atbilst pilnīgiem drošības standartiem?'
+      a: 'Katrs pārstrādātais dēlis tiek uzskatīts par jaunu vienību un tam jāiziet tas pats pilnais testa cikls no nulles — hermētiskuma labojumiem pilnīgs 24 h spiediena tests. Neatkarīgi KV inspektori, nevis pārstrādes operatori, veic izlaides validāciju.'
+    - q: 'Vai rūpnīca nosūtīs dēļus ar nelielām vizuālām novirzēm, mums nesakot?'
+      a: 'Nekad. Jebkura novirze, kas skar klienta apstiprinātos zelta paraugus, logotipa grafiku, krāsu variantus vai iepakojumu, prasa formālu rakstisku piekrišanas vienošanos, ko parakstījis klients, pirms nosūtīšanas izlaides.'
+    - q: 'Kas notiek, ja pārstrādātais dēlis neiztur atkārtoto inspekciju?'
+      a: 'Dēlis netiek izlaists. Tas atgriežas jaunā dispozīcijas izskatīšanā, un, ja to nevar novest līdz atbilstībai, tas tiek aizstāts, noraidīts vai iznīcināts saskaņā ar novēroto norakstīšanas protokolu. Atkārtota tās pašas defektu klases neizdošanās izraisa pamata cēloņa CAPA.'
+    - q: 'Vai neizturējušos dēļus var pārdot kā rūpnīcas sekundāros izstrādājumus vai caur citiem kanāliem?'
+      a: 'Nē. Nepārstrādājamie ārpus specifikācijas dēļi tiek fiziski iznīcināti saskaņā ar novēroto norakstīšanas protokolu — furnitūra nogriezta, kodols un malas pārgrieztas, video ierakstīts ar SHA-256 jaucējsummu un arhivēts vismaz 5 gadus. Norakstīšanas un iznīcināšanas sertifikātu paraksta kvalitātes vadības direktors un rūpnīcas vadītājs.'
+    - q: 'Kā tiek izvērtēts skartais apjoms, kad tiek atrasts defekts?'
+      a: 'Apjoms tiek izskatīts pēc produkta identifikācijas, ražošanas partijas, materiālu vai komponentu partijas, procesa posma un piemērojamās dokumenta revīzijas. Ja ir iesaistīta viena un tā pati materiālu partija, grafikas revīzija vai darba vieta, skartie produkti tiek ierobežoti un atbilstoši pārbaudīti.'
+    - q: 'Vai jums ir nepieciešama mūsu apstiprinājums piekrišanai (concession)?'
+      a: 'Jā. Jebkura pieņemšana saskaņā ar dokumentētu piekrišanu, kas skar klienta prasības — apstiprinātus paraugus, specifikāciju, grafiku, iepakojumu vai pieņemšanas kritērijus — prasa rakstisku klienta apstiprinājumu pirms izlaides. Bez tā produkts tiek pārstrādāts atbilstoši sākotnējai prasībai, aizstāts vai noraidīts.'
+    - q: 'Kādu dokumentāciju mēs saņemam par neatbilstību?'
+      a: 'NCR ieraksts aptver NCR numuru, detektēšanas posmu, produktu/SKU, partiju, piemērojamās dokumentu revīzijas, defekta aprakstu, ierobežošanu, dispozīciju, pārstrādes instrukcijas atsauci, atkārtotas inspekcijas rezultātu un izlaides vai slēgšanas apstiprinājumu — pieejams atbilstoši jūsu projekta kvalitātes vienošanās.'
+
+cta:
+  title: Kvalitātes bažas tiek pārvaldītas caur kontrolētu procesu
+  desc: 'Dalieties ar savam projektam specifiskajām kvalitātes, inspekcijas vai dokumentācijas prasībām pieprasījuma laikā — mēs varam izskatīt piemērojamos kontroles punktus pirms paraugu izstrādes vai ražošanas plānošanas.'
+  actions:
+    - text: Apspriediet kvalitātes prasības
+      variant: primary
+      href: /contact
+    - text: Lejupielādēt NCP vadības SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Lejupielādēt norakstīšanas sertifikātu (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

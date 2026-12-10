@@ -8295,7 +8295,274 @@ export const GUIDES_LT: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS, lt: GUIDES_LT }
+export const GUIDES_LV: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Kā izvēlēties savu SUP dēli',
+    intro: [
+      'Pirmā piepūšamā SUP dēļa izvēli nosaka dēļa izmērs, platums, konstrukcija un komplekta saturs. Lūk, kas patiesībā ir svarīgi — vienkāršos vārdos.',
+    ],
+    sections: [
+      {
+        title: 'Garums un tilpums',
+        body: 'Garākie dēļi (11–12 ft) ar katru vēzienu slīd tālāk un tur taisnāku virzienu — ideāli tūrismam un distanču airēšanai. Īsākie dēļi pagriežas vieglāk. Vairumam braucēju universālais 10′6″–11′0″ dēlis ir optimālā izvēle.',
+      },
+      {
+        title: 'Platums un stabilitāte',
+        body: 'Platums ietekmē stabilitāti vairāk nekā kas cits. 32 collu klājs piedod iesācēju kļūdas un ir pietiekami stabils jogai; 30 collu dēļi der vieglākiem vai pieredzējušākiem airētājiem, kas vēlas ātrumu un veiklību.',
+      },
+      {
+        title: 'Konstrukcijas kvalitāte',
+        body: 'Meklējiet militārā stipruma drop-stitch PVC kodolu ar nominālo spiedienu vismaz 15 PSI, divslāņu PVC laminējumu un nostiprinātas malu joslas. Tie nosaka, cik stingrs dēlis šķiet un cik ilgi tas kalpo ikdienas lietošanā.',
+      },
+      {
+        title: 'Kas jābūt komplektā',
+        body: 'Pilns komplekts ietaupa naudu un rūpes: dēlis, trīsdaļu regulējams airs, divvirzienu sūknis ar spiediena mērītāju, spirāles drošības saite, spura (-as), ceļasoma un remonta komplekts.',
+      },
+    ],
+    faqs: [
+      { q: 'Kāda izmēra SUP dēlis man vajadzīgs?', a: 'Vairums iesācēju izvēlas universālo dēli apmēram 11′0″ × 32″ × 6″ — stabilu, daudzpusīgu un viegli transportējamu. Smagākiem braucējiem vai airētājiem, kuri vēlas distances, jāizvēlas lielāks izmērs.' },
+      { q: 'Vai piepūšamais SUP dēlis ir tikpat stingrs kā cietais dēlis?', a: 'Mūsdienu drop-stitch piepūšamais dēlis 15–20 PSI spiedienā pēc stingrības ir tuvu iesācēju līmeņa cietajam dēlim, un to var salocīt somā.' },
+    ],
+    related: [
+      { label: 'Pārlūkot mūsu SUP platformas', href: '/lv/products' },
+      { label: 'Piepūšamais vai cietais dēlis', href: '/lv/inflatable-vs-hardboard' },
+      { label: 'OEM ražošana', href: '/lv/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Airēšanas ceļvedis iesācējiem',
+    intro: [
+      'Viss, kas jums vajadzīgs pirmajām nodarbībām uz ūdens: piepūšana, pirmā piecelšanās kājās, pamata vēziens un kā palikt drošībā, kamēr aug pašpaļāvība.',
+    ],
+    sections: [
+      {
+        title: 'Piepūtiet pēc specifikācijas, nevis pēc sajūtām',
+        body: 'Piepūtiet līdz nominālajam spiedienam (parasti 15 PSI) pēc sūkņa spiediena mērītāja. 10 PSI spiedienā uzpūsts dēlis uz zāles šķiet ciets, bet uz ūdens ievērojami liecas. Siltajās dienās pārbaudiet spiedienu — saule sasilda gaisu iekšpusē un paaugstina spiedienu.',
+      },
+      {
+        title: 'Pirmie soļi uz dēļa',
+        body: 'Sāciet no pludmales vai sekluma: vispirms uz ceļiem, pēc tam celieties kājās pa vienai kājai virs centrālās līnijas. Turiet kājas plecu platumā, ceļus viegli saliektus un skatieties uz horizontu — jūsu dēlis seko jūsu skatienam.',
+      },
+      {
+        title: 'Pamata vēziens',
+        body: 'Izstiepiet airu uz priekšu, pilnībā iegremdējiet lapu un velciet to gar dēli, griežot rumpi. Lai peldētu taisni, mainiet puses ik pēc dažiem vēzieniem; pagriezienam veiciet dažus vēzienus vienā pusē.',
+      },
+      {
+        title: 'Vispirms iemācieties krist',
+        body: 'Iekrišana ūdenī ir mācību daļa. Seklā ūdenī trenējieties atkal uzrāpties uz dēļa: aizpeldiet līdz centrālajam rokturim, izspēriet kājas uz virsmu un vienā kustībā uzraujieties uz dēļa.',
+      },
+    ],
+    faqs: [
+      { q: 'Cik ilgu laiku aizņem SUP iemācīšanās?', a: 'Vairums cilvēku jau pirmajā stundas garajā nodarbībā uz mierīga ūdens airē ērti. Pašpaļāvība pagriezienos, vējā un distancēs pieaug pāris nodarbību laikā.' },
+      { q: 'Vai jābūt fiziski sagatavotam?', a: 'Nē — SUP ir ļoti pieejams. Ar regulāru airēšanu dabiski attīstīsies jūsu līdzsvars, rumpja spēks un izturība.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Piepūšamais vai cietais dēlis',
+    intro: [
+      'Abas konstrukciju saimes uzvar dažādos scenārijos. Lūk, godīgs salīdzinājums atpūtas airētājiem, klubiem un nomas operatoriem.',
+    ],
+    sections: [
+      {
+        title: 'Pārvadāšana un uzglabāšana',
+        body: 'Nolaižot gaisu, piepūšamie dēļi salocās somā, kas ietilpst mašīnas bagāžniekā, autonamā vai dzīvokļa skapī — tie ir pamatizvēle ceļojumiem. Cietajiem dēļiem vajadzīgi bagāžas turētāji uz jumta, uzglabāšanas vieta un uzmanīgāka apiešanās.',
+      },
+      {
+        title: 'Stingrība un veiktspēja',
+        body: 'Premium cietie dēļi augstākajā veiktspējas līmenī ir stingrāki un reaģē ātrāk. Atpūtas ātrumā labi būvēts drop-stitch piepūšamais dēlis 15–20 PSI spiedienā darbojas salīdzināmi, un uzglabāšanas izmaksas ir ievērojami mazākas.',
+      },
+      {
+        title: 'Izturība',
+        body: 'Piepūšamie PVC dēļi iztur piestātņu skrambājumus un krasta triecienus, kas saplaisātu cieto korpusu — tas ir galvenais iemesls, kāpēc nomas flotes un kūorti ikdienas viesu lietošanai izvēlas piepūšamos dēļus.',
+      },
+      {
+        title: 'Kopējās ekspluatācijas izmaksas',
+        body: 'Piepūšamos dēļus ir lētāk pārvadāt, uzglabāt un apkopt, un tie iztur rupjāku apiešanos. Vairumam lietotāju un vairumai flotu piepūšamais dēlis ir labākā universālā vērtība.',
+      },
+    ],
+    faqs: [
+      { q: 'Kas ir labāk iesācējiem?', a: 'Piepūšamie dēļi — stabili, piedod iesācēju kļūdas, viegli uzglabājami un pietiekami izturīgi pret skrambām, ko rada iesācēji.' },
+      { q: 'Vai piepūšamais SUP var būt tikpat ātrs kā cietais dēlis?', a: 'Atpūtas ātrumā atšķirība ir maza. Cietie dēļi skaidri uzvar tikai sacīkstēs un augstas veiktspējas scenārijos.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Drošības uz ūdens padomi',
+    intro: [
+      'Droša nodarbe ir patīkama nodarbe. Šie pamati vienādi attiecas uz ezeriem, upēm un piekrastes airēšanu.',
+    ],
+    sections: [
+      {
+        title: 'Pārbaudiet vēju un prognozi',
+        body: 'Vējš, kas pūš no krasta, ir klasiskais SUP slazds: tas jūs aizgrūž no krasta ātrāk, nekā spējat atairēt atpakaļ. Pārbaudiet laika prognozi un, ja ir šaubas, palieciet aizsargātā ūdenī.',
+      },
+      {
+        title: 'Vienmēr nēsājiet drošības saiti',
+        body: 'Spirāles drošības saite pēc iekrišanas tur dēli roku attālumā — dēlis ir jūsu peldlīdzeklis. Izvēlieties saiti, kas atbilst apstākļiem: spirāles — mierīgam ūdenim, taisnu — viļņiem.',
+      },
+      {
+        title: 'PFD un personīgā drošība',
+        body: 'Valkājiet glābšanas vesti, kad to prasa apstākļi vai noteikumi. Nesiet līdzi svilpi, kādam pasakiet savu maršrutu un plānoto atgriešanās laiku, apsveriet telefonu ūdensnecaurlaidīgā makā.',
+      },
+      {
+        title: 'Ziniet savas robežas',
+        body: 'Gūstiet pieredzi mierīgā ūdenī, pirms dodaties vējā vai strāvā. Cieniet auksto ūdeni — tas ātri atņem spēkus. Un nekad neairējiet viens attālās vai atklāta ūdens vietās bez sagatavota plāna.',
+      },
+    ],
+    faqs: [
+      { q: 'Vai uz SUP vajag glābšanas vesti?', a: 'Prasības atšķiras atkarībā no valsts un ūdenstilpes. Pat tur, kur tā nav obligāta, drošības saite kopā ar glābšanas vesti ir atbildīgais minimums, un bērniem vienmēr jāvalkā pareizi pielāgota PFD veste.' },
+      { q: 'Vai uz ezera ir droši airēt ar SUP?', a: 'Jā — mierīgi ezeri ir ideāli mācībām. Pārbaudiet vēja virzienu, palieciet redzami laivu satiksmei un izvairieties no noslogotiem kuģošanas ceļiem.' },
+    ],
+    related: [
+      { label: 'Drošības aprīkojums uz mūsu platformām', href: '/lv/products' },
+      { label: 'Rūpnīcas kvalitātes kontrole', href: '/lv/quality' },
+      { label: 'Izvēlieties savu pirmo dēli', href: '/lv/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Kā izvēlēties pielāgotu SUP OEM rūpnīcu',
+    intro: [
+      'Piepūšamo airu dēļu iepirkšana ar savu zīmolu nonāk pie viena lēmuma: kurai rūpnīcai uzticēt pirmo partiju. Lūk, kā novērtēt pielāgoto SUP ražotāju, pirms nosūtāt pirkuma pasūtījumu (PP).',
+    ],
+    sections: [
+      {
+        title: 'Sāciet ar izmēģinājuma pasūtījumu, nevis MOQ diskusiju',
+        body: 'Ja rūpnīca runā tikai par minimālajiem apjomiem, tas ir tirdzniecības starpnieka, nevis ražotnes zīme. Īstie ražotāji piedāvā pakāpeniskus minimumus — kopīgā zīmola partijas no 5–10 gab., pilotpartijas no 20–50 gab., standarta apjoma ražošana 90–100+ gab. uz 150 m materiālu ruļļa un pilnībai pielāgotu formu projekti apjoma slānī. Vispirms pasūtiet nelielu partiju: tā pārbauda komunikāciju, specifikāciju disciplīnu un paraugu kvalitāti, neriskējot ar visu palaišanu.',
+      },
+      {
+        title: 'Pārbaudiet, kas patiesībā tiek darīts pašā rūpnīcā',
+        body: 'Drop-stitch SUP ražošanai ir četri pamata posmi: materiālu laminēšana, metināšana, drukāšana un montāža. Īsta rūpnīca visus tos veic zem viena jumta un ļauj jums auditēt ražošanas telpas. Ja pārdevējs nevar parādīt ražošanas līniju, visticamāk, jūs pērkat caur starpnieku, kuram nav kontroles ne pār kvalitāti, ne pār izpildes termiņu.',
+      },
+      {
+        title: 'Paraugiem jāatbilst sērijveida ražošanai',
+        body: 'Ar rokām pabeigts paraugs ir viegli; nemainīga sērijveida ražošana — grūti. Vaicājiet, kā rūpnīca nodrošina atkārtojamību: materiālu partiju ieraksti, metināšanas parametri un QC kontrolsaraksts, kas tiek piemērots katram atsevišķam dēlim — ne tikai tam, kuru jūs apstiprināt.',
+      },
+      {
+        title: 'Ziniet savas izmaksas pirms PP',
+        body: 'Pilnu izmaksu ainu saņemiet rakstiski: vienības cena atkarībā no daudzuma, formu izgatavošanas vai formas izmaksas, ja vēlaties jaunu formu, grafikas un drukas sagatavošana, kā arī iepakojums.',
+      },
+      {
+        title: 'Pieprasiet trešo pušu inspekciju',
+        body: 'Cienījamas OEM SUP rūpnīcas uzņem pirmsnosūtīšanas inspekcijas — daudzi zīmoli katram konteineram pasūta trešās puses QC apmeklējumu. Apstipriniet, ka rūpnīca var organizēt inspekcijas paraugiem un ražošanas partijām un ka noraidītās vienības (piemēram, dēļi, kas zaudē vairāk nekā 5 % spiediena) tiek izslēgtas no partijas.',
+      },
+      {
+        title: 'Izpildes termiņi, kas turas',
+        body: 'Piepūšamajiem SUP sagaidiet paraugus 7–12 dienu laikā un partijas ražošanu 25–35 dienās pēc apstiprināta PP un avansa, pieskaitot formu izgatavošanas laiku, ja pasūtāt jaunu formu. Rūpnīca, kas sola ievērojami īsākus termiņus nekā visi pārējie, runā no brošūras, nevis no reāla grafika.',
+      },
+    ],
+    faqs: [
+      { q: 'Kāds ir minimālais pasūtījums pielāgotiem SUP dēļiem?', a: 'Pakāpeniski minimumi ir standarts: 1–2 gab. paraugiem, 5–10 gab. kopīgajam zīmolam, 20–50 gab. pilotpartijai un 90–100+ gab. uz 150 m ruļļa standarta apjomam; pilnībai pielāgotu formu projekti tiek ražoti apjoma slānī.' },
+      { q: 'Vai varu redzēt paraugu pirms sērijveida ražošanas?', a: 'Jā — paraugi ir gatavi 7–12 dienu laikā. Vairums rūpnīcu, apstiprinot pirmo ražošanas pasūtījumu, ieskaita paraugu un formu izmaksas tajā.' },
+      { q: 'Kā pārbaudīt, vai SUP rūpnīca ir īsta?', a: 'Palūdziet tiešsaistes video apskatu pa ražošanas telpām, pārbaudiet darbojošās ražotnes adresi Cindao vai citā ražošanas centrā un pieprasiet iepriekšējo eksporta pasūtījumu dokumentāciju. Izmēģinājuma pasūtījums ir galīgais pierādījums.' },
+      { q: 'Kam jāietver SUP rūpnīcas piedāvājumā?', a: 'Vienības cena par katru dēli, formu izgatavošanas vai formas izmaksas, grafikas sagatavošana, iepakojums, QC un inspekcijas nosacījumi, kā arī maksājuma nosacījumi.' },
+    ],
+    related: [
+      { label: 'Mūsu OEM / ODM ražošana', href: '/lv/oem-manufacturing' },
+      { label: 'SUP produktu izstrādes process', href: '/lv/product-development' },
+      { label: 'Rūpnīcas jauda un ražotne', href: '/lv/factory' },
+      { label: 'Kā mēs kontrolējam kvalitāti — 7 inspekcijas punkti', href: '/lv/quality' },
+      { label: 'MOQ un elastīgās zīmoldarības ceļvedis (PDF)', href: '/lv/oem-moq-guide' },
+      { label: 'Pārbaudiet mūs: uzticēšanās un rūpnīcas garantijas', href: '/lv/oem-trust-assurance' },
+      { label: 'Sāciet pielāgotu SUP projektu', href: '/lv/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Privātā zīmola SUP: ko jūs patiesībā saņemat no rūpnīcas',
+    intro: [
+      'Privātais zīmols ir ātrākais veids, kā palaist SUP zīmolu: jūsu logotips uz pārbaudītas platformas, bez izmaksām un riska, kas saistīti ar dēļa dizaina veidošanu no nulles. Lūk, ko patiesībā ietver darbs ar pielāgoto SUP ražotāju.',
+    ],
+    sections: [
+      {
+        title: 'Privātais zīmols nozīmē pārbaudītas platformas',
+        body: 'Jūs sākat no platformām, kuras rūpnīca jau ražo un testē — universālās, tūrisma, jogas, sacīkšu un daudzas citas. Rūpnīca pielāgo zīmolējumu, grafiku un apdari, tāpēc izmaksas paliek zemas un izpildes termiņi īsi. Minimumi ir pakāpeniski: kopīgā zīmola partijas no 5–10 gab., pilotpartijas no 20–50 gab. un 90–100+ gab. uz 150 m ruļļa standarta privātā zīmola apjomam.',
+      },
+      {
+        title: 'Zīmolējums neaprobežojas ar logotipu',
+        body: 'Privātais zīmols ietver jūsu logotipa drukāšanu (digitālo vai sietdruku), pielāgotas krāsu paletes, pēc formas izgrieztus EVA palikšņus ar jūsu logotipu, piederumu zīmolējumu (airs, sūknis, drošības saite), mazumtirdzniecības kārbas dizainu un pat pārdošanas punktu statīvus. Nosūtiet savu grafiku, un rūpnīca pirms ražošanas sagatavo vizuālu maketu.',
+      },
+      {
+        title: 'Ko rūpnīca kārto jūsu vietā',
+        body: 'Pilna servisa SUP rūpnīca pārvalda grafikas sagatavošanu, materiālu sagādi, paraugu ražošanu, 100 punktu montāžas QC kontrolsarakstu, spiediena testus un eksporta dokumentāciju (rēķinu, iepakojuma sarakstu, izcelsmes sertifikātu). Jūs izskatāt maketus un apstiprināt paraugu — visu pārējo veic rūpnīca.',
+      },
+      {
+        title: 'Kas pieder jums: zīmols, tirgus, klients',
+        body: 'Privātā zīmola darījumā rūpnīca būvē dēļus, bet zīmols pieder jums. Godprātīgi ražotāji nepārdod savus dēļus mazumtirdzniecībā jūsu tirgū un nepārdod jūsu pielāgoto dizainu citiem. Piedāvājumā vaicājiet par tirgus ekskluzivitāti.',
+      },
+      {
+        title: 'Izmaksas: paraugs, forma, grafikas sagatavošana',
+        body: 'Sagaidiet trīs veidu maksājumus: parauga maksa (izgatavo 7–12 dienu laikā), formu izgatavošanas izmaksas, ja vajadzīga jauna forma (apjoma slāņa minimums), un grafikas sagatavošana drukāšanai. Vairums rūpnīcu ieskaita paraugu un formu izmaksas pirmajā ražošanas pasūtījumā.',
+      },
+      {
+        title: 'No PP līdz gatavai partijai',
+        body: 'Tipiska privātā zīmola partija: 30 % avanss uzsāk ražošanu, partijas ražošana tiek pabeigta 25–35 dienās pēc apstiprināta PP un avansa, bet atlikums tiek segts pret apstiprināto partiju. Visai partijai paredziet budžetu jau pirmajā pasūtījumā.',
+      },
+    ],
+    faqs: [
+      { q: 'Kāds ir minimālais pasūtījums privātā zīmola SUP dēļiem?', a: 'Kopīgā zīmola partijas no 5–10 gab., pilotpartijas no 20–50 gab. un standarta privātā zīmola apjoms 90–100+ gab. uz 150 m ruļļa; pilnībai pielāgotu formu projekti tiek ražoti apjoma slānī.' },
+      { q: 'Vai varu nosūtīt savu logotipu un grafiku?', a: 'Jā — nosūtiet savu logotipu un grafiku; rūpnīca pirms ražošanas sagatavo vizuālu maketu, lai jūs apstiprināt krāsas, izvietojumu un apdari.' },
+      { q: 'Vai mans pielāgotais SUP dizains ir ekskluzīvs manam zīmolam?', a: 'Jā, ar standarta privātā zīmola nosacījumiem. Pirkuma līgumā pieprasiet ekskluzivitātes punktu; tādas rūpnīcas kā mūsu nepārdod jūsu zīmolēto dizainu citiem.' },
+      { q: 'Cik ilgi ilgst privātā zīmola SUP pasūtījums?', a: 'Paraugi tiek nosūtīti 7–12 dienu laikā; partijas ražošana tiek pabeigta 25–35 dienās pēc apstiprināta PP un avansa. Pirmajai pilnajai partijai paredziet 8–12 nedēļas.' },
+    ],
+    related: [
+      { label: 'Privātā zīmola SUP risinājumi', href: '/lv/solutions/private-label-sup' },
+      { label: 'Pārlūkot pārbaudītās platformas', href: '/lv/products/all-around' },
+      { label: 'OEM / ODM ražošana', href: '/lv/oem-manufacturing' },
+      { label: 'Sāciet pielāgotu SUP projektu', href: '/lv/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'SUP flotu iepirkšana nomām, kūortiem un klubiem',
+    intro: [
+      'Flotes pircējiem vajag citas atbildes nekā gala lietotājiem: izturība katrai nodarbei, standartizētas rezerves daļas, apjoma līmeņa daudzumi un piegādātājs, kas piegādā sezonu pēc sezonas. Lūk, kas jāsaplāno, pirms pasūtāt pirmo floti.',
+    ],
+    sections: [
+      {
+        title: 'Standartizējiet vienu vai divas specifikācijas',
+        body: 'Flotes darbība balstās uz standartizāciju: viens dēļa izmērs (parasti 10′6″–11′0″ × 32″) vairumam viesu, viena izturīga komplektācija, viens rezerves daļu komplekts. Tas atvieglo remontu, personāla apmācību, uzglabāšanu un atkārtotus pasūtījumus. Neļaujieties kārdinājumam pirkt desmit dažādus modeļus.',
+      },
+      {
+        title: 'Augstas slodzes dēļi ir cits produkts',
+        body: 'Nomas dēlis sezonā iztur desmitiem nodarbību. Norādiet biezākus PVC slāņus, nostiprinātas malu joslas un izturīgākus piederumus, salīdzinot ar mazumtirdzniecības dēļiem. Vaicājiet rūpnīcai, ar ko flotes specifikācija atšķiras no patērētāju versijas — īstām ražotnēm ir abas.',
+      },
+      {
+        title: 'Saskaņojiet daudzumus ar pieprasījumu',
+        body: 'Flotes lielumu rēķiniet pret ikdienas apriti un sezonas garumu: 20–30 dēļi apkalpo nelielu nomas punktu, 100+ — noslogotu kūortu vai klubu. Palūdziet rūpnīcai daudzumu ieteikumus, kas atbilst jūsu pieprasījuma modelim.',
+      },
+      {
+        title: 'Pērciet rezerves daļas kopā ar floti',
+        body: 'Rezerves vārstus, remonta komplektus, sūkņus, drošības saites un airus pasūtiet tajā pašā PP — par vienību tie tagad izmaksā maz, bet sezonas vidū tos sameklēt ir grūti. Palūdziet rūpnīcai ieteikto rezerves daļu attiecību (parasti 5–10 % no flotes lieluma patēriņa precēm).',
+      },
+      {
+        title: 'Pasūtiet pret sezonu, nevis tās laikā',
+        body: 'Ražošana ilgst 25–35 dienas pēc apstiprināta PP un avansa. Lai dēļi pludmalē būtu līdz pavasarim, pasūtījumus apstipriniet vēlu rudenī, lai ražošana tiktu pabeigta pirms sezonas sākuma.',
+      },
+      {
+        title: 'Zīmolējiet floti pārdošanas vērtībai',
+        body: 'Flotes dēļi var nēsāt jūsu logotipu, nomas numurēšanas sistēmu un izmēru krāsu kodējumu. Sietdrukas logotipi 200+ gab. partijās ir izdevīgi, un zīmolēta flote uz ūdens kalpo arī kā mārketings.',
+      },
+    ],
+    faqs: [
+      { q: 'Kurš SUP ir labākais nomas flotei?', a: 'Universālais 10′6″–11′0″ × 32″ dēlis ar nostiprinātu konstrukciju ir nozares standarts — stabils iesācējiem, izturīgs ikdienas lietošanai un viegli apkopojams.' },
+      { q: 'Cik daudz dēļu vajag nomas operācijai?', a: 'Mazam nomas punktam plānojiet 20–30 dēļus, palieliniet pēc aprites: 100+ gab. noslogotiem kūortiem un klubiem. Rezerves daļām jābūt 5–10 % no flotes lieluma.' },
+      { q: 'Vai flotes dēļus var nozīmolēt ar mūsu logotipu?', a: 'Jā — sietdrukas logotipi, nomas numurēšana un krāsu kodētie klāji ir standarta pielāgojumi, īpaši izdevīgi no 200 gab.' },
+      { q: 'Cik ilgi ilgst flotes pasūtījums?', a: 'Paraugi 7–12 dienu laikā, ražošana 25–35 dienās pēc apstiprināta PP un avansa — tāpēc floti pasūtiet labi pirms savas sezonas sākuma.' },
+    ],
+    related: [
+      { label: 'Kūortu un klubu risinājumi', href: '/lv/solutions/resort-sup' },
+      { label: 'Nomas flotes prakses studija', href: '/lv/projects/rental-fleet-multi-site' },
+      { label: 'Flotes līmeņa platformas', href: '/lv/products/all-around' },
+      { label: 'Runājiet ar projekta specialistu', href: '/lv/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS, lt: GUIDES_LT, lv: GUIDES_LV }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -9637,6 +9904,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'SUP flotilių pirkimas nuomai, kurortams ir klubams',
       intro:
         'Flotilių pirkėjams reikia kitokių atsakymų nei galutiniams vartotojams: atsparumas kiekvienai treniruotei, standartizuotos atsarginės dalys, tūrio lygio kiekiai ir tiekėjas, pristatantis sezoną po sezono.',
+    },
+  ],
+  lv: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Kā izvēlēties savu SUP dēli',
+      intro:
+        'Pirmā piepūšamā SUP dēļa izvēli nosaka dēļa izmērs, platums, konstrukcija un komplekta saturs. Lūk, kas patiesībā ir svarīgi — vienkāršos vārdos.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Airēšanas ceļvedis iesācējiem',
+      intro:
+        'Viss, kas jums vajadzīgs pirmajām nodarbībām uz ūdens: piepūšana, pirmā piecelšanās kājās, pamata vēziens un kā palikt drošībā, kamēr aug pašpaļāvība.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Piepūšamais vai cietais dēlis',
+      intro:
+        'Abas konstrukciju saimes uzvar dažādos scenārijos. Lūk, godīgs salīdzinājums atpūtas airētājiem, klubiem un nomas operatoriem.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Drošības uz ūdens padomi',
+      intro:
+        'Droša nodarbe ir patīkama nodarbe. Šie pamati vienādi attiecas uz ezeriem, upēm un piekrastes airēšanu.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Kā izvēlēties pielāgotu SUP OEM rūpnīcu',
+      intro:
+        'Piepūšamo airu dēļu iepirkšana ar savu zīmolu nonāk pie viena lēmuma: kurai rūpnīcai uzticēt pirmo partiju. Lūk, kā novērtēt pielāgoto SUP ražotāju, pirms nosūtāt pirkuma pasūtījumu (PP).',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Privātā zīmola SUP: ko jūs patiesībā saņemat no rūpnīcas',
+      intro:
+        'Privātais zīmols ir ātrākais veids, kā palaist SUP zīmolu: jūsu logotips uz pārbaudītas platformas. Lūk, ko patiesībā ietver darbs ar pielāgoto SUP ražotāju.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'SUP flotu iepirkšana nomām, kūortiem un klubiem',
+      intro:
+        'Flotes pircējiem vajag citas atbildes nekā gala lietotājiem: izturība katrai nodarbei, standartizētas rezerves daļas, apjoma līmeņa daudzumi un piegādātājs, kas piegādā sezonu pēc sezonas.',
     },
   ],
 }

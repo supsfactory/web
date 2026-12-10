@@ -1,0 +1,83 @@
+meta:
+  title: 'Partneri — izplatīšana un vairumtirdzniecība | {SITE}'
+  description: 'Ražošanas partnerības ar iSupfactory: izplatīšana, vairumtirdzniecības piegāde, OEM/privātā zīmola programmas un specifikāciju atbalsts airu dēļu uzņēmumiem visā pasaulē.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: 'Partneri un izplatīšana'
+  title: 'Ražošanas partnerības un izplatīšana'
+  subtitle: "Mēs ražojam jūras pārvadātāju izplatītājiem, tirgotājiem, mazumtirdzniecības zīmoliem un organizācijām 50+ valstīs. Jūs definējat produktu — mēs to izstrādājam, paraugojam un ražojam ar jūsu zīmolu."
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: 'Vatrad globālais partneru un izplatītāju tīkls'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Partnerības nosacījumi sākas ar paraugu (1–2 gab.) un pilotpartijām (20–50 gab., paraugi 7–12 dienās), pēc tam mērogojas līdz standarta apjoma OEM partijām 90–100+ gab. partijā no pilna 150 m drop-stitch ruļļa, vai iegulda pielāgotās veidnēs privātā zīmola produktiem. MOQ tiek apstiprināts pēc projekta konfigurācijas. Izplatīšanas programmas ietver ekskluzīvas teritorijas, cenas tieši no rūpnīcas vairumtirdzniecībā un 45–60 dienu maksājuma nosacījumus, piegāde FOB Cindao vai CIF.'
+  verified: '2026. gada septembris'
+content_programs:
+  tagline: 'Partneru programmas'
+  title: 'Partnerības modeļi, balstīti ražošanā'
+  subtitle: 'Neatkarīgi no tā, vai esat izplatītājs, tirgotājs vai zīmola partneris, programma tiek veidota ap jūsu produktu prasībām un ražošanas plānu.'
+  columns: 3
+  items:
+    - title: 'Izplatītāju programma'
+      description: 'Izplatīšanas vienošanās ar tiešu piekļuvi rūpnīcai, specifikāciju atbalstu un konsekventu atkārtotu pasūtījumu kvalitāti teritorijās. Minimālais apjoms atkarīgs no teritorijas lieluma.'
+      icon: tabler:world
+    - title: 'Tirgotāju programma'
+      description: 'Produktu specifikācijas, paraugu apstiprināšana, garantijas atbalsts un uzticamas atkārtotas piegādes mazumtirdzniecības vietām un tiešsaistes veikaliem.'
+      icon: tabler:building-store
+    - title: 'OEM/ODM partnerība'
+      description: 'Pilna servisa OEM un ODM ražošana ar pielāgotu zīmolēšanu, iepakojumu un produktu specifikācijām. No koncepta līdz konteineram.'
+      icon: tabler:certificate
+    - title: 'Zīmolu partnerība'
+      description: 'Privātā zīmola un modeļu izstrāde labi pazīstamiem zīmoliem jūras un brīvā dabas atpūtas nozarē.'
+      icon: tabler:stars
+    - title: 'Valsts un institucionālā programma'
+      description: 'Prioritāro piegādātāju programmas valsts iestādēm, krasta apsardzei, armijai un humanitārajām organizācijām. Konkursiem gatava dokumentācija.'
+      icon: tabler:building-community
+    - title: 'Kūrortu un nomas partneris'
+      description: 'Flotes cenas, konsekventa kvalitāte un pielāgota zīmolēšana kūrortiem, niršanas centriem un nomas operatoriem visā pasaulē.'
+      icon: tabler:sun
+content_benefits:
+  tagline: 'Kāpēc sadarboties ar mums'
+  title: 'Kāpēc partneri izvēlas Vatrad'
+  subtitle: 'Mūsu partneri strādā ar īstu ražošanas spēju, konsekventu kvalitāti un atsaucīgu inženiertehnisko atbalstu.'
+  list:
+    - 'Tieša piekļuve rūpnīcai: Strādājiet tieši ar mūsu ražošanas komandu — bez starpniekiem. Ātrākas atbildes, pilns pārskats par ražošanu un inženiertehniskās atbildes no cilvēkiem, kas būvē dēļus.'
+    - 'Gatavs pielāgošanai: Zīmolējiet savus produktus ar pielāgotām krāsām, logotipiem, iepakojumu un specifikācijām. MOQ tiek apstiprināts pēc projekta konfigurācijas — parauga, pilota un apjoma posmi.'
+    - 'Garantēta kvalitāte: ISO 9001 sertificēta ražošana ar CE, BSCI un REACH atbilstību. Katrs produkts spiediena testēts pirms nosūtīšanas.'
+    - 'Globālā loģistika: Piegāde no Cindao, Ķīnas ar FOB, CIF un DDP opcijām. Noliktava ASV, Montklērā, Kalifornijā, Ziemeļamerikas izplatīšanai.'
+    - 'Tehniskā dokumentācija: Produktu katalogi, fotogrāfijas un tehniskā dokumentācija, lai atbalstītu specifikāciju un atkārtotu pasūtījumu lēmumus.'
+    - 'Specifikāciju un kvalitātes kontroles atbalsts: Paraugošana pirms apjoma, tehniskais atbalsts jūsu klientiem un garantijas servisa koordinācija.'
+content_process:
+  tagline: 'Kā kļūt par partneri'
+  title: 'Partnerības process'
+  subtitle: 'Vienkāršs process — no pieteikuma līdz jūsu pirmajai ražošanas partijai.'
+  items:
+    - title: '1. solis: Iesniedziet pieteikumu'
+      description: 'Aizpildiet mūsu partneru pieteikuma formu ar savu uzņēmuma profilu, mērķa tirgu un produktu interesēm.'
+    - title: '2. solis: Kvalifikācijas izskatīšana'
+      description: 'Mūsu komanda izskata jūsu pieteikumu un sazinās ar jums 3 darba dienu laikā, lai apspriestu prasības.'
+    - title: '3. solis: Vienošanās un iestatīšana'
+      description: 'Parakstiet partnerības vienošanos, iestatiet savu kontu un saņemiet produktu paraugus, specifikācijas un vienotos nosacījumus.'
+    - title: '4. solis: Paraugi un ražošana'
+      description: 'Apstipriniet fiziskos paraugus, apstipriniet specifikācijas un MOQ, un ražošana notiek ar jūsu zīmolu.'
+cta:
+  title: 'Apspriediet partnerību'
+  subtitle: 'Nosūtiet savas prasības, un mūsu komanda atbildēs 3 darba dienu laikā.'
+  actions:
+    - variant: primary
+      text: Nosūtiet savas prasības
+      href: /contact
+    - text: Apskatiet mūsu produktus
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Lasiet tālāk:</strong> partneru programmas dalās vienā <a href="/oem-manufacturing">OEM/ODM ražošanas dzinējā</a> — nosacījumi, izmēģinājuma MOQ un pielāgošana ir definēti tur — un visa ražošana notiek <a href="/factory">12 500 m&sup2; rūpnīcā</a>.</p>
+  </div>

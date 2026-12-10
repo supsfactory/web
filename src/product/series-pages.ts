@@ -7746,6 +7746,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  lv: [
+    {
+      slug: 'all-around',
+      navLabel: 'All-Around platformas',
+      metaTitle: 'Pielāgoti All-Around SUP dēļi — piepūšamo SUP OEM ražotājs | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie All-Around SUP dēļi, kas tiek ražoti ar jūsu zīmolu — plata korpusa stabilitāte, OEM/ODM apjoms no 90–100+ gab., paraugi 7–12 dienu laikā. Tieši no rūpnīcas Cindao, Ķīnā.',
+      kicker: 'Sērija · All-Around',
+      h1: 'Pielāgoti All-Around SUP dēļi — noklusējuma sākuma platforma jauniem zīmoliem',
+      intro: [
+        'Universālais dēlis ir SUP kategorijas pamatplatforma: pietiekami plats, lai iesācēji justos stabili, pietiekami veikls, lai noturētu vidēja līmeņa airētāju interesi, un pietiekami viegls, lai to varētu aiznest jebkur. Lielākā daļa jauno zīmolu un nomas flotu sāk tieši šeit.',
+        'Mēs ražojam universālās platformas ar jūsu zīmolu — sērijveida apjomam no 90–100+ gab. pēc 150 m materiālu ruļļa, ar pilotpartijām no 20–50 gab. Forma, sāni, slāņu uzbūve, krāsas, visa dēļa grafika un iepakojums tiek noteikti atsevišķi katram projektam.',
+      ],
+      faqs: [
+        {
+          q: 'Vai varu pasūtīt pielāgotu All-Around SUP dēli savam zīmolam?',
+          a: 'Jā. Katra universālā platforma ir ražošanas bāze — jūs nosakāt izmērus (parasti no 10′6″ līdz 11′6″), platumu, biezumu, slāņu uzbūvi (vienslāņa, divslāņu vai fusion), sānu konfigurāciju, EVA paliktni, visa dēļa grafiku un iepakojumu. Pielāgotu formu dēļi sākas no 90–100+ gab. katrai formai; standarta sērijveida ražošana — no 90–100+ gab. pēc 150 m materiālu ruļļa.',
+        },
+        {
+          q: 'Kāds MOQ attiecas uz All-Around SUP dēļiem?',
+          a: 'Standarta sērijas sākas no 90–100+ gab. pēc 150 m materiālu ruļļa; pilotpartijas standarta platformās — no 20–50 gab.; pilnībā pielāgotu formu ražošana — no 90–100+ gab. katrai formai. Paraugi tiek nosūtīti 7–12 dienu laikā, un sērijveida ražošana ilgst 25–35 dienas pēc apstiprināta pirkuma pasūtījuma (PP) un avansa.',
+        },
+        {
+          q: 'Ko ietver mazumtirdzniecībai gatavs komplekts?',
+          a: 'Pilnais komplekts: piepūšamais dēlis ar drop-stitch kodolu, regulējama garuma airs, rokas sūknis (vai divpakāpju elektriskais), remonta komplekts, pārnēsājama mugursoma un drukāta kartona kaste. Piederumus var mainīt vai uzlabot atbilstoši jūsu mērķa tirgum.',
+        },
+        {
+          q: 'Kādu EVA klāja cietību jūs ražojat?',
+          a: 'Klāja EVA palikšņi ir 45–55 Shore C — vidēji mīksti, ar labu saķeri zem kājām un nesacietē saulē. Biezums, rievas, izgriezumi un logotipa izvietojums tiek noteikti atsevišķi katram projektam.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Sacīkšu platformas',
+      metaTitle: 'Pielāgoti sacīkšu SUP dēļi — piepūšamās sacīkšu platformas OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie sacīkšu SUP dēļi klubiem, pasākumiem un zīmoliem — drop-stitch sacīkšu korpusi, OEM apjoms no 90–100+ gab., CE sertificēta ražošana. Tieši no rūpnīcas.',
+      kicker: 'Sērija · Race',
+      h1: 'Pielāgoti sacīkšu SUP dēļi — sacīkšu korpusi, kas ražoti jūsu zīmolam',
+      intro: [
+        'Sacīkšu dēļi upurē stabilitāti ātrumam: garāki un šaurāki profili ar izsmalcinātām priekšgalu formām un zemu rocker, radīti displacement airēšanai. Piepūšamās versijas atbilst cieto sacīkšu dēļu veiktspējai pārnēsājamā platformā.',
+        'Mēs ražojam sacīkšu platformas zīmoliem, klubiem un pasākumu organizatoriem ar precīziem drop-stitch kodoliem, sacīkšu specifikācijas slāņu uzbūvēm un ātrumam pielāgotiem korpusiem — statistiski pārbaudītiem mūsu hidrodinamiskajā testēšanas baseinā.',
+      ],
+      faqs: [
+        {
+          q: 'Kādus sacīkšu SUP izmērus jūs varat ražot?',
+          a: 'Tipiskās sacīkšu platformas svārstās no 12′6″ × 28″ 12′6 sacīkšu klasēm līdz 14′ × 23″–25″ unlimited/Touring sacīkšu formātiem. Platums, rocker un priekšgalu profili tiek noteikti atbilstoši mērķa airētāju grupai un apstiprināti ar fizisku paraugu.',
+        },
+        {
+          q: 'Vai sacīkšu dēļiem nepieciešama īpaša konstrukcija?',
+          a: 'Jā — sacīkšu dēļi izmanto vieglāku, blīvi austu drop-stitch kodolu ar augstāku spiedienu (18–20 PSI) un stingrāku sānu pastiprinājumu, lai lielā ātrumā saglabātu korpusa formu. Slāņu uzbūves izvēle (vienslāņa vai divslāņu) sver svaru pret stingrību — to nosakām kopā ar jums katram projektam.',
+        },
+        {
+          q: 'Vai klubi var pasūtīt sacīkšu dēļus savai komandai?',
+          a: 'Jā. Klubu un komandu programmas pasūta no 90–100+ gab. (sērijveida apjoms) ar kluba grafiku un var vienā pasūtījumā apvienot sacīkšu un treniņu platformas. Flotes cenas attiecas uz kopējo apjomu.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Surf platformas',
+      metaTitle: 'Pielāgoti Surf SUP dēļi — piepūšamās hibrīda Surf platformas OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie Surf SUP dēļi — hibrīda surf profili ar noapaļotiem sāniem un paceltu rocker, ražoti ar jūsu zīmolu no 90–100+ gab. Cindao, Ķīnā.',
+      kicker: 'Sērija · Surf',
+      h1: 'Pielāgoti Surf SUP dēļi — hibrīda Surf platformas viļņu jāšanai',
+      intro: [
+        'Surf SUP dēļi pārnes viļņu veiktspēju pārnēsājamā platformā: īsāki garumi, augstāks rocker, noapaļoti sāni un ieliekti priekšgali, kas notur līniju uz viļņa priekšpusi. Piepūšamās surf formas ir iecietīgākais veids, kā iesākt airēšanu viļņos.',
+        'Mēs ražojam Surf platformas ar jūsu zīmolu ar viļņiem pielāgotām formām un konstrukcijas detaļām — no soft-top stila pilniem komplektiem līdz veiktspējas slāņu uzbūvēm.',
+      ],
+      faqs: [
+        {
+          q: 'Kādi izmēri pieejami Surf SUP dēļiem?',
+          a: 'Parastās Surf platformas ir no 8′6″ līdz 10′6″ ar platumu apmēram 30″–34″. Garums, rocker un sānu profils tiek noteikti atbilstoši braucēja svaram un viļņu tipam un apstiprināti ar fizisku paraugu pirms ražošanas.',
+        },
+        {
+          q: 'Vai piepūšamie surf dēļi ir pietiekami izturīgi nomai?',
+          a: 'Ar pastiprinātiem sāniem un UV izturīgu PVC mūsu Surf platformas iztur nomas un mācību lietojumu surf skolās. Nomas flotes parasti apvieno universālās un surf formas — flotes cenas attiecas uz jaukto apjomu.',
+        },
+        {
+          q: 'Vai varat izveidot mūsu zīmola grafiku uz surf dēļiem?',
+          a: 'Jā. Visa dēļa klāja grafika, apakšas māksla, EVA palikšņi un iepakojums tiek ražoti pēc jūsu maketa vai izstrādāti no jūsu zīmola elementiem mūsu dizaina komandā.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Touring platformas',
+      metaTitle: 'Pielāgoti Touring SUP dēļi — tālsatiksmes platformas OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie Touring SUP dēļi tālsatiksmes airēšanai — 12′6″+ displacement korpusi, vairāku dienu ceļojumu iespējas, OEM apjoms no 90–100+ gab., tieši no rūpnīcas.',
+      kicker: 'Sērija · Touring',
+      h1: 'Pielāgoti Touring SUP dēļi — radīti attālumam, kravām un tāliem ceļiem',
+      intro: [
+        'Touring dēļi ir gari un efektīvi: smaili priekšgali slīdēšanai, mērens apjoms stabilitātei atklātā ūdenī un pietiekams korpusa garums iekārtai vairāku dienu ceļojumos. Tie ir attāluma airētāju un ekspedīciju organizatoru izvēlētā platforma.',
+        'Mēs ražojam Touring platformas ar jūsu zīmolu ar displacement formām, kravu stiprinājuma punktiem un klāja telpu, kā arī oglei saderīgu piederumu ekosistēmu (bungee tīkli, D gredzeni, turētāji).',
+      ],
+      faqs: [
+        {
+          q: 'Kādus Touring SUP izmērus jūs ražojat?',
+          a: 'Touring platformas parasti ir no 12′6″ līdz 14′ ar platumu 28″–32″. Garākie 14′ korpusi prioritāti dod slīdēšanai; platākās versijas pievieno stabilitāti kravai. Specifikācijas tiek apstiprinātas ar fizisku paraugu pirms sērijveida ražošanas.',
+        },
+        {
+          q: 'Vai Touring dēļi tiek komplektēti ar kravu un stiprinājuma iespējām?',
+          a: 'Jā — bungee kravu tīkli, D gredzenu sistēmas, makšķeru turētāji un piederumu sliežu sistēmas tiek noteiktas atsevišķi katram projektam. Touring komplekti parasti apvieno dēļus ar mugursomas tipa somām un augsta spiediena sūkņiem.',
+        },
+        {
+          q: 'Vai jūs piegādājat Touring dēļus organizatoriem un nomas operatoriem?',
+          a: 'Jā. Organizatori un operatori var uzturēt atsevišķas Touring flotes no 20–50 gab. (pilotpartijas) ar flotes cenām, rezerves daļām un noteiktu sezonālo atjaunošanas ciklu.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Yoga platformas',
+      metaTitle: 'Pielāgoti Yoga SUP dēļi — plašas stabilas platformas OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie Yoga SUP dēļi — īpaši platas stabilas platformas ar mīkstiem klājiem studijām, kūortiem un instruktoriem. OEM apjoms no 90–100+ gab., tieši no rūpnīcas.',
+      kicker: 'Sērija · Yoga',
+      h1: 'Pielāgoti Yoga SUP dēļi — īpaši platas platformas praksei uz ūdens',
+      intro: [
+        'Yoga dēļi ir radīti mieram: īpašs platums un apjoms stabilai platformai, mīksti klāji rokām un kājām, un zemi profili, kas tur dēli tuvu ūdenim. Tie kalpo studijām, kūortiem un instruktoriem, kas vada ūdens jogas programmas.',
+        'Mēs ražojam Yoga platformas ar jūsu zīmolu ar platākajiem stabilajiem profiliem, premium EVA klājiem un programmas mēroga iespējām studijām un kūortu flotēm.',
+      ],
+      faqs: [
+        {
+          q: 'Kas padara SUP dēli labu jogai?',
+          a: 'Pirmkārt stabilitāte: īpašs platums (33″–36″) un apjoms notur dēli plakanu un stabilu. Mīksts EVA klājs aizsargā rokas, ceļus un kājas, un zema profila sāni mazina svārstības, kāpjot uz dēļa un no tā.',
+        },
+        {
+          q: 'Vai kūorti var pasūtīt Yoga dēļus kā flotes daļu?',
+          a: 'Jā. Kūorti bieži apvieno Yoga platformas ar universālajiem viesu dēļiem. Apvienotais flotes apjoms dod tiesības uz flotes cenām, un zīmola grafika objekta krāsu paletē attiecas uz visu pasūtījumu.',
+        },
+        {
+          q: 'Vai Yoga dēļi tiek komplektēti ar pilnu komplektu?',
+          a: 'Jā — piepūšamais dēlis, airs, sūknis, mugursoma un remonta komplekts vai vienkāršots komplekts uz vietas glabāšanai (dēlis + airs + elektriskais sūknis), atbilstoši jūsu programmas vajadzībām.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Whitewater platformas',
+      metaTitle: 'Pielāgoti Whitewater SUP dēļi — upju un krāču platformas OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie Whitewater SUP dēļi upēm un krācēm — īsi manevrējami korpusi ar pastiprinātu triecienizturīgu konstrukciju. OEM apjoms no 90–100+ gab. Cindao, Ķīnā.',
+      kicker: 'Sērija · Whitewater',
+      h1: 'Pielāgoti Whitewater SUP dēļi — upju korpusi, kas iztur triecienus',
+      intro: [
+        'Whitewater dēļi ir īsi, plati un izturīgi: manevrējami korpusi, kas pagriežas pēc vajadzības, augsta triecienizturība sānu triecieniem un smagā darba konstrukcija seklām upju gultnēm un akmeņainām iekāpšanas vietām.',
+        'Mēs ražojam Whitewater platformas ar jūsu zīmolu ar pastiprinātām šuvēm, triecienizturīgiem sāniem un upēm pielāgotām formām — radītas skolām, gidiem un upju organizatoriem, kas vada ikdienas nodarbības un braucienus.',
+      ],
+      faqs: [
+        {
+          q: 'Kāda konstrukcija nepieciešama Whitewater dēļiem?',
+          a: 'Pastiprināti sāni un papildu šuvēta konstrukcija absorbē sānu triecienus; biezs PVC un vairākslāņu uzbūves iztur upju gultnes radītos caurdurumus. Divkamera dizaini pievieno peldspējas rezervi nomaļām upēm.',
+        },
+        {
+          q: 'Vai jūs piegādājat upju organizatoriem un gidu skolām?',
+          a: 'Jā. Organizatori un gidu skolas uztur Whitewater flotes no 20–50 gab. (pilotpartijas) ar flotes cenām, smagā darba remonta komplektiem un rezerves spuru un vārstu komponentiem — raksturīgi augstas noslodzes upju programmām.',
+        },
+        {
+          q: 'Vai Whitewater dēļi var būt ar zīmola grafiku?',
+          a: 'Jā — visa dēļa grafika, logotipa izvietojums un komandas krāsas tiek ražotas pēc jūsu maketa. Plīsumizturīgie drukas slāņi notur zīmolu neskartu smagā lietošanā.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Makšķerēšanas platformas',
+      metaTitle: 'Pielāgoti makšķerēšanas SUP dēļi — OEM un privātais zīmols | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie makšķerēšanas SUP dēļi ar stabilitāti, celtspēju un piederumu stiprinājumiem — OEM / privātā zīmola apjoms no 90–100+ gab., tieši no rūpnīcas Cindao, Ķīnā.',
+      kicker: 'Sērija · Fishing',
+      h1: 'Pielāgoti makšķerēšanas SUP dēļi — radīti, domājot par makšķerniekiem',
+      intro: [
+        'Makšķerēšanas dēļi ir stabilas metiena platformas: plati un liela apjoma, lai pārvadātu makšķernieku ar ekipējumu, ar stiprinājuma sistēmām makšķeru turētājiem, dzesētājiem un makšķerēšanas piederumiem, kā arī klusu konstrukciju nemanāmai piekļūšanai.',
+        'Mēs ražojam makšķerēšanas platformas ar jūsu zīmolu ar makšķerniekiem pielāgotām funkcijām, kas tiek noteiktas atsevišķi katram projektam — no nedēļas nogales komplektiem līdz pilnām turnīru konfigurācijām.',
+      ],
+      faqs: [
+        {
+          q: 'Kādas makšķerēšanas SUP funkcijas var noteikt?',
+          a: 'Stiprinājumu režģi makšķeru turētājiem un piederumiem, ekipējuma sliedes, dzesētāju siksnas, enkura punkti un lielas celtspējas dēļi līdz 500 lbs makšķerniekam ar ekipējumu. Komplekti var ietvert zīmola airus, sūkņus un somas.',
+        },
+        {
+          q: 'Kāds MOQ attiecas uz makšķerēšanas SUP OEM pasūtījumiem?',
+          a: 'Standarta sērijas sākas no 90–100+ gab. pēc 150 m materiālu ruļļa; pilotpartijas — no 20–50 gab. standarta platformās; formu izgatavošana — no 90–100+ gab. katrai formai. Paraugi tiek nosūtīti 7–12 dienu laikā; ražošana ilgst 25–35 dienas pēc apstiprināta PP un avansa.',
+        },
+        {
+          q: 'Vai jūs ražojat makšķerēšanas dēļus nomai un gida pakalpojumiem?',
+          a: 'Jā. Gida un nomas operatori uztur makšķerēšanas flotes ar flotes cenām, rezerves daļām un remonta komplektiem, pielāgotiem ikdienas lietojuma programmām.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Bērnu platformas',
+      metaTitle: 'Pielāgoti bērnu SUP dēļi — mazas vieglas platformas OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie bērnu SUP dēļi — īsākas un vieglākas platformas ar bērniem draudzīgiem klājiem, radītas drošībai un jautrībai. OEM apjoms no 90–100+ gab., tieši no rūpnīcas.',
+      kicker: 'Sērija · Kids',
+      h1: 'Pielāgoti bērnu SUP dēļi — mazi, viegli un radīti pirmajai airēšanai',
+      intro: [
+        'Bērnu dēļi ir samēroti jaunajiem braucējiem: īsāki korpusi, mazāks svars, šaurāks platums, pielāgots mazam augumam, un mīksti klāji, kas piedod kritienus. Tie ir ieejas punkts ģimenes zīmoliem, skolām un nomas flotēm, kas apkalpo bērnus.',
+        'Mēs ražojam bērnu platformas ar jūsu zīmolu standarta un junioru izmēros, ar ģimenei draudzīgām komplekta iespējām.',
+      ],
+      faqs: [
+        {
+          q: 'Kādos izmēros bērnu SUP dēļi pieejami?',
+          a: 'Tipiskās bērnu platformas svārstās no 7′ līdz 9′6″ ar platumu no 26″ līdz 30″ un svaru apmēram 7–9 kg (15–20 lbs). Izmērs tiek saskaņots ar braucēja vecumu un svaru un apstiprināts ar fizisku paraugu pirms ražošanas.',
+        },
+        {
+          q: 'Vai jūs piegādājat skolām un jaunatnes programmām?',
+          a: 'Jā — mūsu bērnu platformas ir izplatīts skolu un jaunatnes programmu flotu komponents, ko pasūta kopā ar junioru airiem un iesācēju piederumiem ar programmas cenām.',
+        },
+        {
+          q: 'Vai bērnu dēļi var būt ar zīmola un varoņu grafiku?',
+          a: 'Jā. Visa dēļa krāsu salikumi, varoņu māksla un logotipa izvietojums tiek izstrādāti pēc jūsu maketa vai zīmola virziena — drukāti ar tādiem pašiem plīsumizturīgiem slāņiem kā pieaugušo dēļi.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Vairākvietu platformas',
+      metaTitle: 'Pielāgoti vairākvietu SUP dēļi — Tandem un ģimenes OEM | iSupfactory',
+      metaDescription:
+        'Pielāgoti piepūšamie vairākvietu SUP dēļi ģimenes atpūtai un grupu nodarbībām — tandem, Yard un ballīšu platformas. OEM apjoms no 90–100+ gab., tieši no rūpnīcas.',
+      kicker: 'Sērija · Multi-Person',
+      h1: 'Pielāgoti vairākvietu SUP dēļi — tandemi, Yard un ballīšu platformas',
+      intro: [
+        'Vairākvietu dēļi atver SUP grupām: tandemi ar papildu airēšanas pozīcijām, Yard dēļi atpūtai un ballīšu platformas, kas pārvadā vairākus braucējus. Tie ir nomas ieņēmumu balsts kūortiem, pludmalēm un ezeru operatoriem.',
+        'Mēs ražojam vairākvietu platformas ar jūsu zīmolu ar stabilitātes un apjoma profiliem, ko prasa katrs lietojuma gadījums.',
+      ],
+      faqs: [
+        {
+          q: 'Kādu tipu vairākvietu dēļus jūs ražojat?',
+          a: 'Tandemi (divi airētāji, ~13′–14′), Yard dēļi (īsas, platas atpūtas platformas) un liela apjoma ballīšu platformas 3–6 braucējiem. Katrs tips tiek noteikts pēc celtspējas, svara un paredzētā lietojuma.',
+        },
+        {
+          q: 'Vai vairākvietu dēļi ir laba nomas investīcija?',
+          a: 'Jā — tie ļauj piemērot augstākus stundas tarifus ar zemāku iekārtu izmaksu uz vienu braucēju un notur grupas kopā, nevis sadala tās pa atsevišķiem dēļiem. Nomas operatori parasti apvieno vairākvietu dēļus ar universālajām flotēm.',
+        },
+        {
+          q: 'Kāda ir ballīšu platformas celtspēja?',
+          a: 'Celtspēja ir atkarīga no izmēriem un apjoma: tipiskās Yard un ballīšu platformas notur 400–700 lbs un pārvadā 3–6 braucējus atkarībā no izmēra un konfigurācijas. Specifikācijas tiek apstiprinātas ar fizisku paraugu pirms sērijveida ražošanas.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

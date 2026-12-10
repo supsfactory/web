@@ -1,0 +1,349 @@
+meta:
+  title: 'Pārstrādes parametru izmaiņu vadība un validācija | iSupfactory'
+  description: 'Pārstrādes parametru izmaiņu vadība saskaņā ar ISO 9001: ECR, riska klasifikācija, apstiprinājumu matrica, validācija un atkārtota inspekcija SUP ražošanai.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Pārstrādes parametru izmaiņu vadība
+  title: Pārstrādes procesa parametru izmaiņu vadības un validācijas standarts
+  subtitle: 'Pie QINGDAO VATRAD GROUP.,LTD. neviens operators, maiņas vadītājs vai atsevišķa nodaļa nedrīkst uz vietas mainīt apstiprinātu pārstrādes parametru. Jebkura piedāvātā izmaiņa apstiprinātajos pārstrādes materiālos, procesa apstākļos, instrumentos, testēšanas metodēs, inspekcijas kritērijos vai pilnvarotajā personālā tiek pārvaldīta ar dokumentētu izmaiņu vadību — Inženiertehniskais izmaiņu pieprasījums, ietekmes un riska izvērtējums, starpfunkcionāls apstiprinājums, validācijas plāns, kontrolēta ieviešana, atkārtota inspekcija un efektivitātes izskatīšana, pēc tam slēgšana un ierakstu glabāšana. Šī lapa piedāvā mūsu kontrolēto standartu QMS-SOP-QC-CC-001 (Rev 2.0, balstīts uz ISO 9001:2015) un tā aiz esošajiem inženiertehniskajiem pierādījumiem.'
+  actions:
+    - text: Lejupielādēt izmaiņu vadības SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Lejupielādēt izpildes pielikumu A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Pieprasīt kvalitātes izskatīšanu
+      href: /contact
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'QINGDAO VATRAD GROUP.,LTD. pārstrādes parametru izmaiņas nekad netiek izlemtas mutiski vai pēc fakta. Katra piedāvātā izmaiņa apstiprinātajos pārstrādes materiālos, procesa apstākļos, aprīkojumā, testēšanas metodēs, inspekcijas kritērijos vai pilnvarotajā personālā pirms ieviešanas jāiziet formāla izmaiņu vadība: dokumentēts Inženiertehniskais izmaiņu pieprasījums (ECR), ietekmes un riska izvērtējums, starpfunkcionāla izskatīšana Inženierijā, Kvalitātē, Ražošanā, Iepirkumos un Projektā, apstiprinājums līmenī, ko nosaka mūsu pilnvaru matrica, apstiprināts validācijas plāns augsta riska izmaiņām, kontrolēta pilotieviešana, atkārtota inspekcija un efektivitātes izskatīšana, kā arī slēgšana tikai pēc dokumentu revīzijas un apmācības. Jebkura izmaiņa, kas skar klienta apstiprinātās specifikācijas, paraugus, BOM, grafiku vai pieņemšanas kritērijus, papildus prasa rakstisku klienta apstiprinājumu.'
+  verified: '2026. gada septembris'
+
+stats:
+  tagline: Īsumā
+  title: Izmaiņu vadība skaitļos
+  stats:
+    - value: '9'
+      label: Soļi izmaiņu vadības slēgtajā ciklā
+    - value: '6'
+      label: Izmaiņu kategorijas, kurām nepieciešama formāla izmaiņu vadība
+    - value: '4'
+      label: Pamata pārstrādes procesi ar kvantificētiem parametriem
+    - value: '≥ 5'
+      label: Parauga dēļi + 2 neatkarīgi KV inspektori augsta riska validācijai
+
+
+cc_intro:
+  tagline: Apjoms un politika
+  title: Pamatpārvaldības principi
+  body: |
+    **Dokuments:** QMS-SOP-QC-CC-001 — *Pārstrādes procesa parametru izmaiņu vadības standarts* (Rev 2.0, oficiālais izdevums). **Ražotājs:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Standarta atsauce:** ISO 9001:2015 Kvalitātes vadības sistēmas.
+
+    - **Nav nekontrolētu izmaiņu.** Pārstrādes parametru izmaiņas jāvirza caur formālu izmaiņu vadību. Operatoriem uz vietas, maiņas vadītājiem vai atsevišķai nodaļai nekad nav atļauts mainīt apstiprinātos pārstrādes parametrus ar mutisku vienošanos vai ar roku rakstot uz pārstrādes ieraksta.
+    - **Pilna elementu aptvere.** Kontrolētais apjoms aptver hermētiskumu, vārsta ligzdas, malu joslas, šuvju līmēšanu, karstā gaisa sacietēšanu un spiediena noturēšanas testēšanu — katru parametru, kas var ietekmēt blīvēšanu, strukturālo izturību, izskatu, klienta pieņemšanu vai izsekojamību.
+    - **Klienta apstiprinājuma pamatnosacījums.** Jebkura izmaiņa, kas attālina produktu no klienta apstiprinātā parauga, tehniskās specifikācijas, BOM, grafikas, iepakojuma prasībām vai pieņemšanas kritērijiem, tiek ieviesta tikai ar rakstisku klienta apstiprinājumu. Bez tā dēlis tiek pārstrādāts atbilstoši sākotnējai prasībai, aizstāts vai noraidīts — nekad netiek "atvieglots" tikai ar rūpnīcas lēmumu.
+
+cc_scope:
+  tagline: Riska klasifikācija
+  title: Izmaiņu apjoms un riska klasifikācija
+  subtitle: Jebkurš no tālāk minētā izraisa formālu izmaiņu vadību — to nekad neveic tikai ar piezīmi pārstrādes ierakstā. Riska līmenis nosaka, kas apstiprina un cik daudz validācijas ir nepieciešams.
+  headers:
+    category: Izmaiņu kategorija
+    examples: Tipiskie piemēri
+    risk: Risks
+    requirements: Kontroles un apstiprinājuma prasības
+  rows:
+    - category: 'Pārstrādes materiāli'
+      examples: 'Līmes, tīrīšanas līdzekļa, plākstera materiāla, vārsta blīvējuma, grunts vai piegādātāja maiņa'
+      risk: 'Augsts'
+      requirements: 'Starpnodaļu izskatīšana + materiālu saderības un spiediena noturēšanas validācija + klienta paraksts, ja piemērojams'
+    - category: 'Procesa apstākļi'
+      examples: 'Virsmas sagatavošana, karstā gaisa sacietēšanas temperatūra/mitrums, skavu spiediens, noturēšanas ilgums'
+      risk: 'Augsts'
+      requirements: 'Inženierijas + Kvalitātes apstiprinājums ar definēta temperatūras un mitruma loga validāciju'
+    - category: 'Instrumenti un mērierīces'
+      examples: 'Spiediena mērītāji, noplūdu detektori, siltuma pistoles, vārstu rīki, testēšanas programmatūra'
+      risk: 'Vidējs/Augsts'
+      requirements: 'Kalibrēšanas derīguma pārbaude + aprīkojuma atbilstības izvērtējums'
+    - category: 'Defekta apjoms'
+      examples: 'Pārstrādes zonas paplašināšana; virsmas mikroplūsmas izaugsme malu, šuvju vai vārsta ligzdas kritiskajās zonās'
+      risk: 'Augsts'
+      requirements: 'Strukturālām nesējvirsmām: obligāta apturēšana un atkārtota izvērtēšana'
+    - category: 'Inspekcijas metodes'
+      examples: 'Noplūdu noteikšanas metode, testa spiediens (18,0 PSI), noturēšanas ilgums (24 h)'
+      risk: 'Augsts'
+      requirements: 'Kvalitātes apstiprinājums + klienta tehniskās vienošanās apstiprinājums'
+    - category: 'Dokumentācija un pilnvaras'
+      examples: 'Pārstrādes instrukcija, inspekcijas lapas, NCR dispozīcijas loģika, operatora kvalifikācija'
+      risk: 'Vidējs'
+      requirements: 'Kontrolēta dokumentu revīzija (Rev A → Rev B) + apmācību ieraksti'
+
+cc_containment:
+  tagline: Pilnās apturēšanas noteikums
+  title: Nekavējoša ierobežošana, kad apstākļi kļūst nopietni
+  body: |
+    > "Esošā pārstrādes metode tiek pakļauta izskatīšanai un netiek piemērota papildu skartajiem produktiem, līdz izmaiņa ir izvērtēta un pilnvarota, ja vien Kvalitāte un Inženierija nav apstiprinājušas dokumentētu pagaidu novirzi."
+
+    Pašreizējā pārstrādes metode ir nekavējoties jāaptur, ja pārstrādes atkārtotā inspekcija atkārtoti neizdodas, ja defekts skar strukturālās nesējzonas (vārsta pamatne, malas, šuves, deguna/aizmugures spiediena zonas), ja aizvietojamais materiāls vēl nav validēts vai ja pašreizējie parametri ir pretrunā ar klienta apstiprināto specifikāciju.
+
+    Pagaidu novirzes nekad nekļūst par pastāvīgu praksi: katrai no tām ir noteikts derīguma logs, piemērojamais partijas apjoms, daudzuma ierobežojums, validācijas prasības un automātisks termiņa beigu mehānisms. Mutisks izņēmums nav izņēmums — ja tas nav dokumentēts ar savu termiņu, tas nepastāv.
+
+cc_flow:
+  tagline: Standarta 9 soļu slēgtais cikls
+  title: No izmaiņu pieprasījuma līdz slēgšanai un glabāšanai
+  subtitle: 'Viens dokumentēts cikls katrai parametru izmaiņai: piedāvāt, filtrēt, izvērtēt, apstiprināt, validēt, pilotēt, pārbaudīt, revidēt, slēgt.'
+  steps:
+    - step: '01'
+      title: Izmaiņu pieprasījums (ECR)
+      desc: 'Jebkura nodaļa var izvirst pieprasījumu, bet to sponsorē Inženierijas, Kvalitātes vai Ražošanas vadība. ECR atbild, kāpēc izmaiņa tiek piedāvāta, kas mainās, kas tiek skarts un kā tā tiks pārbaudīta — ar izmaiņu vadības numuru, saistīto NCR/CAPA, pašreizējo vs piedāvāto parametru, skartajām partijām un pagaidu/pastāvīgo klasifikāciju.'
+    - step: '02'
+      title: Sākotnējā filtrēšana un ierobežošana
+      desc: 'Pieprasījums vispirms tiek filtrēts nekavējošas ierobežošanas ziņā: vai pašreizējai metodei tagad jāapstājas? Ja pagaidu novirze ir atļauta, to ierobežo derīguma logs, partijas apjoms, daudzuma ierobežojums un automātisks termiņš.'
+    - step: '03'
+      title: Ietekmes un riska izvērtējums
+      desc: 'Inženierija, Kvalitāte, Ražošana, Iepirkumi/Piegādes ķēde un Projekts izvērtē produkta veiktspēju, pieņemšanas kritērijus, materiālu saderību, izskatu, procesa spēju, aprīkojumu un mērierīces, personāla kvalifikāciju, klienta prasības, atbilstību un izsekojamības apjomu.'
+    - step: '04'
+      title: Kopīga izskatīšana un apstiprinājums
+      desc: 'Apstiprinājums seko fiksētajai pilnvaru matricai — nevis "tam, kurš runā visskaļāk". Augsta riska izmaiņas prasa starpnodaļu apstiprinājumu un, ja nepieciešams, rakstisku klienta apstiprinājumu pirms jebkura mēģinājuma.'
+    - step: '05'
+      title: Validācijas plāns
+      desc: 'Augsta riska izmaiņām pirms rutīnas piemērošanas ir nepieciešams apstiprināts validācijas plāns: reprezentatīvi parauga dēļi, pašreizējā vs piedāvātā metode, testēšanas metodes, pieņemšanas kritēriji, inspekcijas posmi, atbildīgās personas un grafiks.'
+    - step: '06'
+      title: Kontrolēta pilotieviešana
+      desc: 'Jaunie dokumenti tiek izlaisti, un novecojušās versijas tiek atsauktas un marķētas OBSOLETE; jaunie materiāli un mērierīces tiek pārbaudīti un kalibrēti; operatori tiek apmācīti un kvalificēti; pirmā partija darbojas pastiprinātā inspekcijā ar skaidru statusa identifikāciju.'
+    - step: '07'
+      title: Atkārtota inspekcija un efektivitātes izskatīšana
+      desc: 'Pirmās pieņemšanas pārstrādes likme, atkārtotās inspekcijas izturēšanas likme, atkārtošanās likme un izskata pieņemšana tiek izmērītas un izskatītas, pirms izmaiņu var uzskatīt par efektīvu — viens salabots dēlis nekad netiek uzskatīts par procesa validāciju.'
+    - step: '08'
+      title: Dokumentu revīzija un apmācība
+      desc: 'Darba instrukcijas, inspekcijas lapas, NCR dispozīcijas opcijas, parametru kartes un apmācību materiāli tiek atjaunināti uz jauno revīziju ar reģistrētu praktisko apmācību un operatoru kvalifikāciju.'
+    - step: '09'
+      title: Slēgšana un ierakstu glabāšana
+      desc: 'Izmaiņa tiek slēgta tikai pēc tam, kad validācijas pierādījumi, dokumentu atjauninājumi, apmācību ieraksti un ieviešanas efektivitāte ir izskatīti un apstiprināti. Ja vēlais rezultāts nav sasniegts, izmaiņa tiek revidēta, pagarināta, apturēta vai atsaukta.'
+
+cc_approval:
+  tagline: Apstiprinājumu matrica
+  title: Starpnodaļu pilnvaru matrica
+  subtitle: 'Fiksēta pilnvaru tabula novērš lēmumus uz vietas: katram izmaiņu veidam ir savi nepieciešamie apstiprinātāji — no dokumentu līmeņa precizējuma līdz klienta parakstam.'
+  headers:
+    change: Izmaiņas saturs
+    engineering: Inženierija
+    quality: Kvalitāte
+    production: Ražošana
+    procurement: Iepirkumi
+    project: Projekts / Pārdošana
+    customer: Klients
+  rows:
+    - change: 'Dokumentu formulējuma precizējums (bez ietekmes uz parametriem)'
+      engineering: Izskata
+      quality: 'Apstiprina'
+      production: Paziņo
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Pārstrādes operāciju secības pielāgošana'
+      engineering: 'Apstiprina'
+      quality: 'Apstiprina'
+      production: Līdzparaksta
+      procurement: '—'
+      project: Paziņo
+      customer: Pēc vajadzības
+    - change: 'Jauna pārstrādes operatora kvalifikācija'
+      engineering: Izskata
+      quality: 'Apstiprina'
+      production: 'Apstiprina'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Instrumentu / testēšanas aprīkojuma maiņa'
+      engineering: 'Apstiprina'
+      quality: 'Apstiprina'
+      production: Līdzparaksta
+      procurement: Pēc vajadzības
+      project: '—'
+      customer: Pēc vajadzības
+    - change: 'Pārstrādes materiāla / piegādātāja aizvietošana'
+      engineering: 'Apstiprina'
+      quality: 'Apstiprina'
+      production: Līdzparaksta
+      procurement: Līdzparaksta
+      project: Paziņo
+      customer: Var būt nepieciešams
+    - change: 'Spiediena / noturēšanas / sacietēšanas parametru maiņa'
+      engineering: 'Apstiprina'
+      quality: 'Apstiprina'
+      production: Līdzparaksta
+      procurement: '—'
+      project: Paziņo
+      customer: Kad projekts to prasa
+    - change: 'Malu / šuvju / vārsta ligzdas pārstrādes metodes maiņa'
+      engineering: 'Apstiprina'
+      quality: 'Apstiprina'
+      production: Līdzparaksta
+      procurement: Pēc vajadzības
+      project: Paziņo
+      customer: Parasti ieteicams
+    - change: 'Klienta specifikācijas, apstiprināšanas parauga vai pieņemšanas kritēriju maiņa'
+      engineering: 'Apstiprina'
+      quality: 'Apstiprina'
+      production: Līdzparaksta
+      procurement: '—'
+      project: Līdzparaksta
+      customer: 'Rakstisks apstiprinājums obligāts'
+
+cc_validation:
+  tagline: Inženiertehniskā validācija
+  title: Validācijas un pieņemšanas protokols — pierādījumi, nevis apgalvojumi
+  body: |
+    Neprecīzs pieņemšanas formulējums, piemēram, *"salabotajam dēlim jābūt labam"*, nav pieņemams. Kontrolētais formulējums ir:
+
+    > "Pārstrādātajam paraugam jāatbilst tādiem pašiem piemērojamajiem hermētiskuma, vizuālās izpildes, vārsta funkcionalitātes un projektam specifiskajiem pieņemšanas kritērijiem kā atbilstošam dēlim, ja vien klienta apstiprināta novirze īpaši nedefinē alternatīvu kritēriju."
+
+    Validācijas pierādījumi ir kvantitatīvi, un inženiertehniskā bāzes līnija hermētiskuma pārstrādei ietver:
+
+    - **Noplūdu likvidēšana un spiediena noturēšana.** Sākotnējā noplūda ir novērsta bez pastāvīgām burbuļu plūsmām ziepūdens noplūdu detektēšanā; dēlis notur standarta testa spiedienu 18,0 PSI 24 stundas, ar neto spiediena kritumu ΔP ≤ 0,2 PSI pēc temperatūras/mitruma kompensācijas — stingrākā pārstrādes validācijas bāzes līnija, atšķirībā no 0,50 PSI automātiskās noraidīšanas robežas, kas piemērota ražošanas līnijas gala pieņemšanā.
+    - **Vārsta funkcionalitāte.** Vārsta kodola pievilkšanas moments atbilst 15–20 N·m specifikācijai, bez mikroplūsmas pie blīvējuma augsta spiediena piepūšanas un dinamiskās nospiešanas laikā.
+    - **Šuvju līmēšana un izturība.** Līmēšanas malas neuzrāda pacelšanos, balināšanos vai delamināciju; pēc siltuma un mitruma novecošanas cikliem līmes slānis neuzrāda mīkstināšanos vai trauslu plaisāšanu.
+    - **Izskats un izpilde.** Nav līmes notecējumu pēdu, nav EVA bojājumu, nav dēļa deformācijas un nav logotipa nobīdes vai drukātās virsmas skrāpējumu.
+
+cc_engineering:
+  tagline: Inženiertehniskās izpildes matrica
+  title: Kvantificēti parametri četriem pamata pārstrādes procesiem
+  subtitle: 'Katrs kontrolētais pārstrādes process satur definētus parametrus, metodoloģiju un pieņemšanas kritērijus — tie paši skaitļi, kurus ievēro mūsu operatori un kurus mūsu klienti var pārbaudīt auditu laikā.'
+  headers:
+    process: Pārstrādes process
+    parameters: Kontrolētie parametri
+    methodology: Testēšanas metodoloģija
+    acceptance: Pieņemšanas kritēriji
+  rows:
+    - process: 'Adatas caurumiņu / mikroplūsmu plākstera remonts'
+      parameters: 'Šķīdinātāja tīrīšana un žāvēšana 3–5 min; karstā gaisa aktivācija 60°C ± 5°C; preses veltņa spiediens ≥ 0,4 MPa'
+      methodology: 'Piepūst līdz 18 PSI; pilnīga iegremdēšana ūdenī vai ziepju uzklāšana; novērot 10 minūtes'
+      acceptance: 'Nulles burbuļu emisija; 180° malu lobīšanās bez pacelšanās un bez līmes notecējumu pēdām'
+    - process: 'Malu joslu / šuvju atkārtota līmēšana'
+      parameters: 'Divkomponentu līmes proporcija stingri kontrolēta; vide 22–28°C, ≤ 65 % RH; fiksējošā skava ≥ 4 h'
+      methodology: '22 PSI pārspiediena tests 2 h; pēc tam 50°C siltuma kameras karsēšana 6 h un 2 h atpūta istabas temperatūrā'
+      acceptance: 'Nulles atdalīšanās, nulles plaisāšana; neto spiediena kritums ΔP ≤ 0,1 PSI; līmes slānis bez balināšanās vai trausluma'
+    - process: 'Vārsta pamatnes atslābums / mikroplūsma'
+      parameters: 'Īpašas atslēgas moments 18–20 N·m; blīvējuma starplike plakana bez deformācijas; vītnes tīrība apstiprināta'
+      methodology: 'Piepūst līdz 15 PSI; 20 piepūšanas/izlaides cikli; novērošana zem ūdens'
+      acceptance: 'Nulles burbuļi pie vārsta kodola un pamatnes perifērijas; moments pēc cikliem ≥ 16 N·m'
+    - process: 'Gala 24 h spiediena noturēšanas tests'
+      parameters: 'Atsauces piepūšana 18,0 PSI; digitālais mērītājs klase 1.0 / ±0,5 %; apkārtējās vides temperatūra un mitrums reģistrēti un kompensēti'
+      methodology: 'Digitālais spiediena reģistrators; nepārtraukta 24 h spiediena līkne'
+      acceptance: 'Neto spiediena kritums ΔP ≤ 0,20 PSI / 24 h pēc kompensācijas; bez dēļa izspīlēšanas vai deformācijas'
+
+cc_photos:
+  tagline: Rūpnīcas cehā
+  title: Atjauno, atkārtoti testē, izlaiž — dokumentēts katrā solī
+  subtitle: 'Fotogrāfijas no mūsu Cindao darbnīcas rāda katru kontrolēto pārstrādes procesu ar tā kalibrētajām mērierīcēm, definētajiem parametriem un uz vietas veiktajiem ierakstiem — tie paši pierādījumi, ko inspektori var pieprasīt jebkurā laikā.'
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: 'Tehniķis remontē adatas caurumiņa mikroplūsmu piepūšamā SUP ar karstā gaisa pistoli un preses veltni'
+      title: 'Adatas caurumiņa remonts'
+      desc: 'Tehniķis apstrādā atzīmēto mikroplūsmu ar karstā gaisa pistoli, kas iestatīta uz 60°C specifikāciju, un preses veltni; ziepjūdens apstiprina noplūdas vietu, un KV parakstītā ECR biļete uz darbgalda rāda izmaiņu vadības vārtus (Poka-Yoke Nr. 1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: 'Tehniķis uzklāj divkomponentu PU līmi uz malas šuves ar precizitātes otu kontrolētajos klimatiskajos apstākļos'
+      title: 'Malas šuves līmēšana'
+      desc: 'Divkomponentu PU līme tiek uzklāta uz malas šuves ar precizitātes otu, kamēr dēlis ir fiksēts skavā; uz vietas termometrs/higrometrs rāda kontrolēto 24°C / 55 % RH logu.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: 'Digitālā momenta atslēga, iestatīta uz 19 N·m, nostiprina vārsta kodolu pret drop-stitch materiālu'
+      title: 'Vārsta pamatnes integritāte'
+      desc: 'Digitālā momenta atslēga, iestatīta uz 19 N·m specifikāciju, veic vārsta kodola pēdējo pievilkšanu, blīvējot pamatni pret drop-stitch materiālu — mērierīce nes zaļo CALIBRATED etiķeti.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: 'Pabeigti piepūšamie SUP dēļi, pievienoti digitālajiem spiediena reģistratoriem gala spiediena noturēšanas testēšanas zonā'
+      title: 'Gala spiediena noturēšanas testēšana'
+      desc: 'Pabeigtie dēļi tiek pievienoti augstas precizitātes digitālajiem spiediena reģistratoriem; galvenais mērītājs rāda 18,00 PSI atsauci, un visi testēšanas dati tiek automātiski augšupielādēti un saistīti ar līguma izsekojamības sistēmu.'
+
+cc_pokayoke:
+  tagline: Pretkļūdu aizsardzība
+  title: 'Poka-Yoke: stingri bloki, kas aptur nekontrolētas izmaiņas'
+  subtitle: Standarts tiek ievērots ne tikai ar procedūrām, bet arī ar fiziskiem un sistēmas līmeņa blokiem, kas padara nekontrolētas izmaiņas neiespējamas.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: ECR vārti instrumentu atbloķēšanai
+      desc: 'Pārstrādes stacijas nolasa kvalitātes nodrošināšanas (QA) parakstītu ECR svītrkodu, pirms pneimatiskie piepūšanas vārsti un līmju maisītāji atbloķējas. Nav apstiprināta izmaiņu vadības ieraksta — nav piegādes; retroaktīvs paraksts ("vispirms mainīt, vēlāk parakstīt") ir fiziski bloķēts.'
+    - icon: 2
+      icon_bg: green
+      title: Pagaidu novirzes automātiskais termiņš
+      desc: 'Pagaidu novirzes sistēmā ir stingri ierobežotas (piemēram, maksimums 50 dēļi vai 7 kalendārās dienas). Robežas sasniegšana bloķē partiju un aptur nosūtīšanas caurlaides etiķetes drukāšanu, līdz izmaiņa ir formāli izvērtēta.'
+    - icon: 3
+      icon_bg: purple
+      title: Minimālie validācijas pierādījumi
+      desc: 'Augsta riska izmaiņām ir nepieciešami vismaz 5 reprezentatīvi parauga dēļi, kas aptver augšējās un apakšējās tolerances robežas, pilnībā pārbaudīti ar 2 neatkarīgiem KV inspektoriem, pirms var izsniegt validācijas ziņojumu — viens salabots dēlis nekad netiek uzskatīts par procesa validāciju.'
+    - icon: 4
+      icon_bg: orange
+      title: 1 iekšā–1 ārā dokumentu vadība
+      desc: 'Novecojušās darba vietas kartes tiek fiziski savāktas un anulētas (caurdurtas), pirms tiek izsniegta jaunā karte ar kontrolēto sarkano zīmogu — vecās un jaunās versijas nekad nedala vienu darba vietu.'
+
+cc_downloads:
+  tagline: Lejupielādējami VKS dokumenti
+  title: Kontrolēti divvalodu dokumenti (PDF)
+  subtitle: 'Oficiālie EN/ZH divvalodu dokumenti no QINGDAO VATRAD GROUP.,LTD. — gatavi klientu auditiem, B2B tehniskajām baltajām grāmatām un kontrolētai izplatīšanai cehā.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: Pārstrādes izmaiņu vadības SOP (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: izmaiņu klasifikācijas tabula, starpnodaļu pilnvaru matrica, inženiertehniskās validācijas parametri, ierobežošanas sarkanās līnijas un kvalitātes parakstu bloki.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: A
+      icon_bg: green
+      title: Izpildes pielikums A (PDF)
+      desc: 'ECR datu shēma, kvantificētā inženiertehniskās izpildes matrica četriem pamata pārstrādes procesiem, Poka-Yoke bloku loģika un triju pušu izlaides paraksta bloks.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: R
+      icon_bg: purple
+      title: Kontrolētās pārstrādes pārvaldība (lapa)
+      desc: 'Pavadlapa hermētiskuma pārstrādes sistēmai: defektu klasifikācija A–G, apstiprinātās metožu kartes MC-RW-01 līdz MC-RW-06 un 7 soļu kontrolētā pārstrādes plūsma.'
+      link: '/factory/quality-inspection'
+      link_label: Skatīt lapu
+    - icon: N
+      icon_bg: orange
+      title: Neatbilstošo produktu vadība (lapa)
+      desc: 'ISO 9001:2015 punkta 8.7 neatbilstošo rezultātu vadība: NCR reģistrācija, izolācija, smagumam atbilstošas dispozīcijas pilnvaras, kontrolēta pārstrāde pēc SRI instrukcijām, neatkarīga atkārtota inspekcija un novērotās iznīcināšanas protokols.'
+      link: '/factory/non-conforming-control'
+      link_label: Skatīt lapu
+
+faqs:
+  tagline: BUJ
+  title: Bieži uzdotie jautājumi par pārstrādes izmaiņu vadību
+  items:
+    - q: 'Vai rūpnīca var mainīt pārstrādes parametrus, mums nesakot?'
+      a: 'Nē. Jebkura piedāvātā izmaiņa apstiprinātajos pārstrādes materiālos, procesa apstākļos, instrumentos, testēšanas metodēs, inspekcijas kritērijos vai pilnvarotajā personālā vispirms jāiziet dokumentēta izmaiņu vadība. Izmaiņas, kas skar klienta apstiprinātās specifikācijas, paraugus, BOM, grafiku vai pieņemšanas kritērijus, prasa rakstisku klienta apstiprinājumu.'
+    - q: 'Kas tiek uzskatīts par augsta riska izmaiņu?'
+      a: 'Izmaiņas pārstrādes materiālos vai piegādātājos, spiediena/noturēšanas vai sacietēšanas apstākļos, vārstu/malu/šuvju pārstrādes metodēs, inspekcijas vai pieņemšanas kritērijos, kā arī defekta apjoma paplašināšanās strukturālajās zonās tiek klasificētas kā augsta riska. Tās prasa starpnodaļu izskatīšanu, apstiprinātu validācijas plānu un kontrolētu pilotieviešanu pirms rutīnas lietošanas.'
+    - q: 'Vai pagaidu novirzi var izmantot bez termiņa?'
+      a: 'Nē. Katrai pagaidu novirzei ir noteikts derīguma logs, partijas apjoms, daudzuma ierobežojums un validācijas prasības ar automātisku termiņu. Robežas sasniegšana bloķē partiju un aptur caurlaides drukāšanu, līdz izmaiņa ir formāli izvērtēta.'
+    - q: 'Kā tiek pierādīts, ka izmainītā metode darbojas, pirms pilnas lietošanas?'
+      a: 'Augsta riska izmaiņām nepieciešams validācijas plāns: vismaz 5 reprezentatīvi parauga dēļi, kas aptver tolerances robežas, testēti ar 2 neatkarīgiem KV inspektoriem pret kvantificētiem pieņemšanas kritērijiem (noplūdu likvidēšana, spiediena noturēšana, vārsta funkcionalitāte, šuvju izturība, izskats). Apstiprinājums validēt nav apstiprinājums piemērot.'
+    - q: 'Vai mums ir jāapstiprina katra izmaiņa?'
+      a: 'Ne katra izmaiņa, taču jebkura izmaiņa, kas attālina produktu no klienta apstiprinātā parauga, tehniskās specifikācijas, BOM, grafikas, iepakojuma vai pieņemšanas kritērijiem, tiek ieviesta tikai ar rakstisku klienta apstiprinājumu. Bez tā dēļi tiek pārstrādāti atbilstoši sākotnējai prasībai, aizstāti vai noraidīti.'
+    - q: 'Kas notiek ar vecajiem dokumentiem, kad izmaiņa ir apstiprināta?'
+      a: 'Vecās darba instrukcijas, parametru kartes un inspekcijas lapas tiek fiziski savāktas un anulētas (1 iekšā–1 ārā), marķētas OBSOLETE un aizstātas ar jauno kontrolēto revīziju pēc apmācības. Vecās un jaunās versijas nekad nedala vienu darba vietu.'
+    - q: 'Cik ilgi tiek glabāti izmaiņu vadības ieraksti?'
+      a: 'Slēgšanas ieraksti — validācijas pierādījumi, dokumentu revīzijas, apmācību ieraksti un efektivitātes izskatīšanas — tiek glabāti atbilstoši mūsu ierakstu glabāšanas politikai (minimums 3 gadi slēgšanas ierakstiem), lai katra izmaiņa paliktu izsekojama auditiem un izsekojamības izskatīšanai.'
+
+cta:
+  title: Vajag izmaiņu vadības dokumentus jūsu auditam?
+  desc: 'Lejupielādējiet divvalodu izmaiņu vadības SOP un izpildes pielikumu vai pieprasiet anonimizētu mūsu ECR veidnes un validācijas plāna paraugu savam OEM/ODM projektam.'
+  actions:
+    - text: Pieprasīt kvalitātes izskatīšanu
+      variant: primary
+      href: /contact
+    - text: Lejupielādēt izmaiņu vadības SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Lejupielādēt izpildes pielikumu A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

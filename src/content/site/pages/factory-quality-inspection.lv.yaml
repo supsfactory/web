@@ -1,0 +1,477 @@
+meta:
+  title: 'Pielāgoto SUP kvalitātes inspekcijas standarti | OEM rūpnīca | iSupfactory'
+  description: 'Piepūšamo SUP OEM ražošana: materiālu, ražošanas, testēšanas, iepakošanas un izsekojamības inspekcija ar hermētiskuma pārstrādes vadību saskaņā ar ISO 9001.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Kvalitātes inspekcija un nodrošināšana
+  title: Kvalitātes kontrole pielāgotiem piepūšamajiem SUP dēļiem
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. visā materiālu sagatavošanas, dēļu konstrukcijas, gala piepūšanas testēšanas, iepakošanas un nosūtīšanas izlaides gaitā piemēro projektam specifiskus inspekcijas kritērijus. Kvalitātes prasības tiek pārvaldītas dinamiski, pamatojoties uz apstiprināto paraugu, tehnisko specifikāciju, grafikas paraugdruku, materiālu sarakstu (BOM) un vienotajiem iepakojuma standartiem katram OEM/ODM pasūtījumam.'
+  actions:
+    - text: Lejupielādēt kvalitātes nodrošināšanas pakotni
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Lejupielādēt parauga kvalitātes pakotni (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Pieprasīt OEM kvalitātes informāciju
+      href: /contact
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'QINGDAO VATRAD GROUP.,LTD. pārvalda piepūšamo SUP kvalitāti ar 4 posmu verifikācijas sistēmu: ienākošo materiālu kontrole (IQC), procesa kvalitātes kontrole (IPQC), gala dēļu testēšana un piepūšanas verifikācija (FQC) un iepakošanas un pirmsnosūtīšanas izlaide (OQC). Katrs pasūtījums tiek inspicēts pret apstiprināto paraugu, tehnisko specifikāciju, grafikas paraugdruku, BOM un iepakojuma standartiem, ietverot hermētiskuma verifikāciju, vizuālās un izmēru pārbaudes, piederumu apstiprināšanu un partijas izsekojamību. Vienumi, kas neiztur pieņemšanas kritērijus, tiek novietoti kontrolētā aizturēšanā vai izolācijā, pārstrādāti tikai pēc apstiprinātām instrukcijām un atkārtoti inspicēti pirms atļautas izlaides.'
+  verified: '2026. gada septembris'
+
+intro: 'Mūsu kvalitātes sistēma ir veidota OEM/ODM projektiem: inspekcijas kritēriji tiek definēti katram pasūtījumam, dokumentēti un ievēroti no ražošanas un kvalitātes komandām no ienākošajiem materiāliem līdz iepakošanai. Tas uztur kvalitātes gaidas saskaņotas starp rūpnīcu un jūsu zīmolu no pirmā parauga līdz pilniem konteineru sūtījumiem.'
+
+scope_note:
+  tagline: Apjoms
+  title: Projektam specifiski inspekcijas kritēriji
+  body: |
+    Kvalitātes specifikācijas var atšķirties atkarībā no dēļa konstrukcijas (piemēram, viena/dubulta slāņa, austā drop-stitch, fūzijas malas), plānotā lietojuma, mērķa tirgus regulējuma un klienta apstiprinātajiem parametriem. Gala izlaides pilnvarošana stingri balstās uz pasūtījumam vienotajiem dokumentētajiem inspekcijas kritērijiem.
+
+stages:
+  tagline: Kvalitātes ietvars
+  title: Mūsu 4 posmu kvalitātes verifikācijas sistēma
+  subtitle: Pilnīgs KV cikls no izejvielu ierašanās līdz nosūtīšanas izlaidei.
+  steps:
+    - title: '1. Ienākošo materiālu kontrole (IQC)'
+      desc: 'Galvenie materiāli un iepirktās komponentes pirms nonākšanas ražošanas līnijā tiek pārbaudītas pret apstiprinātām specifikācijām un atsauces paraugiem. Drop-stitch un PVC tiek verificēti uz materiāla identifikāciju, piegādātāja partiju, svaru/blīvumu, biezumu, krāsas atbilstību apstiprinātajiem paraugiem un virsmas defektiem. EVA rievojuma palikņi tiek pārbaudīti uz rakstu, krāsu, biezumu, griešanas precizitāti un līmes saderību. Vārsti un furnitūra iziet funkcionalitātes, vītņu, blīvējuma integritātes un piemērošanas testus. Piederumi un iepakojums (sūkņi, airi, spuras, auklas, maisi, kastes) tiek saskaņoti pēc daudzuma, krāsas, zīmolrakstīšanas, svītrkoda precizitātes un grafikas versijas pret apstiprināto BOM.'
+    - title: '2. Procesa kvalitātes kontrole (IPQC)'
+      desc: 'Kritiskie ražošanas soļi tiek inspicēti, lai atklātu neatbilstības, pirms dēļi pārvietojas uz nākamajām darba vietām. Griešana un druka tiek verificēta uz paneļu izmēriem, grafikas izkārtojumu, spoguļorientāciju un malu tīrību pret apstiprinātajiem tehniskajiem rasējumiem. Dēļu montāža un malu līmēšana tiek pārbaudīta uz kontūras simetriju, šuvju pārklājuma nepārtrauktību un tukšumu vai gaisa kabatu likvidēšanu augsta slodzes zonās. Vārstu un piederumu piestiprināšana, grafika un zīmolrakstīšana tiek verificēta uz pozīciju, orientāciju, līmes segumu, logotipa pareizrakstību un grafikas versiju.'
+    - title: '3. Gala dēļu testēšana un piepūšanas verifikācija (FQC)'
+      desc: 'Pabeigtie dēļi pirms iepakošanas apstiprināšanas iziet obligāto fizisko un strukturālo testēšanu. Dēļi tiek piepūsti līdz projektā apstiprinātajam inspekcijas spiedienam un noturēti, lai verificētu strukturālo stingrību un spiediena stabilitāti. Hermētiskuma pārbaudes aptver vārsta mājokli, malu šuves, deguna/aizmugules konusus un slodzes savienojumus, izmantojot kalibrētas noplūdu noteikšanas metodes (spiediena krituma monitorēšana vai burbuļu testēšana). Kosmētiskā un izmēru inspekcija verificē izmērus, rokera profilu un EVA palikņu līdzinājumu (tolerance ±2 mm) dienasgaismas standarta apgaismojumā.'
+    - title: '4. Iepakošana un pirmsnosūtīšanas izlaide (OQC)'
+      desc: 'Visaptveroša pirmsnosūtīšanas verifikācija nodrošina, ka SKU konfigurācijā vai nosūtīšanas marķējumos nav nevienas nesakritības. Komplekta pilnīgums šķērspārbauda dēli, spuru, auklu, airi, sūkni, maisu, remonta komplektu un lietošanas instrukciju pret pasūtījuma BOM. Iepakojuma un svītrkoda pārbaudes verificē kastu marķējumus, SKU etiķetes, svītrkoda nolasāmību, instrukcijas valodu un kastes strukturālo integritāti. Pasūtījumi tiek izlaisti tikai pēc tam, kad gala iepakojuma auditu ir parakstījis pilnvarots kvalitātes personāls.'
+
+inspection_points:
+  tagline: Inspekcijas aptvere
+  title: Galvenie inspekcijas kontroles punkti
+  subtitle: Katrs kontrolpunkts tiek izpildīts pret dokumentētiem pieņemšanas kritērijiem, kas vienoti katram pasūtījumam.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Hermētiskuma verifikācija
+      desc: 'Pabeigtie dēļi tiek piepūsti līdz apstiprinātajam inspekcijas spiedienam un pārbaudīti uz spiediena noturēšanu, vārsta pamatnes stāvokli, malu šuvēm, deguna un aizmugures zonām un augsta slodzes vietām. Ja inspekcijas procedūra to prasa, aizdomīgās noplūdu zonas tiek izpētītas ar apstiprinātām noplūdu noteikšanas metodēm.'
+    - icon: B
+      icon_bg: green
+      title: Vizuālā un izmēru inspekcija
+      desc: 'Dēļi tiek inspicēti piemērotā apgaismojumā uz materiāla virsmas stāvokli, drukas defektiem, krāsu variācijām, EVA līdzinājumu, krokām, skrāpējumiem, piesārņojumu un līmēšanas izskatu. Galvenie izmēri un piederumu pozīcijas tiek verificēti pret apstiprinātajiem rasējumiem vai specifikācijām.'
+    - icon: C
+      icon_bg: purple
+      title: Piederumu un iepakojuma verifikācija
+      desc: 'Pilnā produkta konfigurācija tiek verificēta pirms nosūtīšanas: dēļa modelis, spuru sistēma, airis, sūknis, aukla, pārnēsāšanas maiss, remonta komplekts, lietošanas instrukcija un klientam specifiski piederumi — katrs saskaņots ar apstiprināto paraugu, rasējumiem un BOM.'
+    - icon: D
+      icon_bg: orange
+      title: Iepakošana un nosūtīšanas izlaide
+      desc: 'Iepakotās vienības tiek pārbaudītas uz SKU konfigurāciju, piederumu pilnīgumu, produkta etiķetes, svītrkoda informāciju, instrukcijas versiju, kastes marķējumu, iepakojuma daudzumu un kastes stāvokli. Nosūtīšanas izlaide tiek pilnvarota tikai pēc visu inspekcijas un iepakošanas prasību pabeigšanas.'
+
+traceability_intro:
+  tagline: Partijas izsekojamība
+  title: Projekta līmeņa un partijas izsekojamības sistēma
+  body: |
+    Katrs pielāgots SUP pasūtījums tiek pārvaldīts ar vienotu projekta kodu, kas savieno tehniskās specifikācijas, apstiprināto BOM, grafikas revīzijas, materiālu partiju numurus, iepakojuma atsauces un inspekcijas ierakstus. Ražošanas un inspekcijas ieraksti tiek uzturēti pēc piemērojamā projekta un ražošanas partijas, un katru partiju var saistīt atpakaļ ar apstiprināto produkta specifikāciju, BOM, grafiku un iepakojuma atsaucēm.
+
+    Tas atbalsta efektīvu produkta konfigurācijas, inspekcijas statusa un skartā apjoma izskatīšanu, ja tiek identificēta kvalitātes problēma — no gatavā produkta atpakaļ uz avota ierakstiem, izmantojot dēļa vai kastes identifikāciju.
+
+traceability_chain:
+  tagline: Izsekojamības ķēde
+  title: No projekta koda līdz nosūtīšanas izlaidei
+  subtitle: Viena kontrolētu atsauču ķēde no pasūtījuma apstiprināšanas līdz pilnvarotai nosūtīšanai.
+  steps:
+    - step: '01'
+      title: Projekta kods
+      desc: Vienota projekta atsauce, kas savieno katru kontrolēto dokumentu ar pasūtījumu.
+    - step: '02'
+      title: Dokumentu revīzijas
+      desc: Pašreizējās specifikācijas, BOM, grafikas un iepakojuma revīzijas — ražošanā ir derīgas tikai apstiprinātās versijas.
+    - step: '03'
+      title: Partija un materiāli
+      desc: Materiālu un komponentu partijas, reģistrētas pret ražošanas partiju.
+    - step: '04'
+      title: Inspekcijas ieraksti
+      desc: IQC, procesa, hermētiskuma, gala un iepakošanas inspekcijas rezultāti katrai partijai.
+    - step: '05'
+      title: Iepakošana un izlaide
+      desc: Iepakošanas partija, NCR slēgšanas statuss un pilnvarots nosūtīšanas izlaides kopsavilkums.
+
+traceability_sample:
+  tagline: Anonimizēts paraugs
+  title: Izsekojamības kontroles ieraksts (demo)
+  body: |
+    Demonstrācijas vērtības ir parādītas tikai ilustrācijai — klientu vārdi, PP numuri, pielāgotā grafika, piegādātāju dati un komercinformācija ir noņemti, lai aizsargātu konfidencialitāti.
+
+    - **Ražotājs:** QINGDAO VATRAD GROUP, LTD.
+    - **Projekta kods:** DEMO-SUP-2026-01
+    - **SKU atsauce:** DEMO-TR-126
+    - **Ražošanas partija:** BATCH-AUG-01
+    - **Specifikācijas / BOM / grafikas revīzija:** Rev B / Rev C / Rev B
+    - **Hermētiskuma ieraksts:** IZTURĒTS — saglabāts pēc partijas
+    - **Inspekcijas statuss:** IZTURĒTS
+    - **Nosūtīšanas statuss:** IZLAISTS
+
+quarantine_intro:
+  tagline: Neatbilstības kontrole
+  title: Neatbilstīgo produktu kontrole un karantīna
+  body: |
+    Produkti vai komponentes, kas neatbilst noteiktajiem pieņemšanas kritērijiem, tiek skaidri identificētas un novietotas kontrolētā aizturēšanas vai karantīnas statusā. Tās nevar pārvietoties uz nākamo ražošanas posmu, iepakošanu vai nosūtīšanu, līdz ir pabeigta pilnvarota dispozīcija. Pārstrāde tiek veikta saskaņā ar apstiprinātām instrukcijām un saistīta ar attiecīgo neatbilstības ierakstu; pārstrādātās vienības pirms kvalitātes izlaides tiek atkārtoti inspicētas pret piemērojamajām projekta prasībām.
+
+quarantine_flow:
+  tagline: 7 soļu kontroles plūsma
+  title: Kas notiek, kad tiek atrasta neatbilstība
+  subtitle: Identificēt, kontrolēt, izlabot, verificēt — pēc tam izlaist vai noraidīt. Neatbilstīgs produkts nekad netiek atgriezts ražošanā vai iepakošanā nepārbaudīts.
+  steps:
+    - step: '01'
+      title: Identificēšana
+      desc: Neatbilstība tiek reģistrēta attiecībā uz skarto produktu, SKU, partiju vai procesa posmu.
+    - step: '02'
+      title: Marķēšana
+      desc: Skartās vienības tiek skaidri identificētas ar kontrolētiem statusa marķējumiem — HOLD, QUARANTINE vai REJECTED.
+    - step: '03'
+      title: Karantīna
+      desc: Vienības tiek atdalītas fiziski kontrolētā karantīnas zonā vai sistēmas kontrolē, lai novērstu neplānotu izmantošanu vai nosūtīšanu.
+    - step: '04'
+      title: Apjoma izvērtēšana
+      desc: Skartais apjoms tiek izskatīts pa partijai, procesa posmam, materiālu partijai un dokumentu revīzijai.
+    - step: '05'
+      title: Pārstrāde / aizvietošana
+      desc: Labošana ir atļauta tikai ar pilnvarotu dispozīciju un kontrolētu darba instrukciju.
+    - step: '06'
+      title: Atkārtota inspekcija
+      desc: Izlabotās vienības tiek atkārtoti inspicētas pret piemērojamajiem pieņemšanas kritērijiem pirms izlaides.
+    - step: '07'
+      title: Izlaide vai noraidīšana
+      desc: Tikai pilnvarots atbilstošs produkts pārvietojas uz iepakošanu vai nosūtīšanas izlaidi.
+
+quarantine_evidence:
+  tagline: Rūpnīcas cehā
+  title: Kontrolētā testēšana un karantīna praksē
+  subtitle: Fotogrāfijas no mūsu darbnīcas Cindao parāda, kā statusa kontrole un inspekcijas ieraksti tiek piemēroti uz vietas.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Piepūsti piepūšamie SUP dēļi rūpnīcas hermētiskuma testēšanas zonā, ko uzrauga digitālais spiediena mērītājs
+      title: Hermētiskuma testēšanas zona
+      desc: 'Piepūstie dēļi KV testēšanas zonā rūpnieciskā apgaismojumā, ar digitālajiem spiediena mērītājiem, kas uzrauga apstiprināto gaisa noturēšanas testu pie vārsta pamatnes, malu šuvēm, deguna un aizmugures zonām un augsta slodzes vietām. Ieraksti tiek glabāti pa partijām un saistīti ar gala inspekciju.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kvalitātes kontroles kontrolkartes un kontrolētā aizturēšanas statusa marķējumi rūpnīcas inspekcijas stacijā
+      title: Aizturēšanas un karantīnas stacija
+      desc: 'Inspekcijas stacija ar KV kontrolkartēm un statusa marķēšanu. Jebkura vienība, kas neiztur pieņemšanas kritērijus, tiek marķēta, reģistrēta un pārvietota uz karantīnu — tā nevar pārvietoties uz iepakošanu, līdz ir pabeigta pilnvarota dispozīcija un obligāta atkārtota inspekcija.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: KV tehniķis veic kontrolētu hermētiskuma pārstrādi piepūšamajam SUP rūpnīcas pārstrādes stacijā
+      title: Kontrolētās pārstrādes stacija
+      desc: 'Hermētiskuma pārstrāde tiek veikta īpašā stacijā saskaņā ar apstiprinātu metožu karti: defekts tiek atzīmēts, dēlis paliek statusā HOLD, un pēc nepieciešamā sacietēšanas perioda tas atgriežas testēšanas zonā atkārtotai inspekcijai pret sākotnējiem pieņemšanas kritērijiem.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Darbnīcas demonstrācija par kontrolētu karantīnas atdalīšanu Cindao rūpnīcā
+      title: Karantīnas zonas demonstrācija
+      desc: 'Demonstrācijas fotogrāfija no darbnīcas parāda, kā kontrolētā karantīnas atdalīšana darbojas uz vietas: atdalītās vienības atrodas statusa kontrolē, līdz ir pabeigta pilnvarota dispozīcija.'
+
+rework_intro:
+  tagline: Pārstrādes pārvaldība
+  title: Kontrolētā hermētiskuma neatbilstība un pārstrādes pārvaldība
+  body: |
+    QINGDAO VATRAD GROUP.,LTD. pārstrādi stingri definē kā neatbilstošas vienības atjaunošanu līdz pilnīgai atbilstībai tās sākotnējai tehniskajai specifikācijai — nevis kā ātru lāpīšanu. Jebkurš dēlis, kurā identificēta hermētiskuma neatbilstība, tiek novietots kontrolētā aizturēšanā un pirms turpinātās apstrādes saistīts ar neatbilstības pārskatu (NCR); noplūdes avots tiek lokalizēts un reģistrēts, izmantojot apstiprināto diagnostikas metodi.
+
+    Pārstrāde var turpināties tikai tad, ja defekts ietilpst apstiprinātajā pārstrādes apjomā un ir pieejama pilnvarota metode. Pārstrādes instrukcija identificē produktu, partiju, defekta atrašanās vietu, apstiprināto materiālu, metodi, nepieciešamos apstākļus un atkārtotas inspekcijas apjomu. Pēc nepieciešamā sacietēšanas vai stabilizācijas perioda dēlis tiek atkārtoti inspicēts pret tiem pašiem piemērojamajiem pieņemšanas kritērijiem kā atbilstošs dēlis — pārstrāde nekad nesamazina pieņemšanas standartu. Atkārtotas inspekcijas neizdošanās prasa jaunu inženiertehnisko un kvalitātes dispozīciju; atkārtota pārstrāde bez dokumentēta apstiprinājuma nav atļauta.
+
+rework_decision:
+  tagline: Interaktīva plūsma
+  title: Pārstrādes lēmumu plūsma — noklikšķiniet uz jebkura mezgla
+  subtitle: Izsekojiet, kā hermētiskuma neatbilstība tiek apstrādāta no atklāšanas līdz izlaidei vai norakstīšanai. Noklikšķiniet uz mezgla, lai paplašinātu kontroles prasības šajā solī.
+  nodes:
+    - id: detect
+      type: start
+      label: Noplūde atklāta
+      detail: 'Hermētiskuma neatbilstība tiek identificēta inspekcijas laikā — spiediena noturēšanas neveiksme, redzama noplūde vai saistīts gaisa sistēmas defekts.'
+    - id: hold
+      type: step
+      label: Līnijas apturēšana · HOLD marķējums · NCR
+      detail: 'Apstrāde apstājas. Dēļa ID, produkta kods, partija, darba vieta, datums un inspektors tiek reģistrēti; tiek piestiprināts HOLD / QUARANTINE marķējums un atvērts NCR pret attiecīgo specifikācijas revīziju.'
+    - id: locate
+      type: step
+      label: Lokalizēt noplūdes avotu
+      detail: 'Dēlis tiek piepūsts līdz projektā apstiprinātajam diagnostikas spiedienam, un avots tiek lokalizēts ar apstiprinātu metodi — spiediena noturēšana, kalibrēta burbuļu testēšana, akustiskā vai noplūdu noteikšanas iekārta.'
+    - id: classify
+      type: step
+      label: Klasificēt defektu (A–G)
+      detail: 'Defekts tiek klasificēts pret apstiprinājuma matricu: A vārsta saskarne, B vārsta pamatnes šuve, C virsmas adatas caurumiņš, D lokāla malas šuve, E liela malas kļūme, F atkārtota noplūde, G strukturāls bojājums.'
+    - id: authorize
+      type: decision
+      label: Pārstrāde pilnvarota?
+      yes: rework
+      no: escalate
+      detail: 'KV apstiprina defekta kategoriju, un inženiertehniskā nodaļa izskata, vai dēli var atjaunot līdz sākotnējai specifikācijai. Pilnvarojumā tiek reģistrēta metožu karte, materiāli, apstākļi un atkārtotas inspekcijas apjoms — vai arī tiek novirzīts uz aizvietošanu, noraidīšanu, norakstīšanu vai klienta piekāpšanos.'
+    - id: rework
+      type: step
+      label: Kontrolētā pārstrāde
+      detail: 'Tiek izpildīta tikai apstiprinātajā defekta robežā, izmantojot apstiprināto metožu karti, materiālu partiju un darbarīkus — nekad nemainot izmērus, konstrukciju, grafiku, piederumus vai iepakošanas prasības.'
+    - id: cure
+      type: step
+      label: Sacietēšana un stabilizācija
+      detail: 'Dēlis paliek statusā HOLD visu sacietēšanas un stabilizācijas periodu, ko nosaka apstiprinātais materiāls un procesa instrukcija, pēc tam saņem vizuālo un izpildījuma priekšpārbaudi.'
+    - id: reinspect
+      type: decision
+      label: Atkārtotā inspekcija izturēta?
+      yes: release
+      no: escalate
+      detail: 'Dēlis tiek piepūsts līdz projektā apstiprinātajam atkārtotas inspekcijas spiedienam, un sākotnējā neveiksme un visas potenciāli skartās īpašības tiek atkārtoti verificētas — noplūdes vieta, vārsts, malas, šuves, augsta slodzes zonas, piederumi un izskats. Pārstrāde nekad nesamazina pieņemšanas standartu.'
+    - id: release
+      type: release
+      label: Kvalitātes izlaide
+      detail: 'Kvalitāte izskata slēgto NCR, pārstrādes ierakstu un atkārtotas inspekcijas rezultātu un pilnvaro izlaidi. Neviens pārstrādāts dēlis netiek iepakots vai nosūtīts bez pilnvarotas kvalitātes izlaides.'
+    - id: escalate
+      type: escalate
+      label: Eskalācija — aizvietošana / norakstīšana / piekāpšanās
+      detail: 'Atkārtota pārstrāde bez dokumentēta apstiprinājuma nav atļauta. Dēlis tiek novirzīts uz aizvietošanu, noraidīšanu, norakstīšanu vai rakstisku klienta piekāpšanos, ja sākotnējo specifikāciju nevar atjaunot.'
+
+defect_matrix:
+  tagline: Defektu klasifikācija
+  title: Hermētiskuma defektu klasifikācijas un apstiprinājuma matrica
+  subtitle: Ne katru noplūdi pārstrādā — katrs defekts tiek klasificēts, un tā dispozīcija tiek apstiprināta pareizajā līmenī, no KV inspektora līdz rūpnīcas vadītājam.
+  headers:
+    category: Defekta kategorija
+    area: Tipiskā zona
+    eligibility: Pārstrādes piemērotība
+    approval: Nepieciešamais apstiprinājums
+  rows:
+    - category: 'A klase — vārsta saskarne'
+      area: 'Vārsta kodols, vāciņa blīvējums, starplika, sūkņa saskarne'
+      eligibility: 'Standarta pārstrāde pilnvarota'
+      approval: 'KV inspektors'
+    - category: 'B klase — vārsta pamatnes šuve'
+      area: 'Mikronoplūde gar vārsta apmali'
+      eligibility: 'Izvērtēta pārstrāde saskaņā ar apstiprināto metožu karti'
+      approval: 'KV + inženiertehniskā nodaļa'
+    - category: 'C klase — virsmas adatas caurumiņš'
+      area: 'Lokāls mikrocaurumiņš uz virsmas bez slodzes'
+      eligibility: 'Atļauts tikai, ja atbilst klienta specifikācijām'
+      approval: 'KV + inženiertehniskā nodaļa'
+    - category: 'D klase — lokāla malas šuve'
+      area: 'Lokāla pārklājuma noplūde uz malas joslas'
+      eligibility: 'Augsts risks; nepieciešama stingra inženiertehniskā dispozīcija'
+      approval: 'Inženiertehniskā nodaļa + QA vadītājs'
+    - category: 'E klase — liela malas kļūme'
+      area: 'Nepārtraukta šuves kļūme augsta slodzes zonās'
+      eligibility: 'Standarta pārstrāde nav pilnvarota — aizvietošana vai pamatcēloņa izskatīšana'
+      approval: 'QA vadītājs + klienta piekāpšanās'
+    - category: 'F klase — atkārtota noplūde'
+      area: 'Nenolokalizējama noplūde vai atkārtota testa neveiksme'
+      eligibility: 'Nav atkārtotas pārstrādes; aizvietošana, norakstīšana vai inženiertehniskā pamatcēloņu analīze'
+      approval: 'Vadošais QA / inženiertehniskā nodaļa'
+    - category: 'G klase — strukturāls bojājums'
+      area: 'Materiāla bojājums, delaminācija, dēļa deformācija'
+      eligibility: 'Pārstrādes izlaide nav pilnvarota — aizvietošana, norakstīšana vai rakstiska klienta piekāpšanās'
+      approval: 'Kvalitātes vadītājs + klienta apstiprinājums'
+
+rework_flow:
+  tagline: 7 soļu slēgtais cikls
+  title: Kontrolētās pārstrādes darba plūsma — no atklāšanas līdz izlaidei vai norakstīšanai
+  subtitle: 'Katra hermētiskuma pārstrāde seko tam pašam kontrolētajam ciklam: atklāt, karantīnā ievietot, diagnosticēt, pilnvarot, pārstrādāt, atkārtoti inspicēt, izlaist.'
+  steps:
+    - step: '01'
+      title: Atklāšana, līnijas apturēšana un karantīna
+      desc: 'Apstrāde skartajā dēlī apstājas nekavējoties. Dēļa ID, produkta kods, partija, darba vieta, datums un inspektors tiek reģistrēti, tiek piestiprināts HOLD / QUARANTINE marķējums un atvērts NCR pret attiecīgo specifikācijas revīziju.'
+    - step: '02'
+      title: Sistemātiska noplūdes diagnostika
+      desc: 'Dēlis tiek piepūsts līdz projektā apstiprinātajam diagnostikas spiedienam, un noplūdes avots tiek lokalizēts ar apstiprinātu metodi — spiediena noturēšana, kalibrēta burbuļu testēšana, akustiskā vai noplūdu noteikšanas iekārta. Aizdomīgā vieta tiek atzīmēta, nesabojājot dēli.'
+    - step: '03'
+      title: Inženiertehniskā dispozīcija un pilnvarojums
+      desc: 'KV apstiprina defekta kategoriju, un inženiertehniskā nodaļa izskata, vai dēli var atjaunot līdz sākotnējai specifikācijai. Pārstrādes pilnvarojums ar atsauci uz NCR reģistrē apstiprināto metodi, materiālus, apstākļus un atkārtotas inspekcijas apjomu — vai nosaka aizvietošanu, noraidīšanu, norakstīšanu vai klienta piekāpšanos.'
+    - step: '04'
+      title: Kontrolētās pārstrādes izpilde
+      desc: 'Pārstrāde tiek izpildīta tikai apstiprinātajā defekta robežā, izmantojot apstiprināto metožu karti, materiālu partiju un darbarīkus. Dēļa izmēri, konstrukcija, grafika, piederumu konfigurācija un iepakošanas prasības nekad netiek mainītas.'
+    - step: '05'
+      title: Sacietēšanas stabilizācija un priekšpārbaude
+      desc: 'Pārstrādātais dēlis paliek HOLD statusā visu sacietēšanas un stabilizācijas periodu, ko nosaka apstiprinātais materiāls un procesa instrukcija, pēc tam pirms atkārtotas inspekcijas saņem vizuālo un izpildījuma priekšpārbaudi.'
+    - step: '06'
+      title: Atkārtota inspekcija un kontroltestēšana
+      desc: 'Dēlis tiek piepūsts līdz projektā apstiprinātajam atkārtotas inspekcijas spiedienam, un sākotnējā neveiksme un visas potenciāli skartās īpašības tiek atkārtoti verificētas: noplūdes vieta un tai piegulošā zona, vārsts, malas, šuves, augsta slodzes zonas, piederumi un izskats. Pārstrāde nekad nesamazina pieņemšanas standartu.'
+    - step: '07'
+      title: QA izlaide vai gala dispozīcija
+      desc: 'Kvalitāte izskata pabeigto NCR, pārstrādes ierakstu un atkārtotas inspekcijas rezultātu, pēc tam pilnvaro izlaidi — vai eskalē uz aizvietošanu, noraidīšanu, norakstīšanu vai klienta piekāpšanos. Neviens pārstrādāts dēlis netiek iepakots vai nosūtīts bez pilnvarotas kvalitātes izlaides.'
+
+quality_safeguards:
+  tagline: Kvalitātes garantijas
+  title: Kļūdu novēršanas noteikumi, kas aizsargā jūsu zīmolu
+  subtitle: Stingras kontroles, kas novērš nekontrolētus remonta ciklus — viens dokumentēts remonts uz defektu, partijas līmeņa trauksmes sliekšņi, kalibrēti mērinstrumenti un kontrolēti testēšanas apstākļi.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Viens remonts uz defektu
+      desc: 'Viena vieta var tikt pārstrādāta vienu reizi saskaņā ar pilnvarotu instrukciju. Ja atkārtotā inspekcija joprojām neizdodas, dēlis tiek eskalēts uz aizvietošanu, noraidīšanu, norakstīšanu vai klienta piekāpšanos — atkārtota pārstrāde bez dokumentēta apstiprinājuma nav atļauta.'
+    - icon: 2
+      icon_bg: green
+      title: Partijas trauksme un līnijas apturēšana
+      desc: 'Ja neatbilstību skaits ražošanas partijā pārsniedz inženiertehniski noteikto slieksni, līnija tiek apturēta, un inženiertehniskā nodaļa izpēta cēloni — materiālu partija, procesa apstākļi un ieraksti — pirms ražošanas atsākšanas.'
+    - icon: 3
+      icon_bg: purple
+      title: Kalibrēti mērinstrumenti
+      desc: 'Spiediena mērītāji, digitālie manometri un taimeri, ko izmanto hermētiskuma testēšanai, tiek kontrolēti un kalibrēti trešās puses laboratorijās to derīguma periodā, un kalibrācijas statuss ir redzams inspekcijas zonā.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontrolēti testēšanas apstākļi
+      desc: 'Hermētiskuma testēšanas un sacietēšanas zonas tiek uzturētas kontrolētā vidē, lai rezultātus neietekmētu temperatūras svārstības starp dienu un nakti.'
+
+rework_boundaries:
+  tagline: Apjoms un robežas
+  title: Ko šī sistēma nepārklāj
+  body: |
+    Pārstrādes kontroles sistēma attiecas uz pabeigtiem vai ražošanas procesā esošiem piepūšamajiem SUP dēļiem, kuros pirms nosūtīšanas izlaides identificēta gaisa noplūde, spiediena noturēšanas neveiksme vai saistīti gaisa sistēmas defekti. Tā nepilnvaro izmaiņas apstiprinātajā konstrukcijā, materiālos, grafikā, produktu konfigurācijā vai klienta prasībās, un tā nepārklāj:
+
+    - Jau nosūtītus produktus vai produktus klientu kanālos.
+    - Strukturālus bojājumus vai dēļa deformāciju, ko nav izvērtējusi inženiertehniskā nodaļa.
+    - Izplatītas malu vai šuvju kļūmes, kodolmateriāla bojājumus vai defektus, kas var ietekmēt drošību.
+    - Projektus, kuros pārstrāde nav atļauta: klienta apstiprināti paraugi, sertifikācijas vai testēšanas vienības.
+    - Projektus ar klienta patentsubjektu procesiem, īpašiem materiāliem vai īpašām remonta prasībām.
+    - Atkārtotu noplūdi, ko nevar lokalizēt, vai dēļus, kas atkal neiztur testu pēc pārstrādes.
+
+    Jebkāda novirze no klienta specifikācijām prasa dokumentētu inženiertehnisko izskatīšanu un, ja piemērojams, rakstisku klienta apstiprinājumu. Dēļi, kurus nevar atjaunot līdz sākotnējai specifikācijai, tiek izlaisti tikai ar skaidru klienta piekāpšanos — nekad tikai ar ražošanas lēmumu.
+
+method_cards:
+  tagline: Metožu karšu sistēma
+  title: Kontrolēto pārstrādes metožu karšu indekss
+  subtitle: 'Vispārējā instrukcija kontrolē procesu; metožu kartes kontrolē operāciju. Pārstrādes instrukcija (WI-QC-AT-001) atsaucas uz metožu kartēm MC-RW-01 līdz MC-RW-06, kā arī uz MC-RW-00 obligātajai norakstīšanai un noraidīšanai.'
+  headers:
+    code: Metožu karte
+    defect: Defekta klase
+    scope: Piemērošanas apjoms
+    controls: Galvenās inženiertehniskās kontroles
+    approval: Parakstīšanas pilnvaras
+  rows:
+    - code: MC-RW-01
+      defect: A klase (vārsta saskarne)
+      scope: 'Vārsta kodola apkope, blīvējuma tīrīšana un atkārtota montāža'
+      controls: 'Kalibrēta griezes atslēga, tīra starplikas sēdeklis, bez bojājumiem vārsta vītnēm'
+      approval: 'KV inspektors'
+    - code: MC-RW-02
+      defect: B klase (vārsta apmale)
+      scope: 'Vārsta pamatnes atloka blīvēšana un kontrolēta saspiešana'
+      controls: 'Kontrolēta virsmas sagatavošana, apstiprināts līmēšanas materiāls, apaļas spiediena spailes'
+      approval: 'KV + inženiertehniskā nodaļa'
+    - code: MC-RW-03
+      defect: C klase (virsmas mikronoplūde)
+      scope: 'Nestrukturāla adatas caurumiņa blīvēšana'
+      controls: 'Divkomponentu apstiprinātais līmes materiāls, bez notecējuma uz grafikas vai EVA'
+      approval: 'KV + inženiertehniskā nodaļa'
+    - code: MC-RW-04
+      defect: D klase (lokāla malas šuve)
+      scope: 'Lokālas malas pārklājuma šuves atkārtota līmēšana'
+      controls: 'Temperatūras kontrolēta siltuma aktivācija, spiediena veltnis, anti-krokas spaile'
+      approval: 'Inženiertehniskā nodaļa + QA vadītājs'
+    - code: MC-RW-05
+      defect: B/C klase (piederumu apmale)
+      scope: 'Spuru kastes ielāpa un piederumu pamatnes blīvēšana'
+      controls: 'Virsmas adhēzijas veicinātājs, profilēts saspiešanas bloks, noteikts noturēšanas periods'
+      approval: 'KV + inženiertehniskā nodaļa'
+    - code: MC-RW-06
+      defect: D klase (deguna/aizmugures šuve)
+      scope: 'Augsta slodzes izliekuma šuves intervence'
+      controls: 'Augstas bēres sprieguma apstiprinātais līmēšanas materiāls, pagarināts sacietēšanas periods pirms atkārtota testa'
+      approval: 'Galvenais inženieris'
+    - code: MC-RW-00
+      defect: E/F/G klase (kritiski / plīsumi)
+      scope: 'Obligāta norakstīšana un fiziska iznīcināšana'
+      controls: 'Fiziska nogriešana, lai novērstu sajaukšanu, norakstīšanas ieraksts, starpnozaru pamatcēloņu izskatīšana'
+      approval: 'Rūpnīcas vadītājs'
+
+inspector_friendly:
+  tagline: Trešās puses inspekcija
+  title: Inspektoram draudzīgs protokols
+  body: |
+    Nodrošinām īpašu inspekcijas zonu ar kalibrētiem spiediena mērītājiem, standartizētiem gaismas galdiem šuvju un grafikas pārbaudēm un iepriekš aizpildītām inspekcijas aptvēruma kartēm, lai trešās puses aģentūras (SGS, BV, Intertek, QIMA) var efektīvi pabeigt pirmsnosūtīšanas inspekciju — ietaupot jūsu inspekcijas izmaksas.
+
+    Katra aptvēruma karte apkopo piemērojamās dokumentu revīzijas, apstiprinātā parauga atsauci, kvalitātei kritiskās pārbaudes, vienoto izlases līmeni, funkcionālos testus, kā arī iepakošanas un svītrkoda prasības attiecīgajam PP. Norādītie daudzumi, kvalitāte, iepakošana un pamata drošības pozīcijas tiek verificētas pret apstiprinātajām projekta atsaucēm — bez pēdējā brīža dokumentu meklēšanas uz vietas.
+
+document_pack:
+  tagline: Kvalitātes dokumentācijas pakotne
+  title: Lejupielādējiet parauga kvalitātes pakotni un protokola veidnes
+  subtitle: 'Standarta kontrolētās veidnes, ko izmanto OEM/ODM projektiem — strukturētas kā 00–15 dokumentācijas reģistrs (projekta indekss, apstiprinātā specifikācija, BOM, grafikas un iepakošanas atsauces, QIP, inspekcijas ieraksti, NCR, izmaiņu kontrole, trešās puses aptvēruma karte, izlaides kopsavilkums).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Kvalitātes dokumentācijas pakotne (PDF)
+      desc: 'Pilnā 00–15 kontrolēto dokumentu struktūra: projekta indekss, specifikācija, BOM, grafikas un iepakošanas atsauces, kvalitātes inspekcijas plāns (QIP), inspekcijas ieraksti, NCR, izmaiņu kontrole, trešās puses instruktāža un pirmsnosūtīšanas izlaides kopsavilkums.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: T
+      icon_bg: green
+      title: Trešās puses inspekcijas aptvēruma karte (PDF)
+      desc: 'Vienas lapas karte SGS / BV / Intertek / QIMA inspektoriem: pasūtījuma daudzums, AQL izlases līmenis, piemērojamās revīzijas un kvalitātei kritiskās pārbaudes, tostarp hermētiskuma ierakstu verifikācija, spiediena noturēšanas testēšana, komplekta pilnīgums, svītrkoda nolasīšana un kastes trieciena tests.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: C
+      icon_bg: purple
+      title: Izmaiņu kontroles protokols (PDF)
+      desc: 'Izmaiņu kontroles žurnāls, kas aptver grafikas, klienta apstiprinātā BOM un kastes marķējuma revīzijas — ar izmaiņu kopsavilkumu, iemeslu, ietekmes novērtējumu, klienta apstiprinājuma statusu, efektīvo partiju un novecojušo dokumentu atsaukšanu.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: R
+      icon_bg: orange
+      title: Pirmsnosūtīšanas izlaides kopsavilkums (PDF)
+      desc: 'Vienas lapas izlaides parakstīšana: kvalitātes kontrolpunktu verifikācija (IQC, IPQC, hermētiskums, gala inspekcija, iepakošana), atvērto NCR statuss un pilnvarotais izlaides lēmums, ko parakstījusi kvalitāte un operācijas.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: W
+      icon_bg: blue
+      title: Hermētiskuma pārstrādes instrukcija (PDF)
+      desc: 'Kontrolētā darba instrukcija WI-QC-AT-001 Rev A: apjoms un robežas, defektu klasifikācija, NCR un pārstrādes pilnvarojums, kontrolētā izpilde, sacietēšana, atkārtota inspekcija un izlaide piepūšamajiem SUP dēļiem.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: M
+      icon_bg: green
+      title: Metožu karšu indekss (PDF)
+      desc: 'Kontrolētais dokuments SOP-QC-AT-IDX-001 Rev A: numerētā metožu karšu sistēma MC-RW-01 līdz MC-RW-06, kā arī MC-RW-00 norakstīšanai un noraidīšanai, sasaistīta ar hermētiskuma pārstrādes instrukciju.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Lejupielādēt PDF
+    - icon: V
+      icon_bg: orange
+      title: Pārstrādes izmaiņu kontroles standarts (lapa)
+      desc: 'Formāla ISO 9001 izmaiņu kontrole pārstrādes parametriem: ECR, riska klasifikācija, starpnozaru apstiprinājuma matrica, 9 soļu slēgts cikls, kvantificēta inženiertehniskā validācija un Poka-Yoke garantijas — ar divvalodu SOP QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Apskatīt lapu
+    - icon: N
+      icon_bg: blue
+      title: Neatbilstīgo produktu kontrole (lapa)
+      desc: 'Neatbilstošo produktu vadība saskaņā ar ISO 9001:2015 punktu 8.7: NCR reģistrācija, karantīna, atbilstoši smagumam dispozīcijas pilnvaras, kontrolēta pārstrāde saskaņā ar SRI, neatkarīga atkārtota inspekcija un novērota iznīcināšana, kas glabāta zem SHA-256 — ar divvalodu SOP un norakstīšanas sertifikāta lejupielādēm.'
+      link: '/factory/non-conforming-control'
+      link_label: Apskatīt lapu
+
+faqs:
+  tagline: BUJ
+  title: Bieži uzdotie jautājumi par SUP kvalitātes kontroli
+  items:
+    - q: 'Kā QINGDAO VATRAD GROUP.,LTD. kontrolē piepūšamo SUP dēļu kvalitāti?'
+      a: 'Kvalitāte tiek kontrolēta ar ienākošo materiālu inspekciju, ražošanas procesa kontrolpunktiem, gala produkta verifikāciju, iepakošanas inspekciju un ražošanas izsekojamību — katra izpildīta pret projektā apstiprinātiem paraugiem, specifikācijām un inspekcijas kritērijiem.'
+    - q: 'Kādas kvalitātes inspekcijas tiek veiktas SUP ražošanas laikā?'
+      a: 'Inspekcijas ietver materiālu verifikāciju, griešanas un drukas pārbaudes, dēļu konstrukcijas inspekciju, vārstu uzstādīšanas verifikāciju, piederumu inspekciju, hermētiskuma testēšanu, izskata inspekciju un iepakošanas verifikāciju.'
+    - q: 'Vai OEM klienti var pieprasīt SUP inspekcijas ierakstus?'
+      a: 'Jā. Inspekcijas ieraksti un kvalitātes dokumentācija var tikt nodrošināti atbilstoši projekta prasībām un klienta kvalitātes vienošanām, tostarp parauga pirmsnosūtīšanas inspekcijas pārskati.'
+    - q: 'Kā rūpnīca nodrošina OEM ražošanas konsekvenci?'
+      a: 'Ražošanas konsekvenci uztur apstiprināti paraugi, tehniskās specifikācijas, ražošanas kontrolpunkti, inspekcijas procedūras un dokumentēti kvalitātes kontroles procesi, kas saistīti ar katru pasūtījumu.'
+    - q: 'Vai varu sarīkot trešās puses inspekciju, ko veic SGS, BV, Intertek vai QIMA?'
+      a: 'Jā. Mēs uzņemam trešās puses inspektorus ar īpašu inspekcijas zonu, kalibrētiem spiediena mērītājiem, iepriekš aizpildītām inspekcijas aptvēruma kartēm un pieejamiem ierakstiem. Dalieties ar savu specifikāciju, apstiprināto paraugu, grafiku, iepakošanas prasībām un defektu kritērijiem — vai izmantojiet mūsu trešās puses inspekcijas aptvēruma kartes veidni.'
+    - q: 'Kā tiek apstrādātas grafikas, BOM vai iepakošanas izmaiņas ražošanas laikā?'
+      a: 'Izmaiņas tiek reģistrētas mūsu izmaiņu kontroles žurnālā ar skartās dokumenta revīzijas, izmaiņu kopsavilkumu, iemeslu, ietekmes novērtējumu, klienta apstiprinājuma statusu un efektīvo partiju. Novecojušās versijas tiek atsauktas, lai ražošana un inspekcija vienmēr izmantotu pašreizējos apstiprinātos dokumentus.'
+    - q: 'Vai rūpnīca atbalsta pielāgotus piepūšamo SUP projektus?'
+      a: 'Jā. Pielāgoti piepūšamo SUP OEM/ODM projekti tiek atbalstīti, pamatojoties uz klienta specifikācijām, grafikas prasībām, piederumu konfigurācijām un iepakošanas vajadzībām, ar projekta specifiskiem inspekcijas kritērijiem, kas vienoti pirms ražošanas.'
+    - q: 'Vai rūpnīcā var pārstrādāt SUP dēli ar noplūdi?'
+      a: 'Jā — kontrolētos apstākļos. Dēlis tiek novietots statusā HOLD un saistīts ar NCR, noplūde tiek lokalizēta ar apstiprinātu diagnostikas metodi, un pārstrāde turpinās tikai pēc KV/inženiertehniskās nodaļas pilnvarojuma un tikai defektu klasēs, kas apstiprinātas pārstrādei. Pēc tam dēlis pirms izlaides tiek atkārtoti inspicēts pret tiem pašiem pieņemšanas kritērijiem kā atbilstošs dēlis.'
+    - q: 'Cik reizes rūpnīca var pārstrādāt dēli?'
+      a: 'Vienu vietu var pārstrādāt vienu reizi saskaņā ar pilnvarotu instrukciju. Ja atkārtotā inspekcija joprojām neizdodas, dēlis tiek eskalēts uz aizvietošanu, noraidīšanu, norakstīšanu vai klienta piekāpšanos — atkārtota pārstrāde bez dokumentēta apstiprinājuma nav atļauta.'
+
+cta:
+  title: Vajadzīgs pilnīgs projekta kvalitātes pakotnes paraugs?
+  desc: 'Pieprasiet anonimizētu trešās puses inspekcijas atbalsta pakotni un kvalitātes inspekcijas plānu (QIP) savam OEM/ODM projektam — vai lejupielādējiet parauga veidnes, lai izskatītu dokumentācijas struktūru, ko var sagaidīt savam pasūtījumam.'
+  actions:
+    - text: Pieprasīt kvalitātes izskatīšanu
+      variant: primary
+      href: /contact
+    - text: Lejupielādēt parauga kvalitātes pakotni (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Lejupielādēt KV protokolu un PSI kontrolsarakstu
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

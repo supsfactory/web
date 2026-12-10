@@ -1,0 +1,111 @@
+meta:
+  title: 'Zināšanas — piepūšamo SUP un OEM ceļveži | {SITE}'
+  description: 'Vatrad zināšanu bāze: ceļveži par piepūšamajiem SUP, airu dēļu materiāliem, dēļu izvēli un nozares ieskatiem zīmoliem un profesionāļiem.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Zināšanu centrs'
+  title: 'SUP zināšanu centrs'
+  subtitle: |
+    Strukturēta zināšanu bāze, kas aptver piepūšamo SUP tehnoloģijas, 
+    drošību uz ūdens, dēļu inženieriju un piedzīvojumu plānošanu.
+  taglineSection: 'Pētiet. Mācieties. Dodieties laukā ar pārliecību.'
+
+clusters:
+  tagline: 'Zināšanu kopas'
+  title: 'Pētiet pēc tēmām'
+  subtitle: 'Padziļināti ieskati tehnoloģijās, drošībā un prasmēs aiz katra Vatrad produkta.'
+  items:
+    - title: 'SUP iepirkuma ceļveži'
+      description: 'No pirmā dēļa izvēles līdz progresīvām tūrisma tehnikām — viss par stāvēšanu uz airu dēļa.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Kā izvēlēties savu pirmo piepūšamo SUP'
+        - 'SUP izmēru un svara jaudas ceļvedis'
+        - 'Labākais SUP iesācējiem, tūrismam, jogai un sacīkstēm'
+        - 'Biežākās SUP iepirkuma kļūdas, ko izvairīties'
+        - 'Piepūšamā un cietā dēļa salīdzinājums'
+    - title: 'SUP inženierija un tehnoloģijas'
+      description: 'Tehniskie ceļveži par piepūšamajiem SUP dēļiem — materiāli, konstrukcijas metodes un ražošanas procesi.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Drop-stitch tehnoloģijas padziļināta izpēte'
+        - 'Militārās klases PVC specifikācijas'
+        - 'Fūzijas laminēšana pret līmēšanu'
+        - 'EVA putu tehnoloģijas un noformējuma metodes'
+        - 'SUP vārstu veidi un spuru sistēmas'
+    - title: 'SUP drošība un apkope'
+      description: 'Būtiskās drošības zināšanas katram airētājam — no PFD izvēles līdz laika apstākļu nolasīšanai un dēļa kopšanai un remontam.'
+      icon: 'tabler:shield'
+      topics:
+        - 'SUP drošības kontrolsaraksts un PFD prasības'
+        - 'Daudzkameru drošība attālinātos ūdeņos'
+        - 'SUP piepūšanas PSI ceļvedis'
+        - 'Dēļu glabāšana un ziemas kopšana'
+        - 'Piepūšamo dēļu remonta tehnikas'
+    - title: 'SUP prasmes un tehnikas'
+      description: 'Airēšanas tehnikas, tūrisma prasmes un fitnesa treniņi visiem prasmju līmeņiem.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Iesācēju airēšanas tehnikas'
+        - 'Vidēja līmeņa airu vilkmju pilnveide'
+        - 'Tūrisma un ekspedīciju plānošana'
+        - 'SUP fitness un sacīkšu treniņi'
+        - 'Strauju ūdeņu un upju pārvarēšanas prasmes'
+    - title: 'SUP dzīvesveids un īpašie lietojumi'
+      description: 'Specializētās SUP aktivitātes — joga, makšķerēšana, suņi, ģimenes un ceļošanas padomi.'
+      icon: 'tabler:heart'
+      topics:
+        - 'SUP joga un meditācija uz ūdens'
+        - 'Makšķerēšana no piepūšamā SUP'
+        - 'Airēšana ar suņiem un bērniem'
+        - 'Ceļošana ar savu SUP ar gaisa un auto transportu'
+        - 'SUP piederumi un nepieciešamā ekipējuma pamati'
+    - title: 'SUP salīdzinājumi un atsauces'
+      description: 'Tiešie salīdzinājumi, kas palīdz pieņemt apzinātus lēmumus.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP pret kajaku — kas der jums?'
+        - 'PVC pret Hypalon materiālu salīdzinājums'
+        - 'Vienas kameras pret daudzkameru drošība'
+        - 'SUP dēļu materiālu skaidrojums'
+        - 'UV druka pret EVA bloku noformējumu'
+
+featured_guides:
+  tagline: 'Izceltie ceļveži'
+  title: 'Populārākie zināšanu resursi'
+  items:
+    - title: 'SUP pamati'
+      href: '/knowledge'
+    - title: 'Piepūšamais pret cieto dēli'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Drošības uz ūdens ceļvedis'
+      href: '/guides/safety-tips'
+    - title: 'Materiālu atsauce'
+      href: '/knowledge'
+    - title: 'SUP iepirkuma ceļvedis'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'SUP izmēru ceļvedis'
+      href: '/size-guide'
+    - title: 'SUP tehnoloģiju centrs'
+      href: '/technology'
+    - title: 'SUP apkope'
+      href: '/knowledge'
+    - title: 'Tūrisma ceļvedis'
+      href: '/products/touring'
+    - title: 'Airēšanas tehnikas'
+      href: '/knowledge'
+
+cta:
+  title: 'Sāciet izpēti'
+  subtitle: 'Ienirstiet mūsu zināšanu bāzē un iegūstiet informāciju, kas nepieciešama jūsu nākamajam ūdens piedzīvojumam.'
+  actions:
+    - variant: primary
+      text: 'Pārlūkot visus ceļvežus'
+      href: '/knowledge'
+    - text: 'Pētiet zināšanu grafu'
+      href: '/knowledge'

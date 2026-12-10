@@ -1,0 +1,166 @@
+meta:
+  title: 'OEM uzticēšanās un rūpnīcas garantijas — pārbaudiet mūsu rūpnīcu pirms pasūtījuma'
+  description: 'Kā pircēji pārbauda iSupfactory pirms pasūtīšanas: oficiālā reģistrācija, rūpnīcas auditi, inženieri zem NDA un trešo pušu inspekcijas (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Ražošana, ko varat pārbaudīt'
+  title: 'OEM uzticēšanās un rūpnīcas garantijas'
+  subtitle: 'Katru apgalvojumu šajā vietnē var pārbaudīt: oficiāla uzņēmuma reģistrācija, fiziska 12 500 m² rūpnīca, ko varat apmeklēt vai auditēt, īsti inženieri zem NDA, QMS dokumenti, ko varat lejupielādēt, un testu dati, kas reģistrēti pie katra sērijas numura. Izstrādā un pārvalda Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Tieša atbilde'
+  text: 'Uzticēšanās nav solījums — tā ir dokumentācija. Mēs esam reģistrēts Ķīnas ražošanas subjekts (Qingdao Vatrad Group Co., Ltd.) ar fizisku 12 500 m² rūpnīcu Cindao, 350+ darbiniekiem un 120 000+ dēļu gada jaudu. Jūs varat pārbaudīt reģistrāciju, auditēt rūpnīcu, izskatīt QMS SOP, lejupielādēt parauga kvalitātes ierakstus, ieplānot trešo pušu inspekcijas (SGS, TÜV, BV vai Intertek) un saņemt NDA parakstītu 4 darba stundu laikā. Katrs dēlis tiek spiediena testēts pie 18,0 PSI 24 stundas ar automātisku noraidīšanu, ja kritums pārsniedz 0,50 PSI, un katra partija saglabā 10 gadu ERP izsekojamību. Ja apgalvojumu nevar dokumentēt, mēs to neizsakām.'
+  verified: '2026. gada septembris'
+
+trust_stats:
+  - value: '12 500 m²'
+    label: Rūpnīcas laukums
+    detail: 4 specializētas darbnīcas, atvērtas auditiem
+  - value: '350+'
+    label: Darbinieki vietā
+    detail: 25+ inženieri R&D, materiālu un kvalitātes kontroles jomā
+  - value: '120 000+'
+    label: Dēļi, kas saražoti gadā
+    detail: 10 000 dēļu mēnesī uz 4 automatizētām līnijām
+  - value: '4 stundas'
+    label: NDA izpildes laiks
+    detail: Standarta NDA parakstīts 4 darba stundu laikā
+  - value: '7 posmi'
+    label: Kvalitātes kontroles sistēma
+    detail: Posms 01–7, reģistrēts pie katra sērijas numura
+  - value: '18,0 PSI'
+    label: '100% spiediena tests'
+    detail: 24 h noturēšana, automātiska noraidīšana, ja kritums pārsniedz 0,50 PSI
+
+role_boundary:
+  tagline: 'Kas mēs esam — un kas mēs neesam'
+  title: 'Rūpnīca, ko varat pārbaudīt, nevis apgalvojums, kas jāpieņem ticībā'
+  subtitle: 'Pārbaudes atšķirība starp rūpnīcu un tirdzniecības galdu ir vienkārša: aiz katra apgalvojuma stāv dokuments, cilvēks vai iekārta.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Kas mēs esam — pārbaudāms ražotājs'
+      desc: '· Reģistrēta juridiska persona: Qingdao Vatrad Group Co., Ltd. — reģistrācijas detaļas tiek dalītas zem NDA vai audita laikā · Fiziska rūpnīca: 12 500 m² Laisi ekonomiskās attīstības zonā, Cindao, ar 4 specializētām darbnīcām, 350+ darbiniekiem un 4 automatizētām līnijām · Ražošanas komanda: cilvēki, kas atbild uz jūsu jautājumiem, ir cilvēki, kas būvē jūsu dēļus · Īsti dokumenti: QMS SOP, inspekcijas standarti un anonimizēti kvalitātes ieraksti pieejami lejupielādei · Neatkarīga pārbaude laipni gaidīta: SGS, TÜV, BV vai Intertek inspekcijas pēc jūsu izvēles, saskaņā ar ISO 2859-1 II līmeni'
+      link: '/factory'
+      link_label: 'Apmeklējiet rūpnīcas lapu'
+    - icon: B
+      icon_bg: green
+      title: 'Kas mēs neesam — tirdzniecības galda profils'
+      desc: '· Nekādu tirdzniecības uzņēmumu: mēs nepārsūtām jūsu pasūtījumu uz trešo rūpnīcu un nepievienojam starpnieku markapus · Nekādu pašu zīmolu uz jūsu dēļiem: jums pieder zīmols, tirgus un klients · Nekādu neskaidru minimumu: MOQ tiek aprēķināts no izejvielu ruļļa fizikas un apstiprināts katram projektam · Nekādu sertifikātu „tikai pēc pieprasījuma”: saraksts ir publicēts, un audita ierakstus var izskatīt · Nekādu tikai mutisku apgalvojumu: testu spiediens, sliekšņi un partijas izsekojamība ir dokumentēti pie katra sērijas numura'
+      link: '/oem-moq-guide'
+      link_label: 'Skatiet caurspīdīgo MOQ ceļvedi'
+
+trust_steps:
+  tagline: 'Reāls gadījums'
+  title: 'Kā Ziemeļeiropas nomas flote mūs pārbaudīja pirms pasūtījuma'
+  subtitle: 'Septiņi pārbaudes soļi, ko komercnomas operators pabeidza pirms 90–100+ gab. flotes pasūtījuma — tas pats kontrolsaraksts ir atvērts arī jums.'
+  steps:
+    - step: '01'
+      title: 'Oficiālās personas pārbaude'
+      desc: 'Pircējs pieprasīja Ķīnas uzņēmumu reģistrāciju un eksporta tirdzniecības licenci. Juridiskā persona aiz iSupfactory ir Qingdao Vatrad Group Co., Ltd., ražotājs, kas reģistrēts kopš 2012. gada Cindao, Šandunas provincē — pārbaudīts nacionālajā reģistrā zem NDA.'
+    - step: '02'
+      title: 'Fiziskā rūpnīca un vietas audits'
+      desc: 'Rūpnīcas audits (klātienē un video apskates ceļā) apstiprināja 12 500 m² objektu: četras specializētas darbnīcas, 350+ darbinieki, četras automatizētas līnijas un aptuveni 10 000 dēļu mēneša ražjoms. Audita atskaite tiek glabāta līguma arhīvā.'
+    - step: '03'
+      title: 'Cilvēki: īsti inženieri, nevis pārdošanas skripti'
+      desc: 'Pircējs runāja tieši ar inženieru komandu — korpusa dizains, materiālu laboratorija un kvalitātes kontrole. Projekta specifikācija un NDA tika apmainītas 4 darba stundu laikā, un inženieru izskatīšanas atbilde pienāca vienas darba dienas laikā.'
+    - step: '04'
+      title: 'Dokumenti: QMS, sertifikāti un trešo pušu inspekcija'
+      desc: 'Tika izskatīti ISO 9001:2015, ISO 25649 un CE atbilstības dokumentācija, BSCI/REACH/RoHS ieraksti un QMS SOP. Pircējs ieplānoja SGS pirmspiegādes inspekciju saskaņā ar ISO 2859-1 II līmeni pirmajā apjoma pasūtījumā — un saņēma atbilstības sertifikātu katrai partijai.'
+    - step: '05'
+      title: 'Dati: testu ieraksti pie katra sērijas numura'
+      desc: 'Pircējs auditēja faktiskos testu ierakstus: katra kamera testēta pie 18,0 PSI 24 stundas ar automātisku noraidīšanu, ja spiediena kritums pārsniedz 0,50 PSI, 100 punktu montāžas kontrolsaraksti un 10 gadu ERP partijas izsekojamība. Parauga kvalitātes kontroles ieraksti tika sniegti pirms pasūtījuma.'
+    - step: '06'
+      title: 'Līguma aizsardzība'
+      desc: 'Pasūtījuma līgums aptvēra zīmola licencēšanu, vienotu teritorijas ekskluzivitātes periodu, veidņu īpašumtiesības un izpirkuma nosacījumus, kā arī definēja datus un ierakstus, kas nododas kopā ar veidņu aprīkojumu. Pircējs apstiprināja veidni rūpnīcā pirms ražošanas.'
+    - step: '07'
+      title: 'Pastāvīgā pārvaldība'
+      desc: 'Ceturkšņa biznesa pārskati ar pārdošanas viceprezidentu un galveno inženieri, rezervēta tiesība auditēt ražošanas laikā un eskalācijas ceļš uz kvalitātes direktoru jebkuram kvalitātes strīdam. Vienošanos parakstīja pārdošanas viceprezidents, galvenais inženieris un kvalitātes direktors.'
+
+trust_faqs:
+  tagline: 'BUJ'
+  title: '12 bažas, ko pircēji izsaka pirms pasūtījuma'
+  items:
+    - q: 'Vai iSupfactory patiešām ir rūpnīca vai tirdzniecības uzņēmums?'
+      a: 'iSupfactory ir Qingdao Vatrad Group Co., Ltd. SUP produktu izstrādes un ražošanas nodaļa. Mēs paši pārvaldām 12 500 m² rūpnīcu Cindao — dizains, griešana, metināšana, montāža un testēšana notiek vienā objektā. Nekādu tirdzniecības uzņēmumu starpniecību: cilvēki, kas atbild uz jūsu jautājumiem, ir cilvēki, kas būvē jūsu dēļus.'
+    - q: 'Ar ko tieši es darbošos sava projekta laikā?'
+      a: 'Ar nosauktu projekta inženieri un nosauktu kvalitātes kontroles kontaktpersonu, kā arī ar nodaļu vadītājiem, kas paraksta jūsu dokumentus. Jūs varat lūgt runāt tieši ar galveno inženieri, kvalitātes direktoru vai rūpnīcas direktoru — pirms un pēc pasūtījuma. Nekāds kontu vadītāju slānis nestāv starp jums un cilvēkiem, kas veic darbu.'
+    - q: 'Vai varu apmeklēt vai auditēt rūpnīcu?'
+      a: 'Jā. Mēs uzņemam rūpnīcu apmeklējumus Laisi ekonomiskās attīstības zonā, Cindao, un atbalstām attālinātus auditus ar tiešraides video apskatēm. Auditus var organizēt neatkarīgi (jūsu inspektors vai trešā puse, piemēram, SGS, TÜV, BV vai Intertek), un audita grafiku var ierakstīt līgumā.'
+    - q: 'Vai parakstīsiet NDA, pirms dalos ar savu dizainu?'
+      a: 'Jā. Mūsu standarta NDA tiek parakstīts 4 darba stundu laikā no jūsu pieprasījuma, pirms tiek dalīta jebkāda īpaša specifikācija, grafika vai tehniskais fails. Pieejamas divvalodu (angļu/ķīniešu) versijas, un dokumentu kontrasparaksta rūpnīcas direktors.'
+    - q: 'No kurienes zināt, ka jūsu kvalitātes apgalvojumi ir patiesi?'
+      a: 'Aiz katra apgalvojuma šajā vietnē stāv dokuments: QMS SOP un inspekcijas standarti ir lejupielādējami, anonimizēti kvalitātes ierakstu paraugi ir publicēti, un testu dati tiek reģistrēti pie katra sērijas numura ar 10 gadu ERP partijas izsekojamību. Jūs varat arī ieplānot trešās puses pirmspiegādes inspekciju pēc savas izvēles.'
+    - q: 'Kas notiek, ja mani dēļi ierodas ar defektiem?'
+      a: 'Katrs dēlis tiek testēts pirms iepakošanas, un partijas līmeņa ieraksti ļauj izsekot pamatcēloni pie katra sērijas numura. Līgums definē inspekcijas, aizvietošanas un pārstrādes saistības, un kvalitātes direktors paraksta partijas atbrīvošanu. Pārstrādātie dēļi tiek atkārtoti testēti pilnībā — nekad daļēji.'
+    - q: 'Vai patiešām varat testēt 100% dēļu pirms nosūtīšanas?'
+      a: 'Jā — un ieraksti to pierāda. Katra kamera tiek piepūsta līdz 18,0 PSI un noturēta 24 stundas ar nepārtraudzu sensoru reģistrāciju; jebkura kamera, kas 24 stundās zaudē vairāk par 0,50 PSI, tiek automātiski noraidīta un atkārtoti inspicēta. Testu žurnāli ir saistīti ar katru sērijas numuru un ir daļa no partijas dokumentācijas.'
+    - q: 'Kādus sertifikātus jūs patiešām turat?'
+      a: 'ISO 9001:2015 kvalitātes pārvaldība, ISO 25649 un CE atbilstība piepūšamiem SUP produktiem, kā arī BSCI, REACH un RoHS atbilstība objektam un materiāliem. Sertifikātu numuri un audita ieraksti tiek sniegti pēc pieprasījuma vai audita laikā — saraksts ir publicēts, nevis „pieejams tikai pēc pieprasījuma”.'
+    - q: 'Vai mans zīmols būs drošs — dizains, veidnes un tirgus?'
+      a: 'Jā. Jūsu zīmols, dizaini un veidņu aprīkojums ir aizsargāti ar NDA, zīmola licencēšanas nosacījumiem un veidņu īpašumtiesību vai izpirkuma punktiem, kas ierakstīti līgumā. Veidņu aprīkojums tiek glabāts zīmolam un ir pārceļams. Teritorijas un ekskluzivitātes nosacījumi tiek vienoti rakstiski pirms ražošanas sākuma.'
+    - q: 'Kāds ir jūsu īstais MOQ?'
+      a: 'MOQ ir projekta specifisks un izskaidrots mūsu MOQ ceļvedī: paraugi 1–2 gab., kopīgā zīmola mazā partija 5–10 gab., pilotpartijas 20–50 gab. un standarta apjoms 90–100+ gab. uz 150 m ruļļa (aptuveni 180–220 dēļi). Pielāgotu veidņu formas darbojas apjoma slānī. Aprēķins tiek apstiprināts pirms piedāvājuma — nekādu neskaidru „zema MOQ” skaitļu.'
+    - q: 'Kas notiek, ja ražošana kavējas?'
+      a: 'Izpildes termiņš tiek apstiprināts pēc specifikācijas, grafikas un iepakojuma izskatīšanas — nekad nav solīts iepriekš. Līgums aptver plānošanu, kavējumu paziņošanu un risinājuma ceļu, un ceturkšņa biznesa pārskats seko piegādes sniegumam pret vienoto kalendāru.'
+    - q: 'Kas paraksta līguma dokumentus jūsu pusē?'
+      a: 'Pasūtījumus un vienošanās paraksta kopīgi pārdošanas viceprezidents, galvenais inženieris un kvalitātes direktors — trīs cilvēki, kas ir atbildīgi attiecīgi par komercnosacījumiem, inženiertehnisko izpildi un kvalitātes atbrīvošanu. Parakstītos dokumentus saņemat kopā ar līguma arhīvu.'
+
+governance:
+  tagline: 'Atbildības struktūra'
+  title: 'Nosaukti parakstītāji un rezervētās tiesības'
+  subtitle: 'Katrs pienākums ir saistīts ar nosauktu lomu — nevis ar pārdošanas nodaļu.'
+  body: |
+    **Kopīgs paraksts.** Pasūtījumus, kvalitātes plānus un strīdu risinājumus paraksta trīs lomas: pārdošanas viceprezidents (komercnosacījumi), galvenais inženieris (inženiertehniskā izpilde) un kvalitātes direktors (kvalitātes atbrīvošana). Divvalodu SOP tiek versiju pārvaldītas un nes to pašu parakstu struktūru.
+
+    **Rezervētās tiesības.** Pircējs saglabā tiesības auditēt ražošanu, izskatīt testu ierakstus un aizturēt partijas atbrīvošanu līdz inspekcijas parakstam. Pārstrāde notiek tikai zem apstiprināta izmaiņu ieraksta, un atbrīvošanu validē neatkarīga kvalitātes kontrole — nekad pārstrādes operatori.
+
+    **Ieraksti, kas nododas.** Partijas testu žurnāli, atbilstības sertifikāti un inspekcijas atskaites tiek piegādātas ar katru sūtījumu, un ERP partijas izsekojamība tiek glabāta 10 gadus. Veidņu aprīkojuma ieraksti un veidņu zīmējumi nododas kopā ar aprīkojumu, ja līgums to paredz.
+
+trust_downloads:
+  tagline: 'Oficiālie dokumenti'
+  title: 'Pārbaudes dokumenti — lejupielādējiet un dalieties'
+  subtitle: 'Oficiāli dokumenti no Qingdao Vatrad Group Co., Ltd., gatavi pievienot jūsu piegādātāju due diligence mapēm.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'OEM pircēja uzticēšanās un rūpnīcas garantiju ceļvedis (PDF)'
+      desc: 'Oficiāls B2B ceļvedis (II daļa, DOC-ENG-2026-EN): rūpnīcas pārbaude soli pa solim — personas reģistrācija, fiziskais audits, īstie inženieri, QMS dokumenti, trešo pušu inspekcija, līguma aizsardzība un pārvaldības paraksti.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'Lejupielādēt ceļvedi (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Elastīgās zīmolēšanas un MOQ ceļvedis (PDF)'
+      desc: 'Oficiāls B2B ceļvedis (I daļa, DOC-MOQ-EXP-2026-EN): inženiertehniskā loģika aiz 150 m drop-stitch ruļļa iznākumiem (90–100 dēļi), kopīgais zīmols no 5–10 gab., pilotpartijas 20–50 gab. un trīs ražošanas stadijas.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Lejupielādēt MOQ ceļvedi (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Kvalitātes sistēma aiz šiem apgalvojumiem'
+      desc: 'Viena lapa, kas to savieno: 7 posmu inspekcijas vārtu sistēma, četri standarti, kas to pārvalda, un 00–15 dokumentu reģistrs ar katru SOP un atskaiti, ko varat lejupielādēt — QIP, inspekcijas standarti, izsekojamības dosjē, NCP un pārstrādes SOP.'
+      link: '/quality'
+      link_label: 'Iepazīstieties ar kvalitātes sistēmu'
+
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'PĀRBAUDĪTĀS SPECIFIKĀCIJAS'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, kvalitātes kontroles inspekciju ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības ieraksti ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'
+
+cta:
+  title: 'Sāciet ar pārbaudi — tad runāsim par specifikācijām'
+  subtitle: 'Nosūtiet NDA pieprasījumu, lūdziet reģistrācijas paketi vai rezervējiet audita laiku. Pārbaude nāk vispirms; saruna par pasūtījumu seko. Pieprasījuma iesniegšana jūs neapsaista pie pasūtījuma.'
+  button_text: 'Pieprasīt pārbaudes paketi'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Rūpnīcas audita kontrolsaraksts
+      href: /factory-audit-checklist
+    - text: Zīmola identitāte
+      href: /about/identity

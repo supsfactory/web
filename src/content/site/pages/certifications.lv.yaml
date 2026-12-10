@@ -1,0 +1,513 @@
+meta:
+  title: 'Pielāgoto SUP kvalitātes kontrole: 7 posmu inspekcija | iSupfactory'
+  description: 'Kā tiek kontrolēts katrs pielāgotais SUP pasūtījums: 7 inspekcijas kontroles punkti no ražošanas pirmsplānošanas līdz nosūtīšanas atļaujai, ar lejupielādējamiem divvalodu pārskatiem.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Kvalitātes kontrole pielāgotiem projektiem
+  title: 'Kvalitātes kontrole pielāgotajiem piepūšamo SUP projektiem'
+  subtitle: 'Kvalitāte tiek pārbaudīta pret katram projektam apstiprināto paraugu, tehnisko specifikāciju, grafiku, materiālu sarakstu (BOM) un iepakojuma prasībām — nevis pret vispārīgu apgalvojumu. No ienākošajiem materiāliem līdz nosūtīšanas atļaujai mūsu inspekcijas process ir strukturēts, lai definētajos ražošanas posmos pārbaudītu produkta atbilstību. Darbojas ar QINGDAO VATRAD GROUP spēku — 12 500 m² lielā piepūšamo SUP rūpnīca aiz Vatrad.'
+stats:
+  - value: 100 %
+    label: Gab. ar spiediena testu
+  - value: '7'
+    label: Kontrolēti inspekcijas posmi
+  - value: 18,0 PSI
+    label: 24 stundu spiediena noturība
+  - value: ISO 9001
+    label: Sertificēta kvalitāte
+quality_basis:
+  tagline: Kvalitātes bāze
+  title: 'Kas nosaka produkta pieņemšanu'
+  subtitle: 'Gala pieņemšanas kritēriji tiek noteikti pirms ražošanas atļaujas. Šie kontrolētie projekta dokumenti nosaka, kas ir jāizgatavo, kā tiek pārbaudītas galvenās detaļas un kas jāpārbauda pirms nosūtīšanas — apstiprināti ar pircēju un fiksēti Kvalitātes inspekcijas plānā (QIP). Jebkurš izmaiņu pieprasījums iziet caur dokumentētu izmaiņu vadību, nekad klusi caur līniju.'
+  items:
+    - title: 'Apstiprināts paraugs'
+      description: 'Fiziskais atsauces dēlis, ko apstiprinājis pircējs. Katrs gatavais dēlis tiek salīdzināts ar to pēc izmēriem, profila, stinguma un apdares.'
+      icon: tabler:medal
+    - title: 'Tehniskā specifikācija'
+      description: 'Materiāli, konstrukcija un izmēru zīmējumi, fiksēti pie konkrēta revīzijas numura. FAI pārbauda pirmo izstrādājumu pret tieši šo revīziju.'
+      icon: tabler:file-check
+    - title: 'Apstiprinātā grafika'
+      description: 'Grafika, drukas krāsas un izvietojums apstiprināti un versijas fiksēti pirms griešanas, lai katrs klājs tiktu nosūtīts tajā izskatā, ko apstiprinājis zīmols.'
+      icon: tabler:palette
+    - title: 'Klienta apstiprināts BOM'
+      description: 'Materiālu saraksts (BOM) — dēlis, airs, sūknis, aukla, soma, instrukcija — apstiprināts ar pircēju. PSI pārbauda 100 % komplekta pilnīgumu pret šo BOM.'
+      icon: tabler:list-checks
+    - title: 'Iepakojuma un marķēšanas prasības'
+      description: 'Kastu konstrukcija, marķējumi, svītrkodi, etiķešu saturs un nosūtīšanas marķējumi fiksēti rakstiski. Svītrkodu nolasāmība un marķējuma precizitāte tiek pārbaudīta PSI.'
+      icon: tabler:package
+tests:
+  - title: Spiediena testēšana
+    description: Piepūšamās kameras tiek pakļautas spiedienam, kas ilgstoši pārsniedz ieteicamās darba robežas. Tas pārbauda materiāla un šuvju hermētiskumu un konstrukcijas integritāti, nodrošinot, ka izstrādājums iztur paredzēto lietošanu un iespējamo pārpūšanu bez bojājumiem vai noplūdēm.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Piepūšamās SUP kameras spiediena tests hermētiskuma pārbaudei
+  - title: Trieciena testēšana
+    description: Izstrādājumi tiek pakļauti kontrolētiem triecieniem no dažādiem svariem un leņķiem. Tas novērtē materiāla izturību pret caurduršanu, plīšanu un bojājumiem no sadursmēm ar šķēršļiem ūdenī, pierādot izturību un kalpošanas ilgumu.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Trieciena testēšanas iekārta piepūšamās laivas materiāla caurduršanas izturības novērtēšanai
+  - title: UV izturības testēšana
+    description: Materiālu paraugi tiek pakļauti paātrinātai UV radiācijai, lai pārbaudītu, ka tie laika gaitā nedzeltē, neplaisā un nezaudē stingrību. Katra PVC partija tiek pārbaudīta pret saules noārdīšanu pirms izmantošanas ražošanā.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: PVC materiālu paraugi zem paātrinātas UV radiācijas izturības testēšanā
+  - title: Berzes izturības testēšana
+    description: Materiālu paraugi tiek berzēti pret abrazīvām virsmām noteiktu ciklu skaitu pie kontrolēta spiediena. Tas mēra materiāla spēju izturēt nodilumu no atkārtotas lietošanas, saskares ar smiltīm, akmeņiem vai citām virsmām, nodrošinot ilgtermiņa izturību.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Berzes testēšanas mašīna berž PVC auduma paraugu, lai izmērītu nodilumizturību
+  - title: Zemas temperatūras veiktspējas testēšana
+    description: Izstrādājumi tiek testēti aukstā vidē, lai novērtētu funkcionalitāti un izturību dažādos temperatūras apstākļos, novēršot stingumu vai plaisāšanu aukstākos ūdeņos. Neatņemami izstrādājumiem, kas paredzēti ziemas vai augstu platuma grādu lietošanai.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Piepūšamais izstrādājums aukstuma kamerā zemas temperatūras veiktspējas testēšanai
+  - title: Peldspējas un kravnesības testēšana
+    description: Izstrādājumi tiek testēti ar dažādiem svariem, lai noteiktu to maksimālo kravnesību un pārliecinātos, ka tie droši notur lietotājus un ekipējumu. Katra modeļa deklarētā kravnesība tiek pārbaudīta pirms izlaides.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Peldspējas un kravnesības tests ar svariem uz piepūšamā ūdens transportlīdzekļa
+  - title: Manevrētspējas testēšana
+    description: Izstrādājumi tiek testēti uz to reaģēšanu uz airēšanas vai dzinēja ievadēm, novērtējot pagriešanās rādiusu un vadāmību. Testi uz ūdens apstiprina, ka reālā vadāmība atbilst dizaina specifikācijām.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: Manevrētspējas testēšana uz ūdens piepūšamajiem SUP un laivu korpusiem
+  - title: Ūdensnecaurlaidības testēšana
+    description: Pilnībā samontētie izstrādājumi tiek iegremdēti vai pakļauti ūdens strūklām, lai pārbaudītu noplūdes caur šuvēm, vārstiem vai materiāliem. Katra laiva iziet obligāto ūdensnecaurlaidības pārbaudi pirms nosūtīšanas.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Iegremdēšanas ūdensnecaurlaidības tests pārbauda šuves un vārstus pret noplūdēm
+qc_flow:
+  tagline: 7 posmu inspekcijas plūsma
+  title: 'Septiņi kontrolēti kvalitātes posmi no sākuma līdz beigām'
+  subtitle: 'Katrs zemāk esošais posms ir definēts projekta Kvalitātes inspekcijas plānā ar tā inspekcijas objektu, metodi, pieņemšanas kritērijiem un ieraksta izvadi. Divvalodu pārskatu mapes ir īsti kontrolēti ieraksti — atveriet jebkuru no tām, lai redzētu reālo struktūru.'
+  obj_label: Inspekcijas objekts
+  method_label: Inspekcijas metode
+  criteria_label: Pieņemšanas kritēriji
+  record_label: Ieraksta izvade
+  stages:
+    - stage: POSMS 01
+      title: 'Projekta kvalitātes plānošana (PPM)'
+      summary: 'Ražošanas pirmsapspriede fiksē apjomu, bāzes līnijas un inspekcijas plānu, pirms līnija sāk darboties.'
+      checks:
+        - 'Produkta nosaukums, iekšējais kods, klienta SKU, pasūtījuma numurs un partijas definīcija tiek reģistrēti.'
+        - 'Dēļa tips, drop-stitch kodols, materiāli, malu joslas, EVA, vārsti un spuru sistēma tiek specificēti.'
+        - 'Grafikas faila nosaukums, versija, krāsas, logotipa pozīcija un drukas platība tiek fiksētas un apstiprinātas.'
+        - 'BOM — katrs komplekta vienums ar daudzumu, krāsu, artikula numuru un aizstāšanas noteikumiem — ir klienta apstiprināts.'
+        - 'Iepakojums, marķēšana, svītrkodi, instrukciju valoda un trešo pušu inspekcijas vienošanās tiek fiksētas rakstiski.'
+      object: 'Projekta apjoms pret klienta prasībām — materiāli, izmēri, grafika, iepakojums, mērķa tirgus un piemērojamie standarti.'
+      method: 'Ražošanas pirmsapspriede ar pārdošanu, inženieriju un KV; zelta parauga apstiprināšana; Kvalitātes inspekcijas plāns (QIP) izdots pasūtījumam.'
+      criteria: 'Visas piecas bāzes līnijas apstiprinātas un fiksētas pirms sērijveida ražošanas sākuma. Neatrisinātie jautājumi bloķē ražošanas atļauju.'
+      record: 'QIP un PPM protokols, apstiprinātā parauga ieraksti.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Ražošanas pirmsapspriede pārskata zelta paraugu un kvalitātes inspekcijas plānu OEM SUP pasūtījumam
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Lejupielādēt QIP (PDF)'
+    - stage: POSMS 02
+      title: 'Ienākošo materiālu inspekcija (IQC)'
+      summary: 'Izejvielas tiek pārbaudītas pret apstiprināto piegādātāja specifikāciju, pirms tās nonāk ražošanā.'
+      checks:
+        - 'Drop-stitch audums, PVC ruļļi, malu materiāls un EVA palikņi pārbaudīti pret apstiprināto paraugu — krāsa, biezums, svars un virsmas defekti.'
+        - 'Vārsti, spuru kastes, D-gredzeni, rokturi un furnitūra pārbaudīti pēc tipa, izmēra, apdares, rūsas un pareizas funkcijas.'
+        - 'Sūkņi, airi, auklas, somas un remonta komplekti pārbaudīti pēc modeļa, krāsas un projekta konfigurācijas.'
+        - 'Piegādātāja sertifikāti (COA), materiālu deklarācijas un REACH/RoHS atbilstības dokumenti izskatīti katrai partijai.'
+        - 'Neatbilstošās partijas tiek izolētas un atgrieztas, pirms jebkurš materiāls sasniedz līniju.'
+      object: 'Drop-stitch audums, PVC ruļļi, vārsti, spuras, piederumi un iepakojuma materiāli pret apstiprināto specifikāciju un piegādātāju testu sertifikātiem.'
+      method: 'Vizuālas, izmēru un svara pārbaudes; partiju izlase atbilstoši AQL; materiālu sertifikātu izskatīšana; apstiprināto piegādātāju saraksta ievērošana.'
+      criteria: 'Atbilst apstiprinātai specifikācijai un sertifikātiem. Neatbilstošās partijas tiek izolētas un noraidītas pirms izlaišanas uz līniju.'
+      record: 'IQC testu atskaites ar partiju atsaucēm un dispozīcijām.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Ienākošo materiālu inspekcija PVC audumam un SUP komponentēm rūpnīcā
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt IQC atskaites (PDF)'
+    - stage: POSMS 03
+      title: 'Procesa kontrole un pirmais izstrādājums (IPQC / FAI)'
+      summary: 'Konstrukcijas metodes un kontroles punkti tiek izvēlēti atbilstoši apstiprinātajai dēļa platformai un projekta konfigurācijai. Pirmais izstrādājums tiek pārbaudīts pret fiksētajām bāzes līnijām; katra maiņa uztur patrūlas pārbaudes uz līnijas.'
+      checks:
+        - 'Pirmais izstrādājums pārbaudīts pret apstiprināto paraugu, tehnisko zīmējumu, BOM, grafikas un iepakojuma failiem pirms sērijveida ražošanas sākuma.'
+        - 'Dēļa izmēri, kontūra un simetrija izmērīti; tintes un logotipa virziens, pozīcija, krāsas un revīzija apstiprinātas.'
+        - 'Šuves un malu nepārtrauktība pārbaudītas attiecībā uz atstarpēm, delamināciju, krunkām, piesārņojumu vai nobīdi uz līnijas.'
+        - 'Vārstu, D-gredzenu, rokturu un spuru kastu uzstādīšana pārbaudīta pēc pozīcijas, daudzuma un saderības pret klienta apstiprināto BOM.'
+        - 'FAI apstiprinājums versiju fiksē grafiku, izmērus un BOM; novirzes tiek novirzītas uz pārstrādes lēmuma plūsmu — nevis uz vietas labošanu.'
+      object: 'Pirmais izstrādājums un procesa laika montāžas — šuves, malas, spuru kaste, vārsta pamatne, grafikas pozīcija, furnitūras cieņa.'
+      method: 'Pirmā izstrādājuma inspekcija uz pirmā vienības; patrūlas pārbaudes katrai maiņai; metinājuma stingrība un šuvju līdzinājums pārbaudīti līnijā.'
+      criteria: 'FAI apstiprinājums versiju fiksē grafiku, izmērus un BOM. Novirzes tiek novirzītas uz pārstrādes lēmuma plūsmu — nevis uz vietas labošanu.'
+      record: 'FAI ieraksts, maiņu patrūlas žurnāli, pārstrādes un dispozīciju piezīmes.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Procesa inspekcija un pirmā izstrādājuma pārbaude SUP ražošanas laikā
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt IPQC atskaites (PDF)'
+    - stage: POSMS 04
+      title: 'Pūšanas un hermētiskuma testēšana'
+      summary: 'Katrs pabeigtais dēlis iziet pūšanas un hermētiskuma pārbaudi pirms iepakošanas — 100 % vienību, ne tikai izlase.'
+      checks:
+        - 'Dēļa virsma, malas un vārsta zona pārbaudītas pret adatu caurumiem, plaisām, neparastām krokām vai delamināciju pirms pūšanas.'
+        - 'Kameras piepūstas ar kalibrētu digitālu manometru līdz projekta testa spiedienam, un sākotnējais rādījums fiksēts.'
+        - 'Vārsta kodols, vārsta pamatne un malu šuves pārbaudītas visā apkārtmērā — deguns, aste un izliektās zonas.'
+        - '24 stundu spiediena noturība ar nepārtrauktu reģistrāciju; automātiska noraidīšana virs atļautā spiediena krituma.'
+        - 'Neizturējušie dēļi tiek izolēti, pārstrādāti pēc instrukcijas un pilnībā atkārtoti testēti — ne tikai atkārtoti pārbaudīti labošanas vietā.'
+      object: '100 % piepūsto kameru — pilnu šuvju noplūžu detektēšana, vārstu integritāte un spiediena noturība.'
+      method: 'Pilnu šuvju noplūžu detektēšana, kam seko 24 stundu spiediena noturība pie 18,0 PSI; automātiska noraidīšana virs 0,50 PSI krituma.'
+      criteria: 'Nulle noplūžu punktu un spiediena kritums līdz 0,50 PSI uz kameru; neizturējušās vienības tiek izolētas un pārstrādātas vai norakstītas.'
+      record: 'Hermētiskuma testa atskaites, viena uz kameru, saistītas ar partiju.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Piepūšanas un hermētiskuma testēšana piepūšamās SUP kamerai
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt hermētiskuma atskaites (PDF)'
+    - stage: POSMS 05
+      title: 'Gala produkta inspekcija (FQC)'
+      summary: 'Pabeigtie dēļi tiek izmērīti un vizuāli vērtēti pret apstiprināto zelta paraugu.'
+      checks:
+        - 'Galvenie izmēri — garums, platums un biezums — izmērīti pie darba spiediena pret zīmējuma tolerancēm.'
+        - 'Dēļa kontūra, rokera un simetrija pārbaudītas; bez neparastas deformācijas, vīšanas vai izliekšanas pēc piepūšanas.'
+        - 'Vizuālais stāvoklis vērtēts zem D65 dienasgaismas lampām: skrambas, plankumi, līmes pēdas, burbuļi, krunkas, krāsu novirzes.'
+        - 'Funkcionālās pārbaudes: vārsta atvēršana/aizvēršana un vāciņa saderība, spuras ievietošana un fiksēšana, D-gredzeni, rokturi un aira funkcija.'
+        - 'Konfigurācija pārbaudīta pret klienta apstiprināto BOM un SKU — piederumi, etiķetes, svītrkodi un sērijas numuri.'
+      object: 'Pabeigtais dēlis pret zelta paraugu — izmēri, rokera, profils, vizuālais stāvoklis, spuru kastes saderība un piederumu pilnīgums.'
+      method: 'Izmēru pārbaude pret zīmējuma tolerancēm; vizuālais stāvoklis vērtēts zem D65 dienasgaismas lampām; spuru kastes un furnitūras saderības testi.'
+      criteria: 'Izmēri toleranču robežās (piem., 3508 × 814 × 150,3 mm), vizuālā klase atbilst apstiprinātajam paraugam, visi piederumi klāt.'
+      record: 'FQC atskaites ar inspektora parakstu un dispozīciju.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Gala produkta inspekcija pabeigtajiem SUP dēļiem pirms iepakošanas
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt FQC atskaites (PDF)'
+    - stage: POSMS 06
+      title: 'Iepakojuma un pirmsnosūtīšanas inspekcija (PSI)'
+      summary: 'Iepakotais komplekts tiek pārbaudīts attiecībā uz pilnīgumu, marķējuma precizitāti un gatavību nosūtīšanai.'
+      checks:
+        - '100 % komplekta pilnīgums pret BOM: dēlis, airs, sūknis, aukla, soma, remonta komplekts un instrukcija — viens komplekts vienlaikus.'
+        - 'Trauslās daļas aizsargātas (sūkņa un lāpstiņu somas), dēlis salocīts atbilstoši iepakošanas SOP, piederumi atbilst modelim un krāsai.'
+        - 'Kastu grafika, zīmols, brīdinājumi un valodu versijas pārbaudītas pret apstiprināto grafikas revīziju.'
+        - 'Svītrkoda tips, numurs, pozīcija un nolasāmība pārbaudīti; nosūtīšanas marķējumi, SKU, PP, kastas numurs un daudzums pareizi.'
+        - 'Kastas izmērs, bruto/neto svars un iekšējais iepakojums atbilst iepakošanas specifikācijai; kritiena testa rezultāts reģistrēts, ja nepieciešams.'
+      object: 'Iepakotais komplekts — dēlis, airs, sūknis, aukla, soma, instrukcija — pret klienta apstiprināto BOM un iepakojuma specifikāciju.'
+      method: '100 % komplekta pilnīgums pret BOM; svītrkoda skenēšana (klase ≥ B); kastu marķējuma precizitāte; ISTA-1A kritiena tests iepakotajām kastēm.'
+      criteria: '100 % komplekta atbilstība BOM, nolasāmi svītrkodi, pareizi marķējumi un izturīga pret kritienu iepakošana pirms iekraušanas.'
+      record: 'PSI kontrolsaraksti un iepakošanas ieraksti katrai kastei.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Pirmsnosūtīšanas inspekcija pārbauda iepakoto SUP komplektu pret BOM
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt PSI atskaites (PDF)'
+    - stage: POSMS 07
+      title: 'Nosūtīšanas atļauja un izsekojamība'
+      summary: 'Kvalitāte paraksta partiju tikai tad, kad visi seši iepriekšējie posmi ir slēgti un katrs ieraksts ir pilnīgs.'
+      checks:
+        - 'Ražošanas partija, pasūtījuma numurs, SKU, daudzums un kastu skaits atbilst iepakojuma sarakstam un komercijas rēķinam.'
+        - 'Specifikācijas, BOM, grafikas un iepakojuma faili visi ir pašreizējā apstiprinātajā revīzijā.'
+        - 'IQC, FAI, procesa, hermētiskuma, FQC un PSI ieraksti ir pilnīgi izlaidošajai partijai.'
+        - 'Visas neatbilstības ir atrisinātas, pārstrādātas, atkārtoti pārbaudītas un slēgtas — nav atvērtu punktu izlaides brīdī.'
+        - 'Izsekojamības lauki reģistrēti katrai partijai: projekta kods, PP, SKU, grafikas/BOM/iepakojuma revīzijas, ražošanas datums, inspektors un ierakstu numuri.'
+      object: 'Izlaides atļauja partijai — visi posmi slēgti, ieraksti pilnīgi, sērijas numuri saistīti ar partiju.'
+      method: 'Posmu pārskats par visiem sešiem iepriekšējiem ierakstiem kvalitātes puses; partijas izsekojamības mape sagatavota; ieraksti nodoti kopā ar sūtījumu.'
+      criteria: 'Visus posmus apstiprinājusi kvalitātes vadība; partijas ieraksti un izsekojamības mape nodoti pircējam vai glabāti zem NDA pēc pieprasījuma.'
+      record: 'Nosūtīšanas atļauja un partijas izsekojamības mape.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Nosūtīšanas atļaujas parakstīšana un partijas izsekojamības ierakstu nodošana
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Lejupielādēt izlaides atskaites (PDF)'
+system_map:
+  tagline: Kvalitātes sistēma
+  title: 'Viena sistēma, četri kontrolēti standarti'
+  subtitle: 'Septiņi iepriekš aprakstītie posmi darbojas pēc četriem dokumentētiem standartiem, no kuriem katrs ir publicēts kā kontrolēta procedūra, ko varat lejupielādēt un auditēt. Kopā tie veido VKS aiz katra OEM/ODM pasūtījuma — inspekcijas kritēriji, izmaiņu vadība, neatbilstību vadība un laboratorijas testēšana.'
+  items:
+    - title: 'Inspekcijas un izlaides standarti'
+      description: 'Projekta QIP vada katru posmu: inspekcijas objekts, metode, pieņemšanas kritēriji un ieraksta izvade katram pasūtījumam. Ietver 4 posmu KV ietvaru, izsekojamības ķēdi, izolācijas plūsmu, defektu matricu un 00–15 dokumentācijas reģistru.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Inspekcijas standarti un VKS lejupielādes'
+    - title: 'Pārstrādes izmaiņu vadība'
+      description: 'Nekādu pārstrādes parametru izmaiņu bez dokumentētas vadības: ierobežošana, risku klasifikācija, 9 soļu izmaiņu cikls, apstiprinājumu matrica un validācija. Jebkuras izmaiņas apstiprinātajās specifikācijās, paraugos, BOM vai pieņemšanas kritērijos prasa rakstisku klienta apstiprinājumu.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Izmaiņu vadības standarts'
+    - title: 'Neatbilstošo produktu vadība'
+      description: 'Slēgts 7 soļu cikls saskaņā ar ISO 9001:2015 punktu 8.7: identificēt, izolēt, dispozīcija pēc NCR, pārstrādāt vai noraidīt, atkārtoti pārbaudīt, izlaist, koriģēt. Ietver smaguma pilnvaras, SUP defektu dispozīciju matricu un novērotu iznīcināšanu.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Neatbilstošo produktu vadības standarts'
+    - title: 'Laboratorijas testēšana un iekārtas'
+      description: 'Kvalitātes laboratorija darbojas neatkarīgi no ražošanas: stipruma, spiediena samazinājuma, UV novecotāja, metinājuma lobīšanas, noplūžu detektēšanas un temperatūras kameras — ar kalibrēšanas un testēšanas procedūrām aiz mūsu publicētajiem apgalvojumiem.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Kvalitātes laboratorija un testēšanas iekārtas'
+    - title: 'Materiālu testēšanas laboratorija (R&D)'
+      description: 'R&D centrs veic neatkarīgu materiālu testēšanu PVC/Hypalon sastāviem, paātrinātai novecotājai un sertifikācijas atbalstam, piegādājot standartus, ko izmanto ražošana.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'R&D materiālu testēšanas laboratorija'
+intelligence_cards:
+  tagline: Dokumentācija un izsekojamība
+  title: 'Kvalitātes ieraksti, kas atbalsta projekta izsekojamību'
+  subtitle: 'Inspekcijas ieraksti tiek uzturēti pa ražošanas partijām un saistīti ar attiecīgo projekta dokumentāciju — specifikācijas revīziju, grafikas revīziju, BOM un iepakojuma prasībām. Lai aizsargātu klientu konfidencialitāti, paraugi šajā lapā ir anonimizēti: tiek rādīti tikai struktūras lauki (projekta kods, produkts/SKU, partija, inspekcijas posms, inspekcijas punkts, pieņemšanas kritēriji, rezultāts, inspektors, datums un izlaides statuss).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Ienākošo materiālu inspekcijas ieraksts
+      desc: 'Pierāda, ka izejvielas, drop-stitch audumi, PVC ruļļi un komponentes ir pārbaudītas pret apstiprināto specifikāciju pirms ražošanas atļaujas.'
+      metrics:
+        - { label: Posms, value: '02 · IQC' }
+        - { label: Partijas atsauce, value: 'LOT-DEMO-DS-0814' }
+        - { label: Rezultāts, value: 'Iziets · Apstiprināts ražošanai' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Skatīt anonimizētu paraugu (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: Pirmā izstrādājuma inspekcijas (FAI) ieraksts
+      desc: 'Pierāda versiju fiksāciju (grafika, izmēri, BOM specifikācijas) pirms pilnas sērijveida ražošanas uzsākšanas.'
+      metrics:
+        - { label: Posms, value: '03 · IPQC' }
+        - { label: Parauga kods, value: 'SN-DEMO-FAI-001' }
+        - { label: Rezultāts, value: 'Iziets · FAI apstiprināts' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Skatīt anonimizētu paraugu (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Pūšanas un hermētiskuma testa ieraksts
+      desc: 'Apgalvo 100 % pilnu šuvju noplūžu detektēšanu, vārstu integritāti un spiediena noturību saskaņā ar projekta kvalitātes plānu.'
+      metrics:
+        - { label: Posms, value: '04 · Hermētiskums' }
+        - { label: Testa nosacījums, value: 'Saskaņā ar projekta plānu (18,0 PSI)' }
+        - { label: Rezultāts, value: 'Iziets · Apstiprināts gala inspekcijai' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Skatīt anonimizētu paraugu (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Gala produkta inspekcijas atskaite
+      desc: 'Apgalvo pabeigtā dēļa atbilstību apstiprinātajam paraugam pēc izmēriem, rokeras, vizuālā stāvokļa (D65 gaisma) un spuru kastes saderības.'
+      metrics:
+        - { label: Posms, value: '05 · FQC' }
+        - { label: Izmērs, value: '3508 × 814 × 150,3 mm' }
+        - { label: Rezultāts, value: 'Iziets · Apstiprināts iepakošanai' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Skatīt anonimizētu paraugu (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Iepakošanas un pirmsnosūtīšanas kontrolsaraksts
+      desc: 'Nodrošina 100 % komplekta pilnīgumu, svītrkodu nolasāmību (klase ≥ B), kastu marķējuma precizitāti un ISTA-1A kritiena drošību.'
+      metrics:
+        - { label: Posms, value: '06 · PSI' }
+        - { label: Komplekts, value: '100 % atbilst BOM' }
+        - { label: Rezultāts, value: 'Iziets · Apstiprināts nosūtīšanai' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Skatīt anonimizētu paraugu (PDF)'
+doc_register:
+  tagline: Kontrolēto dokumentu reģistrs
+  title: 'Katrs dokuments aiz sūtījuma, uzskaitīts'
+  subtitle: 'Katrs pasūtījums ģenerē strukturētu 00–15 dokumentācijas reģistru — projekta indekss, apstiprinātā specifikācija, BOM, grafikas un iepakojuma atsauces, QIP, inspekcijas ieraksti, NCR, izmaiņu vadība, trešās puses uzdevums un izlaides kopsavilkums. Lejupielādējiet publiskos dokumentus, lai redzētu precīzo struktūru un kritērijus, pēc kuriem mēs kontrolējam.'
+  items:
+    - title: '00 · Projekta kvalitātes inspekcijas plāns (QIP)'
+      description: 'Kvalitātes līgums katram pasūtījumam: posmi, inspekcijas apjoms, metodes, pieņemšanas kritēriji un ieraksti, ko saņemsiet.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Lejupielādēt QIP (PDF)'
+    - title: '01 · Kvalitātes inspekcijas standarti'
+      description: 'Pilnais inspekcijas un apliecināšanas standarts, kas piemērots pielāgoto piepūšamo SUP pasūtījumiem.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'Lejupielādēt standartus (PDF)'
+    - title: '02 · Kvalitātes dokumentācijas pakete'
+      description: 'Pilnā dokumentu struktūra, ko saņem projekts, vienā pārskata paketē.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'Lejupielādēt paketi (PDF)'
+    - title: '03 · IQC testu atskaites'
+      description: 'Ienākošo materiālu inspekcijas atskaites — audums, PVC ruļļi, vārsti un komponentes.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt IQC atskaites (PDF)'
+    - title: '04 · IPQC testu atskaites'
+      description: 'Procesa inspekcijas un pirmā izstrādājuma atskaites pret fiksēto revīziju.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt IPQC atskaites (PDF)'
+    - title: '05 · Hermētiskuma testu atskaites'
+      description: '100 % šuvju noplūžu detektēšana, vārstu integritāte un spiediena noturības ieraksti.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt hermētiskuma atskaites (PDF)'
+    - title: '06 · FQC testu atskaites'
+      description: 'Gala dēļa inspekcija pret apstiprināto paraugu — izmēri, vizuālais stāvoklis, spuru kaste.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt FQC atskaites (PDF)'
+    - title: '07 · PSI testu atskaites'
+      description: 'Iepakošanas un pirmsnosūtīšanas inspekcija — 100 % komplekta pilnīgums, svītrkodu klase, kritiena drošība.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Lejupielādēt PSI atskaites (PDF)'
+    - title: '08 · Nosūtīšanas izlaides atskaites'
+      description: 'Izlaides atļauja, parakstīta, kad visi posmi slēgti, kopā ar partijas mapi.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Lejupielādēt izlaides atskaites (PDF)'
+    - title: '09 · Izsekojamības un NCR mape'
+      description: 'Partijas izsekojamība, saistīta ar specifikāciju/grafiku/BOM, kā arī neatbilstību vadības ieraksti.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Lejupielādēt mapi (PDF)'
+    - title: '10 · NCP vadības SOP (ISO 8.7)'
+      description: 'Kontrolētā procedūra neatbilstošo produktu izolācijai, dispozīcijai, pārstrādei un izlaidei.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'Lejupielādēt SOP (PDF)'
+    - title: '11 · Pārstrādes izmaiņu vadības SOP ar pielikumu'
+      description: 'Izmaiņu vadības procedūra un tās izpildes pielikums — ierobežošana, apstiprināšana un validācija.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Lejupielādēt SOP (PDF)'
+    - title: '12 · Pirmsnosūtīšanas izlaides kopsavilkums'
+      description: 'Divvalodu izlaides kopsavilkums, ar ko tiek nosūtīta katra partija, kas vieno reģistru kopā.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'Lejupielādēt kopsavilkumu (PDF)'
+    - title: '13 · Trešās puses inspekcijas uzdevuma veidne'
+      description: 'Uzdevuma veidne, ko inspektori izmanto, lai paziņotu, plānotu un ziņotu par pirmsnosūtīšanas inspekciju.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Lejupielādēt veidni (PDF)'
+    - title: '14 · PSI kontrolsaraksts'
+      description: 'Ceha pirmsnosūtīšanas kontrolsaraksts — komplekta pilnīgums, svītrkodu klase, marķējumi un kritiena drošība.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Lejupielādēt kontrolsarakstu (PDF)'
+    - title: '15 · OEM projekta izpētāmības un kvalitātes ceļvedis'
+      description: 'Kā projekts virzās no pieprasījuma līdz apstiprinātam zelta paraugam — inženierijas un kvalitātes soļi pirms sērijveida ražošanas.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Lejupielādēt ceļvedi (PDF)'
+traceability:
+  tagline: Partijas līmeņa izsekojamība
+  title: 'Četri jautājumi, uz kuriem atbild katra partija'
+  subtitle: 'Kvalitātes ieraksti tiek uzturēti pa ražošanas partijām un saistīti ar attiecīgo produkta specifikāciju, grafiku, BOM un iepakojuma prasībām. Tas atbalsta izmeklēšanu un kontrolētu rīcību, ja tiek identificēta kvalitātes problēma. Pircēja audita laikā mūsu kvalitātes komanda cehā atbild uz šiem četriem jautājumiem — katra atbilde norāda uz kontrolētu ierakstu.'
+  items:
+    - title: 'Kas tika saražots?'
+      description: 'Produkts, modelis, konfigurācija un revīzija ir saistīti ar pasūtījuma numuru un apstiprināto specifikācijas revīziju.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Skatīt izsekojamības mapi (PDF)'
+    - title: 'Kādi materiāli tika izmantoti?'
+      description: 'Katra materiālu partija, kas nonāk sērijā, tiek reģistrēta ar tās piegādātāju, sertifikātu un IQC dispozīciju.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Skatīt izsekojamības mapi (PDF)'
+    - title: 'Kas veica inspekciju un kad?'
+      description: 'Katrs ieraksts satur inspektora lomu, datumu, izmantotos rīkus un rezultātu — bez anonīmiem parakstiem.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Skatīt izsekojamības mapi (PDF)'
+    - title: 'Kā partija tika izlaista?'
+      description: 'Izlaidi atļauj tikai kvalitāte, kad visi posmi ir slēgti; dispozīcija ir dokumentēta ierakstā.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Skatīt izsekojamības mapi (PDF)'
+non_conformance:
+  tagline: Neatbilstošo produktu vadība
+  title: 'Kad tiek atrasts defekts: ierobežot, izlemt, dokumentēt'
+  subtitle: 'Izstrādājumi vai komponentes, kas neatbilst noteiktajiem pieņemšanas kritērijiem, tiek identificētas un novietotas kontrolētā izolācijā. Pārstrāde vai aizstāšana ir atļauta tikai caur piemērojamo kvalitātes procedūru, kam seko atkārtota inspekcija pirms atļautas izlaides.'
+  items:
+    - title: 'Detektēt un atdalīt'
+      description: 'Neizturējušās vienības tiek marķētas ar sarkanu etiķeti un pārvietotas uz izolācijas staciju — nekādas tālākas apstrādes vai iepakošanas līdz dispozīcijai.'
+      icon: tabler:alert-triangle
+    - title: 'Dispozīcija pēc NCR'
+      description: 'Kvalitāte izsniedz Neatbilstības ziņojumu (NCR) un novirza vienību uz pārstrādi, atkārtotu inspekciju, noraidīšanu vai norakstīšanu atbilstoši dispozīciju matricai.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Neatbilstošo produktu vadības standarts'
+    - title: 'Pārbaudīt un izlaist'
+      description: 'Pārstrādātās vienības tiek atkārtoti pārbaudītas pret tiem pašiem kritērijiem; NCR tiek slēgts tikai pēc tam, kad atkārtota pārbaude ir izturēta.'
+      icon: tabler:shield-check
+    - title: 'Norakstīšanas vadība'
+      description: 'Norakstītais materiāls tiek iznīcināts ar parakstītu norakstīšanas sertifikātu, lai tas nekad nevarētu atgriezties krājumos vai tirgū.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Norakstīšanas un iznīcināšanas sertifikāts (PDF)'
+    - title: 'Pamata cēloņa atgriezeniskā saite'
+      description: 'Atkārtoti defekti izraisa koriģējošo darbību ar atbildīgo procesu vai piegādātāju — slēgtā ciklā, nevis tikai uz papīra.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Pārstrādes izmaiņu vadības SOP (PDF)'
+third_party:
+  tagline: Pircēja norīkota un neatkarīga inspekcijas atbalsts
+  title: 'Jūsu inspektors cehā ir gaidīts'
+  subtitle: 'Par pircēja norīkotu un neatkarīgu trešās puses inspekciju (SGS, TÜV, Bureau Veritas, muitas brokeri) var vienoties pirms ražošanas atļaujas. Inspekcijas apjoms, izlases līmenis, pieņemšanas kritēriji, laika grafiks un ziņošanas prasības jāapstiprina pirms ražošanas sākuma. Ja piemērojams, mēs koordinējam piekļuvi attiecīgajiem ražošanas, gala inspekcijas un iepakošanas posmiem saskaņā ar vienoto inspekcijas plānu.'
+  items:
+    - title: 'Inspekcijas plānošana'
+      description: 'Iekšējās vai trešās puses inspekcijas var tikt organizētas jebkurā no septiņiem posmiem, ar jūsu inspekcijas plānu kā pieņemšanas pamatu.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Inspekcijas standarti un VKS lejupielādes'
+    - title: 'Pirmsnosūtīšanas uzdevuma veidne'
+      description: 'Uzdevuma veidne, ko inspektori izmanto, lai paziņotu, plānotu un ziņotu par pirmsnosūtīšanas inspekciju mūsu objektā.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Lejupielādēt uzdevuma veidni (PDF)'
+    - title: 'PSI kontrolsaraksts'
+      description: 'Pirmsnosūtīšanas kontrolsaraksts, ko izmanto cehā — komplekta pilnīgums, svītrkodu klase, marķējumi un kritiena drošība.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Lejupielādēt PSI kontrolsarakstu (PDF)'
+    - title: 'Pilnā kvalitātes dokumentācijas pakete'
+      description: 'Viena mape, kas aptver pilno dokumentācijas sistēmu — QIP, posmu ieraksti, izsekojamība un NCR vadība.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Lejupielādēt dokumentācijas paketi (PDF)'
+    - title: 'OEM projekta izpētāmības un kvalitātes ceļvedis'
+      description: 'Kā projekts virzās no pieprasījuma līdz apstiprinātam zelta paraugam — inženierijas un kvalitātes soļi pirms sērijveida ražošanas.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Lejupielādēt projekta ceļvedi (PDF)'
+content_certifications:
+  tagline: Sertifikācija un standarti
+  title: 'Sertificēta kvalitāte, atzīta visā pasaulē'
+  subtitle: 'Sertifikāti ir tikpat vērtīgi, cik plašs ir to apjoms. Zemāk ir sertifikācijas apjoms, sertifikāta turētājs un kā pārbaudīt vai pieprasīt dokumentus savam projektam.'
+  items:
+    - title: 'CE marķējums'
+      description: 'CE atbilstības dokumentācija ir pieejama piemērojamajām ES tirgus konfigurācijām saskaņā ar Direktīvu 2013/53/ES (atpūtas kuģi); apjoms tiek apstiprināts katram projektam. Sertifikātu numuri un testu atskaites pieejamas pēc pieprasījuma.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Kvalitātes vadības sistēma sertificēta saskaņā ar ISO 9001:2015, aptverot piepūšamo ūdens transportlīdzekļu un jūras aprīkojuma dizainu, ražošanu un izplatīšanu. Sertifikācijas apjoms un audita atskaite pieejami pēc pieprasījuma.'
+      icon: tabler:clipboard-check
+    - title: 'BSCI sociālā atbilstība'
+      description: 'Auditēts saskaņā ar BSCI (Business Social Compliance Initiative), aptverot darba apstākļus un rūpnīcas atbilstību. Audita atskaite pieejama pēc pieprasījuma.'
+      icon: tabler:heart-handshake
+    - title: 'REACH materiālu atbilstība'
+      description: 'Materiāli atbilst ES REACH regulai par ķīmisko drošību. Materiālu deklarācijas tiek pievienotas ražošanas dokumentācijai katram sūtījumam.'
+      icon: tabler:flask
+    - title: 'RoHS atbilstība'
+      description: 'Ierobežoto bīstamo vielu atbilstība dokumentēta saskaņā ar RoHS piemērojamajām komponentēm un materiāliem.'
+      icon: tabler:flame
+    - title: 'Materiālu testēšana'
+      description: 'Audumi tiek testēti uz stiprību, plīšanas izturību, UV noārdīšanos un aukstuma plaisāšanas veiktspēju. Katra ražošanas partija tiek izvēlēta un pārbaudīta atbilstoši publicētajam testa protokolam.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: BUJ
+  title: Bieži uzdotie jautājumi par mūsu kvalitātes sistēmu
+  items:
+    - q: 'Vai varu lejupielādēt īstās inspekcijas atskaites?'
+      a: 'Jā. Septiņas divvalodu pārskatu mapes šajā lapā — QIP, IQC, IPQC/FAI, hermētiskums, FQC, PSI un nosūtīšanas izlaide — ir īsti kontrolēti ieraksti ar noņemtiem konfidenciālajiem laukiem. Tās rāda precīzo struktūru, metodes un pieņemšanas kritērijus, ko izmanto katrā pasūtījumā.'
+    - q: 'Kā septiņi posmi attiecas uz manu projektu?'
+      a: 'Katrs projekts saņem Kvalitātes inspekcijas plānu (QIP), kas definē jūsu produktam un tirgum piemērojamos posmus, inspekcijas apjomu katrā posmā un ierakstus, ko saņemsiet. Lejupielādējiet QIP paraugu šajā lapā, lai redzētu struktūru.'
+    - q: 'Vai šie inspekcijas ierakstu paraugi ir īsti?'
+      a: 'Jā. Paraugi seko mūsu faktiskajai kontrolēto ierakstu struktūrai — dokumenta galvene, inspekcijas kontrolsaraksts, pieņemšanas kritēriji, metode, rezultāti, inspektora loma un izlaides dispozīcija. Visas identifikācijas vērtības ir aizstātas ar demonstrācijas vērtībām (DEMO-* kodi), tāpēc netiek atklāti ne klienta, ne grafikas, ne pasūtījuma un ne cenu dati.'
+    - q: 'Kāpēc paraugi ir anonimizēti?'
+      a: 'Pircēja konfidencialitāte ir pirmajā vietā. Klientu nosaukumi, grafika, pasūtījumu detaļas, piegādātāju informācija un cenas ir aizsargātas pēc dizaina. Anonimizācija ļauj jebkuram potenciālajam pircējam pārbaudīt mūsu ierakstu struktūru un izsekojamību, neatzīmējot cita klienta biznesu.'
+    - q: 'Vai varam saņemt pilnas inspekcijas atskaites savam projektam?'
+      a: 'Jā. Apstiprinātiem projektiem mēs dalāmies ar jūsu pasūtījumam piemērojamo kvalitātes dokumentāciju — kvalitātes inspekcijas plānu, ienākošo, procesa, hermētiskuma, gala un iepakošanas inspekcijas atskaitēm un nosūtīšanas izlaides atļauju — saistīti ar jūsu partijas izsekojamību. Komercdati, kas ir sensitīvi, paliek zem NDA atbilstoši vienošanās.'
+    - q: 'Ko satur partijas līmeņa inspekcijas ieraksts?'
+      a: 'Katrs ieraksts saista ražošanas partiju ar attiecīgo specifikācijas vai zīmējuma revīziju, reģistrē katru inspekcijas punktu pret tā pieņemšanas kritērijiem ar izmantoto metodi un rīku, un noslēdzas ar inspektora lomu, rezultāta statusu un izlaides dispozīciju, ko parakstījusi kvalitāte.'
+evidence_review:
+  tagline: 'Pierādījumi un pārbaude'
+  title: 'PĀRBAUDĪTĀS SPECIFIKĀCIJAS'
+  body: 'Visus ražošanas apgalvojumus šajā lapā ir pārbaudījusi mūsu Ražošanas inženierijas komanda Laisi, Cindao rūpnīcā. Sertifikāti, KV inspekcijas ieraksti, spiediena un struktūras testu atskaites un partijas izsekojamības ieraksti ir pieejami pēc pieprasījuma. Specifikācijas pēdējoreiz pārbaudītas 2026. gada septembrī.'
+
+cta:
+  title: 'Vajadzīgas kvalitātes prasības jūsu SUP projektam?'
+  subtitle: 'Dalieties ar savu produkta kategoriju, mērķa tirgu, paredzamo daudzumu un jebkurām inspekcijas, dokumentācijas vai iepakošanas prasībām. Mēs izskatīsim piemērojamos projekta ievaddatus un ieteiksim nākamo soli paraugu izstrādei vai ražošanas plānošanai. NDA apspriešana ir pieejama, pirms dalāties ar nepubliskām specifikācijām, grafiku vai kvalitātes prasībām.'
+  actions:
+    - variant: primary
+      text: Pieprasīt projekta kvalitātes izskatīšanu
+      href: /contact#quality-inquiry
+    - text: Apmeklējiet mūsu kvalitātes inspekcijas laboratoriju
+      href: /randdcenter/quality-inspection-lab
+    - text: Inspekcijas standarti un VKS lejupielādes
+      href: /factory/quality-inspection
+    - text: Neatbilstošo produktu vadības standarts
+      href: /factory/non-conforming-control
