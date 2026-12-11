@@ -21964,6 +21964,665 @@ export const projects: Localized<ProjectData[]> = {
       tags: ['Jogas konfigurācija', 'Pilns klājuma segums', 'Programmas flote'],
     },
   ],
+  et: [
+    {
+      slug: 'coastal-rental-fleet',
+      customerType: 'Rendilaevastike operaatorid',
+      region: 'Vahemere piirkond — Hispaania, Itaalia, Kreeka',
+      productCategory: 'Rendijärgu täispuhutav SUP (10′6″ + 11′0″)',
+      projectStage: 'Laevastiku hindamine → Proovi kinnitamine → Etapiviisiline kohaletoimetamine 3 partiis',
+      manufacturingScope: 'Laevastiku spetsifikatsioon, tugevdatud konstruktsioon, etapiviisiline tootmine, varuosade varustamine',
+      keyRequirements: 'Vastupidavad rendilauad, etapiviisiline kohaletoimetamine jaamade lõikes, madalam ennetähtaegse asendamise määr',
+      qualityFocus: 'Tugevdatud konstruktsioon, õhutihedus, laevastiku graafika, komplekti täielikkus',
+      navLabel: 'Ranniku rendilaevastik',
+      metaTitle: 'Ranniku rendilaevastik | 320 lauda 120 päevaga — iSupfactory',
+      metaDescription:
+        'Kuidas Vahemere rendioperaator ehitas 320 lauaga rannikulaevastiku üle Hispaania, Itaalia ja Kreeka — kolm etapilist partiid 120 päevaga, hinnanguliselt 20–25 % väiksema ennetähtaegse asendamisega.',
+      kicker: 'Ranniku rendiprojekt',
+      h1: 'Kuidas Vahemere rendioperaator ehitas 120 päevaga 320 lauaga rannikulaevastiku',
+      intro: [
+        'Vahemere rendioperaator, kes haldas rendijaamu Hispaanias, Itaalias ja Kreekas, vajas kõrge käibega suvehooajaks vastupidavat laevastikku — kohaletoimetatuna kolmes partiis, iga jaama avamiseks õigel ajal.',
+      ],
+      industry: 'Rendilaevastike operaatorid',
+      requirement: '320 rendilauda kahes suuruses — 10′6″ ja 11′0″ — rannikujaamades kolmes riigis, kohaletoimetatuna kolmes etapiviisilises partiis 120 päeva jooksul.',
+      challenge:
+        'Igapäevane rendikäive kulutab laudu kiiresti ja operaatori ennetähtaegse asendamise määr oli 20–25 %. Jaamad kolmes riigis avanesid erinevatel kuupäevadel, nii et ühekordne kohaletoimetamine ei sobinud — samuti ei sobinud ühesuuruseline laevastik.',
+      solution:
+        'Kaks vastupidavat rendiplatvormi suurustes, mis katavad enamiku rentijaid, tugevdatud konstruktsioon intensiivseks kasutamiseks ja kolm tootmispartiid, ajastatud saabuma iga jaama avamise ajal — jaamapõhiste varuosakomplektide ja remondijuhenditega.',
+      product: 'Rendijärgu täispuhutav SUP — 10′6″ ja 11′0″ platvormid tugevdatud äärte ja UV-kindlate materjalidega, jaamapõhised komplektid.',
+      process: [
+        { title: 'Laevastiku hindamine', body: 'Jaamade avamiskuupäevad ja käibemahud määratlesid kaks suurust ja partiijaotuse.' },
+        { title: 'Lauavalik', body: '10′6″ ja 11′0″ rendiplatvormid valitud rentijate katvamiseks ja vastupidavuseks.' },
+        { title: 'Etapiviisiline tootmine', body: 'Kolm partiid ajastatud vastavalt iga jaama avamiskuupäevale.' },
+        { title: 'Kohaletoimetamine ja tugi', body: 'Laevastik saadetud partiide kaupa koos varuosakomplektide ja remondijuhenditega iga jaama kohta.' },
+      ],
+      result:
+        'Kõik kolm partiid jõudsid kohale 120 päeva jooksul, ajastatult iga jaama avamisega. Tugevdatud platvormid peaksid langetama ennetähtaegse asendamise määra hinnanguliselt 20–25 % võrra ning varuosakomplektid katavad väliremondid hooaegade vahel.',
+      outcome: '320 lauda · 120 päeva · 3 partiid · hinnanguliselt −20–25 % ennetähtaegseid asendamisi.',
+      metrics: [
+        { value: '320', label: 'lauda kahes suuruses' },
+        { value: '120', label: 'päeva tellimusest viimase partiini' },
+        { value: '3', label: 'etapiviisilist kohaletoimetamist, üks iga jaama avamise kohta' },
+        { value: '−20–25 %', label: 'hinnanguline ennetähtaegse asendamise määr' },
+      ],
+      takeaways: [
+        'Etapiviisilised partiide lasevad laevastikul jõuda kohale täpselt siis, kui iga jaam avaneb — ei seisevat lattu ega hilinenud algust.',
+        'Kaks suurust (10′6″ ja 11′0″) katsid enamiku rentijaid ilma laevastikku killustamata.',
+        'Ennetähtaegset asendamist vähendab tugevdatud konstruktsioon, mitte üksi hind.',
+        'Jaamapõhised varuosakomplektid hoidsid lauad kasutuses täishooaegade vahel.',
+      ],
+      customizations: [
+        '10′6″ ja 11′0″ rendiplatvormid vastavalt rentijate profiilidele',
+        'Tugevdatud ääred ja UV-kindlad materjalid intensiivseks kasutamiseks',
+        'Laevastiku graafika ja nummerdus iga jaama kohta',
+        'Kolmeosaline tootmisgraafik kooskõlastatult jaamade avamistega',
+        'Jaamapõhised varuosakomplektid ja remondijuhendid',
+        'Jagatud sihtkohtade pakkimine ja kohaletoimetamise kontroll partii kaupa',
+      ],
+      inspectionFocus: [
+        'Tugevdatud konstruktsiooni kontroll igal laual',
+        'Ülespuhumine ja õhutiheduse kontroll igal laual',
+        'Laevastiku graafika ja jaamade nummerduse täpsus',
+        'Tarvikute ja varuosakomplektide täielikkus iga jaama kohta',
+        'Pakkimiskontrollid jagatud sihtkohtade ja mitme partiiga kohaletoimetamiseks',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata operaatori nime ega jaamade asukohti. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Etapiviisiline laevastiku kohaletoimetamine', 'Rendijärgu konstruktsioon', 'Madalam asendamise määr'],
+    },
+    {
+      slug: 'eu-distributor-private-label',
+      customerType: 'Distributorid ja hulgimüüjad',
+      region: 'Euroopa',
+      productCategory: 'Privaatbrändi täispuhutav SUP (2 SKU-d)',
+      projectStage: 'Valiku planeerimine → Proovi kinnitamine → 90-päevane mahukohaletoimetamine',
+      manufacturingScope: 'Privaatbrändi bränding, jaepakend, mahutootmine, kordustellimuse tugi',
+      keyRequirements: 'Kaks turul tõestatud SKU-d enda brändi all, EL-i jaepakend, hooajakuupäevadega ühtlustamine',
+      qualityFocus: 'Graafika täpsus, triipkood ja silt turu lõikes, komplekti täielikkus, õhutihedus',
+      navLabel: 'Distributori privaatbränd',
+      metaTitle: 'EL-i distributori privaatbränd | 1 200 lauda 90 päevaga — iSupfactory',
+      metaDescription:
+        'Kuidas Euroopa distributor lansseeris 90 päevaga 1 200 lauaga privaatbrändi SUP-i liini — kaks SKU-d, EL-i jaepakend ja Q4 kordustellimus sama lukustatud spetsifikatsiooniga.',
+      kicker: 'Privaatbrändi projekt',
+      h1: 'Kuidas Euroopa distributor lansseeris 90 päevaga 1 200 lauaga privaatbrändi SUP-i liini',
+      intro: [
+        'Euroopa distributor tahtis suvehooajaks enda bränditud SUP-i liini riiulile — kaks turul tõestatud SKU-d, täielik jaepakend, ilma enda tehasuheteta.',
+      ],
+      industry: 'Distributorid ja hulgimüüjad',
+      requirement: '1 200 bränditud lauda kahe SKU-na — 10′6″ universaalne ja 12′6″ Touring — EL-i jaepakendiga, kohaletoimetatuna 90 päevaga.',
+      challenge:
+        'Suvine riiuliaken on fikseeritud, seega pidi kõik 1 200 lauda koos pakendiga jõudma kohale õigel ajal. Privaatbrändi pakend — triipkoodid, sildid, juhendid — pidi vastama EL-i jaemüüginõuetele ja distributoril polnud SUP-i tehasest kogemust, millele toetuda.',
+      solution:
+        'Kaks turul tõestatud platvormi valitud jaemüügivaliku jaoks, täielik privaatbrändi graafika ja EL-i jaepakend ühe programmi raames ning tootmine ajastatud nii, et mõlemad SKU-d saadeti koos 90-päevasesse aknasse — spetsifikatsioon lukustatud puhta kordustellimuse jaoks.',
+      product: 'Privaatbrändi täispuhutav SUP — 10′6″ universaalne ja 12′6″ Touring, koos bränditud aeru, pumba, seljakotiga ja trükitud jaepappkarbiga.',
+      process: [
+        { title: 'Valiku planeerimine', body: 'Valitud kaks SKU-d — 10′6″ universaalne ja 12′6″ Touring — jaemüügikatvuseks.' },
+        { title: 'Proovi kinnitamine', body: 'Graafika, pakend ja viimistlus kinnitatud füüsilistel laudadel.' },
+        { title: '90-päevane tootmine', body: 'Maht ajastatud nii, et mõlemad SKU-d saadetakse koos hooajaakna jaoks.' },
+        { title: 'Q4 kordustellimus', body: 'Kordustellimus esitatud sama lukustatud spetsifikatsiooni alusel.' },
+      ],
+      result:
+        'Kõik 1 200 lauda koos täieliku jaepakendiga saadeti 90 päeva jooksul, õigel ajal suvisesse riiuliaknasse. Liini läbimüük õnnestus ja distributor naasis Q4-s kordustellimusega sama lukustatud spetsifikatsiooni alusel.',
+      outcome: '1 200 lauda · 90 päeva · 2 SKU-d · Q4 kordustellimus.',
+      metrics: [
+        { value: '1 200', label: 'lauda ühes lansseeringus' },
+        { value: '90', label: 'päeva täieliku kohaletoimetamiseni' },
+        { value: '2', label: 'jaemüügi-SKU-d, mõlemad õigel ajal aknasse' },
+        { value: 'Q4', label: 'kordustellimus sama spetsifikatsiooniga' },
+      ],
+      takeaways: [
+        'Kahe tõestatud SKU-ga alustamine hoiab lao riski madalal, täites samas jaemüügivaliku.',
+        'Üks programm, mis katab lauad, tarvikud ja pakendi, eemaldab levinud lansseerimisvea.',
+        'Fikseeritud hooajakuupäev dikteerib ajakava — tootmisplaneerimine peab seda käsitlema mitte-läbiräägitavana.',
+        'Spetsifikatsiooni lukustamine lansseerimisel muudab kordustellimused puhtaks ja ühtlaseks.',
+      ],
+      customizations: [
+        '10′6″ universaalne ja 12′6″ Touring platvorm jaemüügivalikuks',
+        'Privaatbrändi teki, põhja ja pakendi graafika',
+        'Bränditud aer, pump ja seljakott iga SKU kohta',
+        'Trükitud jaepappkarbid, triipkoodid, sildid ja kasutusjuhend EL-i jaemüügiks',
+        'BOM ja spetsifikatsioon lukustatud kordustellimuste ühtluseks',
+        'Partiide kaupa kohaletoimetamine jaemüügi lansseerimisaknaga kooskõlastatult',
+      ],
+      inspectionFocus: [
+        'Graafika täpsus kinnitatud privaatbrändi failide suhtes',
+        'Triipkoodi, sildi ja juhendi kontroll turu lõikes',
+        'Komplekti täielikkus iga SKU kohta kogu 1 200 lauaga partii jooksul',
+        'Õhutiheduse valikkontrollid tootmise ajal',
+        'Karbi ja pakkimise kontroll iga SKU kohta',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata distributori nime ega jaemüüjakliente. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Privaatbränd', '2-SKU jaemüügivalik', 'Hooajaakna kohaletoimetamine'],
+    },
+    {
+      slug: 'resort-sup-fleet',
+      customerType: 'Kuurordid ja külalislahkus',
+      region: 'Euroopa / Põhja-Ameerika',
+      productCategory: 'Universaalne täispuhutav SUP',
+      projectStage: 'Proovi kinnitamine → Mahutootmine → Laevastiku uuendamine',
+      manufacturingScope: 'Graafika, tarvikud, pakkimine ja laevastiku tootmine',
+      keyRequirements: 'Rendile vastupidavus, kompaktne ladustamine, täielik objekti bränding',
+      qualityFocus: 'Õhutihedus, graafika täpsus, tarvikute täielikkus, karbi märgistus',
+      navLabel: 'Luksuskuurordi SUP-laevastik',
+      metaTitle: 'Luksuskuurordi SUP-laevastik | 100 bränditud lauda — iSupfactory',
+      metaDescription:
+        'Kuidas luksuskuurort varustas oma rannaprogrammi 100 bränditud SUP-lauaga — kohandatud graafika, rendijärgu konstruktsioon ja hooajaline laevastikuhaldus.',
+      kicker: 'Kuurordiprojekt',
+      h1: 'Kuidas luksuskuurordist sai 100 lauaga ühtne bränditud SUP-laevastik',
+      intro: [
+        'Luksuskuurort tahtis, et selle rannaprogramm tunneks end osana objektist — bränditud lauad kuurordi värvipaletis, piisavalt vastupidavad igapäevaseks külaliskasutuseks ja kergelt ladustatavad hooaegade vahel.',
+      ],
+      industry: 'Kuurordid ja külalislahkus',
+      requirement: '100 bränditud SUP-lauda külaliste rendiks, objekti värvipaletis.',
+      challenge:
+        'Igapäevane rendikasutus kulutab üldisi laevastikke kiiresti ja hooajaväline laduruum on piiratud. Kuurort vajas laudu, mis taluvad intensiivset kasutust, ladustuvad kompaktselt ja kannavad täielikku objekti brändingut.',
+      solution:
+        'Rendijärgu täispuhutav konstruktsioon tugevdatud äärte ja UV-kindlate materjalidega, täielik teki graafika kuurordi värvides ning bränditud aerud ja pumbad laevastikupaketi osana.',
+      product: 'Kohandatud täispuhutav SUP — 11′ universaalne platvorm, bränditud teki graafika ja tarvikud.',
+      process: [
+        { title: 'Laevastiku konsultatsioon', body: 'Külastajate arv, rannajoon ja hooaja pikkus määratlesid laevastiku suuruse ja laudade valiku.' },
+        { title: 'Bränditud proov', body: 'Värvid ja logo kinnitatud füüsilisel laual enne tootmist.' },
+        { title: 'Tootmine ja QC', body: '100 lauda toodetud mitmepunktilise QC-ga kogu partii jooksul.' },
+        { title: 'Kohaletoimetamine ja uuendamine', body: 'Hooajaline kohaletoimetamine, varuosad ja uuendamisprogrammid järgmisteks hooaegadeks.' },
+      ],
+      result:
+        'Laevastik lansseeriti hooajaks õigel ajal, lauad mahuvad hooajavälisel ajal ladustamiseks ühte ruumi ja külalite tagasiside bränditud varustuse kohta tõi järgmisel aastal kaasa laevastiku laiendamise.',
+      outcome: 'Õigeaegne hooaja lansseering, 100 % bränditud laevastik, laiendamine järgmisel hooajal.',
+      customizations: [
+        'Laua platvorm, suurus ja konstruktsioon valitud igapäevaseks rendikasutuseks',
+        'Täieliku teki graafika objekti värvipaletis',
+        'Ääre bränding ja logo asukoht kinnitatud füüsilisel proovil',
+        'Bränditud aer, pump ja tarvikute komplekt iga laua kohta',
+        'Laevastiku nummerdus ja värvikoodid kogu partii jooksul',
+        'Kompaktse ladustamise konfiguratsioon ja hooajalise uuendamise ulatus',
+      ],
+      inspectionFocus: [
+        'Ülespuhumine ja õhutiheduse kontroll igal laual',
+        'Ventiili ja tugevdatud ääre seisukord',
+        'Graafika täpsus ja värvisobivus kinnitatud prooviga',
+        'Tarvikute ja komplekti täielikkus iga laua kohta',
+        'Karbi märgistus ja laevastiku sildid enne saadetise väljastamist',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata kuurordi nime ega brändivara. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Bränditud külalislaevastik', 'Rendijärgu konstruktsioon', 'Hooajaline uuendamine'],
+    },
+    {
+      slug: 'private-label-launch',
+      customerType: 'Jaemüügi ja välibrändid',
+      region: 'Euroopa',
+      productCategory: 'Universaalne täispuhutav SUP (privaatbränd)',
+      projectStage: 'Proovi kinnitamine → Valideerimispartii → Skaleerimine',
+      manufacturingScope: 'Toote ja pakendi graafika, proovide arendus, tootmine, vormide säilitamine',
+      keyRequirements: 'Müüdav liin ilma enda SUP-i disaini või tootmiseta',
+      qualityFocus: 'Graafika versioonihaldus, pakendi täpsus, komplekti täielikkus',
+      navLabel: 'Privaatbrändi lansseerimine',
+      metaTitle: 'Privaatbrändi SUP-i lansseerimine | Brändi laiendamine — iSupfactory',
+      metaDescription:
+        'Kuidas olemasolev välibränd laienes SUP-i turule privaatbrändi tootesarjaga — logost esimese konteinerini, skaleeruva MOQ-ga.',
+      kicker: 'Privaatbrändi projekt',
+      h1: 'Kuidas välibränd lansseeris privaatbrändi SUP-i liini logost esimese konteinerini',
+      intro: [
+        'Spordijaemüüja väljakujunenud brändiga tahtis laieneda sõudesporti ilma tehasuhe loomata — müüdav SUP-i liin enda nime all.',
+      ],
+      industry: 'Jaemüügi ja välibrändid',
+      requirement: 'Privaatbrändi SUP-i liin — logo, värvid ja pakend tõestatud platvormidel, esimene partii 50 tk.',
+      challenge:
+        'Enda disainimeeskonda ei olnud, tootmiskogemus puudus ja esimene tellimus pidi jääma piisavalt väikeseks, et turg enne skaleerimist läbi proovida.',
+      solution:
+        'Täielik toote ja pakendi graafika arendatud brändi varast, 50-tk valideerimispartii ja seejärel skaleerimine samadel kontrollitud platvormidel, vormid brändi jaoks alles hoitud.',
+      product: 'Privaatbrändi täispuhutav SUP — bränditud tekk, aer, pump, seljakott ja trükitud pappkarbid.',
+      process: [
+        { title: 'Brändi sisend', body: 'Logo, värvid ja brändijuhendid muudeti laua ja pakendi graafikaks.' },
+        { title: 'Proovi kinnitamine', body: 'Füüsiline proov kinnitas viimistluse, värvid ja pakendi.' },
+        { title: 'Valideerimispartii', body: '50-tk esimene partii müüdi läbi enne skaleerimist.' },
+        { title: 'Skaleerimine', body: 'Konteineritellimuste tootmine ühtlase kvaliteediga, disainid brändi omanduses.' },
+      ],
+      result:
+        'Liini valideerimispartii müüdi läbi ühe hooajaga ja skaleeriti konteineritellimuseni — brändile jäid kõik disainid ja vormid.',
+      outcome: 'Valideeritud ühe hooajaga, skaleeritud konteineritellimusteni.',
+      customizations: [
+        'Laua platvormid, suurused ja värvid vastavusse toodud brändiliiniga',
+        'Teki, põhja ja pakendi graafika üles ehitatud brändi varast',
+        'Bränditud aer, pump, seljakott ja tarvikute komplekt',
+        'Trükitud jaepappkarbid ja siltide paigutus',
+        'Triipkoodi ja kasutusjuhendi versioon sihtturu jaoks',
+        'Vormide ja graafika omand brändile säilitatud',
+      ],
+      inspectionFocus: [
+        'Graafika versiooni vastavus kinnitatud failidele',
+        'Värvi ja viimistluse täpsus füüsilisel proovil',
+        'Pakendi, triipkoodi ja juhendi kontroll',
+        'Komplekti täielikkus kogu valideerimispartii jooksul',
+        'Õhutiheduse valikkontrollid tootmise ajal',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata brändi nime ega äriüksikasju. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Brändi laiendamine', 'Pakendi disain', 'Skaleeruv MOQ'],
+    },
+    {
+      slug: 'club-team-boards',
+      customerType: 'Sõudeklubid ja -võistkonnad',
+      region: 'Põhja-Ameerika',
+      productCategory: 'Treeningu täispuhutav SUP',
+      projectStage: 'Proovi kinnitamine → Laevastiku tootmine → Laiendav kordustellimus',
+      manufacturingScope: 'Klubibränding, laevastiku tootmine, varuosade tugi',
+      keyRequirements: 'Ühtne võistkonna välimus, tihe eelarve, identne tulevane laiendus',
+      qualityFocus: 'Graafika täpsus, õhutihedus, komplekti täielikkus, kordustellimuste ühtlus',
+      navLabel: 'Klubivõistkonna lauad',
+      metaTitle: 'Klubivõistkonna SUP-lauad | Bränditud laevastiku uuendamine — iSupfactory',
+      metaDescription:
+        'Kuidas sõudeklubi uuendas oma laevastikku 25 bränditud treeninglauaga — võistkonnagraafika, varuosade tugi ja ühtlased kordustellimused.',
+      kicker: 'Klubiprojekt',
+      h1: 'Kuidas sõudeklubi brändis ümber 25 lauaga treeninglaevastiku',
+      intro: [
+        'Sõudeklubi uuendas oma brändingut ja vajas ka varustust vastavaks — ühtne võistkonnalaevastik treeninguteks ja regattideks, ilma kirju laoseisuta.',
+      ],
+      industry: 'Sõudeklubid ja -võistkonnad',
+      requirement: '25 bränditud treeninglauda klubi nime, värve ja logoga, lisaks asendusosad.',
+      challenge:
+        'Olemasolev laevastik oli kirju ja brändimata; eelarved olid pinges ja tulevane laiendus vajas identset, sobivat laoseisu.',
+      solution:
+        'Klubibränding igal laual, laevastikuhinnad mahu jaoks ning asendusosad ja remondijuhendid lauade eluea pikendamiseks.',
+      product: 'Kohandatud võistkonna SUP — treeningkuju klubi graafikaga, lisaks asendusimed ja remondikomplektid.',
+      process: [
+        { title: 'Klubi sisend', body: 'Liikmeskond, trennitüübid ja praegune varustus läbi vaadatud.' },
+        { title: 'Lauavalik', body: 'Treening- ja algajakujud sobitatud klubiprogrammiga.' },
+        { title: 'Bränding', body: 'Klubi nimi, värvid ja logo trükitud kogu laevastikule.' },
+        { title: 'Kohaletoimetamine ja kasv', body: 'Laevastik kohale varuosadega; identne kordustellimus laienduseks.' },
+      ],
+      result:
+        'Liikmed treenivad ühtsel bränditud varustusel ja klubi laiendas laevastikku järgmisel hooajal identse kordustellimusega samas kvaliteedis.',
+      outcome: 'Ühtne laevastik, identne laienduskordustellimus.',
+      customizations: [
+        'Treening- ja algajaplatvormid sobitatud klubiprogrammiga',
+        'Klubi nimi, värvid ja logo trükitud kogu laevastikule',
+        'Laua nummerdus ja suurusjaotus treeninggruppide kaupa',
+        'Asendusimed ja remondikomplektid laevastiku tarvikutena',
+        'Kordustellimuse spetsifikatsioon lukustatud identse tulevase laienduse jaoks',
+      ],
+      inspectionFocus: [
+        'Klubi nime, värvide ja logo graafika täpsus',
+        'Ülespuhumise ja õhutiheduse kontroll',
+        'Tarvikute ja remondikomplekti täielikkus',
+        'Värvide ühtlus kogu 25 lauaga partii jooksul',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata klubi nime ega asukohta. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Klubibränding', 'Laevastikuhinnad', 'Varuosade tugi'],
+    },
+    {
+      slug: 'school-program-fleet',
+      customerType: 'Haridus- ja noorsooprogrammid',
+      region: 'Euroopa',
+      productCategory: 'Algajate ja mitmekohaline täispuhutav SUP',
+      projectStage: 'Programmi läbivaatus → Proovi kinnitamine → Laevastiku kohaletoimetamine',
+      manufacturingScope: 'Paketi disain, tootmine, varuosad ja uuendamise tugi',
+      keyRequirements: 'Ohutusele keskendunud varustus, klassisuurusega kogused, väikse personaliga hallatav',
+      qualityFocus: 'Stabiilsus, õhutihedus, tarvikute täielikkus, kasutusjuhendid',
+      navLabel: 'Kooliprogrammi laevastik',
+      metaTitle: 'Kooli SUP-programm | Algajate laevastik — iSupfactory',
+      metaDescription:
+        'Kuidas kool lansseeris sõudesporti valikainena 15 lauaga algajate laevastiku ja mitmekohaliste laudadega — ohutusele keskendunud õppevarustus.',
+      kicker: 'Kooliprojekt',
+      h1: 'Kuidas kool lansseeris sõudeõppe jaoks 15 lauaga algajate laevastiku',
+      intro: [
+        'Kool, mis lansseeris sõudesporti valikainena, vajas esmakordsetele stabiilset ja ohutut varustust, klassisuurustele vastavat arvu ja piiratud personaliga kergesti hallatavat lahendust.',
+      ],
+      industry: 'Haridus- ja noorsooprogrammid',
+      requirement: 'Algajate laevastik klassisuuruste jaoks, sealhulgas mitmekohalised lauad esimesteks tundideks.',
+      challenge:
+        'Erinevad oskustasemed, ranged ohutusnõuded, koolide hanketsüklid ja eelarve, mis peab katma ka tulevased õpilasvood.',
+      solution:
+        'Laiad suure mahutavusega algajate lauad ja mitmekohalised lauad, programmi hinnad vastavalt klassikogustele ning selged juhendid õpetajatele.',
+      product: 'Algajate SUP-laevastik — stabiilsed platvormid tugevdatud konstruktsiooniga pika programmieelu jaoks.',
+      process: [
+        { title: 'Programmi läbivaatus', body: 'Klassisuurused, veepiirkond ja õpetajate korraldus määratlesid paketi.' },
+        { title: 'Paketi koostamine', body: 'Lauatüübid ja kogused sobitatud õppekorraldusega.' },
+        { title: 'Proovi kinnitamine', body: 'Stabiilsus ja konstruktsioon kontrollitud füüsilisel laual.' },
+        { title: 'Kohaletoimetamine ja uuendamine', body: 'Hulgtarned, varuosad ja kordustellimused uutele õpilasvoodele.' },
+      ],
+      result:
+        'Õpetajad teatasid stabiilsetel platvormidel kiiremat esmatundide edenemist ja programm uuendas varustust järgmisel aastal vastava kordustellimusega.',
+      outcome: 'Kiirem õppimiskõver, varustus uuendatud järgmisel aastal.',
+      customizations: [
+        'Laiad, suure mahutavusega algajaplatvormid esimesteks tundideks',
+        'Mitmekohalised lauad kaasatud rühmaõppeks',
+        'Laua suurus ja kogus sobitatud klassisuurustega',
+        'Selged kasutusjuhendid ja õppesildid',
+        'Tugevdatud konstruktsioon pika programmieelu jaoks',
+        'Hulgtarne ja uuendamise kordustellimuse spetsifikatsioon',
+      ],
+      inspectionFocus: [
+        'Stabiilsuse ja tekikonfiguratsiooni kontroll',
+        'Ülespuhumine ja õhutiheduse kontroll igal laual',
+        'Tarvikute täielikkus iga laua ja klassikomplekti kohta',
+        'Kasutusjuhendite ja siltide täpsus',
+        'Karbi märgistuse ja klassikomplektide pakkimise kontroll',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata kooli nime ega piirkonda. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Algajate laevastik', 'Programmi lansseerimine', 'Uuendamistellimused'],
+    },
+    {
+      slug: 'distributor-line-expansion',
+      customerType: 'Distributorid ja hulgimüüjad',
+      region: 'Kaks ekspordipiirkonda',
+      productCategory: 'Keskmise segmendi täispuhutav SUP (6 SKU-d)',
+      projectStage: 'Valiku planeerimine → Proovi kinnitamine → Mitmeturuline varustamine',
+      manufacturingScope: 'Lauad, tarvikud ja jaepakend ühe programmi all',
+      keyRequirements: 'Üks kvaliteedi omanik, ühtne bränding, väiksem laoühik SKU kohta',
+      qualityFocus: 'Õhutihedus, graafika täpsus, triipkoodi ja sildi täpsus, BOM-i vastavus',
+      navLabel: 'Distributori liini laiendamine',
+      metaTitle: 'Distributori SUP-liini laiendamine | 6-SKU programm — iSupfactory',
+      metaDescription:
+        'Kuidas vesisporditoodete distributor lisas täieliku keskmise segmendi SUP-i valiku kuue SKU-na — üks tehas, üks programm, eksport mitmele turule.',
+      kicker: 'Distributoriprojekt',
+      h1: 'Kuidas distributor lansseeris 6-SKU SUP-i valiku kahel turul',
+      intro: [
+        'Vesisporditoodete distributor, kes müüs kajaake ja tarvikuid, tahtis enda täispuhutavat SUP-i valikut — ilma varustuse killustamiseta mitme tehasse laudade, aerude ja pumpade jaoks.',
+      ],
+      industry: 'Distributorid ja hulgimüüjad',
+      requirement: 'Kuue-SKU keskmise segmendi SUP-i valik (10′6″ kuni 12′6″ koos tarvikute komplektidega), ekspordiga kahte piirkonda.',
+      challenge:
+        'Eraldi tehased laudade, aerude ja pumpade jaoks tähendasid ebajärjekindlat brändingut, kolme eraldi tarnepunkti ja ühegi kvaliteedi omaniku puudumist garantiinõuete jaoks.',
+      solution:
+        'Üks programm, mis katab lauad, tarvikud ja jaepakendi; ühised tarvikute komplektid laoühiku vähendamiseks; ja varustamisvõimalused sobitatud iga turu korraldusega.',
+      product: 'Kuus bränditud jaemüügi-SKU-d — täispuhutavad SUP-platvormid vaheseintega pakitud täielike komplektidena trükitud karbides.',
+      process: [
+        { title: 'Valiku planeerimine', body: 'Turu augud ja hinnapunktid määratlesid kuus SKU-d ja pakettide sisu.' },
+        { title: 'Ühtne bränding', body: 'Üks disainisüsteem rakendatud laudadele, aerudele, pumpadele ja karbidele.' },
+        { title: 'Programmi hinnad', body: 'Mahuhinnad kogu programmi ulatuses, mitte SKU kaupa.' },
+        { title: 'Turujagatud varustamine', body: 'Standardsed eksporditingimused koduturu jaoks, täisteenuse tingimused teisel turul.' },
+      ],
+      result:
+        'Valik lansseeriti mõlemal turul ühe hooajaga; ühised tarvikute komplektid vähendasid kohalejõudnud ladu ja garantiiküsimused lahendati ühe tehase kontakti kaudu.',
+      outcome: 'Ühehooajaline mitmeturu lansseering, väiksem kohalejõudnud laoseis, üks garantiikontakt.',
+      customizations: [
+        'Kuus SKU-d alates 10′6″ kuni 12′6″ koos tarvikute komplektidega',
+        'Üks disainisüsteem laudadele, aerudele, pumpadele ja karbidele',
+        'Ühised tarvikute komplektid laoühiku vähendamiseks',
+        'Vaheseintega pakitud täielikud komplektid trükitud jaepappkarbides',
+        'Triipkoodi, sildi ja juhendi versioonid sihtturu kaupa',
+        'Varustamistingimused ja pakendi korraldus sobitatud iga turuga',
+      ],
+      inspectionFocus: [
+        'BOM-i vastavus iga SKU konfiguratsioonis',
+        'Graafika ja brändingu täpsus kuue SKU lõikes',
+        'Triipkoodi ja sildi täpsus turu kaupa',
+        'Tarvikute komplekti täielikkus ja vaheseintega pakkimine',
+        'Õhutiheduse kontroll kogu partii jooksul',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata distributori nime ega klientide loendit. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Mitme-SKU programm', 'Täielikud jaemüügikomplektid'],
+    },
+    {
+      slug: 'startup-brand-zero-to-one',
+      customerType: 'SUP-i idufirmad',
+      region: 'Põhja-Ameerika',
+      productCategory: 'ODM universaalne täispuhutav SUP',
+      projectStage: 'Kontseptsioon → Katsepartii → Lansseerimistellimus',
+      manufacturingScope: 'ODM-arendus, graafika, pakend, tootmine',
+      keyRequirements: 'Madala MOQ-ga esimene partii, lansseerimiskuupäevaga ühtlustamine, vormid brändile alles hoitud',
+      qualityFocus: 'Õhutihedus, graafika täpsus, pakendi kontroll',
+      navLabel: 'Idufirma 0→1 lansseering',
+      metaTitle: 'SUP-i idufirma lansseering | Kontseptsioonist esimese partiini — iSupfactory',
+      metaDescription:
+        'Kuidas SUP-i idufirma jõudis kontseptsioonist läbimüüdud esimese partieini — ODM-arendus, 10-tk katsepartii ja seejärel 200-tk bränditud lansseerimistellimus.',
+      kicker: 'Idufirma projekt',
+      h1: 'Kontseptsioonist läbimüüdud 200 lauaga lansseeringuni SUP-i idufirmale',
+      intro: [
+        'Kaks asutajat, kellel oli jälgijaskond, kuid mitte tehas, tahtsid müüa enda SUP-i — ODM-laud arendatud nende spetsifikatsiooni järgi ja lansseerimissuuruses tellimus, mis neid üle ei koormaks.',
+      ],
+      industry: 'SUP-i idufirmad',
+      requirement: 'ODM-arendus madala MOQ-ga: 10-tk katsepartii valideerimiseks, seejärel 200 tk lansseerimiseks.',
+      challenge:
+        'Disainimeeskonda ei olnud, impordikogemus puudus ja esimene tellimus oli enamiku tehaste jaoks liiga väike — lisaks lansseerimiskuupäev seotud põhjapoolkera hooajaga.',
+      solution:
+        'ODM-arendus nende kontseptsioonist tõestatud platvormil, 10-tk katsepartii hõlmas proove ja tarneahela kontrolli, seejärel 200-tk bränditud lansseerimistellimus, vormid brändile alles hoitud.',
+      product: 'Bränditud ODM täispuhutav SUP — kohandatud teki graafika, pakend ja jaemüügivalmis karbisuurused.',
+      process: [
+        { title: 'Kontseptsioonivestlus', body: 'Sihtsõitja, hinnapunkt ja lansseerimiskuupäev määratlesid baasplatvormi.' },
+        { title: 'Katsepartii', body: '10 tk tõestasid toote ja pakendi otsast lõpuni.' },
+        { title: 'Lansseerimistellimus', body: '200 tk toodetud kontrollitud graafika ja karbispetsifikatsiooniga.' },
+        { title: 'Skaleerimistee', body: 'Vormid brändile alles hoitud; kordustellimused parendatud hindadega.' },
+      ],
+      result:
+        'Esimene partii müüdi läbi nädalatega pärast hooaja algust; katsepartii tagasiside parandas pakendiprobleemi enne, kui suur tellimus tootmisse läks.',
+      outcome: 'Läbimüüdud lansseerimispartii, pakend parandatud enne skaleerimist, kordustellimuse tee olemas.',
+      customizations: [
+        'ODM-laud arendatud brändi kontseptsioonist tõestatud platvormil',
+        'Kohandatud teki graafika ja brändi pakend',
+        'Jaemüügivalmis karbisuurused lansseerimistellimuse jaoks',
+        'Tarvikute komplekt ja konfiguratsioon sobitatud sihtsõitjaga',
+        'Vormid ja graafika brändile alles hoitud',
+        'Lansseerimiskuupäevaga kooskõlastatud tootmisajakava',
+      ],
+      inspectionFocus: [
+        'Graafika täpsus kinnitatud failide suhtes',
+        'Õhutiheduse kontroll katsepartiis ja lansseerimistellimuses',
+        'Pakendi ja karbi kontroll — sealhulgas katsepartii parandus',
+        'Tarvikute ja komplekti täielikkus',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata brändi nime ega lansseerimise üksikasju. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['ODM-arendus', 'Madala MOQ-ga katsepartii', 'Hooajakuupäeva planeerimine'],
+    },
+    {
+      slug: 'rental-fleet-multi-site',
+      customerType: 'Rendilaevastike operaatorid',
+      region: 'Põhja-Ameerika',
+      productCategory: 'Rendijärgu universaalne täispuhutav SUP',
+      projectStage: 'Laevastiku audit → Ühtlane tootmine → Hooajaline uuendamine',
+      manufacturingScope: 'Laevastiku spetsifikatsioon, tootmine, varuosakomplektid, uuendamisprogramm',
+      keyRequirements: 'Üks ühtlane laud kõigis kohtades, rendikoormust taluv vastupidavus',
+      qualityFocus: 'Tugevdatud konstruktsiooni kontroll, õhutihedus, komplekti täielikkus',
+      navLabel: 'Mitme asukohaga rendilaevastik',
+      metaTitle: 'Rendilaevastiku laiendamine | 200 lauda, 3 asukohta — iSupfactory',
+      metaDescription:
+        'Kuidas mitut asukohta haldav rendioperaator asendas kirju laoseisu 200 ühtlase lauaga kolmes asukohas — laevastikuhinnad, hooajaline uuendamine ja varuosade varustamine.',
+      kicker: 'Rendiprojekt',
+      h1: 'Kuidas rendioperaator ühtlustas 200 lauaga laevastiku kolmes asukohas',
+      intro: [
+        'Rendioperaator, kes haldas kolme veeääset rendipunkti, vajas ühte ühtlast laevastikku kirju laoseisu asemel — sama laud igas asukohas, hinnaga laevastiku mahule.',
+      ],
+      industry: 'Rendilaevastike operaatorid',
+      requirement: '200 rendijärgu lauda kolmes asukohas, koos hooajalise uuendamise ja kohapeal parandatavate osadega.',
+      challenge:
+        'Kirju vananev laoseis raskendas remonti ja hinnastamist; rendikoormus nõuab tugevdatud konstruktsiooni ja hooajaväline ladustamine on jagatud kolme asukoha vahel.',
+      solution:
+        'Üks rendijärgu platvorm kõigis asukohtades tugevdatud äärte ja UV-kindlate materjalidega, laevastikutasandi hinnad 200-lauase mahu jaoks ning varuosakomplekt koos remondijuhendiga iga asukoha kohta.',
+      product: 'Rendijärgu täispuhutav SUP — 11′ universaalne platvorm tugevdatud konstruktsiooni ja remondikomplektidega.',
+      process: [
+        { title: 'Laevastiku audit', body: 'Asukohtade mahud ja kasutusgraafikud määratlesid jaotuse asukohtade vahel.' },
+        { title: 'Ühtne spetsifikatsioon', body: 'Üks laud kõikjal — lihtsam remont, hinnastamine ja koolitus.' },
+        { title: 'Laevastikuhinnad', body: 'Mahuallahindlus kogu 200-lauase tellimuse ulatuses.' },
+        { title: 'Varuosad ja uuendamine', body: 'Asukohapõhised varuosakomplektid ning määratletud hooajaline asendamistsükkel.' },
+      ],
+      result:
+        'Ühtlane laevastik vähendas asukohapõhist remondisegadust, kombineeritud tellimus avas laevastikuhinnad ja 200-lauasest programmist sai hooajalise uuendamise baas.',
+      outcome: 'Ühtlased operatsioonid, madalam ühikuhind, korratav hooajatsükkel.',
+      customizations: [
+        'Üks rendijärgu platvorm kõigis kolmes asukohas',
+        'Tugevdatud ääred ja UV-kindlad materjalid rendikoormuseks',
+        'Asukohtade jaotus ja laevastiku nummerdus asukoha kaupa',
+        'Asukohapõhised varuosakomplektid koos remondijuhenditega',
+        'Määratletud hooajaline asendamistsükkel',
+      ],
+      inspectionFocus: [
+        'Tugevdatud konstruktsiooni kontroll igal laual',
+        'Ülespuhumine ja õhutiheduse kontroll igal laual',
+        'Tarvikute ja remondikomplekti täielikkus iga asukoha kohta',
+        'Laevastiku nummerduse ja asukoha siltide täpsus',
+        'Pakkimiskontrollid jagatud asukohtadega kohaletoimetamiseks',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata operaatori nime ega asukohti. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Mitme asukohaga laevastik', 'Rendijärgu konstruktsioon', 'Hooajaline uuendamine'],
+    },
+    {
+      slug: 'touring-sup-range',
+      customerType: 'Väli- ja vesisporditoodete distributorid',
+      region: 'Euroopa',
+      productCategory: 'Touringu täispuhutav SUP',
+      projectStage: 'Tootevisand → Proovi kinnitamine → Mahutootmine',
+      manufacturingScope: 'Platvormi läbivaatus, graafika, tarvikute konfiguratsioon, jaepakend ja tootmine',
+      keyRequirements: 'Touringu jõudlus, projektispetsiifiline graafika, täielik jaemüügikomplekt',
+      qualityFocus: 'Õhutihedus, graafika täpsus, tarvikute täielikkus, karbi märgistus',
+      navLabel: 'Touringu SUP-valik',
+      metaTitle: 'Touringu SUP-valiku arendamine | Välisdistributor — iSupfactory',
+      metaDescription:
+        'Kuidas iSupfactory toetas Euroopa välisdistributori Touringu SUP-valikut — platvormi läbivaatus, projektispetsiifiline graafika, tarvikute konfiguratsioon ja jaepakend.',
+      kicker: 'Touringu projekt',
+      h1: 'Touringu SUP-valiku arendamine Euroopa välisdistributorile',
+      intro: [
+        'Kohandatud täispuhutava SUP-i projekt, mis hõlmas platvormi läbivaatust, projektispetsiifilist graafikat, tarvikute konfiguratsiooni, jaepakendit ja kvaliteediplaneerimist — proovi kinnitamisest saadetise ettevalmistamiseni.',
+      ],
+      industry: 'Distributorid ja hulgimüüjad',
+      requirement: 'Touringu SUP-valik projektispetsiifilise graafika, tarvikute konfiguratsiooni ja jaepakendiga, juhitavalt proovi kinnitamisest saadetiseni.',
+      challenge:
+        'Touringu sõudjad ootavad kiirusel stabiilsust ja prognoositavat libisemist, seega tuli platvorm, mõõtmed ja mahutavus enne tootmist läbi vaadata. Graafika pidi sobima äärte, EVA ja ventiilide asukohtadega ning iga jaemüügikomplekt pidi valikuna kohale jõudma terviklikuna.',
+      solution:
+        'Platvormi ja mõõtude läbivaatus Touringu jõudluseks, projektispetsiifiline graafika sobitatud laua elementidega, tarvikute konfiguratsioon hõlmates aeru, turvaliini ja kotti, jaepakendi planeerimine ning juhitav mahutootmine määratletud kvaliteedikontrollipunktidega.',
+      product: 'Touringu täispuhutav SUP-valik — jõudlusplatvorm kohandatud graafikaga, täielik tarvikute komplekt ja jaemüügivalmis pakend.',
+      process: [
+        { title: 'Platvormi läbivaatus', body: 'Touringu mõõdud, mahutavus ja ääreprofiil sobitatud sihtsõitja ja turuga.' },
+        { title: 'Spetsifikatsioon ja graafika', body: 'Tehniline spetsifikatsioon, graafika paigutus ja kliendi kinnitatud BOM ette valmistatud.' },
+        { title: 'Proovi kinnitamine', body: 'Konstruktsioon, graafika ja komplekt kinnitatud füüsilisel laual.' },
+        { title: 'Tootmine ja inspektsioon', body: 'Mahutootmine kvaliteedikontrollipunktidega, pakkimise kontroll ja saadetise väljastamine.' },
+      ],
+      result:
+        'Valik läbis kontrollitult proovi kinnitamisest saadetise ettevalmistamiseni toote, graafika, BOM-i ja pakkimise dokumentatsiooni all — kinnitatud proov oli tootmise ja lõppinspektsiooni viitpunkt.',
+      outcome: 'Kontrollitud tee proovist tootmisse; graafika ja pakkimine lukustatud enne tootmist.',
+      customizations: [
+        'Touringu platvorm, mõõtmed ja mahutavuse konfiguratsioon',
+        'Projektispetsiifiline üla-, põhja- ja ääregraafika',
+        'EVA-mati paigutus ja värvikonfiguratsioon',
+        'Uimesüsteem, bungee paigutus ja tarvikute komplekt',
+        'Bränditud kott, kasutusjuhendi versioon ja jaepakend',
+        'Karbi märgistus ja triipkoodinõuded sihtturu jaoks',
+      ],
+      inspectionFocus: [
+        'Ülespuhumise ja õhutiheduse kontroll',
+        'Ventiili, ääre ja õmbluste inspektsioon',
+        'Graafika täpsus kinnitatud failide suhtes',
+        'Tarvikute ja komplekti täielikkus',
+        'Jaepakendi, triipkoodi ja karbimärgistuse kontroll',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata distributori nime ega klientide loendit. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Touringu SUP-valik', 'Kohandatud graafika', 'Jaepakend'],
+    },
+    {
+      slug: 'fishing-sup-program',
+      customerType: 'Välispordi jaemüüjad',
+      region: 'Põhja-Ameerika',
+      productCategory: 'Kalastuse täispuhutav SUP',
+      projectStage: 'Kontseptsiooni läbivaatus → Proovi kinnitamine → Programmitootmine',
+      manufacturingScope: 'Platvormi konfiguratsioon, lisavarustuse paigutus, pakend ja tootmine',
+      keyRequirements: 'Kalastusvarustuse integreerimine, stabiilne platvorm, korralikult organiseeritud komplekt',
+      qualityFocus: 'Õhutihedus, lisavarustuse kinnitused, graafika täpsus, komplekti täielikkus',
+      navLabel: 'Kalastus-SUP-i programm',
+      metaTitle: 'Kalastus-SUP-i arendamine | Lisavarustuse paigutus ja komplekt — iSupfactory',
+      metaDescription:
+        'Kuidas iSupfactory arendas välispordi jaemüüjale kalastus-SUP-i konfiguratsiooni — lisavarustuse paigutus, organiseeritud komplekt ja jaemüügivalmis pakkimine ühe juhitava programmi all.',
+      kicker: 'Kalastusprojekt',
+      h1: 'Kalastus-SUP-i arendamine välispordi jaemüüjale — lisavarustuse paigutus ja komplekti konfiguratsioon',
+      intro: [
+        'Kalastusele spetsiifiline SUP-projekt: stabiilne platvorm kalastusvarustuse tsoonidega, organiseeritud komplekt ja jaemüügivalmis pakkimine — kontseptsiooni läbivaatusest programmitootmiseni.',
+      ],
+      industry: 'Jaemüügi ja välibrändid',
+      requirement: 'Kalastus-SUP-i konfiguratsioon koos lisavarustuse kinnituste, organiseeritud komplekti ja jaepakendiga, kontseptsiooni läbivaatusest programmitootmiseni.',
+      challenge:
+        'Kalastuslauad vajavad lisavarustuse kinnitusi — vardahoidikuid, D-rõngaid ja kastitsoone — ohverdamata stabiilsust. Komplekt pidi laual korras püsima ja pakend pidi kategooriat jaemüügis selgelt esitlema.',
+      solution:
+        'Lai, stabiilne platvorm määratletud lisavarustuse tsoonidega, D-rõngaste ja bungee paigutus kalastusvarustusele, organiseeritud komplekt koos remondikomplektiga ning jaepakend arendatud ühe juhitava programmi all.',
+      product: 'Kalastuse täispuhutav SUP — stabiilne platvorm kalastusvarustuse tsoonidega, organiseeritud komplekt ja jaemüügivalmis pakend.',
+      process: [
+        { title: 'Kontseptsiooni läbivaatus', body: 'Sihtkasutus, kaasatav varustus ja komplekti struktuur määratlesid konfiguratsiooni.' },
+        { title: 'Lisavarustuse paigutus', body: 'D-rõngad, bungeed ja hoiutsoonid paigutatud tekile.' },
+        { title: 'Proovi kinnitamine', body: 'Stabiilsus ja lisavarustuse kinnitused kontrollitud füüsilisel laual.' },
+        { title: 'Programmitootmine', body: 'Määratletud kvaliteedikontrollipunktid, komplekti kontroll ja saadetise väljastamine.' },
+      ],
+      result:
+        'Konfiguratsioon kinnitati kinnitatud proovil — lisavarustuse kinnitused, komplekti struktuur ja pakend olid enne tootmist kõik kooskõlastatud — ja programm saadeti kontrollitud komplektidega.',
+      outcome: 'Lisavarustuse paigutus ja komplekt lukustatud proovietapis; kontrollitud komplektid saadetud.',
+      customizations: [
+        'Stabiilne lai platvorm kalastusvarustuse tsoonidega',
+        'Vardahoidjate, D-rõngaste ja bungee paigutus',
+        'Tekipaigutus kasti ja õngevarustuse jaoks',
+        'Aeru, uime ja turvaliini valik kalastuskasutuseks',
+        'Organiseeritud tarvikute komplekt ja remondikomplekt',
+        'Jaepakend kalastus-SUP-i kategooriale',
+        'Triipkood ja karbimärgistus sihtturu jaoks',
+      ],
+      inspectionFocus: [
+        'Lisavarustuse kinnituste ja D-rõngaste paigutuse kontroll',
+        'Ülespuhumise ja õhutiheduse kontroll',
+        'Graafika ja teki paigutuse täpsus',
+        'Komplekti täielikkus ja lisavarustuse konfiguratsioon',
+        'Jaepakendi ja karbimärgistuse kontroll',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata jaemüüja nime ega kanali üksikasju. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Kalastuskonfiguratsioon', 'Lisavarustuse paigutus', 'Komplekti korraldus'],
+    },
+    {
+      slug: 'yoga-sup-program',
+      customerType: 'Vesispordikoolid ja -programmid',
+      region: 'Euroopa',
+      productCategory: 'Jooga täispuhutav SUP',
+      projectStage: 'Programmi läbivaatus → Proovi kinnitamine → Laevastiku kohaletoimetamine',
+      manufacturingScope: 'Stabiilse platvormi konfiguratsioon, teki katvus, tootmine ja programmi pakend',
+      keyRequirements: 'Stabiilsus rühmapraktikaks, täielik EVA-teki katvus, ühtlane laevastik',
+      qualityFocus: 'Teki katvus, õhutihedus, graafika täpsus, komplekti täielikkus',
+      navLabel: 'Jooga-SUP-i programm',
+      metaTitle: 'Jooga-SUP-i arendamine | Koolitusprogramm — iSupfactory',
+      metaDescription:
+        'Kuidas iSupfactory arendas vesispordi koolitusprogrammile stabiilse jooga-SUP-i konfiguratsiooni — täielik teki katvus ja ühtlane programmi laevastik.',
+      kicker: 'Joogaprojekt',
+      h1: 'Stabiilse jooga-SUP-i konfiguratsiooni arendamine vesispordi koolitusprogrammile',
+      intro: [
+        'Jooga-SUP-i konfiguratsioon koolitusprogrammile: lai, suure mahutavusega platvorm täieliku EVA-teki katvusega, toodetud ühtlase laevastikuna rühmapraktikaks.',
+      ],
+      industry: 'Haridus- ja noorsooprogrammid',
+      requirement: 'Stabiilne jooga-SUP-i konfiguratsioon täieliku teki katvusega rühmapraktikaks, programmikogustes.',
+      challenge:
+        'Joogapraktika nõuab laia, suure mahutavusega platvormi, mis püsib vees kõva ja kindlana. Rühmad vajavad ühtlasi laudu ja õpetajad selgeid juhendeid ning hallatavat ladustamist tundide vahel.',
+      solution:
+        'Lai, suure mahutavusega platvorm täieliku EVA-teki katvusega, ühtlane laevastikukonfiguratsioon kogu programmis ning õpetajate juhendid ja programmi sildid kaasatud.',
+      product: 'Jooga täispuhutav SUP — stabiilne platvorm täieliku tekimati katvusega ja ühtlane programmi laevastik.',
+      process: [
+        { title: 'Programmi läbivaatus', body: 'Praktika stiil, rühma suurus ja ladustamine määratlesid konfiguratsiooni.' },
+        { title: 'Konfiguratsioon', body: 'Platvorm, teki katvus ja viimistlus määratletud kogu laevastikus.' },
+        { title: 'Proovi kinnitamine', body: 'Stabiilsus ja teki katvus kontrollitud füüsilisel laual.' },
+        { title: 'Laevastiku kohaletoimetamine', body: 'Programmikogused toodetud komplekti ja pakendi kontrolliga.' },
+      ],
+      result:
+        'Laevastik saadeti ühe ühtlase konfiguratsioonina — iga laud vastas kinnitatud proovile stabiilsuses, teki katvuses ja viimistluses — kaasatud juhenditega õpetajatele.',
+      outcome: 'Ühtlane laevastik vastavalt kinnitatud proovile; programmi pakend kontrollitud.',
+      customizations: [
+        'Lai, suure mahutavusega platvorm seismise stabiilsuseks',
+        'Täielik EVA-teki katvus kogu kasutataval pinnal',
+        'Tekipaigutus ja rihmade paigutus praktikaks',
+        'Ühtlane värv ja viimistlus kogu laevastikus',
+        'Õpetajate juhendid ja programmi sildid',
+        'Ladustamise ja programmi pakendi konfiguratsioon',
+      ],
+      inspectionFocus: [
+        'Teki katvuse ja EVA kinnituse inspektsioon',
+        'Ülespuhumise ja õhutiheduse kontroll',
+        'Stabiilsuse kontroll kinnitatud proovil',
+        'Graafika ja viimistluse ühtlus kogu partii jooksul',
+        'Komplekti täielikkus ja programmi pakendi kontrollid',
+      ],
+      confidentiality:
+        'Kokkuleppel ei avalikustata programmi nime ega asukohta. See projekt on esitatud anonüümselt ärilise konfidentsiaalsuse kaitsmiseks.',
+      tags: ['Joogakonfiguratsioon', 'Täielik teki katvus', 'Programmi laevastik'],
+    },
+  ],
 }
 
 export function getProject(locale: Locale, slug: string): ProjectData | undefined {
@@ -22174,6 +22833,12 @@ export const projectsMeta: Localized<ProjectsMeta> = {
     metaDescription:
       'Īsti SUP ražošanas projekti: kā kūorti, zīmoli, klubi un skolas kopā ar iSupfactory pārvērta produktu prasības gatavos airu dēļos.',
     h1: 'Projekti — kā mēs izstrādājam SUP produktus ar klientiem',
+  },
+  et: {
+    metaTitle: 'SUP-i arendusprojektid ja juhtumiuuringud | iSupfactory',
+    metaDescription:
+      'Tõelised SUP-i tootmisprojektid: kuidas kuurordid, brändid, klubid ja koolid said iSupfactory abil tootenõuetest valmis sõudelaudadeks.',
+    h1: 'Projektid — kuidas arendame koos klientidega SUP-tooteid',
   },
 }
 

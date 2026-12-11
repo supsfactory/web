@@ -1,0 +1,125 @@
+meta:
+  title: 'SUP-i tootmisvõimekused | Täispuhutavate sõudelaudade tehas'
+  description: 'SUP-i tootmisvõimekused Qingdaos: oma kere inseneritöö (0,1 mm), drop-stitch töötlemine, RF-keevitamine, trükk, vormimine, 100-punktiline KV ja 120 000+ lauda aastas.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP manufacturing capabilities'
+    - 'inflatable paddle board factory capabilities'
+    - 'in-house SUP manufacturing'
+    - 'paddle board production capabilities'
+    - 'SUP factory Qingdao'
+
+hero:
+  tagline: Tootmisvõimekused
+  title: 'SUP-i tootmisvõimekused'
+  subtitle: 'Iga protsess — kere inseneritöö, drop-stitch tuuma töötlemine, RF-keevitamine, trükk, vormide vahendid, montaaž, testimine ja pakkimine — toimub oma tehases meie 12 500 m² Qingdao tehases, nii et üks vastutav meeskond viib sinu projekti esimesest joonist saadetud konteinerini.'
+
+answer:
+  label: 'Otsevastus'
+  text: 'SUP-i tootmine toimub täielikult oma tehases meie Qingdao tehas: kere disain ja mõõtude inseneritöö 0,1 mm CNC-täpsusega; drop-stitch materjali töötlemine ja RF-keevitamine 4 automatiseeritud liinil; graafika trükk; EVA-mattide stantsimine; kohandatud vormide vahendid (+15–20 päeva uutele kujudele); montaaž 100-punktilise kontroll-loendi järgi; ning 18,0 PSI 24-tunnine rõhutest automaatse tagasilükkamisega üle 0,50 PSI languse. Aastane võimsus on 120 000+ lauda (~10 000 kuus) 4 spetsialiseeritud töökojast 350+ töötajaga, saadetuna 50+ riiki sinu brändi all.'
+  verified: 'september 2026'
+
+capabilities:
+  tagline: Oma tehase võimekused
+  title: 'Võimekuste rühmad, kõik tehakse oma tehases'
+  subtitle: 'Kõik allpool loetletud võimekused tehakse tehase sees, mis lühendab tähtaegu, kinnitab kvaliteedikontrolli igasse sammu ja hoiab sinu spetsifikatsiooni ühes kohas.'
+  groups:
+    - title: Disain ja inseneritöö
+      items:
+        - 'Kere disain ja mõõtude inseneritöö'
+        - '0,1 mm CNC-täpsus'
+        - 'Kohandatud vormide ja vahendite disain'
+        - 'Pakendi- ja jaemüügigraafika'
+    - title: Tootmine
+      items:
+        - 'Drop-stitch tuuma töötlemine'
+        - '15 kW RF-keevitamine (4 automatiseeritud liini)'
+        - 'Graafika trükk ja kujundus'
+        - 'EVA-mattide stantsimine'
+        - 'Laudade montaaž ja viimistlus'
+        - 'Lisavarustuse komplekteerimine'
+    - title: Kvaliteet ja vastavus
+      items:
+        - '100-punktiline montaaži kontroll-loend'
+        - '18,0 PSI · 24-tunnine rõhu hoidmine'
+        - 'ISO 2859-1 taseme II valim'
+        - 'CE · ISO 9001 · BSCI · REACH · RoHS'
+        - '10-aastane partii jälgitavus'
+    - title: Teenindus ja logistika
+      items:
+        - 'Prototüübi proovid 7–12 päevaga'
+        - 'Tootmine 25–35 päevaga'
+        - 'Kohandatud vormid +15–20 päevaga'
+        - 'FOB Qingdao · CIF · DDP 50+ riiki'
+
+table:
+  headers:
+    capability: Võimekus
+    in_house: Oma tehases
+    standard: Mida standard hõlmab
+  rows:
+    - capability: 'Kere disain ja mõõtude inseneritöö'
+      in_house: 'Jah — oma insenerimeeskond'
+      standard: 'Inseneritöö ja valideerimine enne vahendeid; 0,1 mm CNC-täpsus vormidele ja lõikamisele'
+    - capability: 'Drop-stitch materjali töötlemine'
+      in_house: 'Jah — oma tuumtootmine'
+      standard: '12–15 PSI drop-stitch tihedusvahemik, paigutuse optimeerimine laua suuruse järgi'
+    - capability: 'RF-keevitamine ja õmbluste konstruktsioon'
+      in_house: 'Jah — oma tehases'
+      standard: '15 kW RF-keevitusvõimsus 4 automatiseeritud tootmisliinil'
+    - capability: 'Graafika trükk ja kujundus'
+      in_house: 'Jah — oma disain ja trükk'
+      standard: 'Piiramatud värvid, täislaual graafika, graafikatugi tehasemeeskonnalt'
+    - capability: 'EVA libisemismattide stantsimine'
+      in_house: 'Jah — oma tehases'
+      standard: '45–55 Shore C matti spetsifikatsioon, kohandatud lõiked tekkidele ja logodele'
+    - capability: 'Kohandatud vormid ja vahendid'
+      in_house: 'Jah — oma vormitöökoda'
+      standard: 'Uue kuju vahendid lisavad 15–20 päeva; vormid jäävad tehase omandisse, kui pole kokku lepitud teisiti'
+    - capability: 'Laudade montaaž ja viimistlus'
+      in_house: 'Jah — oma tehases'
+      standard: '100-punktiline montaaži kontroll-loend; käepidemed, D-rõngad ja lisavarustus paigaldatud spetsifikatsiooni järgi'
+    - capability: 'Rõhu- ja koormustestimine'
+      in_house: 'Jah — oma testipink'
+      standard: '18,0 PSI 24-tunnine rõhu hoidmine, automaatne tagasilükkamine üle 0,50 PSI languse'
+    - capability: 'Lõppinspektsioon ja jälgitavus'
+      in_house: 'Jah — oma KV-meeskond'
+      standard: 'ISO 2859-1 taseme II valim; 10-aastane ERP partii jälgitavus seerianumbri kaupa'
+    - capability: 'Pakendamine ja eksport'
+      in_house: 'Oma komplekteerimine + sertifitseeritud logistika'
+      standard: 'Jaemüügikarbid, merekindel ekspordipakend ja seeriasilte sinu brändiga'
+
+faq_section:
+  tagline: KKK
+  title: SUP-i tootmisvõimekuse küsimused
+  questions:
+    - q: Millised tootmisprotsessid tehakse oma tehases?
+      a: 'Kõik põhiprotsessid tehakse oma tehases: kere inseneritöö, drop-stitch tuuma töötlemine, RF-keevitamine, trükk, EVA stantsimine, montaaž, testimine ja pakkimine. Lisavarustus ja osa toormaterjalidest tulevad sertifitseeritud tarnijatelt; lõplik komplekteerimine toimub oma tehases täieliku jälgitavuse tagamiseks.'
+    - q: Mis on teie tootmisvõimsus?
+      a: '120 000+ lauda aastas (umbes 10 000 kuus) 4 automatiseeritud liinil ja 4 spetsialiseeritud töökojas 12 500 m² tehases 350+ töötajaga.'
+    - q: Milline MOQ kehtib nende võimekuste juures?
+      a: 'Standardmahu partiid 90–100+ tk kinnitatud konfiguratsiooni kohta (üks 150 m drop-stitch materjalirull); pilotpartiid algavad 20–50 tk olemasolevatel platvormidel; ainult logoga tellimused alates 5–10 tk.'
+    - q: Milliseid tähtaegu peaksime planeerima?
+      a: 'Prototüübi proovid 7–12 päevaga; tootmine 25–35 päevaga pärast kinnitatud OT-d ja ettemaksu; kohandatud vormi arendus lisab 15–20 päeva vahenditele.'
+    - q: Kuidas võimekused kvaliteediks lahenevad?
+      a: 'Iga protsess toidab 7-etapilist kvaliteedisüsteemi: 100-punktiline montaaži kontroll-loend, 18,0 PSI 24-tunnine rõhu hoidmine automaatse tagasilükkamisega üle 0,50 PSI languse, ISO 2859-1 taseme II valim ja 10-aastane ERP partii jälgitavus.'
+
+cta:
+  title: 'Vaata, millised võimekused sobivad sinu projektiga'
+  subtitle: 'Saada oma toote kirjeldus — inseneriläbivaade ja võimekustega hinnapakkumine ühe tööpäeva jooksul.'
+  actions:
+    - variant: primary
+      text: Taotle tootmise hinnapakkumist
+      href: /contact#custom-oem
+    - text: Tutvu tehasega
+      href: /factory
+    - text: Tehase tootmisprotsess
+      href: /factory/process
+    - text: Tehase võimsus ja tähtajad
+      href: /factory/capacity
+    - text: Kvaliteet ja testimine
+      href: /quality
+    - text: Tõendite keskus — tehase tõendid
+      href: /proof-center
+    - text: OEM- ja ODM-tootmine
+      href: /oem-manufacturing

@@ -1,0 +1,102 @@
+meta:
+  title: 'SUP-i prototüüpide töökoda — proovilaudade ehitamine'
+  description: 'CAD-mudelist testitud proovilaudadeni 7–12 päeva jooksul. Meie prototüüpide töökoda ehitab, testib ja valideerib kohandatud SUP-proove. Alusta oma prototüübi projektiga juba täna.'
+  dateModified: '2026-08'
+back_text: 'Tagasi uurimis- ja arenduskeskusse'
+home_label: 'Avaleht'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Muudame CAD-mudeli sõidetavaks, testitud proovilauaks 7–12 päeva jooksul: täispuhutavate prototüüpide arendus, lainetuse sõidud vees, äärise ja nina iteratsioonid ning seejärel tootmise vahendite pühendumine. Täielikud kohandatud vormid võtavad 15–20 päeva vahendite valmistamist standardse 25–35-päevase mahutähtaja peale.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Lab 05'
+  title: 'Prototüüpide töökoda'
+  subtitle: 'CAD-mudelist testitud proovilaudadeni — ehitatud, varustatud ja tõestatud'
+  image: 'https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp'
+  image_alt: 'Vatrad prototüüpide töökoja SUP-laua valmistamine'
+
+intro: 'CAD-mudel, ükskõik kui detailne, ei saa näidata, kuidas laud tegelikult tundub, enne kui see on täis puhutud, sellega on seismas ja sõudetud. Just seetõttu on meie prototüüpide töökoda kavandatud tõlkima inseneriandmed füüsiliseks, sõidetavaks lauaks nii kiiresti ja täpselt kui võimalik. Iga uus {SITE.name} mudel — ja iga oluline kohandatud ehitus — läbib selle töökoja enne, kui tootmise vahendid kinnitatakse.'
+
+content_html: |
+  <h2>Kus disain saab tegelikkuseks</h2>
+  <p>Töökoda on varustatud paneelide, drop-stitch tuumade ja ääriste üheaegseks valmistamiseks. See paralleeltöövoog lühendab prototüübi tähtaega 7–12 päevani inseneriväljalaskmise järel. Kui sinu rakendus nõuab spetsialiseeritud lahendust, saame liikuda kontseptsioonist veepinnal valideerimiseni vähem kui kolme nädalaga.</p>
+
+  <h2>Töökoja võimalused</h2>
+  <table>
+    <thead><tr><th>Töökoht</th><th>Seadmed</th><th>Otstarve</th></tr></thead>
+    <tbody>
+      <tr><td>Paneelide lõikamine</td><td>CNC-kangalõikur, paigutustarkvara, paneelimallide teek</td><td>Täpne tekki, kere ja äärispaneelide lõikamine mis tahes laua suuruse jaoks</td></tr>
+      <tr><td>Tuumade montaaž</td><td>Drop-stitch tuuma laminaadilaud, liimirullikud</td><td>Drop-stitch tuuma liitmine PVC-kihtide vahel ühtase liimikattega</td></tr>
+      <tr><td>Keevitamine</td><td>RF-keevituspress, kuumõhu kinnituse jaam, täispuhumise testijupp</td><td>Täissuuruses laudade õmbluste keevitamine ventiilide, käepidemete ja uimakarpidega</td></tr>
+      <tr><td>Paigaldus &amp; viimistlus</td><td>Tekkmati aparaat, graafika laminaadilaud, riistvara pink</td><td>Täielik varustus: tekkmatid, logod, käepideme kinnitus, rihma pistik, uimakarbid</td></tr>
+      <tr><td>Mõõteseadmete lahter</td><td>Rõhumõõturid, andmelogija, paindumõõduse seadeldis</td><td>Proovide testimine: täispuhumise tsüklid, teki paindumine, õhukindluse mõõtmine</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Prototüübi teekond — samm haaval</h2>
+  <ol>
+    <li><strong>Inseneri üleandmine</strong> — Disainipaketi (3D-mudel, FEA-aruanne, materjalide loend, paneelipaigutus) vaatavad ametlikult läbi töökoja juht ja projektinsener. Kõik tootmisküsimused tuuakse välja ja lahendatakse enne lõikamise algust.</li>
+    <li><strong>Paneelide tootmine</strong> — Laud ehitatakse insenerispetsifikatsiooni järgi. Paneelid lõigatakse CNC-ga, drop-stitch tuum laminaaditakse PVC-kihtide vahele ning tekk ja kere monteeritakse kinnitatud materjalipakiga.</li>
+    <li><strong>Keevitamine</strong> — Paneelid RF-keevitatakse täieliku laua kujuga. Kamber pumbatakse testrõhuni ja jäetakse 24 h esialgseks stabiliseerimiseks.</li>
+    <li><strong>Montaaž &amp; viimistlus</strong> — Paigaldatakse tekkmatid, graafika, käepide, rihma pistik ja uimakarbid. Kõik fittingud paigaldatakse ja kontrollitakse spetsifikatsiooni suhtes.</li>
+    <li><strong>Staatilised testid</strong> — Enne veega kokkupuudet läbib laud: täispuhumistsüklid, õhukindluse hoietest, teki paindumise mõõtmine nimirõhul ja riistvara momendikontrollid.</li>
+    <li><strong>Veetestide programm</strong> — 10 tundi testimist vees, üksikasjad allpool.</li>
+    <li><strong>Prototüübi läbivaatus</strong> — Peetakse ametlik kinnitamise koosolek inseneri-, tootmis- ja kvaliteedimeeskondadega. Kõik vajalikud disainimuudatused dokumenteeritakse ja kaasatakse tootmise väljalaskmisse.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">10-tunnine veetestide programm — testide ajakava</p>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Stabiilsuse kontroll — tasakaal seistes, külgkoormuse taluvus</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Sõidukatse — libisevus, sirgehoid ja pööramine 3 kiirusel; aerulöögi mugavus</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Sõitja koormuse test — stabiilsus ja paindumine 60 / 80 / 100 / 120 kg sõitjatel</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Lainetuse test — korduvad sõidud paadijälgede lainetuses; nina pritsmed, äärise paindumine</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">2 h</span>
+        <span class="flex-1">Vastupidavuse sõit — katkematu sõudmine perioodiliste rõhukontrollidega; õhukindluse logimine</span>
+      </div>
+      <div class="flex items-center gap-3 p-2 rounded bg-white dark:bg-gray-950">
+        <span class="w-12 text-xs font-bold text-blue-600">1 h</span>
+        <span class="flex-1">Lõppinspektsioon — pärast katseid inspektsioon õmblustele, fittingutele ja graafikale; leidude dokumenteerimine</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Kohandatud prototüübid unikaalseteks rakendusteks</h2>
+  <p>Prototüüpide töökojas lahendame probleeme, mida standardsed tootmislaudad ei suuda. Hiljutised näited:</p>
+  <ul>
+    <li>14'' tuurilaud Euroopa vastupidavussõidu brändile, süvendatud kaubatekiga ja tugevdatud ninaga — prototüübistatud, varustatud ja testitud meie objektis.</li>
+    <li>10'6'' joogalaud täispika haardetekiga ja lisapaksusega jäikuse jaoks, valideeritud 4-nädalase rendihooaja katsega.</li>
+    <li>Privaatbrändi laevastiku laud kohandatud tekigraafika ja topeltkäepidemetega, kus prototüüpi kasutati värvi, logo paigutuse ja pakendi valideerimiseks enne, kui klient kohustus konteinerile.</li>
+  </ul>
+
+  <h2>Meie prototüüpide meeskond</h2>
+  <p>Töökojas töötab kaheksa mitmeoskusega tootmistehnikut, kellest igaüks on väljaõppe saanud vähemalt kahes kolmest põhidistsipliinist (lõikamine, keevitamine, paigaldus). Meeskonna juht on meistermees 16 aasta kogemusega, kohandatud ühikehitistest tootmisseeriateni. Iga prototüüp saab pühendatud projektinseneri, kes on kliendi jaoks ainus kontaktisik kogu ehitus- ja testiprotsessi vältel.</p>
+
+  <h2>Kliendi kaasatus</h2>
+  <p>Julgustame aktiivselt oma kliente osalema prototüübi ehituse võtmemomentidel — eriti esmasel varustuse läbivaatusel ja veetestil. Sinu operatiivne tagasiside nendel etappidel on hindamatu laua täiustamisel enne tootmisse jõudmist. Me ei ehita vaakumis; me ehitame koostöös sinuga.</p>
+  <p>Veetestide programm on samas sinu meeskonnale võimalus tutvuda laua käsitsemise ja hoolduse nõuetega, tagades sujuva ülemineku tootmisse, kui lõplikud laudad on kohale toimetatud.</p>
+
+cta:
+  title: 'Alusta oma prototüübi projekti'
+  subtitle: 'Räägi meile, millist lauda vajad, ja esitame prototüübi arenduse plaani.'
+  actions:
+    - variant: primary
+      text: Võta ühendust meie prototüüpide meeskonnaga
+      href: /contact#project-brief
+    - text: Tagasi uurimis- ja arenduskeskusse
+      href: /randdcenter

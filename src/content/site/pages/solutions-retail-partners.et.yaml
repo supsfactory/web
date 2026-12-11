@@ -1,0 +1,104 @@
+meta:
+  title: 'Kohandatud ja privaatbrändi SUP-tootmine jaemüüjatele | {SITE}'
+  description: 'Kohandatud ja privaatbrändi SUP-tootmine jaemüügibrändidele: laua spetsifikatsioonid, bränditud graafika, madal katse-MOQ ja tehase kvaliteedikontroll — proovist mahutootmiseni.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Jaemüügibrändid
+  title: 'Kohandatud SUP-tootmine jaemüügibrändidele'
+  subtitle: 'Jaemüügibrändid käivitavad oma sõudelaudade sarja meie tehasega: laua spetsifikatsioonid arendatakse sinu nõuete alusel, sinu bränd tootel ja tootmise kvaliteedikontroll hooldatakse algusest lõpuni.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+    alt: Vatrad SUP-lauad, mis on toodetud jaemüügibrändile
+
+answer:
+  label: 'Otsevastus'
+  text: 'MOQ kinnitatakse projekti konfiguratsiooniga: jaemüügibrändid alustavad prooviga (1–2 tk) või pilotpartiiga (20–50 tk, proovid 7–12 päeva jooksul), skaleeruvad standardsed mahulise OEM-saduni 90–100+ tk disaini kohta (25–35 päeva pärast ostutellimust ja ettemaksu) või investeerivad kohandatud vormi täielike eksklusiivsarjade jaoks (vahendid lisavad 15–20 päeva). Iga laud rõhutestitakse enne saatmist, FOB, CIF või DDP tingimustega Qingdaost.'
+  verified: 'september 2026'
+
+margin_section:
+  title: 'Tootmise etapid jaemüügibrändidele'
+  subtitle: 'Alusta prooviga, valideeri pilotiga, skaleeru standardsesse mahusadusse või investeeri kohandatud vormi — MOQ ja tähtajad määrab tootmise tee, mitte arvamine.'
+  items:
+    - tier: 'Proovi etapp'
+      moq: '1–2 tk'
+      margin_note: 'Proovi tähtaeg 7–12 päeva'
+      features:
+        - 'Graafika arendus sinu brändi materjalidest'
+        - 'Füüsiline proov kinnitamiseks'
+        - 'Standardse platvormi kvaliteedikontroll'
+    - tier: 'Pilootetapp'
+      moq: '20–50 tk'
+      margin_note: 'Turu valideerimine laoplatsvormidel'
+      features:
+        - 'Täislaual graafika, logo ja EVA-paigutus'
+        - 'Järeltellimused samadel kontrollitud platvormidel'
+        - 'Eksportdokumentatsioon kaasatud'
+    - tier: 'Kohandatud vorm'
+      moq: 'Kinnitatakse projekti konfiguratsiooniga'
+      margin_note: 'Vahendid lisavad 15–20 päeva'
+      features:
+        - 'Uue laua kuju ja vormi arendus'
+        - 'Täielik spetsifikatsiooni kontroll'
+        - 'Prioriteetne tootmise jaotus'
+
+product_line:
+  title: Täielik tootesari
+  subtitle: 'Tootmisplatvorm igale segmendile sinu poes.'
+  items:
+    - name: Universaalseeria
+      description: 'Mitmekülgne kuju — kõige levinum alustav platvorm'
+    - name: Tuuriseeria
+      description: 'Veeväljatõukuga kere kaugpuurimiseks'
+    - name: Joogaseeria
+      description: 'Lai, stabiilne platvorm wellness-segmendile'
+    - name: Laste seeria
+      description: 'Lühikesed, kerged laud noorematele sõudjatele'
+    - name: Võistlusseeria
+      description: 'Kiired kered entusiastide segmendile'
+    - name: Lisavarustus
+      description: 'Aerud, päästevestid, pumbad ja kotid sarja täiendamiseks'
+
+catalog:
+  title: Jaemüügipartneri ressursid
+  subtitle: 'Spetsifikatsioonid, tellimise detailid ja toote dokumentatsioon.'
+  items:
+    - name: '2026. aasta tootekataloog'
+      desc: 'Täielik valik spetsifikatsioonide ja tellimisteabega'
+      icon: 'tabler:file-text'
+      link: '/products'
+    - name: 'Jaemüügipartneri juhend'
+      desc: 'Spetsifikatsioonide juhend, tellimisprotsess ja kvaliteedikontrolli standardid'
+      icon: 'tabler:book'
+      link: '/products'
+    - name: 'Toote- ja tehnilised materjalid'
+      desc: 'Suure eraldusega tootefotod, elustiilipildid ja tehniline dokumentatsioon'
+      icon: 'tabler:photo'
+      link: '/products'
+
+support:
+  title: Tootmistugi
+  subtitle: 'Mida sinu tootmispartner pakub tellimuse ümber.'
+  items:
+    - 'Füüsiline proov enne mahutootmist'
+    - 'Talendid ja kvaliteedikontroll: iga laud rõhutestitakse enne saatmist'
+    - 'Spetsifikatsioonitugi — kujud, graafika, EVA-paigutus, lisavarustus'
+    - 'Mahutootmise tähtaeg 25–35 päeva pärast kinnitatud ostutellimust'
+    - 'Varuosad ja remondijuhised sinu klientidele'
+    - 'Eksport ja dokumentatsioon: FOB/CIF/DDP Qingdaost'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Jätka lugemist:</strong> vaata kogu <a href="/oem-manufacturing">OEM/ODM tootmisprogramm</a> — projektipõhiselt kinnitatud MOQ-d proovi, piloodi ja mahu etappides, privaatbrändi bränding ja CE-vastavus — või loe <a href="/oem-moq-guide">MOQ-i ja paindliku brändimise juhendit</a> või tutvu <a href="/factory">tehasega</a>, et näha, kuidas jaemüügivalmiduse kvaliteedikontrolli tehakse.</p>
+  </div>
+
+cta:
+  title: 'Aruta oma jaemüügitootesarja'
+  subtitle: 'Saada oma nõuded — meie meeskond vastab ühe tööpäeva jooksul.'
+  actions:
+    - text: 'Saada oma nõuded'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Vaata tooteplatvorme'
+      href: '/products'
+      variant: 'secondary'

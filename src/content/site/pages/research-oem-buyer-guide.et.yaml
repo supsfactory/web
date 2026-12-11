@@ -1,0 +1,103 @@
+meta:
+  title: 'OEM-ostja juhend: SUP-laudade hankimine Aasiast | iSupfactory'
+  description: 'Täispuhutavate SUP-laudade hankimine Aasiast: tehase audi kontroll-loend, KV-protokollid, vastavus, MOQ läbirääkimised, saatmistingimused ja lõksud.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Tagasi uuringute juurde'
+
+hero:
+  tagline: 'Hankimine'
+  title: 'OEM-ostja juhend — täispuhutavate SUP-laudade hankimine Aasiast'
+  subtitle: '12 min. lugemist'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Minimaalne tellimuse kogus kinnitatakse projekti konfiguratsiooniga, mitte fikseeritud numbriga: proovide arendus (1–2 tk) valideerib ehituse, pilotpartiid (20–50 tk) testivad turgu olemasolevatel platvormidel, standardne mahutootmine jookseb 90–100+ tk partiis kogu 150 m drop-stitch rullist ja väikepartiide kaasbrändimine algab 5–10 tk. Proovid saadetakse 7–12 päeva jooksul; partiitootmine kestab 25–35 päeva pärast kinnitatud ostutellimust ja ettemaksu, pluss 15–20 päeva, kui on vaja uusi vahendeid.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>1. Eelkvalifitseerimine: mida tehases otsida</h2>
+
+  <h3>Vastavussertifikaadid</h3>
+  <ul>
+    <li><strong>ISO 9001:2015</strong> – Kvaliteedijuhtimise süsteem</li>
+    <li><strong>CE sertifitseerimine</strong> – Kontrolli notifitseeritud asutuse numbrit</li>
+    <li><strong>BSCI / SMETA / SEDEX</strong> – Sotsiaalse vastavuse auditid</li>
+    <li><strong>REACH / RoHS</strong> – Materjalivastavuse deklaratsioonid</li>
+  </ul>
+
+  <h3>Tootmisvõimsused</h3>
+  <ul>
+    <li>Drop-stitch tuuma kudumine kohapeal vs. allhange</li>
+    <li>PVC-katte / laminaadi liin</li>
+    <li>RF-keevituse ja kuumõhu keevituse seadmed</li>
+    <li>Vormide tegemine kohapeal (CNC-töötlus)</li>
+    <li>Testimislabor (rõhutestid, UV-vananemine, tõmbetestid)</li>
+  </ul>
+
+  <h3>Kogemuste kontroll</h3>
+  <ul>
+    <li>Aastaid täispuhutavate veesõidukite tootmises (minimaalselt 5+ aastat)</li>
+    <li>Inseneride arv koosseisus</li>
+    <li>Olemasolevad OEM/ODM-kliendid (küsi soovitusi)</li>
+    <li>Eksporti sihtkohad – kas nad saatavad juba sinu sihtturgu?</li>
+  </ul>
+
+  <h2>2. Kvaliteedikontrolli protokollid</h2>
+  <p>Sissetuleva materjali KV: tõmbetugevus (ASTM D751 või ISO 1421), rebimiskindlus (ASTM D2261 või ISO 4674), nakkumise tugevus, UV-vananemise valikkontrollid.</p>
+  <p>Protsessisise KV: õmblusetugevuse jälgimine iga 50 ühiku järel, ventiilide momentide kontroll, drop-stitch niitide tiheduse kontrollid, mõõtmete kontroll CAD-jooniste suhtes.</p>
+  <p>Lõppinspektsioon: 100 % täispuhumise hoietest (24 tundi, maks 0,50 PSI langus), visuaalne inspektsioon, ventiili funktsiooni test, valimtestimine (AQL 2,5 või 4,0 vastavalt ISO 2859-le).</p>
+
+  <h2>3. Vastavusdokumentatsiooni kontroll-loend</h2>
+  <ul>
+    <li>Vastavusdeklaratsioon (DoC), mis viitab õigele EL-i direktiivile</li>
+    <li>CE sertifikaat notifitseeritud asutuselt</li>
+    <li>Testiaruanne akrediteeritud laborist</li>
+    <li>Materjali ohutusandmelehed (MSDS)</li>
+    <li>REACH-vastavuse deklaratsioon</li>
+    <li>Materjalide loend tarnija jälgitavusega</li>
+    <li>Tehase inspektsiooniaruanne</li>
+  </ul>
+
+  <h2>4. MOQ läbirääkimised</h2>
+  <p>Täispuhutavate SUP-laudade MOQ-d määrab tootmise tee ja projekti konfiguratsioon, mitte arvamine. Kõik Vatradi OEM/ODM-projektid järgivad kolme erinevat koguse etappi — proov, piloot ja maht — ning täielik arvutusloogika on selgitatud meie <a href="/oem-moq-guide">MOQ-i ja paindliku brändimise juhendis</a>:</p>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tootmise tee</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">MOQ</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Ajakava</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border font-medium">Proovide arendus (disaini kohta)</td><td class="p-3 border">1 – 2 tk</td><td class="p-3 border">Proovid 7 – 12 päeva jooksul</td></tr>
+      <tr><td class="p-3 border font-medium">Pilotpartii (olemasolevad platvormid)</td><td class="p-3 border">20 – 50 tk</td><td class="p-3 border">Turu valideerimine laomaterjalidega</td></tr>
+      <tr><td class="p-3 border font-medium">Standardne mahupartii (disaini kohta)</td><td class="p-3 border">90 – 100+ tk</td><td class="p-3 border">25 – 35 päeva pärast ostutellimust ja ettemaksu</td></tr>
+      <tr><td class="p-3 border font-medium">Täielikult kohandatud vorm / privaatbränd</td><td class="p-3 border">Kinnitatakse projekti konfiguratsiooniga</td><td class="p-3 border">Lisab 15 – 20 päeva vahenditele</td></tr>
+    </tbody>
+  </table>
+  <p>Proovi, piloodi ja mahutootmise kogused on erinevad: proovide arendus (1–2 tk) valideerib ehituse, pilotpartiid (20–50 tk) testivad turgu olemasolevatel platvormidel ning standardne mahutootmine jookseb 90–100+ tk partiis kogu 150 m drop-stitch rullist — koos mahu hinnastepidega tellimuse suurenedes. Saada konkreetse laua MOQ arvutus, tähtaeg ja maksetingimused kirjalikult, enne kui tarnijale kohustud.</p>
+
+  <h2>5. Logistika ja saatmine</h2>
+  <p>Levinud Incoterms-i tingimused: <strong>FOB</strong> (tehas toimetab väljumissadamasse – kõige levinum), <strong>EXW</strong> (ostja korraldab kogu veo tehase uksest), <strong>CIF</strong> (tehas maksab veokulud ja kindlustuse sihtsadamasse).</p>
+  <p>Täispuhutavad tooted on kerged ja mahukad – mahukaal (DIM) määrab sageli veokulu. Taotle vaakumpakendit, et vähendada mahtu 50–60 %. Hiinast EL-i merevedu võtab tavaliselt 25–35 päeva ja USA läänerannikule 7–12 päeva — lisaks 25–35-päevasele tootmise tähtajale.</p>
+
+  <h2>6. Levinud lõksud</h2>
+  <ul>
+    <li><strong>Tehase audit puudub:</strong> Tee alati kolmanda osapoole audit või telli see (QIMA, SGS, Bureau Veritas)</li>
+    <li><strong>Ainult suulised spetsifikatsioonid:</strong> Üksikasjalik tehnilise spetsifikatsiooni leht mõlema poole allkirjadega</li>
+    <li><strong>Proovi kinnitamise vahelejätmine:</strong> Kirjalik kinnitamine proovidele enne partiitootmist</li>
+    <li><strong>KV puudumine tootmise ajal:</strong> Kolmanda osapoole inspektsioon tootmise ajal (DUPRO) ja enne saatmist (PSI)</li>
+    <li><strong>Vastavuse eiramine:</strong> Kontrolli CE-märgist (direktiiv 2013/53/EU) ja turuspetsiifilist dokumentatsiooni enne tootmist</li>
+  </ul>
+
+  <h2>7. Miks Vatrad</h2>
+  <p>Vatrad on tootnud OEM/ODM täispuhutavaid SUP-laudu alates 2012. aastast. 12 500 m&sup2; ISO 9001 sertifitseeritud objekti, 25+ inseneri ja CE sertifitseerimisega EL-i turgudesse suunduvatele mudelitele (ulatus kinnitatakse projekti järgi) vastame selle juhendi igale kriteeriumile. Pakume uutele partneritele katse-MOQ-sid ja täielikke vastavusdokumentatsiooni pakke.</p>
+  <p>Vaata üle meie <a href="/oem-manufacturing">täispuhutavate SUP-ide OEM/ODM tootmisteenused</a> või tutvu <a href="/factory">12 500 m&sup2; tehasapõrandaga</a>, et näha seadmeid ja KV-protsesse iga ülaltoodud sammu taga.</p>
+
+cta:
+  title: 'Valmis hankimist alustama?'
+  subtitle: 'Võta ühendust meie OEM-meeskonnaga, et arutada oma projekti nõudeid.'
+  button_text: 'Taotle hinnapakkumist'
+  button_link: /contact

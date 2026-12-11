@@ -1,0 +1,125 @@
+meta:
+  title: 'OEM-i koostöö alustamise juhend — samm-sammuline protsess esimesest kontaktist tootmiseni | iSupfactory'
+  description: 'OEM-i koostöö alustamise juhend: NDA, teostatavuse ülevaatus, proovitootmine, kinnitamine, tootmiseelne planeerimine, tootmise kvaliteedikontroll ja saatmine. Samm-sammult koos ajakavadega.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM onboarding guide'
+    - 'SUP manufacturing process'
+    - 'OEM buyer onboarding'
+    - 'SUP factory process'
+    - 'custom SUP order steps'
+    - 'OEM sample process'
+    - 'SUP production timeline'
+
+hero:
+  tagline: 'OEM-ostja koostöö alustamine'
+  title: 'Sinu esimene SUP-tellimus, samm haaval'
+  subtitle: 'Esimesest kontaktist kohaletoimetatud laudadeni kulgeb OEM-i koostöö alustamine iSupfactorys läbi seitsme määratletud kontrollpunkti — igaühel selge ajakava, dokumenteeritud tulemus ja go/no-go otsuspunkt. Ebaselgust, varjatud samme ega üllatusi pärast ettemakset ei ole.'
+  actions:
+    - variant: primary
+      text: Alusta oma projekti kirjeldusega
+      href: /contact#project-brief
+    - text: Võrdle OEM-i, ODM-i ja privaatbrändi teid
+      href: /oem-odm-private-label-comparison
+
+answer:
+  label: 'Otsevastus'
+  text: 'Tüüpiline OEM-i koostöö alustamine võtab 2–4 nädalat proovi kinnitamiseks ja 6–8 nädalat esimeseks tootmispartiiks kinnitatud ostutellimusest. Alustad projekti kirjelduse esitamisega (laua spetsifikatsioonid, maht, vastavusvajadused). Vastame ühe tööpäeva jooksul, pakume NDA-d enne, kui jagad omandilisi üksikasju, ja toodame 1–2 füüsilist proovi 7–12 päevaga sinu ülevaatuseks ja kinnitamiseks. Kui proov on fikseeritud, järgnevad tootmisplaneerimine ja tootmine fikseeritud kvaliteedikontrolli kontrollpunktidega igas etapis. Iga samm on dokumenteeritud ja jälgitav.'
+  verified: 'september 2026'
+
+process_steps:
+  tagline: Seitse kontrollpunkti
+  title: 'Koostöö alustamise voog — seitse kontrollpunkti kirjeldusest kohaletoimetamiseni'
+  subtitle: 'Igal kontrollpunktil on määratletud sisend, määratletud väljund ja ette nõustutud ajakava. Sa ei liigu kunagi kontrollpunktist edasi ilma selge kinnituseta.'
+  steps:
+    - step: 'Kontrollpunkt 1'
+      title: 'Esialgne päring ja NDA (päev 0)'
+      desc: 'Esita projekti kirjeldus lehel /contact koos sihtlaua spetsifikatsioonide, tellimuse mahuga, vastavusnõuete ja ajakavaga. NDA on saadaval kohe — enne, kui jagad mis tahes omandilisi tehnilisi spetsifikatsioone või graafikat. Vastus ühe tööpäeva jooksul.'
+    - step: 'Kontrollpunkt 2'
+      title: 'Teostatavuse ülevaatus ja hinnapakkumine (päevad 1–5)'
+      desc: 'Insenerid võrdlevad sinu kirjeldust tootmisvõimekuse, materjalide saadavuse ja vastavusulatusega. Saad üksikasjaliku hinnapakkumise MOQ-arvutuse, proovitasudega (arvestatakse tootmisesse maha) ja tähtajalõikudega — mitte umbkaudune vahemik, vaid kontrollpunktide kaupa ajakava.'
+    - step: 'Kontrollpunkt 3'
+      title: 'Proovitootmine (päevad 6–17)'
+      desc: '1–2 füüsilist lauda toodetakse sinu spetsifikatsiooni järgi: kere jäikus, EVA libisemiskatte tekstuur, graafika täpsus, lisavarustuse sobivus. Sa sõidad ja hindad lauda, enne kui millegagi kohustud. Proovitasud arvestatakse lepingu allkirjastamisel sinu tootmistellimusest maha.'
+    - step: 'Kontrollpunkt 4'
+      title: 'Proovi ülevaatus ja kinnitamine (päevad 18–21)'
+      desc: 'Hindad proovi oma spetsifikatsioonide suhtes — sõiduomadused, graafika täpsus, pakend, lisavarustus. Kohandused kannab parandatud BOM ja graafika kinnitus. Fikseeritud spetsifikatsioonist saab kõigi järgnevate partii tootmisviide.'
+    - step: 'Kontrollpunkt 5'
+      title: 'Tootmiseelne planeerimine (päevad 22–28)'
+      desc: 'Materjalide hankimine, vahendite ülesseadmine, pakendi kinnitamine ja tootmisakna reserveerimine. Kõik materjalid sisendkontrollitakse fikseeritud BOM-i suhtes. Tootmisgraafik koos kvaliteedikontrolli kontrollpunktide kuupäevadega väljastatakse enne tootmise algust.'
+    - step: 'Kontrollpunkt 6'
+      title: 'Tootmine ja kvaliteedikontrolli kontrollpunktid (päevad 29–55)'
+      desc: 'Tootmine kulgeb läbi 7-etapilise kontrollpunkti süsteemi: siseneva materjali kontroll, drop-stitch-kanga kontroll, keevitamine ja montaaž, rõhu- ja õhukindluse testimine (18,0 PSI hoid, automaatne tagasilükkamine üle 0,50 PSI languse), EVA-padi ja lisavarustuse paigaldus, graafika ja brändingu kvaliteedikontroll, lõplik pakendamine ja dokumentatsioon. Igal kontrollpunktil on läbimise/tagasilükkamise kriteeriumid ja jälgitavusanded.'
+    - step: 'Kontrollpunkt 7'
+      title: 'Saatmine ja kohaletoimetamisejärgne ülevaatus (päevad 56–63)'
+      desc: 'Eksportklassi pakkimine, vastavusdokumentatsioon (CE, ISO 9001, BSCI, REACH, RoHS) ja meretranspordi koordineerimine 50+ riiki. Kohaletoimetamisejärgne ülevaatus kogub õppetunnid ja täiustused järgmise tellimustsükli jaoks.'
+
+collaboration_modes:
+  tagline: Vali oma tee
+  title: 'Kolm koostöömudelit, üks koostöö alustamise protsess'
+  subtitle: 'Iga uus ostja läbib sama seitsme kontrollpunktiga koostöö alustamise — muutub vaid inseneritegevuse ulatus ja intellektuaalomandi kuuluvus.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM-tootmine'
+      desc: 'Sina esitad täieliku disainispetsifikatsiooni — kere kuju, konstruktsioon, graafika, lisavarustus. Me toodame sinu spetsifikatsiooni järgi. Kogu intellektuaalomand kuulub sinule. Sobib kõige paremini brändidele, kellel on olemasolev tootesari ja tõestatud laua geomeetria.'
+      link_label: 'Kuidas OEM töötab'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM-arendus'
+      desc: 'Sina esitad kirjelduse — sihtsõitja kaal, kasutusviis, hinnapunkt — ja meie insenerimeeskond arendab laua sinu nõuete põhjal. Kohandatud platvorm sinu brändinguga. Sobib kõige paremini brändidele, kes tulevad turule ilma oma disainivõimekuseta.'
+      link_label: 'Kuidas ODM töötab'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Privaatbränd / kaasbrändimine'
+      desc: 'Kanna oma bränd väljakatsetatud platvormile — insenerietappi pole vaja. Sinu logo laua nina- või külgliistudele juba 5–10 lauast alates. Sobib kõige paremini operaatoritele ja levitajatele, kes soovivad bränditud laudu ilma arendustsüklita.'
+      link_label: 'Privaatbrändi võimalused'
+      href: /solutions/private-label-sup
+
+checklist:
+  heading: 'Mida ette valmistada enne projekti kirjelduse esitamist'
+  body: |
+    Mida täielikum sinu kirjeldus, seda kiirem ja täpsem hinnapakkumine. Siin on, mida valmis pidada:
+
+    - **Laua spetsifikatsioonid** — sihtpikkus, laius, paksus, sõitja kaalu vahemik ja kasutusotstarve (touring, all-around, surf, kalapüük, jooga jne). Kui sul on viitelaua mõõdud või konkurendi mudel, lisa ka need.
+    - **Disainifailid** — vektorgraafika (AI, SVG või PDF) laua graafikaks, EVA-padi logoks ja igaks teiseks brändinguks. Kui graafika pole veel valmis, piisab esialgseks teostatavuse hindamiseks meeleolupildist või viitepiltidest.
+    - **Tellimuse maht ja ajakava** — sinu sihtkogus esimeseks tellimuseks ja hooajagraafik, mida pead tabama. Isegi umbkaudune vahemik („20–50 lauda märtsiks”) piisab teostatavuse ja tootmisakende saadavuse kinnitamiseks.
+    - **Vastavusnõuded** — sihtturud (EL, Põhja-Ameerika, Austraalia jne) ja mis tahes konkreetsed sertifitseerimis- või testimisnõuded üle meie standardulatuse (CE, ISO 9001, BSCI, REACH, RoHS).
+    - **Eelarvevahemik** — indikatiivne ühe laua eelarve või sihtkogukulu koos veoga aitab meil soovitada õige platvormi ja konstruktsioonitaseme. Täpne hind kinnitatakse pärast insenerite ülevaatust — mitte kunagi varem.
+
+    Kui sul kõike seda veel pole, esita see, mis sul on. Ülejäänu juhendame läbi.
+
+evidence_review:
+  tagline: 'Tõendid ja kinnitamine'
+  title: 'KONTROLLITUD SPETSIFIKATSIOONID'
+  body: 'Kõik selle lehe tootmiväited on kontrollinud meie tootmisinsenerite meeskond Qingdao Laixi tehases. Sertifikaadid, kvaliteedikontrolli ülevaatuse andmed, rõhu- ja konstruktsioonikatsete raportid ning partii jälgitavuse logid on saadaval nõudmisel. Spetsifikatsioone viimati kontrollitud septembris 2026.'
+
+faqs:
+  tagline: KKK
+  title: 'OEM-i koostöö alustamine — korduma kippuvad küsimused'
+  items:
+    - q: 'Kui kaua võtab kogu koostöö alustamise protsess aega?'
+      a: 'Proovi kinnitamine võtab tavaliselt 2–4 nädalat (sealhulgas proovitootmine 7–12 päevaga ja sinu ülevaatusaeg). Esimene tootmispartii võtab kinnitatud ostutellimusest ja ettemaksust 6–8 nädalat. Kohandatud kere kuju lisab 15–20 päeva vormi arendust. Igal kontrollpunktil on fikseeritud ajakava, millega nõustud ette.'
+    - q: 'Kas ma pean enne disaini jagamist allkirjastama NDA?'
+      a: 'NDA on saadaval kohe nõudmisel — enne, kui jagad mis tahes omandilisi tehnilisi spetsifikatsioone või graafikat. Me toodame ainult meie klientide brändide all ega konkureeri nendega kunagi ühelgi turul. Sama poliitika kehtib nii ühe laua proovile kui konteinerprogrammile.'
+    - q: 'Mis on esimese OEM-partii minimaalne tellimus?'
+      a: 'Sisenemispunkt on astmeline: kõigepealt 1–2 proovi (valmis 7–12 päevaga), seejärel katse- või pilotpartii 20–50 lauda (tootmine 25–35 päevaga) ja siis standardsed mahupartiid 90–100+ lauda kinnitatud konfiguratsiooni kohta. Väikepartii kaasbrändimine algab 5–10 lauast, kui arendusetappi pole vaja. Proovitasud arvestatakse sinu tootmistellimusest maha.'
+    - q: 'Kuidas käsitsetakse koostöö alustamisel intellektuaalomandi kaitset?'
+      a: 'Sinu disainid ja spetsifikatsioonid on kaitstud NDA alusel, mis allkirjastatakse enne mis tahes omandilise teabe jagamist. Kogu graafika, BOM-i andmed ja tehnilised failid hoitakse juurdepääsukontrolliga süsteemides auditijälgedega. OEM-i režiimis kuulub kogu intellektuaalomand sinule. ODM-i režiimis jagatakse kohandatud platvormi intellektuaalomand kokkuleppe kohaselt. Privaatbrändi režiimis jääb intellektuaalomand iSupfactoryle ja sinule antakse brändingu kasutamiseks litsents.'
+    - q: 'Millised kvaliteedigarantiid kehtivad esimesele tellimusele?'
+      a: 'Iga laud — proov, katsepartii või mahupartii — läbib sama 7-etapilise kontrollpunkti süsteemi: siseneva materjali kontroll, drop-stitch-kanga kontroll, keevitamine ja montaaž, 24-tunnine rõhu- ja õhukindluse testimine (18,0 PSI hoid, automaatne tagasilükkamine üle 0,50 PSI languse), EVA-padi ja lisavarustuse paigaldus, graafika ja brändingu kvaliteedikontroll ning lõplik pakendamine ja dokumentatsioon. Kvaliteeti ei madaldata väiksemate tellimuste puhul kunagi.'
+
+cta:
+  title: 'Valmis alustama oma SUP-projekti?'
+  subtitle: 'Saada meile oma laua spetsifikatsioonid, mahueesmärk ja ajakava. Kinnitame teostatavuse, toodame proovid ja esitame tootmisgraafiku — kontrollpunktide kaupa, dokumenteeritud kvaliteedikontrolliga igas sammus.'
+  actions:
+    - variant: primary
+      text: Alusta oma projekti kirjeldusega
+      href: /contact#project-brief
+    - text: Võrdle OEM-i, ODM-i ja privaatbrändi teid
+      href: /oem-odm-private-label-comparison
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /proof-center

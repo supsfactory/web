@@ -1,0 +1,94 @@
+meta:
+  title: 'SUP-i kere inseneriteenus — CAD- ja FEA-laudade disain'
+  description: 'SUP-laudade inseneristuudio: CAD-laudade disain, drop-stitch konstruktsioonide lõplike elementide analüüs (FEA) ja kohandatud kerekujud OEM-projektidele.'
+back_text: 'Tagasi ARENUSE-keskusesse'
+home_label: 'Avaleht'
+
+hero:
+  tagline: 'Labor 02'
+  title: 'Laudade inseneristuudio'
+  subtitle: 'Digitaalne simulatsioon, konstruktsiooni inteligentsus, kohandatud laudadesign'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion.webp'
+  image_alt: 'Vatradi SUP-laudade inseneriteenuse CAD-disaini tööjaam'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Kohandatud SUP-lauad disainitakse sisemiselt SolidWorks 3D pindade, ANSYS FEA ja CFD abil — iga laud simuleeritakse pingejaotuse ja tekijäikuse osas kohustusliku ohutusteguriga ≥ 2,5 enne prototüüpimist. Kohandatud kuju prototüüpimine võtab 7–12 päeva; täielik kohandatud vormitöö lisab 15–20 päeva 25–35-päevasele tootmise tähtajale, kusjuures MOQ kinnitatakse projekti konfiguratsiooni alusel (vaata meie MOQ-juhendit).'
+  verified: 'september 2026'
+
+intro: 'SUP-laua kuju — selle rokker, külgprofiil, nina ja saba maht — määrab, kuidas see sõuab, pöörab ja hoiab kurssi. {SITE.name} juures ühendab meie laudadesainu stuudio CAD-pinnad, drop-stitch konstruktsioonide lõplike elementide analüüsi (FEA) ja tootmiskogemuse, et luua lauad, mis on optimeeritud nende kavandatud kasutuseks: universaalne stabiilsus, turismiliuge või surfijõudlus. Iga kohandatud laud algab sinu spetsifikatsioonist, mitte kataloogist võetud üldisest kujust.'
+
+content_html: |
+  <h2>Kus tugevus kohtub hüdrodünaamikaga</h2>
+  <p>Täispuhutav SUP-laud on drop-stitch konstruktsioon: tuhanded polüesterlõimed ühendavad ülemist ja alumist PVC-kihti, hoides teki lamedana 12–15 PSI juures, samas kui külje ja nina geomeetria määrab, kuidas laud veega suhtleb. Me disainime 3D-kuju, simuleerime täispuhutud konstruktsiooni ja valideerime tulemuse sisemiselt, enne kui ükski proov välja lõigatakse.</p>
+
+  <h2>Disainitööriistad ja standardid</h2>
+  <p>Meie digitaalne insenerikeskkond hõlmab:</p>
+  <table>
+    <thead><tr><th>Võimekus</th><th>Tarkvara / tööriist</th><th>Rakendus</th></tr></thead>
+    <tbody>
+      <tr><td>3D parameetriline modelleerimine</td><td>SolidWorks Professional</td><td>Laua pind, rokkerjoon, külgprofiil, käepideme &amp; uime integreerimine</td></tr>
+      <tr><td>Lõplike elementide analüüs</td><td>ANSYS Mechanical</td><td>Drop-stitch tuumi pingekaardistus, tekijäikus koormuse all, käepideme punkti tugevdamine</td></tr>
+      <tr><td>Arvutusvedeliku dünaamika</td><td>Ansys Fluent</td><td>Hüdrodünaamilise takistuse prognoosimine, planeerimise trimmi optimeerimine</td></tr>
+      <tr><td>Lamineerimise inseneriteenus</td><td>ESAComp</td><td>PVC-kihtide paigutus, kanga kaalu valik, kaalu hinnang</td></tr>
+      <tr><td>Vormipinna läbivaatus</td><td>Moldex3D</td><td>Keedutööriista geomeetria läbivaatus RF-keevitamise jaoks</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Meie inseneriprotsess</h2>
+  <p>Iga laua disain, olgu standardmudel või täielikult kohandatud projekt, järgib rangelt viieetapilist protsessi:</p>
+  <ol>
+    <li><strong>Kontseptsioon &amp; nõuete kogumine</strong> — Me määratleme sõitja kaaluulatuse, kavandatud kasutuse (universaalne, turism, surf, jooga, rendilaevastik), pikkuse, laiuse ja paksuse sihid ning eriomadused (veosüsteemid, tekimattid, kinnituspunktid).</li>
+    <li><strong>3D pindade modelleerimine &amp; mahu arvutus</strong> — Laua vorm modelleeritakse SolidWorks-is ja kontrollitakse mahu jaotuse, veeaseme ja stabiilsuse osas sihtsõitja kaalu suhtes.</li>
+    <li><strong>Konstruktsiooni FEA</strong> — Täispuhutud lauda analüüsitakse seismiskoormuse all, staatiliselt (sõitja keskel, 100 kg) ja dünaamiliselt (laine löök küljele). Pingekontuurid vaadatakse läbi; ohutustegur ≥ 2,5 on kohustuslik.</li>
+    <li><strong>CFD takistuse optimeerimine</strong> — Kere simuleeritakse kolmel koormustingimusel ja viiel kiirusel. Märgpinda, trimminurka ja jääktakistust vähendatakse iteratiivselt.</li>
+    <li><strong>Disaini läbivaatus &amp; vabastamine</strong> — Täielik inseneripakett (3D-mudel, FEA-raport, CFD-raport, kaaluhinnang, paneelide paigutusplaan) vaadatakse läbi meie vaneminseneri poolt enne vabastamist prototüübitöökojasse.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">FEA-tulemused — 11''0 universaalne laud (32'' lai, 6'' paks)</p>
+    <div class="grid grid-cols-2 gap-4 text-sm">
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">2,8 : 1</span>
+        <span class="text-gray-500">Ohutustegur 120 kg seismiskoormusel</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">0 mm</span>
+        <span class="text-gray-500">Tekilange 15 PSI juures, ilma koormuseta</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">3,2 mm</span>
+        <span class="text-gray-500">Maksimaalne tekipaind 120 kg sõitja all</span>
+      </div>
+      <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950">
+        <span class="block text-2xl font-bold text-blue-600">15 PSI</span>
+        <span class="text-gray-500">Analüüsi rõhk — platvormi töörõhk</span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Kohandamine: sinu laud, sinu reeglid</h2>
+  <p>Ühtegi kahte brändi pole identsete nõuetega. Rendilaevastik vajab laia, stabiilset universaallauda tugevdatud külgedega; turismibränd vajab pikemat veeaseme nina koos veokinnitustega; surfile keskendunud seeria vajab kitsendatud saba ja rokkerprofiili. Me ei suru sinu valikut olemasolevatesse kujudesse — me disainime sinu spetsifikatsioonist ülespoole.</p>
+  <p>Näited hiljutistest kohandatud laudadesaini projektidest:</p>
+  <ul>
+    <li>14'' turismi SUP vastupidavusele keskendunud sõudmisbrändile, koos veeaseme nina ja süvendatud veokitekiga (+15 % veeliini pikkus liuge jaoks).</li>
+    <li>10'6'' lai universaallaud kuurordilaevastikule, koos kahekihiliste külgedega ja 220 naela nominaalse mahutavusega.</li>
+    <li>9'' surf SUP kitsendatud sabaga ja progressiivse rokkeriga, arendatud spetsiaalseks surfitarbimise sarjaks.</li>
+  </ul>
+
+  <h2>Meie insenerid</h2>
+  <p>Stuudiot juhib vanemtooteinsener, kellel on 14 aastat kogemust täispuhutavate toodete disainis, talle aitavad kaks masinaehitusinseneri, kes on spetsialiseerunud FEA-le ja CFD-le. Kõigil kolmel on kõrgharidus inseneriteaduses rahvusvaheliselt tunnustatud ülikoolidest ning meeskond töötab otseselt koos meie tootmispõrandaga, tagades, et iga disain on toodetav konteineri mahus.</p>
+
+  <h2>Ole meie partneriks oma järgmise laua juures</h2>
+  <p>Esimasest kontseptsioonijoonest kuni lõpliku pingearuandini on meie laudadesainu stuudio sinu partner laua loomisel, mis ei ole lihtsalt ehitatud — vaid inseneriliselt läbimõeldud. Me panustame simulatsioonitunnid ette, nii et iga keevitus, iga lamineerimiskiht ja iga külje kumerus on seal põhjusega.</p>
+  <p>Olenemata sellest, kas vajad väikest muudatust olemasolevasse mudelisse või täiesti puhtalt lehelt disaini, oleme valmis arutama sinu nõudeid.</p>
+
+cta:
+  title: 'Alusta oma laua disaini konsultatsiooni'
+  subtitle: 'Räägi meile oma sihtsõitjatest ja kasutusjuhtumist ning me pakume välja insenerilise teekonna.'
+  actions:
+    - variant: primary
+      text: Võta ühendust meie insenerimeeskonnaga
+      href: /contact#project-brief
+    - text: Tagasi ARENUSE-keskusesse
+      href: /randdcenter

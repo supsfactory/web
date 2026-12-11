@@ -1,0 +1,111 @@
+meta:
+  title: 'PVC-kanga labor — SUP-laudade materjalitestimine'
+  description: 'Materjalitestimine kiust valmis laudadeni: tõmbetugevus, UV-ilmastikukindlus, madalatemperatuuriline paindlikkus ja kulumiskindlus SUP-i PVC-kangaste jaoks.'
+back_text: 'Tagasi uurimis- ja arenduskeskusse'
+home_label: 'Avaleht'
+
+hero:
+  tagline: 'Lab 01'
+  title: 'PVC-kanga labor'
+  subtitle: 'Teaduslik materjalitestimine — kiust valmis laudadeni'
+  image: 'https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp'
+  image_alt: 'Vatrad PVC-kanga materjalitestimise labor'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Laudu ehitatakse 1 680 DTEX merendus-PVC-st kolmekihilise kattega ja drop-stitch tuumaga, hinnatud 12–15 PSI. Iga sissetulev kanga partii testitakse sõltumatult kohapeal tõmbetugevuse (ISO 1421), UV-kindluse osas pärast 2 000 tundi ksenoonkaare kokkupuudet (ISO 4892), kulumise ja madalatemperatuurilise paindlikkuse osas — ükski partii ei sisene tootmisse ainult tarnija andmelehtede põhjal.'
+  verified: 'september 2026'
+
+intro: 'Lauakangas on täispuhutava SUP-i kõige kriitilisem materjal. See peab taluma pidevat UV-kiirgust, korduvaid täispuhumistsükleid, hõõrdumist kaisid ja liivaseid randusid ning äärmuslikke temperatuurikõikumisi — kõike seda, säilitades aastate jooksul oma konstruktsiooni terviklikkuse. {SITE.name} PVC-kanga labor on pühendatud ainult meie kasutatavate kangaste iseloomustamisele, valideerimisele ja pidevale täiustamisele igas meie ehitatavas laudas.'
+
+content_html: |
+  <h2>Iga täispuhutava SUP-i alus</h2>
+  <p>Me ei lootme ainult tarnija andmelehtedele. Iga meie töökotta sisenev PVC- ja drop-stitch tuumakanga partii testitakse sõltumatult kohapeal. See tagab, et meie avaldatud materjalispetsifikatsioon on materjali jõudlus, mille sa saad — partii partii järel, aasta aasta järel.</p>
+
+  <h2>Standardiseeritud testimisseadmed</h2>
+  <p>Meie kangalabor on varustatud tööstusliku klassi instrumentidega, mis vastavad ISO, ASTM ja EN testimismeetoditele:</p>
+  <table>
+    <thead><tr><th>Seade</th><th>Mõõdetavad parameetrid</th><th>Standard</th></tr></thead>
+    <tbody>
+      <tr><td>Universaalne tõmbetestija (50 kN)</td><td>Katkejõud, pikenemine katkemisel, rebimise levik</td><td>ISO 1421 / ASTM D751</td></tr>
+      <tr><td>Ksenoonkaare ilmastikukamber</td><td>UV-kindlus (värvi muutus, tugevuse säilimine pärast 2000 h)</td><td>ISO 4892 / ASTM G155</td></tr>
+      <tr><td>Madalatemperatuuri paindetestija</td><td>Pragunemispunkt -30 °C kuni -50 °C</td><td>ISO 4675 / ASTM D2136</td></tr>
+      <tr><td>Taberi kulumistestija</td><td>Kaalukaotus pärast 1000 tsüklit (CS-10 ratas)</td><td>ASTM D3389 / ISO 5470-1</td></tr>
+      <tr><td>Paksuse mõõtur (digitaalne, 0,001 mm lahutusvõime)</td><td>Ühtlus rulli laiuses</td><td>ISO 2286-3</td></tr>
+      <tr><td>Hüdrostaatilise rõhu testija</td><td>Veekindlus</td><td>ISO 811</td></tr>
+    </tbody>
+  </table>
+  <p class="text-sm text-gray-500">* Kõik seadmed kalibreeritakse iga aasta kolmanda osapoole akrediteeritud laborite poolt.</p>
+
+  <h2>Andmetest otsuseni: tüüpiline testide töövoog</h2>
+  <p>Kui saabub uus kandidaatkangas, läbib see standardiseeritud seitsmeetapilise kvalifitseerimisprotsessi:</p>
+  <ol>
+    <li><strong>Vastuvõtuinspektsioon</strong> — visuaalne kontroll pinnadefektide, auguste ja mõõtmete vastavuse osas.</li>
+    <li><strong>Paksuse kaardistamine</strong> — 20-punktiline mõõtmine rulli laiuses; vastuvõtuks on nõutav CV &lt; 3 %.</li>
+    <li><strong>Tõmbetestid</strong> — 5 proovi lõime- ja koelainesuunas. Minimaalselt 3500 N/50 mm 1100 dtex PVC-le.</li>
+    <li><strong>UV-konditsioneerimine</strong> — 1000 h kokkupuude ksenoonkaare kambris; nõutav minimaalselt 80 % tugevuse säilimine.</li>
+    <li><strong>Külmpragunemine</strong> — 4 h -35 °C juures, seejärel 180° painutus üle 25 mm mandri. Nähtavaid pragusid ei tohi tekkida.</li>
+    <li><strong>Kulumiskindlus</strong> — 1000 tsüklit, kaalukaotus ≤ 0,05 g.</li>
+    <li><strong>Kinnituse allkirjastamine</strong> — kangas lastakse tootmisse alles pärast kõigi seitsme kontrollpunkti läbimist.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tüüpiline PVC 1100 dtex — tõmbetugevuse säilimine pärast UV-kokkupuudet</p>
+    <div class="flex items-end gap-3 h-40">
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-600 rounded-t" style="height:100%"></div>
+        <span class="text-xs mt-1">0 h 100%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-500 rounded-t" style="height:95%"></div>
+        <span class="text-xs mt-1">500 h 95%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-400 rounded-t" style="height:88%"></div>
+        <span class="text-xs mt-1">1000 h 88%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-blue-300 rounded-t" style="height:82%"></div>
+        <span class="text-xs mt-1">2000 h 82%</span>
+      </div>
+      <div class="flex-1 flex flex-col items-center">
+        <div class="w-full bg-gray-300 rounded-t" style="height:65%"></div>
+        <span class="text-xs mt-1">Konkurent ~65%</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Meie PVC 1100 dtex kangas säilitab &gt; 80 % tõmbetugevusest pärast 2000 h ksenoonkaare kokkupuudet, võrreldes tüüpiliste tööstusklassidega, mis langevad alla 70 %.</p>
+  </div>
+
+  <h2>Meie professionaalne meeskond</h2>
+  <p>Laboris töötab kaks täistööajaga materjaliinseneri, kummagil on polümeerteaduse või tekstiiliinseneriteaduse kraad ja vähemalt kuue aasta kogemus. Neid toetavad kolm tehnikut, kes tegelevad igapäevaste testide ja andmete logimisega. Meeskond osaleb regulaarselt Rahvusvahelise Standardimisorganisatsiooni (ISO) korraldatud laboritevahelistes ümarlaudades, et valideerida meie testimismeetodite täpsust.</p>
+
+  <h2>Sinu raskimate materjaliprobleemide lahendamine</h2>
+  <p>Iga sõudmiskeskkond on erinev. Troopikas tegutsev laud seisab silmitsi täiesti teistsuguste UV- ja temperatuuritingimustega kui Põhjamaa järvel või kõrbeveekogul. Meie kangalabor aitab sul valida — või arendada — kanga spetsifikatsiooni, mis on optimeeritud sinu kasutusprofiilile.</p>
+  <p>Hiljutised kohandatud lahendused:</p>
+  <ul>
+    <li>Kulumiskindel PVC-segu rendilaevastikule, kelle laudad puutuvad regulaarselt kokku liivarandade ja betoonist vette laskumisrampadega (+40 % kulumiskindlus).</li>
+    <li>Madalatemperatuuriline koostis Kanada talveladustuse edasimüüja programmile, testitud -50 °C-ni ilma haprumiseta.</li>
+    <li>Värvustabiliseeritud oranž tekk otsingu- ja päästetrainingu laevastikule, säilitades nähtavuse pärast 3 aastat troopilist päikest.</li>
+  </ul>
+  <p>Me ei müü „riiult võetud“ kangasi lootuses, et need töötavad. Me testime, valideerime ja soovitame — või loome — sinu konkreetse missiooniprofiili jaoks kohandatud lahenduse. See on {SITE.name} erinevus.</p>
+
+  <h2>Kuidas me sind teenindame</h2>
+  <p>Kui tood meile materjaliprobleemi, siis seda saad oodata:</p>
+  <ol>
+    <li><strong>Konsultatsioon</strong> — arutame sinu kasutuskeskkonda, jõudluse sihte ja eelarvet.</li>
+    <li><strong>Ettepanek</strong> — koostatakse testimiskava selgete läbimise ebaõnnestumise kriteeriumide ja ajakavaga.</li>
+    <li><strong>Täitmine</strong> — meie labor teeb testid ja koostab üksikasjaliku aruande toorandmete ja võrdleva analüüsiga.</li>
+    <li><strong>Soovitus</strong> — esitame kanga spetsifikatsiooni, sealhulgas alternatiivsed valikud, kui mitu materjali vastavad sinu nõuetele.</li>
+    <li><strong>Järeltegevus</strong> — pärast kohaletoimetamist oleme saadaval, et toetada mis tahes kasutusaegseid materjaliküsimusi.</li>
+  </ol>
+  <p>Meie eesmärk pole lihtsalt sulle lauda müüa. Eesmärk on tagada, et laud, mille saad, töötab usaldusväärselt tingimustes, milles sa tegutsed — ja see algab kangast.</p>
+
+cta:
+  title: 'Vajad kohandatud kanga spetsifikatsiooni?'
+  subtitle: 'Võta ühendust meie materjaliinsenerite meeskonnaga, et arutada oma nõudeid.'
+  actions:
+    - variant: primary
+      text: Võta ühendust meie labori meeskonnaga
+      href: /contact#project-brief
+    - text: Tagasi uurimis- ja arenduskeskusse
+      href: /randdcenter

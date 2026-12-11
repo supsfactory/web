@@ -1,0 +1,100 @@
+meta:
+  title: 'SUP-i vastavus turgude kaupa — CE, REACH, RoHS, BSCI, ISO 9001 nõuded | iSupfactory'
+  description: 'Vastavusjuhend täispuhutavatele SUP-laudadele turgude kaupa: CE (EL), CPSIA (USA), AS/NZS (AU), ISO 9001, BSCI, REACH ja RoHS — ulatus ja dokumendid turu kaupa.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP compliance by market'
+    - 'CE certification SUP'
+    - 'inflatable SUP regulations'
+    - 'SUP REACH compliance'
+    - 'SUP RoHS compliance'
+    - 'BSCI audit SUP factory'
+    - 'ISO 9001 SUP manufacturer'
+
+hero:
+  tagline: 'Vastavusjuhend'
+  title: 'SUP-i vastavus turgude kaupa'
+  subtitle: 'Igal sihtturul on erinevad sertifitseerimis-, märgistus- ja dokumentatsiooninõuded. See juhend kaardistab täispuhutavate SUP-laudade vastavusmaastiku suurtel turgudel — EL, Põhja-Ameerika, Austraalia ja kaugemal — et saaksid õige ulatuse määrata juba hinnapakkumise ajal, mitte pärast tootmist.'
+
+answer:
+  label: 'Kiire vastus'
+  text: 'EL-i jaoks: CE-märgistus on kohustuslik laudadele, mida müüakse Euroopa Majanduspiirkonnas — me sertifitseerime EL-i turgudele määratud mudelid, ulatus kinnitatakse projekti kaupa. USA jaoks: kehtivad CPSIA ja osariigi tasemel VOC-eeskirjad. Austraalia jaoks: AS/NZS 1586 vastavus. Kõigil turgudel: ISO 9001 (tehas), BSCI (sotsiaalaudit), REACH ja RoHS (materjalid) on meie tootmises standardsed sõltumata sihtkohast. Vastavusulatus ja kulud üksikastatakse sinu hinnapakkumises — üllatusi pärast tootmist ei ole.'
+  verified: 'september 2026'
+
+market_cards:
+  tagline: Nõuded piirkonniti
+  title: 'Vastavusnõuded sihtturu kaupa'
+  subtitle: 'Sertifitseerimise ulatus kinnitatakse projekti kaupa teostatavuse läbivaatusel. Järgnev näitab tüüpilisi nõudeid turgude kaupa.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: EU
+      icon_bg: blue
+      title: 'Euroopa Liit'
+      desc: 'CE-märgistus kohustuslik. REACH (keemiline ohutus), RoHS (piiratud ained), ISO 9001 tehase sertifitseerimine. Tootele spetsiifiline testimine vastavalt kehtivale isikukaitsevahendite või vaba aja veesõiduki direktiivile. Märgistus sihtriigi ametlikus keeles. BSCI sotsiaalaudit saadaval.'
+    - icon: US
+      icon_bg: green
+      title: 'Ameerika Ühendriigid'
+      desc: 'CPSIA vastavus (tarbetoot ohutus). California Prop 65 ja osariigi tasemel VOC-eeskirjad PVC ja liimi heitmete kohta. Föderaalse CE vastet pole. ASTM testimine saadaval soovil. FTC märgistusnõuded päritoluriigi ja materjalisisu kohta.'
+    - icon: AU
+      icon_bg: purple
+      title: 'Austraalia ja Uus-Meremaa'
+      desc: 'AS/NZS 1586 täispuhutavatele veesõidukitele. Australian Consumer Law garantiid. Impordidokumentatsioon ja vastavushindamine Australian Border Force nõuete järgi. REACH-ekvivalentne keemilise ohutuse dokumentatsioon. BSCI sotsiaalaudit saadaval.'
+    - icon: GL
+      icon_bg: orange
+      title: 'Globaalne / mitu turgu'
+      desc: 'ISO 9001:2015 tehase sertifitseerimine (auditeeritakse aastaselt). BSCI sotsiaalse vastavuse audit. REACH ja RoHS materjalivastavus kogu tootmises sõltumata sihtkohast. Partiitasemel jälgitavus ja testiaruanded saadaval igale turule. Kohandatud sertifitseerimisulatus kinnitatakse projekti kaupa.'
+
+certifications_detail:
+  heading: 'Meie sertifitseerimise ulatus'
+  body: |
+    Järgmised sertifikaadid on meil olemas või saadaval kogu tootmises. Sinu projekti konkreetne sertifitseerimisulatus kinnitatakse teostatavuse läbivaatusel ja üksikastatakse sinu hinnapakkumises.
+
+    - **ISO 9001:2015** — Tehase kvaliteedijuhtimise süsteem, auditeeritakse aastaselt akrediteeritud kolmanda osapoole poolt. Hõlmab kogu tootmisprotsessi saabuva materjali inspektsioonist kuni lõpliku pakendini.
+    - **CE-märgistus** — Rakendatakse EL-i turgudele määratud mudelitele. Testimine ja dokumentatsioon vastavalt kohaldatavale EL-i direktiivile. Ulatus kinnitatakse projekti kaupa — kõik mudelid ei nõua sama CE-ulatust.
+    - **BSCI** — Business Social Compliance Initiative audit. Hõlmab tööõigusi, töökeskkonna ohutust, keskkonnavastavust ja ärieetikat. Saadaval kõigil turgudel.
+    - **REACH** — EL-i keemilise ohutuse määrus. Kõik PVC-, liimi- ja kattematerjalid on REACH-vastavad. Ainete dokumentatsioon ja testiaruanded saadaval partii kaupa.
+    - **RoHS** — Ohtlike ainete piiramise direktiiv. Kõik elektroonilised lisavarustusdetailid (mootoriga pumbad, LED-lisavarustus) on RoHS-vastavad. Laua materjalid on sisuliselt vastavad.
+
+compliance_process:
+  tagline: Kuidas vastavus sinu tellimuses toimib
+  title: 'Vastavus integreerimisprotsessis'
+  subtitle: 'Vastavus pole lisandus — see on integreeritud igasse integreerimisprotsessi kontrollpunkti.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: 'Kontrollpunkt 1: ulatuse kinnitamine'
+      desc: 'Päringu ajal määrad sihtturgud. Me kinnitame, millised sertifikaadid, testid ja dokumentatsioon kehtivad sinu konkreetse toote ja sihtkoha kohta. Vastavusulatus ja seotud kulud üksikastatakse hinnapakkumises.'
+    - icon: 2
+      icon_bg: green
+      title: 'Kontrollpunkt 3: proovi sertifitseerimine'
+      desc: 'Proovid toodetakse kinnitatud vastavusulatuse järgi. Kui on vajalik kolmanda osapoole laboritestimine (CE, CPSIA, AS/NZS), koordineerime testimist akrediteeritud laborite kaudu. Testiaruanded tarnitakse koos prooviga.'
+    - icon: 3
+      icon_bg: purple
+      title: 'Kontrollpunkt 7: dokumentatsioonipakett'
+      desc: 'Iga tootmistellimus saadetakse koos vastavusdokumentatsiooni paketiga: vastavussertifikaadid, testiaruanded, partiijälgitavuse kirjed, materjalide ohutusandmed ja märgistusvastavus. Dokumentatsioon on turuspetsiifiline.'
+
+faqs:
+  tagline: KKK
+  title: 'SUP-i vastavus — korduma kippuvad küsimused'
+  items:
+    - q: 'Kas kõik SUP-lauad vajavad CE-märgistust?'
+      a: 'CE-märgistus on nõutav ainult laudadele, mida müüakse Euroopa Majanduspiirkonnas. Me sertifitseerime EL-i turgudele määratud mudelid ulatusega, mis kinnitatakse projekti kaupa. Mitte-EL-i turgudele saadetud laudadel pole CE-märgistust, välja arvatud kui seda konkreetselt taotled.'
+    - q: 'Kas sinu materjalid on REACH- ja RoHS-vastavad?'
+      a: 'Jah. Kõik PVC-, liimi- ja kattematerjalid on REACH-vastavad. Kõik elektroonilised lisavarustusdetailid (mootoriga pumbad, LED-lisavarustus) on RoHS-vastavad. Laua konstruktsioonimaterjalid on sisuliselt RoHS-vastavad. Ainete dokumentatsioon ja testiaruanded on saadaval partii kaupa soovil.'
+    - q: 'Kas saate hallata sertifitseerimist turule, mis pole siin loetletud?'
+      a: 'Jah. Oleme saatnud 50+ riiki ja saame koordineerida sertifitseerimist ja dokumentatsiooni enamiku turgude jaoks. Ütle meile oma sihtriik päringu ajal ja kinnitame konkreetse vastavusulatuse ning mis tahes täiendava testimise või dokumentatsiooni, mida nõutakse.'
+    - q: 'Kuidas vastavuskulusid käsitletakse?'
+      a: 'Vastavusulatus ja seotud kulud (kolmanda osapoole laboritestimine, sertifitseerimistasud) üksikastatakse sinu hinnapakkumises teostatavuse läbivaatuse ajal. Vastavuskulusid pärast tootmist ei ole. Standardsete sertifitseerimiste (ISO 9001, BSCI) ulatus on tehase tasemel ega lisa tükihinda.'
+
+cta:
+  title: 'Määra oma vastavusnõuded'
+  subtitle: 'Ütle meile oma sihtturgud ja kinnitame sertifitseerimisulatuse, testimisnõuded ja dokumentatsioonipaketi — üksikasjalikult sinu hinnapakkumises.'
+  actions:
+    - variant: primary
+      text: Alusta oma projekti kirjeldust
+      href: /contact#project-brief
+    - text: Kontrolli sertifikaadid ja kvaliteedisüsteem üle
+      href: /proof-center
+    - text: OEM-i integreerimisprotsess
+      href: /oem-onboarding-guide

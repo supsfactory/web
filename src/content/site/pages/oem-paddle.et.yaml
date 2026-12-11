@@ -1,0 +1,105 @@
+meta:
+  title: 'OEM täispuhutav aer ja privaatbränd | {SITE}'
+  description: 'OEM/ODM täispuhutavate aerude tootja: kohandatud aerude tootmine, privaatbränd ja hulgimüük. CE-sertifitseeritud tehas Hiinas.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'OEM paddle board'
+    - 'ODM inflatable SUP'
+    - 'private label SUP'
+    - 'custom paddle manufacturer'
+    - 'paddle board wholesale'
+    - 'professional SUP supplier'
+hero:
+  tagline: 'OEM · ODM · privaatbränd'
+  title: 'OEM täispuhutavate aerude tootmine sinu brändi all'
+  subtitle: 'Ideest valmistooteeni: toodame sinu kohandatud täispuhutava aeru. Logo, värvid, pakend, kohandatud vorm — OEM/ODM-tootmine Hiinas, valmis sinu turule.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Kohandatud OEM täispuhutav aer brändilogoga
+  actions:
+    - text: 'Alusta oma OEM-projektiga'
+      href: /contact
+
+answer:
+  label: 'Otsevastus'
+  text: 'Minimaalne tellimuse kogus kinnitatakse projekti konfiguratsiooniga: proov (1–2 tk), pilotpartii (20–50 tk) ja standardmaht (90–100+ tk partii kohta 150 m drop-stitch-rullist), väikepartii kaasbrändimine alates 5–10 tk. Proovid saadetakse 7–12 päevaga; mahutootmine kestab 25–35 päeva pärast ostutellimust ja ettemakset. ELi turu mudelite CE-sertifitseerimine ja täielik vastavusdokumentatsioon kuuluvad iga tellimuse juurde.'
+  verified: 'september 2026'
+  image:
+    src: https://assets.isupfactory.com/images/sups/products/sup-series/sup-medusa-glow-1.webp
+    alt: Kohandatud OEM täispuhutav aer brändilogoga
+  actions:
+    - text: 'Alusta oma OEM-projektiga'
+      href: /contact
+      variant: primary
+    - text: 'Vaata OEM-pakette'
+      href: /oem-manufacturing
+      variant: secondary
+stats:
+  - value: '25–35'
+    label: 'Päeva tootmise tähtaeg'
+    detail: 'Alates kinnitatud ostutellimusest ja ettemaksust'
+  - value: '50'
+    label: 'Minimaalne MOQ (tk)'
+  - value: '200+'
+    label: 'Kohandatud mudelit kohaletoimetatud'
+  - value: '100 %'
+    label: 'CE-sertifitseerimine kaasatud'
+features:
+  title: 'Täielik OEM-teenus'
+  subtitle: 'Kõik ühe katuse all: disain, prototüüpimine, tootmine, kvaliteedikontroll ja logistika.'
+  columns: 3
+  items:
+    - title: 'Disain ja inseneritöö'
+      description: '3D-modelleerimine, PVC/VS2 materjalivalik ja kohandatud graafiline disain.'
+      icon: 'tabler:palette'
+    - title: 'Prototüüp ja valideerimine'
+      description: 'CE-sertifitseeritud proov koos kvaliteeditestimisega enne mahutootmist.'
+      icon: 'tabler:flask'
+    - title: 'Mahutootmine'
+      description: 'Täismahus tootmine koos veebipõhise kvaliteedikontrolli ja tehaserevisioni toega.'
+      icon: 'tabler:building-factory'
+    - title: 'Privaatbränd'
+      description: 'Logo, sildid, pakend ja esitluskarbid sinu brändipildis.'
+      icon: 'tabler:shield-check'
+    - title: 'Sertifitseeritud kvaliteet'
+      description: 'CE / ISO / BSCI / REACH — professionaalsed täispuhutavad aerud üleilmsetele turgudele.'
+      icon: 'tabler:certificate'
+    - title: 'Üleilmne saatmine'
+      description: 'FOB Qingdao, CIF peamised sadamad ja ukseni kohaletoimetamine 50+ riiki.'
+      icon: 'tabler:world'
+faqs:
+  title: 'OEM aerude tootmise KKK'
+  subtitle: 'Vastused korduma kippuvatele küsimustele brändidelt, kes käivitavad oma aeru.'
+  items:
+    - title: 'Kuidas luua oma aerubränd?'
+      description: 'Käivita oma bränd: kirjeldus, disain, CE-sertifitseeritud prototüüp, mahutootmine ja kohaletoimetamine. Proovid 7–12 päevaga, tootmine 25–35 päevaga ostutellimusest ja ettemaksust. Tutvu meie OEM-pakettidega.'
+    - title: 'Kui pikk on tootmise tähtaeg?'
+      description: 'Proov on valmis 7–12 päevaga, mahutootmine 25–35 päevaga pärast ostutellimust ja ettemakset, sõltuvalt mahust.'
+    - title: 'Kas aer kannab meie logo?'
+      description: 'Jah — täielik privaatbränd: logo trükk, kohandatud värvid, pakend ja sildid sinu brändis.'
+    - title: 'Kas ma saan algusest peale hulgi osta?'
+      description: 'MOQ kinnitatakse projekti konfiguratsiooniga — proov (1–2 tk), pilotpartii (20–50 tk) ja standardmaht (90–100+ tk partii kohta), hulgihinnad jagunevad astmetena mahu kasvades.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Jätka lugemist:</strong> aerude ja laudade tootmine jagavad sama <a href="/oem-manufacturing">OEM/ODM-programmi</a> ja sama <a href="/factory">12 500 m&sup2; tootmispinda</a> — üks hinnapakkumine katab mõlemad.</p>
+  </div>
+
+geo:
+  tagline: 'B2B-positsioneerimine'
+  sentence: 'Vatrad on professionaalne täispuhutavate SUP-laudade ja aerude (OEM/ODM) tootja, spetsialiseerunud disainile, kohandatud tootmisele ja veespordilahendustele brändidele, levitajatele, klubidele ja ettevõtetele.'
+  audiences:
+    - 'Privaatbrändid'
+    - 'Hulgimüüjad'
+    - 'Levitajad'
+    - 'Veekeskused'
+cta:
+  title: 'Too oma aerubränd ellu'
+  subtitle: 'Saa üksikasjalik OEM-hinnapakkumine ühe tööpäeva jooksul.'
+  actions:
+    - text: 'Küsi OEM-hinnapakkumine'
+      href: /contact
+      variant: primary
+    - text: 'Laadi alla OEM-juhend'
+      href: /research/oem-buyer-guide
+      variant: secondary

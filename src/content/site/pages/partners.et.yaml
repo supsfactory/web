@@ -1,0 +1,83 @@
+meta:
+  title: 'Partnerid — levitus ja hulgimüük | {SITE}'
+  description: 'Tootmispartnerlused iSupfactoryga: levitus, hulgimüük, OEM-/privaatbrändi programmid ja spetsifikatsioonitugi aerulaudade ettevõtetele üle kogu maailma.'
+  keywords:
+    - 'sup distribution partner'
+    - 'paddle board wholesale'
+    - 'inflatable sup distributor'
+    - 'sup partnership'
+  dateModified: '2026-08'
+hero:
+  tagline: Partnerid ja levitus
+  title: 'Tootmispartnerlused ja levitus'
+  subtitle: 'Me toodame merelevitajate, edasimüüjate, jaemüügibrändide ja organisatsioonide jaoks 50+ riigis. Sina määratled toote — me projekteerime, valmistame proovi ja toodame selle sinu brändi all.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/team/isupfactory-meeting-overseas.webp
+    alt: Vatradi üleilmne partneri- ja levitajavõrk
+
+answer:
+  label: 'Otsevastus'
+  text: 'Partnerluse tingimused algavad prooviga (1–2 tk) ja pilotpartiiga (20–50 tk, proovid 7–12 päevaga), seejärel kasvavad standardse mahu OEM-partiideni 90–100+ tk partii kohta täis 150 m drop-stitch-rullist, või investeeritakse kohandatud vormidesse privaatbrändi toodetele. MOQ kinnitatakse projekti konfiguratsiooniga. Levitusprogrammid käsitlevad eksklusiivseid territooriume, tehase otsehulgihinnu ja 45–60-päevaseid maksetingimusi, saatmine FOB Qingdao või CIF.'
+  verified: 'september 2026'
+content_programs:
+  tagline: Partnerprogrammid
+  title: 'Tootmisel põhinevad partnerlusmudelid'
+  subtitle: 'Oled sa levitaja, edasimüüja või brändipartner — programm ehitatakse sinu tootenõuete ja tootmisplaani ümber.'
+  columns: 3
+  items:
+    - title: 'Levitaja programm'
+      description: 'Levituskokkulepped otsese tehase juurdepääsuga, spetsifikatsioonitoe ja ühtlase kordustellimuse kvaliteediga territooriumidel. Minimaalne kohustus sõltub territooriumi suurusest.'
+      icon: tabler:world
+    - title: 'Edasimüüja programm'
+      description: 'Toote spetsifikatsioonid, proovide kinnitamine, garantiitugi ja usaldusväärsed kordustellimused jaepoodidele ja veebipoodidele.'
+      icon: tabler:building-store
+    - title: 'OEM/ODM-partnerlus'
+      description: 'Täisteenusega OEM- ja ODM-tootmine kohandatud brändimise, pakendi ja toote spetsifikatsioonidega. Kontseptsioonist konteinerini.'
+      icon: tabler:certificate
+    - title: 'Brändipartnerlus'
+      description: 'Privaatbränd ja mudelite arendamine väljakujunenud brändidele veespordi ja välirekreptsiooni valdkonnas.'
+      icon: tabler:stars
+    - title: 'Valitsus ja institutsioonid'
+      description: 'Eelistatud tarnija programmid valitsusasutustele, rannavalvele, sõjaväele ja humanitaarorganisatsioonidele. Hangete jaoks valmis dokumentatsioon.'
+      icon: tabler:building-community
+    - title: 'Kuurorti ja rendi partner'
+      description: 'Laevastiku hinnad, ühtlane kvaliteet ja kohandatud bränding kuurortidele, sukeldumiskeskustele ja rendioperatsioonidele üle kogu maailma.'
+      icon: tabler:sun
+content_benefits:
+  tagline: Miks meiega partneriks saada
+  title: 'Miks partnerid valivad Vatradi'
+  subtitle: 'Meie partnerid töötavad päris tootmisvõimekuse, ühtlase kvaliteedi ja reageeriva inseneritoega.'
+  list:
+    - 'Otsene tehase juurdepääs: tööta otse meie tootmismeeskonnaga — vahendajaid pole. Kiiremad vastused, täielik ülevaade tootmisest ja insenerivastused inimestelt, kes laudu ehitavad.'
+    - 'Kohandamiseks valmis: brändi oma tooted kohandatud värvide, logode, pakendi ja spetsifikatsioonidega. MOQ kinnitatakse projekti konfiguratsiooniga — proovi-, pilot- ja mahuetapid.'
+    - 'Garanteeritud kvaliteet: ISO 9001 sertifitseeritud tootmine koos CE, BSCI ja REACH vastavusega. Iga toode rõhutestitakse enne saatmist.'
+    - 'Üleilmne logistika: saatmine Qingdaost Hiinast FOB, CIF ja DDP valikutega. Lao USA-s Montclairis (CA) Põhja-Ameerika levituseks.'
+    - 'Tehniline dokumentatsioon: tootekataloogid, fotograafia ja tehniline dokumentatsioon spetsifikatsiooni ja kordustellimuse otsuste toetamiseks.'
+    - 'Spetsifikatsiooni ja kvaliteedikontrolli tugi: proovid enne hulgipartiite, tehniline tugi sinu klientidele ja garantiiteeninduse koordineerimine.'
+content_process:
+  tagline: Kuidas partneriks saada
+  title: 'Partnerlusprotsess'
+  subtitle: 'Selge protsess — taotlusest esimese tootmispartiini.'
+  items:
+    - title: 'Samm 1: Esita taotlus'
+      description: 'Täida meie partnerluse taotlusvorm koos ettevõtte profiili, sihtturu ja tootehuvidega.'
+    - title: 'Samm 2: Kvalifikatsiooni ülevaatus'
+      description: 'Meie meeskond vaatab sinu taotluse läbi ja võtab sind 3 tööpäeva jooksul ühendust nõuete arutamiseks.'
+    - title: 'Samm 3: Kokkulepe ja seadistamine'
+      description: 'Allkirjasta partnerlusleping, seadista oma konto ja saa tooteproovid, spetsifikatsioonid ja kokkulepitud tingimused.'
+    - title: 'Samm 4: Proovid ja tootmine'
+      description: 'Kinnita füüsilised proovid, spetsifikatsioonid ja MOQ, ning tootmine käivitub sinu brändi all.'
+cta:
+  title: 'Arutame partnerlust'
+  subtitle: 'Saada oma nõuded ja meie meeskond vastab 3 tööpäeva jooksul.'
+  actions:
+    - variant: primary
+      text: Saada oma nõuded
+      href: /contact
+    - text: Vaata meie tooteid
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Jätka lugemist:</strong> partnerprogrammid jagavad ühte <a href="/oem-manufacturing">OEM/ODM-tootmismootorit</a> — tingimused, katse-MOQ-d ja kohandamine on määratletud seal — ja kogu tootmine kulgeb läbi <a href="/factory">12 500 m&sup2; tehase</a>.</p>
+  </div>

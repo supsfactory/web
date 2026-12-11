@@ -1,0 +1,93 @@
+meta:
+  title: 'Tehase seadmed — lõikamine, keevitamine ja trükkimine'
+  description: 'Tööstusklassi Vatradi tootmisseadmed: PVC lõikamine, RF-keevitamine, digitaaltrükk, montaaž ja testimine täispuhutavate SUP-laudade jaoks.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing equipment'
+    - 'inflatable sup factory'
+    - 'rf welding pvc'
+    - 'paddle board production'
+hero:
+  tagline: Seadmed
+  title: Tootmisseadmed ja masinad
+  subtitle: Tööstusklassi seadmed lõikamise, keevitamise, trükkimise ja montaaži valdkonnas
+  back_label: Tagasi tehase juurde
+  back_link: /factory
+
+answer:
+  label: 'Otsevastus'
+  text: 'Meie 12 500 m² tehas kasutab CNC-juhitavat automaatlõikamist (0,1 mm täpsus, alla 5 % raiskamine), kuumõhu tsulgemist 200–600 °C koos 15 kW RF-dielektrilise keevitusega peamiste õmbluste jaoks, drop-stitch tuumi lamineerimispresse kuni 14 ft ning KV-laborit, mis rõhutestib iga kambrit, teeb ASTM D751 tõmbekontrolle ja ISO 6185 õmbluse eemalduse kontrolli.'
+  verified: 'september 2026'
+
+categories:
+  - title: Lõikamine ja materjalide ettevalmistus
+    items:
+      - name: Automaatne PVC-lõikusmasin
+        spec: CNC-juhitav, 6,5 m × 2,5 m, 0,1 mm täpsus
+        desc: Arvutijuhitav automaatne lõikusmasin PVC, Hypaloni ja drop-stitch kangastele. Paigutusvara optimeerib materjali kasutamise alla 5 % raiskamiseni.
+      - name: Kangaslaotur
+        spec: 3 m maksimaalne laius, pingega juhitav sisestus
+        desc: Laotab kangase ühe- või mitmekihiliselt kontrollitud pingega, vältimaks moonutust enne lõikamist.
+
+  - title: Torude keevitamine ja ühendamine
+    items:
+      - name: Kuumtsulgemismasin
+        spec: Kuumõhu keevitamine, muudetav 200–600 °C, 0,5–5 m/min
+        desc: Kuumõhu kuumtsulgemismasin PVC ja Hypaloni toruõmbluste ühendamiseks ja keevitamiseks. Kasutatakse kinnitamiseks, sulgemiseks ja torukambrite ning ujukite liigeste sulatamiseks.
+      - name: Dielektriline RF-press
+        spec: 15 kW, plaat 2000 × 600 mm
+        desc: Raadiosageduslik keevituspress peamiste pikisuunaliste õmbluste, ahtri ja toru liigeste ning suurte kambrite valmistamise jaoks.
+      - name: CNC-juhitav RF-keevitus
+        spec: 8 kW, XY-laud 2500 × 1200 mm
+        desc: Programmeeritav kõverõmbluse keevitamine keerukate geomeetriate, logo kohrutuse ja täppispainutustöö jaoks.
+
+  - title: SUP-laudade tootmine
+    items:
+      - name: Drop-stitch tuumi lamineerimispress
+        spec: Suurformaatiline press laua tuumadele kuni 14 ft
+        desc: Drop-stitch tuumade täpne lamineerimine välimistesse PVC-laminaatidesse. Iga kiht rõhuühendatakse ühtlase kvaliteedi ja tugevuse jaoks.
+      - name: CNC-frees (5-teljeline)
+        spec: 3 m × 2 m × 1 m tööruum, veega jahutatud spindel
+        desc: Uimekastide, käepideme avuste ja kohandatud lauakomponentide töötlemine.
+
+  - title: SUP-i trükkimine ja dekoratsioon
+    items:
+      - name: Digitaalprinter
+        spec: Kõrge eraldusvõimega tindiprinter, kuni 2 m trükilaius
+        desc: Otse kangasele trükkiv digitaaltrükk täisvärvilise SUP-i teki graafika jaoks. Prindib kohandatud mustrid, üleminekud ja fotokvaliteediga pildid UV-kindlate vesipõhiste tintidega.
+      - name: Siidtrükimasin
+        spec: Manuaalne ja poolautomaatne, mitmevärviline joondus
+        desc: Siidtrükk SUP-laudade logode, brändimärkide ja korduvate mustrite jaoks. Annab vastupidavaid, katvaid trükke ereda värviküllastusega.
+
+  - title: Montaaž ja varustus
+    items:
+      - name: Laua montaažijaam
+        spec: Moodul- ja reguleeritav, mitmejaamaline paigutus
+        desc: Uimekastide, käepidemete, D-rõngaste, ventiilide ja tekmattide montaaž SUP-laudadele.
+      - name: Ventiilipaigalduse press
+        spec: Pneumaatiline, reguleeritav rõhk
+        desc: Halkey-Robertsi ja Leafieldi ventiilide täpne paigaldamine ja sulgemine.
+      - name: Tekimati lamineerija
+        spec: 3 m × 1,5 m, temperatuurijuhitav
+        desc: EVA-vahttekimattide kuumlamineerimine SUP-laudade ülapinnale ühtlase liimi tugevusega.
+
+  - title: Testimine ja kvaliteedikontroll
+    items:
+      - name: Universaalne tõmbeseade
+        spec: 50 kN, ASTM D751
+        desc: Katkestusjõu, pikenemise katkel ja rebenemise leviku testimine kangaspartiide jaoks.
+      - name: Õhukindluse testiseade
+        spec: Programmeeritav, 30-minutiline rõhu hoidmine
+        desc: Automatiseeritud rõhu hoidmise test igale torukambrile enne montaaži.
+      - name: Õmbluse eemaldustester
+        spec: Motoorne 180° eemaldus kiirusel 100 mm/min
+        desc: Keevitatud ja liimitud õmbluse eemaldustugevuse testimine ISO 6185 alusel.
+      - name: Ksenoonkaarlambi ilmastikukamber
+        spec: 2000 h mõjutus
+        desc: UV-kindluse testimine värvi muutumise ja tugevuse säilimise suhtes.
+
+cta:
+  title: Huvi tehase ekskursiooni vastu?
+  desc: Me ootame külastajaid meie Qingdao objektil. Vaata meie seadmeid ja protsesse kohapeal.
+  label: Ajasta külastus →
+  link: /contact

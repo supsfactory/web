@@ -1,0 +1,113 @@
+meta:
+  title: 'OEM-tootmise garantii ja toote kvaliteedikindlustus | {SITE}'
+  description: 'OEM-tootmise garantii tingimused iSupfactory toodetud täispuhutavatele SUP-idele ja meretoodetele: kaetud vead, kestus, dokumenteeritud partiikirjed ja kuidas nõudeid käsitletakse.'
+  keywords:
+    - 'OEM warranty'
+    - 'manufacturing warranty'
+    - 'SUP factory warranty'
+    - 'product quality assurance'
+    - 'inflatable sup warranty'
+label: 'OEM-garantii'
+headline: 'OEM-tootmise garantii ja toote kvaliteedikindlustus'
+subtitle: 'Iga meie toodetud laud ehitatakse kinnitatud proovi ja dokumenteeritud partiikirjete vastu. See garantii määratleb, mida me tagame sinu brändi all toodetud toodetel, ja kuidas nõudeid nende kirjete põhjal hinnatakse.'
+seo:
+  headline: 'OEM-tootmise garantii ja toote kvaliteedikindlustus | iSupfactory'
+  description: 'Tootmisgarantii iSupfactory toodetud täispuhutavatele SUP-laudadele ja muudele meretoodetele: 5-aastane kate peamise toru kangale, õmblustele ja drop-stitch tuuma struktuursele terviklikkusele, lisaks täiteventiilid ja tehases paigaldatud lisavarustus.'
+  datePublished: '2024-01-01'
+  dateModified: '2026-09-23'
+body: |
+  <p class="text-lg text-gray-600 dark:text-gray-400 mb-8">
+    See tootmisgarantii kehtib iSupfactory — Qingdao Vatrad Group Co., Ltd. meretootmise divisjoni — poolt OEM-, ODM- ja privaatbrändi programmide all toodetud täispuhutavatele SUP-laudadele, kajaakkidele ja täispuhutavatele meretoodetele. Jõustumise kuupäev on ostutellimuses kokku lepitud kontrollitav partii tootmise või saatmise kuupäev. Ostja (brändi omanik) määrab lõppkasutaja garantiipoliitika oma turule; see garantii on tehase tagatis toodetele tootmisena.
+  </p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 mb-10">
+    <h2 class="text-xl font-bold mb-3">Tootmisgarantii kate ja kestus</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 aastat</h3>
+        <p class="text-sm text-gray-600 mt-1">Peamise toru kanga terviklikkus (CSM/PVC)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 aastat</h3>
+        <p class="text-sm text-gray-600 mt-1">Klaaskiust kere struktuurne terviklikkus (kui kohaldatav)</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 aastat</h3>
+        <p class="text-sm text-gray-600 mt-1">Täispuhutava toru õmbluse õhupidamisvõime</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">5 aastat</h3>
+        <p class="text-sm text-gray-600 mt-1">Täiteventiili toimivus</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-sky-700 dark:text-sky-400">1 aasta</h3>
+        <p class="text-sm text-gray-600 mt-1">Tehases paigaldatud lisavarustus ja abiliited</p>
+      </div>
+      <div class="bg-white dark:bg-gray-950 rounded-lg p-4 border border-gray-200 dark:border-gray-800">
+        <h3 class="font-bold text-amber-700 dark:text-amber-400">1 aasta*</h3>
+        <p class="text-sm text-gray-600 mt-1">Kommerts-, rendi- või laevastikukasutus — kõik komponendid</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 mt-4">*Kommerts-, valitsus-, tšarter-, rendi- või õppekasutus vähendab garantii ühele aastale. Võistlus- või võistluskasutus tühistab garantii täielikult, välja arvatud kui võistluspetsiifiline konfiguratsioon on ostulepingus otseselt kaetud.</p>
+  </div>
+
+  <h2>Mida kate hõlmab</h2>
+  <h3>Peamine toru kanga (5 aastat)</h3>
+  <p>Tehas tagab peamise toru kanga poorsuse halvenemise vastu, mis oluliselt kahjustab toote võimet hoida töökorras täiterõhku. See kehtib CSM (Hypalon) kaetud kangale ja kõigile teistele tootmises kasutatud toru kanga materjalidele.</p>
+
+  <h3>Klaaskiust kere struktuurne terviklikkus (5 aastat)</h3>
+  <p>Toodetele, millel on klaaskiust plastist (FRP) kere, tagatakse põhiline komposiitstruktuur struktuurilise rikke vastu materjali- või töövigade tõttu.</p>
+
+  <h3>Täispuhutava toru õmbluse õhupidamisvõime (5 aastat)</h3>
+  <p>Täispuhutavate torude õmblused, kus need tootmise ajal ühendatakse, tagatakse tootmisvigade vastu, mis põhjustavad olulist õhuleket õmbluse kaudu. Perioodiline inspektsioon ja sobivate täiterõhkude hooldamine on katte tingimused.</p>
+
+  <h3>Täiteventiili toimivus (5 aastat)</h3>
+  <p>Tootmise ajal algselt paigaldatud õhutäiteventiilid tagatakse tootmisvigade vastu materjalides või töös, mis takistavad ventiilil õhku kavandatud viisil hoidmast.</p>
+
+  <h3>Tehases paigaldatud lisavarustus (1 aasta)</h3>
+  <p>Tehases paigaldatud komponendid ja liited tagatakse materjali- ja töövigade vastu ühe aasta jooksul. See ei hõlma kolmanda osapoole eseid, mida katab ainult nende vastavate tootjate garantii.</p>
+
+  <h2>Mida kate ei hõlma</h2>
+  <ul>
+    <li>Kosmeetilised vead, sealhulgas värvimuutus, määrdumine, pleekimine, kriidistumine või mis tahes muutus välimuses</li>
+    <li>Läbistused, lõiked, rebendid, kiskumised või muu füüsiline kahjustus</li>
+    <li>Pragunemine, kulumine, marrastused või halvenemine hõõrdumisest või kokkupuutest</li>
+    <li>Halvenemine UV-valguse, ilmastiku või atmosfääritingimuste tõttu</li>
+    <li>Kahjustused kokkupuutest kütuste, lahustite, hapete, leeliste või kemikaalidega</li>
+    <li>Kahjustused hooletusest, ebasobivast kasutusest, väärkohtlemisest, õnnetusest või normaalsest kulumisest</li>
+    <li>Gelcoat- või värvipinna probleemid (mullitamine, pragunemine, värvimuutus, pleekimine)</li>
+    <li>Kahjustused löökidest, pingest, ebasobivast toestusest või haagissõidukiveost</li>
+    <li>Kahjustused ebasobivast täitmisest/tühjendamisest või heaks kiitmata täiteseadmete kasutamisest</li>
+    <li>Kolmanda osapoole varustus, komponendid või süsteemid (katab nende vastav tootja)</li>
+  </ul>
+
+  <h2>Tootja kohustus ja abi</h2>
+  <p>Tehase ainus ja eksklusiivne kohustus on remont või asendus, tehase valikul, igast komponendist, mis on määratletud materjali- või töoveaga ja kaetud selle garantiiga. Remont või asendus tehakse tehases või selle määratud volitatud teenindusobjektis. Remonditud või asendatud komponendid tagatakse ainult originaalgarantii perioodi aegumata jäänud osas.</p>
+
+  <h2>Garantii tingimused</h2>
+  <ul>
+    <li><strong>Partii viide:</strong> Nõuded peavad viitama ostutellimusele, partiinumbrile või seeriavahemikule, et tehas saaks välja võtta vastavad inspektsioonikirjed.</li>
+    <li><strong>Spetsifikatsiooni baasjoon:</strong> Nõudeid hinnatakse kinnitatud proovi, tehnilise spetsifikatsiooni, graafika ja BOM-i suhtes, mis olid partii jaoks külmutatud — samade baasjoonte suhtes, mida kasutati tootmises.</li>
+    <li><strong>Hooldus:</strong> Tooteid tuleb hooldada avaldatud hooldusjuhiste kohaselt, sealhulgas perioodiline inspektsioon ja sobivate täiterõhkude hooldamine.</li>
+    <li><strong>Koostöö:</strong> Nõude esitaja peab täielikult ja viivitamatult koostööd tegema tehasega kõigis garantii nõuetega seotud küsimustes, sealhulgas mõjutatud ühikute inspektsioonis.</li>
+    <li><strong>Ostja garantiipoliitika:</strong> Ostja kui brändi omanik määrab lõppkasutaja garantii programmi oma turul. See tootmisgarantii on see, mida tehas võlgneb toodetele tootmisena.</li>
+  </ul>
+
+  <h2>Kommertskasutus</h2>
+  <p>Kui toodet kasutatakse kommerts-, valitsus-, mittetulundus-, tšarter-, rendi-, õppe- või muul eesmärgil kui privaatne vabaaja kasutus, vähendatakse kõigi komponentide garantii periood ühele (1) aastale jõustumise kuupäevast. Kasutus võistlustes, kiirus- või vastupidavusvõistlustes tühistab garantii täielikult, välja arvatud kui võistluspetsiifiline konfiguratsioon on ostulepingus otseselt kaetud.</p>
+
+  <h2>Kuidas esitada garantii nõue</h2>
+  <p>Võta ühendust iSupfactoryga koos ostutellimuse või partii viitega ja detailse probleemi kirjeldusega, sealhulgas lauaseerianumbrid, kui saadaval. Tehas vaatab nõude läbi partiikirjete suhtes ja annab juhised inspektsiooniks ja teeninduseks.</p>
+  <p>Garantii teeninduse küsimustes võta meiega ühendust meie <a href="/contact" class="text-sky-600 underline">kontaktilehe</a> kaudu koos oma tellimusnumbri ja toote detailidega.</p>
+
+  <div class="bg-sky-50 dark:bg-gray-900 border border-sky-200 dark:border-gray-800 rounded-xl p-6 my-10">
+    <h2 class="text-xl font-bold mb-3">Toetatud dokumenteeritud kvaliteedisüsteemiga</h2>
+    <p class="text-sm text-gray-600 dark:text-gray-400">Iga laud testitakse enne pakkimist — <a href="/factory/quality-inspection" class="text-sky-600 underline">7-etapilised inspektsiooni kontrollpunktid</a> salvestavad tulemused seerianumbri kaupa ja partiid hoiavad 10-aastast ERP-jälgitavust. Garantii nõudeid hinnatakse nende partiikirjete põhjal, mitte arvamuse põhjal. Vaata <a href="/quality" class="text-sky-600 underline">kogu kvaliteedisüsteemi</a> ja laadi alla tegelikud <a href="https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf" class="text-sky-600 underline">lõppinspektsiooni aruanded</a>.</p>
+  </div>
+
+  <h2>Kolmanda osapoole esemed</h2>
+  <p>Kolmanda osapoole poolt toodetud varustus, komponendid või süsteemid (isegi kui tehase poolt paigaldatud) katab eranditult nende vastavate tootjate pakutav garantii. Tehas lahtub otseselt igasugusest garantiivastutusest selliste kolmanda osapoole esemete eest.</p>
+
+  <p class="text-sm text-gray-500 mt-8 border-t border-gray-200 dark:border-gray-800 pt-6">
+    See garantiiväljaanne on kokkuvõte tehase tootmisgarantii tingimustest OEM-, ODM- ja privaatbrändi programmidele. Kõiki garantiitingimusi ja -tingimusi reguleerib täielik ostuleping. Spetsifikatsioonid võivad muutuda ette teatamata. iSupfactory on Qingdao Vatrad Groupi tootmisdivisjon.
+  </p>

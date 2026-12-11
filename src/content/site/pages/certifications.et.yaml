@@ -1,0 +1,513 @@
+meta:
+  title: 'Kohandatud SUP-i kvaliteedikontroll: 7-etapiline inspektsioon | iSupfactory'
+  description: 'Kuidas iga kohandatud SUP-tellimust kontrollitakse: 7 inspektsiooniväravat alates tootmiseelsest planeerimisest kuni saadetise väljastamiseni, allalaaditavate kahekeelsete aruannetega.'
+  dateModified: '2026-08-15'
+  keywords:
+    - 'sup quality control'
+    - 'sup factory inspection'
+    - 'oem quality inspection plan'
+    - 'pre shipment inspection sup'
+    - 'ce certification sup'
+    - 'iso 9001 sup'
+hero:
+  tagline: Kohandatud projektide kvaliteedikontroll
+  title: 'Kohandatud täispuhutavate SUP-projektide kvaliteedikontroll'
+  subtitle: 'Kvaliteeti kontrollitakse iga projekti kinnitatud proovi, tehnilise spetsifikatsiooni, graafika, materjalide loendi (BOM) ja pakendinõuete alusel — mitte üldise väite alusel. Alates sissetulevatest materjalidest kuni saadetise väljastamiseni on meie inspektsiooniprotsess struktureeritud nii, et toote vastavust kontrollitakse määratletud tootmisetappides. Toodetud QINGDAO VATRAD GROUPi poolt — 12 500 m² täispuhutavate SUP-ide tehas Vatradi taga.'
+stats:
+  - value: 100 %
+    label: Rõhutestitud ühikud
+  - value: '7'
+    label: Kontrollitud inspektsiooniväravad
+  - value: 18,0 PSI
+    label: 24-tunnine rõhu hoidmine
+  - value: ISO 9001
+    label: Kvaliteet sertifitseeritud
+quality_basis:
+  tagline: Kvaliteedi alus
+  title: 'Mis määrab toote vastuvõtmise'
+  subtitle: 'Lõplikud vastuvõtmise kriteeriumid kehtestatakse enne tootmise väljalaskmist. Need kontrollitud projektidokumendid määratlevad, mida toodetakse, kuidas peamisi detaile kontrollitakse ja mida tuleb enne saatmist kontrollida — ostjaga kinnitatud ja kvaliteediinspektsiooni plaanis (QIP) fikseeritud. Iga muudatustaotlus läbib dokumenteeritud muudatuste halduse, mitte kunagi vaikselt liini kaudu.'
+  items:
+    - title: 'Kinnitatud proov'
+      description: 'Füüsiline võrdluslaud, mille ostja on kinnitanud. Iga valmis lauda võrreldakse sellega mõõtmete, profiili, jäikuse ja viimistluse osas.'
+      icon: tabler:medal
+    - title: 'Tehniline spetsifikatsioon'
+      description: 'Materjalid, konstruktsioon ja mõõdutehnilised joonised fikseeritakse revisjoninumbriga. FAI kontrollib esimest toodet täpselt selle revisjoni alusel.'
+      icon: tabler:file-check
+    - title: 'Kinnitatud graafika'
+      description: 'Graafika, trükivärvid ja paigutus kinnitatakse ja versioonifitseeritakse enne lõikamist, nii et iga tekk saadetakse välja brändi kinnitatud välimusega.'
+      icon: tabler:palette
+    - title: 'Kliendi kinnitatud BOM'
+      description: 'Materjalide loend (BOM) — laud, aer, pump, turvarihm, kott, juhend — ostja poolt kinnitatud. PSI kontrollib 100 % komplekti täielikkust selle BOM-i alusel.'
+      icon: tabler:list-checks
+    - title: 'Pakendamise ja märgistuse nõuded'
+      description: 'Karbi struktuur, märgised, vöötkoodid, sildi sisu ja saadetise märgised fikseeritakse kirjalikult. Vöötkoodide loetavus ja märgistuse täpsus kontrollitakse PSI-s.'
+      icon: tabler:package
+tests:
+  - title: Rõhutestimine
+    description: Täispuhutavaid kambreid hoidetakse pikka aega rõhkudel, mis ületavad nende soovitatud tööpiire. See kontrollib materjali ja õmbluste õhukindlust ja struktuurset terviklikkust, tagades, et toode talub ettenähtud kasutust ja võimalikku ülepumpamist ilma rikke või leketeta.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+    alt: Täispuhutava SUP-iamber rõhutestimisel õhukindluse kontrollimiseks
+  - title: Löögitestimine
+    description: Tooteid testitakse kontrollitud löökidega erinevate raskuste ja nurkade alt. See hindab materjali vastupidavust läbitorkamistele, rebenemistele ja kahjustustele, mis tekivad kokkupõrgetel vees asuvate takistustega, tõestades vastupidavust ja pikaealisust.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+    alt: Löögitestiseade hindamas täispuhutava paadi materjali läbitorkamiskindlust
+  - title: UV-kindluse testimine
+    description: Materjaliproove mõjutatakse kiirendatud UV-kiirgusega, et kontrollida, et need ei koldu, ei pragune ega kaota aja jooksul tugevust. Iga PVC-partii kontrollitakse enne tootmisse suunamist päikesele vääristamise suhtes.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+    alt: PVC-materjaliproovid kiirendatud UV-kiirguse all UV-kindluse testimisel
+  - title: Kulumiskindluse testimine
+    description: Materjaliproove hõõrutakse abrasiivsete pindade vastu määratud arv tsükleid kontrollitud rõhu all. See mõõdab materjali võimet taluda kulumist korduval kasutamisel, kokkupuutel liiva, kivide või muude pindadega, tagades pikaajalise vastupidavuse.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pvc-material-testing.webp
+    alt: Kulumistestmasin hõõrumas PVC-kangast proovi kulumiskindluse mõõtmiseks
+  - title: Madalatemperatuurilise jõudluse testimine
+    description: Tooteid testitakse külmas keskkonnas, et hinnata toimivust ja vastupidavust erinevates temperatuuritingimustes, vältides jäikust või pragunemist külmemates vetes. Hädavajalik paatidele, mis on mõeldud talviseks või kõrgelaiuseliseks kasutuseks.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-exterior.webp
+    alt: Täispuhutav toode külmkambris madalatemperatuurilise jõudluse testimisel
+  - title: Ujuvuse ja koormusvõime testimine
+    description: Tooteid testitakse erinevate raskustega, et määrata nende maksimaalne kandevõime ja tagada, et nad toetavad ohutult kasutajaid ja varustust. Iga mudeli nimikoormus kontrollitakse enne väljastamist.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-stock-boat-inventory.webp
+    alt: Ujuvuse ja koormusvõime test raskustega täispuhutaval veesõidukil
+  - title: Manööverdamise testimine
+    description: Tooteid testitakse nende reageerimisel sõudmise või mootori sisenditele, hinnates pöörderaadiust ja käsitsemise lihtsust. Veekatused kinnitavad, et reaalse kasutuse käsitsemine vastab disaini spetsifikatsioonidele.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+    alt: Täispuhutavate SUP-ide ja paadikerede manööverdamise testimine vees
+  - title: Veekindluse testimine
+    description: Täielikult koostatud tooteid kastetakse vette või pihustatakse veega, et kontrollida lekkeid õmbluste, ventiilide või materjalide kaudu. Iga paat läbib kohustusliku veekindluse kontrolli enne saatmist.
+    image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+    alt: Vettekastmise veekindlustest kontrollimas õmblusi ja ventiile lekkete suhtes
+qc_flow:
+  tagline: 7-etapiline inspektsioonivoog
+  title: 'Seitse kontrollitud kvaliteediväravat, algusest lõpuni'
+  subtitle: 'Iga allpool olev värav on defineeritud projekti kvaliteediinspektsiooni plaanis koos inspektsiooniobjekti, meetodi, vastuvõtmise kriteeriumide ja kirje väljundiga. Kahekeelsed aruannete dokumendikomplektid on päris kontrollitud kirjed — ava suvaline neist, et näha tegelikku struktuuri.'
+  obj_label: Inspektsiooni objekt
+  method_label: Inspektsiooni meetod
+  criteria_label: Vastuvõtmise kriteeriumid
+  record_label: Kirje väljund
+  stages:
+    - stage: ETAPP 01
+      title: 'Projekti kvaliteedi planeerimine (PPM)'
+      summary: 'Tootmiseelne koosolek fikseerib ulatuse, lähtekohad ja inspektsiooniplaani enne liini käivitumist.'
+      checks:
+        - 'Toote nimi, sisemine kood, kliendi SKU, tellimuse number ja partii määratlus registreeritakse.'
+        - 'Laua tüüp, drop-stitch tuum, materjalid, äärised, EVA, ventiilid ja uimede süsteem määratletakse.'
+        - 'Graafika failinimi, versioon, värvid, logo asukoht ja trükiala lukustatakse ja kinnitatakse.'
+        - 'BOM — iga komplekti üksus koos koguse, värvi, osanumbri ja asendusreeglitega — on kliendi poolt kinnitatud.'
+        - 'Pakendamine, märgistus, vöötkoodid, juhendite keel ja kolmanda osapoole inspektsiooni korraldused fikseeritakse kirjalikult.'
+      object: 'Projekti ulatus vs. kliendi nõuded — materjalid, mõõtmed, graafika, pakend, sihtturg ja kohaldatavad standardid.'
+      method: 'Tootmiseelne koosolek müügi, inseneritöö ja KV-ga; kuldmustri kinnitamine; tellimusele välja antud kvaliteediinspektsiooni plaan (QIP).'
+      criteria: 'Kõik viis lähtekohta kinnitatud ja lukustatud enne mahutootmise algust. Lahendamata punktid blokeerivad tootmise väljalaskmise.'
+      record: 'QIP + PPM protokollid, kinnitatud proovi kirjed.'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Tootmiseelne koosolek, kus vaadatakse läbi OEM SUP-tellimuse kuldmuster ja kvaliteediinspektsiooni plaan
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Laadi QIP alla (PDF)'
+    - stage: ETAPP 02
+      title: 'Sissetuleva materjali inspektsioon (IQC)'
+      summary: 'Toormaterjalid kontrollitakse kinnitatud tarnija spetsifikatsiooni alusel enne tootmisse suunamist.'
+      checks:
+        - 'Drop-stitch kangas, PVC-rullid, äärisematerjal ja EVA-tekkmatsid kontrollitakse kinnitatud proovi vastu — värv, paksus, kaal ja pinnavead.'
+        - 'Ventiilid, uimekasted, D-rõngad, käepidemed ja riistvara kontrollitakse tüübi, suuruse, viimistluse, roosteta ja korrektse toimimise osas.'
+        - 'Pumbad, aerud, turvarihmad, kotid ja paranduskomplektid kontrollitakse mudeli, värvi ja projekti konfiguratsiooni alusel.'
+        - 'Tarnija sertifikaadid (COA), materjalideklaratsioonid ja REACH/RoHS vastavusdokumendid vaadatakse läbi partii kaupa.'
+        - 'Mittesobivad partiid isoleeritakse ja saadetakse tagasi enne, kui materjal liinile jõuab.'
+      object: 'Drop-stitch kangas, PVC-rullid, ventiilid, uimed, lisavarustus ja pakendimaterjalid kinnitatud spetsifikatsiooni ja tarnija testisertifikaatide vastu.'
+      method: 'Visuaalsed, mõõtmelised ja kaalu kontrollid; partii valim AQL-i alusel; materjalisertifikaatide läbivaatus; kinnitatud tarnijate loendi jõustamine.'
+      criteria: 'Vastab kinnitatud spetsifikatsioonile ja sertifikaatidele. Mittesobivad partiid isoleeritakse ja lükatakse tagasi enne liinile väljastamist.'
+      record: 'IQC testaruanded partii viidetega ja otsustega.'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Sissetuleva materjali inspektsioon PVC-kangast ja SUP-komponentide osas tehases
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Laadi IQC-aruanded alla (PDF)'
+    - stage: ETAPP 03
+      title: 'Protsessijärelvalve ja esimene toode (IPQC / FAI)'
+      summary: 'Konstruktsioonimeetodid ja kontrollpunktid valitakse kinnitatud laua platvormi ja projekti konfiguratsiooni alusel. Esimene toode kontrollitakse lukustatud lähtekohtade alusel; iga vahetus hoiab liinil patrullkontrolle.'
+      checks:
+        - 'Esimene toode kontrollitakse kinnitatud proovi, tehnilise joonise, BOM-i, graafika ja pakendifailide alusel enne mahutootmise algust.'
+        - 'Laua mõõtmed, kontuur ja sümmeetria mõõdetakse; tindi ja logo suund, asukoht, värvid ja revisjon kinnitatakse.'
+        - 'Õmblusi ja ääriste katkestust kontrollitakse lünkade, kihistumise, korterite, saastatuse või nihke suhtes liinil.'
+        - 'Ventiili, D-rõnga, käepideme ja uimekasti paigaldust kontrollitakse asukoha, koguse ja sobivuse osas kliendi kinnitatud BOM-i alusel.'
+        - 'FAI kinnitamine versioonifitseerib graafika, mõõtmed ja BOM-i; kõrvalekalded suunatakse ümbertöötlemise otsuste voogu — mitte kunagi liinisiseseks parandamiseks.'
+      object: 'Esimene toode ja protsessisisesed koosseisud — õmblused, äärised, uimekast, ventiilialus, graafika asukoht, riistvara moment.'
+      method: 'Esimese toote inspektsioon (FAI) esimesel ühikul; patrullkontrollid vahetuse kaupa; keevitustugevus ja õmbluste joondus kontrollitakse liinisiseselt.'
+      criteria: 'FAI kinnitamine versioonifitseerib graafika, mõõtmed ja BOM-i. Kõrvalekalded suunatakse ümbertöötlemise otsuste voogu — mitte kunagi liinisiseseks parandamiseks.'
+      record: 'FAI kirje, vahetuse patrullilogid, ümbertöötamise ja otsuste märkmed.'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Protsessisisene inspektsioon ja esimese toote kontroll SUP-i tootmise ajal
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Laadi IPQC-aruanded alla (PDF)'
+    - stage: ETAPP 04
+      title: 'Puhumise ja õhukindluse testimine'
+      summary: 'Iga valmis laud läbib puhumise ja õhukindluse kontrolli enne pakkimist — 100 % ühikutest, mitte valim.'
+      checks:
+        - 'Laua pind, äärised ja ventiilipiirkond kontrollitakse enne puhumist nõelaaukude, pragude, ebanormaalsete voltide või kihistumise suhtes.'
+        - 'Kambrid pumbatakse kalibreeritud digitaalse manomeetriga projekti testrõhuni ja algne näit lukustatakse.'
+        - 'Ventiilituum, ventiilialus ja äärisõmblused kontrollitakse kogu ümbermõõdu ulatuses — nina, saba ja kõverad alad.'
+        - '24-tunnine rõhu hoidmine pideva logimisega; automaatne tagasilükkamine lubatud rõhulangu ületamisel.'
+        - 'Kukkunud laudade puhul isoleeritakse, töödeldakse ümber juhendi alusel ja testitakse täielikult uuesti — mitte ainult kontrollitakse paranduskohas.'
+      object: '100 % puhutud kambritest — täieliku õmbluse leketuvastus, ventiilide terviklikkus ja rõhulangu hoidmine.'
+      method: 'Täieliku õmbluse leketuvastus, millele järgneb 24-tunnine rõhu hoidmine 18,0 PSI juures; automaatne tagasilükkamine üle 0,50 PSI languse.'
+      criteria: 'Null lekkepunkti ja rõhulangu kambri kohta kuni 0,50 PSI; ebaõnnestunud ühikud isoleeritakse ja töödeldakse ümber või praagitakse.'
+      record: 'Õhukindluse testaruanded, üks kambri kohta, seotud partiiga.'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Täispuhutava SUP-i kambrifunktis puhumine ja õhukindluse testimine
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Laadi õhukindluse aruanded alla (PDF)'
+    - stage: ETAPP 05
+      title: 'Valmistoodangu inspektsioon (FQC)'
+      summary: 'Valmis laudu mõõdetakse ja hinnatakse välimuselt kinnitatud kuldmustri alusel.'
+      checks:
+        - 'Peamised mõõtmed — pikkus, laius ja paksus — mõõdetakse töörõhul joonise tolerantside alusel.'
+        - 'Laua kontuur, rocker ja sümmeetria kontrollitakse; ebanormaalset moonutust, väänatumist või vajumist pärast puhumist pole.'
+        - 'Välimus hinnatakse D65 päevavalguslampide all: kriimustused, plekid, liimijäljed, mullid, korterid, värvi kõrvalekalded.'
+        - 'Funktsionaalsed kontrollid: ventiili avamine/sulgemine ja korgi sobivus, uime sisestamine ja lukustamine, D-rõngad, käepidemed ja aeru funktsioon.'
+        - 'Konfiguratsioon kontrollitakse kliendi kinnitatud BOM-i ja SKU alusel — lisavarustus, sildid, vöötkoodid ja seerianumbrid.'
+      object: 'Valmis laud vs. kuldmuster — mõõtmed, rocker, profiil, välimus, uimekasti sobivus ja lisavarustuse täielikkus.'
+      method: 'Mõõtmeline kontroll joonise tolerantside alusel; välimuse hindamine D65 päevavalguslampide all; uimekasti ja riistvara sobivustestid.'
+      criteria: 'Mõõtmed tolerantsis (nt 3508 × 814 × 150,3 mm), välimuse hinne kinnitatud proovi alusel, kogu lisavarustus olemas.'
+      record: 'FQC aruanded inspektori kinnituse ja otsusega.'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Valmistoodangu inspektsioon valmis SUP-laudadel enne pakkimist
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Laadi FQC-aruanded alla (PDF)'
+    - stage: ETAPP 06
+      title: 'Pakendamine ja eelsaatmise inspektsioon (PSI)'
+      summary: 'Pakitud komplekt kontrollitakse täielikkuse, märgistuse täpsuse ja saatmisvalmiduse osas.'
+      checks:
+        - '100 % komplekti täielikkus vs. BOM: laud, aer, pump, turvarihm, kott, paranduskomplekt ja juhend — üks komplekt korraga.'
+        - 'Habrast osad kaitstud (pumba ja laba kotid), laud pakendatud pakkimise SOP-i alusel, lisavarustus vastab mudelile ja värvile.'
+        - 'Karbi graafika, bränd, hoiatused ja keeleversioonid kontrollitakse kinnitatud graafika revisjoni alusel.'
+        - 'Vöötkoodi tüüp, number, asukoht ja loetavus kontrollitakse; saadetise märgised, SKU, OT, karbi number ja kogus õiged.'
+        - 'Karbi mõõt, kogu/puhaskaal ja sisepakend vastavad pakkimise spetsifikatsioonile; kukkumistesti tulemus registreeritakse vajadusel.'
+      object: 'Pakitud komplekt — laud, aer, pump, turvarihm, kott, juhend — kliendi kinnitatud BOM-i ja pakendispetsifikatsiooni alusel.'
+      method: '100 % komplekti täielikkus vs. BOM; vöötkoodi skannimine (klass ≥ B); karbi märgistuse täpsus; ISTA-1A kukkumistest pakitud karpidel.'
+      criteria: '100 % vaste BOM-ile, loetavad vöötkoodid, õiged märgised ja kukkumiskindel pakkimine enne laadimist.'
+      record: 'PSI kontroll-loendid ja pakkimiskirjed karbi kaupa.'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Eelsaatmise inspektsioon kontrollimas pakitud SUP-komplekti BOM-i alusel
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Laadi PSI-aruanded alla (PDF)'
+    - stage: ETAPP 07
+      title: 'Saadetise väljastus ja jälgitavus'
+      summary: 'Kvaliteet kinnitab partii alles siis, kui kõik eelmised kuus väravat on suletud ja iga kirje on täielik.'
+      checks:
+        - 'Tootmispartii, tellimuse number, SKU, kogus ja karbide arv vastavad pakendiloendile ja arvele.'
+        - 'Spetsifikatsiooni, BOM-i, graafika ja pakendifailide kõik versioonid on käesoleval kinnitatud revisjonil.'
+        - 'IQC, FAI, protsessisisese, õhukindluse, FQC ja PSI kirjed on väljastatava partii kohta täielikud.'
+        - 'Kõik mittesobivused on lahendatud, ümber töödeldud, uuesti kontrollitud ja suletud — väljastusel pole avatud punkte.'
+        - 'Jälgitavuse väljad registreeritakse partii kaupa: projektikood, OT, SKU, graafika/BOM-i/pakendi revisjonid, tootmise kuupäev, inspektor ja kirjete numbrid.'
+      object: 'Partii väljastamise autoriseerimine — kõik väravad suletud, kirjed täielikud, seerianumbrid seotud partiiga.'
+      method: 'Kõigi kuue eelneva kirje väravate läbivaatus kvaliteedi poolt; partii jälgitavuse dokumendikomplekt koostatakse; kirjed antakse üle koos saadetisega.'
+      criteria: 'Kõik väravad kvaliteedi poolt kinnitatud; partii kirjed ja jälgitavuse dokumendikomplekt antakse üle ostjale või hoitakse NDA all soovil.'
+      record: 'Saadetise väljastamise autoriseerimine ja partii jälgitavuse dokumendikomplekt.'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Saadetise väljastuse kinnitamine ja partii jälgitavuskirje üleandmine
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Laadi väljastusaruanded alla (PDF)'
+system_map:
+  tagline: Kvaliteedisüsteem
+  title: 'Üks süsteem, neli kontrollitud standardit'
+  subtitle: 'Ülalpool olevad seitse väravat töötavad nelja dokumenteeritud standardi alusel, millest igaüks on avaldatud kontrollitud protseduurina, mille saad alla laadida ja auditeerida. Koos moodustavad need VKS, mis seisab iga OEM/ODM-tellimuse taga — inspektsiooni kriteeriumid, muudatuste haldus, mittesobivus ja laboratoorne testimine.'
+  items:
+    - title: 'Inspektsiooni ja väljastamise standardid'
+      description: 'Projekti QIP juhib iga väravat: inspektsiooni objekt, meetod, vastuvõtmise kriteeriumid ja kirje väljund tellimuse kaupa. Sisaldab 4-etapilist KV-raamistikku, jälgitavuse ahelat, isoleerimise voogu, defektide maatriksit ja 00–15 dokumentatsiooniregistrit.'
+      icon: tabler:clipboard-check
+      link: /factory/quality-inspection
+      link_label: 'Inspektsioonistandardid ja VKS-i allalaadimised'
+    - title: 'Ümbertöötlemise muudatuste haldus'
+      description: 'Ühtegi ümbertöötlemise parameetrit ei muudeta ilma dokumenteeritud juhtimiseta: isoleerimine, riski klassifitseerimine, 9-sammuline muudatuste tsükkel, kinnitamise maatriks ja valideerimine. Iga muudatus kinnitatud spetsifikatsioonidesse, proovidesse, BOM-idesse või vastuvõtmise kriteeriumidesse nõuab kirjalikku kliendi kinnitust.'
+      icon: tabler:git-branch
+      link: /factory/quality-change-control
+      link_label: 'Muudatuste halduse standard'
+    - title: 'Mittesobivate toodete haldus'
+      description: 'Suletud 7-sammuline tsükkel ISO 9001:2015 punkti 8.7 alusel: tuvasta, isoleeri, otsusta NCR-i alusel, töötle ümber või lükka tagasi, kontrolli uuesti, väljasta, paranda. Sisaldab tõsiduse volitusi, SUP-i defektide otsuste maatriksit ja tunnistajaga hävitamist.'
+      icon: tabler:alert-triangle
+      link: /factory/non-conforming-control
+      link_label: 'Mittesobivate toodete halduse standard'
+    - title: 'Laboratoorne testimine ja seadmed'
+      description: 'Kvaliteedilabor töötab tootmisest sõltumatult: tõmbetestid, rõhulang, UV-ilmastiku, keevituse eemaldus, leketuvastus ja temperatuurikambrid — koos kalibreerimis- ja testimisprotseduuridega, mis seisavad meie avaldatud väidete taga.'
+      icon: tabler:flask
+      link: /factory/quality-lab
+      link_label: 'Kvaliteedilabor ja testseadmed'
+    - title: 'Materjalitesti labor (arendus)'
+      description: 'Arenduskeskus teostab sõltumatut materjalide testimist PVC/Hypalon retseptide, kiirendatud vananemise ja sertifitseerimise toe osas, tootes standardite tootmise.'
+      icon: tabler:microscope
+      link: /randdcenter/quality-inspection-lab
+      link_label: 'Arenduse materjalitesti labor'
+intelligence_cards:
+  tagline: Dokumentatsioon ja jälgitavus
+  title: 'Kvaliteedikirjed, mis toetavad projekti jälgitavust'
+  subtitle: 'Inspektsioonikirjeid säilitatakse tootmispartii kaupa ja lingitakse kohaldatava projekti dokumentatsiooniga — spetsifikatsiooni revisjon, graafika revisjon, BOM ja pakkimisnõuded. Kliendi konfidentsiaalsuse kaitsmiseks on selle lehe näidised anonümiseeritud: kuvatakse ainult struktuursed väljad (projektikood, toode/SKU, partii, inspektsiooni etapp, inspektsiooni üksus, vastuvõtmise kriteeriumid, tulemus, inspektor, kuupäev ja väljastamise olek).'
+  cards:
+    - icon: 1
+      icon_bg: blue
+      title: Sissetuleva materjali inspektsiooni kirje
+      desc: 'Tõestab, et toormaterjalid, drop-stitch kangased, PVC-rullid ja komponendid kontrollitakse kinnitatud spetsifikatsiooni alusel enne tootmise väljalaskmist.'
+      metrics:
+        - { label: Etapp, value: '02 · IQC' }
+        - { label: Partii viide, value: 'LOT-DEMO-DS-0814' }
+        - { label: Tulemus, value: 'Läbinud · Tootmisse kinnitatud' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=1'
+      link_label: 'Vaata anonümiseeritud näidist (PDF)'
+    - icon: 2
+      icon_bg: green
+      title: Esimese toote inspektsiooni (FAI) kirje
+      desc: 'Tõestab versioonilukustuse (graafika, mõõtmed, BOM-i spetsifikatsioonid) enne täielikku mahutootmist.'
+      metrics:
+        - { label: Etapp, value: '03 · IPQC' }
+        - { label: Proovi kood, value: 'SN-DEMO-FAI-001' }
+        - { label: Tulemus, value: 'Läbinud · FAI kinnitatud' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=2'
+      link_label: 'Vaata anonümiseeritud näidist (PDF)'
+    - icon: 3
+      icon_bg: purple
+      title: Puhumise ja õhukindluse testi kirje
+      desc: 'Kontrollib 100 % täieliku õmbluse leketuvastust, ventiilide terviklikkust ja rõhulangu hoidmist projekti kvaliteediplaani alusel.'
+      metrics:
+        - { label: Etapp, value: '04 · Õhukindlus' }
+        - { label: Testi tingimus, value: 'Projektiplaani järgi (18,0 PSI)' }
+        - { label: Tulemus, value: 'Läbinud · Lõppinspektsiooniks kinnitatud' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=3'
+      link_label: 'Vaata anonümiseeritud näidist (PDF)'
+    - icon: 4
+      icon_bg: orange
+      title: Valmistoodangu inspektsiooni aruanne
+      desc: 'Kontrollib valmis lauda kinnitatud proovi vastu mõõtmete, rocker, välimuse (D65 valgus) ja uimekasti sobivuse osas.'
+      metrics:
+        - { label: Etapp, value: '05 · FQC' }
+        - { label: Mõõt, value: '3508 × 814 × 150,3 mm' }
+        - { label: Tulemus, value: 'Läbinud · Pakkimiseks kinnitatud' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=4'
+      link_label: 'Vaata anonümiseeritud näidist (PDF)'
+    - icon: 5
+      icon_bg: green
+      title: Pakkimise ja eelsaatmise kontroll-loend
+      desc: 'Tagab 100 % komplekti täielikkuse, vöötkoodide loetavuse (klass ≥ B), karbi märgistuse täpsuse ja ISTA-1A kukkumiskindluse.'
+      metrics:
+        - { label: Etapp, value: '06 · PSI' }
+        - { label: Komplekt, value: '100 % vaste BOM-ile' }
+        - { label: Tulemus, value: 'Läbinud · Saatmiseks kinnitatud' }
+      link: 'https://assets.isupfactory.com/site/downloads/anonymized-quality-record-samples.pdf#page=5'
+      link_label: 'Vaata anonümiseeritud näidist (PDF)'
+doc_register:
+  tagline: Kontrollitud dokumentide register
+  title: 'Iga saadetise taga olev dokument, loetletuna'
+  subtitle: 'Iga tellimus genereerib struktureeritud 00–15 dokumentatsiooniregistri — projekti indeks, kinnitatud spetsifikatsioon, BOM, graafika ja pakkimise viited, QIP, inspektsioonikirjed, NCR, muudatuste haldus, kolmanda osapoole ülevaade ja väljastuse kokkuvõte. Laadi avalikud dokumendid alla, et näha täpset struktuuri ja kriteeriume, mille alusel me kontrollime.'
+  items:
+    - title: '00 · Projekti kvaliteediinspektsiooni plaan (QIP)'
+      description: 'Kvaliteedi leping tellimuse kaupa: väravad, inspektsiooni ulatus, meetodid, vastuvõtmise kriteeriumid ja kirjed, mille saad.'
+      icon: '00'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Laadi QIP alla (PDF)'
+    - title: '01 · Kvaliteediinspektsiooni standardid'
+      description: 'Täielik inspektsiooni ja kindlustamise standard, mida kohaldatakse kohandatud täispuhutavate SUP-tellimuste suhtes.'
+      icon: '01'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf
+      link_label: 'Laadi standardid alla (PDF)'
+    - title: '02 · Kvaliteedidokumentatsiooni pakett'
+      description: 'Täielik dokumentide struktuur, mille projekt saab, ühes ülevaatepaketis.'
+      icon: '02'
+      link: https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf
+      link_label: 'Laadi pakett alla (PDF)'
+    - title: '03 · IQC testaruanded'
+      description: 'Sissetuleva materjali inspektsiooni aruanded — kangas, PVC-rullid, ventiilid ja komponendid.'
+      icon: '03'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Laadi IQC-aruanded alla (PDF)'
+    - title: '04 · IPQC testaruanded'
+      description: 'Protsessisisene inspektsioon ja esimese toote aruanded lukustatud revisjoni alusel.'
+      icon: '04'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Laadi IPQC-aruanded alla (PDF)'
+    - title: '05 · Õhukindluse testaruanded'
+      description: '100 % õmbluse leketuvastus, ventiilide terviklikkus ja rõhu hoidmise kirjed.'
+      icon: '05'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Laadi õhukindluse aruanded alla (PDF)'
+    - title: '06 · FQC testaruanded'
+      description: 'Laua lõppinspektsioon kinnitatud proovi alusel — mõõtmed, välimus, uimekast.'
+      icon: '06'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Laadi FQC-aruanded alla (PDF)'
+    - title: '07 · PSI testaruanded'
+      description: 'Pakkimine ja eelsaatmise inspektsioon — 100 % komplekti täielikkus, vöötkoodi klass, kukkumiskindlus.'
+      icon: '07'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Laadi PSI-aruanded alla (PDF)'
+    - title: '08 · Saadetise väljastusaruanded'
+      description: 'Väljastamise autoriseerimine, allkirjastatud kui kõik väravad on suletud, koos partii dokumendikomplektiga.'
+      icon: '08'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Laadi väljastusaruanded alla (PDF)'
+    - title: '09 · Jälgitavuse ja NCR-i dokumendikomplekt'
+      description: 'Partii jälgitavus seotud spetsifikatsiooni/graafika/BOM-iga, pluss mittesobivuse halduse kirjed.'
+      icon: '09'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Laadi dokumendikomplekt alla (PDF)'
+    - title: '10 · Mittesobivate toodete halduse SOP (ISO 8.7)'
+      description: 'Kontrollitud protseduur mittesobivate toodete isoleerimiseks, otsustamiseks, ümbertöötlemiseks ja väljastamiseks.'
+      icon: '10'
+      link: https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf
+      link_label: 'Laadi SOP alla (PDF)'
+    - title: '11 · Ümbertöötlemise muudatuste halduse SOP + lisa'
+      description: 'Muudatuste halduse protseduur ja selle täitmise lisa — isoleerimine, kinnitamine ja valideerimine.'
+      icon: '11'
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Laadi SOP alla (PDF)'
+    - title: '12 · Eelsaatmise väljastuse kokkuvõte'
+      description: 'Kahekeelne väljastuse kokkuvõte, millega iga partii saadetakse, sidudes registri kokku.'
+      icon: '12'
+      link: https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf
+      link_label: 'Laadi kokkuvõte alla (PDF)'
+    - title: '13 · Kolmanda osapoole inspektsiooni ülevaate mall'
+      description: 'Ülevaatuse mall, mida inspektorid kasutavad eelsaatmise inspektsiooni teatamiseks, planeerimiseks ja aruandmiseks.'
+      icon: '13'
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Laadi mall alla (PDF)'
+    - title: '14 · PSI kontroll-loend'
+      description: 'Põrandal kasutatav eelsaatmise kontroll-loend — komplekti täielikkus, vöötkoodi klass, märgised ja kukkumiskindlus.'
+      icon: '14'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Laadi kontroll-loend alla (PDF)'
+    - title: '15 · OEM-projekti teostatavuse ja kvaliteedi juhend'
+      description: 'Kuidas projekt liigub päringust kinnitatud kuldmustrini — inseneritöö ja kvaliteedi sammud enne mahutootmist.'
+      icon: '15'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Laadi juhend alla (PDF)'
+traceability:
+  tagline: Partiitaseme jälgitavus
+  title: 'Neli küsimust, millele iga partii vastab'
+  subtitle: 'Kvaliteedikirjeid säilitatakse tootmispartii kaupa ja lingitakse kohaldatava toote spetsifikatsiooni, graafika, BOM-i ja pakkimisnõuetega. See toetab uurimist ja kontrollitud tegevust, kui kvaliteediprobleem tuvastatakse. Ostja auditi ajal vastab meie kvaliteedimeeskond neile neljale küsimusele põrandal — iga vastus viitab kontrollitud kirjele.'
+  items:
+    - title: 'Mida toodeti?'
+      description: 'Toode, mudel, konfiguratsioon ja revisjon on seotud tellimuse numbrit ja kinnitatud spetsifikatsiooni revisjoniga.'
+      icon: '1'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Vaata jälgitavuse dokumendikomplekti (PDF)'
+    - title: 'Millised materjalid läksid sisse?'
+      description: 'Iga partiid toitev materjalipartii logitakse koos oma tarnija, sertifikaadi ja IQC otsusega.'
+      icon: '2'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Vaata jälgitavuse dokumendikomplekti (PDF)'
+    - title: 'Kes inspekteeris ja millal?'
+      description: 'Iga kirje kannab inspektori rolli, kuupäeva, kasutatud tööriistu ja tulemust — anonüümseid kinnitusi pole.'
+      icon: '3'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Vaata jälgitavuse dokumendikomplekti (PDF)'
+    - title: 'Kuidas partii väljastati?'
+      description: 'Väljastamist autoriseerib ainult kvaliteet, kui kõik väravad on suletud; otsus dokumenteeritakse kirjes.'
+      icon: '4'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_BATCH_TRACEABILITY_AND_NCR_CONTROL_DOSSIER.pdf
+      link_label: 'Vaata jälgitavuse dokumendikomplekti (PDF)'
+non_conformance:
+  tagline: Mittesobivate toodete haldus
+  title: 'Kui leitakse defekt: isoleeri, otsusta, dokumenteeri'
+  subtitle: 'Tooted või komponendid, mis ei vasta määratletud vastuvõtmise kriteeriumidele, tuvastatakse ja paigutatakse kontrollitud hoidlasse. Ümbertöötlemine või asendamine on lubatud ainult kohaldatava kvaliteediprotseduuri kaudu, millele järgneb uuesti kontrollimine enne autoriseeritud väljastamist.'
+  items:
+    - title: 'Tuvasta ja eralda'
+      description: 'Ebaõnnestunud ühikud märgistatakse punase sildiga ja viiakse isoleerimisjaama — edasist töötlemist ega pakkimist ei toimu enne otsust.'
+      icon: tabler:alert-triangle
+    - title: 'Otsus NCR-i alusel'
+      description: 'Kvaliteet koostab mittesobivuse raporti (NCR) ja suunab ühiku ümbertöötlemisele, uuesti kontrollimisele, tagasilükkamisele või praagimisele otsuste maatriksi alusel.'
+      icon: tabler:git-branch
+      link: /factory/non-conforming-control
+      link_label: 'Mittesobivate toodete halduse standard'
+    - title: 'Kontrolli ja väljasta'
+      description: 'Ümber töödeldud ühikud kontrollitakse uuesti samade kriteeriumide alusel; NCR suletakse alles pärast korduskontrolli läbimist.'
+      icon: tabler:shield-check
+    - title: 'Praagikontroll'
+      description: 'Praagitud materjal hävitatakse allkirjastatud praagimissertifikaadiga, nii et see ei saa kunagi ladu ega turgu naasta.'
+      icon: tabler:trash
+      link: https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf
+      link_label: 'Praagi ja hävitamise sertifikaat (PDF)'
+    - title: 'Põhjuse tagasiside'
+      description: 'Korduvad defektid käivitavad korrigeeriva tegevuse vastutava protsessi või tarnijaga — suletud tsükkel, mitte paberimajandus.'
+      icon: tabler:refresh
+      link: https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf
+      link_label: 'Ümbertöötlemise muudatuste halduse SOP (PDF)'
+third_party:
+  tagline: Ostja poolt määratud ja sõltumatu inspektsiooni tugi
+  title: 'Sinu inspektor on põrandal teretulnud'
+  subtitle: 'Ostja poolt määratud ja sõltumatut kolmanda osapoole inspektsiooni (SGS, TÜV, Bureau Veritas, tollimaaklerid) saab arutada enne tootmise väljalaskmist. Inspektsiooni ulatus, valimi tase, vastuvõtmise kriteeriumid, ajastus ja aruandmise nõuded tuleks kinnitada enne tootmise algust. Kus kohaldatav, koordineerime juurdepääsu asjakohastele tootmise, lõppinspektsiooni ja pakkimise etappidele kokkulepitud inspektsiooniplaani alusel.'
+  items:
+    - title: 'Inspektsiooni ajastamine'
+      description: 'Ettevõttesiseseid või kolmanda osapoole inspektsioone saab korraldada mis tahes seitsmest väravast, sinu inspektsiooniplaani kohaldamisega vastuvõtmise alusena.'
+      icon: tabler:calendar-clock
+      link: /factory/quality-inspection
+      link_label: 'Inspektsioonistandardid ja VKS-i allalaadimised'
+    - title: 'Eelsaatmise ülevaate mall'
+      description: 'Ülevaatuse mall, mida inspektorid kasutavad eelsaatmise inspektsiooni teatamiseks, planeerimiseks ja aruandmiseks meie objektil.'
+      icon: tabler:file-report
+      link: https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf
+      link_label: 'Laadi ülevaate mall alla (PDF)'
+    - title: 'PSI kontroll-loend'
+      description: 'Põrandal kasutatav eelsaatmise kontroll-loend — komplekti täielikkus, vöötkoodi klass, märgised ja kukkumiskindlus.'
+      icon: tabler:clipboard-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_SUP_Pre_Shipment_Inspection_Checklist.pdf
+      link_label: 'Laadi PSI kontroll-loend alla (PDF)'
+    - title: 'Täielik kvaliteedidokumentatsiooni pakett'
+      description: 'Üks dokumendikomplekt, mis hõlmab täielikku dokumentatsioonisüsteemi — QIP, väravate kirjed, jälgitavus ja NCR-i haldus.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Laadi dokumentatsioonipakett alla (PDF)'
+    - title: 'OEM-projekti teostatavuse ja kvaliteedi juhend'
+      description: 'Kuidas projekt liigub päringust kinnitatud kuldmustrini — inseneritöö ja kvaliteedi sammud enne mahutootmist.'
+      icon: tabler:route
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_OEM_PROJECT_FEASIBILITY_AND_QUALITY_GUIDE.pdf
+      link_label: 'Laadi projektijuhend alla (PDF)'
+content_certifications:
+  tagline: Sertifikaadid ja standardid
+  title: 'Sertifitseeritud kvaliteet, globaalselt tunnustatud'
+  subtitle: 'Sertifikaadid on vaid nii väärtuslikud, kui laia on nende ulatus. Allpool on sertifitseerimise ulatus, sertifikaadi omanik ja kuidas dokumente sinu projekti jaoks kontrollida või taotleda.'
+  items:
+    - title: 'CE-märgis'
+      description: 'CE vastavuse dokumentatsioon on saadaval kohaldatavate EL-i turu konfiguratsioonide jaoks direktiivi 2013/53/EL (vaba aja veesõidukid) alusel; ulatus kinnitatakse projekti kaupa. Sertifikaadi numbrid ja testiaruanded saadaval soovil.'
+      icon: tabler:certificate
+    - title: 'ISO 9001:2015'
+      description: 'Kvaliteedijuhtimise süsteem sertifitseeritud ISO 9001:2015 alusel, hõlmates täispuhutavate veesõidukite ja mereseadmete disaini, tootmist ja levitamist. Sertifitseerimise ulatus ja auditi aruanne saadaval soovil.'
+      icon: tabler:clipboard-check
+    - title: 'BSCI sotsiaalne vastavus'
+      description: 'BSCI (Business Social Compliance Initiative) auditeeritud, hõlmates töötingimusi ja tehase vastavust. Auditi aruanne saadaval soovil.'
+      icon: tabler:heart-handshake
+    - title: 'REACH materjalide vastavus'
+      description: 'Materjalid vastavad EL-i REACH määrusele keemilise ohutuse osas. Materjalideklaratsioonid esitatakse tootmise dokumentatsiooniga iga saadetise puhul.'
+      icon: tabler:flask
+    - title: 'RoHS vastavus'
+      description: 'Ohtlike ainete piiranguile vastavus dokumenteeritakse RoHS-i alusel kohaldatavate komponentide ja materjalide osas.'
+      icon: tabler:flame
+    - title: 'Materjalide testimine'
+      description: 'Kangaseid testitakse tõmbetugevuse, rebenemiskindluse, UV-degradatsiooni ja külmpragunemise suhtes. Iga tootmispartii valitakse ja kontrollitakse avaldatud testiprotokolli alusel.'
+      icon: tabler:test-pipe
+faqs:
+  tagline: KKK
+  title: Korduma kippuvad küsimused meie kvaliteedisüsteemi kohta
+  items:
+    - q: 'Kas ma saan tegelikud inspektsiooniaruanded alla laadida?'
+      a: 'Jah. Selle lehe seitse kahekeelset aruannete dokumendikomplekti — QIP, IQC, IPQC/FAI, õhukindlus, FQC, PSI ja saadetise väljastus — on päris kontrollitud kirjed, millest konfidentsiaalsed väljad on eemaldatud. Need näitavad täpset struktuuri, meetodeid ja vastuvõtmise kriteeriume, mida kasutatakse iga tellimuse puhul.'
+    - q: 'Kuidas seitse väravat minu projektiga kokku langevad?'
+      a: 'Iga projekt saab kvaliteediinspektsiooni plaani (QIP), mis määratleb sinu tootele ja turule kohaldatavad väravad, iga värava inspektsiooni ulatuse ja kirjed, mille saad. Laadi selle lehe QIP-i näidis alla, et struktuuri näha.'
+    - q: 'Kas need inspektsioonikirjete näidised on päris?'
+      a: 'Jah. Näidised järgivad meie tegelikku kontrollitud kirje struktuuri — dokumendi päis, inspektsiooni kontroll-loend, vastuvõtmise kriteeriumid, meetod, tulemused, inspektori roll ja väljastamise otsus. Kõik identifitseerivad väärtused on asendatud demonstratsiooniväärtustega (DEMO-* koodid), nii et ühegi kliendi, graafika, tellimuse ega hinnastamise andmeid ei avaldata.'
+    - q: 'Miks näidised anonümiseeritud on?'
+      a: 'Ostja konfidentsiaalsus on esikohal. Klientide nimed, graafika, tellimuse üksikasjad, tarnija teave ja hinnad on kaitstud lahenduse enda poolt. Anonümiseerimine lubab igal potentsiaalsel ostjal kontrollida meie kirje struktuuri ja jälgitavust ilma teise kliendi äritegevuse paljastamiseta.'
+    - q: 'Kas me saame oma projekti täielikud inspektsiooniaruanded?'
+      a: 'Jah. Kinnitatud projektide puhul jagame sinu tellimusele kohaldatavat kvaliteedidokumentatsiooni — kvaliteediinspektsiooni plaan, sissetuleva, protsessisisese, õhukindluse, lõpp- ja pakkimisinspektsiooni aruanded ning saadetise väljastamise autoriseerimine — seotult sinu partii jälgitavusega. Tundlikud kommertsandmed jäävad kokkulepitud NDA alla.'
+    - q: 'Mida partiitaseme inspektsioonikirje sisaldab?'
+      a: 'Iga kirje seob tootmispartii kohaldatava spetsifikatsiooni või joonise revisjoniga, registreerib iga inspektsiooni üksuse selle vastuvõtmise kriteeriumite alusel koos kasutatud meetodi ja tööriistaga ning lõpeb inspektori rolli, tulemuse oleku ja väljastamise otsusega, mille kvaliteet kinnitab.'
+evidence_review:
+  tagline: 'Tõendid ja kontroll'
+  title: 'SPETSIFIKATSIOONID KONTROLLITUD'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmisinsenerite meeskond Laixi, Qingdao tehases. Sertifikaadid, KV inspektsioonikirjed, rõhu- ja struktuurtestide aruanded ning partii jälgitavuse kirjed on saadaval soovil. Spetsifikatsioone kontrolliti viimati septembris 2026.'
+
+cta:
+  title: 'Vajad kvaliteedinõudeid oma SUP-projektile?'
+  subtitle: 'Jaga oma tootekategooriat, sihturgu, hinnangulist kogust ja kõiki inspektsiooni, dokumentatsiooni või pakkimisnõudeid. Vaatame läbi kohaldatavad projekti sisendid ja soovitame järgmise sammu proovide arenduseks või tootmise planeerimiseks. NDA arutelu on saadaval enne mitteavaldatud spetsifikatsioonide, graafika või kvaliteedinõuete jagamist.'
+  actions:
+    - variant: primary
+      text: Taotle projekti kvaliteedi läbivaatust
+      href: /contact#quality-inquiry
+    - text: Külasta meie kvaliteediinspektsiooni laborit
+      href: /randdcenter/quality-inspection-lab
+    - text: Inspektsioonistandardid ja VKS-i allalaadimised
+      href: /factory/quality-inspection
+    - text: Mittesobivate toodete halduse standard
+      href: /factory/non-conforming-control

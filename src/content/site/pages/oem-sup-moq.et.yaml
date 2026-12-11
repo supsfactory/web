@@ -1,0 +1,65 @@
+meta:
+  title: "Täispuhutavate SUP-laudade MOQ — minimaalsed tellimiskogused lahti seletatult"
+  description: "Selged MOQ-astmed kohandatud täispuhutavate SUP-laudade tootmises: 5–10 kaasbrändimine, 20–50 pilotpartii, 90–100+ maht rulli kohta. Otsustuspuu kohandamistaseme järgi."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Otsevastus"
+    directAnswer:
+      answer: "Olemasoleva platvormi pilotpartiid algavad 20–50 tk-st; standardse mahu MOQ on 90–100+ tk 150 m drop-stitch-rulli kohta (~180–220 lauda)."
+      condition: "Täpne MOQ sõltub laua kujust, materjalirullist, trükist, pakendist ja sellest, kas vajalik on uus vorm."
+      value: "5–10 kaasbrändimine · 20–50 pilotpartii · 90–100+ mahu rulli kohta"
+      verifiedDate: "september 2026"
+      sourceType: "factory-record"
+    body: |
+      MOQ iSupfactorys on astmeline kohandamistaseme järgi, mitte üks üldine number.
+      Iga aste vastab konkreetsele tootmissitsenariumile:
+
+      | Stsenaarium | MOQ | Ühik | Tingimus |
+      |----------|-----|------|-----------|
+      | Olemasolev platvorm, ainult logo pealekandmine | 5–10 tk | disaini kohta | Sama kuju, sama materjalirull, sama värviskeem |
+      | Kohandatud graafika / EVA / pakend olemasoleval platvormil | 20–50 tk | pilotpartii | Sama kuju; uus graafika nõuab visuaalse eelvalimi kinnitust |
+      | Standardse mahu tootmine (mis tahes platvorm) | 90–100+ tk | 150 m rulli kohta (~180–220 lauda) | Materjalirulli kohta; mitu SKU-d = eraldi rullid |
+      | Uus kuju / kohandatud vorm | 90–100+ tk | tootmispartii | Vormi vahendid lisavad 15–20 päeva; ühekordne vormitasu |
+
+  - title: "Mis loetakse „materjalirulliks“?"
+    body: |
+      150-meetrine drop-stitch-kanga rull toodab umbes 180–220 lauda olenevalt laua mõõtudest
+      (tavaliselt 10–11 ft). Iga erinev SKU — see tähendab erinev suurus, värvikombinatsioon või
+      materjalispetsifikatsioon — nõuab oma rulli ja seega oma MOQ-d.
+
+      Sellepärast esitatakse MOQ „150 m rulli kohta“, mitte „disaini kohta“: ühe ja sama laua kuju
+      kaks värviskeemi on kaks rulli, kaks MOQ-d.
+
+  - title: "Kaasbrändimine vs pilotpartii vs maht"
+    body: |
+      **Kaasbrändimine (5–10 tk)**: sinu logo kantakse olemasolevale platvormile, mis on juba
+      teise brändi jaoks tootmises. Graafikat ei muudeta muul viisil kui logo paigutust. Kiireim
+      tee bränditud proovini.
+
+      **Pilotpartii (20–50 tk)**: kohandatud graafika, EVA-libisemispadi disain või pakend
+      olemasoleva platvormi kujul. Nõuab enne tootmist visuaalse eelvalimi kinnitamist. Ideaalne
+      uue välimuse turul testimiseks.
+
+      **Mahutootmine (90–100+ tk rulli kohta)**: täielik tootmispartii mis tahes kohandamise
+      kombinatsiooniga. See on standardne kommertsaste. Iga materjalirull annab ~180–220 lauda.
+
+  - title: "Kohandatud vormi MOQ"
+    body: |
+      Kui sinu disain nõuab uut laua kuju (mitte ainult uut graafikat olemasoleval kujul),
+      tuleb luua eraldatud vorm. See toimub mahuastmel (90–100+ tk), sest vormiinvesteering nõuab
+      amortiseerimiseks tootmispartiid. Vahendid lisavad standardsele tähtajale 15–20 päeva.
+
+      Vormi omand: vorm kuulub sinule. Seda säilitatakse meie juures ja kasutatakse ainult sinu
+      tootmispartiide jaoks.
+
+  - title: "Proovitellimused"
+    body: |
+      Tootmiseelsed proovid on saadaval 1–2 lauda sobivuse/viimistluse kinnitamiseks.
+      Need ehitatakse käsitsi sinu spetsifikatsiooni järgi ja võtavad tavaliselt 7–12 päeva. Proovi
+      kulu arvestatakse sinu esimesest mahutellimusest maha.
+
+evidence_review:
+  tagline: 'Tõendid ja kinnitamine'
+  title: 'KONTROLLITUD SPETSIFIKATSIOONID'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmisinsenerite meeskond Qingdao Laixi tehases. Sertifikaadid, kvaliteedikontrolli ülevaatuse andmed, rõhu- ja konstruktsioonikatsete raportid ning partii jälgitavuse andmed on saadaval nõudmisel. Spetsifikatsioone viimati kontrollitud septembris 2026.'

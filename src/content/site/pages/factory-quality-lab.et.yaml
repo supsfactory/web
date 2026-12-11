@@ -1,0 +1,129 @@
+meta:
+  title: 'Kvaliteedilabor — testimine ja kvaliteedikindlus | {SITE}'
+  description: 'Sõltumatu kvaliteedilabor ISO 9001 protsessidega Vatradis: iga ühik testitakse enne saatmist, et garanteerida täispuhutavate SUP-laudade kvaliteet.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup quality control'
+    - 'paddle board testing lab'
+    - 'iso 9001 sup factory'
+    - 'inflatable sup quality'
+hero:
+  tagline: Kvaliteedikontrolli labor
+  title: Testimislabor ja kvaliteedikindlus
+  subtitle: Sõltumatu kvaliteedilabor ISO 9001 protsessidega — iga ühik testitakse enne saatmist
+
+answer:
+  label: 'Otsevastus'
+  text: '100 % ühikutest rõhutestitakse 18,0 PSI juures 24 tundi, automaatse tagasilükkamisega üle 0,50 PSI rõhulanguse korral. Toorkangaspartiid verifitseeritakse ASTM D751 ja ISO 4674 alusel ning keevitatud õmbluse eemaldustestid tehakse iga 50 ühiku järel koos AQL 2,5 lõpliku valimiga ISO 2859 alusel.'
+  verified: 'september 2026'
+
+intro: Vatrad haldab spetsiaalset kvaliteedikontrolli laborit, mis töötab tootmisest sõltumatult. Iga toormaterjali partii ja iga valmis SUP-laud läbib enne vabastamist dokumenteeritud inspektsiooniprotokollid. Meie KV-meeskond raporteerib otse juhtkonnale, tagades erapooletud kvaliteediotsused.
+
+highlights:
+  - value: 100 %
+    label: Ühikud rõhutestitud
+    detail: Iga kamber, iga laud
+  - value: 24 h
+    label: Õhukindluse testi kestus
+    detail: Nominaalrõhul 18,0 PSI
+  - value: '&lt;5 %'
+    label: Maksimaalne lubatud rõhulangus
+    detail: 24-tunnise hoidmise perioodi jooksul
+  - value: AQL 2,5
+    label: Suure defekti künnis
+    detail: ISO 2859 valimi alusel
+
+test_procedures:
+  - title: Toormaterjali inspektsioon
+    description: Iga sissetulev PVC, Hypaloni, drop-stitch kanga ja riistvara partii testitakse enne vastuvõtmist. Verifitseeritakse tõmbetugevus (ASTM D751), rebimiskindlus (ISO 4674) ja UV-kindlus. Mittenormitud materjalid pannakse karantiini ja tagastatakse.
+    standards:
+      - ASTM D751 (tõmbe)
+      - ISO 4674 (rebimine)
+      - ISO 4892 (UV)
+  - title: Protsessisisede KV kontrollpunktid
+    description: Tootmisoperaatorid teostavad enesekontrolli igas etapis. KV-audiitorid teostavad juhuslikku valimit kogu vahetuse vältel. Keevitatud õmbluse eemaldustestid tehakse iga 50 ühiku järel. Mõõtmelised kontrollid toimuvad iga 20. paneeli järel.
+    standards:
+      - ASTM D751 (eemaldus)
+      - Sisemine 100-punktiline kontroll-leht
+      - ISO 2859 valim
+  - title: 48-tunnine õhukindluse test
+    description: Iga torukamber täispuhutakse 18,0 PSI-ni ja hoitakse 24 tundi. Rõhuandurid logivad pidevalt koos temperatuuri kompensatsiooniga. Iga kamber, mis ületab 0,50 PSI rõhulanguse, käivitab automaatse partii kordusinspektsiooni.
+    standards:
+      - ISO 6185
+      - CE 2013/53/EU
+  - title: Koormus- ja tasakaalutestimine
+    description: Valmis lauad testitakse maksimaalse nominaalkoormuse juures stabiilsuse, vaba parda ja käsitsemise osas. Iga laud läbib veetestimise enne lõpliku inspektsiooni kinnitust.
+    standards:
+      - ISO 12217
+      - CE 2013/53/EU
+
+equipment:
+  - name: Universaalne testimismasin (tõmbe)
+    spec: 5 kN, ASTM D751 vastav
+  - name: Rõhulanguse testija
+    spec: Mitmekanaliline, 0–50 psi, andmete logimine
+  - name: UV ilmastikukamber
+    spec: ISO 4892, 1000 h tsüklid
+  - name: Paksusmõõtur (digitaalne)
+    spec: 0,01 mm eraldusvõime
+  - name: Eemaldustester (keevitus)
+    spec: Motoorne, 50 N võimsus
+  - name: Temperatuurikamber
+    spec: -40 °C kuni +100 °C
+  - name: Lekkeotsingu tank
+    spec: 6 m × 2 m, valgustatud
+
+lab_evidence:
+  tagline: Testraportite kaustad
+  title: 'Laadi alla tegelikud laboratoorsed testraportid'
+  subtitle: 'Samad kakskeelsed kontrollitud kirjed, mille vastu meie kvaliteedimeeskond lõpetab — struktuur, meetodid, kriteeriumid ja tulemused, konfidentsiaalsed väljad eemaldatud. Iga kaust vastab ühele seitsmest inspektsioonifiltrist.'
+  items:
+    - title: 'IQC — sissetuleva materjali raportid'
+      description: 'Kanga, PVC rulli, ventiili ja komponentide verifitseerimine kinnitatud spetsifikatsiooni alusel.'
+      icon: tabler:file-certificate
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Laadi alla IQC-raportid (PDF)'
+    - title: 'IPQC — protsessisisede ja esimese toote raportid'
+      description: 'Esimese toote ja protsessisisede inspektsiooni kirjed lukustatud redaktsiooni suhtes.'
+      icon: tabler:file-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Laadi alla IPQC-raportid (PDF)'
+    - title: 'Õhukindlus — rõhu ja lekke kirjed'
+      description: '100 % õmbluse lekeotsing, ventiili terviklikkus ja 24 h rõhuhoidmise verifitseerimine.'
+      icon: tabler:waves
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Laadi alla õhukindluse raportid (PDF)'
+    - title: 'FQC — lõpliku laua testraportid'
+      description: 'Lõplik inspektsioon kinnitatud proovi suhtes — mõõtmed, välimus ja uimekast.'
+      icon: tabler:shield-check
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Laadi alla FQC-raportid (PDF)'
+    - title: 'PSI — pakkimise ja eelsaadetise raportid'
+      description: 'Komplekti täielikkus, vöötkoodi klass, karbi märgised ja kukkumisohutuse kirjed.'
+      icon: tabler:package
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Laadi alla PSI-raportid (PDF)'
+    - title: 'Saadetise vabastamise ja jälgitavuse kaust'
+      description: 'Vabastamise volitus ja partiijälgitavus, seotud spetsifikatsiooni, graafika ja BOM-iga.'
+      icon: tabler:history
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Laadi alla vabastamisraportid (PDF)'
+    - title: 'Täielik kvaliteedikaust'
+      description: 'Üks pakett, mis katab kogu dokumentatsioonisüsteemi — QIP, filtrite kirjed, jälgitavus ja NCR-i kontroll.'
+      icon: tabler:books
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_COMPLETE_SUP_QUALITY_DOSSIER.pdf
+      link_label: 'Laadi alla dokumentatsioonipakett (PDF)'
+
+cta:
+  title: 'Auditeeri laborit, mis sinu tellimuse taga seisab'
+  subtitle: 'Labor töötab tootmisest sõltumatult ja raporteerib otse juhtkonnale. Vaata testraportid üle, tutvu inspektsioonistandarditega või taotle labori otsese ülevaatuse tootmisplaneerimise käigus.'
+  actions:
+    - variant: primary
+      text: Taotle projekti kvaliteedi läbivaatust
+      href: /contact#quality-inquiry
+    - text: 7-etapiline inspektsioonisüsteem
+      href: /quality
+    - text: Inspektsioonistandardid ja VKS-i allalaadimised
+      href: /factory/quality-inspection
+    - text: Külasta ARENUSE materjalitestimise laborit
+      href: /randdcenter/quality-inspection-lab

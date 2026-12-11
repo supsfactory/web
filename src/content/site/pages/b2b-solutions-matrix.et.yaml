@@ -1,0 +1,134 @@
+meta:
+  title: 'B2B-klientide lahenduste maatriks | {SITE}'
+  description: 'Täielik Vatradi B2B-klientide lahenduste maatriks, mis hõlmab 24 klienditüüpi — alates välistegevuse idufirmadest kuni merelooduskaitse asutusteni.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: B2B-klientide lahendused
+  title: '24 B2B-lahendust sinu ettevõttele vastavalt'
+  subtitle: 'Alustades idufirmade asutajatest kuni globaalsete levitajateni — leia täpne Vatradi lahendus, mis on kavandatud sinu ärimudelile, tööstusharule ja eesmärkidele.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: Vatradi tehas ja tootmisobjekt
+
+answer:
+  label: 'Otsevastus'
+  text: 'Üks tehas teenindab kõiki B2B-teid: OEM/ODM-tootmine projektipõhiselt kinnitatud MOQ-ga (proov 1–2 tk, pilot 20–50, standardsadu 90–100+ ühe 150 m rulli kohta; kaasbrändimine alates 5–10 tk), privaatbränd tõestatud platvormidel, hulgimüük ja levitamine ning laevastikuprogrammid kuurortidele, klubidele ja koolidele. Iga klienditüüp vastab kindlale lahenduste komplektile — proovid 7–12 päevaga, tootmine 25–35 päevaga pärast ostutellimust ja ettemaksu.'
+  verified: 'september 2026'
+
+solutions:
+  title: Klientide lahenduste maatriks
+  subtitle: 'Iga klienditüüp, nende põhivajadus ja neile kavandatud Vatradi lahenduse leht.'
+  items:
+    - clientType: Välistegevuse idufirma asutaja
+      need: Brändi loomine
+      solutionPage: Ehita oma SUP-bränd
+      link: /solutions/private-label-sup
+    - clientType: Välistegevuse brändi juht
+      need: Välistegevuse brändi laienemine vesispordisse
+      solutionPage: Laienda välisbränd vesispordisse
+      link: /solutions/private-label-sup
+    - clientType: Surfipoepidaja
+      need: Surfiettevõtte täiustamine
+      solutionPage: Too täispuhutav tehnoloogia surfiettevõttesse
+      link: /products/surf
+    - clientType: Amazoni müüja
+      need: E-kaubanduse kasv
+      solutionPage: Toote diferentseerimine ja kiire tarnimine
+      link: /solutions/private-label-sup
+    - clientType: Kalastusvarustuse bränd
+      need: Kalastus-SUP
+      solutionPage: Loo oma kalastus-SUP-i bränd
+      link: /products/fishing
+    - clientType: Jooga ja tervise bränd
+      need: Tervise veetooted
+      solutionPage: SUP-jooga varustuse lahendused
+      link: /products/yoga
+    - clientType: Looja bränd
+      need: Mõjukaga bränd
+      solutionPage: Looja väljaande SUP-i käivitus
+      link: /solutions/private-label-sup
+    - clientType: Sõudlusklubi asutaja
+      need: Klubi laevastik
+      solutionPage: Kommerts-SUP-i laevastik
+      link: /solutions/club-sup
+    - clientType: Rentiettevõtte omanik
+      need: Rendioperatsioonid
+      solutionPage: Vastupidava rendilaevastiku lahendus
+      link: /solutions/rental-operators
+    - clientType: Kuurordi tegevuste juht
+      need: Hotellielamus
+      solutionPage: Kuurordi veetegevuste pakett
+      link: /solutions/resort-sup
+    - clientType: Vesispordi akadeemia
+      need: Koolitus ja haridus
+      solutionPage: SUP-akadeemia varustuse programm
+      link: /solutions/school-sup
+    - clientType: Kruiisi- ja jahtlaevakompanii
+      need: Jahtlaeva elamus
+      solutionPage: Luksuslik kaasaskantav SUP-i pakett
+      link: /product-development
+    - clientType: Jaemüügi ostja välistegevuse valdkonnas
+      need: Jaemüügikanal
+      solutionPage: Jaemüügi privaatbrändi programm
+      link: /solutions/retail-partners
+    - clientType: Levitaja ja importija
+      need: Piirkondlik levitamine
+      solutionPage: Piirkondlik OEM- ja tarneahela partner
+      link: /solutions/distributors
+    - clientType: Ettevõtte projektiostja
+      need: Ettevõtte üritused
+      solutionPage: Ettevõtte SUP-i ürituste pakett
+      link: /contact
+    - clientType: Vesispordi brändi juht
+      need: Vesibrändi laienemine
+      solutionPage: Laienda oma vesispordi portfelli
+      link: /solutions/private-label-sup
+    - clientType: Lemmiklooma seiklusbrändi omanik
+      need: Lemmikloomade välistegevus
+      solutionPage: Lemmikloomasõbraliku sõudelaua programm
+      link: /product-development
+    - clientType: Ranna vabaajateenuse pakkujad
+      need: Rannahuvitused
+      solutionPage: Täielikud rannategevuste varustuse lahendused
+      link: /solutions/rental-operators
+    - clientType: Veepargi arendaja
+      need: Teemapargi meelelahutus
+      solutionPage: Kommertsveepargi SUP-i laevastik
+      link: /solutions/resort-sup
+    - clientType: Erasaare ja luksusklubi omanik
+      need: Kõrgel tasemel elustiil
+      solutionPage: Premium kohandatud SUP-i kollektsioon
+      link: /product-development
+    - clientType: Turismiameti ja avaliku pargi operaator
+      need: Avalikud turismiprojektid
+      solutionPage: Sihtkoha vesispordi pakett
+      link: /solutions/rental-operators
+    - clientType: Laste seiklus- ja suvelaagri operaator
+      need: Noorte haridus
+      solutionPage: Laste avastus-SUP-i programm
+      link: /solutions/school-sup
+    - clientType: Veepäästet ja ohutust tagav organisatsioon
+      need: Professionaalne pääste
+      solutionPage: Professionaalne veepääste SUP-i süsteem
+      link: /product-development
+    - clientType: Merekaitse ja teadusasutus
+      need: Keskkonnauuringud
+      solutionPage: Öko-uuringute ja seire SUP-i platvorm
+      link: /product-development
+
+cta:
+  title: 'Pole kindel, milline lahendus sinu ettevõttele sobib?'
+  subtitle: 'Kirjelda oma projekt meie B2B-meeskonnale ja soovitame õige konfiguratsiooni ja hinnad.'
+  actions:
+    - variant: primary
+      text: Räägi meie B2B-meeskonnaga
+      href: /contact?subject=b2b-solutions
+    - variant: secondary
+      text: Laadi kataloog alla
+      href: /products
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p>Iga selle maatriksi tee algab samade kahe asjaga: meie <a href="/oem-manufacturing">OEM/ODM-tootmisprogramm</a> ja <a href="/factory">selle taga olev tehas</a> — üks 12 500 m&sup2; tehas, üks kvaliteedistandardite komplekt, kõik kanalid teenindatud.</p>
+  </div>

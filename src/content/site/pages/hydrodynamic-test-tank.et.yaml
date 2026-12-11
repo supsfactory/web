@@ -1,0 +1,115 @@
+meta:
+  title: 'Hüdrodünaamiline katsebassein — SUP-laua jõudlustestimine'
+  description: 'Kinnita SUP-laua kere jõudlus meie hüdrodünaamilise katsebasseiniga. Mudelite pukseerimiskatsed, planeerimise analüüs ja takistuse mõõtmine laua-kujude jaoks.'
+  dateModified: '2026-08'
+back_text: 'Tagasi arenduskeskusesse'
+home_label: 'Avaleht'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Me testime SUP-i kere kujusid katsebasseinis mudelimõõdus 1:3 kuni 1:5 — nina profiil, äärise raadius, rokker ja märgpind — mõõtes takistust, libisemise tõhusust ja stabiilsust, enne kui asume täismõõdus prototüübi juurde. Nädal basseinis annab jõudlusandmed, mille kogumine tooks täismõõdus katsete ja eksitustega kuid.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Labor 04'
+  title: 'Hüdrodünaamiline katsebassein'
+  subtitle: 'Jõudluse kinnitamine enne esimest täismõõdus prototüüpi'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp'
+  image_alt: 'Vatrad hüdrodünaamilise katsebasseini jõudlustestimine'
+
+intro: 'On levinud arvamus, et hüdrodünaamiline testimine on reserveeritud laevadele ja võistlusalustele. Tegelikult sõltub SUP-laua — 10–14 jala pikkuse planeeriva kere — jõudlus oma veealusest kujust sama palju kui ükskõik millise muu aluse omad. Nina profiil, äärise raadius, rokker ja märgpinna ulatus mõjutavad dramaatiliselt takistust, libisemise tõhusust ja stabiilsust. {SITE.name} juures haldame pühendunud hüdrodünaamilist katsebasseini, mis võimaldab meil neid mõjusid mudelimõõdus kvantifitseerida — enne kui paneme täismõõdus prototüübi jaoks paika materjali ja vahendid.'
+
+content_html: |
+  <h2>Miks testida SUP-lauda basseinis?</h2>
+  <p>Testimine mudelimõõdus (tavaliselt 1:3 kuni 1:5) võimaldab meil laua kujusid kiiresti ja kulutõhusalt täiustada. Nädal basseinis annab samad jõudlusandmed, mille kogumine tooks täismõõdus katsete ja eksitustega kuid — ja murdosa hinnaga.</p>
+
+  <h2>Objekti spetsifikatsioonid</h2>
+  <table>
+    <thead><tr><th>Parameeter</th><th>Spetsifikatsioon</th></tr></thead>
+    <tbody>
+      <tr><td>Basseini mõõdud</td><td>35 m (P) × 3,5 m (L) × 1,8 m (S)</td></tr>
+      <tr><td>Pukseerimisvanker</td><td>Elektrilise servajamiga, maksimaalne kiirus 12 m/s (23 kn), kiiruse täpsus ± 0,5 %</td></tr>
+      <tr><td>Lainegeneraator</td><td>Klapptüüpi, programmeeritavad korrapärased &amp; ebakorrapärased mereseisud, Hs kuni 0,3 m mudelimõõdus</td></tr>
+      <tr><td>Mõõteaparatuur</td><td>6-komponentne dünamomeeter (takistus, külgjõud, kahinemoment), kiirendusandurid, inklinomeetrid, lainevõtturid</td></tr>
+      <tr><td>Andmete hankimine</td><td>Diskreetimissagedus 1000 Hz kanali kohta, reaalajas kuvamine + järeltöötluse tarkvarapakett</td></tr>
+      <tr><td>Mudelite valmistamine</td><td>Oma CNC-tööstus ja 3D-printimine mudelkerede jaoks kuni 1,8 m (LOA)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Meie testimisprogramm</h2>
+  <p>Standardne laua arendusprogramm meie basseinis järgib seda järjekorda:</p>
+  <ol>
+    <li><strong>Mudeli ehitus</strong> — Mudel mõõdus 1:4 freesitakse CNC-ga tihedast vahtmaterjalist ja kaetakse jäikuse tagamiseks klaaskiuga. Kaal ja raskuskesse kohandatakse Froude'i skaalas vastama täiskoormuse tingimusele.</li>
+    <li><strong>Takistuskatsed</strong> — Mudelit pukseeritakse 6–10 kiirusel, mis hõlmavad aerutamisulatus (2–6 kn täismõõdus). Kogutakistus mõõdetakse ja jagatakse ITTC-1957 meetodil hõõrde- ja jääktakistuse komponentideks.</li>
+    <li><strong>Trimmi &amp; vajumise mõõtmine</strong> — Töötrimm ja vajumine registreeritakse igal kiirusel. Eesmärgiks on trimminurk, mis minimeerib märgpinda ja hoiab nina samal ajal vöörlainest eemal.</li>
+    <li><strong>Lainevälja uuring</strong> — Ristlainelõiked mõõdetakse kahel kiirusel, et hinnata lainetekkivist takistust ja tuvastada ninakujude mõjusid, mis lauda vees aeglustavad.</li>
+    <li><strong>Meresõiduvõime (valikuline)</strong> — Sõidud korrapärastes vastulainetes lisatakistuse ja vertikaalkiirenduse mõõtmiseks laines — andmed, millel põhineb tuurilaudade nina disain.</li>
+    <li><strong>Andmete analüüs &amp; soovitused</strong> — Täielik aruanne koos võrdlusdiagrammide, takistuse/kiiruse kõverate ja täpsete disainisoovitustega täismõõdus lauale.</li>
+  </ol>
+
+  <div class="not-prose my-10 p-6 rounded-xl bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+    <p class="text-sm font-semibold text-gray-500 mb-3 uppercase tracking-wider">Tüüpilised basseinikatse tulemused — takistus vs kiirus (11''0 all-around-laud, mõõt 1:4)</p>
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">2 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:18%"></div>
+        </div>
+        <span class="w-16 text-right">11 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">3 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:35%"></div>
+        </div>
+        <span class="w-16 text-right">21 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">4 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:52%"></div>
+        </div>
+        <span class="w-16 text-right">32 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">5 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:68%"></div>
+        </div>
+        <span class="w-16 text-right">42 N</span>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="w-20">6 kn (1:1)</span>
+        <div class="flex-1 bg-gray-200 dark:bg-gray-700 h-5 rounded">
+          <div class="h-full bg-blue-600 rounded" style="width:85%"></div>
+        </div>
+        <span class="w-16 text-right">52 N</span>
+      </div>
+    </div>
+    <p class="text-xs text-gray-400 mt-2">Mudelimõõdus takistus (N) Froude'i skaalas kiirustel. Täismõõdus võimsuse prognoos järgib ITTC-1978 jõudlusprognoosi meetodit.</p>
+  </div>
+
+  <h2>Ekspertmeeskond</h2>
+  <p>Meie basseini juhib hüdrodünaamika spetsialist, kellel on doktorikraad laevaehituses ja 8 aastat pukseerimiskatsete kogemust suurest Euroopa merendusuuringute instituudist. Teda toetab teknik, kes valmistab ette kõik mudelid ja aparatuuri. Meeskond järgib ITTC (International Towing Tank Conference) soovituslikke protseduure, tagamaks et iga katse on korratav, jälgitav ja rahvusvaheliselt kaitstav.</p>
+
+  <h2>Katsetused kohandatud laudade arenduseks</h2>
+  <p>Meie basseini ei kasutata ainult oma disainitud laudade jaoks — viime regulaarselt läbi testimisprogramme klientidele, kes soovivad kinnitada kohandatud laua kuju või uurida jõudlusprobleemi:</p>
+  <ul>
+    <li><strong>Kujude võrdlus</strong> — Kaks või enam kandidaadi laua kuju testitakse identsetel tingimustel, andes objektiivse takistuse/kiiruse/stabiilsuse võrdluse, mis toetab sinu disainivalikut.</li>
+    <li><strong>Äärise ja nina optimeerimine</strong> — Nina profiili ja äärise raadiuse variatsioone saab testida erinevates konfiguratsioonides, et kvantifitseerida nende panus takistuse vähendamisse.</li>
+    <li><strong>Sõitja koormuse uuring</strong> — Takistuse andmed kaardistatakse kogu nimetatud sõitja kaaluvahemiku ulatuses, võimaldades sul määrata õige pikkuse ja laiuse sinu sihtsõitjale.</li>
+  </ul>
+
+  <h2>Miks testida meie juures?</h2>
+  <p>Me ei anna sulle mitte ainult toorandmete kogumit. Meie aruanded tõlgivad basseini andmed rakendatavateks insenerisoovitusteks: „Tõsta nina rokkerit 10 mm võrra, et vähendada vöörlaine takistust reisikiirusel“, „Ümarda ääris laua keskosas märgpinna vähendamiseks“ või „Liiguta seismisala 50 mm ettepoole parema trimmi jaoks“. Lahkud selge arusaamiga, mida muuta ja miks.</p>
+  <p>Meie bassein on saadaval ka sõltumatuks kolmanda osapoole testimiseks tasulisel alusel. Kui arendad lauda ja soovid erapooletut, professionaalselt teostatud hüdrodünaamilist hinnangut, ootame sinu päringut hea meelega.</p>
+
+cta:
+  title: 'Broneeri basseinikatse sessioon'
+  subtitle: 'Vajad täielikku arendusprogrammi või üksikut võrdlustesti — mahutame end sinu ajakavasse.'
+  actions:
+    - variant: primary
+      text: Võta ühendust meie hüdrodünaamika meeskonnaga
+      href: /contact#project-brief
+    - text: Tagasi arenduskeskusesse
+      href: /randdcenter

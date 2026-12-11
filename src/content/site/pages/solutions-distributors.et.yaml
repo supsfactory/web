@@ -1,0 +1,135 @@
+meta:
+  title: 'Privaatbränd ja hulgimüük edasimüüjatele | {SITE}'
+  description: 'Otse tehaseselt privaatbrändi ja hulgimüügi programmid edasimüüjatele ja jaemüüjatele: eksklusiivsed territooriumid, valge sildi SUP-i tootmine ja pühendatud kontohaldus.'
+  dateModified: '2026-09'
+
+hero:
+  tagline: Edasimüüjad ja privaatbränd
+  title: 'Otse tehaseselt programmid edasimüüjatele ja brändidele'
+  subtitle: 'Hulgimüügi ja privaatbrändi programmid täispuhutavate SUP-ide tootmistehasest. Osta tehase hinnaga, ehita valik oma brändi all ja tarni eksklusiivsetele territooriumitele üle 50 riigi.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/factory/isupfactory-factory-building.webp
+    alt: iSupfactory tootmis- ja tarnetegevus
+
+answer:
+  label: 'Otsevastus'
+  text: 'Edasimüüjad ja brändid töötavad otse tehasega: sinu brändi all ehitatud valge sildi SUP-lauad, otse tehaseselt hulgihinnad, eksklusiivne territoorium programmi kohta, 3–8 SKU-d avamiseks ja 45–60-päevased maksetingimused (kõik äralepitud tingimuste alusel), 100 % rõhutestitud ladu enne väljasaatmist. Minimaalsed avamismahud ja fraiditingimused lepitakse kokku territooriumi kaupa, saadetised FOB Qingdao või CIF.'
+  verified: 'september 2026'
+
+intro:
+  tagline: Programmist
+  title: 'Privaatbrändi levitamine, ehitatud tootmisvõimsusele'
+  body: |
+    iSupfactory projekteerib, ehitab ja kvaliteeditestib iga täispuhutava SUP-i, kajaki ja tarviku oma tehases Laixis, Qingdaos. Privaatbrändi leping meiega tähendab, et varustusallikas on sinu brändi sisse ehitatud: saad laudu, mis on toodetud sinu nime all tehasest, mitte edasi müüdud ladu mõnelt teiselt edasimüüjalt.
+
+    Kuna me planeerime tootmist oma klientide prognooside ümber, saame planeerida suuri partiisid põhjapoolkera hooaja alguseks, stabiliseerida fraidikulusid ettetellimistega ja vabastada käibekapitali läbipaistvate hulgimüügi tingimuste ja kokkulepitud maksegraafikutega. Projekteerimine, proovide tegemine, KV ja ekspordidokumentatsioon kõik käivad majas — ahelas puudub vahendaja või kaupleja.
+
+    See programm on üks kahest viisist tehasega töötada. Kui kannad oma hulgimüügi brändi ja soovid, et see sinu jaoks ehitataks, on see leht sinu jaoks. Kuurordid, koolituskeskused ja laenutusparkid, kes ostavad otse oma kasutuseks, peaksid vaatama selle asemel OEM/ODM tootmise ja pargi programme.
+
+wholesale_pricing:
+  tagline: Miks liituda
+  title: 'Mida edasimüüjad saavad'
+  subtitle: 'Kõik, mis sul on vaja bränditud valiku turule toomiseks.'
+  intro: 'Levituspartnerid saavad sama tehase kvaliteedi ja inseneri sügavuse, mida me anname OEM/ODM brändidele, pakituna hulgimüügikanali jaoks oma sildi all. Programmi tingimused — territooriumi eksklusiivsus, avatav SKU-valik ja maksetingimused — kinnitatakse programmi kaupa äralepitud tingimustes.'
+  stats:
+    - value: '50+'
+      label: 'Riiki, kuhu tarnitakse'
+    - value: '1'
+      label: 'Pühendatud kontohaldur'
+    - value: '45–60'
+      label: 'päevased maksetingimused'
+    - value: '120 000+'
+      label: 'Lauda aastases tootmismahus'
+    - value: '3–8'
+      label: 'SKU-d programmi avamiseks'
+    - value: '100 %'
+      label: 'Tehases testitud enne saatmist'
+
+steps:
+  tagline: Kuidas see käib
+  title: 'Tee avaldusest esimese konteinerini'
+  subtitle: 'Selge mitmeetapiline liitumisprotsess, et sinu bränditud programmi saadetised jõuaksid kohale esimesel hooajal õigel ajal.'
+  steps:
+    - step: 1
+      title: Esita avaldus
+      desc: 'Saata edasimüüja avaldus koos ettevõtte profiili, olemasoleva hulgimüügi käibe ja territooriumiga.'
+    - step: 2
+      title: Territooriumi kaardistus
+      desc: 'Kinnitame, milliseid riike või piirkondi sinu brändiprogramm katab ja kas territoorium on eksklusiivne.'
+    - step: 3
+      title: Valiku ja brändingu plaan
+      desc: 'Vali baasmudelid tootmisest kataloogist, külmuta spetsifikatsioonid ja viimistle oma brändi disain tootmiseks.'
+    - step: 4
+      title: Proovi ja kvaliteedi kinnitamine
+      desc: 'Telli sertifitseerimisproovid, et testida kvaliteeti, pakendit ja otsetarnete käsitlust. Proovid kinnitatakse enne mahutootmise algust.'
+    - step: 5
+      title: Hooajaline täiendamine
+      desc: 'Sinu kontohaldur planeerib tootmise ja täiendamise sinu prognoosi ja hooajakalendri ümber.'
+
+benefits:
+  title: Mida edasimüüjad saavad
+  subtitle: 'Kõik, mis sul on vaja oma turul edu saavutamiseks.'
+  items:
+    - 'Privaatbränd sinu brändi all (OEM valge silt)'
+    - 'Eksklusiivsed territooriumiõigused (äralepitud tingimuste alusel)'
+    - 'Tootmise kataloog: SUP, tarvikud, osad'
+    - 'Konkurentsivõimeline tehase hind'
+    - 'Turundus- ja müügimaterjalid (tõlgitud)'
+    - 'Koolitusprogramm (toode, müük, hooldus)'
+    - 'Messide tugi'
+    - 'Proovi- ja eeltootmise kinnitamise programm'
+    - 'Otsetarne (drop-ship) võimekus'
+    - 'Pühendatud edasimüüja kontohaldur'
+    - '45-60-päevased maksetingimused (äralepitud tingimuste alusel)'
+
+coverage:
+  title: Praegune levik
+  subtitle: 'iSupfactory tarnib praegu otse järgmistesse turgudesse.'
+  regions:
+    - name: Euroopa
+      countries: 'Prantsusmaa, Saksamaa, Suurbritannia, Hispaania, Itaalia, Holland, Rootsi, Norra, Poola, Kreeka'
+    - name: Aasia
+      countries: 'Jaapan, Lõuna-Korea, Hiina, Tai, Singapur'
+    - name: Lähis-Ida
+      countries: 'AÜE, Saudi Araabia'
+    - name: Ameerika
+      countries: 'USA, Kanada, Brasiilia, Mehhiko'
+    - name: Okeaania
+      countries: 'Austraalia, Uus-Meremaa'
+    - name: Aafrika
+      countries: 'Lõuna-Aafrika, Maroko'
+
+faqs:
+  tagline: Edasimüüja KKK
+  title: 'Hulgimüügi programm — korduma kippuvad küsimused'
+  items:
+    - q: 'Mis on minimaalne tellimus uuele edasimüüjale?'
+      a: 'Uued levituspartnerid avavad tavaliselt proovi- ja eeltootmise kinnitamise tellimusega, millele järgneb esimene konteiner, planeeritud nende hooajale. Täpsed miinimumid sõltuvad territooriumi suurusest ja valitud valikust; sinu kontohaldur kinnitab avamismahu valiku ja brändingu planeerimise ajal.'
+    - q: 'Kas me võime müüa laudu oma brändi all?'
+      a: 'Jah. Privaatbränd on siin standardmudel: laudu toodetakse sinu brändi all sinu disaini, pakendi ja spetsifikatsioonidega. iSupfactory toodab ainult oma klientide jaoks ega konkureeri nendega ühelgi turul.'
+    - q: 'Kas territooriumid on eksklusiivsed?'
+      a: 'Jah. Edasimüüja programmid on ehitatud eksklusiivsetele territooriumitele — iga hulgimüügi partner katab kindlaksmääratud riiki või piirkonda ja saab selle turu jaoks hinnastust ja programmi tuge, nagu sätestatud äralepitud tingimustes.'
+    - q: 'Kas toetate otsetarnet (drop-shipping)?'
+      a: 'Otsetarne (drop-ship) võimekus on programmi sees. Proovid, pakend ja käsitlus valideeritakse proovide kinnitamise etapis, nii et otsetarnete tellimused toimivad puhtalt esimesest päevast.'
+    - q: 'Milliseid mudeleid saame tellida?'
+      a: 'Tootmise kataloog hõlmab täispuhutavaid SUP-laudu üldkasutuse, tuurituse ja surfi kujudega, täispuhutavaid kajakeid, pumbad, sõudlad, päästevestid ja hooldustarvikud, lisaks kohandatud kujud, mida arendatakse koos meie insenerimeeskonnaga. Enamik partnereid avab 4–8 enim müüdava SKU-ga ja laieneb järgnevatel hooaegadel.'
+    - q: 'Kuidas tellimused saadetakse?'
+      a: 'Tellimused lahkuvad tehaseselt planeeritud laevareisidel, ettetellimine on saadaval fraidikulude stabiliseerimiseks. Sinu pühendatud kontohaldur planeerib tootmise ja väljasaatmise sinu prognoosi ja hooajakalendri ümber.'
+    - q: 'Kuidas avalduse esitan?'
+      a: 'Kasuta sellel lehel asuvat avalduse vormi või võta meiega otse ühendust. Avaldusi vaatab läbi levitusmeeskond ja vastame mõne tööpäeva jooksul järgmiste sammudega, sealhulgas territooriumi kaardistus ja lepingu mustand.'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Jätka lugemist:</strong> levituspartnerid kannavad laudu, mis on toodetud neile nende brändi all — vaata üle <a href="/oem-manufacturing">OEM/privaatbrändi tootmise programm</a> ja <a href="/factory">tehase kvaliteediprotsess</a>, et saaksid toodet positsioneerida kindlalt.</p>
+  </div>
+
+cta:
+  title: 'Valmis oma bränditud valikut turule tooma?'
+  subtitle: 'Esita avaldus edasimüüja programmi või sirvi tootmise kataloogi.'
+  actions:
+    - text: 'Esita avaldus edasimüüja programmi'
+      href: '/contact#distributor'
+      variant: 'primary'
+    - text: 'Sirvi tootmise kataloogi'
+      href: '/products'
+      variant: 'secondary'

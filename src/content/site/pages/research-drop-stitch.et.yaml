@@ -1,0 +1,79 @@
+meta:
+  title: 'Kuidas drop-stitch töötab — täispuhutavate SUP-ide jäigad tuumad'
+  description: 'Kuidas drop-stitch muudab paindliku PVC jäigaks kõrgrõhuliseks SUP-tuumaks (15-20 PSI): konstruktsioon, materjalid, kvaliteedinäitajad ja rakendused.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Tagasi uuringute juurde'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Drop-stitch on kangas, mille polüesterniitide tugipostid hoiavad ülemist ja alumist PVC-kihti kindlal kaugusel, nii et õhurõhk muudab laua jäigaks. Vatradi tuumad: 1 680 DTEX, 2 niiti ruuttolni kohta, 1,2 mm PVC välimine laminaat, hinnatud 15 PSI, valideeritud 24-tunnise hoietestiga 18,0 PSI juures.'
+  verified: 'september 2026'
+
+hero:
+  tagline: 'Tehnoloogia'
+  title: 'Kuidas drop-stitch töötab — täispuhutavate jäikade tuumade taga olev inseneritöö'
+  subtitle: '8 min. lugemist'
+
+content_html: |
+  <h2>Mis on drop stitch?</h2>
+  <p>Drop stitch (nimetatakse ka „drop-stitch kanga“ või „drop-stitch tuumaks“) on konstruktsioonimeetod, milles tuhandeid üksikuid polüesterniite ühendab kanga ülemine ja alumine kiht. Kui kest pumbatakse täis, toimivad need niidid sisemiste tõmbeliikmetena — need takistavad ülemisel ja alumisel paneelil ümaraks välja punduda, sundides paneeli jääma lamedaks ja jäigaks.</p>
+  <p>Tulemuseks on kerge, kaasaskantav konstruktsioon, mis talub 15 – 20 PSI siserõhku — võrreldav kõva laua jäikusega, kuid täielikult tühjendatav säilitamiseks ja transportimiseks.</p>
+
+  <h2>Kuidas see töötab: füüsika</h2>
+  <p>Tavapärases täispuhutavas konstruktsioonis (nagu balloon või õhkmadrats) surub sisene õhurõhk kõigis suundades võrdselt. Ilma sisemise pidurduseta muutub konstruktsioon silindriliseks või sfääriliseks. Drop stitch lahendab selle tõmbetugevduse sissetoomisega:</p>
+  <ul>
+    <li>Tuhanded niidid ühendavad kanga ülemist ja alumist kihti</li>
+    <li>Täispuhumisel püüab õhurõhk ülemist ja alumist kihti lahku lükata</li>
+    <li>Niidid peavad sellele lahkutõmbamisele vastu, kandes koormuse üle tõmbesse mööda niidi telge</li>
+    <li>Tulemuseks on lame, jäik paneel, mis paneb painutamisele vastu</li>
+  </ul>
+
+  <h2>Konstruktsiooni protsess</h2>
+  <ol>
+    <li><strong>Kudumine:</strong> Polüesterniidid kootakse samaaegselt kahte eraldi aluskanga kihti (tavaliselt 1 100 DTEX või 1 680 DTEX PVC-kattega polüester). Niidid kootakse kihtide vahele silmustena 90&deg; nurga all.</li>
+    <li><strong>Katmine:</strong> Kootud aluskangas kaetakse PVC-ga (vahel TPU-ga) nuga- või kalendrikatmisega. See sulgeb niidid ja loob õhukindla membraani.</li>
+    <li><strong>Kihtide liitmine:</strong> Drop-stitch tuum liidetakse välimiste laminaadikihtidega (tavaliselt 0,9 mm või 1,2 mm PVC) kuumlaminaadiga või liimiga.</li>
+    <li><strong>Keevitamine:</strong> Äärispaelad keevitatakse servade külge kuumõhu-, RF- või kõrgsageduskeevitusega, luues laua külgseinad.</li>
+    <li><strong>Ventiilide paigaldus:</strong> Paigaldatakse Bostoni või Halkey-Robertsi ventiilid, tavaliselt rõhuvabastusmehhanismiga, et vältida ülepuhumist.</li>
+  </ol>
+
+  <h2>Peamised kvaliteedinäitajad</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Parameeter</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Algtase</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Niitide tihedus</td><td class="p-3 border">1 niit / ruut toll</td><td class="p-3 border">2 niiti / ruut toll</td></tr>
+      <tr><td class="p-3 border">Aluskangas</td><td class="p-3 border">1 100 DTEX</td><td class="p-3 border">1 680 DTEX</td></tr>
+      <tr><td class="p-3 border">Maksimaalne rõhk</td><td class="p-3 border">12 – 15 PSI</td><td class="p-3 border">18 – 22 PSI</td></tr>
+      <tr><td class="p-3 border">PVC paksus</td><td class="p-3 border">0,6 – 0,9 mm</td><td class="p-3 border">1,0 – 1,2 mm</td></tr>
+      <tr><td class="p-3 border">Äärise konstruktsioon</td><td class="p-3 border">Volditud &amp; liimitud</td><td class="p-3 border">Keevitatud &amp; sulatusliidetud</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Rakendused</h2>
+  <ul>
+    <li><strong>SUP-lauad:</strong> 4" – 6" paksus, 15 – 20 PSI, 1 – 2 niiti/ruut toll</li>
+    <li><strong>Kajakid:</strong> Drop-stitch põrand + täispuhutavad külgkambid, 10 – 15 PSI põrand</li>
+    <li><strong>RIB-põrandad:</strong> Drop-stitch põrandad kergetele, pakitavatele RIB-dele, 12 – 18 PSI</li>
+    <li><strong>Paadipõrgad:</strong> Madalrõhuline drop stitch kujuga põrkurite jaoks, millel lame pind</li>
+  </ul>
+
+  <h2>Drop stitch vs. õhutekk (klaaskiud- või puidutuum)</h2>
+  <p>Kõvad laudad kasutavad EPS-vahutuumasid klaaskiud- või puidupikutiugega tugevdusega. Need on kergemad, jäigemad ja reageerivamad — kuid neid ei saa tühjendada. Drop stitch loobub osast jäikusest täieliku kaasaskantavuse kasuks. Enamiku harrastuskasutajate jaoks pole kaasaegsed 20 PSI drop-stitch SUP-id jäikuse poolest algaja taseme kõvadest laudadest eristatavad.</p>
+
+  <h2>Kuidas Vatrad drop stitchi kasutab</h2>
+  <p>Vatrad kasutab 1 680 DTEX drop-stitch tuuma kogu oma SUP-valikus, 2 niiti ruuttolni kohta ja 1,2 mm PVC välimise laminaadiga. Lauad on hinnatud 15 PSI ja läbivad enne saatmist 24-tunnise rõhuhoietesti 18,0 PSI juures. Äärispaelad kuumõhukeevitatakse kolmekihilise sulatusliitega ning rõhuvabastusventiilid on kõigil mudelitel standardsed.</p>
+  <p>Drop-stitch on meie SUP-tootmise selgroog — vaata <a href="/technology/drop-stitch-core">drop-stitch tuuma tehnoloogia lehte</a> ja kuidas tuum liidetakse <a href="/factory">tehase tootmisliinil</a>.</p>
+
+cta:
+  title: 'Tahad drop stitchi kohta rohkem teada?'
+  subtitle: 'Võta meiega ühendust tehniliste spetsifikatsioonide ja OEM-päringute jaoks.'
+  button_text: 'Võta ühendust müügiga'
+  button_link: /contact

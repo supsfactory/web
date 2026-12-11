@@ -187,7 +187,7 @@ function alternatesFor(origin: string, path: string, set: readonly Locale[]): st
  *  yet, so they are excluded here too. Template pages, projects and
  *  knowledge DO ship all active locales and keep the full grid. */
 export const CONTENT_SITEMAP_LOCALES: readonly Locale[] = [
-  'en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'tr', 'ro', 'hu', 'ja', 'ko', 'id', 'th', 'tl', 'el', 'hr', 'sk', 'bg', 'sl', 'sr', 'he', 'ms', 'lt', 'lv',
+  'en', 'es', 'fr', 'de', 'it', 'pt', 'nl', 'sv', 'no', 'pl', 'da', 'fi', 'ru', 'cs', 'tr', 'ro', 'hu', 'ja', 'ko', 'id', 'th', 'tl', 'el', 'hr', 'sk', 'bg', 'sl', 'sr', 'he', 'ms', 'lt', 'lv', 'et',
 ]
 
 export interface SitemapEntry {

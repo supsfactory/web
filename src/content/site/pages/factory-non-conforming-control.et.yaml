@@ -1,0 +1,242 @@
+meta:
+  title: 'Mittenormitud SUP-ide kontroll ja ümbertöötamine | OEM-tehas | iSupfactory'
+  description: 'Mittenormitud toodete kontroll (ISO 9001:2015 punkt 8.7): NCR-i karantiin, kontrollitud ümbertöötamine SRI alusel, sõltumatu kordusinspektsioon ja tunnistajaga hävitamine.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'non conforming product control'
+    - 'sup rework re-inspection process'
+    - 'iso 9001 non-conforming outputs'
+    - 'ncr control manufacturing'
+    - 'scrap destruction certificate sup'
+    - 'inflatable sup oem quality control'
+
+hero:
+  tagline: Mittenormitud toodete kontroll
+  title: Mittenormitud toodete isoleerimine, ümbertöötamine ja kordusinspektsiooni protsess
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. juures mittenormitud laud ei liigu kunagi edasi. Iga toode või komponent, mis ei läbi määratud vastuvõtukriteeriume, identifitseeritakse, registreeritakse mittenormi raporti (NCR) alusel, märgistatakse ja eraldatakse, hinnatakse mõjutatud ulatust ja otsustatakse õigel volitasel. Lubatud ümbertöötamine järgib kontrollitud juhiseid, parandatud üksused läbivad kordusinspektsiooni algsesete vastuvõtukriteeriumide suhtes — sealhulgas täielik kordustestimine, kui nõutud — ja toode saadetakse välja alles pärast volitatud kvaliteedikinnitus. See lehekülg esitab meie kontrollitud standardi ISO 9001:2015 punkti 8.7 alusel ja selle taga oleva jälgitavuse tõendi.'
+  actions:
+    - text: Laadi alla NCP-kontrolli SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Laadi alla praagi ja hävitamise sertifikaat (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+    - text: Taotle kvaliteedi läbivaatust
+      href: /contact
+
+answer:
+  label: 'Otsevastus'
+  text: 'Mittenormitud tooteid ei varjata, ei töötata mitteametlikult ümber ega vabastata ilma kontrollita QINGDAO VATRAD GROUP.,LTD. juures. Iga tuvastatud mittenorm registreeritakse mõjutatud toote, partii või komponendi suhtes ja seotakse NCR-iga. Üksus märgistatakse (HOLD / QUARANTINE / REJECTED), eraldatakse füüsiliselt ja mõjutatud ulatus hinnatakse partii, materjalipartii, protsessietapi ja dokumendi redaktsiooni alusel. Otsus langetatakse defekti raskusele vastaval volitasel: väiksemad probleemid kinnitatakse liinitasandil, suured probleemid nõuavad KV-juhi + tehnikainseneri otsust kontrollitud ümbertöötamisjuhise ja 100 % sõltumatu kordusinspektsiooniga ning kriitilised probleemid nõuavad materjalide läbivaatuskomisjoni (MRB) otsust koos kirjaliku kliendi järelandmisega, kui nõutud — vastasel juhul kohustuslik hävitamine tunnistaja juuresolekul. Ümbertöödeldud üksused läbivad kordusinspektsiooni algsesete vastuvõtukriteeriumide suhtes, õhukindluse parandused saavad täieliku uue rõhutestitsükli ja saadetise vabastamine toimub alles pärast volitatud kvaliteedikinnitust. Korduvad või süsteemsed probleemid käivitavad põhjuse korrigeeriva tegevuse (CAPA).'
+  verified: 'september 2026'
+
+stats:
+  tagline: Ühe pilguga
+  title: Mittenormi kontroll arvudes
+  stats:
+    - value: '7'
+      label: Sammu tuvastamisest korrigeeriva tegevuseni
+    - value: '100 %'
+      label: Iga ümbertöödeldud laua kordusinspektsioon sõltumatu KA poolt
+    - value: '24h'
+      label: Täielik rõhu kordustest õhukindluse parandustele
+    - value: '≥ 5 a'
+      label: Hävitamise tõendi säilitamine tunnistaja juuresolekul (SHA-256 hoidla)
+
+nc_intro:
+  tagline: Mittenormitud toodete kontroll
+  title: Mis juhtub, kui toode ei vasta kriteeriumidele
+  body: |
+    Tooted või komponendid, mis ei vasta määratud vastuvõtukriteeriumidele, identifitseeritakse ja kontrollitakse, vältimaks tahtmatut kasutamist, edasist töötlemist või saatmist. Kohaldatavad vastuvõtukriteeriumid põhinevad kinnitatud proovil, tehnilisel spetsifikatsioonil, graafikal, materjalide loendil, pakendamise nõuetel ja projekti inspektsiooniplaanil.
+
+    Mittenormitud üksusi hinnatakse, et määrata mõjutatud ulatus ja asjakohane otsus. Olenevalt probleemist võib üksust hoida, töötada ümber kontrollitud juhiste alusel, asendada, tagasi lükata või käsitleda muul kinnitatud viisil. Ümbertöödeldud või parandatud üksused läbivad enne vabastamist kordusinspektsiooni. Saadetise vabastamine on lubatud alles pärast asjakohaste kvaliteedikirjete täitmist ja kui toode vastab kohaldatavatele vastuvõtukriteeriumidele.
+
+nc_flow:
+  tagline: Standardne 7-sammuline suletud tsükkel
+  title: Tuvastamisest korrigeeriva tegevuseni
+  subtitle: 'Üks kontrollitud tsükkel iga mittenormi jaoks: tuvasta, pane karantiini, vaata läbi, tööta ümber või asenda, kontrolli uuesti, vabasta või lükka tagasi, täiusta.'
+  steps:
+    - step: '01'
+      title: Tuvasta
+      desc: 'Iga tuvastatud mittenorm registreeritakse mõjutatud toote, partii või komponendi suhtes ja hinnatakse kohaldatavate projekti nõuete alusel. Tuvastamine võib toimuda sissetuleva materjali, protsessisisesse kontrolli, lõpptestimise, pakkimise või kliendi/kolmanda osapoole inspektsiooni käigus.'
+    - step: '02'
+      title: Karantiin
+      desc: 'Üksused identifitseeritakse selgelt ja asetatakse kontrollitud hoiu- või karantiinistaatusse, vältimaks tahtmatut kasutamist, edasist töötlemist või saatmist. HOLD / QUARANTINE / REJECTED sildid kannavad NCR-i numbrit, SKU-d, partiid, kogust, defekti kirjeldust ja kuupäeva.'
+    - step: '03'
+      title: Läbivaatus
+      desc: 'Mõjutatud ulatus ja asjakohane otsus hinnatakse: üksik üksus, vahetusepartii, täispartii või mitu partiid — ühiste materjalipartii, graafika redaktsioonide, protsessietappide ja dokumendi redaktsioonide lõikes. Vajadusel rakendatakse täiendavat piiramist või tugevdatud inspektsiooni.'
+    - step: '04'
+      title: Ümbertöötamine või asendamine
+      desc: 'Lubatud ümbertöötamine järgib kinnitatud juhiseid, mis määratlevad mõjutatud üksuse, meetodi, materjalid, kontrollpunktid ja kordusinspektsiooni nõuded. Mittekinnitatud muudatused toote spetsifikatsioonis, graafikas, lisavarustuse konfiguratsioonis või pakendis pole kunagi lubatud. Asendusüksused sisenevad uuesti kohaldatavatesse kontrollipunktidesse.'
+    - step: '05'
+      title: Kordusinspektsioon
+      desc: 'Ümbertöödeldud või parandatud üksused läbivad kordusinspektsiooni kohaldatavate vastuvõtukriteeriumide alusel. Algne ebaõnnestunud omadus ja kõik seotud omadused, mida ümbertöötamine võib mõjutada, kontrollitakse enne vabastamist — sõltumatu KV poolt ning õhukindluse parandustel täieliku uue 24-tunnise rõhutestitsükliga.'
+    - step: '06'
+      title: Vabastamine või tagasilükkamine
+      desc: 'Toode vabastatakse alles pärast nõutava kordusinspektsiooni lõpetamist ja volitatud kvaliteedipersonali kinnitust, et see vastab kohaldatavatele projekti nõuetele. Üksuseid, mida ei saa vastavusse viia, lükatakse tagasi, asendatakse, tagastatakse või otsustatakse kontrollitud protseduuride alusel — sealhulgas tunnistajaga füüsiline hävitamine.'
+    - step: '07'
+      title: Korrigeeriv tegevus
+      desc: 'Korduvad, olulised või süsteemsed mittenormid vaadatakse läbi põhjuse ja korrigeeriva tegevuse (CAPA) suhtes. Täiustused võivad hõlmata tööjuhiste, materjalikontrolli, kontrollpunktide, koolituse, tarnijate halduse või dokumendikontrolli uuendusi.'
+
+nc_pillars:
+  tagline: Ostja usalduse tugisambad
+  title: Kolm kontrolli, mis kaitsevad sinu brändi
+  subtitle: 'Protsess on kujundatud küsimuste ümber, mida välismaised ostjad tegelikult esitavad: kas probleeme varjatakse, kas ümbertöötamine läheb kontrolli alt välja ja kas parandatud laudadeid kontrollitakse uuesti.'
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Ainult kontrollitud juhised
+      desc: 'Ümbertöötamist juhivad rangelt volitatud standardsed ümbertöötamisjuhised (SRI). Mittekinnitatud väljamuudatused, spetsifikatsioonide muutmine või graafika muutmine ilma kirjaliku loata on ranged keelatud.'
+    - icon: 2
+      icon_bg: green
+      title: Sõltumatu kordusinspektsioon
+      desc: 'Ümbertöödeldud lauad läbivad 100 % kordusinspektsiooni KA-inspektorite poolt algsete vastuvõtukriteeriumide alusel. Õhukindluse parandused nõuavad täiesti uut, täielikku 24-tunnist rõhutestitsüklit — mitte kunagi osalist kontrolli.'
+    - icon: 3
+      icon_bg: purple
+      title: Volitatud kinnitus ja jälgitavus
+      desc: 'Saadetise vabastamine on lubatud ainult pärast täielikku NCR-i dokumentatsiooni ja volitatud KV-kinnitust, mille järel partii staatus liigub HOLD-lt RELEASED-ile. Süsteemsed või korduvad kõrvalekalded käivitavad automaatselt põhjuse CAPA-protsessid.'
+
+nc_photos:
+  tagline: Tootmispõrandal
+  title: Karantiin, ümbertöötamine ja kordusinspektsioon praktikas
+  subtitle: Fotod meie Qingdao töökojast näitavad, kuidas mittenormitud laudusid füüsiliselt eraldatakse, töötatakse ümber kontrollitud juhiste alusel ja kontrollitakse uuesti enne mistahes vabastamisotsust.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Täispuhutud täispuhutavad SUP-lauad tehase õhukindluse testimisalal digitaalsete rõhumõõturite järelevalve all
+      title: Kordusinspektsiooni filter
+      desc: 'Pärast ümbertöötamist naaseb iga laud KV testimisalale sõltumatuks korduskontrolliks: täispuhutud ja jälgitav digitaalsete rõhumõõturitega projekti kinnitatud vastuvõtukriteeriumite alusel — mitte kunagi osaline kontroll.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kvaliteedikontrolli kontrolllehed ja kontrollitud hoiustatuse sildid tehase inspektsioonijaamas
+      title: Hoiu- ja karantiinjaam
+      desc: 'Inspektsioonijaam KV kontrolllehtede ja staatuse märgistusega. Iga üksus, mis ei läbi vastuvõtukriteeriume, sildistatakse HOLD / QUARANTINE, registreeritakse NCR-i alusel ja eraldatakse füüsiliselt — see ei saa liikuda pakkimisse enne volitatud otsuse ja kohustusliku kordusinspektsiooni lõpetamist.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: KV-tehnik teostab kontrollitud õhukindluse ümbertöötamist täispuhutaval SUP-il tehase ümbertöötamisjaamas
+      title: Kontrollitud ümbertöötamisjaam
+      desc: 'Ümbertöötamine toimub spetsiaalses jaamas kinnitatud SRI-juhise alusel: defekt märgistatakse, laud jääb HOLD-olekusse ja pärast nõutavat kõvenemisperioodi naaseb see testimisalale kordusinspektsiooniks algsete vastuvõtukriteeriumide alusel.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-inspection-demo.avif
+      alt: Töökoja demonstratsioon kvaliteedikontrolli kontrollidest Qingdao tehases
+      title: Töökoja KV demonstratsioon
+      desc: 'Demonstratsioonifoto töökojast, mis näitab praktikas rakendatavaid kvaliteedikontrolli kontrolle, toetades inspektsiooni ja staatuse kontrolli kirjeid, millele sel leheküljel viidatakse.'
+
+nc_severity:
+  tagline: Defekti raskus ja volitus
+  title: Raskuse klassifikatsioon ja otsuse volitus
+  subtitle: Iga mittenormi ei käsitleta samal tasandil — otsuse volitus skaleerub defekti raskusega, liinitasandi kinnitusest materjalide läbivaatuskomisjoni ja kliendi järelandmiseni.
+  headers:
+    severity: Raskus
+    examples: Tüüpilised näited
+    authority: Otsuse volitus ja kontroll
+    control: Vabastamise tingimus
+  rows:
+    - severity: 'Väike'
+      examples: 'Pakendi nurga korts, kerge mittekriitilise lisavarustuse nihkumine'
+      authority: 'Osakonna KV-juht + liini ülevaataja kohapealne kinnitus, asenda või vabasta'
+      control: 'Registreeritakse NCR-is; mõju puudub toote funktsioonile või kliendi nõuetele'
+    - severity: 'Suur'
+      examples: 'Aeglane ventiili leke, EVA nihkumine väljaspool tolerantsi (>2 mm), puuduv lisavarustus'
+      authority: 'KV-juht + tehnikainsener annavad välja kontrollitud ümbertöötamisjuhise (SRI)'
+      control: '100 % sõltumatu kordustest algsest ebaõnnestunud ja mõjutatud omadustest enne vabastamist'
+    - severity: 'Kriitiline'
+      examples: 'Drop-stitch kambrivigastus, külgmull või pragunemine kõrgel rõhul, kliendi logo trükiviga või värvi kõrvalekalle'
+      authority: 'Materjalide läbivaatuskomisjoni (MRB) otsus; kirjalik kliendi järelandmine, kui nõutud'
+      control: 'Vabastamine puudub ilma volitatud järelandmiseta; vastasel juhul kohustuslik tunnistajaga füüsiline hävitamine'
+
+nc_matrix:
+  tagline: Inseneriprotokolli maatriks
+  title: SUP-ide defektide otsuste ja kordusinspektsiooni maatriks
+  subtitle: Standardsed inseneriprotokollid, mida rakendatakse kõige levinumatele tootmiskõrvalekaldele — samad kvantifitseeritud parameetrid, mida kliendid saavad auditeerimise käigus kontrollida.
+  headers:
+    defect: Defekti kategooria
+    protocol: Kontrollitud otsuse protokoll
+    validation: Sõltumatu kordusinspektsioon ja valideerimine
+  rows:
+    - defect: 'Aeglane ventiili leke'
+      protocol: 'Isoleeri laud. Demonteeri ventiili südamik kalibreeritud momendivõtmega (25 N·m), puhasta sisemised keermed, asenda räni O-rõngas ja keera uuesti momendiga.'
+      validation: 'Kasta mullilahusesse; puhasta uuesti kuni 18 PSI täielikuks 24-tunniseks rõhulanguse kordustestiks (ΔP ≤ 0,05 PSI).'
+    - defect: 'Küljeõmbluse õhumullid'
+      protocol: 'Pane vahetusepartii karantiini. Eralda mullitsoon soojusabilise düüsiga, puhasta pind lahustiga, kanna kahekomponentne PU-liimi 5 bar rõhu all.'
+      validation: '100 % õmbluse visuaalne ja kompimiskontroll; konstruktsiooni katsesõrmetest (18,0 PSI) pluss 24-tunnine õhukindluse hoidmine.'
+    - defect: 'EVA-matti nihkumine'
+      protocol: 'Soojusabiline eemaldus temperatuurireguleeritud tööriistaga (80 °C). Joonda uuesti täpse akrüülpositsioneerimisriistaga.'
+      validation: 'Vahe tolerantsi kontroll (≤ ±1,5 mm), ristmustrite sümmeetria kontroll, 100 % servade liimihaarde test.'
+    - defect: 'Bränding / logo trükiviga'
+      protocol: 'Peata trükiliin kohe. Hoia kõiki trükitud paneele. Vaata vektori redaktsioon läbi kliendiga; null mittekinnitatud muudatust.'
+      validation: 'Spektrofotomeetri värvi kontroll (ΔE ≤ 1,5); 100 % visuaalne teksti joondamise kontroll kliendiga allkirjastatud vektormustri PDF-i suhtes.'
+    - defect: 'Pakendi mittetäielikkus / puuduv SKU'
+      protocol: 'Pane ekspordipall karantiini. Paki lahti ja teosta 100 % üksikasjalik BOM-i kontroll (pump, uim, rihm, aer, parandustoru).'
+      validation: 'Jooneväline dünaamiline elektrooniline kaalumiskontroll (±30 g kõrvalekalle); optiline 2D-vöötkoodiskanneri kontroll.'
+
+nc_scrap:
+  tagline: Null turulekukkumist
+  title: Tunnistajaga praak ja hävitamine — nulldefektiga diversifikatsioonivastane protokoll
+  body: |
+    Välismaised brändipartnerid vajavad kindlust, et ebaõnnestunud lauad ei jõua kunagi teisasesse jaekaubandusse, halliturgudele või e-kanalitesse. Laudusid, mida ei saa vastavusse viia, hävitatakse tunnistajaga salvestatud protokolli alusel:
+
+    **1. Raudvara ja lisavarustuse lõikamine.** KA-direktori järelevalve all eemaldab hüdrauliline giljotiin kõik 316 roostevaba terase D-rõngad, kandmise rihmad ja pagasi lukud. Täispuhutusventiili komplekt ja uimekasti alus (US-Box / snap-in uim) lõigatakse välja laua juurest, kõrvaldades mistahes päästetavad komponendid.
+
+    **2. Drop-stitch lõikamine ja külgede tükeldamine.** Sisemine drop-stitch tuum lõigatakse ristlõigatuna läbi laua ja teki sügavate ristlõigetega (≥ 50 cm lõikese kohta) ja tugevdatud külgpikendid lõigatakse vähemalt 4 ossa — hävitades jäädavalt tsulgemisvõime ja ujuvuse.
+
+    **3. Video- ja fotohoidla.** Hävitamine salvestatakse lõikamata 1080p videona lähivaadetega seerianumbrile, lõikamisprotsessile, tuumi lõikamisele ja lõplikule kaalutud praagivirna. Video räsitakse (SHA-256) ja arhiveeritakse kontrollitud serveris ≥ 5 aastaks.
+
+    **4. Sertifitseeritud jäätmete kõrvaldamine.** Kõik PVC ja drop-stitch fragmendid kaalutakse, registreeritakse väljamineku raamatus ja veetakse ainult kvalifitseeritud polümeeride taaskasutuse partnerite poolt — jääk ei lahku objektilt muul kanalil.
+
+    > **Brändikaitse garantii:** QINGDAO VATRAD GROUP CO., LTD. garanteerib 100 % hävitamise mitteümbertöödeldavatest normivälistest veesõidukitest. Null tehase teise klassi või kompromiteeritud laudu ei jõua kunagi teisasesse jaekaubandusse, halliturgudele või e-kanalitesse. Praagi ja hävitamise sertifikaat (VAT-QA-SCRAP-CERT-2026) registreerib toote, partii, MRB järelduse, tunnistajate fotod ja topeltkinnituse KA-direktori ja tehasedirektori poolt.
+
+nc_downloads:
+  tagline: Allalaaditavad VKS-i dokumendid
+  title: Kontrollitud kakskeelsed dokumendid (PDF)
+  subtitle: QINGDAO VATRAD GROUP.,LTD. ametlikud EN/ZH kakskeelsed dokumendid — ISO 9001:2015 punkti 8.7 alusel struktureeritud ja valmis kliendi auditite, B2B tehniliste valgepaberite ja tootmispõranda kontrollitud levitamise jaoks.
+  features:
+    - icon: N
+      icon_bg: blue
+      title: Mittenormitud toodete kontrolli SOP (PDF)
+      desc: 'ISO 9001:2015 punkti 8.7 alusel kakskeelne SOP: 8-etapiline suletud tsükkel, SUP-ide defektide otsuste maatriks, NCR-i andmestruktuur ja kliendi kvaliteedikohustus.'
+      link: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: S
+      icon_bg: orange
+      title: Praagi ja hävitamise sertifikaat (PDF)
+      desc: 'VAT-QA-SCRAP-CERT-2026: toote ja partii jälgitavus, MRB järeldus, 4-etapiline füüsilise hävitamise protokoll, tunnistajate fotoväljad ja topeltkinnituse plokk.'
+      link: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: R
+      icon_bg: green
+      title: Kontrollitud ümbertöötamise juhtimine (lehekülg)
+      desc: 'Kaaslehekülg kinnitatud õhukindluse ümbertöötamise meetodikaartidele MC-RW-01 kuni MC-RW-06 ja 7-sammulisele kontrollitud ümbertöötamise protsessile.'
+      link: '/factory/quality-inspection'
+      link_label: Vaata lehekülge
+    - icon: C
+      icon_bg: purple
+      title: Ümbertöötamise muudatuste juhtimise standard (lehekülg)
+      desc: 'Formaalne ISO 9001 muudatuste juhtimine ümbertöötamise parameetritele: ECR, riski klassifikatsioon, kinnitamise maatriks, valideerimisplaan ja Poka-Yoke kaitse — QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Vaata lehekülge
+
+faqs:
+  tagline: KKK
+  title: Kvaliteedi ja defektide kontrolli KKK ülemaailmsetele ostjatele
+  items:
+    - q: 'Kuidas garanteerite, et ümbertöödeldud lauad vastavad täielikele ohutusstandarditele?'
+      a: 'Iga ümbertöödeldud laud käsitletakse uue üksusena ja peab läbima täpselt sama täieliku testimistsükli nullist — õhukindluse parandustel täieliku 24-tunnise rõhutesti. Vabastamise valideerimise teostavad sõltumatud KV-inspektorid, mitte ümbertöötamise operaatorid.'
+    - q: 'Kas tehas saadab laudusid väikeste kosmeetiliste kõrvalekaldega ilma meile teatamata?'
+      a: 'Mitte kunagi. Iga kõrvalekalle, mis mõjutab kliendiga kinnitatud kuldmustreid, logo graafikat, värviskeeme või pakendit, nõuab ametlikku kirjalikku järelandmiskokkulepet, mille klient allkirjastab enne saadetise vabastamist.'
+    - q: 'Mis juhtub, kui ümbertöödeldud laud ei läbi kordusinspektsiooni?'
+      a: 'Laudu ei vabastata. See naaseb uude otsuse läbivaatusse ja kui seda ei saa vastavusse viia, asendatakse, lükatakse tagasi või hävitatakse tunnistajaga praagiprotokolli alusel. Sama defektiklassi korduv ebaõnnestumine käivitab põhjuse CAPA.'
+    - q: 'Kas ebaõnnestunud laudu saab müüa tehase teise klassina või muude kanalite kaudu?'
+      a: 'Ei. Mitteümbertöödeldavaid normiväliseid laudu hävitatakse füüsiliselt tunnistajaga praagiprotokolli alusel — riistvara lõigatakse, tuum ja külgpikendid lõigatakse, video salvestatakse SHA-256 räsiga ja arhiveeritakse vähemalt 5 aastaks. Praagi ja hävitamise sertifikaadi allkirjastavad KA-direktor ja tehasedirektor.'
+    - q: 'Kuidas hinnatakse mõjutatud ulatust, kui defekt leitakse?'
+      a: 'Ulatus vaadatakse läbi toote identifitseerimise, tootmispartii, materjali või komponendi partii, protsessietapi ja kohaldatava dokumendi redaktsiooni alusel. Kui sama materjalipartii, graafika redaktsioon või tööjaam on seotud, piiratakse ja kontrollitakse mõjutatud tooteid vastavalt.'
+    - q: 'Kas te vajate meie kinnitust enne järelandmise tegemist?'
+      a: 'Jah. Iga dokumenteeritud järelandmise alusel aktsepteerimine, mis mõjutab kliendi nõudeid — kinnitatud proovid, spetsifikatsioon, graafika, pakend või vastuvõtukriteeriumid — nõuab kirjalikku kliendi kinnitust enne vabastamist. Ilma selleta töötatakse toode ümber algses nõude kohaselt, asendatakse või lükatakse tagasi.'
+    - q: 'Millise dokumentatsiooni saame mittenormi kohta?'
+      a: 'NCR-i kirje hõlmab NCR-i numbrit, tuvastamise etappi, toodet/SKU-d, partiid, kohaldatavaid dokumendi redaktsioone, defekti kirjeldust, piiramist, otsust, ümbertöötamisjuhise viidet, kordusinspektsiooni tulemust ning vabastamise või sulgemise kinnitust — saadaval vastavalt sinu projekti kvaliteedikokkuleppele.'
+
+cta:
+  title: Kvaliteedimured lahendatakse kontrollitud protsessi kaudu
+  desc: 'Jaga oma projektipõhised kvaliteedi, inspektsiooni või dokumentatsiooni nõuded päringu käigus — saame vaadata kohaldatavad kontrollpunktid läbi enne proovi arendamist või tootmise planeerimist.'
+  actions:
+    - text: Aruta kvaliteedinõudeid
+      variant: primary
+      href: /contact
+    - text: Laadi alla NCP-kontrolli SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/non-conforming-product-control-sop-iso-8-7.pdf?dl=1'
+    - text: Laadi alla praagisertifikaat (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/scrap-destruction-certificate-vat-qa-scrap-cert-2026.pdf?dl=1'

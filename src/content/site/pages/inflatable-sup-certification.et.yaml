@@ -1,0 +1,52 @@
+meta:
+  title: "Täispuhutavate SUP-ide sertifitseerimine — CE, REACH, RoHS ja vastavuse juhend"
+  description: "Täispuhutavate SUP-ide tootmise sertifitseerimise ulatus: CE (EL-i mudelid), BSCI, ISO 9001, REACH, RoHS. Sertifikaadinumbrid on saadaval projekti kaupa päringul."
+  dateModified: "2026-08-20"
+
+sections:
+  - title: "Otsevastus"
+    directAnswer:
+      answer: "iSupfactory omab BSCI, ISO 9001, ISO 25649, CE, REACH ja RoHS sertifikaate. CE kehtib mudelitele, mis on mõeldud EL-i turgudele — mitte universaalselt „kõigile toodetele“."
+      condition: "Sertifitseerimise ulatus sõltub sihtturgust ja toote konfiguratsioonist. Sertifikaadinumbrid, kehtivus ja väljaandjad on saadaval projekti kaupa päringul."
+      value: "BSCI · ISO 9001 · ISO 25649 · CE · REACH · RoHS"
+      verifiedDate: "september 2026"
+      sourceType: "certificate"
+    body: |
+      Sertifitseerimine on oluline hankeküsimus ja seda tuleb täpselt sõnastada.
+      Üldised väited nagu „CE kõigil toodetel“ võivad tekitada usaldusprobleeme, kui ostja
+      hiljem avastab, et ulatus on kitsam kui oodatud.
+
+  - title: "Sertifitseerimise üksikasjad"
+    body: |
+      | Sertifitseerimine | Ulatus | Asutus | Kehtib |
+      |---------------|-------|-----------|------------|
+      | BSCI | Sotsiaalse vastutuse audit | amfori BSCI | Tootmisobjekt |
+      | ISO 9001 | Kvaliteedijuhtimise süsteem | Sertifitseeriv organ (saadaval päringul) | Tootmisobjekt |
+      | ISO 25649 | Täispuhutavate veesõidukite ohutus | ISO | Kohaldatavad SUP-mudelid turu kaupa |
+      | CE | EL-i turu vastavus (EN ISO 6185 / 10087 / 10240) | EL-i notifitseeritud organ | Mudelid, mis on mõeldud EL-i turule |
+      | REACH | EL-i kemikaaliohusus | ECHA | Tootmisel kasutatavad materjalid |
+      | RoHS | Ohtlike ainete piiramine | EL-i direktiiv | Elektroonilised lisaseadmed (pumbad) |
+
+  - title: "Olulised märkused ulatuse kohta"
+    body: |
+      - **CE** kehtib mudelitele, mis on konfigureeritud EL-i turu müügiks. USA-sse või Austraaliasse
+        levitamiseks ehitatud laud ei kanna CE-märgist, kui seda ei ole konkreetselt taotletud.
+      - **ISO 9001** katab tootmisobjekti kvaliteedijuhtimise süsteemi, mitte üksiku
+        toote sertifitseerimist.
+      - **REACH** vastavus katab tootmisel kasutatavad materjalid — dokumentatsioon on saadaval
+        importijatele, kes peavad aineid registreerima.
+      - Sertifikaadinumbrid, kehtivuskuupäevad ja väljaandjad on saadaval projekti kaupa
+        päringul. Turvalisuse kaalutlustel me sertifikaadinumbreid avalikult ei avalda.
+      - Kolmanda osapoole inspektsioon on saadaval SGS, TÜV, BV või Interteki kaudu igale saadetisele.
+
+  - title: "Kuidas taotleda sertifitseerimisdokumente"
+    body: |
+      Päringu protsessi jooksul täpsusta oma sihtturgud ja me kinnitame, millised
+      sertifitseerimised kehtivad sinu konkreetse toote konfiguratsioonile. Sertifikaatide koopiad
+      (vajadusel äriliste üksikasjade eemaldamisega) antakse üle osana
+      projekti dokumentatsioonipaketist.
+
+evidence_review:
+  tagline: 'Tõendid ja kinnitamine'
+  title: 'KONTROLLITUD SPETSIFIKATSIOONID'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmise insenerimeeskond Laixi Qingdao tehases. Sertifikaadid, QC-inspektsiooni kirjed, rõhu- ja struktuuritestide aruanded ning partii jälgitavuse kirjed on saadaval päringul. Spetsifikatsioonid viimati kontrollitud september 2026.'

@@ -7995,6 +7995,255 @@ export const seriesPages: Localized<SeriesPageData[]> = {
       ],
     },
   ],
+  et: [
+    {
+      slug: 'all-around',
+      navLabel: 'All-Around platvormid',
+      metaTitle: 'Kohandatud All-Around SUP-lauad — täispuhutavate SUP-ide OEM-tootja | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad All-Around SUP-lauad, mida toodetakse sinu brändi all — laia kere stabiilsus, OEM/ODM maht alates 90–100+ tk, proovid 7–12 päeva jooksul. Otse tehast Qingdaos, Hiinas.',
+      kicker: 'Seeria · All-Around',
+      h1: 'Kohandatud All-Around SUP-lauad — uute brändide vaikimisi alustusplatvorm',
+      intro: [
+        'Universaalne laud on SUP-kategooria tööhobune: piisavalt lai, et algajad tunneksid end stabiilselt, piisavalt väle, et hoida kesktasemel sõudjate huvi, ja piisavalt kerge, et seda kõikjale kaasa võtta. Enamik uutest brändidest ja rendilaevastikest alustab just siit.',
+        'Me toodame universaalseid platvorme sinu brändi all — mahutootmiseks alates 90–100+ tk 150 m materjalirulli kohta, pilotpartiidega alates 20–50 tk. Vorm, ääred, kihtide konstruktsioon, värvid, kogu laua graafika ja pakend määratakse iga projekti jaoks eraldi.',
+      ],
+      faqs: [
+        {
+          q: 'Kas saan tellida kohandatud All-Around SUP-laua oma brändile?',
+          a: 'Jah. Iga universaalne platvorm on tootmisbaas — sina määratled mõõtmed (tavaliselt 10′6″ kuni 11′6″), laiuse, paksuse, kihtide konstruktsiooni (ühe- või kahekihiline või fusion), äärise konfiguratsiooni, EVA-teki, kogu laua graafika ja pakendi. Kohandatud vormiga kujud algavad 90–100+ tk-st iga vormi kohta; standardne mahutootmine algab 90–100+ tk-st 150 m materjalirulli kohta.',
+        },
+        {
+          q: 'Mis on MOQ All-Around SUP-laudadele?',
+          a: 'Standardpartiid algavad 90–100+ tk-st 150 m materjalirulli kohta; pilotpartiid standardsetel platvormidel algavad 20–50 tk-st; täielikult kohandatud vormidega tootmine algab 90–100+ tk-st iga vormi kohta. Proovid saadetakse 7–12 päeva jooksul ja mahutootmine kestab 25–35 päeva pärast kinnitatud ostutellimust (OT) ja ettemaksu.',
+        },
+        {
+          q: 'Mida jaemüügivalmis pakett sisaldab?',
+          a: 'Täielik pakett: täispuhutav laud drop-stitch tuumaga, reguleeritava pikkusega aer, käsipump (või elektriline kahesammne pump), remondikomplekt, kandmisseljakott ja trükitud pappkarp. Lisavarustust saab vahetada või täiendada vastavalt sinu sihtturgudele.',
+        },
+        {
+          q: 'Millist EVA-teki kõvadust te toodate?',
+          a: 'Tekkimatid jäävad vahemikku 45–55 Shore C — keskmiselt pehmed, hea haardega jalge all ega kõvastu päikese käes. Paksus, sooned, väljalõiked ja logo asukoht määratakse iga projekti jaoks eraldi.',
+        },
+      ],
+    },
+    {
+      slug: 'race',
+      navLabel: 'Võistlusplatvormid',
+      metaTitle: 'Kohandatud võistlus-SUP-lauad — täispuhutavad võistlusplatvormid OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad võistlus-SUP-lauad klubidele, üritustele ja brändidele — drop-stitch võistluskere, OEM maht alates 90–100+ tk, CE-sertifitseeritud tootmine. Otse tehast.',
+      kicker: 'Seeria · Race',
+      h1: 'Kohandatud võistlus-SUP-lauad — võistluskere, mis on toodetud sinu brändile',
+      intro: [
+        'Võistluslauad vahetavad stabiilsuse kiiruse vastu: pikemad ja kitsamad profiilid viimistletud ninakuju ja madala rockeriga, ehitatud displacement-sõudmiseks. Täispuhutavad versioonid vastavad kõvalaudade võistlusjõudlusele kaasaskantavas platvormis.',
+        'Me toodame võistlusplatvorme brändidele, klubidele ja ürituste korraldajatele täpsete drop-stitch tuumade, võistluspetsifikatsiooniga kihtidega ja kiirusele suunatud kerakuudega — statistiliselt testitud meie hüdrodünaamilises testbasseinis.',
+      ],
+      faqs: [
+        {
+          q: 'Milliseid võistlus-SUP-i mõõte saate toota?',
+          a: 'Tüüpilised võistlusplatvormid ulatuvad 12′6″ × 28″-st 12′6 võistlusklasside jaoks kuni 14′ × 23″–25″-ni unlimited/Touring võistlusformaadide jaoks. Laius, rocker ja ninaprofiilid määratakse sihtvõistlejate grupi järgi ja kontrollitakse füüsilisel proovil.',
+        },
+        {
+          q: 'Kas võistluslauad nõuavad erikonstruktsiooni?',
+          a: 'Jah — võistluslauad kasutavad kergemat, tihedalt kootud drop-stitch tuuma kõrgema rõhuga (18–20 PSI) ja jäigema äärise tugevdusega, et kere kuju kiirusel püsiks. Kihtide valik (ühe- või kahekihiline) kaalub kaalu jäikuse vastu — määratleme selle sinuga iga projekti jaoks.',
+        },
+        {
+          q: 'Kas klubid saavad tellida võistluslauad oma võistkonnale?',
+          a: 'Jah. Klubi- ja võistkonnaprogrammid tellivad alates 90–100+ tk (maht) koos klubigraafikaga ja saavad ühe tellimusega kombineerida võistlus- ja treeningplatvorme. Laevastiku hinnad kehtivad kombineeritud mahule.',
+        },
+      ],
+    },
+    {
+      slug: 'surf',
+      navLabel: 'Surfplatvormid',
+      metaTitle: 'Kohandatud surfi-SUP-lauad — täispuhutavad hübriidsurf-platvormid OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad surfi-SUP-lauad — hübriidsurfiprofiilid ümarate äärtega ja kõrgendatud rockeriga, toodetud sinu brändi all alates 90–100+ tk Qingdaos, Hiinas.',
+      kicker: 'Seeria · Surf',
+      h1: 'Kohandatud surfi-SUP-lauad — hübriidsurf-platvormid lainel sõitmiseks',
+      intro: [
+        'Surfi-SUP-lauad toovad lainete jõudluse kaasaskantavasse platvormi: lühemad pikkused, kõrgem rocker, ümarad ääred ja nõgusad ninaosad, mis hoiavad joont laine fronil. Täispuhutavad surfikujud on leebeim viis surfisõudmisega alustamiseks.',
+        'Me toodame surf-platvorme sinu brändi all lainespetsiifilise kujunduse ja konstruktsioonidetailidega — alates soft-top stiilis täispakettidest kuni jõudluskihtideni.',
+      ],
+      faqs: [
+        {
+          q: 'Millised suurused on surfi-SUP-laudadel saadaval?',
+          a: 'Tavalised surf-platvormid jäävad vahemikku 8′6″ kuni 10′6″, laiusega umbes 30″–34″. Pikkus, rocker ja äärise profiil määratakse sõitja kaalu ja laine tüübi järgi ning kontrollitakse füüsilisel proovil enne tootmist.',
+        },
+        {
+          q: 'Kas täispuhutavad surfilauad on rendiks piisavalt vastupidavad?',
+          a: 'Tugevdatud äärte ja UV-kindla PVC-ga taluvad meie surf-platvormid rendi- ja õppekasutust surfikoolides. Rendilaevastikud kombineerivad tavaliselt universaalseid ja surfikujusid — laevastiku hinnad kehtivad kogu segamahule.',
+        },
+        {
+          q: 'Kas saate teha meie brändi graafika surfilaudadele?',
+          a: 'Jah. Kogu laua tekigraafika, põhjakunst, EVA haardematid ja pakend toodetakse sinu disainimaterjali põhjal või arendatakse meie disainimeeskonna poolt sinu brändi elementidest.',
+        },
+      ],
+    },
+    {
+      slug: 'touring',
+      navLabel: 'Touring-platvormid',
+      metaTitle: 'Kohandatud Touring SUP-lauad — kaugmaaplatvormid OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad Touring SUP-lauad kaugmaasõudmiseks — 12′6″+ displacement-kere, mitmepäevaste retkede võimalus, OEM maht alates 90–100+ tk, otse tehast.',
+      kicker: 'Seeria · Touring',
+      h1: 'Kohandatud Touring SUP-lauad — ehitatud vahemaadeks, koormateks ja läbitud teedeks',
+      intro: [
+        'Touring-lauad on pikad ja efektiivsed: teravad ninad libisemiseks, mõõdukas mahutavus stabiilsuseks avaveel ja piisav kerepikkus varustuse veoks mitmepäevastel retkedel. Need on kaugmaasõudjate ja ekspeditsioonikorraldajate eelistatud platvorm.',
+        'Me toodame Touring-platvorme sinu brändi all displacement-kujundusega, kinnituspunktide ja tekiruumiga koorma jaoks ning süsinikuga ühilduva lisavarustuse ökosüsteemiga (bungee võrgud, D-rõngad, kinnitused).',
+      ],
+      faqs: [
+        {
+          q: 'Milliseid Touring SUP-i suurusi te toodate?',
+          a: 'Touring-platvormid jäävad tavaliselt vahemikku 12′6″ kuni 14′, laiusega 28″–32″. Pikemad 14′ kered seavad esikohale libisemise; laiemad versioonid lisavad koormastabiilsust. Spetsifikatsioonid kinnitatakse füüsilise prooviga enne mahutootmist.',
+        },
+        {
+          q: 'Kas Touring-laudadega kaasnevad koorma- ja kinnitusevõimalused?',
+          a: 'Jah — bungee koormavõrgud, D-rõngastest kinnitused, kalastusvardade hoidikud ja lisavarustuse rööpbaasisüsteemid määratakse iga projekti jaoks. Touring-paketid sisaldavad tavaliselt koos laudadega seljakotitüüpi kotte ja kõrgsurvepumpasid.',
+        },
+        {
+          q: 'Kas tarnite Touring-laudu retkekorraldajatele ja rendioperaatoritele?',
+          a: 'Jah. Retkekorraldajad ja operaatorid saavad pidada eraldatud Touring-laevastikke alates 20–50 tk (pilot) koos laevastiku hindade, asendusosade ja määratletud hooajalise uuendamistsükliga.',
+        },
+      ],
+    },
+    {
+      slug: 'yoga',
+      navLabel: 'Joogaplatvormid',
+      metaTitle: 'Kohandatud jooga-SUP-lauad — laiad stabiilsed platvormid OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad jooga-SUP-lauad — eriti laiad stabiilsed platvormid pehmete tekkidega stuudiotele, kuurortidele ja treeneritele. OEM maht alates 90–100+ tk, otse tehast.',
+      kicker: 'Seeria · Yoga',
+      h1: 'Kohandatud jooga-SUP-lauad — eriti laiad platvormid vees praktiseerimiseks',
+      intro: [
+        'Joogalauad on ehitatud rahu jaoks: eriti suur laius ja mahutavus stabiilseks platvormiks, pehmed tekid kätele ja jalgadele ning madalad profiilid, mis hoiavad laua vee lähedal. Need teenivad stuudiosid, kuurorte ja treenereid, kes juhivad vee-jooga programme.',
+        'Me toodame joogaplatvorme sinu brändi all kõige laiemate stabiilsete profiilidega, premium EVA-tekiga ja programmide mastaabis valikutega stuudiotele ja kuurortide laevastikele.',
+      ],
+      faqs: [
+        {
+          q: 'Mis teeb SUP-lauast joogaks hea?',
+          a: 'Esiteks stabiilsus: eriti suur laius (33″–36″) ja mahutavus hoiavad laua lameda ja kindlana. Pehme EVA-tekk kaitseb käsi, põlvi ja jalgu ning madala profiiliga ääris vähendab kõikumist lauale astumisel ja sellelt laskumisel.',
+        },
+        {
+          q: 'Kas kuurordid saavad tellida joogalauad laevastiku osana?',
+          a: 'Jah. Kuurordid kombineerivad sageli joogaplatvorme universaalsete külalislaudadega. Kombineeritud laevastiku mahud annavad õiguse laevastiku hindadele ning bränditud graafika objekti värvipaletis kehtib kogu tellimusele.',
+        },
+        {
+          q: 'Kas joogalaudu müüakse täispakettidena?',
+          a: 'Jah — täispuhutav laud, aer, pump, seljakott ja remondikomplekt või lihtsustatud komplekt kohapealseks hoidmiseks (laud + aer + elektriline pump), vastavalt sinu programmi vajadustele.',
+        },
+      ],
+    },
+    {
+      slug: 'whitewater',
+      navLabel: 'Koskeplatvormid',
+      metaTitle: 'Kohandatud koske-SUP-lauad — jõe- ja kärestikuplatvormid OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad koske-SUP-lauad jõgedele ja kärestikele — lühikesed manööverdatavad kered tugevdatud löögikindla konstruktsiooniga. OEM maht alates 90–100+ tk Qingdaos, Hiinas.',
+      kicker: 'Seeria · Whitewater',
+      h1: 'Kohandatud koske-SUP-lauad — jõekerete, mis on ehitatud lööke taluma',
+      intro: [
+        'Koskelauad on lühikesed, laiad ja vastupidavad: manööverdatavad kered, mis pööravad soovi korral, kõrge löögikindlus äärelöökideks ja tugev konstruktsioon madalate jõepõhjade ning kaljuste sisenemiskohtade jaoks.',
+        'Me toodame koskeplatvorme sinu brändi all tugevdatud õmbluste, löögikindlate äärtega ja jõespetsiifiliste kujudega — ehitatud koolidele, giididele ja jõekorraldajatele, kes peavad igapäevaselt tunde ja retki.',
+      ],
+      faqs: [
+        {
+          q: 'Millist konstruktsiooni koskelauad vajavad?',
+          a: 'Tugevdatud ääred ja täiendavalt õmmeldud konstruktsioon neelavad äärelöögid; paks PVC ja mitmekihiline ehitus peavad vastu jõepõhja torkele. Kahe kambriga disainid lisavad ujuvusvaru kaugele jõgedele.',
+        },
+        {
+          q: 'Kas tarnite jõekorraldajatele ja giidikoolidele?',
+          a: 'Jah. Korraldajad ja giidikoolid peavad koskelaevastikke alates 20–50 tk (pilot) koos laevastiku hindade, tugevdatud remondikomplektide ning varu uimede ja ventiilide komponentidega — tüüpiline kõrge kasutusega jõeprogrammidele.',
+        },
+        {
+          q: 'Kas koskelaudadel saab olla brändigraafikat?',
+          a: 'Jah — kogu laua graafika, logo asukoht ja võistkonna värvid toodetakse sinu disainimaterjali põhjal. Rebetuskindlad trükikihid hoiavad brändingu raske kasutamise all terveks.',
+        },
+      ],
+    },
+    {
+      slug: 'fishing',
+      navLabel: 'Kalastusplatvormid',
+      metaTitle: 'Kohandatud kalastus-SUP-lauad — OEM ja privaatbränd | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad kalastus-SUP-lauad stabiilsuse, kandevõime ja lisavarustuse kinnitustega — OEM / privaatbrändi maht alates 90–100+ tk, otse tehast Qingdaos, Hiinas.',
+      kicker: 'Seeria · Fishing',
+      h1: 'Kohandatud kalastus-SUP-lauad — ehitatud kalurit silmas pidades',
+      intro: [
+        'Kalastuslauad on stabiilsed heiteplatvormid: laiad ja suure mahutavusega, et kanda kalurit koos varustusega, koos kinnitussüsteemidega vardahoidikutele, jahutitele ja kalastusvarustusele ning vaikse konstruktsiooniga märkamatuks lähenemiseks.',
+        'Me toodame kalastusplatvorme sinu brändi all kalurile spetsiifiliste funktsioonidega, mis määratakse iga projekti jaoks eraldi — alates nädalalõpupakettidest kuni täielike turniirikonfiguratsioonideni.',
+      ],
+      faqs: [
+        {
+          q: 'Milliseid kalastus-SUP-i funktsioone saab määratleda?',
+          a: 'Kinnitusvõrgustikud vardahoidikutele ja lisavarustusele, varustuse rööpbaasid, jahuti rihmad, ankrupunktid ning suure kandevõimega laud kuni 500 lbs kalurile koos varustusega. Pakettidesse saab lisada brändiga aere, pumpasid ja kotte.',
+        },
+        {
+          q: 'Mis on MOQ kalastus-SUP-i OEM-tellimustele?',
+          a: 'Standardpartiid algavad 90–100+ tk-st 150 m materjalirulli kohta; pilotpartiid 20–50 tk-st standardsetel platvormidel; kohandatud vormide tootmine 90–100+ tk-st iga vormi kohta. Proovid saadetakse 7–12 päeva jooksul; tootmine kestab 25–35 päeva pärast kinnitatud OT-d ja ettemaksu.',
+        },
+        {
+          q: 'Kas toodate kalastuslauad rendiks ja giiditeenustele?',
+          a: 'Jah. Giidi- ja rendioperaatorid peavad kalastuslaevastikke koos laevastiku hindade, asendusosade ja remondikomplektidega, mõõdetuna igapäevase kasutuse programmidele.',
+        },
+      ],
+    },
+    {
+      slug: 'kids',
+      navLabel: 'Lasteplatvormid',
+      metaTitle: 'Kohandatud laste-SUP-lauad — väikesed kerged platvormid OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad laste-SUP-lauad — lühemad ja kergemad platvormid lastesõbralike tekkidega, loodud ohutuseks ja lõbuks. OEM maht alates 90–100+ tk, otse tehast.',
+      kicker: 'Seeria · Kids',
+      h1: 'Kohandatud laste-SUP-lauad — väikesed, kerged ja ehitatud esimesteks sõudmisteks',
+      intro: [
+        'Lastelauad on mõõdetud noorte sõitjate järgi: lühemad kered, kergem kaal, väiksele kehale sobivad laiused ning pehmed tekid, mis annavad kukkumistele andeks. Need on sissepääsupunkt perebrändidele, koolidele ja lapsi teenindavatele rendilaevastikele.',
+        'Me toodame lasteplatvorme sinu brändi all standard- ja juniorsuurustes, pere-sõbralike paketivalikutega.',
+      ],
+      faqs: [
+        {
+          q: 'Millistes suurustes laste-SUP-lauad on saadaval?',
+          a: 'Tüüpilised lasteplatvormid jäävad vahemikku 7′ kuni 9′6″, laiusega 26″ kuni 30″ ja kaaluga umbes 7–9 kg (15–20 lbs). Suurus sobitatakse sõitja vanuse ja kaaluga ning kontrollitakse füüsilisel proovil enne tootmist.',
+        },
+        {
+          q: 'Kas tarnite koolidele ja noorteprogrammidele?',
+          a: 'Jah — meie lasteplatvormid on levinud komponent kooli- ja noorteprogrammide laevastikes, tellituna koos junior aerude ja algajate lisavarustusega programmihindadega.',
+        },
+        {
+          q: 'Kas lastelaudadel saab olla brändi- ja tegelaste graafikat?',
+          a: 'Jah. Kogu laua värviskeemid, tegelaste kunstitööd ja logo asukoht arendatakse sinu disainimaterjali või brändi suuna põhjal — trükituna samade rebetuskindlate kihtidega nagu täiskasvanute laudad.',
+        },
+      ],
+    },
+    {
+      slug: 'multi',
+      navLabel: 'Mitmekohalised platvormid',
+      metaTitle: 'Kohandatud mitmekohalised SUP-lauad — Tandem ja pere OEM | iSupfactory',
+      metaDescription:
+        'Kohandatud täispuhutavad mitmekohalised SUP-lauad perepuhkuseks ja rühmatundideks — tandem-, Yard- ja peoplatvormid. OEM maht alates 90–100+ tk, otse tehast.',
+      kicker: 'Seeria · Multi-Person',
+      h1: 'Kohandatud mitmekohalised SUP-lauad — tandemid, Yard-lauad ja peoplatvormid',
+      intro: [
+        'Mitmekohalised laudad avavad SUP-i rühmadele: tandemid täiendavate sõudmispositsioonidega, Yard-lauad lõõgastumiseks ja peoplatvormid, mis kannavad mitut sõitjat. Need moodustavad renditulu aluse kuurortides, randades ja järveoperaatorite juures.',
+        'Me toodame mitmekohalisi platvorme sinu brändi all selliste stabiilsus- ja mahuprofiilidega, mida iga kasutusjuht nõuab.',
+      ],
+      faqs: [
+        {
+          q: 'Milliseid tüüpe mitmekohalistest laudadest te toodate?',
+          a: 'Tandemid (kaks sõudjat, ~13′–14′), Yard-lauad (lühikesed, laiad puhkeplatvormid) ja suure mahuga peoplatvormid 3–6 sõitjale. Iga tüüp määratakse kandevõime, kaalu ja ettenähtud kasutuse järgi.',
+        },
+        {
+          q: 'Kas mitmekohalised laudad on hea rendiinvesteering?',
+          a: 'Jah — need võimaldavad kõrgemaid tunnihindu madalama varustuse kuluga sõitja kohta ja hoiavad rühmad koos, jagamata neid üksiklaudade vahel. Rendioperaatorid kombineerivad tavaliselt mitmekohalised laudad universaalsete laevastikega.',
+        },
+        {
+          q: 'Kui suur on peoplatvormi kandevõime?',
+          a: 'Kandevõime sõltub mõõtmetest ja mahust: tüüpilised Yard- ja peoplatvormid kannavad 400–700 lbs ja 3–6 sõitjat sõltuvalt suurusest ja konfiguratsioonist. Spetsifikatsioonid kinnitatakse füüsilisel proovil enne mahutootmist.',
+        },
+      ],
+    },
+  ],
 }
 
 export function getSeriesPage(locale: Locale, slug: string): SeriesPageData | undefined {

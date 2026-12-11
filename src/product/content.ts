@@ -846,6 +846,30 @@ export const hero: Localized<HeroContent> = {
     float1: { value: '1–2 gab.', label: 'Paraugs un apstiprinājums (pirms apjoma saistībām)' },
     float2: { value: FACTS_LOCALE.lv.leadTime, label: 'Ražošanas termiņš (pēc PP)' },
   },
+  et: {
+    kicker: 'Kohandatud SUP OEM / ODM tootja — Qingdao, Hiina',
+    titlePre: 'Täispuhutavate SUP-laudade tootja ja',
+    titleAccent: 'OEM/ODM tehas',
+    titlePost: '',
+    sub: 'Kohandatud täispuhutavad sõudelauad — projekteeritud, prototüübid ja toodetud meie tehases Qingdaos, Hiinas.',
+    ctaPrimary: 'Küsi OEM-i hinnapakkumine',
+    ctaSecondary: 'Arenda oma SUP-toode',
+    ctaTertiary: 'Tutvu meie tehasega',
+    ctaQuartiary: '',
+    ctaMicro: 'OEM · ODM · Privaatbränd · Tootearendus · Prototüübid · Mahutootmine',
+    stats: [
+      { value: '12 500 m²', label: 'Oma tehas — Qingdao, Hiina' },
+      { value: '120 000+', label: 'Laudu toodetud aastas' },
+      { value: '50+', label: 'Ekspordiriigid' },
+      { value: FACTS_LOCALE.et.ndaWindow, label: 'NDA vastuse aken' },
+    ],
+    mockupLabel: 'Lipulaeva platvorm',
+    mockupBrand: "SUP Explorer 11'",
+    mockupHint: 'Sinu graafika · sinu värvid · sinu pakend',
+    heroNote: 'Tootmine otse tehasesest · Prototüüpide arendus · Kvaliteedikontrolli all olev tootmine · Eksporditugi',
+    float1: { value: '1–2 tk', label: 'Proov ja kinnitamine (enne mahukohustust)' },
+    float2: { value: FACTS_LOCALE.et.leadTime, label: 'Tootmise tähtaeg (pärast OT-d)' },
+  },
 }
 
 /* ─────────────────────────── home: manufacturer pledge ─────────────────────────── */
@@ -1259,6 +1283,18 @@ export const manufacturerPledge: Localized<ManufacturerPledgeContent> = {
       { title: 'Jūsu zīmols, nekad mūsu', body: 'Mēs ražojam tikai ar mūsu klientu zīmoliem un nekad nekonkurējam ar tiem nevienā tirgū.' },
     ],
     verifyLabel: 'Pārbaudiet, kas mēs esam',
+    verifyHref: '/about/identity',
+  },
+  et: {
+    kicker: 'Tootja, mitte kauplemisettevõte',
+    title: 'Meile kuulub tehas sinu tellimuse taga',
+    sub: 'Kauplemisettevõte müüb edasi teiste tehaste toodangut. Meie käitame ise seda tehast. Sinu tellimuse ja tootmistsehhi vahel ei ole vahendaja marginaali, kolmanda osapoole ladu ega vahendajat.',
+    items: [
+      { title: 'Registreeritud juriidiline isik', body: 'Qingdao Vatrad Group Co., Ltd. on lepingupool igas tellimuses ja igas ekspordidokumendis.' },
+      { title: 'Üks tehas, üks meeskond', body: 'Inseneritööd, kvaliteedikontroll, tootmise planeerimine ja ekspordidokumentatsioon — kõike juhitakse ettevõtte endi poolt Laixi tehases Qingdaos.' },
+      { title: 'Sinu bränd, mitte kunagi meie oma', body: 'Me toodame ainult meie klientide brändide all ega konkureeri nendega kunagi ühelgi turul.' },
+    ],
+    verifyLabel: 'Kontrolli, kes me oleme',
     verifyHref: '/about/identity',
   },
 }
@@ -1876,6 +1912,24 @@ export const factoryProof: Localized<FactoryProofContent> = {
     ],
     note: 'MOQ tiek apstiprināts pēc specifikācijas izskatīšanas, jo konstrukcija, dēļa izmērs, PVC uzbūve, grafika, iepakojums un piederumi ietekmē materiālu patēriņu.',
   },
+  et: {
+    kicker: 'Tehase tõend',
+    title: 'Päris tehas, dokumenteeritud',
+    sub: 'Kontrollitavad numbrid meie Qingdao tehases Hiinas — iga näitaja viib lehele, kus see on dokumenteeritud.',
+    cta: 'Kontrolli seda näitajat',
+    stats: [
+      { value: FACTS.warehouseM2, label: 'Oma tootmisettevõte', href: '/factory' },
+      { value: FACTS.workers, label: 'Tehase töötajad — omad', href: '/manufacturing-capabilities' },
+      { value: '120 000+', label: 'Laudu toodetud aastas', href: '/factory/capacity' },
+      { value: FACTS.exportCountries, label: 'Ekspordiriigid', href: '/proof-center' },
+    ],
+    links: [
+      { label: 'MOQ ja tähtaeg', href: '/sup-oem-moq-lead-time' },
+      { label: 'Kvaliteedikontroll', href: '/quality' },
+      { label: 'Tehase auditi kontroll-loend', href: '/factory-audit-checklist' },
+    ],
+    note: 'MOQ kinnitatakse pärast spetsifikatsiooni läbivaatamist, sest konstruktsioon, laua suurus, PVC struktuur, graafika, pakend ja tarvikud mõjutavad materjalikasutust.',
+  },
 }
 
 /* ─────────────────────────── home: factory evidence (verification band) ─────────────────────────── */
@@ -2256,6 +2310,17 @@ export const factoryEvidence: Localized<FactoryEvidenceContent> = {
       { title: 'Pierādījumu centrs', body: 'Sertifikāti, trešo pušu inspekcijas atskaites, audita ieraksti un piegādāto projektu pierādījumi vienā vietā.', href: '/proof-center' },
       { title: 'Pārbaudīt rūpnīcu', body: 'Salīdziniet mūsu publiskos uzņēmuma ierakstus, sertifikācijas un pārbaudes norādes, pirms apņematies.', href: '/verify-factory' },
       { title: 'Rūpnīcas audita kontrolsaraksts', body: 'Lejupielādējiet pircēja kontrolsarakstu, ko izmanto, auditējot piepūšamo SUP rūpnīcu — objekts, aprīkojums un process.', href: '/factory-audit-checklist' },
+    ],
+  },
+  et: {
+    kicker: 'Kontrolli meid enne tellimist',
+    title: 'Tehase tõendid ja verifitseerimine',
+    sub: 'Sõltumatud tõendid, et meie rajatis, seadmed, kvaliteedisüsteem ja ekspordiregistrid on päris — vaata need üle ja kontrolli enne mis tahes kohustust.',
+    cta: 'Vaata tõendeid',
+    items: [
+      { title: 'Tõendite keskus', body: 'Sertifikaadid, kolmanda osapoole inspektsiooniraportid, auditi registrid ja teostatud projektide tõendid ühes kohas.', href: '/proof-center' },
+      { title: 'Kontrolli tehas üle', body: 'Võrdle meie avalikke äriregistreid, sertifitseerimisi ja verifitseerimisjuhiseid enne, kui kohustud.', href: '/verify-factory' },
+      { title: 'Tehase auditi kontroll-loend', body: 'Laadi alla ostja kontroll-loend, mida kasutatakse täispuhutava SUP-tehase auditil — rajatis, seadmed ja protsess.', href: '/factory-audit-checklist' },
     ],
   },
 }
@@ -3102,6 +3167,31 @@ export const why: Localized<WhyContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Tootmisbränd',
+    title: 'Vatradi jõul',
+    sub: 'iSupfactory on Qingdao Vatrad Group Co., Ltd. SUP-toodete arendus- ja tootmisdivisjon. Meie 12 500 m² tehas Laixis, Qingdaos on tootnud täispuhutavaid tooteid alates 2012. aastast — 25+ inseneriga uurimis- ja arendustöö (R&D), vormide projekteerimise, materjalilabori ja tootmise insenerinduse vallas, keskmiselt 7+ aasta kogemusega täispuhutavate toodete tootmises, kahes tootmise vahetuses päevas.',
+    image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp',
+    imageCaption: 'Vatrad tootmisettevõte, Qingdao, Hiina',
+    bullets: [
+      {
+        title: '12 500 m² tehas',
+        body: 'Kõik ettevõtte endi käes alates toor-PVC-st kuni valmis laudani, Laixis, Qingdaos.',
+      },
+      {
+        title: 'Toodame alates 2012. aastast',
+        body: 'Kaks tootmise vahetust päevas — SUP-id ja täispuhutavad tooted.',
+      },
+      {
+        title: '25+ inseneri',
+        body: 'Uurimis- ja arendustöös (R&D), vormide projekteerimises, materjalilaboris ja tootmise insenerinduses.',
+      },
+      {
+        title: 'Keskmiselt 7+ aastat',
+        body: 'Täispuhutavate toodete tootmise kogemus iga inseneri kohta.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── capability strip ─────────────────────────── */
@@ -3140,6 +3230,7 @@ export const strip: Localized<string[]> = {
   ms: ['OEM & ODM', 'Label Peribadi', 'Perkhidmatan Sampel', 'Reka Bentuk & Karya Seni', 'QC pada setiap kelompok', 'Eksport ke seluruh dunia'],
   lt: ['OEM & ODM', 'Privatus ženklinimas', 'Pavyzdžių paslauga', 'Dizainas ir grafika', 'QC kiekvienoje partijoje', 'Eksportas visame pasaulyje'],
   lv: ['OEM & ODM', 'Privātais zīmols', 'Paraugu izgatavošana', 'Dizains un grafika', 'QC katrai partijai', 'Eksports uz visu pasauli'],
+  et: ['OEM & ODM', 'Privaatbränd', 'Proovide teenus', 'Disain ja graafika', 'QC igas partiis', 'Eksport kogu maailma'],
 }
 
 /* ─────────────────────────── home: trust bar ─────────────────────────── */
@@ -3614,6 +3705,20 @@ export const trustBar: Localized<TrustBarContent> = {
       { value: FACTS.exportCountries, label: 'eksporta tirgi ES, ASV, Austrālijā un Āzijā' },
       { value: '18 PSI / 24 h', label: '100 % piepūšanas un noplūdes tests katram dēlim pirms iepakošanas' },
       { value: 'MSL Fusion', label: 'daudzslāņu fužijas metināšana ar austām drop-stitch konstrukcijām' },
+    ],
+  },
+  et: {
+    stats: [
+      { value: `MOQ ${FACTS_LOCALE.et.moq.standardRun}`, label: 'mahutootmiseks; pilotpartiid alates 20–50 tk' },
+      { value: FACTS_LOCALE.et.sampleTime, label: 'proovid sinu lauale pärast graafika kinnitamist' },
+      { value: FACTS_LOCALE.et.leadTime, label: 'partiivi tootmine pärast kinnitatud OT-d ja ettemaksu' },
+      { value: FACTS_LOCALE.et.annualCapacity, label: 'aastane võimsus omas tehases Qingdaos' },
+      { value: FACTS.warehouseM2, label: 'oma tehas — alates toor-PVC-st kuni valmis laudani' },
+      { value: FACTS.workers, label: 'tehase töötajad ja insenerid kohapeal' },
+      { value: 'ISO 9001 · CE · BSCI', label: 'sertifitseeritud; materjalid vastavad REACH/RoHS-i nõuetele' },
+      { value: FACTS.exportCountries, label: 'eksporditurud üle EL-i, USA, Austraalia ja Aasia' },
+      { value: '18 PSI / 24 h', label: '100 % täispuhumise ja lekketest igal laual enne pakkimist' },
+      { value: 'MSL Fusion', label: 'mitmekihiline fuusioonkeevitus koos kootud drop-stitch konstruktsioonidega' },
     ],
   },
 }
@@ -4828,6 +4933,42 @@ export const solve: Localized<SolveContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'OEM- ja ODM-tootmine',
+    title: 'Kaks viisi sinu SUP-toote loomiseks',
+    sub: 'OEM, kui sul on juba spetsifikatsioon; ODM, kui sul on idee — lisaks privaatbränd ja mahutarne brändidele, kes soovivad väljakatsetatud platvormi.',
+    cta: 'Küsi OEM-i hinnapakkumine',
+    items: [
+      {
+        title: 'OEM — tootmine sinu spetsifikatsiooni järgi',
+        body: 'OEM (Original Equipment Manufacturing): toodame sinu kinnitatud spetsifikatsiooni järgi — sinu joonised, mõõdud, materjalid, konstruktsioon ja pakend. Disain, vormid ja intellektuaalne omand kuuluvad sulle.',
+        short: 'Toodame sinu kinnitatud spetsifikatsiooni järgi',
+        buyerState: 'Sul on juba joonised, spetsifikatsioonid või võrdluslaud',
+        ctaLabel: 'Tooda sinu spetsifikatsiooni järgi',
+      },
+      {
+        title: 'ODM — arenda laud koos meie inseneride meeskonnaga',
+        body: 'ODM (Original Design Manufacturing): meie inseneride meeskond arendab sinu kirjelduse põhjal laua ehituse, konstruktsiooni, graafika ja pakendi — olgu selleks turukontseptsioon, jõudluseesmärk või väljakatsetatud platvormi kohandamine. Tehas pakub disaini; ostja kinnitab selle enne tootmist.',
+        short: 'Arenda laud koos meie inseneride meeskonnaga',
+        buyerState: 'Sul on tooteidee või positsioneerimine turul',
+        ctaLabel: 'Arenda laud sinu kirjelduse põhjal',
+      },
+      {
+        title: 'Privaatbränd — sinu bränd väljakatsetatud platvormil',
+        body: 'Privaatbränd: sinu bränd, graafika ja pakend olemasoleval valideeritud platvormil — ilma vormide arenduseta ja ilma konstruktsiooni muudatusteta. Kiireim tee kontseptsioonist kohaletoimetamiseni.',
+        short: 'Brändi väljakatsetatud SUP-platvorm oma graafikaga',
+        buyerState: 'Vaja kiiresti välja tuua väljakatsetatud toode oma brändiga',
+        ctaLabel: 'Alusta väljakatsetatud platvormilt',
+      },
+      {
+        title: 'Mahutarne — korduv- ja laevastikutellimused',
+        body: 'Suurtes kogustes tootmine levitajatele, rendioperaatoritele ja kuurortide gruppidele, fikseeritud spetsifikatsioonide, partii jälgitavuse ja ühtse konstruktsiooniga kordustellimustel.',
+        short: 'Seadista vastupidavad laevastiku paketid',
+        buyerState: 'Ostad rendi-, kooli- või kuurordivarustust',
+        ctaLabel: 'Ehita kommerts-SUP-i laevastik',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: Inside the Plant (manufacturing capability) ─────────────────────────── */
@@ -5868,6 +6009,37 @@ export const capability: Localized<CapabilityContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Tootmisvõimalused',
+    title: 'Kuus tootmisvõimalust ettevõtte endi käes',
+    sub: 'Kõik allpool loetletud protsessid toimuvad ettevõtte endi käes. Mitte midagi olulist ei delegeerita alltöövõtjatele.',
+    items: [
+      {
+        name: 'CNC-lõikamine',
+        body: 'Automaatsed CNC-masinad lõikavad PVC-d, Hypalonit ja drop-stitch kangast 0,1 mm positsioonitäpsusega, arvutioptimeeritud paigutusega materjalijäätmete kontrolliks.',
+      },
+      {
+        name: 'RF-dielektriline keevitus',
+        body: '15 kW keevituspressid tagavad õhutihedad õmblused. Ääreribad on ühendatud kolmekihilise fuusioonliitega ääre tugevuseks ja löögikindluseks.',
+      },
+      {
+        name: 'Drop-stitch-tuuma laminaat',
+        body: 'Tuhanded sisemised polüesterlõngad hoiavad ülemist ja alumist laminaati paralleelselt, luues jäiga platvormi rõhul 12–15 PSI. Tuuma laminaaditakse kuni 14 ft.',
+      },
+      {
+        name: 'Tekigraafika',
+        body: 'Täisvärvi digitrükk ja mitmevärviline siiditrükk, valmistatud sinu brändifailidest. EVA-tekkmatt sinu värvides kohandatud logode, väljalõigete ja tekstuuridega.',
+      },
+      {
+        name: 'Montaaž ja varustamine',
+        body: 'Iga laud läbib 100-punktilise montaaži kontroll-loendi, mille kinnitab liini juht — riistvara, D-rõngad, ventiilid, turvaliini kinnituspunktid ja tarvikute paigaldus.',
+      },
+      {
+        name: 'Ekspordipakend',
+        body: 'Vaakumpakend, karbid ja ekspordiklassi pakkimine; saadaval ka trükitud jaemüügi pappkarbid.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: quality control (How Every Board Is Verified) ─────────────────────────── */
@@ -6905,6 +7077,37 @@ export const quality: Localized<QualityContent> = {
       {
         title: 'Partijas izsekojamība',
         body: 'Katra materiālu partija saņem unikālu ERP numuru. Katra dēļa materiālu saraksts (BOM) ir saistīts ar sākotnējo piegādātāja partiju. Ieraksti tiek glabāti 10 gadus saskaņā ar CE 2013/53/EU.',
+      },
+    ],
+  },
+  et: {
+    kicker: 'Kvaliteedikontroll',
+    title: 'Kuidas iga laud kontrollitakse',
+    sub: 'Kvaliteet on dokumenteeritud protsess, mitte lubadus. Seda juhtub sinu tellimusega enne väljasaatmist.',
+    steps: [
+      {
+        title: 'Sissetuleva materjali kvaliteedikontroll',
+        body: 'PVC-rullid, drop-stitch tuumad, ventiilid, liimid ja riistvara pannakse karantiini kuni kvaliteedikontrolli kinnitamiseni. Kangad testitakse enne, kui partii liinile jõuab, venitustugevuse, rebimise leviku ja UV-kindluse osas.',
+      },
+      {
+        title: 'Kontrollpunktid tootmise ajal',
+        body: 'Kvaliteedikontrolli punktid igas tootmise etapis, võttes keevitusproove ja võrreldes koorimistestis neid partii standardiga.',
+      },
+      {
+        title: 'Rõhu hoidmise test',
+        body: 'Iga kamber pumbatakse rõhuni 18,0 PSI ja hoitakse 24 tundi pideva andurilogimisega. Iga kamber, mille rõhulangus ületab 24 tunnis 0,50 PSI, lükatakse tagasi ja saadetakse õmbluste kordusinspektsioonile.',
+      },
+      {
+        title: 'Konstruktsiooni verifitseerimine',
+        body: 'Läbipaind nimikoormusel, D-rõnga väljatõmbejõud (≥150 kgf iga D-rõnga kohta), tekkmatti liimimise koorimine (≥3,5 N/cm) ja ventiili istetus verifitseeritakse spetsifikatsiooniga enne lõppinspektsiooni.',
+      },
+      {
+        title: 'Lõppinspektsioon',
+        body: '100-punktiline kontroll-loend iga laua kohta, lisaks mõõtmete ja kaalu kontroll kinnitatud prooviga.',
+      },
+      {
+        title: 'Partii jälgitavus',
+        body: 'Iga materjalipartii saab unikaalse ERP-numberi. Iga laua materjalide loend (BOM) on seotud algse tarnija partiiga. Registreid säilitatakse 10 aastat vastavalt CE 2013/53/EU.',
       },
     ],
   },
@@ -9062,6 +9265,71 @@ export const commercial: Localized<CommercialContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Kommertstingimused',
+    title: 'Kommertstingimused öeldakse välja ette',
+    sub: 'Standardne MOQ, proovide arenduse, tootmise ja kohaletoimetamise tingimused on loetletud allpool. Projektid, mis hõlmavad uute vahendite valmistamist, spetsiaalseid materjale, vastavuskatseid või kohandatud pakendit, hinnatakse eraldi.',
+    cells: [
+      {
+        label: 'Minimaalne tellimus',
+        lines: [
+          'alates 5–10 tk valitud olemasolevatel platvormidel',
+          '20–50 tk olemasolevatel platvormidel',
+          '90–100+ tk kinnitatud konfiguratsiooni kohta, arvestades materjalirulli ja pakendi nõudeid',
+        ],
+      },
+      {
+        label: 'Tähtaeg',
+        lines: [
+          '25–35 päeva alates kinnitatud OT-st ja ettemaksust',
+          'Kohandatud vormi arendus: +15–20 päeva vahendite valmistamiseks',
+          'Kiirendatud tootmine saadaval hooaja tipu ajaks',
+        ],
+      },
+      {
+        label: 'Proovide arendus',
+        lines: [
+          'Prototüübiproovid saadetakse 7–12 päeva jooksul',
+          'Proovi maksumus arvatakse mahutellimusest maha',
+        ],
+      },
+      {
+        label: 'Eksport ja dokumentatsioon',
+        lines: [
+          'Ekspordidokumentatsioon korraldatakse ettevõtte endi poolt',
+          'Ekspordiklassi pakkimine; saadaval trükitud jaemüügi pappkarbid',
+        ],
+      },
+    ],
+    certs:
+      `ISO 9001 kvaliteedijuhtimine · CE sertifitseerimine mudelitele, mis on mõeldud EL-i turgudele (ulatus kinnitatakse projektipõhiselt) · BSCI sotsiaalne vastavus (auditi aruanne saadaval taotluse korral) · REACH ja RoHS dokumentatsioon iga tellimuse juures.`,
+    moqTiers: [
+      {
+        stage: 'Proov ja kinnitamine',
+        quantity: '1–2 tk kinnitamiseks',
+        purpose: 'Kinnita kuju, värvid, trükk ja pakend enne mis tahes tootmist',
+        note: '7–12 päeva; füüsiline laud, mitte visualisatsioon',
+      },
+      {
+        stage: 'Ühisbrändi väikepartii',
+        quantity: 'alates 5–10 tk valitud olemasolevatel platvormidel',
+        purpose: 'Testi disaini väljakatsetatud platvormil logode ületrükiga',
+        note: 'Kiireim viis uue graafika valideerimiseks',
+      },
+      {
+        stage: 'Pilotpartii / esialgne ladu',
+        quantity: '20–50 tk olemasolevatel platvormidel',
+        purpose: 'Valideeri turg või ava oma pood tegeliku laoga',
+        note: 'Väikseim kogus olemasolevatel platvormidel',
+      },
+      {
+        stage: 'Standardses mahus tootmine',
+        quantity: '90–100+ tk kinnitatud konfiguratsiooni kohta, arvestades materjalirulli ja pakendi nõudeid',
+        purpose: 'Regulaarsed tootmispartiid parima ühikuhinnaga',
+        note: '90–100+ tk; uus kuju nõuab eraldi vormi (+15–20 päeva vahendite valmistamiseks)',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── who we serve / customer needs ─────────────────────────── */
@@ -10370,6 +10638,45 @@ export const serve: Localized<ServeContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Kellele me teenindame',
+    title: 'Loodud ettevõtetele, kes loovad oma SUP-tooteid',
+    sub: 'Olgu sul tegemist uue sõudelaua brändi käivitamise või olemasoleva outdoor-tootesarja laiendamisega — meie tootmislahendusi saab kohandada sinu ettevõttele.',
+    segments: [
+      {
+        slug: 'sup-brands',
+        title: 'SUP-brändid',
+        body: 'Arenda kohandatud sõudelauad, mis vastavad sinu brändi positsioneerimisele, sihtturgudele ja tootestrateegiale.',
+        points: ['Kohandatud disainid', 'Brändigraafika', 'Tootearendus', 'Privaatbränd'],
+        cta: 'Tutvu kohandatud SUP-iga',
+        href: '/product-development',
+      },
+      {
+        slug: 'outdoor-companies',
+        title: 'Outdoor- ja veespordiettevõtted',
+        body: 'Laienda oma tooteportfelli oma turule disainitud kohandatud SUP-toodetega.',
+        points: ['Toote kohandamine', 'Mitu mudelit', 'OEM-tootmine'],
+        cta: 'Vaata kohandatud SUP-i',
+        href: '/solutions/custom-sup',
+      },
+      {
+        slug: 'distributors-retailers',
+        title: 'Levitajad ja jaemüüjad',
+        body: 'Loo eristuvad sõudelauade kollektsioonid selle asemel, et konkureerida samade standardtoodetega.',
+        points: ['Privaatbränd', 'Kohandatud pakend', 'Jaemüügivalmis tooted'],
+        cta: 'Loe lisaks',
+        href: '/solutions/private-label-sup',
+      },
+      {
+        slug: 'resorts-clubs',
+        title: 'Kuurordid, klubid ja organisatsioonid',
+        body: 'Arenda SUP-tooted ja -varustus, mis on kohandatud sinu tegevuskeskkonnale ja kasutajatele.',
+        points: ['Kohandatud spetsifikatsioonid', 'Bränding', 'Mahutootmine'],
+        cta: 'Vaata lahendusi',
+        href: '/solutions/resort-sup',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── solutions ─────────────────────────── */
@@ -11276,6 +11583,33 @@ export const solutions: Localized<SolutionsContent> = {
         title: 'Ražošanas prasības',
         body: 'Pielāgojiet to, kā jūsu projekts tiek ražots.',
         points: ['Daudzums', 'Specifikācija', 'Lietojums'],
+      },
+    ],
+  },
+  et: {
+    kicker: 'Kohandamisvõimalus',
+    title: 'Kohandatud SUP-toote lahendused sinu ettevõttele',
+    sub: 'Alates OEM/ODM-programmidest brändidele kuni privaatbrändi seeriateni levitajatele ja hankemeeskondadele — iga nõue muutub toodetavaks tooteks.',
+    pillars: [
+      {
+        title: 'Laua disain',
+        body: 'Määratle laud nii, nagu sinu toode nõuab.',
+        points: ['Kuju', 'Suurus', 'Paksus', 'Konstruktsioon'],
+      },
+      {
+        title: 'Graafika ja bränding',
+        body: 'Pane oma identiteet igale lauale.',
+        points: ['Logo', 'Värvid', 'Graafika', 'Trükk'],
+      },
+      {
+        title: 'Tarvikud',
+        body: 'Täienda toode kokkukuuluvate osadega.',
+        points: ['Aer', 'Kott', 'Uim', 'Pakend'],
+      },
+      {
+        title: 'Tootmise nõuded',
+        body: 'Kohanda, kuidas sinu projekti toodetakse.',
+        points: ['Kogus', 'Spetsifikatsioon', 'Kasutus'],
       },
     ],
   },
@@ -12221,6 +12555,34 @@ export const studio: Localized<StudioContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Konfiguraator',
+    title: 'Spetsifikatsiooni koostaja',
+    sub: 'Keri ehitus läbi — alates laua kujust kuni pappkarbini, milles see teele saadetakse; iga kihi määratled sina.',
+    scrollHint: 'Keri uurimiseks',
+    steps: [
+      {
+        title: 'Kuju ja suurus',
+        body: 'Vali väljakatsetatud platvorm või määratle kohandatud kontuur — pikkus, laius, paksus, ääre profiil ja rocker.',
+      },
+      {
+        title: 'Konstruktsioon',
+        body: 'Ühekihiline, kahekihiline või fuusioon-ülehitus. Ääreribade arv ja tugevdatud tsoonid määratakse kasutusjuhu järgi.',
+      },
+      {
+        title: 'Tekigraafika',
+        body: 'Kogu tekki kattev graafika sinu värvides, trükitud sinu brändifailidest. Meie eeltrüki meeskond muudab esialgsed kontseptsioonid tootmisvalmis andmeteks.',
+      },
+      {
+        title: 'Tekkmatt',
+        body: 'EVA sinu brändi värvides, kohandatud logode, soonmustri, väljalõigete ja tekstuuridega.',
+      },
+      {
+        title: 'Tarvikud ja pakend',
+        body: 'Aerud, pumbad, kotid, uimed ja turvaliinid — kohandatud ja komplekteeritud. Trükitud pappkarbid ja jaemüügi ümbrised sinu spetsifikatsiooni järgi.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── products ─────────────────────────── */
@@ -12713,6 +13075,20 @@ export const productFilters: Localized<{ all: string; groups: ProductFilterGroup
       { key: 'fishing', label: 'Makšķerēšanas' },
       { key: 'kids', label: 'Bērnu' },
       { key: 'multi', label: 'Vairāku personu' },
+    ],
+  },
+  et: {
+    all: 'Kõik platvormid',
+    groups: [
+      { key: 'all-around', label: 'All-Around' },
+      { key: 'race', label: 'Race' },
+      { key: 'surf', label: 'Surf' },
+      { key: 'touring', label: 'Touring' },
+      { key: 'yoga', label: 'Yoga' },
+      { key: 'whitewater', label: 'Whitewater' },
+      { key: 'fishing', label: 'Fishing' },
+      { key: 'kids', label: 'Kids' },
+      { key: 'multi', label: 'Mitmekohaline' },
     ],
   },
 }
@@ -19879,6 +20255,223 @@ export const products: Localized<ProductsContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Tooteplatvormid',
+    title: 'Kohandamiseks saadaval SUP-platvormid',
+    sub: 'Iga seeria on tootmisplatvorm — vali lähtepunkt ja me kohandame kuju, graafika ja spetsifikatsioonid sinu tootele.',
+    items: [
+      {
+        slug: 'sup-explorer-11',
+        series: 'all-around',
+        sku: 'SUP-EX11',
+        name: "SUP Explorer 11'",
+        tagline: 'Universaalne klassika',
+        desc: 'Meie populaarseim universaalne laud — laia kere stabiilsus algajatele, välelus vahepealsetele ja kantavus igaks seikluseks. Vaikimisi lähtepunkt enamikule uutele brändidele.',
+        uses: ['Algajatele', 'All-Around', 'Perele'],
+        for: ['Iduettevõtted', 'Rendilaevastikud'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 19 lbs (8.6 kg)",
+        artwork: 'Sõjaväeklassi drop-stitch tuum · tugevdatud ääreribad · 2+1 uime · täielik komplekt',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+        hue: 195,
+      },
+      {
+        slug: 'sup-ocean-pulse',
+        series: 'whitewater',
+        sku: 'SUP-OP11',
+        name: 'Ocean Pulse Series',
+        tagline: 'Topograafiliste lainete disaineriväljaanne',
+        desc: 'Ookeanilained on muudetud Tiffany Blue topograafilisteks kontuurideks koos suure täpsusega mehaanilise reljeefi ja ühtse, värvisobiva tarvikute komplektiga.',
+        uses: ['Lifestyle', 'Rahulik vesi', 'Disainerile'],
+        for: ['Lifestyle-brändid', 'Butiikreisid'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV-digitrükk + mehaaniline kuumreljeef · koordineeritud tarvikud',
+        image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-cheetah-surge',
+        series: 'surf',
+        sku: 'SUP-CS11',
+        name: 'Cheetah Surge Edition',
+        tagline: 'Looduslikult inspireeritud premium-väljaanne',
+        desc: 'Metsiku looduse jõud kohtub kunstilise elegantsiga — gepardimotiiv pastelroosas, taevasinises ja koralltoonides, valmistatud mittepleegituva mitmevärvilise EVA-blokkide liitmise teel.',
+        uses: ['Lifestyle', 'Rahulik vesi', 'Disainerile'],
+        for: ['Lifestyle-brändid', 'Sotsiaalmeedia-esimesed brändid'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Mitmevärviline EVA-blokkide liitmine + UV-trükk · delamineerimiskindel ehitus',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+        hue: 28,
+      },
+      {
+        slug: 'sup-medusa-glow',
+        series: 'yoga',
+        sku: 'SUP-MG11',
+        name: 'Medusa Glow Series',
+        tagline: 'Meduusiväljaanne',
+        desc: 'Veealune unemaailm — elavad meduusid, meritähed ja korallrahud värskes mündirohelises, mittepleegituva EVA-graafikaga ja erakordse külgstabiilsusega joogaks.',
+        uses: ['Jooga', 'Troopika', 'Lifestyle'],
+        for: ['Joogastuudiod', 'Troopikabrändid'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Mitmevärviline EVA-blokkide liitmine + UV-trükk · käepide kinnitatud PVC-kerele',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif',
+        hue: 260,
+      },
+      {
+        slug: 'sup-dolphin-wave',
+        series: 'touring',
+        sku: 'SUP-DW11',
+        name: 'Dolphin Wave Series',
+        tagline: 'Mere 360° väljaanne',
+        desc: 'Hüppavad delfiinid ja kihiline keskaegne sinine lainemuster koos CNC-puslegabariidiga EVA-liite ja siiditrükis pideva ääregraafikaga, mis ümbritseb tekki 360°.',
+        uses: ['Mere', 'Rahulik vesi', 'Disainerile'],
+        for: ['Merebrändid', 'Kuurordid'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'CNC-gabariidiga EVA värviblokkide liitmine + siiditrükis ääreribad · PANTONE TPG värvisobivus',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif',
+        hue: 210,
+      },
+      {
+        slug: 'sup-flowing-lotus',
+        series: 'yoga',
+        sku: 'SUP-FL10',
+        name: 'Flowing Lotus Series',
+        tagline: 'Idamaise kunsti wellness-väljaanne',
+        desc: 'Traditsiooniline idamaine pintslitöö lootose-, koi- ja kiilimotiividega — lasergraveeritud libistusmatti, nii et see ei kulu ega pleegitu kunagi. Loodud rahulikuks sõudmiseks ja joogaks.',
+        uses: ['Jooga', 'Meditatsioon', 'Rahulik vesi'],
+        for: ['Joogastuudiod', 'Wellness-brändid'],
+        specs: "10'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Kahekihiline lasergraveeritud EVA + gradiendiga UV-trükk · dünaamilised värviblokis uimed',
+        image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-06.avif',
+        hue: 150,
+      },
+      {
+        slug: 'sup-jungle-mandala',
+        series: 'surf',
+        sku: 'SUP-JM10',
+        name: 'Jungle Mandala Edition',
+        tagline: 'Troopiline püha geomeetria',
+        desc: 'Troopiline elujõud kohtub püha geomeetriaga — hibiskid, kolibrid ja mandalatotemid Tiffany Blue ja Coral Orange toonides, konstrueeritud jääma täisrõhul täiesti sümmeetriliseks.',
+        uses: ['Troopika', 'Rannik', 'Disainerile'],
+        for: ['Troopikabrändid', 'Reisimine'],
+        specs: "10'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Kahekihiline lasergraveeritud EVA + UV-trükk + siiditrükis ääreribad · moondumiskindel geomeetria',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-02.avif',
+        hue: 130,
+      },
+      {
+        slug: 'sup-leviathan-wake',
+        series: 'all-around',
+        sku: 'SUP-LW11',
+        name: 'Leviathan Wake Series',
+        tagline: 'Vaala väljaanne',
+        desc: 'Majesteetlik sinise vaala totem geomeetriliste hõimumustrite ja minimalistlike mustvalge lainjoontega — sõudjatele, kes tunnevad sidet ookeaniga.',
+        uses: ['Ookean', 'All-Around', 'Disainerile'],
+        for: ['Ookeanibrändid', 'Outdoor-brändid'],
+        specs: "11'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV-digitrükk + mehaaniline reljeef · venivad PVC-värvid põhilogol',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-02.avif',
+        hue: 200,
+      },
+      {
+        slug: 'sup-ocean-voyager',
+        series: 'touring',
+        sku: 'SUP-OV12',
+        name: 'Ocean Voyager Series',
+        tagline: 'Merikilpkonna väljaanne',
+        desc: 'Austusavaldus ookeani suurimale rändurile — geomeetriline merikilpkonna graafika sügavas taevasinises, türkiissinises ja koralloranžis koos algusest lõpuni koordineeritud tarvikute komplektiga.',
+        uses: ['Touring', 'Ookean', 'All-Around'],
+        for: ['Touring-brändid', 'Outdoor-brändid'],
+        specs: "12'0\" × 32\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'Mitmevärviline EVA-blokkide liitmine + UV-trükk · värvisobiv seljakott, pump ja turvaliin',
+        image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-01.avif',
+        hue: 25,
+      },
+      {
+        slug: 'sup-tropical-breeze',
+        series: 'all-around',
+        sku: 'SUP-TB10',
+        name: 'Tropical Breeze Series',
+        tagline: 'Saarepõgenemise väljaanne',
+        desc: 'Täielik saarepuhkuse lõuend — päike, kookosealused ja rannastseenid, mis voolavad mikroillustreeritud ninast abstraktseks EVA värviblokkideks saba pool.',
+        uses: ['Puhkus', 'Lifestyle', 'Rannik'],
+        for: ['Reisibrändid', 'Kuurordid'],
+        specs: "10'0\" × 33\" × 6\" · drop-stitch PVC · 15 PSI · 20 lbs (9.1 kg)",
+        artwork: 'UV-digitrükk + stantsitud EVA-patjatöö · illustreeritud nina maastik',
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-17.avif',
+        hue: 330,
+      },
+      {
+        slug: 'sup-rheo-race',
+        series: 'race',
+        sku: 'SUP-RH14',
+        name: "Rheo 14' Race Edition",
+        tagline: 'Süsinikhübriidi võistlusväljaanne',
+        desc: 'Kõrgtaseme täispuhutav võistluslaud süsinikhübriidkonstruktsiooniga ja agressiivse liugerokiiga — loodud võistlussõiduks, sprinttreeninguks ja tehnilistele radadele, kus tulemuse otsustavad jäikus ja kiirus.',
+        uses: ['Võistlus', 'Kiirus', 'Treening'],
+        for: ['Võistkonnad', 'Treeneritöö'],
+        specs: 'Süsinikhübriid-matriits · liugerokk · aerodünaamiline kiirprofiil',
+        artwork: 'Süsinikhübriid-täispuhutav konstruktsioon · jõudlusliugerokk',
+        image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif',
+        hue: 220,
+      },
+      {
+        slug: 'sup-fishing',
+        series: 'fishing',
+        sku: 'SUP-FSH11',
+        name: 'Fishing Series',
+        tagline: 'Katamaraan-stabiilsusega kalastusväljaanne',
+        desc: 'Kalastamiseks mõeldud täispuhutav SUP kahepoolse õhukambriga (katamaraani tüüpi) erakordse teisese stabiilsuse jaoks, Õngerõngaste hoidikud, tekil kalade mõõdulint ja tugevdatud utiliteetkere.',
+        uses: ['Kalastus', 'Stabiilsus', 'Utilitaar'],
+        for: ['Kalastusbrändid', 'Juhid'],
+        specs: 'Kahepoolne õhukamber · 10–80 cm kalade mõõdulint · Õngerõnga hoidikud',
+        artwork: 'Tugevdatud utiliteetkere · mitmepunktilised metallist D-rõngad',
+        image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif',
+        hue: 170,
+      },
+      {
+        slug: 'sup-mini',
+        series: 'surf',
+        sku: 'SUP-MINI',
+        name: 'Mini SUP',
+        tagline: '3-in-1: laste / surf / bodyboard',
+        desc: 'Ultrakantav hübriidlaud, mis lülitub laste SUP-i, täispuhutava surfilaua ja bodyboardi vahel — lühikese, laia, väga stabiilse profiili ja läbistuskindla tekiga.',
+        uses: ['Lastele', 'Surf', 'Reisimine'],
+        for: ['Lastembrändid', 'Kuurordid'],
+        specs: 'Hübriid-SUP / surf / bodyboard geomeetria · lühike lai kere · läbistuskindel tekk',
+        artwork: 'Mitmeotstarbeline hübriidgeomeetria · eriti vastupidav tekimaterjal',
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-03.avif',
+        hue: 340,
+      },
+      {
+        slug: 'sup-giant',
+        series: 'multi-person',
+        sku: 'SUP-GIANT',
+        name: 'Giant SUP',
+        tagline: '6–8 sõitja võistkonnaplatvorm',
+        desc: 'Suuremõõduline mitmekohaline SUP 6–8 sõitjale: 16,4–17 ft kere, 59–60 tolline laius, 8-tolline paksus ja kahe ventiiliga täispuhumine, 8–12 käepideme ja 4+1 uime süsteemiga.',
+        uses: ['Grupp', 'Võistkond', 'Vaba aeg'],
+        for: ['Kuurordid', 'Rendilaevastikud'],
+        specs: "16'4\"–17'0\" × 59\"–60\" × 8\" · 1200–1400 L · 11–15 PSI · 4+1 fins",
+        artwork: 'Kahe ventiiliga täispuhumine · 8–12 neopreenist käepidet · 4+1 uime süsteem',
+        image: 'https://assets.isupfactory.com/site/products/2026/multi-person/multi-person-01.avif',
+        hue: 190,
+      },
+      {
+        slug: 'sup-lure-skiff',
+        series: 'utility',
+        sku: 'SUP-LURE',
+        name: 'Lure Skiff Series',
+        tagline: 'Ultralai 120 cm ahingpüük',
+        desc: 'Ultralai 120 cm ahingpüügilaud kesmise väljalõikeruumi ja veealuse vaateaknaga, 400 kg kandevõime ja pontoonilaadse kerega kaljukindlate visete ja istuval kalapüügil.',
+        uses: ['Kalastus', 'Utilitaar', 'Stabiilsus'],
+        for: ['Kalastusbrändid', 'Kalamehed'],
+        specs: '350 × 120 × 15 cm · 400 kg koormus · kolm uime · vaateaken',
+        artwork: 'Keskmine väljalõikeruum · läbipaistev veealune vaateaken · pontoonkere',
+        image: 'https://assets.isupfactory.com/site/products/2026/utility-lure/utility-lure-01.avif',
+        hue: 170,
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── video showcases ─────────────────────────── */
@@ -20721,6 +21314,31 @@ export const videoShowcase: Localized<{
         { t: 'Neslīdošs klājuma paliktnis' },
         { t: 'Furnitūra un bungee auklas' },
         { t: 'Izlaist gaisu, salocīt un iepakot' },
+      ],
+    },
+  },
+  et: {
+    launch: {
+      badge: 'Brändi käivitamine',
+      title: 'Unistad enda SUP-brändi käivitamisest?',
+      sub: 'SUP-brändi käivitamiseks ei pea sul olema oma tehas. Me oleme tootmispartner sinu kollektsiooni taga: spetsifikatsioon, projekteerimine, proovid, kvaliteedikontroll, pakend ja ekspordivalmis tootmine — kõik ühe lepingu ja ühe vastutava meeskonnaga.',
+      points: [
+        { t: 'Täielik OEM/ODM kontseptsioonist tootmiseni', d: 'Kohandatud laua graafika, logo integreerimine, tekimattid ja kohandatud pakend.' },
+        { t: 'Madala MOQ-ga paindlik käivitamine', d: 'Väikeste partiiide tugi, et saaksid turgu testida ilma suurt kapitali sidumata.' },
+        { t: 'Täielikud tarvikute komplektid', d: 'Suure jõudlusega aerud, pumbad, turvaliinid ja reisikotid valmis kasutamiseks.' },
+        { t: 'Ettevõttetaset kvaliteet ja sertifitseerimine', d: 'Rangevad QA/QC protokollid, surveproovid ja ülemaailmse ekspordi nõuetele vastavus.' },
+      ],
+    },
+    process: {
+      badge: 'Tehase sees',
+      title: 'Kuidas täispuhutav SUP sünnib',
+      sub: 'Kas oled kunagi mõelnud, kuidas pehme laud muutub kõvaks nagu kivi? Viis sammu meie tehases.',
+      points: [
+        { t: 'Täpne lõikamine ja UV-trükk' },
+        { t: '100 % õhukindel kuumkeevitus' },
+        { t: 'Libisemiskindel tekimatt' },
+        { t: 'Raudvara ja bungee köied' },
+        { t: 'Tühjenda, keera kokku ja paki' },
       ],
     },
   },
@@ -21930,6 +22548,42 @@ export const works: Localized<WorksContent> = {
     ],
     note: 'Apstiprinātais paraugs ir līgums. Katrs partijas dēlis tiek mērīts pēc tā.',
   },
+  et: {
+    kicker: 'SUP-tootearendus',
+    title: 'Ülesandest partiini — tootearendus meie tehases',
+    sub: 'Nõuete vastuvõtust valmistooteteni — iga samm meie enda tehases.',
+    steps: [
+      {
+        title: 'Nõuete vastuvõtmine',
+        body: 'Kogume sinu spetsifikatsiooni, sihtturu, nõuetele vastavuse nõuded ja mahuprognoosi. NDA allkirjastatakse enne mis tahes failivahetust.',
+      },
+      {
+        title: 'Tehniline ülevaatus',
+        body: 'Laua tüüpi, mõõtmeid, kihtide ehitust, materjale ja raudvara hinnatakse toodetavuse seisukohalt. Saad kirjaliku aruande, kus kulutegurid on välja toodud.',
+      },
+      {
+        title: 'Graafika trükieelne ettevalmistus',
+        body: 'Sinu brändifailid teisendatakse tootmisvalmis trükiandmeteks. Värvid sobitatakse ja proovitakse enne trükkimist.',
+      },
+      {
+        title: 'Prototüüp',
+        body: 'Füüsiline prototüüp kinnitab kuju, jäikuse, kaalu ja viimistluse. Saadetis 7–12 päevaga.',
+      },
+      {
+        title: 'Proovi kinnitamine',
+        body: 'Sinu kinnitus füüsilisele proovile. Mitte miski ei lähe tootmisse, enne kui kuldproov on kinnitatud ja arhiveeritud partii võrdlusnormina.',
+      },
+      {
+        title: 'Partiitootmine',
+        body: 'Valmistatud meie enda tehases ülalkirjeldatud QC-protsessi järgi, koos partii jälgitavusega kuni materjalipartiini.',
+      },
+      {
+        title: 'Ekspordivalmis tarnimine',
+        body: 'Vaakumpakendatud, karpi pandud, dokumenteeritud ja üle antud ekspordivalmis.',
+      },
+    ],
+    note: 'Kinnitatud proov on leping. Partii iga lauda mõõdetakse selle järgi.',
+  },
 }
 
 /* ─────────────────────────── home: board categories ─────────────────────────── */
@@ -22510,6 +23164,23 @@ export const boardCategories: Localized<BoardCategoriesContent> = {
       { id: 'fishing', label: 'Makšķerēšana', desc: 'Stabilas platformas ar makšķeru turētājiem un utilitāru korpusu zvejai.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
       { id: 'kids', label: 'Bērnu SUP', desc: 'Mazāki, vieglāki dēļi, radīti bērniem.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
       { id: 'multi', label: 'Vairākvietu', desc: 'Liela formāta komandas dēļi 6–8 braucējiem.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
+    ],
+  },
+  et: {
+    kicker: 'Meie lauad',
+    title: 'Toote kontseptsioonist tootmisvalmis SUP-lauani',
+    sub: 'Iga laua kategooria on tootmisplatvorm — vali oma lähtepunkt ja me kohandame kuju, graafika ja spetsifikatsioonid sinu tootele.',
+    viewLabel: 'Vaata',
+    items: [
+      { id: 'all-around', label: 'All-Around', desc: 'Universaalsed SUP-lauad sõudjatele olenemata oskustasemest.', image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif', href: '/products/sup-explorer-11' },
+      { id: 'touring', label: 'Touring SUP', desc: 'Pikamaalauad avastusretkedeks ja seiklusteks.', image: 'https://assets.isupfactory.com/site/products/2026/touring/touring-02.avif', href: '/products/sup-dolphin-wave' },
+      { id: 'race', label: 'Race', desc: 'Suure jõudlusega lauad võistlemiseks ja sportlikuks sõudmiseks.', image: 'https://assets.isupfactory.com/site/products/2026/race/race-01.avif', href: '/products/sup-leviathan-wake' },
+      { id: 'whitewater', label: 'Whitewater', desc: 'Vastupidavad lauad, mis on konstrueeritud jõekärestike jaoks ja elustiiliks.', image: 'https://assets.isupfactory.com/site/products/2026/whitewater/whitewater-01.avif', href: '/products/sup-ocean-pulse' },
+      { id: 'yoga', label: 'Yoga', desc: 'Avarad tekid, mis on loodud joogaks ja fitnessiks.', image: 'https://assets.isupfactory.com/site/products/2026/yoga/yoga-01.avif', href: '/products/sup-flowing-lotus' },
+      { id: 'surf', label: 'Surf', desc: 'Väledad lauad lainete püüdmiseks ja surfamiseks.', image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif', href: '/products/sup-cheetah-surge' },
+      { id: 'fishing', label: 'Fishing', desc: 'Stabiilsed platvormid õngeridvahoidikutega ja mitmeotstarbelise kerega kalastamiseks.', image: 'https://assets.isupfactory.com/site/products/2026/fishing/fishing-01.avif', href: '/products/sup-fishing' },
+      { id: 'kids', label: 'Kids SUPs', desc: 'Väiksemad ja kergemad lauad, loodud lastele.', image: 'https://assets.isupfactory.com/site/products/2026/kids-teens/kids-teens-05.avif', href: '/products/sup-mini' },
+      { id: 'multi', label: 'Mitmekohaline', desc: 'Suure formaadiga meeskonnalauad 6–8 sõitjale.', image: 'https://assets.isupfactory.com/site/products/2026/giant/giant-03.avif', href: '/products/sup-giant' },
     ],
   },
 }
@@ -23687,6 +24358,41 @@ export const platforms: Localized<PlatformsContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Tooteplatvormid',
+    title: 'Baasplatvormid',
+    sub: 'Baasplatvormid, mitte kataloogitooted. Iga mõõt, kihtide paigutus ja graafika määratletakse projektipõhiselt.',
+    items: [
+      {
+        title: 'All-Around',
+        body: 'Klassikalised vabaajaplatvormid jaemüükisarjadele, rendilaevastikele ja õueprogrammidele.',
+        uses: ['Jaemüükisarjad', 'Rendilaevastikud', 'Õueprogrammid'],
+        cta: 'Esita päring selle platvormi kohta',
+        href: '/contact',
+      },
+      {
+        title: 'Touring',
+        body: 'Pikemad veeliinid, loodud distantsiks, kurshoidmiseks ja ekspeditsioonideks.',
+        uses: ['Distants', 'Kurshoidmine', 'Ekspeditsioon'],
+        cta: 'Esita päring selle platvormi kohta',
+        href: '/contact',
+      },
+      {
+        title: 'Race',
+        body: 'Võistlusvormid klubidele, üritustele ja võistlusmeeskondadele.',
+        uses: ['Klubid', 'Üritused', 'Võistlusmeeskonnad'],
+        cta: 'Esita päring selle platvormi kohta',
+        href: '/contact',
+      },
+      {
+        title: 'Mitmeotstarbeline',
+        body: 'Vastupidavad, suure kasutusintensiivsusega lauad koolidele, rendioperatsioonidele ja institutsionaalsetele ostjatele.',
+        uses: ['Koolid', 'Rendioperatsioonid', 'Institutsionaalsed ostjad'],
+        cta: 'Esita päring selle platvormi kohta',
+        href: '/contact',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── gallery ─────────────────────────── */
@@ -24631,6 +25337,34 @@ export const gallery: Localized<GalleryContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Tootmisprojektid',
+    title: 'Hiljutine tootmine',
+    sub: 'Meie tehasest tarnitud tootmisprojektid — numbritega, mida ostjad tegelikult küsivad.',
+    projects: [
+      {
+        tag: 'Partiide jälgitavus',
+        title: 'Saadetise väljalask ja jälgitavuse üleandmine',
+        body: 'Iga partii saadetakse koos selle kvaliteediülekandega — inspektsioonikirjed, igal laual seerianumber ja allkirjastatud väljalaskedokument, arhiveerituna 10-aastases ERP-jälgitavussüsteemis. Fotol on tehases tegelik väljalasu ja jälgitavusdokumentide üleandmise kirje.',
+        hue: 195,
+        image: '/出货放行与批次追溯记录交接.jpg',
+      },
+      {
+        tag: 'Klubimeeskond',
+        title: 'Klubimeeskonna lauad — võistlusplatvorm',
+        body: 'Võistlusplatvorm spetsifikatsioonikohanduste ja klubi graafikaga, mis lukustati proovi etapis; vahendeid taaskasutati kaks hooaega, nii et laienemise järeltellimus vastas täpselt esialgsele laevastikule.',
+        hue: 28,
+        image: 'https://assets.isupfactory.com/site/products/2026/surf/surf-01.avif',
+      },
+      {
+        tag: 'Brändi sarja laienemine',
+        title: 'Brändi sarja laienemine — täispuhutav SUP',
+        body: 'Tuntud veespordibränd lisas täispuhutavate SUP-ide sarja: inseneriläbivaatus, kohandatud vorm, kolm suurust ja esimene 50-tk tootmispartii koos graafika vastavuse ja õhutiheduse kontrolliga enne mahu suurendamist — disainid ja vahendid kuuluvad brändile.',
+        hue: 210,
+        image: 'https://assets.isupfactory.com/site/products/2026/all-around/all-around-03.avif',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── buyer's guides (home) ─────────────────────────── */
@@ -25371,6 +26105,28 @@ export const guides: Localized<GuidesContent> = {
       {
         title: 'CE sertifikācija piepūšamajai SUP',
         body: 'Ko CE patiesi aptver, pieci dokumenti, ko prasīt, un kā pārbaudīt, ka sertifikātā norādīts jūsu modelis.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  et: {
+    kicker: 'Ostja juhendid',
+    title: 'Tootmise juhendid',
+    sub: 'Küsimused, mida iga SUP-bränd enne tellimist esitab — vastatud arusaadavas keeles koos meie tegelike tingimustega.',
+    guides: [
+      {
+        title: 'Privaatbränd: täielik samm-sammuline juhend',
+        body: 'Tehase valimisest tootmiseni — täielik kuue sammuga teekond uutele brändidele.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ ja hinnakujundus',
+        body: 'MOQ tasemed alates 1–2 proovist kuni 90–100+ tk mahutellimusteni, kuus kulusid määravat tegurit ja viis viisi kulu kärpimiseks kvaliteeti ohverdamata.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE-sertifitseerimine täispuhutavale SUP-ile',
+        body: 'Mida CE tegelikult katab, viis dokumenti, mida nõuda, ja kuidas kontrollida, et sertifikaadis on sinu mudel nimetatud.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -26597,6 +27353,43 @@ export const manufacturingGuides: Localized<GuidesContent> = {
       {
         title: 'CE sertifikācija piepūšamajai SUP',
         body: 'Ko CE patiesi aptver, pieci dokumenti, ko prasīt, un kā pārbaudīt, ka sertifikātā norādīts jūsu modelis.',
+        href: '/news/ce-certification-inflatable-sup',
+      },
+    ],
+  },
+  et: {
+    kicker: 'Tootmise juhendid',
+    title: 'Tehasest valmis tooteni',
+    sub: 'Täielik hankimise teatmekogu — iga kohandatud SUP-projekti etapp koos meie tegelike tähtaegade, tingimuste ja dokumentatsiooniga.',
+    guides: [
+      {
+        title: 'Kuidas valida SUP OEM-tootja',
+        body: 'Auditi küsimused, mis eraldavad tegeliku tehase vahendajast: sertifitseerimine, kvaliteedikontroll, proovid ja omandikusolu.',
+        href: '/news/how-to-choose-sup-oem-manufacturer',
+      },
+      {
+        title: 'SUP-toote arenduse ajakava',
+        body: 'Proov 7–12 päeva jooksul, tootmine 25–35 päeva jooksul, vahendid veel 15–20 — täielik kalender, etapp haaval.',
+        href: '/news/custom-sup-development-timeline',
+      },
+      {
+        title: 'Enne tellimist ettevalmistatav teave',
+        body: 'Viis üksikasja, mis lasevad tehasel kohe esimesel korral täpselt hinnapakkumise anda — ja vältida spetsifikatsiooni ümbertegemist.',
+        href: '/news/info-needed-before-sup-production',
+      },
+      {
+        title: 'Privaatbränd: täielik samm-sammuline juhend',
+        body: 'Tehase valimisest tootmiseni — täielik kuue sammuga teekond uutele brändidele.',
+        href: '/news/private-label-sup-guide',
+      },
+      {
+        title: 'SUP OEM MOQ ja hinnakujundus',
+        body: 'MOQ tasemed alates 1–2 proovist kuni 90–100+ tk mahutellimusteni, kuus kulusid määravat tegurit ja viis viisi kulu kärpimiseks kvaliteeti ohverdamata.',
+        href: '/news/sup-oem-moq-pricing',
+      },
+      {
+        title: 'CE-sertifitseerimine täispuhutavale SUP-ile',
+        body: 'Mida CE tegelikult katab, viis dokumenti, mida nõuda, ja kuidas kontrollida, et sertifikaadis on sinu mudel nimetatud.',
         href: '/news/ce-certification-inflatable-sup',
       },
     ],
@@ -28829,6 +29622,73 @@ export const faq: Localized<FaqContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'KKK',
+    title: 'Tootmise KKK',
+    sub: 'Küsimused, mida ostjad esitavad enne tellimust — vastatud meie tegelike tingimustega.',
+    items: [
+      {
+        q: 'Mida iSupfactory toodab?',
+        a: 'iSupfactory on professionaalne SUP-tootmistehas, mis on spetsialiseerunud kohandatud täispuhutavate SUP-laudade ja seotud veesporditoodete tootmisele globaalsetele brändidele ja ettevõtetele — konstrueeritud, proovidega arendatud ja toodetud meie enda 12 500 m² tehases Qingdaos, Hiinas.',
+      },
+      {
+        q: 'Mis vahe on OEM-il ja ODM-il?',
+        a: `OEM: toodame sinu kinnitatud spetsifikatsiooni järgi — sinu joonised, mõõtmed, materjalid ja pakend. Disaini ja intellektuaalse omandi omanik oled sina. ODM: meie insenerimeeskond arendab laua sinu ülesande põhjal — olgu selleks turukontseptsioon, jõudluseesmärk või tõestatud platvormi kohandamine — ja sina kinnitad selle enne tootmist. Privaatbränd paigutab sinu brändi olemasolevale valideeritud platvormile ilma konstruktsioonimuudatusteta. Nii OEM- kui ka ODM-teed läbivad sama tehase, kvaliteedikontrollisüsteemi ja ekspordimeeskonna; ODM on kiireim tee bränditud lauanini — alates ${FACTS_LOCALE.et.moq.standardRun}, proovid ${FACTS_LOCALE.et.sampleTime} jooksul.`,
+      },
+      {
+        q: 'Mis on sinu minimaalne tellimuse kogus?',
+        a: `Co-branding väikepartiid algavad 5–10 tk; pilotpartiid 20–50 tk. Standardne mahutootmine algab ${FACTS_LOCALE.et.moq.standardRun}. Kohandatud vormiga kujud tehakse mahutasemel, sõltuvalt keerukusest.`,
+      },
+      {
+        q: 'Kui kaua võtab tootmine aega?',
+        a: '25–35 päeva kinnitatud ostutellimusest (OT) ja ettemaksust. Kohandatud vahendid lisavad 15–20 päeva vormi arenduseks. Kiirendatud tootmine on saadaval hooajalistele kiirtellimustele.',
+      },
+      {
+        q: 'Kui kiiresti saan proovi?',
+        a: 'Prototüübid saadetakse tavaliselt 7–12 päeva jooksul pärast graafika ja spetsifikatsiooni kinnitamist.',
+      },
+      {
+        q: 'Millised sertifikaadid sul on?',
+        a: 'ISO 9001 kvaliteedijuhtimiseks, CE-sertifitseerimine ELi turgudele mõeldud mudelitele (ulatus kinnitatakse projekti kaupa) ja kehtiv BSCI sotsiaalse vastavuse sertifikaat, auditiaruanne saadaval nõudmisel. REACH ja RoHS dokumentatsioon edastatakse iga tellimusega.',
+      },
+      {
+        q: 'Kas tegelete ekspordidokumentatsiooniga?',
+        a: 'Jah. Ekspordidokumentatsioon ja ekspordiklassi pakkimine toimuvad majasiseselt ning tarnime brändidele üle 50 riigis kogu EL-is, USAs, Austraalias ja Aasias.',
+      },
+      {
+        q: 'Kas mu disaini näidatakse teistele klientidele?',
+        a: 'Ei. Graafika, vahendid ja spetsifikatsioonifailid jäävad sinu omandisse. Allkirjastame NDA enne igasugust failivahetust ega kasuta ega müü kunagi klientide vahendeid või disaine uuesti.',
+      },
+      {
+        q: 'Kas müüte oma SUP-brändi?',
+        a: 'Ei. Toodame eranditult meie klientide brändide all. Me ei müü lõpptarbijatele ega konkureeri oma klientidega ühelgi turul.',
+      },
+      {
+        q: 'Kas saate valmistada identse laua, mida ma juba müün?',
+        a: 'Jah. Saada füüsiline proov või täielik spetsifikatsioon ja meie insenerimeeskond tagastab tootmistehnisuse aruande koos materjalide, kihtide paigutuse, tolerantside ja kulusid määravate teguritega.',
+      },
+      {
+        q: 'Kas saate toota meie logoga SUP-laudu?',
+        a: 'Jah. Kohandatud bränding — logod, värvid, graafika ja pinnagraafika — integreeritakse toote disaini ja tootmisse kokkulepitud spetsifikatsioonide järgi. Kõik brändi- ja graafikafailid kuuluvad sinule.',
+      },
+      {
+        q: 'Kas saate arendada täiesti uue SUP-toote?',
+        a: 'Jah. Kohandatud tootearendus algab sinu kontseptsioonist, visanditest, spetsifikatsioonidest või turunõuetest. Läbime spetsifikatsiooni läbivaatuse, konstruktsiooniinseneritöö, prototüüpide proovide arenduse ja kinnitamise enne mahutootmist.',
+      },
+      {
+        q: 'Milliseid materjale kasutate täispuhutavate SUP-laudade jaoks?',
+        a: `Täispuhutavad SUP-id ehitatakse drop-stitch konstruktsiooniga ja PVC kihtide ning tiheduste valikuga, et vastata kaalu, jäikuse ja hinnale seatud eesmärkidele, kasutades REACH/RoHS-konformseid materjale ja kvaliteedisertifitseerimist (ISO 9001, CE, BSCI).`,
+      },
+      {
+        q: 'Kas töötate uute või algavate SUP-brändidega?',
+        a: `Jah. OEM/ODM-projekte arendatakse vastavalt sinu tootenõuetele, sihtturule ja mahule — pilotpartiid algavad 20–50 tk ja standardne mahutootmine ${FACTS_LOCALE.et.moq.standardRun}.`,
+      },
+      {
+        q: 'Millist teavet peaksin OEM SUP-päringu jaoks esitama?',
+        a: 'Kõige kasulikum teave: toote tüüp, sihtturg, laua suurus või spetsifikatsioonid, soovitud konstruktsioon, brändingunõuded, eeldatav kogus, pakendinõuded ja sihtkäivituse ajakava. Meie meeskond tagastab insenerihinnangu ja hinnapakkumise ühe tööpäeva jooksul.',
+      },
+    ],
+  },
 }
 
 export const homeFaq: Localized<FaqContent> = {
@@ -29591,6 +30451,29 @@ export const homeFaq: Localized<FaqContent> = {
       },
     ],
   },
+  et: {
+    kicker: faq.et.kicker,
+    title: faq.et.title,
+    sub: faq.et.sub,
+    items: [
+      {
+        q: 'Kes on iSupfactory?',
+        a: 'iSupfactory on SUP-i OEM- ja ODM-tootja Qingdaos, Hiinas, pakkudes brändidele, edasimüüjatele ja välitegevusettevõtetele tootearendust, prototüüpimist, tootmist, kvaliteedikontrolli ja ekspordiks mõeldud tootmist.',
+      },
+      {
+        q: 'Kas iSupfactory on OEM-tootja?',
+        a: 'Jah. iSupfactory toodab täispuhutavaid SUP-laudu klientide kinnitatud spetsifikatsioonide järgi, sealhulgas mõõtmed, materjalid, konstruktsioon, graafika, tarvikud ja pakend. ODM-tootearendus on samuti saadaval brändidele, kes soovivad arendada SUP-i ülesande põhjal.',
+      },
+      faq.et.items[1],
+      faq.et.items[2],
+      faq.et.items[3],
+      faq.et.items[5],
+      {
+        q: 'Kas ostjad saavad tehast auditeerida või kasutada kolmanda poole inspektsiooni?',
+        a: 'Jah. Me ootame hea meelega ostjate auditeid ja töötame regulaarselt SGS, TÜV, BV ja Intertekiga. Kolmanda poole inspektsiooni saab korraldada igas tootmisetapis — sissetulevate materjalide, protsessi- või lõppinspektsioon — ja inspektsiooniaruanded esitatakse nõudmisel.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── CTA band ─────────────────────────── */
@@ -29800,6 +30683,12 @@ export const cta: Localized<CtaContent> = {
     body: 'Neatkarīgi no tā, vai jums jau ir pilnīga produkta specifikācija, vai jūs joprojām pilnveidojat savu konceptu, mūsu komanda var palīdzēt izvērtēt nākamo soli. Pastāstiet, ko vēlaties būvēt — mēs izskatīsim jūsu prasības un apspriedīsim praktiskāko ceļu no koncepta līdz ražošanai.',
     button: 'Sāciet savu SUP projektu',
     note: 'Atbilde vienas darba dienas laikā · NDA pēc pieprasījuma pirms failu apmaiņas · info@isupfactory.com · +86-13305324192',
+  },
+  et: {
+    title: 'Valmis arendama oma SUP-toodet?',
+    body: 'Sul on juba olemas täielik toote spetsifikatsioon või arendad veel oma kontseptsiooni — meie meeskond aitab hinnata järgmist sammu. Räägi meile, mida soovid ehitada — vaatame sinu nõuded üle ja arutame kõige praktilisemat teed kontseptsioonist tootmiseni.',
+    button: 'Alusta oma SUP-projekti',
+    note: 'Vastus ühe tööpäeva jooksul · NDA nõudmisel enne failivahetust · info@isupfactory.com · +86-13305324192',
   },
 }
 
@@ -30841,6 +31730,37 @@ export const valueProp: Localized<ValuePropContent> = {
       },
     ],
   },
+  et: {
+    kicker: 'Meie roll',
+    title: 'Enam kui SUP-tehas',
+    sub: 'Paljud tootjad suudavad toota tavalist sõudelauda. Meie roll on teistsugune. iSupfactory on kohandatud SUP-toodete arendus- ja tootmispartner, kes aitab ettevõtetel liikuda esialgsest ideest tootmisvalmis tooteni.',
+    cards: [
+      {
+        title: 'Tootearendus',
+        body: 'Muuda oma kontseptsioon, visandid, spetsifikatsioonid või turunõuded tootmiseks sobivaks SUP-tooteks.',
+      },
+      {
+        title: 'Kohandatud tootmine',
+        body: 'Kohanda toote konstruktsioon, mõõtmed, graafika, värvid, tarvikud ja pakend vastavalt oma nõuetele.',
+      },
+      {
+        title: 'Prototüübi arendus',
+        body: 'Hinda toodet enne mahutootmisse asumist proovide arenduse ja testimisega.',
+      },
+      {
+        title: 'Tootmistugi',
+        body: 'Kui disain on kinnitatud, juhime me ülemineku prototüübilt korratavale mahutootmisele.',
+      },
+      {
+        title: 'Kvaliteedikontroll',
+        body: 'Kvaliteedikontroll kogu tootmise vältel aitab tagada, et valmistooted vastavad kokkulepitud spetsifikatsioonidele.',
+      },
+      {
+        title: 'Globaalne tarnimine',
+        body: 'Tugi pakendi ja ekspordidokumentatsiooni osas lihtsustab hankimisprotsessi.',
+      },
+    ],
+  },
 }
 
 /* ─────────────────────────── home: role boundary (Where We Stop, You Start) ─────────────────────────── */
@@ -31407,6 +32327,23 @@ export const boundary: Localized<BoundaryContent> = {
     ],
     footer:
       'Jūsu grafikas, formu un specifikāciju faili paliek jūsu īpašumā un nekad netiek atkārtoti izmantoti, pārdoti vai rādīti citam klientam.',
+  },
+  et: {
+    kicker: 'Kes me oleme',
+    title: 'Loodud SUP-tehase poolt, mitte kaubandusplatvormi',
+    sub: 'Me oleme tootmispartner, mitte turuplats. Meie roll on aidata klientidel muuta ideed, disainid ja tootenõuded tootmiseks sobivateks SUP-toodeteks. Sinu bränd kuulub sinule. Sinu turg on sinu kontrolli all. Me tagame tootmise teostuse.',
+    oursTitle: 'Me haldame',
+    theirsTitle: 'Sina hoiad',
+    rows: [
+      { ours: 'Spetsifikatsiooni läbivaatus ja tootmistehnisuse hinnang', theirs: 'Brändi nimi, identiteet ja positsioneerimine' },
+      { ours: 'Konstruktsiooniinseneritöö, materjalide valik, vormide arendus', theirs: 'Hinnakujundus, kanalid ja müük' },
+      { ours: 'Tekigraafika eeltrüki ettevalmistus ja trüktootmine sinu brändifailidest', theirs: 'Kõigi brendi- ja graafikafailide omandus' },
+      { ours: 'Prototüüpimine, proovide tegemine ja proovide kinnitamise dokumentatsioon', theirs: 'Lõplik kinnitamine iga proovi kohta' },
+      { ours: 'Partiitootmine, protsessi kvaliteedikontroll ja lõppinspektsioon', theirs: 'Sinu turg, sinu kliendid, sinu andmed' },
+      { ours: 'Sertifitseerimisdokumentatsioon ja ekspordiklassi pakkimine', theirs: 'Suhted lõppklientidega ja järelmüük' },
+    ],
+    footer:
+      'Sinu graafika-, vahendite- ja spetsifikatsioonifailid jäävad sinu omandisse ning neid ei kasutata kunagi uuesti, ei müüda ega näidata teisele kliendile.',
   },
 }
 
@@ -33072,6 +34009,69 @@ export const about: Localized<AboutContent> = {
       ],
     },
   },
+  et: {
+    kicker: 'Meist',
+    title: 'iSupfactory — meie kohta',
+    sub: 'Sinu kohandatud SUP-tootmise partner',
+    story: [
+      'Me oleme täispuhutavate SUP-ide OEM/ODM-tehas, mis on aastate jooksul ehitanud laudu brändidele, edasimüüjatele ja hankemeeskondadele üle kogu maailma. Teel kohtusime korduvalt sama tüüpi kliendiga — brändide ja ostjatega, kellel on selge tootevisioon, kuid puudub oma tehas, kus seda ehitada.',
+      'Seetõttu ehitasime iSupfactory just nende ümber. Astmelised miinimumkogused alates 5–10-tk co-branding partiidest, täielik inseneri- ja disainitugi ning tootmismeeskond, kes suhtub sinu esimesse tellimusse sama tõsiselt kui sajandasse. Sina tood brändi; meie haldame tehast.',
+    ],
+    values: [
+      {
+        title: 'Kvaliteet esikohal',
+        body: 'Iga laud läbib mitmepunktilise kvaliteedikontrolli — materjalid, keevitus, trükk, montaaž ja pakend kontrollitakse igas tootmisetapis.',
+      },
+      {
+        title: 'Tootja, mitte vahendaja',
+        body: 'Disain, vormide inseneritöö, prototüübid, tootmine ja testimine toimuvad ühe katuse all — sinu ja tehase vahel puudub kaupleja-lünk.',
+      },
+      {
+        title: 'Disainitud paindlikuks',
+        body: 'Astmeline MOQ, moodulvalikud ja ausad tarneajad võimaldavad brändidel kasvada katsetellimustest mahutellimusteni.',
+      },
+    ],
+    capabilities: ['OEM / ODM / privaatbränd', 'Kohandatud vormid', 'Proovide teenus', 'Disain ja graafika', 'Mitmepunktiline kvaliteedikontroll', 'Ekspordidokumentatsioon'],
+    stats: [
+      { value: '90–100+ tk', label: 'Standardse mahu MOQ (iga kinnitatud konfiguratsiooni kohta)' },
+      { value: '7–12 päeva', label: 'Proovi tarneaeg' },
+      { value: '25–35 päeva', label: 'Tootmise tarneaeg' },
+      { value: '20–50 tk', label: 'Pilottellimuse MOQ' },
+    ],
+    strength: [
+      {
+        title: 'Tootearendus',
+        body: 'Kontseptsiooni visanditest tootmisjoonisteni — meie insenerid täiendavad kuju, kumerust, paksust ja drop-stitch konstruktsiooni, et saavutada sinu soovitud jõudlus ja hind.',
+      },
+      {
+        title: 'OEM-tootmine',
+        body: 'Ehita täpselt oma spetsifikatsiooni järgi: materjalid, värvid, logo asukoht, tarvikud ja pakend, standardsetes mahupartiides alates 90–100+ tk iga kinnitatud konfiguratsiooni kohta.',
+      },
+      {
+        title: 'ODM-lahendused',
+        body: 'Alusta meie tõestatud platvormidest — All-Around, Touring, Race, Yoga ja palju muud — ning kohanda brändingut, graafikat ja viimistlust kiireks ja madala riskiga turuletulekuks.',
+      },
+      {
+        title: 'Inseneritugi',
+        body: 'Vormide inseneritöö, prototüüpimine ja proovide täiustamine ühe katuse all, koos visuaalsete tõendite ja graafika kinnitustega igal vahe-eesmärgil enne mahutootmist.',
+      },
+      {
+        title: 'Kvaliteedijuhtimine',
+        body: 'Mitmepunktiline kvaliteedikontroll materjalidel, keevitusel, trükil, montaažil ja pakendil, lisaks proovi- ja eelsaatmisinspektsioonid, mille saad broneerida kolmanda osapoolena.',
+      },
+      {
+        title: 'Globaalne tarnimine',
+        body: 'Ekspordidokumentatsioon, ekspordiklassi pakkimine ja majasene dokumentatsioonitugi brändidele üle 50 turul.',
+      },
+    ],
+    partnering: {
+      title: 'Partnerlus globaalsete ettevõtetega',
+      body: [
+        'iSupfactory töötab SUP-brändide, edasimüüjate, kuurortide, koolide ja välistingimuste ettevõtetega, kellel on vaja usaldusväärset täispuhutavate sõudelaudade tehast — alates esimesest katsetellimusest kuni konteinermahtude programmideni.',
+        'Kirjelda oma turg ja sihthind, ning me vastame spetsifikatsioonilehe, MOQ ja tarneaegadega, mis sobivad sinu ärimudeliga.',
+      ],
+    },
+  },
 }
 
 /* ─────────────────────────── customizer page ─────────────────────────── */
@@ -33685,6 +34685,24 @@ export const customizer: Localized<CustomizerContent> = {
     boardLabel: 'JŪSU ZĪMOLS',
     cta: 'Izveidojiet savu dizainu',
   },
+  et: {
+    kicker: 'Disaini oma SUP',
+    title: 'Näe oma SUP-kontseptsiooni enne tootmist',
+    sub: 'Vaata, kuidas sinu bränd päris lauas välja näeb — vali värv, vaata, kuidas makett reaalajas uueneb, ja saada meile seejärel oma logo täieliku disaini jaoks.',
+    status: 'Interaktiivne eelvaade',
+    statusBody: 'Proovi värviskaalat kohe ja saada meile oma idee — meie meeskond loob tasuta maketi sinu täielikust disainist.',
+    steps: [
+      { title: 'Vali laua mudel', body: 'Alates All-Around platvormidest kuni Touring ja jooga vormideni — igaüks realistlike proportsioonidega.' },
+      { title: 'Vali värvid', body: 'Vali oma brändi värvid ja vaata, kuidas laud koheselt muutub.' },
+      { title: 'Laadi üles logo', body: 'Paiguta oma logo ja graafika tekile — kohanda suurust ja asukohta.' },
+      { title: 'Loo makett', body: 'Ekspordi oma kohandatud SUP-i eelvaade, et jagada seda oma meeskonnaga.' },
+    ],
+    mockupLabel: 'Reaalajas maketi eelvaade',
+    mockupBrand: "SUP Explorer 11'",
+    stepLabel: 'Samm',
+    boardLabel: 'SINU BRÄND',
+    cta: 'Loo oma disain',
+  },
 }
 
 /* ─────────────────────────── products page extras ─────────────────────────── */
@@ -33962,6 +34980,14 @@ export const productsPage: Localized<ProductsPageContent> = {
     customTitle: 'Katru produktu var pielāgot',
     customBody: 'Nekas netiek sūtīts no plaukta. Katrs dēlis tiek būvēts jums ar jūsu izvēli katrā slānī.',
     customPoints: ['Forma un izmērs', 'Krāsas un visa dēļa grafika', 'Logotipa un EVA paklājiņa dizains', 'Piederumi un iepakojums'],
+  },
+  et: {
+    kicker: 'Tooteplatvormid',
+    title: 'Kohandamiseks saadaolevad SUP-platvormid',
+    sub: 'Iga allpool olev mudel on tootmisplatvorm. Vali üks lähtepunktiks ja me kohandame kuju, graafika, värvid ja spetsifikatsioonid sinu toote jaoks.',
+    customTitle: 'Iga toodet saab kohandada',
+    customBody: 'Miski ei lähe riiulist otse teele. Iga laud ehitatakse sulle vastavalt sinu valikutele igas kihis.',
+    customPoints: ['Kuju ja suurus', 'Värvid ja kogu laua graafika', 'Logo ja EVA-mati disain', 'Tarvikud ja pakend'],
   },
 }
 
@@ -34343,6 +35369,17 @@ export const catalogDownload: Localized<CatalogContent> = {
     successTitle: 'Pieprasījums saņemts',
     successBody: 'Mūsu pārdošanas komanda vienas darba dienas laikā nosūtīs pilnu produktu katalogu un MOQ tabulu uz adresi {email}.',
   },
+  et: {
+    kicker: 'Tootekataloog',
+    title: 'Hangi kogu kataloog ja MOQ-tabel',
+    body: 'Kõik kümme platvormi koos spetsifikatsioonide, graafikavõimaluste, MOQ-astmete, proovide tähtaegadega ja pakendiga — meie müügimeeskond saadab need sinu e-postile ühe tööpäeva jooksul.',
+    emailLabel: 'Töö e-post',
+    emailPlaceholder: 'you@yourcompany.com',
+    submit: 'Taotle kataloogi',
+    secure: 'Spämmi ei ole. Ainult kataloog ja vastused sinu projektile.',
+    successTitle: 'Päring vastu võetud',
+    successBody: 'Meie müügimeeskond saadab täieliku tootekataloogi ja MOQ-tabeli aadressile {email} ühe tööpäeva jooksul.',
+  },
 }
 
 /* ─────────────────────────── gallery page extras ─────────────────────────── */
@@ -34553,6 +35590,12 @@ export const galleryPage: Localized<GalleryPageContent> = {
     sub: 'Ieskats tajā, kā rodas SUP produkti — no klienta prasībām līdz gatavajiem dēļiem.',
     note: 'Vēlaties, lai jūsu projekts tiktu rādīts šeit? Sāciet sarunu un izdosim to kopā.',
   },
+  et: {
+    kicker: 'Kohandatud SUP-projektid',
+    title: 'Kohandatud SUP-projektid',
+    sub: 'Pilguheit sellele, kuidas SUP-tooted ellu ärkavad — kliendi nõuetest valmis laudadeni.',
+    note: 'Soovid, et sinu projekt siin esile tuleks? Alusta vestlust ja disainime selle koos.',
+  },
 }
 
 /* ─────────────────────────── who-we-serve page extras ─────────────────────────── */
@@ -34728,6 +35771,11 @@ export const servePage: Localized<ServePageContent> = {
     kicker: 'Klientu vajadzības',
     title: 'Pielāgotie SUP risinājumi jūsu uzņēmumam',
     sub: 'Neatkarīgi no tā, vai jums ir vajadzīgi zīmola dēļi savai organizācijai vai pielāgoti SUP produkti savam uzņēmumam — mēs palīdzam pārvērst prasības gatavos produktos.',
+  },
+  et: {
+    kicker: 'Klientide vajadused',
+    title: 'Kohandatud SUP-lahendused sinu ettevõttele',
+    sub: 'Kas sul on vaja bränditud laudu oma organisatsioonile või kohandatud SUP-tooteid oma ettevõtte jaoks — me aitame muuta nõuded valmis toodeteks.',
   },
 }
 
@@ -34973,6 +36021,13 @@ export const worksPage: Localized<WorksPageContent> = {
     sub: 'Prasību uzņemšana, inženieru izskatīšana, paraugu izgatavošana, ražošana un eksports — katrs solis mūsu pašu rūpnīcā.',
     consultTitle: 'Sāciet ar specifikācijas izskatīšanu',
     consultBody: 'Atsūtiet mums savu specifikāciju, atskaites dēli vai zīmējumus. Mēs atgriezīsimies ar ražošanas izpētāmības novērtējumu un cenas piedāvājumu — bez nekādiem saistību pienākumiem.',
+  },
+  et: {
+    kicker: 'Arendusprotsess',
+    title: 'Spetsifikatsioonist valmis tooteni',
+    sub: 'Nõuete vastuvõtt, inseneriläbivaatus, proovide tegemine, tootmine ja eksport — iga samm meie enda tehases.',
+    consultTitle: 'Alusta spetsifikatsiooni läbivaatusega',
+    consultBody: 'Saada meile oma spetsifikatsioon, võrdluskate või joonised. Me tagastame tootmistehnisuse hinnangu ja hinnapakkumise — ilma igasuguste kohustusteta.',
   },
 }
 
@@ -35683,6 +36738,27 @@ export const series: Localized<SeriesContent> = {
         title: 'Medusa Glow sērija (The Jellyfish Edition)',
         sku: 'SUP-MG11',
         body: 'Spilgtas medūzas, jūras zvaigznes un koraļļu rifi ar neblāvošu EVA bloku salikumu svaigā piparmētras zaļumā. All-around 11 ft korpuss tropu un piekrastes piedzīvojumiem.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
+        href: '/products/sup-medusa-glow',
+      },
+    ],
+  },
+  et: {
+    kicker: 'Signature sari',
+    title: 'Teemaliste väljaannete lauad',
+    sub: 'Ookeanist inspireeritud teemaväljaanded, valmis sinu privaatbrändile — valmisdisainid UV-digitaaltrüki ja mehaanilise reljeefiga.',
+    items: [
+      {
+        title: 'Leviathan Wake sari (The Whale Edition)',
+        sku: 'SUP-LW11',
+        body: 'Majesteetlik sinise vaala tootem geomeetriliste ja hõimumustritega, kombineeritud minimalistlike mustvalgete lainejoontega. All-around 11 ft kere järvedele, jõgedele ja rannikuvetele.',
+        image: 'https://assets.isupfactory.com/site/products/2026/editions/leviathan-whale-edition.avif',
+        href: '/products/sup-leviathan-wake',
+      },
+      {
+        title: 'Medusa Glow sari (The Jellyfish Edition)',
+        sku: 'SUP-MG11',
+        body: 'Erksad meduusid, meritähed ja korallrahud koos pleekimiskindla EVA-plokkide paigutusega värskendavas mündirohelises toonis. All-around 11 ft kere troopilisteks ja rannikuseiklusteks.',
         image: 'https://assets.isupfactory.com/site/products/2026/editions/medusa-jellyfish-edition.avif',
         href: '/products/sup-medusa-glow',
       },

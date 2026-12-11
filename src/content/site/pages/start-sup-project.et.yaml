@@ -1,0 +1,114 @@
+meta:
+  title: 'Alusta oma SUP-projekti — kirjeldusest kohaletoimetatud laudadeni | iSupfactory'
+  description: 'Alusta oma kohandatud SUP-projekti: esita kirjeldus, saa NDA-kaitse, saa proovid 7–12 päeva jooksul, kinnita ja skaleeri tootmisse. Samm-sammult koos ajakavadega.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'start SUP project'
+    - 'custom SUP order'
+    - 'SUP project brief'
+    - 'OEM SUP project'
+    - 'custom paddle board order'
+    - 'SUP manufacturing project'
+    - 'inflatable SUP project'
+
+hero:
+  tagline: 'Alusta siit'
+  title: 'Alusta oma SUP-projekti'
+  subtitle: 'Käivitad uue brändi, laiendad tootesarja või hank bränditud laudu oma tegevuse jaoks — iga projekt algab samamoodi: projekti kirjeldus, NDA, proov ja selge tee tootmiseni. Siin on, mis juhtub pärast seda, kui klõpsad „Alusta".'
+  actions:
+    - variant: primary
+      text: Alusta oma projekti kirjeldust
+      href: /contact#project-brief
+    - text: Vaata, kuidas protsess töötab
+      href: /how-it-works
+
+answer:
+  label: 'Mis edasi saab'
+  text: 'Pärast projekti kirjelduse esitamist saad vastuse ühe tööpäeva jooksul. NDA on saadaval, enne kui jagad mis tahes omanditeavet. Inseneritöö vaatab sinu kirjelduse läbi ja tagastab üksikasjaliku hinnapakkumise koos MOQ, proovitasude ja kontrollpunktide kaupa ajakavaga — tavaliselt 7–12 päeva proovidele ja 6–8 nädalat esimesele tootmisele kinnitatud OT-st. Proovitasud arvestatakse sinu tootmistellimuse hulgast maha. Kohustust pole, enne kui allkirjastad.'
+  verified: 'september 2026'
+
+process_steps:
+  tagline: Protsess
+  title: 'Kirjeldusest kohaletoimetatud laudadeni — viis sammu'
+  subtitle: 'Igal sammul on määratletud ajakava, dokumenteeritud tulemus ja jätkamise/katkestamise kontrollpunkt. Jätkad ainult siis, kui oled valmis.'
+  steps:
+    - step: 'Samm 1'
+      title: 'Esita oma projekti kirjeldus'
+      desc: 'Räägi meile oma laua kohta — sihtspetsifikatsioonid, maht, vastavusvajadused ja ajakava. Kirjelduse täitmine võtab 5–10 minutit. Kui pole iga detaili kindel, jaga see, mis sul on, ja me juhendame ülejäänud. NDA on saadaval, enne kui jagad omandidisaine.'
+    - step: 'Samm 2'
+      title: 'NDA ja teostatavuse läbivaatus (1–5 päeva)'
+      desc: 'Allkirjastame soovi korral NDA, seejärel vaatab inseneritöö sinu kirjelduse läbi tootmisvõimekuse, materjalide saadavuse ja vastavusulatuse suhtes. Saad üksikasjaliku hinnapakkumise koos MOQ-arvutuse, proovitasude ja kontrollpunktide kaupa ajakavaga.'
+    - step: 'Samm 3'
+      title: 'Proov ja kinnitamine (7–21 päeva)'
+      desc: '1–2 füüsilist lauda toodetakse sinu spetsifikatsiooni järgi. Sõidad ja hindad — kere jäikus, graafika täpsus, lisavarustuse sobivus. Parandused kantakse ümbertöötatud BOM-i. Kinnitatud proovist saab tootmise viide. Proovitasud arvestatakse tootmise hulgast maha.'
+    - step: 'Samm 4'
+      title: 'Tootmiseelse planeerimine (7 päeva)'
+      desc: 'Materjalide hankimine, vahendite seadistamine, pakendi kinnitamine ja tootmisakna reserveerimine. Kõik materjalid läbivad saabumiskontrolli kinnitatud BOM-i alusel. Tootmisgraafik koos kvaliteedikontrolli kontrollpunktide kuupäevadega väljastatakse enne tootmise algust.'
+    - step: 'Samm 5'
+      title: 'Tootmine, kvaliteedikontroll ja saatmine (4–6 nädalat)'
+      desc: 'Tootmine läbib 7-etapilise inspektsiooni kontrollpunktide süsteemi koos läbimise/nurjumise kriteeriumidega igal kontrollpunktil. Eksportpuhvriga pakkimine, vastavusdokumentatsioon ja meretranspordi koordineerimine 50+ riiki. Pärast kohaletoimetamist järelvaate käigus kogutud täiustused järgmise tellimuse jaoks.'
+
+collaboration_types:
+  tagline: Vali oma tee
+  title: 'Kolm viisi iSupfactoryga koostööd teha'
+  subtitle: 'Iga projekt läbib sama protsessi — muutub ainult inseneritöö ulatus ja see, kus asub intellektuaalomandi omand.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: O
+      icon_bg: blue
+      title: 'OEM-tootmine'
+      desc: 'Sina esitad disaini. Me toodame sinu spetsifikatsiooni järgi. Kogu intellektuaalomand kuulub sinule. Kõige parem tõestatud laua geomeetriaga brändidele.'
+      link_label: 'Vaata OEM-i üksikasju'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'ODM-arendus'
+      desc: 'Sina esitad kirjelduse. Me arendame laua. Kohandatud platvorm sinu brändinguga. Kõige parem brändidele, kes tulevad turule ilma enda disainiüksuseta.'
+      link_label: 'Vaata ODM-i üksikasju'
+      href: /odm-manufacturing
+    - icon: P
+      icon_bg: purple
+      title: 'Privaatbränd / kaasbränding'
+      desc: 'Sinu bränd tõestatud platvormil. Inseneritöö etappi pole. Juba 5–10 tk. Kõige parem operaatoritele ja levitajatele.'
+      link_label: 'Vaata privaatbrändi valikuid'
+      href: /solutions/private-label-sup
+
+what_we_need:
+  heading: 'Mida ette valmistada enne oma kirjeldust'
+  body: |
+    Täielik kirjeldus kiirendab protsessi. Siin on, mis aitab:
+
+    - **Laua spetsifikatsioonid** — sihtpikkus, laius, paksus, sõitja kaal, kasutusjuht. Viitelaua mõõdud või konkurentide mudelid on kasulikud.
+    - **Disainifailid** — vektograafika (AI, SVG, PDF) graafikale ja logo(dele). Kui pole valmis, sobivad esialgseks teostatavuseks meeleolulauad või viitepildid.
+    - **Maht ja ajakava** — sihtkogus ja hooaja graafik. Alguseks piisab isegi ligikaudsest vahemikust („20–50 lauda märtsiks").
+    - **Vastavusvajadused** — sihtturgud ja mis tahes konkreetsed sertifitseerimisnõuded lisaks CE, ISO 9001, BSCI, REACH, RoHS.
+    - **Eelarvevahemik** — Indikatiivne lauapõhine eelarve või sihtkogumaksumus aitab meil soovitada õiget platvormi.
+
+    **Pole kõige jaoks valmis?** Esita see, mis sul on. Me juhendame ülejäänud.
+
+faqs:
+  tagline: KKK
+  title: 'SUP-projekti alustamine — korduma kippuvad küsimused'
+  items:
+    - q: 'Mis on alustamise minimaalne tellimus?'
+      a: 'Sisenemispunkt on astmeline: kõigepealt 1–2 proovi (7–12 päeva), seejärel 20–50 laua katsetellimus (25–35 päeva) ja siis standardsed mahusadud 90–100+ lauda kinnitatud konfiguratsiooni kohta. Privaatbrändi kaasbränding algab 5–10 tükist ilma arendusetapita.'
+    - q: 'Kui kaua võtab proovide saamine aega?'
+      a: 'Füüsilised proovid toodetakse 7–12 päeva jooksul kinnitatud spetsifikatsioonist ja ettemaksust. Olemasolevaid kereplatvorme kasutades kulub kirjeldusest kohaletoimetatud katsetellimuseni tavaliselt 8–12 nädalat. Eksklusiivne kere lisab 15–20 päeva vormi arendust.'
+    - q: 'Kas mu disain on kaitstud?'
+      a: 'Jah. NDA on saadaval kohe — enne, kui jagad mis tahes omanditeavet. Me toodame eranditult oma klientide brändide all ega konkureeri nendega kunagi. Kõiki tehnilisi faile säilitatakse juurdepääsukontrolliga süsteemides koos auditijälgedega.'
+    - q: 'Mida projekti kirjelduse vorm küsib?'
+      a: 'Kirjeldus küsib sinu äri tüüpi, ettevõtte nime, sihtlaua spetsifikatsioone, tellimuse koguse vahemikku, ajakava ja mis tahes vastavusnõudeid. Selle täitmine võtab umbes 5–10 minutit. Saad manustada disainifaile (PNG, JPG, SVG, PDF, AI, PSD, DWG, DXF, ZIP) kuni 10 MB. Kui pole mõne välja suhtes kindel, jäta see vahele — võtame ühendust.'
+    - q: 'Mis juhtub pärast kirjelduse esitamist?'
+      a: 'Saad vastuse ühe tööpäeva jooksul. Inseneritöö vaatab sinu kirjelduse läbi ja tagastab üksikasjaliku hinnapakkumise koos MOQ, proovitasude ja kontrollpunktide kaupa ajakavaga. Kohustust pole vaja, enne kui vaatad lepingu läbi ja allkirjastad selle. Proovitasud arvestatakse sinu tootmistellimuse hulgast maha.'
+
+cta:
+  title: 'Valmis alustama?'
+  subtitle: 'Esita oma projekti kirjeldus — laua spetsifikatsioonid, maht ja ajakava — ja me kinnitame teostatavuse, toodame proovid ja tarnime tootmisgraafiku koos dokumenteeritud kvaliteedikontrolliga igal sammul.'
+  actions:
+    - variant: primary
+      text: Alusta oma projekti kirjeldust
+      href: /contact#project-brief
+    - text: Loe täielikku integreerimisjuhendit
+      href: /oem-onboarding-guide
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /proof-center

@@ -1,0 +1,349 @@
+meta:
+  title: 'Ümbertöötamise parameetrite muudatuste juhtimine ja valideerimine | iSupfactory'
+  description: 'Ümbertöötamise parameetrite muudatuste juhtimine ISO 9001 alusel: ECR, riski klassifikatsioon, kinnitamise maatriks, valideerimine ja kordusinspektsioon SUP-tootmises.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'sup rework change control'
+    - 'iso 9001 change control manufacturing'
+    - 'inflatable sup oem quality management'
+    - 'ecr engineering change request sup'
+    - 'air-tightness validation standard'
+    - 'sup factory quality assurance'
+
+hero:
+  tagline: Ümbertöötamise parameetrite muudatuste juhtimine
+  title: Ümbertöötamise protsessi parameetrite muudatuste juhtimise ja valideerimise standard
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. juures ei tohi ükski operaator, vahetuse juht ega üksik osakond muuta kinnitatud ümbertöötamise parameetrit kohapeal. Iga ettepanek muuta kinnitatud ümbertöötamise materjale, protsessitingimusi, tööriistu, testimeetodeid, inspektsiooni kriteeriume või volitatud personali juhitakse dokumenteeritud muudatuste juhtimise kaudu — inseneri muudatusetaotlus, mõju ja riski hindamine, ristfunktsionaalne kinnitamine, valideerimisplaan, kontrollitud rakendamine, kordusinspektsioon ja efektiivsuse läbivaatus, seejärel sulgemine ja kirjete säilitamine. See lehekülg esitab meie kontrollitud standardi QMS-SOP-QC-CC-001 (Rev 2.0, ISO 9001:2015 alusel) ja selle taga oleva inseneritõendi.'
+  actions:
+    - text: Laadi alla muudatuste juhtimise SOP (PDF)
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Laadi alla täidesaatmisrakis A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Taotle kvaliteedi läbivaatust
+      href: /contact
+
+answer:
+  label: 'Otsevastus'
+  text: 'Ümbertöötamise parameetrite muudatusi ei otsustata kunagi suuliselt ega tagasiulatuvalt QINGDAO VATRAD GROUP.,LTD. juures. Iga ettepanek muuta kinnitatud ümbertöötamise materjale, protsessitingimusi, seadmeid, testimeetodeid, inspektsiooni kriteeriume või volitatud personali peab enne rakendamist läbima formaalse muudatuste juhtimise: dokumenteeritud inseneri muudatusetaotlus (ECR), mõju ja riski hindamine, ristfunktsionaalne läbivaatus insenerite, kvaliteedi, tootmise, hangete ja projekti poolt, kinnitamine meie volituste maatriksis fikseeritud tasandil, kinnitatud valideerimisplaan kõrge riskiga muudatustele, kontrollitud pilootrakendamine, kordusinspektsioon ja efektiivsuse läbivaatus ning sulgemine alles pärast dokumendi redaktsiooni ja koolitust. Iga muudatus, mis mõjutab kliendiga kinnitatud spetsifikatsioone, proove, BOM-e, graafikat või vastuvõtukriteeriume, nõuab lisaks kirjalikku kliendi kinnitust.'
+  verified: 'september 2026'
+
+stats:
+  tagline: Ühe pilguga
+  title: Muudatuste juhtimine arvudes
+  stats:
+    - value: '9'
+      label: Sammu muudatuste juhtimise suletud tsüklis
+    - value: '6'
+      label: Muudatuse kategooriad, mis nõuavad formaalset muudatuste juhtimist
+    - value: '4'
+      label: Põhiümbertöötamise protsessid kvantifitseeritud parameetritega
+    - value: '≥ 5'
+      label: Proovilaudu + 2 sõltumatut KV-d kõrge riskiga valideerimiseks
+
+
+cc_intro:
+  tagline: Ulatus ja poliitika
+  title: Põhilised juhtimispõhimõtted
+  body: |
+    **Dokument:** QMS-SOP-QC-CC-001 — *Ümbertöötamise protsessi parameetrite muudatuste juhtimise standard* (Rev 2.0, ametlik väljaanne). **Tootja:** QINGDAO VATRAD GROUP.,LTD. / 青岛万国通衢进出口有限公司. **Standardi viide:** ISO 9001:2015 kvaliteedijuhtimissüsteemid.
+
+    - **Mitte ühtegi kontrollimata muudatust.** Ümbertöötamise parameetrite muudatused peavad minema läbi formaalse muudatuste juhtimise. Tootmispõranda operaatoritel, vahetuse juhtidel või üksikul osakonnal pole kunagi lubatud muuta kinnitatud ümbertöötamise parameetreid suulise kokkuleppe või ümbertöötamiskirjesse käsitsi kirjutamisega.
+    - **Täielik elemendikate.** Kontrollitud ulatus hõlmab õhukindlust, ventiilipesasid, külgpaelsid, õmbluste liimimist, kuumõhu kõvendamist ja rõhuhoidmist — iga parameetrit, mis võib mõjutada tsulgemist, konstruktsiooni vastupidavust, välimust, kliendi vastuvõttu või jälgitavust.
+    - **Kliendi kinnituse põhijoon.** Iga muudatus, mis viib toote eemale kliendiga kinnitatud proovist, tehnilisest spetsifikatsioonist, BOM-ist, graafikast, pakendi nõudest või vastuvõtukriteeriumidest, rakendatakse ainult kirjaliku kliendi kinnitusega. Ilma selleta töötatakse laud ümber algse nõude kohaselt, asendatakse või lükatakse tagasi — mitte kunagi ei "lõdvendata" seda tehase poolt üksi.
+
+cc_scope:
+  tagline: Riski klassifikatsioon
+  title: Muudatuse ulatus ja riski klassifikatsioon
+  subtitle: Iga järgnevast käivitab formaalse muudatuste juhtimise — seda ei lahenda kunagi märkme kirjutamine ümbertöötamiskirjesse. Riskitase määrab, kes kinnitab ja kui palju valideerimist on vaja.
+  headers:
+    category: Muudatuse kategooria
+    examples: Tüüpilised näited
+    risk: Risk
+    requirements: Kontrolli ja kinnitamise nõuded
+  rows:
+    - category: 'Ümbertöötamise materjalid'
+      examples: 'Liimi, puhastusvahendi, plaaadi materjali, ventiilitihendi, praimeri või tarnija muudatus'
+      risk: 'Kõrge'
+      requirements: 'Osakondadevaheline läbivaatus + materjalide ühilduvuse ja rõhuhoidmise valideerimine + kliendi kinnitus, kui kohaldatav'
+    - category: 'Protsessitingimused'
+      examples: 'Pinna ettevalmistus, kuumõhu kõvendamise temperatuur/niiskus, klambri rõhk, hoidmise kestus'
+      risk: 'Kõrge'
+      requirements: 'Insenerite ja kvaliteedi kinnitus määratletud temperatuuri ja niiskuse akna valideerimisega'
+    - category: 'Tööriistad ja mõõturid'
+      examples: 'Rõhumõõturid, lekkeotsijad, kuumõhupüstolid, ventiilitööriistad, tarkvara'
+      risk: 'Keskmine/kõrge'
+      requirements: 'Kalibreerimise kehtivuse kontroll + seadmete sobivuse hindamine'
+    - category: 'Defekti ulatus'
+      examples: 'Ümbertöötamisala laienemine; pinna mikro-lekke kasv külg-õmblus- või ventiilipesa kriitilistesse tsoonidesse'
+      risk: 'Kõrge'
+      requirements: 'Konstruktsioonikoormust kandvad pinnad: kohustuslik peatumine ja uus hindamine'
+    - category: 'Inspektsiooni meetodid'
+      examples: 'Lekeotsingu meetod, testrõhk (18,0 PSI), hoidmise kestus (24h)'
+      risk: 'Kõrge'
+      requirements: 'Kvaliteedi kinnitus + kliendi tehnilise kokkuleppe kinnitamine'
+    - category: 'Dokumentatsioon ja volitused'
+      examples: 'Ümbertöötamisjuhis, inspektsioonilehed, NCR-i otsuse loogika, operaatori kvalifikatsioon'
+      risk: 'Keskmine'
+      requirements: 'Kontrollitud dokumendi redaktsioon (Rev A → Rev B) + koolituskirjed'
+
+cc_containment:
+  tagline: Absoluutse peatumise reegel
+  title: Kohene piiramine, kui tingimused muutuvad tõsiseks
+  body: |
+    > "Olemasolev ümbertöötamise meetod asetatakse läbivaatusse ega rakendata täiendavatele mõjutatud toodetele, enne kui muudatus on hinnatud ja volitatud, välja arvatud juhul, kui dokumenteeritud ajutine kõrvalekalle on kvaliteedi ja insenerite poolt kinnitatud."
+
+    Praegune ümbertöötamise meetod peab olema viivitamatuks peatatud, kui ümbertöötamise kordusinspektsioon jätkab ebaõnnestumist, kui defekt puudutab konstruktsioonikoormust kandvaid tsoone (ventiili alus, küljed, õmblused, nina/saba rõhu alad), kui asendusmaterjal pole veel valideeritud või kui praegused parameetrid on vastuolus kliendiga kinnitatud spetsifikatsiooniga.
+
+    Ajutised kõrvalekalded ei saa kunagi püsivaks praktikaks: igaüks kannab määratletud kehtivusakent, kohaldatava partii ulatust, koguse ülempiiri, valideerimise nõudeid ja automaatse aegumise mehhanismi. Suuline erand pole erand — kui see pole koos aegumisega dokumenteeritud, ei eksisteeri see.
+
+cc_flow:
+  tagline: Standardne 9-sammuline suletud tsükkel
+  title: Muudatusetaotlusest sulgemise ja säilitamiseni
+  subtitle: 'Üks dokumenteeritud tsükkel iga parameetri muudatuse jaoks: esita, sõelusta, hindaa, kinnita, valideeri, piloteeri, verifitseeri, redigeeri, sulge.'
+  steps:
+    - step: '01'
+      title: Muudatusetaotlus (ECR)
+      desc: 'Iga osakond võib taotluse esitada, kuid insenerite, kvaliteedi või tootmise juhtkond seda toetab. ECR vastab, miks muudatust pakutakse, mis muutub, mis on mõjutatud ja kuidas seda verifitseeritakse — koos muudatuste juhtimise numbrit, seotud NCR/CAPA-ga, praeguse ja pakutava parameetriga, mõjutatud partiidega ning ajutise/püsiva klassifikatsiooniga.'
+    - step: '02'
+      title: Esmane sõelumine ja piiramine
+      desc: 'Taotlus sõelutakse esmalt kohese piiramise suhtes: kas praegune meetod peab kohe peatuma? Kui ajutine kõrvalekalle on lubatud, piiratakse see kehtivusakna, partii ulatuse, koguse ülempiiri ja automaatse aegumisega.'
+    - step: '03'
+      title: Mõju ja riski hindamine
+      desc: 'Insenerid, kvaliteet, tootmine, hanked/tarneahel ja projekt hindavad toote jõudlust, vastuvõtukriteeriume, materjalide ühilduvust, välimust, protsessivõimet, seadmeid ja mõõtureid, personali kvalifikatsiooni, kliendi nõudeid, vastavust ja jälgitavuse ulatust.'
+    - step: '04'
+      title: Ühine läbivaatus ja kinnitamine
+      desc: 'Kinnitamine järgib fikseeritud volituste maatriksit — mitte "kes kõige valjemini räägib". Kõrge riskiga muudatused nõuavad osakondadevahelist kinnitust ja vajadusel kirjalikku kliendi kinnitust enne mistahes katset.'
+    - step: '05'
+      title: Valideerimisplaan
+      desc: 'Kõrge riskiga muudatuste jaoks on enne rutiinset rakendamist nõutav kinnitatud valideerimisplaan: esinduslikud proovilauad, praegune vs pakutud meetod, testimeetodid, vastuvõtukriteeriumid, inspektsioonietapid, vastutavad isikud ja ajakava.'
+    - step: '06'
+      title: Kontrollitud piloot ja rakendamine
+      desc: 'Uued dokumendid avaldatakse ja aegunud versioonid tagasi kutsutakse ning märgistatakse OBSOLETE; uued materjalid ja mõõturid verifitseeritakse ja kalibreeritakse; operaatorid koolitatakse ja kvalifitseeritakse; esimene partii jookseb tugevdatud inspektsiooniga selge staatuse identifitseerimisega.'
+    - step: '07'
+      title: Kordusinspektsioon ja efektiivsuse läbivaatus
+      desc: 'Esmase ümbertöötamise määr, kordusinspektsiooni läbimise määr, kordumise määr ja välimuse vastuvõtt mõõdetakse ja vaadatakse läbi, enne kui muudatust saab pidada efektiivseks — ühte parandatud lauda ei kohelda kunagi protsessi valideerimisena.'
+    - step: '08'
+      title: Dokumendi redaktsioon ja koolitus
+      desc: 'Tööjuhised, inspektsioonilehed, NCR-i otsuse valikud, parameetrikaardid ja koolitusmaterjalid uuendatakse uuele redaktsioonile koos salvestatud praktilise koolituse ja operaatori kvalifikatsiooniga.'
+    - step: '09'
+      title: Sulgemine ja kirjete säilitamine
+      desc: 'Muudatus suletakse alles pärast valideerimistõendi, dokumendi uuenduste, koolituskirjete ja rakendamise efektiivsuse läbivaatust ja kinnitust. Kui soovitud tulemust ei saavutata, muudatust redigeeritakse, pikendatakse, peatatakse või tühistatakse.'
+
+cc_approval:
+  tagline: Kinnitamise maatriks
+  title: Osakondadevaheline volituste maatriks
+  subtitle: 'Fikseeritud volituste tabel takistab ad-hoc otsuste tegemist: igal muudatuse tüübil on oma nõutavad kinnitajad, alates dokumenditasandi täpsustusest kuni kliendi kinnituseni.'
+  headers:
+    change: Muudatuse sisu
+    engineering: Insenerid
+    quality: Kvaliteet
+    production: Tootmine
+    procurement: Hanked
+    project: Projekt / müük
+    customer: Klient
+  rows:
+    - change: 'Dokumendi sõnastuse täpsustus (parameetri mõjuta)'
+      engineering: Läbivaatus
+      quality: 'Kinnitab'
+      production: Teavitab
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Ümbertöötamise operatsioonide järjekorra kohandamine'
+      engineering: 'Kinnitab'
+      quality: 'Kinnitab'
+      production: Kaasallkirjastab
+      procurement: '—'
+      project: Teavitab
+      customer: Vajadusel
+    - change: 'Uue ümbertöötamisoperaatori kvalifikatsioon'
+      engineering: Läbivaatus
+      quality: 'Kinnitab'
+      production: 'Kinnitab'
+      procurement: '—'
+      project: '—'
+      customer: '—'
+    - change: 'Tööriista / testseadme muudatus'
+      engineering: 'Kinnitab'
+      quality: 'Kinnitab'
+      production: Kaasallkirjastab
+      procurement: Vajadusel
+      project: '—'
+      customer: Vajadusel
+    - change: 'Asendus ümbertöötamise materjal / tarnija'
+      engineering: 'Kinnitab'
+      quality: 'Kinnitab'
+      production: Kaasallkirjastab
+      procurement: Kaasallkirjastab
+      project: Teavitab
+      customer: Võib olla nõutav
+    - change: 'Rõhu / hoidmise / kõvendamise parameetri muudatus'
+      engineering: 'Kinnitab'
+      quality: 'Kinnitab'
+      production: Kaasallkirjastab
+      procurement: '—'
+      project: Teavitab
+      customer: Kui projekt nõuab
+    - change: 'Külje / õmbluse / ventiilipesa ümbertöötamise meetodi muudatus'
+      engineering: 'Kinnitab'
+      quality: 'Kinnitab'
+      production: Kaasallkirjastab
+      procurement: Vajadusel
+      project: Teavitab
+      customer: Tavaliselt soovitatav
+    - change: 'Kliendi spetsifikatsiooni, kinnituse proovi või vastuvõtukriteeriumide muudatus'
+      engineering: 'Kinnitab'
+      quality: 'Kinnitab'
+      production: Kaasallkirjastab
+      procurement: '—'
+      project: Kaasallkirjastab
+      customer: 'Kirjalik kinnitus kohustuslik'
+
+cc_validation:
+  tagline: Insenerivalideerimine
+  title: Valideerimise ja vastuvõtu protokoll — tõend väite ees
+  body: |
+    Hädine vastuvõtu sõnastus nagu *"parandatud laud peab olema hea"* ei ole aktsepteeritud. Kontrollitud sõnastus on:
+
+    > "Ümbertöödeldud proov peab vastama samadele kohaldatavatele õhukindluse, visuaalse töö kvaliteedi, ventiilifunktsiooni ja projektipõhisele vastuvõtukriteeriumidele nagu normile vastav laud, välja arvatud juhul, kui kliendiga kinnitatud kõrvalekalle määratleb spetsiaalselt alternatiivse kriteeriumi."
+
+    Valideerimise tõendid on kvantitatiivsed ja õhukindluse ümbertöötamise inseneribaas hõlmab:
+
+    - **Lekke kõrvaldamine ja rõhu hoidmine.** Algne leke on kõrvaldatud ilma püsivate mullideta seebivee lekeotsingus; laud peab standardse testrõhu 18,0 PSI juures 24 tundi, puhta rõhulangusega ΔP ≤ 0,2 PSI pärast temperatuuri/niiskuse kompensatsiooni — tihedam ümbertöötamise valideerimise baasjoon, erinevalt tootmisliini lõplikus vastuvõtus rakendatavast 0,50 PSI automaatse tagasilükkamise künnisest.
+    - **Ventiili funktsioon.** Ventiili südamiku moment vastab 15–20 N·m spetsifikatsioonile, ilma mikro-lekketa tihendil kõrgrõhu täispuhumise ja dünaamilise vajutamise all.
+    - **Õmbluse liimimine ja vastupidavus.** Liimi servad ei näita tõstmist, valgenemist ega delamineerimist; pärast soojus-niiskus vananemise tsükleid ei näita liimikiht pehmenemist ega habrast pragunemist.
+    - **Välimus ja töö kvaliteet.** Ei liimi jooksujälgi, ei EVA kahjustusi, ei laua moonutust ega logo nihkumist või trükipinna kriimustusi.
+
+cc_engineering:
+  tagline: Inseneritegevuse maatriks
+  title: Kvantifitseeritud parameetrid nelja põhiümbertöötamise protsessi jaoks
+  subtitle: 'Iga kontrollitud ümbertöötamise protsess kannab määratletud parameetreid, metoodikat ja vastuvõtukriteeriume — samad numbrid, mida meie operaatorid järgivad ja meie kliendid saavad auditeerimise käigus kontrollida.'
+  headers:
+    process: Ümbertöötamise protsess
+    parameters: Kontrollitud parameetrid
+    methodology: Testmetoodika
+    acceptance: Vastuvõtukriteeriumid
+  rows:
+    - process: 'Nõelaauk / mikro-lekke plaadi parandus'
+      parameters: 'Lahusti puhastus ja kuivatamine 3–5 min; kuumõhu aktiveerimine 60 °C ± 5 °C; vajutusvalts ≥ 0,4 MPa'
+      methodology: 'Puhasta kuni 18 PSI; täielik vee alla kastmine või seebi kandmine; vaatle 10 minutit'
+      acceptance: 'Null mullide emissioon; 180° serva eemaldus ilma tõstmiseta ja ilma liimi jooksujälgedeta'
+    - process: 'Külgpaela / õmbluse uus liimimine'
+      parameters: 'Kahekomponendilise liimi suhe rangelt kontrollitud; keskkond 22–28 °C, ≤ 65 % RH; klambri kinnitus ≥ 4 h'
+      methodology: '22 PSI ülerõhu test 2 h; seejärel 50 °C soojuskambri küpsetus 6 h ja 2 h toatemperatuuri puhkus'
+      acceptance: 'Null eraldumist, null pragunemist; puhas rõhulangus ΔP ≤ 0,1 PSI; liimikiht ilma valgenemise või haprumiseta'
+    - process: 'Ventiili aluse lõtvumine / mikro-leke'
+      parameters: 'Spetsiaalse võtme moment 18–20 N·m; tihendusvõru lame ilma moonutuseta; keermete puhtus kinnitatud'
+      methodology: 'Puhusta kuni 15 PSI; 20 täispuhumise/tühjendamise tsüklit; vee alla kastmise vaatlus'
+      acceptance: 'Null mullid ventiili südamikul ja aluse äärealal; moment pärast tsükleid ≥ 16 N·m'
+    - process: 'Lõplik 24h rõhuhoidmise test'
+      parameters: 'Viitetäispuhumine 18,0 PSI; digitaalne mõõtur klass 1.0 / ±0,5 %; keskkonna temperatuur ja niiskus salvestatud ja kompensatsioonitud'
+      methodology: 'Digitaalne rõhusalvestaja; pidev 24 h rõhukõver'
+      acceptance: 'Puhas rõhulangus ΔP ≤ 0,20 PSI / 24 h pärast kompensatsiooni; ei laua pundumist ega deformatsiooni'
+
+cc_photos:
+  tagline: Tootmispõrandal
+  title: Ümberehitus, kordustest, vabastus — dokumenteeritud igas sammus
+  subtitle: Fotod meie Qingdao töökojast näitavad iga kontrollitud ümbertöötamise protsessi koos selle kalibreeritud mõõturite, määratletud parameetrite ja kohapealsete kirjetega — samad tõendid, mida inspektorid võivad igal ajal taotleda.
+  grid: 'sm:grid-cols-2'
+  features:
+    - image: https://assets.isupfactory.com/site/quality/cc-pinhole-repair.avif
+      alt: Tehnik parandab nõelaaugu mikro-leket täispuhutaval SUP-il kuumõhupüstoli ja rõhuvaltsiga
+      title: Nõelaauu parandus
+      desc: 'Tehnik töötleb märgistatud mikro-leket kuumõhupüstoliga, mis on seatud 60 °C spetsifikatsioonile, ja rõhuvaltsiga; seebivesi kinnitab lekke asukoha ning pinki jäetud KV-allkirjastatud ECR-pilet näitab muudatuste juhtimise filtrit (Poka-Yoke #1).'
+    - image: https://assets.isupfactory.com/site/quality/cc-rail-seam-bonding.avif
+      alt: Tehnik kannab kahekomponentset PU-liimi külgõmblusele täpse pintsliga kontrollitud kliima all
+      title: Külgõmbluse liimimine
+      desc: 'Kahekomponentset PU-liimi kantakse külgõmblusele täpse pintsliga, samal ajal kui laud hoitakse kinnitusklambris; kohapealne termomeeter/hügromeeter näitab kontrollitud 24 °C / 55 % RH akent.'
+    - image: https://assets.isupfactory.com/site/quality/cc-valve-base-integrity.avif
+      alt: Digitaalne momendivõti seatud 19 N·m kinnitab ventiili südamiku drop-stitch materjali vastu
+      title: Ventiili aluse terviklikkus
+      desc: 'Digitaalne momendivõti, seatud 19 N·m spetsifikatsioonile, teeb ventiili südamiku lõpliku kinnituse, tsuldades aluse drop-stitch materjali vastu — mõõtur kannab rohelist CALIBRATED silti.'
+    - image: https://assets.isupfactory.com/site/quality/cc-pressure-hold-testing.avif
+      alt: Valmis täispuhutavad SUP-lauad ühendatud digitaalsete rõhusalvestajatega lõplikus rõhuhoidmise testi alas
+      title: Lõplik rõhuhoidmise testimine
+      desc: 'Valmis lauad ühendatakse kõrge täpsusega digitaalsete rõhusalvestajatega; viitemõõtur näitab 18,00 PSI viitearvu ja kõik testandmed laaditakse automaatselt üles ning seotakse lepingu jälgitavuse süsteemiga.'
+
+cc_pokayoke:
+  tagline: Veavastased kaitsemed
+  title: 'Poka-Yoke: kõvad blokeeringud, mis peatavad kontrollimata muudatuse'
+  subtitle: Standardit jõustatakse mitte ainult protseduuridega, vaid füüsiliste ja süsteemitasandi blokeeringutega, mis muudavad kontrollimata muudatused võimatuks teostada.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: ECR-filter tööriistade avamiseks
+      desc: 'Ümbertöötamisjaamad loevad KA-allkirjastatud ECR-i vöötkoodi, enne kui pneumaatilised täispuhumisventiilid ja liimisegurid avanevad. Pole kinnitatud muudatuste juhtimise kirjet, pole varustust — tagasiulatuvalt kinnitamine ("muuda esmalt, allkirjasta hiljem") on füüsiliselt blokeeritud.'
+    - icon: 2
+      icon_bg: green
+      title: Ajutise kõrvalekalde automaatne aegumine
+      desc: 'Ajutised kõrvalekalded on süsteemis kõvasti piiratud (näiteks maksimaalselt 50 lauda või 7 kalendripäeva). Piirini jõudmine lukustab partii ja blokeerib saadetise pääsme sildi trükkimise, kuni muudatus on formaalselt hinnatud.'
+    - icon: 3
+      icon_bg: purple
+      title: Minimaalne valideerimistõend
+      desc: 'Kõrge riskiga muudatused nõuavad vähemalt 5 esinduslikku proovilauda, mis katavad ülemise ja alumise tolerantsi piirid, täielikult kontrollituna 2 sõltumatu KV-inspektori poolt, enne kui valideerimisraportit saab väljastada — ühte parandatud lauda ei kohelda kunagi protsessi valideerimisena.'
+    - icon: 4
+      icon_bg: orange
+      title: 1-sisse-1-välja dokumendikontroll
+      desc: 'Aegunud tööjaama kaardid kogutakse füüsiliselt kokku ja tühistatakse (augustatakse), enne kui uus kaart koos kontrollitud punase pitseriga väljastatakse — vana ja uus versioon ei jaga kunagi tööjaama.'
+
+cc_downloads:
+  tagline: Allalaaditavad VKS-i dokumendid
+  title: Kontrollitud kakskeelsed dokumendid (PDF)
+  subtitle: QINGDAO VATRAD GROUP.,LTD. ametlikud EN/ZH kakskeelsed dokumendid — valmis kliendi auditite, B2B tehniliste valgepaberite ja tootmispõranda kontrollitud levitamise jaoks.
+  features:
+    - icon: S
+      icon_bg: blue
+      title: Ümbertöötamise muudatuste juhtimise SOP (PDF)
+      desc: 'QMS-SOP-QC-CC-001 Rev 2.0: muudatuste klassifikatsiooni tabel, osakondadevaheline volituste maatriks, insenerivalideerimise parameetrid, piiramise punased jooned ja kvaliteedi allkirjaplokid.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: A
+      icon_bg: green
+      title: Täidesaatmisrakis A (PDF)
+      desc: 'ECR-i andmeskeem, kvantifitseeritud inseneritegevuse maatriks nelja põhiümbertöötamise protsessi jaoks, Poka-Yoke blokeerimise loogika ja kolmepoolse vabastamise allkirjaplokk.'
+      link: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: R
+      icon_bg: purple
+      title: Kontrollitud ümbertöötamise juhtimine (lehekülg)
+      desc: 'Kaaslehekülg õhukindluse ümbertöötamise süsteemile: defektide klassifikatsioon A–G, kinnitatud meetodikaardid MC-RW-01 kuni MC-RW-06 ja 7-sammuline kontrollitud ümbertöötamise protsess.'
+      link: '/factory/quality-inspection'
+      link_label: Vaata lehekülge
+    - icon: N
+      icon_bg: orange
+      title: Mittenormitud toodete kontroll (lehekülg)
+      desc: 'ISO 9001:2015 punkti 8.7 mittenormitud väljundite kontroll: NCR-i registreerimine, karantiin, raskusel põhinev otsuse volitus, kontrollitud ümbertöötamine SRI-juhiste alusel, sõltumatu kordusinspektsioon ja tunnistajaga hävitamise protokoll.'
+      link: '/factory/non-conforming-control'
+      link_label: Vaata lehekülge
+
+faqs:
+  tagline: KKK
+  title: Korduma kippuvad küsimused ümbertöötamise muudatuste juhtimise kohta
+  items:
+    - q: 'Kas tehas saab muuta ümbertöötamise parameetreid ilma meile teatamata?'
+      a: 'Ei. Iga ettepanek muuta kinnitatud ümbertöötamise materjale, protsessitingimusi, tööriistu, testimeetodeid, inspektsiooni kriteeriume või volitatud personali peab esmalt läbima dokumenteeritud muudatuste juhtimise. Muudatused, mis mõjutavad kliendiga kinnitatud spetsifikatsioone, proove, BOM-e, graafikat või vastuvõtukriteeriume, nõuavad kirjalikku kliendi kinnitust.'
+    - q: 'Mis loetakse kõrge riskiga muudatuseks?'
+      a: 'Muudatused ümbertöötamise materjalides või tarnijates, rõhu/hoidmise või kõvendamise tingimustes, ventiili/külje/õmbluse ümbertöötamise meetodites, inspektsiooni või vastuvõtukriteeriumides ning defekti ulatuse laienemine konstruktsioonitsoonidesse liigitatakse kõrge riskiga. Need nõuavad osakondadevahelist läbivaatust, kinnitatud valideerimisplaani ja kontrollitud pilootrakendamist enne rutiinset kasutust.'
+    - q: 'Kas ajutist kõrvalekallet saab kasutada lõpmatuseni?'
+      a: 'Ei. Iga ajutine kõrvalekalle kannab määratletud kehtivusakent, partii ulatust, koguse ülempiiri ja valideerimise nõudeid koos automaatse aegumisega. Piirini jõudmine lukustab partii ja blokeerib pääsme sildi trükkimise, kuni muudatus on formaalselt hinnatud.'
+    - q: 'Kuidas tõestatakse muudetud meetodi toimet enne täielikku kasutust?'
+      a: 'Kõrge riskiga muudatused nõuavad valideerimisplaani: vähemalt 5 esinduslikku proovilauda, mis katavad tolerantsi piirid, testitud 2 sõltumatu KV-inspektori poolt kvantifitseeritud vastuvõtukriteeriumide alusel (lekke kõrvaldamine, rõhu hoidmine, ventiili funktsioon, õmbluse vastupidavus, välimus). Valideerimise luba pole rakendamise luba.'
+    - q: 'Kas me peame kinnitama iga muudatuse?'
+      a: 'Mitte iga muudatust, kuid iga muudatus, mis viib toote eemale kliendiga kinnitatud proovist, tehnilisest spetsifikatsioonist, BOM-ist, graafikast, pakendist või vastuvõtukriteeriumidest, rakendatakse ainult kirjaliku kliendi kinnitusega. Ilma selleta töötatakse lauad ümber algse nõude kohaselt, asendatakse või lükatakse tagasi.'
+    - q: 'Mis juhtub vana dokumentidega, kui muudatus on kinnitatud?'
+      a: 'Vana tööjuhised, parameetrikaardid ja inspektsioonilehed kogutakse füüsiliselt kokku ja tühistatakse (1-sisse-1-välja), märgistatakse OBSOLETE ning asendatakse uue kontrollitud redaktsiooniga pärast koolitust. Vana ja uus versioon ei jaga kunagi tööjaama.'
+    - q: 'Kui kaua säilitatakse muudatuste juhtimise kirjeid?'
+      a: 'Sulgemise kirjeid — valideerimistõendid, dokumendi redaktsioonid, koolituskirjed ja efektiivsuse läbivaatused — säilitatakse vastavalt meie kirjete säilitamise poliitikale (minimaalselt 3 aastat sulgemise kirjete jaoks), et iga muudatus jääks jälgitavaks auditite ja jälgitavuse läbivaatuste jaoks.'
+
+cta:
+  title: Vajad muudatuste juhtimise dokumente oma auditiks?
+  desc: 'Laadi alla kakskeelne muudatuste juhtimise SOP ja täidesaatmisrakis A või taotle meie ECR-malli ja valideerimisplaani anonümiseeritud näidis oma OEM/ODM-projekti jaoks.'
+  actions:
+    - text: Taotle kvaliteedi läbivaatust
+      variant: primary
+      href: /contact
+    - text: Laadi alla muudatuste juhtimise SOP (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-change-control-sop-qms-sop-qc-cc-001.pdf?dl=1'
+    - text: Laadi alla täidesaatmisrakis A (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/rework-execution-annex-a-qms-sop-qc-cc-001.pdf?dl=1'

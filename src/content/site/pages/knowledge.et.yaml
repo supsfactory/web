@@ -1,0 +1,111 @@
+meta:
+  title: 'Teadmised — täispuhutavate SUP-ide ja OEM-i juhendid | {SITE}'
+  description: 'Vatrad teadmistebaas: juhendid täispuhutavate SUP-ide, sõudelaudade materjalide, laua valiku ja tööstuse ülevaadete kohta brändidele ja professionaalidele.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup knowledge'
+    - 'inflatable sup guide'
+    - 'paddle board materials'
+    - 'sup industry insights'
+hero:
+  tagline: 'Teadmiste keskus'
+  title: 'SUP-i teadmiste keskus'
+  subtitle: |
+    Struktureeritud teadmistebaas, mis katab täispuhutavate SUP-ide tehnoloogia,
+    veeohutuse, laua inseneritöö ja seiklusplaneerimise.
+  taglineSection: 'Avasta. Õpi. Liigu enesekindlalt.'
+
+clusters:
+  tagline: 'Teadmiste klastrid'
+  title: 'Avasta teemade kaupa'
+  subtitle: 'Süvasukeldumised tehnoloogiasse, ohutusse ja oskustesse, mis seisavad iga Vatradi toote taga.'
+  items:
+    - title: 'SUP-i ostujuhendid'
+      description: 'Esimene laud valimisest edasijõudnute tuuritehnikateni — kõik püstivihulaudasõidu kohta.'
+      icon: 'tabler:lifebuoy'
+      topics:
+        - 'Kuidas valida oma esimene täispuhutav SUP'
+        - 'SUP-i suuruse ja kandevõime juhend'
+        - 'Parim SUP algajatele, tuurideks, joogaks ja võistluseks'
+        - 'Levinud SUP-i ostu vead, mida vältida'
+        - 'Täispuhutava ja kõva laua võrdlus'
+    - title: 'SUP-i inseneritöö ja tehnoloogia'
+      description: 'Tehnilised juhendid täispuhutavate SUP-laudade kohta — materjalid, konstruktsioonimeetodid ja tootmisprotsessid.'
+      icon: 'tabler:microscope'
+      topics:
+        - 'Drop-stitch tehnoloogia süvitsi'
+        - 'Sõjaväelise klassi PVC spetsifikatsioonid'
+        - 'Fusioonlamineerimine vs liimühendus'
+        - 'EVA-vaht tehnoloogia ja graafikameetodid'
+        - 'SUP-i ventiilitüübid ja uimsüsteemid'
+    - title: 'SUP-i ohutus ja hooldus'
+      description: 'Olulised ohutusteadmised igale sõitjale — päästevesti valikust ilmateate lugemiseni ning laua hooldus ja remont.'
+      icon: 'tabler:shield'
+      topics:
+        - 'SUP-i ohutuse kontroll-loend ja päästevesti nõuded'
+        - 'Mitmekambriline ohutus kaugveekogudel'
+        - 'SUP-i puhumise PSI juhend'
+        - 'Laua hoidmine ja talvehooldus'
+        - 'Täispuhutavate laudade remonditehnikad'
+    - title: 'SUP-i oskused ja tehnikad'
+      description: 'Aerutamistehnikad, tuurioskused ja fitnesstreening kõigile oskustasemetele.'
+      icon: 'tabler:sailboat'
+      topics:
+        - 'Algajate aerutamistehnikad'
+        - 'Kesktaseme aerutõmbe meisterlikkus'
+        - 'Tuuri- ja ekspeditsiooniplaneerimine'
+        - 'SUP-i fitness ja võistlustreening'
+        - 'Koske- ja jõelasõidu oskused'
+    - title: 'SUP-i elustiil ja erikasutused'
+      description: 'Spetsialiseeritud SUP-tegevused — jooga, kalapüük, koerad, perekonnad ja reisinipid.'
+      icon: 'tabler:heart'
+      topics:
+        - 'SUP-jooga ja meditatsioon vees'
+        - 'Kalapüük täispuhutavalt SUP-ilt'
+        - 'Sõudelauasõit koerte ja lastega'
+        - 'Reisimine SUP-iga lennuki ja autoga'
+        - 'SUP-i lisavarustus ja põhivarustus'
+    - title: 'SUP-i võrdlused ja viited'
+      description: 'Kõrvutusvõrdlused, mis aitavad sul teha teadlikke otsuseid.'
+      icon: 'tabler:chart-bar'
+      topics:
+        - 'SUP vs kajak — kumb sobib sinule?'
+        - 'PVC ja Hypaloni materjalivõrdlus'
+        - 'Ühekambriline vs mitmekambriline ohutus'
+        - 'SUP-laua materjalid selgitatult'
+        - 'UV-trükk vs EVA-blokigraafika'
+
+featured_guides:
+  tagline: 'Esiletõstetud juhendid'
+  title: 'Populaarseimad teadmiste ressursid'
+  items:
+    - title: 'SUP-i põhitõed'
+      href: '/knowledge'
+    - title: 'Täispuhutav vs kõva laud'
+      href: '/inflatable-vs-hardboard'
+    - title: 'Veeohutuse juhend'
+      href: '/guides/safety-tips'
+    - title: 'Materjalide viide'
+      href: '/knowledge'
+    - title: 'SUP-i ostujuhend'
+      href: '/guides/how-to-choose-your-sup'
+    - title: 'SUP-i suuruse juhend'
+      href: '/size-guide'
+    - title: 'SUP-i tehnoloogiakeskus'
+      href: '/technology'
+    - title: 'SUP-i hooldus'
+      href: '/knowledge'
+    - title: 'Tuuri juhend'
+      href: '/products/touring'
+    - title: 'Aerutamistehnikad'
+      href: '/knowledge'
+
+cta:
+  title: 'Alusta avastamist'
+  subtitle: 'Sukeldu meie teadmistebaasi ja leia info, mida vajad oma järgmiseks veeseikluseks.'
+  actions:
+    - variant: primary
+      text: 'Sirvi kõiki juhendeid'
+      href: '/knowledge'
+    - text: 'Avasta teadmiste graaf'
+      href: '/knowledge'

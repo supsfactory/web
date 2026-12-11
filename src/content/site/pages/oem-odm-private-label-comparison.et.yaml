@@ -1,0 +1,128 @@
+meta:
+  title: 'OEM vs ODM vs privaatbrändi SUP-tootmine — võrdlusjuhend'
+  description: 'OEM, ODM ja privaatbrändi SUP-tootmise võrdlus: määratlused, omand, MOQ sisenemispunktid, tähtajad, vahendid, intellektuaalomandi reeglid ja sobivaimad stsenaariumid.'
+  dateModified: '2026-08-20'
+  keywords:
+    - 'OEM vs ODM vs private label'
+    - 'SUP manufacturing comparison'
+    - 'custom paddle board manufacturing'
+    - 'OEM SUP China'
+    - 'ODM SUP development'
+    - 'private label SUP'
+
+hero:
+  tagline: 'Vali oma koostöötee'
+  title: 'OEM vs ODM vs privaatbränd — milline mudel sobib sinu projektiga?'
+  subtitle: 'Kolm viisi SUP-tehasega töötada, igaühel erinev omandi, investeeringu ja kiiruse kompromissid. See juhend selgitab erinevused, et saaksid õige tee valida enne esimest päringut.'
+
+answer:
+  label: 'Kiire võrdlus'
+  text: 'OEM: disain ja spetsifikatsioon kuuluvad sulle — me toodame sinu jooniste järgi. ODM: meie insenerimeeskond arendab laua sinu kirjeldusest — sina kinnitad enne tootmist. Privaatbränd: sinu bränd tõestatud olemasoleval platvormil ilma konstruktsioonimuudatusteta — kiireim tee turule. Kõik kolm teed töötavad läbi sama tehase, kvaliteedisüsteemi ja ekspordimeeskonna Qingdaos, Hiinas.'
+  verified: 'september 2026'
+
+comparison_table:
+  tagline: 'Kõrvuti'
+  title: 'OEM / ODM / privaatbrändi võrdlus'
+  subtitle: 'Peamised erinevused disaini omandi, MOQ, vahendite, tähtaegade ja intellektuaalomandi lõikes.'
+  headers:
+    dimension: Mõõde
+    oem: OEM-tootmine
+    odm: ODM-arendus
+    pl: Privaatbränd
+  rows:
+    - dimension: 'Kes disainib laua?'
+      oem: 'Sina esitad spetsifikatsiooni, joonised või viitelaua'
+      odm: 'Tehase insenerimeeskond arendab sinu kirjeldusest'
+      pl: 'Olemasolev tehase platvorm — disainitööd pole vaja'
+    - dimension: 'Disaini omand ja intellektuaalomand'
+      oem: 'Sul on kõik disainid, vormid ja intellektuaalomand'
+      odm: 'Sul on lõplik kinnitatud disain; tehas hoiab arendusprotsessi intellektuaalomandi'
+      pl: 'Tehasel on platvormi disain; sinul on sinu bränd ja graafika'
+    - dimension: 'Vorm / vahendid'
+      oem: 'Uutele kujudele vajalik kohandatud vorm — ühekordne vahenditasu, 15–20 lisa päeva'
+      odm: 'Võib vajada kohandatud vormi sõltuvalt spetsifikatsioonist — sama vahendite ajakava'
+      pl: 'Uut vormi pole — kasutatakse olemasoleva platvormi vahendeid'
+    - dimension: 'Minimaalne tellimuse kogus'
+      oem: '90–100+ tk kinnitatud konfiguratsiooni kohta'
+      odm: '90–100+ tk kinnitatud konfiguratsiooni kohta; pilotpartiid alates 20–50'
+      pl: '5–10 tk (kaasbrändimine) või 20–50 (pilotpartii olemasoleval platvormil)'
+    - dimension: 'Tüüpiline tähtaeg'
+      oem: '25–35 päeva + 15–20 päeva vahendid, kui uus vorm'
+      odm: '25–35 päeva + arenduse iteratsiooni aeg (sõltub keerukusest)'
+      pl: '25–35 päeva (vahendite viivituseta)'
+    - dimension: 'Kohandamise tase'
+      oem: 'Täielik — kuju, konstruktsioon, materjalid, graafika, pakend'
+      odm: 'Täielik — tehas esitab, sina kinnitad iga elemendi'
+      pl: 'Ainult graafika ja pakend — konstruktsioonimuudatusi ei ole'
+    - dimension: 'Prooviprotsess'
+      oem: '1–2 prototüübi proovi 7–12 päevaga pärast spetsifikatsiooni kinnitamist'
+      odm: '1–2 prototüübi proovi 7–12 päevaga pärast disaini kinnitamist'
+      pl: '1–2 proovi 7–12 päevaga — platvorm on juba valideeritud'
+    - dimension: 'Sobib kõige paremini'
+      oem: 'Ostjatele, kellel on olemasolevad disainid, viitlauad või üksikasjalikud spetsifikatsioonid'
+      odm: 'Ostjatele, kellel on tooteideed või turunõuded, aga pole üksikasjalikku spetsifikatsiooni'
+      pl: 'Ostjatele, kellele on vaja kiiresti bränditud laudu ilma tootearenduseta'
+
+scenario_cards:
+  tagline: 'Millal valida kumbki tee'
+  title: 'Reaalsed stsenaariumid'
+  subtitle: 'Levinud ostja olukorrad ja soovitatav koostöömudel.'
+  features:
+    - icon: '1'
+      icon_bg: 'blue'
+      title: 'Sul on täielikud spetsifikatsioonid ja disain kuulub sulle'
+      desc: 'Sul on CAD-joonised, viitelaud või üksikasjalik spetsifikatsioonileht mõõtude, materjalide, konstruktsiooni ja pakendinõuetega. Vali OEM — me toodame täpselt sinu spetsifikatsiooni järgi.'
+      link: '/factory/oem-capability'
+      link_label: 'OEM-tootmise üksikasjad'
+    - icon: '2'
+      icon_bg: 'green'
+      title: 'Sul on toote kontseptsioon, aga pole insenerispetsifikatsiooni'
+      desc: 'Sa tead sihturgu, hinnapunkti ja jõudlusnõudeid, aga vajad insendertuge laua arendamiseks. Vali ODM — meie meeskond arendab sinu kirjeldusest, sina kinnitad enne tootmist.'
+      link: '/odm-manufacturing'
+      link_label: 'ODM-arenduse üksikasjad'
+    - icon: '3'
+      icon_bg: 'orange'
+      title: 'Sul on kiiresti vaja bränditud laudu, ilma tootearenduseta'
+      desc: 'Sa oled levitaja, kuurort või rendioperaator, kes soovib oma logo kvaliteetsetele laudadele ilma tootearendusse investeerimata. Vali privaatbränd — kiireim tee kontseptsioonist kohaletoimetamiseni.'
+      link: '/solutions/private-label-sup'
+      link_label: 'Privaatbrändi üksikasjad'
+    - icon: '4'
+      icon_bg: 'purple'
+      title: 'Sa juhid kuurorti, klubi või rendilaevastikku'
+      desc: 'Sul on vaja vastupidavaid, sagedase kasutusega SUP-pakette partii ühtluse, varuosade ja värvihaldusega kordustellimustel. Vali meie kommertslaevastiku programm.'
+      link: '/solutions/resort-sup'
+      link_label: 'Kommertslaevastiku üksikasjad'
+
+ip_rules:
+  tagline: 'Intellektuaalomandi kaitse'
+  title: 'Kuidas me kaitseme sinu disaine ja brändi'
+  subtitle: 'Sõltumata koostöömudelist jäävad sinu graafika, vahendid ja spetsifikatsioonifailid sinu omandiks.'
+  body: |
+    **NDA enne failivahetust.** Allkirjastame konfidentsiaalsuslepingu enne igasugust tehnilise faili vahetust — standardne reageerimisaeg on 4 töötunni jooksul.
+
+    **Disaini taaskasutust ei ole.** Sinu graafikat, vahendeid ja spetsifikatsioonifaile ei jagata kunagi teiste klientidega ega müüda neile. OEM-vormid on ainult sinu. ODM-disainid kinnitad sina enne tootmist. Privaatbrändi platvormid on jagatud konstruktsioonid, aga sinu graafika ja bränding on eksklusiivsed.
+
+    **Ainult B2B.** Me toodame ainult meie klientide brändide all. Me ei müü lõpptarbijatele ega konkureeri oma klientidega ühelgi turul.
+
+    **Vormide omand.** Ostja poolt tasutud kohandatud vormid kuuluvad ostjale. Me säilitame ja hooldame neid, aga ei saa kasutada neid teiste klientide jaoks ilma kirjaliku loata.
+
+faqs:
+  tagline: 'KKK'
+  title: 'Levinud küsimused OEM-i, ODM-i ja privaatbrändi kohta'
+  items:
+    - q: 'Kas ma saan hiljem privaatbrändilt OEM-ile üle minna?'
+      a: 'Jah. Paljud kliendid alustavad privaatbrändi- või pilotpartiiga turu valideerimiseks ja investeerivad seejärel kohandatud vahenditesse täielikuks OEM-programmiks, kui nõudlus on tõestatud. Sama tehas ja kvaliteedisüsteem toetavad mõlemat teed.'
+    - q: 'Kas ODM tähendab, et tehas omab minu brändi?'
+      a: 'Ei. ODM-i all sinu bränd, graafika ja pakend kuuluvad sulle. Tehas arendab laua konstruktsiooni sinu kirjeldusest ja sina kinnitad disaini enne tootmist. Tehas säilitab arendusprotsessi intellektuaalomandi, aga kinnitatud toote spetsifikatsioon on sinu.'
+    - q: 'Kas privaatbränd on madalama kvaliteediga kui OEM?'
+      a: 'Ei. Kõik kolm teed töötavad läbi sama tehase, sama kvaliteedisüsteemi ja sama ekspordimeeskonna. Privaatbrändi laudad ehitatakse tõestatud, valideeritud platvormidele täieliku 18 PSI / 24 h rõhutestimise ja sama 100-punktilise montaaži kontroll-loendiga.'
+    - q: 'Mis siis, kui ma pole kindel, millist mudelit valida?'
+      a: 'Võta meiega ühendust oma olukorraga — meie insenerimeeskond soovitab kõige praktilisema tee sinu tootenõuete, ajakava ja mahueesmärkide alusel. Kohustusi ei nõuta enne spetsifikatsiooni läbivaatust.'
+    - q: 'Kas ma saan proove enne mistahes mudeliga kohustumist?'
+      a: 'Jah. 1–2 prototüübi proovi saadetakse 7–12 päevaga. Proovi kulu arvestatakse suurest tellimusest maha. See laseb sul hinnata konstruktsiooni ja kvaliteeti enne igat mahu kohustust.'
+
+cta:
+  title: 'Valmis arutama oma SUP-projekti?'
+  subtitle: 'Räägi meile oma tootenõuetest, turust ja mahueesmärkidest — soovitame kõige praktilisema koostöötee.'
+  button: 'Alusta oma SUP-projekti'
+  note: 'Vastus ühe tööpäeva jooksul · NDA saadaval enne failivahetust'

@@ -1,0 +1,105 @@
+meta:
+  title: 'Tehase auditi kontroll-loend — mida kontrollida enne SUP-tootja valimist | iSupfactory'
+  description: 'Tehase auditi kontroll-loend täispuhutavate SUP-ide ostjatele: kvaliteedisüsteem, võimsus, materjalide jälgitavus, rõhutestimine, sotsiaalne vastavus ja dokumentatsioon.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP factory audit checklist'
+    - 'inflatable board manufacturer audit'
+    - 'SUP factory verification'
+    - 'OEM factory inspection'
+    - 'SUP quality audit'
+    - 'SUP manufacturer due diligence'
+    - 'inflatable SUP production audit'
+
+hero:
+  tagline: 'Due diligence'
+  title: 'Tehase auditi kontroll-loend'
+  subtitle: 'Enne kui pühendud SUP-tootjale, kontrolli põhitõdesid. See kontroll-loend hõlmab kaheksat valdkonda, mida professionaalne ostja peaks auditeerima — alates kvaliteedijuhtimisest ja tootmisvõimsusest kuni materjalide jälgitavuse ja sotsiaalse vastavuseni. Iga selle loendi punkt on midagi, mida me saame tõendada kirjetega, mitte ainult väidetega.'
+
+answer:
+  label: 'Kiire vastus'
+  text: 'Kaheksa auditi valdkonda, mis kõige rohkem loevad: (1) Kvaliteedijuhtimise süsteem — ISO 9001 sertifitseerimine ja tegelikud väravakaupa inspektsioonikirjed, mitte ainult sertifikaat seinas. (2) Tootmisvõimsus — tegelikud toodangu numbrid, mitte nominaalvõimsus. (3) Materjalide jälgitavus — partiitaseme sissetuleku inspektsioon ja testiaruanded. (4) Rõhu- ja struktuurtestimine — dokumenteeritud hoidmistesti protokollid. (5) Keevitamise ja montaaži juhtimine — RF-keevitamise parameetrid ja õmbluse inspektsioon. (6) Sotsiaalne vastavus — BSCI või võrdne audit. (7) Dokumentatsioon ja jälgitavus — partii kirjed, inspektsioonilogid, vastavussertifikaadid. (8) Tarnijärgne tugi — garantii protsess, varuosad, kommunikatsiooni reageerimisaeg.'
+  verified: 'september 2026'
+
+audit_areas:
+  tagline: Kaheksa auditi valdkonda
+  title: 'Mida kontrollida — kaheksa auditi valdkonda'
+  subtitle: 'Iga valdkond sisaldab küsimusi, mida küsida, kirjeid, mida taotleda, ja hoiatusmärke, mida jälgida.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-4'
+  features:
+    - icon: Q
+      icon_bg: blue
+      title: '1. Kvaliteedijuhtimise süsteem'
+      desc: 'Küsi: ISO 9001 sertifikaat (akrediteeritud asutus, kehtiv), sisemise auditi ajakava, CAPA (korrigeeriva ja ennetava tegevuse) logi, inspektsiooniväravate protseduurid. Hoiatusmärk: Ainult sertifikaat, väravataseme inspektsioonikirjeid või CAPA protsessi pole.'
+    - icon: C
+      icon_bg: green
+      title: '2. Tootmisvõimsus'
+      desc: 'Küsi: Igakuise toodangu näitajad tootetüübi kaupa, tootmise ajakava koos praeguse koormusega, vahendite võimsus (vormide, CNC-masinate, RF-keevitajate arv). Hoiatusmärk: Ainult nominaalvõimsus, koormuse andmeid või tootmise ajakava pole.'
+    - icon: M
+      icon_bg: purple
+      title: '3. Materjalide jälgitavus'
+      desc: 'Küsi: Sissetuleva materjali inspektsioonikirjed, PVC ja drop-stitch tarnijate sertifikaadid, partii jälgitavus toormaterjalist valmis laudani, REACH/RoHS ainedeklaratsioonid. Hoiatusmärk: Partiitaseme jälgitavust pole, materjalide sertifikaadid pole saadaval.'
+    - icon: P
+      icon_bg: orange
+      title: '4. Rõhu- ja struktuurtestimine'
+      desc: 'Küsi: Rõhutesti protokoll (PSI, kestus, läbimise/ebaõnnestumise kriteeriumid), testilogid hiljutiste tootmispartiide kohta, struktuurtestide kirjed (kukkumine, löök, ääre pinge). Hoiatusmärk: „Ainult visuaalne kontroll" või dokumenteeritud testiprotokoll kvantitatiivsete kriteeriumideta puudub.'
+    - icon: W
+      icon_bg: blue
+      title: '5. Keevitamise ja montaaži juhtimine'
+      desc: 'Küsi: RF-keevitamise parameetrite kirjed (temperatuur, rõhk, hoidkeaeg), õmbluse inspektsiooni kriteeriumid ja tagasilükkamise määrad, montaažijärjekorra dokumentatsioon. Hoiatusmärk: Keevitamise parameetrite logisid pole, kõrge õmbluse tagasilükkamise määr ilma CAPA-ta.'
+    - icon: S
+      icon_bg: green
+      title: '6. Sotsiaalne vastavus'
+      desc: 'Küsi: BSCI või SMETA auditi aruanne (kehtiv, täielik ulatus), tööaja ja palga kirjed, tervise ja ohutuse inspektsiooni aruanded, keskkonnavastavuse dokumentatsioon. Hoiatusmärk: Kolmanda osapoole sotsiaalset auditit pole või auditis on lahendamata suured mittesobivused.'
+    - icon: D
+      icon_bg: purple
+      title: '7. Dokumentatsioon ja jälgitavus'
+      desc: 'Küsi: Partii tootmiskirjed, inspektsioonilogid värava kaupa, vastavussertifikaadid, pakendiloendid partiiviidetega, garantii nõuete jälgimise süsteem. Hoiatusmärk: Partiitaseme dokumentatsiooni pole, garantii nõudeid ei jälgita ega analüüsita.'
+    - icon: A
+      icon_bg: orange
+      title: '8. Tarnijärgne tugi'
+      desc: 'Küsi: Garantii tingimused ja nõuete protsess, keskmine nõuete lahendamise aeg, varuosade saadavus, kommunikatsiooni reageerimisaja kohustus, tarnijärgse läbivaatuse protsess. Hoiatusmärk: Dokumenteeritud garantii protsessi pole, pärast tarnet aeglane või ebajärjekindel kommunikatsioon.'
+
+our_position:
+  heading: 'Meie seisukoht igas auditi valdkonnas'
+  body: |
+    Me ei väida lihtsalt vastavust — me esitame kirjed. Siin on meie seisukoht igas kaheksas auditi valdkonnas:
+
+    - **Kvaliteedijuhtimine**: ISO 9001:2015 sertifitseeritud, auditeeritakse aastaselt akrediteeritud kolmanda osapoole poolt. 7-etapiline inspektsiooniväravate süsteem koos dokumenteeritud läbimise/ebaõnnestumise kriteeriumidega igas väravas. CAPA logi hoitakse ja vaadatakse läbi kvartalis.
+    - **Tootmisvõimsus**: 120 000+ lauda aastane võimsus, ~10 000 kuu toodang. Tootmise ajakava on läbivaatamiseks saadaval tehase külastuse ajal. 4 automatiseeritud tootmisliini, CNC-lõikus, RF-keevitamine ja rõhutestimise labor.
+    - **Materjalide jälgitavus**: Partiitaseme jälgitavus sissetulevast materjalist valmis laudani. PVC ja drop-stitch tarnijate sertifikaadid olemas. REACH ja RoHS ainedeklaratsioonid saadaval partii kaupa.
+    - **Rõhutestimine**: 18,0 PSI hoidmistest automaatse tagasilükkamisega üle 0,50 PSI languse 24 tunni jooksul. Testilogid saadaval iga tootmispartii kohta. Struktuuri ja löögi testimine konstruktsioonitüübi kaupa.
+    - **Keevitamise juhtimine**: RF-keevitamise parameetrid logitakse iga tootmispartii kohta. Õmbluse inspektsioon 3. väravas koos dokumenteeritud tagasilükkamise määradega. CAPA käivitatakse, kui tagasilükkamise määr ületab läve.
+    - **Sotsiaalne vastavus**: BSCI auditeeritud. Tööaja, palga ja ohutuse kirjed on inspektsiooniks saadaval tehase külastuse ajal.
+    - **Dokumentatsioon**: Partii tootmiskirjed, inspektsioonilogid värava kaupa, vastavussertifikaadid ja pakendiloendid partiiviidetega saadetakse iga tellimusega. Garantii nõuete jälgimise süsteem hoitakse.
+    - **Tarnijärgne tugi**: Garantii tingimused dokumenteeritakse lepingu kaupa. Keskmine nõuete lahendamise aeg alla 14 tööpäeva. Varuosad saadaval laost. Tarnijärgne läbivaade pakutakse iga esimese tellimuse puhul.
+
+evidence_review:
+  tagline: 'Tõendid ja kontroll'
+  title: 'SPETSIFIKATSIOONID KONTROLLITUD'
+  body: 'Kõik selle lehe tootmis- ja kvaliteediväited on kontrollinud meie tootmisinsenerite meeskond Laixi, Qingdao tehases. Sertifikaadid, KV inspektsioonikirjed, rõhu- ja struktuurtestide aruanded ning partii jälgitavuse logid on saadaval soovil. Spetsifikatsioone kontrolliti viimati septembris 2026.'
+
+faqs:
+  tagline: KKK
+  title: 'Tehase audit — korduma kippuvad küsimused'
+  items:
+    - q: 'Kas ma saan tehast kohapealseks auditeerimiseks külastada?'
+      a: 'Jah. Tehase külastused on meile teretulnud ja saame korraldada struktureeritud auditi, mis hõlmab kõiki kaheksat valdkonda. Tüüpiline külastus hõlmab tootmispõranda ülevaadet, KV väravate vaatlust, materjalilao inspektsiooni, dokumentide läbivaatust ja küsimusi-vastuseid kvaliteedijuhiga. Arvesta terve päev. Külastuse ajastamiseks võta ühendust.'
+    - q: 'Kas te esitate auditi dokumentatsiooni enne külastust?'
+      a: 'Jah. Saame jagada ISO 9001 sertifikaadi, BSCI aruande, tootmisvõimsuse kokkuvõtte, rõhutesti protokolli ja proovi inspektsioonikirjed enne sinu külastust — et saaksid valmistada sihipäraseid küsimusi. Täielikud partii kirjed on saadaval kohapeal külastuse ajal.'
+    - q: 'Milliseid kolmanda osapoole inspektsioone te kasutate?'
+      a: 'Me töötame koos SGS-i, Interteki ja TUV-iga kolmanda osapoole inspektsioonide ja sertifitseerimiste jaoks. Kolmanda osapoole eelsaatmise inspektsioon on saadaval soovil mis tahes tellimuse puhul. Inspektsiooni ulatus ja kulud kinnitatakse hinnapakkumise etapis.'
+    - q: 'Kuidas ma tean, et teie kvaliteedisüsteemi tegelikult jõustatakse, mitte ainult dokumenteeritakse?'
+      a: 'Iga laud läbib 7 inspektsiooniväravat kvantitatiivsete läbimise/ebaõnnestumise kriteeriumidega — mitte visuaalsete kontroll-loenditega. Rõhutesti andmed, keevitamise parameetrid ja tagasilükkamise määrad logitakse partii kaupa ja on sinu läbivaatuseks saadaval. CAPA käivitatakse automaatselt spetsifikatsiooniväliste tulemuste puhul. Soovitame sul auditeerida protsessi otse tehase külastuse ajal.'
+
+cta:
+  title: 'Ajasta tehase audit'
+  subtitle: 'Taotle auditi dokumentatsiooni või ajasta kohapealne külastus. Me esitame kirjed — sina kontrollid protsessi.'
+  actions:
+    - variant: primary
+      text: Taotle auditi dokumentatsiooni
+      href: /contact#project-brief
+    - text: Kontrolli sertifikaate ja kvaliteedisüsteemi
+      href: /proof-center
+    - text: OEM-i integreerimise protsess
+      href: /oem-onboarding-guide

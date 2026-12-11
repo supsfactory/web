@@ -11923,6 +11923,377 @@ export const solutionPages: Localized<SolutionPageData[]> = {
       ctaLabel: 'Apspriediet savu skolas SUP programmu',
     },
   ],
+  et: [
+    {
+      slug: 'custom-sup',
+      navLabel: 'Kohandatud SUP-tootmine',
+      metaTitle: 'Kohandatud SUP-arendus | Kohandatud sõudelaua lahendused',
+      metaDescription:
+        'Arenda koos iSupfactoryga kohandatud SUP-tooteid. Toetame tootenõudeid, kohandamist, prototüüpe ja tootmist ettevõtetele ja organisatsioonidele.',
+      kicker: 'Kohandatud SUP-tootja',
+      serviceType: 'Kohandatud SUP-toodete arendus',
+      answer:
+        'Arendame kohandatud täispuhutavaid SUP-e, kõvalaudu ja lisavarustust vastavalt sinu nõudele — kuju, graafika, materjalid ja pakend — inseneritöö, proovide arenduse ja tootmise kaudu. Kohandatud projektid algavad 90–100+ tk 150 m rulli kohta (maht); proovid saadetakse 7–12 päeva jooksul ja tootmine kestab 25–35 päeva pärast kinnitatud ostutellimust (OT) ja ettemaksu.',
+      h1: 'Kohandatud SUP-tooted vastavalt sinu nõuetele',
+      intro: [
+        'Sul on vaja sõudelaudu, mis on valmistatud sinu spetsifikatsiooni järgi — kuju, graafika, materjalid, pakend — ilma et peaksid ise tehas juhtima. Me oleme tootmispartner, kes võtab vastu sinu nõude ja tagastab kohaletoimetatava toote.',
+        'Iga projekti juhib pühendunud spetsialist, kes haldab disaini, proove, tootmist ja kohaletoimetamist, nii et sa tead alati, kus sinu tellimus seisab.',
+      ],
+      scenario: {
+        title: 'Sul on vaja laudu, mis on valmistatud sinu spetsifikatsiooni järgi',
+        body: 'See on tootenõue — mitte kataloogivalik. Sinu eelistatud kuju, sinu graafika, sinu kvaliteeditase, sinu pakend. Me projeteerime, valmistame proovid ja toodame seda kontrollitud platvormidel, paindlikkusega alates esimesest väikesest partiist.',
+      },
+      pairs: [
+        {
+          problem: 'Tehaste kataloogid pakuvad ainult standardeid, mida ei saa muuta.',
+          solution: 'Toodame kohandatud laudu sinu kuju, graafika ja spetsifikatsioonidega — esimesest proovist kuni täistootmispartiideni.',
+        },
+        {
+          problem: 'Suured minimaalsed kogused seovad sind laoga enne, kui turg on valideeritud.',
+          solution: 'Kohandatud mahutootmine algab 90–100+ tk disaini kohta, samas kui pilotpartiid olemasolevatel platvormidel algavad 20–50 tk — nii jäävad esimesed partiid väikeseks ja ühikuhind õiglaseks.',
+        },
+        {
+          problem: 'Sinul pole oma disaini- ega insenerimeeskonda.',
+          solution: 'Meie sisemine disaini- ja insenerimeeskond muudab idee, visandi või võrdluslaua tootmisvalmis joonisteks.',
+        },
+        {
+          problem: 'Tundmatu tehase kvaliteet ja aeglane suhtlus.',
+          solution: 'Projektispetsialist vastutab algusest lõpuni proovide, kvaliteedikontrolli vahe-eesmärkide ja tähtaegade eest — üks kontaktpunkt, selged ülevaated.',
+        },
+      ],
+      steps: [
+        { title: 'Esita oma projekt', body: 'Räägi meile oma nõuetest või jaga visandeid ja võrdluspilte.' },
+        { title: 'Disain ja proov', body: 'Arendame joonised ja saadame füüsilise proovi 7–12 päeva jooksul.' },
+        { title: 'Kinnita ja tooda', body: 'Pärast sinu kinnitust kestab tootmine 25–35 päeva mitmepunktilise kvaliteedikontrolliga.' },
+        { title: 'Kohaletoimetamine ja kordustellimused', body: 'Eksport kogu maailmas professionaalse pakkimisega ning kordustellimuste tugi järjepideval kvaliteedil.' },
+      ],
+      caseStudy: {
+        title: 'Outdoor-brändi toote laiendamine',
+        body: 'Outdoor-varustuse bränd liikus bränditud tuurilauaga sõudespordi poole. Arendasime laua visandist, jõudsime proovi kinnitamiseni 15 päevaga ja tootsime esimese tootmispartii 25–35 päevaga.',
+        tags: ['Laua arendus', 'Bränditud graafika', 'Esimene tootmispartii'],
+      },
+      faqs: [
+        {
+          q: 'Kas saate arendada SUP-toote minu ideest?',
+          a: 'Jah. Aitame hinnata sinu nõudeid ja arendada tootmisvalmis lahenduse — kontseptsioonist ja joonistest kuni füüsilise proovini.',
+        },
+        {
+          q: 'Kas saan kohandada SUP-i graafikat ja värve?',
+          a: 'Jah. Kohandatud graafika, värvid ja brändielemendid saab arendada vastavalt projektinõuetele.',
+        },
+        {
+          q: 'Mis on kohandatud SUP-tootmise minimaalne tellimus?',
+          a: 'Kohandatud mahutootmine algab 90–100+ tk disaini kohta, pilotpartiidega 20–50 tk olemasolevatel platvormidel. Suuremad kogused avavad parema ühikuhinna ja kordustellimused säilitavad sinu vahendid ja disainid.',
+        },
+        {
+          q: 'Mida saab laual kohandada?',
+          a: 'Kuju ja mõõdud, konstruktsioon ja materjalid, graafika ja logod, EVA-teki paigutus, lisavarustus (aer, pump, kott) ja pakend.',
+        },
+        {
+          q: 'Kas pakute enne tootmist proove?',
+          a: 'Jah — enne iga tootmispartiid valmistatakse ja kinnitatakse füüsiline proov. Proovi aeg on tavaliselt 7–12 päeva.',
+        },
+        {
+          q: 'Kas saate hakkata ainult minu brändivahenditega, ilma täieliku disainimeeskonnata?',
+          a: 'Jah. Meie disainimeeskond arendab tootmisvalmis graafika sinu logost, brändivärvitest või ligikaudsest kontseptsioonist.',
+        },
+      ],
+      ctaLevel: 'hot',
+      ctaLabel: 'Aruta oma kohandatud SUP-projekti',
+    },
+    {
+      slug: 'private-label-sup',
+      navLabel: 'Privaatbrändi sõudelauad',
+      metaTitle: 'Privaatbrändi SUP-tootmine | Kohandatud SUP-tootmine',
+      metaDescription:
+        'iSupfactory pakub olemasolevatele brändidele privaatbrändi SUP-tootmise tuge, aidates arendada kohandatud SUP-tooteid spetsifikatsioonidest kuni tootmiseni.',
+      kicker: 'Privaatbrändi sõudelauad',
+      serviceType: 'Privaatbrändi SUP-tootmine',
+      answer:
+        'Privaatbränd asetab sinu brändi kontrollitud, tootmisvalmis SUP-platvormidele ilma uute vahenditeta. Vali baasmudel, rakenda oma logo, värvid, pakend ja lisavarustus ning telli alates 90–100+ tk 150 m rulli kohta (maht). See on kiireim ja vähima riskiga käivitustee; proovid võtavad 7–12 päeva ja tootmine kestab 25–35 päeva pärast ostutellimust (OT).',
+      h1: 'Privaatbrändi SUP-tootmise tugi sinu brändile',
+      intro: [
+        'Privaatbrändi tootmine laseb sul käivitada sõudelaua sarja oma brändi all ilma investeerimata vahenditesse või tehasesse. Sinu logo, värvid ja pakend jõuavad kvaliteedis kontrollitud platvormidele ning kogused kasvavad koos nõudlusega.',
+        'Me toetame toote poolt, et sina saaksid keskenduda brändile: disaini, pakendi ja kordustellimuste halduse võtame enda kanda.',
+      ],
+      scenario: {
+        title: 'Sul on bränd — ja selle all on vaja toodet',
+        body: 'Brändi identiteet ilma laota. Sa tahad müüdavat sõudelaua sarja, mis kannab sinu nime, koguses, mis vastab sinu etapile — esimesest valideerimispartiist korduvate laevastikeni.',
+      },
+      pairs: [
+        {
+          problem: 'Bränding ainult kleebisel — toode näeb endiselt üldine välja.',
+          solution: 'Täielik brändi integreerimine: lauagraafika, logo, EVA-teki paigutus, bränditud aer, pump, kott ja pakend.',
+        },
+        {
+          problem: 'Esimesed tellimused sunnivad ostma sadu ühikuid, mida ehk ei müü.',
+          solution: 'Alusta 20–50 ühikulise pilotpartiiga standardsel platvormil, seejärel suurenda standardsesse mahupartiasse alates 90–100+ tk — valideeri turg enne suuri partiid.',
+        },
+        {
+          problem: 'Disaini- ja pakendiarendus tundub kättesaamatu.',
+          solution: 'Meie disainimeeskond muudab sinu brändivahendid tootmisvalmis lauagraafikaks ja pakendi disainiks.',
+        },
+        {
+          problem: 'Kordustellimused kõiguvad kvaliteedis või saadavuses.',
+          solution: 'Vahendid ja disainid jäävad sinule ning kordustellimused toimuvad samadel kontrollitud platvormidel järjepideval kvaliteedil.',
+        },
+      ],
+      steps: [
+        { title: 'Jaga oma brändi', body: 'Saada oma logo, värvid ja kõik olemasolevad brändivahendid.' },
+        { title: 'Arenda graafika', body: 'Disainime lauagraafika, EVA-teki paigutuse ja pakendi sinu brändi ümber.' },
+        { title: 'Kinnita proov', body: 'Füüsiline proov kinnitab värvid, viimistluse ja pakendi.' },
+        { title: 'Tooda ja toimeta', body: 'Tootmine vastavalt sinu kogusele, kvaliteedikontrolli ja ekspordiga algusest lõpuni.' },
+      ],
+      caseStudy: {
+        title: 'Uus bränd, esimene tootmistellimus',
+        body: 'Spordijäemüüja käivitas oma sõudelaua sarja ainult logost. Me arendasime täieliku lauagraafika ja pakendi, valmistasime turu testimiseks esimese 50-tk partii ja suurendasime ühe hooajaga täieliku tootmistellimuseni.',
+        tags: ['Brändi arendus', 'Pakendi disain', 'Suurendatud tootmine'],
+      },
+      faqs: [
+        {
+          q: 'Mis on privaatbrändi SUP-tootmine?',
+          a: 'Privaatbrändi SUP-tootmine võimaldab ettevõtetel müüa SUP-tooteid oma brändi all kohandatud spetsifikatsioonide ja tootmise toega.',
+        },
+        {
+          q: 'Kas olemasolevad brändid saavad arendada uusi SUP-tooteid?',
+          a: 'Jah. iSupfactory toetab brände, kes soovivad SUP-toodetesse laieneda — toote valik, spetsifikatsioonide kohandamine, kohandatud graafika ja tootmine.',
+        },
+        {
+          q: 'Mis sisaldub privaatbrändi SUP-programmis?',
+          a: 'Sinu bränd laual endal — graafika, logo, EVA-tekk — lisaks valikuline bränditud aer, pump, seljakott ja pakend: täielik müüdav toode sinu nime all.',
+        },
+        {
+          q: 'Kas disain võib tellimuste vahel muutuda?',
+          a: 'Jah. Kui brändivahendid on tootmisvalmis, saavad kordustellimused igal ajal uuendada graafikat, värve või pakendit.',
+        },
+        {
+          q: 'Meil on ainult logo. Kas saate ikkagi aidata?',
+          a: 'Jah. Meie disainimeeskond arendab täieliku lauagraafika ja pakendi disaini sinu logost ja brändi värvidest.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Aruta oma privaatbrändi projekti',
+    },
+    {
+      slug: 'resort-sup',
+      navLabel: 'Kuurordi sõudelauad',
+      metaTitle: 'Kohandatud SUP-varustus kuurortidele | Bränditud laudad',
+      metaDescription:
+        'Loo iSupfactoryga kohandatud SUP-varustus kuurortidele ja hotellidele — bränditud laudad, lisavarustus ja tootmise tugi.',
+      kicker: 'Kuurordi sõudelauad',
+      serviceType: 'Kuurordi ja hotelli SUP-varustus',
+      answer:
+        'Tarnime kuurortidele ja hotellidele bränditud täispuhutavaid SUP-e, mis on ehitatud külaliste igapäevaseks kasutuseks: kõrgrõhuline drop-stitch konstruktsioon, tugevdatud õmblused ja astmelised MOQ-d alates 20–50 pilotühikust kuni 90–100+ laevastiku laienemiseni. Laud kannab sinu logo ja värve, me nõustame ladustamise, hoolduse ja kordustellimuste graafiku osas.',
+      h1: 'Kohandatud SUP-varustuse lahendused kuurortidele ja hotellidele',
+      intro: [
+        'Kuurordi sõudelaua laevastikud peavad taluma külaliste igapäevast kasutust, hõlpsasti hooajaväliselt ladustuma ja kandma sinu brändi. Me ehitame vastupidavaid, külalissõbralikke laudu sinu värvides ja struktureerime laevastiku programmi sinu tegevuse ümber.',
+        'Koguseid soovitame kasutusmustrite, mitte pakkumiste põhjal — ja kordustellimuste programmid hoiavad laevastiku värskena hooajast hooajani.',
+      ],
+      scenario: {
+        title: 'Sa korraldad külalistele veetegevusi',
+        body: 'Külalised ootavad meeldejäävat veekogemust ja varustus esindab sinu objekti. Sul on vaja laudu, mis on piisavalt vastupidavad igapäevaseks rendiks, hõlpsasti ladustatavad ja bränditud kuurordiga sobivaks.',
+      },
+      pairs: [
+        {
+          problem: 'Külalislaevastikud kuluvad igapäevasel rendikasutusel kiiresti.',
+          solution: 'Rendiklassi konstruktsioon tugevdatud äärte ja UV-kindlate materjalidega, ehitatud korduvateks seanssideks.',
+        },
+        {
+          problem: 'Ladustamisruum on hooajaväliselt piiratud.',
+          solution: 'Ladustamissõbralikud täispuhutavad valikud, mis mahutatakse hooaja lõppedes ühte kappi.',
+        },
+        {
+          problem: 'Varustus näeb üldine välja, mitte sinu objekti moodi.',
+          solution: 'Täislaudgraafika, logod ja EVA-bränding sinu kuurordi värvides — sealhulgas bränditud lisavarustus.',
+        },
+        {
+          problem: 'Laevastiku asendamine ja uuendamine on koordineerimata.',
+          solution: 'Laevastiku kordustellimuste programm järjepideva kvaliteedi, varuosade toe ja ausa kogusenõustamisega.',
+        },
+      ],
+      steps: [
+        { title: 'Kirjelda oma tegevust', body: 'Külastajate hulk, rannajoon, ladustamine ja hooaja pikkus.' },
+        { title: 'Saa laevastikuplaan', body: 'Soovitame lauatüübid ja kogused kasutusmustrite põhjal.' },
+        { title: 'Kinnita bränditud proov', body: 'Sinu värvid ja logo kinnitatud füüsilisel laual.' },
+        { title: 'Võta vastu ja hoia', body: 'Kohaletoimetamine, varuosad ja kordustellimuste programm tulevasteks hooaegadeks.' },
+      ],
+      caseStudy: {
+        title: 'Rannikukuurordi külalislaevastik',
+        body: 'Rannikukuurort varustas oma rannaprogrammi 40 bränditud täispuhutava lauaga kuurordi värvides, sealhulgas bränditud aerud ja pumbad. Laudu säilitatakse hooajaväliselt ühes kapis ja laevastik uuendati teise hooaja järel järjepideval kvaliteedil.',
+        tags: ['Bränditud külalislaevastik', 'Täispuhutavate laudade ladustamine', 'Hooajaline uuendamine'],
+      },
+      faqs: [
+        {
+          q: 'Kas kuurordid saavad kohandada SUP-varustust oma logoga?',
+          a: 'Jah. Kuurordid saavad kohandada graafikat, värve ja lisavarustust vastavalt projektinõuetele — täislaudbränding sinu objekti värvides.',
+        },
+        {
+          q: 'Kas saate kuurortide tegevuseks tarnida mitu SUP-ühikut?',
+          a: 'Jah. Tootmislahendusi saab ehitada vastavalt laevastiku nõuetele, alustavast laevastikust hooajaliste uuendamise programmideni.',
+        },
+        {
+          q: 'Mitu lauda kuurort vajab?',
+          a: 'Enamik kuurorte alustab 20–50 lauaga ja suurendab koos nõudlusega. Soovitame koguseid sinu külastajate arvu ja rannajoone põhjal, mitte pakkumiste põhjal.',
+        },
+        {
+          q: 'Kas täispuhutavad laudad sobivad kuurorti kasutuseks?',
+          a: 'Jah. Kaasaegsed täispuhutavad SUP-lauad on äärmiselt vastupidavad ning palju hõlpsamini ladustatavad ja transporditavad — populaarne valik piiratud ladustamisruumiga kuurortidele.',
+        },
+        {
+          q: 'Kas laevastik saab kanda meie logo ja värve?',
+          a: 'Jah — täislaudgraafika, logo trükk, EVA-bränding ja bränditud lisavarustus on kõik osa kuurordi programmist.',
+        },
+      ],
+      ctaLevel: 'warm',
+      ctaLabel: 'Taotle kuurordi SUP-lahendust',
+    },
+    {
+      slug: 'club-sup',
+      navLabel: 'Kohandatud SUP-i võistkonna laudad',
+      metaTitle: 'Kohandatud SUP-varustus klubidele ja võistkondadele',
+      metaDescription:
+        'iSupfactory pakub klubidele, võistkondadele ja üritustele kohandatud SUP-varustuse lahendusi, sealhulgas graafika, spetsifikatsioonid ja tootmise tugi.',
+      kicker: 'Kohandatud SUP-i võistkonna laudad',
+      serviceType: 'Klubi ja võistkonna SUP-varustus',
+      answer:
+        'Klubid ja võistkonnad saavad vastupidavaid, järjepidevaid laevastikke oma värvides: logo paigutus, kohandatud aerpikkused ja lisavarustuse komplektid ühel standardiseeritud lauaspetsifikatsioonil, nii et remont ja varuosad jäävad kordustellimustes lihtsaks. MOQ algab 90–100+ tk (maht); spetsifikatsiooni esmaseks kinnitamiseks on saadaval 20–50 ühikuga pilotpartiid.',
+      h1: 'Kohandatud SUP-varustus klubidele ja võistkondadele',
+      intro: [
+        'Sõudeklubid vajavad laudu, mis taluvad igapäevast treeningut, näevad välja nagu üks võistkond ja püsivad kordustellimustes järjepidevad. Me toodame kohandatud võistkonnalaudu sinu klubi nime ja värvidega, laevastikusõbraliku hinnaga.',
+        'Klubiprogrammid hõlmavad ka praktilise poole: varuosad, remondijuhised ja kordustellimuste tugi samal kvaliteedil.',
+      ],
+      scenario: {
+        title: 'Sinu klubi korraldab treeninguid ja võistkonnaseansse',
+        body: 'Laudu kasutavad liikmed igapäevaselt ja nad esindavad klubi üritustel ja regattidel. Sa tahad vastupidavat võistkonnavarustust klubi brändinguga, ilma et peaksid ise tehase suhteid haldama.',
+      },
+      pairs: [
+        {
+          problem: 'Treeninglauad saavad tugevat korduvat kasutust.',
+          solution: 'Tugevdatud konstruktsioon, ehitatud igapäevaseks professionaalseks kasutuseks, remondijuhiste ja varuosade toega.',
+        },
+        {
+          problem: 'Laevastikud näevad välja killustunud ja brändimata.',
+          solution: 'Klubi nimi, värvid ja logo trükitakse igale lauale, et võistkond näeks ühtne välja.',
+        },
+        {
+          problem: 'Laevastiku kasvatamine tähendab sobivate laudade otsimist.',
+          solution: 'Kordustellimused toimuvad samadel kontrollitud platvormidel, nii et uued laudad sobivad olemasolevatega.',
+        },
+        {
+          problem: 'Laevastiku eelarved on piiratud.',
+          solution: 'Laevastiku hinnad ja pühendunud kontakt kordustellimuste, varuosade ja hooldusküsimuste jaoks.',
+        },
+      ],
+      steps: [
+        { title: 'Räägi meie klubi', body: 'Liikmete arv, seansitüübid ja praegune varustus.' },
+        { title: 'Vali lauatüübid', body: 'Treening-, algaja- ja võistkonnakuju, mis sobivad sinu programmiga.' },
+        { title: 'Lisa klubibränding', body: 'Sinu nimi, värvid ja logo laudadel ja lisavarustusel.' },
+        { title: 'Telli ja kasva', body: 'Laevastiku tarned, varuosad ja järjepidevad kordustellimused.' },
+      ],
+      caseStudy: {
+        title: 'Klubilaevastiku uuendamine',
+        body: 'Sõudeklubi uuendas brändiidentiteeti ja värskendas laevastikku 25 bränditud treeninglaua ja varuosadega. Liikmed treenivad ühtsel varustusel ning klubi laiendas laevastikku järgmisel hooajal identse kordustellimusega.',
+        tags: ['Klubibränding', 'Laevastiku uuendamine', 'Varuosade tugi'],
+      },
+      faqs: [
+        {
+          q: 'Kas SUP-klubid saavad kohandada võistkonnalaudu?',
+          a: 'Jah. Klubid saavad kohandada graafikat, värve ja tootekonfiguratsioone — klubi nimi, värvid ja logo igal laual.',
+        },
+        {
+          q: 'Kas saate toetada üritusel põhinevat SUP-tootmist?',
+          a: 'Jah. Tootmisplaneerimist saab ehitada vastavalt ürituse nõuetele, sealhulgas ürituse eriväljaande laudad ja lisavarustus.',
+        },
+        {
+          q: 'Millised laudad on klubitreeninguks parimad?',
+          a: 'Stabiilsed, vastupidavad laudad, mis sobivad sinu liikmete tasemega — laiad algajalauad tundideks, tuurilauad distantsitreeninguks.',
+        },
+        {
+          q: 'Kas pakute klubidele laevastikuhindu?',
+          a: 'Jah — mahuhinnad kehtivad klubilaevastikele, pühendunud kontaktiga kordustellimuste, varuosade ja hooldusküsimuste jaoks.',
+        },
+        {
+          q: 'Kas kahjustatud laudu saab remontida või asendada?',
+          a: 'Pakume varuosasid, remondijuhiseid ja kordustellimuste tuge, et laevastik püsiks järjepidev.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Aruta oma klubi SUP-projekti',
+    },
+    {
+      slug: 'school-sup',
+      navLabel: 'Kooli sõudelaua programm',
+      metaTitle: 'Koolide SUP-varustus | Kohandatud sõudelauad hariduseks',
+      metaDescription:
+        'Paku koolidele, laagritele ja organisatsioonidele ohutuid ja usaldusväärseid SUP-varustuse lahendusi iSupfactory kohandatud tootmise toega.',
+      kicker: 'Kooli sõudelaua programm',
+      serviceType: 'Kooli ja programmi SUP-varustus',
+      answer:
+        'Koolidele ja haridusprogrammidele tarnime stabiilseid, algajasõbralikke laudu trükitud ohutusjuhistega, polsterdatud aere ja kaitsevarustust, sinu klasside arvu ja ladustamistingimustega sobivalt. Standardne mahupartii on 90–100+ tk 150 m rulli kohta, pilotpartiidega alates 20–50 ühikust; tähtajad toetavad kooli hangete tsüklit.',
+      h1: 'Ohutud ja usaldusväärsed SUP-lahendused koolidele ja programmidele',
+      intro: [
+        'Koolid korraldavad sõudesporti teisiti: suured klassid, erinevad oskused, ranged ohutusnõuded ja hariduseelarved. Meie kooliprogramm pakub stabiilseid, algajasõbralikke laudu, klasside suurusele vastavaid paketivalikuid ning juhiseid treeneri vaatenurgast.',
+        'Mahutarned ja kordustellimuste tugi hoiavad varustuse kättesaadavana aasta-aastalt uute õpilasgruppide jaoks.',
+      ],
+      scenario: {
+        title: 'Sa õpetad õpilastele sõudesporti',
+        body: 'Klassid on suured ja oskustase varieerub. Sul on vaja laudu, mis on algajatele stabiilsed ja ohutud, koguseid, mis vastavad klasside suurusele, ning varustusprogrammi, mis mahub kooli eelarvesse ja hangete tsüklisse.',
+      },
+      pairs: [
+        {
+          problem: 'Õpilased vajavad vees maksimaalset stabiilsust.',
+          solution: 'Laiad, suure mahuga algajalauad ja mitmekohalised laudad, mis andestavad algajate vead.',
+        },
+        {
+          problem: 'Klasside suurus nõuab suures mahus järjepidevat varustust.',
+          solution: 'Mahuprogrammi hinnad klasside koguste jaoks, sama kvaliteet igal laual.',
+        },
+        {
+          problem: 'Treenerid tagavad ohutuse piiratud abiga.',
+          solution: 'Lauad tulevad selge kasutusjuhendiga ja me nõustame koguste ning paigutuse osas sinu veepiirkonnale.',
+        },
+        {
+          problem: 'Varustus peab taluma mitut õpilasgruppi.',
+          solution: 'Tugevdatud konstruktsioon koos varuosade ja kordustellimuste toega pika programmieelu jaoks.',
+        },
+      ],
+      steps: [
+        { title: 'Jaga oma programmi', body: 'Klasside suurused, veepiirkond, treenerite struktuur ja eelarvetsükkel.' },
+        { title: 'Koosta pakett', body: 'Lauatüübid ja kogused, mis sobivad õpetusega, mitte pakkumistega.' },
+        { title: 'Kinnita proov', body: 'Kontrolli stabiilsust, konstruktsiooni ja viimistlust füüsilisel laual.' },
+        { title: 'Toimeta ja uuenda', body: 'Mahutarned, varuosad ja kordustellimused uutele gruppidele.' },
+      ],
+      caseStudy: {
+        title: 'Kooli vesispordiprogramm',
+        body: 'Kool käivitas sõudesporti valikaine 15-lauasel algajalaevastikul ja esimeste tundide jaoks mitmekohaliste laudadega. Treenerid teatasid kiiremast edust esimesel seansil stabiilsetel platvormidel ning programm uuendas varustust järgmisel aastal vastava kordustellimusega.',
+        tags: ['Algajate laevastik', 'Programmi käivitamine', 'Uuendamistellimused'],
+      },
+      faqs: [
+        {
+          q: 'Milline SUP-varustus sobib koolidele?',
+          a: 'SUP-varustuse valik sõltub kasutajate east, kasutuskeskkonnast ja programmi nõuetest — laiad, stabiilsed laudad on õpetuse standardvalik.',
+        },
+        {
+          q: 'Kas koolid saavad kohandada SUP-varustust?',
+          a: 'Jah. Koolid saavad kohandada graafikat, värve ja varustuse pakette vastavalt oma programmile.',
+        },
+        {
+          q: 'Millised laudad on kooli SUP-tundideks parimad?',
+          a: 'Laiad, stabiilsed algajalauad ja mitmekohalised laudad on ideaalsed — nende kuju andestab algajate vead ja nad püsivad stabiilsed ka mitme sõitjaga.',
+        },
+        {
+          q: 'Kas kogused saavad vastata meie klasside suurusele?',
+          a: 'Jah — programmihinnad on üles ehitatud klasside koguste ümber ja soovitame arve sinu veepiirkonna ja rotatsiooni põhjal.',
+        },
+        {
+          q: 'Kas töötate koolide hangete tähtaegade järgi?',
+          a: 'Jah. Planeerime proovide ja tootmise tähtajad kooli eelarve ja hooaja tsüklite ümber.',
+        },
+      ],
+      ctaLevel: 'cold',
+      ctaLabel: 'Aruta oma kooli SUP-programmi',
+    },
+  ],
 }
 
 export function getSolutionPage(locale: Locale, slug: string): SolutionPageData | undefined {

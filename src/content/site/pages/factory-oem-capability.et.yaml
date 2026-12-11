@@ -1,0 +1,74 @@
+meta:
+  title: 'OEM- ja privaatbrändi tootmine | {SITE}'
+  description: 'Kontseptsioonist tootmiseni: kohanda oma täispuhutava SUP-i sarja iga detail. Täielik OEM/ODM-teenus privaatbrändi sõudelaua brändidele.'
+  dateModified: '2026-08'
+  keywords:
+    - 'oem sup manufacturing'
+    - 'private label paddle board'
+    - 'oem inflatable sup'
+    - 'custom sup factory'
+hero:
+  tagline: OEM/ODM-tootmine
+  title: OEM- ja privaatbrändi tootmine
+  subtitle: Kontseptsioonist tootmiseni — kohanda oma täispuhutava SUP-i sarja iga detail
+
+answer:
+  label: 'Otsevastus'
+  text: 'MOQ kinnitatakse projekti konfiguratsiooni, mitte fikseeritud numbri alusel: iga projekt läbib proovi (1–2 tk) ja pilootpartii (20–50 tk) etapid, standardsadu toodetakse 90–100+ ühikut partii kohta täielikust 150 m drop-stitch rullist. Proovid on valmis 7–12 päevaga; standardtootmine kestab 25–35 päeva pärast kinnitatud OT-d ja ettemaksu.'
+  verified: 'september 2026'
+
+intro: Vatrad pakub põhjalikke OEM- ja ODM-teenuseid brändidele, jaemüüjatele ja valitsusasutustele kogu maailmas. 10+ aasta eksportkogemuse ja 12 500 m² ISO 9001 ja BSCI sertifitseeritud tehasega haldame kõike alates toote disainist ja vormide arendamisest kuni täismahulise tootmise, pakendamise ja ekspordi haldamiseni.
+
+highlight:
+  - value: 10+
+    label: Aastaid OEM-kogemust
+    detail: Alates 2012
+  - value: 50+
+    label: Ekspordiriigid
+    detail: Ülemaailm ulatus
+  - value: 200+
+    label: Kohandatud projekte teostatud
+    detail: Kõigis tootesarjades
+  - value: 25–35
+    label: Standardne tähtaeg (päevades)
+    detail: Pärast kinnitatud OT-d ja ettemaksu
+
+services:
+  - title: Toote disain ja inseneriteenus
+    description: Meie sisemine ARENUSE-meeskond töötab sinu kontseptsiooni või spetsifikatsiooniga, arendades CAD-jooniseid, 3D-mudeleid ja prototüüpe. Pakume vormide disaini, kere kuju optimeerimist ja materjalivaliku juhendamist.
+  - title: Kohandatud bränding ja graafika
+    description: Täisvärvi digitaaltrükk, siidtrükk, kohrutus ja sildi valikud. Arendame brändipõhiseid tekigraafikaid, torude brändingut ja jaemüügivalmis pakendeid.
+  - title: Materjali ja spetsifikatsiooni kohandamine
+    description: Vali PVC (standard, keskkonnasõbralik, tulekindel), Hypalon/CSM, drop-stitch ja hübriidkonstruktsioonide vahel. Kohandatud toru värvid, kangaste kaalud ja tugevdamise valikud.
+  - title: Pakendamine ja logistika
+    description: Kohandatud jaepakend, privaatbrändi karbid, vaakumpakendamine, pallitamise ja eksportklassi pakkimine teostatakse sisemiselt.
+
+moq_table:
+  - product: Täispuhutavad SUP-lauad
+    standard_moq: 'Proov 1–2 | Pilot 20–50'
+    custom_moq: 'Maht 90–100+ (ühe 150 m rulli kohta)'
+    lead_time: 25–35 päeva
+
+why_us:
+  - title: Vertikaalne integratsioon
+    description: Meile kuulub tehas, vormid ja tarneahel — vahendajad ja alltöövõtjad puuduvad. See annab meile kontrolli kvaliteedi, kulu ja kohaletoimetamise üle.
+  - title: Kahekordne sertifitseerimine
+    description: ISO 9001 kvaliteedijuhtimine ja BSCI sotsiaalse vastavuse sertifikaat. Tehase auditiraportid saadaval taotluse alusel.
+  - title: CE-vastavus
+    description: CE-sertifitseerimine kehtib ELi turgudele mõeldud mudelitele (ulatus kinnitatakse projekti kaupa). Kohandatud mudeleid saab CE-sertifitseerida meie väljakujunenud protsessi kaudu.
+  - title: Projektipõhine MOQ
+    description: 'MOQ kinnitatakse sinu projekti konfiguratsiooni alusel — väikeste partii kaubrändimine algab 5–10 ühikust, standardsadu jookseb 90–100+ ühikut partii kohta. Aitame arenevatel brändidel käivituda ilma varude ülekoormamiseta.'
+
+cta:
+  title: 'Pane oma bränd tõestatud lauale'
+  subtitle: 'Alates spetsifikatsiooni läbivaatusest kuni saadetud konteinerini — saada oma lühitutvustus täna ja saa detailne OEM-hinnapakkumine ühe tööpäeva jooksul. Kontrolli tehas ja selle kvaliteedisüsteem üle, enne kui kohandud.'
+  actions:
+    - variant: primary
+      text: Taotle OEM-hinnapakkumine
+      href: /contact#custom-oem
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /oem-trust-assurance
+    - text: 7-etapiline inspektsioonisüsteem
+      href: /quality
+    - text: Vaata tootmisliini
+      href: /factory/process

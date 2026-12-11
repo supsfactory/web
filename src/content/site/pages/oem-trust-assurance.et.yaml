@@ -1,0 +1,166 @@
+meta:
+  title: 'OEM-i usaldus ja tehase kindlustus — kontrolli meie tehas enne tellimist'
+  description: 'Kuidas ostjad kontrollivad iSupfactoryt enne tellimist: ametlik registreerimine, tehasauditid, NDA-alused insenerid ja kolmanda poole inspektsioonid (SGS/TÜV/BV/Intertek).'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP OEM factory verification'
+    - 'verify SUP manufacturer'
+    - 'SUP factory audit China'
+    - 'inflatable SUP factory Qingdao'
+    - 'OEM trust assurance'
+    - 'SUP manufacturer credentials'
+
+hero:
+  tagline: 'Tootmine, mida saad kontrollida'
+  title: 'OEM-i usaldus ja tehase kindlustus'
+  subtitle: 'Iga väide sellel saidil on kontrollitav: ametlik ettevõtte registreerimine, füüsiline 12 500 m² tehas, mida saad külastada või auditeerida, päris insenerid NDA all, kvaliteedijuhtimissüsteemi dokumendid allalaadimiseks ja testiandmed seerianumbri kaupa. Kavandanud ja haldab Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Usaldus pole lubadus — see on dokumentatsioon. Oleme registreeritud Hiina tootmisettevõte (Qingdao Vatrad Group Co., Ltd.) füüsilise 12 500 m² tehase, 350+ töötaja ja 120 000+ laua aastase tootmismahuga Qingdaos. Saad kontrollida registreerimist, auditeerida tehast, vaadata üle kvaliteedijuhtimissüsteemi SOP-d, laadida alla näidiskvaliteedikirjeid, planeerida kolmanda poole inspektsioone (SGS, TÜV, BV või Intertek) ja saada NDA allkirjastatud 4 töötunni jooksul. Iga laud rõhutestitakse 18,0 PSI juures 24 tundi, automaatne tagasilükkamine üle 0,50 PSI languse, ja iga partii säilitab 10-aastase ERP-i jälgitavuse. Kui väidet ei saa dokumenteerida, me seda ei esita.'
+  verified: 'september 2026'
+
+trust_stats:
+  - value: '12 500 m²'
+    label: Tootmispind
+    detail: 4 spetsialiseeritud töökoda, avatud audititeks
+  - value: '350+'
+    label: Töötajad kohapeal
+    detail: 25+ inseneri üle arenduse, materjalide ja kvaliteedikontrolli
+  - value: '120 000+'
+    label: Laudu toodetud aastas
+    detail: 10 000 lauda kuus 4 automatiseeritud liinil
+  - value: '4 tundi'
+    label: NDA läbimisaeg
+    detail: Standardne NDA allkirjastatakse 4 töötunni jooksul
+  - value: '7-etapiline'
+    label: Kvaliteedi kontrollpunktisüsteem
+    detail: Sõlm 01–7, salvestatud seerianumbri kaupa
+  - value: '18,0 PSI'
+    label: 100 % rõhutest
+    detail: 24 h hoid, automaatne tagasilükkamine üle 0,50 PSI languse
+
+role_boundary:
+  tagline: 'Mis me oleme — ja mis me ei ole'
+  title: 'Tehas, mida saad kontrollida, mitte väide, mida peab usuks võtma'
+  subtitle: 'Erinevus tehas ja kauplemislaua vahel on lihtne: iga väite taga on dokument, inimene või masin.'
+  features:
+    - icon: A
+      icon_bg: blue
+      title: 'Mis me oleme — kontrollitav tootja'
+      desc: '· Registreeritud juriidiline isik: Qingdao Vatrad Group Co., Ltd. — registreerimisandmed jagatakse NDA alusel või auditi käigus · Füüsiline tehas: 12 500 m² Qingdao Laixi majandusliku arengutsoonis, 4 spetsialiseeritud töökoja, 350+ töötaja ja 4 automatiseeritud liiniga · Tootmismeeskond: inimesed, kes vastavad sinu küsimustele, on inimesed, kes ehitavad sinu laudu · Päris dokumendid: kvaliteedijuhtimissüsteemi SOP-d, kontrollistandardid ja anonümiseeritud kvaliteedikirjed allalaadimiseks · Sõltumatu kontroll on teretulnud: SGS, TÜV, BV või Interteki inspektsioonid sinu valikul, vastavalt ISO 2859-1 tasemele II'
+      link: '/factory'
+      link_label: 'Külasta tehase lehte'
+    - icon: B
+      icon_bg: green
+      title: 'Mis me ei ole — kauplemislaua profiil'
+      desc: '· Kaubandusettevõtet pole: me ei suuna sinu tellimust kolmandasse tehasesse ega lisa vahendajatasusid · Meie enda brändi sinu laudadel pole: bränd, turg ja klient kuuluvad sinule · Hägusid miinimume pole: MOQ arvutatakse toormaterjali rulli füüsikast ja kinnitatakse projekti kaupa · Sertifikaate „ainult nõudmisel” pole: nimekiri on avaldatud ja auditiandmeid saab üle vaadata · Ainult suulisi väiteid pole: testirõhk, läved ja partii jälgitavus dokumenteeritakse seerianumbri kaupa'
+      link: '/oem-moq-guide'
+      link_label: 'Vaata läbipaistvat MOQ-juhendit'
+
+trust_steps:
+  tagline: 'Reaalne juhtumiuuring'
+  title: 'Kuidas Põhja-Euroopa rendilaevastik kontrollis meid enne tellimist'
+  subtitle: 'Seitsmest kontrollisammust, mille kommertsrendi operaator läbis enne 90–100+ ühikulise laevastikutellimuse esitamist — sama kontroll-loend on avatud ka sinule.'
+  steps:
+    - step: '01'
+      title: 'Juriidilise isiku ametlik kontroll'
+      desc: 'Ostja taotles Hiina äriregistreerimise ja ekspordikaubandusloa. iSupfactory taga olev juriidiline isik on Qingdao Vatrad Group Co., Ltd., tootja, registreeritud 2012. aastal Qingdaos Shandongis — kontrollitud NDA alusel riiklikust registrist.'
+    - step: '02'
+      title: 'Füüsiline tehas ja tehaseaudit'
+      desc: 'Tehaseaudit (kohapeal ja videoselgitusena) kinnitas 12 500 m² tehase: neli spetsialiseeritud töökoda, 350+ töötajat, neli automatiseeritud liini ja umbes 10 000 lauda kuuproduktsioon. Auditi raport on lepingutoimikus.'
+    - step: '03'
+      title: 'Inimesed: päris insenerid, mitte müügikriptid'
+      desc: 'Ostja rääkis otse insenerimeeskonnaga — kere disain, materjalilabor ja kvaliteedikontroll. Projekti spetsifikatsioon ja NDA vahetati 4 töötunni jooksul ja insenerite läbivaatus tuli ühe tööpäevaga.'
+    - step: '04'
+      title: 'Paberid: kvaliteedisüsteem, sertifikaadid ja kolmanda poole inspektsioon'
+      desc: 'ISO 9001:2015, ISO 25649 ja CE-vastavuse dokumendid, BSCI/REACH/RoHS andmed ning kvaliteedijuhtimissüsteemi SOP-d vaadati üle. Ostja planeeris esimesele mahutellimusele SGS-i saatmiseelse inspektsiooni vastavalt ISO 2859-1 tasemele II — ja sai partii kohta vastavussertifikaadi.'
+    - step: '05'
+      title: 'Andmed: testiandmed seerianumbri kaupa'
+      desc: 'Ostja auditeeris tegelikke testiandmeid: iga kamber testitud 18,0 PSI juures 24 tundi, automaatne tagasilükkamine üle 0,50 PSI rõhulangusega, 100-punktilised montaaži kontroll-loendid ja 10-aastane ERP-i partii jälgitavus. Näidiskvaliteediandmed anti enne tellimust.'
+    - step: '06'
+      title: 'Lepingukaitse'
+      desc: 'Tellimisleping kattis brändilitsentsimise, kokkulepitud territooriumi eksklusiivsuse perioodi, vormide omandi ja väljaostu tingimused ning määratles andmed ja kirjed, mis vahenditega üle lähevad. Ostja kinnitas vormi tehases enne tootmist.'
+    - step: '07'
+      title: 'Pidev juhtimine'
+      desc: 'Kvartalsed äriülevaated müügi asepresidendi ja peaainseneriga, reserveeritud õigus auditiks tootmise ajal ja eskaleerimistee kvaliteedijuhatajani mistahes kvaliteedivaidluse korral. Kokkuleppe allkirjastasid ühiselt müügi asepresident, peaainsener ja kvaliteedijuhataja.'
+
+trust_faqs:
+  tagline: 'KKK'
+  title: '12 muret, mida ostjad enne tellimist esitavad'
+  items:
+    - q: 'Kas iSupfactory on tõesti tehas või kaubandusettevõte?'
+      a: 'iSupfactory on Qingdao Vatrad Group Co., Ltd. SUP-toodete arendus- ja tootmisüksus. Me haldame ise 12 500 m² Qingdao tehast — disain, lõikamine, keevitamine, montaaž ja testimine toimuvad ühes hoones. Kaubandusettevõtte vahelüüse pole: inimesed, kes vastavad sinu küsimustele, on inimesed, kes ehitavad sinu laudu.'
+    - q: 'Kellega täpselt ma oma projekti jooksul suhtlen?'
+      a: 'Nimetatud projektainsener ja nimetatud kvaliteedikontakt, pluss osakonnajuhatajad, kes sinu dokumente allkirjastavad. Sa võid taotleda otsevestlust peaainseneri, kvaliteedijuhataja või tehase direktoriga — enne ja pärast tellimust. Sinu ja tööd tegevate inimeste vahel pole kontojuhi vahendkihti.'
+    - q: 'Kas ma saan tehast külastada või auditeerida?'
+      a: 'Jah. Me korraldame tehasekülastusi Qingdao Laixi majanduslikus arengutsoonis ja toetame kaugauditeid otsevideoga. Auditid saab korraldada sõltumatult (sinu inspektor või kolmas pool nagu SGS, TÜV, BV või Intertek) ja auditi ajakava saab lepingusse kirja panna.'
+    - q: 'Kas te allkirjastate NDA enne, kui ma oma disaini jagan?'
+      a: 'Jah. Meie standardne NDA allkirjastatakse 4 töötunni jooksul pärast sinu taotlust, enne mis tahes omandilise spetsifikatsiooni, graafika või tehnilise faili jagamist. Saadaval on kakskeelsed (inglise/hiina) versioonid ja dokumendi vastuallkirjastab tehase direktor.'
+    - q: 'Kuidas ma tean, et teie kvaliteediväited on päris?'
+      a: 'Igal selle saidi väitel on taga dokument: kvaliteedijuhtimissüsteemi SOP-d ja kontrollistandardid on allalaaditavad, anonümiseeritud kvaliteedikirje näidised on avaldatud ja testiandmed logitakse seerianumbri kaupa 10-aastase ERP-i partii jälgitavusega. Sa saad ka valida endale kolmanda poole saatmiseelse inspektsiooni.'
+    - q: 'Mis juhtub, kui mu laudad saabuvad defektidega?'
+      a: 'Iga laud testitakse enne pakkimist ja partii tasandi andmed võimaldavad põhjuse väljaselgitamise seerianumbri kaupa. Leping määratleb kontrolli-, asendus- ja paranduskohustused ja partii vabastab kvaliteedijuhataja allkirjaga. Parandatud laudad testitakse uuesti täielikult — mitte kunagi osaliselt.'
+    - q: 'Kas te suudate tõesti testida 100 % laudadest enne saatmist?'
+      a: 'Jah — ja andmed tõestavad seda. Iga kamber pumbatakse rõhuni 18,0 PSI ja hoitakse 24 tundi pideva andurilogimisega; iga kamber, mille rõhulangus ületab 24 tunniga 0,50 PSI, lükatakse automaatselt tagasi ja kontrollitakse uuesti. Testilogid on seotud iga seerianumbriga ja kuuluvad partii dokumentatsiooni.'
+    - q: 'Millised sertifikaadid teil tegelikult on?'
+      a: 'ISO 9001:2015 kvaliteedijuhtimine, ISO 25649 ja CE-vastavus täispuhutavatele SUP-toodetele, pluss BSCI, REACH ja RoHS vastavus tehasele ja materjalidele. Sertifikaadinumbrid ja auditiandmed antakse nõudmisel või auditi ajal — nimekiri on avaldatud, mitte „saadaval ainult nõudmisel”.'
+    - q: 'Kas minu bränd on turvaline — disain, vormid ja turg?'
+      a: 'Jah. Sinu brändi, disainid ja vahendid kaitsevad NDA, brändilitsentsimise tingimused ning vormi omandi või väljaostu sätted, mis on lepingusse kirja pandud. Vahendeid hoitakse brändi jaoks ja need on üleantavad. Territooriumi ja eksklusiivsuse tingimused lepivad kokku kirjalikult enne tootmise algust.'
+    - q: 'Mis on teie tegelik MOQ?'
+      a: 'MOQ on projektipõhine ja selgitatud meie MOQ-juhendis: proovid 1–2 tk, kaasbrändimise väikepartii 5–10 tk, pilotpartiid 20–50 tk ja standardmaht 90–100+ tk 150 m rulli kohta (umbes 180–220 lauda). Kohandatud vormiga kujud töötavad mahuastmel. Arvutus kinnitatakse enne hinnapakkumist — hägusid „madala MOQ” numbreid pole.'
+    - q: 'Mis juhtub, kui tootmine hilineb?'
+      a: 'Tähtaeg kinnitatakse pärast spetsifikatsiooni, graafika ja pakendi läbivaatust — mitte lubata ette. Leping katab ajakavad, hilinemisest teavitamise ja lahendustee ning kvartalne äriülevaade jälgib kohaletoimetamise tulemusi kokkulepitud kalendri suhtes.'
+    - q: 'Kes teie poolel lepingudokumendid allkirjastab?'
+      a: 'Tellimused ja kokkulepped allkirjastavad ühiselt müügi asepresident, peaainsener ja kvaliteedijuhataja — kolm inimest, kes vastutavad vastavalt kommertstingimuste, inseneritöö ja kvaliteedi vabastamise eest. Allkirjastatud dokumendid saad sinu kätte koos lepinguandmetega.'
+
+governance:
+  tagline: 'Vastutuse struktuur'
+  title: 'Nimetatud allkirjastajad ja reserveeritud õigused'
+  subtitle: 'Iga kohustus on seotud nimetatud rolliga — mitte müügiosakonnaga.'
+  body: |
+    **Ühine kinnitamine.** Tellimused, kvaliteediplaanid ja vaidluste lahendused allkirjastavad kolm rolli: müügi asepresident (kommertstingimused), peaainsener (inseneritöö) ja kvaliteedijuhataja (kvaliteedi vabastamine). Kakskeelsed SOP-d on versioonihaldatud ja kannavad sama allkirjastruktuuri.
+
+    **Reserveeritud õigused.** Ostjal jääb õigus auditeerida tootmist, vaadata üle testiandmeid ja pidada partii vabastamine kinni kuni kontrolli kinnitamiseni. Parandamine toimub ainult kinnitatud muutuskirje alusel ja vabastamise valideerib sõltumatu kvaliteedikontroll — mitte kunagi parandustöölised ise.
+
+    **Kirjed, mis lähevad kaasa.** Partii testilogid, vastavussertifikaadid ja inspektsiooniraportid edastatakse iga saadetisega ning ERP-i partii jälgitavust hoitakse 10 aastat. Vahendite kirjed ja vormijoonised lähevad vahenditega üle, kui leping seda ette näeb.
+
+trust_downloads:
+  tagline: 'Ametlikud dokumendid'
+  title: 'Kontrolldokumendid — laadi alla ja jaga'
+  subtitle: 'Ametlikud dokumendid Qingdao Vatrad Group Co., Ltd. poolt, valmis lisamiseks sinu tarnija taustakontrolli toimikusse.'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'OEM-ostja usalduse ja tehase kindlustamise juhend (PDF)'
+      desc: 'Ametlik B2B-juhend (osa II, DOC-ENG-2026-EN): tehase kontroll samm haaval — juriidiline registreerimine, füüsiline audit, päris insenerid, kvaliteedipaberid, kolmanda poole inspektsioon, lepingukaitse ja juhtimise kinnitused.'
+      link: 'https://assets.isupfactory.com/site/downloads/oem-buyer-trust-and-factory-assurance-guide.pdf'
+      link_label: 'Laadi juhend alla (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Paindliku brändimise ja MOQ juhend (PDF)'
+      desc: 'Ametlik B2B-juhend (osa I, DOC-MOQ-EXP-2026-EN): inseneriloogika 150 m drop-stitch-rulli saagise taga (90–100 lauda), kaasbrändimine alates 5–10 tk, pilotpartiid 20–50 tk ja kolm tootmisetappi.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Laadi MOQ-juhend alla (PDF)'
+    - icon: Q
+      icon_bg: orange
+      title: 'Kvaliteedisüsteem nende väidete taga'
+      desc: 'Üks leht, mis kõik kokku seob: 7-etapiline kontrollpunktisüsteem, neli standardit, mis seda juhivad, ja 00–15 dokumendiregister iga allalaaditava SOP ja raportiga — QIP, kontrollistandardid, jälgitavustoimik, NCP ja paranduse SOP-d.'
+      link: '/quality'
+      link_label: 'Tutvu kvaliteedisüsteemiga'
+
+evidence_review:
+  tagline: 'Tõendid ja kinnitamine'
+  title: 'KONTROLLITUD SPETSIFIKATSIOONID'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmisinsenerite meeskond Qingdao Laixi tehases. Sertifikaadid, kvaliteedikontrolli ülevaatuse andmed, rõhu- ja konstruktsioonikatsete raportid ning partii jälgitavuse andmed on saadaval nõudmisel. Spetsifikatsioone viimati kontrollitud septembris 2026.'
+
+cta:
+  title: 'Alusta kontrollimisega — siis räägime spetsifikatsioonidest'
+  subtitle: 'Saada oma NDA-taotlus, küsi registreerimispakett või broneeri auditi aeg. Kõigepealt kontroll, siis tellimusjutt. Päringu esitamine ei kohusta sind tellimuseks.'
+  button_text: 'Taotle kontrollipakett'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Tehaseaudiidi kontroll-loend
+      href: /factory-audit-checklist
+    - text: Brändi identiteet
+      href: /about/identity

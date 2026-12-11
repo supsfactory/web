@@ -1,0 +1,100 @@
+meta:
+  title: 'Vatradi kohta — meretootmise divisjon'
+  description: 'Vatrad on Qingdao Vatrad Groupi meretootmise divisjon, asutatud 2012. aastal Qingdaos, Hiinas — tehas iga iSupfactory kohandatud projekti taga.'
+  dateModified: '2026-08'
+  keywords:
+    - 'Vatrad'
+    - 'sup factory china'
+    - 'inflatable sup manufacturer'
+    - 'qingdao vatrad group'
+hero:
+  tagline: Vatradi kohta
+  title: 'Vatrad — meretootmise divisjon {SITE} taga'
+  subtitle: '2012. aastal Qingdaos, Hiinas asutatud Vatrad ehitab täispuhutavaid veesõidukeid ja SUP-laudu iSupfactory kohandatud projektide taga — 12 500 m² tehas, 350+ töötajat ja 120 000+ tk aastane võimsus.'
+  actions:
+    - text: 'Alusta kohandatud projekti'
+      href: /contact
+      variant: primary
+    - text: 'Vaata tehast'
+      href: /factory
+      variant: secondary
+intro: |
+  <p><strong>Vatrad</strong> on <strong>Qingdao Vatrad Group Co., Ltd.</strong> meretootmise divisjon, mille asukoht on Laixi majandusarenduspiirkonnas, Qingdaos, Shandong, Hiinas. 2012. aastal asutatud ettevõte alustas merekäsitööle pühendunud spetsialiseeritud veesõidukitöökojana ja on kasvanud sertifitseeritud tehaseks, mis teenindab OEM- ja ODM-kliente enam kui 50 riigis.</p>
+  <p>iSupfactory on Vatradi tehase B2B kohandatud arenduse divisjon. Iga iSupfactory projekt — alates esimesest proovist või väiksepartiis kaasbränditud partiist kuni täieliku privaatbrändi tootesarjani — toodetakse samas objektis, samade meeskondade poolt ja siin kirjeldatud kvaliteedisüsteemi all.</p>
+  <p>Tehas hõlmab 12 500 m², sisaldades spetsiaalseid töökohti PVC lõikamiseks, drop-stitch tuumi montaažiks, kõrgsageduskeevitamiseks, laua montaažiks ning testimisala õhukindluse, rõhu hoidmise ja õmblustugevuse kontrollideks. Tootmisvõimsus ületab 120 000 täispuhutavat ühikut aastas ning objekt töötab ISO 9001 kvaliteedijuhtimise all koos CE, BSCI, REACH ja USCG-kinnitatud vastavusega eksporditavatele toodetele.</p>
+  <p>Enam kui 350 oskuslikku töötajat ja 14+ arendusinseneri toetavad kahte töösuunda, mis on SUP-brändidele olulised: inseneritöö (kere disain, materjalide valik, prototüübid) ja tootmine (graafika rakendamine, montaaž, inspektsioon, ekspordipakkimine). Ettevõttesisene arenduskeskus PVC-kangaste labori ja testibasseiniga tegeleb kohandatud vormide ja konstruktsiooni valideerimisega enne mahutootmise algust.</p>
+stats:
+  title: Vatrad arvudes
+  stats:
+    - title: Asutatud
+      amount: 2012
+    - title: Objekt
+      amount: '12 500 m²'
+    - title: Teenindatud riigid
+      amount: '50+'
+    - title: Aastane võimsus
+      amount: '120 000+ tk'
+    - title: Töötajad
+      amount: '350+'
+    - title: Arendusinsenerid
+      amount: '14+'
+values_section:
+  title: Kuidas tehas koostööd brändidega teeb
+  subtitle: 'Kolm põhimõtet, mis kujundavad iga Vatradi tehases ehitatud projekti.'
+  columns: 3
+  items:
+    - title: Inseneritöö enne tootmist
+      description: 'Iga projekt algab nõuete, jooniste ja füüsilise prooviga — kere kuju, drop-stitch klass, graafika paigutus ja pakend valideeritakse enne iga tootmispartiid, mitte ei avastata liinil.'
+      icon: 'tabler:settings'
+    - title: Üks meeskond, üks objekt
+      description: 'Disain, lõikamine, keevitamine, montaaž ja testimine toimuvad ühes 12 500 m² objektis. Kauplemisettevõtte vahendamist pole: inimesed, kes vastavad sinu küsimustele, on samad inimesed, kes ehitavad sinu laudu.'
+      icon: 'tabler:building-factory-2'
+    - title: Väikesed esimesed partiiproovid
+      description: 'Väiksepartiis kaasbrändimine algab 5–10 tk ja standardsadu toodab 90–100+ tk partiis (üks 150 m drop-stitch rull), nii et brändid valideerivad turu enne mahu suurendamist — vahendid ja graafika säilitatakse järeltellimuste jaoks.'
+      icon: 'tabler:layers-intersect'
+services_section:
+  title: Mida tehas tarnib
+  subtitle: 'Tootmisteenused, mis on saadaval iSupfactory klientidele.'
+  columns: 2
+  items:
+    - title: Kohandatud SUP-toodete arendus
+      description: 'Nõuete hindamine, spetsifikatsioon, materjalide valik, graafika, prototüübid, proovi kinnitamine ja tootmine kohandatud täispuhutavate SUP-toodete jaoks.'
+      icon: 'tabler:bulb'
+    - title: Privaatbrändi tootmine
+      description: 'Sinu logo, värvid ja pakend tõestatud kommertsklassi platvormidel — laud, tekkmati, lisavarustus ja karbid kannavad kõik sinu identiteeti, ilma tehase brändinguta.'
+      icon: 'tabler:tag'
+    - title: OEM / ODM tootmine
+      description: 'Täielik OEM- ja ODM-täispuhutavate SUP-ide tootmine kliendi jooniste või koos arendatud disainide põhjal, sealhulgas kohandatud vormid uute laua kujude jaoks.'
+      icon: 'tabler:package'
+    - title: Laevastike varustamine
+      description: 'Bränditud laudades laevastikud kuurortidele, klubidele, koolidele ja rendioperaatoritele, koos sobiva lisavarustuse ja laevastikusõbralike tootmispartiidega.'
+      icon: 'tabler:users-group'
+certifications_section:
+  title: Sertifitseerimine ja vastavus
+  subtitle: 'Tehas tarnib EL-i, USA-sse ja Aasia-Vaikse ookeani piirkonda dokumenteeritud vastavussüsteemi all.'
+  columns: 2
+  items:
+    - title: CE sertifitseerimine
+      description: 'Täispuhutavate SUP-ide ja veesõidukite tootesarjad vastavad EL-i ohutusdirektiividele, igale turule esitatakse dokumentatsioon.'
+      icon: 'tabler:certificate'
+    - title: ISO 9001 kvaliteedisüsteem
+      description: 'Tootmisobjekt töötab ISO 9001 kvaliteedijuhtimise süsteemi all, mis hõlmab sissetuleva materjali, protsessisisest ja lõppinspektsiooni.'
+      icon: 'tabler:badge-check'
+    - title: BSCI sotsiaalne vastavus
+      description: 'Sotsiaalne vastutus auditeeritakse BSCI raames, hõlmates töötingimusi ja tehase vastavust.'
+      icon: 'tabler:shield-check'
+    - title: REACH materjalide vastavus
+      description: 'Materjalid vastavad EL-i REACH määrusele keemilise ohutuse osas.'
+      icon: 'tabler:flask'
+    - title: USCG kinnitus
+      description: 'USA rannavalve (USCG) kinnitatud tootmine täispuhutavate veesõidukite tootesarjadele.'
+      icon: 'tabler:anchor'
+    - title: Toote testimine
+      description: 'Ujuvuse, koormusvõime, õmblustugevuse, UV-kindluse, kulumiskindluse ja rõhuhoidmise testimine igal tootmisliinil.'
+      icon: 'tabler:test-pipe'
+cta:
+  title: 'Ehita oma SUP-projekt Vatradi tehasega'
+  subtitle: 'Saada oma nõuded — laua tüüp, suurus, kogus ja graafika — ja saa detailne hinnapakkumine ühe tööpäeva jooksul.'
+  actions:
+    - text: Brändi identiteet
+      href: /about/identity

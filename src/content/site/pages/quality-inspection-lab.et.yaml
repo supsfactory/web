@@ -1,0 +1,145 @@
+meta:
+  title: 'Kvaliteedi- ja inspektsioonilabor — ISO-vastav SUP-testimine'
+  description: 'Sõltumatu kvaliteedikontroll täispuhutavatele SUP-laudadele: tõmbetestid, õhukindluse tsüklid, õmbluse koortestid ja materjalide sertifitseerimine.'
+back_text: 'Tagasi uurimis- ja arenduskeskusse'
+home_label: 'Avaleht'
+
+hero:
+  tagline: 'Lab 06'
+  title: 'Kvaliteedi- ja inspektsioonilabor'
+  subtitle: 'Sõltumatu kontroll — iga test läbitud enne kohaletoimetamist'
+  image: 'https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp'
+  image_alt: 'Vatrad kvaliteediinspektsiooni labori UV-testimine'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Iga laud kontrollitakse enne saatmist avaldatud spetsifikatsioonide suhtes: 100 % täispuhumise hoietest 18,0 PSI juures 24 tundi (automaatne tagasilükkamine üle 0,50 PSI rõhulanguse korral), tõmbe- ja õmbluse koortestid vastavalt ISO 1421-le ning 100-punktiline montaaži kontroll-loend. Labor allub tegevjuhile, mitte tootmisele, ja võib peatada mis tahes saadetise.'
+  verified: 'september 2026'
+
+intro: 'Iga meie töökotta lahkuv laud kannab kinnitust, et see on läbinud määratletud kvaliteediinspektsioonide ja materjalitestide komplekti. Meie kvaliteedi- ja inspektsioonilabor on organisatsioonis sõltumatu funktsioon — see allub otse tegevjuhile, mitte tootmisele — tagades, et ükski ärirõhk ei saa inspektsioonikontrollpunkti ohustada. Kui materjalipartii või valmis laud ei vasta avaldatud spetsifikatsioonile, on laboril õigus peatada saatmine, kuni mittevastavus on lahendatud.'
+
+content_html: |
+  <h2>Usalda, aga kontrolli</h2>
+  <p>Labor tegutseb kvaliteedijuhtimise süsteemi alusel, mis on kooskõlas ISO 9001 põhimõtetega, ja meie testimismeetodid põhinevad võimalusel ISO, ASTM ja EN standarditel. Me säilitame üksikasjalikke kirjeid igast tehtud testist, luues täieliku jälgitavusahela toormaterjali vastuvõtust lõpliku laua kohaletoimetamiseni.</p>
+
+  <h2>Testimisseadmed ja võimalused</h2>
+  <table>
+    <thead><tr><th>Seade</th><th>Tehakse testid</th><th>Standard / meetod</th></tr></thead>
+    <tbody>
+      <tr><td>Universaalne testimismasin (50 kN)</td><td>Tõmbetugevus (kangas), kooretakistus (õmblused), rebimise levik</td><td>ISO 1421, ISO 4674</td></tr>
+      <tr><td>Õhukindluse testiseadeldis (programmeeritav)</td><td>1000-tsükliline täispuhumise/tühjendamise vastupidavus, 30 min rõhuhoietest</td><td>Sisemine (vastavalt ISO 6185 meetodile)</td></tr>
+      <tr><td>Õmbluse koortesti jupp (mootoritud 180° koor)</td><td>Keevituse ja liimitud õmbluse kooretugevus kiirusel 100 mm/min</td><td>ISO 1421 / ASTM D1876</td></tr>
+      <tr><td>Hüdrostaatilise rõhu testija</td><td>Kanga veekindlus (0–1000 mbar)</td><td>ISO 811</td></tr>
+      <tr><td>Digitaalne paksuse mõõtur &amp; mikromeeter</td><td>Kanga paksus, keevituse paksus, liimikile paksus</td><td>ISO 2286-3</td></tr>
+      <tr><td>Keskkonnakamber</td><td>Temperatuuri konditsioneerimine (-40 °C kuni +80 °C) külmapragunemise ja kuumvananemise testideks</td><td>ISO 188, ISO 4675</td></tr>
+      <tr><td>Värvuse spektrofotomeeter</td><td>Delta-E värvuse mõõtmine pärast UV-kokkupuudet</td><td>ISO 105-A05 / ASTM D2244</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Inspektsioonikontrollpunktid — materjalist kohaletoimetamiseni</h2>
+  <p>Iga laud järgib määratletud kvaliteedikava kohustuslike kontrollpunktidega. Ükski laud ei saa kontrollpunktist mööda minna; iga kontrollpunkti peab kinnitama kvaliteediinspector, enne kui järgmine tootmise etapp algab.</p>
+
+  <div class="not-prose my-8">
+    <div class="relative">
+      <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200 dark:bg-blue-800"></div>
+      <div class="space-y-6 relative">
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Kontrollpunkt 1</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Sissetuleva materjali inspektsioon</p>
+            <p class="text-xs text-gray-500 mt-1">Kanga partii, drop-stitch tuum, liimi partii, riistvara — kõik kontrollitakse sissetuleku spetsifikatsiooni suhtes enne tootmisse laskmist.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Kontrollpunkt 2</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Protsessisise keevituse inspektsioon</p>
+            <p class="text-xs text-gray-500 mt-1">Iga tootmisvahetuse alguses testitakse esimest keevitusproovi (koor + visuaalne).</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Kontrollpunkt 3</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Kambri õhutest</p>
+            <p class="text-xs text-gray-500 mt-1">Laud pumbatakse 18,0 PSI-ni (12–15 PSI töörõhk), hoitakse 24 h. Rõhulangus &gt; 0,50 PSI lükkab automaatselt tagasi. Andmed logitakse seerianumbri kaupa.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Kontrollpunkt 4</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Eelsaatmise inspektsioon</p>
+            <p class="text-xs text-gray-500 mt-1">Kontrollitakse terve laud: kõik fittingud momendiga kinnitatud, tekkmati nakkumine, graafika joondus, ilma välimusdefektideta. 100-punktiline kontroll-loend.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold z-10">Kontrollpunkt 5</div>
+          <div class="flex-1 p-3 rounded-lg bg-white dark:bg-gray-950 border border-gray-200 dark:border-gray-800">
+            <p class="text-sm font-semibold">Lõplik sertifitseerimine</p>
+            <p class="text-xs text-gray-500 mt-1">Testiaruanded koostatud, inspektsioonikirjed üle vaadatud, vastavussertifikaat välja antud.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Standardkontrollid iga partii kohta</h2>
+  <div class="not-prose my-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">18 PSI</span>
+      <span class="text-xs text-gray-500">18,0 PSI kambri õhutestis, hoitud 24 h</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">&gt; 5 %</span>
+      <span class="text-xs text-gray-500">Rõhulangus käivitab automaatse tagasilükkamise</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">100 %</span>
+      <span class="text-xs text-gray-500">Kambreid õhutestitakse enne montaaži</span>
+    </div>
+    <div class="p-4 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 text-center">
+      <span class="block text-2xl font-bold text-blue-600">ISO 9001</span>
+      <span class="text-xs text-gray-500">Kvaliteedijuhtimise süsteem</span>
+    </div>
+  </div>
+
+  <h2>Meie kvaliteedimeeskond</h2>
+  <p>Laboris töötab kvaliteedijuht (10 aastat merenduse KV-s, ASQ sertifitseeritud kvaliteediinsener), kaks kvaliteediinspektorit (kummagil 2. taseme NDT sertifikaat visuaalses testimises) ja materjalitehnik, kes vastutab kõigi füüsiliste testide eest. Meeskond läbib iga-aastase oskustesti sõltumatu kolmanda osapoole pakkujaga, tagamaks, et meie testitulemused jäävad täpseteks ja korratavateks.</p>
+
+  <h2>Sõltumatu testimine klientidele</h2>
+  <p>Meie kvaliteedi- ja inspektsioonilabor on saadaval sõltumatuks testimiseks. Kui sul on vaja kontrollida kanga spetsifikatsiooni, valideerida uut liimisüsteemi või saada hanke kvalifitseerimiseks kolmanda osapoole testiaruanne, saame teha testid vastavalt kohaldatavale standardile ja väljastada sertifitseeritud testiaruande.</p>
+  <p>Hiljutise kolmanda osapoole testimise näited:</p>
+  <ul>
+    <li>Viiu konkureeriva liimikiletoote kooretugevuse võrdlus Euroopa hankeprogrammi jaoks.</li>
+    <li>Kiirendatud vananemise uuring (UV + termotsüklid) uue oranžpigmenteeritud PVC-koostise jaoks regulaarsete vahehindamistega 500 h intervalliga.</li>
+    <li>50 prototüübiventilatsiooni komplekti õhukindluse valideerimine uue kõrgrõhulaua disaini jaoks.</li>
+  </ul>
+
+  <h2>Meie lubadus sinule</h2>
+  <p>Kui saad {SITE.name} laua, saad samuti selle kvaliteedimapi — koondkirje testitulemustest, mis kehtivad sinu konkreetse laua kohta. Kanga partii sertifikaat, keevituse koortestid, kambri õhutesti logid ja eelsaatmise inspektsiooni kontroll-loend. Iga number on jälgitav. Iga inspektor on tuvastatav. See ei ole pelgalt paberimajandus — see on meie lubadus, et see, mida me tarnisime, on see, mida me spetsifitseerisime.</p>
+  <p>Kui sul tekib kunagi kvaliteediküsimus, saad laboriga otse ühendust — kontaktandmed on trükitud sinu vastavussertifikaadile. Me võtame iga päringu tõsiselt ja kohustume ametlikule uurimisele 48 tunni jooksul.</p>
+
+  <h2>Mis juhtub, kui laud ei läbi inspektsiooni?</h2>
+  <p>Ebaõnnestunud laud ei kao kunagi vaikselt. Labor järgib fikseeritud mittevastavuse töövoogu, et probleem piirata, parandada ja takistada selle kordumist:</p>
+  <ul>
+    <li><strong>Isoleerimine</strong> — laud märgistatakse, viiakse liinilt ära ja logitakse mittevastavuste registrisse inspektori nime ja läbikukkunud kriteeriumidega.</li>
+    <li><strong>Ümbertöötamine või mahakandmine</strong> — parandatavad defektid (nt ventiil, äärise keevitus või tekkmati nurk) töötab sertifitseeritud operaator ümber ja parandatud koht testitakse uuesti sama standardi suhtes. Lauad, mis ei vasta spetsifikatsioonile, kantakse maha, mitte ei alandata kvaliteediklassi.</li>
+    <li><strong>Uusinspektsioon</strong> — iga ümbertöödeldud laud läbib uuesti kogu mõjutatud kontrollpunkti, enne kui see saab pakkimisliinile naasta.</li>
+    <li><strong>Väljalaskmine</strong> — tehast lahkuvad ainult laudad, mille kõik kontrollpunktid on kinnitatud. Tagasilükkamise määr, põhjus ja korrigeeriv tegevus on kokku võetud sinu partii kvaliteediaruandes.</li>
+  </ul>
+
+  <h2>Kvaliteedidokumentatsioon, mille saad</h2>
+  <p>Iga partii saadab koos dokumentide pakiga, mille suhtes sinu KV-meeskond saab auditit teha: partii sertifikaat (kanga, liimi, riistvara partiinumbrid), keevituse koortesti kirjed, kambri õhutesti logid seerianumbri kaupa, allkirjastatud 100-punktiline eelsaatmise kontroll-loend, pakkimisloend ja sinu laudade fotografeeritud ülesvõtted enne laadimist.</p>
+
+cta:
+  title: 'Taotle QC kontroll-loendi näidist'
+  subtitle: 'Vaata täpseid inspektsioonikontrollpunkte, testimismeetodeid ja dokumente, mille suhtes sinu partii kontrollitakse — saada oma laua tüüp ja kogus.'
+  actions:
+    - variant: primary
+      text: Taotle QC kontroll-loendit
+      href: /contact#quality-inquiry
+    - text: 7-etapiline inspektsioonisüsteem
+      href: /quality
+    - text: Tehase kvaliteedilabori ja testiaruannete allalaadimised
+      href: /factory/quality-lab
+    - text: Mittevastavate toodete halduse standard
+      href: /factory/non-conforming-control

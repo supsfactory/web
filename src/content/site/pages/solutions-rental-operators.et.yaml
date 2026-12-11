@@ -1,0 +1,82 @@
+meta:
+  title: 'SUP-i laenutuse varustuse tarnija ja pargilahendused'
+  description: 'Kommerts-SUP-lauad, mis on projekteeritud igapäevaseks laenutuskasutuseks: UV-kindel PVC, tugevdatud õmblused ja kiiresti kuivavad materjalid suure käibega laenutusparkidele.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Laenutusettevõtted
+  title: 'Laenutusparkidele projekteeritud SUP-lauad'
+  subtitle: 'Määra park, mis talub igapäevast laenutuskasutust: suure käibega laudad UV-kindla PVC, tugevdatud õmbluste ja kiiresti kuivavate materjalidega — projekteeritud 365 päevaseks kasutuseks aastas.'
+  image:
+    src: https://assets.isupfactory.com/images/sups/use-cases/isupfactory-family-use-case.webp
+    alt: Igapäevaseks laenutuskasutuseks ette valmistatud SUP-lauad
+
+answer:
+  label: 'Otsevastus'
+  text: 'Laenutuspargi laudad on ehitatud UV-kindla merendus-PVC-ga, õmblustega, mis on 3× tugevamad kui standardkonstruktsioon, ja 15 PSI-le hinnatud drop-stitch tuumadega — testitud 500+ laenutustsükliks. MOQ kinnitatakse projekti konfiguratsiooniga: proov (1–2 ühikut), piloot (20–50 ühikut) ja standardne maht (90–100+ ühikut partiis 150 m rullist); tootmine kestab 25–35 päeva pärast ostutellimust ja ettemaksu, tingimustega FOB, CIF või DDP.'
+  verified: 'september 2026'
+
+features:
+  title: Ehitatud laenutuse koormusele
+  subtitle: 'Iga laud on projekteeritud 500+ laenutustsükliks minimaalse hooldusega.'
+  items:
+    - title: '500+ laenutustsüklit'
+      description: 'Testitud, et taluda igapäevast kasutust soolases vees, päikeses ja liivas.'
+      icon: 'tabler:shield-check'
+    - title: 'UV-kindel kangas'
+      description: 'Värvumist ega lagunemist ei toimu pärast 1 aastat õues hoidmist.'
+      icon: 'tabler:sun'
+    - title: 'Tugevdatud õmblused'
+      description: 'Tugevdatud õmbluskonstruktsioon, mis on ehitatud igapäevaseks laenutuse käibeks ja korduvateks täispuhumistsükliks.'
+      icon: 'tabler:layers-intersect'
+    - title: 'Kiiresti kuivavad materjalid'
+      description: 'Kiiresti kuivavad materjalid hoiavad laudad valmis järgmiseks laenutuseks seansside vahel.'
+      icon: 'tabler:droplet'
+    - title: 'Stakeldatav hoiustamine'
+      description: 'Ruumisäästlik stakeldatav disain — mahuta samasse hoiuruumi rohkem laudu.'
+      icon: 'tabler:stack'
+    - title: 'Värvikodeeritud suurused'
+      description: 'Personel haarab õige laua kohe värvikodeeritud suurustega.'
+      icon: 'tabler:color-swatch'
+
+stats:
+  title: Operatsiooni näitajad
+  stats:
+    - title: Tehasapõrand
+      amount: '12 500 m²'
+    - title: Rõhutest
+      amount: '18 PSI / 24h'
+    - title: 'Montaaži kontroll-loend'
+      amount: '100 punkti'
+    - title: Osade väljasaatmine
+      amount: '48h'
+
+fleet_guide:
+  title: Pargi suuruse juhend
+  subtitle: 'Hinna, kui palju laudu sinu tegevus vajab igapäevase laenutuse käibe järgi.'
+  tiers:
+    - label: Väike kiosk
+      boards: '15-20'
+      note: 'Kuni 2–3 lauakäivet päevas tipphooajal'
+    - label: Keskmise suurusega ettevõte
+      boards: '30-50'
+      note: 'Mitu vette laskumise kohta või kõrge nädalavahetuse liiklus'
+    - label: Suur rannalaenutus
+      boards: '50-100'
+      note: 'Täisteenusega laenutuspargid üle mitme rannajaama'
+
+content_html: |
+  <div class="mx-auto max-w-3xl space-y-4 rounded-2xl border bg-card p-6 text-[14.5px] leading-relaxed text-fg-2">
+    <p><strong>Jätka lugemist:</strong> laenutuslauad algavad sinu spetsifikatsioonist — vaata meie <a href="/oem-manufacturing">OEM/ODM programmi</a> kohandamise, madalate katse-MOQ-de ja pargi hinnastuse jaoks. Iga laud läbib 12 500 m&sup2; <a href="/factory">tootmisliini</a> ja 100% rõhutestitakse enne väljasaatmist.</p>
+  </div>
+
+cta:
+  title: 'Määra oma laenutuspark'
+  subtitle: 'Saada oma pargi nõuded või võrdle laua platvorme oma tegevuse jaoks.'
+  actions:
+    - text: 'Saada pargi nõuded'
+      href: '/contact'
+      variant: 'primary'
+    - text: 'Võrdle laudade platvorme'
+      href: '/inflatable-vs-hardboard'
+      variant: 'secondary'

@@ -1,0 +1,169 @@
+meta:
+  title: 'Tõendite keskus — iga tootmisväite taga olev tõend'
+  description: 'iSupfactory väidete taga olev tõendimapp: juriidilise isiku seosed, ulatusega sertifikaadid, seadmete loend, partii jälgitavus ja inspektsioonidokumentatsioon.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP factory evidence'
+    - 'factory certifications list'
+    - 'SUP batch traceability'
+    - 'SUP factory verification'
+    - 'manufacturing proof China'
+
+hero:
+  tagline: 'Tehase tõendite keskus'
+  title: 'Tõendite keskus — kõik, mida me väidame, on siin arhiivis'
+  subtitle: 'Üks leht, mis seob iga selle saidi väite selle tõendiga: tehase taga olev registreeritud juriidiline isik, ulatusega sertifikaadid, masinad, mis tööd teevad, ja partiikirjed, mis iga tootmissadu üle elavad.'
+  actions:
+    - { variant: primary, text: 'Taotle verifitseerimispakki', href: '/contact#trust-verification' }
+    - { variant: ghost, text: 'Uuri kvaliteedisüsteemi', href: '/quality' }
+
+answer:
+  label: 'Otsevastus'
+  text: 'Ahel väitest tõendini on järgmine: iga selle saidi väide on toetatud registreerimise, sertifikaadi, masina, dokumendi või testikirjega — ja igaüht neist saab läbi vaadata. iSupfactory on Qingdao Vatrad Group Co., Ltd. (registreeritud Qingdaos alates 2012. aastast) SUP-toodete arenduse ja tootmise divisjon. 12 500 m² tehas omab ISO 9001:2015 kvaliteedijuhtimist, ISO 25649 vastavust, CE-vastavuse dokumentatsiooni, BSCI sotsiaalset vastavust (auditiraport soovil) ning REACH/RoHS materjalidokumentatsiooni tellimuse kohta. Iga täispuhutav kamber testitakse 18,0 PSI juures 24 tundi, automaatse tagasilükkamisega üle 0,50 PSI languse korral, ja partiikirjeid hoitakse 10-aastase ERP-jälgitavuse all. Dokumentatsioon on avaldatud või jagatav ning tehas ise on auditiks avatud.'
+  verified: 'september 2026'
+
+entities:
+  tagline: 'Kes on tehase taga'
+  title: 'Üks tootmisoperatsioon, üks juriidiline isik'
+  subtitle: 'Müügipool, tootmisdivisjon ja juriidiline isik viivad kõik ühe operatsioonini, mille saad kontrollida veebisaidist kuni äriregistrini.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'iSupfactory — avalik veebisait'
+      desc: 'SUP-i OEM/ODM- ja privaatbrändi tootesari oma avaliku dokumentatsiooniga: kataloog, MOQ-i juhend, kvaliteedisüsteemi lehed ja juhtumiuuringud. Nimi, millega läbirääkimisi pead, on nimi, mida kontrollid.'
+      link: '/about/isupfactory-entity'
+      link_label: 'Saidi juriidilise isiku leht'
+    - icon: A
+      icon_bg: green
+      title: 'Vatrad — tootmisdivisjon'
+      desc: 'Tehase taga olev merendustootmise divisjon: SUP-lauad, täispuhutavad paadid ja RIB-id, mis toodetakse samas Qingdao objektis. Toote- ja kvaliteedidokumentatsioon väljastatakse selle nime all.'
+      link: '/factory'
+      link_label: 'Uuri tehast'
+    - icon: V
+      icon_bg: orange
+      title: 'Qingdao Vatrad Group Co., Ltd. — juriidiline isik'
+      desc: 'Registreeritud tootja (alates 2012. aastast), kes opereerib 12 500 m² tehast Laixi majandusarenduspiirkonnas Qingdaos. Registreerimisandmed, ekspordi kaubanduslitsents ja auditikirjed jagatakse NDA alusel või auditi ajal.'
+      link: '/oem-trust-assurance'
+      link_label: 'Vaata verifitseerimise juhtumiuuringut'
+
+proof_stats:
+  - value: '12 500 m²'
+    label: 'Üks tehasapõrand'
+    detail: '4 spetsialiseeritud töökoda, avatud audititele'
+  - value: '350+'
+    label: 'Töölised objektil'
+    detail: '25+ inseneri uurimis- ja arendustöös, materjalides ja kvaliteedikontrollis'
+  - value: '120 000+'
+    label: 'Laudu aastas'
+    detail: '~10 000 lauda kuus 4 automatiseeritud liinil'
+  - value: '50+'
+    label: 'Teenindatud riigid'
+    detail: 'Euroopa, Ameerikad, APAC, Lähis-Ida'
+  - value: '7-etapiline'
+    label: 'Inspektsiooni kontrollpunktide süsteem'
+    detail: 'Sõlm 01–07, salvestatud seerianumbri kaupa'
+  - value: '10 aastat'
+    label: 'ERP partii jälgitavus'
+    detail: 'Partiikirjeid hoitakse ja seotakse partii kaupa'
+
+certifications:
+  tagline: 'Sertifikaadid ja ulatus'
+  title: 'Mida me omame, mida see katab ja kuidas seda kontrollitakse'
+  subtitle: 'Avaldatud loend — mitte kunagi „ainult soovil saadaval“. Sertifikaadinumbrid ja auditikirjed antakse soovil või auditi ajal.'
+  headers:
+    certificate: 'Sertifikaat / standard'
+    scope: 'Ulatus'
+    verify: 'Kuidas kontrollida'
+  rows:
+    - certificate: 'ISO 9001:2015'
+      scope: 'Kvaliteedijuhtimine SUP-i disainile ja tootmisele'
+      verify: 'Sertifikaadinumber ja auditikirjed soovil või auditi ajal'
+    - certificate: 'ISO 25649'
+      scope: 'Täispuhutavate aluste ohutus ja konstruktsiooni vastavus (Euroopa)'
+      verify: 'Vastavusdokumentatsioon tootesarja kaupa'
+    - certificate: 'CE'
+      scope: 'EL-i vastavus täispuhutavatele SUP-toodetele'
+      verify: 'CE-dokumentatsioon kaasas tellimustega'
+    - certificate: 'BSCI'
+      scope: 'Sotsiaalne vastavus objektile ja tööjõule'
+      verify: 'Auditiraport saadaval soovil'
+    - certificate: 'REACH ja RoHS'
+      scope: 'Piiratud ained ja materjalidokumentatsioon'
+      verify: 'Materjalidokumentatsioon iga tellimusega'
+    - certificate: 'Kolmanda osapoole inspektsioon (valikuline)'
+      scope: 'SGS, TÜV, BV või Intertek eelsaatmise inspektsioon'
+      verify: 'ISO 2859-1 tase II, sinu valitud ajal'
+
+evidence_gates:
+  tagline: 'Kus tõendid asuvad'
+  title: 'Tõendimapid — inspektsiooniks avatud'
+  subtitle: 'Iga mapp on leht, mida saad kohe üle vaadata, pluss failid, mis reisivad sinu tellimusega.'
+  features:
+    - icon: E
+      icon_bg: blue
+      title: 'Seadmete ja masinate loend'
+      desc: 'Lõikamine, keevitamine, laminaat, trükk ja montaaž pluss KV-labor — masinad nimede, spetsifikatsioonide ja selgitusega, mida igaüks teeb. Küsi otseülevaatust.'
+      link: '/factory/equipment'
+      link_label: 'Ava seadmete loend'
+    - icon: P
+      icon_bg: green
+      title: 'Inspektsioonikontrollpunktide fotod ja aruanded'
+      desc: 'Seitse inspektsioonikontrollpunktida tsehhifotode ja kahes keeles aruannete linkidega — mida kontrollitakse, millise meetodiga, millise kriteeriumi suhtes, kuhu salvestatakse.'
+      link: '/factory/process'
+      link_label: 'Ava inspektsioonikontrollpunktid'
+    - icon: Q
+      icon_bg: orange
+      title: 'KV-labor ja testimisprotseduurid'
+      desc: 'Universaalne tõmbetestija (ASTM D751), õmbluse koortesti aparaat (ISO 6185), õhukindluse seadeldised ja ksenoonkaare ilmastikukamber — masinad, mis kontrollivad kangaid ja kambreid.'
+      link: '/factory/quality-lab'
+      link_label: 'Ava labor'
+    - icon: T
+      icon_bg: purple
+      title: 'Jälgitavuse näidis ja karantiin'
+      desc: 'Sõna-sõnaline ahel toormaterjalirullist saadetud laudeni, 7-sammuline karantiinivoog mittevastava lao jaoks ja defektimaatriks, mis juhib otsuseid.'
+      link: '/factory/quality-inspection'
+      link_label: 'Ava jälgitavuse fail'
+
+traceability:
+  tagline: 'Partii, jälgituna rullist laudeni'
+  title: 'Kuidas jälgitavus tegelikult välja näeb'
+  body: |
+    Iga partii saab **10-aastase ERP-partiikoodi**. Ühe partiikoodi all salvestatud ahel:
+
+    - **Sissetulev rull** — materjalisertifikaat, rulli number, kanga partii testitud (tõmbamine, rebimine, õmblus)
+    - **Lõikamine** — CNC-paigutus vs disainifail, jäätmete protsent logitud
+    - **Keevitamine ja laminaat** — liin, operaator, masina parameetrid kambrile
+    - **Montaaž** — laua seerianumber, ventiili tüüp, tekkmati partii
+    - **Test** — 18,0 PSI × 24 h hoidmine kambris, automaatne tagasilükkamine üle 0,50 PSI languse korral
+    - **Väljalaskmine** — 100-punktiline kontroll-loend laua kohta, KV-direktori allkiri partii kohta
+    - **Edasisaatmine** — vastavussertifikaat koos saadetisega; auditiõigus lepingus reserveeritud
+
+    Küsi enne esimest tellimust QC-näidiskirje — see on sama formaat, mis saad koos saadetisega.
+
+faqs:
+  tagline: 'KKK'
+  title: 'Ostjate tõendiküsimused'
+  items:
+    - q: 'Kas see leht on mõeldud ainult kontrollimiseks ja ei asenda taustakontrolli (due diligence)?'
+      a: 'Õige — see leht näitab, kus iga väidet saab kontrollida: juriidilise isiku registreerimine, sertifikaadid, masinad, kirjed ja auditiks avatud tehas. Sinu tavapärased taustakontrolli sammud (registreerimiskontroll, audit, kolmanda osapoole inspektsioon) kehtivad endiselt ja on teretulnud.'
+    - q: 'Milline juriidiline isik peaks olema minu tellimuse dokumentatsioonis?'
+      a: 'Tellimused esitatakse Qingdao Vatrad Group Co., Ltd.-ile, mis tegutseb kui Vatrad (tootmisdivisjon), iSupfactory-ga kui SUP-tootesarjana. Lepingudokumendid allkirjastavad müügi asepresident, peainsener ja KV-direktor.'
+    - q: 'Kas ma saan sertifikaatide koopiad enne tellimist?'
+      a: 'Jah — sertifikaadinumbrid ja auditikirjed antakse soovil või auditi ajal. Loend on avaldatud, mitte kunagi „ainult soovil saadaval“.'
+    - q: 'Kuidas ma saan partiitestikirjeid ise kontrollida?'
+      a: 'Iga kamber testitakse 18,0 PSI juures 24 tundi, automaatse tagasilükkamisega üle 0,50 PSI languse korral; testilogid on seotud seerianumbritega ja saadetakse koos vastavussertifikaadiga partii kaupa. SGS, TÜV, BV või Intertek eelsaatmise inspektsioon vastavalt ISO 2859-1 tasemele II saab ajastada sinu valikul.'
+    - q: 'Kas sertifikaadid hõlmavad ka lisavarustust?'
+      a: 'REACH/RoHS materjalidokumentatsioon kehtib laudadele ja samas tellimuses tarnitud lisavarustusele ning KV kontroll-loendid hõlmavad tervet komplekti — laud, aer, pump, rihm ja kott.'
+    - q: 'Mis juhtub tõenditega pärast tellimust?'
+      a: 'ERP partii jälgitavust hoitakse 10 aastat. VKS-i SOP-d ja inspektsioonistandardid jäävad allalaaditavaks ning ostjal on lepingu alusel reserveeritud auditiõigus tootmise ajal.'
+
+cta:
+  title: 'Kontrolli kõigepealt — siis räägime spetsifikatsioonidest'
+  subtitle: 'Küsi registreerimispakki, sertifikaatide koopiaid või auditi aega. Kontroll tuleb esimesena; tellimuse vestlus järgneb. Päringu esitamine ei kohusta sind tellimusele.'
+  button_text: 'Taotle verifitseerimispakki'
+  button_link: '/contact#trust-verification'
+  actions:
+    - text: Brändi identiteet
+      href: /about/identity
+    - text: Tehase auditi kontroll-loend
+      href: /factory-audit-checklist

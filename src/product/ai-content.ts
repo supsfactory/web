@@ -45,6 +45,7 @@ export const LLM_SITE_DESCRIPTION_BY_LOCALE: Record<string, string> = {
   ms: `{SITE} ialah bahagian pembangunan produk dan pembuatan SUP milik ${BRAND_COMPANY_NAME}, sebuah kilang pembuatan produk tiup seluas 12,500 m² di Qingdao, China. Kami membina papan SUP mengikut spesifikasi anda — kejuruteraan, perkakasan, pensampelan, pengeluaran dan eksport. Anda memiliki jenama, pasaran dan pelanggan; kami memiliki pembuatannya. Kami tidak menjual kepada pengguna akhir dan kami tidak bersaing dengan pelanggan kami di mana-mana pasaran. MOQ disahkan selepas semakan spesifikasi: 5–10 unit untuk penjenamaan bersama/tindanan logo pada platform sedia ada, 20–50 unit untuk kelompok pilot dengan grafik tersuai, dan 90–100+ unit setiap konfigurasi diluluskan untuk pengeluaran volum standard (tertakluk kepada keperluan gulungan material dan pembungkusan); bentuk acuan tersuai dikeluarkan pada tahap volum. Satu gulungan material drop-stitch sepanjang 150 m menghasilkan bilangan papan yang berbeza bergantung pada saiz papan, pembinaan dan susunan penyarangan. Sampel sedia dalam 7–12 hari; pengeluaran pukal 25–35 hari selepas PO dan deposit disahkan (perkakasan acuan tersuai menambah 15–20 hari). Semua harga, skop pensijilan dan masa penghantaran disahkan mengikut projek — minta sebut harga untuk keperluan khusus anda.`,
   lt: `{SITE} yra ${BRAND_COMPANY_NAME} SUP produktų plėtros ir gamybos padalinys — 12 500 m² pripučiamų gaminių gamykla Čingdao, Kinijoje. Statome SUP lentas pagal jūsų specifikaciją — inžinerija, įrankinė, pavyzdžių kūrimas, gamyba ir eksportas. Prekės ženklas, rinka ir klientas priklauso jums; gamyba priklauso mums. Neparduodame galutiniams vartotojams ir nekonkuruojame su savo klientais jokioje rinkoje. MOQ patvirtinamas po specifikacijos peržiūros: 5–10 vnt. bendram ženklinimui ar logotipo perdengimui ant esamų platformų, 20–50 vnt. pilotinėms partijoms su individualia grafika ir 90–100+ vnt. už kiekvieną patvirtintą konfigūraciją standartinėje serijinėje gamyboje (atsižvelgiant į medžiagų ritinių ir pakavimo reikalavimus); individualių formų dizainai gaminami pagal tūrio sluoksnį. Vienas 150 m drop-stitch medžiagų ritinys duoda skirtingą lentų skaičių priklausomai nuo lentos dydžio, konstrukcijos ir iškarpymo išdėstymo. Pavyzdžiai paruošiami per 7–12 dienų; serijinė gamyba — 25–35 dienos nuo patvirtinto PU ir avanso (individualios formos įrankinė prideda 15–20 dienų). Visos kainos, sertifikavimo apimtis ir terminai patvirtinami pagal projektą — pateikite užklausą dėl kainos pasiūlymo pagal jūsų konkrečius reikalavimus.`,
   lv: `{SITE} ir ${BRAND_COMPANY_NAME} SUP produktu izstrādes un ražošanas nodaļa — 12 500 m² liela piepūšamo izstrādājumu rūpnīca Cindao, Ķīnā. Būvējam SUP dēļus pēc jūsu specifikācijas — inženierija, formu izgatavošana, paraugu izgatavošana, ražošana un eksports. Zīmols, tirgus un klients pieder jums; ražošana — mums. Nepārdodam gala patērētājiem un nekonkurējam ar saviem klientiem nevienā tirgū. MOQ tiek apstiprināts pēc specifikācijas izskatīšanas: 5–10 gab. kopīgai zīmoldarībai vai logotipa novietošanai uz esošām platformām, 20–50 gab. pilotpartijām ar pielāgotu grafiku un 90–100+ gab. par katru apstiprinātu konfigurāciju standarta sērijveida ražošanā (ņemot vērā materiālu ruļļu un iepakojuma prasības); pielāgoto formu dizaini tiek ražoti apjoma slānī. Viens 150 m garš drop-stitch materiālu rullis dod atšķirīgu dēļu skaitu atkarībā no dēļa izmēra, konstrukcijas un izkārtojuma. Paraugi ir gatavi 7–12 dienu laikā; sērijveida ražošana ilgst 25–35 dienas pēc apstiprināta pirkuma pasūtījuma (PP) un avansa (pielāgotas formas izgatavošana pievieno 15–20 dienas). Visas cenas, sertifikācijas apjoms un izpildes termiņi tiek apstiprināti atbilstoši projektam — pieprasiet piedāvājumu savām konkrētajām prasībām.`,
+  et: `{SITE} on ${BRAND_COMPANY_NAME} SUP-toodete arenduse ja tootmise divisjon — 12 500 m² täispuhutavate toodete tehas Qingdaos, Hiinas. Ehitame SUP-laudu vastavalt sinu spetsifikatsioonile — inseneritöö, vahendid, proovide arendus, tootmine ja eksport. Bränd, turg ja klient kuuluvad sinule; tootmine kuulub meile. Me ei müü lõpptarbijatele ega konkureeri oma klientidega ühelgi turul. MOQ kinnitatakse pärast spetsifikatsiooni läbivaatust: 5–10 tk kaasbrändimiseks või logole olemasolevatel platvormidel, 20–50 tk pilotpartiidele kohandatud graafikaga ja 90–100+ tk iga kinnitatud konfiguratsiooni kohta standardses mahutootmises (arvestades materjalirulli ja pakendi nõudeid); kohandatud vormiga kujud toodetakse mahu tasandil. Üks 150 m drop-stitch materjalirull annab olenevalt laua suurusest, konstruktsioonist ja paigutusest erineva arvu laudu. Proovid on valmis 7–12 päeva jooksul; partiitootmine kestab 25–35 päeva pärast kinnitatud ostutellimust ja ettemaksu (kohandatud vormi vahendid lisavad 15–20 päeva). Kõik hinnad, sertifitseerimise ulatus ja tähtajad kinnitatakse projekti kaupa — taotle hinnapakkumine oma konkreetsete nõuete jaoks.`,
 }
 
 export const LLM_FACT_BLOCK =
@@ -420,6 +421,15 @@ export const CUSTOMIZATION_OPTIONS: Record<string, { title: string; body: string
     { title: 'Spuras un piederumi', body: 'Spuru konfigurācijas, airi, sūkņi, leash siksnas un somas, saskaņotas ar jūsu komplektu.' },
     { title: 'Iepakojums un izvietojums', body: 'Mazumtirdzniecības kastes, jūras pārvadājumiem piemērots sūtījumu iepakojums un pārdošanas punktu statņi ar jūsu zīmolu.' },
   ],
+  et: [
+    { title: 'Laua suurus ja kuju', body: 'Pikkus, laius, paksus ja rocker, kohandatud sinu sihtjõudlusele ja turule.' },
+    { title: 'Materjalid ja konstruktsioon', body: 'PVC-kihid, drop-stitch tihedus, jäigistid ja tugevdused sinu hinnatasemele vastavalt.' },
+    { title: 'Värvid ja graafika', body: 'Piiramatud värvikombinatsioonid sinu enda graafikaga või meie disainimeeskonna toetusel.' },
+    { title: 'Logo ja bränding', body: 'Logo paigaldus digitaal- või siltrükiga, koos visuaalse mustandiga enne tootmist.' },
+    { title: 'EVA ja tekk', body: 'Kohandatult lõigatud EVA-tekkmattide disainid, logod ja teki värvid igal laual.' },
+    { title: 'Uimed ja lisavarustus', body: 'Uimede konfiguratsioonid, aerud, pumbad, leash-rihmad ja kotid, sobitatud sinu komplektiga.' },
+    { title: 'Pakend ja esitlus', body: 'Jaepakendi karbid, meretranspordiks sobiv saatepakend ja müügikoha stendid sinu brändiga.' },
+  ],
 }
 
 export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]> = {
@@ -646,6 +656,13 @@ export const OEM_APPLICATIONS: Record<string, { title: string; body: string }[]>
     { title: 'Mazumtirdzniecības un āraaktivitāšu uzņēmumi', body: 'Sezonālas krājumu papildināšanas programmas ar stabilām specifikācijām no partijas uz partiju.' },
     { title: 'Kūorti un nomas operatori', body: 'Augstas slodzes flotes ar pastiprinājumiem, rezerves daļām un standartizētu apkopi.' },
     { title: 'Klubi, skolas un pasākumi', body: 'Dēļi ar jūsu zīmolu programmām, sacensībām un uzņēmumu flotēm.' },
+  ],
+  et: [
+    { title: 'SUP-brändid', body: 'Käivita oma tootesari astmeliste minimaalkogustega alates 5–10-tk kaasbrändimise partiidest.' },
+    { title: 'Levitajad ja edasimüüjad', body: 'Mahukataloogid merekindla pakendi ja ekspordihaldusega.' },
+    { title: 'Jaemüügi ja välistegevuse ettevõtted', body: 'Hooajalised täiendamisprogrammid stabiilsete spetsifikatsioonidega partii haaval.' },
+    { title: 'Kuurordid ja rendioperaatorid', body: 'Kõrge koormusega laevastikud tugevduste, varuosade ja standardiseeritud hooldusega.' },
+    { title: 'Klubid, koolid ja üritused', body: 'Bränditud laudu programmidele, võistlustele ja ettevõtete laevastikele.' },
   ],
 }
 
@@ -906,6 +923,14 @@ export const HUB_PAGE_ENTRIES: Record<string, { url: string; title: string; exce
     { url: '/lv/knowledge', title: '', excerpt: '' },
     { url: '/lv/gallery', title: 'Galerija', excerpt: 'iSupfactory rūpnīcas un produktu galerija: darbnīcas, kvalitātes laboratorijas, audumu testēšana un ražošanā esošie SUP dēļi.' },
   ],
+  et: [
+    { url: '/et', title: 'iSupfactory — Täispuhutavate SUP-ide OEM ja ODM tootmine', excerpt: 'SUP-i OEM/ODM-tehas Qingdaos: toodete arendus, kohandatud tootmine, privaatbrändi programmid ja kvaliteedikontroll sõudelaudade brändidele.' },
+    { url: '/et/products', title: 'Täispuhutavad SUP-tooted', excerpt: 'Premium täispuhutavad SUP-lauad: 11 ft seeria mudelid, kalastus-SUP, mini SUP, hiiglaslikud meeskonnalauad ja palju muud — loodud OEM/ODM-kohandamiseks.' },
+    { url: '/et/solutions', title: 'Lahendused', excerpt: 'OEM/ODM SUP-tootmise programmid: kohandatud SUP-i arendus, privaatbrändi programmid, kuurortide ja klubide laevastikud, rendioperaatorid ja jaemüügipartnerid.' },
+    { url: '/et/projects', title: '', excerpt: '' },
+    { url: '/et/knowledge', title: '', excerpt: '' },
+    { url: '/et/gallery', title: 'Galerii', excerpt: 'iSupfactory tehase ja toodete galerii: töökojad, kvaliteedilaborid, kangaste testimine ja tootmises olevad SUP-lauad.' },
+  ],
 }
 
 export const CASE_STUDY_STATS = {
@@ -946,6 +971,7 @@ export const FAQ_EXCERPTS: Record<string, string> = {
   ms: 'Soalan lazim tentang pembuatan SUP tiup OEM/ODM — material, pensijilan, kuantiti pesanan minimum dan bekalan borong.',
   lt: 'Dažnai užduodami klausimai apie pripučiamų SUP OEM/ODM gamybą — medžiagas, sertifikatus, minimalius užsakymo kiekius ir didmeną.',
   lv: 'Bieži uzdotie jautājumi par piepūšamo SUP OEM/ODM ražošanu — materiāliem, sertifikātiem, minimālajiem pasūtījuma daudzumiem un vairumtirdzniecības piegādi.',
+  et: 'Korduma kippuvad küsimused täispuhutavate SUP-ide OEM/ODM-tootmise kohta — materjalid, sertifikaadid, minimaalsed tellimuse kogused ja hulgimüük.',
 }
 
 export const STATIC_PAGE_CORPUS_TEXT =

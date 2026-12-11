@@ -1,0 +1,477 @@
+meta:
+  title: 'Kohandatud SUP-ide kvaliteediinspektsiooni standardid | OEM-tehas | iSupfactory'
+  description: 'Täispuhutavate SUP-ide OEM-tootmine: materjalide, tootmise, testimise, pakendamise ja jälgitavuse inspektsioon koos õhukindluse ümbertöötamise kontrolliga ISO 9001 alusel.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'inflatable sup manufacturer'
+    - 'sup oem factory'
+    - 'custom paddle board manufacturer'
+    - 'sup quality inspection'
+    - 'sup manufacturing process'
+    - 'private label sup manufacturer'
+
+hero:
+  tagline: Kvaliteediinspektsioon ja -kindlus
+  title: Kohandatud täispuhutavate SUP-laudade kvaliteedikontroll
+  subtitle: 'QINGDAO VATRAD GROUP.,LTD. rakendab projektipõhiseid inspektsiooni kriteeriume kogu materjalide ettevalmistuse, laua ehituse, lõpliku täispuhumise testimise, pakendamise ja saadetise vabastamise vältel. Kvaliteedinõudeid hallatakse dünaamiliselt iga OEM/ODM-tellimuse jaoks kinnitatud proovi, tehnilise spetsifikatsiooni, graafika kontroll-proofi, materjalide loendi (BOM) ja kokkulepitud pakendamisstandardite alusel.'
+  actions:
+    - text: Laadi alla kvaliteedikindluse pakett
+      variant: primary
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'
+    - text: Laadi alla näidiskvaliteedipakett (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Taotle OEM-i kvaliteediinfot
+      href: /contact
+
+answer:
+  label: 'Otsevastus'
+  text: 'QINGDAO VATRAD GROUP.,LTD. kontrollib täispuhutavate SUP-ide kvaliteeti 4-etapilise verifitseerimissüsteemiga: sissetuleva materjali kontroll (IQC), protsessisise kvaliteedikontroll (IPQC), lõplik lauatamine ja täispuhumise verifitseerimine (FQC) ning pakkimine ja eelsaadetise vabastamine (OQC). Iga tellimus kontrollitakse kinnitatud proovi, tehnilise spetsifikatsiooni, graafika kontroll-proofi, BOM-i ja pakendamisstandardite alusel koos õhukindluse verifitseerimise, visuaalsete ja mõõtmeline kontrollidega, lisavarustuse kinnitamise ja partiijälgitavusega. Vastuvõtukriteeriumide mittetaanud üksused pannakse kontrollitud hoiule või karantiini, töötatakse ümber ainult kinnitatud juhiste alusel ja kontrollitakse uuesti enne volitatud vabastamist.'
+  verified: 'september 2026'
+
+intro: 'Meie kvaliteedisüsteem on ehitatud OEM/ODM-projektide jaoks: inspektsiooni kriteeriumid määratletakse tellimuse kaupa, dokumenteeritakse ning tootmis- ja kvaliteedimeeskonnad järgivad neid sissetulevast materjalist pakkimiseni. See hoiab kvaliteediootused tehase ja sinu brändi vahel kooskõlas esimesest proovist kuni täiskonteineri saadetisteni.'
+
+scope_note:
+  tagline: Ulatus
+  title: Projektipõhised inspektsiooni kriteeriumid
+  body: |
+    Kvaliteedispetsifikatsioonid võivad varieeruda sõltuvalt laua konstruktsioonist (nt ühe-/kahekihiline, kootud drop-stitch, liidetud külg), kavandatud kasutusest, sihtturu regulatsioonidest ja kliendiga kinnitatud parameetritest. Lõplik vabastamise volitus põhineb rangelt tellimuse jaoks kokkulepitud dokumenteeritud inspektsiooni kriteeriumidel.
+
+stages:
+  tagline: Kvaliteediraamistik
+  title: Meie 4-etapiline kvaliteedi verifitseerimissüsteem
+  subtitle: Täielik KV-tsükkel toormaterjali saabumisest saadetise vabastamiseni.
+  steps:
+    - title: '1. Sissetuleva materjali kontroll (IQC)'
+      desc: 'Põhimaterjalid ja ostetud komponendid kontrollitakse kinnitatud spetsifikatsioonide ja võrdlusproovide alusel enne tootmisliinile sisenemist. Drop-stitch ja PVC verifitseeritakse materjali identifitseerimise, tarnija partii, kaalu/tiheduse, paksuse, värvi sobivuse suhtes kinnitatud näidetega ja pinnadefektide suhtes. EVA haardematid kontrollitakse mustri, värvi, paksuse, lõikamise täpsuse ja liimi ühilduvuse suhtes. Ventiilid ja riistvara läbivad funktsionaalsus-, keerme-, tihenduse- ja paigaldustestid. Lisavarustus ja pakend (pumbad, aerud, uimed, rihmad, kotid, karbid) sobitatakse koguse, värvi, brändingu, vöötkoodi täpsuse ja graafika versiooni osas kinnitatud BOM-iga.'
+    - title: '2. Protsessisise kvaliteedikontroll (IPQC)'
+      desc: 'Kriitilisi tootmisamme inspekteeritakse, et tabada mittenormid enne, kui lauad liiguvad järgmistesse tööjaamadesse. Lõikamist ja trükkimist verifitseeritakse paneeli mõõtmete, graafika paigutuse, peegelorienteerituse ja servade puhtuse osas kinnitatud tehniliste jooniste alusel. Laua montaaži ja külgliimimist kontrollitakse kontuuri sümmeetria, õmbluse ülekatte pidevuse ja tühimike või õhutaskute puudumise osas kõrgkoormusaladel. Ventiilide ja lisavarustuse kinnitamist, graafikat ja brändingut verifitseeritakse asendi, orientatsiooni, liimi katvuse, logo õigekirja ja graafika versiooni osas.'
+    - title: '3. Lõplik lauatamine ja täispuhumise verifitseerimine (FQC)'
+      desc: 'Valmis lauad läbivad enne pakendamise kinnitust kohustusliku füüsilise ja konstruktsioonilise testimise. Lauad täispuhutakse projektil kinnitatud inspektsioonirõhuni ja hoitakse konstruktsiooni jäikuse ja rõhu stabiilsuse verifitseerimiseks. Õhukindluse skaneerimised katavad ventiilipesa, külgõmblused, nina/saba konused ja koormusliigesed kalibreeritud lekeotsingu meetoditega (rõhulanguse jälgimine või mulltest). Kosmeetiline ja mõõtmeline inspektsioon verifitseerib mõõtmed, rokkerprofiili ja EVA-matti joonduse (tolerants ±2 mm) päevavalgusstandardi valgustuse all.'
+    - title: '4. Pakkimine ja eelsaadetise vabastamine (OQC)'
+      desc: 'Põhjalik eelsaadetise verifitseerimine tagab nulli mittesobivuse SKU konfiguratsioonis või saatmemärgistes. Komplekti täielikkus ristkontrollib laua, uime, rihma, aeru, pumba, koti, paranduskomplekti ja kasutusjuhendi tellimuse BOM-iga. Pakendi ja vöötkoodi kontrollid verifitseerivad karbi märgised, SKU-sildid, vöötkoodi loetavuse, juhendi keele ja karbi konstruktsiooniterviklikkuse. Tellimused vabastatakse alles pärast lõpliku pakendiauditi kinnitamist volitatud kvaliteedipersonali poolt.'
+
+inspection_points:
+  tagline: Inspektsiooni kate
+  title: Peamised inspektsiooni kontrollpunktid
+  subtitle: Iga kontrollpunkt täidetakse tellimuse kaupa kokkulepitud dokumenteeritud vastuvõtukriteeriumide alusel.
+  features:
+    - icon: A
+      icon_bg: blue
+      title: Õhukindluse verifitseerimine
+      desc: 'Valmis lauad täispuhutakse kinnitatud inspektsioonirõhuni ja kontrollitakse rõhu säilitamise, ventiili aluse seisukorra, külgõmbluste, nina- ja saba-alade ning kõrgkoormuskohtade osas. Kui inspektsiooniprotseduur seda nõuab, uuritakse kahtlustatavaid lekkealasid kinnitatud lekeotsingu meetoditega.'
+    - icon: B
+      icon_bg: green
+      title: Visuaalne ja mõõtmeline inspektsioon
+      desc: 'Laudu inspekteeritakse sobiva valgustuse all materjali pinna seisukorra, trükivigade, värvi kõikumise, EVA joonduse, kortsude, kriimustuste, saastuse ja liimimisvälimuse osas. Peamõõtmed ja lisavarustuse asendid verifitseeritakse kinnitatud jooniste või spetsifikatsioonide alusel.'
+    - icon: C
+      icon_bg: purple
+      title: Lisavarustuse ja pakendi verifitseerimine
+      desc: 'Täielik toote konfiguratsioon verifitseeritakse enne saatmist: laua mudel, uimesüsteem, aer, pump, rihm, kandekott, paranduskomplekt, kasutusjuhend ja kliendipõhine lisavarustus — igaüks sobitatuna kinnitatud proovi, jooniste ja BOM-iga.'
+    - icon: D
+      icon_bg: orange
+      title: Pakkimine ja saadetise vabastamine
+      desc: 'Pakitud üksusi kontrollitakse SKU konfiguratsiooni, lisavarustuse täielikkuse, tootesiltide, vöötkoodi info, juhendi versiooni, karbi märgistuse, pakkimise koguse ja karbi seisukorra osas. Saadetise vabastamine volitatakse alles pärast kõigi inspektsiooni ja pakkimise nõuete täitmist.'
+
+traceability_intro:
+  tagline: Partiijälgitavus
+  title: Projekti- ja partiitasandil jälgitavussüsteem
+  body: |
+    Iga kohandatud SUP-tellimust hallatakse ühtse projekti koodi all, mis seob tehnilised spetsifikatsioonid, kinnitatud BOM-i, graafika redaktsioonid, materjalipartii numbrid, pakkimise viited ja inspektsioonikirjed. Tootmise ja inspektsiooni kirjeid hallatakse kohaldatava projekti ja tootmispartii kaupa ning iga partii saab seostada tagasi kinnitatud toote spetsifikatsiooni, BOM-i, graafika ja pakkimise viidetega.
+
+    See toetab tõhusat ülevaadet toote konfiguratsioonist, inspektsiooni staatusest ja mõjutatud ulatusest, kui kvaliteedimure tuvastatakse — valmis tootest tagasi allikakirjeteni, kasutades laua või karbi identifitseerimist.
+
+traceability_chain:
+  tagline: Jälgitavuse ahel
+  title: Projekti koodist saadetise vabastamiseni
+  subtitle: Üks kontrollitud viidete ahel tellimuse kinnitamisest volitatud väljasaatmiseni.
+  steps:
+    - step: '01'
+      title: Projekti kood
+      desc: Ühtne projekti viide, mis seob iga kontrollitud dokumendi tellimusega.
+    - step: '02'
+      title: Dokumendi redaktsioonid
+      desc: Praeguse spetsifikatsiooni, BOM-i, graafika ja pakkimise redaktsioonitasemed — tootmises kehtivad ainult kinnitatud versioonid.
+    - step: '03'
+      title: Partii ja materjalid
+      desc: Materjali ja komponentide partiid registreeritakse tootmispartii suhtes.
+    - step: '04'
+      title: Inspektsioonikirjed
+      desc: IQC, protsessisisede, õhukindluse, lõpliku ja pakkimise inspektsiooni tulemused partii kaupa.
+    - step: '05'
+      title: Pakkimine ja vabastamine
+      desc: Pakkimispartii, NCR-i sulgemise staatus ja volitatud saadetise vabastamise kokkuvõte.
+
+traceability_sample:
+  tagline: Anonümiseeritud näidis
+  title: Jälgitavuse kontrollkirje (demo)
+  body: |
+    Demonstrationiväärtused on näidatud ainult illustreerimise eesmärgil — kliendinimed, OT-numbrid, kohandatud graafika, tarnija andmed ja kommertsinfo on eemaldatud konfidentsiaalsuse kaitsmiseks.
+
+    - **Tootja:** QINGDAO VATRAD GROUP, LTD.
+    - **Projekti kood:** DEMO-SUP-2026-01
+    - **SKU viide:** DEMO-TR-126
+    - **Tootmispartii:** BATCH-AUG-01
+    - **Spetsifikatsiooni / BOM-i / graafika redaktsioon:** Rev B / Rev C / Rev B
+    - **Õhukindluse kirje:** PASS — säilitatud partii kaupa
+    - **Inspektsiooni staatus:** PASS
+    - **Saadetise staatus:** RELEASED
+
+quarantine_intro:
+  tagline: Mittenormi kontroll
+  title: Mittenormitud toodete kontroll ja karantiin
+  body: |
+    Tooted või komponendid, mis ei vasta määratletud vastuvõtukriteeriumidele, identifitseeritakse selgelt ja pannakse kontrollitud hoiu- või karantiinistaatusse. Need ei saa liikuda järgmisesse tootmisetappi, pakkimisse või saatmisse, enne kui volitatud otsus on lõpetatud. Ümbertöötamine toimub kinnitatud juhiste alusel ja seotakse asjakohase mittenormi kirjega; ümbertöödeldud üksused kontrollitakse uuesti kohaldatavate projekti nõuete alusel enne kvaliteedivabastamist.
+
+quarantine_flow:
+  tagline: 7-sammuline kontrollivoog
+  title: Mis juhtub, kui mittenorm tuvastatakse
+  subtitle: Tuvasta, kontrolli, paranda, verifitseeri — seejärel vabasta või lükka tagasi. Mittenormitud toode ei voola kunagi kontrollimata tagasi tootmisesse või pakkimisse.
+  steps:
+    - step: '01'
+      title: Tuvasta
+      desc: Mittenorm registreeritakse mõjutatud toote, SKU, partii või protsessietapi suhtes.
+    - step: '02'
+      title: Märgista
+      desc: Mõjutatud üksused identifitseeritakse selgelt kontrollitud staatuse siltidega — HOLD, QUARANTINE või REJECTED.
+    - step: '03'
+      title: Karantiin
+      desc: Üksused eraldatakse füüsiliselt kontrollitud karantiinialasse või süsteemikontrolli alla, vältimaks tahtmatut kasutamist või saatmist.
+    - step: '04'
+      title: Hinda ulatust
+      desc: Mõjutatud ulatus vaadatakse läbi partii, protsessietapi, materjalipartii ja dokumendi redaktsiooni lõikes.
+    - step: '05'
+      title: Ümbertöötamine / asendamine
+      desc: Parandamine on lubatud ainult kinnitatud otsuse ja kontrollitud tööjuhise kaudu.
+    - step: '06'
+      title: Kordusinspektsioon
+      desc: Parandatud üksused kontrollitakse uuesti kohaldatavate vastuvõtukriteeriumide alusel enne vabastamist.
+    - step: '07'
+      title: Vabasta või lükka tagasi
+      desc: Ainult volitatud normile vastav toode liigub pakkimisse või saadetise vabastamisse.
+
+quarantine_evidence:
+  tagline: Tootmispõrandal
+  title: Kontrollitud testimine ja karantiin praktikas
+  subtitle: Fotod meie Qingdao töökojast näitavad, kuidas staatuse kontrolli ja inspektsioonikirjeid kohapeal rakendatakse.
+  features:
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-test-area.avif
+      alt: Täispuhutud täispuhutavad SUP-lauad tehase õhukindluse testimisalal digitaalse rõhumõõturi järelevalve all
+      title: Õhukindluse testimisala
+      desc: 'Täispuhutud lauad hoitakse KV testimisalas tööstusvalgustuse all, digitaalsete rõhumõõturitega jälgides kinnitatud õhuhoidmise testi ventiili alusel, külgõmblustel, ninas ja sabas ning kõrgkoormuskohtades. Kirjeid hoitakse partii kaupa ja seotakse lõpliku inspektsiooniga.'
+    - image: https://assets.isupfactory.com/site/quality/qc-hold-quarantine-station.avif
+      alt: Kvaliteedikontrolli kontrolllehed ja kontrollitud hoiustatuse sildid tehase inspektsioonijaamas
+      title: Hoiu- ja karantiinjaam
+      desc: 'Inspektsioonijaam KV kontrolllehtede ja staatuse märgistusega. Iga üksus, mis ei läbi vastuvõtukriteeriume, sildistatakse, registreeritakse ja viiakse karantiini — see ei saa liikuda pakkimisse enne volitatud otsuse ja kohustusliku kordusinspektsiooni lõpetamist.'
+    - image: https://assets.isupfactory.com/site/quality/qc-air-tightness-rework.avif
+      alt: KV-tehnik teostab kontrollitud õhukindluse ümbertöötamist täispuhutaval SUP-il tehase ümbertöötamisjaamas
+      title: Kontrollitud ümbertöötamisjaam
+      desc: 'Õhukindluse ümbertöötamine toimub spetsiaalses jaamas kinnitatud meetodikaardi alusel: defekt märgistatakse, laud jääb HOLD-olekusse ja pärast nõutavat kõvenemisperioodi naaseb see testimisalale kordusinspektsiooniks algsete vastuvõtukriteeriumide alusel.'
+    - image: https://assets.isupfactory.com/site/quality/qc-workshop-quarantine-demo.avif
+      alt: Töökoja demonstratsioon kontrollitud karantiini eraldamisest Qingdao tehases
+      title: Karantiiniala demonstratsioon
+      desc: 'Demonstratsioonifoto töökojast, mis näitab, kuidas kontrollitud karantiini eraldamine kohapeal toimib: eraldatud üksused hoitakse staatuse kontrolli all, kuni volitatud otsus on lõpetatud.'
+
+rework_intro:
+  tagline: Ümbertöötamise juhtimine
+  title: Kontrollitud õhukindluse mittenormi ja ümbertöötamise juhtimine
+  body: |
+    QINGDAO VATRAD GROUP.,LTD. juures defineeritakse ümbertöötamine rangelt kui mittenormitud üksuse taastamine täielikku vastavusse selle algse insenerispetsifikatsiooniga — mitte kiirlahendusena. Iga laud, millel tuvastatakse õhukindluse mittenorm, pannakse kontrollitud hoiule ja seotakse mittenormi raportiga (NCR) enne edasist töötlemist; lekke allikas lokaliseeritakse ja registreeritakse kinnitatud diagnostilise meetodiga.
+
+    Ümbertöötamine võib jätkuda ainult siis, kui defekt on kinnitatud ümbertöötamise ulatuses ja volitatud meetod on saadaval. Ümbertöötamise juhis identifitseerib toote, partii, defekti asukoha, kinnitatud materjali, meetodi, nõutavad tingimused ja kordusinspektsiooni ulatuse. Pärast nõutavat kõvenemis- või stabiliseerimisperioodi kontrollitakse laud uuesti samade kohaldatavate vastuvõtukriteeriumide alusel nagu normile vastav laud — ümbertöötamine ei alanda kunagi vastuvõtustandardit. Kordusinspektsiooni ebaõnnestumine nõuab uut inseneri ja kvaliteedi otsust; korduv ümbertöötamine pole lubatud ilma dokumenteeritud kinnituseta.
+
+rework_decision:
+  tagline: Interaktiivne voog
+  title: Ümbertöötamise otsuste voog — klõpsa mistahes sõlme
+  subtitle: Jälgi, kuidas õhukindluse mittenormi käsitletakse tuvastamisest vabastamise või praagini. Klõpsa sõlme, et laiendada selle sammu kontrollinõudeid.
+  nodes:
+    - id: detect
+      type: start
+      label: Lekke tuvastamine
+      detail: 'Õhukindluse mittenorm tuvastatakse inspektsiooni käigus — rõhu säilitamise ebaõnnestumine, nähtav leke või seotud õhusüsteemi defekt.'
+    - id: hold
+      type: step
+      label: Peata liin · HOLD silt · NCR
+      detail: 'Töötlemine peatub. Laua ID, toote kood, partii, tööjaam, kuupäev ja inspektor registreeritakse; HOLD / QUARANTINE silt kinnitatakse ja NCR avatakse kohaldatava spetsifikatsiooni redaktsiooni suhtes.'
+    - id: locate
+      type: step
+      label: Lokaliseeri lekke allikas
+      detail: 'Laud täispuhutakse projektil kinnitatud diagnostilise rõhuni ja allikas lokaliseeritakse kinnitatud meetodiga — rõhu säilitamine, kalibreeritud mulltest, akustiline või lekeotsingu seade.'
+    - id: classify
+      type: step
+      label: Klassifitseeri defekt (A–G)
+      detail: 'Defekt klassifitseeritakse kinnitamise maatriksi alusel: A ventiili liides, B ventiili aluse õmblus, C pinna nõelaauk, D lokaalne külgõmblus, E suur külgviga, F korduv leke, G konstruktsiooniviga.'
+    - id: authorize
+      type: decision
+      label: Ümbertöötamine volitatud?
+      yes: rework
+      no: escalate
+      detail: 'KV kinnitab defektikategooria ja insenerid vaatavad läbi, kas laud saab taastada algse spetsifikatsioonini. Volitus registreerib meetodikaardi, materjalid, tingimused ja kordusinspektsiooni ulatuse — või suunab asendamisele, tagasilükkamisele, praagile või kliendi järelandmisele.'
+    - id: rework
+      type: step
+      label: Kontrollitud ümbertöötamine
+      detail: 'Teostatud ainult kinnitatud defekti piirides, kasutades kinnitatud meetodikaarti, materjalipartiid ja tööriistu — muutmata kunagi mõõtmeid, konstruktsiooni, graafikat, lisavarustust ega pakkimise nõudeid.'
+    - id: cure
+      type: step
+      label: Kõvenemine ja stabiliseerimine
+      detail: 'Laud jääb HOLD-olekusse kogu kinnitatud materjali ja protsessijuhise määratletud kõvenemis- ja stabiliseerimisperioodi vältel, seejärel saab visuaalse ja töökvaliteedi eelkontrolli.'
+    - id: reinspect
+      type: decision
+      label: Kordusinspektsioon läbitud?
+      yes: release
+      no: escalate
+      detail: 'Laud täispuhutakse projektil kinnitatud kordusinspektsiooni rõhuni ja algne ebaõnnestumine koos kõigi potentsiaalselt mõjutatud omadustega verifitseeritakse uuesti — lekke asukoht, ventiil, küljed, õmblused, kõrgkoormusalad, lisavarustus ja välimus. Ümbertöötamine ei alanda kunagi vastuvõtustandardit.'
+    - id: release
+      type: release
+      label: Kvaliteedivabastus
+      detail: 'Kvaliteet vaatab läbi suletud NCR-i, ümbertöötamiskirje ja kordusinspektsiooni tulemuse ning volitab vabastamise. Ühtegi ümbertöödeldud lauda ei pakita ega saadeta ilma volitatud kvaliteedivabastuseta.'
+    - id: escalate
+      type: escalate
+      label: Eskaleeri — asenda / praak / järelandmine
+      detail: 'Mitte korduvat ümbertöötamist ilma dokumenteeritud kinnituseta. Laud suunatakse asendamisele, tagasilükkamisele, praagile või kirjalikule kliendi järelandmisele, kui algset spetsifikatsiooni ei saa taastada.'
+
+defect_matrix:
+  tagline: Defektide klassifikatsioon
+  title: Õhukindluse defektide klassifikatsiooni ja kinnitamise maatriks
+  subtitle: Iga leket ei töötata ümber — iga defekt klassifitseeritakse ja selle otsus kinnitatakse õigel tasandil, KV-inspektorist tehasedirektorini.
+  headers:
+    category: Defektikategooria
+    area: Tüüpiline ala
+    eligibility: Ümbertöötamise sobivus
+    approval: Nõutav kinnitus
+  rows:
+    - category: 'Klass A — ventiili liides'
+      area: 'Ventiili südamik, kateti tihend, võru, pumba liides'
+      eligibility: 'Standardne ümbertöötamine volitatud'
+      approval: 'KV-inspektor'
+    - category: 'Klass B — ventiili aluse õmblus'
+      area: 'Mikro-leke ventiili ääre mööda'
+      eligibility: 'Hinnatud ümbertöötamine kinnitatud meetodikaardi alusel'
+      approval: 'KV + insenerid'
+    - category: 'Klass C — pinna nõelaauk'
+      area: 'Lokaalne mikro nõelaauk mittekoormuspinnal'
+      eligibility: 'Volitatud ainult kliendi spetsifikatsioonidele vastavuse korral'
+      approval: 'KV + insenerid'
+    - category: 'Klass D — lokaalne külgõmblus'
+      area: 'Lokaalne ülekatte leke külgpaels'
+      eligibility: 'Kõrge risk; nõutav range inseneri otsus'
+      approval: 'Insenerid + KA juht'
+    - category: 'Klass E — suur külgviga'
+      area: 'Pidev õmbluse viga kõrgkoormustsoonides'
+      eligibility: 'Standardne ümbertöötamine pole volitatud — asendamine või põhjuse läbivaatus'
+      approval: 'KA juht + kliendi järelandmine'
+    - category: 'Klass F — korduv leke'
+      area: 'Mitte-lokaliseeritav leke või kordustesti ebaõnnestumine'
+      eligibility: 'Mitte korduv ümbertöötamine; asendamine, praak või inseneri põhjuse analüüs'
+      approval: 'KA juht / insenerid'
+    - category: 'Klass G — konstruktsiooniviga'
+      area: 'Materjaliviga, delamineerimine, laua deformatsioon'
+      eligibility: 'Ümbertöötamise vabastamine pole volitatud — asendamine, praak või kirjalik kliendi järelandmine'
+      approval: 'Kvaliteedijuht + kliendi kinnitus'
+
+rework_flow:
+  tagline: 7-sammuline suletud tsükkel
+  title: Kontrollitud ümbertöötamise protsess — tuvastamisest vabastamise või praagini
+  subtitle: 'Iga õhukindluse ümbertöötamine järgib sama kontrollitud tsüklit: tuvasta, karantiin, diagnoosi, volita, tööta ümber, kontrolli uuesti, vabasta.'
+  steps:
+    - step: '01'
+      title: Tuvastamine, liini peatamine ja karantiin
+      desc: 'Töötlemine peatub mõjutatud laual viivitamatuks. Laua ID, toote kood, partii, tööjaam, kuupäev ja inspektor registreeritakse, HOLD / QUARANTINE silt kinnitatakse ja NCR avatakse kohaldatava spetsifikatsiooni redaktsiooni suhtes.'
+    - step: '02'
+      title: Süstemaatiline lekkediagnoos
+      desc: 'Laud täispuhutakse projektil kinnitatud diagnostilise rõhuni ja lekke allikas lokaliseeritakse kinnitatud meetodiga — rõhu säilitamine, kalibreeritud mulltest, akustiline või lekeotsingu seade. Kahtlustatav asukoht märgistatakse ilma lauda kahjustamata.'
+    - step: '03'
+      title: Inseneri otsus ja volitus
+      desc: 'KV kinnitab defektikategooria ja insenerid vaatavad läbi, kas laud saab taastada algse spetsifikatsioonini. Ümbertöötamise volitus, mis viitab NCR-ile, registreerib kinnitatud meetodi, materjalid, tingimused ja kordusinspektsiooni ulatuse — või määrab asendamise, tagasilükkamise, praagi või kliendi järelandmise.'
+    - step: '04'
+      title: Kontrollitud ümbertöötamise teostus
+      desc: 'Ümbertöötamine teostatakse ainult kinnitatud defekti piirides, kasutades kinnitatud meetodikaarti, materjalipartiid ja tööriistu. Laua mõõtmeid, konstruktsiooni, graafikat, lisavarustuse konfiguratsiooni ja pakkimise nõudeid ei muudeta kunagi.'
+    - step: '05'
+      title: Kõvenemise stabiliseerimine ja eelkontroll
+      desc: 'Ümbertöödeldud laud jääb HOLD-staatusesse kogu kinnitatud materjali ja protsessijuhise määratletud kõvenemis- ja stabiliseerimisperioodi vältel, seejärel saab visuaalse ja töökvaliteedi eelkontrolli enne kordusinspektsiooni.'
+    - step: '06'
+      title: Kordusinspektsioon ja katsesõrmetest
+      desc: 'Laud täispuhutakse projektil kinnitatud kordusinspektsiooni rõhuni ja algne ebaõnnestumine koos kõigi potentsiaalselt mõjutatud omadustega verifitseeritakse uuesti: lekke asukoht ja ümbritsev ala, ventiil, küljed, õmblused, kõrgkoormusalad, lisavarustus ja välimus. Ümbertöötamine ei alanda kunagi vastuvõtustandardit.'
+    - step: '07'
+      title: KA vabastamine või lõplik otsus
+      desc: 'Kvaliteet vaatab läbi lõpetatud NCR-i, ümbertöötamiskirje ja kordusinspektsiooni tulemuse ning volitab vabastamise — või eskaleerib asendamisele, tagasilükkamisele, praagile või kliendi järelandmisele. Ühtegi ümbertöödeldud lauda ei pakita ega saadeta ilma volitatud kvaliteedivabastuseta.'
+
+quality_safeguards:
+  tagline: Kvaliteedikaitse
+  title: Veavastased reeglid, mis kaitsevad sinu brändi
+  subtitle: Kõvad kontrollid, mis takistavad kontrollimata parandustsükleid — üks dokumenteeritud ümbertöötamine defekti kohta, partii tasandil häirekünnised, kalibreeritud instrumendid ja kontrollitud testitingimused.
+  features:
+    - icon: 1
+      icon_bg: blue
+      title: Üks ümbertöötamine defekti kohta
+      desc: 'Ühte asukohta võib ümbertöödelda üks kord volitatud juhise all. Kui kordusinspektsioon ikka ebaõnnestub, eskaleeritakse laud asendamisele, tagasilükkamisele, praagile või kliendi järelandmisele — korduv ümbertöötamine ilma dokumenteeritud kinnituseta pole lubatud.'
+    - icon: 2
+      icon_bg: green
+      title: Partii häire ja liini peatamine
+      desc: 'Kui tootmispartii mittenorm ületab inseneride poolt seatud künnise, peatatakse liin ja insenerid uurivad põhjust — materjalipartii, protsessitingimused ja kirjed — enne tootmise jätkamist.'
+    - icon: 3
+      icon_bg: purple
+      title: Kalibreeritud instrumendid
+      desc: 'Õhukindluse testimiseks kasutatavad rõhumõõturid, digitaalsed manomeetrid ja taimerid on kontrollitud ja kalibreeritud kolmanda osapoole laborite poolt nende kehtivusperioodi jooksul, kalibreerimise staatus nähtav inspektsioonialas.'
+    - icon: 4
+      icon_bg: orange
+      title: Kontrollitud testitingimused
+      desc: 'Õhukindluse testimise ja kõvenemise alad hoitakse kontrollitud keskkonnas, et tulemusi ei mõjutaks temperatuuri kõikumine päeva ja öö vahel.'
+
+rework_boundaries:
+  tagline: Ulatus ja piirid
+  title: Mida see süsteem ei hõlma
+  body: |
+    Ümbertöötamise juhtimissüsteem kehtib valmis või protsessis olevatele täispuhutavatele SUP-laudadele, millel tuvastatakse õhuleke, rõhu säilitamise ebaõnnestumine või seotud õhusüsteemi defektid enne saadetise vabastamist. See ei volita muudatusi kinnitatud konstruktsioonis, materjalides, graafikas, toote konfiguratsioonis või kliendi nõuetes ega hõlma:
+
+    - Tooted, mis on juba saadetud või kliendi kanalites.
+    - Konstruktsioonivigastusi või laua deformatsiooni, mida insenerid pole hinnanud.
+    - Ulatuslikku külg- või õmbluseviga, tuumamaterjali kahjustusi või defekte, mis võivad mõjutada ohutust.
+    - Projekte, kus ümbertöötamine pole lubatud: kliendiga kinnitatud proovid, sertifitseerimis- või testüksused.
+    - Projekte, kus on kliendi protsessid, erimaterjalid või erilised parandusnõuded.
+    - Korduvat leket, mida ei saa lokaliseerida, või laudu, mis ebaõnnestuvad uuesti pärast ümbertöötamist.
+
+    Iga kõrvalekalle kliendi spetsifikatsioonidest nõuab dokumenteeritud inseneri läbivaatust ja vajadusel kirjalikku kliendi kinnitust. Laudusid, mida ei saa taastada algse spetsifikatsioonini, vabastatakse ainult selge kliendi järelandmise alusel — mitte kunagi ainult tootmise poolt.
+
+method_cards:
+  tagline: Meetodikaardi süsteem
+  title: Kontrollitud ümbertöötamise meetodikaardi indeks
+  subtitle: 'Üldjuhis kontrollib protsessi; meetodikaardid kontrollivad operatsiooni. Ümbertöötamise juhis (WI-QC-AT-001) viitab meetodikaartidele MC-RW-01 kuni MC-RW-06, lisaks MC-RW-00 kohustusliku praagi ja tagasilükkamise jaoks.'
+  headers:
+    code: Meetodikaart
+    defect: Defektiklass
+    scope: Rakendusulatus
+    controls: Peamised insenerikontrollid
+    approval: Kinnitamise volitus
+  rows:
+    - code: MC-RW-01
+      defect: Klass A (ventiili liides)
+      scope: 'Ventiili südamiku hooldus, tihendi puhastus ja uus kokkupanek'
+      controls: 'Kalibreeritud momendivõti, puhas võru iste, ventiili keermete vigastuseta hoidmine'
+      approval: 'KV-inspektor'
+    - code: MC-RW-02
+      defect: Klass B (ventiili ümbermõõt)
+      scope: 'Ventiili aluse ääre tsulgemine ja kontrollitud klambritus'
+      controls: 'Kontrollitud pinna ettevalmistus, kinnitatud liimimismaterjal, ringikujuline rõhuklamber'
+      approval: 'KV + insenerid'
+    - code: MC-RW-03
+      defect: Klass C (pinna mikro-leke)
+      scope: 'Mittekonstruktsioonilise nõelaauku tsulgemine'
+      controls: 'Kahekomponentne kinnitatud liimi, ilma jooksuta graafikasse või EVA-sse'
+      approval: 'KV + insenerid'
+    - code: MC-RW-04
+      defect: Klass D (lokaalne külgõmblus)
+      scope: 'Lokaalse külje ülekatte õmbluse uus liimimine'
+      controls: 'Temperatuurijuhitud kuumutamine, rõhuvalts, lokkidevastane kinnitus'
+      approval: 'Insenerid + KA juht'
+    - code: MC-RW-05
+      defect: Klass B/C (lisavarustuse äär)
+      scope: 'Uimekasti plaadi ja lisavarustuse aluse tsulgemine'
+      controls: 'Pinna haardumise soodustaja, profileeritud klambriplokk, määratletud hoidmise periood'
+      approval: 'KV + insenerid'
+    - code: MC-RW-06
+      defect: Klass D (nina/saba õmblus)
+      scope: 'Kõrgkoormuse kõveruse õmbluse sekkumine'
+      controls: 'Kõrgne lõikekindel kinnitatud liimimismaterjal, pikendatud kõvenemisperiood enne kordustesti'
+      approval: 'Peainsener'
+    - code: MC-RW-00
+      defect: Klass E/F/G (kriitiline / rebend)
+      scope: 'Kohustuslik praak ja füüsiline hävitamine'
+      controls: 'Füüsiline läbilõige segamise vältimiseks, praagikirje, osakondadevaheline põhjuse läbivaatus'
+      approval: 'Tehasedirektor'
+
+inspector_friendly:
+  tagline: Kolmanda osapoole inspektsioon
+  title: Inspektorisõbralik protokoll
+  body: |
+    Pakume spetsiaalset inspektsiooniala kalibreeritud rõhumõõturite, standardsete valguslaudadega õmbluse ja graafika kontrollideks ning eeltäidetud inspektsioonikokkuvõtetega, et kolmanda osapoole agentuurid (SGS, BV, Intertek, QIMA) saaksid eelsaadetise inspektsiooni tõhusalt lõpetada — säästes sinu inspektsioonikulusid.
+
+    Iga kokkuvõte summeerib kohaldatavad dokumendi redaktsioonid, kinnitatud proovi viite, kvaliteedikriitilised kontrollid, kokkulepitud valimi taseme, funktsionaalsed testid ning pakendi ja vöötkoodi nõuded OT jaoks. Määratletud koguseid, kvaliteeti, pakkimist ja põhilisi ohutusüksusi verifitseeritakse kinnitatud projekti viidete alusel — ilma viimase hetke dokumendiotsinguta kohapeal.
+
+document_pack:
+  tagline: Kvaliteedidokumentatsiooni pakett
+  title: Laadi alla näidiskvaliteedipakett ja protokolli mallid
+  subtitle: 'Standardsed kontrollitud mallid, mida kasutatakse OEM/ODM-projektides — struktureeritud 00–15 dokumentatsiooniregistri järgi (projekti indeks, kinnitatud spetsifikatsioon, BOM, graafika ja pakkimise viited, QIP, inspektsioonikirjed, NCR, muudatuste juhtimine, kolmanda osapoole kokkuvõte, vabastamise kokkuvõte).'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: Kvaliteedidokumentatsiooni pakett (PDF)
+      desc: 'Täielik 00–15 kontrollitud dokumendi struktuur: projekti indeks, spetsifikatsioon, BOM, graafika ja pakkimise viited, kvaliteediinspektsiooni plaan (QIP), inspektsioonikirjed, NCR, muudatuste juhtimine, kolmanda osapoole tutvustus ja eelsaadetise vabastamise kokkuvõte.'
+      link: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: T
+      icon_bg: green
+      title: Kolmanda osapoole inspektsiooni kokkuvõte (PDF)
+      desc: 'Ühelehelinen kokkuvõte SGS / BV / Intertek / QIMA inspektoritele: tellimuse kogus, AQL valimi tase, kohaldatavad redaktsioonid ja kvaliteedikriitilised kontrollid, sealhulgas õhukindluse kirje verifitseerimine, rõhuhoidmise testimine, komplekti täielikkus, vöötkoodi skaneerimine ja karbi kukkumistest.'
+      link: 'https://assets.isupfactory.com/site/downloads/Third_Party_Inspection_Brief_Template.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: C
+      icon_bg: purple
+      title: Muudatuste juhtimise protokoll (PDF)
+      desc: 'Muudatuste juhtimise logi, mis katab graafika, kliendiga kinnitatud BOM-i ja karbimärgiste redaktsioonid — koos muudatuse kokkuvõtte, põhjuse, mõju hinnangu, kliendi kinnituse staatuse, kehtiva partii ja aegunud dokumendi tagasivõtmisega.'
+      link: 'https://assets.isupfactory.com/site/downloads/Change_Control_Protocol_Bilingual.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: R
+      icon_bg: orange
+      title: Eelsaadetise vabastamise kokkuvõte (PDF)
+      desc: 'Ühelehelinen vabastamise kinnitus: kvaliteedifiltri verifitseerimine (IQC, IPQC, õhukindlus, lõplik inspektsioon, pakkimine), avatud NCR-i staatus ja volitatud vabastamise otsus, allkirjastatud kvaliteedi ja operatsioonide poolt.'
+      link: 'https://assets.isupfactory.com/site/downloads/Pre_Shipment_Release_Summary_Bilingual.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: W
+      icon_bg: blue
+      title: Õhukindluse ümbertöötamise juhis (PDF)
+      desc: 'Kontrollitud tööjuhis WI-QC-AT-001 Rev A: ulatus ja piirid, defektide klassifikatsioon, NCR ja ümbertöötamise volitus, kontrollitud teostus, kõvenemine, kordusinspektsioon ja vabastamine täispuhutavate SUP-laudade jaoks.'
+      link: 'https://assets.isupfactory.com/site/downloads/air-tightness-rework-instruction-wi-qc-at-001.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: M
+      icon_bg: green
+      title: Meetodikaardi indeks (PDF)
+      desc: 'Kontrollitud dokument SOP-QC-AT-IDX-001 Rev A: numereeritud meetodikaardi süsteem MC-RW-01 kuni MC-RW-06, lisaks MC-RW-00 praagi ja tagasilükkamise jaoks, seotud õhukindluse ümbertöötamise juhisele.'
+      link: 'https://assets.isupfactory.com/site/downloads/method-card-index-sop-qc-at-idx-001.pdf?dl=1'
+      link_label: Laadi alla PDF
+    - icon: V
+      icon_bg: orange
+      title: Ümbertöötamise muudatuste juhtimise standard (lehekülg)
+      desc: 'Formaalne ISO 9001 muudatuste juhtimine ümbertöötamise parameetritele: ECR, riski klassifikatsioon, osakondadevaheline kinnitamise maatriks, 9-sammuline suletud tsükkel, kvantifitseeritud insenerivalideerimine ja Poka-Yoke kaitse — koos kakskeelse SOP-iga QMS-SOP-QC-CC-001 Rev 2.0.'
+      link: '/factory/quality-change-control'
+      link_label: Vaata lehekülge
+    - icon: N
+      icon_bg: blue
+      title: Mittenormitud toodete kontroll (lehekülg)
+      desc: 'ISO 9001:2015 punkti 8.7 mittenormitud väljundite kontroll: NCR-i registreerimine, karantiin, raskusel põhinev otsuse volitus, kontrollitud ümbertöötamine SRI alusel, sõltumatu kordusinspektsioon ja tunnistajaga hävitamine SHA-256 hoidlas — koos kakskeelse SOP-i ja praagisertifikaadi allalaadimisega.'
+      link: '/factory/non-conforming-control'
+      link_label: Vaata lehekülge
+
+faqs:
+  tagline: KKK
+  title: Korduma kippuvad küsimused SUP-ide kvaliteedikontrolli kohta
+  items:
+    - q: 'Kuidas QINGDAO VATRAD GROUP.,LTD. kontrollib täispuhutavate SUP-laudade kvaliteeti?'
+      a: 'Kvaliteeti kontrollitakse sissetuleva materjali inspektsiooni, tootmisprotsessi kontrollpunktide, lõpptoodete verifitseerimise, pakkimise inspektsiooni ja tootmise jälgitavuse kaudu — igaüks täidetud projektil kinnitatud proovide, spetsifikatsioonide ja inspektsiooni kriteeriumide alusel.'
+    - q: 'Milliseid kvaliteediinspektsioone tehakse SUP-ide tootmise käigus?'
+      a: 'Inspektsioonid hõlmavad materjali verifitseerimist, lõikamise ja trükkimise kontrolle, laua konstruktsiooni inspektsiooni, ventiilipaigalduse verifitseerimist, lisavarustuse inspektsiooni, õhukindluse testimist, välimuse inspektsiooni ja pakkimise verifitseerimist.'
+    - q: 'Kas OEM-kliendid saavad taotleda SUP-ide inspektsioonikirjeid?'
+      a: 'Jah. Inspektsioonikirjeid ja kvaliteedidokumentatsiooni saab esitada projekti nõuete ja kliendi kvaliteedikokkulepete alusel, sealhulgas proovide eelsaadetise inspektsiooni raportid.'
+    - q: 'Kuidas tehas tagab OEM-tootmise ühtluse?'
+      a: 'Tootmise ühtlust hooldatakse kinnitatud proovide, tehniliste spetsifikatsioonide, tootmise kontrollpunktide, inspektsiooniprotseduuride ja dokumenteeritud kvaliteedikontrolli protsesside kaudu, mis on seotud iga tellimusega.'
+    - q: 'Kas ma saan korraldada kolmanda osapoole inspektsiooni SGS, BV, Interteki või QIMA poolt?'
+      a: 'Jah. Me võtame vastu kolmanda osapoole inspektoreid spetsiaalse inspektsiooniala, kalibreeritud rõhumõõturite, eeltäidetud inspektsioonikokkuvõtete ja kättesaadavate kirjetega. Jaga oma spetsifikatsioon, kinnitatud proov, graafika, pakendi nõuded ja defektikriteeriumid — või kasuta meie kolmanda osapoole inspektsiooni kokkuvõtte malli.'
+    - q: 'Kuidas käsitletakse graafika, BOM-i või pakendi muudatusi tootmise käigus?'
+      a: 'Muudatused logitakse meie muudatuste juhtimise logisse koos mõjutatud dokumendi redaktsiooni, muudatuse kokkuvõtte, põhjuse, mõju hinnangu, kliendi kinnituse staatuse ja kehtiva partiiga. Aegunud versioonid võetakse tagasi, nii et tootmine ja inspektsioon kasutavad alati praeguseid kinnitatud dokumente.'
+    - q: 'Kas tehas toetab kohandatud täispuhutavate SUP-ide projekte?'
+      a: 'Jah. Kohandatud täispuhutavate SUP-ide OEM/ODM-projekte toetatakse kliendi spetsifikatsioonide, graafikanõuete, lisavarustuse konfiguratsioonide ja pakendamisvajaduste alusel, koos projektipõhiste inspektsiooni kriteeriumitega, mis kokku lepitakse enne tootmist.'
+    - q: 'Kas lekkivat SUP-lauda saab tehases ümbertöödelda?'
+      a: 'Jah — kontrollitud tingimustel. Laud pannakse HOLD-olekusse ja seotakse NCR-iga, leke lokaliseeritakse kinnitatud diagnostilise meetodiga ning ümbertöötamine jätkub alles pärast KV/insenerite volitust ja ainult ümbertöötamiseks kinnitatud defektiklassides. Seejärel kontrollitakse laud uuesti samade vastuvõtukriteeriumide alusel nagu normile vastav laud enne vabastamist.'
+    - q: 'Mitu korda saab tehas lauda ümbertöödelda?'
+      a: 'Ühte asukohta võib ümbertöödelda üks kord volitatud juhise all. Kui kordusinspektsioon ikka ebaõnnestub, eskaleeritakse laud asendamisele, tagasilükkamisele, praagile või kliendi järelandmisele — korduv ümbertöötamine ilma dokumenteeritud kinnituseta pole lubatud.'
+
+cta:
+  title: 'Vajad täielikku projekti kvaliteedipaketi näidist?'
+  desc: 'Taotle anonümiseeritud kolmanda osapoole inspektsiooni tugipakett ja kvaliteediinspektsiooni plaan (QIP) oma OEM/ODM-projekti jaoks — või laadi alla näidismallid, et vaadata üle dokumentatsiooni struktuur, mida saad oma tellimuse jaoks oodata.'
+  actions:
+    - text: Taotle kvaliteedi läbivaatust
+      variant: primary
+      href: /contact
+    - text: Laadi alla näidiskvaliteedipakett (PDF)
+      href: 'https://assets.isupfactory.com/site/downloads/Qingdao_Vatrad_Group_SUP_Quality_Documentation_Pack.pdf?dl=1'
+    - text: Laadi alla KV-protokoll ja PSI-kontroll-loend
+      href: 'https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_Quality_Inspection_Standards.pdf?dl=1'

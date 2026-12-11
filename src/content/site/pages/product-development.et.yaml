@@ -1,0 +1,108 @@
+meta:
+  title: 'SUP-toodete arendus — kohandatud disain, prototüüp ja tootmine'
+  description: 'SUP-toodete arendus kontseptsioonist konteinerini: spetsifikatsioon, inseneritöö, prototüübid, testimine, vahendid ja mahutootmine ühes eraldatud SUP-tehases.'
+  dateModified: '2026-08-10'
+  keywords:
+    - 'SUP product development'
+    - 'SUP prototype development'
+    - 'custom SUP design'
+    - 'SUP product engineering'
+    - 'inflatable SUP prototyping'
+
+hero:
+  tagline: Toodete arendus
+  title: 'Kohandatud SUP-toodete arendus, kontseptsioonist konteinerini'
+  subtitle: 'Kuus etappi muudavad sinu tooteidee tootmisvalmis SUP-laudadeks — spetsifikatsioon, inseneritöö, prototüübid, testimine, vahendid ja mahutootmine, kõik ühes tehases ühe vastutava kvaliteedisüsteemiga.'
+
+answer:
+  label: 'Otsevastus'
+  text: 'SUP-toodete arendus iSupfactorys kulgeb kuues etapis — toote spetsifikatsioon, konstruktsiooni inseneritöö, prototüüpide arendus, testimine ja valideerimine, kohandatud vahendid ning mahutootmine. Esimene füüsiline proov saadetakse 7–12 päeva jooksul pärast spetsifikatsiooni kinnitamist; tootmine kestab 25–35 päeva pärast kinnitatud ostutellimust ja ettemaksu; uute vormide arendus lisab 15–20 päeva.'
+  verified: 'september 2026'
+
+stages:
+  title: 'SUP-toodete arenduse kuus etappi'
+  subtitle: 'Igal etapil on selge tulemus, nii et tead alati, kus sinu projekt seisab — ja mis järgmisena saabub.'
+  items:
+    - title: '1. Idee ja toote spetsifikatsioon'
+      description: 'Laua geomeetria, sõitja kaaluvahemik, maht, konstruktsiooni sihid ja lisavarustuse komplekt. Alustamiseks piisab visandist, võrdluslaud või konkurendi spetsifikatsioonist.'
+      icon: 'tabler:bulb'
+    - title: '2. Inseneritöö ja 3D-disain'
+      description: 'Konstruktsiooni inseneritöö, drop-stitch paksuse ja PVC-klassi valik ning toodetavuse läbivaatus ja hinnapakkumine — tagastatakse ühe tööpäeva jooksul.'
+      icon: 'tabler:blueprint'
+    - title: '3. Prototüüpide arendus'
+      description: 'Sinu esimene füüsiline proov saadetakse 7–12 päeva jooksul, dokumenteeritult kinnitamislehega, mis hõlmab konstruktsiooni, trükivärve ja rõhutesti tulemusi.'
+      icon: 'tabler:tools'
+    - title: '4. Testimine ja valideerimine'
+      description: 'Rõhu hoidmine, õmblusetugevuse ja mõõtmete kontroll kinnitatud proovi suhtes, koos CE- ja REACH-dokumentatsiooniga sinu sihtturgude jaoks.'
+      icon: 'tabler:test-pipe'
+    - title: '5. Vahendid ja mahutootmine'
+      description: 'Kohandatud vormide arendus 15–20 päeva jooksul vajadusel; tootmine kestab 25–35 päeva protsessisisesete kvaliteedikontrolli punktide ja partii jälgitavusega.'
+      icon: 'tabler:settings'
+    - title: '6. Kohaletoimetamine ja skaleerimine'
+      description: 'FOB, CIF või DDP logistika 50+ riiki — seejärel järeltellimused sinu väljaehitatud liinil stabiilsete tähtaegadega ja arhiivis oleva kinnitatud graafikaga.'
+      icon: 'tabler:truck-delivery'
+
+why_inhouse:
+  title: 'Miks tehases sisemine arendus võidab vahendatud projekti'
+  subtitle: 'Tootmisettevõttesse paiknev arendustöö muudab seda, mida sa igal etapil saad.'
+  items:
+    - title: Disaini üleandmise lünki pole
+      description: 'Inseneri- ja joonestusmeeskond töötab keevitusliiniga samal põrandal — joonise muudatus jõuab tootmisse samal nädalal, mitte pärast äriringi käiku.'
+      icon: 'tabler:handshake'
+    - title: Proovid, mis vastavad tootmisele
+      description: 'Proovisadu ja tootmissadu kasutavad samu masinaid, materjale ja kvaliteedikontrolli punkte, nii et kinnitatud proov on just see, mida sa konteineri mastaabis tegelikult saad.'
+      icon: 'tabler:stack-2'
+    - title: Inseneritöö, kes ei müü mitte midagi
+      description: 'Otsused tehakse sihthinna, kaalu ja vastupidavuse põhjal — mitte lisamüügi marginaali põhjal, sest see on tehas ja tootmine on ainus tuluallikas.'
+      icon: 'tabler:scale'
+    - title: Konfidentsiaalsus püsiva lepinguna
+      description: 'NDA allkirjastatakse enne mis tahes failivahetust ja sinu graafika, vahendid ning spetsifikatsioonifailid jäävad sinu omandiks — neid ei kasutata kunagi uuesti, ei müüda edasi ega näidata teisele kliendile.'
+      icon: 'tabler:lock'
+
+buyer_guides:
+  tagline: "Ostjate juhendid"
+  title: 'Kogu hankimisteek'
+  subtitle: 'Kohandatud SUP-projekti iga etapp, selgitatud meie tegelike tähtaegade, tingimuste ja dokumentatsiooniga.'
+  items:
+    - title: 'Privaatbränd: täielik samm-sammult juhend'
+      body: 'Tehase valimisest kohaletoimetatud konteinerini — täielik kuueosaline teekond uutele brändidele.'
+      href: '/news/private-label-sup-guide'
+    - title: 'Kuidas valida SUP-i OEM-tootja'
+      body: 'Auditi küsimused, mis eraldavad päris tehase vahendajast: sertifikaadid, kvaliteedikontroll, proovid ja omand.'
+      href: '/news/how-to-choose-sup-oem-manufacturer'
+    - title: 'SUP-toodete arenduse ajakava'
+      body: 'Proov 7–12 päeva jooksul, tootmine 25–35 päeva jooksul, vahendid lisavad 15–20 — täielik kalender, etapp etapilt.'
+      href: '/news/custom-sup-development-timeline'
+    - title: 'Teave, mille valmista ette enne tellimist'
+      body: 'Viis üksikasja, mis lasevad tehasel esimesel käigul täpselt pakkuda — ja väldivad spetsifikatsiooni ümbertegemist.'
+      href: '/news/info-needed-before-sup-production'
+    - title: 'SUP OEM MOQ ja hinnad'
+      body: 'MOQ tasemed proovi (1–2), piloodi (20–50) ja mahu (90–100+ 150 m rulli kohta) etappides, kuus kulu mõjutavat tegurit ja viis viisi kulu kärpida kvaliteeti kahjustamata.'
+      href: '/news/sup-oem-moq-pricing'
+    - title: 'CE sertifitseerimine täispuhutavale SUP-ile'
+      body: 'Mida CE tegelikult katab, viis dokumenti, mida nõuda, ja kuidas kontrollida, et sertifikaat nimetab sinu mudelit.'
+      href: '/news/ce-certification-inflatable-sup'
+    - title: 'Saatmine: FOB vs CIF vs DDP'
+      body: 'Mida iga incoterm katab ja maksab, 4–6 nädala mereveu ajakava ja milline tingimus sinu ärile sobib.'
+      href: '/news/private-label-sup-oem-guide'
+
+faq_section:
+  tagline: KKK
+  title: 'SUP-arenduse korduma kippuvad küsimused'
+  questions:
+    - q: Kas saate arendada SUP-toote ideest?
+      a: 'Jah. Toetame kogu teekonda toote spetsifikatsioonist ja inseneritööst prototüübi arenduseni, kohandamiseni ja sinu nõuete põhise mahutootmiseni. Inseneriläbivaatuse alustamiseks piisab visandist, võrdluslaud või isegi konkurendi spetsifikatsioonist.'
+    - q: Mitu maksab SUP-toodete arendus?
+      a: 'Spetsifikatsiooni läbivaatus ja insenerihinnang on tasuta ning tagastatakse ühe tööpäeva jooksul. Prototüüpide arendus hinnatakse projekti järgi pärast spetsifikatsiooni kinnitamist; tootmise hind sõltub materjalidest, kogusest ja sellest, kas kohandatud vahendeid on vaja.'
+    - q: Kui kaua võtab SUP-toodete arendus aega?
+      a: 'Esimene proov saadetakse 7–12 päeva jooksul pärast spetsifikatsiooni kinnitamist, iga parandusvoor võtab 3–7 päeva. Tootmine kestab 25–35 päeva pärast ostutellimust ja ettemaksu. Kohandatud vormide arendus lisab alguses 15–20 päeva ja merevedu lisab enamiku sihtkohtadeni 4–6 nädalat.'
+    - q: Mis tuleb esimesena — proov või tootmine?
+      a: 'Alati proov. Füüsiline prototüüp toodetakse, mõõdetakse ja kinnitatakse spetsifikatsiooni alusel enne mis tahes tootmissadu. Me ei käivita mahutootmist kinnitamata disainidega.'
+    - q: Kas allkirjastate toodete arenduseks NDA?
+      a: 'Jah. NDA allkirjastatakse enne mis tahes failivahetust ja sinu disainid, graafika ning vahendid jäävad sinu omandiks kogu arenduse ja tootmise vältel.'
+    - q: Kas saate kaitsta minu SUP-disaini ja spetsifikatsioone?
+      a: 'Klientide disaine, spetsifikatsioone ja tootekontseptsioone käsitletakse konfidentsiaalselt arenduse ja tootmise vältel. Sinu vahendifaile ei kasutata kunagi uuesti, ei müüda edasi ega näidata teisele kliendile.'
+
+cta:
+  title: 'Alusta oma SUP-tooteprojekti'
+  subtitle: 'Saada visand, võrdluslauta või spetsifikatsioon — inseneriläbivaatus ja hinnapakkumine ühe tööpäeva jooksul.'

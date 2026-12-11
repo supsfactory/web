@@ -4111,6 +4111,130 @@ export const knowledge: Localized<KnowledgeArticle[]> = {
       ],
     },
   ],
+  et: [
+    {
+      slug: 'how-custom-sup-boards-are-developed',
+      navLabel: 'Kuidas arendatakse kohandatud SUP-laudu',
+      metaTitle: 'Kuidas arendatakse kohandatud SUP-laudu | iSupfactory',
+      metaDescription:
+        'Kuidas kohandatud SUP liigub ideest tehasesse: spetsifikatsioon, disain, prototüüp, proovide arendus ja tootmine — selgitatud samm-sammult.',
+      kicker: 'Teadmiste keskus',
+      h1: 'Kuidas arendatakse kohandatud SUP-laudu',
+      intro:
+        'Enne kui kohandatud sõudelaud sinu klientideni jõuab, läbib see määratletud arendustee. Iga etapi tundmine aitab sul anda tehasele õige ülesande, seada realistlikud tähtajad ja vältida klassikalisi vigu, mida esmakordsed ostjad teevad.',
+      sections: [
+        {
+          title: '1. samm: defineeri nõue',
+          body: [
+            'Iga arendusprojekt algab kasutusega: kes laual sõidab, kus ja kui tihti. Rendilaevastiku laud erineb brändi käivituse lauast või kooli lauast — stabiilsuse, vastupidavuse ja kulude sihid muutuvad vastuse järgi.',
+            'Kirjuta kogus, siithind ja kohustuslikud omadused üles enne, kui tehasega ühendust võtad. Selged nõuded annavad parema esimese hinnapakkumise ja lühema kirjavahetuse.',
+          ],
+        },
+        {
+          title: '2. samm: fikseeri spetsifikatsioon',
+          body: [
+            'Spetsifikatsioon muudab nõude mõõdetavateks väärtusteks: pikkus, laius, paksus, maht, materjalid (drop-stitch tihedus, kanga kaal), uimede konfiguratsioon, kaalupiir ja pakend.',
+            'See on dokument, mille põhjal mõlemad pooled hinnapakkumisi koostavad. Muudatused protsessi hilisemates etappides on aeglasemad ja kallimad — fikseeritud spetsifikatsioon on kõige odavam, mida sa kontrollida saad.',
+          ],
+        },
+        {
+          title: '3. samm: disain ja graafika',
+          body: [
+            'Kui spetsifikatsioon on fikseeritud, algab disainitöö: kuju kohandamine, värviskeemid, logo paigutus, tekkmati graafika ja lisavarustuse sobitamine (ohutusliin, aer, uim, kott).',
+            'Tootjad saavad valmistada digitaalseid mustandeid, et sa kinnitaksid välimuse enne ühegi füüsilise proovi valmistamist — odavam ja kiirem kui täiustamine füüsilisel tootel.',
+          ],
+        },
+        {
+          title: '4. samm: prototüüp ja proov',
+          body: [
+            'Proov on esimene füüsiline tõend. Täispuhutavate laudade puhul tähendab see käsitsi ehitatud või pilotpartii lauda, mida saad vees testida ja spetsifikatsiooniga võrrelda.',
+            'Testi proovi nii, nagu sinu lõppkasutaja seda teeb: stabiilsus, jäikus, sirge veeremine, kaal ja graafika vastupidavus. Üks põhjalik proovide ring paljastab tavaliselt enamiku probleemidest enne tootmist.',
+          ],
+        },
+        {
+          title: '5. samm: tootmine ja kohaletoimetamine',
+          body: [
+            'Pärast proovi kinnitamist toimub tootmine partiide kaupa kvaliteedikontrolli kontrollpunktidega. Tehase inspektsioon enne saatmist — fotod, videod või kolmanda osapoole inspektsioon — kaitseb partiid, mille sa kätte saad.',
+            'Hea projektiajakava arvutatakse tagasi sinu käivituse kuupäevast, mitte edasi tellimusest.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'inflatable-sup-construction-explained',
+      navLabel: 'Täispuhutava SUP-i konstruktsioon selgitatud',
+      metaTitle: 'Täispuhutava SUP-i konstruktsioon: materjalid ja kihid | iSupfactory',
+      metaDescription:
+        'Millest täispuhutav SUP on tehtud — PVC-kihid, drop-stitch kangas, äärised ja kvaliteedinäitajad — et sa saaksid oma projektile laudu täpsemalt spetsifitseerida.',
+      kicker: 'Teadmiste keskus',
+      h1: 'Täispuhutava SUP-i konstruktsioon selgitatud',
+      intro:
+        'Tänapäeval on enamik kohandatud SUP-projektidest täispuhutavad laud. Need on kergemad, hõlpsamini säilitatavad ja saadetavad ning algajate suhtes leebemad. See juhend selgitab konstruktsiooni, et sa saaksid kvaliteeti enesekindlalt spetsifitseerida.',
+      sections: [
+        {
+          title: 'Alus: drop-stitch kangas',
+          body: [
+            'Täispuhutav laud on ehitatud drop-stitch kangase ümber: tuhanded polüesterlõimed ühendavad ülemise ja alumise PVC-kihi. Puhumisel hoiavad need lõimed laua kindlal paksusel — just need annavad iSUP-ile kuju ja jäikuse.',
+            'Suurem lõimede tihedus (õmblusi ruuttolli kohta) tähendab samal rõhul jäigemat ja stabiilsemat lauda. Odavamad laud kasutavad madalamaid tihedusi; premium-lauad kõrgemaid.',
+          ],
+        },
+        {
+          title: 'PVC-kihid ja äärised',
+          body: [
+            'Kangas asub PVC-kihtide vahel, mis kaitsevad seda hõõrdumise, UV-kiirguse ja löökide eest. Raskem PVC (suurem mil- või mm-arv) peab läbistamisele paremini vastu, kuid lisab kaalu.',
+            'Äärised — laua servad — võtavad igapäevases kasutuses endale kõige enam lööke. Kahe- või kolmekihilise äärise konstruktsioon on tugev vastupidavuse ja rendiks sobivuse näitaja.',
+          ],
+        },
+        {
+          title: 'Mis lisab kaalu ja mis tugevust',
+          body: [
+            'Kaal on kompromiss: paksem PVC lisab vastupidavust ja kaalu; kergemad kihikombinatsioonid sobivad sõudjatele, kes kannavad oma laudu kaugemale. See on üks selgemaid viise, kuidas kohandatud spetsifikatsiooni ostja reaalsusega sobitatakse.',
+            'Kvaliteedinäitajad, mida küsida: puhumisrõhu hinnang, õmbluste konstruktsioon, ventiili tüüp ja drop-stitch tihedus. Usaldusväärsed tehased avaldavad need numbrid.',
+          ],
+        },
+      ],
+    },
+    {
+      slug: 'how-organizations-choose-sup-equipment',
+      navLabel: 'Kuidas organisatsioonid SUP-i varustust valivad',
+      metaTitle: 'Kuidas kuurordid, klubid ja koolid SUP-i varustust valivad',
+      metaDescription:
+        'Kuidas kuurordid, klubid ja koolid SUP-i varustust valivad: laevastiku suuruse määramine, lauatüübid, vastupidavus, säilitamine ja eelarvestamine püsiva programmi jaoks.',
+      kicker: 'Teadmiste keskus',
+      h1: 'Kuidas organisatsioonid SUP-i varustust valivad',
+      intro:
+        'Kuurordid, klubid ja koolid ostavad teisiti kui tarbijabrändid: varustus peab igapäevases kasutuses vastu pidama, teenindama erinevaid oskustasemeid ja mahtuma programmieelarvesse. See raamistik katab otsused, mis tõesti loevad.',
+      sections: [
+        {
+          title: 'Määra laevastiku suurus kasutuse järgi',
+          body: [
+            'Loe kokku, kui palju sõudjat on korraga vees, mitte kui palju sul külalisi on. Vahelduva rendiga kuurort vajab vähem laudu kui kool, mis peab üheaegseid tunde — ning rohkem varusid.',
+            'Hea rusikareegel: üks laud iga korraga vees oleva sõudja kohta, pluss 10–15 % varu hoolduseks ja kasvuks.',
+          ],
+        },
+        {
+          title: 'Sobita lauatüübid oskustasemetega',
+          body: [
+            'Algajad saavad kasu laiematest ja mahukamatest laudadest, mis tunduvad stabiilsed; kogenud sõudjad eelistavad kitsamaid laudu, millega on kiirem aerutada. Segalaevastik — valdavalt algajasõbralikud laud ja mõned jõudluslauad — teenindab enamikku programme.',
+            'Mitmekohalised laud õigustavad oma koha koolides ja grupitegevustes: need lasevad instruktoril õpetada ja asendavad tunnirotatsioonis mitu ühekohalist lauda.',
+          ],
+        },
+        {
+          title: 'Vastupidavus on eelarveotsus',
+          body: [
+            'Renditaseme konstruktsioon maksab alguses rohkem ja säästab raha kahe–kolme hooajaga. Küsi ääriste tugevdamise, PVC paksuse ja selle kohta, millist garantiid tehas laevastiku tellimustele annab.',
+            'Planeeri ka säilitamine ja puhumine: kompressorid, riiulid ja pakkimisrutiinid määravad, kui palju igapäevast tööd programm nõuab. Laevastikusõbralikud tarnijad lisavad need paketti.',
+          ],
+        },
+        {
+          title: 'Planeeri programm, mitte ainult tellimus',
+          body: [
+            'Parimad varustustellimused on osa programmiplaanist: instruktorite koolitus, hooldusprotseduurid ja kulunud laudade asendamise tsükkel. Organisatsioonid, kes programmi planeerivad, uuendavad varustust ajakava järgi; need, kes seda ei tee, ostavad avariiasendusi täishinnaga.',
+          ],
+        },
+      ],
+    },
+  ],
 }
 
 export function getArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
@@ -4321,5 +4445,11 @@ export const knowledgeMeta: Localized<KnowledgeMeta> = {
     metaDescription:
       'Praktiski ceļveži par pielāgotu SUP produktu izstrādi, piepūšamo dēļu konstrukciju un SUP aprīkojuma izvēli kūortiem, klubiem un skolām.',
     h1: 'Zināšanu centrs — produktu izstrāde izskaidrota',
+  },
+  et: {
+    metaTitle: 'Teadmiste keskus: SUP-toodete arenduse juhendid | iSupfactory',
+    metaDescription:
+      'Praktilised juhendid kohandatud SUP-toodete arenduse, täispuhutavate laudade konstruktsiooni ja SUP-i varustuse valiku kohta kuurortidele, klubidele ja koolidele.',
+    h1: 'Teadmiste keskus — tootearendus, selgitatult',
   },
 }

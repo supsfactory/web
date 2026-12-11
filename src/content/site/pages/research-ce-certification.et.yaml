@@ -1,0 +1,69 @@
+meta:
+  title: 'Kuidas CE sertifitseerimine täispuhutavate SUP-laudade jaoks toimib'
+  description: 'Kuidas CE sertifitseerimine toimib täispuhutavate SUP-ide, paatide ja kajakkide jaoks: direktiivid (2013/53/EU RCD, IKV 2016/425), testimine, notifitseeritud asutused ja tehnilised failid.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Tagasi uuringute juurde'
+
+hero:
+  tagline: 'Vastavus'
+  title: 'Kuidas CE sertifitseerimine täispuhutavate SUP-ide ja kajakkide jaoks toimib'
+  subtitle: '7 min. lugemist'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Täispuhutavad SUP-id langevad EL-i vaba aja veesõidukite direktiivi 2013/53/EU alla, kui kere pikkus on üle 2,5 m, või üldise tooteohutuse direktiivi alla, kui lühemad. Sertifitseerimine maksab umbes 13 000&ndash;31 000 EUR ja võtab 8&ndash;14 nädalat esimese toote jaoks: tehniline fail, notifitseeritud asutuse tüübitestid, tehase audit ja seejärel vastavusdeklaratsioon.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>Mis on CE sertifitseerimine?</h2>
+  <p>CE-märgis (Conformit&eacute; Europ&eacute;enne) näitab, et toode vastab EL-i tervise-, ohutus- ja keskkonnanõuetele. Täispuhutavate veesõidukite puhul sõltub kohaldatav regulatsiooniraamistik toote kategooriast.</p>
+
+  <h2>Kohaldatavad direktiivid</h2>
+
+  <h3>Vaba aja veesõidukite direktiiv (2013/53/EU)</h3>
+  <p>Enamiku täispuhutavate paatide, SUP-ide ja kajakkide põhidirektiiv. See kehtib vaba aja veesõidukitele kere pikkusega 2,5 m kuni 24 m, osaliselt valmis paatidele (OEM-tarneks) ja isiklikele veesõidukitele.</p>
+
+  <h3>Isikukaitsevahendite määr (2016/425)</h3>
+  <p>Päästevestid, ujumisabivahendid ja koos veesõidukiga tarnitav ohutusvarustus peavad vastama isikukaitsevahendite määruse nõuetele, sealhulgas tüübieksamine (moodul B) notifitseeritud asutuse poolt ja tootmise kvaliteedikindlustus (moodul D või E).</p>
+
+  <h2>Sertifitseerimise protsess</h2>
+  <ol>
+    <li>Toote klassifikatsioon: määratle aluse disainikategooria (A – D vastavalt ISO 8666)</li>
+    <li>Kohaldatavad standardid: EN ISO 6185 (osad 1 – 4), EN ISO 10087 (HIN), EN ISO 14945 (ehitaja plaat)</li>
+    <li>Tehnilise faili ettevalmistus: disainijoonised, materjalide loend, materjalisertifikaadid, riskihinnang</li>
+    <li>Tüübitestid: ujuvus, stabiilsus, koormusmaht, materjalitestid, õmblusetugevus, õhukindlus</li>
+    <li>Tehase tootmiskontroll: notifitseeritud asutuse audit tootmisprotsessidele</li>
+    <li>Vastavusdeklaratsioon: tootja allkirjastab DoC-i ja kinnitab CE-märgise</li>
+  </ol>
+
+  <h2>Täispuhutavate veesõidukite notifitseeritud asutused</h2>
+  <p>Levinud NA-d hõlmavad Bureau Veritas (Prantsusmaa), DNV GL (Saksamaa), RINA (Itaalia), T&Uuml;V Rheinland / T&Uuml;V S&Uuml;D (Saksamaa).</p>
+
+  <h2>Ajakava ja kulud</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Etapp</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Kestus</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Tüüpiline kulu (EUR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Tehnilise faili ettevalmistus</td><td class="p-3 border">2 – 4 nädalat</td><td class="p-3 border">2 000 – 5 000</td></tr>
+      <tr><td class="p-3 border">Tüübitestid</td><td class="p-3 border">4 – 8 nädalat</td><td class="p-3 border">8 000 – 20 000</td></tr>
+      <tr><td class="p-3 border">Tehase audit</td><td class="p-3 border">1 – 2 päeva (kohapeal)</td><td class="p-3 border">3 000 – 6 000</td></tr>
+      <tr><td class="p-3 border">Kokku (esimene toode)</td><td class="p-3 border">8 – 14 nädalat</td><td class="p-3 border">13 000 – 31 000</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mida see ostjate jaoks tähendab</h2>
+  <p>CE-sertifitseeritud täispuhutavaid laudasid ostes kontrolli alati, et CE-märgis on ehitaja plaadil, kehtiv DoC on olemas, notifitseeritud asutuse number on loendis ja kasutusjuhend sisaldab ohutusjuhiseid sinu kohalikus keeles. Kõik Vatradi tooted kannavad CE sertifitseerimist täieliku jälgitavusega notifitseeritud asutuse auditiraportiteni.</p>
+  <p>Sertifitseerimine on osa igast tootmissadust meie Qingdao tehases — vaata <a href="/factory">tehase kvaliteedi ja testimise töövoogu</a> ja kuidas me toetame <a href="/oem-manufacturing">CE-vastavust OEM-/privaatbrändi partneritele</a>.</p>
+
+cta:
+  title: 'Vajad CE sertifitseerimise tuge?'
+  subtitle: 'Me tegeleme sertifitseerimisega OEM-partneritele kogu maailmas.'
+  button_text: 'Alusta sertifitseerimise protsessiga'
+  button_link: /contact

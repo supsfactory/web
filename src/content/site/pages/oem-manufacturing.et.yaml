@@ -1,0 +1,164 @@
+meta:
+  title: 'Täispuhutavate SUP-ide OEM-tootja | Kohandatud sõudelaudade tootmine'
+  description: 'Täispuhutavate SUP-ide OEM-tehas: tooda oma olemasolev disain — inseneriläbivaade, proovid 7–12 päevaga, tootmine 25–35 päevaga, CE/ISO/BSCI vastavus.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'SUP OEM manufacturer'
+    - 'OEM inflatable SUP'
+    - 'custom SUP production'
+    - 'SUP factory in China'
+    - 'custom paddle board factory'
+
+hero:
+  tagline: OEM-tootmine
+  title: 'Kohandatud SUP-i OEM-tootmine — sinu spetsifikatsioon, meie tehas'
+  subtitle: 'Sina tood disaini, joonise või läbikatestud platvormi — me toodame selle konteineri mahus. Inseneriläbivaade ühe tööpäeva jooksul, proovid 7–12 päevaga, tootmine 25–35 päeva pärast kinnitatud OT-d ja ettemaksu, saadetuna sinu brändi all.'
+
+answer:
+  label: 'Otsevastus'
+  text: 'OEM-tootmine toimub sinu spetsifikatsiooni alusel. MOQ kinnitatakse projekti konfiguratsiooniga, mitte fikseeritud numbriga: standardmahu tootmine toimub 90–100 tk partiis 150 m drop-stitch materjalirullist, pilotpartiid algavad 20–50 tk olemasolevatel platvormidel ja iga projekt läbib proovi (1–2 tk) enne mahtu. Proovid saadetakse 7–12 päevaga; tootmine kestab 25–35 päeva pärast kinnitatud OT-d ja ettemaksu, lisaks 15–20 päeva, kui on vaja uusi vahendeid.'
+  verified: 'september 2026'
+
+features:
+  title: OEM-võimekused
+  subtitle: 'Kõik, mis on vaja sinu olemasoleva spetsifikatsiooni, joonise või platvormi muutmiseks saadetud konteineriks.'
+  items:
+    - title: Tootmine sinu spetsifikatsioonist
+      description: 'Sinu joonised, mõõdud, materjaliklassid ja graafika täidetakse nagu esitatud — meie insenerid kontrollivad spetsifikatsiooni toodetavuse osas enne hinnapakkumist.'
+      icon: 'tabler:file-check'
+    - title: Platvormi kohandamine
+      description: 'Tõestatud tootmisplatvorme saab kohandada sinu kuju muudatuste, äärise spetsifikatsiooni, ventiilipaigutuse ja lisavarustusega — ilma täieliku vormi arenduseta.'
+      icon: 'tabler:arrows-diff'
+    - title: Kohandatud vormid
+      description: 'Uued laua kujud sinu joonistest või CAD-ist — oma vormi disain ja inseneritöö. Vahendid lisavad 15–20 päeva sinu projekti tähtaega.'
+      icon: 'tabler:shapes'
+    - title: Prototüüp ja proov
+      description: 'Füüsiline proov toodetakse ja kinnitatakse enne igat mahupartiid, tavaliselt 7–12 päevaga, veekatsetega uutele kujudele.'
+      icon: 'tabler:tools'
+    - title: Konteineri-mahus tootmine
+      description: 'Standardmahu partiitootmine 90–100 tk disaini kohta (üks täielik 150 m materjalirull), pilotpartiid alates 20–50 tk, 25–35 päeva tähtaeg pärast kinnitatud OT-d.'
+      icon: 'tabler:package'
+    - title: CE ja turu vastavus
+      description: 'CE vastavusdokumentatsioon saadaval kohaldatavatele EL-i turu konfiguratsioonidele — ulatus kinnitatakse projekti kaupa. ISO 9001, BSCI, REACH ja RoHS dokumentatsioon valmistatakse igale turule, kuhu sa saadad.'
+      icon: 'tabler:certificate'
+    - title: Inspektsioon ja jälgitavus
+      description: '18,0 PSI 24-tunnine rõhu hoidmise testimine automaatse tagasilükkamisega üle 0,50 PSI languse, 100-punktiline montaaži kontroll-loend ja 10-aastane ERP partii jälgitavus.'
+      icon: 'tabler:shield-check'
+    - title: Globaalne logistika
+      description: 'FOB Qingdao, CIF ja DDP rohkem kui 50 riiki, ekspordipakendamine ja tollivormistus meie logistikameeskonna poolt.'
+      icon: 'tabler:world'
+
+customization:
+  tagline: Ehitatud sinu spetsifikatsiooni järgi
+  title: OEM-spetsifikatsiooni punktid
+  subtitle: 'Need on spetsifikatsiooni punktid, mida sa OEM-projektis juhid — sinu spetsifikatsioonidokument on tootmisleping:'
+  items:
+    - 'Laua mõõdud — pikkus, laius, paksus, rokker ja maht vastavalt sinu joonistele või sihtsõitjatele'
+    - 'Materjalikonstruktsioon — PVC kihtide arv ja klass, drop-stitch tihedus, jäigistajad ja äärise tugevdamised'
+    - 'Graafika ja värvid — sinu graafika piiramatu värvi valikuga või tugi meie disainimeeskonnalt'
+    - 'EVA libisemismatt — kohandatud lõikega tekimattid, logod ja tekivärvid igal laual'
+    - 'Käepidemed ja D-rõngad — paigutus, arv ja riistvara spetsifikatsioon sinu kasutusjuhu jaoks'
+    - 'Uimsüsteemid — ühe-, kahe- või kolme-uimilised konfiguratsioonid ja uimikarpide sinu spetsifikatsiooni järgi'
+    - 'Aerud, pumbad, ohutusrihmad ja lisavarustus — sinu pakett, sinu bränding'
+    - 'Pakend ja jaemüügiesitlus — jaemüügikarbid, merekindel saatepakend ja müügikoha vitriinid sinu brändi all'
+    - 'Sildid ja vastavusmärgised — seeriasildid, logod ja turu kaupa dokumentatsioon valmistatud sinu ekspordipiirkonna jaoks'
+
+faq_section:
+  tagline: KKK
+  title: OEM-tootmise küsimused
+  questions:
+    - q: Kuidas ma alustan OEM-projekti oma disainiga?
+      a: 'Saada oma joonised, viitelaud või kirjalik spetsifikatsioon. Meie inseneriläbivaade kinnitab toodetavuse ja tagastab hinnapakkumise ühe tööpäeva jooksul — see on meie standardkohustus ning NDA allkirjastatakse enne failivahetust vajadusel.'
+    - q: Mis on OEM täispuhutava SUP-i MOQ?
+      a: 'MOQ kinnitatakse projekti konfiguratsiooniga — kere ja vahendid, värviskeemid ja PVC, graafika, pakend ja lisavarustus. Standardmahu tootmine toimub 90–100 tk partiis (üks 150 m drop-stitch rull), pilotpartiid algavad 20–50 tk olemasolevatel platvormidel. Loe kogu arvutusloogikat meie MOQ ja paindliku brändingu juhendist.'
+    - q: Mis on OEM-tellimuse tüüpiline tähtaeg?
+      a: 'Tootmine kestab 25–35 päeva kinnitatud OT-st ja ettemaksust. Kohandatud vormi arendus lisab 15–20 päeva vahenditele. Prototüübi proovid saadetakse tavaliselt 7–12 päevaga.'
+    - q: Kas saate toota ainult minu olemasolevatest joonistest?
+      a: 'Jah. OEM ehitab sinu spetsifikatsioonist sellisena — disain kuulub sinule. Meie insenerid kontrollivad jooniseid tootmise teostatavuse osas, märgivad ära spetsifikatsioonikonfliktid enne vahendite või lõikamise alustamist ja kinnitatud proovist saab tootmise viide.'
+    - q: Kas te annate enne tootmist proove?
+      a: 'Jah. Füüsiline proov toodetakse ja kinnitatakse enne igat tootmispartiid, tavaliselt 7–12 päevaga, ja see on kõigi järgnevate KV-kontrollide viide.'
+    - q: Millised sertifikaadid tehases on?
+      a: 'ISO 9001:2015 kvaliteedijuhtimine (kogu tehas), BSCI sotsiaalne vastavus (amfori objekti audit), CE vastavusdokumentatsioon kohaldatavatele EL-i turu konfiguratsioonidele (ulatus kinnitatakse projekti kaupa), REACH (materjalid) ja RoHS (elektroonilised lisaseadmed). Täielik vastavusdokumentatsioon antakse iga OEM-saadetisega, valmistatud sinu sihtturgude jaoks.'
+    - q: Kuidas kvaliteeti OEM-partiis kontrollitakse?
+      a: 'Tootmine toimub mitmepunktise KV all — sissetuleva materjali, protsessi- ja lõppinspektsioon — 18,0 PSI 24-tunnise rõhu hoidmise testimisega (automaatne tagasilükkamine üle 0,50 PSI languse), 100-punktilise montaaži kontroll-loendiga ja 10-aastase ERP partii jälgitavusega seerianumbri kaupa.'
+    - q: Millised on teie saatmistingimused?
+      a: 'FOB Qingdao, CIF suurematesse globaalsetesse sadamatesse või DDP kvalifitseeritud partneritele. Saadame 50+ riiki üle EL-i, USA, AU ja Aasia turgude.'
+
+process:
+  title: OEM-protsess — spetsifikatsioonist saadetud konteinerini
+  subtitle: 'Seitse kontrollitud etappi, mida juhib üks tehase meeskond, nii et iga samm sinu esimesest spetsifikatsioonist pakitud konteinerini jääb dokumenteerituks ja ajakavas.'
+  steps:
+    - phase: '01'
+      title: Spetsifikatsiooni läbivaade ja hinnapakkumine
+      period: 1 tööpäev
+      items:
+        - 'Jaga oma joonised, spetsifikatsioon või viitlauad — meie insenerid kontrollivad toodetavust.'
+        - 'Sa saad üksikasjaliku hinnapakkumise ja projektiplaani ühe tööpäeva jooksul.'
+    - phase: '02'
+      title: Insenerikinnitused
+      period: Nädal 1
+      items:
+        - 'Kere mõõdud, drop-stitch klass, PVC spetsifikatsioonid ja äärise konstruktsioon kinnitatakse sinu dokumendi alusel.'
+        - 'Vormi või platvormi otsused lukustatakse — kohandatud vormide vahendid algavad siit, kui vajalik.'
+    - phase: '03'
+      title: Prototüüp ja proov
+      period: 7–12 päeva
+      items:
+        - 'Füüsiline proov toodetakse ja saadetakse sinu läbivaatuseks — veekatsetega uutele kujudele.'
+        - 'Proov (1–2 tk) valideerib sinu spetsifikatsiooni enne igat mahu kohustust.'
+    - phase: '04'
+      title: Testimine ja valideerimine
+      period: Paralleelselt
+      items:
+        - 'Õhukindluse, rõhu hoidmise, õmbluse tugevuse, koormuse ja UV kontrollid tootmisliini kohta.'
+        - 'CE, ISO 9001, BSCI, REACH ja RoHS dokumentatsioon valmistatakse sinu eksportturgude jaoks.'
+    - phase: '05'
+      title: Kinnitamine ja kinnitus
+      period: Pärast proovi kinnitamist
+      items:
+        - 'Sa kinnitad proovi ja graafika; OT ja ettemaks fikseerivad tootmisakna.'
+        - 'Eeltootmise plaan kinnitab kuupäevad, kogused, pakendi ja laadimissadama.'
+    - phase: '06'
+      title: Tootmine
+      period: 25–35 päeva
+      items:
+        - 'Tootmine toimub mitmepunktise KV all — sissetuleva materjali, protsessi- ja lõppinspektsioon.'
+        - 'Pilotpartiidest (20–50 tk) olemasolevatel platvormidel kuni täielike 150 m rulli partiidena (90–100+ tk) standardmahu tootmiseks.'
+    - phase: '07'
+      title: Pakkimine ja saatmine
+      period: 1 päev + veoaeg
+      items:
+        - 'Ekspordipakend mudeli seeriasiltidega, seejärel FOB Qingdao, CIF või DDP 50+ riiki.'
+        - 'Tollidokumentatsioon, jälgimine ja uuesti tellimise tugi sisaldub igal etapil.'
+
+geo:
+  tagline: Kellega me töötame
+  title: OEM-partnerid kogu SUP-tööstuses
+  sentence: 'Iga OEM-projekt iSupfactorys saab meeskonna, kes on varem ehitanud laudu sama äritüübi jaoks — siin on, kellele me teenime.'
+  audiences:
+    - 'SUP-brändid'
+    - 'Välistegevuse ja veespordi ettevõtted'
+    - 'Levitajad ja jaemüüjad'
+    - 'Kuurordid, klubid ja organisatsioonid'
+
+cta:
+  title: 'Valmis oma SUP-liini käivitama?'
+  subtitle: 'Saa üksikasjalik OEM-hinnapakkumine ühe tööpäeva jooksul — saada oma spetsifikatsioon või joonised.'
+  actions:
+    - variant: primary
+      text: Taotle OEM-hinnapakkumist
+      href: /contact#custom-oem
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /oem-trust-assurance
+    - text: 7-etapiline inspektsioonisüsteem
+      href: /quality
+    - text: MOQ ja paindliku brändingu juhend
+      href: /oem-moq-guide
+    - text: Kohandatud SUP-i MOQ ja tähtaegade jaotus
+      href: /sup-oem-moq-lead-time
+    - text: Käivita uus bränd katsetellimusega
+      href: /new-brand-trial-order
+    - text: SUP-i konstruktsioonide võrdlus
+      href: /sup-construction-comparison
+    - text: SUP-i vastavus turgude kaupa
+      href: /sup-compliance-by-market

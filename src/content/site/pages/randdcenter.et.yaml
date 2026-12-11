@@ -1,0 +1,131 @@
+meta:
+  title: 'Uurimis- ja arenduskeskus — täispuhutavate SUP-ide inseneritöö | {SITE}'
+  description: 'Uurimis- ja arendustöö — PVC-kanga testimine, kere inseneritöö, RF-keevitamine, hüdrodünaamiline testimine ja kvaliteedikontroll. Kohandatud uurimis- ja arendusteenused saadaval.'
+  dateModified: '2026-08'
+
+hero:
+  tagline: Uurimis- ja arenduskeskus
+  title: Uurimis- ja arenduskeskus
+  subtitle: Fookuses progress
+
+intro:
+  - Vatradi uurimis- ja arenduskeskus (U&A) on peamisi jõud meie missioonis revolutioniseerida veespordivarustust. Võimaldame veespordi huvilistele kogu maailmas ohutumaid, mugavamaid ja nauditavamaid tooteid tänu pidevale innovatsioonile täispuhutavates sõudelaudades (SUP) ja paatides. Meie pühendunud inseneridest, disaineritest ja veespordientusiastidest ekspertidest meeskond kujundab valdkonna tulevikku, tõstes pidevalt kvaliteedi, jõudluse ja jätkusuutlikkuse latti.
+  - Meie U&A objekt toob materjaliteadlased, laevaehituskonstruktorid ja tootmisinsenerid ühe katuse alla. Kanga koostisest ja kere simuleerimisest keevitusprotsesside arenduseni ja täismastaabis merekatseteni juhib toote arenduse iga etappi andmeid ja valideerib testimine.
+
+mission:
+  tagline: Meie missioon
+  title: Veispordi tuleviku uuendamine
+  pillars:
+    - icon: lightning
+      title: Tehnoloogiline areng
+      desc: Uute materjalide, disainilahenduste ja tootmise rajamine parema toote jõudluse ja pikaealisuse nimel.
+    - icon: design
+      title: Kasutajakeskne disain
+      desc: Kasutajavajaduste sügav mõistmine ja ületamine ergonoomilise ja intuitiivse tootedisaini kaudu.
+    - icon: globe
+      title: Jätkusuutlikud praktikad
+      desc: Oma keskkonnajalje minimeerimine keskkonnasõbralike materjalide ja protsesside kasutamisega.
+    - icon: shield
+      title: Kompromissitu ohutus
+      desc: Kõrgeimate ohutusstandardite tagamine põhjaliku testimise ja sertifitseerimisega.
+
+pillars:
+  - title: Tehnoloogiline areng
+    desc: Uute materjalide, disainilahenduste ja tootmisprotsesside rajamine, et pakkuda paremat toote jõudlust ja pikaealisust.
+    icon: tech
+  - title: Täiustatud materjalid
+    desc: Tipptasemel PVC, Hypaloni, komposiitide ja jätkusuutlike alternatiivide uurimine täiustatud tooteomaduste jaoks.
+    icon: materials
+  - title: Jätkusuutlikkus
+    desc: 'Põhikohustus: Oleme pühendunud keskkonna heaks jätkusuutliku tootmise ja taaskasutatavate materjalidega.'
+    icon: sustainability
+
+capabilities:
+  tagline: Võimalused
+  title: U&A võimalused
+  subtitle: Neli põhidistsipliini, mis annavad meile lõpuni kontrolli toote arenduse üle — toormaterjali uurimisest lõpliku sertifitseerimiseni.
+  groups:
+    - title: Materjaliteadus ja kangastehnoloogia
+      items:
+        - PVC ja Hypaloni koostise analüüs ja optimeerimine
+        - UV-stabiliseerimise, leegiaeglustite ja antimikroobsete lisandite arendus
+        - Mitmekihilise kanga laminaat ja liitumise inseneritöö
+        - Kiirendatud vananemise testimine (UV, termiline, niiskus, soolaukk)
+    - title: Kere inseneritöö ja hüdrodünaamika
+      items:
+        - Parameetriline 3D-kere disain ja CFD optimeerimine
+        - Lõplike elementide analüüs konstruktsiooni ja löögikoormuste jaoks
+        - Väiksemastaabis pukserbassieni testimine ja jõudluse valideerimine
+        - Kohandatud kere arendus erilisteks missiooniprofiilideks
+    - title: Keevituse ja liitmise tehnoloogia
+      items:
+        - RF-dielektrilise keevituse protsesside arendus ja optimeerimine
+        - Kuumõhu, kuumkiilu ja ultraheli keevitusmeetodid
+        - Liimliitmise ja õmblusteibi kvalifitseerimine
+        - Keevitustugevuse modelleerimine ja eluea prognoos
+    - title: Testimine, sertifitseerimine ja vastavus
+      items:
+        - Kvaliteedijuhtimine ja CE-vastavuse testimine
+        - Sõltumatu kolmanda osapoole testimine ja sertifitseerimise tugi
+        - Kohandatud testiprotokollide arendus hanke kvalifitseerimiseks
+        - Kasutusaegse rikke analüüs ja põhjuste uurimine
+
+rd_numbers:
+  tagline: Innovatsioon
+  title: U&A arvudes
+  stats:
+    - value: '14'
+      label: U&A insenerid ja teadlased
+    - value: '8'
+      label: Aktiivsed patentid ja taotlused
+    - value: '6'
+      label: Spetsialiseeritud laborid
+    - value: 12 a
+      label: Meeskonna keskmine kogemus
+
+rd_services:
+  tagline: Kohandatud U&A
+  title: U&A teenused partneritele
+  services:
+    - title: Kohandatud materjalide arendus
+      desc: Arendame kohandatud kanga koostisi, laminaadipakke ja liimisüsteeme, mis on kohandatud sinu kasutuskeskkonnale ja jõudluse sihtidele.
+    - title: OEM / ODM tooteinseneritöö
+      desc: Arendame kohandatud kanga koostisi, laminaadipakke ja liimisüsteeme, mis on kohandatud sinu kasutuskeskkonnale ja jõudluse sihtidele.
+    - title: Kolmanda osapoole testimine ja sertifitseerimine
+      desc: Kasuta meie ISO-vastavaid testimisrajatisi sõltumatuks materjalitestimiseks, toote valideerimiseks ja sertifitseerimise toeks.
+  cta: Aruta oma U&A nõudeid →
+  cta_link: /contact
+
+vision:
+  tagline: Meie nägemus
+  title: Veispordi tuleviku kujundamine
+  body: Vatrad püüab juhtida täispuhutavate paatide ja SUP-ide tööstust pideva innovatsiooni, kindla kvaliteedi ning püsiva pühendumisega ohutusele ja jätkusuutlikkusele — lõppkokkuvõttes rikastades veespordi huviliste kogemusi kogu maailmas. Vatradi U&A keskus on koht, kus kirg kohtub innovatsiooniga, kehtestades veespordi tööstusele uusi standardeid.
+
+labs_section:
+  tagline: Laborid
+  title: Meie laborid
+  labs:
+    - image: https://assets.isupfactory.com/images/sups/randd/isupfactory-pvc-material-lab.webp
+      title: PVC-kanga labor
+      description: PVC- ja Hypalon torukangaste pidev uurimine ja testimine tõmbetugevuse, UV-kindluse, kulumise ja madalatemperatuurilise paindlikkuse osas, tagamaks pikaajalise usaldusväärsuse merekeskkonnas.
+      href: /randdcenter/pvc-fabric-lab
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-2.webp
+      title: Kere inseneritöö stuudio
+      description: CAD-põhine disain ja lõplike elementide analüüs HDPE-, alumiiniumi ja klaaskiudkerede kohta. Iga kere simuleeritakse digitaalselt pingekoormuse ja löögikindluse osas enne esimese prototüübi ehitamist.
+      href: /randdcenter/hull-engineering
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing-3.webp
+      title: RF-keevituse keskus
+      description: Spetsiaalne raadiosagedusliku keevituse rajatis täpse temperatuuri- ja rõhujuhtimisega, tootes kõrgtugevaid õhukindlaid õmblusi, mis vastavad täispuhutavate aluste mere-tööstusstandarditele.
+      href: /randdcenter/rf-welding
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-design-discussion-original.webp
+      title: Hüdrodünaamiline testbassein
+      description: Väiksemastaabis testimine meie kohapealses testbasseinis, et optimeerida kere kuju, plaaniva sõidu jõudlust, stabiilsust ja kütuseefektiivsust mitmesugustel koormus- ja meretingimustel.
+      href: /randdcenter/hydrodynamic-test-tank
+    - image: https://assets.isupfactory.com/images/sups/products/sup-series/sup-ocean-voyager-1.webp
+      title: Prototüüpide töökoda
+      description: Täismastaabis prototüüpimise ja varustamise rajatis, kus uued mudelid ehitatakse, varustatakse ja merekatsetakse. Iga prototüüp läbib vähemalt 20-tunnise veetestide programmi enne tootmise kinnitamist.
+      href: /randdcenter/prototype-workshop
+    - image: https://assets.isupfactory.com/images/sups/factory/isupfactory-uv-resistance-testing.webp
+      title: Kvaliteedi- ja inspektsioonilabor
+      description: Spetsiaalne kvaliteedikindluse labor, mis teeb tõmbeteste, õhukindluse tsükleid, õmbluse koorteste ja materjalide sertifitseerimist, tagamaks, et iga töökojast lahkuv paat vastab meie avaldatud spetsifikatsioonidele.
+      href: /randdcenter/quality-inspection-lab

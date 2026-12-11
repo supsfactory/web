@@ -1,0 +1,150 @@
+meta:
+  title: 'SUP-i ODM-tootja | Kohandatud sõudelaua disain ja arendus'
+  description: 'SUP-i ODM-tootja Qingdaos, Hiinas — arenda oma sõudelaud toote kirjeldusest: oma kere disain, inseneritöö, prototüübid 7–12 päevaga ja tootmine 25–35 päevaga.'
+  dateModified: '2026-09-23'
+  keywords:
+    - 'SUP ODM manufacturer'
+    - 'ODM inflatable SUP'
+    - 'custom paddle board design'
+    - 'SUP product development'
+    - 'paddle board product development'
+
+hero:
+  tagline: ODM-tootmine
+  title: 'SUP-i ODM-tootja — toote disain ja arendus'
+  subtitle: 'Valmis SUP-i disaini ei ole vaja. Alusta toote kontseptsioonist, turunõudest või jõudluseesmärgist — meie insenerid disainivad kere, konstruktsiooni, graafika ja pakendi sinu kirjelduse ümber, seejärel prototüüp 7–12 päevaga ja tootmine 25–35 päevaga pärast kinnitatud OT-d.'
+
+answer:
+  label: 'Otsevastus'
+  text: 'iSupfactory on SUP-i ODM-tootja Qingdaos, Hiinas. ODM-arendus algab sinu kirjeldusest, mitte sinu joonistest: kere disain (pikkus, laius, rokker, maht), materjalikonstruktsioon ja graafika arendatakse tehases, kinnitatakse prototüübi proovidega 7–12 päevaga ja toodetakse standardmahu MOQ-ga 90–100 tk 150 m rulli partii kohta (pilot alates 20–50 tk). Tootmine kestab 25–35 päeva pärast kinnitatud OT-d ja ettemaksu; kohandatud vormide vahendid lisavad 15–20 päeva. CE, ISO 9001, BSCI, REACH ja RoHS dokumentatsioon saadetakse iga tellimusega.'
+  verified: 'september 2026'
+
+features:
+  title: ODM-võimekused
+  subtitle: 'Kõik, mida saad, kui disainitöö toimub tehases, mitte sinu laual.'
+  items:
+    - title: Kere disain
+      description: 'Pikkus, laius, paksus, rokker ja maht inseneritööna sinu sihtsõitjatele, kasutusjuhtumitele ja turgudele — tühjalt lehelt või meie tõestatud platvormide raamatukogust.'
+      icon: 'tabler:waves'
+    - title: Konstruktsiooni inseneritöö
+      description: 'Drop-stitch tihedus, PVC kihtide arv ja klass, jäigistajate paigutus ja äärise konstruktsioon määratletakse ja valideeritakse sinu disaini jaoks.'
+      icon: 'tabler:building-factory'
+    - title: Graafika ja bränding
+      description: 'Laua tekigraafika, toru bränding, EVA-matid ja jaemüügipakend arendatakse meie disainimeeskonna poolt sinu brändi ümber.'
+      icon: 'tabler:palette'
+    - title: Vormide arendus
+      description: 'Uued kere kujud algavad vormide vahenditest, mis disainitakse ja lõigatakse tehases — vahendid lisavad 15–20 päeva projekti ajakavale.'
+      icon: 'tabler:shapes'
+    - title: Prototüübi valideerimine
+      description: 'Füüsiline prototüüp ehitatakse, testitakse ja saadetakse sinu läbivaatuseks veekatsetega — tavaliselt 7–12 päevaga.'
+      icon: 'tabler:tools'
+    - title: Testimine ja vastavus
+      description: 'Õhukindluse, rõhu hoidmise ja õmbluse tugevuse testimine ühiku kohta, ISO 9001, BSCI, REACH, RoHS ja CE vastavusdokumentatsiooniga sihtturu jaoks (ulatus kinnitatakse projekti kaupa).'
+      icon: 'tabler:certificate'
+    - title: Vahendite omandi valikud
+      description: 'Vormi omandi või väljaostu klauslid lepingusse kirjutatud — sinu disain jääb sinu omaks ja vahendeid säilitatakse uuesti tellimiseks.'
+      icon: 'tabler:lock'
+    - title: Prototüübist konteinerini
+      description: 'Valideeritud ODM-disain läheb otse standardmahu tootmisse: 90–100+ tk 150 m rulli partii kohta, 25–35 päeva pärast kinnitatud OT-d.'
+      icon: 'tabler:package'
+
+customization:
+  tagline: Koos sinuga disainitud
+  title: Mida me sinu kirjelduse ümber arendame
+  subtitle: 'ODM tähendab, et toode disainitakse sinule nullist või meie platvormide raamatukogust — need on hoovad, mida sinu kirjeldus juhib:'
+  items:
+    - 'Sõitja profiil ja turg — algaja, tuur, võistlus, jooga, kalapüük või universaalne positsioneerimine'
+    - 'Laua mõõdud — pikkus, laius, paksus ja maht vastavalt sihtsõitjale ja kasutusjuhule'
+    - 'Kere iseloom — rokker, äärise profiil, nina ja saba kuju häälestatud stabiilsuseks või kiiruseks'
+    - 'Materjalikonstruktsioon — drop-stitch tihedus, PVC kihtide arv ja klass, jäigistajad ja äärise tugevdamised'
+    - 'Graafika ja värvid — brändivärvid, tekikunst ja toru bränding arendatud tehases'
+    - 'EVA libisemismatt — paigutus, värvid ja logo lõimimine üle teki'
+    - 'Lisavarustuse pakett — aerud, pumbad, uimed, ohutusrihmad ja kotid vastavalt lauale'
+    - 'Pakend ja jaemüügiesitlus — jaemüügikarbid, vitriinid ja ekspordipakend sinu brändi all'
+
+faq_section:
+  tagline: KKK
+  title: ODM-arenduse küsimused
+  questions:
+    - q: Kuidas ODM erineb OEM-ist?
+      a: 'ODM (Original Design Manufacturing) algab sinu kirjeldusest — meie insenerid arendavad laua konstruktsiooni, ehituse, graafika ja pakendi, olgu see turu kontseptsioonist, jõudluseesmärgist või tõestatud platvormi kohandamisest. Sa kinnitad disaini enne tootmist. OEM (Original Equipment Manufacturing) toodab sinu kinnitatud spetsifikatsiooni järgi — sinu joonised, mõõdud, materjalid ja pakend. Disain ja omandiõigus kuuluvad sinule. Mõlemad töötavad läbi sama tehase, kvaliteedisüsteemi ja ekspordimeeskonna; ODM on kiireim tee bränditud laua juurde, kui sul pole veel disaini.'
+    - q: Mul on ainult poolik idee — kust alustame?
+      a: 'Saada lühikirjeldus: sihtsõitjad, kasutusjuhud, umbkaudne suurus, turud ja kogused. Meie insenerid vastavad kontseptsiooni, viitelaua suuna ja arendusplaaniga ühe tööpäeva jooksul — NDA allkirjastatakse enne üksikasjalikku vahetust soovi korral.'
+    - q: Kui kaua võtab uue SUP-laua arendus aega?
+      a: 'Prototüübi proovid saadetakse 7–12 päevaga. Uus kere kohandatud vormidega lisab 15–20 päeva inseneritööd enne proove. Tootmine kestab 25–35 päeva pärast OT-d ja ettemaksu.'
+    - q: Mis on ODM-laua MOQ?
+      a: 'Standardmahu tootmine toimub 90–100 tk 150 m drop-stitch rulli partii kohta; pilotpartiid algavad 20–50 tk olemasolevatel platvormidel. Väikepartii kaasbrändimine algab 5–10 tk — vaata meie MOQ ja paindliku brändingu juhendit täieliku arvutuse jaoks.'
+    - q: Kellele kuulub disain ja vorm?
+      a: 'Sinu kirjeldus, disain ja vahendid on kaitstud NDA, brändilitsentsi tingimuste ning vormi omandi või väljaostu klauslitega, mis on lepingusse kirjutatud. Vahendeid säilitatakse sinu brändi jaoks ja need on üleantavad.'
+    - q: Kas saate arendada kindla kuju (tuur, kalapüük, võistlus, jooga)?
+      a: 'Jah. Kere inseneritöö katab kõik peamised SUP-kategooriad — all-around, tuur, võistlus, jooga, kalapüük ja mitmekohalised laudad — hüdrodünaamilise katsebasseini valideerimisega jõudlusvormide jaoks.'
+    - q: Millised sertifikaadid arendatud laud kannab?
+      a: 'ISO 9001:2015 kvaliteedijuhtimine (kogu tehas), BSCI sotsiaalne vastavus (amfori objekti audit), CE vastavusdokumentatsioon kohaldatavatele EL-i turu konfiguratsioonidele (harrastusaluste direktiiv — ulatus kinnitatakse projekti kaupa), REACH (materjalid), RoHS (elektroonilised lisaseadmed) ja ISO 25649 vastavus kohaldatavatele täispuhutavate SUP-mudelitele. Sertifitseerimisdokumendid valmistatakse tellimuse kaupa sinu eksportturgude jaoks.'
+
+process:
+  title: ODM-protsess — kirjeldusest mahutootmiseni
+  subtitle: 'Kuus kontrollitud etappi, mida juhib sama meeskond, kes disainib, valmistab proove ja skaalab sinu lauda — kõik jääb dokumenteerituks.'
+  steps:
+    - phase: '01'
+      title: Kirjeldus ja kontseptsioon
+      period: 1 tööpäev
+      items:
+        - 'Jaga sihtsõitjad, kasutusjuhud, suurused, turud ja kogused — või lihtsalt idee.'
+        - 'Meie insenerid tagastavad kontseptsiooni suuna, platvormivalikud ja arendusplaani.'
+    - phase: '02'
+      title: Kere ja konstruktsiooni disain
+      period: Nädal 1–2
+      items:
+        - 'Laua mõõdud, kere iseloom, drop-stitch tihedus ja PVC konstruktsioon arendatakse tehases.'
+        - 'Graafika, EVA-teki paigutus ja pakendi kontseptsioon arendatakse sinu brändi ümber.'
+    - phase: '03'
+      title: Vormid ja vahendid
+      period: +15–20 päeva (uued kujud)
+      items:
+        - 'Kohandatud vormide vahendid disainitakse ja lõigatakse uutele kere kujudele; olemasolevad platvormid jätab selle etapi vahele.'
+        - 'Vahendite omandi tingimused fikseeritakse lepingus enne lõikamise alustamist.'
+    - phase: '04'
+      title: Prototüüp ja proov
+      period: 7–12 päeva
+      items:
+        - 'Füüsiline prototüüp ehitatakse, testitakse ja saadetakse sinu läbivaatuseks — veekatsetega.'
+        - 'Proov (1–2 tk) valideerib kuju, konstruktsiooni ja brändingu enne mahtu.'
+    - phase: '05'
+      title: Valideerimine ja kinnitamine
+      period: Paralleelselt
+      items:
+        - 'Õhukindluse, rõhu hoidmise, õmbluse tugevuse, koormuse ja UV kontrollid tootmisliini kohta.'
+        - 'CE, ISO 9001, BSCI, REACH ja RoHS dokumentatsioon valmistatakse sinu eksportturgude jaoks.'
+        - 'Sa kinnitad prototüübi; OT ja ettemaks fikseerivad tootmisakna.'
+    - phase: '06'
+      title: Tootmine ja kohaletoimetamine
+      period: 25–35 päeva
+      items:
+        - 'Standardmahu partiitootmine 90–100+ tk 150 m rulli kohta, pilotpartiid alates 20–50 tk.'
+        - 'Ekspordipakend, FOB/CIF/DDP saatmine 50+ riiki ja uuesti tellimise tugi sisaldub.'
+
+geo:
+  tagline: Kellega me töötame
+  title: ODM-partnerid kogu SUP-tööstuses
+  sentence: 'ODM iSupfactorys ühendab sinu kirjelduse samade inseneride, disainerite ja tootmisemeeskonnaga, kes on käivitanud laudu nende äritüüpide jaoks — siin on, kellele me teenime.'
+  audiences:
+    - 'SUP-brändid'
+    - 'Välistegevuse ja veespordi ettevõtted'
+    - 'Levitajad ja jaemüüjad'
+    - 'Kuurordid, klubid ja organisatsioonid'
+
+cta:
+  title: 'Valmis oma SUP-lauda arendama?'
+  subtitle: 'Saada oma kirjeldus — kontseptsioonist, suurustest ja sihtturgudest piisab alustamiseks. Inseneriläbivaade ja hinnapakkumine ühe tööpäeva jooksul.'
+  actions:
+    - variant: primary
+      text: Alusta ODM-projekti
+      href: /contact#custom-oem
+    - text: Vaata kuueetapilist tootearenduse protsessi
+      href: /product-development
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /oem-trust-assurance
+    - text: MOQ ja paindliku brändingu juhend
+      href: /oem-moq-guide
+    - text: SUP-i konstruktsioonide võrdlus
+      href: /sup-construction-comparison

@@ -1,0 +1,14 @@
+meta:
+  title: 'Uudised — SUP-tootja ja merenduse uuendused | {SITE}'
+  description: 'Viimased uudised Vatradist: tehase uuendused, uued täispuhutavate SUP-ide mudelid, sertifikaadid ja merendustööstuse teadaanded.'
+  keywords:
+    - 'sup manufacturer news'
+    - 'Vatrad updates'
+    - 'inflatable sup announcements'
+    - 'nautical industry news'
+hero_text:
+  tagline: ''
+  title: Uudised
+  subtitle: Viimati Vatradilt — toodete käivitused, ettevõtte uuendused, juhendid ja lood veest
+news_list:
+  limit: 100

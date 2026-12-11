@@ -1,0 +1,109 @@
+meta:
+  title: 'Tootmisprotsess — toormaterjalist SUP-ini'
+  description: 'Toormaterjalist merivalmis SUP-ini: Vatradi tootmisprotsessi iga samm meie kontrolli all, alates lõikamisest ja keevitamisest kuni testimiseni.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup manufacturing process'
+    - 'inflatable sup factory'
+    - 'paddle board production steps'
+    - 'pvc welding sup'
+hero:
+  tagline: Protsess
+  title: Tootmisprotsess
+  subtitle: Toormaterjalist merivalmis SUP-ini — iga samm meie kontrolli all
+  back_label: Tagasi tehase juurde
+  back_link: /factory
+
+answer:
+  label: 'Otsevastus'
+  text: 'Lauad läbivad viis kontrollitud etappi: materjali inspektsioon (1–2 päeva), CNC automaatne lõikamine (<5 % raiskamine, 2–4 tundi komplekti kohta), torude kuumtsulgemine RF-tugevdatud õmblustega (1–2 päeva laua kohta), drop-stitch tuumi liimimine ja lõplik montaaž koos 100 % õhukindluse ja koormustestimisega enne pakendamist.'
+  verified: 'september 2026'
+
+intro: Erinevalt brändidest, kes tellivad tootmise tehaselt, omab ja haldab Vatrad kogu oma tootmisahela. See vertikaalne integratsioon võimaldab meil hoida ranget kvaliteedikontrolli igas etapis, reageerida kiiresti kohandatud nõuetele ja tagada ühtlane toote kvaliteet partii partii järel. Nii ehitatakse SUP-laud meie objektil.
+
+steps:
+  - step: '01'
+    title: Materjali vastuvõtt ja inspektsioon
+    description: Iga sissetulev PVC-kanga, klaaskiudmatti, vaikude ja riistvara partii kontrollitakse spetsifikatsiooni alusel. Kangasproove testitakse tõmbetugevuse, paksuse ühtluse ja UV-kindluse suhtes enne tootmisse vabastamist. Mittenormitud materjalid pannakse karantiini ja tagastatakse.
+    duration: 1–2 päeva
+  - step: '02'
+    title: Automaatne PVC lõikamine
+    description: <p>Kinnitatud kangased laotakse automaatsesse CNC-lõikusmasinasse ja lõigatakse alla millimeetri täpsusega. Arvutiga optimeeritud paigutus järjestab paneelid raiskamise minimeerimiseks — tavaliselt alla 5 %. Lõigatud paneelid märgistatakse SUP-mudeli ja kambriga ning sidutakse üleandmiseks keevitustöökojasse.</p>
+    duration: 2–4 tundi laua komplekti kohta
+  - step: '03'
+    title: Torude kuumtsulgemine ja keevitamine
+    description: Paneele kinnitatakse ja ühendatakse kuumtsulgemismasinate abil kuumõhu keevitamisega kontrollitud temperatuuridel 200–300 °C. Peamised õmblused tugevdatakse RF-dielektrilise keevitamisega õhikindlate, kõrge tugevusega liigeste jaoks. Valmis kambrit täispuhutakse 18,0 PSI-ni esialgseks õhukindluse kontrolliks enne 24-tunnist rõhu hoidmist.
+    duration: 1–2 päeva SUP-laua kohta
+  - step: '04'
+    title: Drop-stitch tuumi liimimine
+    description: SUP-laudade drop-stitch tuumad liimitakse välismistesse PVC-laminaatidesse kuumlamineerimisega. Tuhandeted sisemised polüesterlõimed ühendavad ülemise ja alumise kihi, luues jäiga struktuuri 12–15 PSI juures. Külgpaelad liidetakse kolmekihiliselt serva tugevuse tagamiseks.
+    duration: 1–2 päeva laua kohta
+  - step: '05'
+    title: SUP-i trükkimine ja dekoratsioon
+    description: SUP-laudade tekigraafika kantakse digitaaltrükiga täisvärvi fotokvaliteediga disainide jaoks ning siidtrükiga vastupidavate logode ja korduvate mustrite jaoks. Trükid kõvendatakse ja tsulgitakse UV- ja kulumiskindluse tagamiseks.
+    duration: 1–2 päeva
+  - step: '06'
+    title: Lõplik montaaž ja paigaldus
+    description: Ventiilid, D-rõngad, käepidemed, uimekastid ja tekmattid paigaldatakse montaažiliinil. Iga laud järgib 100-punktilist montaažikontroll-lehte kohustusliku kinnitusega igas etapis.
+    duration: 1–2 päeva
+  - step: '07'
+    title: Kvaliteedi testimine ja inspektsioon
+    description: 'Iga valmis laud läbib kohustusliku kvaliteedifiltri: kambrite õhukindluse test, riistvara funktsiooni kontroll, kinnitite momendi kontroll ja välimuse inspektsioon. Kohandatud ja prototüüpehitised saavad lisaks veekatseid, hõlmates stabiilsust ja käsitsemist.'
+    duration: 1–2 päeva
+  - step: '08'
+    title: Pakendamine ja saatmine
+    description: Lauad tühjendatakse, volditakse protseduuri kohaselt, pakitakse vastupidavatesse kootud kottidesse või jaekarpidesse ja laaditakse saatmiseks. Iga pakend märgistatakse mudeli, seerianumbri ja sihtkohaga. Koordineerime veokorraldajatega FCL ja LCL konteinerisaadetisi kogu maailmas.
+    duration: 1 päev
+
+evidence_gates:
+  tagline: Inspektsiooni tõendid
+  title: 'Iga etapp jätab kirje — fotod ja raportid'
+  subtitle: 'Allpool on tegelikud inspektsioonifotod ja testraportite kaustad meie seitsmest kontrollitud kvaliteedifiltrist. Iga PDF on tegelik kakskeelne kirje, mille saad alla laadida ja auditeerida — samad kirjed, mis toetavad iga partiid 10-aastases ERP-jälgitavuse arhiivis. Vaata täielikku 7-etapilist voolu saidil /quality.'
+  items:
+    - title: 'PPM — projekti kvaliteedi planeerimine'
+      description: 'Tootmiseelne koosolek lukustab ulatuse, kuldmustri ja kvaliteediinspektsiooni plaani enne liini käivitumist. Lahendamata punktid blokeerivad tootmise vabastamise.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SUP_OEM_QIP.pdf
+      link_label: 'Laadi alla QIP (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node01-ppm.avif
+      alt: Tootmiseelne koosolek, mis vaatab läbi kuldmustri ja kvaliteediinspektsiooni plaani OEM SUP-tellimuse jaoks
+    - title: 'IQC — sissetuleva materjali inspektsioon'
+      description: 'Iga sissetulev PVC, kanga ja riistvara partii kontrollitakse kinnitatud spetsifikatsiooni alusel. Mittenormitud partiipanused pannakse karantiini ja lükatakse tagasi enne liinile vabastamist.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IQC_TEST_REPORTS.pdf
+      link_label: 'Laadi alla IQC-raportid (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node02-iqc.avif
+      alt: Sissetuleva materjali inspektsioon PVC-kangast ja SUP-komponente tehases
+    - title: 'IPQC / FAI — protsessisise kontroll'
+      description: 'Esimene toode verifitseeritakse lukustatud baasjoonte suhtes ja iga vahetus teostab liinil patrullkontrolle. FAI kinnitus versioonilukustab graafika, mõõtmed ja BOM-i.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_IPQC_TEST_REPORTS.pdf
+      link_label: 'Laadi alla IPQC-raportid (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node03-ipqc-fai.avif
+      alt: Protsessisisene inspektsioon ja esimese toote kontroll SUP-tootmise käigus
+    - title: 'Täispuhumine ja õhukindluse testimine'
+      description: '100 % valmis laudadest — mitte proov — saavad 24-tunnise rõhu hoidmise 18,0 PSI juures automaatse tagasilükkamisega üle 0,50 PSI languse. Üks kirje iga kambriga.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_AIRTIGHTNESS_TEST_REPORTS.pdf
+      link_label: 'Laadi alla õhukindluse raportid (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node04-airtightness.avif
+      alt: Täispuhutava SUP-kambri täispuhumine ja õhukindluse testimine
+    - title: 'FQC — lõpptooted inspektsioon'
+      description: 'Valmis laudu mõõdetakse joonise tolerantside alusel ja hinnatakse välimuselt D65 päevavalge lampide all kinnitatud kuldmustri suhtes.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_FQC_TEST_REPORTS.pdf
+      link_label: 'Laadi alla FQC-raportid (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node05-fqc.avif
+      alt: Lõpptoodete inspektsioon valmis SUP-laudadel enne pakkimist
+    - title: 'PSI — pakendamise ja eelkontroll'
+      description: 'Pakitud komplekt kontrollitakse 100 % kliendiga kinnitatud BOM-i alusel — vöötkoodi skaneerimine (klass ≥ B), karbi märgistus ja ISTA-1A kukkumistest enne laadimist.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_PSI_TEST_REPORTS.pdf
+      link_label: 'Laadi alla PSI-raportid (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node06-psi.avif
+      alt: Eelsaadetise kontroll, mis võrdleb pakitud SUP-komplekti BOM-iga
+    - title: 'Saadetise vabastamine ja jälgitavus'
+      description: 'Kvaliteet kinnitab partii alles siis, kui kõik eelnevad kuus filtrit on suletud. Seerianumbrid seotakse partiiga ja kaust antakse üle koos saadetisega.'
+      link: https://assets.isupfactory.com/site/downloads/QINGDAO_VATRAD_GROUP_SHIPMENT_RELEASE_REPORTS.pdf
+      link_label: 'Laadi alla vabastamisraportid (PDF)'
+      image: https://assets.isupfactory.com/site/quality/node07-shipment-release.avif
+      alt: Saadetise vabastamise kinnitus ja partiijälgitavuse kirje üleandmine
+cta:
+  title: Vaata meie seadmeid ja masinaid
+  desc: Tutvu tööstusklassi seadmetega, mis seisavad iga Vatradi SUP-laua taga.
+  label: Vaata seadmeid →
+  link: /factory/equipment

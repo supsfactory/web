@@ -1,0 +1,82 @@
+meta:
+  title: 'Kuidas valida SUP-i paksust — insenerianalüüs'
+  description: 'Kuidas 4", 5" ja 6" täispuhutavad SUP-lauad erinevad jäikuses, kaalus, stabiilsuses ja sirgepidi liikumises, koos paksuse soovitustega.'
+  author: 'iSupfactory'
+  datePublished: '2026-08-04'
+  dateModified: '2026-08-07'
+back_text: 'Tagasi uuringute juurde'
+
+hero:
+  tagline: 'Inseneriteadus'
+  title: 'Kuidas valida SUP-i paksust — insenerianalüüs'
+  subtitle: '6 min. lugemist'
+
+answer:
+  label: 'Otsevastus'
+  text: 'Paksus tasakaalustab jäikuse stabiilsusega: 4" (10 cm) on kõige jäigem, kõige kergem ja kõige kiirem — parim tuurituseks ja võistlemiseks; 5" (12,7 cm) on universaalne valik enamiku sõudjate jaoks; 6" (15,2 cm) maksimeerib esmast stabiilsust joogaks ja raskematele sõudjatele (100+ kg). Õhem ristlõige on konstruktsioonilt jäigem, seega 4" laut 15 PSI juures paindub vähem kui 6" laut 25 PSI juures.'
+  verified: 'september 2026'
+
+content_html: |
+  <h2>Kolm standardpaksust</h2>
+
+  <h3>4" (10 cm) – Tuuritus &amp; jõudlus</h3>
+  <ul>
+    <li>Kõrgeim jäikus – vähem paindumist koormuse all</li>
+    <li>Kõige kergem – vähem materjali, väiksem õhumaht</li>
+    <li>Suurepärane sirgepidi liikumine – vähem küljelt küljele kõikumist</li>
+    <li>Kõige kiirem – väiksem veetakistus, lihtsam libisemine</li>
+    <li>Parim: tuuritus, võistlussõit, treeningusõud, kogenud sõudjad</li>
+  </ul>
+
+  <h3>5" (12,7 cm) – Universaalne</h3>
+  <ul>
+    <li>Hea jäikus – tasakaalustatud paindlikkuse ja jäikuse suhe</li>
+    <li>Keskmine kaal – standardne materjalikasutus</li>
+    <li>Hea primaarne + sekundaarne stabiilsus</li>
+    <li>Parim: harrastussõud, algajad, vaba aja veedamine järvel ja jõel</li>
+  </ul>
+
+  <h3>6" (15,2 cm) – Stabiilsus &amp; jooga</h3>
+  <ul>
+    <li>Kõrgeim esmane stabiilsus – tohutu ujutusjõud</li>
+    <li>Kõige raskem – rohkem PVC-materjali, suurem õhumaht</li>
+    <li>Kõige aeglasem – suurem veetakistus, libisemist raskem hoida</li>
+    <li>Parim: jooga/treening, rasked sõudjad (100+ kg), väga lainelised tingimused</li>
+  </ul>
+
+  <h2>Insenerianalüüs</h2>
+  <p>Täispuhutava SUP-i jäikust määravad sisene õhurõhk ja laua ristlõike inertsimoment. 20 PSI juures näitab 4" laut umbes 30 % väiksemat paindumist koormuse all kui sama lai ja pikk 6" laut. Esmane stabiilsus tuleb veeliini laiusest ja ujutusjõust; sekundaarne stabiilsus sõltub servade kujust ja laua laiusest.</p>
+
+  <h2>Paksus sõudja kaalu järgi</h2>
+  <table class="w-full text-sm border-collapse">
+    <thead>
+      <tr class="bg-gray-100">
+        <th class="p-3 text-left font-semibold text-gray-900 border">Sõudja kaal</th>
+        <th class="p-3 text-left font-semibold text-gray-900 border">Soovitatav paksus</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="p-3 border">Alla 65 kg (143 lbs)</td><td class="p-3 border">4"</td></tr>
+      <tr><td class="p-3 border">65 – 90 kg (143 – 198 lbs)</td><td class="p-3 border">5"</td></tr>
+      <tr><td class="p-3 border">90 – 115 kg (198 – 253 lbs)</td><td class="p-3 border">5" või 6"</td></tr>
+      <tr><td class="p-3 border">Üle 115 kg (253 lbs)</td><td class="p-3 border">6"</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Paksuse ja PSI-i kompromiss</h2>
+  <p>Levinud eksiarvamus on, et kõrgem PSI saab kompenseerida liigset paksust. 25 PSI juures paindub 6" laut rohkem kui 4" laut 15 PSI juures, sest geomeetriline inertsimoment domineerib jäikuse võrrandis. Jõudlusorienteeritud sõudjate jaoks on õhem laut madalama rõhu juures parem kui paksem laut kõrgema rõhu juures.</p>
+
+  <h2>Vatradi valik</h2>
+  <ul>
+    <li><strong>4" laudad:</strong> Cheetah Touring seeria – 12' x 30" x 4" tuuritus-SUP-id treeninguks ja pikamaaksõiduks</li>
+    <li><strong>5" laudad:</strong> Cheetah All-Round seeria – 10'6" x 32" x 5" harrastuskasutuseks</li>
+    <li><strong>6" laudad:</strong> Cheetah Ultra-Stable seeria – 10' x 34" x 6" joogaks, suurtele sõudjatele ja fotograafiaplatvormideks</li>
+  </ul>
+  <p>Kõik laudad kasutavad 1 680 DTEX drop-stitch tuumasid 15 PSI hinnatud rõhuga ja 1,2 mm PVC-laminaate.</p>
+  <p>Paksus, PSI ja kangaspetsifikatsioon on kohandatavate sarjade puhul kõik seadistatavad — vaata, kuidas me <a href="/oem-manufacturing">projekteerime laudu OEM- ja privaatbrändide jaoks</a>, ja tutvu meie lauaehitusega <a href="/factory">tehasapõrandal</a>.</p>
+
+cta:
+  title: 'Pole kindel, milline paksus sulle sobib?'
+  subtitle: 'Vaata meie SUP-i valikut või konsulteeri meie suuruse valimise meeskonnaga.'
+  button_text: 'Vaata SUP-laudu'
+  button_link: /products

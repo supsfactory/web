@@ -1,0 +1,219 @@
+meta:
+  title: 'Kohandatud SUP-i MOQ ja tähtaeg: 1 proovist konteinermahuni'
+  description: 'Kohandatud SUP-i MOQ ja tähtaja tasemed: proovid 7–12 päeva jooksul, 20–50 laua katsetellimused, 90–100+ standardmaht 150 m rulli kohta, tootmine 25–35 päeva jooksul.'
+  dateModified: '2026-08-16'
+  keywords:
+    - 'custom SUP MOQ'
+    - 'SUP production lead time'
+    - 'inflatable SUP minimum order quantity'
+    - 'SUP pilot order'
+    - 'custom paddle board lead time'
+    - 'OEM SUP factory lead time'
+    - 'SUP sample order'
+
+hero:
+  tagline: 'Kohandatud SUP-i MOQ ja tähtaeg'
+  title: '1 proovist konteinermahuni — MOQ ja tähtaeg lahti seletatult'
+  subtitle: 'Arusaadav selgitus kohandatud täispuhutavate SUP-ide tellimuse koguse astmetest ja tootmise tähtaegadest: mida sa igal etapil tellida saad, kui kaua iga etapp tegelikult võtab ja kuidas proov, pilot ja mahutellimus ühte projekti mahuvad. Inseneritöö ja tegevus: Qingdao Vatrad Group Co., Ltd.'
+  actions:
+    - variant: primary
+      text: Saa projekti MOQ ja tähtaja jaotus
+      href: /contact#moq-guide
+    - text: MOQ-i ja paindliku brändimise juhend
+      href: /oem-moq-guide
+
+answer:
+  label: 'Otsevastus'
+  text: 'MOQ ja tähtaeg on projektipõhised, kuid raamistik on fikseeritud. Iga kohandatud SUP-projekt läbib samad astmelised etapid: proovide arendus (1–2 lauda, valmis 7–12 päeva jooksul), katse- ja pilotpartiid (20–50 lauda) ning standardsed mahusadud (90–100+ lauda 150 m drop-stitch kangasrulli kohta). Tootmise tähtaeg on 25–35 päeva kinnitatud OT-st ja ettemaksust; kui sinu projekt vajab eksklusiivset kere, lisab vormi arendus 15–20 päeva enne tootmise algust. Niisiis näeb tüüpiline esimene projekt välja nii: proovid umbes 1–2 nädala jooksul, pilotlauad 4–6 nädala jooksul ja esimene täissadu saadetakse umbes 6–8 nädalat pärast tellimuse kinnitamist.'
+  verified: 'september 2026'
+
+moq_lead_table:
+  tagline: Raamistik
+  title: 'Kohandatud SUP-i MOQ ja tähtaja tasemed ühe pilguga'
+  subtitle: 'Iga etapp valideerib järgmise. Sa ei hüpa kunagi otse joonistusest konteinerini — sa kinnitad kere, graafika ja pakendi igal tasemel, enne kui rohkemate laudade kasuks commitid.'
+  headers:
+    stage: Tellimuse etapp
+    quantity: Tüüpiline kogus
+    lead_time: Tähtaeg
+    best_for: Sobib kõige paremini
+  rows:
+    - stage: 'Proovide arendus'
+      quantity: '1–2 lauda'
+      lead_time: '7–12 päeva'
+      best_for: 'Kere jäikuse, EVA libisemismati tekstuuri, graafika täpsuse ja lisavarustuse sobivuse valideerimine. Proovitasud kehtivad ja arvestatakse sinu tootmistellimuse hulgast maha lepingu allkirjastamisel.'
+    - stage: 'Katse- / pilotpartii'
+      quantity: '20–50 lauda'
+      lead_time: '25–35 päeva'
+      best_for: 'Hooajaeelne kommertstestimine, turu valideerimine ja esimene müük olemasolevaid kereplatvorme, laomaterjale ja lihtsustatud pakendit kasutades.'
+    - stage: 'Standardne mahusadu'
+      quantity: '90–100+ lauda 150 m rulli kohta'
+      lead_time: '25–35 päeva'
+      best_for: 'Täielik tootmise tõhusus tervetel 150 m kangasrullidel — null kangasühendusi, ühtlane kiudude pingutus ja amortiseeritud liinide seadistamine. Kohandatud vormiga kujud jooksevad sel tasemel.'
+    - stage: 'Suuremahuline programm'
+      quantity: '300+ lauda'
+      lead_time: '25–35 päeva partii kohta, jaotatud saadetised'
+      best_for: 'Konteinermahus programmid ja hooajalised laevastikud, planeeritud üle mitme tootmispartii, nii et sinu ladu ja rahavoog jäävad hallatavaks.'
+
+moq_drivers:
+  tagline: Mis määrab sinu MOQ
+  title: 'Kuus tegurit, mis otsustavad sinu minimaalse koguse'
+  subtitle: 'MOQ pole juhuslik number, mille müügimeeskond valib. See arvutatakse kogu toote arhitektuurist — neid komponente hinnatakse koos enne hinnapakkumist.'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: H
+      icon_bg: blue
+      title: 'Kere kuju ja vahendid'
+      desc: 'Olemasolevad tehase rocker-vormid võimaldavad pilotpartiid alates 20 laudast. Eksklusiivne kere vajab eraldatud CAD-lõiketerasid ja EVA kuumvajutusvahendeid ning vahendite arendus lisab graifikusse 15–20 päeva.'
+    - icon: C
+      icon_bg: green
+      title: 'Värviskeemid ja PVC'
+      desc: 'Standardsed laovärvid jooksevad pilotkogustes, samas kui omanduses olevad Pantone-värvitud PVC-lehed nõuavad eraldatud keemilise värvimise sadusid omaenda toormaterjali miinimumitega.'
+    - icon: A
+      icon_bg: purple
+      title: 'Graafika ja trükikate'
+      desc: 'Nina-logo saab siiditrükida väikestes partiidena, samas kui täispinna- või mitme paneeliga graafika vajab digitaalse trüki ettevalmistust ja katetestimist, mis tõstab praktilist partiisuurust.'
+    - icon: B
+      icon_bg: orange
+      title: 'Bränditud pakend'
+      desc: 'Kohandatud 5-kihilised jaemüügi kingitusekarbid kannavad sõltumatut ofsettrüki masina miinimumit. Telli vähem karpe ja me säilitame ülejäägi ja väljastame selle sinu planeeritud saadetiste vahel.'
+    - icon: G
+      icon_bg: blue
+      title: 'Lisavarustuse paketid'
+      desc: 'Standardseadmete alumiiniumist või nüloonist aerud, pumbad ja kotid järgivad alamtasemete tarnijate partiid. Täielikult bränditud süsinikaerud ja kohandatud pumbad järgivad omaenda tootmise miinimume.'
+    - icon: S
+      icon_bg: green
+      title: 'Hooaja ja maksete planeerimine'
+      desc: 'Hooajaeelses aknas esitatud tellimused saavad kinnitatud tootmisaknad. 300+ laua programmide jaotatud saadetiste graafikud kinnitatakse lepingus, mitte pärast tootmist.'
+
+moq_timeline:
+  tagline: Täielik ajakava
+  title: 'Toote kirjeldusest saadetud laudadeni: päev päevalt'
+  subtitle: 'Tüüpilise kohandatud SUP-programmi täielik graafik. Olemasolevad kereplatvormid surutakse kokku selle ajakava vasakusse ossa; eksklusiivne kere lisab vormi arenduse etapi.'
+  steps:
+    - step: 'Päev 0'
+      title: 'Esita oma toote kirjeldus'
+      desc: 'Laua mudel, sihtkogus, värviskeemid, graafika ja pakendinõuded. Inseneriläbivaatus valmib ühe tööpäeva jooksul.'
+    - step: 'Päevad 1–2'
+      title: 'Inseneriläbivaatus ja teostatavus'
+      desc: 'Meie insenerimeeskond kontrollib kere geomeetria, materjalid ja vastavustee ning kinnitab, kas projekt mahub olemasolevatele platvormidele või vajab uusi vahendeid.'
+    - step: 'Päevad 3–7'
+      title: 'Spetsifikatsioon ja üksikasjalik hinnapakkumine'
+      desc: 'Saad täieliku spetsifikatsiooni koos MOQ-arvutuse, tähtaegade lõikude ja üksikasjalike kuludega — sealhulgas mis tahes vormitasud — enne mis tahes kohustust.'
+    - step: 'Päevad 7–12'
+      title: 'Proovide arendus (1–2 lauda)'
+      desc: 'Füüsiline proov ehitatakse ja testitakse: kere jäikus, EVA libisemismati tekstuur, graafika täpsus ja lisavarustuse sobivus. Proovitasud arvestatakse tootmistellimuse hulgast maha allkirjastamisel.'
+    - step: '+15–20 päeva'
+      title: 'Kohandatud vormi arendus (ainult eksklusiivsed kered)'
+      desc: 'Ainult uue kere kujuga projektidele: CNC-lõiketerad, EVA kuumvajutusvahendid ja vormikatsetused viiakse lõpule, enne kui mahutootmine saab alata.'
+    - step: '25–35 päeva'
+      title: 'Tootmine pärast kinnitatud OT-d ja ettemaksu'
+      desc: 'Täielikud 150 m kangasrullid, Pantone-materjalid, bränditud pakend ja 100-punktiline montaaž. Iga laud läbib 24-tunnise rõhu- ja õhukindluse testimise.'
+    - step: '300+ lauda'
+      title: 'Jaotatud saadetiste planeerimine'
+      desc: 'Suured programmid saadetakse planeeritud partiidena, et sobituda hooajalise müügiga, lao mahutavusega ja makse vahe-eesmärkidega.'
+    - step: 'Päev 0–90'
+      title: 'Tüüpiline esimese tellimuse horisont'
+      desc: 'Kirjeldusest kohaletoimetatud esimese saduni: umbes 6–8 nädalat olemasolevaid platvorme kasutades, 8–12 nädalat koos kohandatud vormiga. Mitmerulli- ja konteinerprogrammid ulatuvad sellest kavandatult kaugemale.'
+
+expedite:
+  tagline: Hoia ajakava lühike
+  title: 'Mis hoiab tähtaja tiheda'
+  subtitle: 'Kolm kangtõstukit lasevad sul ajakava kokku suruda muutmata rullifüüsika põhitõdesid.'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Proovid on vaikimisi kiired'
+      desc: 'Proovide arendus võtab iga projekti puhul 7–12 päeva. Kasuta prooviringi spetsifikatsiooni külmutamiseks, et tootmine ei jääks kunagi hiljaste graafikaotsuste ootusesse.'
+    - icon: P
+      icon_bg: green
+      title: 'Tootmisaknad kinnitatakse ette'
+      desc: 'Hooajaeelsed tellimused lukustavad kinnitatud tootmisaknad. See, et mitu klienti broneerivad sama akent, on täpselt põhjus, miks varasemad ettemaksud saavad varasemad liinid.'
+    - icon: T
+      icon_bg: purple
+      title: 'Läbipaistvad etapikontrollid'
+      desc: 'Iga kontroll — proovi kinnitamine, BOM-i külmutamine, graafika külmutamine, OT ja ettemaks — lepivad kokku lepingus koos kuupäevaga. Sa tead alati, millisel päeval kell taas käivitub.'
+
+scenarios:
+  tagline: 'Kolm realistlikku sisenemispunkti'
+  title: 'Milline tee sobib sinu projektiga?'
+  subtitle: 'Sama tehas, kolm erinevat sisenemisteed. Vali oma olukorrale lähim stsenaarium ja kasuta seda, kui meiega ühendust võtad.'
+  features:
+    - icon: A
+      icon_bg: orange
+      title: 'Stardibränd: valideeri, enne kui commitid'
+      desc: 'Telli kõigepealt 1–2 proovi (7–12 päeva), testi sõidukvaliteeti ja fotograafiat, seejärel esita 20–50 lauda katsetellimus müügi testimiseks enne mis tahes täissadu. Esimese hooaja kogu kokkupuude jääb alla 50 laua.'
+    - icon: B
+      icon_bg: blue
+      title: 'Kuurort või rendioperaator: esita pilot, seejärel skaleeri'
+      desc: '20–50 lauda pilotpartii lihtsustatud pakendiga kannab sind läbi hooajaeelse aja. Kui kasutusandmed tagasi tulevad, skaleeri 90–100+ lauda standardsadudesse bränditud pakendiga.'
+    - icon: C
+      icon_bg: green
+      title: 'Kaugelearenenud bränd: täielikult kohandatud konteinerprogrammid'
+      desc: 'Olemasolevad brändid tellivad 90–100+ lauda 150 m rulli kohta eksklusiivsete kerete ja täispinna brändinguga. Kohandatud vormi vahendid lisavad 15–20 päeva; 300+ lauda programmid saadetakse jaotatud graafikute alusel.'
+
+moq_quality:
+  tagline: 'Kvaliteedikontroll ja vastavus'
+  title: 'Sama kvaliteedisüsteem igas tellimuse suuruses'
+  subtitle: '1-laudaalane proov ja 300+ lauda programm läbivad samad kvaliteedikontrollid ja sama vastavusdokumentatsiooni. „Madal MOQ" ei tähenda kunagi „madal standard".'
+  grid: 'sm:grid-cols-2 lg:grid-cols-3'
+  features:
+    - icon: C
+      icon_bg: blue
+      title: 'Vastavusdokumendid igas mahus'
+      desc: 'CE, ISO 9001, BSCI, REACH ja RoHS sertifitseerimise dokumentatsioon esitatakse iga tellimusega — sealhulgas üksikute proovidega — sertifikaadinumbritega soovil.'
+    - icon: A
+      icon_bg: green
+      title: '100-punktiline montaaži kontroll-loend'
+      desc: 'Iga laud läbib sama 100-punktilise montaaži kontroll-loendi sõltumata partiisuurusest: materjalid, keevitamine, ventiilid, äärised, uimed ja lisavarustuse sobivus kontrollitakse rida realt.'
+    - icon: P
+      icon_bg: purple
+      title: '24-tunnine rõhu- ja õhukindluse testimine'
+      desc: 'Iga laud pumbatakse 18,0 PSI-ni ja hoitakse 24 tundi. Rõhulangus üle 0,50 PSI käivitab automaatse tagasilükkamise — sama kontroll proovile ja konteinerile.'
+    - icon: R
+      icon_bg: orange
+      title: 'RF-keevituse ja ääriste ühendamise kontroll'
+      desc: 'Kolmekihiline äärislintide ühendamine ja RF-keevitatud õmblused kontrollitakse visuaalselt ja mõõtmetelt kinnitatud proovi suhtes, enne kui mis tahes tootmissadu algab.'
+    - icon: B
+      icon_bg: blue
+      title: 'ERP partiijälgitavus (10 aastat)'
+      desc: 'Iga laud kannab seerianumbriga tootmiskirjeid — materjalid, operaatorid, testid ja inspektsiooni tulemused — säilitatakse 10 aastat ja on saadaval auditeerimiseks.'
+    - icon: I
+      icon_bg: green
+      title: 'Valmis kolmanda osapoole inspektsiooniks'
+      desc: 'Partiitootmine on igal etapil valmis kolmanda osapoole inspektsiooniks. Enamik kliente kasutab ka meie 7-etapilist inspektsioonisüsteemi või eelsaatmise inspektsiooni mahuprogrammides.'
+
+moq_faqs:
+  tagline: KKK
+  title: 'Korduma kippuvad küsimused MOQ ja tähtaja kohta'
+  items:
+    - q: 'Mis on kohandatud SUP-i minimaalne tellimuse kogus?'
+      a: 'See sõltub sinu projekti etapist: proovid on 1–2 lauda, kaasbrändimise väikepartiid algavad 5–10 tükist, katse- ja pilotpartiid jooksevad 20–50 lauda ja standardsedu mahutootmine jookseb 90–100+ lauda 150 m drop-stitch kangasrulli kohta. Kohandatud vormiga kujud jooksevad mahutasemel. Me kinnitame sinu konfiguratsiooni täpse arvutuse enne hinnapakkumist.'
+    - q: 'Kui kaua võtab täispuhutava SUP-i proov aega?'
+      a: 'Proovide arendus võtab 7–12 päeva. Proov kinnitab kere jäikuse, EVA libisemismati tekstuuri, graafika täpsuse ja lisavarustuse sobivuse. Proovitasud kehtivad ja arvestatakse sinu tootmistellimuse hulgast maha lepingu allkirjastamisel.'
+    - q: 'Kui kaua võtab tootmine pärast tellimuse kinnitamist?'
+      a: 'Tootmise tähtaeg on 25–35 päeva kinnitatud OT-st ja ettemaksust. Kui sinu projekt hõlmab eksklusiivset kere, lisab kohandatud vormi arendus 15–20 päeva vahendeid enne tootmise algust.'
+    - q: 'Kas MOQ arvutatakse tellimuse, mudeli või värviskeemi kohta?'
+      a: 'MOQ võib kehtida mudeli, värviskeemi, graafikaversiooni, pakendikonfiguratsiooni või kogutellimuse kohta. Kuna erineva paksusega drop-stitch ja erineva värviga PVC tulevad erinevatest toormaterjali rullidest, loob 50 lauda tellimine 5 värvi vahel 5 eraldatud kangasrulli nõude. Me kinnitame arvutuse sinu SKU-maatriksi suhtes.'
+    - q: 'Kas saan alustada ainult 1–2 laudaga turu testimiseks?'
+      a: 'Jah. 1–2 lauda proovitellimus on kõige odavam võimalik valideerimine: kere jäikus, graafika ja lisavarustuse sobivus kinnitatakse enne mis tahes finantskohustust sadu suhtes. Sealt astud üles 20–50 lauda katsetellimusse kommertsvalideerimiseks.'
+    - q: 'Kas 300+ lauda programm saab saadetud mitmes partiis?'
+      a: 'Jah. Suuremahulisi programme saab planeerida jaotatud saadetistena üle tootmispartiide, nii et hooajalised laevastikud jõuavad kohale siis, kui vaja, ja rahavoog ning laduruum jäävad hallatavaks. Graafikud kinnitatakse lepingus, mitte pärast tootmist.'
+
+evidence_review:
+  tagline: 'Tõendid ja kontrollimine'
+  title: 'KINNITATUD SPETSIFIKATSIOONID'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmise insenerimeeskond Laixi Qingdao tehases. Sertifikaadid, kvaliteedikontrolli inspektsioonikirjed, rõhu- ja struktuurtestide aruanded ning partiijälgitavuse kirjed on saadaval soovil. Spetsifikatsioonid viimati kontrollitud september 2026.'
+
+cta:
+  title: 'Saa oma projektipõhine MOQ ja tähtaeg?'
+  subtitle: 'Saada meile oma lauamudel, esimese hooaja sihtkogus ja brändingunõuded. Meie insenerimeeskond kinnitab, kas proovi-, katse- või mahuteave sobib — koos täpse MOQ-arvutuse ja päevapäevase graafikuga. Päringu esitamine ei kohusta sind tellimusele.'
+  actions:
+    - variant: primary
+      text: Taotle MOQ ja tähtaja jaotus
+      href: /contact#moq-guide
+    - text: Mõõda paindliku brändimise juhendi vastu
+      href: /oem-moq-guide
+    - text: Käivita uus bränd madala MOQ-ga katsetellimusega
+      href: /new-brand-trial-order
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /oem-trust-assurance

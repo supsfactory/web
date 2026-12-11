@@ -1,0 +1,85 @@
+meta:
+  title: 'SUP-i suuruse ja spetsifikatsioonide juhend — täispuhutavad sõudelauad | {SITE}'
+  description: 'Mõõtmed, mahtuvused ja soovitatud kasutused igale Vatradi lauale. Leia oma vajadustele sobiv täispuhutava SUP-i suurus.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup size guide'
+    - 'paddle board dimensions'
+    - 'inflatable sup specs'
+    - 'sup size chart'
+hero:
+  title: Suuruse ja spetsifikatsioonide juhend
+  subtitle: Mõõtmed, mahtuvused ja soovitatud kasutused igale Vatradi tootele.
+
+categories:
+  inflatable: Täispuhutavad SUP-id, mis on loodud kaasaskantavuseks ilma jõudlust ohverdamata. Sobita õige suurus oma kaalu ja sõudmisstiiliga.
+  sup: Seisvel sõudelauad tuurituseks, joogaks, treeninguks ja harrastussõudmiseks. Vali pikkuse ja sõitja kaalu järgi.
+  accessory: Tarvikud ja ohutusvarustus, mis täiendavad sinu SUP-lauda. Universaalsed suurused mitme valikuga.
+
+table:
+  headers:
+    product: Toode
+    length: Pikkus
+    width: Laius
+    weight: Kaal
+    max_load: Maks. koormus
+    best_for: Parim kasutuseks
+  rows:
+    - product: 'Universaalne SUP (Explorer 11 ft)'
+      length: '11''0" (335 cm)'
+      width: '32" (81 cm)'
+      weight: 19 lbs (8,6 kg)
+      max_load: 220 lbs (100 kg)
+      best_for: Algajad, harrastus, perega sõudmine järvedel ja rahulikel jõgedel
+    - product: 'Universaalne SUP (10''6")'
+      length: '10''6" (320 cm)'
+      width: '32" (81 cm)'
+      weight: 18 lbs (8,2 kg)
+      max_load: 200 lbs (90 kg)
+      best_for: Kergemad sõitjad, jooga ja üldine harrastus
+    - product: 'Tuuritus-SUP (12 ft)'
+      length: '12''0" (366 cm)'
+      width: '30" (76 cm)'
+      weight: 23 lbs (10,4 kg)
+      max_load: 260 lbs (118 kg)
+      best_for: Pikamaasõit, kiirus ja ranniku tuuritus
+    - product: 'Tuuritus-SUP (14 ft)'
+      length: '14''0" (427 cm)'
+      width: '28" (71 cm)'
+      weight: 26 lbs (11,8 kg)
+      max_load: 275 lbs (125 kg)
+      best_for: Võistlussõit ja pika vahemaaga ekspeditsioonisõud
+    - product: 'Surfi-SUP (8–10 ft)'
+      length: '8''0"–10''0" (244–305 cm)'
+      width: '30" (76 cm)'
+      weight: 17 lbs (7,7 kg)
+      max_load: 180 lbs (82 kg)
+      best_for: Lainelaskumine ja manööverdatav surf
+    - product: 'Jooga / treeningu SUP (11 ft)'
+      length: '11''0" (335 cm)'
+      width: '34" (86 cm)'
+      weight: 22 lbs (10 kg)
+      max_load: 240 lbs (109 kg)
+      best_for: Jooga, trenn ja stabiilne harrastus
+
+how_to_choose:
+  title: Kuidas valida õige suurus
+  cards:
+    - title: SUP-lauad
+      description: Vali pikkus oma kaalu ja kavandatud kasutuse järgi. Laiemad laudad (32"+) pakuvad rohkem stabiilsust. Pikemad laudad (11-12 ft) hoiavad tuuritusel paremini suunda. Raskemad sõudjad vajavad suurema mahuga laudu.
+    - title: Tuuritus-SUP-id
+      description: Pikemad laudad (11–12 ft) on parimad vahemaa läbimiseks ja tuurituseks. Laiemad laudad (32"+) pakuvad rohkem stabiilsust. Kontrolli kaalumahtuvust kogu koormuse jaoks, sealhulgas varustus.
+    - title: Universaalsed SUP-id
+      description: Vali pikkus sõitja kaalu ja kavandatud kasutuse järgi. Universaalsed laudad sobivad harrastuseks, trenniks ja joogaks. Väiksemad laudad on manööverdatavamad.
+
+cta:
+  title: 'Sirvi laudu suuruse järgi või räägi inseneriga'
+  subtitle: 'Võrdle tuurituse, universaalse ja jooga mudeleid meie tootevalikus — või saada meile oma sõitjate koosseis ja me soovitame sinu projektile õiged suurused.'
+  actions:
+    - variant: primary
+      text: Sirvi SUP-tooteid
+      href: /products
+    - text: Rohkem sõudmisteadmisi
+      href: /knowledge
+    - text: Kuidas laudu ehitatakse
+      href: /factory/process

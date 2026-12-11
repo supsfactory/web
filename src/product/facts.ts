@@ -122,7 +122,7 @@ export interface FactShorthands {
   pressureReject: string
 }
 
-export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms' | 'lt' | 'lv', FactShorthands> = {
+export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl' | 'sv' | 'no' | 'pl' | 'da' | 'fi' | 'ru' | 'cs' | 'ar' | 'tr' | 'ro' | 'hu' | 'ja' | 'ko' | 'id' | 'th' | 'tl' | 'el' | 'hr' | 'sk' | 'bg' | 'sl' | 'sr' | 'he' | 'ms' | 'lt' | 'lv' | 'et', FactShorthands> = {
   en: {
     moq: {
       existingPlatform: FACTS.moq.existingPlatform,
@@ -650,6 +650,22 @@ export const FACTS_LOCALE: Record<'en' | 'es' | 'fr' | 'de' | 'it' | 'pt' | 'nl'
     assemblyChecklist: '100',
     pressureTest: '18,0 PSI · noturēts 24 stundas',
     pressureReject: 'spiediena kritums >0,50 PSI/24 h (automātiska noraidīšana)',
+  },
+  et: {
+    moq: {
+      existingPlatform: '5–10 tk (ainult logo olemasoleval vormil, sama materjalirull)',
+      trialStandard: '20–50 tk (kohandatud graafika või väike spetsifikatsiooni muudatus, sama materjalirull)',
+      standardRun: '90–100+ tk kinnitatud konfiguratsiooni kohta, arvestades materjalirulli ja pakendi nõudeid',
+      customMould: '90–100+ tk (uus kuju nõuab eraldi vormi; vahendite valmistamine lisab 15–20 päeva)',
+    },
+    leadTime: '25–35 päeva',
+    leadTimeDetail: '25–35 päeva alates kinnitatud ostutellimusest (OT) ja ettemaksust; kohandatud vormi arendus lisab 15–20 päeva vahendite valmistamiseks.',
+    sampleTime: '7–12 päeva',
+    annualCapacity: '120 000+ tk',
+    ndaWindow: '4 töötundi',
+    assemblyChecklist: '100',
+    pressureTest: '18,0 PSI · hoitud 24 tundi',
+    pressureReject: 'rõhulangus >0,50 PSI/24 h (automaatne tagasilükkamine)',
   },
 }
 

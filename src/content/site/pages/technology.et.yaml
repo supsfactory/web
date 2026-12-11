@@ -1,0 +1,45 @@
+meta:
+  title: 'Tehnoloogia — Drop-stitch ja mere-PVC | {SITE}'
+  description: 'Vatrad tehnoloogiad: drop-stitch konstruktsioon, mere-PVC, kahekihilised ehitused ja kõrgrõhk. Innovatsioon professionaalselt täispuhutavate SUP-ide tootjalt.'
+  dateModified: '2026-08'
+  keywords:
+    - 'sup technology'
+    - 'drop stitch construction'
+    - 'high pressure sup'
+    - 'inflatable sup materials'
+hero:
+  tagline: Tehnoloogia
+  title: Ehitatud jõudluseks
+  subtitle: Iga Vatrad täispuhutav SUP on konstrueeritud drop-stitch konstruktsiooni ja mereklassi PVC-ga — täppsmaterjalid ja tootmismeetodid, mis on testitud nõudlikes merekeskkondades.
+
+sections:
+  - title: Drop-stitch tuum
+    description: Tuhanded sisemised polüesterniidid ühendavad ülemise ja alumise kihi, luues jäiga struktuuri 12-15 PSI juures. See on sama tehnoloogia, mida kasutatakse professionaalsetes sõudelaudades ja täispuhutavates võistlus-SUP-ides.
+    imageAlt: DS-tuumi skeem
+  - title: Mereklassi PVC
+    description: Mitmekihiline laminaat-PVC kangs, hinnatud merekeskkondadele. Iga kiht on ühendatud sulatuskeevitusega, mitte liimiga, kõrvaldades delaminatsiooni riskid. Testitud UV-kindluse, soolavee korrosiooni ja kulumise suhtes.
+    imageAlt: PVC-kiht
+  - title: Sõjaväeklassi PVC
+    description: Kasutatakse kõigil SUP-mudelitel; premium-PVC pakub ülemust UV- ja keemilist vastupidavust. Hoiab painduvuse ekstreemsetes temperatuurides ja vastab degradeerumisele.
+    imageAlt: PVC
+  - title: Õhk-teki põrand
+    description: Kõrgrõhuline täispuhutav drop-stitch konstruktsioon, mis annab erakordse jäikuse seismiseks, kalastamiseks ja joogaks. Vähendab paigaldusaega, kogukaalu ja säilitusmahtu.
+    imageAlt: Õhk-tekk
+
+related:
+  title: Seotud
+  links:
+    - text: Uurimis- ja arenduskeskus
+      url: /randdcenter
+    - text: Kvaliteeditestimine
+      url: /quality
+    - text: Ohutusstandardid
+      url: /quality
+    - text: Garantii
+      url: /warranty
+    - text: Turism ja vaba aeg
+      url: /tourism-recreation
+    - text: Juhendid
+      url: /knowledge
+    - text: Tooted
+      url: /products

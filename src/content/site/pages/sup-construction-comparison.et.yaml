@@ -1,0 +1,123 @@
+meta:
+  title: 'SUP-i konstruktsioonide võrdlus — ühekihiline vs kahekihiline vs drop-stitch PVC | iSupfactory'
+  description: 'Täispuhutavate SUP-ide konstruktsioonide võrdlus: ühekihiline PVC, kahekihiline PVC ja drop-stitch tuum — jäikus, kaal, vastupidavus, hind ja parim kasutusjuht.'
+  dateModified: '2026-08-21'
+  keywords:
+    - 'SUP construction comparison'
+    - 'inflatable SUP construction types'
+    - 'single layer vs double layer SUP'
+    - 'drop-stitch SUP construction'
+    - 'PVC SUP construction'
+    - 'SUP board rigidity'
+    - 'SUP board weight'
+
+hero:
+  tagline: 'Konstruktsioonijuhend'
+  title: 'SUP-i konstruktsioonide võrdlus'
+  subtitle: 'Kolm konstruktsioonitüüpi, üks tootmisliin. Mõista jäikuse, kaalu, vastupidavuse ja hinna kompromisse ühekihilise PVC, kahekihilise PVC ning drop-stitch tuumaga SUP-laudade vahel — ja milline neist sobib sinu sihtsõitja ja turupositsiooniga.'
+
+answer:
+  label: 'Kiire võrdlus'
+  text: 'Ühekihiline PVC on kõige kergem ja taskukohasem — parim juhuslikele sõitjatele ja hinnatundlikele turgudele. Kahekihiline PVC lisab teise PVC-naha jäikuseks ja vastupidavuseks mõõduka kaalu juures — tööstuse standardvalik rendilaevastikele ja keskmise segmendi brändidele. Drop-stitch tuum koos PVC-koorega annab kõrgeima jäikuse ja rõhutaluvuse — eelistatud jõudluseks, surfiks ja raskete sõitjate rakendusteks. Kõiki kolme konstruktsiooni toodetakse samal tootmisliinil samade kvaliteedikontrolli kontrollpunktidega; erinevus on materjalides ja laminaatsammudes.'
+  verified: 'september 2026'
+
+comparison_table:
+  tagline: Kõrvuti
+  title: 'Konstruktsioonitüüpide võrdlus'
+  headers:
+    - 'Atribuut'
+    - 'Ühekihiline PVC'
+    - 'Kahekihiline PVC'
+    - 'Drop-stitch tuum + PVC-koor'
+  rows:
+    - - 'Jäikus (PSI-hinnang)'
+      - '12–15 PSI'
+      - '15–18 PSI'
+      - '18–25 PSI'
+    - - 'Kaal (11-ft laud)'
+      - '7–9 kg'
+      - '10–13 kg'
+      - '12–15 kg'
+    - - 'Vastupidavus'
+      - 'Hea — vaba aja kasutus'
+      - 'Väga hea — rent ja kommertskasutus'
+      - 'Suurepärane — jõudlus ja raske sõitja'
+    - - 'Konstruktsioonikihid'
+      - '1 PVC-kiht + drop-stitch tuum'
+      - '2 PVC-kihti + drop-stitch tuum'
+      - 'Tugevdatud drop-stitch + PVC-koor + äärislint'
+    - - 'Tüüpiline kasutusjuht'
+      - 'Sisenemistase, juhuslik sõit, hinnatundlikud turud'
+      - 'Universaalne, rent, klubid, keskmise segmendi brändid'
+      - 'Tuuring, surf, rasked sõitjad, premium-brändid'
+    - - 'Suhteline hind'
+      - 'Madalaim'
+      - 'Keskmine'
+      - 'Kõrgem'
+    - - 'Keevitamismeetod'
+      - 'RF-soojuskeevitatud õmblused'
+      - 'RF-soojuskeevitatud õmblused + laminaat'
+      - 'RF-soojuskeevitatud õmblused + tugevdatud äärised'
+    - - 'Rõhutesti standard'
+      - '18,0 PSI hoietest'
+      - '18,0 PSI hoietest'
+      - '18,0 PSI hoietest (hinnang kõrgem)'
+
+use_cases:
+  tagline: Milline konstruktsioon millisele ostjale
+  title: 'Sobita konstruktsioon oma sihtturgud'
+  subtitle: 'Konstruktsiooni valik pole ainult hinnaküsimus — see määrab sõitja kogemuse, garantiiriski profiili ja brändipositsioneerimise, mida saad kanda.'
+  grid: 'sm:grid-cols-3'
+  features:
+    - icon: S
+      icon_bg: blue
+      title: 'Ühekihiline sisenemistasemele ja mahule'
+      desc: 'Kõige kergem laud madalaima hinnaga. Ideaalne brändidele, kes sihivad esmakordseid ostjaid, suuri jaeketid ja veebitorguniplatvorme, kus hind on peamine ostuajend. Aktsepteeritav jäikus lameda veega sõitmiseks mõõduka PSI juures. Madalam garantii taotluste määr kasutamisel nominaalse rõhu vahemikus.'
+      link_label: 'Vaata OEM-i sisenemistaseme laudu'
+      href: /oem-manufacturing
+    - icon: D
+      icon_bg: green
+      title: 'Kahekihiline rendile ja kommertskasutuseks'
+      desc: 'Tööhobikonstruktsioon rendilaevastikele, klubidele, kuurortidele ja kooliprogrammidele. Täiendav PVC-kiht talub lööke, UV-kiirgust ja igapäevast käsitlust, mis hävitavad ühekihilised laud kommertskeskkonnas. Kõrgem rõhutaluvus tähendab jäigemat sõitu raskematele sõitjatele. Globaalselt kõige populaarsem konstruktsioonitase.'
+      link_label: 'Rendi- ja kuurordilahendused'
+      href: /solutions/resort-sup
+    - icon: P
+      icon_bg: purple
+      title: 'Drop-stitch tuum jõudluseks'
+      desc: 'Maksimaalne jäikus tuuringu, surfi, kalastamise ja raskete sõitjate rakendusteks. Tugevdatud äärise konstruktsioon ja kõrgem PSI-hinnang annavad kõvalauda meenutava jõudluse kaasaskantavas pakendis. Eelistatud jõudlusbrändide ja kogenud sõudjate poolt. Kõrgem materjalikulu, kuid tugevam brändipositsioneerimine ja madalam garantii taotluste määr ühiku kohta.'
+      link_label: 'Jõudluslaua arendus'
+      href: /odm-manufacturing
+
+key_factors:
+  heading: 'Peamised tegurad peale konstruktsioonitüübi'
+  body: |
+    Konstruktsioonitüüp on üks muutuja lauajõudluses. Kolm täiendavat tegurit on sama olulised või olulisemad:
+
+    - **Drop-stitch tihedus** — Niidid tolli kohta määravad, kui ühtlaselt laud hoiab kuju rõhu all. Me kasutame standardina 96 niiti/toll ja jõudlusversioonidele 140 niiti/toll. Kõrgem tihedus = lamedam laud = parem libisemine.
+    - **PVC klass ja paksus** — Kõik PVC pole võrdne. Koreast imporditud 0,7 mm PVC-l on kõrgem rebitugevus ja UV-kaitse kui õhematel alternatiividel. Me määrame materjaliklassi projekti kaupa.
+    - **Äärise konstruktsioon** — Ühekihilised äärised on odavatel laudadel kõige levinum rikkekoht. Kahekihiline ja tugevdatud äärislint vähendavad dramaatiliselt äärise läbistamise riski. Kõik meie laud kasutavad tugevdatud ääriseid sõltumata konstruktsioonitasemest.
+
+faqs:
+  tagline: KKK
+  title: 'SUP-i konstruktsioon — korduma kippuvad küsimused'
+  items:
+    - q: 'Millise konstruktsioonitüübi peaksin oma brändile valima?'
+      a: 'See sõltub sinu sihtturgust ja hinnapositsioneerimisest. Sisenemistase ja suured jaekaubamajad: ühekihiline. Rendilaevastikud, klubid ja keskmise segmendi brändid: kahekihiline. Jõudlus, tuuring ja premium: drop-stitch tuum. Enamik brände alustab kahekihilisega kui parima hinna, vastupidavuse ja sõidukogemuse tasakaaluga. Me soovitame sinu konkreetse turu põhjal teostatavuse läbivaatusel.'
+    - q: 'Kas saan pakkuda mitut konstruktsioonitaset ühe brändi all?'
+      a: 'Jah — paljud brändid pakuvad kahte või kolme taset. Me toodame kõiki kolme konstruktsiooni samal liinil samade kvaliteedikontrolli kontrollpunktidega, nii et saad segada konstruktsioonitüüpe ühe tellimuse sees. Kere kuju ja graafika võivad olla kõigil tasemetel identsed; muutub ainult konstruktsioon ja materjalid.'
+    - q: 'Mis on rõhutesti standard kõigile konstruktsioonidele?'
+      a: 'Iga laud sõltumata konstruktsioonitüübist läbib 18,0 PSI hoietesti automaatse tagasilükkamisega üle 0,50 PSI rõhulanguse korral 24 tunni jooksul. Ühekihilised laud on hinnatud 12–15 PSI sõidurõhule, kahekihilised 15–18 PSI ja drop-stitch tuumaga 18–25 PSI. Testrõhk ületab hinnangulist rõhku kõigil tüüpidel.'
+    - q: 'Kuidas konstruktsioon mõjutab garantiitaotlusi?'
+      a: 'Ühekihilistel laudadel on kommerts- ja rendikasutuses mõnevõrra kõrgem garantiitaotluste määr äärise ja läbistamise kokkupuute tõttu. Kahekihilisel ja drop-stitch tuumaga konstruktsioonidel on märkimisväärselt madalamad taotlusmäärad. Me esitame tasemete kaupa garantiiandmed meie tootmiskirjetest hinnapakkumise etapis.'
+
+cta:
+  title: 'Vajad abi õige konstruktsiooni valimisel?'
+  subtitle: 'Ütle meile oma sihtsõitja, hinnapunkt ja turg — me soovitame konstruktsioonitaseme ja anname hindamiseks proovilauad.'
+  actions:
+    - variant: primary
+      text: Alusta oma projekti kirjeldust
+      href: /contact#project-brief
+    - text: Vaata OEM-tootmise üksikasju
+      href: /oem-manufacturing
+    - text: Võrdle OEM-i, ODM-i ja privaatbrändi
+      href: /oem-odm-private-label-comparison

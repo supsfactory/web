@@ -8562,7 +8562,274 @@ export const GUIDES_LV: Guide[] = [
   },
 ]
 
-const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS, lt: GUIDES_LT, lv: GUIDES_LV }
+export const GUIDES_ET: Guide[] = [
+  {
+    slug: 'how-to-choose-your-sup',
+    title: 'Kuidas valida oma SUP-lauda',
+    intro: [
+      'Esimene täispuhutava SUP-laua valik taandub laua suurusele, laiusele, konstruktsioonile ja sellele, mis karbis on. Siin on see, mis loeb — lihtsas keeles.',
+    ],
+    sections: [
+      {
+        title: 'Pikkus ja maht',
+        body: 'Pikemad laudad (11–12 ft) libisevad iga tõukega kaugemale ja hoiavad sirgemat suunda — ideaalsed tuurisõiduks ja pikamaa aerutamiseks. Lühemad laudad pöörduvad kergemini. Enamikule sõitjatele on universaalne 10′6″–11′0″ laud parim valik.',
+      },
+      {
+        title: 'Laius ja stabiilsus',
+        body: 'Laius mõjutab stabiilsust rohkem kui ükski teine tegur. 32-tolline tekk andestab algajate vead ja on joogaks piisavalt stabiilne; 30-tollised laudad sobivad kergematele või kogenumatele sõudjatele, kes soovivad kiirust ja väledust.',
+      },
+      {
+        title: 'Konstruktsiooni kvaliteet',
+        body: 'Otsi sõjaväelise tugevusega drop-stitch PVC-tuuma nominaalrõhuga vähemalt 15 PSI, kahekihilist PVC-lamineeringut ja tugevdatud ääreribasid. Need määravad, kui jäik laud tundub ja kui kaua ta igapäevases kasutuses vastu peab.',
+      },
+      {
+        title: 'Mis peaks karbis olema',
+        body: 'Täielik komplekt säästab raha ja vaeva: laud, kolmeosaline reguleeritav aer, topelttoimega pump rõhumõõturiga, spiraalne ohutusrihm, uim(ed), reisiseljakott ja remondikomplekt.',
+      },
+    ],
+    faqs: [
+      { q: 'Mis mõõduga SUP-lauda ma vajan?', a: 'Enamik algajaid valib umbes 11′0″ × 32″ × 6″ universaalse laua — stabiilne, mitmekülgne ja kergesti transporditav. Raskemad sõitjad või pikamaad soovivad sõudjad peaksid valima suurema mõõdu.' },
+      { q: 'Kas täispuhutav SUP on sama jäik kui kõva laud?', a: 'Kaasaegne drop-stitch täispuhutav laud 15–20 PSI rõhul on jäikuselt lähedane algajataseme kõvale lauale, eelisega, et mahub kokku pandult seljakotti.' },
+    ],
+    related: [
+      { label: 'Sirvi meie SUP-platvorme', href: '/et/products' },
+      { label: 'Täispuhutav vs kõva laud', href: '/et/inflatable-vs-hardboard' },
+      { label: 'OEM tootmine', href: '/et/oem-manufacturing' },
+    ],
+  },
+  {
+    slug: 'beginner-guide',
+    title: 'Aerutamise juhend algajatele',
+    intro: [
+      'Kõik, mida vajad esimesteks sessioonideks vees: täispuhumine, esimene püsti tõusmine, põhitõuge ja kuidas ohutust hoida, kuni enesekindlus kasvab.',
+    ],
+    sections: [
+      {
+        title: 'Puhusta spetsifikatsiooni järgi, mitte tunde järgi',
+        body: 'Puhusta nimivajaluseni (tavaliselt 15 PSI), kasutades pumba rõhumõõurit. 10 PSI juures täis pumbatud laud tundub murul kindel, kuid paindub vees märgatavalt. Kontrolli rõhku soojadel päevadel — päike soojendab seesolevat õhku ja tõstab rõhku.',
+      },
+      {
+        title: 'Esimised sammud laual',
+        body: 'Alusta rannalt või madalast veest: esmalt põlvili, seejärel tõuse jalule üks jalg korraga üle keskjoone. Hoia jalad õlgade laiuselt, põlved kergelt painutatud, ja vaata horisonti — sinu laud järgib sinu pilku.',
+      },
+      {
+        title: 'Põhitõuge',
+        body: 'Siruta aer ette, kasta leht täielikult vette ja tõmba see laua kõrval mööda, pöörates ülakeha. Et sirgjoones liikuda, vaheta pooli iga paari tõuke järel; pööramiseks tee mõned tõukesid ühelt poolt.',
+      },
+      {
+        title: 'Harjuta esmalt kukkumist',
+        body: 'Vettekukkumine on õppimise osa. Harjuta madalas vees lauale tagasironimist: uju keskmise käepidemeni, tõuka jalad pinnale ja tõmba end ühe liigutusega lauale.',
+      },
+    ],
+    faqs: [
+      { q: 'Kui kaua SUP-i õppimine aega võtab?', a: 'Enamik inimesi suudab rahulikul veekogul juba esimese tunnipikkuse sessiooni jooksul mugavalt aerutada. Enesekindlus pööramises, tuules ja pikamaal kasvab mõne sessiooniga.' },
+      { q: 'Kas ma pean olema heas vormis?', a: 'Ei — SUP on väga kättesaadav. Regulaarse aerutamisega arenevad sinu tasakaal, tuumajõud ja vastupidavus loomulikult.' },
+    ],
+  },
+  {
+    slug: 'inflatable-vs-hard',
+    title: 'Täispuhutav vs kõva laud',
+    intro: [
+      'Mõlemad konstruktsioonipered võidavad erinevates stsenaariumides. Siin on aus võrdlus harrastussõudjatele, klubidele ja rendioperaatoritele.',
+    ],
+    sections: [
+      {
+        title: 'Kaasaskantavus ja hoiustamine',
+        body: 'Täispuhutavad laudad lasevad õhust tühjaks ja voltuvad seljakotiks, mis mahub auto pagasiruumi, eluautosse või korteris kappi — ja need on reisimise põhivalik. Kõvad laudad vajavad katuseriiulid, hoiuruumi ja ettevaatlikumat käitlemist.',
+      },
+      {
+        title: 'Jäikus ja jõudlus',
+        body: 'Premium-kõvad laudad on kõrgel jõudlustasandil jäigemad ja reageerivad kiiremini. Harrastuskiirustel toimib hästi ehitatud drop-stitch täispuhutav laud 15–20 PSI rõhul võrreldavalt — murdosa hoiustamiskuluga.',
+      },
+      {
+        title: 'Vastupidavus',
+        body: 'Täispuhutavad PVC-lauad taluvad kai kriimustusi ja kaldapõrutusi, mis lõhuksid kõva kere — põhjus, miks rendilaevastikud ja kuurordid valivad igapäevaseks külaliskasutuseks täispuhutavad laudad.',
+      },
+      {
+        title: 'Kogu omamiskulu',
+        body: 'Täispuhutavaid laudu on odavam transportida, hoiustada ja hooldada, ning need taluvad karmimat käitlemist. Enamikule kasutajatele ja enamikule laevastikele on täispuhutav laud parem universaalne väärtus.',
+      },
+    ],
+    faqs: [
+      { q: 'Kumb on algajale parem?', a: 'Täispuhutavad laudad — stabiilsed, andestavad, hõlpsasti hoitavad ja piisavalt vastupidavad algajate tekitatud kriimustustele.' },
+      { q: 'Kas täispuhutav SUP saab olla sama kiire kui kõva laud?', a: 'Harrastuskiirustel on vahe väike. Kõvad laudad võidavad selgelt ainult võistlussõidus ja kõrge jõudlusega stsenaariumides.' },
+    ],
+  },
+  {
+    slug: 'safety-tips',
+    title: 'Ohutusnõuanded vees',
+    intro: [
+      'Turvaline sessioon on nauditav sessioon. Need põhitõed kehtivad võrdselt järvedele, jõgedele ja rannikuaerutamisele.',
+    ],
+    sections: [
+      {
+        title: 'Kontrolli tuult ja prognoosi',
+        body: 'Maalt veele puhuv tuul on klassikaline SUP-i lõks: see tõukab sind kaldast kiiremini eemale, kui sa jõuad tagasi aerutada. Kontrolli ilmaprognoosi ja kahtluse korral püsi tuulekaitstud vees.',
+      },
+      {
+        title: 'Kanna alati ohutusrihma',
+        body: 'Spiraalse ohutusrihmaga jääb sinu laud pärast kukkumist käeulatusse — laud on sinu ujumisvahend. Vali tingimustele vastav rihm: spiraalne siledaks veeks, sirge lainetuseks.',
+      },
+      {
+        title: 'PFD ja isiklik ohutus',
+        body: 'Kanna päästevesti, kui tingimused seda nõuavad või kui eeskirjad seda ette näevad. Vii kaasa vile, teata kellelegi oma marsruut ja plaanitud tagasituleku aeg ning kaalu telefoni veekindlas kotikeses.',
+      },
+      {
+        title: 'Tunne oma piire',
+        body: 'Kogu kogemust siledal veekogul, enne kui lähed tuulte või hoovustega silmitsi. Austa külma vett — see võtab jõu kiiresti. Ja ära aeruta kunagi üksi kauges või avavees ilma valmis plaanita.',
+      },
+    ],
+    faqs: [
+      { q: 'Kas SUP-il on vaja päästevesti?', a: 'Nõuded erinevad riigi ja veekogu järgi. Isegi seal, kus see pole kohustuslik, on ohutusrihm koos päästevestiga vastutustundlik miinimum ning lapsed peaksid alati kandma korralikult sobivat PFD-i.' },
+      { q: 'Kas järvel on SUP-iga turvaline aerutada?', a: 'Jah — rahulikud järved on õppimiseks ideaalsed. Kontrolli tuule suunda, ole laevaliiklusele nähtav ja väldi koormatud laevateid.' },
+    ],
+    related: [
+      { label: 'Ohutusvarustus meie platvormidel', href: '/et/products' },
+      { label: 'Tehase kvaliteedikontroll', href: '/et/quality' },
+      { label: 'Vali oma esimene laud', href: '/et/guides/how-to-choose-your-sup' },
+    ],
+  },
+  {
+    slug: 'choosing-a-sup-oem-factory',
+    title: 'Kuidas valida kohandatud SUP-i OEM-tehast',
+    intro: [
+      'Täispuhutavate sõudelaudade ostmine enda brändi all taandub ühele otsusele: millist tehast sa oma esimese partiiga usaldad. Siin on, kuidas hinnata kohandatud SUP-i tootjat enne ostutellimuse (OT) saatmist.',
+    ],
+    sections: [
+      {
+        title: 'Alusta katsetellimusega, mitte MOQ-i aruteluga',
+        body: 'Tehas, kes räägib ainult miinimumkogustest, on vahendusäri, mitte tootmine. Päris tootjad pakuvad astmelisi miinimume — kaasbrändimine alates 5–10 tk, pilotpartiid alates 20–50 tk, standardsadu 90–100+ tk 150 m rulli kohta ja täielikult kohandatud vormiga projektid mahu tasandil. Telli esmalt väike partii: see testib suhtlust, spetsifikatsioonidistsipliini ja proovi kvaliteeti ilma kogu oma käivituse panustamata.',
+      },
+      {
+        title: 'Kontrolli, mis tehases endas tehakse',
+        body: 'Drop-stitch SUP-i tootmisel on neli põhietappi: materjalide lamineerimine, keevitamine, trükk ja montaaž. Päris tehas teeb kõik need ühe katuse all ja laseb sul tootmispinda auditeerida. Kui müüja ei saa sulle tootmisliini näidata, osted tõenäoliselt vahendaja kaudu, kellel pole kontrolli ei kvaliteedi ega tähtaja üle.',
+      },
+      {
+        title: 'Proovid peavad vastama mahutootmisele',
+        body: 'Käsitsi viimistletud proov on lihtne; järjekindel mahutootmine on raske. Küsi, kuidas tehas tagab korratavuse: materjalipartii kirjed, keevitusparameetrid ja QC-kontroll-loend, mida rakendatakse iga üksiku laua puhul — mitte ainult sellel, mille sina kinnitad.',
+      },
+      {
+        title: 'Tunne oma kulud enne OT-d',
+        body: 'Saada kogu kulupilt kirjalikult: ühikuhind koguse järgi, vahendite või vormi kulud, kui tahad uut kuju, graafika ja trüki ettevalmistus ning pakend.',
+      },
+      {
+        title: 'Nõua kolmanda osapoole inspektsiooni',
+        body: 'Lugupeetud OEM SUP-i tehased võtavad vastu eelsaatmise inspektsioone — paljud brändid broneerivad iga konteineri kohta kolmanda osapoole QC-külastuse. Kinnita, et tehas suudab korraldada inspektsioone proovidele ja tootmispartiidele ning et tagasi lükatud üksused (näiteks laudad, mis kaotavad üle 5 % rõhust) jäetakse partiist välja.',
+      },
+      {
+        title: 'Tähtajad, mis peavad',
+        body: 'Täispuhutavate SUP-ide puhul oota proove 7–12 päeva jooksul ja partiitootmist 25–35 päeva jooksul pärast kinnitatud OT-d ja ettemaksu, lisaks vahendite valmistamise aeg, kui tellid uue vormi. Tehas, kes lubab kõigist teistest märksa lühemaid tähtaegu, tsiteerib brošüürist, mitte reaalsest ajakavast.',
+      },
+    ],
+    faqs: [
+      { q: 'Mis on kohandatud SUP-laudade miinimumtellimus?', a: 'Astmelised miinimumid on standard: 1–2 tk proovidele, 5–10 tk kaasbrändimisele, 20–50 tk pilotpartiile ja 90–100+ tk 150 m rulli kohta standardsadude jaoks; täielikult kohandatud vormiga projektid toodetakse mahu tasemel.' },
+      { q: 'Kas ma saan enne mahutootmist proovi näha?', a: 'Jah — proovid on valmis 7–12 päeva jooksul. Enamik tehaseid arvestab proovi ja vormi kulud esimesse tootmistellimusse, kui see on kinnitatud.' },
+      { q: 'Kuidas kontrollida, kas SUP-i tehas on päris?', a: 'Palu tootmispinnast otsevideo läbivaatust, kontrolli Qingdaos või mõnes muus tootmiskeskuses tegutseva tehase aadressi ja taotle varasemate eksporttellimuste dokumentatsiooni. Katsetellimus on lõplik tõend.' },
+      { q: 'Mida peaks SUP-i tehase hinnapakkumine sisaldama?', a: 'Ühikuhind laua kohta, vahendite või vormi kulud, graafika ettevalmistus, pakend, QC ja inspektsiooni tingimused ning maksetingimused.' },
+    ],
+    related: [
+      { label: 'Meie OEM / ODM tootmine', href: '/et/oem-manufacturing' },
+      { label: 'SUP-toodete arendusprotsess', href: '/et/product-development' },
+      { label: 'Tehase võimsus ja rajatis', href: '/et/factory' },
+      { label: 'Kuidas me kvaliteeti kontrollime — 7 inspektsioonipunkti', href: '/et/quality' },
+      { label: 'MOQ-i ja paindliku brändimise juhend (PDF)', href: '/et/oem-moq-guide' },
+      { label: 'Kontrolli meid: usaldus ja tehasegaarantii', href: '/et/oem-trust-assurance' },
+      { label: 'Alusta kohandatud SUP-projekti', href: '/et/contact' },
+    ],
+  },
+  {
+    slug: 'private-label-sup-guide',
+    title: 'Privaatbrändi SUP: mida sa tehaseselt tegelikult saad',
+    intro: [
+      'Privaatbränd on kiireim viis SUP-brändi käivitamiseks: sinu logo tõestatud platvormil, ilma laua nullist disainimise kuluta ja riskita. Siin on, mida koostöö kohandatud SUP-i tootjaga tegelikult hõlmab.',
+    ],
+    sections: [
+      {
+        title: 'Privaatbränd tähendab tõestatud platvorme',
+        body: 'Sa alustad platvormidest, mida tehas juba toodab ja testib — universaalsed, tuuri-, jooga-, võistlus- ja paljud muud. Tehas kohandab brändingu, graafika ja viimistluse, mis hoiab kulud madalad ja tähtajad lühikesed. Miinimumid on astmelised: kaasbrändimine alates 5–10 tk, pilotpartiid alates 20–50 tk ja standardsadu 90–100+ tk 150 m rulli kohta.',
+      },
+      {
+        title: 'Bränding ei piirdu logoga',
+        body: 'Privaatbränd hõlmab sinu logo trükkimist (digitaaltrükk või siiditrükk), kohandatud värviskeeme, vormi järgi lõigatud EVA-tekkmatt sinu logoga, lisavarustuse brändingu (aer, pump, ohutusrihm), jaepakendi disaini ja isegi müügikoha stende. Saada oma graafika ja tehas valmistab enne tootmist visuaalse mustandi.',
+      },
+      {
+        title: 'Mida tehas sinu eest teeb',
+        body: 'Täisteenust pakkuv SUP-tehas haldab graafika ettevalmistuse, materjalide hankimise, proovide tootmise, 100-punktilise montaaži QC-kontroll-loendi, rõhutestimise ja ekspordidokumentatsiooni (arve, pakkimisloend, päritolusertifikaat). Sina vaatad mustandid läbi ja kinnitad proovi — kõige muuga tegeleb tehas.',
+      },
+      {
+        title: 'Mis kuulub sinule: bränd, turg, klient',
+        body: 'Privaatbrändi kokkuleppes ehitab tehas laudad, aga bränd kuulub sinule. Lugupeetud tootjad ei müü oma laudu sinu turul jaemüügis ega müü sinu kohandatud disaini teistele edasi. Küsi hinnapakkumises turu eksklusiivsuse järele.',
+      },
+      {
+        title: 'Kulud: proov, vorm, graafika ettevalmistus',
+        body: 'Oota kolme tüüpi kulusid: proovitasu (valmib 7–12 päeva jooksul), vahendite kulud, kui on vaja uut vormi (mahu tasandi miinimum), ja graafika ettevalmistus trükiks. Enamik tehaseid arvestab proovi ja vormi kulud esimesse tootmistellimusse.',
+      },
+      {
+        title: 'OT-st valmis partiini',
+        body: 'Tüüpiline privaatbrändi partii: 30 % ettemaks käivitab tootmise, partiitootmine valmib 25–35 päeva jooksul pärast kinnitatud OT-d ja ettemaksu, jääk tasutakse kinnitatud partii alusel. Planeeri kogu partii eelarve juba esimesse tellimusse.',
+      },
+    ],
+    faqs: [
+      { q: 'Mis on privaatbrändi SUP-laudade miinimumtellimus?', a: 'Kaasbrändimine alates 5–10 tk, pilotpartiid alates 20–50 tk ja privaatbrändi standardsadu 90–100+ tk 150 m rulli kohta; täielikult kohandatud vormiga projektid toodetakse mahu tasemel.' },
+      { q: 'Kas ma saan saata oma logo ja graafika?', a: 'Jah — saada oma logo ja graafika; tehas valmistab enne tootmist visuaalse mustandi, et sa saaksid kinnitada värvid, paigutuse ja viimistluse.' },
+      { q: 'Kas minu kohandatud SUP-i disain on eksklusiivne minu brändile?', a: 'Jah, standardsete privaatbrändi tingimustega. Nõua ostulepingusse eksklusiivsuse punkti; sellised tehased nagu meie ei müü sinu bränditud disaini edasi.' },
+      { q: 'Kui kaua privaatbrändi SUP-i tellimus aega võtab?', a: 'Proovid saadetakse 7–12 päeva jooksul; partiitootmine valmib 25–35 päeva jooksul pärast kinnitatud OT-d ja ettemaksu. Planeeri esimeseks täispartiiks 8–12 nädalat.' },
+    ],
+    related: [
+      { label: 'Privaatbrändi SUP-i lahendused', href: '/et/solutions/private-label-sup' },
+      { label: 'Sirvi tõestatud platvorme', href: '/et/products/all-around' },
+      { label: 'OEM / ODM tootmine', href: '/et/oem-manufacturing' },
+      { label: 'Alusta kohandatud SUP-projekti', href: '/et/contact' },
+    ],
+  },
+  {
+    slug: 'sup-fleet-guide',
+    title: 'SUP-laevastike ostmine rendiks, kuurortidele ja klubidele',
+    intro: [
+      'Laevastike ostjad vajavad lõppkasutajatest erinevaid vastuseid: vastupidavus iga sessiooni kohta, standardiseeritud varuosad, mahutasandi kogused ja tarnija, kes toimetab hooajast hooajani. Siin on, mida planeerida enne esimese laevastiku tellimist.',
+    ],
+    sections: [
+      {
+        title: 'Standardiseeri üks või kaks spetsifikatsiooni',
+        body: 'Laevastiku tegevus põhineb standardimisel: üks laua suurus (tavaliselt 10′6″–11′0″ × 32″) enamikule külalistele, üks vastupidav komplekt, üks varuosade komplekt. See lihtsustab remonti, personali koolitust, hoiustamist ja järeltellimusi. Ära lange kiusatusele osta kümme erinevat mudelit.',
+      },
+      {
+        title: 'Suure koormusega laudad on erinev toode',
+        body: 'Rendilaud peab hooaja jooksul vastu pidama kümnetele sessioonidele. Määra jaemüügilaudadega võrreldes paksemad PVC-kihid, tugevdatud ääreribad ja vastupidavam lisavarustus. Küsi tehaseselt, millega laevastiku spetsifikatsioon tarbijaversioonist erineb — päris tehastel on mõlemad.',
+      },
+      {
+        title: 'Sobita kogused nõudlusega',
+        body: 'Arvuta oma laevastiku suurus igapäevase käibe ja hooaja pikkuse põhjal: 20–30 lauda teenindavad väikest rendipunkti, 100+ koormatut kuurorti või klubi. Palu tehaseselt koguse soovitusi, mis sobivad sinu nõudluse mustriga.',
+      },
+      {
+        title: 'Osta varuosad koos laevastikuga',
+        body: 'Telli varuventiilid, remondikomplektid, pumbad, ohutusrihmad ja aerud samas OT-s — ühiku kohta maksavad need nüüd vähe ja hooaja keskel on neid raske hankida. Palu tehaseselt soovitatud varuosade suhtarv (tavaliselt 5–10 % laevastiku suurusest tarbekaupadele).',
+      },
+      {
+        title: 'Telli hooajale vastu, mitte hooaja ajal',
+        body: 'Tootmine kestab 25–35 päeva pärast kinnitatud OT-d ja ettemaksu. Et laudad oleksid rannas kevadeks valmis, kinnita tellimused hilissügisel, et tootmine jõuaks valmis enne hooaja algust.',
+      },
+      {
+        title: 'Brändi laevastik edasimüügiväärtuse jaoks',
+        body: 'Laevastiku laudad võivad kanda sinu logot, rendinumereerimise süsteemi ja suuruse järgi värvikodeeringut. Siiditrükitud logod 200+ tk partiidena on kulutõhusad ja bränditud laevastik on vees ühtlasi turundus.',
+      },
+    ],
+    faqs: [
+      { q: 'Milline SUP on rendilaevastiku jaoks parim?', a: 'Universaalne 10′6″–11′0″ × 32″ laud tugevdatud konstruktsiooniga on valdkonna standard — stabiilne algajatele, vastupidav igapäevaseks kasutuseks ja kergesti hooldatav.' },
+      { q: 'Mitu laudu rendiäri vajab?', a: 'Planeeri väiksele rendipunktile 20–30 laudu ja suurenda käibe alusel: 100+ tk koormatutele kuurortidele ja klubidele. Varuosad peaksid olema 5–10 % laevastiku suurusest.' },
+      { q: 'Kas laevastiku laudu saab brändida meie logoga?', a: 'Jah — siiditrükitud logod, rendinumereerimine ja värvikodeeritud tekid on standardsed kohandused, eriti kulutõhusad alates 200 tk.' },
+      { q: 'Kui kaua laevastiku tellimus aega võtab?', a: 'Proovid 7–12 päeva jooksul, tootmine 25–35 päeva jooksul pärast kinnitatud OT-d ja ettemaksu — seega telli laevastik hästi enne oma hooaja algust.' },
+    ],
+    related: [
+      { label: 'Kuurordi ja klubi lahendused', href: '/et/solutions/resort-sup' },
+      { label: 'Rendilaevastiku juhtumiuuring', href: '/et/projects/rental-fleet-multi-site' },
+      { label: 'Laevastiku tasemel platvormid', href: '/et/products/all-around' },
+      { label: 'Räägi projekti spetsialistiga', href: '/et/contact' },
+    ],
+  },
+]
+
+const GUIDES_BY_LOCALE: Record<string, Guide[]> = { en: GUIDES, es: GUIDES_ES, fr: GUIDES_FR, de: GUIDES_DE, it: GUIDES_IT, pt: GUIDES_PT, nl: GUIDES_NL, sv: GUIDES_SV, no: GUIDES_NO, pl: GUIDES_PL, da: GUIDES_DA, fi: GUIDES_FI, ru: GUIDES_RU, cs: GUIDES_CS, tr: GUIDES_TR, ro: GUIDES_RO, hu: GUIDES_HU, ja: GUIDES_JA, ko: GUIDES_KO, id: GUIDES_ID, th: GUIDES_TH, tl: GUIDES_TL, el: GUIDES_EL, hr: GUIDES_HR, sk: GUIDES_SK, bg: GUIDES_BG, sl: GUIDES_SL, sr: GUIDES_SR, he: GUIDES_HE, ms: GUIDES_MS, lt: GUIDES_LT, lv: GUIDES_LV, et: GUIDES_ET }
 
 export function localizedGuides(locale: string): Guide[] {
   return GUIDES_BY_LOCALE[locale] ?? GUIDES
@@ -9948,6 +10215,50 @@ export const GUIDE_CARDS: Record<string, GuideCard[]> = {
       title: 'SUP flotu iepirkšana nomām, kūortiem un klubiem',
       intro:
         'Flotes pircējiem vajag citas atbildes nekā gala lietotājiem: izturība katrai nodarbei, standartizētas rezerves daļas, apjoma līmeņa daudzumi un piegādātājs, kas piegādā sezonu pēc sezonas.',
+    },
+  ],
+  et: [
+    {
+      slug: 'how-to-choose-your-sup',
+      title: 'Kuidas valida oma SUP-lauda',
+      intro:
+        'Esimene täispuhutava SUP-laua valik taandub laua suurusele, laiusele, konstruktsioonile ja sellele, mis karbis on. Siin on see, mis loeb — lihtsas keeles.',
+    },
+    {
+      slug: 'beginner-guide',
+      title: 'Aerutamise juhend algajatele',
+      intro:
+        'Kõik, mida vajad esimesteks sessioonideks vees: täispuhumine, esimene püsti tõusmine, põhitõuge ja kuidas ohutust hoida, kuni enesekindlus kasvab.',
+    },
+    {
+      slug: 'inflatable-vs-hard',
+      title: 'Täispuhutav vs kõva laud',
+      intro:
+        'Mõlemad konstruktsioonipered võidavad erinevates stsenaariumides. Siin on aus võrdlus harrastussõudjatele, klubidele ja rendioperaatoritele.',
+    },
+    {
+      slug: 'safety-tips',
+      title: 'Ohutusnõuanded vees',
+      intro:
+        'Turvaline sessioon on nauditav sessioon. Need põhitõed kehtivad võrdselt järvedele, jõgedele ja rannikuaerutamisele.',
+    },
+    {
+      slug: 'choosing-a-sup-oem-factory',
+      title: 'Kuidas valida kohandatud SUP-i OEM-tehast',
+      intro:
+        'Täispuhutavate sõudelaudade ostmine enda brändi all taandub ühele otsusele: millist tehast sa oma esimese partiiga usaldad. Siin on, kuidas hinnata kohandatud SUP-i tootjat enne ostutellimuse (OT) saatmist.',
+    },
+    {
+      slug: 'private-label-sup-guide',
+      title: 'Privaatbrändi SUP: mida sa tehaseselt tegelikult saad',
+      intro:
+        'Privaatbränd on kiireim viis SUP-brändi käivitamiseks: sinu logo tõestatud platvormil. Siin on, mida koostöö kohandatud SUP-i tootjaga tegelikult hõlmab.',
+    },
+    {
+      slug: 'sup-fleet-guide',
+      title: 'SUP-laevastike ostmine rendiks, kuurortidele ja klubidele',
+      intro:
+        'Laevastike ostjad vajavad lõppkasutajatest erinevaid vastuseid: vastupidavus iga sessiooni kohta, standardiseeritud varuosad, mahutasandi kogused ja tarnija, kes toimetab hooajast hooajani.',
     },
   ],
 }

@@ -1,0 +1,347 @@
+meta:
+  title: 'Tehas ja tootmine — täispuhutavate SUP-ide OEM'
+  description: 'Tutvu Vatradi tehasega: 12 500 m² tehas koos lõikamise, RF-keevitamise, trükkimise, montaaži ja kvaliteedilaboriga täispuhutavate SUP-ide OEM/ODM-tootmiseks.'
+  dateModified: '2026-08-07'
+  keywords:
+    - 'sup factory china'
+    - 'inflatable paddle board factory'
+    - 'oem sup manufacturer'
+    - 'inflatable sup manufacturing'
+hero:
+  tagline: Tehas
+  title: Tehas ja tootmine
+  subtitle: 12 500 m2 SUP-i tehas Qingdaos, Hiinas — kohandatud SUP-tootmine toorme PVC-materjalist valmis täispuhutava sõudelauani
+
+answer:
+  label: 'Otsevastus'
+  text: 'Sertifitseeritud täispuhutavate SUP-ide tehas Qingdaos, Hiinas: ISO 9001, ISO 25649, BSCI, CE, REACH ja RoHS. 12 500 m² tehas 4 spetsialiseeritud töökojaga, 350+ töötajat, 120 000+ lauda aastas (10 000 lauda/kuus 4 automatiseeritud liinil). Iga laud rõhutestitakse 18,0 PSI juures 24 tundi, läbib 100-punktilise montaaži kontroll-loendi ja kannab 10-aastast materjalide jälgitavust.'
+  verified: 'september 2026'
+
+intro:
+  - Kui **Qingdao Vatrad Group Co., Ltd.** tootmisdivisjon kontrollib Vatrad iga täispuhutavate SUP-ide tootmise etappi — alates toor-PVC-materjalide saabumisest kuni valmis sõudelaua viimase eelsaatmise inspektsioonini. Meie tootmisobjekt Qingdao majandusarenduspiirkonnas hõlmab 12 500 ruutmeetrit ja mahutab spetsiaalsed töökojad PVC lõikamiseks, drop-stitch tuumi liimimiseks, SUP-i digitaaltrükiks, lõplikuks montaažiks ja kvaliteeditestimiseks.
+  - Integreerides disaini, inseneritöö, prototüübid, tootmise ja testimise ühe katuse alla, kõrvaldame lepingulise tootmise ebatõhususe ja hoiame otsekontrolli ehituskvaliteedi, materjalide valiku ja tähtaegade üle. Iga SUP, mis meie töökojast lahkub, on ehitatud meie inimeste poolt, meie seadmetel, meie standardite järgi.
+
+stats:
+  - value: 12 500 m2
+    label: Tootmispõrand
+  - value: 350+
+    label: Oskuslikud töötajad
+  - value: 120 000+
+    label: SUP-e toodetud aastas
+  - value: ISO 9001
+    label: Kvaliteet sertifitseeritud
+
+intelligence_tagline: Tehase teave
+intelligence_title: Avasta meie tootmisvõimsusi
+
+intelligence_cards:
+  - title: Tootmisvõimsus
+    icon: C
+    icon_bg: blue
+    desc: '12 500 m² objekt, mis toodab 120 000+ SUP-i aastas SUP-laudade ja ohutusvarustuse liinidel. 350+ töötajat, 2 vahetust.'
+    metrics:
+      - label: MOQ
+        value: 'SUP: proov 1–2 / pilot 20–50 / maht 90–100+'
+      - label: Tähtaeg
+        value: '25–35 päeva'
+    link: /factory/capacity
+    link_label: Kogu võimsuse üksikasjad →
+  - title: Kvaliteedilabor ja testimine
+    icon: Q
+    icon_bg: green
+    desc: 'Sõltumatu KV-labor 4 testimisetapiga: toormaterjali inspektsioon (tõmbe, rebenemine, UV), 24-tunnine rõhu hoidmine 18,0 PSI juures, õmbluse eemaldustest ja painde jäikuse kontroll igal laual.'
+    metrics:
+      - label: Laboriseadmed
+        value: 'Tõmbeseade, temperatuurikamber, lekkemahuti'
+      - label: Standardid
+        value: 'VKS: ISO 9001; Turg: CE, AS 1799'
+    link: /factory/quality-lab
+    link_label: 'Labori protseduurid ja seadmed →'
+  - title: OEM/ODM-võimekus
+    icon: O
+    icon_bg: purple
+    desc: 'Lõpuni OEM/ODM-teenused: kohandatud vormi disain, privaatbrändi pakend, kohandatud laua värvid, teki graafika (digitaal- ja siidtrükk) ning ekspordiks valmis pakkimine.'
+    metrics:
+      - label: Sertifikaadid
+        value: 'ISO 9001, BSCI, CE, REACH'
+      - label: Eksporditurgud
+        value: '50+ riiki'
+    link: /factory/oem-capability
+    link_label: 'Kogu OEM-teenused →'
+  - title: Kvaliteediinspektsiooni standardid
+    icon: I
+    icon_bg: orange
+    desc: 'Projektispetsiifilised kvaliteediinspektsiooni kriteeriumid IQC, IPQC, FQC ja OQC ulatuses: õhukindluse kontroll, visuaalsed ja mõõtmelised kontrollid, lisavarustuse kinnitamine, partii jälgitavus ja eelsaatmise väljastuse kinnitamine — pluss kontrollitud õhukindluse mittesobivuse ja ümbertöötamise juhtimine.'
+    metrics:
+      - label: Ulatus
+        value: 'Materjalid → lõpppakkimine'
+      - label: Allalaadimised
+        value: 'KV protokoll, PSI aruanne ja ümbertöötamise dokumendid (PDF)'
+    link: /factory/quality-inspection
+    link_label: 'Inspektsioonistandardid ja allalaadimised →'
+  - title: Ümbertöötlemise muudatuste halduse standard
+    icon: C
+    icon_bg: blue
+    desc: 'Formaalne ISO 9001 muudatuste haldus ümbertöötlemise parameetritele: ECR, riski klassifitseerimine, osakondadevaheline kinnitamise maatriks, 9-sammuline suletud tsükkel, kvantifitseeritud inseneri valideerimine (18,0 PSI, 24 h hoidmine, ΔP ≤ 0,2 PSI) ja Poka-Yoke kaitse — koos kahekeelse SOP-iga QMS-SOP-QC-CC-001 Rev 2.0.'
+    metrics:
+      - label: Dokument
+        value: 'QMS-SOP-QC-CC-001 Rev 2.0'
+      - label: Allalaadimised
+        value: 'Muudatuste halduse SOP ja täitmise lisa (PDF)'
+    link: /factory/quality-change-control
+    link_label: 'Muudatuste halduse standard ja allalaadimised →'
+  - title: Mittesobivate toodete haldus
+    icon: N
+    icon_bg: purple
+    desc: 'ISO 9001:2015 punkti 8.7 mittesobivate väljundite haldus: NCR registreerimine, isoleerimine ja hoidmine, otsustamine tõsiduse alusel (liini kinnitus / KV juht + tehniline insener / MRB), kontrollitud ümbertöötlemine SRI juhiste alusel, sõltumatu 100 % kordusinspektsioon ja tunnistajaga hävitamine — praagi video hoiustatakse SHA-256 all.'
+    metrics:
+      - label: Standard
+        value: 'ISO 9001:2015 punkt 8.7'
+      - label: Praagisertifikaat
+        value: 'VAT-QA-SCRAP-CERT-2026'
+    link: /factory/non-conforming-control
+    link_label: 'Mittesobivuse haldus ja allalaadimised →'
+  - title: 7-etapiline kvaliteedikontrolli voog
+    icon: Q
+    icon_bg: green
+    desc: 'Täielik projekti kvaliteedikontrolli voog väravakaupa: kvaliteedi planeerimine (PPM) → sissetuleva materjali inspektsioon → protsessijärelvalve ja esimene toode → puhumine ja õhukindlus → lõppinspektsioon → pakkimine ja PSI → saadetise väljastus ja jälgitavus. Iga värav näitab, mida kontrollitakse, kuidas hinnatakse ja milline kahekeelne aruanne koostatakse.'
+    metrics:
+      - label: Väravad
+        value: '01 → 07'
+      - label: Allalaadimised
+        value: 'Aruannete dokumendikomplektid värava kaupa (PDF)'
+    link: /quality
+    link_label: 'Vaata 7-etapilist voogu →'
+
+workshops_section:
+  tagline: Töökojad
+  title: Tootmise töökojad
+  workshops:
+    - title: PVC lõikamine ja materjalide ettevalmistus
+      description: Automaatsed CNC-lõikusmasinad töötlevad PVC-d, Hypaloni ja drop-stitch kangaid alla millimeetri täpsusega. Arvutioptimeeritud paigutus minimeerib materjali raiskamist ja tagab, et iga paneel vastab mõõtmelisele spetsifikatsioonile enne keevitamist.
+      image: https://assets.isupfactory.com/images/sups/hero/production-dept.webp
+      alt: CNC PVC-lõikusmasin valmistamas täispuhutavate SUP-i kangast panneele Qingdao tehases
+    - title: Torude keevitamine ja kuumtsulgemine
+      description: Spetsiaalne keevitustöökoda kuumtsulgemismasinate ja RF-dielektriliste pressidega. Kuumõhu tsuldstid ühendavad ja sulatavad PVC-torukambreid, samas kui RF-keevitused toodavad kõrge tugevusega õhukindlaid õmblusi, mis ületavad nõuded.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: RF-keevitusmasin sulutamas täispuhutava paadi torukambreid Qingdao tehases
+    - title: Drop-stitch tuumi liimimine
+      description: SUP-laudade drop-stitch tuumad liimitakse välimiste PVC-laminaatide külge kuumlamineerimisega. Tuhanded sisemised polüesterlõimed ühendavad ülemisi ja alumisi kihte, luues jäiga struktuuri 12-15 PSI juures. Äärised on kolmekihiliselt liitsulatatud servatugevuse tagamiseks.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-sup-manufacturing.webp
+      alt: Täispuhutavate SUP-ide tootmisliin koos drop-stitch tuumi liimimise seadmetega Qingdao tehases
+    - title: SUP-i trükkimine ja dekoratsioon
+      description: SUP-laudu kaunistatakse digitaaltrüki abil täisvärvilise graafika jaoks ja siidtrüki abil logode ja korduvate mustrite jaoks. Digitaalprinterid toodavad fotokvaliteediga tekidisaini, samas kui siidtrükk annab vastupidavad, eredad brändimärgid.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department-2.webp
+      alt: Tootmisosakonna sisemus Qingdao täispuhutavate SUP-ide tehases
+    - title: Lõplik montaaž ja paigaldus
+      description: Montaažiliin, kus ventiilid, D-rõngad, käepidemed, uimekastid ja tekmatsid paigaldatakse igale SUP-lauale. Iga laud järgib 100-punktilist montaaži kontroll-loendit, mille meeskonna juht kinnitab.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-production-department.webp
+      alt: Tootmisosakond koos montaažitöökohtadega Qingdao tehases
+    - title: Kvaliteeditestimine ja inspektsioon
+      description: Iga valmis laud läbib kohustusliku õhukindluse testimise, õmbluse eemalduse kontrolli ja täieliku süsteemide kontrolli enne saatmist. Meie kvaliteedilabor töötab tootmisest sõltumatult ja raporteerib otse juhtkonnale.
+      image: https://assets.isupfactory.com/images/sups/factory/isupfactory-pressure-testing.webp
+      alt: Täispuhutava SUP-i rõhutestimine õhukindluse suhtes enne saatmist Qingdao tehases
+
+equipment_section:
+  tagline: Seadmed
+  title: Peamised tootmisseadmed
+  view_full: Vaata kogu seadmete loendit →
+  view_full_link: /factory/equipment
+  items:
+    - name: Automaatne PVC-lõikusmasin
+      spec: CNC-juhitav, 0,1 mm täpsus
+    - name: Kuumtsulgemismasin
+      spec: Kuumõhu, 200°C–300 °C, torude ühendamiseks
+    - name: RF-dielektriline keevituspress
+      spec: 15 kW, õhukindlate õmbluste keevitamine
+    - name: Drop-stitch tuumi lamineerimispress
+      spec: SUP-tuumad kuni 14 ft
+    - name: Digitaalprinter
+      spec: Täisvärviline SUP-i teki graafika
+    - name: Siidtrükimasin
+      spec: Mitmevärviline logode trükkimine
+
+qc_section:
+  tagline: Kvaliteedikontroll
+  title: Testimise ja kvaliteedikindlustuse protsess
+  subtitle: Iga laud läbib kohustusliku testimise enne saatmist. Meie kvaliteedilabor töötab tootmisest sõltumatult ja raporteerib otse juhtkonnale.
+  steps:
+    - step: '1'
+      title: Toormaterjali inspektsioon
+      desc: PVC, Hypalon ja drop-stitch kangased läbivad tõmbetestid, rebenemise leviku ja UV-kindluse kontrolli enne, kui ükski partii tootmisse siseneb.
+    - step: '2'
+      title: 24-tunnine õhukindluse test
+      desc: Iga torukamber pumbatakse 18,0 PSI-ni ja hoitakse 24 tundi. Rõhulang üle 0,50 PSI käivitab automaatse tagasilükkamise ja õmbluse korduskontrolli.
+    - step: '3'
+      title: Koormus- ja tasakaalutestimine
+      desc: Valmis laudad pumbatakse nimirõhuni ja kontrollitakse sümmeetrilise paisumise, jäikuse 15 PSI juures ja stabiilsuse suhtes koormuse all. Iga laud testitakse märjana meie testibasseinis enne lõppinspektsiooni.
+
+oem_section:
+  tagline: OEM-projektid
+  title: Brändi- ja OEM-koostöö juhtumiuuringud
+  subtitle: Kontseptsioonist tootmiseni — kuidas me aitame globaalsetel brändidel käivitada ja suurendada nende täispuhutavate SUP-ide sarju.
+  cases:
+    - challenge: Euroopa välistegevuse jaemüüja vajas privaatbrändi SUP-sarja unikaalse teki graafika, keskkonnasõbraliku PVC ja jaemüügivalmis pakendiga — kõik tarnitud 60 päevaga.
+      solution: Arendasime kohandatud digitaaltrüki failid, hankisime REACH-vastava PVC ja tihendasime proovide arenduse 3 ringilt 1-le, paigutades disainimeeskonna meie Qingdao tehasesse.
+      result: 25–35 päeva tootmine allkirjastatud OT-st, esimene tarnimine 60-päevasel maandumisaknal. 2 400 ühikut 4 SKU üle. Kordustellimus esitati enne esimese partii täielikku tarnimist.
+      disclaimer: 'Anonümiseeritud projekti kokkuvõte — projekti tüüp ja ulatus on esinduslikud; täpsed tulemused pole sõltumatult kontrollitavad.'
+    - challenge: USA vesispordi idufirma vajas suure jõudlusega drop-stitch SUP-i kohandatud kujuga, kaasbränditud pakendiga ja BSCI sertifitseerimisega jaemüügipaigutuse jaoks.
+      solution: Kohandasime olemasolevat SUP-vormi muudetud kontuuriga, arendasime kaasbränditud pakendi graafika ja esitasime täieliku BSCI auditi dokumentatsiooni.
+      result: Edukalt paigutatud võtme USA välistegevuse jaemüüjate seas, andes tugeva hoogu üle 5 000 müüdud ühikuga esimesel aastal ja 98 % läbimüügimääraga.
+      disclaimer: 'Anonümiseeritud projekti kokkuvõte — projekti tüüp ja ulatus on esinduslikud; täpsed tulemused pole sõltumatult kontrollitavad.'
+    - challenge: Austraalia levitaja nõudis CE-sertifitseeritud SUP-valikut kohandatud värvidega ja vastavust Austraalia standarditele.
+      solution: Tootsime tootmiseelsed proovid 4 värvivariandiga ja koordineerisime kolmanda osapoole vastavustestimist.
+      result: 3-mudeline SUP-valik käivitati AU/NZ turul. Järgnes võit valitsuse hankes 12 patrull-SUP-i jaoks.
+      disclaimer: 'Anonümiseeritud projekti kokkuvõte — projekti tüüp ja ulatus on esinduslikud; täpsed tulemused pole sõltumatult kontrollitavad.'
+
+faq_section:
+  tagline: KKK
+  title: B2B ja OEM korduma kippuvad küsimused
+  questions:
+    - q: Mis on minimaalne tellimuse kogus (MOQ) OEM täispuhutavatele SUP-laudadele?
+      a: 'MOQ kinnitatakse projekti konfiguratsiooni alusel, mitte fikseeritud numbrina — kere ja vahendid, värvid ja PVC, graafika, pakend ja lisavarustus. Standardsadu toodab 90–100+ tk partiis täielikust 150 m drop-stitch rullist, väiksepartiis kaasbrändimine algab 5–10 tk ja iga projekt läbib proovi (1–2 tk) ja pilootetapi (20–50 tk). Vaata meie MOQ-i ja paindliku brändimise juhendit täieliku arvutusloogika jaoks.'
+    - q: Kas Vatradil on BSCI sertifitseerimine?
+      a: Jah. Meie tehas hoiab kehtivat BSCI sotsiaalse vastavuse sertifitseerimist (auditi aruanne saadaval soovil). Meil on ka ISO 9001 kvaliteedijuhtimiseks. CE sertifitseerimine kehtib mudelitele, mis on mõeldud EL-i turgudele; ulatus kinnitatakse projekti kaupa. REACH ja RoHS vastavuse dokumentatsioon esitatakse iga OEM-tellimusega.
+    - q: Milline on tüüpiline OEM-tellimuse tähtaeg?
+      a: Standardne tähtaeg on 25–35 päeva kinnitatud OT-st ja ettemaksust mahutootmiseks. Kohandatud vormi arendus lisab 15–20 päeva vahenditele. Kiirendatud tootmine on saadaval kiireloomuliste tellimuste ja hooajatõusude jaoks. Prototüübid on tavaliselt valmis 7–12 päevaga.
+    - q: Kas te hallake ekspordidokumentatsiooni?
+      a: Jah. Meie meeskond haldab ekspordidokumentatsiooni ja tollivormistusi ettevõttesiseselt ning tarnime 50+ riiki üle EL-i, USA, AU ja Aasia turgude.
+
+b2b_moq: 'MOQ kinnitatud projekti konfiguratsiooni alusel: proov 1–2, pilot 20–50, maht 90–100+ (ühe 150 m rulli kohta); väiksepartiis kaasbrändimine alates 5–10 tk.'
+
+production_flow:
+  tagline: Tootmisvoog
+  title: Materjalist valmis laudani
+  subtitle: Iga laud läbib 6 tootmisetappi koos KV-kontrollpunktidega igal sammul. Lühiteid pole, vahele jäetud inspektsioone pole.
+  stages:
+    - stage: '01'
+      title: Materjali vastuvõtt ja sissetuleku KV
+      description: 'Kõik sissetulevad materjalid logitakse partii/partiinumbriga meie ERP-süsteemis. PVC-kangasrullid, drop-stitch tuumad, ventiilid, liimid ja riistvara isoleeritakse kuni KV kinnituseni.'
+      qc_check: 'Tõmbetugevus (ASTM D751), rebenemiskindlus (ISO 4674), paksuse mõõtja, liimi viskoossus, visuaalne defektiskaneerimine'
+      qc_threshold: '100 % partiidest testitud. Lükka tagasi, kui tõmbe < 90 % spetsifikatsioonist, rebenemine < spetsifikatsiooni miinimum või mis tahes visuaalne defekt'
+      responsibility: Sissetuleku KV meeskond (3 inspektorit)
+    - stage: '02'
+      title: CNC-lõikamine ja materjali ettevalmistus
+      description: 'Arvutioptimeeritud paigutus paigutab paneelid PVC-varule raiskamise minimeerimiseks. Automaatsed CNC-lõikusmasinad hoiavad 0,1 mm asukohatäpsust.'
+      qc_check: 'Mõõtmeline kontroll CAD DXF-failide alusel, servakvaliteedi inspektsioon, paneelide arvu kontroll'
+      qc_threshold: 'Iga 20. paneel mõõdetakse. Tolerants ±0,5 mm. Lükka partii tagasi, kui >2 % tolerantsist väljas'
+      responsibility: Lõikustöökoja juht
+    - stage: '03'
+      title: Keevitamine ja drop-stitch liimimine
+      description: 'Drop-stitch tuumad liimitakse välimiste PVC-laminaatide külge kuumlamineerimisega. Torukambreid keevitatakse RF- või kuumõhu keevitamisega. Äärised on kolmekihiliselt liitsulatatud.'
+      qc_check: 'Eemaldustest iga 50 ühiku järel (ASTM D751), keevituse laiuse mõõtmine, kuumõhu temperatuurilogi läbivaatus, visuaalne õmbluse kontroll tagantvalguses'
+      qc_threshold: 'Eemaldustugevus min 8 N/cm. Keevituse laiuse tolerants ±1 mm. Mis tahes nähtav kanal = tagasilükkamine'
+      responsibility: Keevituse KV (2 inspektorit vahetuse kohta)
+    - stage: '04'
+      title: Montaaž ja varustus
+      description: 'Lauad liiguvad lõplikku montaaži, kus kõik komponendid kokku tulevad: teki ja kere paneelid ühendatud, ventiilid paigaldatud, D-rõngad, käepidemed, uimekastid ja kottide paigaldus. Iga ühik järgib 100-punktilist montaaži kontroll-loendit.'
+      qc_check: '100-punktilise kontroll-loendi kinnitus ühiku kohta, ventiili funktsioonitest (10 avamis/sulgemise tsüklit), riistvara momentide kontroll, visuaalne inspektsioon'
+      qc_threshold: 'Nulldefekti poliitika ohutuskriitilistele üksustele (ventiilid, D-rõngad, käepidemed). Väiksemad välimusvead: AQL 2.5 (ISO 2859)'
+      responsibility: Montaaži meeskonna juht + liini KV
+    - stage: '05'
+      title: Rõhutestimine ja kvaliteedi hoidmine
+      description: 'Iga kamber pumbatakse 18,0 PSI-ni (12–15 PSI nimirõhuga SUP-i jaoks) ja hoitakse 24 tundi. Rõhusensorid logivad pidevalt. Kambreid, mis ületavad 0,50 PSI rõhulangu, lükatakse tagasi ja saadetakse õmbluse korduskontrolli.'
+      qc_check: '24-tunnise rõhu hoidmise logi, sensorite kalibreerimine kontrollitakse päevas, temperatuurikompenseeritud rõhunäit, õmbluse kordustest pärast parandust'
+      qc_threshold: 'Maks 0,50 PSI rõhulang üle 24 h stabiilsel temperatuuril. Iga kamber, mis seda ületab = 100 % kogu tootmispartii kordustest'
+      responsibility: Kvaliteedilabor (tootmisest sõltumatu, raporteerib juhtkonnale)
+    - stage: '06'
+      title: Lõppinspektsioon ja pakkimine
+      description: 'Lõplik visuaalne ja funktsionaalne inspektsioon. Pinnavead, värvi ühtlus, sildi/BIN-i kontroll, pakendi terviklikkus ja lisavarustuse täielikkus. Ühikud vaakumitakse, karbitakse ja pallitakse konteineri laadimiseks.'
+      qc_check: 'Täielik visuaalne inspektsioon, lisavarustuse kontroll-loend SKU kaupa, pakendi kukkumistest (1 m, juhuslik valim), sildi/vöötkoodi skannimise kontroll'
+      qc_threshold: 'AQL 2.5 suurte defektide jaoks, AQL 4.0 väikeste jaoks. Null tolerants ohutusdefektidele. 100 % ühikutest visuaalselt kontrollitud'
+      responsibility: Lõpp-KV meeskond (4 inspektorid) + pakkimismeeskonna juht
+
+workforce:
+  tagline: Meie inimesed
+  title: Tööjõud ja kompetents
+  engineers: 25+
+  engineers_detail: 'Insenerid arenduse, vormi disaini, materjalilabori ja tootmise inseneritöö valdkonnas. Keskmine 7+ aastat täispuhutavate toodete tootmises.'
+  shift_pattern: '2 vahetust/päevas (07:00–15:30, 15:30–00:00). Valikuline öövahetus kiireloomuliste tellimuste jaoks.'
+  training: 'Kuine KV koolitus, kvartali ohutusõppused, aastane oskuste hindamine. Uued töötajad läbivad 40-tunnise sisseelamise enne tootmisliinile asumist.'
+  departments:
+    - name: Arendus ja inseneritöö
+      count: 25+
+      role: Toote disain, vormi inseneritöö, materjalilabor
+    - name: Lõikamine ja materjali ettevalmistus
+      count: 15
+      role: CNC-lõikamine, paneelide ettevalmistus, materjalide käitsemine
+    - name: Keevitamine ja lamineerimine
+      count: 40
+      role: RF-keevitamine, kuumõhu keevitamine, drop-stitch liimimine
+    - name: SUP-tuumade liimimine
+      count: 30
+      role: Drop-stitch laminaatimine, kuum liimimine, ääriste sulatamine
+    - name: Montaaž ja varustus
+      count: 35
+      role: Lõplik montaaž, riistvara paigaldus, süsteemide kontroll
+    - name: Kvaliteedikontroll
+      count: 12
+      role: Sissetuleku KV, protsessisisene KV, lõppinspektsioon, labori testimine
+    - name: Logistika ja pakkimine
+      count: 20
+      role: Pakendamine, konteineri laadimine, ekspordidokumentatsioon
+    - name: Juhtkond ja haldus
+      count: 15
+      role: Müük, hanked, personal, rahandus, vastavus
+
+material_traceability:
+  tagline: Jälgitavus
+  title: Materjalide jälgimine ja partii kontroll
+  description: Iga toormaterjali partii saab unikaalse partiinumbri meie ERP-süsteemis. Saabumisest tootmise kaudu valmistooteni seob iga laua materjalide loend algse tarnija partiiga. See võimaldab täielikku ülesvoolu jälgitavust mis tahes kvaliteedi või vastavuse päringu jaoks.
+  system: Kohandatud ERP (Qingdao Vatrad Groupi sisemine süsteem) + füüsilised partiisildid igal töökäskul
+  coverage: 100 % tootmismaterjalidest — PVC, Hypalon, drop-stitch kangas, liimid, ventiilid, riistvara, pakend
+  records_retained: 10 aastat (CE 2013/53/EL nõude alusel)
+  suppliers:
+    - material: Meretaseme PVC
+      source: Hiina ja Korea tarnijad
+      certified: ISO 9001, REACH, RoHS
+    - material: Hypalon (CSM)
+      source: Jaapani tarnija
+      certified: ISO 9001, REACH
+    - material: Drop-stitch kangas
+      source: Ettevõttesisene kudumine + väline partner
+      certified: Sisemine KV + tarnija ISO 9001
+    - material: Ventiilid ja riistvara
+      source: Hiina OEM-tarnijad
+      certified: ISO 9001, materjalide sertifikaadid partii kaupa
+
+qc_dashboard:
+  tagline: KV arvudes
+  title: Kvaliteedikontrolli mõõdikud
+  subtitle: Päris läbimise/ebaõnnestumise andmed meie tootmisliinilt. Meie kvaliteedilabor töötab tootmisest sõltumatult ja raporteerib otse juhtkonnale.
+  stats:
+    - value: 100 %
+      label: Rõhutestitud ühikud
+      detail: Iga laud, iga kamber, iga partii
+    - value: '<5 %'
+      label: Maks lubatud rõhulang
+      detail: Üle 24 h 18,0 PSI juures
+    - value: AQL 2.5
+      label: Suurte defektide lävi
+      detail: ISO 2859 valimistandardi alusel
+    - value: 24h
+      label: Rõhu hoidmise kestus
+      detail: Iga laud, iga kamber
+    - value: 18 PSI
+      label: Testrõhk vs nimirõhk
+      detail: Ohutusvaru igal kambril
+    - value: 0%
+      label: Tolerants ohutusdefektidele
+      detail: Ventiilid, D-rõngad, õmblused, ujuvus
+
+process_cta:
+  title: Vaata meie tootmisprotsessi
+  desc: Jälgi SUP-i läbi iga tootmise etapi — toormaterjalist merivalmis laudani.
+  label: Vaata tootmisprotsessi →
+  link: /factory/process
+
+evidence_review:
+  tagline: 'Tõendid ja kontroll'
+  title: 'Tehase tõendid — kontrollitud'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmisinsenerite meeskond Laixi, Qingdao tehases. Sertifikaadid, KV inspektsioonikirjed, rõhu- ja struktuurtestide aruanded ning partii jälgitavuse kirjed on saadaval soovil. Spetsifikatsioone kontrolliti viimati septembris 2026.'
+
+cta:
+  title: 'Avasta meie tehas'
+  actions:
+    - text: Tehase auditi kontroll-loend
+      href: /factory-audit-checklist

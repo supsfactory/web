@@ -1,0 +1,170 @@
+meta:
+  title: 'SUP-i MOQ-juhend: paindlik bränding ja minimaalsed tellimuse kogused'
+  description: 'Kuidas täispuhutava SUP-i MOQ arvutatakse: 150 m drop-stitch rullid annavad 90–100 lauda, kaasbrändimine alates 5–10 tükist ja läbipaistvad vormitasud.'
+  dateModified: '2026-08-14'
+  keywords:
+    - 'SUP MOQ'
+    - 'minimum order quantity inflatable SUP'
+    - 'SUP co-branding program'
+    - 'small batch SUP'
+    - 'custom paddle board MOQ'
+    - 'OEM SUP factory China'
+
+hero:
+  tagline: 'Läbipaistev ja projektipõhine'
+  title: 'Paindliku brändingu ja tootmise MOQ-juhend'
+  subtitle: 'Mõista drop-stitch toormaterjali füüsikat, mis määrab SUP-i tootmispartiide suuruse — ja kuidas meie madala lävega kaasbrändimise programm töötab rendioperaatorite, klubide, kuurortide ja kasvavate veespordibrändide jaoks. Inseneritöö ja tegevus: Qingdao Vatrad Group Co., Ltd.'
+
+answer:
+  label: 'Otsevastus'
+  text: 'MOQ ei ole ühe-suurusega-kõigile number. Iga MOQ kinnitatakse projekti konfiguratsiooniga: kere kuju ja vahendid, värviskeemid ja PVC, graafika keerukus, pakend ja lisavarustuse valik. Täielikult kohandatud mahutootmine toimub 90–100 tk partiis standardsest 150 m drop-stitch materjalirullist; väikepartii kaasbrändimine algab 5–10 tükist; ja iga projekt jaguneb kolmeks eraldi etapiks — proovi arendus (1–2 tk), pilotpartii (20–50 tk) ja mahutootmine (90–100+ tk). Kinnitame täpse arvutuse sinu SKU-valiku jaoks enne hinnapakkumist — uduseid „madala MOQ“ lubadusi ega varjatud kompromisse ei ole.'
+  verified: 'september 2026'
+
+moq_principle:
+  tagline: Inseneriloogika
+  title: 'Miks standardmahu MOQ on 90–100 tükki: toormaterjalirulli füüsika'
+  subtitle: 'Tootmispartiide suurused ei ole müügimeeskonna poolt kehtestatud arbitraarsed numbrid — need määravad drop-stitch toormaterjalirullide pikkused ja liinivahetuste füüsika.'
+  body: |
+    **150-meetrine toormaterjali baasjoon.** Kõrge tõmbetugevusega kootud drop-stitch kangast toodetakse ja kaetakse pidevatel põhirullidel. Standardse ühepartiilise tööstusliku rulli pikkus on 150 meetrit pidevat materjali.
+
+    **Saagisarvutus (90 kuni 100 lauda).** Standardse tuuri- või all-around SUP-i kere (10 ft 6 in kuni 11 ft 6 in) korral annab täielik 150 m põhirull umbes 90 kuni 100 valmis sõudelauda.
+
+    **Null-lõimestuse poliitika.** Täielikud materjalirullid tagavad täieliku konstruktsioonipidevuse — ristisuunalist kõrge riskiga lõimestust ei ole ja kiudude surve on ühtlane laua ülemisel ja alumisel pinnal.
+
+    **Termiline ja liimi kalibreerimine.** Automatiseeritud kõrgsagedusliku kuumõhukeevituse ja mereliimi lamineerimisliinid nõuavad 2 tundi eelsoojendamist, temperatuuriprofiilide ja rõhu kalibreerimist. Täielik 90–100 tk partii amortiseerib need fikseeritud seadistuskulud, andes madalaima võimaliku ühikukulu.
+
+moq_tiers:
+  tagline: Kaks teed sinu brändini
+  title: 'Täielikult kohandatud mahu-OEM vs väikepartii kaasbrändimine'
+  subtitle: 'Üks tehas, kaks sisenemispunkti: täielikult kohandatud mahutootmine väljakujunenud liinidele ja madala lävega kaasbrändimise programm klubidele, rendikeskustele ja kasvavatele brändidele.'
+  features:
+    - icon: P
+      icon_bg: blue
+      title: 'Täielikult kohandatud mahu-OEM — 90–100 tükki partii kohta'
+      desc: 'Määratud kõrgekvaliteedilise drop-stitch toormaterjali standardse 150 m rulli pikkusega, tagamaks optimaalse materjalikasutuse ja konstruktsiooni ühtluse. · 100 % täielik kohandamine: eksklusiivne kere kuju ja kohandatud Pantone värviskeemid · Täispinna digitaal- või siidtrükkgraafika · Kohandatud bränditud jaemüügipakend, trükitud karbid ja bränditud lisavarustus · Maksimaalne kulutõhusus ja mastaabiefekt'
+      link: '/contact#custom-oem'
+      link_label: 'Päring mahutootmise OEM-i jaoks'
+    - icon: B
+      icon_bg: green
+      title: 'Väikepartii kaasbrändimine — alla 20 tk'
+      desc: 'Madala lävega lahendus meie väljakatsetatud aastaste tootekogumite põhjal klubidele, rendikeskustele ja kuurortidele — raske laoseisuta. · Fikseeritud kere ja geomeetria: väljakatsetatud kere kujud CE / ISO 25649 vastavusega · Peamine identifikaator: ametlik iSupfactory bränding keskosal · Teisene kohandatud bränding: sinu logo trükitud ninale või külgäärtele · 100 % täielik 24-tunnine rõhu- ja õhukindlustestimine'
+      link: '/contact#cobranding'
+      link_label: 'Alusta väikepartii kaasbrändimist'
+
+moq_fees:
+  tagline: Läbipaistvad siidtrükitasud
+  title: 'Kaasbrändimise tasude struktuur — esemeti esitatud'
+  subtitle: 'Selged, esemeti hinnad väikepartii siidtrükile. Vormitasud arvestatakse ühe korra esmasel seadistamisel ja jäetakse maha uuesti tellimisel sama graafika mõõduga.'
+  headers:
+    fee: Tasu üksus
+    amount: Summa
+    detail: Üksikasjad
+  rows:
+    - fee: 'Siidtrüki vormitasu (ühekordne, logo kuni 30 cm)'
+      amount: '$10.00 USD'
+      detail: 'Arvestatakse ühe korra esmasel seadistamisel; jäetakse maha uuesti tellimisel sama graafika mõõduga.'
+    - fee: 'Siidtrüki vormitasu (ühekordne, logo kuni 50 cm)'
+      amount: '$15.00 USD'
+      detail: 'Arvestatakse ühe korra esmasel seadistamisel; jäetakse maha uuesti tellimisel sama graafika mõõduga.'
+    - fee: 'Tehase käsitöö ja täppistrüki tasu'
+      amount: '$1.00 USD laua kohta'
+      detail: 'Katab manuaalse koordinaatpaigutuse, lahusti eeltöötlemise, tindi ülekande ja kuumkõvenduse.'
+
+moq_stages:
+  tagline: Proov · Pilot · Maht
+  title: 'Kolm eraldi koguseetappi'
+  subtitle: 'Proovi, piloot- ja mahutootmise kogused on erinevad. Iga projekt liigitatakse kolmeks eraldiseisvaks tasemeks, et sa saaksid enne kohustumist kinnitada.'
+  steps:
+    - step: '01'
+      title: 'Proovi arendus (1–2 tk)'
+      desc: 'Füüsiline kinnitus kere jäikuse, EVA-mati tekstuuri, graafika täpsuse ja lisavarustuse sobivuse osas enne igat rahalist kohustust. Proovitasud kehtivad ja arvestatakse sinu tootmistellimusest maha lepingu allkirjastamisel.'
+    - step: '02'
+      title: 'Pilotpartii (20–50 tk)'
+      desc: 'Eelhooaja kommertstestimine ja piirkondlik turu valideerimine olemasolevatel kereplatvormidel, laomaterjalide ja lihtsustatud pakendiga, minimeerimaks seadistuse hõõrdumist.'
+    - step: '03'
+      title: 'Mahutootmine (90–100+ tk)'
+      desc: 'Kinnitatud pärast fikseeritud BOM-i, lõplikku graafikat, kohandatud pakendit ja planeeritud kohaletoimetamise plaane — täielikud 150 m materjalirullid, kohandatud Pantone materjalid, kohandatud pakend, mahu allahindlused ja täieliku ahela partii jälgitavus.'
+
+moq_factors:
+  tagline: Mis määrab sinu MOQ
+  title: 'Miks täielikult kohandatud MOQ on alati projektipõhine'
+  subtitle: '100 % kohandatud tootmise korral arvutatakse MOQ täielikust tootearhitektuurist — need neli komponenti hinnatakse koos enne hinnapakkumist.'
+  headers:
+    component: Projekti komponent
+    driver: Tootmise ajam
+    impact: Mõju minimaalsele kogusele
+  rows:
+    - component: 'Kere kuju ja vahendid'
+      driver: 'Olemasolevad tehase rokkeri vormid vs kohandatud CAD-lõikusterullad ja EVA kuumvajutuse vahendid'
+      impact: 'Olemasolevad platvormid: pilotpartiid alates 20 tk. Kohandatud kere: vajalik eraldatud vahendite amortisatsioon.'
+    - component: 'Värviskeemid ja PVC'
+      driver: 'Üksikud standardse lao värvid vs omanduses Pantone-värvitud PVC-lehed'
+      impact: 'Kohandatud Pantone PVC nõuab eraldatud keemilise värvimise partiid sõltuvate toormaterjali MOQ-dega.'
+    - component: 'Bränditud pakend'
+      driver: 'Üldised kartongid vöötkoodikleebistega vs täisvärvides 5-kihilised jaemüügi kingitusekarbid ja bränditud juhendid'
+      impact: 'Kohandatud värvikarpidel on sõltuv ofsettrüki trükiminimum (tavaliselt 500+ karpi).'
+    - component: 'Lisavarustuse paketid'
+      driver: 'Standardsed alumiinium- või nylonaerud vs kohandatult sobitatud süsinikaerud ja bränditud pumbad'
+      impact: 'Täielikult bränditud lisavarustus järgib alamtasemega tarnijate tootmispartiisid.'
+
+moq_downloads:
+  tagline: Ametlikud dokumendid
+  title: 'Kakskeelsed poliitikafailid — laadi alla ja jaga'
+  subtitle: 'Ametlikud dokumendid Qingdao Vatrad Group Co., Ltd. poolt, valmis ostjate päringutele lisamiseks. Mõlemad failid on kakskeelsed (inglise / hiina).'
+  features:
+    - icon: G
+      icon_bg: blue
+      title: 'Paindliku brändingu ja MOQ-i juhend (PDF)'
+      desc: 'Ametlik B2B-juhend (I osa, DOC-MOQ-EXP-2026-EN, avaldatud 14. august 2026): inseneriloogika 150 m drop-stitch rulli saagise taga (90–100 lauda), kaasbrändimise programm alates 5–10 tükist, läbipaistvad siidtrükitasud ja kolm tootmiseetappi.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-guide.pdf'
+      link_label: 'Laadi juhend alla (PDF)'
+    - icon: P
+      icon_bg: green
+      title: 'Paindliku brändingu ja kaasbrändimise poliitika (PDF)'
+      desc: 'Ametlik poliitikadossier (I osa, POL-MOQ-2026-V1): väikepartii kaasbrändimise reeglid, projektipõhine MOQ-raamistik, neli tegurit, mis määravad miinimumid, ning müügi asepresidendi, peainseneri ja KV-direktori ühine allkiri.'
+      link: 'https://assets.isupfactory.com/site/downloads/flexible-branding-and-moq-policy.pdf'
+      link_label: 'Laadi poliitika alla (PDF)'
+
+moq_faqs:
+  tagline: KKK
+  title: 'Korduma kippuvad küsimused MOQ-i kohta'
+  items:
+    - q: 'Kas MOQ arvutatakse tellimuse, mudeli või värviskeemi kohta?'
+      a: 'MOQ võib kehtida mudeli, värviskeemi, graafikaversiooni, pakendikonfiguratsiooni või kogu tellimuse kohta. Kuna erinevad drop-stitch paksused (12 cm vs 15 cm) ja PVC värvid tulevad erinevatest toormaterjalirullidest, tekitab 50 laua tellimine 5 värvi vahel jagatuna 5 eraldatud materjalirulli nõude. Kinnitame täpse arvutuse sinu SKU-matriksi alusel enne hinnapakkumist, et saaksid oma valiku selgelt planeerida.'
+    - q: 'Kas ma saan enne partiitootmist tellida proovi?'
+      a: 'Jah. Proovi arendus (1–2 tk) kontrollib kere jäikust, EVA-mati tekstuuri, graafika täpsust ja lisavarustuse sobivust enne mahutootmise väljalaskmist. Proovitasud kehtivad ja arvestatakse sinu tootmistellimusest maha lepingu allkirjastamisel.'
+    - q: 'Miks kohandatud jaemüügipakendil on sõltuv MOQ?'
+      a: 'Kohandatud fleksograafilised või ofsettrüki kartongipressid nõuavad vähemalt 500+ tk tootmise seadistust. Pakume hübriidpakendi ladustamise lahendust: toodame 500 kohandatud trükiga karpi, säilitame liigsed meie puhtas laos ja väljastame need sinu planeeritud laudasaadetiste vahel — nii saab väiksem lauatellimus siiski täielikult bränditud jaemüügipakendis.'
+    - q: 'Miks on standardmahu MOQ 90–100 tükki?'
+      a: 'Standardmahu MOQ järgib toormaterjali: 150 m kõrgekvaliteedilise drop-stitch materjali põhirull annab umbes 90–100 valmis lauda standardse tuuri- või all-around kere jaoks. Täielike rullide kasutamine välistab materjali lõimestuse, hoiab kiudude surve ühtlasena ja amortiseerib 2-tunnise keevitus- ja lamineerimisliini kalibreerimise — andes madalaima võimaliku ühikukulu.'
+    - q: 'Kas suurem kogus vähendab ühikukulu?'
+      a: 'Enamikus projektides jah. Suuremad kogused parandavad materjali saagist, jagavad fikseeritud tootmisliini seadistuse kulu rohkemate laudade vahel ja vähendavad ühikupakendi kulu.'
+    - q: 'Kas kaasbrändimise vormitasud kehtivad uuesti tellimisel uuesti?'
+      a: 'Ei. Siidtrüki vormitasud arvestatakse ühe korra esmasel seadistamisel ja jäetakse maha uuesti tellimisel sama graafika mõõduga. Sa maksad ainult $1.00 USD laua kohta tehase käsitöö ja trükitasu.'
+    - q: 'Kas MOQ-i juhise taotlemine kohustab mind tellimusele?'
+      a: 'Ei. Projekti MOQ-i juhise taotlemine annab meie insenerimeeskonnale Qingdao Vatrad Group Co., Ltd. võimaluse läbi vaadata sinu tehniline kirjeldus ja soovitada kõige kulutõhusamat tootmisteed. Konfidentsiaalsusleping (NDA) on saadaval enne, kui jagad omandis olevaid tehnilisi spetsifikatsioone või graafikat.'
+
+evidence_review:
+  tagline: 'Tõendid ja kinnitamine'
+  title: 'KONTROLLITUD SPETSIFIKATSIOONID'
+  body: 'Kõik selle lehe tootmisväited on kontrollinud meie tootmise insenerimeeskond Laixi Qingdao tehases. Sertifikaadid, QC-inspektsiooni kirjed, rõhu- ja struktuuritestide aruanded ning partii jälgitavuse kirjed on saadaval päringul. Spetsifikatsioonid viimati kontrollitud september 2026.'
+
+cta:
+  title: 'Vajad MOQ-i juhiseid oma SUP-projektile?'
+  subtitle: 'Jaga oma sihtlaua mudelit, hinnangulist esimese tellimuse vahemikku ja brändingunõudeid. Soovitame, kas proovi, piloot- või mahu tee on kõige sobivam järgmine samm. Päringu esitamine ei kohusta sind lõplikku tellimuse kogusesse — NDA arutelu on saadaval.'
+  actions:
+    - variant: primary
+      text: Taotle projekti MOQ-i juhiseid
+      href: /contact#moq-guide
+    - text: Kohandatud SUP-i MOQ ja tähtaegade jaotus
+      href: /sup-oem-moq-lead-time
+    - text: Käivita uus bränd katsetellimusega
+      href: /new-brand-trial-order
+    - text: Kontrolli tehas ja kvaliteedisüsteem üle
+      href: /oem-trust-assurance
+    - text: 7-etapiline inspektsioonisüsteem
+      href: /quality
+    - text: OEM- ja ODM-tootmise ülevaade
+      href: /oem-manufacturing
+    - text: SUP-i konstruktsioonide võrdlus
+      href: /sup-construction-comparison
