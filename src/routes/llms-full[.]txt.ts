@@ -30,7 +30,23 @@ const handler = async () => {
       llm.llmsArabicFull() +
       llm.llmsTurkishFull() +
       llm.llmsRomanianFull() +
-      llm.llmsHungarianFull(),
+      llm.llmsHungarianFull() +
+      llm.llmsJapaneseFull() +
+      llm.llmsKoreanFull() +
+      llm.llmsIndonesianFull() +
+      llm.llmsThaiFull() +
+      llm.llmsTagalogFull() +
+      llm.llmsGreekFull() +
+      llm.llmsCroatianFull() +
+      llm.llmsSlovakFull() +
+      llm.llmsBulgarianFull() +
+      llm.llmsSlovenianFull() +
+      llm.llmsSerbianFull() +
+      llm.llmsHebrewFull() +
+      llm.llmsMalayFull() +
+      llm.llmsLithuanianFull() +
+      llm.llmsLatvianFull() +
+      llm.llmsEstonianFull(),
     {
       headers: { 'content-type': 'text/markdown; charset=utf-8' },
     },

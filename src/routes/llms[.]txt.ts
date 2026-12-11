@@ -38,7 +38,23 @@ const handler = async () => {
       llm.llmArabicIndex(origin) +
       llm.llmTurkishIndex(origin) +
       llm.llmRomanianIndex(origin) +
-      llm.llmHungarianIndex(origin),
+      llm.llmHungarianIndex(origin) +
+      llm.llmJapaneseIndex(origin) +
+      llm.llmKoreanIndex(origin) +
+      llm.llmIndonesianIndex(origin) +
+      llm.llmThaiIndex(origin) +
+      llm.llmTagalogIndex(origin) +
+      llm.llmGreekIndex(origin) +
+      llm.llmCroatianIndex(origin) +
+      llm.llmSlovakIndex(origin) +
+      llm.llmBulgarianIndex(origin) +
+      llm.llmSlovenianIndex(origin) +
+      llm.llmSerbianIndex(origin) +
+      llm.llmHebrewIndex(origin) +
+      llm.llmMalayIndex(origin) +
+      llm.llmLithuanianIndex(origin) +
+      llm.llmLatvianIndex(origin) +
+      llm.llmEstonianIndex(origin),
     { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' } },
   )
 }

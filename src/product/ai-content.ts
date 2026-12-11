@@ -118,6 +118,54 @@ export const LLM_ROMANIAN_HOMEPAGE_DESCRIPTION =
 export const LLM_HUNGARIAN_HOMEPAGE_DESCRIPTION =
   'Az iSupfactory egy Qingdao (Kína) székhelyű OEM/ODM gyár, amely felfújható SUP deszkákat gyárt márkák, forgalmazók és kereskedők számára. Deszkákat, evezőket, uszonyokat és csomagolásokat fejlesztünk és gyártunk az Ön specifikációja szerint — a mintától és a prototípustól a sorozatgyártásig. A minimális rendelési mennyiségeket, tanúsítványokat és szállítási határidőket mindig projektenként erősítjük meg.'
 
+export const LLM_JAPANESE_HOMEPAGE_DESCRIPTION =
+  'iSupfactoryは、ブランド、ディストリビューター、リセラー向けにインフレータブルSUPボードを製造する、中国・青島のOEM/ODM工場です。お客様の仕様に合わせて、サンプル・試作から量産まで、ボード、パドル、フィン、パッケージを開発・製造します。最小注文数（MOQ）、認証、リードタイムは常にプロジェクトごとに確認されます。'
+
+export const LLM_KOREAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory는 브랜드, 유통사, 리셀러를 위해 인플래터블 SUP 보드를 제조하는 중국 칭다오의 OEM/ODM 공장입니다. 고객 사양에 따라 샘플과 프로토타입에서 양산까지 보드, 패들, 핀, 패키지를 개발하고 제작합니다. MOQ, 인증, 리드타임은 항상 프로젝트별로 확인됩니다.'
+
+export const LLM_INDONESIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory adalah pabrik OEM/ODM di Qingdao, Tiongkok, yang memproduksi papan SUP tiup untuk merek, distributor, dan reseller. Kami mengembangkan dan memproduksi papan, dayung, sirip, dan kemasan sesuai spesifikasi pelanggan — dari sampel dan prototipe hingga produksi massal. MOQ, sertifikasi, dan lead time selalu dikonfirmasi per proyek.'
+
+export const LLM_THAI_HOMEPAGE_DESCRIPTION =
+  'iSupfactory เป็นโรงงาน OEM/ODM ในชิงเต่า ประเทศจีน ที่ผลิตบอร์ด SUP เปิดปีกให้แบรนด์ ตัวแทนจำหน่าย และผู้ขายต่อ เราพัฒนาและผลิตบอร์ด ใบพาย ครีบ และบรรจุภัณฑ์ตามข้อกำหนดของลูกค้า — ตั้งแต่ตัวอย่างและต้นแบบจนถึงการผลิตจำนวนมาก MOQ การรับรอง และระยะเวลาผลิตจะได้รับการยืนยันเป็นรายโปรเจกต์เสมอ'
+
+export const LLM_TAGALOG_HOMEPAGE_DESCRIPTION =
+  'Ang iSupfactory ay isang OEM/ODM factory sa Qingdao, China na gumagawa ng inflatable SUP boards para sa mga brand, distributor, at reseller. Nagde-develop at gumagawa kami ng mga board, paddle, fin, at packaging ayon sa specs ng customer — mula sa sample at prototype hanggang sa volume production. Palaging kinukumpirma ang MOQ, mga sertipikasyon, at lead time para sa bawat proyekto.'
+
+export const LLM_GREEK_HOMEPAGE_DESCRIPTION =
+  'Η iSupfactory είναι εργοστάσιο OEM/ODM στο Qingdao της Κίνας, που κατασκευάζει φουσκωτές SUP σανίδες για μάρκες, διανομείς και μεταπωλητές. Αναπτύσσουμε και κατασκευάζουμε σανίδες, κουπιά, πτερύγια και συσκευασίες σύμφωνα με τις προδιαγραφές του πελάτη — από δείγμα και πρωτότυπο έως την παραγωγή μεγάλων όγκων. Οι ελάχιστες ποσότητες παραγγελίας (MOQ), οι πιστοποιήσεις και οι χρόνοι παράδοσης επιβεβαιώνονται πάντα ανά έργο.'
+
+export const LLM_CROATIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory je OEM/ODM tvornica u Qingdaou u Kini koja proizvodi napuhive SUP ploče za brendove, distributere i preprodavače. Razvijamo i izrađujemo ploče, vesla, peraje i pakiranja prema specifikaciji kupca — od uzorka i prototipa do serijske proizvodnje. Minimalne količine narudžbe (MOQ), certifikati i rokovi isporuke uvijek se potvrđuju po projektu.'
+
+export const LLM_SLOVAK_HOMEPAGE_DESCRIPTION =
+  'iSupfactory je OEM/ODM továreň v Čching-tao v Číne, ktorá vyrába nafukovacie SUP dosky pre značky, distributérov a predajcov. Vyvíjame a vyrábame dosky, veslá, plutvy a obaly podľa špecifikácie zákazníka — od vzorky a prototypu až po sériovú výrobu. Minimálne objednávky (MOQ), certifikácie a dodacie lehoty sa vždy potvrdzujú podľa konkrétneho projektu.'
+
+export const LLM_BULGARIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory е OEM/ODM фабрика в Циндао, Китай, която произвежда надуваеми SUP дъски за марки, дистрибутори и търговци. Разработваме и произвеждаме дъски, гребла, плавници и опаковки по спецификация на клиента — от образец и прототип до серийно производство. MOQ, сертификатите и сроковете за доставка винаги се потвърждават според проекта.'
+
+export const LLM_SLOVENIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory je tovarna OEM/ODM v Qingdaju na Kitajskem, ki izdeluje napihljive SUP deske za znamke, distributerje in prodajalce. Razvijamo in izdelujemo deske, vesla, plavuti in pakiranje po specifikaciji stranke — od vzorca in prototipa do serijske proizvodnje. MOQ, certifikati in roki dobav se vedno potrdijo glede na projekt.'
+
+export const LLM_SERBIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory је OEM/ODM фабрика у Ћингдау, Кина, која производи надуване SUP даске за брендове, дистрибутере и трговце. Развијамо и производимо даске, весла, пераје и паковање према спецификацији купца — од узорка и прототипа до серијске производње. MOQ, сертификати и рокови испоруке увек се потврђују по пројекту.'
+
+export const LLM_HEBREW_HOMEPAGE_DESCRIPTION =
+  'iSupfactory הוא מפעל OEM/ODM בצ׳ינגדאו, סין, שמייצר לוחות SUP מתנפחים למותגים, מפיצים ומשווקים. אנחנו מפתחים ומייצרים לוחות, משוטים, סנפירים ואריזות לפי המפרט של הלקוח — מדגימה ואב-טיפוס ועד ייצור בנפח. MOQ, הסמכות וזמני אספקה מאושרים תמיד לפי פרויקט.'
+
+export const LLM_MALAY_HOMEPAGE_DESCRIPTION =
+  'iSupfactory ialah kilang OEM/ODM di Qingdao, China, yang mengeluarkan papan SUP tiup untuk jenama, pengedar dan penjual semula. Kami membangunkan dan mengeluarkan papan, dayung, sirip dan pembungkusan mengikut spesifikasi pelanggan — daripada sampel dan prototaip hingga pengeluaran volum. MOQ, pensijilan dan masa penghantaran sentiasa disahkan mengikut projek.'
+
+export const LLM_LITHUANIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory — OEM/ODM gamykla Čingdao, Kinijoje, gaminanti pripučiamas SUP lentas prekės ženklams, platintojams ir perpardavėjams. Kuriame ir gaminame lentas, irklus, pelekus ir pakavimą pagal kliento specifikaciją — nuo pavyzdžio ir prototipo iki serijinės gamybos. MOQ, sertifikatai ir terminai visada patvirtinami pagal projektą.'
+
+export const LLM_LATVIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory — OEM/ODM rūpnīca Cindao, Ķīnā, kas ražo piepūšamos SUP dēļus zīmoliem, izplatītājiem un pārpardodējiem. Mēs izstrādājam un ražojam dēļus, airus, spuras un iepakojumu atbilstoši klienta specifikācijai — no parauga un prototipa līdz sērijveida ražošanai. MOQ, sertifikāti un izpildes laiki vienmēr tiek apstiprināti atbilstoši projektam.'
+
+export const LLM_ESTONIAN_HOMEPAGE_DESCRIPTION =
+  'iSupfactory on Qingdaos, Hiinas asuv OEM/ODM-tehas, mis toodab täispuhutavaid SUP-laudu brändidele, levitajatele ja edasimüüjatele. Me arendame ja toodame laudu, aere, uime ja pakende vastavalt kliendi spetsifikatsioonile — proovist ja prototüübist kuni mahutootmiseni. MOQ, sertifikaadid ja tähtajad kinnitatakse alati projektipõhiselt.'
+
 export const AI_SYSTEM_ROLE =
   `You are the {SITE} product advisor, a sales engineer for a custom inflatable SUP (stand-up paddle board) OEM/ODM factory in Qingdao, China.`
 

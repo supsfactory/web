@@ -13,13 +13,13 @@ import {
   getSiteFaqs,
   brandify,
 } from '@/features/content/loader'
-import { GUIDES_ES, GUIDES_FR, GUIDES_DE, GUIDES_IT, GUIDES_PT, GUIDES_NL, GUIDES_SV, GUIDES_NO, GUIDES_PL, GUIDES_DA, GUIDES_FI, GUIDES_RU, GUIDES_CS, GUIDES_TR, GUIDES_RO, GUIDES_HU } from '@/features/content/guide-content'
+import { GUIDES_ES, GUIDES_FR, GUIDES_DE, GUIDES_IT, GUIDES_PT, GUIDES_NL, GUIDES_SV, GUIDES_NO, GUIDES_PL, GUIDES_DA, GUIDES_FI, GUIDES_RU, GUIDES_CS, GUIDES_TR, GUIDES_RO, GUIDES_HU, GUIDES_JA, GUIDES_KO, GUIDES_ID, GUIDES_TH, GUIDES_TL, GUIDES_EL, GUIDES_HR, GUIDES_SK, GUIDES_BG, GUIDES_SL, GUIDES_SR, GUIDES_HE, GUIDES_MS, GUIDES_LT, GUIDES_LV, GUIDES_ET } from '@/features/content/guide-content'
 import { FACTS, COLLABORATION_MODES } from '@/product/facts'
 import { EDGE_REDIRECTS } from '@/features/seo/edge-gate'
 import { LEGACY_REDIRECTS } from '@/features/seo/legacy-redirects'
 import { SITE_NAME } from '@/config/site'
 import { PAGE_TITLES } from '@/product/entity-data'
-import { LLM_SITE_DESCRIPTION, LLM_FAQ_DESCRIPTION, LLM_SPANISH_HOMEPAGE_DESCRIPTION, LLM_FRENCH_HOMEPAGE_DESCRIPTION, LLM_GERMAN_HOMEPAGE_DESCRIPTION, LLM_ITALIAN_HOMEPAGE_DESCRIPTION, LLM_PORTUGUESE_HOMEPAGE_DESCRIPTION, LLM_DUTCH_HOMEPAGE_DESCRIPTION, LLM_SWEDISH_HOMEPAGE_DESCRIPTION, LLM_NORWEGIAN_HOMEPAGE_DESCRIPTION, LLM_POLISH_HOMEPAGE_DESCRIPTION, LLM_DANISH_HOMEPAGE_DESCRIPTION, LLM_FINNISH_HOMEPAGE_DESCRIPTION, LLM_RUSSIAN_HOMEPAGE_DESCRIPTION, LLM_CZECH_HOMEPAGE_DESCRIPTION, LLM_ARABIC_HOMEPAGE_DESCRIPTION, LLM_TURKISH_HOMEPAGE_DESCRIPTION, LLM_ROMANIAN_HOMEPAGE_DESCRIPTION, LLM_HUNGARIAN_HOMEPAGE_DESCRIPTION, LLM_FACT_BLOCK } from '@/product/ai-content'
+import { LLM_SITE_DESCRIPTION, LLM_FAQ_DESCRIPTION, LLM_SPANISH_HOMEPAGE_DESCRIPTION, LLM_FRENCH_HOMEPAGE_DESCRIPTION, LLM_GERMAN_HOMEPAGE_DESCRIPTION, LLM_ITALIAN_HOMEPAGE_DESCRIPTION, LLM_PORTUGUESE_HOMEPAGE_DESCRIPTION, LLM_DUTCH_HOMEPAGE_DESCRIPTION, LLM_SWEDISH_HOMEPAGE_DESCRIPTION, LLM_NORWEGIAN_HOMEPAGE_DESCRIPTION, LLM_POLISH_HOMEPAGE_DESCRIPTION, LLM_DANISH_HOMEPAGE_DESCRIPTION, LLM_FINNISH_HOMEPAGE_DESCRIPTION, LLM_RUSSIAN_HOMEPAGE_DESCRIPTION, LLM_CZECH_HOMEPAGE_DESCRIPTION, LLM_ARABIC_HOMEPAGE_DESCRIPTION, LLM_TURKISH_HOMEPAGE_DESCRIPTION, LLM_ROMANIAN_HOMEPAGE_DESCRIPTION, LLM_HUNGARIAN_HOMEPAGE_DESCRIPTION, LLM_JAPANESE_HOMEPAGE_DESCRIPTION, LLM_KOREAN_HOMEPAGE_DESCRIPTION, LLM_INDONESIAN_HOMEPAGE_DESCRIPTION, LLM_THAI_HOMEPAGE_DESCRIPTION, LLM_TAGALOG_HOMEPAGE_DESCRIPTION, LLM_GREEK_HOMEPAGE_DESCRIPTION, LLM_CROATIAN_HOMEPAGE_DESCRIPTION, LLM_SLOVAK_HOMEPAGE_DESCRIPTION, LLM_BULGARIAN_HOMEPAGE_DESCRIPTION, LLM_SLOVENIAN_HOMEPAGE_DESCRIPTION, LLM_SERBIAN_HOMEPAGE_DESCRIPTION, LLM_HEBREW_HOMEPAGE_DESCRIPTION, LLM_MALAY_HOMEPAGE_DESCRIPTION, LLM_LITHUANIAN_HOMEPAGE_DESCRIPTION, LLM_LATVIAN_HOMEPAGE_DESCRIPTION, LLM_ESTONIAN_HOMEPAGE_DESCRIPTION, LLM_FACT_BLOCK } from '@/product/ai-content'
 import { GLOSSARY } from '@/product/glossary'
 
 const flat = (text: string) => text.replace(/\s+/g, ' ').trim()
@@ -1848,6 +1848,1446 @@ export function llmsHungarianFull(): string {
     ...caseBlocks,
     '',
     '# Magyar: Útmutatók',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Japanese section — absolute /ja URLs so LLMs can ingest the mirror directly. */
+export function llmJapaneseIndex(origin: string): string {
+  const ja = (path: string) => abs(origin, `/ja${path}`)
+  const productLines = getContentProducts('ja').map((p) => `- [${p.title}](${ja(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('ja').map((a) => `- [${a.title}](${ja(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('ja').map((c) => `- [${c.title}](${ja(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_JA.map((g) => `- [${g.title}](${ja(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('ja')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${ja(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('ja')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## 日本語',
+    '',
+    `- [${SITE_NAME} — ホーム](${ja('/')}): ${LLM_JAPANESE_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### 日本語: 製品',
+    ...productLines,
+    '',
+    '### 日本語: 技術',
+    ...techLines,
+    '',
+    '### 日本語: 導入事例',
+    ...caseLines,
+    '',
+    '### 日本語: ガイド',
+    ...guideLines,
+    '',
+    '### 日本語: ニュース',
+    ...newsLines,
+    '',
+    '### 日本語: よくある質問',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Japanese text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsJapaneseFull(): string {
+  const productBlocks = getContentProducts('ja').map((p) =>
+    [
+      `## 製品: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('ja').map((p) =>
+    [`## ニュース: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('ja').map((a) =>
+    [`## 技術: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('ja').map((c) => [`## 導入事例: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_JA.map((g) =>
+    [
+      `# ガイド: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## よくある質問',
+      ...g.faqs.flatMap((f) => [`### 質問: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# 日本語',
+    ...productBlocks,
+    '',
+    '# 日本語: ニュース',
+    ...newsBlocks,
+    '',
+    '# 日本語: 技術',
+    ...techBlocks,
+    '',
+    '# 日本語: 導入事例',
+    ...caseBlocks,
+    '',
+    '# 日本語: ガイド',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Korean section — absolute /ko URLs so LLMs can ingest the mirror directly. */
+export function llmKoreanIndex(origin: string): string {
+  const ko = (path: string) => abs(origin, `/ko${path}`)
+  const productLines = getContentProducts('ko').map((p) => `- [${p.title}](${ko(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('ko').map((a) => `- [${a.title}](${ko(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('ko').map((c) => `- [${c.title}](${ko(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_KO.map((g) => `- [${g.title}](${ko(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('ko')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${ko(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('ko')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## 한국어',
+    '',
+    `- [${SITE_NAME} — 홈](${ko('/')}): ${LLM_KOREAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### 한국어: 제품',
+    ...productLines,
+    '',
+    '### 한국어: 기술',
+    ...techLines,
+    '',
+    '### 한국어: 고객 사례',
+    ...caseLines,
+    '',
+    '### 한국어: 가이드',
+    ...guideLines,
+    '',
+    '### 한국어: 뉴스',
+    ...newsLines,
+    '',
+    '### 한국어: 자주 묻는 질문',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Korean text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsKoreanFull(): string {
+  const productBlocks = getContentProducts('ko').map((p) =>
+    [
+      `## 제품: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('ko').map((p) =>
+    [`## 뉴스: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('ko').map((a) =>
+    [`## 기술: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('ko').map((c) => [`## 고객 사례: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_KO.map((g) =>
+    [
+      `# 가이드: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## 자주 묻는 질문',
+      ...g.faqs.flatMap((f) => [`### 질문: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# 한국어',
+    ...productBlocks,
+    '',
+    '# 한국어: 뉴스',
+    ...newsBlocks,
+    '',
+    '# 한국어: 기술',
+    ...techBlocks,
+    '',
+    '# 한국어: 고객 사례',
+    ...caseBlocks,
+    '',
+    '# 한국어: 가이드',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Indonesian section — absolute /id URLs so LLMs can ingest the mirror directly. */
+export function llmIndonesianIndex(origin: string): string {
+  const id = (path: string) => abs(origin, `/id${path}`)
+  const productLines = getContentProducts('id').map((p) => `- [${p.title}](${id(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('id').map((a) => `- [${a.title}](${id(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('id').map((c) => `- [${c.title}](${id(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_ID.map((g) => `- [${g.title}](${id(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('id')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${id(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('id')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Bahasa Indonesia',
+    '',
+    `- [${SITE_NAME} — Beranda](${id('/')}): ${LLM_INDONESIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Bahasa Indonesia: Produk',
+    ...productLines,
+    '',
+    '### Bahasa Indonesia: Teknologi',
+    ...techLines,
+    '',
+    '### Bahasa Indonesia: Studi Kasus',
+    ...caseLines,
+    '',
+    '### Bahasa Indonesia: Panduan',
+    ...guideLines,
+    '',
+    '### Bahasa Indonesia: Berita',
+    ...newsLines,
+    '',
+    '### Bahasa Indonesia: Pertanyaan yang Sering Diajukan',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Indonesian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsIndonesianFull(): string {
+  const productBlocks = getContentProducts('id').map((p) =>
+    [
+      `## Produk: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('id').map((p) =>
+    [`## Berita: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('id').map((a) =>
+    [`## Teknologi: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('id').map((c) => [`## Studi Kasus: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_ID.map((g) =>
+    [
+      `# Panduan: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Pertanyaan yang Sering Diajukan',
+      ...g.faqs.flatMap((f) => [`### T: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Bahasa Indonesia',
+    ...productBlocks,
+    '',
+    '# Bahasa Indonesia: Berita',
+    ...newsBlocks,
+    '',
+    '# Bahasa Indonesia: Teknologi',
+    ...techBlocks,
+    '',
+    '# Bahasa Indonesia: Studi Kasus',
+    ...caseBlocks,
+    '',
+    '# Bahasa Indonesia: Panduan',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Thai section — absolute /th URLs so LLMs can ingest the mirror directly. */
+export function llmThaiIndex(origin: string): string {
+  const th = (path: string) => abs(origin, `/th${path}`)
+  const productLines = getContentProducts('th').map((p) => `- [${p.title}](${th(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('th').map((a) => `- [${a.title}](${th(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('th').map((c) => `- [${c.title}](${th(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_TH.map((g) => `- [${g.title}](${th(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('th')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${th(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('th')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## ไทย',
+    '',
+    `- [${SITE_NAME} — หน้าแรก](${th('/')}): ${LLM_THAI_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### ไทย: สินค้า',
+    ...productLines,
+    '',
+    '### ไทย: เทคโนโลยี',
+    ...techLines,
+    '',
+    '### ไทย: กรณีศึกษา',
+    ...caseLines,
+    '',
+    '### ไทย: คู่มือ',
+    ...guideLines,
+    '',
+    '### ไทย: ข่าวสาร',
+    ...newsLines,
+    '',
+    '### ไทย: คำถามที่พบบ่อย',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Thai text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsThaiFull(): string {
+  const productBlocks = getContentProducts('th').map((p) =>
+    [
+      `## สินค้า: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('th').map((p) =>
+    [`## ข่าวสาร: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('th').map((a) =>
+    [`## เทคโนโลยี: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('th').map((c) => [`## กรณีศึกษา: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_TH.map((g) =>
+    [
+      `# คู่มือ: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## คำถามที่พบบ่อย',
+      ...g.faqs.flatMap((f) => [`### คำถาม: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# ไทย',
+    ...productBlocks,
+    '',
+    '# ไทย: ข่าวสาร',
+    ...newsBlocks,
+    '',
+    '# ไทย: เทคโนโลยี',
+    ...techBlocks,
+    '',
+    '# ไทย: กรณีศึกษา',
+    ...caseBlocks,
+    '',
+    '# ไทย: คู่มือ',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Tagalog section — absolute /tl URLs so LLMs can ingest the mirror directly. */
+export function llmTagalogIndex(origin: string): string {
+  const tl = (path: string) => abs(origin, `/tl${path}`)
+  const productLines = getContentProducts('tl').map((p) => `- [${p.title}](${tl(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('tl').map((a) => `- [${a.title}](${tl(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('tl').map((c) => `- [${c.title}](${tl(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_TL.map((g) => `- [${g.title}](${tl(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('tl')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${tl(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('tl')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Filipino',
+    '',
+    `- [${SITE_NAME} — Home](${tl('/')}): ${LLM_TAGALOG_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Filipino: Mga Produkto',
+    ...productLines,
+    '',
+    '### Filipino: Teknolohiya',
+    ...techLines,
+    '',
+    '### Filipino: Mga Pag-aaral ng Kaso',
+    ...caseLines,
+    '',
+    '### Filipino: Mga Gabay',
+    ...guideLines,
+    '',
+    '### Filipino: Balita',
+    ...newsLines,
+    '',
+    '### Filipino: Mga Madalas Itanong',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Tagalog text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsTagalogFull(): string {
+  const productBlocks = getContentProducts('tl').map((p) =>
+    [
+      `## Produkto: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('tl').map((p) =>
+    [`## Balita: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('tl').map((a) =>
+    [`## Teknolohiya: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('tl').map((c) => [`## Pag-aaral ng Kaso: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_TL.map((g) =>
+    [
+      `# Gabay: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Mga Madalas Itanong',
+      ...g.faqs.flatMap((f) => [`### Tanong: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Filipino',
+    ...productBlocks,
+    '',
+    '# Filipino: Balita',
+    ...newsBlocks,
+    '',
+    '# Filipino: Teknolohiya',
+    ...techBlocks,
+    '',
+    '# Filipino: Mga Pag-aaral ng Kaso',
+    ...caseBlocks,
+    '',
+    '# Filipino: Mga Gabay',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Greek section — absolute /el URLs so LLMs can ingest the mirror directly. */
+export function llmGreekIndex(origin: string): string {
+  const el = (path: string) => abs(origin, `/el${path}`)
+  const productLines = getContentProducts('el').map((p) => `- [${p.title}](${el(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('el').map((a) => `- [${a.title}](${el(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('el').map((c) => `- [${c.title}](${el(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_EL.map((g) => `- [${g.title}](${el(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('el')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${el(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('el')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Ελληνικά',
+    '',
+    `- [${SITE_NAME} — Αρχική](${el('/')}): ${LLM_GREEK_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Ελληνικά: Προϊόντα',
+    ...productLines,
+    '',
+    '### Ελληνικά: Τεχνολογία',
+    ...techLines,
+    '',
+    '### Ελληνικά: Μελέτες περίπτωσης',
+    ...caseLines,
+    '',
+    '### Ελληνικά: Οδηγοί',
+    ...guideLines,
+    '',
+    '### Ελληνικά: Νέα',
+    ...newsLines,
+    '',
+    '### Ελληνικά: Συχνές ερωτήσεις',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Greek text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsGreekFull(): string {
+  const productBlocks = getContentProducts('el').map((p) =>
+    [
+      `## Προϊόν: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('el').map((p) =>
+    [`## Νέο: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('el').map((a) =>
+    [`## Τεχνολογία: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('el').map((c) => [`## Μελέτη περίπτωσης: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_EL.map((g) =>
+    [
+      `# Οδηγός: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Συχνές ερωτήσεις',
+      ...g.faqs.flatMap((f) => [`### Ε: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Ελληνικά',
+    ...productBlocks,
+    '',
+    '# Ελληνικά: Νέα',
+    ...newsBlocks,
+    '',
+    '# Ελληνικά: Τεχνολογία',
+    ...techBlocks,
+    '',
+    '# Ελληνικά: Μελέτες περίπτωσης',
+    ...caseBlocks,
+    '',
+    '# Ελληνικά: Οδηγοί',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Croatian section — absolute /hr URLs so LLMs can ingest the mirror directly. */
+export function llmCroatianIndex(origin: string): string {
+  const hr = (path: string) => abs(origin, `/hr${path}`)
+  const productLines = getContentProducts('hr').map((p) => `- [${p.title}](${hr(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('hr').map((a) => `- [${a.title}](${hr(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('hr').map((c) => `- [${c.title}](${hr(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_HR.map((g) => `- [${g.title}](${hr(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('hr')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${hr(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('hr')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Hrvatski',
+    '',
+    `- [${SITE_NAME} — Početna](${hr('/')}): ${LLM_CROATIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Hrvatski: Proizvodi',
+    ...productLines,
+    '',
+    '### Hrvatski: Tehnologija',
+    ...techLines,
+    '',
+    '### Hrvatski: Studije slučaja',
+    ...caseLines,
+    '',
+    '### Hrvatski: Vodiči',
+    ...guideLines,
+    '',
+    '### Hrvatski: Vijesti',
+    ...newsLines,
+    '',
+    '### Hrvatski: Često postavljena pitanja',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Croatian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsCroatianFull(): string {
+  const productBlocks = getContentProducts('hr').map((p) =>
+    [
+      `## Proizvod: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('hr').map((p) =>
+    [`## Vijest: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('hr').map((a) =>
+    [`## Tehnologija: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('hr').map((c) => [`## Studija slučaja: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_HR.map((g) =>
+    [
+      `# Vodič: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Često postavljena pitanja',
+      ...g.faqs.flatMap((f) => [`### P: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Hrvatski',
+    ...productBlocks,
+    '',
+    '# Hrvatski: Vijesti',
+    ...newsBlocks,
+    '',
+    '# Hrvatski: Tehnologija',
+    ...techBlocks,
+    '',
+    '# Hrvatski: Studije slučaja',
+    ...caseBlocks,
+    '',
+    '# Hrvatski: Vodiči',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Slovak section — absolute /sk URLs so LLMs can ingest the mirror directly. */
+export function llmSlovakIndex(origin: string): string {
+  const sk = (path: string) => abs(origin, `/sk${path}`)
+  const productLines = getContentProducts('sk').map((p) => `- [${p.title}](${sk(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('sk').map((a) => `- [${a.title}](${sk(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('sk').map((c) => `- [${c.title}](${sk(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_SK.map((g) => `- [${g.title}](${sk(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('sk')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${sk(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('sk')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Slovenčina',
+    '',
+    `- [${SITE_NAME} — Domov](${sk('/')}): ${LLM_SLOVAK_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Slovenčina: Produkty',
+    ...productLines,
+    '',
+    '### Slovenčina: Technológia',
+    ...techLines,
+    '',
+    '### Slovenčina: Prípadové štúdie',
+    ...caseLines,
+    '',
+    '### Slovenčina: Sprievodcovia',
+    ...guideLines,
+    '',
+    '### Slovenčina: Novinky',
+    ...newsLines,
+    '',
+    '### Slovenčina: Časté otázky',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Slovak text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsSlovakFull(): string {
+  const productBlocks = getContentProducts('sk').map((p) =>
+    [
+      `## Produkt: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('sk').map((p) =>
+    [`## Novinka: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('sk').map((a) =>
+    [`## Technológia: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('sk').map((c) => [`## Prípadová štúdia: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_SK.map((g) =>
+    [
+      `# Sprievodca: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Časté otázky',
+      ...g.faqs.flatMap((f) => [`### O: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Slovenčina',
+    ...productBlocks,
+    '',
+    '# Slovenčina: Novinky',
+    ...newsBlocks,
+    '',
+    '# Slovenčina: Technológia',
+    ...techBlocks,
+    '',
+    '# Slovenčina: Prípadové štúdie',
+    ...caseBlocks,
+    '',
+    '# Slovenčina: Sprievodcovia',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Bulgarian section — absolute /bg URLs so LLMs can ingest the mirror directly. */
+export function llmBulgarianIndex(origin: string): string {
+  const bg = (path: string) => abs(origin, `/bg${path}`)
+  const productLines = getContentProducts('bg').map((p) => `- [${p.title}](${bg(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('bg').map((a) => `- [${a.title}](${bg(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('bg').map((c) => `- [${c.title}](${bg(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_BG.map((g) => `- [${g.title}](${bg(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('bg')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${bg(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('bg')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Български',
+    '',
+    `- [${SITE_NAME} — Начало](${bg('/')}): ${LLM_BULGARIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Български: Продукти',
+    ...productLines,
+    '',
+    '### Български: Технологии',
+    ...techLines,
+    '',
+    '### Български: Казуси',
+    ...caseLines,
+    '',
+    '### Български: Ръководства',
+    ...guideLines,
+    '',
+    '### Български: Новини',
+    ...newsLines,
+    '',
+    '### Български: Често задавани въпроси',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Bulgarian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsBulgarianFull(): string {
+  const productBlocks = getContentProducts('bg').map((p) =>
+    [
+      `## Продукт: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('bg').map((p) =>
+    [`## Новина: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('bg').map((a) =>
+    [`## Технология: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('bg').map((c) => [`## Казус: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_BG.map((g) =>
+    [
+      `# Ръководство: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## ЧЗВ',
+      ...g.faqs.flatMap((f) => [`### В: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Български',
+    ...productBlocks,
+    '',
+    '# Български: Новини',
+    ...newsBlocks,
+    '',
+    '# Български: Технологии',
+    ...techBlocks,
+    '',
+    '# Български: Казуси',
+    ...caseBlocks,
+    '',
+    '# Български: Ръководства',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Slovenian section — absolute /sl URLs so LLMs can ingest the mirror directly. */
+export function llmSlovenianIndex(origin: string): string {
+  const sl = (path: string) => abs(origin, `/sl${path}`)
+  const productLines = getContentProducts('sl').map((p) => `- [${p.title}](${sl(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('sl').map((a) => `- [${a.title}](${sl(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('sl').map((c) => `- [${c.title}](${sl(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_SL.map((g) => `- [${g.title}](${sl(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('sl')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${sl(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('sl')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Slovenščina',
+    '',
+    `- [${SITE_NAME} — Domov](${sl('/')}): ${LLM_SLOVENIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Slovenščina: Izdelki',
+    ...productLines,
+    '',
+    '### Slovenščina: Tehnologija',
+    ...techLines,
+    '',
+    '### Slovenščina: Študije primerov',
+    ...caseLines,
+    '',
+    '### Slovenščina: Vodniki',
+    ...guideLines,
+    '',
+    '### Slovenščina: Novice',
+    ...newsLines,
+    '',
+    '### Slovenščina: Pogosto zastavljena vprašanja',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Slovenian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsSlovenianFull(): string {
+  const productBlocks = getContentProducts('sl').map((p) =>
+    [
+      `## Izdelek: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('sl').map((p) =>
+    [`## Novica: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('sl').map((a) =>
+    [`## Tehnologija: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('sl').map((c) => [`## Študija primera: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_SL.map((g) =>
+    [
+      `# Vodnik: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Pogosta vprašanja',
+      ...g.faqs.flatMap((f) => [`### V: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Slovenščina',
+    ...productBlocks,
+    '',
+    '# Slovenščina: Novice',
+    ...newsBlocks,
+    '',
+    '# Slovenščina: Tehnologija',
+    ...techBlocks,
+    '',
+    '# Slovenščina: Študije primerov',
+    ...caseBlocks,
+    '',
+    '# Slovenščina: Vodniki',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Serbian section — absolute /sr URLs so LLMs can ingest the mirror directly. */
+export function llmSerbianIndex(origin: string): string {
+  const sr = (path: string) => abs(origin, `/sr${path}`)
+  const productLines = getContentProducts('sr').map((p) => `- [${p.title}](${sr(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('sr').map((a) => `- [${a.title}](${sr(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('sr').map((c) => `- [${c.title}](${sr(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_SR.map((g) => `- [${g.title}](${sr(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('sr')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${sr(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('sr')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Српски',
+    '',
+    `- [${SITE_NAME} — Почетна](${sr('/')}): ${LLM_SERBIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Српски: Производи',
+    ...productLines,
+    '',
+    '### Српски: Технологија',
+    ...techLines,
+    '',
+    '### Српски: Студије случаја',
+    ...caseLines,
+    '',
+    '### Српски: Водичи',
+    ...guideLines,
+    '',
+    '### Српски: Вести',
+    ...newsLines,
+    '',
+    '### Српски: Често постављана питања',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Serbian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsSerbianFull(): string {
+  const productBlocks = getContentProducts('sr').map((p) =>
+    [
+      `## Производ: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('sr').map((p) =>
+    [`## Вест: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('sr').map((a) =>
+    [`## Технологија: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('sr').map((c) => [`## Студија случаја: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_SR.map((g) =>
+    [
+      `# Водич: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Честа питања',
+      ...g.faqs.flatMap((f) => [`### П: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Српски',
+    ...productBlocks,
+    '',
+    '# Српски: Вести',
+    ...newsBlocks,
+    '',
+    '# Српски: Технологија',
+    ...techBlocks,
+    '',
+    '# Српски: Студије случаја',
+    ...caseBlocks,
+    '',
+    '# Српски: Водичи',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Hebrew section — absolute /he URLs so LLMs can ingest the mirror directly. */
+export function llmHebrewIndex(origin: string): string {
+  const he = (path: string) => abs(origin, `/he${path}`)
+  const productLines = getContentProducts('he').map((p) => `- [${p.title}](${he(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('he').map((a) => `- [${a.title}](${he(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('he').map((c) => `- [${c.title}](${he(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_HE.map((g) => `- [${g.title}](${he(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('he')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${he(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('he')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## עברית',
+    '',
+    `- [${SITE_NAME} — בית](${he('/')}): ${LLM_HEBREW_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### עברית: מוצרים',
+    ...productLines,
+    '',
+    '### עברית: טכנולוגיה',
+    ...techLines,
+    '',
+    '### עברית: מקרי בוחן',
+    ...caseLines,
+    '',
+    '### עברית: מדריכים',
+    ...guideLines,
+    '',
+    '### עברית: חדשות',
+    ...newsLines,
+    '',
+    '### עברית: שאלות נפוצות',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Hebrew text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsHebrewFull(): string {
+  const productBlocks = getContentProducts('he').map((p) =>
+    [
+      `## מוצר: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('he').map((p) =>
+    [`## פריט חדשות: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('he').map((a) =>
+    [`## טכנולוגיה: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('he').map((c) => [`## מקרה בוחן: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_HE.map((g) =>
+    [
+      `# מדריך: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## שאלות נפוצות',
+      ...g.faqs.flatMap((f) => [`### שאלה: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# עברית',
+    ...productBlocks,
+    '',
+    '# עברית: חדשות',
+    ...newsBlocks,
+    '',
+    '# עברית: טכנולוגיה',
+    ...techBlocks,
+    '',
+    '# עברית: מקרי בוחן',
+    ...caseBlocks,
+    '',
+    '# עברית: מדריכים',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Malay section — absolute /ms URLs so LLMs can ingest the mirror directly. */
+export function llmMalayIndex(origin: string): string {
+  const ms = (path: string) => abs(origin, `/ms${path}`)
+  const productLines = getContentProducts('ms').map((p) => `- [${p.title}](${ms(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('ms').map((a) => `- [${a.title}](${ms(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('ms').map((c) => `- [${c.title}](${ms(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_MS.map((g) => `- [${g.title}](${ms(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('ms')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${ms(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('ms')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Bahasa Melayu',
+    '',
+    `- [${SITE_NAME} — Utama](${ms('/')}): ${LLM_MALAY_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Bahasa Melayu: Produk',
+    ...productLines,
+    '',
+    '### Bahasa Melayu: Teknologi',
+    ...techLines,
+    '',
+    '### Bahasa Melayu: Kajian Kes',
+    ...caseLines,
+    '',
+    '### Bahasa Melayu: Panduan',
+    ...guideLines,
+    '',
+    '### Bahasa Melayu: Berita',
+    ...newsLines,
+    '',
+    '### Bahasa Melayu: Soalan Lazim',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Malay text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsMalayFull(): string {
+  const productBlocks = getContentProducts('ms').map((p) =>
+    [
+      `## Produk: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('ms').map((p) =>
+    [`## Berita: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('ms').map((a) =>
+    [`## Teknologi: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('ms').map((c) => [`## Kajian Kes: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_MS.map((g) =>
+    [
+      `# Panduan: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## Soalan Lazim',
+      ...g.faqs.flatMap((f) => [`### S: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Bahasa Melayu',
+    ...productBlocks,
+    '',
+    '# Bahasa Melayu: Berita',
+    ...newsBlocks,
+    '',
+    '# Bahasa Melayu: Teknologi',
+    ...techBlocks,
+    '',
+    '# Bahasa Melayu: Kajian Kes',
+    ...caseBlocks,
+    '',
+    '# Bahasa Melayu: Panduan',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Lithuanian section — absolute /lt URLs so LLMs can ingest the mirror directly. */
+export function llmLithuanianIndex(origin: string): string {
+  const lt = (path: string) => abs(origin, `/lt${path}`)
+  const productLines = getContentProducts('lt').map((p) => `- [${p.title}](${lt(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('lt').map((a) => `- [${a.title}](${lt(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('lt').map((c) => `- [${c.title}](${lt(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_LT.map((g) => `- [${g.title}](${lt(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('lt')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${lt(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('lt')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Lietuvių',
+    '',
+    `- [${SITE_NAME} — Pradžia](${lt('/')}): ${LLM_LITHUANIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Lietuvių: Produktai',
+    ...productLines,
+    '',
+    '### Lietuvių: Technologijos',
+    ...techLines,
+    '',
+    '### Lietuvių: Atvejų studijos',
+    ...caseLines,
+    '',
+    '### Lietuvių: Vadovai',
+    ...guideLines,
+    '',
+    '### Lietuvių: Naujienos',
+    ...newsLines,
+    '',
+    '### Lietuvių: Dažnai užduodami klausimai',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Lithuanian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsLithuanianFull(): string {
+  const productBlocks = getContentProducts('lt').map((p) =>
+    [
+      `## Produktas: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('lt').map((p) =>
+    [`## Naujiena: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('lt').map((a) =>
+    [`## Technologijos: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('lt').map((c) => [`## Atvejo studija: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_LT.map((g) =>
+    [
+      `# Vadovas: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## DUK',
+      ...g.faqs.flatMap((f) => [`### K: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Lietuvių',
+    ...productBlocks,
+    '',
+    '# Lietuvių: Naujienos',
+    ...newsBlocks,
+    '',
+    '# Lietuvių: Technologijos',
+    ...techBlocks,
+    '',
+    '# Lietuvių: Atvejų studijos',
+    ...caseBlocks,
+    '',
+    '# Lietuvių: Vadovai',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Latvian section — absolute /lv URLs so LLMs can ingest the mirror directly. */
+export function llmLatvianIndex(origin: string): string {
+  const lv = (path: string) => abs(origin, `/lv${path}`)
+  const productLines = getContentProducts('lv').map((p) => `- [${p.title}](${lv(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('lv').map((a) => `- [${a.title}](${lv(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('lv').map((c) => `- [${c.title}](${lv(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_LV.map((g) => `- [${g.title}](${lv(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('lv')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${lv(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('lv')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Latviešu',
+    '',
+    `- [${SITE_NAME} — Sākumlapa](${lv('/')}): ${LLM_LATVIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Latviešu: Produkti',
+    ...productLines,
+    '',
+    '### Latviešu: Tehnoloģijas',
+    ...techLines,
+    '',
+    '### Latviešu: Prakses studijas',
+    ...caseLines,
+    '',
+    '### Latviešu: Ceļveži',
+    ...guideLines,
+    '',
+    '### Latviešu: Ziņas',
+    ...newsLines,
+    '',
+    '### Latviešu: Bieži uzdotie jautājumi',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Latvian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsLatvianFull(): string {
+  const productBlocks = getContentProducts('lv').map((p) =>
+    [
+      `## Produkts: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('lv').map((p) =>
+    [`## Ziņa: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('lv').map((a) =>
+    [`## Tehnoloģijas: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('lv').map((c) => [`## Prakses studija: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_LV.map((g) =>
+    [
+      `# Ceļvedis: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## BUJ',
+      ...g.faqs.flatMap((f) => [`### J: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Latviešu',
+    ...productBlocks,
+    '',
+    '# Latviešu: Ziņas',
+    ...newsBlocks,
+    '',
+    '# Latviešu: Tehnoloģijas',
+    ...techBlocks,
+    '',
+    '# Latviešu: Prakses studijas',
+    ...caseBlocks,
+    '',
+    '# Latviešu: Ceļveži',
+    ...guideBlocks,
+    '',
+  ].join('\n\n')
+}
+
+/** `/llms.txt` Estonian section — absolute /et URLs so LLMs can ingest the mirror directly. */
+export function llmEstonianIndex(origin: string): string {
+  const et = (path: string) => abs(origin, `/et${path}`)
+  const productLines = getContentProducts('et').map((p) => `- [${p.title}](${et(`/products/${p.slug}`)}): ${flat(p.summary ?? '')}`)
+  const techLines = getTechArticles('et').map((a) => `- [${a.title}](${et(`/technology/${a.slug}`)}): ${flat(a.summary ?? '')}`)
+  const caseLines = getCaseUses('et').map((c) => `- [${c.title}](${et(`/evidence/case-studies/${c.slug}`)}): ${flat(c.summary ?? '')}`)
+  const guideLines = GUIDES_ET.map((g) => `- [${g.title}](${et(`/guides/${g.slug}`)}): ${flat(g.intro[0] ?? '')}`)
+  const newsLines = getNewsPosts('et')
+    .slice(0, 10)
+    .map((p) => `- [${p.title}](${et(`/news/${p.slug}`)}): ${flat(p.excerpt ?? '')}`)
+  const faqLines = getSiteFaqs('et')
+    .slice(0, 6)
+    .map((f) => `- ${f.q}`)
+  return [
+    '',
+    '## Eesti',
+    '',
+    `- [${SITE_NAME} — Avaleht](${et('/')}): ${LLM_ESTONIAN_HOMEPAGE_DESCRIPTION}`,
+    '',
+    '### Eesti: Tooted',
+    ...productLines,
+    '',
+    '### Eesti: Tehnoloogia',
+    ...techLines,
+    '',
+    '### Eesti: Juhtumiuuringud',
+    ...caseLines,
+    '',
+    '### Eesti: Juhendid',
+    ...guideLines,
+    '',
+    '### Eesti: Uudised',
+    ...newsLines,
+    '',
+    '### Eesti: Korduma kippuvad küsimused',
+    ...faqLines,
+    '',
+  ].join('\n')
+}
+
+/** Full Estonian text for products, news, tech, cases and guides (in /llms-full.txt). */
+export function llmsEstonianFull(): string {
+  const productBlocks = getContentProducts('et').map((p) =>
+    [
+      `## Toode: ${p.title}${p.sku ? ` (${p.sku})` : ''}`,
+      '',
+      flat(p.summary ?? ''),
+      ...(p.specs ?? []).map((s) => `- ${s.label}: ${s.value}`),
+      '',
+      ...mdBody(p.body),
+    ].join('\n'),
+  )
+  const newsBlocks = getNewsPosts('et').map((p) =>
+    [`## Uudis: ${p.title}`, '', p.date.slice(0, 10), flat(p.excerpt ?? ''), '', ...mdBody(p.body)].join('\n'),
+  )
+  const techBlocks = getTechArticles('et').map((a) =>
+    [`## Tehnoloogia: ${a.title}`, '', flat(a.summary ?? ''), '', ...mdBody(a.body)].join('\n'),
+  )
+  const caseBlocks = getCaseUses('et').map((c) => [`## Juhtumiuuring: ${c.title}`, '', flat(c.summary ?? ''), ...mdBody(c.body)].join('\n'))
+  const guideBlocks = GUIDES_ET.map((g) =>
+    [
+      `# Juhend: ${g.title}`,
+      '',
+      flat(g.intro.join(' ')),
+      ...g.sections.flatMap((s) => ['', `## ${s.title}`, '', s.body]),
+      '',
+      '## KKK',
+      ...g.faqs.flatMap((f) => [`### K: ${f.q}`, '', f.a, '']),
+    ].join('\n'),
+  )
+  return [
+    '',
+    '# Eesti',
+    ...productBlocks,
+    '',
+    '# Eesti: Uudised',
+    ...newsBlocks,
+    '',
+    '# Eesti: Tehnoloogia',
+    ...techBlocks,
+    '',
+    '# Eesti: Juhtumiuuringud',
+    ...caseBlocks,
+    '',
+    '# Eesti: Juhendid',
     ...guideBlocks,
     '',
   ].join('\n\n')
