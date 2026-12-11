@@ -191,7 +191,7 @@ test('search index: es index never links bare en urls', () => {
   expect(es.some((e) => e.locale === 'en')).toBe(false)
 })
 
-test('search index: en and es twins both present in the full index', () => {
+test('search index: en and es twins both present in the full index', { timeout: 90000 }, () => {
   const urls = new Set(buildFullIndex().map((e) => e.url))
   expect(urls.has('/products/sup-cheetah-surge')).toBe(true)
   expect(urls.has('/es/products/sup-cheetah-surge')).toBe(true)

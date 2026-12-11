@@ -240,6 +240,9 @@ const geoGlob = import.meta.glob('../../product/geo/*.json', { query: '?raw', im
 
 const stripBom = (s: string) => s.replace(/^\uFEFF/, '')
 
+/** Locale suffix of a sidecar filename (`about.es.yaml` → `es`). */
+const LOCALE_KEY_RE = /\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/i
+
 function suffixMatch(glob: Record<string, string>, suffix: string): string | undefined {
   const key = Object.keys(glob).find((k) => k.endsWith(suffix))
   return key ? glob[key] : undefined
@@ -249,11 +252,18 @@ function basename(path: string): string {
   return path.split(/[\\/]/).pop() ?? ''
 }
 
-function parseYamlMap(glob: Record<string, string>, stripLocale = false): Record<string, unknown> {
+/**
+ * Parses a YAML glob into a name-keyed map. `stripLocale` drops the locale
+ * suffix from the key (`about.es` → `about`); `skipLocaleFiles` skips
+ * locale-suffixed files entirely — the base (English) parses must not touch
+ * the ~20MB of locale sidecars, which are parsed lazily per locale instead.
+ */
+function parseYamlMap(glob: Record<string, string>, stripLocale = false, skipLocaleFiles = false): Record<string, unknown> {
   const out: Record<string, unknown> = {}
   for (const [key, raw] of Object.entries(glob)) {
     let name = basename(key).replace(/\.(yaml|yml)$/i, '')
-    if (stripLocale) name = name.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/i, '')
+    if (skipLocaleFiles && !stripLocale && LOCALE_KEY_RE.test(name)) continue
+    if (stripLocale) name = name.replace(LOCALE_KEY_RE, '')
     out[name] = parse(stripBom(raw))
   }
   return out
@@ -281,10 +291,21 @@ interface RegistryEntry {
 
 const REGISTRY_RAW = suffixMatch(siteGlob, 'pages.yaml') ?? ''
 const REGISTRY = (parse(stripBom(REGISTRY_RAW)) as RegistryEntry[]) ?? []
-const PAGES_YAML = parseYamlMap(pageGlob)
-const PAGE_LOCALE_MAP: Record<string, Record<string, unknown>> = {}
-for (const [loc, glob] of Object.entries(pageLocaleGlobs)) {
-  PAGE_LOCALE_MAP[loc] = parseYamlMap(glob, true)
+const PAGES_YAML = parseYamlMap(pageGlob, false, true)
+
+/** Locale page overlays, parsed lazily per locale (memoized). The eager
+ * all-locale parse kept every locale's page graph on the isolate heap at
+ * once and pushed the heavy SEO routes past the Workers 128MB limit. */
+const PAGE_LOCALE_MEMO = new Map<string, Record<string, unknown>>()
+function pageLocaleOverlay(locale: string): Record<string, unknown> | undefined {
+  let overlay = PAGE_LOCALE_MEMO.get(locale)
+  if (overlay === undefined) {
+    const glob = pageLocaleGlobs[locale]
+    if (!glob) return undefined
+    overlay = parseYamlMap(glob, true)
+    PAGE_LOCALE_MEMO.set(locale, overlay)
+  }
+  return overlay
 }
 
 /** Global market regions the product serves, sourced from the distributor coverage list. */
@@ -371,10 +392,14 @@ export const TEMPLATE_SITEMAP_PATHS = PUBLIC_PATHS.filter((e) => !PAGE_BY_PATH.h
 
 /* ───────────────────────── articles (MDX) ───────────────────────── */
 
-function parseMdxFiles<T>(glob: Record<string, string>): Record<string, T> {
+/** Parses an MDX/MD glob's frontmatter into a slug-keyed map. Locale-suffixed
+ * sidecars are parsed lazily per locale (see the *_LOCALE_MEMO maps), so the
+ * base parses skip them via `skipLocaleFiles`. */
+function parseMdxFiles<T>(glob: Record<string, string>, skipLocaleFiles = false): Record<string, T> {
   const out: Record<string, T> = {}
   for (const [key, raw] of Object.entries(glob)) {
     const slug = basename(key).replace(/\.mdx?$/i, '')
+    if (skipLocaleFiles && LOCALE_KEY_RE.test(slug)) continue
     out[slug] = parseFrontmatter<T>(raw).data
   }
   return out
@@ -396,10 +421,10 @@ function postFrom(slug: string, d: Record<string, unknown>, en?: ContentPost, bo
   }
 }
 
-const PRODUCT_DATA = parseMdxFiles<Record<string, unknown>>(productGlob)
-const NEWS_DATA = parseMdxFiles<Record<string, unknown>>(newsGlob)
-const TECH_DATA = parseMdxFiles<Record<string, unknown>>(techGlob)
-const CASE_DATA = parseMdxFiles<Record<string, unknown>>(caseGlob)
+const PRODUCT_DATA = parseMdxFiles<Record<string, unknown>>(productGlob, true)
+const NEWS_DATA = parseMdxFiles<Record<string, unknown>>(newsGlob, true)
+const TECH_DATA = parseMdxFiles<Record<string, unknown>>(techGlob, true)
+const CASE_DATA = parseMdxFiles<Record<string, unknown>>(caseGlob, true)
 
 function mdxBodyOf(glob: Record<string, string>, slug: string): string {
   const key = Object.keys(glob).find((k) => basename(k).replace(/\.mdx?$/i, '') === slug)
@@ -428,28 +453,41 @@ const NEWS: ContentPost[] = Object.entries(NEWS_DATA)
   .map(([slug, d]) => postFrom(slug, d as Record<string, unknown>))
   .sort((a, b) => (a.date < b.date ? 1 : -1))
 
-/** Locale overlays keyed by locale code, then canonical slug. */
-const NEWS_LOCALE: Record<string, Record<string, ContentPost>> = {}
-for (const [loc, glob] of Object.entries(newsLocaleGlobs)) {
-  const data = parseMdxFiles<Record<string, unknown>>(glob)
-  const map: Record<string, ContentPost> = {}
-  for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
-    const en = NEWS.find((p) => p.slug === base)
-    if (en) map[base] = postFrom(base, d as Record<string, unknown>, en, mdxBodyOf(glob, slug))
+/** Locale overlays keyed by locale code, then canonical slug — parsed lazily
+ * per locale (memoized) and releasable via releaseLocaleGraphs(). */
+const NEWS_LOCALE_MEMO = new Map<string, Record<string, ContentPost>>()
+function newsLocaleMap(locale: string): Record<string, ContentPost> | undefined {
+  let map = NEWS_LOCALE_MEMO.get(locale)
+  if (map === undefined) {
+    const glob = newsLocaleGlobs[locale]
+    if (!glob) return undefined
+    const data = parseMdxFiles<Record<string, unknown>>(glob)
+    map = {}
+    for (const [slug, d] of Object.entries(data)) {
+      const base = slug.replace(LOCALE_KEY_RE, '')
+      const en = NEWS.find((p) => p.slug === base)
+      if (en) map[base] = postFrom(base, d as Record<string, unknown>, en, mdxBodyOf(glob, slug))
+    }
+    NEWS_LOCALE_MEMO.set(locale, map)
   }
-  NEWS_LOCALE[loc] = map
+  return map
 }
 
-const PRODUCTS_LOCALE: Record<string, Record<string, ContentProduct>> = {}
-for (const [loc, glob] of Object.entries(productLocaleGlobs)) {
-  const data = parseMdxFiles<Record<string, unknown>>(glob)
-  const map: Record<string, ContentProduct> = {}
-  for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
-    if (PRODUCTS.some((p) => p.slug === base)) map[base] = productOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
+const PRODUCTS_LOCALE_MEMO = new Map<string, Record<string, ContentProduct>>()
+function productsLocaleMap(locale: string): Record<string, ContentProduct> | undefined {
+  let map = PRODUCTS_LOCALE_MEMO.get(locale)
+  if (map === undefined) {
+    const glob = productLocaleGlobs[locale]
+    if (!glob) return undefined
+    const data = parseMdxFiles<Record<string, unknown>>(glob)
+    map = {}
+    for (const [slug, d] of Object.entries(data)) {
+      const base = slug.replace(LOCALE_KEY_RE, '')
+      if (PRODUCTS.some((p) => p.slug === base)) map[base] = productOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
+    }
+    PRODUCTS_LOCALE_MEMO.set(locale, map)
   }
-  PRODUCTS_LOCALE[loc] = map
+  return map
 }
 
 function articleOf(slug: string, d: Record<string, unknown>, body: string): ContentArticle {
@@ -470,15 +508,21 @@ const TECH: ContentArticle[] = Object.entries(TECH_DATA)
   .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/.test(slug))
   .map(([slug, d]) => articleOf(slug, d as Record<string, unknown>, mdxBodyOf(techGlob, slug)))
 
-const TECH_LOCALE: Record<string, Record<string, ContentArticle>> = {}
-for (const [loc, glob] of Object.entries(techLocaleGlobs)) {
-  const data = parseMdxFiles<Record<string, unknown>>(glob)
-  const map: Record<string, ContentArticle> = {}
-  for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
-    if (TECH.some((t) => t.slug === base)) map[base] = articleOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
+const TECH_LOCALE_MEMO = new Map<string, Record<string, ContentArticle>>()
+function techLocaleMap(locale: string): Record<string, ContentArticle> | undefined {
+  let map = TECH_LOCALE_MEMO.get(locale)
+  if (map === undefined) {
+    const glob = techLocaleGlobs[locale]
+    if (!glob) return undefined
+    const data = parseMdxFiles<Record<string, unknown>>(glob)
+    map = {}
+    for (const [slug, d] of Object.entries(data)) {
+      const base = slug.replace(LOCALE_KEY_RE, '')
+      if (TECH.some((t) => t.slug === base)) map[base] = articleOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
+    }
+    TECH_LOCALE_MEMO.set(locale, map)
   }
-  TECH_LOCALE[loc] = map
+  return map
 }
 
 function caseOf(slug: string, d: Record<string, unknown>, body: string): ContentCaseUse {
@@ -501,15 +545,21 @@ const CASE_USES: ContentCaseUse[] = Object.entries(CASE_DATA)
   .filter(([slug]) => !/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/.test(slug))
   .map(([slug, d]) => caseOf(slug, d as Record<string, unknown>, mdxBodyOf(caseGlob, slug)))
 
-const CASE_LOCALE: Record<string, Record<string, ContentCaseUse>> = {}
-for (const [loc, glob] of Object.entries(caseLocaleGlobs)) {
-  const data = parseMdxFiles<Record<string, unknown>>(glob)
-  const map: Record<string, ContentCaseUse> = {}
-  for (const [slug, d] of Object.entries(data)) {
-    const base = slug.replace(/\.(es|fr|de|it|pt|nl|sv|no|pl|da|fi|cs|ru|tr|ro|hu|ar|el|th|hr|tl|sk|bg|sl|sr|ja|ko|id|he|ms|lt|lv|et)$/, '')
-    if (CASE_USES.some((c) => c.slug === base)) map[base] = caseOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
+const CASE_LOCALE_MEMO = new Map<string, Record<string, ContentCaseUse>>()
+function caseLocaleMap(locale: string): Record<string, ContentCaseUse> | undefined {
+  let map = CASE_LOCALE_MEMO.get(locale)
+  if (map === undefined) {
+    const glob = caseLocaleGlobs[locale]
+    if (!glob) return undefined
+    const data = parseMdxFiles<Record<string, unknown>>(glob)
+    map = {}
+    for (const [slug, d] of Object.entries(data)) {
+      const base = slug.replace(LOCALE_KEY_RE, '')
+      if (CASE_USES.some((c) => c.slug === base)) map[base] = caseOf(base, d as Record<string, unknown>, mdxBodyOf(glob, slug))
+    }
+    CASE_LOCALE_MEMO.set(locale, map)
   }
-  CASE_LOCALE[loc] = map
+  return map
 }
 
 /* ───────────────────────── research topics ───────────────────────── */
@@ -528,16 +578,22 @@ function geoJson(name: string): Record<string, unknown> | undefined {
   return raw ? (parse(stripBom(raw), { uniqueKeys: false }) as Record<string, unknown>) : undefined
 }
 
-/* ───────────────────────── locale overlay helper ───────────────────────── */
+/* ───────────────────────── locale graph release ───────────────────────── */
 
-function localeOverlay<T>(map: Record<string, Record<string, T>>, locale: string, slug: string): T | undefined {
-  return map[locale]?.[slug]
-}
-
-function localeOverlayList<T extends { slug: string }>(map: Record<string, Record<string, T>>, locale: string, base: T[]): T[] {
-  const overlays = map[locale]
-  if (!overlays) return base
-  return base.map((item) => overlays[item.slug] ?? item)
+/**
+ * Drops the memoized overlay graphs for `locale` (all but the default
+ * locale). Streamed heavy routes (llms.txt, llms-full.txt, search-index.json)
+ * call this after finishing a locale's section so the isolate heap stays
+ * bounded while walking all 33 locales; the next access transparently
+ * re-parses. The default locale's graphs are always kept.
+ */
+export function releaseLocaleGraphs(locale: string): void {
+  if (locale === defaultLocale) return
+  PAGE_LOCALE_MEMO.delete(locale)
+  NEWS_LOCALE_MEMO.delete(locale)
+  PRODUCTS_LOCALE_MEMO.delete(locale)
+  TECH_LOCALE_MEMO.delete(locale)
+  CASE_LOCALE_MEMO.delete(locale)
 }
 
 /* ───────────────────────── public API ───────────────────────── */
@@ -546,7 +602,7 @@ export function getContentPage(path: string, locale: Locale = defaultLocale): Co
   const page = PAGE_BY_PATH.get(normalizePath(path))
   if (!page) return undefined
   if (locale === defaultLocale) return page
-  const overlay = PAGE_LOCALE_MAP[locale]
+  const overlay = pageLocaleOverlay(locale)
   if (!overlay) return page
   const localized = overlay[page.slug]
   if (!localized) return page
@@ -568,13 +624,13 @@ export function isContentPageTranslated(path: string, locale: Locale): boolean {
 export function hasLocaleVariant(path: string, locale: string): boolean {
   const p = normalizePath(path)
   const page = PAGE_BY_PATH.get(p)
-  if (page) return !!PAGE_LOCALE_MAP[locale]?.[page.slug]
+  if (page) return !!pageLocaleOverlay(locale)?.[page.slug]
   if (p === '/faq') return !!suffixMatch(siteLocaleGlobs[locale] ?? {}, `faqs.${locale}.yaml`)
   const slug = p.split('/').filter(Boolean).pop() ?? ''
-  if (p.startsWith('/products/')) return !!localeOverlay(PRODUCTS_LOCALE, locale, slug)
-  if (p.startsWith('/news/')) return !!localeOverlay(NEWS_LOCALE, locale, slug)
-  if (p.startsWith('/technology/')) return !!localeOverlay(TECH_LOCALE, locale, slug)
-  if (p.startsWith('/evidence/case-studies/')) return !!localeOverlay(CASE_LOCALE, locale, slug)
+  if (p.startsWith('/products/')) return !!productsLocaleMap(locale)?.[slug]
+  if (p.startsWith('/news/')) return !!newsLocaleMap(locale)?.[slug]
+  if (p.startsWith('/technology/')) return !!techLocaleMap(locale)?.[slug]
+  if (p.startsWith('/evidence/case-studies/')) return !!caseLocaleMap(locale)?.[slug]
   return false
 }
 
@@ -583,7 +639,7 @@ export const hasSpanishVariant = hasLocaleVariant
 
 /** Live page paths that have a locale variant (for sitemap generation). */
 export function getLocalePaths(locale: string): string[] {
-  const overlay = PAGE_LOCALE_MAP[locale]
+  const overlay = pageLocaleOverlay(locale)
   const pages = overlay ? ALL_PAGES.filter((p) => overlay[p.slug]).map((p) => p.path) : []
   if (suffixMatch(siteLocaleGlobs[locale] ?? {}, `faqs.${locale}.yaml`)) pages.push('/faq')
   return pages
@@ -595,10 +651,10 @@ export const getEsPaths = () => getLocalePaths('es')
 /** Detail paths (news/products/technology/case-use) that have a locale sidecar. */
 export function getLocaleContentPaths(locale: string): string[] {
   const paths: string[] = []
-  for (const slug of Object.keys(NEWS_LOCALE[locale] ?? {})) paths.push(`/news/${slug}`)
-  for (const slug of Object.keys(PRODUCTS_LOCALE[locale] ?? {})) paths.push(`/products/${slug}`)
-  for (const slug of Object.keys(TECH_LOCALE[locale] ?? {})) paths.push(`/technology/${slug}`)
-  for (const slug of Object.keys(CASE_LOCALE[locale] ?? {})) paths.push(`/evidence/case-studies/${slug}`)
+  for (const slug of Object.keys(newsLocaleMap(locale) ?? {})) paths.push(`/news/${slug}`)
+  for (const slug of Object.keys(productsLocaleMap(locale) ?? {})) paths.push(`/products/${slug}`)
+  for (const slug of Object.keys(techLocaleMap(locale) ?? {})) paths.push(`/technology/${slug}`)
+  for (const slug of Object.keys(caseLocaleMap(locale) ?? {})) paths.push(`/evidence/case-studies/${slug}`)
   return paths
 }
 
@@ -615,47 +671,55 @@ export function getPublicPaths(): string[] {
 }
 
 export function getContentProducts(locale?: string): ContentProduct[] {
-  return locale && locale !== defaultLocale ? localeOverlayList(PRODUCTS_LOCALE, locale, PRODUCTS) : PRODUCTS
+  if (!(locale && locale !== defaultLocale)) return PRODUCTS
+  const overlays = productsLocaleMap(locale)
+  return overlays ? PRODUCTS.map((item) => overlays[item.slug] ?? item) : PRODUCTS
 }
 
 export function getContentProduct(slug: string, locale?: string): ContentProduct | undefined {
   const base = slug.endsWith('.es') ? slug.replace(/\.es$/, '') : slug
   const p = PRODUCTS.find((x) => x.slug === base)
   if (!p) return undefined
-  return locale && locale !== defaultLocale ? (localeOverlay(PRODUCTS_LOCALE, locale, base) ?? p) : p
+  return locale && locale !== defaultLocale ? (productsLocaleMap(locale)?.[base] ?? p) : p
 }
 
 export function getNewsPosts(locale?: string): ContentPost[] {
-  return locale && locale !== defaultLocale ? localeOverlayList(NEWS_LOCALE, locale, NEWS) : NEWS
+  if (!(locale && locale !== defaultLocale)) return NEWS
+  const overlays = newsLocaleMap(locale)
+  return overlays ? NEWS.map((item) => overlays[item.slug] ?? item) : NEWS
 }
 
 export function getNewsPost(slug: string, locale?: string): ContentPost | undefined {
   const base = slug.endsWith('.es') ? slug.replace(/\.es$/, '') : slug
   const p = NEWS.find((x) => x.slug === base)
   if (!p) return undefined
-  return locale && locale !== defaultLocale ? (localeOverlay(NEWS_LOCALE, locale, base) ?? p) : p
+  return locale && locale !== defaultLocale ? (newsLocaleMap(locale)?.[base] ?? p) : p
 }
 
 export function getTechArticles(locale?: string): ContentArticle[] {
-  return locale && locale !== defaultLocale ? localeOverlayList(TECH_LOCALE, locale, TECH) : TECH
+  if (!(locale && locale !== defaultLocale)) return TECH
+  const overlays = techLocaleMap(locale)
+  return overlays ? TECH.map((item) => overlays[item.slug] ?? item) : TECH
 }
 
 export function getTechArticle(slug: string, locale?: string): ContentArticle | undefined {
   const base = slug.endsWith('.es') ? slug.replace(/\.es$/, '') : slug
   const t = TECH.find((x) => x.slug === base)
   if (!t) return undefined
-  return locale && locale !== defaultLocale ? (localeOverlay(TECH_LOCALE, locale, base) ?? t) : t
+  return locale && locale !== defaultLocale ? (techLocaleMap(locale)?.[base] ?? t) : t
 }
 
 export function getCaseUses(locale?: string): ContentCaseUse[] {
-  return locale && locale !== defaultLocale ? localeOverlayList(CASE_LOCALE, locale, CASE_USES) : CASE_USES
+  if (!(locale && locale !== defaultLocale)) return CASE_USES
+  const overlays = caseLocaleMap(locale)
+  return overlays ? CASE_USES.map((item) => overlays[item.slug] ?? item) : CASE_USES
 }
 
 export function getCaseUse(slug: string, locale?: string): ContentCaseUse | undefined {
   const base = slug.endsWith('.es') ? slug.replace(/\.es$/, '') : slug
   const c = CASE_USES.find((x) => x.slug === base)
   if (!c) return undefined
-  return locale && locale !== defaultLocale ? (localeOverlay(CASE_LOCALE, locale, base) ?? c) : c
+  return locale && locale !== defaultLocale ? (caseLocaleMap(locale)?.[base] ?? c) : c
 }
 
 export function getResearchTopics(locale?: string): ContentResearchTopic[] {

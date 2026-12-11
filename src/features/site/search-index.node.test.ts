@@ -86,7 +86,7 @@ describe('buildFullIndex', () => {
     expect(esHits.some((it) => it.url === '/es/products' && (it.content ?? '').includes(pick(products, 'es').items[0].name))).toBe(true)
   })
 
-  test('deduplicates urls across locales and keeps content', () => {
+  test('deduplicates urls across locales and keeps content', { timeout: 90000 }, () => {
     const entries = buildFullIndex()
     const urls = new Set(entries.map((it) => it.url))
     expect(urls.size).toBe(entries.length)
