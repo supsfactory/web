@@ -20,6 +20,14 @@ const STATIC_PUBLIC = /^\/assets\//
 // Crawler files (robots.txt, sitemap*.xml, llms.txt): content changes only on
 // release, so 1h at the edge stops every crawl from re-rendering the worker.
 const SEO_TEXT = /^\/(?:robots\.txt|llms\.txt|sitemap(?:-[a-z]+)?\.xml|entity\.json|search-index\.json)$/
+// The full search index streams ~29MB of JSON. `Response.clone()` tees the
+// stream and the Cache API buffers the whole body inside the isolate; with
+// the client branch's tee queue filling in parallel, a fresh build peaked
+// past the Workers 128MB limit and the stream died mid-flight in production
+// (truncated HTTP 200s, CF error 1102 in the logs). Browsers still cache it
+// for an hour via the SEO_TEXT Cache-Control stamp — only the worker-side
+// cache.put is skipped, so nothing is ever double-buffered.
+const NO_CACHE_PUT = /^\/search-index\.json$/
 
 /** Path segments whose responses must never be cached (any method). */
 const PRIVATE_SEGMENTS = new Set([
@@ -103,6 +111,8 @@ export function isPrivatePath(path: string): boolean {
 export function isEdgeCacheable(request: Request, response: Response): boolean {
   if (request.method !== 'GET' && request.method !== 'HEAD') return false
   if (isPrivatePath(new URL(request.url).pathname)) return false
+  // Never buffer mega streams into the Cache API inside the isolate.
+  if (NO_CACHE_PUT.test(new URL(request.url).pathname)) return false
   if (response.status !== 200 && response.status !== 301 && response.status !== 410) return false
   const m = /max-age=(\d+)/.exec(response.headers.get('Cache-Control') ?? '')
   return m != null && Number(m[1]) > 0

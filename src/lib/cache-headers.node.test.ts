@@ -41,6 +41,11 @@ describe('withMarketingCache', () => {
       expect(r.headers.get('cache-control')).toBe('public, max-age=3600, stale-while-revalidate=86400')
     }
   })
+
+  it('still stamps search-index.json for the browser cache', () => {
+    const r = withMarketingCache(new Request('https://x.test/search-index.json'), GET('/search-index.json', 'application/json'))
+    expect(r.headers.get('cache-control')).toBe('public, max-age=3600, stale-while-revalidate=86400')
+  })
 })
 
 describe('withStaticCache', () => {
@@ -97,5 +102,17 @@ describe('isEdgeCacheable', () => {
     expect(isEdgeCacheable(new Request('https://x.test/', { method: 'POST' }), GET('/'))).toBe(false)
     expect(isEdgeCacheable(new Request('https://x.test/'), new Response('nope', { status: 500, headers: { 'cache-control': 'max-age=3600' } }))).toBe(false)
     expect(isEdgeCacheable(new Request('https://x.test/'), new Response(null, { status: 302, headers: { 'cache-control': 'max-age=60' } }))).toBe(false)
+  })
+
+  it('never cache-puts the streamed mega search index into the isolate', () => {
+    const res = withMarketingCache(new Request('https://x.test/search-index.json'), GET('/search-index.json', 'application/json'))
+    // Browser cache header stays, but the worker-side Cache API put must be
+    // skipped: cache.put(final.clone()) would double-buffer the 29MB stream
+    // and blow the 128MB isolate limit mid-flight.
+    expect(res.headers.get('cache-control')).toContain('max-age=3600')
+    expect(isEdgeCacheable(new Request('https://x.test/search-index.json'), res)).toBe(false)
+    // Sibling SEO routes keep their worker-side cache.
+    const llms = withMarketingCache(new Request('https://x.test/llms.txt'), GET('/llms.txt', 'text/plain'))
+    expect(isEdgeCacheable(new Request('https://x.test/llms.txt'), llms)).toBe(true)
   })
 })
