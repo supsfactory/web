@@ -5,7 +5,7 @@
   "packageManager": "pnpm@10.33.1",
   "scripts": {
     "dev": "vite dev --port 3000",
-    "build": "vite build",
+    "build": "node scripts/gen-search-index.mjs && vite build",
     "preview": "pnpm build && vite preview",
     "test": "vitest run",
     "test:watch": "vitest",

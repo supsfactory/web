@@ -52,3 +52,6 @@ dist-image-preview/
 # tools scan output
 tools/out/
 
+
+# Build-time prebuilt search index (scripts/gen-search-index.mjs, ~7.4MB gzip)
+public/search-index.json.gz

@@ -1,17 +1,44 @@
 import { createFileRoute } from '@tanstack/react-router'
+import { env } from '@/lib/env'
 
 // `/search-index.json` — full-site search index for the header search dialog.
-// The index builder walks the whole product/content corpus, so it is loaded
-// dynamically (server-only) and never enters the client bundle.
 //
-// The response is streamed locale-by-locale: the full index is ~29MB of JSON
-// and building it in a single buffer exhausted the Workers 128MB isolate
-// limit (CF error 1102). Each locale's overlay graphs are released right
-// after its entries are emitted, and the pull-based stream keeps at most one
-// locale's chunk queued, so peak heap stays bounded no matter how many
-// locales ship. The emitted JSON is byte-identical to the previous
-// `JSON.stringify(buildFullIndex())` payload.
-const handler = async () => {
+// The index (~29MB of JSON) is a pure function of the committed content
+// corpus, so it is PREBUILT at build time (scripts/gen-search-index.mjs →
+// public/search-index.json.gz, ~7.4MB gzip, shipped as a Workers static
+// asset). Building it per-request inside the 128MB Workers isolate truncated
+// the streamed response mid-flight in production (CF error 1102, invalid
+// JSON served with HTTP 200).
+//
+// Serving path: fetch the prebuilt gzip from the asset binding and pipe it
+// through DecompressionStream — the isolate only ever holds small chunks.
+// The emitted bytes are exactly JSON.stringify(buildFullIndex()).
+//
+// Fallback: when the asset binding or the prebuilt file is unavailable
+// (vite dev, exotic setups), fall back to the lazy per-locale streaming
+// build — fine on unrestricted runtimes, and the locale graphs are released
+// after each locale to keep the peak heap bounded.
+const HEADERS: Record<string, string> = {
+  'content-type': 'application/json; charset=utf-8',
+  'cache-control': 'public, max-age=3600',
+}
+
+async function prebuiltResponse(request: Request): Promise<Response | null> {
+  try {
+    const assets = (env as unknown as { ASSETS?: { fetch: typeof fetch } }).ASSETS
+    if (!assets) return null
+    const gz = await assets.fetch(new Request(new URL('/search-index.json.gz', request.url)))
+    if (!gz.ok || !gz.body) return null
+    return new Response(gz.body.pipeThrough(new DecompressionStream('gzip')), { status: 200, headers: HEADERS })
+  } catch {
+    return null
+  }
+}
+
+const handler = async ({ request }: { request: Request }) => {
+  const prebuilt = await prebuiltResponse(request)
+  if (prebuilt) return prebuilt
+
   const [{ locales }, { buildExtendedIndex }, { releaseLocaleGraphs }] = await Promise.all([
     import('@/features/i18n/locale'),
     import('@/features/site/search-index.server'),
@@ -44,7 +71,7 @@ const handler = async () => {
         else controller.enqueue(value)
       },
     }),
-    { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=3600' } },
+    { status: 200, headers: HEADERS },
   )
 }
 

@@ -30,6 +30,14 @@
 		"nodejs_compat"
 	],
 	"main": "./src/worker.ts",
+	// Workers Static Assets：dist/client 由 @cloudflare/vite-plugin 在 build 时
+	// 注入 directory；这里只声明 binding，让 /search-index.json 路由能通过
+	// env.ASSETS.fetch 读取预生成的 public/search-index.json.gz（构建期产物，
+	// ~8MB gzip，低于单文件 25MiB 上限），在 worker 内解压流式输出。
+	// 不声明 binding 时资产仍会被托管（仅不可编程访问）。
+	"assets": {
+		"binding": "ASSETS"
+	},
 	"observability": {
 		"enabled": true
 	},
