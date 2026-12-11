@@ -31,10 +31,39 @@ interface Probe {
   body: string
 }
 
-async function probe(fetchImpl: FetchLike, origin: string, path: string): Promise<Probe | null> {
+/**
+ * Byte cap for probing the mega machine files (llms-full.txt ~7.6MB,
+ * search-index.json ~29MB). Reading either fully inside the 128MB Workers
+ * isolate — and JSON.parse on the search index — crashed the daily cron
+ * mid-audit (the report never reached KV). A bounded prefix is enough for
+ * the reachability/shape checks, and the stream is cancelled right after
+ * so the rest never enters the isolate.
+ */
+const MEGAFILE_PROBE_BYTES = 64 * 1024
+
+async function probe(fetchImpl: FetchLike, origin: string, path: string, maxBytes = Number.POSITIVE_INFINITY): Promise<Probe | null> {
   try {
     const res = await fetchImpl(`${origin}${path}`)
-    const body = res.status === 200 ? await res.text() : ''
+    if (res.status !== 200) return { status: res.status, body: '' }
+    if (!res.body || maxBytes === Number.POSITIVE_INFINITY) {
+      return { status: res.status, body: await res.text() }
+    }
+    const reader = res.body.getReader()
+    const decoder = new TextDecoder()
+    let body = ''
+    let received = 0
+    while (received < maxBytes) {
+      const { done, value } = await reader.read()
+      if (done) break
+      const take = value.subarray(0, Math.min(value.byteLength, maxBytes - received))
+      received += take.byteLength
+      body += decoder.decode(take, { stream: true })
+    }
+    try {
+      await reader.cancel()
+    } catch {
+      // cancel is best-effort: the prefix we needed is already in hand
+    }
     return { status: res.status, body }
   } catch {
     return null
@@ -60,9 +89,9 @@ function jsonTypeIs(parsed: unknown, type: string): boolean {
 
 /**
  * Audit the site's GEO surfaces. Each check weighs equally; the score is the
- * passed share in percent (0–100). Response bodies of machine files are small
- * (llms.txt being the largest — a few hundred KB), so reading them fully is
- * fine on a cron budget.
+ * passed share in percent (0–100). Small machine files are read fully; the
+ * mega files (llms-full.txt, search-index.json) are probed as a bounded
+ * prefix so the audit stays well inside the Workers isolate memory budget.
  */
 export async function runGeoAudit(origin: string, fetchImpl: FetchLike): Promise<GeoAudit> {
   const checks: GeoCheck[] = []
@@ -73,10 +102,10 @@ export async function runGeoAudit(origin: string, fetchImpl: FetchLike): Promise
   add('llms-txt', 'llms.txt AI knowledge entry point', !!llms && llms.status === 200 && llms.body.length > 500,
     llms ? `HTTP ${llms.status}, ${llms.body.length} bytes` : 'unreachable')
 
-  // 2. llms-full.txt — the full-corpus variant for grounding.
-  const llmsFull = await probe(fetchImpl, origin, '/llms-full.txt')
+  // 2. llms-full.txt — the full-corpus variant for grounding (~7.6MB: prefix probe).
+  const llmsFull = await probe(fetchImpl, origin, '/llms-full.txt', MEGAFILE_PROBE_BYTES)
   add('llms-full-txt', 'llms-full.txt full corpus', !!llmsFull && llmsFull.status === 200 && llmsFull.body.length > 500,
-    llmsFull ? `HTTP ${llmsFull.status}, ${llmsFull.body.length} bytes` : 'unreachable')
+    llmsFull ? `HTTP ${llmsFull.status}, ≥${llmsFull.body.length} bytes` : 'unreachable')
 
   // 3. entity.json — schema.org Organization entity for knowledge graphs.
   const entity = await probe(fetchImpl, origin, '/entity.json')
@@ -106,10 +135,13 @@ export async function runGeoAudit(origin: string, fetchImpl: FetchLike): Promise
   add('rss', 'rss.xml news feed', !!rss && rss.status === 200 && rss.body.includes('<rss'),
     rss ? `HTTP ${rss.status}` : 'unreachable')
 
-  // 8. search-index.json — client search corpus.
-  const search = await probe(fetchImpl, origin, '/search-index.json')
-  const searchOk = !!search && search.status === 200 && parseJson(search.body) !== null
-  add('search-index', 'search-index.json corpus', searchOk, search ? `HTTP ${search.status}` : 'unreachable')
+  // 8. search-index.json — client search corpus (~29MB: prefix probe, no full
+  // parse — JSON.parse on the whole corpus is what crashed the cron isolate).
+  const search = await probe(fetchImpl, origin, '/search-index.json', MEGAFILE_PROBE_BYTES)
+  const searchOk = !!search && search.status === 200 &&
+    search.body.trimStart().startsWith('[{"') && search.body.includes('"url"')
+  add('search-index', 'search-index.json corpus', searchOk,
+    search ? `HTTP ${search.status}, ≥${search.body.length} bytes` : 'unreachable')
 
   // 9. manifest.json — PWA installability.
   const manifest = await probe(fetchImpl, origin, '/manifest.json')

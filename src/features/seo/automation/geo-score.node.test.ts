@@ -17,7 +17,7 @@ const OK_BODIES: Record<string, string> = {
   '/sitemap.xml': `<?xml version="1.0"?><sitemapindex>${'<sitemap><loc>https://isupfactory.com/sitemap-pages.xml</loc></sitemap>'.repeat(6)}</sitemapindex>`,
   '/sitemap-de.xml': '<?xml version="1.0"?><urlset><url><loc>x</loc><xhtml:link rel="alternate" hreflang="de-DE" href="y"/></url></urlset>',
   '/rss.xml': '<?xml version="1.0"?><rss version="2.0"><channel><title>News</title></channel></rss>',
-  '/search-index.json': JSON.stringify({ pages: [{ title: 'a', url: '/a' }] }),
+  '/search-index.json': JSON.stringify([{ title: 'a', url: '/a' }]),
   '/manifest.json': JSON.stringify({ name: 'iSupfactory', icons: [{ src: '/logo192.png' }] }),
   '/': '<!doctype html><html lang="en"><body>SSR</body></html>',
 }
@@ -67,6 +67,18 @@ test('runGeoAudit：llms.txt 掉线 → 该项失败、得分 90', async () => {
 test('runGeoAudit：entity.json 结构损坏 → 失败', async () => {
   const audit = await runGeoAudit(ORIGIN, fakeFetch({ '/entity.json': { status: 200, body: 'not-json' } }))
   expect(audit.checks.find((c) => c.id === 'entity-json')?.ok).toBe(false)
+})
+
+test('runGeoAudit：巨型 search-index（> 前缀上限）仍通过且不全量读取', async () => {
+  // ~200KB corpus — larger than the 64KB prefix cap; the probe must pass the
+  // check on the prefix alone (regression: full .text()+JSON.parse on the
+  // real 29MB corpus crashed the cron isolate).
+  const entry = JSON.stringify({ title: 't', url: '/u', content: 'x'.repeat(80) })
+  const mega = `[${`${entry},`.repeat(2000)}${entry}]`
+  const audit = await runGeoAudit(ORIGIN, fakeFetch({ '/search-index.json': { status: 200, body: mega } }))
+  const search = audit.checks.find((c) => c.id === 'search-index')
+  expect(search?.ok).toBe(true)
+  expect(search?.detail).toContain('≥')
 })
 
 test('runGeoAudit：网络异常不抛出，仅记失败', async () => {
