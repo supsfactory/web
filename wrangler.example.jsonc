@@ -42,6 +42,15 @@
 		"enabled": true
 	},
 	"upload_source_maps": true,
+	// CPU budget: the 03:00 cron (AI index rebuild + SEO automation) and
+	// POST /api/reindex chunk+embed the 30-locale corpus, which needs more
+	// than the 30s default — the rebuild was killed with error 1102 after
+	// ~30s of CPU (2026-12-12). 300000ms (5 min) is the Workers Paid
+	// maximum; remove this block on the free plan (10ms CPU, the rebuild
+	// cannot run there anyway).
+	"limits": {
+		"cpu_ms": 300000
+	},
 	"triggers": {
 		"crons": [
 			"0 3 * * *",

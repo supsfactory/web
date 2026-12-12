@@ -82,12 +82,13 @@ jobs:
           fi
           DOMAIN="${CF_PROD_DOMAIN:-isupfactory.com}"
           # 边缘/AI-gateway 偶发超时与 503 会让单次调用失败 —— 最多重试 2 次。
-          # 全语料 embed 需数分钟，120s 超时会掐断健康重建并在客户端断开时
-          # 取消 worker（白烧已 embed 的神经元），因此放宽到 300s；
-          # ingest 侧逐批记账保证超时中断后重试的预算护栏能正确跳过。
+          # 全语料 embed 需数分钟；30 语言语料下重建的 CPU/墙钟时间都更长
+          # （worker 侧靠 wrangler limits.cpu_ms=300000 撑住 1102），120s 会
+          # 提前掐断，因此放宽到 900s；ingest 侧逐批记账保证超时中断后重试的
+          # 预算护栏能正确跳过。
           HTTP=""
           for attempt in 1 2; do
-            HTTP=$(curl -sS --max-time 300 -o /tmp/reindex.json -w '%{http_code}' -X POST \
+            HTTP=$(curl -sS --max-time 900 -o /tmp/reindex.json -w '%{http_code}' -X POST \
               "https://$DOMAIN/api/reindex" \
               -H "Authorization: Bearer $REINDEX_TOKEN") || HTTP="TRANSFER:$?"
             echo "reindex attempt $attempt: HTTP $HTTP"
