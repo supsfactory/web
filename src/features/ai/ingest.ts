@@ -31,8 +31,14 @@ const EMBED_MODEL = '@cf/baai/bge-m3'
 /** Vectorize accepts at most 100 vectors per upsert call. */
 const UPSERT_BATCH = 64
 const EMBED_BATCH = 64
-/** Workers AI gateway can transiently fail (HTTPError: 429/529/overload) — retry with backoff. */
-const EMBED_ATTEMPTS = 4
+/** Workers AI gateway can transiently fail (HTTPError: 429/529/503/overload) —
+ * retry with capped backoff. Six attempts (~25s of backoff plus call latency)
+ * ride out short gateway brownouts like the 2026-12-12 CI reindex failure
+ * (non-quota ~30s failure after only ~5s of retry budget) while still
+ * returning well inside the workflow's 300s HTTP window. */
+const EMBED_ATTEMPTS = 6
+const UPSERT_ATTEMPTS = 6
+const RETRY_BACKOFF_CAP_MS = 10_000
 
 const sleep = (ms: number): Promise<void> => new Promise((r) => setTimeout(r, ms))
 
@@ -52,6 +58,15 @@ export function isQuotaError(err: unknown): boolean {
   const msg = err instanceof Error ? err.message : String(err)
   return QUOTA_RE.test(msg)
 }
+
+/**
+ * Hard quota/credit errors (daily allowance spent, plan limits): retrying
+ * cannot help within the day, so stop immediately and let the caller skip
+ * gracefully instead of burning the retry budget on a guaranteed failure.
+ * Soft rate limits (429/529/overload/throttle) stay retryable.
+ */
+const HARD_QUOTA_RE =
+  /(4006|insufficient|no (more )?credits|out of (?:credits|limit)|daily (?:free )?allocation|daily limit|usage limit|used up your daily|free tier|paid plan)/i
 
 export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; chunks: number }[]> {
   if (env.CACHE) {
@@ -91,12 +106,12 @@ export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; 
             await env.VECTORIZE.upsert(payload.slice(k, k + UPSERT_BATCH))
             break
           } catch (err) {
-            if (attempt >= EMBED_ATTEMPTS) {
+            if (attempt >= UPSERT_ATTEMPTS) {
               const msg = err instanceof Error ? err.message : String(err)
               throw new Error(`vectorize upsert failed: ${msg}`)
             }
             console.error(`[ingest] upsert failed (attempt ${attempt}), retrying`, err instanceof Error ? err.message : err)
-            await sleep(500 * 2 ** attempt)
+            await sleep(Math.min(500 * 2 ** attempt, RETRY_BACKOFF_CAP_MS))
           }
         }
       }
@@ -113,7 +128,7 @@ export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; 
   }
 }
 
-async function embedBatch(env: IngestEnv, batch: AiChunk[]): Promise<number[][]> {
+export async function embedBatch(env: IngestEnv, batch: AiChunk[]): Promise<number[][]> {
   const texts = batch.map((c) => c.text)
   let lastErr: unknown
   for (let attempt = 1; attempt <= EMBED_ATTEMPTS; attempt++) {
@@ -137,10 +152,13 @@ async function embedBatch(env: IngestEnv, batch: AiChunk[]): Promise<number[][]>
       return vectors as number[][]
     } catch (err) {
       lastErr = err
-      if (attempt === EMBED_ATTEMPTS) break
       const msg = err instanceof Error ? err.message : String(err)
+      // Daily-allowance-exhausted errors cannot recover by retrying — stop now
+      // so rebuildAiIndex skips gracefully instead of sleeping on a sure thing.
+      if (HARD_QUOTA_RE.test(msg)) break
+      if (attempt === EMBED_ATTEMPTS) break
       console.error(`[ingest] embed failed (attempt ${attempt}): ${msg}, retrying`)
-      await sleep(800 * 2 ** (attempt - 1))
+      await sleep(Math.min(800 * 2 ** (attempt - 1), RETRY_BACKOFF_CAP_MS))
     }
   }
   const msg = lastErr instanceof Error ? lastErr.message : String(lastErr)

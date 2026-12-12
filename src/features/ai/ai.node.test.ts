@@ -6,7 +6,7 @@
 import { describe, expect, test } from 'vitest'
 import { buildAskPrompt, makeChunk, matchFaq, matchCorpus, normalizeQuestion, stableHash } from './rag'
 import { buildChunks } from './corpus'
-import { isQuotaError, rebuildAiIndex, type IngestEnv } from './ingest'
+import { AiQuotaError, embedBatch, isQuotaError, rebuildAiIndex, type IngestEnv } from './ingest'
 
 describe('stableHash', () => {
   test('is deterministic and unique per input', () => {
@@ -231,5 +231,38 @@ describe('rebuildAiIndex quota handling', () => {
       VECTORIZE: { upsert: async () => undefined },
     } as unknown as IngestEnv
     await expect(rebuildAiIndex(env)).rejects.toThrow(/embedding batch failed/)
-  }, 30000)
+  }, 60000)
+})
+
+describe('embedBatch retry policy', () => {
+  test('retries transient gateway 5xx errors and succeeds', async () => {
+    let calls = 0
+    const env = {
+      AI: {
+        run: async (): Promise<unknown> => {
+          calls++
+          if (calls < 3) throw new Error('503 Service Unavailable')
+          return { data: [{ embedding: [0.1, 0.2] }, { embedding: [0.3, 0.4] }] }
+        },
+      },
+    } as unknown as IngestEnv
+    const batch = [makeChunk('/faq', 'T', 'first body', 'id1')!, makeChunk('/faq', 'T', 'second body', 'id2')!]
+    const vectors = await embedBatch(env, batch)
+    expect(vectors.length).toBe(2)
+    expect(calls).toBe(3)
+  })
+  test('hard daily-allowance errors abort after one call, as AiQuotaError', async () => {
+    let calls = 0
+    const env = {
+      AI: {
+        run: async (): Promise<never> => {
+          calls++
+          throw new Error('4006: you have used up your daily free allocation of 10,000 neurons')
+        },
+      },
+    } as unknown as IngestEnv
+    const batch = [makeChunk('/faq', 'T', 'body text', 'id1')!]
+    await expect(embedBatch(env, batch)).rejects.toThrow(AiQuotaError)
+    expect(calls).toBe(1)
+  })
 })
