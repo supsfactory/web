@@ -1,5 +1,12 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
+/* Locale copy lives in data modules, markdown content collections and the
+   llms.txt generator — none of them use utility classes, but their prose is
+   scanned as raw text and bloats app.css. Exclude them from detection. */
+@source not "../product/";
+@source not "../content/";
+@source not "../features/site/llms.ts";
+@source not "../../tools/";
 
 /* ── Self-hosted fonts (latin subset, /public/fonts) ─────────────────────────
    Served same-origin instead of fonts.googleapis.com: no render-blocking

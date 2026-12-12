@@ -7,7 +7,7 @@
  * weight. Fail the build when either grows beyond its threshold.
  *
  * Usage:
- *   node scripts/check-bundle-size.mjs           # defaults (index 750KB, css 120KB)
+ *   node scripts/check-bundle-size.mjs           # defaults (index 750KB, css 150KB)
  *   INDEX_MAX_KB=800 node scripts/check-bundle-size.mjs
  */
 import { readdirSync, statSync } from 'node:fs'
@@ -16,7 +16,9 @@ import { join } from 'node:path'
 const ASSETS = join(process.cwd(), 'dist', 'client', 'assets')
 const LIMITS = [
   { pattern: /^index-.*\.js$/, kind: 'main JS', maxKb: Number(process.env.INDEX_MAX_KB ?? 750) },
-  { pattern: /^app-.*\.css$/, kind: 'main CSS', maxKb: Number(process.env.CSS_MAX_KB ?? 120) },
+  // 150KB: the CSS grew legitimately with the 30-locale rollout (typography
+  // plugin + new marketing sections). 140KB today; headroom for small growth.
+  { pattern: /^app-.*\.css$/, kind: 'main CSS', maxKb: Number(process.env.CSS_MAX_KB ?? 150) },
 ]
 
 const files = readdirSync(ASSETS)
