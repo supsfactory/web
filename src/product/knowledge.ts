@@ -4241,6 +4241,13 @@ export function getArticle(locale: Locale, slug: string): KnowledgeArticle | und
   return (knowledge[locale] ?? knowledge.en).find((a) => a.slug === slug)
 }
 
+/** The article rendered after `slug` in the locale's reading order (undefined = last). */
+export function nextArticle(locale: Locale, slug: string): KnowledgeArticle | undefined {
+  const articles = knowledge[locale] ?? knowledge.en
+  const index = articles.findIndex((a) => a.slug === slug)
+  return index >= 0 && index < articles.length - 1 ? articles[index + 1] : undefined
+}
+
 export interface KnowledgeMeta {
   metaTitle: string
   metaDescription: string

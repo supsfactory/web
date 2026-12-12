@@ -2,22 +2,27 @@ import { createFileRoute, notFound } from '@tanstack/react-router'
 import { localeHead } from '@/features/seo/seo'
 import { getOrigin } from '@/features/seo/seo.fns'
 import type { Locale } from '@/features/i18n/locale'
-import { useTranslation } from '@/features/i18n/provider'
-import { getArticle } from '@/product/knowledge'
 import { KnowledgeArticlePage } from '@/components/marketing/knowledge-article-page'
+import type { KnowledgeArticle } from '@/product/knowledge'
 
 export const Route = createFileRoute('/{-$locale}/knowledge/$slug')({
   loader: async ({ params }) => {
     const { locale, slug } = params as { locale?: string; slug: string }
     const l = (locale ?? 'en') as Locale
-    if (!getArticle(l, slug)) throw notFound()
-    return { origin: await getOrigin() }
+    // Dynamic import keeps the knowledge module out of the eager entry chunk;
+    // article + next are resolved once here and flow to head/component via
+    // loaderData.
+    const { getArticle, nextArticle } = await import('@/product/knowledge')
+    const article = getArticle(l, slug)
+    if (!article) throw notFound()
+    const next = nextArticle(l, slug)
+    return { origin: await getOrigin(), article, next }
   },
   head: ({ loaderData, params }) => {
     const origin = loaderData?.origin ?? ''
     const { locale, slug } = params as { locale?: string; slug: string }
     const l = (locale ?? 'en') as Locale
-    const article = getArticle(l, slug)
+    const article = loaderData?.article
     if (!article) return {}
     const { meta, links } = localeHead({
       origin,
@@ -32,9 +37,6 @@ export const Route = createFileRoute('/{-$locale}/knowledge/$slug')({
 })
 
 function KnowledgeArticle() {
-  const { locale } = useTranslation()
-  const { slug } = Route.useParams()
-  const article = getArticle(locale, slug)
-  if (!article) return null
-  return <KnowledgeArticlePage article={article} />
+  const { article, next } = Route.useLoaderData() as { article: KnowledgeArticle; next?: KnowledgeArticle }
+  return <KnowledgeArticlePage article={article} next={next} />
 }

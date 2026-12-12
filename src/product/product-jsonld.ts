@@ -2,7 +2,7 @@ import { FACTS, MOQ_SHORT, CERTIFICATION_NAMES } from '@/product/facts'
 import { SITE_NAME } from '@/config/site'
 import { SITE_ORIGIN } from '@/features/seo/jsonld'
 import { BRAND_PARENT_BRAND, BRAND_COMPANY_NAME, BRAND_CONTACT } from '@/config/branding'
-import { LLM_SITE_DESCRIPTION, LLM_SITE_DESCRIPTION_BY_LOCALE } from './ai-content'
+import { LLM_SITE_DESCRIPTION, LLM_SITE_DESCRIPTION_BY_LOCALE } from './llm-site-description'
 
 /**
  * Parent-organization description for the JSON-LD `Organization` node.

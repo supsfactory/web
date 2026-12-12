@@ -1,6 +1,5 @@
 import { ArrowRight, BookOpen } from 'lucide-react'
 import type { KnowledgeArticle } from '@/product/knowledge'
-import { knowledge } from '@/product/knowledge'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
 import { PageHero } from './section-head'
@@ -10,13 +9,12 @@ import { MarketingShell } from './shell'
 /**
  * Article renderer for /knowledge/{slug}: intro + numbered sections + related
  * guide + CTA, with Article JSON-LD for question-style informational queries.
+ * `next` (the following article in reading order) is resolved by the route
+ * loader so this component stays free of the heavy knowledge module import.
  */
-export function KnowledgeArticlePage({ article }: { article: KnowledgeArticle }) {
-  const { locale, t } = useTranslation()
+export function KnowledgeArticlePage({ article, next }: { article: KnowledgeArticle; next?: KnowledgeArticle }) {
+  const { t } = useTranslation()
   const fl = useLocalizePath()
-  const articles = knowledge[locale] ?? knowledge.en
-  const index = articles.findIndex((a) => a.slug === article.slug)
-  const next = index >= 0 && index < articles.length - 1 ? articles[index + 1] : undefined
 
   return (
     <MarketingShell>

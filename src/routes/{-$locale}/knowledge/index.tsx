@@ -4,16 +4,25 @@ import { localeHead } from '@/features/seo/seo'
 import { getOrigin } from '@/features/seo/seo.fns'
 import {  useTranslation  } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { knowledge, knowledgeMeta } from '@/product/knowledge'
 import { getContentProjection } from '@/features/content/content-projection'
 import { GUIDE_CARDS } from '@/features/content/guide-content'
 import { PageHero } from '@/components/marketing/section-head'
 import { JsonLd, itemListLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
 import { MarketingShell } from '@/components/marketing/shell'
+import type { KnowledgeArticle, KnowledgeMeta } from '@/product/knowledge'
 import type { Locale } from '@/features/i18n/locale'
 
 export const Route = createFileRoute('/{-$locale}/knowledge/')({
-  loader: async () => ({ origin: await getOrigin() }),
+  loader: async ({ params }) => {
+    const locale = ((params as { locale?: string }).locale ?? 'en') as Locale
+    const origin = await getOrigin()
+    // Dynamic import keeps the 295KB knowledge module out of the eager entry
+    // chunk (same pattern as solution-route.tsx).
+    const { knowledge, knowledgeMeta } = await import('@/product/knowledge')
+    const articles = knowledge[locale] ?? knowledge.en
+    const meta = knowledgeMeta[locale] ?? knowledgeMeta.en
+    return { origin, articles, meta }
+  },
   head: ({ loaderData, params }) => {
     const origin = loaderData?.origin ?? ''
     const locale = ((params as { locale?: string }).locale ?? 'en') as Locale
@@ -21,8 +30,8 @@ export const Route = createFileRoute('/{-$locale}/knowledge/')({
       origin,
       locale,
       path: '/knowledge',
-      title: (knowledgeMeta[locale] ?? knowledgeMeta.en).metaTitle,
-      description: (knowledgeMeta[locale] ?? knowledgeMeta.en).metaDescription,
+      title: loaderData?.meta.metaTitle ?? '',
+      description: loaderData?.meta.metaDescription ?? '',
     })
     return { meta, links }
   },
@@ -31,8 +40,7 @@ export const Route = createFileRoute('/{-$locale}/knowledge/')({
 
 function KnowledgeIndex() {
   const { locale, t } = useTranslation()
-  const articles = knowledge[locale] ?? knowledge.en
-  const meta = knowledgeMeta[locale] ?? knowledgeMeta.en
+  const { articles, meta } = Route.useLoaderData() as { articles: KnowledgeArticle[]; meta: KnowledgeMeta }
   const guides = GUIDE_CARDS[locale] ?? GUIDE_CARDS.en
   const mfg = getContentProjection(locale).manufacturingGuides
   const fl = useLocalizePath()

@@ -5,7 +5,6 @@ import { getOrigin } from '@/features/seo/seo.fns'
 import { type Locale } from '@/features/i18n/locale'
 import { useTranslation } from '@/features/i18n/provider'
 import { useLocalizePath } from '@/features/i18n/use-localize-path'
-import { knowledge } from '@/product/knowledge'
 import { PageHero } from '@/components/marketing/section-head'
 import { JsonLd, siteBreadcrumbLd } from '@/features/seo/jsonld'
 import { MarketingShell } from '@/components/marketing/shell'
@@ -27,12 +26,14 @@ export const Route = createFileRoute('/{-$locale}/about/isupfactory-entity')({
     const origin = await getOrigin()
     const { getSolutionPage, solutionPath } = await import('@/product/solution-pages')
     const { projects } = await import('@/product/projects')
+    const { knowledge } = await import('@/product/knowledge')
     const solutionServices = ENTITY_SERVICES.map((slug) => {
       const page = getSolutionPage(locale, slug) ?? getSolutionPage('en', slug)
       return page ? { slug, href: solutionPath(slug), title: page.h1 } : null
     }).filter((x): x is { slug: string; href: string; title: string } => x !== null)
     const projectLinks = (projects[locale] ?? projects.en).map((p) => ({ slug: p.slug, navLabel: p.navLabel }))
-    return { origin, solutionServices, projectLinks }
+    const knowledgeLinks = (knowledge[locale] ?? knowledge.en).map((a) => ({ slug: a.slug, navLabel: a.navLabel }))
+    return { origin, solutionServices, projectLinks, knowledgeLinks }
   },
   head: ({ loaderData, params }) => {
     const origin = loaderData?.origin ?? ''
@@ -53,7 +54,7 @@ export const Route = createFileRoute('/{-$locale}/about/isupfactory-entity')({
 function EntityPage() {
   const { locale, t } = useTranslation()
   const fl = useLocalizePath()
-  const { solutionServices, projectLinks } = Route.useLoaderData()
+  const { solutionServices, projectLinks, knowledgeLinks } = Route.useLoaderData()
   const c = {
     kicker: t('sup.entity.kicker'),
     title: t('sup.entity.title'),
@@ -144,7 +145,7 @@ function EntityPage() {
             </h2>
             <p className="mt-2 text-[14.5px] text-fg-2">{c.knowledgeBody}</p>
             <ul className="mt-5 space-y-2.5">
-              {(knowledge[locale] ?? knowledge.en).map((a) => (
+              {knowledgeLinks.map((a) => (
                 <li key={a.slug}>
                   <a
                     href={fl(`/knowledge/${a.slug}`)}
