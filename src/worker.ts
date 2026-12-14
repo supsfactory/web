@@ -126,9 +126,10 @@ const handler = {
   },
 
   // Cron Triggers entry (schedule in wrangler.jsonc → triggers.crons). Runs the
-  // maintenance cleanup (03:00 UTC), rebuilds the AI knowledge index (03:00 UTC,
-  // idempotent — safe to run from both crons) and warms the edge cache for the
-  // hottest marketing URLs, so real users hit the edge instead of a cold worker.
+  // maintenance cleanup (03:00 UTC), the SEO/GEO automation and warms the edge
+  // cache for the hottest marketing URLs, so real users hit the edge instead
+  // of a cold worker. The AI knowledge index rebuild is NOT here anymore — it
+  // runs in GitHub Actions via the ai-embed micro-worker (free-plan 10ms CPU).
   async scheduled(_controller: ScheduledController, env: Cloudflare.Env, _ctx: ExecutionContext): Promise<void> {
     const now = Date.now()
     // Daily maintenance cleanup — the "0 3 * * *" cron fires at exactly 03:00
@@ -136,19 +137,13 @@ const handler = {
     if (new Date(now).getUTCHours() === 3) {
       const result = await runCleanup(createDb(env.DB), now)
       console.log('[cron] cleanup', result)
-      // AI knowledge index rebuild (bge-m3 embeddings → Vectorize). Graceful:
-      // without AI/Vectorize bindings the assistant simply serves FAQ answers.
-      if (env.AI && env.VECTORIZE) {
-        try {
-          const { rebuildAiIndex } = await import('@/features/ai/ingest')
-          const stats = await rebuildAiIndex({ AI: env.AI, VECTORIZE: env.VECTORIZE, CACHE: env.CACHE })
-          console.log('[cron] ai index rebuilt', stats)
-        } catch (err) {
-          console.error('[cron] ai index rebuild failed', err instanceof Error ? err.message : err)
-        }
-      } else {
-        console.log('[cron] ai index rebuild skipped (no AI/Vectorize bindings)')
-      }
+      // AI knowledge index rebuild moved out of the worker (2026-12): the
+      // free plan's 10ms-per-invocation CPU cap killed the 34-locale rebuild
+      // with error 1102 (100+ times a day per Cloudflare's own notice). It
+      // now runs in GitHub Actions (.github/workflows/ai-index.yml), which
+      // chunks the corpus on the runner and drives the dedicated ai-embed
+      // micro-worker (src/ai-embed-worker.ts) — batch-bounded embed+upsert
+      // that fits the free CPU budget. Nothing to do here.
       // SEO/GEO automation (afarer automation-worker parity): re-audit the
       // live machine surfaces (llms.txt / entity.json / sitemaps / robots AI
       // policy / RSS / search index), score GEO readiness and persist the

@@ -1,20 +1,25 @@
 name: AI Index (Vectorize)
 on:
-  # 手动触发：首次搭建 / 事后补建 3 个索引。
+  # 手动触发：首次搭建 / 事后补建索引。
   workflow_dispatch:
-  # 每次生产部署成功后自动跑：确保索引存在 → 重建知识索引 → 冒烟验证。
-  # Deploy 失败（conclusion 非 success）时跳过。
-  # 注意：AI/Vectorize 绑定默认注释掉（免费层兼容），未配置时整个 workflow 优雅跳过。
+  # 每次生产部署成功后自动跑：重建知识索引 → 冒烟验证（Deploy 失败时跳过）。
+  # 免费版（10ms CPU/调用）下 worker 内重建必然 1102，重建全程在 runner +
+  # ai-embed micro-worker 里完成（scripts/run-ai-rebuild.mjs）。
   workflow_run:
     workflows: [Deploy]
     types: [completed]
     branches: [main]
+  # 每日 03:10 UTC 兜底：内容变化后的例行重建（缓存命中的批次 0 neurons，
+  # 只对变化文本重新 embed，稳态消耗远低于免费 10,000 neurons/日）。
+  schedule:
+    - cron: '10 3 * * *'
 permissions:
   contents: read
 jobs:
-  ensure-and-rebuild:
+  rebuild-vectorize:
     runs-on: ubuntu-latest
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || github.event.workflow_run.conclusion == 'success' }}
+    timeout-minutes: 45
     steps:
       # secrets 不能直接用于 if，先探测并暴露为 step output，缺失时优雅跳过
       # （与 deploy.yml 的 guard 同一模式，避免每次运行都留红叉）。
@@ -40,78 +45,42 @@ jobs:
           cache: pnpm
       - if: steps.guard.outputs.enabled == 'true'
         run: pnpm install --frozen-lockfile
-      # 索引是账号级资源，--env 只影响绑定的 index_name 命名（wrangler.example.jsonc
-      # 里三个环境已声明）；用模板配置即可，placeholders 不影响 vectorize 命令。
-      # create 幂等：已存在时报 "already exists"/duplicate_name，识别后跳过。
+      # micro-worker 部署在 deploy.yml（随主站一起）；这里只解析它的
+      # *.workers.dev 域名：账户 subdomain 走 Cloudflare API（wrangler deploy
+      # 已在 deploy.yml 打好 worker，Actions 与它用同一 token）。
       - if: steps.guard.outputs.enabled == 'true'
-        name: Ensure Vectorize indexes exist (idempotent)
+        name: Resolve ai-embed micro-worker domain
+        id: embed-domain
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CF_VECTORIZE_INDEX: ${{ vars.CF_VECTORIZE_INDEX }}
+          CF_AI_EMBED_DOMAIN: ${{ vars.CF_AI_EMBED_DOMAIN }}
         run: |
-          set -e
-          create_index() {
-            local name="$1"; shift
-            if npx wrangler vectorize create "$name" --dimensions=1024 --metric=cosine \
-              --config wrangler.example.jsonc "$@" > /tmp/vz.log 2>&1; then
-              echo "created $name"
-            elif grep -qiE 'already exists|duplicate_name' /tmp/vz.log; then
-              echo "exists (skip) $name"
-            else
-              cat /tmp/vz.log
-              exit 1
-            fi
-          }
-          IDX="${CF_VECTORIZE_INDEX:-isupfactory-knowledge}"
-          create_index "$IDX"
-          create_index "$IDX-staging"
-          create_index "$IDX-prod"
-      # 部署后立刻重建索引（/api/reindex 由 worker 内的 REINDEX_TOKEN 门禁；
-      # deploy.yml 的 secret sync 步骤已把该 token 同步到 Worker）。
-      # 未配置 token 时优雅跳过 —— 每日 03:00 cron 仍会兜底重建。
-      - if: steps.guard.outputs.enabled == 'true'
-        name: Rebuild AI index on production
-        env:
-          REINDEX_TOKEN: ${{ secrets.REINDEX_TOKEN }}
-          CF_PROD_DOMAIN: ${{ vars.CF_PROD_DOMAIN }}
-        run: |
-          if [ -z "$REINDEX_TOKEN" ]; then
-            echo "::notice::REINDEX_TOKEN 未配置，跳过索引重建（每日 03:00 cron 会自动重建）。"
+          if [ -n "$CF_AI_EMBED_DOMAIN" ]; then
+            echo "domain=$CF_AI_EMBED_DOMAIN" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          DOMAIN="${CF_PROD_DOMAIN:-isupfactory.com}"
-          # 边缘/AI-gateway 偶发超时与 503 会让单次调用失败 —— 最多重试 2 次。
-          # 免费版（10ms CPU）下 rebuild 会以 503 + error 1102 快速失败
-          # （~30s），由下方的 1102 白名单容忍；升级 Workers Paid 后全语料
-          # embed 需数分钟，900s 超时为此预留。ingest 侧逐批记账保证超时
-          # 中断后重试的预算护栏能正确跳过。
-          HTTP=""
-          for attempt in 1 2; do
-            HTTP=$(curl -sS --max-time 900 -o /tmp/reindex.json -w '%{http_code}' -X POST \
-              "https://$DOMAIN/api/reindex" \
-              -H "Authorization: Bearer $REINDEX_TOKEN") || HTTP="TRANSFER:$?"
-            echo "reindex attempt $attempt: HTTP $HTTP"
-            if [ "$HTTP" = "200" ]; then break; fi
-            if [ "$attempt" -lt 2 ]; then sleep 10; fi
-          done
-          if [ "$HTTP" != "200" ]; then
-            # 免费版 CPU 限制（10ms/次调用）下，30 语言语料的 rebuild 必然以
-            # 503 + "error code: 1102" 被杀（2026-12-12 确认）。这是已知的
-            # 计划限制而非流水线故障：索引维持旧版，/api/ask 走 FAQ 降级，
-            # 不算失败。升级 Workers Paid 并恢复 wrangler limits.cpu_ms 后
-            # 回到严格模式。
-            if grep -q '1102' /tmp/reindex.json 2>/dev/null; then
-              echo "::warning::reindex hit the free-plan 10ms CPU limit (error 1102) — known plan limitation; index left as-is and /api/ask falls back to FAQ. Upgrade Workers Paid to enable the rebuild."
-              exit 0
-            fi
-            echo "::error::reindex failed (HTTP $HTTP): $(cat /tmp/reindex.json 2>/dev/null)"
+          SUBDOMAIN=$(curl -sS --retry 3 --retry-delay 2 \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" \
+            | jq -r '.result.subdomain // empty')
+          if [ -z "$SUBDOMAIN" ]; then
+            echo "::error::无法解析账户 workers.dev subdomain（检查 CLOUDFLARE_API_TOKEN/ACCOUNT_ID），或设置 repo Variable CF_AI_EMBED_DOMAIN。"
             exit 1
           fi
-          echo "reindex stats: $(cat /tmp/reindex.json)"
-          # stats 为空数组 = 神经元日预算保护主动跳过（合法降级），视为成功；
-          # 真实失败仍会以非 200 或 ok=false 呈现并报错。
-          jq -e '.ok == true' /tmp/reindex.json
+          echo "domain=isupfactory-ai-embed.$SUBDOMAIN.workers.dev" >> "$GITHUB_OUTPUT"
+      # 重建编排：runner 上跑 chunking（无 CPU 限制），逐批 POST 给
+      # ai-embed micro-worker（单批 ~16 条，免费版 10ms CPU 内完成 embed+upsert）。
+      # KV 向量缓存让未变化批次 0 neurons 重放；预算护栏见
+      # src/features/ai/rebuild-client.ts（免费层 Vectorize 5M stored dims）。
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Rebuild AI index via micro-worker
+        env:
+          AI_EMBED_DOMAIN: ${{ steps.embed-domain.outputs.domain }}
+          REINDEX_TOKEN: ${{ secrets.REINDEX_TOKEN }}
+          REBUILD_MODE: faq
+          REBUILD_CONCURRENCY: '3'
+        run: node scripts/run-ai-rebuild.mjs
       # 端到端冒烟：公开端点无论走 AI 还是 FAQ 降级都应返回 ok=true。
       - if: steps.guard.outputs.enabled == 'true'
         name: Smoke-test the assistant endpoint

@@ -38,14 +38,40 @@ const chunkId = (locale: Locale, url: string, part = ''): string =>
   stableHash(`${locale}:${url}#${part}`)
 
 /**
+ * Index scope. Three tiers sized against the Vectorize free-tier ceiling of
+ * 5M stored dimensions (≈4,882 vectors at 1024 dims):
+ *   - "full": everything incl. deep body/section chunks — 18,973 chunks /
+ *     19.4M dims for the 34-locale corpus. Requires Workers Paid; unused on
+ *     the free plan.
+ *   - "core": page-summary chunks + FAQ/problem-solution pairs (234/locale,
+ *     8.1M dims total) — still above the free ceiling on its own, used for
+ *     the primary-market locales only.
+ *   - "faq": FAQ entries and problem-solution pairs only (~90/locale) —
+ *     long-tail locales still get semantic FAQ answers within the shared
+ *     free-tier budget.
+ * The blend (8 core + 26 faq locales) fits ~4.2M dims. Chunk ids are
+ * identical across modes (same url/part keys), so widening the tier blend
+ * later (or upgrading) is a pure superset upsert: already-embedded vectors
+ * are reused, only the new chunks get embedded.
+ */
+export type ChunkMode = 'full' | 'core' | 'faq'
+
+/** Long-form sub-chunks excluded from the "core" index scope. */
+const CORE_EXCLUDED_PART = /^(?:body|sec|step)\d+$/
+/** Only FAQ entries and problem-solution pairs pass in the "faq" scope. */
+const FAQ_PART = /^(?:faq|pair)\d+$/
+
+/**
  * All answerable content for one locale, one atomic chunk per piece of
  * information. FAQ entries and solution FAQ blocks are chunked individually —
  * they are the highest-value matches for buyer questions.
  */
-export function buildChunks(locale: Locale): AiChunk[] {
+export function buildChunks(locale: Locale, mode: ChunkMode = 'full'): AiChunk[] {
   const out: AiChunk[] = []
   const url = (p: string): string => localizePath(locale, p)
   const push = (u: string, title: string, text: string, part = ''): void => {
+    if (mode === 'core' && CORE_EXCLUDED_PART.test(part)) return
+    if (mode === 'faq' && !FAQ_PART.test(part)) return
     const c = makeChunk(u, title, text, chunkId(locale, u, part))
     if (c) out.push(c)
   }

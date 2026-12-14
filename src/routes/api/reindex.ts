@@ -1,12 +1,18 @@
 import { createFileRoute } from '@tanstack/react-router'
 
 /**
- * Guarded AI index rebuild (POST /api/reindex) — invoked by the CI pipeline
- * (`.github/workflows/ai-index.yml`) right after each production deploy, so
- * the Vectorize index reflects the freshly deployed corpus instead of waiting
- * for the 03:00 cron (which stays as the daily safety net). Gated by a bearer
- * token: 404 when REINDEX_TOKEN is unset, 401 on mismatch — invisible to the
- * public (robots.txt already disallows /api/*).
+ * Guarded AI index rebuild (POST /api/reindex) — the in-worker rebuild path.
+ *
+ * NOTE (free plan, 2026-12): the Workers free plan caps every invocation at
+ * 10ms CPU, which kills this rebuild with error 1102 for the 34-locale
+ * corpus. The CI pipeline therefore no longer calls this endpoint — it runs
+ * scripts/run-ai-rebuild.mjs in GitHub Actions, which chunks the corpus on
+ * the runner and drives the dedicated ai-embed micro-worker (see
+ * src/ai-embed-worker.ts and .github/workflows/ai-index.yml). This route
+ * stays for a future Workers Paid upgrade (where it works as documented
+ * below) and manual use on small scopes. Gated by a bearer token: 404 when
+ * REINDEX_TOKEN is unset, 401 on mismatch — invisible to the public
+ * (robots.txt already disallows /api/*).
  */
 
 function safeEqual(a: string, b: string): boolean {

@@ -92,3 +92,28 @@ if (CF_PROD_DOMAIN) {
 
 writeFileSync('wrangler.jsonc', head + prod)
 console.log(`Generated wrangler.jsonc for ${SITE_ID} production${CF_PROD_DOMAIN ? ` (domain: ${CF_PROD_DOMAIN})` : ''}`)
+
+// ---------------------------------------------------------------------------
+// ai-embed micro-worker config (src/ai-embed-worker.ts): generates
+// `wrangler.ai-embed.jsonc` from wrangler.ai-embed.example.jsonc so deploy.yml
+// can deploy it right after the site worker. Same production resources (KV
+// neuron ledger + vector cache, Vectorize prod index) — the free-plan 10ms
+// CPU cap makes an in-worker rebuild impossible, so this tiny worker embeds
+// one bounded batch per request for the Actions-run rebuild.
+// ---------------------------------------------------------------------------
+let micro = readFileSync('wrangler.ai-embed.example.jsonc', 'utf8')
+
+if (SITE_ID !== DEFAULT_SITE_ID) {
+  micro = micro.replaceAll(DEFAULT_SITE_ID, SITE_ID)
+}
+micro = micro.replace('00000000000000000000000000000000', CF_PROD_KV_ID)
+
+if (CF_PROD_VECTORIZE_INDEX) {
+  micro = micro.replace(
+    new RegExp(`"index_name": "${SITE_ID}-knowledge-prod"`),
+    `"index_name": "${CF_PROD_VECTORIZE_INDEX}"`,
+  )
+}
+
+writeFileSync('wrangler.ai-embed.jsonc', micro)
+console.log(`Generated wrangler.ai-embed.jsonc for ${SITE_ID} production`)

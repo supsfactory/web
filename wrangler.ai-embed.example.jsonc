@@ -1,0 +1,51 @@
+/**
+ * Template Wrangler config for the ai-embed micro-worker — COMMITTED to git
+ * as the reference. gen-wrangler.mjs generates the deployable
+ * `wrangler.ai-embed.jsonc` from it (injecting the production KV namespace id
+ * and Vectorize index name) right next to the main `wrangler.jsonc`.
+ *
+ * Why a separate worker: the free Workers plan caps every invocation at 10ms
+ * CPU, which kills the 34-locale index rebuild inside the site worker with
+ * error 1102. This worker's only job is embedding one small batch per request
+ * (bounded work that fits the free cap) — the corpus chunking and the rebuild
+ * loop live in GitHub Actions (scripts/rebuild-vectorize.ts), driving this
+ * endpoint over HTTPS with the same REINDEX_TOKEN secret as the site worker.
+ *
+ * Bindings point at the PRODUCTION resources (the rebuild targets the
+ * production Vectorize index and shares the production neuron ledger +
+ * vector cache in KV), so it is deployed only from the production pipeline
+ * (deploy.yml), never per-PR.
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "isupfactory-ai-embed",
+	"main": "./src/ai-embed-worker.ts",
+	"compatibility_date": "2026-05-30",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	// No custom domain needed: the Actions orchestrator reaches this worker on
+	// its *.workers.dev URL (REINDEX_TOKEN gated, robots-irrelevant).
+	"workers_dev": true,
+	"observability": {
+		"enabled": true
+	},
+	"ai": {
+		"binding": "AI"
+	},
+	"vectorize": [
+		{
+			"binding": "VECTORIZE",
+			"index_name": "isupfactory-knowledge-prod"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"binding": "CACHE",
+			"id": "00000000000000000000000000000000"
+		}
+	],
+	"vars": {
+		"REINDEX_TOKEN": ""
+	}
+}

@@ -187,6 +187,22 @@ describe('buildChunks', () => {
     expect(chunks.length).toBeGreaterThan(50)
     for (const c of chunks) expect(c.url.startsWith('/nl/')).toBe(true)
   })
+  test("faq scope keeps FAQs, drops deep chunks and is a subset of core ids", () => {
+    const faq = buildChunks('en', 'faq')
+    const core = buildChunks('en', 'core')
+    expect(faq.length).toBeGreaterThan(50)
+    expect(faq.length).toBeLessThan(core.length)
+    expect(faq.some((c) => c.url === '/faq' && c.text.startsWith('Q: '))).toBe(true)
+    // Superset property: widening scope later must reuse the same vector ids.
+    const coreIds = new Set(core.map((c) => c.id))
+    for (const c of faq) expect(coreIds.has(c.id)).toBe(true)
+  })
+  test("core scope drops body/section chunks but keeps page summaries", () => {
+    const core = buildChunks('en', 'core')
+    const full = buildChunks('en', 'full')
+    expect(core.length).toBeGreaterThan(100)
+    expect(core.length).toBeLessThan(full.length)
+  })
 })
 
 describe('rebuildAiIndex quota handling', () => {
