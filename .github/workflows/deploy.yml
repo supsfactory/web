@@ -112,7 +112,10 @@ jobs:
         run: |
           npx wrangler deploy --config wrangler.ai-embed.jsonc
           if [ -n "$REINDEX_TOKEN" ]; then
-            printf '%s' "$REINDEX_TOKEN" | npx wrangler secret put REINDEX_TOKEN --config wrangler.ai-embed.jsonc
+            if ! printf '%s' "$REINDEX_TOKEN" | npx wrangler secret put REINDEX_TOKEN --config wrangler.ai-embed.jsonc 2>/tmp/secret-put.err; then
+              echo "::error::wrangler secret put REINDEX_TOKEN failed: $(tail -c 600 /tmp/secret-put.err | tr '\n' ' ')"
+              exit 1
+            fi
           else
             echo "::warning::REINDEX_TOKEN 未配置 — micro-worker 将拒绝所有重建请求（404）。"
           fi

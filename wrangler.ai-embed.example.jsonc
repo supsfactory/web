@@ -44,8 +44,9 @@
 			"binding": "CACHE",
 			"id": "00000000000000000000000000000000"
 		}
-	],
-	"vars": {
-		"REINDEX_TOKEN": ""
-	}
+	]
+	// NOTE: no `vars` here on purpose. REINDEX_TOKEN must be a *secret*
+	// (deploy.yml: `wrangler secret put REINDEX_TOKEN`). A plain-text var
+	// with the same name collides with the secret in the bindings manifest
+	// and makes `secret put` fail server-side.
 }
