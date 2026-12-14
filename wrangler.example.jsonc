@@ -42,15 +42,14 @@
 		"enabled": true
 	},
 	"upload_source_maps": true,
-	// CPU budget: the 03:00 cron (AI index rebuild + SEO automation) and
-	// POST /api/reindex chunk+embed the 30-locale corpus, which needs more
-	// than the 30s default — the rebuild was killed with error 1102 after
-	// ~30s of CPU (2026-12-12). 300000ms (5 min) is the Workers Paid
-	// maximum; remove this block on the free plan (10ms CPU, the rebuild
-	// cannot run there anyway).
-	"limits": {
-		"cpu_ms": 300000
-	},
+	// NOTE (free plan, 2026-12): this account runs on Workers Free — 10ms CPU
+	// per invocation. Do NOT add "limits": { "cpu_ms": ... } here: the deploy
+	// is rejected on the free plan (2026-12-12, 1c3255b). The 30-locale AI
+	// index rebuild (buildChunks + embed JSON parsing) and parts of the cron
+	// workload need more than 10ms and die with error 1102; the free 10,000
+	// neurons/day also cannot cover a 30-locale re-embed (~12k). Full RAG
+	// rebuild requires Workers Paid — re-add limits.cpu_ms = 300000 after
+	// upgrading, see .github/workflows/ai-index.yml.
 	"triggers": {
 		"crons": [
 			"0 3 * * *",
