@@ -171,11 +171,69 @@ export async function handleEmbed(request: Request, env: EmbedEnv): Promise<Resp
   return Response.json({ ok: true, upserted: chunks.length, cached, neurons })
 }
 
+/**
+ * Handle POST /query — token-gated index diagnostic used by the AI Index
+ * workflow to inspect what Vectorize actually returns for a question (ids,
+ * scores, locales). Keeps the smoke test honest: when /api/ask degrades to
+ * FAQ mode the workflow surfaces the raw scores in a public annotation
+ * instead of failing blind.
+ */
+export async function handleQuery(request: Request, env: EmbedEnv): Promise<Response> {
+  if (!env.REINDEX_TOKEN) return new Response('Not Found', { status: 404 })
+  const auth = request.headers.get('authorization') ?? ''
+  if (!auth.startsWith('Bearer ') || !safeEqual(auth.slice(7), env.REINDEX_TOKEN)) {
+    return new Response('Unauthorized', { status: 401 })
+  }
+  if (!env.AI || !env.VECTORIZE) {
+    return Response.json({ ok: false, error: 'AI/Vectorize bindings unavailable' }, { status: 503 })
+  }
+  let body: { text?: unknown; topK?: unknown }
+  try {
+    body = (await request.json()) as { text?: unknown; topK?: unknown }
+  } catch {
+    return Response.json({ ok: false, error: 'invalid JSON body' }, { status: 400 })
+  }
+  const text = typeof body.text === 'string' ? body.text.trim().slice(0, 500) : ''
+  const topK = typeof body.topK === 'number' && body.topK > 0 ? Math.min(Math.floor(body.topK), 10) : 6
+  if (!text) {
+    return Response.json({ ok: false, error: 'expected { text }' }, { status: 400 })
+  }
+  const cost = estimateNeurons(EMBED_MODEL, estimateTokens(text))
+  const reservation = await consumeNeurons(env.CACHE, cost)
+  if (!reservation.allowed) {
+    return Response.json({ ok: false, error: 'quota', remaining: reservation.remaining }, { status: 429 })
+  }
+  const embedded = (await env.AI.run(EMBED_MODEL, { text: [text] })) as unknown as {
+    data?: { embedding: number[] }[]
+  }
+  const vector = embedded.data?.[0]?.embedding
+  if (!vector) {
+    return Response.json({ ok: false, error: 'embedding failed' }, { status: 502 })
+  }
+  const { matches } = await env.VECTORIZE.query(vector, {
+    topK,
+    returnValues: false,
+    returnMetadata: 'all',
+  })
+  return Response.json({
+    ok: true,
+    matches: matches.map((m) => ({
+      id: String(m.id),
+      score: typeof m.score === 'number' ? Math.round(m.score * 1000) / 1000 : null,
+      locale: typeof m.metadata?.locale === 'string' ? m.metadata.locale : null,
+      url: typeof m.metadata?.url === 'string' ? m.metadata.url : null,
+    })),
+  })
+}
+
 export default {
   async fetch(request: Request, env: EmbedEnv): Promise<Response> {
     const url = new URL(request.url)
     if (request.method === 'POST' && (url.pathname === '/embed' || url.pathname === '/')) {
       return handleEmbed(request, env)
+    }
+    if (request.method === 'POST' && url.pathname === '/query') {
+      return handleQuery(request, env)
     }
     return new Response('Not Found', { status: 404 })
   },

@@ -82,18 +82,33 @@ jobs:
           REBUILD_CONCURRENCY: '3'
         run: node scripts/run-ai-rebuild.mjs
       # 端到端冒烟：公开端点无论走 AI 还是 FAQ 降级都应返回 ok=true。
+      # 非 ai 模式时用 micro-worker 的 /query 诊断端点把 Vectorize 原始
+      # top 分数写进注解（公开可读），避免"降级了但不知道为什么"。
       - if: steps.guard.outputs.enabled == 'true'
         name: Smoke-test the assistant endpoint
         env:
           CF_PROD_DOMAIN: ${{ vars.CF_PROD_DOMAIN }}
+          AI_EMBED_DOMAIN: ${{ steps.embed-domain.outputs.domain }}
+          REINDEX_TOKEN: ${{ secrets.REINDEX_TOKEN }}
         run: |
           DOMAIN="${CF_PROD_DOMAIN:-isupfactory.com}"
+          QUESTION='What is your MOQ?'
           HTTP=$(curl -sS -o /tmp/ask.json -w '%{http_code}' -X POST \
             "https://$DOMAIN/api/ask" \
             -H 'content-type: application/json' \
-            -d '{"question":"What is your MOQ?","locale":"en"}')
+            -d "{\"question\":\"$QUESTION\",\"locale\":\"en\"}")
           if [ "$HTTP" != "200" ] || ! jq -e '.ok == true' /tmp/ask.json >/dev/null; then
             echo "::error::ask smoke test failed (HTTP $HTTP): $(cat /tmp/ask.json)"
             exit 1
           fi
-          echo "ask mode: $(jq -r '.mode' /tmp/ask.json)"
+          MODE=$(jq -r '.mode' /tmp/ask.json)
+          echo "ask mode: $MODE"
+          if [ "$MODE" != "ai" ] && [ -n "$REINDEX_TOKEN" ] && [ -n "$AI_EMBED_DOMAIN" ]; then
+            curl -sS --max-time 30 -o /tmp/query.json -X POST \
+              "https://$AI_EMBED_DOMAIN/query" \
+              -H "authorization: Bearer $REINDEX_TOKEN" \
+              -H 'content-type: application/json' \
+              -d "{\"text\":\"$QUESTION\",\"topK\":6}" || true
+            SCORES=$(jq -c '[.matches[]? | {s: .score, loc: .locale, url: (.url | split("#")[0])}] | .[0:6]' /tmp/query.json 2>/dev/null || echo 'query-failed')
+            echo "::warning::ask degraded to mode=$MODE — Vectorize top matches: $SCORES"
+          fi

@@ -4,7 +4,7 @@
  * the embedBatch tests in ai.node.test.ts).
  */
 import { describe, expect, test } from 'vitest'
-import { handleEmbed, type EmbedEnv } from '@/ai-embed-worker'
+import { handleEmbed, handleQuery, type EmbedEnv } from '@/ai-embed-worker'
 import { makeChunk } from './rag'
 
 const TOKEN = 'secret-token'
@@ -129,5 +129,49 @@ describe('embed + upsert + ledger', () => {
     expect(body.neurons).toBe(0)
     expect(aiCalls).toBe(0)
     expect(upsertCalls).toBe(1)
+  })
+})
+
+describe('query diagnostic endpoint', () => {
+  const queryRequest = (body: unknown, token = TOKEN): Request =>
+    new Request('https://worker.test/query', {
+      method: 'POST',
+      headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+      body: JSON.stringify(body),
+    })
+  test('401 on token mismatch', async () => {
+    const res = await handleQuery(queryRequest({ text: 'q' }, 'wrong'), makeEnv())
+    expect(res.status).toBe(401)
+  })
+  test('400 on missing text', async () => {
+    const res = await handleQuery(queryRequest({}), makeEnv())
+    expect(res.status).toBe(400)
+  })
+  test('embeds the text and returns compact matches', async () => {
+    const queried: unknown[] = []
+    const env = makeEnv({
+      env: {
+        VECTORIZE: {
+          query: async (...args: unknown[]): Promise<{ matches: unknown[] }> => {
+            queried.push(args)
+            return {
+              matches: [
+                { id: 'a', score: 0.4567, metadata: { locale: 'en', url: '/faq#moq', text: 't' } },
+                { id: 'b', score: 0.21, metadata: { locale: 'es', url: '/es/faq#x', text: 't' } },
+              ],
+            }
+          },
+        } as unknown as EmbedEnv['VECTORIZE'],
+      },
+    })
+    const res = await handleQuery(queryRequest({ text: 'What is your MOQ?', topK: 6 }), env)
+    expect(res.status).toBe(200)
+    const body = (await res.json()) as { ok: boolean; matches: { id: string; score: number; locale: string; url: string }[] }
+    expect(body.ok).toBe(true)
+    expect(body.matches).toEqual([
+      { id: 'a', score: 0.457, locale: 'en', url: '/faq#moq' },
+      { id: 'b', score: 0.21, locale: 'es', url: '/es/faq#x' },
+    ])
+    expect(queried.length).toBe(1)
   })
 })
