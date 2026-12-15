@@ -161,13 +161,22 @@ describe('query diagnostic endpoint', () => {
               ],
             }
           },
+          describe: async (): Promise<{ vectorsCount: number; config: { dimensions: number; metric: string } }> => ({
+            vectorsCount: 4590,
+            config: { dimensions: 1024, metric: 'cosine' },
+          }),
         } as unknown as EmbedEnv['VECTORIZE'],
       },
     })
     const res = await handleQuery(queryRequest({ text: 'What is your MOQ?', topK: 6 }), env)
     expect(res.status).toBe(200)
-    const body = (await res.json()) as { ok: boolean; matches: { id: string; score: number; locale: string; url: string }[] }
+    const body = (await res.json()) as {
+      ok: boolean
+      index: { vectorCount: number; dimensions: number; metric: string }
+      matches: { id: string; score: number; locale: string; url: string }[]
+    }
     expect(body.ok).toBe(true)
+    expect(body.index).toEqual({ vectorCount: 4590, dimensions: 1024, metric: 'cosine' })
     expect(body.matches).toEqual([
       { id: 'a', score: 0.457, locale: 'en', url: '/faq#moq' },
       { id: 'b', score: 0.21, locale: 'es', url: '/es/faq#x' },

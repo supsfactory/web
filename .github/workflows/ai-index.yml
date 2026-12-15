@@ -109,6 +109,6 @@ jobs:
               -H "authorization: Bearer $REINDEX_TOKEN" \
               -H 'content-type: application/json' \
               -d "{\"text\":\"$QUESTION\",\"topK\":6}" || true
-            SCORES=$(jq -c '[.matches[]? | {s: .score, loc: .locale, url: (.url | split("#")[0])}] | .[0:6]' /tmp/query.json 2>/dev/null || echo 'query-failed')
-            echo "::warning::ask degraded to mode=$MODE — Vectorize top matches: $SCORES"
+            RAW=$(head -c 500 /tmp/query.json 2>/dev/null || echo 'query-failed')
+            echo "::warning::ask degraded to mode=$MODE — raw /query response (index.vectorCount settles empty-index vs query-failure): $RAW"
           fi

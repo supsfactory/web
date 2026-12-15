@@ -215,8 +215,24 @@ export async function handleQuery(request: Request, env: EmbedEnv): Promise<Resp
     returnValues: false,
     returnMetadata: 'all',
   })
+  // Index-level truth: vectorsCount settles "is the index empty?" instantly —
+  // an empty matches array alone cannot distinguish an empty index from a
+  // query-path failure.
+  let index: { vectorCount: number; dimensions: number | string; metric: string } | null = null
+  try {
+    const d = await env.VECTORIZE.describe()
+    const cfg = d.config as { dimensions?: number; metric?: string; preset?: string }
+    index = {
+      vectorCount: d.vectorsCount,
+      dimensions: cfg.dimensions ?? cfg.preset ?? 'unknown',
+      metric: String(cfg.metric ?? 'preset'),
+    }
+  } catch {
+    /* describe is diagnostic only */
+  }
   return Response.json({
     ok: true,
+    index,
     matches: matches.map((m) => ({
       id: String(m.id),
       score: typeof m.score === 'number' ? Math.round(m.score * 1000) / 1000 : null,

@@ -46,6 +46,59 @@ function makeClient(domain: string, token: string): EmbedClient {
   }
 }
 
+const sleep = (ms: number): Promise<void> => new Promise((r) => setTimeout(r, ms))
+
+interface QueryMatch {
+  id: string
+  score: number | null
+  locale: string | null
+  url: string | null
+}
+
+interface QueryResponse {
+  ok?: boolean
+  index?: { vectorCount?: number; dimensions?: number; metric?: string } | null
+  matches?: QueryMatch[]
+  error?: string
+}
+
+/**
+ * Post-rebuild verification: query the freshly upserted index through the
+ * micro-worker's /query diagnostic. Vectorize returns [] only for an EMPTY
+ * index — an empty result after a green rebuild means the upserts never
+ * landed, so this fails the run loudly instead of leaving a silently broken
+ * index behind a green checkmark. Retries absorb Vectorize's short
+ * eventual-consistency window after bulk upserts.
+ */
+async function verifyIndex(domain: string, token: string, question: string, attempts = 5, delayMs = 30_000): Promise<{ ok: boolean; detail: string }> {
+  let lastBody = '(no attempt made)'
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
+    try {
+      const res = await fetch(`https://${domain}/query`, {
+        method: 'POST',
+        headers: { 'authorization': `Bearer ${token}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ text: question, topK: 6 }),
+        signal: controller.signal,
+      })
+      lastBody = (await res.text()).slice(0, 500)
+      const parsed = JSON.parse(lastBody) as QueryResponse
+      if (parsed.ok === true && Array.isArray(parsed.matches) && parsed.matches.length > 0) {
+        return { ok: true, detail: lastBody }
+      }
+      console.log(`verify attempt ${attempt}/${attempts}: no matches yet — ${lastBody}`)
+    } catch (err) {
+      lastBody = `transport/parse error: ${err instanceof Error ? err.message : String(err)}`
+      console.log(`verify attempt ${attempt}/${attempts}: ${lastBody}`)
+    } finally {
+      clearTimeout(timer)
+    }
+    if (attempt < attempts) await sleep(delayMs)
+  }
+  return { ok: false, detail: lastBody }
+}
+
 export async function main(): Promise<number> {
   const domain = envString('AI_EMBED_DOMAIN')
   const token = envString('REINDEX_TOKEN')
@@ -113,5 +166,14 @@ export async function main(): Promise<number> {
     // but surface it loudly.
     console.warn(`::warning::${stats.failedBatches} batch(es) failed — the index is partially updated until the next run`)
   }
+
+  // Close the loop: a green rebuild must produce a queryable index.
+  console.log('verifying the rebuilt index via /query …')
+  const verify = await verifyIndex(domain, token, 'What is your MOQ?')
+  if (!verify.ok) {
+    console.error(`::error::index verification failed — Vectorize returned no matches after the rebuild. Raw /query response: ${verify.detail}`)
+    return 1
+  }
+  console.log(`index verified: ${verify.detail}`)
   return 0
 }
