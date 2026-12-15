@@ -69,6 +69,30 @@ jobs:
             exit 1
           fi
           echo "domain=isupfactory-ai-embed.$SUBDOMAIN.workers.dev" >> "$GITHUB_OUTPUT"
+      # Vectorize 的 metadata filter 不是开箱即用：必须先对字段建 metadata
+      # index（每个索引最多 10 个）。ask 按 locale 过滤检索，靠它把 34 语言
+      # 的混合索引圈定到 UI locale。已存在时 wrangler 报错，识别后跳过。
+      # 注意：metadata index 建好之前 upsert 的向量不会进入该索引 ——
+      # 下一步重建会从 KV 向量缓存全量重放 upsert（0 neurons）补齐索引。
+      - if: steps.guard.outputs.enabled == 'true'
+        name: Ensure locale metadata index exists (idempotent)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_VECTORIZE_INDEX: ${{ vars.CF_VECTORIZE_INDEX }}
+        run: |
+          set -e
+          IDX="${CF_VECTORIZE_INDEX:-isupfactory-knowledge}-prod"
+          if npx wrangler vectorize create-metadata-index "$IDX" \
+            --property-name=locale --type=string \
+            --config wrangler.example.jsonc > /tmp/mi.log 2>&1; then
+            echo "created locale metadata index on $IDX"
+          elif grep -qiE 'already exist|duplicate' /tmp/mi.log; then
+            echo "locale metadata index exists on $IDX (skip)"
+          else
+            cat /tmp/mi.log
+            exit 1
+          fi
       # 重建编排：runner 上跑 chunking（无 CPU 限制），逐批 POST 给
       # ai-embed micro-worker（单批 ~16 条，免费版 10ms CPU 内完成 embed+upsert）。
       # KV 向量缓存让未变化批次 0 neurons 重放；预算护栏见
