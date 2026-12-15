@@ -127,6 +127,15 @@ jobs:
           fi
           MODE=$(jq -r '.mode' /tmp/ask.json)
           echo "ask mode: $MODE"
+          # Locale purity: for locale=en every source URL is unprefixed
+          # (/faq, /guides/...). A locale-prefixed source (/ru/faq, /da/...)
+          # means the Vectorize locale filter is off — surface it publicly.
+          # Warning (not error): answers are KV-cached for 6h, so a run inside
+          # the TTL may still read a pre-fix mixed-source cache entry.
+          FOREIGN=$(jq -r '[.sources[]?.url | select(test("^/[a-z]{2}(-[a-z]{2})?/"))] | join(",")' /tmp/ask.json)
+          if [ -n "$FOREIGN" ]; then
+            echo "::warning::ask sources leak foreign locales (locale filter off or stale 6h KV cache): $FOREIGN"
+          fi
           if [ "$MODE" != "ai" ] && [ -n "$REINDEX_TOKEN" ] && [ -n "$AI_EMBED_DOMAIN" ]; then
             curl -sS --max-time 30 -o /tmp/query.json -X POST \
               "https://$AI_EMBED_DOMAIN/query" \
