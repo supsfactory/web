@@ -22,7 +22,7 @@
  * 10,000-neuron allowance together with ask() traffic.
  */
 
-import { embedBatch } from '@/features/ai/ingest'
+import { embedBatch, extractEmbeddingVectors } from '@/features/ai/ingest'
 import { consumeNeurons, estimateNeurons, estimateTokens } from '@/features/ai/quota'
 import { stableHash, type AiChunk } from '@/features/ai/rag'
 
@@ -203,21 +203,9 @@ export async function handleQuery(request: Request, env: EmbedEnv): Promise<Resp
   if (!reservation.allowed) {
     return Response.json({ ok: false, error: 'quota', remaining: reservation.remaining }, { status: 429 })
   }
-  const embedded = (await env.AI.run(EMBED_MODEL, { text: [text] })) as unknown as {
-    data?: { embedding: number[] }[]
-  }
-  const vector = embedded.data?.[0]?.embedding
-  if (!vector) {
-    return Response.json({ ok: false, error: 'embedding failed' }, { status: 502 })
-  }
-  const { matches } = await env.VECTORIZE.query(vector, {
-    topK,
-    returnValues: false,
-    returnMetadata: 'all',
-  })
-  // Index-level truth: vectorsCount settles "is the index empty?" instantly —
-  // an empty matches array alone cannot distinguish an empty index from a
-  // query-path failure.
+  // Index-level truth first: vectorCount settles "is the index empty?" — and
+  // hoisting it here means every response (success OR failure) carries it,
+  // so failure annotations still tell us whether the index has vectors.
   let index: { vectorCount: number; dimensions: number | string; metric: string } | null = null
   try {
     const d = await env.VECTORIZE.describe()
@@ -230,16 +218,29 @@ export async function handleQuery(request: Request, env: EmbedEnv): Promise<Resp
   } catch {
     /* describe is diagnostic only */
   }
-  return Response.json({
-    ok: true,
-    index,
-    matches: matches.map((m) => ({
-      id: String(m.id),
-      score: typeof m.score === 'number' ? Math.round(m.score * 1000) / 1000 : null,
-      locale: typeof m.metadata?.locale === 'string' ? m.metadata.locale : null,
-      url: typeof m.metadata?.url === 'string' ? m.metadata.url : null,
-    })),
-  })
+  try {
+    // bge-m3 returns a bare array of vectors in production — use the shared
+    // union-shape parser (same as embedBatch), not `data[0].embedding`.
+    const vector = extractEmbeddingVectors(await env.AI.run(EMBED_MODEL, { text: [text] }), 1)[0]
+    const { matches } = await env.VECTORIZE.query(vector, {
+      topK,
+      returnValues: false,
+      returnMetadata: 'all',
+    })
+    return Response.json({
+      ok: true,
+      index,
+      matches: matches.map((m) => ({
+        id: String(m.id),
+        score: typeof m.score === 'number' ? Math.round(m.score * 1000) / 1000 : null,
+        locale: typeof m.metadata?.locale === 'string' ? m.metadata.locale : null,
+        url: typeof m.metadata?.url === 'string' ? m.metadata.url : null,
+      })),
+    })
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : String(err)
+    return Response.json({ ok: false, index, error: msg }, { status: 502 })
+  }
 }
 
 export default {

@@ -12,6 +12,7 @@ import { defaultLocale, localizePath, type Locale } from '@/features/i18n/locale
 import { buildAskPrompt, faqSlug, matchFaq, matchCorpus, stableHash, type AiChunk, type AskMessage, type AskSource } from './rag'
 import { matchRecommendations } from './recommendations'
 import { consumeNeurons, estimateNeurons, estimateTokens } from './quota'
+import { extractEmbeddingVectors } from './ingest'
 
 const EMBED_MODEL = '@cf/baai/bge-m3'
 const LLM_MODEL = '@cf/meta/llama-3.2-3b-instruct'
@@ -78,13 +79,10 @@ async function askWithRag(env: AskEnv, question: string, locale: Locale, history
     if (!(await consumeNeurons(env.CACHE, embedCost)).allowed) {
       return await askFromFaq(question, locale)
     }
-    // The generated bge-m3 output type is a union across input variants — the
-    // embedding variant is what we requested with `{ text: [...] }`.
-    const embedded = (await env.AI!.run(EMBED_MODEL, { text: [question] })) as unknown as {
-      data?: { embedding: number[] }[]
-    }
-    const vector = embedded.data?.[0]?.embedding
-    if (!vector) throw new Error('embedding failed')
+    // bge-m3 returns a bare array of vectors in production (not
+    // `data[0].embedding`) — the shared union-shape parser keeps this in
+    // sync with the rebuild path.
+    const vector = extractEmbeddingVectors(await env.AI!.run(EMBED_MODEL, { text: [question] }), 1)[0]
     const { matches } = await env.VECTORIZE!.query(vector, {
       topK: TOP_K,
       returnValues: false,

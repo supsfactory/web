@@ -128,28 +128,36 @@ export async function rebuildAiIndex(env: IngestEnv): Promise<{ locale: Locale; 
   }
 }
 
+/**
+ * Parse a bge-m3 response into `expected` embedding vectors. The generated
+ * output type is a union across input variants — accept both
+ * `{ data: { embedding: number[] }[] }` and a bare array of vectors (or
+ * `data: number[][]`), so a shape drift fails loudly instead of leaking
+ * undefined values. Production bge-m3 currently returns the bare-array shape,
+ * which is why single-text callers must NOT parse `data[0].embedding` only.
+ */
+export function extractEmbeddingVectors(embedded: unknown, expected: number): number[][] {
+  const rows = Array.isArray(embedded) ? embedded : (embedded as { data?: unknown } | undefined)?.data
+  const vectors = (Array.isArray(rows) ? rows : []).map((d) =>
+    Array.isArray(d) ? d : (d as { embedding?: number[] } | undefined)?.embedding,
+  )
+  if (vectors.length !== expected) {
+    throw new Error(`embedding count mismatch (expected ${expected}, got ${vectors.length})`)
+  }
+  for (let j = 0; j < vectors.length; j++) {
+    if (!Array.isArray(vectors[j]) || vectors[j]!.length === 0 || !vectors[j]!.every((n) => Number.isFinite(n))) {
+      throw new Error(`embedding vector ${j} malformed or non-finite`)
+    }
+  }
+  return vectors as number[][]
+}
+
 export async function embedBatch(env: IngestEnv, batch: AiChunk[]): Promise<number[][]> {
   const texts = batch.map((c) => c.text)
   let lastErr: unknown
   for (let attempt = 1; attempt <= EMBED_ATTEMPTS; attempt++) {
     try {
-      const embedded = (await env.AI.run(EMBED_MODEL, { text: texts })) as unknown
-      // bge-m3 output is a union across input variants — accept both
-      // `{ data: { embedding: number[] }[] }` and a bare array of vectors,
-      // so a shape drift fails loudly instead of leaking undefined values.
-      const rows = Array.isArray(embedded) ? embedded : (embedded as { data?: unknown } | undefined)?.data
-      const vectors = (Array.isArray(rows) ? rows : []).map((d) =>
-        Array.isArray(d) ? d : (d as { embedding?: number[] } | undefined)?.embedding,
-      )
-      if (vectors.length !== batch.length) {
-        throw new Error(`embedding count mismatch (expected ${batch.length}, got ${vectors.length})`)
-      }
-      for (let j = 0; j < vectors.length; j++) {
-        if (!Array.isArray(vectors[j]) || vectors[j]!.length === 0 || !vectors[j]!.every((n) => Number.isFinite(n))) {
-          throw new Error(`embedding vector ${j} malformed or non-finite`)
-        }
-      }
-      return vectors as number[][]
+      return extractEmbeddingVectors(await env.AI.run(EMBED_MODEL, { text: texts }), batch.length)
     } catch (err) {
       lastErr = err
       const msg = err instanceof Error ? err.message : String(err)

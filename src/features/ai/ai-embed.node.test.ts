@@ -151,6 +151,9 @@ describe('query diagnostic endpoint', () => {
     const queried: unknown[] = []
     const env = makeEnv({
       env: {
+        AI: {
+          run: async (): Promise<unknown> => ({ data: [{ embedding: [0.1, 0.2] }] }),
+        } as unknown as EmbedEnv['AI'],
         VECTORIZE: {
           query: async (...args: unknown[]): Promise<{ matches: unknown[] }> => {
             queried.push(args)
@@ -182,5 +185,52 @@ describe('query diagnostic endpoint', () => {
       { id: 'b', score: 0.21, locale: 'es', url: '/es/faq#x' },
     ])
     expect(queried.length).toBe(1)
+  })
+  test('accepts the production bare-array bge-m3 shape (regression: data[0].embedding parse)', async () => {
+    const env = makeEnv({
+      env: {
+        // Production bge-m3 returns a bare array of vectors, not
+        // { data: [{ embedding }] } — the shape that broke /query and ask().
+        AI: {
+          run: async (): Promise<unknown> => [[0.11, 0.22]],
+        } as unknown as EmbedEnv['AI'],
+        VECTORIZE: {
+          query: async (): Promise<{ matches: unknown[] }> => ({
+            matches: [{ id: 'a', score: 0.9, metadata: { locale: 'en', url: '/faq#moq', text: 't' } }],
+          }),
+          describe: async (): Promise<{ vectorsCount: number; config: { dimensions: number; metric: string } }> => ({
+            vectorsCount: 4590,
+            config: { dimensions: 1024, metric: 'cosine' },
+          }),
+        } as unknown as EmbedEnv['VECTORIZE'],
+      },
+    })
+    const res = await handleQuery(queryRequest({ text: 'q' }), env)
+    expect(res.status).toBe(200)
+    const body = (await res.json()) as { ok: boolean; matches: unknown[] }
+    expect(body.ok).toBe(true)
+    expect(body.matches.length).toBe(1)
+  })
+  test('502 carries index details even when the AI call fails', async () => {
+    const env = makeEnv({
+      env: {
+        AI: {
+          run: async (): Promise<unknown> => { throw new Error('ai down') },
+        } as unknown as EmbedEnv['AI'],
+        VECTORIZE: {
+          query: async (): Promise<{ matches: unknown[] }> => ({ matches: [] }),
+          describe: async (): Promise<{ vectorsCount: number; config: { dimensions: number; metric: string } }> => ({
+            vectorsCount: 4590,
+            config: { dimensions: 1024, metric: 'cosine' },
+          }),
+        } as unknown as EmbedEnv['VECTORIZE'],
+      },
+    })
+    const res = await handleQuery(queryRequest({ text: 'q' }), env)
+    expect(res.status).toBe(502)
+    const body = (await res.json()) as { ok: boolean; index: { vectorCount: number } | null; error: string }
+    expect(body.ok).toBe(false)
+    expect(body.index?.vectorCount).toBe(4590)
+    expect(body.error).toContain('ai down')
   })
 })
