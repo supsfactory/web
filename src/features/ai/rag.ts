@@ -60,6 +60,9 @@ export interface AskPromptInput {
   history?: AskMessage[]
   chunks: Pick<AiChunk, 'text' | 'url' | 'title'>[]
   recommendations?: RecommendationRule[]
+  /** Site locale the assistant widget is rendered in — pins the answer language
+   *  to the UI locale even when the buyer asks in a different language. */
+  locale?: string
 }
 
 /**
@@ -89,7 +92,9 @@ export function buildAskPrompt(input: AskPromptInput): { system: string; user: s
           recBlock,
         ]
       : []),
-    'Answer in the same language as the buyer\'s question (English or Spanish). Be concise and helpful: state the answer first, then 2-5 short bullets of supporting detail.',
+    input.locale
+      ? `Always answer in the language of the site locale "${input.locale}" — the buyer's UI language — even if the question or sources are in another language. Be concise and helpful: state the answer first, then 2-5 short bullets of supporting detail.`
+      : 'Answer in the same language as the buyer\'s question. Be concise and helpful: state the answer first, then 2-5 short bullets of supporting detail.',
     '',
     'Knowledge base:',
     context,

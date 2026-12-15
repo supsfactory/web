@@ -83,24 +83,34 @@ async function askWithRag(env: AskEnv, question: string, locale: Locale, history
     // `data[0].embedding`) — the shared union-shape parser keeps this in
     // sync with the rebuild path.
     const vector = extractEmbeddingVectors(await env.AI!.run(EMBED_MODEL, { text: [question] }), 1)[0]
-    const { matches } = await env.VECTORIZE!.query(vector, {
-      topK: TOP_K,
-      returnValues: false,
-      returnMetadata: 'all',
-    })
-    // FAQ chunks are the highest-value matches for buyer questions — surface
-    // them first (stable sort keeps score order within each group).
-    const faqPath = localizePath(locale, '/faq')
-    const chunks: AiChunk[] = matches
-      .filter((m) => typeof m.score === 'number' && m.score >= REL_SCORE_MIN)
-      .map((m) => ({
-        id: String(m.id),
-        text: String(m.metadata?.text ?? ''),
-        url: String(m.metadata?.url ?? ''),
-        title: String(m.metadata?.title ?? ''),
-      }))
-      .filter((c) => c.text && c.url)
-      .sort((a, b) => Number(b.url === faqPath) - Number(a.url === faqPath))
+    // The index mixes all 34 locales, so an unfiltered query drags in
+    // same-topic chunks from every language and the answer comes out mixed.
+    // Scope the retrieval to the UI locale first, then fall back to the whole
+    // index when the locale has no chunk above the score floor (thin locales,
+    // unexpected locale codes).
+    const queryMatches = async (filter?: { locale: string }): Promise<AiChunk[]> => {
+      const { matches } = await env.VECTORIZE!.query(vector, {
+        topK: TOP_K,
+        returnValues: false,
+        returnMetadata: 'all',
+        filter,
+      })
+      // FAQ chunks are the highest-value matches for buyer questions — surface
+      // them first (stable sort keeps score order within each group).
+      const faqPath = localizePath(locale, '/faq')
+      return matches
+        .filter((m) => typeof m.score === 'number' && m.score >= REL_SCORE_MIN)
+        .map((m) => ({
+          id: String(m.id),
+          text: String(m.metadata?.text ?? ''),
+          url: String(m.metadata?.url ?? ''),
+          title: String(m.metadata?.title ?? ''),
+        }))
+        .filter((c) => c.text && c.url)
+        .sort((a, b) => Number(b.url === faqPath) - Number(a.url === faqPath))
+    }
+    let chunks: AiChunk[] = await queryMatches({ locale })
+    if (chunks.length === 0) chunks = await queryMatches()
     if (chunks.length === 0) return await askFromFaq(question, locale)
 
     const { system, user } = buildAskPrompt({
@@ -108,6 +118,7 @@ async function askWithRag(env: AskEnv, question: string, locale: Locale, history
       history,
       chunks,
       recommendations: matchRecommendations(question),
+      locale,
     })
     // Reserve the LLM cost (prompt tokens + 400-token answer cap) before the call.
     const llmCost = estimateNeurons(LLM_MODEL, estimateTokens(system + user), 400)

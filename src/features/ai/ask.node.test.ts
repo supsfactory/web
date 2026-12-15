@@ -53,3 +53,42 @@ describe('ask — graceful degradation without AI bindings', () => {
     expect(res.mode).toBe('none')
   })
 })
+
+describe('ask — RAG path with mocked AI/Vectorize bindings', () => {
+  const AI = {
+    run: async (model: string): Promise<unknown> => {
+      if (model === '@cf/baai/bge-m3') return [[0.1, 0.2]] // production bare-array shape
+      return { response: 'Answer [1]' }
+    },
+  } as unknown as Ai
+
+  const makeVectorize = (filters: unknown[], perCall: (call: number) => { matches: unknown[] }) =>
+    ({
+      query: async (_vector: unknown, opts: { filter?: unknown }): Promise<{ matches: unknown[] }> => {
+        filters.push(opts.filter)
+        return perCall(filters.length)
+      },
+    }) as unknown as VectorizeIndex
+
+  test('scopes retrieval to the UI locale', async () => {
+    const filters: unknown[] = []
+    const VECTORIZE = makeVectorize(filters, () => ({
+      matches: [{ id: 'a', score: 0.8, metadata: { text: 'MOQ is 90–100 pcs.', url: '/faq#moq', title: 'MOQ FAQ' } }],
+    }))
+    const res = await ask({ CACHE, AI, VECTORIZE }, { question: 'What is your MOQ per production run?', locale: 'en' })
+    expect(res.mode).toBe('ai')
+    expect(filters).toEqual([{ locale: 'en' }])
+  }, 30000)
+
+  test('falls back to the whole index when the locale filter is empty', async () => {
+    const filters: unknown[] = []
+    const VECTORIZE = makeVectorize(filters, (call) =>
+      call === 1
+        ? { matches: [] }
+        : { matches: [{ id: 'a', score: 0.7, metadata: { text: 'Lead time 25–35 days.', url: '/faq#lead', title: 'Lead time' } }] },
+    )
+    const res = await ask({ CACHE, AI, VECTORIZE }, { question: 'How long does OEM production take from a confirmed PO?', locale: 'en' })
+    expect(res.mode).toBe('ai')
+    expect(filters).toEqual([{ locale: 'en' }, undefined])
+  }, 30000)
+})

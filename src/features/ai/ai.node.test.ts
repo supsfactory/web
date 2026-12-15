@@ -53,6 +53,15 @@ describe('buildAskPrompt', () => {
     expect(user).toContain('Buyer: Hi')
     expect(user).toContain('Assistant: Hello!')
   })
+  test('pins the answer language to the locale when provided', () => {
+    const { system } = buildAskPrompt({ question: 'q', chunks, locale: 'pl' })
+    expect(system).toContain('"pl"')
+    expect(system.toLowerCase()).toContain('even if the question or sources are in another language')
+  })
+  test('falls back to question-language matching without a locale', () => {
+    const { system } = buildAskPrompt({ question: 'q', chunks })
+    expect(system).toContain("same language as the buyer's question")
+  })
 })
 
 describe('matchFaq', () => {
